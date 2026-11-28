@@ -112,7 +112,12 @@ def linhas_manchete(texto, max_chars=19):
     return linhas
 
 
-def montar_html(escolhidas, fotos_pil, youtube=False):
+VOZ_ATRASO = 0.6   # a fala de cada notícia começa 0,6 s depois da troca de tela
+
+
+def montar_html(escolhidas, fotos_pil, youtube=False, karaoke=None):
+    """karaoke: para cada notícia, lista de (início, fim) de cada palavra da manchete, em segundos a partir do
+    começo da fala. A palavra falada fica amarela (manual de estilo, item 4)."""
     if os.path.isdir(PROJETO):
         shutil.rmtree(PROJETO)
     pasta = os.path.join(PROJETO, "assets")
@@ -148,8 +153,15 @@ def montar_html(escolhidas, fotos_pil, youtube=False):
     for i, p in enumerate(escolhidas):
         ini = round(t, 2)
         cat = (p.get("categoria") or "Notícia").upper()
-        lins = "".join(f'<span class="lin"><span id="h{i}_{j}">{e(x)}</span></span>'
-                       for j, x in enumerate(linhas_manchete(p.get("curta") or p["titulo"])))
+        n = 0
+        partes = []
+        for j, x in enumerate(linhas_manchete(p.get("curta") or p["titulo"])):
+            palavras = []
+            for pal in x.split():
+                palavras.append(f'<span class="pal" id="k{i}_{n}">{e(pal)}</span>')
+                n += 1
+            partes.append(f'<span class="lin"><span id="h{i}_{j}">{" ".join(palavras)}</span></span>')
+        lins = "".join(partes)
         cenas.append(f"""
     <img id="f{i}" class="clip materia-foto" src="./assets/m{i}.jpg" alt="{e(p['titulo'])}" data-start="{ini}" data-duration="{T_MATERIA}" data-track-index="1" style="z-index:1" />
     <div id="c-m{i}" class="clip" data-start="{ini}" data-duration="{T_MATERIA}" data-track-index="0" style="z-index:2">
@@ -166,6 +178,11 @@ def montar_html(escolhidas, fotos_pil, youtube=False):
                f'tl.fromTo("#f{i}", {{scale: 1.08}}, {{scale: 1.0, duration: {T_MATERIA}, ease: "none"}}, {ini});',
                f'tl.from("#s{i}", {{x: -60, opacity: 0, duration: 0.4, ease: "power3.out"}}, {ini + 0.4});',
                f'tl.from("#m{i}", {{y: 60, opacity: 0, duration: 0.5, ease: "power3.out"}}, {ini + 0.5});']
+        if karaoke and i < len(karaoke):
+            for k, (ini_p, fim_p) in enumerate(karaoke[i][:n]):
+                a = round(ini + VOZ_ATRASO + ini_p, 3)
+                tl.append(f'tl.set("#k{i}_{k}", {{color: "#ffcc00"}}, {a});')
+                tl.append(f'tl.set("#k{i}_{k}", {{color: "#ffffff"}}, {round(ini + VOZ_ATRASO + max(fim_p, ini_p + 0.15), 3)});')
         t += T_MATERIA
     if youtube:   # no YouTube não há direct: os links ficam na descrição
         l1, l2, l3, l4 = "Quer ler as matérias completas?", "Links na", "descrição", "Baixe o app Áfricas Play"
@@ -233,15 +250,23 @@ def montar_html(escolhidas, fotos_pil, youtube=False):
 
 
 
-def gerar(escolhidas, fotos_pil, musica, saida, youtube=False):
+def gerar(escolhidas, fotos_pil, musica, saida, youtube=False, karaoke=None, voz=None):
     """Monta o Radar no HyperFrames, põe a música e deixa o volume em -14 LUFS. Devolve a duração."""
-    total = montar_html(escolhidas, fotos_pil, youtube)
+    total = montar_html(escolhidas, fotos_pil, youtube, karaoke)
     mudo = saida + ".mudo.mp4"
     subprocess.run(HF + ["render", "--output", mudo, "--fps", str(FPS), "--quality", "high"], cwd=PROJETO,
                    check=True, timeout=600)
     bruto = saida + ".bruto.mp4"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mudo, "-i", musica, "-filter_complex",
-                    f"[1:a]atrim=0:{total},afade=t=in:d=0.5,afade=t=out:st={total - 1.8}:d=1.8[a]",
+    if voz:   # narração: a música abaixa sozinha quando o locutor fala
+        filtro = (f"[1:a]atrim=0:{total},afade=t=in:d=0.5,afade=t=out:st={total - 1.8}:d=1.8,volume=0.8[m];"
+                  f"[2:a]apad,atrim=0:{total},asplit=2[v1][v2];"
+                  f"[m][v1]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[md];"
+                  f"[md][v2]amix=inputs=2:duration=first:normalize=0[a]")
+        entradas = ["-i", mudo, "-i", musica, "-i", voz]
+    else:
+        filtro = f"[1:a]atrim=0:{total},afade=t=in:d=0.5,afade=t=out:st={total - 1.8}:d=1.8[a]"
+        entradas = ["-i", mudo, "-i", musica]
+    subprocess.run(["ffmpeg", "-y", "-v", "error"] + entradas + ["-filter_complex", filtro,
                     "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
                     "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-t", str(total), bruto],
                    check=True)

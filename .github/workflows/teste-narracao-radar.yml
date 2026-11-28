@@ -1,0 +1,42 @@
+name: Teste do Radar com narração e legenda (não publica)
+
+# Passo 2 aprovado por Washington em 28/11/2026: locutor lê a manchete curta, palavra falada em amarelo,
+# música abaixa na fala, -14 LUFS, duração atual (~33 s). Só gera o vídeo e mede o tempo de cada etapa.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teste-narracao-radar
+  cancel-in-progress: false
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar ferramentas (voz, legenda, imagem)
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper pillow requests numpy "opencv-contrib-python-headless<5"
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar o Radar narrado
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python video-hyperframes/teste_narracao_radar.py
+      - name: Guardar no depósito de mídia (galho midia, apagado após 7 dias)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls ensaio/radar-narracao/radar-narrado.mp4 >/dev/null 2>&1 || exit 0
+          bash guardar_midia.sh "Teste do Radar narrado" ensaio/radar-narracao/radar-narrado.mp4 ensaio/radar-narracao/relatorio.json
