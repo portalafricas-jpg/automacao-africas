@@ -186,6 +186,30 @@ def tratar(img, historica=False):
     return saida
 
 
+def tom_de_pele(img, rosto):
+    """Ângulo tipológico (ITA) do centro do rosto: quanto menor, mais escura a pele."""
+    x, y, w, h = [int(v) for v in rosto]
+    centro = img.crop((x + w // 4, y + h // 3, x + 3 * w // 4, y + 3 * h // 4)).convert("RGB")
+    if not TEM_CV or centro.width < 4 or centro.height < 4:
+        return 0.0
+    lab = cv2.cvtColor(np.array(centro), cv2.COLOR_RGB2LAB).astype(np.float32)
+    l = lab[..., 0].mean() * 100 / 255
+    b = lab[..., 2].mean() - 128
+    return float(np.degrees(np.arctan2(l - 50, max(b, 0.1))))
+
+
+def rosto_principal(img, caras):
+    """Regra editorial do Áfricas (28/11/2026): entre os rostos de destaque (tamanho parecido com o maior),
+    o foco vai para a pessoa negra, ou seja, a de pele mais escura."""
+    maior = max(c[2] for c in caras)
+    destaque = [c for c in caras if c[2] >= maior * 0.5]
+    if len(destaque) == 1:
+        return destaque[0]
+    tons = [(tom_de_pele(img, c), c) for c in destaque]
+    tons.sort(key=lambda t: t[0])
+    return tons[0][1]
+
+
 def recortar(img, largura, altura, topo=0.33):
     """Preenche o tamanho sem distorcer, com o rosto (ou o grupo) centralizado na parte de cima."""
     img = img.convert("RGB")
@@ -201,9 +225,15 @@ def recortar(img, largura, altura, topo=0.33):
         y0 = min(c[1] for c in caras) * escala
         y1 = max(c[1] + c[3] for c in caras) * escala
         if x1 - x0 > largura * 0.9:   # grupo não cabe: fica o rosto principal no centro
-            c = max(caras, key=lambda c: c[2])
+            c = rosto_principal(img, caras)
             x0, x1, y0, y1 = c[0] * escala, (c[0] + c[2]) * escala, c[1] * escala, (c[1] + c[3]) * escala
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        if len(caras) > 1 and x1 - x0 <= largura * 0.9:   # cabem todos: centro puxado para a pessoa negra
+            p = rosto_principal(img, caras)
+            px = (p[0] + p[2] / 2) * escala
+            alvo = 0.35 * cx + 0.65 * px
+            folga = (largura - (x1 - x0)) / 2              # sem deixar ninguém do grupo para fora
+            cx = max(cx - folga, min(cx + folga, alvo))
         x = int(cx - largura / 2)
         y = int(cy - altura * topo)
     else:
