@@ -38,6 +38,20 @@ Aprovado por Washington em 28/11/2026. Vale para todo vídeo do robô (Reels, Sh
 - Tela final: caixa "BAIXE O APP" com os selos das lojas em carrossel, apontando para app.africas.com.br.
 - Animações de título e transições no HyperFrames (teste aprovado por Washington em 28/11/2026: "sutil, mas muito melhor, com mais qualidade"). Modelo: video-hyperframes/teste_hyperframes.py.
 
+## 5.1 Zoom e transições (aprovado por Washington em 29/11/2026)
+Técnicas das skills oficiais do HyperFrames (HeyGen, gratuitas): Ken Burns (references/motion.md) e cut-the-curve. Modelo: video-hyperframes/teste_efeitos_calendario.py (teste do João Cândido).
+- Toda foto parada tem movimento de câmera lento (Ken Burns), sempre no invólucro da foto, nunca na imagem em si:
+  - foto de pessoa: aproximação lenta no rosto (de 1,00 a 1,16 de zoom), com foco na pessoa negra;
+  - foto larga ou jornal: a câmera passeia pela imagem (da esquerda para a direita);
+  - momento de emoção (fim da história, morte, homenagem): o zoom mais lento de todos (de 1,00 a 1,10, sem aceleração).
+- Transições entre cenas:
+  - padrão: cut-the-curve (desliza cerca de 12% da tela e corta no meio do movimento);
+  - abertura (gancho para a primeira foto): zoom-through (avança em direção à câmera);
+  - corte com desfoque (rack-focus): no máximo um a cada 8 segundos, numa virada da narração;
+  - zoom-through inverso: só uma vez por vídeo, no momento de virada ou desfecho da história.
+- Textos entram em cascata (selo, linha 1, linha 2), um pouco depois da cena.
+- O teste de 29/11/2026 foi só um exemplo de efeitos, sem narração. O vídeo final sempre junta os efeitos com a narração, a legenda de até 3 palavras com a palavra falada em amarelo e as palavras-chave trocando por trás conforme a fala (seção 4), e o tempo de cada cena acompanha a narração.
+
 ## 6. Texto dentro do vídeo
 - Nada de data nem de "hoje", "desta manhã" dentro do vídeo. Tempo e data só na legenda de cada rede.
 - No YouTube, data nem no título nem na descrição.
