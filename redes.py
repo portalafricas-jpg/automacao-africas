@@ -79,6 +79,7 @@ PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}  # colunistas
 HORA_REELS = 19               # Resumo do dia (domingo: Resumo da semana), a partir das 19h
 REELS_MEIO_DIA = 12 * 60 + 30   # Radar do meio-dia, a partir das 12h30 (aprovado em 23/11)
 ANTECEDENCIA_NARRACAO = 30      # com narração, começa 30 min antes e publica no horário (29/11/2026)
+RADAR_MEIO_DIA_LIGADO = False   # desligado por Washington em 29/11/2026 (alcance médio de 11 contas); fica só o das 19h
 
 
 def narracao_ligada():
@@ -1114,6 +1115,8 @@ def main_publicar():
     turnos = [("meio", REELS_MEIO_DIA - adianta, HORA_REELS * 60 - adianta, "reels_meio_dia", "reels_meio_tentativas",
                REELS_MEIO_DIA),
               ("noite", HORA_REELS * 60 - adianta, 24 * 60, "reels_dia", "reels_tentativas", HORA_REELS * 60)]
+    if not RADAR_MEIO_DIA_LIGADO:
+        turnos = [x for x in turnos if x[0] != "meio"]
     for turno, comeco, fim, chave, chave_tent, alvo in turnos:
         if not (REELS_LIGADO and horario):
             break
@@ -1122,7 +1125,8 @@ def main_publicar():
         if not (comeco <= minutos < fim) or estado.get(chave) == hoje or estado.get(chave_tent, 0) >= 3:
             continue
         semana = turno == "noite" and t.weekday() == 6
-        excluir = estado.get("reels_meio_links", []) if (turno == "noite" and estado.get("reels_meio_dia") == hoje) else []
+        excluir = (estado.get("reels_meio_links", []) if (RADAR_MEIO_DIA_LIGADO and turno == "noite"
+                   and estado.get("reels_meio_dia") == hoje) else [])
         try:
             import video
             post = video.fazer_e_publicar(posts, semana, token, pagina, ig, estado, hoje, turno, set(excluir),
