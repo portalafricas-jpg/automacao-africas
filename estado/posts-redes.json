@@ -1333,5 +1333,31 @@
   "categoria": "Cultura",
   "publicado_em": "2026-11-29T14:53:28.330643+00:00",
   "resumo": "O cantor carioca Pitiko, de 19 anos, lança “Pitiko Acústico”, álbum de estreia que mistura MPB, samba rock e pop com violão, cavaquinho e falsete, com sete faixas, cinco delas inéditas."
+ },
+ {
+  "tipo": "reels_youtube",
+  "titulo": "Radar do meio-dia 29/11 (só YouTube)",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Caminhada do Samba reúne nove blocos em Salvador",
+    "link": "https://www.africas.com.br/noticia/caminhada-do-samba-reune-nove-blocos-em-salvador"
+   },
+   {
+    "titulo": "Salgueiro apresenta enredo sobre Xica da Silva",
+    "link": "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva"
+   },
+   {
+    "titulo": "Celo Dut lança \"Rei das Ruas\" na Casa Rosa",
+    "link": "https://www.africas.com.br/noticia/celo-dut-lanca-rei-das-ruas-na-casa-rosa"
+   },
+   {
+    "titulo": "Espetáculo Erê celebra 36 anos do Bando",
+    "link": "https://www.africas.com.br/noticia/espetaculo-ere-celebra-36-anos-do-bando"
+   }
+  ],
+  "yt_video": "_MsioI-ZIGQ",
+  "prioridade": "reels",
+  "publicado_em": "2026-11-29T15:30:02.786812+00:00"
  }
 ]
