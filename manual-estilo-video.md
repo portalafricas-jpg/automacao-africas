@@ -50,6 +50,7 @@ Técnicas das skills oficiais do HyperFrames (HeyGen, gratuitas): Ken Burns (ref
   - corte com desfoque (rack-focus): no máximo um a cada 8 segundos, numa virada da narração;
   - zoom-through inverso: só uma vez por vídeo, no momento de virada ou desfecho da história.
 - Textos entram em cascata (selo, linha 1, linha 2), um pouco depois da cena.
+- Palavras-chave: só por trás da pessoa, quando o recorte dela der certo. Nunca por cima da pessoa e nunca a versão amarela transparente; se a foto não tiver pessoa ou o recorte falhar, a cena fica sem palavra-chave (pedido de Washington em 29/11/2026).
 - O teste de 29/11/2026 foi só um exemplo de efeitos, sem narração. O vídeo final sempre junta os efeitos com a narração, a legenda de até 3 palavras com a palavra falada em amarelo e as palavras-chave trocando por trás conforme a fala (seção 4), e o tempo de cada cena acompanha a narração.
 
 ## 6. Texto dentro do vídeo
