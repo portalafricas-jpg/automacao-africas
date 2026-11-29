@@ -1,0 +1,39 @@
+name: Teste de efeitos (zoom e transições, só gera vídeo, não publica)
+
+# Pedido por Washington em 29/11/2026: testar zoom estilo Ken Burns e as transições das skills do HyperFrames
+# (cut-the-curve) num episódio do Calendário Afro (João Cândido). Guarda o vídeo no galho midia para a prévia.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teste-efeitos
+  cancel-in-progress: false
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar ferramentas
+        run: |
+          pip install -q pillow requests numpy "opencv-contrib-python-headless<5"
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar e conferir o vídeo
+        run: python video-hyperframes/teste_efeitos_calendario.py
+      - name: Guardar no depósito de mídia (galho midia, apagado após 7 dias)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls ensaio/efeitos/*.mp4 >/dev/null 2>&1 || exit 0
+          bash guardar_midia.sh "Teste de efeitos: João Cândido" $(ls ensaio/efeitos/*.mp4 ensaio/efeitos/relatorio.txt 2>/dev/null)
