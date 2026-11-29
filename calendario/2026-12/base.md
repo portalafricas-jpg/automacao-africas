@@ -1,6 +1,6 @@
 # Calendário Afro — base de dezembro de 2026
 
-Status: PROPOSTA, aguardando aprovação do Washington (montada em 28/11/2026).
+Status: APROVADA por Washington em 29/11/2026, com os ajustes abaixo (montada em 28/11/2026).
 Regra: o robô só usa o que está nesta base. Nunca inventa data.
 
 | Dia | Fato principal | Reservas | Fonte |
@@ -33,12 +33,22 @@ Regra: o robô só usa o que está nesta base. Nunca inventa data.
 | 26 | Começa o Kwanzaa, criado em 1966 por Maulana Karenga | | Brandeis; National Geographic |
 | 27 | Morte de Mãe Stella de Oxóssi (2018) | | Correio |
 | 28 | Sem data → herói: Milton Santos | | |
-| 29 | Morte de Pelé (2022) | Nascimento de Cheikh Anta Diop, Senegal (1923 — ano a conferir); nascimento de Virgie Ammons (1908) | IstoÉ Dinheiro; Quilombhoje; Wikipédia |
+| 29 | Morte de Pelé (2022) | Nascimento de Cheikh Anta Diop, Senegal (1923 — ano a conferir) | IstoÉ Dinheiro; Quilombhoje |
 | 30 | Sem data → heroína: Ruth de Souza | | |
-| 31 | Sem data → herói: Zumbi dos Palmares | | |
+| 31 | Sem data → heroína: Lélia Gonzalez | | |
+
+## Decisões (aprovadas por Washington em 29/11/2026)
+- Cada dia tem dois vídeos com o mesmo conteúdo: vertical (Reels, TikTok, Facebook e YouTube Shorts, cerca de 1 minuto, roteiro curto) e deitado (canal do YouTube, roteiro completo). Os dois com a voz do locutor de FM.
+- Fim dos vídeos: "Baixe o app". Só o Short ganha o botão do YouTube para o vídeo completo.
+- Dias com mais de um fato: o vídeo conta só o fato principal; as reservas vão apenas na legenda da rede.
+- Categoria no site: Ancestralidade.
+- Ano histórico pode aparecer dentro do vídeo; data do dia e "hoje", não.
+- Nome do quadro: Calendário Afro.
+- Cientistas negros: viram quadro próprio depois; ficam fora de dezembro.
+- Zumbi saiu do dia 31 (já celebrado em 20 de novembro) e fica para o Dia da Consciência Negra; entrou Lélia Gonzalez.
+- Virgie Ammons saiu das reservas do dia 29 (só tinha a Wikipédia como fonte).
+- Dia 5: "Constituição proíbe negros nas escolas (1824)" segue fora até aparecer fonte oficial.
+- Fotos de pessoas recentes (Mandela, Milton Gonçalves, Mãe Stella, Mestre Didi, Pelé) não são domínio público: entram só com o nome, em arte da casa.
 
 ## Pendências
-- Decidir: data histórica dentro do vídeo; categoria no site; nome do quadro; dias com mais de um fato.
-- Cientistas negros: entram nos dias sem data, viram quadro próprio ou os dois?
 - Calendário da OAB-AC (PDF) e do Senado 2026 (PDF): não abriram; aguardando o texto colado.
-- Fotos de pessoas recentes (Mandela, Milton Gonçalves, Mãe Stella, Mestre Didi, Pelé) não são domínio público: entram só com o nome, em arte da casa.
