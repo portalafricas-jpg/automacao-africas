@@ -1497,5 +1497,72 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "Recusada por ser conteúdo que mistura fatos com análise e material de outro veículo sem fato novo do próprio portal: o texto original é um texto de análise opinativo do Jornal Grande Bahia, com trechos de conteúdo próprio do veículo (documentação de festa, calendário \"noticiado pelo Jornal Grande Bahia\") e um fato central (inclusão de Salvador na lista da National Geographic) divulgado em 20/10/2026, ou seja, há mais de 48 horas em relação à data da matéria (29/11/2026). A repercussão da Embratur em 20/11/2026 é recuperação de notícia antiga, sem fato novo. Além disso, o texto contém várias datas inconsistentes (por exemplo, a divulgação dita como terça-feira 20/10/2026 e a repercussão de 20/11/2026 como sexta-feira), o que impede uma matéria honesta sem recorrer a conferências externas."
+ },
+ {
+  "hora": "07:32",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Taylor Swift: quando ‘All Too Well’ chegou ao topo do Hot 100",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oR1VvZ1c2dTRCYkxnZkk5VEMwZVRCVl9BdjBaNlpzRlRKQ0ppOGc3Z0xaRUJnU3lRTXRWNEprektIWUljbkZITjJOLU1tclZIVXNwUzlFVEkwcXhyb1dHOFZ0SVA3S041T0xQcmtvb0k2MTV0dVZKbWJzdG5YRkU?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Alma Preta",
+  "titulo": "O pagode também disse negro",
+  "link": "https://almapreta.com.br/sessao/quilombo/o-pagode-tambem-disse-negro/",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Texto opinativo/ensaio de reflexão sobre o pagode, sem fato novo noticiado; é conteúdo de opinião de outro veículo."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - atleta negro",
+  "titulo": "Com ação social que prevê hospedagens gratuitas, Airbnb amplia a atuação no Brasil",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2V0N0xJcThYYUJ0eHpsc0MtbEZHZlZhRF8wMGVtanhFSFNvYW1ZLW43bmFDOHJmYnpfWVFJZFJvd0JBWk1GYXhCaUk4THFPWU5nMExMWk1ESG82R1VkZGVIZS1IMnFBYXZwNUJ6U2pHTW1OcGE1OXlzX01kR0ZTMFJEdDdRLUJkTHhCZi1RVm5aUGZ2VkhUN05YdnRZSV93T2lRTDdRdkpJQ0VGOXNrcDgtQjFHRlZh?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de empresa privada (Airbnb) sem relação com a temática racial; conteúdo publicitário."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Celo Dut leva “Rei das Ruas” para a Casa Rosa, em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3OUwzQVVrVnBxNjd0UVg1VlVWbjJRdW5Pd19qbWVBMGhYYm9zdlBxalNBTjBuTThkcUhGd3RLQ01vekdvSlUxd2JrbnhiMXpqX1diSzBDQS1PdlVJVnZLR0Qzb0s0MWM3MDlfeEdLc3N6UQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de espetáculo de artista negro (Rei das Ruas) em Salvador, linha Gente e Música. Não está entre as matérias recentes do portal."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Angola celebra 50 anos na ONU com actividades diplomáticas",
+  "link": "https://www.giranoticias.com/politica/2026/11/32846-angola-celebra-50-anos-na-onu-com-actividades-diplomaticas.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Angola e país de língua portuguesa; celebração de 50 anos na ONU com atividades diplomáticas. Interesse do leitor brasileiro, mas é ato protocolar, o que limita a nota ao mínimo."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Celo Dut leva “Rei das Ruas” para a Casa Rosa, em Salvador",
+  "link": "https://espacodopovo.com.br/celo-dut-rei-das-ruas-show-salvador/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Celo Dut lança \"Rei das Ruas\" na Casa Rosa",
+  "foto": "Divulgação"
  }
 ]
