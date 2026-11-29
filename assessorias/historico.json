@@ -1,103 +1,27 @@
 {
  "vistos": [
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "https://www.africas.com.br/noticia/torcedores-do-estudiantes-fazem-gesto-racista",
-  "https://www.africas.com.br/noticia/pitiko-lanca-album-acustico-com-mpb-e-samba-rock",
-  "https://www.africas.com.br/noticia/esporte-e-igualdade-racial-reforcam-combate-ao-racismo",
-  "https://www.africas.com.br/noticia/lula-anuncia-regularizacao-de-terras-quilombolas",
-=======
-  "https://www.africas.com.br/noticia/celo-dut-lanca-rei-das-ruas-na-casa-rosa",
-  "https://www.africas.com.br/noticia/lele-denuncia-racismo-e-trabalho-forcado-na-russia",
-  "https://www.africas.com.br/noticia/pelo-telefone-completa-110-anos-de-registro",
-  "https://www.africas.com.br/noticia/conceicao-evaristo-chega-aos-80-anos-com-homenagens",
-  "https://www.africas.com.br/noticia/saude-libera-r-200-mi-para-maternidades-do-sus",
->>>>>>> Stashed changes
-  "https://www.africas.com.br/noticia/chadwick-boseman-faria-50-anos-relembre-papeis",
-  "https://www.africas.com.br/noticia/africas-play-leva-midia-negra-a-case-2026-na-usp",
-  "https://www.africas.com.br/noticia/camara-aprova-equidade-racial-em-emergencias-de-saude",
-  "https://www.africas.com.br/noticia/ile-aiye-reabre-senzala-do-barro-preto-em-salvador",
-  "https://www.africas.com.br/noticia/ngks-faz-10-anos-e-prepara-show-com-passinho",
-  "https://www.africas.com.br/noticia/grupo-soulblack-celebra-dez-anos-com-identidade-musical-marcada-pela-cultura-negra",
-  "https://www.africas.com.br/noticia/kala-tukula-seleciona-40-liderancas-negras",
-  "https://www.africas.com.br/noticia/torcedores-do-estudiantes-fazem-gesto-racista",
-  "https://www.africas.com.br/noticia/renascenca-clube-completa-75-anos-no-rio",
-  "https://www.africas.com.br/noticia/ministra-destaca-titulacao-de-terras-quilombolas",
-  "https://www.africas.com.br/noticia/cantor-de-pagode-pedro-guimaraes-e-baleado-e-morre-em-sp",
-  "https://www.africas.com.br/noticia/governo-entrega-titulos-a-quilombolas-no-planalto",
-  "https://www.africas.com.br/noticia/juventude-negra-e-a-maior-vitima-da-violencia",
-  "https://www.africas.com.br/noticia/esporte-e-igualdade-racial-reforcam-combate-ao-racismo",
-  "https://www.africas.com.br/noticia/governo-avanca-na-regularizacao-de-quilombos",
-  "https://www.africas.com.br/noticia/agro-e-industria-na-rota-brasil-africa-na-expo-africa-brasil",
-  "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva",
-  "https://www.africas.com.br/noticia/os-garotin-agitam-publico-no-festival-iguassu-inova",
-  "https://www.africas.com.br/noticia/pitiko-lanca-album-acustico-com-mpb-e-samba-rock",
-  "https://www.africas.com.br/noticia/caminhada-dos-terreiros-chega-a-19-edicao",
-  "https://www.africas.com.br/noticia/incra-consolida-91-titulos-quilombolas",
-  "https://www.africas.com.br/noticia/caminhada-do-samba-reune-nove-blocos-em-salvador",
-  "https://www.africas.com.br/noticia/governo-titula-territorios-quilombolas-e-amplia-acoes",
-  "https://www.africas.com.br/noticia/lula-anuncia-regularizacao-de-terras-quilombolas",
-  "https://www.africas.com.br/noticia/roraima-sera-enredo-de-escola-de-samba-em-manaus",
-  "https://www.africas.com.br/noticia/mg-debate-saude-da-populacao-negra-e-quilombola",
-  "https://www.africas.com.br/noticia/ferrugem-revela-capa-de-projeto-com-alcione",
-  "https://www.africas.com.br/noticia/espetaculo-ere-celebra-36-anos-do-bando",
-  "https://www.africas.com.br/noticia/minc-e-ufrb-abrem-curso-gratuito-sobre-artes-negras",
-<<<<<<< Updated upstream
-  "https://www.africas.com.br/noticia/lele-denuncia-racismo-e-trabalho-forcado-na-russia",
-  "https://www.africas.com.br/noticia/os-garotin-agitam-publico-no-festival-iguassu-inova",
-  "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva",
-  "https://www.africas.com.br/noticia/juventude-negra-e-a-maior-vitima-da-violencia",
-  "https://www.africas.com.br/noticia/governo-titula-territorios-quilombolas-e-amplia-acoes",
-  "https://www.africas.com.br/noticia/governo-avanca-na-regularizacao-de-quilombos",
-  "https://www.africas.com.br/noticia/camara-aprova-equidade-racial-em-emergencias-de-saude"
-=======
-  "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva",
   "https://www.africas.com.br/noticia/chadwick-boseman-faria-50-anos-relembre-papeis",
   "https://www.africas.com.br/noticia/alcione-e-tema-de-especial-na-tv-brasil",
-  "https://www.africas.com.br/noticia/renascenca-clube-completa-75-anos-no-rio",
-  "https://www.africas.com.br/noticia/ferrugem-revela-capa-de-projeto-com-alcione",
-  "https://www.africas.com.br/noticia/agro-e-industria-na-rota-brasil-africa-na-expo-africa-brasil",
-  "https://www.africas.com.br/noticia/governo-titula-territorios-quilombolas-e-amplia-acoes",
-  "https://www.africas.com.br/noticia/celo-dut-lanca-rei-das-ruas-na-casa-rosa",
-  "https://www.africas.com.br/noticia/minc-e-ufrb-abrem-curso-gratuito-sobre-artes-negras",
-  "https://www.africas.com.br/noticia/caminhada-dos-terreiros-chega-a-19-edicao",
-  "https://www.africas.com.br/noticia/ile-aiye-reabre-senzala-do-barro-preto-em-salvador",
-  "https://www.africas.com.br/noticia/pitiko-lanca-album-acustico-com-mpb-e-samba-rock",
-  "https://www.africas.com.br/noticia/camara-aprova-equidade-racial-em-emergencias-de-saude",
-  "https://www.africas.com.br/noticia/cantor-de-pagode-pedro-guimaraes-e-baleado-e-morre-em-sp",
-  "https://www.africas.com.br/noticia/conceicao-evaristo-chega-aos-80-anos-com-homenagens",
-  "https://www.africas.com.br/noticia/kala-tukula-seleciona-40-liderancas-negras",
-  "https://www.africas.com.br/noticia/ngks-faz-10-anos-e-prepara-show-com-passinho",
   "https://www.africas.com.br/noticia/esporte-e-igualdade-racial-reforcam-combate-ao-racismo",
-  "https://www.africas.com.br/noticia/leo-santana-apresenta-paggodin-em-sao-vicente",
-  "https://www.africas.com.br/noticia/roraima-sera-enredo-de-escola-de-samba-em-manaus",
-  "https://www.africas.com.br/noticia/espetaculo-ere-celebra-36-anos-do-bando",
-  "https://www.africas.com.br/noticia/juventude-negra-e-a-maior-vitima-da-violencia",
-  "https://www.africas.com.br/noticia/caminhada-do-samba-reune-nove-blocos-em-salvador",
-  "https://www.africas.com.br/noticia/governo-entrega-titulos-a-quilombolas-no-planalto",
-  "https://www.africas.com.br/noticia/grupo-soulblack-celebra-dez-anos-com-identidade-musical-marcada-pela-cultura-negra",
-  "https://www.africas.com.br/noticia/os-garotin-agitam-publico-no-festival-iguassu-inova",
-  "https://www.africas.com.br/noticia/lele-denuncia-racismo-e-trabalho-forcado-na-russia",
-  "https://www.africas.com.br/noticia/pelo-telefone-completa-110-anos-de-registro",
-  "https://www.africas.com.br/noticia/lula-anuncia-regularizacao-de-terras-quilombolas",
+  "https://www.africas.com.br/noticia/renascenca-clube-completa-75-anos-no-rio",
+  "https://www.africas.com.br/noticia/minc-e-ufrb-abrem-curso-gratuito-sobre-artes-negras",
   "https://www.africas.com.br/noticia/ministra-destaca-titulacao-de-terras-quilombolas",
+  "https://www.africas.com.br/noticia/pitiko-lanca-album-acustico-com-mpb-e-samba-rock",
   "https://www.africas.com.br/noticia/saude-libera-r-200-mi-para-maternidades-do-sus",
-  "https://www.africas.com.br/noticia/torcedores-do-estudiantes-fazem-gesto-racista",
-  "https://www.africas.com.br/noticia/mg-debate-saude-da-populacao-negra-e-quilombola",
+  "https://www.africas.com.br/noticia/lula-anuncia-regularizacao-de-terras-quilombolas",
+  "https://www.africas.com.br/noticia/governo-titula-territorios-quilombolas-e-amplia-acoes",
   "https://www.africas.com.br/noticia/governo-avanca-na-regularizacao-de-quilombos",
-  "https://www.africas.com.br/noticia/incra-consolida-91-titulos-quilombolas",
-  "https://www.africas.com.br/noticia/africas-play-leva-midia-negra-a-case-2026-na-usp"
->>>>>>> Stashed changes
-=======
-  "https://www.africas.com.br/noticia/leo-santana-apresenta-paggodin-em-sao-vicente"
->>>>>>> Stashed changes
+  "https://www.africas.com.br/noticia/espetaculo-ere-celebra-36-anos-do-bando",
+  "https://www.africas.com.br/noticia/celo-dut-lanca-rei-das-ruas-na-casa-rosa",
+  "https://www.africas.com.br/noticia/kala-tukula-seleciona-40-liderancas-negras",
+  "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva"
  ],
  "materias": [
   {
-   "link": "https://www.africas.com.br/noticia/os-garotin-agitam-publico-no-festival-iguassu-inova",
-   "titulo": "Os Garotin agitam público no Festival Iguassu Inova",
+   "link": "https://www.africas.com.br/noticia/alcione-e-tema-de-especial-na-tv-brasil",
+   "titulo": "Alcione é tema de especial na TV Brasil",
    "categoria": "Cultura",
-   "quando": "2026-11-28T17:19:00-03:00",
+   "quando": "2026-11-29T12:19:00-03:00",
    "publicou": "Thays Andrade",
    "autor": "Thays Andrade",
    "pessoas": [
@@ -105,343 +29,10 @@
    ]
   },
   {
-   "link": "https://www.africas.com.br/noticia/ngks-faz-10-anos-e-prepara-show-com-passinho",
-   "titulo": "NGKS faz 10 anos e prepara show com passinho",
+   "link": "https://www.africas.com.br/noticia/pitiko-lanca-album-acustico-com-mpb-e-samba-rock",
+   "titulo": "Pitiko lança álbum acústico com MPB e samba rock",
    "categoria": "Cultura",
-   "quando": "2026-11-28T16:39:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/agro-e-industria-na-rota-brasil-africa-na-expo-africa-brasil",
-   "titulo": "Agro e indústria na rota Brasil-África na Expo África Brasil",
-   "categoria": "Mundo",
-   "quando": "2026-11-28T15:19:00-03:00",
-   "publicou": "Vitor Lúcio Andrade",
-   "autor": "Vitor Lúcio Andrade",
-   "pessoas": [
-    "Vitor Lúcio andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/mg-debate-saude-da-populacao-negra-e-quilombola",
-   "titulo": "MG debate saúde da população negra e quilombola",
-   "categoria": "Radar",
-   "quando": "2026-11-28T15:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Washington Andrade",
-   "pessoas": [
-    "Thays Andrade",
-    "Washington Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/caminhada-dos-terreiros-chega-a-19-edicao",
-   "titulo": "Caminhada dos Terreiros chega à 19ª edição",
-   "categoria": "Ancestralidade",
-   "quando": "2026-11-28T14:39:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/lele-denuncia-racismo-e-trabalho-forcado-na-russia",
-   "titulo": "Lelê denuncia racismo e trabalho forçado na Rússia",
-   "categoria": "Mundo",
-   "quando": "2026-11-28T14:19:00-03:00",
-   "publicou": "Vitor Lúcio Andrade",
-   "autor": "Vitor Lúcio Andrade",
-   "pessoas": [
-    "Vitor Lúcio andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/grupo-soulblack-celebra-dez-anos-com-identidade-musical-marcada-pela-cultura-negra",
-   "titulo": "Grupo soulblack celebra dez anos com identidade musical marcada pela cultura negra",
-   "categoria": "Cultura",
-   "quando": "2026-11-28T13:47:00-03:00",
-   "publicou": "Pamela Silva",
-   "autor": "",
-   "pessoas": [
-    "pamela.psassuncao@gmail.com"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/ferrugem-revela-capa-de-projeto-com-alcione",
-   "titulo": "Ferrugem revela capa de projeto com Alcione",
-   "categoria": "Cultura",
-   "quando": "2026-11-28T13:39:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/africas-play-leva-midia-negra-a-case-2026-na-usp",
-   "titulo": "Áfricas Play leva mídia negra à CASE 2026 na USP",
-   "categoria": "Radar",
-   "quando": "2026-11-28T13:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Washington Andrade",
-   "pessoas": [
-    "Thays Andrade",
-    "Washington Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/ile-aiye-reabre-senzala-do-barro-preto-em-salvador",
-   "titulo": "Ilê Aiyê reabre Senzala do Barro Preto em Salvador",
-   "categoria": "Ancestralidade",
-   "quando": "2026-11-28T13:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/conceicao-evaristo-chega-aos-80-anos-com-homenagens",
-   "titulo": "Conceição Evaristo chega aos 80 anos com homenagens",
-   "categoria": "Protagonistas",
-   "quando": "2026-11-28T12:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/governo-entrega-titulos-a-quilombolas-no-planalto",
-   "titulo": "Governo entrega títulos a quilombolas no Planalto",
-   "categoria": "Radar",
-   "quando": "2026-11-28T12:00:00-03:00",
-   "publicou": "Ricardo Martins",
-   "autor": "Ricardo Martins",
-   "pessoas": [
-    "Ricardo Martins"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/cantor-de-pagode-pedro-guimaraes-e-baleado-e-morre-em-sp",
-   "titulo": "Cantor de pagode Pedro Guimarães é baleado e morre em SP",
-   "categoria": "Protagonistas",
-   "quando": "2026-11-28T11:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/pelo-telefone-completa-110-anos-de-registro",
-   "titulo": "\"Pelo Telefone\" completa 110 anos de registro",
-   "categoria": "Cultura",
-   "quando": "2026-11-28T11:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/roraima-sera-enredo-de-escola-de-samba-em-manaus",
-   "titulo": "Roraima será enredo de escola de samba em Manaus",
-   "categoria": "Cultura",
-   "quando": "2026-11-28T11:01:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/leo-santana-apresenta-paggodin-em-sao-vicente",
-   "titulo": "Léo Santana apresenta paGGodin em São Vicente",
-   "categoria": "Cultura",
-   "quando": "2026-11-28T18:39:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/caminhada-do-samba-reune-nove-blocos-em-salvador",
-   "titulo": "Caminhada do Samba reúne nove blocos em Salvador",
-   "categoria": "Cultura",
-   "quando": "2026-11-28T20:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/camara-aprova-equidade-racial-em-emergencias-de-saude",
-   "titulo": "Câmara aprova equidade racial em emergências de saúde",
-   "categoria": "Radar",
-   "quando": "2026-11-28T20:19:00-03:00",
-   "publicou": "Ricardo Martins",
-   "autor": "Ricardo Martins",
-   "pessoas": [
-    "Ricardo Martins"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/torcedores-do-estudiantes-fazem-gesto-racista",
-   "titulo": "Torcedores do Estudiantes fazem gesto racista",
-   "categoria": "Radar",
-   "quando": "2026-11-28T21:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Washington Andrade",
-   "pessoas": [
-    "Thays Andrade",
-    "Washington Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/incra-consolida-91-titulos-quilombolas",
-   "titulo": "Incra consolida 91 títulos quilombolas",
-   "categoria": "Ancestralidade",
-   "quando": "2026-11-28T22:39:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/juventude-negra-e-a-maior-vitima-da-violencia",
-   "titulo": "Juventude negra é a maior vítima da violência",
-   "categoria": "Radar",
-   "quando": "2026-11-28T22:39:00-03:00",
-   "publicou": "Ricardo Martins",
-   "autor": "Ricardo Martins",
-   "pessoas": [
-    "Ricardo Martins"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/esporte-e-igualdade-racial-reforcam-combate-ao-racismo",
-   "titulo": "Esporte e Igualdade Racial reforçam combate ao racismo",
-   "categoria": "Radar",
-   "quando": "2026-11-28T23:19:00-03:00",
-   "publicou": "Ricardo Martins",
-   "autor": "Ricardo Martins",
-   "pessoas": [
-    "Ricardo Martins"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/kala-tukula-seleciona-40-liderancas-negras",
-   "titulo": "Kala-Tukula seleciona 40 lideranças negras",
-   "categoria": "Protagonistas",
-   "quando": "2026-11-28T23:00:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/lula-anuncia-regularizacao-de-terras-quilombolas",
-   "titulo": "Lula anuncia regularização de terras quilombolas",
-   "categoria": "Radar",
-   "quando": "2026-11-28T23:00:00-03:00",
-   "publicou": "Ricardo Martins",
-   "autor": "Ricardo Martins",
-   "pessoas": [
-    "Ricardo Martins"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/governo-avanca-na-regularizacao-de-quilombos",
-   "titulo": "Governo avança na regularização de quilombos",
-   "categoria": "Ancestralidade",
-   "quando": "2026-11-28T23:00:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/ministra-destaca-titulacao-de-terras-quilombolas",
-   "titulo": "Ministra destaca titulação de terras quilombolas",
-   "categoria": "Radar",
-   "quando": "2026-11-29T00:00:00-03:00",
-   "publicou": "Ricardo Martins",
-   "autor": "Ricardo Martins",
-   "pessoas": [
-    "Ricardo Martins"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/governo-titula-territorios-quilombolas-e-amplia-acoes",
-   "titulo": "Governo titula territórios quilombolas e amplia ações",
-   "categoria": "Radar",
-   "quando": "2026-11-28T23:39:00-03:00",
-   "publicou": "Ricardo Martins",
-   "autor": "Ricardo Martins",
-   "pessoas": [
-    "Ricardo Martins"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/renascenca-clube-completa-75-anos-no-rio",
-   "titulo": "Renascença Clube completa 75 anos no Rio",
-   "categoria": "Ancestralidade",
-   "quando": "2026-11-29T06:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva",
-   "titulo": "Salgueiro apresenta enredo sobre Xica da Silva",
-   "categoria": "Cultura",
-   "quando": "2026-11-29T06:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/celo-dut-lanca-rei-das-ruas-na-casa-rosa",
-   "titulo": "Celo Dut lança \"Rei das Ruas\" na Casa Rosa",
-   "categoria": "Cultura",
-   "quando": "2026-11-29T07:39:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/chadwick-boseman-faria-50-anos-relembre-papeis",
-   "titulo": "Chadwick Boseman faria 50 anos; relembre papéis",
-   "categoria": "Protagonistas",
-   "quando": "2026-11-29T08:19:00-03:00",
-   "publicou": "Thays Andrade",
-   "autor": "Thays Andrade",
-   "pessoas": [
-    "Thays Andrade"
-   ]
-  },
-  {
-   "link": "https://www.africas.com.br/noticia/minc-e-ufrb-abrem-curso-gratuito-sobre-artes-negras",
-   "titulo": "MinC e UFRB abrem curso gratuito sobre artes negras",
-   "categoria": "Cultura",
-   "quando": "2026-11-29T08:39:00-03:00",
+   "quando": "2026-11-29T11:19:00-03:00",
    "publicou": "Thays Andrade",
    "autor": "Thays Andrade",
    "pessoas": [
@@ -471,10 +62,10 @@
    ]
   },
   {
-   "link": "https://www.africas.com.br/noticia/pitiko-lanca-album-acustico-com-mpb-e-samba-rock",
-   "titulo": "Pitiko lança álbum acústico com MPB e samba rock",
+   "link": "https://www.africas.com.br/noticia/minc-e-ufrb-abrem-curso-gratuito-sobre-artes-negras",
+   "titulo": "MinC e UFRB abrem curso gratuito sobre artes negras",
    "categoria": "Cultura",
-   "quando": "2026-11-29T11:19:00-03:00",
+   "quando": "2026-11-29T08:39:00-03:00",
    "publicou": "Thays Andrade",
    "autor": "Thays Andrade",
    "pessoas": [
@@ -482,12 +73,111 @@
    ]
   },
   {
-   "link": "https://www.africas.com.br/noticia/alcione-e-tema-de-especial-na-tv-brasil",
-   "titulo": "Alcione é tema de especial na TV Brasil",
-   "categoria": "Cultura",
-   "quando": "2026-11-29T12:19:00-03:00",
+   "link": "https://www.africas.com.br/noticia/chadwick-boseman-faria-50-anos-relembre-papeis",
+   "titulo": "Chadwick Boseman faria 50 anos; relembre papéis",
+   "categoria": "Protagonistas",
+   "quando": "2026-11-29T08:19:00-03:00",
    "publicou": "Thays Andrade",
    "autor": "Thays Andrade",
+   "pessoas": [
+    "Thays Andrade"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/celo-dut-lanca-rei-das-ruas-na-casa-rosa",
+   "titulo": "Celo Dut lança \"Rei das Ruas\" na Casa Rosa",
+   "categoria": "Cultura",
+   "quando": "2026-11-29T07:39:00-03:00",
+   "publicou": "Thays Andrade",
+   "autor": "Thays Andrade",
+   "pessoas": [
+    "Thays Andrade"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva",
+   "titulo": "Salgueiro apresenta enredo sobre Xica da Silva",
+   "categoria": "Cultura",
+   "quando": "2026-11-29T06:19:00-03:00",
+   "publicou": "Thays Andrade",
+   "autor": "Thays Andrade",
+   "pessoas": [
+    "Thays Andrade"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/renascenca-clube-completa-75-anos-no-rio",
+   "titulo": "Renascença Clube completa 75 anos no Rio",
+   "categoria": "Ancestralidade",
+   "quando": "2026-11-29T06:19:00-03:00",
+   "publicou": "Thays Andrade",
+   "autor": "",
+   "pessoas": [
+    "Thays Andrade"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/ministra-destaca-titulacao-de-terras-quilombolas",
+   "titulo": "Ministra destaca titulação de terras quilombolas",
+   "categoria": "Radar",
+   "quando": "2026-11-29T00:00:00-03:00",
+   "publicou": "Ricardo Martins",
+   "autor": "Ricardo Martins",
+   "pessoas": [
+    "Ricardo Martins"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/governo-titula-territorios-quilombolas-e-amplia-acoes",
+   "titulo": "Governo titula territórios quilombolas e amplia ações",
+   "categoria": "Radar",
+   "quando": "2026-11-28T23:39:00-03:00",
+   "publicou": "Ricardo Martins",
+   "autor": "Ricardo Martins",
+   "pessoas": [
+    "Ricardo Martins"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/esporte-e-igualdade-racial-reforcam-combate-ao-racismo",
+   "titulo": "Esporte e Igualdade Racial reforçam combate ao racismo",
+   "categoria": "Radar",
+   "quando": "2026-11-28T23:19:00-03:00",
+   "publicou": "Ricardo Martins",
+   "autor": "Ricardo Martins",
+   "pessoas": [
+    "Ricardo Martins"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/lula-anuncia-regularizacao-de-terras-quilombolas",
+   "titulo": "Lula anuncia regularização de terras quilombolas",
+   "categoria": "Radar",
+   "quando": "2026-11-28T23:00:00-03:00",
+   "publicou": "Ricardo Martins",
+   "autor": "Ricardo Martins",
+   "pessoas": [
+    "Ricardo Martins"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/kala-tukula-seleciona-40-liderancas-negras",
+   "titulo": "Kala-Tukula seleciona 40 lideranças negras",
+   "categoria": "Protagonistas",
+   "quando": "2026-11-28T23:00:00-03:00",
+   "publicou": "Thays Andrade",
+   "autor": "Thays Andrade",
+   "pessoas": [
+    "Thays Andrade"
+   ]
+  },
+  {
+   "link": "https://www.africas.com.br/noticia/governo-avanca-na-regularizacao-de-quilombos",
+   "titulo": "Governo avança na regularização de quilombos",
+   "categoria": "Ancestralidade",
+   "quando": "2026-11-28T23:00:00-03:00",
+   "publicou": "Thays Andrade",
+   "autor": "",
    "pessoas": [
     "Thays Andrade"
    ]
