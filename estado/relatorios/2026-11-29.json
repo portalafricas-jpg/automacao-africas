@@ -2447,5 +2447,181 @@
   "nota": 2,
   "destino": "nota baixa",
   "detalhe": "Fofoca: encontro social de atriz com Lázaro Ramos e Taís Araújo, sem trabalho ou evento."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Lauryn Hill",
+  "titulo": "Fugees em São Paulo: Show de Lauryn Hill e Wyclef Jean",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tYmZ0dVp5eGlySlFaZ05TODA5SENkSGxlMXM0M29xNmt1SEFxZVBBWXRjZFVfZ0ZwQ1RMOEVBcXNicjBLdFpnRElZS0dhZEphZ051M2dXMGZIeEJIV3V6WnpEWFZEdw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "UNNA X lança o álbum de estreia ‘era eu que me faltava’",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVcVhCUzNvdFRGQ0JKcWlTTkZqczJhYXZibnJlNk1NSnNjdHRXZjRwcERyTnJwMmVKV1Q2N25mZjhEM2ZIbU4zVTlyblRZbGZkclFBQXJhY3g3T1lyUzZ5M2hoVUtneEJSVVBTOA?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Festival de Música Rádio Nacional encerra votação neste domingo",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/festival-de-musica-radio-nacional-encerra-votacao-neste-domingo",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Saúde da população negra",
+  "titulo": "Coluna Cesar Romero – 29 e 30 de novembro de 2026",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNzBtMjJWRGpTeFRBUlByYkxJNGo3TmNCRUh0TmpzRE1zd0xMQ2dBSTZsVUZWcTNkOThFemdhenBFdmFaeGtBbG9rRVhKaTl3YktXeXNhZV9PWjVIWkQwMng4VXd4bHhEVElTUGo0SkFtanE1NE9TZzJlS3RobXpybE00VzlURXREVTZrMlBMd2FILTJvUjJDWjdIbTZDMXFuenBKVWl1MkFuenFlRlhna3JLT2xVemVBRGdCXw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Coluna social/opinativa sem relação com a temática racial."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Nova Venécia recebe Kizomba Festival Cultural Afro Venezano",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORk4wcG5VMTVSbHNOT1JnMHM4a0xoTHo1REZ3andiN0lKWVRjNTBpbnJkRHQ1Sjg3eW1DMHFBMlYwSHJVNzBCNUJYcndjYXB0eFc2d0NGUl9NRUo3VEVqZ0ZUY3pxNDBSZjJFaDBKcUU4VWp3UGU3NlQwRHdkRUFYT0FvWVlqOXBrRHBaMUx1U2U?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Festival cultural afro em cidade do interior; evento de cultura negra ligado à matriz africana, nota 7."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Léo Santana",
+  "titulo": "Lore Improta se impressiona com porta gigante da mansão que constrói com Léo Santana: 'Ave Maria'",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzBIV2tVMDZ2bm9vd0J5V1Iwc1hFYWd1YVp6ZkIzY3RiZ3diU1BzVDZ0MlRCQko5VkpPV1JGYjBWYWtMMExUMUxtNG9tbWNSV0FjYlNoNHNIcnFlRjdqZHRSNWNfQ05ScGxNVUE2Ym9uSzhHYUZ6ZWtNdjlGZTNCaFpLaE1lMFNLMWQ0R2dWN0U2N1lqMUZCUnlwRVZtSlRjSUZONGdVblE4QVpMMzJ4OFlTQm1uTFk1YmZtYkRB0gHMAUFVX3lxTE1FR1Noa2tYNVM4YmRXbVB2TGdjMnBjUEQ3ajdSSjhXUzdpVWM0Ri1nZEJMclUtYjdQZkVlNnpoTi1aNHUzTFA3aWU5MWJXRk1FT0syUVZvdURZc3RLSmZocTdBNmlqVEhRVEE1YjdFVEhBbUFSb0xjWERJRlVVbFhxWEdhZFN1WkVINndMU3lpeDl1N0lHcnVnOFlydnNIRkpuZGF6bEFoRFRHN3dWemNpTmw2MEVaQ3pyTmdpZ2twVm8yTXlXQnV5Zjl1bQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre construção de mansão de casal famoso, sem trabalho artístico."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Circuito da Memória Negra e Afro Serra promovem manhã de cultura e história",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGd3UkNKSHNtYjZSVGNfWXZuc0hVcWFMVlQyNldHQWlnTE5xcmtDRnl0a015Qy10UEtFNFVXMXhfSlhWWUoyeFotQVljYmpEZlQ2Q25VM0xvSEFnRVA2QzBvSFFxQkRTaW9QNGhpTHhBbmsyNGJvVWM5ZFBWNjd4U1ZzMS1rS2pGV1VRSFZYZXdIVmNZQml1cDhGZDRLVXczd0lIN2VLY1ZoSHVITnpXd2F1M2F0SUw5cUprSA?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Manhã de cultura e história da memória negra em município; evento local com pilar de memória e cultura negra."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Primeira bailarina negra a integrar o Theatro Municipal terá mural gigante na Praça Tiradentes",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNLVVVOXZhbFFHRlV6YUszV1dGTW1tUk81SWlPX3c0QVQ2dGhpZW5sUDZWcEpqbmNjOWpLWTBuaF9PTXItVFljMDJhOXNDR0tsTW5kUE1zV1c2NjhVSDQ5ZmcwdjdFLWdEdlRCbXlDX2NIdnZRLVVRNDZpMHZqNWxxMUxOZkZvRWxBSTdfTUJOTzFDVm1IYzFESUhlZlloeUNXZ3BYbHVYV1Jjb1F2ZDJrTDRUN2c5eEtldDNCX0xEYVRXdXlsVnpDel9nVmJSaDdNcGs4ZnBibEF1cFcyM05BZjlOQkhoQ2lhQXBaSEV30gH8AUFVX3lxTFBfRGZfN194TlNVVnAwbWJSVk9HM210STFwOGE5NVZ5M1B0MWF0TjBRam1vTHRMVGl4Sm9WcmYzUkNxRnR2d0lCTTZ2WXEyaUtiNzgxejlJOTE3RWI1TTNMWk9JRjZLejY4Wlc0RU13YzVDeDc0a0dGekVDWGI2NklGZnhDQnUwRU9FZENMaERndHRFNlVDSUhLMzNWd0FjS0JDQXpvWk9TajNfQVdjbDc0dFh3a2V5WjVta3lOZEg1VnVkOVYzb2hpbkt3RXBFaVFUNDlrcGlLNTdVVXhpd0ZRa0UzeXBUODFrLWlvVDZoeTJWUHd4XzBYLXBFYw?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Conquista de bailarina negra, primeira a integrar o Theatro Municipal, com homenagem em mural; conquista de pessoa negra."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Jajá",
+  "titulo": "São Paulo avalia Jajá, e Remo fixa preço para venda",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNmJlSUlIQ3pWMDJ0bF9uTmVhVmtIODZKVHR4TTJXLUhxcWVHRVpEQjlCellZaDQxWlloVU1OOUl5YVlFUzdIQ0p0bTQ0NlVWeXNMTjVLUU5NSzBZVFdJRWU1eEtBOU00cVl5dG10ZkE4UkhnNzZtdzdmSTNUMC1nXzI3aTA2VTZJSkxkemo0ZnRPRUZyMzNGRU9mZnhldGRHc3pvSmpKU3ZNZ05DUnRmUnBXRlEwY0RtTnlZek9oQktkRy1sRjBrMHNFX3NqZU5iQzR3ZXU3VlRDZHJBMjNlMHJlT05rYTktR0E?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de negociação de jogador de futebol, sem relação com a temática racial."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Solange Almeida",
+  "titulo": "Com apoio do Piauí, 'Babaçu Love' estreia no Norte e Nordeste em dezembro",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSm9vSnd2ZjNveHNGR01YTUpWUEV6ZkNEX1hTaWwwZU1oenNoclFjM001T1FhQmhYVnNrUkJwbEVOSzVsLXA2RlRUMk43UHBHdEZONTgwOHBrNFhJa0xjRHpORnpIekY2M3pYX2liWFJjUUpOS0JQa2VvY3NlYks1Wmt1RVAwNXNuNE5uTE9lalRGZkN3bC1PbmtHQVZDTlFBZC11c2sySlBENVlGTDFYZzRGUVhUX1lwRFJyVDN1Y2Q3aW5lSEV6bmRUbWPSAdIBQVVfeXFMUG5YWU8tOU9nUTFEalZYRGdsZUw3QmpGdnlvQjFvbHI3ZEMxVzVwTmw1SmxoMlBYWEtaWlBhWWxxTHhYSTgzRVdMSnJvVFktY3E3R2tiZldqVXlxODlQNmp1cm9PWDk1bHlHSUhURTNBYzV2SEpUbDBWVVEtTWdhbUhONDg2dWpSNl9KMUxIUDVOWHZJUUUwNU5fSGs1Umc0MFJZbm9YNnNTbWlaME82Q1VOU3l4NlprcWIwblk5cmpKZndBdThNWW1NZjBkbFd1VUx3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Estreia de filme (Babaçu Love) com apoio do Piauí; lançamento de obra audiovisual, nota mínima 7. Não há certeza de artista negro informado no resumo."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Roda de Timbau celebra ritmo, resistência e ancestralidade no Novembro Negro em Castro Alves",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaV90eWJiVFRON1U4QjgxendXaDV6WExwZWtzSUZBbHk5ZkNRUm9vVFlMWHd4ZF8yNnhXMEphVTFxZXNPVjFiUnBWeDZFMlFiVVU5RjBTekJYRjZ2SDFwUWJpRVRRY2dmQngybFJkSDQ5cTRzaEh3ZXpWbzhIR0pXbjJZRnUtaFUyWV91T2FBUGc5ak1sc2FaLUlyYUh6RjdEREM2aWZlUkN6YnU3alpZWFQ0NGh0VGtodkdXajA0cw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Roda de samba e ancestralidade no Novembro Negro em cidade pequena; evento ligado ao mês da Consciência Negra."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Castro Alves encerra Novembro Negro com celebração da cultura, ancestralidade e resistência",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWE5nWjVsaGVFc0J4MzBnOTNNUGVzbzN6OWJ6eFhKbHFZWjYzcmNMVFV4eldEc0VBNFlUYktpYmpuTU9rcmJtTzR3OG1Zei1NWVpZOHViaHFEMGw1VlQtNG01YUNrNjBvUFFUZEpyTnlTWjYtQTZ4Z3dtXzBhWWtBMnByZW1MV1ZHYjVCRzBaLXBLMGdlOEhsU0NkdGtyYWJZdklNZE1GMHRKM1Z2TVo4SzJWWGQ5d2QwaDI4VkNB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "repetida",
+  "detalhe": "Mesmo evento de Castro Alves do Novembro Negro, tratado na notícia 8 da lista; fica só com a primeira."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Saúde da população negra",
+  "titulo": "Mopaids realiza ato pelo Dia Mundial de Luta contra a Aids e cobra dignidade e direitos",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSUwyd2psRE1xemNsTXg0c2hqN0IwZUpwUVFHSnZaQnJsdHVBdFNGOFpYRUwzaEhjUGxYTGVKazVlNWFuQXFVSUtNM0VVS2x1eHBnTkhhQ1hGSDV4bng3Tkktc3ZYYVFSWUwzNkV3amQ4Mmx2eU5NOE1ET1hON2phRERBWW9FSjgxNkdpSXRBSjFlNzA3X1J6N3IyRDJ2b1lwQVI0Q0h5RFpQam42R01iRHc4TWJtQkFEa0lFVnN0QWk0QQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Ato pelo Dia Mundial de Luta contra a Aids com cobrança de direitos; saúde da população, nota 7."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "TPA",
+  "titulo": "Destaque OMS alerta que epidemia de ébola pode prolongar-se na RDC 19 de Maio de 2026, 15:21",
+  "link": "https://tpa.tecla21.ao/articles/15872-2?locale=pt-AO",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Alerta da OMS sobre ébola na RDC, notícia de 19/05/2026, com mais de 48 horas e sem ligação com o Brasil; fora do filtro de atualidade."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Primeira bailarina negra a integrar o Theatro Municipal terá mural gigante na Praça Tiradentes",
+  "link": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/11/primeira-bailarina-negra-a-integrar-o-theatro-municipal-tera-mural-gigante-na-praca-tiradentes.ghtml",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa: o texto original é uma nota curta de coluna sobre um mural, sem detalhes suficientes para uma matéria honesta (faltam informações sobre data exata da inauguração, autoria das declarações, dimensões verificadas e contexto do evento além da frase inicial). Além disso, o material é de coluna de outro veículo (O Globo / blog de Ancelmo Gois), com a informação dada pelo próprio blog, sem fonte oficial ou release identificado. Como o texto é curto e não traz declarações nem dados suficientes para o redator escrever com honestidade, a matéria é descartada."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Solange Almeida",
+  "titulo": "Com apoio do Piauí, 'Babaçu Love' estreia no Norte e Nordeste em dezembro",
+  "link": "https://conectapiaui.com.br/noticia/entretenimento/com-apoio-do-piaui-babacu-love-estreia-no-norte-e-nordeste-em-dezembro-24078.html",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada: o texto original é release de divulgação do Governo do Piauí (Secult) sobre o lançamento do filme, com tom publicitário e patrocinado pelo próprio governo estadual. Além disso, não há fato com relação direta à temática racial ou à população negra: a menção às quebradeiras de coco babaçu é um tema de fundo da trama, sem recorte racial apresentado. Não há elementos que justifiquem uma matéria honesta dentro da linha editorial, e o conteúdo se aproxima de divulgação de produto cultural."
  }
 ]
