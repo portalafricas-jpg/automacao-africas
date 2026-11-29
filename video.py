@@ -419,6 +419,14 @@ def radar_hyperframes_ligado():
         return False
 
 
+def narracao_ligada():
+    """Chave da narração do Radar (video-config.json, aprovada em 29/11/2026)."""
+    try:
+        return bool(json.load(open(os.path.join(R.PASTA, "video-config.json"))).get("radar_narracao"))
+    except Exception:
+        return False
+
+
 def fazer_video(posts, semana, agora_sp, saida, excluir=(), turno="noite", saida_yt=None):
     """Monta o vídeo. Devolve (lista de matérias usadas, duração) ou (None, 0) se não houver material."""
     quantas = 6 if semana else 5
@@ -456,11 +464,24 @@ def fazer_video(posts, semana, agora_sp, saida, excluir=(), turno="noite", saida
     if radar_hyperframes_ligado():
         try:
             import hyperframes_radar
-            duracao = hyperframes_radar.gerar(escolhidas, fotos, musica, saida)
+            karaoke = voz_ig = voz_yt = None
+            if narracao_ligada():
+                import narracao
+                if narracao.disponivel():
+                    pronta = narracao.preparar(escolhidas, os.path.join(os.path.dirname(saida), "narracao"),
+                                               hyperframes_radar.T_GANCHO, hyperframes_radar.T_MATERIA,
+                                               hyperframes_radar.T_FINAL, hyperframes_radar.VOZ_ATRASO)
+                    if pronta:
+                        karaoke, voz_ig, voz_yt = pronta
+                        log("Reels: narração pronta.")
+                else:
+                    log("Reels: motor de voz não instalado nesta rodada; sai sem narração.")
+            duracao = hyperframes_radar.gerar(escolhidas, fotos, musica, saida, karaoke=karaoke, voz=voz_ig)
             log("Reels: montado no HyperFrames (visual novo).")
             if saida_yt:
                 try:
-                    hyperframes_radar.gerar(escolhidas, fotos, musica, saida_yt, youtube=True)
+                    hyperframes_radar.gerar(escolhidas, fotos, musica, saida_yt, youtube=True, karaoke=karaoke,
+                                            voz=voz_yt)
                 except Exception as e:
                     log(f"Versão do YouTube no HyperFrames falhou ({e}); o YouTube usa o vídeo normal.")
                     saida_yt = None
@@ -531,8 +552,10 @@ def publicar_facebook(caminho, texto, token, pagina):
     return r["id"]
 
 
-def fazer_e_publicar(posts, semana, token, pagina, ig, estado=None, hoje=None, turno="noite", excluir=()):
-    """Instagram primeiro; o Facebook só depois que o Instagram der certo, e uma vez por dia (sem duplicar)."""
+def fazer_e_publicar(posts, semana, token, pagina, ig, estado=None, hoje=None, turno="noite", excluir=(),
+                     publicar_as=None):
+    """Instagram primeiro; o Facebook só depois que o Instagram der certo, e uma vez por dia (sem duplicar).
+    publicar_as: minuto do dia (horário de São Paulo) em que o vídeo pode ir ao ar; o robô monta antes e espera."""
     estado = estado if estado is not None else {}
     agora_sp = R.agora_sp()
     saida = os.path.join(tempfile.mkdtemp(), "reels.mp4")
@@ -540,6 +563,12 @@ def fazer_e_publicar(posts, semana, token, pagina, ig, estado=None, hoje=None, t
     escolhidas, _ = fazer_video(posts, semana, agora_sp, saida, excluir, turno, saida_yt)
     if not escolhidas:
         return None
+    if publicar_as is not None:
+        agora = R.agora_sp()
+        falta = publicar_as * 60 - (agora.hour * 3600 + agora.minute * 60 + agora.second)
+        if 0 < falta <= 40 * 60:
+            log(f"Reels pronto; esperando {falta // 60} min para publicar no horário.")
+            time.sleep(falta)
     texto = legenda(escolhidas, semana, agora_sp, turno)
     midia, link = publicar_instagram(saida, texto, token, ig)
     titulo = ("Resumo da semana" if semana else "Radar do meio-dia" if turno == "meio" else "Resumo do dia") + f" {agora_sp.strftime('%d/%m')}"

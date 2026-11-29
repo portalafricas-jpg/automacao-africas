@@ -78,6 +78,14 @@ ARQ_POSTS = os.path.join(PASTA_ESTADO, "posts-redes.json")   # o que foi publica
 PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}  # colunistas e assessorias à frente da nota 8 (23/11)
 HORA_REELS = 19               # Resumo do dia (domingo: Resumo da semana), a partir das 19h
 REELS_MEIO_DIA = 12 * 60 + 30   # Radar do meio-dia, a partir das 12h30 (aprovado em 23/11)
+ANTECEDENCIA_NARRACAO = 30      # com narração, começa 30 min antes e publica no horário (29/11/2026)
+
+
+def narracao_ligada():
+    try:
+        return bool(json.load(open(os.path.join(PASTA, "video-config.json"))).get("radar_narracao"))
+    except Exception:
+        return False
 REELS_LIGADO = True           # ligado em 23/11/2026, aprovado pelo Washington
 
 # Instagram de quem assina as matérias (preencher quando chegar a lista da equipe).
@@ -1101,9 +1109,12 @@ def main_publicar():
     # 5) Reels: Radar do meio-dia (a partir das 12h30) e Resumo do dia (a partir das 19h; domingo, a semana).
     #    O da noite não repete as matérias do meio-dia.
     minutos = t.hour * 60 + t.minute
-    turnos = [("meio", REELS_MEIO_DIA, HORA_REELS * 60, "reels_meio_dia", "reels_meio_tentativas"),
-              ("noite", HORA_REELS * 60, 24 * 60, "reels_dia", "reels_tentativas")]
-    for turno, comeco, fim, chave, chave_tent in turnos:
+    #    Com a narração ligada (29/11/2026), o robô começa 30 min antes e publica no horário.
+    adianta = ANTECEDENCIA_NARRACAO if narracao_ligada() else 0
+    turnos = [("meio", REELS_MEIO_DIA - adianta, HORA_REELS * 60 - adianta, "reels_meio_dia", "reels_meio_tentativas",
+               REELS_MEIO_DIA),
+              ("noite", HORA_REELS * 60 - adianta, 24 * 60, "reels_dia", "reels_tentativas", HORA_REELS * 60)]
+    for turno, comeco, fim, chave, chave_tent, alvo in turnos:
         if not (REELS_LIGADO and horario):
             break
         if estado.get(chave) != hoje and minutos < comeco:
@@ -1114,7 +1125,8 @@ def main_publicar():
         excluir = estado.get("reels_meio_links", []) if (turno == "noite" and estado.get("reels_meio_dia") == hoje) else []
         try:
             import video
-            post = video.fazer_e_publicar(posts, semana, token, pagina, ig, estado, hoje, turno, set(excluir))
+            post = video.fazer_e_publicar(posts, semana, token, pagina, ig, estado, hoje, turno, set(excluir),
+                                          publicar_as=alvo if adianta else None)
             if post:
                 posts.append(post)
                 if turno == "meio":

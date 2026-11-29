@@ -15,7 +15,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 75
     steps:
       - name: Pegar os arquivos da pasta
         uses: actions/checkout@v4
@@ -23,7 +23,7 @@ jobs:
       - name: Preparar o Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
       - name: Preparar o Node (HyperFrames do Radar)
         uses: actions/setup-node@v4
@@ -34,6 +34,27 @@ jobs:
         run: |
           pip install -q pillow requests numpy "opencv-contrib-python-headless<5" cryptography
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Ver se é hora do Radar narrado
+        id: radar
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime
+          agora = datetime.datetime.utcnow() - datetime.timedelta(hours=3)
+          hoje, m = agora.strftime("%Y-%m-%d"), agora.hour * 60 + agora.minute
+          cfg = json.load(open("video-config.json")); est = json.load(open("estado/redes.json"))
+          ligado = cfg.get("radar_narracao") and cfg.get("radar_hyperframes")
+          meio = 12 * 60 <= m < 18 * 60 + 30 and est.get("reels_meio_dia") != hoje
+          noite = m >= 18 * 60 + 30 and est.get("reels_dia") != hoje
+          print("narrar=" + ("sim" if ligado and (meio or noite) else "nao"))
+          PY
+
+      - name: Instalar o motor de voz e de legenda (só na hora do Radar)
+        if: steps.radar.outputs.narrar == 'sim'
+        continue-on-error: true
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper
 
       - name: Rodar o robô das redes
         env:
