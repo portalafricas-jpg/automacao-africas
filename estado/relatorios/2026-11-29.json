@@ -1442,5 +1442,60 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Nova variante de Covid sem relação com a temática racial."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Salvador recebe neste domingo (29) a 19ª edição da Caminhada Nacional do Samba, que reúne grupos e admiradores do gênero musical. O evento começa às 13h00, no Campo Grande, e reúne nove trios elétricos, ligados aos blocos que integram a União",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KV1duTFEyMGE1UXBDVWhDT2ZZZDdJOWRfc2Rjc01fcDktLVNxYklGRmJnMmI0cnI5WGp4OWE5cHROb0dNT1hQZm8zSzdnaXlKRFE?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - diáspora africana",
+  "titulo": "Salvador é único destino brasileiro entre os 25 recomendados pela National Geographic para 2027",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUWtIZmhOM3pIT2hQMVp6OENKRmZKREhuNG0wOFQ1UlE4Q1FvVXdSY0pJam1fNVFSbzl3SGpnTXVLSlpnQUIwbDhoQU9xVTJ2UTdjdlZ1VUI3VDdISWVwUU9tNndwc20ybDBydkotMWZCRHZ2NWxyRW9BcmkzdE9fSDlWZUFCeHItOV9XZmEtOU0zSGdVNjQ2RmpPaVBMTHEzbUJnVnlhcFA4OFQzdDlrbGdqZFBSak5LX05YM1FCTlI2UEVOTzAyU2RfVGxvTjFoeXFB?oc=5",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "[FONTE ÁFRICA] Notícia sobre Salvador, único destino brasileiro na lista da National Geographic. Não é notícia africana de fato; é tema de turismo na Bahia sem relação clara com a temática racial. Nota baixa por falta de conexão com a pauta negra e com a África."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - pagode",
+  "titulo": "O pagode também disse negro",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Q09yN3NjNVMzNllTSi1wMDlEZjJuMWpXRlN3R21xd25mdEdhcFFHQl9xZGhzaW5DSUFSeVpxYl9BcWp5SmhHZ0xueVA1dlN2blZTanBOS3BsbGtOd0QwREdDRE5LbkJERlp2RFNRNGptTThjYXBTeg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Título sugere texto opinativo/ensaio de outro veículo sobre o pagode e a negritude; sem fato novo identificado no resumo, é possivelmente conteúdo exclusivo de outro veículo ou análise, não notícia."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "TPA",
+  "titulo": "Destaque Lançada Missão económica Bélgica–Angola 2026 19 de Fevereiro de 2026, 16:15",
+  "link": "https://tpa.tecla21.ao/articles/lancada-missao-economica-belgica-angola-2026?locale=pt-AO",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "[FONTE ÁFRICA] Missão econômica Bélgica–Angola: tema de economia sem relação com a população negra nem com o Brasil, e com data antiga (fevereiro de 2026) no texto. Fica de fora."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - diáspora africana",
+  "titulo": "Salvador é único destino brasileiro entre os 25 recomendados pela National Geographic para 2027",
+  "link": "https://jornalgrandebahia.com.br/2026/11/salvador-e-unico-destino-brasileiro-entre-os-25-recomendados-pela-national-geographic-para-2027/",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada por ser conteúdo que mistura fatos com análise e material de outro veículo sem fato novo do próprio portal: o texto original é um texto de análise opinativo do Jornal Grande Bahia, com trechos de conteúdo próprio do veículo (documentação de festa, calendário \"noticiado pelo Jornal Grande Bahia\") e um fato central (inclusão de Salvador na lista da National Geographic) divulgado em 20/10/2026, ou seja, há mais de 48 horas em relação à data da matéria (29/11/2026). A repercussão da Embratur em 20/11/2026 é recuperação de notícia antiga, sem fato novo. Além disso, o texto contém várias datas inconsistentes (por exemplo, a divulgação dita como terça-feira 20/10/2026 e a repercussão de 20/11/2026 como sexta-feira), o que impede uma matéria honesta sem recorrer a conferências externas."
  }
 ]
