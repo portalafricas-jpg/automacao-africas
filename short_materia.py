@@ -1,0 +1,353 @@
+# Short de uma matéria só (passo 3, proposta aprovada por Washington em 29/11/2026).
+# Só YouTube no começo, 3 por dia (9h, 15h e 21h), narrado pelo locutor masculino padrão, visual do HyperFrames.
+# Regras: título da própria notícia; nada de data nem "hoje" dentro do vídeo nem no título/descrição do YouTube;
+# link da matéria na descrição; sem voz pronta, o Short não sai; matéria com Short não entra no Radar das 19h.
+#
+# Teste (não publica nada):  python short_materia.py teste
+import glob
+import html
+import json
+import os
+import random
+import re
+import shutil
+import subprocess
+import sys
+import urllib.request
+
+import redes as R
+import video as V
+import hyperframes_radar as H
+import narracao as N
+
+L, A, FPS = 1080, 1920, 30
+PROJETO = os.path.join(R.PASTA, "ensaio", "short-materia-projeto")
+SAIDA_TESTE = os.path.join(R.PASTA, "ensaio", "short-materia")
+FIM_FALA = 0.8     # respiro depois de cada frase narrada
+INICIO_FALA = 0.5  # a fala começa meio segundo depois da troca de cena
+
+
+def log(t):
+    print(t, flush=True)
+
+
+def e(t):
+    return html.escape(t, quote=True)
+
+
+# ---------------- Roteiro (Claude) ----------------
+INSTRUCAO = (
+    "Você é editor do portal Áfricas (jornalismo negro) e escreve o roteiro narrado de um YouTube Short de 30 a 45 "
+    "segundos sobre UMA matéria. Use só fatos que estão no texto; não invente nada. Português do Brasil, tom direto "
+    "e popular. O texto será lido por um locutor, então: tudo por extenso, sem abreviações e sem siglas (São Paulo, "
+    "não SP; Estados Unidos, não EUA); todo número diz o que conta (aos 75 anos, 10 mil pessoas), nunca número solto. "
+    "O vídeo fica no ar por muito tempo: não use datas, dias da semana, anos recentes nem 'hoje', 'ontem', 'amanhã', "
+    "'nesta semana', 'recentemente'. Nunca use 'escravo' (use 'escravizado'). Sem emoji.\n"
+    "Campos:\n"
+    "- abertura: o título da notícia, reescrito só para ser lido em voz alta (mesmo fato, por extenso), "
+    "no máximo 14 palavras, sem ponto final.\n"
+    "- frases: de 3 a 4 frases curtas que contam a notícia (o que, quem, onde, por que importa para a população "
+    "negra), cada uma com 12 a 24 palavras; no total, de 60 a 85 palavras.\n"
+    "- palavras_chave: uma palavra-chave forte por frase (uma palavra só, em maiúsculas, do próprio texto).")
+
+FERRAMENTA = {"name": "roteiro_short", "description": "Roteiro narrado do Short",
+              "input_schema": {"type": "object", "properties": {
+                  "abertura": {"type": "string"},
+                  "frases": {"type": "array", "items": {"type": "string"}},
+                  "palavras_chave": {"type": "array", "items": {"type": "string"}}},
+                  "required": ["abertura", "frases", "palavras_chave"]}}
+
+
+def texto_da_materia(post):
+    """Texto completo pelo RSS do site; se não achar, fica a linha fina."""
+    try:
+        for it in R.ler_rss_site():
+            if it["link"] == post["link"] and it.get("texto"):
+                return it["texto"]
+    except Exception as erro:
+        log(f"Short: RSS do site não leu ({erro}); uso a linha fina.")
+    return post.get("resumo", "")
+
+
+def roteiro(post):
+    chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
+    if not chave:
+        raise RuntimeError("Chave ANTHROPIC_API_KEY não encontrada no cofre.")
+    pedido = (f"Título: {post['titulo']}\nLinha fina: {post.get('resumo', '')}\nCategoria: {post.get('categoria', '')}"
+              f"\n\nTexto da matéria:\n{texto_da_materia(post)[:7000]}")
+    corpo = json.dumps({"model": R.MODELO, "max_tokens": 1200, "system": INSTRUCAO,
+                        "messages": [{"role": "user", "content": pedido}],
+                        "tools": [FERRAMENTA], "tool_choice": {"type": "tool", "name": "roteiro_short"}}).encode()
+    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=corpo, headers={
+        "x-api-key": chave, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        resposta = json.loads(r.read().decode("utf-8"))
+    for bloco in resposta.get("content", []):
+        if bloco.get("type") == "tool_use":
+            d = bloco["input"]
+            frases = [V.por_extenso(f.strip()) for f in d.get("frases", []) if f.strip()][:4]
+            chaves = [re.sub(r"[^\wÀ-ÿ]", "", c).upper() for c in d.get("palavras_chave", [])]
+            chaves = (chaves + [""] * len(frases))[:len(frases)]
+            if len(frases) < 3:
+                raise RuntimeError("O Claude devolveu menos de 3 frases.")
+            return V.por_extenso(d["abertura"].strip().rstrip(".")), frases, chaves
+    raise RuntimeError("O Claude não devolveu o roteiro.")
+
+
+# ---------------- Escolha da matéria ----------------
+def escolher(posts, agora_sp, excluir=(), dias=1):
+    """A mais forte do dia (mesma régua do Radar: breaking, alta, parceiro, nota 7) que tenha foto legível."""
+    for p in V.escolher(posts, dias, 12, agora_sp, excluir):
+        foto = V.foto_do_post(p)
+        if foto is not None:
+            return p, R.melhorar_foto(foto)
+    return None, None
+
+
+# ---------------- Vídeo (HyperFrames) ----------------
+CSS_SHORT = """
+.foto-cheia { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.camera { position: absolute; inset: 0; overflow: hidden; }
+.fume { position: absolute; inset: 0;
+        background: linear-gradient(180deg, rgba(14,14,14,.35) 0px, rgba(14,14,14,0) 260px, rgba(14,14,14,0) 900px,
+                                    rgba(14,14,14,.75) 1250px, rgba(14,14,14,.95) 1560px, #0e0e0e 1920px); }
+.abre { position: absolute; left: 90px; right: 140px; top: 1040px; }
+.abre .tit { font-weight: 800; font-size: 82px; line-height: 1.1; margin-top: 26px; }
+.abre .tit .lin { display: block; }
+.fundo-chave { position: absolute; left: 0; right: 0; top: 280px; text-align: center; white-space: nowrap;
+               font-weight: 800; font-size: 210px; letter-spacing: 6px; color: rgba(255,255,255,.13); }
+.legenda { position: absolute; left: 90px; right: 150px; top: 1290px; height: 230px; }
+.grupo { position: absolute; left: 0; top: 0; font-weight: 800; font-size: 92px; line-height: 1.1;
+         text-transform: uppercase; opacity: 0; }
+.topo-selo { position: absolute; left: 90px; top: 1180px; }
+.rodape { position: absolute; left: 90px; right: 150px; top: 1560px; }
+.rodape img { width: 300px; }
+.final-txt { position: absolute; left: 110px; right: 110px; top: 560px; }
+.final-txt .f1 { font-weight: 700; font-size: 74px; line-height: 1.2; }
+.final-txt .f2 { font-weight: 800; font-size: 150px; line-height: 1; margin-top: 50px; }
+.final-txt .f3 { font-weight: 800; font-size: 230px; line-height: .95; color: #ffcc00; }
+.final-txt .f4 { font-weight: 700; font-size: 56px; margin-top: 40px; }
+.final-logo { position: absolute; left: 110px; top: 300px; width: 420px; }
+.lojas-final { position: absolute; left: 110px; top: 1480px; width: 860px; height: 150px; overflow: hidden; }
+"""
+
+
+def palavras_html(texto, pre):
+    return [f'<span id="{pre}_{k}">{e(p)}</span>' for k, p in enumerate(texto.split())]
+
+
+def montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke):
+    """tempos/duracoes: início e duração de cada cena (abertura, frases..., final)."""
+    if os.path.isdir(PROJETO):
+        shutil.rmtree(PROJETO)
+    pasta = os.path.join(PROJETO, "assets")
+    os.makedirs(pasta)
+    for tipo in ("extra", "forte", "media"):
+        shutil.copy(R.caminho_fonte(tipo), os.path.join(pasta, f"poppins-{tipo}.ttf"))
+    shutil.copy(R.ARQ_LOGO, os.path.join(pasta, "logo.png"))
+    R.cobrir(foto, L, A).save(os.path.join(pasta, "foto.jpg"), quality=92)   # rosto no centro
+    cat = (post.get("categoria") or "Notícia").upper()
+    cenas, tl = [], []
+    n = len(frases)
+    total = round(tempos[-1] + duracoes[-1], 2)
+
+    # Cena 0: abertura com o título da própria notícia (zoom-through e aproximação lenta no rosto)
+    t0, d0 = tempos[0], duracoes[0]
+    lins, k = [], 0
+    for x in H.linhas_manchete(abertura, 20):
+        sp = []
+        for pal in x.split():
+            sp.append(f'<span id="a_{k}">{e(pal)}</span>')
+            k += 1
+        lins.append(f'<span class="lin" id="al{len(lins)}">{" ".join(sp)}</span>')
+    cenas.append(f"""
+    <div id="cam0" class="clip camera" data-start="{t0}" data-duration="{d0}" data-track-index="1" style="z-index:1">
+      <img class="foto-cheia" src="./assets/foto.jpg" alt="{e(post['titulo'])}" /></div>
+    <div id="c0" class="clip" data-start="{t0}" data-duration="{d0}" data-track-index="0" style="z-index:2">
+      <div class="fume"></div><div class="barra"></div>
+      <img class="logo" src="./assets/logo.png" alt="Áfricas Play" />
+      <div class="abre"><span id="s0" class="selo">{e(cat)}</span><div class="tit">{''.join(lins)}</div></div>
+    </div>""")
+    tl += [f'tl.fromTo("#cam0", {{scale: 1.35, opacity: 0}}, {{scale: 1.0, opacity: 1, duration: 0.7, ease: "power3.out"}}, {t0});',
+           f'tl.fromTo("#cam0 img", {{scale: 1.0}}, {{scale: 1.16, duration: {d0}, ease: "none"}}, {t0});',
+           f'tl.from("#s0", {{x: -60, opacity: 0, duration: 0.4, ease: "power3.out"}}, {t0 + 0.35});']
+    tl += [f'tl.from("#al{j}", {{y: 50, opacity: 0, duration: 0.45, ease: "power3.out"}}, {round(t0 + 0.5 + 0.12 * j, 2)});'
+           for j in range(len(lins))]
+    for k2, (a, b) in enumerate(karaoke[0][:k]):
+        tl.append(f'tl.set("#a_{k2}", {{color: "#ffcc00"}}, {round(t0 + INICIO_FALA + a, 3)});')
+        tl.append(f'tl.set("#a_{k2}", {{color: "#ffffff"}}, {round(t0 + INICIO_FALA + max(b, a + 0.15), 3)});')
+
+    # Cenas das frases: Ken Burns no invólucro, cut-the-curve na entrada, legenda de até 3 palavras
+    movimentos = ["rosto", "passeio", "rosto", "emocao"]
+    for i, frase in enumerate(frases, 1):
+        ti, di = tempos[i], duracoes[i]
+        mov = "emocao" if i == n else movimentos[(i - 1) % 3]
+        palavras = frase.split()
+        grupos = [list(range(j, min(j + 3, len(palavras)))) for j in range(0, len(palavras), 3)]
+        gh = []
+        for g_i, g in enumerate(grupos):
+            gh.append(f'<div class="grupo" id="g{i}_{g_i}">' +
+                      " ".join(f'<span id="w{i}_{w}">{e(palavras[w])}</span>' for w in g) + "</div>")
+        cenas.append(f"""
+    <div id="cam{i}" class="clip camera" data-start="{ti}" data-duration="{di}" data-track-index="1" style="z-index:1">
+      <img class="foto-cheia" src="./assets/foto.jpg" alt="{e(post['titulo'])}" /></div>
+    <div id="c{i}" class="clip" data-start="{ti}" data-duration="{di}" data-track-index="0" style="z-index:2">
+      <div class="fume"></div><div class="barra"></div>
+      <div id="fk{i}" class="fundo-chave">{e(chaves[i - 1])}</div>
+      <div class="topo-selo"><span class="selo">{e(cat)}</span></div>
+      <div class="legenda">{''.join(gh)}</div>
+      <div class="rodape"><img src="./assets/logo.png" alt="Áfricas Play" /></div>
+    </div>""")
+        # cut-the-curve: desliza 12% da tela e corta no meio do movimento
+        tl.append(f'tl.fromTo(["#cam{i}", "#c{i}"], {{x: 130}}, {{x: 0, duration: 0.35, ease: "power3.out"}}, {ti});')
+        if mov == "rosto":
+            tl.append(f'tl.fromTo("#cam{i} img", {{scale: 1.0}}, {{scale: 1.16, duration: {di}, ease: "none"}}, {ti});')
+        elif mov == "passeio":
+            tl.append(f'tl.fromTo("#cam{i} img", {{scale: 1.18, x: -70}}, {{scale: 1.18, x: 70, duration: {di}, ease: "none"}}, {ti});')
+        else:
+            tl.append(f'tl.fromTo("#cam{i} img", {{scale: 1.0}}, {{scale: 1.10, duration: {di}, ease: "none"}}, {ti});')
+        tl.append(f'tl.fromTo("#fk{i}", {{x: 160, opacity: 0}}, {{x: -160, opacity: 1, duration: {di}, ease: "none"}}, {ti});')
+        tempos_p = karaoke[i][:len(palavras)]
+        for g_i, g in enumerate(grupos):
+            ini_g = round(ti + INICIO_FALA + tempos_p[g[0]][0], 3) if g[0] < len(tempos_p) else ti + 0.5
+            fim_g = (round(ti + INICIO_FALA + tempos_p[grupos[g_i + 1][0]][0], 3)
+                     if g_i + 1 < len(grupos) and grupos[g_i + 1][0] < len(tempos_p) else round(ti + di - 0.05, 3))
+            tl.append(f'tl.set("#g{i}_{g_i}", {{opacity: 1}}, {ini_g});')
+            tl.append(f'tl.set("#g{i}_{g_i}", {{opacity: 0}}, {fim_g});')
+            for w in g:
+                if w < len(tempos_p):
+                    a, b = tempos_p[w]
+                    tl.append(f'tl.set("#w{i}_{w}", {{color: "#ffcc00"}}, {round(ti + INICIO_FALA + a, 3)});')
+                    tl.append(f'tl.set("#w{i}_{w}", {{color: "#ffffff"}}, {round(ti + INICIO_FALA + max(b, a + 0.15), 3)});')
+
+    # Tela final: BAIXE O APP e o link da matéria na descrição
+    tf, df = tempos[-1], duracoes[-1]
+    meio = tf + df / 2
+    cenas.append(f"""
+    <div id="c-final" class="clip" data-start="{tf}" data-duration="{df}" data-track-index="0">
+      <div class="barra"></div>
+      <img id="fl" class="final-logo" src="./assets/logo.png" alt="Áfricas Play" />
+      <div class="final-txt">
+        <div id="fa" class="f1">Leia a matéria completa</div>
+        <div id="fb" class="f2">Link na</div>
+        <div id="fc" class="f3">descrição</div>
+        <div id="fd" class="f4">BAIXE O APP Áfricas Play</div>
+      </div>
+      <div class="lojas-final">
+        <div id="loja-g" class="loja"><span class="s1">DISPONÍVEL NO</span><span class="s2">Google Play</span></div>
+        <div id="loja-a" class="loja"><span class="s1">BAIXAR NA</span><span class="s2">App Store</span></div>
+      </div>
+    </div>""")
+    tl += [f'tl.fromTo("#c-final", {{opacity: 0}}, {{opacity: 1, duration: 0.4}}, {tf});',
+           f'tl.from("#fl", {{y: -40, opacity: 0, duration: 0.4}}, {tf + 0.1});',
+           f'tl.from("#fa", {{y: 40, opacity: 0, duration: 0.45, ease: "power3.out"}}, {tf + 0.25});',
+           f'tl.from("#fb", {{x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}}, {tf + 0.45});',
+           f'tl.from("#fc", {{x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}}, {tf + 0.6});',
+           f'tl.from("#fd", {{opacity: 0, duration: 0.4}}, {tf + 0.9});',
+           f'tl.fromTo("#loja-g", {{x: 900}}, {{x: 0, duration: 0.5, ease: "power3.out"}}, {tf + 0.8});',
+           f'tl.fromTo("#loja-a", {{x: 900}}, {{x: 900, duration: 0.01}}, {tf});',
+           f'tl.to("#loja-g", {{x: -900, duration: 0.5, ease: "power3.in"}}, {meio + 0.2});',
+           f'tl.to("#loja-a", {{x: 0, duration: 0.5, ease: "power3.out"}}, {meio + 0.45});']
+
+    pagina = f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>{H.CSS}{CSS_SHORT}</style>
+</head>
+<body>
+<div id="root" data-composition-id="short" data-start="0" data-duration="{total}" data-width="{L}" data-height="{A}">
+  {''.join(cenas)}
+</div>
+<script>
+  window.__timelines = window.__timelines || {{}};
+  document.fonts.ready.then(function () {{
+    const tl = gsap.timeline({{ paused: true }});
+    {chr(10).join('    ' + x for x in tl)}
+    tl.to({{}}, {{duration: 0.01}}, {total - 0.01});
+    window.__timelines.short = tl;
+  }});
+</script>
+</body>
+</html>
+"""
+    with open(os.path.join(PROJETO, "index.html"), "w", encoding="utf-8") as f:
+        f.write(pagina)
+    return total
+
+
+def fazer(post, foto, pasta):
+    """Monta o Short narrado. Devolve (caminho do vídeo, dados) ou (None, motivo). Sem voz, não sai."""
+    abertura, frases, chaves = roteiro(post)
+    falas = [abertura + "."] + frases + ["Leia a matéria completa no link da descrição."]
+    log("Short: roteiro\n  " + "\n  ".join(falas))
+    arquivos = N.gravar(falas, os.path.join(pasta, "voz"))
+    if not arquivos:
+        return None, "a voz não ficou pronta"
+    duracoes_fala = [N.duracao(a) for a in arquivos]
+    duracoes = [round(max(3.6, INICIO_FALA + duracoes_fala[0] + FIM_FALA), 2)]
+    duracoes += [round(INICIO_FALA + d + FIM_FALA, 2) for d in duracoes_fala[1:-1]]
+    duracoes.append(round(max(4.0, INICIO_FALA + duracoes_fala[-1] + 1.2), 2))
+    tempos, t = [], 0.0
+    for d in duracoes:
+        tempos.append(round(t, 2))
+        t += d
+    total = round(t, 2)
+    karaoke = N.tempos_palavras(arquivos[:-1], [abertura] + frases)
+    voz = N.trilha([(a, ti + INICIO_FALA) for a, ti in zip(arquivos, tempos)], total, os.path.join(pasta, "trilha.wav"))
+    montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke)
+    saida = os.path.join(pasta, "short.mp4")
+    mudo, bruto = saida + ".mudo.mp4", saida + ".bruto.mp4"
+    subprocess.run(H.HF + ["render", "--output", mudo, "--fps", str(FPS), "--quality", "high"], cwd=PROJETO,
+                   check=True, timeout=900)
+    musica = random.choice(sorted(glob.glob(os.path.join(R.PASTA, "musicas", "afrobeat-*.mp3"))))
+    filtro = (f"[1:a]atrim=0:{total},afade=t=in:d=0.5,afade=t=out:st={total - 1.8}:d=1.8,volume=0.55[m];"
+              f"[2:a]apad,atrim=0:{total},asplit=2[v1][v2];"
+              f"[m][v1]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[md];"
+              f"[md][v2]amix=inputs=2:duration=first:normalize=0[a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mudo, "-i", musica, "-i", voz, "-filter_complex", filtro,
+                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+                    "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-t", str(total), bruto],
+                   check=True)
+    H.volume_14(bruto, saida)
+    for f in (mudo, bruto):
+        try:
+            os.remove(f)
+        except OSError:
+            pass
+    return saida, {"falas": falas, "palavras_chave": chaves, "duracao": total, "musica": os.path.basename(musica)}
+
+
+def titulo_youtube(post):
+    t = post["titulo"].strip()
+    return (t if len(t) <= 90 else t[:87].rsplit(" ", 1)[0] + "...") + " #Shorts"
+
+
+def descricao_youtube(post):
+    """Sem data (o vídeo fica no ar). Link da matéria logo no começo (pedido em 29/11/2026)."""
+    import youtube as Y
+    return (f"{post.get('resumo', '').strip()}\n\n📰 Leia a matéria completa: {post['link']}\n\n"
+            f"{Y.bloco_links()}\n\n#ÁfricasPlay #NotíciasPretas #Shorts")
+
+
+def teste():
+    """Monta um Short com a matéria mais forte das últimas 48 horas. NÃO PUBLICA."""
+    os.makedirs(SAIDA_TESTE, exist_ok=True)
+    posts = R.ler_json(R.ARQ_POSTS, [])
+    post, foto = escolher(posts, R.agora_sp(), dias=2)
+    if not post:
+        sys.exit("Nenhuma matéria com foto legível.")
+    log(f"Short de teste: {post['titulo']}")
+    foto.save(os.path.join(SAIDA_TESTE, "foto-usada.jpg"), quality=90)
+    caminho, dados = fazer(post, foto, SAIDA_TESTE)
+    if not caminho:
+        sys.exit(f"Short não saiu: {dados}")
+    rel = dict(dados, materia=post["titulo"], link=post["link"], foto_original=post.get("foto"),
+               titulo_youtube=titulo_youtube(post), descricao_youtube=descricao_youtube(post))
+    json.dump(rel, open(os.path.join(SAIDA_TESTE, "relatorio.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    log(json.dumps(rel, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "teste":
+    teste()

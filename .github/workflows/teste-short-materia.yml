@@ -1,0 +1,41 @@
+name: Teste do Short de matéria única (não publica)
+
+# Passo 3 aprovado por Washington em 29/11/2026: Short de uma matéria só, narrado. Só gera o vídeo.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teste-short-materia
+  cancel-in-progress: false
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar ferramentas (voz, legenda, imagem)
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper pillow requests numpy "opencv-contrib-python-headless<5"
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar o Short narrado
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python short_materia.py teste
+      - name: Guardar no depósito de mídia (galho midia, apagado após 7 dias)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls ensaio/short-materia/short.mp4 >/dev/null 2>&1 || exit 0
+          bash guardar_midia.sh "Teste do Short de matéria única" ensaio/short-materia/short.mp4 ensaio/short-materia/relatorio.json ensaio/short-materia/foto-usada.jpg
