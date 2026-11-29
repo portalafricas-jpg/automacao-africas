@@ -42,27 +42,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRG5KQjFEZXFpZ05ON015ZFAzTkFxY00yNXkxYWpxRk5weDVnYkJ2Uk8yVHJvWnJQR1EycjBJQjZKaHY1cjVod2lINWVHdUJqa1p1VVNsRDI3ZnZUN1pPYUxxSVBrTFRURTBiZzFsVi14NHd6NElfemFOY2hISnY5QS1hTnItU0xoOVJTTnc0TWtCRlhkUmo4Z0lkOEN0M2NVY0N6ZlRuTFZBa2JoeWozdXVKU1F5cVVI?oc=5",
-  "titulo_original": "Quantas histórias cabem em uma panela? Mostra reúne memórias da culinária afro-curitibana",
-  "descricao": "Quantas histórias cabem em uma panela? Mostra reúne memórias da culinária afro-curitibana    Curitiba Cult",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Cultura negra",
-  "fonte_africa": false,
-  "categoria": "ancestralidade",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Mostra sobre memórias da culinária afro-curitibana, expressão cultural e de matriz africana com fato concreto.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-11-29T19:00:00+00:00",
-  "criado_em": "2026-11-29T20:32:19.196915+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://mundonegro.inf.br/jonathan-haagensen-estreia-direcao-minha-primeira-namorada/",
   "titulo_original": "Jonathan Haagensen estreia na direção de longas com comédia romântica sobre amor e pagode",
   "descricao": "O ator Jonathan Haagensen estreia na direção de longas-metragens com “Minha Primeira Namorada”, comédia romântica que chega à programação da Tela Quente, da TV Globo, no dia 30 de novembro. Com o pagode como parte da narrativa, o filme acompanha um cantor que vê sua vida mudar depois que uma antiga declaração musical dedicada à […] \n O post Jonathan Haagensen estreia na direção de longas com comédia romântica sobre amor e pagode apareceu primeiro em Mundo Negro .",
@@ -207,6 +186,27 @@
   "artista": "",
   "data_original": "2026-11-29T22:18:44+00:00",
   "criado_em": "2026-11-29T22:32:17.231355+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2lBcGVaVTZhYnhZVER5UmJuZDRxM3VSdDhxc3N5dUM0cXNRREpuODBRS0xIeUJWQUdOYjVEZDNPY2Y3QVkzay1FZTNmbUlJM0VmUEZ2eWRTdHNDblZURjhSLS1VTXhhRTkwWGJwSWZxRVdMNy00WVFiclkwME1UVkdwb0JRSjZQWjNHQy0tVld5Y3psSDdEOXlLUFdMNm8?oc=5",
+  "titulo_original": "Capelloni lança “Sangue y Suingue”, álbum que mistura samba, jazz e funk",
+  "descricao": "Capelloni lança “Sangue y Suingue”, álbum que mistura samba, jazz e funk    O Hoje",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - samba",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Lançamento de álbum de artista (Capelloni) com samba, jazz e funk; lançamento de artista negro é notícia nota mínima 7, desde que seja artista negro confirmado pelo texto.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Capelloni",
+  "data_original": "2026-11-29T22:00:47+00:00",
+  "criado_em": "2026-11-29T23:02:22.806461+00:00",
   "valido_ate": ""
  }
 ]
