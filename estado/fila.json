@@ -1,26 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPM2xNUWdCZ0IySzNpak9wY2cySmtTUzJaSVhGM2l1ZTNmVkVkQzJ1Y19JbUxSbDk4eXUzcG85RDItNTgxQUowUUtwQlJSQVBRZEtndk9RMTVzRUt1Q0F5LTJxWWxxYTRYbzZoTllTbnNWSDlUdE9Yblh2Sk1BTWxKcTVfc2ZiZURJei1OcjZzZjJScVF1dUNyQm5kcWhUVUtrT0RxcDBaTkhQWHdKcEZYSFBYYjJINVZNU1UyQV9weHRPLWpQQXI2WTdBVWxvSTdwYUVTNGhTVFkyTnl3ZTdIT3JyQVotUEprQnlFeFZHTVpqV3pTMFFlR3JwdXJSNnlyODFIQUZiOURnQ0x3U2ZTX2UzNUN5Rm9kWlY5TDFoeml6bUNrYjRRWVdnQjFxa3RfWGFSd200aG4xeGtRWl85ZXdRTHk0eTc0VXhpdmxoSFF0U3c?oc=5",
-  "titulo_original": "Bloco do Ne-Yo é incluído na programação do Carnaval de rua de São Paulo em 2027",
-  "descricao": "Bloco do Ne-Yo é incluído na programação do Carnaval de rua de São Paulo em 2027    Noticia Preta",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Ne-Yo",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Programação do Carnaval de rua de São Paulo com bloco de carnaval; sem indicação de artista negro principal, Ne-Yo não é o foco como pessoa negra informada.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-11-28T21:21:08+00:00",
-  "criado_em": "2026-11-28T22:02:21.889407+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6XzdXQ1lXVE5OYmFLeXFVcDI0bUtzcW4yMUptS1FOWnVVLTRjLW5KdFpOX24yZmtLbkVqX0NERTFWSFA1U0FQZE9OOTRkVVU2MkZUaXl2UXM1SEhTVzJvaUJ2ZlJGTzVFak1rU3QyLU4xcjA?oc=5",
   "titulo_original": "Antes de Pantera Negra, Ryan Coogler e Michael B. Jordan conquistaram o júri e o público de Sundance",
   "descricao": "Antes de Pantera Negra, Ryan Coogler e Michael B. Jordan conquistaram o júri e o público de Sundance    Revista Bula",
@@ -228,6 +207,27 @@
   "artista": "",
   "data_original": "2026-11-29T00:31:22+00:00",
   "criado_em": "2026-11-29T01:02:16.982931+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://agenciagov.ebc.com.br/noticias/202611/2018sem-promocao-da-igualdade-racial-nao-temos-democracia-plena-no-brasil2019-diz-rachel-barros",
+  "titulo_original": "▶️ Bom Dia, Ministra ‘Sem promoção da igualdade racial não temos democracia plena no Brasil’, diz Rachel Barros",
+  "descricao": "",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Agência Gov - Igualdade racial",
+  "fonte_africa": false,
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 5,
+  "motivo_nota": "Entrevista de ministra (Rachel Barros) com fala opinativa sobre igualdade racial e democracia, sem fato novo ou decisão; é declaração, não notícia de fato relevante.",
+  "ministerio": true,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "data_original": "2026-11-29T01:32:21.662361+00:00",
+  "criado_em": "2026-11-29T01:32:21.662361+00:00",
   "valido_ate": ""
  }
 ]
