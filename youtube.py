@@ -117,6 +117,29 @@ def id_playlist(nome):
             return None
 
 
+def tirar_das_playlists(video_id):
+    """Tira o vídeo de todas as playlists do canal (vídeo privado aparece cinza, sem imagem, na playlist pública)."""
+    acesso = token()
+    H = {"Authorization": f"Bearer {acesso}"}
+    tiradas, tok = [], None
+    while True:
+        p = {"part": "snippet", "mine": "true", "maxResults": 50}
+        if tok:
+            p["pageToken"] = tok
+        d = requests.get("https://www.googleapis.com/youtube/v3/playlists", headers=H, params=p, timeout=30).json()
+        for pl in d.get("items", []):
+            itens = requests.get("https://www.googleapis.com/youtube/v3/playlistItems", headers=H, timeout=30,
+                                 params={"part": "id", "playlistId": pl["id"], "videoId": video_id}).json()
+            for it in itens.get("items", []):
+                r = requests.delete("https://www.googleapis.com/youtube/v3/playlistItems", headers=H,
+                                    params={"id": it["id"]}, timeout=30)
+                if r.status_code in (200, 204):
+                    tiradas.append(pl["snippet"]["title"])
+        tok = d.get("nextPageToken")
+        if not tok:
+            return tiradas
+
+
 def adicionar_na_playlist(video_id, nome="Radar"):
     """Coloca o vídeo na playlist indicada (a ordem segue a configuração da playlist). Devolve True se deu certo."""
     pl = id_playlist(nome)
