@@ -58,8 +58,39 @@ FERRAMENTA = {"name": "roteiro_short", "description": "Roteiro narrado do Short"
                   "required": ["abertura", "frases", "palavras_chave"]}}
 
 
+CATEGORIAS = {"politica": "Política", "mundo": "Mundo", "cotidiano": "Cotidiano", "cultura": "Cultura",
+              "ancestralidade": "Ancestralidade", "protagonista": "Protagonista"}
+
+
+def registro(post):
+    """Ficha da matéria no robô do portal (estado/publicadas.json), achada pelo título. Não depende do site."""
+    alvo = R.normalizar(post.get("titulo", ""))
+    for m in reversed(R.ler_json(R.ARQ_PUBLICADAS, [])):
+        if R.normalizar(m.get("titulo") or "") == alvo:
+            return m
+    return {}
+
+
+def categoria(post):
+    cat = (post.get("categoria") or "").strip()
+    if not cat or cat.lower() == "radar":
+        cat = CATEGORIAS.get((registro(post).get("categoria") or "").lower(), "Notícia")
+    return cat
+
+
+def foto_ilustrativa(post):
+    """Foto de banco (Unsplash etc.) não entra no Short: num vídeo, a pessoa da foto vira 'a pessoa da notícia'."""
+    m = registro(post)
+    credito = (m.get("credito_imagem") or post.get("credito") or "").lower()
+    return bool(m.get("imagem_banco") is True or "ilustrativa" in credito or "unsplash" in credito
+                or "unsplash" in (m.get("imagem") or ""))
+
+
 def texto_da_materia(post):
-    """Texto completo pelo RSS do site; se não achar, fica a linha fina."""
+    """Texto completo: ficha do robô do portal; senão o RSS do site; senão a página; por último a linha fina."""
+    corpo = R.limpar_html(registro(post).get("corpo_html") or "")
+    if len(corpo) > 300:
+        return corpo
     try:
         for it in R.ler_rss_site():
             if it["link"] == post["link"] and it.get("texto"):
@@ -77,14 +108,14 @@ def texto_da_materia(post):
     except Exception as erro:
         log(f"Short: página da matéria não leu ({erro}).")
     log("Short: uso só a linha fina.")
-    return post.get("resumo", "")
+    return post.get("resumo") or registro(post).get("linha_fina") or ""
 
 
 def roteiro(post):
     chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
     if not chave:
         raise RuntimeError("Chave ANTHROPIC_API_KEY não encontrada no cofre.")
-    pedido = (f"Título: {post['titulo']}\nLinha fina: {post.get('resumo', '')}\nCategoria: {post.get('categoria', '')}"
+    pedido = (f"Título: {post['titulo']}\nLinha fina: {resumo(post)}\nCategoria: {categoria(post)}"
               f"\n\nTexto da matéria:\n{texto_da_materia(post)[:7000]}")
     corpo = json.dumps({"model": R.MODELO, "max_tokens": 1200, "system": INSTRUCAO,
                         "messages": [{"role": "user", "content": pedido}],
@@ -109,6 +140,9 @@ def roteiro(post):
 def escolher(posts, agora_sp, excluir=(), dias=1):
     """A mais forte do dia (mesma régua do Radar: breaking, alta, parceiro, nota 7) que tenha foto legível."""
     for p in V.escolher(posts, dias, 12, agora_sp, excluir):
+        if foto_ilustrativa(p):
+            log(f"Short: pulei (foto ilustrativa de banco): {p['titulo'][:60]}")
+            continue
         foto = V.foto_do_post(p)
         if foto is not None:
             return p, R.melhorar_foto(foto)
@@ -157,7 +191,7 @@ def montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke)
         shutil.copy(R.caminho_fonte(tipo), os.path.join(pasta, f"poppins-{tipo}.ttf"))
     shutil.copy(R.ARQ_LOGO, os.path.join(pasta, "logo.png"))
     R.cobrir(foto, L, A).save(os.path.join(pasta, "foto.jpg"), quality=92)   # rosto no centro
-    cat = (post.get("categoria") or "Notícia").upper()
+    cat = categoria(post).upper()
     cenas, tl = [], []
     n = len(frases)
     total = round(tempos[-1] + duracoes[-1], 2)
@@ -332,6 +366,10 @@ def fazer(post, foto, pasta, limite_voz=N.LIMITE_VOZ):
                    "minutos_de_voz": round((__import__("time").time() - t_voz) / 60, 1)}
 
 
+def resumo(post):
+    return (post.get("resumo") or registro(post).get("linha_fina") or "").strip()
+
+
 def titulo_youtube(post):
     t = post["titulo"].strip()
     return (t if len(t) <= 90 else t[:87].rsplit(" ", 1)[0] + "...") + " #Shorts"
@@ -340,7 +378,7 @@ def titulo_youtube(post):
 def descricao_youtube(post):
     """Sem data (o vídeo fica no ar). Link da matéria logo no começo (pedido em 29/11/2026)."""
     import youtube as Y
-    return (f"{post.get('resumo', '').strip()}\n\n📰 Leia a matéria completa: {post['link']}\n\n"
+    return (f"{resumo(post)}\n\n📰 Leia a matéria completa: {post['link']}\n\n"
             f"{Y.bloco_links()}\n\n#ÁfricasPlay #NotíciasPretas #Shorts")
 
 
