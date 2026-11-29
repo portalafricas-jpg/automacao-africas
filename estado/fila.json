@@ -231,27 +231,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://agenciagov.ebc.com.br/noticias/202611/rachel-barros-fala-sobre-avanco-na-titulacao-de-territorios-quilombolas-e-destaca-acoes-afirmativas-para-a-populacao-negra-nesta-quinta-feira-19",
-  "titulo_original": "Nesta quinta (19) Bom Dia, Ministra: Rachel Barros fala sobre titulação de territórios quilombolas e ações afirmativas",
-  "descricao": "",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Agência Gov - Igualdade racial",
-  "fonte_africa": false,
-  "categoria": "politica",
-  "prioridade": "media",
-  "nota": 6,
-  "motivo_nota": "Programa do governo federal sobre titulação de territórios quilombolas e ações afirmativas; a data de 'quinta (19)' não coincide com 28/11/2026 e o texto é de divulgação de programa; nota média por ser pauta de território.",
-  "ministerio": true,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-11-29T01:47:14.524185+00:00",
-  "criado_em": "2026-11-29T01:47:14.524185+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://agenciagov.ebc.com.br/noticias/202611/fundacao-cultural-palmares-realiza-o-maior-novembro-negro-de-sua-historia-com-programacao-em-cinco-estados",
   "titulo_original": "consciência negra Fundação Cultural Palmares realiza o maior Novembro Negro de sua história, com programação em cinco estados",
   "descricao": "",
@@ -312,6 +291,27 @@
   "artista": "Wanderley Andrade",
   "data_original": "2026-11-29T01:35:51+00:00",
   "criado_em": "2026-11-29T02:02:14.793685+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUmpRcGRQMUtVXzNMdzNkV2hYU1MxZzkyODVJM2ZCclhRVmFhQnlVcmlxWHRscWRiVVVwYTdrU2dDOXhVT1FVZm9HUXdtTFFwMG5xRVRoeDZsX2IwMnAzZVdDVXg4V1BwSDFuZ3dENVh1UzNWV3FGWWxQOWtpelk2VGdYUk5LWmFpZ1dzeWVVN1E3alFCRU5oZUxTZVUyOXJjX0dTejdJWTYxYW14QkVGQ1dGdjcyWS1GaWJVUFR4X1RUVFBOT3VmcmZRdjE4SzBwdkJOZURkdWRBc3pKSlNNa3hhM01Kd1Fwdy1LZk5DVDJpVHM?oc=5",
+  "titulo_original": "Encontro entre Alcione, Jorge Aragão e Zeca Pagodinho anima Mineirão e traz Gilberto Gil a BH pela segunda vez em 2026",
+  "descricao": "Encontro entre Alcione, Jorge Aragão e Zeca Pagodinho anima Mineirão e traz Gilberto Gil a BH pela segunda vez em 2026    Rádio Itatiaia",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Arlindinho",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "motivo_nota": "Show com artistas negros (Alcione, Jorge Aragão, Zeca Pagodinho, Gilberto Gil) no Mineirão: agenda musical de artistas negros, linha Gente e Música, sem fofoca.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": true,
+  "artista": "Alcione",
+  "data_original": "2026-11-29T02:00:22+00:00",
+  "criado_em": "2026-11-29T02:32:17.400096+00:00",
   "valido_ate": ""
  }
 ]
