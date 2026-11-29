@@ -16,7 +16,8 @@ Os textos dos e-mails e as regras de envio estão em `emails/modelos.md`. Este a
 - **Situação:**
   - `ativo`: aparece no RSS do site. Recebe o modelo 7.
   - `parado`: está na lista e ainda não apareceu no RSS. Recebe o convite (modelo 1).
-  - `novo`: pediu pauta e não está no cadastro. Pede-se nome, e-mail e Instagram, e depois vai o modelo 6.
+  - `novo`: assessoria que se cadastrou recentemente (é o que "nova" quer dizer na lista do Drive; definição do Washington em 29/11/2026). O e-mail que ela recebe será definido com o Washington; até lá, nada é enviado.
+  - Não existe "pedido de pauta": as assessorias sempre mandam a pauta pronta (release). Quem manda pauta e não está no cadastro é tratado como `novo`.
   - Equipe, colunistas e colaboradores não recebem os e-mails de assessoria.
 - **Sem janela de tempo.** A partir de 27/11/2026, toda vez que alguém aparecer no RSS, passa para `ativo`.
 - **Atualização:** Washington completa a lista no Drive durante a semana, avisa, e o cadastro é sincronizado. Nada é apagado: quem sai da lista fica marcado.
