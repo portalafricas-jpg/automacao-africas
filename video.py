@@ -391,7 +391,7 @@ def tela_final(variante=None, youtube=False):
 
 
 def tela_final_youtube(l1, l2):
-    """No YouTube não há direct: a chamada manda para a descrição, onde estão os links."""
+    """No YouTube não há direct e o link da descrição do Shorts não é clicável: a chamada leva para o app."""
     img = Image.new("RGB", (L, A), R.COR_FUNDO)
     d = ImageDraw.Draw(img)
     m = 110
@@ -404,9 +404,9 @@ def tela_final_youtube(l1, l2):
             d.text((m, y), linha, font=fm, fill=R.COR_TEXTO)
             y += 90
     y += 40
-    d.text((m, y), "Links na", font=R.fonte("extra", 150), fill=R.COR_TEXTO)
-    d.text((m, y + 165), "descrição", font=R.fonte("extra", 150), fill=R.COR_AMARELO)
-    d.text((m, y + 380), "Baixe o app Áfricas Play", font=R.fonte("forte", 56), fill=R.COR_TEXTO)
+    # link na descrição do Shorts não é clicável: a chamada leva para o app (29/11/2026)
+    d.text((m, y), "APP", font=R.fonte("extra", 300), fill=R.COR_AMARELO)
+    d.text((m, y + 330), "Áfricas Play", font=R.fonte("extra", 120), fill=R.COR_TEXTO)
     w1 = R.botao_loja(d, m, 1500, "DISPONÍVEL NO", "Google Play", 1.0)
     R.botao_loja(d, m + w1 + 30, 1500, "BAIXAR NA", "App Store", 1.0)
     return img

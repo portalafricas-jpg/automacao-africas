@@ -184,8 +184,8 @@ def montar_html(escolhidas, fotos_pil, youtube=False, karaoke=None):
                 tl.append(f'tl.set("#k{i}_{k}", {{color: "#ffcc00"}}, {a});')
                 tl.append(f'tl.set("#k{i}_{k}", {{color: "#ffffff"}}, {round(ini + VOZ_ATRASO + max(fim_p, ini_p + 0.15), 3)});')
         t += T_MATERIA
-    if youtube:   # no YouTube não há direct: os links ficam na descrição
-        l1, l2, l3, l4 = "Quer ler as matérias completas?", "Links na", "descrição", "Baixe o app Áfricas Play"
+    if youtube:   # link na descrição do Shorts não é clicável: a chamada leva para o app (29/11/2026)
+        l1, l2, l3, l4 = "As matérias completas estão no", "", "APP", "Áfricas Play"
     else:
         l1, l2, l3, l4 = "Quer ler as matérias completas?", "Comente", "APP", "Receba os links no direct."
     # Tela final: Comente APP (o funil do Radar continua) e os selos das lojas em carrossel
@@ -197,9 +197,9 @@ def montar_html(escolhidas, fotos_pil, youtube=False, karaoke=None):
       <img id="fl" class="final-logo" src="./assets/logo.png" alt="Áfricas Play" />
       <div class="final-txt">
         <div id="fa" class="f1">{l1}</div>
-        <div id="fb" class="f2">{l2}</div>
-        <div id="fc" class="f3">{l3}</div>
-        <div id="fd" class="f4">{l4}</div>
+        <div id="fb" class="f2"{' style="display:none"' if youtube else ''}>{l2}</div>
+        <div id="fc" class="f3"{' style="font-size:330px;margin-top:30px"' if youtube else ''}>{l3}</div>
+        <div id="fd" class="f4"{' style="font-size:120px;font-weight:800;margin-top:20px;white-space:nowrap"' if youtube else ''}>{l4}</div>
       </div>
       <div class="lojas-final">
         <div id="loja-g" class="loja"><span class="s1">DISPONÍVEL NO</span><span class="s2">Google Play</span></div>
