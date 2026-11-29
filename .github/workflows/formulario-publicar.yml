@@ -4,6 +4,10 @@ name: Assessorias - publicar formulário
 # Acionado à mão, só depois do "sim" de Washington.
 on:
   workflow_dispatch:
+    inputs:
+      modo:
+        description: "publicar ou verificar (só confere a chave)"
+        default: "publicar"
 
 permissions:
   contents: write
@@ -22,7 +26,8 @@ jobs:
       - name: Publicar no Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: python cloudflare_publicar.py publicar
+          MODO_CLI: ${{ github.event.inputs.modo || 'publicar' }}
+        run: python cloudflare_publicar.py "$MODO_CLI"
 
       - name: Salvar o endereço
         run: |
