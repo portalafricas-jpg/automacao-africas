@@ -65,7 +65,18 @@ def texto_da_materia(post):
             if it["link"] == post["link"] and it.get("texto"):
                 return it["texto"]
     except Exception as erro:
-        log(f"Short: RSS do site não leu ({erro}); uso a linha fina.")
+        log(f"Short: RSS do site não leu ({erro}).")
+    try:   # a matéria já saiu do RSS: lê os parágrafos da própria página
+        pagina = R.baixar(post["link"]).decode("utf-8", errors="replace")
+        miolo = re.search(r"<article\b.*?</article>", pagina, re.S | re.I)
+        paragrafos = re.findall(r"<p\b[^>]*>(.*?)</p>", miolo.group(0) if miolo else pagina, re.S | re.I)
+        texto = "\n\n".join(t for t in (R.limpar_html(p) for p in paragrafos) if len(t) > 60)
+        if len(texto) > 300:
+            log(f"Short: texto lido da página da matéria ({len(texto)} caracteres).")
+            return texto
+    except Exception as erro:
+        log(f"Short: página da matéria não leu ({erro}).")
+    log("Short: uso só a linha fina.")
     return post.get("resumo", "")
 
 
@@ -277,12 +288,13 @@ def montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke)
     return total
 
 
-def fazer(post, foto, pasta):
+def fazer(post, foto, pasta, limite_voz=N.LIMITE_VOZ):
     """Monta o Short narrado. Devolve (caminho do vídeo, dados) ou (None, motivo). Sem voz, não sai."""
     abertura, frases, chaves = roteiro(post)
     falas = [abertura + "."] + frases + ["Leia a matéria completa no link da descrição."]
     log("Short: roteiro\n  " + "\n  ".join(falas))
-    arquivos = N.gravar(falas, os.path.join(pasta, "voz"))
+    t_voz = __import__("time").time()
+    arquivos = N.gravar(falas, os.path.join(pasta, "voz"), limite=limite_voz)
     if not arquivos:
         return None, "a voz não ficou pronta"
     duracoes_fala = [N.duracao(a) for a in arquivos]
@@ -316,7 +328,8 @@ def fazer(post, foto, pasta):
             os.remove(f)
         except OSError:
             pass
-    return saida, {"falas": falas, "palavras_chave": chaves, "duracao": total, "musica": os.path.basename(musica)}
+    return saida, {"falas": falas, "palavras_chave": chaves, "duracao": total, "musica": os.path.basename(musica),
+                   "minutos_de_voz": round((__import__("time").time() - t_voz) / 60, 1)}
 
 
 def titulo_youtube(post):
@@ -340,7 +353,7 @@ def teste():
         sys.exit("Nenhuma matéria com foto legível.")
     log(f"Short de teste: {post['titulo']}")
     foto.save(os.path.join(SAIDA_TESTE, "foto-usada.jpg"), quality=90)
-    caminho, dados = fazer(post, foto, SAIDA_TESTE)
+    caminho, dados = fazer(post, foto, SAIDA_TESTE, limite_voz=55 * 60)   # teste: mede o tempo real
     if not caminho:
         sys.exit(f"Short não saiu: {dados}")
     rel = dict(dados, materia=post["titulo"], link=post["link"], foto_original=post.get("foto"),
