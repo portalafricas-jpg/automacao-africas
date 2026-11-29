@@ -48,7 +48,7 @@ CENAS = [
     {"id": "c02", "tipo": "moldura", "foto": F["20"], "pessoa": True, "recorte": True, "mov": "aproxima",
      "rotulo": "João Cândido · 1910", "selo": "CALENDÁRIO AFRO", "kw": "MARINHEIRO", "falas": ["b1_2"]},
     {"id": "c03", "tipo": "cartela", "fundo": F["02"], "pessoa": True, "origem": "50% 35%",
-     "selo": "NASCIMENTO", "t1": "1880", "t2": "Encruzilhada do Sul · Rio Grande do Sul", "falas": ["b2_0"]},
+     "estilo": "moldura", "selo": "NASCIMENTO", "t1": "1880", "t2": "Encruzilhada do Sul · Rio Grande do Sul", "falas": ["b2_0"]},
     {"id": "c04", "tipo": "moldura", "foto": F["25"], "mov": "aproxima",
      "rotulo": "Encouraçado Minas Geraes logo após o lançamento · 1908", "falas": ["b2_1"]},
     {"id": "c05", "tipo": "cartela", "fundo": F["01"], "pessoa": True, "origem": "45% 40%",
@@ -72,7 +72,7 @@ CENAS = [
     {"id": "c13", "tipo": "cheia", "foto": F["17"], "mov": "aproxima", "origem": "50% 50%", "margem": 0.05,
      "rotulo": "Batalhão Naval, Ilha das Cobras · dezembro de 1910", "falas": ["b5_0", "b5_1"]},
     {"id": "c14", "tipo": "cartela", "fundo": F["17"], "origem": "50% 50%", "margem": 0.05,
-     "selo": "ILHA DAS COBRAS", "t1": "18 presos na cela", "t2": "Só 2 saíram vivos", "falas": ["b5_2", "b5_3"]},
+     "estilo": "moldura", "selo": "ILHA DAS COBRAS", "t1": "18 presos na cela", "t2": "Só 2 saíram vivos", "falas": ["b5_2", "b5_3"]},
     {"id": "c15", "tipo": "moldura", "foto": F["02"], "pessoa": True, "recorte": True, "mov": "aproxima",
      "rotulo": "João Cândido durante o julgamento · 1912", "kw": "ABSOLVIDO", "falas": ["b5_4"]},
     # foto com um rapaz branco ao lado: corta para ficar só João Cândido (regra: foco na pessoa negra)
@@ -135,7 +135,19 @@ def preparar(c, pasta):
         img = abrir(c["fundo"], c.get("margem", 0))
         fundo_desfocado(img, c.get("origem", "50% 40%"), os.path.join(pasta, f"{cid}-bg.jpg"),
                         0.30 if c.get("escura") else 0.22)
-        if not c.get("escura"):
+        if c.get("estilo") == "moldura":
+            # Moldura com texto ao lado (aprovada por Washington em 29/11/2026, intercalada com a lateral):
+            # a mesma foto desfocada ao fundo e, à direita, a foto inteira nítida numa moldura.
+            h = int(min(740, max(560, img.height * 1.9)))   # para acima da legenda
+            w = int(h * img.width / img.height)
+            if w > 900:
+                w, h = 900, int(900 * img.height / img.width)
+            c["mw"], c["mh"] = w, h
+            c["mx"], c["my"] = L - w - 170, 80 + (740 - h) // 2
+            img.resize((int(w * SOBRA), int(h * SOBRA)), Image.LANCZOS).filter(
+                ImageFilter.UnsharpMask(radius=1.2, percent=40, threshold=3)).save(
+                os.path.join(pasta, f"{cid}-painel.jpg"), quality=92)
+        elif not c.get("escura"):
             # Lateral (pedido de Washington em 29/11/2026): a foto nítida ocupa a direita, com a parte
             # principal à mostra; o texto vai no lado esquerdo, escurecido. A imagem é o nosso forte.
             # painel de 900 a 1150 px (até 60% da tela), recortado na parte principal da foto
@@ -256,6 +268,11 @@ def montar_html(total, blocos):
         fim = round(ini + dur, 3)
         abre = f'\n    <div id="{cid}" class="clip" data-start="{ini}" data-duration="{dur}" data-track-index="0">'
         bg = f'<img id="{cid}-bg" class="bg" src="./assets/{cid}-bg.jpg" alt="" />'
+        if c.get("mw"):   # cartela em moldura: foto inteira nítida à direita, texto à esquerda
+            bg += (f'<div class="card" style="left: {c["mx"]}px; top: {c["my"]}px; width: {c["mw"]}px; '
+                   f'height: {c["mh"]}px;"><img id="{cid}-painel" src="./assets/{cid}-painel.jpg" alt="" '
+                   f'style="width: 100%; height: 100%; display: block;" /></div>')
+            tl.append(f'tl.fromTo("#{cid}-painel", {{scale: 1.0}}, {{scale: 1.06, duration: {dur:.2f}, ease: "none"}}, {ini:.2f});')
         if c.get("pw"):   # gancho e cartela laterais: foto nítida à direita, texto no lado escurecido
             pw = c["pw"]
             fade = "lado-fade" if pw < L else ""
@@ -273,7 +290,7 @@ def montar_html(total, blocos):
                    'tl.from("#g2", {y: 60, opacity: 0, duration: 0.5, ease: "power3.out"}, 0.4);',
                    f'tl.fromTo("#g1", {{scale: 1}}, {{scale: 1.06, duration: {dur - 0.5:.2f}, ease: "none"}}, 0.5);']
         elif tipo == "cartela":
-            cenas.append(abre + f"""<div id="{cid}-seam" class="seam{' lateral' if c.get('pw') else ''}">{bg}<div class="degrade"></div><div class="barra"></div>
+            cenas.append(abre + f"""<div id="{cid}-seam" class="seam{' lateral' if c.get('pw') or c.get('mw') else ''}">{bg}<div class="degrade"></div><div class="barra"></div>
         <div class="cart"><div id="{cid}-selo" class="selo">{e(c['selo'])}</div>
           <div id="{cid}-t1" class="ct1">{e(c['t1'])}</div><div id="{cid}-t2" class="ct2">{e(c['t2'])}</div></div>
       </div></div>""")
