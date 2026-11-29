@@ -40,9 +40,38 @@ def token():
     return r.json()["access_token"]
 
 
+def ja_enviado(titulo, horas=3, acesso=None):
+    """Procura no próprio canal um vídeo com o mesmo título enviado nas últimas horas (29/11/2026).
+    Evita vídeo em dobro quando duas rodadas leem o registro antes de ele ser gravado. Devolve o id ou ""."""
+    try:
+        acesso = acesso or token()
+        H = {"Authorization": f"Bearer {acesso}"}
+        c = requests.get("https://www.googleapis.com/youtube/v3/channels", headers=H,
+                         params={"part": "contentDetails", "mine": "true"}, timeout=30).json()
+        envios = c["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        r = requests.get("https://www.googleapis.com/youtube/v3/playlistItems", headers=H,
+                         params={"part": "snippet", "playlistId": envios, "maxResults": 10}, timeout=30).json()
+        from datetime import datetime, timezone, timedelta
+        limite = datetime.now(timezone.utc) - timedelta(hours=horas)
+        alvo = titulo[:100].strip().lower()
+        for it in r.get("items", []):
+            sn = it.get("snippet", {})
+            quando = datetime.fromisoformat(sn.get("publishedAt", "1970-01-01T00:00:00Z").replace("Z", "+00:00"))
+            if quando >= limite and sn.get("title", "").strip().lower() == alvo:
+                return sn.get("resourceId", {}).get("videoId", "")
+    except Exception as e:
+        print(f"YouTube: não consegui conferir envios recentes ({e}); sigo com o envio.")
+    return ""
+
+
 def enviar_video(caminho, titulo, descricao, tags=(), privacidade=PRIVACIDADE):
-    """Envia o arquivo e devolve (id do vídeo, privacidade final)."""
+    """Envia o arquivo e devolve (id do vídeo, privacidade final).
+    Se um vídeo com o mesmo título subiu nas últimas 3 horas, não envia de novo: devolve (id, "ja_enviado")."""
     acesso = token()
+    existente = ja_enviado(titulo, acesso=acesso)
+    if existente:
+        print(f"YouTube: vídeo com o mesmo título já enviado ({existente}); não envio em dobro.")
+        return existente, "ja_enviado"
     meta = {"snippet": {"title": titulo[:100], "description": descricao[:4900], "tags": list(tags)[:15],
                         "categoryId": CATEGORIA, "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
             "status": {"privacyStatus": privacidade, "selfDeclaredMadeForKids": False, "embeddable": True}}
