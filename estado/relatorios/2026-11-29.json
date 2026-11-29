@@ -2942,5 +2942,60 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "Recusado: o texto é uma lista de dicas de leitura do Guia do Estudante (conteúdo de serviço/educacional de outro veículo, com chamadas para assinatura de curso e links de conteúdo próprio, como \"Os motivos para ler Conceição Evaristo\" e \"dicas sobre seus livros que caem nos vestibulares\"). Não é matéria factual nova sobre um fato do dia. Além disso, o aniversário de 80 anos não é fato noticioso com desdobramento para a população negra que justifique reescrita sem apropriação do conteúdo exclusivo do veículo de origem. Sem informação suficiente para matéria honesta e original do Áfricas."
+ },
+ {
+  "hora": "10:17",
+  "fonte": "Busca - Pantera Negra 3",
+  "titulo": "Vingadores vs X-Men: todas as lutas, quem são os Cinco da Fênix e quem venceu",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ISExRbEpVcEMwRGVWWUk5bkJEemhERG9IaXBaNGNSdHdsZzlWYjY5VGN4RE5CcTFPWHIxamNwc3hvZ0F3M3luSHZ4R0pieTg1dV92c2NnR3BZTEVSbXdjYzc2WnhJWkNtN3FkVm1zNNIBb0FVX3lxTE9ISExRbEpVcEMwRGVWWUk5bkJEemhERG9IaXBaNGNSdHdsZzlWYjY5VGN4RE5CcTFPWHIxamNwc3hvZ0F3M3luSHZ4R0pieTg1dV92c2NnR3BZTEVSbXdjYzc2WnhJWkNtN3FkVm1zNA?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: vingadores sem personagem ou artista negro"
+ },
+ {
+  "hora": "10:17",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Entenda as mudanças no rotativo do cartão de crédito",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "10:18",
+  "fonte": "Busca - pagode",
+  "titulo": "O Pagode Prếk Ta Cuôl realizou uma cerimônia para celebrar as conquistas da equipe masculina de barcos Ngo.",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTEh3OXVvUnI1Wkh3M0NyQVk0eUdjT21XWlJuMGVLNmhMekVxam1HcUZsUTJHaDZLNDFtTnh6MzFsUVh1bUFlYVh4STZfWEwtb2Y1eWpUOTJNR29pZzFZWW9ucmtUS05KLTQzUmdscGhoQWFOYWJLNVY3bzk4VmhuNE5uTmJaR1U?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sobre cerimônia de equipe de barcos no Vietnã, sem relação com a temática racial brasileira nem com a população negra; não é notícia da Agenda Preta."
+ },
+ {
+  "hora": "10:18",
+  "fonte": "Busca - mulheres negras",
+  "titulo": "Tramaturgias Negras Em Movimento",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WTDNIMXc2RGZGYlcxTDhfOEVmSVBkd0hTWmplbHU1b1FvVUdMRm5sQkJyTVJMUVRnYzBpZlA5bWhSXzVLNUFIS1hpeHNjZjF1dkFJVTk1TG5ta2VHT2J3N1kzcWwxbS1hOUxGTGJvRWgxZktrLWk0MGcwaw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título isolado do Sesc sem informação suficiente para matéria honesta (sem fatos, datas, elenco ou local detalhados); descartar."
+ },
+ {
+  "hora": "10:18",
+  "fonte": "Busca - DENNIS",
+  "titulo": "Mike Love, cofundador dos Beach Boys, morre aos 85 anos",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRDV0ellJeHFPZ21IbkF5Sm9iOHdjeWpHaENjSUtEWTdyMVhzLThVNF9aSklNZngyakdtdVNQNERheTVUYnI5aUtDS1VoeWNYUFloVnZLREJtbjJNbVhtT0JmQzRGdG9Bc2RfMm9xY3JZTUxNWDJoXzlpTTJ0Q2RDTEJWel9iQUZOUFNaTDZTX1lwUnVBSEtKLVplWUU5MXlYVUFfNkM4dDh4Y0kwTlRKMTctVU1PNWpUbkHSAb8BQVVfeXFMT040MUFmaEZfa2RPZGxQc1pURW5aUURlUm1NMnZudTc2LU1aRVNwNXJxaEpVeG5ESmVOcVJEZVIzTFFIRGVfTjk0VUZJOEkxeUR4ZE9sa29jRHdabTBTZmVDc0NNRDRnQjh2R2l0T0ljV3VnTFh6YjR2ZmJjRnRNekI4c3hGLWxxTkpqbDBqQTY3THlQMERfdWlUc3FnZ3hzUm9wUk0xRTNlRGg5Q0xwVk1QNVl3WFVCQi1IajdRVjg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Morte de Mike Love, cofundador dos Beach Boys, não tem relação com a temática racial nem com artista negro; fora da linha do Áfricas."
  }
 ]
