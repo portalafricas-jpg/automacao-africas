@@ -32,8 +32,9 @@ jobs:
       - name: Instalar ferramentas (voz, legenda, recorte, imagem)
         run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper mediapipe pillow requests numpy "opencv-contrib-python-headless<5"
-          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper mediapipe pillow requests numpy "opencv-contrib-python<5"
+          sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgles2 libgl1 ffmpeg
+          python -c "import cv2; print('OpenCV', cv2.__version__)"
       - name: Montar o piloto
         run: python video-hyperframes/piloto_calendario.py
       - name: Guardar no depósito de mídia (galho midia, apagado após 7 dias)

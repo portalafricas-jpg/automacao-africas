@@ -43,6 +43,7 @@ TEXTO_MODELO = ("Duzentas e cinquenta chibatadas. Esse foi o castigo que acendeu
 FOTO_A, SOBRA = 1250, 1.5
 GAP_FRASE, GAP_CENA, ENTRADA = 0.28, 0.25, 0.35
 TAXA = 48000
+JANELAS = []             # (início, fim, frase) de cada frase narrada
 SELFIE = "/tmp/selfie.tflite"
 SELFIE_URL = ("https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/"
               "float16/latest/selfie_segmenter.tflite")
@@ -88,8 +89,6 @@ CENAS = [
 # zoom inverso uma vez só, no desfecho)
 ENTRADAS = ["zoom", "curva-esq", "curva-esq", "foco", "curva-esq", "curva-esq", "curva-esq", "foco",
             "zoom-inverso", "curva-cima", "curva-cima"]
-CORRECOES = {"Candido": "Cândido", "Candido.": "Cândido.", "Candido,": "Cândido,", "Cândido:": "Cândido:",
-             "Gerais": "Gerais", "Africas": "Áfricas", "Play.": "Play."}
 
 
 def log(t):
@@ -185,6 +184,7 @@ def linha_do_tempo():
                 t += GAP_FRASE
             audio = ler_wav(os.path.join(VOZES, f"{fid}.wav"))
             faixas.append((t, audio))
+            JANELAS.append((t, t + len(audio) / TAXA, fid))
             t += len(audio) / TAXA
         t += GAP_CENA + (1.4 if c.get("tipo") == "final" else 0)
         c["dur"] = round(t - c["ini"], 3)
@@ -201,11 +201,43 @@ def linha_do_tempo():
 
 
 # ---------------- Legenda (3 palavras, a falada em amarelo) ----------------
+def legendas_roteiro():
+    with open(os.path.join(EP, "roteiro.json"), encoding="utf-8") as f:
+        r = json.load(f)
+    return {f"{b['id']}_{i}": fr["legenda"] for b in r["blocos"] for i, fr in enumerate(b["frases"])}
+
+
 def legendas(narracao):
+    """A legenda usa o TEXTO do roteiro aprovado (nunca o que a transcrição entendeu);
+    a transcrição só dá o tempo de cada palavra, frase por frase, pela posição dentro da frase."""
     import legendas as LG
-    palavras = LG.transcrever(narracao, modelo="medium")
-    for p in palavras:
-        p["palavra"] = CORRECOES.get(p["palavra"], p["palavra"])
+    ouvidas = LG.transcrever(narracao, modelo="medium")
+    textos = legendas_roteiro()
+    palavras = []
+    for ini, fim, fid in JANELAS:
+        alvo = textos[fid].split()
+        dentro = [p for p in ouvidas if ini - 0.15 <= (p["inicio"] + p["fim"]) / 2 <= fim + 0.15]
+        if not dentro:   # sem transcrição na frase: tempo dividido pelo tamanho de cada palavra
+            dentro = [{"inicio": ini, "fim": fim, "palavra": textos[fid]}]
+        # posição (0 a 1) de cada palavra ouvida, pelo número de letras
+        tam = [max(1, len(p["palavra"])) for p in dentro]
+        soma, acum, pos_ouv = sum(tam), 0, []
+        for k, p in enumerate(dentro):
+            pos_ouv.append((acum, acum + tam[k], p))
+            acum += tam[k]
+        tam_a = [max(1, len(w)) for w in alvo]
+        soma_a, acum_a = sum(tam_a), 0
+        for k, w in enumerate(alvo):
+            a0, a1 = acum_a / soma_a, (acum_a + tam_a[k]) / soma_a
+            acum_a += tam_a[k]
+
+            def tempo(frac):
+                x = frac * soma
+                for o0, o1, p in pos_ouv:
+                    if x <= o1:
+                        return p["inicio"] + (p["fim"] - p["inicio"]) * ((x - o0) / max(1, o1 - o0))
+                return dentro[-1]["fim"]
+            palavras.append({"inicio": round(tempo(a0), 3), "fim": round(tempo(a1), 3), "palavra": w})
     blocos, atual = [], []
     for p in palavras:
         atual.append(p)
@@ -214,8 +246,8 @@ def legendas(narracao):
             atual = []
     if atual:
         blocos.append(atual)
-    json.dump(palavras, open(os.path.join(SAIDA, "palavras.json"), "w", encoding="utf-8"), ensure_ascii=False,
-              indent=1)
+    json.dump({"ouvidas": ouvidas, "legenda": palavras}, open(os.path.join(SAIDA, "palavras.json"), "w",
+              encoding="utf-8"), ensure_ascii=False, indent=1)
     return blocos
 
 
