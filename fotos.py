@@ -2,7 +2,7 @@
 
 Por quê: o site africas.com.br às vezes bloqueia os robôs (erro 415 / página de proteção) e aí as fotos não
 baixam. Agora, toda foto que o robô consegue baixar ganha uma cópia no galho "midia", na pasta
-fotos/AAAA-MM-DD/. O limpador (limpa-midia.yml, todo dia às 3h) apaga o que tem mais de 7 dias, para o
+fotos/AAAA-MM-DD/. O limpador (limpa-midia.yml, todo dia às 3h) apaga o que tem mais de 15 dias, para o
 depósito não estourar.
 
 Ordem para conseguir uma foto:
@@ -166,7 +166,7 @@ def guardar():
         return
     ok = 0
     for rel in lista:
-        corpo = json.dumps({"message": "Foto de matéria (cópia de 7 dias)", "branch": "midia",
+        corpo = json.dumps({"message": "Foto de matéria (cópia de 15 dias)", "branch": "midia",
                             "content": base64.b64encode(open(os.path.join(PASTA, rel), "rb").read()).decode()}).encode()
         for tentativa in range(3):
             try:
@@ -182,4 +182,4 @@ def guardar():
                 time.sleep(3 * (tentativa + 1))
             except Exception:
                 time.sleep(3 * (tentativa + 1))
-    log(f"Fotos: {ok} de {len(lista)} cópia(s) guardada(s) no GitHub (ficam 7 dias).")
+    log(f"Fotos: {ok} de {len(lista)} cópia(s) guardada(s) no GitHub (ficam 15 dias).")

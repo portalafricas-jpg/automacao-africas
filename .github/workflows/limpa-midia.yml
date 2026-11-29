@@ -27,7 +27,7 @@ jobs:
         run: |
           git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}" midia || { echo "Galho midia ainda não existe."; exit 0; }
           git clone -q --branch midia "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" m
-      - name: Apagar o que tem mais de 7 dias
+      - name: Apagar o que tem mais de 15 dias (menos o banco de fotos de pessoas)
         id: limpar
         working-directory: m
         run: |

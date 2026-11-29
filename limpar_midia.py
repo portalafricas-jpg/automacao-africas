@@ -1,10 +1,12 @@
-"""Apaga do galho "midia" os vídeos com mais de 7 dias e refaz o galho do zero,
+"""Apaga do galho "midia" o que tem mais de 15 dias (regra do Washington, 29/11/2026) e refaz o galho do zero,
 para que o que foi apagado deixe de ocupar espaço no GitHub.
-Idade: pela data AAAA-MM-DD no caminho (ex.: dia da campanha); se não houver, pela data em que entrou."""
+Idade: pela data AAAA-MM-DD no caminho (ex.: dia da campanha); se não houver, pela data em que entrou.
+Nunca apaga o banco de fotos de pessoas (banco-fotos/): fotos já conferidas (foto × nome) ficam guardadas para usar de novo."""
 import os, re, subprocess, sys
 from datetime import date, datetime, timedelta
 
-DIAS = 7
+DIAS = 15
+PERMANENTE = ("banco-fotos/",)
 hoje = date.today()
 limite = hoje - timedelta(days=DIAS)
 
@@ -16,6 +18,8 @@ def git(*a):
 arquivos = [f for f in git("ls-files").splitlines() if f]
 apagar = []
 for f in arquivos:
+    if f.startswith(PERMANENTE):
+        continue
     datas = re.findall(r"(20\d\d-\d\d-\d\d)", f)
     if datas:
         dia = max(datetime.strptime(d, "%Y-%m-%d").date() for d in datas)
