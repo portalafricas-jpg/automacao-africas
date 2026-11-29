@@ -1,0 +1,45 @@
+name: Ver post do Instagram (só leitura)
+
+# Descobre qual post do @africasplay um link de compartilhamento abre e mostra legenda e foto. Não altera nada.
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "Link do Instagram (instagram.com/share/... ou /p/...)"
+        required: true
+
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Seguir o link e achar o post
+        env:
+          LINK: ${{ github.event.inputs.link }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          link = os.environ["LINK"]
+          final = link
+          try:
+              req = urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  final = r.geturl()
+          except Exception as e:
+              print("não segui o link:", e)
+          print("ENDERECO FINAL:", final)
+          codigo = (re.search(r"/(?:p|reel|reels)/([A-Za-z0-9_-]+)", final) or [None, ""])[1]
+          print("CODIGO:", codigo)
+          token = os.environ.get("META_PAGE_TOKEN") or os.environ.get("META_USER_TOKEN")
+          url = (f"https://graph.facebook.com/v21.0/{os.environ['IG_USER_ID']}/media?fields=id,permalink,caption,media_url,"
+                 f"timestamp,children{{media_url}}&limit=60&access_token={token}")
+          dados = json.loads(urllib.request.urlopen(url, timeout=60).read())
+          for m in dados.get("data", []):
+              if codigo and codigo in (m.get("permalink") or ""):
+                  print("POST ACHADO:", json.dumps(m, ensure_ascii=False, indent=1))
+                  break
+          else:
+              print("Post não achado entre os 60 últimos do @africasplay.")
+          PY
