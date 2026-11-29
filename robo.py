@@ -1097,8 +1097,14 @@ def foto_outra_cobertura(consulta, link_original, pessoa=""):
                 log(f"  Outra cobertura sem o nome de {pessoa} no título ou na legenda: foto não usada ({urlparse(link).netloc})")
                 continue
         else:
-            candidatas = [(outra.get("imagem"), outra.get("credito_foto"))] + \
-                         [(f["url"], f["credito"]) for f in outra.get("fotos_corpo", [])]
+            # Mesma regra para matéria sem pessoa (29/11/2026, caso Renascença Clube com foto do CNJ): a outra
+            # cobertura tem de ser do mesmo assunto, com pelo menos 2 palavras fortes do nosso título no título dela.
+            fortes = {w for w in normalizar(consulta).split() if len(w) >= 5}
+            outro_titulo = set(normalizar(it.get("titulo", "") + " " + (outra.get("titulo") or "")).split())
+            if len(fortes & outro_titulo) < min(2, len(fortes)):
+                log(f"  Outra cobertura de outro assunto: foto não usada ({urlparse(link).netloc})")
+                continue
+            candidatas = [(outra.get("imagem"), outra.get("credito_foto"))]
         for url, cred in candidatas:
             if url and url not in FOTOS_USADAS and not foto_nao_pode(cred, outra.get("veiculo"), link, True, url):
                 log(f"  Foto achada em outra cobertura: {outra.get('veiculo') or urlparse(link).netloc} ({cred})")
