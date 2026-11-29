@@ -268,7 +268,7 @@ def recorte_pessoa(caminho_foto, destino):
         seg = mp.tasks.vision.ImageSegmenter.create_from_options(opts)
         img = Image.open(caminho_foto).convert("RGB")
         r = seg.segment(mp.Image(image_format=mp.ImageFormat.SRGB, data=np.asarray(img)))
-        m = r.confidence_masks[0].numpy_view()
+        m = np.squeeze(np.asarray(r.confidence_masks[0].numpy_view(), dtype=np.float32))
         m = (np.clip((m - 0.35) / 0.4, 0, 1) * 255).astype(np.uint8)
         mascara = Image.fromarray(m).resize(img.size).filter(ImageFilter.GaussianBlur(2))
         if np.asarray(mascara).mean() < 8:      # não achou ninguém
