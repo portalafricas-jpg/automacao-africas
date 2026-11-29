@@ -353,7 +353,7 @@ def teste():
         sys.exit("Nenhuma matéria com foto legível.")
     log(f"Short de teste: {post['titulo']}")
     foto.save(os.path.join(SAIDA_TESTE, "foto-usada.jpg"), quality=90)
-    caminho, dados = fazer(post, foto, SAIDA_TESTE, limite_voz=55 * 60)   # teste: mede o tempo real
+    caminho, dados = fazer(post, foto, SAIDA_TESTE, limite_voz=45 * 60)   # mesmo limite do robô
     if not caminho:
         sys.exit(f"Short não saiu: {dados}")
     rel = dict(dados, materia=post["titulo"], link=post["link"], foto_original=post.get("foto"),
@@ -362,5 +362,77 @@ def teste():
     log(json.dumps(rel, ensure_ascii=False, indent=1))
 
 
+# ---------------- Robô próprio (short-materia.yml), opção A aprovada em 29/11/2026 ----------------
+HORARIOS = [9 * 60, 15 * 60, 21 * 60]      # 9h, 15h e 21h (horário de São Paulo)
+ANTECEDENCIA = 75                          # o robô é acionado 1 hora antes e pode começar até 75 min antes
+LIMITE_VOZ_ROBO = 45 * 60                  # até 45 minutos para a voz; passou disso, o Short não sai
+ARQ_ESTADO = os.path.join(R.PASTA_ESTADO, "shorts-materia.json")
+
+
+def ligado():
+    try:
+        return bool(json.load(open(os.path.join(R.PASTA, "video-config.json"))).get("short_materia"))
+    except Exception:
+        return False
+
+
+def links_ja_usados(estado, posts, hoje):
+    """Matérias que já tiveram Short (sempre) e as que já saíram num Radar do dia."""
+    usados = {x["link"] for x in estado.get("feitos", [])}
+    for p in posts:
+        if p.get("prioridade") == "reels" and p.get("publicado_em") and \
+                R.dia_de_trabalho(V.data_sp(p["publicado_em"])) == hoje:
+            usados |= {m["link"] for m in p.get("links", [])}
+    return usados
+
+
+def links_do_dia(hoje):
+    """Para o Radar das 19h não repetir a matéria que já ganhou Short (decisão de 29/11/2026)."""
+    estado = R.ler_json(ARQ_ESTADO, {})
+    return {x["link"] for x in estado.get("feitos", []) if x.get("dia") == hoje}
+
+
+def rodar():
+    if not ligado():
+        log("Short de matéria única: desligado (video-config.json).")
+        return
+    agora = R.agora_sp()
+    hoje = R.dia_de_trabalho(agora)
+    minuto = agora.hour * 60 + agora.minute
+    alvo = next((h for h in HORARIOS if 0 <= h - minuto <= ANTECEDENCIA), None)
+    estado = R.ler_json(ARQ_ESTADO, {})
+    chave = f"{hoje} {alvo}"
+    if alvo is None or chave in estado.get("horarios_feitos", []):
+        log("Short de matéria única: não é hora (ou o deste horário já saiu).")
+        return
+    posts = R.ler_json(R.ARQ_POSTS, [])
+    post, foto = escolher(posts, agora, links_ja_usados(estado, posts, hoje))
+    if not post:
+        log("Short de matéria única: nenhuma matéria nova com foto legível; fica para o próximo horário.")
+        return
+    log(f"Short de matéria única ({alvo // 60}h): {post['titulo']}")
+    pasta = os.path.join(R.PASTA, "ensaio", "short-materia-robo")
+    os.makedirs(pasta, exist_ok=True)
+    caminho, dados = fazer(post, foto, pasta, limite_voz=LIMITE_VOZ_ROBO)
+    if not caminho:
+        log(f"Short de matéria única não saiu: {dados}.")   # sem voz, não sai (decisão de 29/11/2026)
+        return
+    falta = alvo * 60 - (R.agora_sp().hour * 3600 + R.agora_sp().minute * 60 + R.agora_sp().second)
+    if 0 < falta <= ANTECEDENCIA * 60:
+        log(f"Short pronto; esperando {falta // 60} min para publicar no horário.")
+        __import__("time").sleep(falta)
+    import youtube as Y
+    video_id, privacidade = Y.enviar_video(caminho, titulo_youtube(post), descricao_youtube(post),
+                                           tags=["Áfricas Play", "notícias pretas", post.get("categoria", "notícia")])
+    log(f"SHORT PUBLICADO NO YOUTUBE ({privacidade}): https://youtube.com/shorts/{video_id}")
+    estado.setdefault("feitos", []).append({"dia": hoje, "horario": alvo, "titulo": post["titulo"],
+                                           "link": post["link"], "yt_video": video_id})
+    estado["feitos"] = estado["feitos"][-300:]
+    estado["horarios_feitos"] = (estado.get("horarios_feitos", []) + [chave])[-30:]
+    R.salvar_json(ARQ_ESTADO, estado)
+
+
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "teste":
     teste()
+elif __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "publicar":
+    rodar()

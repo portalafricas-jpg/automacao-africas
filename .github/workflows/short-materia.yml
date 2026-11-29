@@ -1,0 +1,60 @@
+name: Short de matéria única (YouTube)
+
+# Opção A aprovada por Washington em 29/11/2026: robô próprio, separado do robô das redes, para não atrasar
+# carrosséis e stories. Acionado pelo cron-job.org 1 hora antes de cada horário (8h, 14h e 20h para 9h, 15h e 21h).
+# Só publica com a chave "short_materia" ligada em video-config.json.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: short-materia
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ver se a chave está ligada
+        id: chave
+        run: python3 -c "import json;print('ligado=' + ('sim' if json.load(open('video-config.json')).get('short_materia') else 'nao'))" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.chave.outputs.ligado == 'sim'
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        if: steps.chave.outputs.ligado == 'sim'
+        with:
+          node-version: "22"
+      - name: Instalar ferramentas (voz, legenda, imagem, vídeo)
+        if: steps.chave.outputs.ligado == 'sim'
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper pillow requests numpy "opencv-contrib-python-headless<5" cryptography
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar e publicar o Short
+        if: steps.chave.outputs.ligado == 'sim'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python short_materia.py publicar
+      - name: Salvar o registro dos Shorts
+        if: always() && steps.chave.outputs.ligado == 'sim'
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/shorts-materia.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Short de matéria única: registro"
+          for i in 1 2 3; do
+            git pull --rebase --autostash -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1

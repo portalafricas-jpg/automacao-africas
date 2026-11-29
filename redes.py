@@ -1128,6 +1128,12 @@ def main_publicar():
         semana = turno == "noite" and t.weekday() == 6
         excluir = (estado.get("reels_meio_links", []) if (RADAR_MEIO_DIA_LIGADO and not RADAR_MEIO_DIA_SO_YOUTUBE
                    and turno == "noite" and estado.get("reels_meio_dia") == hoje) else [])   # 19h livre
+        if turno == "noite":   # matéria que ganhou Short de matéria única não entra no Radar das 19h (29/11/2026)
+            try:
+                import short_materia
+                excluir = list(excluir) + list(short_materia.links_do_dia(hoje))
+            except Exception as e:
+                log(f"Radar: não li os Shorts do dia ({e})")
         try:
             import video
             post = video.fazer_e_publicar(posts, semana, token, pagina, ig, estado, hoje, turno, set(excluir),
