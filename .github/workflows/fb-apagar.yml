@@ -1,0 +1,28 @@
+name: Facebook - apagar posts (só com autorização do Washington)
+
+# Apaga posts da página Africas Play pelo id. Definitivo: rodar só com o "sim" do Washington na conversa.
+on:
+  workflow_dispatch:
+    inputs:
+      posts:
+        description: "IDs dos posts separados por espaço"
+        required: true
+
+jobs:
+  apagar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Apagar
+        env:
+          POSTS: ${{ github.event.inputs.posts }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          for pid in os.environ["POSTS"].split():
+              req = urllib.request.Request(f"https://graph.facebook.com/v26.0/{pid}?access_token={os.environ['META_PAGE_TOKEN']}", method="DELETE")
+              try:
+                  print(pid, "APAGADO" if json.loads(urllib.request.urlopen(req, timeout=60).read()).get("success") else "não confirmou")
+              except urllib.error.HTTPError as e:
+                  print(pid, "ERRO", e.code, e.read().decode()[:200])
+          PY
