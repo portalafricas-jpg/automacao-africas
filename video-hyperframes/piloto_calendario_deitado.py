@@ -64,7 +64,8 @@ CENAS = [
     {"id": "c10", "tipo": "moldura", "foto": F["05"], "pessoa": True, "recorte": True, "mov": "aproxima",
      "rotulo": "João Cândido (à direita) lê o manifesto · 1910", "kw": "DIGNIDADE", "falas": ["b4_0", "b4_1"]},
     {"id": "c11", "tipo": "cartela", "fundo": F["07"], "origem": "50% 30%",
-     "selo": "CORREIO DA MANHÃ · 1910", "t1": "“A chibata avilta.”", "t2": "João Cândido", "falas": ["b4_2"]},
+     "selo": "CORREIO DA MANHÃ · 1910", "t1": "“A chibata avilta.”", "t2": "João Cândido", "escura": True,
+     "falas": ["b4_2"]},
     {"id": "c12", "tipo": "moldura", "foto": F["06"], "pessoa": True, "recorte": True, "mov": "aproxima",
      "rotulo": "João Cândido (batendo continência) entrega o comando · 1910", "kw": "CINCO DIAS",
      "falas": ["b4_3"]},
@@ -133,7 +134,16 @@ def preparar(c, pasta):
     if c["tipo"] in ("gancho", "cartela"):
         img = abrir(c["fundo"], c.get("margem", 0))
         fundo_desfocado(img, c.get("origem", "50% 40%"), os.path.join(pasta, f"{cid}-bg.jpg"),
-                        0.38 if c["tipo"] == "gancho" else 0.30)
+                        0.30 if c.get("escura") else 0.22)
+        if not c.get("escura"):
+            # Lateral (pedido de Washington em 29/11/2026): a foto nítida ocupa a direita, com a parte
+            # principal à mostra; o texto vai no lado esquerdo, escurecido. A imagem é o nosso forte.
+            # painel de 900 a 1150 px (até 60% da tela), recortado na parte principal da foto
+            w = int(max(900, min(1150, A * img.width / img.height)))
+            c["pw"] = w
+            painel = P.E.recorte_foco(img, int(w * SOBRA), int(A * SOBRA), c.get("origem", "50% 40%"))
+            painel.filter(ImageFilter.UnsharpMask(radius=1.2, percent=40, threshold=3)).save(
+                os.path.join(pasta, f"{cid}-painel.jpg"), quality=92)
         return
     img = abrir(c["foto"], c.get("margem", 0), c.get("corte"))
     if c["tipo"] == "cheia":
@@ -188,6 +198,17 @@ CSS_H = """
 .fim .siteh { font-weight: 800; font-size: 60px; margin-top: 48px; }
 .fim .siteh b { color: #ffcc00; }
 .logoh { position: absolute; right: 150px; top: 330px; width: 460px; }
+.lado { position: absolute; right: 0; top: 0; height: 1080px; overflow: hidden; }
+.lado img { width: 100%; height: 100%; display: block; transform-origin: 60% 40%; }
+.lado-fade { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%);
+             mask-image: linear-gradient(90deg, transparent 0, #000 22%); }
+.lado-sombra { position: absolute; inset: 0;
+               background: linear-gradient(90deg, rgba(10,10,10,.92) 0px, rgba(10,10,10,.82) 640px,
+                                           rgba(10,10,10,0) 980px); }
+.lateral .cart, .lateral.gh { right: auto; width: 760px; }
+.lateral .cart .ct1 { font-size: 132px; line-height: 1.02; }
+.lateral .cart .ct2 { font-size: 64px; }
+.lateral.gh .c { font-size: 112px; }
 """
 
 
@@ -235,18 +256,24 @@ def montar_html(total, blocos):
         fim = round(ini + dur, 3)
         abre = f'\n    <div id="{cid}" class="clip" data-start="{ini}" data-duration="{dur}" data-track-index="0">'
         bg = f'<img id="{cid}-bg" class="bg" src="./assets/{cid}-bg.jpg" alt="" />'
+        if c.get("pw"):   # gancho e cartela laterais: foto nítida à direita, texto no lado escurecido
+            pw = c["pw"]
+            fade = "lado-fade" if pw < L else ""
+            bg += (f'<div class="lado {fade}" style="width: {pw}px;"><img id="{cid}-painel" '
+                   f'src="./assets/{cid}-painel.jpg" alt="" /></div><div class="lado-sombra"></div>')
+            tl.append(f'tl.fromTo("#{cid}-painel", {{scale: 1.0}}, {{scale: 1.07, duration: {dur:.2f}, ease: "none"}}, {ini:.2f});')
         if tipo in ("gancho", "cartela"):
             tl += [f'tl.fromTo("#{cid}-bg", {{scale: 1.0}}, {{scale: 1.08, duration: {dur:.2f}, ease: "none"}}, {ini:.2f});']
         if tipo == "gancho":
             cenas.append(abre + f"""<div id="{cid}-seam" class="seam">{bg}<div class="barra"></div>
-        <div class="gh"><div id="g1" class="n">250</div><div id="g2" class="c">CHIBATADAS</div></div>
+        <div class="gh{' lateral' if c.get('pw') else ''}"><div id="g1" class="n">250</div><div id="g2" class="c">CHIBATADAS</div></div>
       </div></div>""")
             tl += [f'tl.from("#{cid}-bg", {{opacity: 0, duration: 0.8, ease: "none"}}, 0);',
                    'tl.from("#g1", {y: 80, opacity: 0, duration: 0.6, ease: "expo.out"}, 0.1);',
                    'tl.from("#g2", {y: 60, opacity: 0, duration: 0.5, ease: "power3.out"}, 0.4);',
                    f'tl.fromTo("#g1", {{scale: 1}}, {{scale: 1.06, duration: {dur - 0.5:.2f}, ease: "none"}}, 0.5);']
         elif tipo == "cartela":
-            cenas.append(abre + f"""<div id="{cid}-seam" class="seam">{bg}<div class="degrade"></div><div class="barra"></div>
+            cenas.append(abre + f"""<div id="{cid}-seam" class="seam{' lateral' if c.get('pw') else ''}">{bg}<div class="degrade"></div><div class="barra"></div>
         <div class="cart"><div id="{cid}-selo" class="selo">{e(c['selo'])}</div>
           <div id="{cid}-t1" class="ct1">{e(c['t1'])}</div><div id="{cid}-t2" class="ct2">{e(c['t2'])}</div></div>
       </div></div>""")
