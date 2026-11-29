@@ -553,7 +553,7 @@ def publicar_facebook(caminho, texto, token, pagina):
 
 
 def fazer_e_publicar(posts, semana, token, pagina, ig, estado=None, hoje=None, turno="noite", excluir=(),
-                     publicar_as=None):
+                     publicar_as=None, so_youtube=False):
     """Instagram primeiro; o Facebook só depois que o Instagram der certo, e uma vez por dia (sem duplicar).
     publicar_as: minuto do dia (horário de São Paulo) em que o vídeo pode ir ao ar; o robô monta antes e espera."""
     estado = estado if estado is not None else {}
@@ -569,6 +569,16 @@ def fazer_e_publicar(posts, semana, token, pagina, ig, estado=None, hoje=None, t
         if 0 < falta <= 40 * 60:
             log(f"Reels pronto; esperando {falta // 60} min para publicar no horário.")
             time.sleep(falta)
+    if so_youtube:   # Radar do meio-dia: só no YouTube (decisão de 29/11/2026)
+        video_yt = publicar_no_youtube(saida_yt if os.path.exists(saida_yt) else saida,
+                                       escolhidas, semana, agora_sp, turno, estado, hoje)
+        if not video_yt:
+            raise RuntimeError("o Short do meio-dia não subiu no YouTube")
+        log(f"SHORT DO MEIO-DIA PUBLICADO NO YOUTUBE: https://youtube.com/shorts/{video_yt}")
+        return {"tipo": "reels_youtube", "titulo": f"Radar do meio-dia {agora_sp.strftime('%d/%m')} (só YouTube)",
+                "link": "https://www.africas.com.br",
+                "links": [{"titulo": p["titulo"], "link": p["link"]} for p in escolhidas],
+                "yt_video": video_yt, "prioridade": "reels", "publicado_em": datetime.now(timezone.utc).isoformat()}
     texto = legenda(escolhidas, semana, agora_sp, turno)
     midia, link = publicar_instagram(saida, texto, token, ig)
     titulo = ("Resumo da semana" if semana else "Radar do meio-dia" if turno == "meio" else "Resumo do dia") + f" {agora_sp.strftime('%d/%m')}"

@@ -44,8 +44,9 @@ jobs:
           hoje, m = agora.strftime("%Y-%m-%d"), agora.hour * 60 + agora.minute
           cfg = json.load(open("video-config.json")); est = json.load(open("estado/redes.json"))
           ligado = cfg.get("radar_narracao") and cfg.get("radar_hyperframes")
-          noite = m >= 18 * 60 + 30 and est.get("reels_dia") != hoje   # Radar do meio-dia desligado em 29/11/2026
-          print("narrar=" + ("sim" if ligado and noite else "nao"))
+          meio = 12 * 60 <= m < 18 * 60 + 30 and est.get("reels_meio_dia") != hoje   # meio-dia: só YouTube, narrado
+          noite = m >= 18 * 60 + 30 and est.get("reels_dia") != hoje
+          print("narrar=" + ("sim" if ligado and (meio or noite) else "nao"))
           PY
 
       - name: Instalar o motor de voz e de legenda (só na hora do Radar)

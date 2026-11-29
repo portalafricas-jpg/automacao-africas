@@ -79,7 +79,8 @@ PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}  # colunistas
 HORA_REELS = 19               # Resumo do dia (domingo: Resumo da semana), a partir das 19h
 REELS_MEIO_DIA = 12 * 60 + 30   # Radar do meio-dia, a partir das 12h30 (aprovado em 23/11)
 ANTECEDENCIA_NARRACAO = 30      # com narração, começa 30 min antes e publica no horário (29/11/2026)
-RADAR_MEIO_DIA_LIGADO = False   # desligado por Washington em 29/11/2026 (alcance médio de 11 contas); fica só o das 19h
+RADAR_MEIO_DIA_LIGADO = True    # 29/11/2026: saiu do Instagram e do Facebook (alcance médio de 11 contas)
+RADAR_MEIO_DIA_SO_YOUTUBE = True  # e ficou só no YouTube, narrado (média de 132 visualizações por Short)
 
 
 def narracao_ligada():
@@ -1125,12 +1126,13 @@ def main_publicar():
         if not (comeco <= minutos < fim) or estado.get(chave) == hoje or estado.get(chave_tent, 0) >= 3:
             continue
         semana = turno == "noite" and t.weekday() == 6
-        excluir = (estado.get("reels_meio_links", []) if (RADAR_MEIO_DIA_LIGADO and turno == "noite"
-                   and estado.get("reels_meio_dia") == hoje) else [])
+        excluir = (estado.get("reels_meio_links", []) if (RADAR_MEIO_DIA_LIGADO and not RADAR_MEIO_DIA_SO_YOUTUBE
+                   and turno == "noite" and estado.get("reels_meio_dia") == hoje) else [])   # 19h livre
         try:
             import video
             post = video.fazer_e_publicar(posts, semana, token, pagina, ig, estado, hoje, turno, set(excluir),
-                                          publicar_as=alvo if adianta else None)
+                                          publicar_as=alvo if adianta else None,
+                                          so_youtube=(turno == "meio" and RADAR_MEIO_DIA_SO_YOUTUBE))
             if post:
                 posts.append(post)
                 if turno == "meio":
