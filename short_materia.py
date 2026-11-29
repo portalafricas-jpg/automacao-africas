@@ -63,12 +63,7 @@ CATEGORIAS = {"politica": "Política", "mundo": "Mundo", "cotidiano": "Cotidiano
 
 
 def registro(post):
-    """Ficha da matéria no robô do portal (estado/publicadas.json), achada pelo título. Não depende do site."""
-    alvo = R.normalizar(post.get("titulo", ""))
-    for m in reversed(R.ler_json(R.ARQ_PUBLICADAS, [])):
-        if R.normalizar(m.get("titulo") or "") == alvo:
-            return m
-    return {}
+    return V.ficha(post)
 
 
 def categoria(post):
@@ -78,12 +73,10 @@ def categoria(post):
     return cat
 
 
-def foto_ilustrativa(post):
-    """Foto de banco (Unsplash etc.) não entra no Short: num vídeo, a pessoa da foto vira 'a pessoa da notícia'."""
-    m = registro(post)
-    credito = (m.get("credito_imagem") or post.get("credito") or "").lower()
-    return bool(m.get("imagem_banco") is True or "ilustrativa" in credito or "unsplash" in credito
-                or "unsplash" in (m.get("imagem") or ""))
+def card_ou_print(post):
+    """Card com texto ou print de rede social disputa espaço com a legenda: o Short prefere foto de verdade."""
+    credito = (registro(post).get("credito_imagem") or post.get("credito") or "").lower()
+    return any(t in credito for t in ("rede social", "redes sociais", "print", "instagram", "facebook", "card"))
 
 
 def texto_da_materia(post):
@@ -140,8 +133,8 @@ def roteiro(post):
 def escolher(posts, agora_sp, excluir=(), dias=1):
     """A mais forte do dia (mesma régua do Radar: breaking, alta, parceiro, nota 7) que tenha foto legível."""
     for p in V.escolher(posts, dias, 12, agora_sp, excluir):
-        if foto_ilustrativa(p):
-            log(f"Short: pulei (foto ilustrativa de banco): {p['titulo'][:60]}")
+        if card_ou_print(p):
+            log(f"Short: pulei (card ou print de rede social): {p['titulo'][:60]}")
             continue
         foto = V.foto_do_post(p)
         if foto is not None:
@@ -169,12 +162,25 @@ CSS_SHORT = """
 .rodape img { width: 300px; }
 .final-txt { position: absolute; left: 110px; right: 110px; top: 560px; }
 .final-txt .f1 { font-weight: 700; font-size: 74px; line-height: 1.2; }
-.final-txt .f2 { font-weight: 800; font-size: 150px; line-height: 1; margin-top: 50px; }
-.final-txt .f3 { font-weight: 800; font-size: 230px; line-height: .95; color: #ffcc00; }
+.final-txt .f3 { font-weight: 800; font-size: 330px; line-height: .95; color: #ffcc00; margin-top: 30px; }
+.final-txt .f2 { font-weight: 800; font-size: 120px; line-height: 1; margin-top: 20px; white-space: nowrap; }
 .final-txt .f4 { font-weight: 700; font-size: 56px; margin-top: 40px; }
 .final-logo { position: absolute; left: 110px; top: 300px; width: 420px; }
 .lojas-final { position: absolute; left: 110px; top: 1480px; width: 860px; height: 150px; overflow: hidden; }
 """
+
+
+def grupos_equilibrados(n, maximo=3):
+    """Divide a frase em grupos de 2 ou 3 palavras, sem sobrar palavra sozinha (ex.: 7 = 3 + 2 + 2)."""
+    if n <= maximo:
+        return [list(range(n))]
+    qtd = -(-n // maximo)
+    tamanhos = [n // qtd + (1 if i < n % qtd else 0) for i in range(qtd)]
+    grupos, ini = [], 0
+    for t in tamanhos:
+        grupos.append(list(range(ini, ini + t)))
+        ini += t
+    return grupos
 
 
 def palavras_html(texto, pre):
@@ -228,7 +234,7 @@ def montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke)
         ti, di = tempos[i], duracoes[i]
         mov = "emocao" if i == n else movimentos[(i - 1) % 3]
         palavras = frase.split()
-        grupos = [list(range(j, min(j + 3, len(palavras)))) for j in range(0, len(palavras), 3)]
+        grupos = grupos_equilibrados(len(palavras))
         gh = []
         for g_i, g in enumerate(grupos):
             gh.append(f'<div class="grupo" id="g{i}_{g_i}">' +
@@ -273,10 +279,9 @@ def montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke)
       <div class="barra"></div>
       <img id="fl" class="final-logo" src="./assets/logo.png" alt="Áfricas Play" />
       <div class="final-txt">
-        <div id="fa" class="f1">Leia a matéria completa</div>
-        <div id="fb" class="f2">Link na</div>
-        <div id="fc" class="f3">descrição</div>
-        <div id="fd" class="f4">BAIXE O APP Áfricas Play</div>
+        <div id="fa" class="f1">A matéria completa está no</div>
+        <div id="fc" class="f3">APP</div>
+        <div id="fb" class="f2">Áfricas Play</div>
       </div>
       <div class="lojas-final">
         <div id="loja-g" class="loja"><span class="s1">DISPONÍVEL NO</span><span class="s2">Google Play</span></div>
@@ -286,9 +291,8 @@ def montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke)
     tl += [f'tl.fromTo("#c-final", {{opacity: 0}}, {{opacity: 1, duration: 0.4}}, {tf});',
            f'tl.from("#fl", {{y: -40, opacity: 0, duration: 0.4}}, {tf + 0.1});',
            f'tl.from("#fa", {{y: 40, opacity: 0, duration: 0.45, ease: "power3.out"}}, {tf + 0.25});',
-           f'tl.from("#fb", {{x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}}, {tf + 0.45});',
-           f'tl.from("#fc", {{x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}}, {tf + 0.6});',
-           f'tl.from("#fd", {{opacity: 0, duration: 0.4}}, {tf + 0.9});',
+           f'tl.from("#fc", {{scale: 0.6, opacity: 0, duration: 0.45, ease: "back.out(1.7)", transformOrigin: "left center"}}, {tf + 0.45});',
+           f'tl.from("#fb", {{x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}}, {tf + 0.7});',
            f'tl.fromTo("#loja-g", {{x: 900}}, {{x: 0, duration: 0.5, ease: "power3.out"}}, {tf + 0.8});',
            f'tl.fromTo("#loja-a", {{x: 900}}, {{x: 900, duration: 0.01}}, {tf});',
            f'tl.to("#loja-g", {{x: -900, duration: 0.5, ease: "power3.in"}}, {meio + 0.2});',
@@ -325,7 +329,7 @@ def montar_html(post, foto, abertura, frases, chaves, tempos, duracoes, karaoke)
 def fazer(post, foto, pasta, limite_voz=N.LIMITE_VOZ):
     """Monta o Short narrado. Devolve (caminho do vídeo, dados) ou (None, motivo). Sem voz, não sai."""
     abertura, frases, chaves = roteiro(post)
-    falas = [abertura + "."] + frases + ["Leia a matéria completa no link da descrição."]
+    falas = [abertura + "."] + frases + ["A matéria completa está no aplicativo Áfricas Play."]
     log("Short: roteiro\n  " + "\n  ".join(falas))
     t_voz = __import__("time").time()
     arquivos = N.gravar(falas, os.path.join(pasta, "voz"), limite=limite_voz)

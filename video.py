@@ -44,6 +44,29 @@ def data_sp(iso):
     return datetime.fromisoformat(iso).astimezone(R.FUSO_SP)
 
 
+_FICHAS = None
+
+
+def ficha(post):
+    """Ficha da matéria no robô do portal (estado/publicadas.json), achada pelo título. Não depende do site."""
+    global _FICHAS
+    if _FICHAS is None:
+        _FICHAS = {}
+        for m in R.ler_json(R.ARQ_PUBLICADAS, []):
+            if m.get("titulo"):
+                _FICHAS[R.normalizar(m["titulo"])] = m
+    return _FICHAS.get(R.normalizar(post.get("titulo", "")), {})
+
+
+def foto_ilustrativa(post):
+    """Foto de banco (Unsplash etc.): num vídeo, a pessoa da foto vira 'a pessoa da notícia'.
+    Não entra no Radar nem no Short (decisão de Washington em 29/11/2026)."""
+    m = ficha(post)
+    credito = (m.get("credito_imagem") or post.get("credito") or "").lower()
+    return bool(m.get("imagem_banco") is True or "ilustrativa" in credito or "unsplash" in credito
+                or "unsplash" in (m.get("imagem") or ""))
+
+
 def escolher(posts, dias, quantas, agora_sp, excluir=()):
     limite = agora_sp - timedelta(days=dias)
     if dias == 1:
@@ -56,6 +79,9 @@ def escolher(posts, dias, quantas, agora_sp, excluir=()):
     for p in sorted(candidatas, key=lambda p: (ORDEM.get(p.get("prioridade"), 9), p["publicado_em"])):
         chave = R.normalizar(p["titulo"])
         if chave not in vistos and p.get("link") not in excluir:
+            if foto_ilustrativa(p):
+                print(f"Vídeo: pulei (foto ilustrativa de banco): {p['titulo'][:60]}", flush=True)
+                continue
             vistos.add(chave)
             unicas.append(p)
     return unicas[:quantas]
