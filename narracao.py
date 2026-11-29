@@ -70,6 +70,28 @@ def _gravar(falas, pasta):
         log(f"Voz {i + 1}/{len(falas)}: \"{texto}\"")
 
 
+def avisar(motivo):
+    """E-mail para portalafricas@gmail.com quando o Radar sai sem narração."""
+    import smtplib
+    import ssl
+    from email.message import EmailMessage
+    senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
+    if not senha:
+        return
+    try:
+        msg = EmailMessage()
+        msg["From"] = "Robô de vídeo · Áfricas Play <portalafricas@gmail.com>"
+        msg["To"] = "portalafricas@gmail.com"
+        msg["Subject"] = "Radar saiu sem narração"
+        msg.set_content(f"O Radar foi publicado no horário, com música e sem a narração.\nMotivo: {motivo}\n\n"
+                        "Nada precisa ser feito agora; o próximo Radar tenta narrar de novo.\n\nRobô de vídeo do Áfricas Play")
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=60) as smtp:
+            smtp.login("portalafricas@gmail.com", senha)
+            smtp.send_message(msg)
+    except Exception as e:
+        log(f"Narração: aviso por e-mail não foi enviado ({e})")
+
+
 def gravar(falas, pasta, limite=LIMITE_VOZ):
     """Grava as falas num processo separado. Devolve a lista de arquivos ou None se falhar ou passar do limite."""
     os.makedirs(pasta, exist_ok=True)
@@ -80,9 +102,11 @@ def gravar(falas, pasta, limite=LIMITE_VOZ):
         subprocess.run([sys.executable, os.path.abspath(__file__), "gravar", arq, pasta], check=True, timeout=limite)
     except subprocess.TimeoutExpired:
         log(f"Narração: a voz passou de {limite // 60} minutos; o Radar sai sem narração.")
+        avisar(f"a gravação da voz passou de {limite // 60} minutos no GitHub")
         return None
     except Exception as e:
         log(f"Narração: a gravação falhou ({e}); o Radar sai sem narração.")
+        avisar(f"a gravação da voz falhou ({str(e)[:150]})")
         return None
     arquivos = [os.path.join(pasta, f"fala{i}.wav") for i in range(len(falas))]
     if not all(os.path.exists(a) for a in arquivos):
