@@ -43,4 +43,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           ls ensaio/piloto/voz/*.wav >/dev/null 2>&1 || exit 0
-          bash guardar_midia.sh "Piloto do Calendário Afro (João Cândido)" $(ls ensaio/piloto/*.mp4 ensaio/piloto/relatorio.json ensaio/piloto/palavras.json ensaio/piloto/voz/*.wav 2>/dev/null)
+          bash guardar_midia.sh "Piloto do Calendário Afro (João Cândido)" $(ls ensaio/piloto/*.mp4 ensaio/piloto/recorte-*.jpg ensaio/piloto/relatorio.json ensaio/piloto/palavras.json ensaio/piloto/voz/*.wav 2>/dev/null)

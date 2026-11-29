@@ -6,6 +6,11 @@
 #   - legenda de até 3 palavras embaixo, com a palavra falada em amarelo (tempos medidos pelo faster-whisper);
 #   - palavras-chave grandes passando devagar por trás da pessoa (recorte da pessoa com o MediaPipe);
 #   - trilha bem baixinha e volume final em -14 LUFS.
+# Ajustes de 29/11/2026 (pedidos por Washington na prévia do piloto):
+#   - abertura com o retrato de 1910 ao fundo (escurecido, desfocado, zoom lento) e legenda só depois do "250 chibatadas";
+#   - foto da Ilha das Cobras trocada (o cartão-postal tinha uma dobra no meio);
+#   - palavra-chave só por trás da pessoa e só quando o recorte passa na conferência; sem versão amarela transparente;
+#   - trilha mais calma (provisória: afrobeat-4, o mais suave, com volume menor e agudos cortados).
 # As vozes ficam guardadas no galho midia (ensaio/piloto/voz): numa nova rodada, se já existirem, não são regravadas.
 
 import html
@@ -35,7 +40,7 @@ FOTOS = os.path.join(EP, "imagens")
 SAIDA = os.path.join(RAIZ, "ensaio", "piloto")
 VOZES = os.path.join(SAIDA, "voz")
 PROJETO = os.path.join(RAIZ, "ensaio", "piloto-projeto")
-MUSICA = os.path.join(RAIZ, "musicas", "afrobeat-3.mp3")
+MUSICA = os.path.join(RAIZ, "musicas", "afrobeat-4.mp3")   # provisória até chegar uma trilha calma
 VOZ_MODELO = os.path.join(RAIZ, "vozes-padrao", "calendario-fm.wav")
 TEXTO_MODELO = ("Duzentas e cinquenta chibatadas. Esse foi o castigo que acendeu uma das maiores revoltas da "
                 "história do Brasil. À frente dela estava um marinheiro negro: João Cândido. Fora da Marinha, "
@@ -45,6 +50,7 @@ GAP_FRASE, GAP_CENA, ENTRADA = 0.28, 0.25, 0.35
 TAXA = 48000
 JANELAS = []             # (início, fim, frase) de cada frase narrada
 SELFIE = "/tmp/selfie.tflite"
+RECORTES = {}            # nota da conferência de cada recorte
 SELFIE_URL = ("https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/"
               "float16/latest/selfie_segmenter.tflite")
 
@@ -52,7 +58,8 @@ SELFIE_URL = ("https://storage.googleapis.com/mediapipe-models/image_segmenter/s
 # "pessoa": a foto mostra João Cândido (o nome tem de estar no arquivo, conferência foto × nome).
 # "recorte": recortar a pessoa para a palavra-chave passar por trás dela.
 CENAS = [
-    {"id": "c01", "tipo": "gancho", "falas": ["b1_0", "b1_1"]},
+    {"id": "c01", "tipo": "gancho", "fundo": "20_Jo_o_C_ndido_1910.jpg", "pessoa": True, "origem": "50% 30%",
+     "sem_legenda": ["b1_0"], "falas": ["b1_0", "b1_1"]},
     {"id": "c02", "foto": "20_Jo_o_C_ndido_1910.jpg", "pessoa": True, "recorte": True, "mov": "aproxima",
      "origem": "50% 30%", "rotulo": "João Cândido · 1910", "selo": "CALENDÁRIO AFRO", "kw": "MARINHEIRO",
      "falas": ["b1_2"]},
@@ -74,8 +81,8 @@ CENAS = [
      "recorte": True, "mov": "aproxima", "origem": "72% 40%",
      "rotulo": "João Cândido (batendo continência) entrega o comando · 1910", "kw": "CINCO DIAS",
      "falas": ["b4_3"]},
-    {"id": "c09", "foto": "13_Revolta_Naval_vista_geral_do_Batalh_o_Naval_da_Ilha_das_Cobr.jpg", "mov": "passeia",
-     "origem": "50% 50%", "rotulo": "Ilha das Cobras · dezembro de 1910", "kw": "PRISÃO",
+    {"id": "c09", "foto": "17_Revolta_Naval_-_entrada_para_o_Batalh_o_Naval_danificada_dur.jpg", "mov": "aproxima",
+     "origem": "50% 52%", "rotulo": "Batalhão Naval, Ilha das Cobras · dezembro de 1910", "kw": "PRISÃO", "margem": 0.05,
      "falas": ["b5_0", "b5_1", "b5_2"]},
     {"id": "c10", "foto": "11_Jo_o_C_ndido_1963.jpg", "pessoa": True, "recorte": True, "mov": "lento",
      "origem": "45% 25%", "rotulo": "João Cândido · 1963 · Arquivo Nacional", "kw": "MEMÓRIA",
@@ -114,12 +121,13 @@ def falas_roteiro():
 def conferir_fotos():
     erros = []
     for c in CENAS:
-        if "foto" not in c:
+        arq = c.get("foto") or c.get("fundo")
+        if not arq:
             continue
-        if not os.path.exists(os.path.join(FOTOS, c["foto"])):
-            erros.append(f"foto não encontrada: {c['foto']}")
-        if c.get("pessoa") and not re.search(r"Jo_?a?_?o_C_?n?_?dido|Joao_Candido", c["foto"]):
-            erros.append(f"{c['foto']} não tem o nome de João Cândido")
+        if not os.path.exists(os.path.join(FOTOS, arq)):
+            erros.append(f"foto não encontrada: {arq}")
+        if c.get("pessoa") and not re.search(r"Jo_?a?_?o_C_?n?_?dido|Joao_Candido", arq):
+            erros.append(f"{arq} não tem o nome de João Cândido")
     if erros:
         raise SystemExit("CONFERÊNCIA FOTO × NOME FALHOU:\n" + "\n".join(erros))
     log("Conferência foto × nome: ok")
@@ -213,8 +221,11 @@ def legendas(narracao):
     import legendas as LG
     ouvidas = LG.transcrever(narracao, modelo="medium")
     textos = legendas_roteiro()
+    pular = {f for c in CENAS for f in c.get("sem_legenda", [])}   # já está escrito grande na tela
     palavras = []
     for ini, fim, fid in JANELAS:
+        if fid in pular:
+            continue
         alvo = textos[fid].split()
         dentro = [p for p in ouvidas if ini - 0.15 <= (p["inicio"] + p["fim"]) / 2 <= fim + 0.15]
         if not dentro:   # sem transcrição na frase: tempo dividido pelo tamanho de cada palavra
@@ -268,11 +279,23 @@ def recorte_pessoa(caminho_foto, destino):
         seg = mp.tasks.vision.ImageSegmenter.create_from_options(opts)
         img = Image.open(caminho_foto).convert("RGB")
         r = seg.segment(mp.Image(image_format=mp.ImageFormat.SRGB, data=np.asarray(img)))
-        m = np.squeeze(np.asarray(r.confidence_masks[0].numpy_view(), dtype=np.float32))
-        m = (np.clip((m - 0.35) / 0.4, 0, 1) * 255).astype(np.uint8)
-        mascara = Image.fromarray(m).resize(img.size).filter(ImageFilter.GaussianBlur(2))
-        if np.asarray(mascara).mean() < 8:      # não achou ninguém
+        bruta = np.squeeze(np.asarray(r.confidence_masks[0].numpy_view(), dtype=np.float32))
+        # Conferência do recorte: só passa se achou a pessoa com contorno firme. Recorte fraco deixa partes do
+        # corpo de fora e a palavra-chave apareceria por cima da pessoa (pedido de Washington em 29/11/2026).
+        firme = float((bruta > 0.8).mean())
+        duvida = float(((bruta > 0.2) & (bruta <= 0.8)).mean())
+        nota = {"pessoa": round(firme, 3), "duvida": round(duvida, 3),
+                "razao": round(duvida / firme, 3) if firme else None}
+        RECORTES[os.path.basename(destino)] = nota
+        if not (0.05 <= firme <= 0.65) or duvida > 0.25 * firme:
+            log(f"Recorte reprovado {nota}: cena sem palavra-chave")
             return False
+        m = (np.clip((bruta - 0.35) / 0.4, 0, 1) * 255).astype(np.uint8)
+        mascara = Image.fromarray(m).resize(img.size).filter(ImageFilter.GaussianBlur(2))
+        # prévia do recorte para conferência (pessoa clara, fundo escuro)
+        prev = Image.composite(img, img.point(lambda v: v // 4), mascara)
+        prev.thumbnail((540, 625))
+        prev.save(os.path.join(SAIDA, "recorte-" + os.path.basename(destino).replace("-pessoa.png", ".jpg")))
         rgba = img.copy()
         rgba.putalpha(mascara)
         rgba.save(destino)
@@ -282,8 +305,20 @@ def recorte_pessoa(caminho_foto, destino):
         return False
 
 
+def preparar_fundo(c, pasta):
+    """Foto de fundo da abertura: tela cheia, escurecida e desfocada (a foto é pequena; o desfoque esconde o granulado)."""
+    img = T.tratar(Image.open(os.path.join(FOTOS, c["fundo"])).convert("RGB"), historica=True)
+    final = E.recorte_foco(img, int(L * 1.15), int(A * 1.15), c["origem"])
+    final = final.filter(ImageFilter.GaussianBlur(7)).point(lambda v: int(v * 0.38))
+    final.save(os.path.join(pasta, f"{c['id']}-fundo.jpg"), quality=90)
+
+
 def preparar(c, pasta):
-    img = T.tratar(Image.open(os.path.join(FOTOS, c["foto"])).convert("RGB"), historica=True)
+    img = Image.open(os.path.join(FOTOS, c["foto"])).convert("RGB")
+    if c.get("margem"):   # cartão de acervo com borda branca: corta a borda antes de tratar
+        mx, my = int(img.width * c["margem"]), int(img.height * c["margem"])
+        img = img.crop((mx, my, img.width - mx, img.height - my))
+    img = T.tratar(img, historica=True)
     if c["mov"] == "passeia":
         final = E.recorte_foco(img, int(1700 * SOBRA), int(FOTO_A * SOBRA), c["origem"])
     else:
@@ -299,7 +334,8 @@ def preparar(c, pasta):
 CSS_EXTRA = """
 .kw { position: absolute; left: 0; top: 150px; white-space: nowrap; font-weight: 800; font-size: 250px;
       letter-spacing: 4px; color: rgba(255,255,255,.88); line-height: 1; }
-.kw.sobre { color: rgba(255,204,0,.30); }
+.fundo { position: absolute; inset: 0; overflow: hidden; }
+.fundo img { position: absolute; left: -81px; top: -144px; width: 1242px; height: 2208px; display: block; }
 .cam .pessoa { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
 .leg { position: absolute; left: 60px; right: 60px; top: 1400px; text-align: center; font-weight: 800;
        font-size: 92px; line-height: 1.08; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.85); }
@@ -319,6 +355,8 @@ def montar_html(total, blocos):
     for c in CENAS:
         if "foto" in c:
             preparar(c, pasta)
+        elif "fundo" in c:
+            preparar_fundo(c, pasta)
 
     cenas, tl = [], []
     for n, c in enumerate(CENAS):
@@ -327,14 +365,18 @@ def montar_html(total, blocos):
         if c.get("tipo") == "gancho":
             cenas.append(f"""
     <div id="{cid}" class="clip" data-start="{ini}" data-duration="{dur}" data-track-index="0">
-      <div id="{cid}-seam" class="seam"><div class="barra"></div>
+      <div id="{cid}-seam" class="seam">
+        <div class="fundo"><img id="{cid}-fundo" src="./assets/{cid}-fundo.jpg" alt="João Cândido · 1910" /></div>
+        <div class="barra"></div>
         <div class="gancho" style="top: 520px;">
           <div id="g1" class="n250">250</div>
           <div id="g2" class="chib">CHIBATADAS</div>
         </div>
       </div>
     </div>""")
-            tl += ['tl.from("#g1", {y: 80, opacity: 0, duration: 0.6, ease: "expo.out"}, 0.1);',
+            tl += [f'tl.fromTo("#{cid}-fundo", {{scale: 1.0}}, {{scale: 1.12, duration: {dur:.2f}, ease: "none"}}, 0);',
+                   f'tl.from("#{cid}-fundo", {{opacity: 0, duration: 0.8, ease: "none"}}, 0);',
+                   'tl.from("#g1", {y: 80, opacity: 0, duration: 0.6, ease: "expo.out"}, 0.1);',
                    'tl.from("#g2", {y: 60, opacity: 0, duration: 0.5, ease: "power3.out"}, 0.4);',
                    f'tl.fromTo("#g1", {{scale: 1}}, {{scale: 1.08, duration: {dur - 0.5:.2f}, ease: "none"}}, 0.5);']
         elif c.get("tipo") == "final":
@@ -360,7 +402,8 @@ def montar_html(total, blocos):
                    f'tl.from("#site", {{y: 40, opacity: 0, duration: 0.45, ease: "power2.out"}}, {ini + 1.0:.2f});']
         else:
             larga = " larga" if c["mov"] == "passeia" else ""
-            kw_classe = "kw" if c.get("tem_recorte") else "kw sobre"
+            # palavra-chave só por trás da pessoa, e só se o recorte passou na conferência
+            kw = (f'<div id="{cid}-kw" class="kw">{e(c["kw"])}</div>' if c.get("tem_recorte") else "")
             pessoa = (f'<img class="pessoa" src="./assets/{cid}-pessoa.png" alt="" />' if c.get("tem_recorte") else "")
             selo = (f'<div id="{cid}-selo" class="selo selo-cena">{e(c["selo"])}</div>' if c.get("selo") else "")
             cenas.append(f"""
@@ -368,7 +411,7 @@ def montar_html(total, blocos):
       <div id="{cid}-seam" class="seam">
         <div class="janela"><div id="{cid}-cam" class="cam{larga}" style="transform-origin: {c['origem']};">
           <img src="./assets/{cid}.jpg" alt="{e(c['rotulo'])}" />
-          <div id="{cid}-kw" class="{kw_classe}">{e(c['kw'])}</div>
+          {kw}
           {pessoa}
         </div></div>
         <div class="preto-leve"></div>
@@ -379,9 +422,10 @@ def montar_html(total, blocos):
     </div>""")
             tl += E.camera_tl(c, ini, dur)
             # palavra-chave atravessando devagar, da direita para a esquerda, durante a cena toda
-            tl += [f'tl.fromTo("#{cid}-kw", {{x: 900, opacity: 0}}, {{x: -1300, opacity: 1, duration: {dur:.2f}, ease: "none"}}, {ini:.2f});',
-                   f'tl.to("#{cid}-kw", {{opacity: 0, duration: 0.3, ease: "none"}}, {fim - 0.3:.2f});',
-                   f'tl.from("#{cid}-rot", {{opacity: 0, duration: 0.6, ease: "none"}}, {ini + 0.5:.2f});']
+            if c.get("tem_recorte"):
+                tl += [f'tl.fromTo("#{cid}-kw", {{x: 900, opacity: 0}}, {{x: -1300, opacity: 1, duration: {dur:.2f}, ease: "none"}}, {ini:.2f});',
+                       f'tl.to("#{cid}-kw", {{opacity: 0, duration: 0.3, ease: "none"}}, {fim - 0.3:.2f});']
+            tl.append(f'tl.from("#{cid}-rot", {{opacity: 0, duration: 0.6, ease: "none"}}, {ini + 0.5:.2f});')
             if c.get("selo"):
                 tl.append(f'tl.from("#{cid}-selo", {{y: 30, opacity: 0, duration: 0.45, ease: "power3.out"}}, {ini + 0.3:.2f});')
         if n:
@@ -445,7 +489,7 @@ def main():
     # trilha bem baixinha, que abaixa ainda mais quando o locutor fala
     bruto = os.path.join(SAIDA, "bruto.mp4")
     rodar(["ffmpeg", "-y", "-v", "error", "-i", mudo, "-i", narracao, "-i", MUSICA, "-filter_complex",
-           f"[2:a]atrim=0:{total},volume=0.22,afade=t=in:d=0.8,afade=t=out:st={total - 2.0}:d=2.0[m];"
+           f"[2:a]atrim=0:{total},lowpass=f=3200,volume=0.14,afade=t=in:d=1.5,afade=t=out:st={total - 2.5}:d=2.5[m];"
            "[1:a]asplit=2[v][vk];"
            "[m][vk]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[md];"
            "[v][md]amix=inputs=2:duration=first:normalize=0[a]",
@@ -458,7 +502,8 @@ def main():
     dv, da = E.duracao(final, "v:0"), E.duracao(final, "a:0")
     rel = {"episodio": "João Cândido (piloto Reels)", "duracao_imagem": round(dv, 2), "duracao_som": round(da, 2),
            "falas": ids, "foto_x_nome": "ok",
-           "recorte_pessoa": {c["id"]: c.get("tem_recorte", False) for c in CENAS if "foto" in c}}
+           "recorte_pessoa": {c["id"]: c.get("tem_recorte", False) for c in CENAS if "foto" in c},
+           "conferencia_recorte": RECORTES}
     json.dump(rel, open(os.path.join(SAIDA, "relatorio.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log(json.dumps(rel, ensure_ascii=False))
     if abs(dv - da) > 0.3:
