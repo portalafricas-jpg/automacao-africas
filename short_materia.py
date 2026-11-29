@@ -366,8 +366,19 @@ def fazer(post, foto, pasta, limite_voz=N.LIMITE_VOZ):
                    "minutos_de_voz": round((__import__("time").time() - t_voz) / 60, 1)}
 
 
+DATAS = re.compile(r"\s*\(\d{1,2}/\d{1,2}(/\d{2,4})?\)|,?\s*\b(nesta|neste|na última|no último|nesta última|neste último)\s+"
+                   r"(segunda|terça|quarta|quinta|sexta|sábado|domingo)(-feira)?\b|\b(hoje|ontem|amanhã)\b,?", re.I)
+
+
+def sem_data(texto):
+    """O vídeo fica no ar: tira datas e 'nesta sexta-feira' da descrição do YouTube (regra de 24/11/2026)."""
+    t = re.sub(r"\s+([,.])", r"\1", re.sub(r"\s{2,}", " ", DATAS.sub("", texto or ""))).strip()
+    t = re.sub(r"(^|[.!?]\s+)([a-záéíóúâêôãõç])", lambda m: m.group(1) + m.group(2).upper(), t)
+    return re.sub(r"(\w),\s+aos\b", r"\1 aos", t)
+
+
 def resumo(post):
-    return (post.get("resumo") or registro(post).get("linha_fina") or "").strip()
+    return sem_data(post.get("resumo") or registro(post).get("linha_fina") or "")
 
 
 def titulo_youtube(post):
