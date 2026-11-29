@@ -108,5 +108,49 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Chamada de votação de premiação de TV (Gshow), sem fato sobre a população negra; conteúdo promocional e de entretenimento sem relevância."
+ },
+ {
+  "hora": "00:32",
+  "fonte": "Busca - samba",
+  "titulo": "Foliões de Rio Claro antecipam clima do Carnaval em festa com oito blocos de samba",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNc19oRHFILUNvcXBWeElOVjVZUnVmUFpYd0QydzlicWdvcDdjUkdWSFB2NzlGQXg1eXpoY1RoanhaZ0l5ak9jQU9XczNVYVdhZmFGaHhvOXRkSHlSRi1wYzlQMUd1X054YXI1a3I0VElBZ0Fjd01sYnVVZ3k4NTI1T1hfTl9vOEpidG1hRzB6R3hkTkV4d3ZEc0VXRlNmam5iS1V6dUkwNjVXdDNzbDB5NldMdFBQWWY5aWpjOGMtUEhQSHJKenJEUG5IWHJ2bVZTWTdyZDA5RDNxRzVnTnh0bUk1eGtqcUNVTmY5TUxSVlVMaVFuZDZwangyN25KSWNYZ1VTd242Y9IBlgJBVV95cUxQNVRvclB4MndjbUJ4UEhfb3UzcS1WUWpnRTVnY2FzSGJSQldkSVZVaE90eGE5M3VGakU2UV9WekxhZ01SYmFTOThUcV9haDVRVU44bXpHWk9DMjJKdVM0azd4YmU0bTFoWTVhTGRmYjRNTGZlc2R3cmVaV3VYVzlfZTlvS3FkckYtZjdReEpyaXdqYU5uUkI4SW9EZXBKdHZydTZ6SmxreHUtQ2txcnJEMS01YWxlY3dYNjNYOXBrZDEweXJva09DSnBnaU5sX3pTQ3dPeEJxcll5OFBtODVQTllRaHZJVXE5T2dHQ3lJbWkxNElrZHNqbUgzSmhQOTBKY3oyQ1l1a0J5QUFFci00bEtVMDA0Zw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Fontaines D.C. - Billboard Brasil",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yTDYyZGVMZFByejR4MEVDdkdkbVNnVjc2RHJ1YXdyLU1oYllBTkFnT0tkb1FubnRUUVE0T3R6MHJPVWpmYkxhTG1MNUpzWkNZVWFDYQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "00:34",
+  "fonte": "Busca - rap nacional",
+  "titulo": "E.D.I. Mean, dos Outlawz, afirma que a Netflix usou menos de uma hora de uma entrevista de 2h30 com Tupac",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0lKa0lzSVhuX0d5UjB0VWFUeUxzNm90dk9mYVZyMTdzRHZoVXBRa1EwdHdadXI4dVk2VFJGckpnZTZ0U1F6NWM5TkhoX25lX29USklsVEIxdDNoYzdkMkhwbkMxZXZCVHcxMnNFbnZqUFh2cnprMlNvakZuTzh4cnpRX0M3dlppaWc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Fala de E.D.I. Mean sobre uso de entrevista de Tupac pela Netflix; é polêmica de bastidores de produção sobre artista negro, sem fato novo claramente relevante nem conquista. Nota no limite da régua de Gente e Música, mas o conteúdo é mais disputa de bastidores que trabalho ou agenda pública, então fica abaixo de 7."
+ },
+ {
+  "hora": "00:34",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Circuito da Memória Negra e Afro Serra promovem manhã de cultura e história neste domingo (29)",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUV3OWliczh1MVE3bU9ONWdtUlFaTFJDMURnVV9mUlFqY1lPWHVWYVlHUjJCUHZzSzNNbDk3cWIwbTJqaUpjSy1UMi1EV1BhTUttVUhTUWtzRmdHaWtBU3pra2RENUpyN1ZlaXpFbWFoRmhNVkIya0ZySXp1aEtpaEhwTWpVZVhORU52NFpqMl9jZXVOT3hVZG85TUJQaFdSMVQyRlFYd0JlbzBaNEw2Y1B4QnpQZW5jcUFKb0dEZDNWeTllNk5qQ1lBQW1FMDB1NVBNRmFJQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Manhã de cultura e história em evento local de Petrópolis, sem personagem conhecido nem fato relevante; a temática negra é central, mas é evento pequeno com material limitado para matéria honesta."
  }
 ]
