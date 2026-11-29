@@ -1917,5 +1917,49 @@
   "nota": 7,
   "destino": "recusada pelo redator",
   "detalhe": "Recusado: o texto é uma coluna/resenha opinativa em primeira pessoa (\"Tive acesso exclusivo ao trabalho e confesso\", \"Minha recomendação\", \"Minha emoção\"), sem fato jornalístico novo além de um lançamento. Também é conteúdo exclusivo do veículo de origem, que teve acesso exclusivo ao álbum e escreve a partir da própria escuta. Não se enquadra como notícia para o Áfricas."
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Busca - João Nogueira",
+  "titulo": "Chance única: espetáculos fazem breve passagem pelo Rio de Janeiro",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMkRKUmtDV2lybnlPY3BFczNVWDl1NHBjcVBsR2RiTUUtclQ0VUJRNUpVYTFvdEJRdlp6VnBLNl9Za1FnZkxocDIzQ0pCMkxYdDZ2VXJoUUUwTzQ4MWt6bVFZSEg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Chamada genérica de espetáculos no Rio sem relação com a temática racial nem com a população negra; título sem informação suficiente."
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Angola e França reforçam cooperação no domínio da Educação",
+  "link": "https://www.giranoticias.com/sociedade/2026/11/32851-angola-e-franca-reforcam-cooperacao-no-dominio-da-educacao.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Cooperação Angola-França na Educação é de interesse para o leitor da África, mas o resumo não traz fato relevante além de um acordo genérico; sem informação suficiente para matéria honesta."
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Expo África Brasil",
+  "titulo": "Política de Proibição de Pagamentos Indevidos e Vantagens a Autoridades Públicas",
+  "link": "https://expoafricabrasil.com.br/normativo-interno-no-012026",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Texto de política de compliance corporativa, sem relação com a temática racial, sem conteúdo de notícia."
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Expo África Brasil",
+  "titulo": "Política de Due Diligence de Terceiros",
+  "link": "https://expoafricabrasil.com.br/normativo-interno-no-022026",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Política corporativa de due diligence de terceiros, sem relação com a temática racial nem com a população negra."
  }
 ]
