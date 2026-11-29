@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Pegar os arquivos da pasta
         uses: actions/checkout@v4
+        with:
+          ref: main   # sempre a versão mais nova (com o registro da rodada anterior), para não publicar em dobro
 
       - name: Preparar o Python
         uses: actions/setup-python@v5
