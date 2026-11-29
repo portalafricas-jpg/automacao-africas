@@ -194,7 +194,24 @@ INSTRUCAO_MANCHETES = (
     "Você é editor do portal Áfricas (jornalismo negro). Para cada título, escreva uma manchete curta para um "
     "vídeo de Reels, lida em 3 segundos: no máximo 8 palavras e 50 caracteres. Mantenha o fato principal, o nome "
     "da pessoa ou do lugar quando houver, e não invente nada que não esteja no título. Português do Brasil, "
-    "tom direto e popular, sem emoji, sem ponto final. Nunca use 'escravo' (use 'escravizado').")
+    "tom direto e popular, sem emoji, sem ponto final. Nunca use 'escravo' (use 'escravizado'). "
+    "A manchete também é lida em voz alta por um locutor, então: escreva tudo por extenso, sem abreviações e sem "
+    "siglas de estados, cidades ou países (São Paulo, não SP; Rio de Janeiro, não RJ; Estados Unidos, não EUA); "
+    "todo número diz o que está contando (aos 75 anos, 110 anos, 10 mil pessoas), nunca um número solto. "
+    "Se precisar, use até 9 palavras.")
+
+ESTADOS = {"AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas", "BA": "Bahia", "CE": "Ceará",
+           "DF": "Distrito Federal", "ES": "Espírito Santo", "GO": "Goiás", "MA": "Maranhão", "MT": "Mato Grosso",
+           "MS": "Mato Grosso do Sul", "MG": "Minas Gerais", "PA": "Pará", "PB": "Paraíba", "PR": "Paraná",
+           "PE": "Pernambuco", "PI": "Piauí", "RJ": "Rio de Janeiro", "RN": "Rio Grande do Norte",
+           "RS": "Rio Grande do Sul", "RO": "Rondônia", "RR": "Roraima", "SC": "Santa Catarina", "SP": "São Paulo",
+           "SE": "Sergipe", "TO": "Tocantins", "EUA": "Estados Unidos", "BH": "Belo Horizonte"}
+
+
+def por_extenso(texto):
+    """Rede de segurança para a narração: troca siglas de estados e cidades pelo nome completo."""
+    import re as _re
+    return _re.sub(r"\b(" + "|".join(ESTADOS) + r")\b", lambda m: ESTADOS[m.group(1)], texto)
 
 
 def manchetes_curtas(titulos):
@@ -216,7 +233,7 @@ def manchetes_curtas(titulos):
             if bloco.get("type") == "tool_use":
                 curtas = bloco["input"].get("manchetes", [])
                 if len(curtas) == len(titulos):
-                    return [c.strip() if c.strip() and len(c) <= 70 else t for c, t in zip(curtas, titulos)]
+                    return [por_extenso(c.strip()) if c.strip() and len(c) <= 75 else t for c, t in zip(curtas, titulos)]
     except Exception as e:
         log(f"Reels: manchetes curtas falharam ({e}); usando os títulos originais.")
     return titulos
