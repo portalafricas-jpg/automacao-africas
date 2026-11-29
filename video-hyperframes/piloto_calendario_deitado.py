@@ -103,7 +103,7 @@ def conferir_fotos():
             continue
         if not os.path.exists(os.path.join(FOTOS, arq)):
             erros.append(f"foto não encontrada: {arq}")
-        if c.get("pessoa") and not re.search(r"Jo_?a?_?o_C_?n?_?dido|Joao_Candido", arq):
+        if c.get("pessoa") and not re.search(r"Jo_{0,2}a?_{0,2}o_C_{0,2}a?_{0,2}n?_{0,2}dido|Joao_Candido", arq):
             erros.append(f"{arq} não tem o nome de João Cândido")
     if erros:
         raise SystemExit("CONFERÊNCIA FOTO × NOME FALHOU:\n" + "\n".join(erros))
