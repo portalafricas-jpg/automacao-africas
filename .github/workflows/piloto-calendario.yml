@@ -1,0 +1,45 @@
+name: Calendário Afro - piloto completo em Reels (só gera vídeo, não publica)
+
+# Pedido por Washington em 29/11/2026: piloto do João Cândido com narração (locutor de FM), legenda de 3 palavras,
+# palavras-chave por trás da pessoa, zoom e transições do manual. Guarda o vídeo e as vozes no galho midia.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: piloto-calendario
+  cancel-in-progress: false
+
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Recuperar vozes já gravadas (se houver)
+        run: |
+          git fetch -q --depth 1 origin midia 2>/dev/null || exit 0
+          git checkout FETCH_HEAD -- ensaio/piloto/voz 2>/dev/null && git reset -q ensaio/piloto/voz || true
+          ls ensaio/piloto/voz 2>/dev/null || echo "sem vozes guardadas"
+      - name: Instalar ferramentas (voz, legenda, recorte, imagem)
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper mediapipe pillow requests numpy "opencv-contrib-python-headless<5"
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar o piloto
+        run: python video-hyperframes/piloto_calendario.py
+      - name: Guardar no depósito de mídia (galho midia, apagado após 7 dias)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls ensaio/piloto/voz/*.wav >/dev/null 2>&1 || exit 0
+          bash guardar_midia.sh "Piloto do Calendário Afro (João Cândido)" $(ls ensaio/piloto/*.mp4 ensaio/piloto/relatorio.json ensaio/piloto/palavras.json ensaio/piloto/voz/*.wav 2>/dev/null)
