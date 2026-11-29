@@ -26,6 +26,15 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - cron-job.org (conta do Washington): aciona robô do portal (:02, :17, :32, :47), robô das redes e Comente APP.
 - Conectores do Claude na conta: Gmail, Google Agenda, Google Drive, Docs, Planilhas, Slides, Canva, Cloudflare, Claude Docs, memória. Claude in Chrome só com o computador do Washington ligado.
 
+## Mutirão de chaves e páginas: segunda, 30/11/2026 (pedido do Washington)
+1. Cloudflare: guardar CLOUDFLARE_API_TOKEN em Settings > Secrets and variables > Actions > aba Secrets (o robô conferiu em 29/11 e a chave chegou vazia). Destrava o formulário e as páginas das assessorias.
+2. TikTok: verificar o domínio africas.com.br (registro TXT no DNS), ícone 1024x1024, produtos (Login Kit + Content Posting API), guardar Client key e Client secret nos Secrets, enviar para auditoria.
+3. Threads: ligar o produto Threads API no app da Meta, gravar app_id e app_secret, autorizar.
+4. Instagram pessoal (@washington_andrade1): guardar a chave nos Secrets (autorização da Meta já feita).
+5. Flickr do Ministério da Igualdade Racial: criar a chave gratuita e guardar nos Secrets.
+6. LinkedIn (pessoal e do Áfricas): pedir a aprovação da Community Management API.
+7. Páginas das assessorias (aprovadas em 29/11): depois da chave do Cloudflare, publicar as 4 páginas e fazer o teste com portalafricas@gmail.com.
+
 ## Falta conectar (foco atual: TikTok, Instagram pessoal, LinkedIn pessoal e LinkedIn da empresa)
 - TikTok @africasplay: conta de desenvolvedor criada (portalafricas@gmail.com), organização "Áfricas Play" e app "Áfricas Play" (tipo Outro, categoria News, plataforma Web) em rascunho. Falta: verificar o domínio africas.com.br (registro TXT no DNS), ícone 1024x1024, produtos (Login Kit + Content Posting API/Direct Post), guardar Client key/secret nos Secrets e enviar para auditoria. Antes: pedir permissão de postagem e passar pela auditoria (antes dela, posts saem privados). Hoje o dlvr.it posta.
 - Instagram pessoal do Washington (@washington_andrade1): autorização da Meta FEITA em 28/11/2026 (página e Instagram incluídos no app AutoShareAfricas, no perfil pessoal do Facebook). Esta sessão não grava Secrets (o GitHub bloqueia esse caminho), por isso a proposta é o robô tirar a chave da página nova na hora, a partir da META_USER_TOKEN, sem chave nova no cofre. Decidido em 28/11/2026: cópia automática (carrossel e story) com legenda em primeira pessoa. Pronto em pessoal.py e ligado ao redes.py, LIGADO em 28/11/2026 às 17h06 com o sim do Washington (pessoal-config.json). Prévia: robô pessoal-previa.yml (não publica). Reels no pessoal: fase 2.
