@@ -7220,5 +7220,115 @@
   "nota": 5,
   "destino": "nota baixa",
   "detalhe": "Condenação de racismo contra irmãos Williams no futebol espanhol; a questão racial é o centro, mas é notícia de esporte internacional sem ligação direta com a Agenda Preta ou conquista, e a fonte é esportiva. Nota abaixo do mínimo para entrar como destaque."
+ },
+ {
+  "hora": "18:02",
+  "fonte": "Busca semanal - Ludmilla",
+  "titulo": "Seis dígitos! Veja o valor dos ingressos para curtir o Carnaval 2027 na Sapucaí",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFhTM1MxaUlZMW82RHZrYWhFMzZaVUhWRTJsbHB2SEtyYkNrQjFHUDZOU2JlRXZwQU1XbVJhb1llWDJFUWZkQnhkNmlEUXBwdnkxRXNkam5vZm1lZnFaQTA1WjkzRmtFejlTbXRRNm5yMlVYWWdqMUZYcHRSV2U3dXVacG93R1hSXzlGbzBrWGRLVHRCUTFPSHpZM0lKSTVOV0dsb1dNZW1icXYtUzVQTFNBQkt2XzlyLUtZVU9zRUY?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Busca - Diogo Nogueira",
+  "titulo": "Rafael Cardoso celebra recuperação após internação em clínica",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xekN6OTBzSEhpQ1dIVWdpeUdlUXhtN2FVdVlRWGx3SXpmNmY1SGltaXJIVjh4V1pUYl9ua2pDQXBkR0RkQU5Nd1ZR?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Saúde pessoal de artista, assunto privado, sem relação com a temática racial; não é notícia de Gente e Música."
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Busca - samba",
+  "titulo": "Última edição do Nosso Samba Quintal acontece em Sete Lagoas",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUExwQVVhQzJ3V1JUM3ZweXNjaGlrOFF6anJ4RGlyZmpxeXh2dnMzS0dxMkdlQm1wSlFYVkV5NGpCMGx3X3pzb3FwS2tPZF9RZ1dSaEFlM3YxN2xRSE1Nbjdnc2tsMVRzZWJjaVNuenlheU5BcElXcHpVWXVWTHhGWE1SUTdBNnBxMl9ic1d4WEhpb3lMaTJ3TDRreDJWMVRVcXBr?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Samba: última edição de evento de samba em Sete Lagoas. Fonte pequena e sem personagem negro identificado no resumo; o resumo não traz fato suficiente para matéria honesta."
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Busca - samba",
+  "titulo": "A ‘Divina Feijoada’ reuniu famílias e amigos neste domingo (29), no Clube de Campo de Mogi das Cruzes. O evento contou com feijoada e música ao vivo com o grupo Canjerê do Samba. A iniciativa faz parte das ações de arrecadação de recursos para a re",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bDVzYk15WWtRcFQ2QjVKZUkzLUNCb0JFYnMzc3JMVXZkVDlSTzVGUXNkLUFCRnNhN0dVZmNGTlBLMTVsZ3BjLVBoTWtpTXdPV29jYzBR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Evento local de arrecadação (feijoada com samba) sem personagem ou fato relevante; fonte de rede social, sem ligação clara com a pauta racial."
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Busca - Antirracista",
+  "titulo": "No Dia dos Pais, ‘Sou de Fé’ propõe uma conversa sobre o amor",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTlJRTF9aNll0aDFDWWJZeG50a19ZQkk1MVZaRk5VVnpkM3ZkWEN0dUtTczh4LThRVTdUZG9Kbms0M1E4UkdxT0xPLUctNndrem9mTTlnV1BiWXowdGJVZDV4eXJveFNLcTJUZU0xSnd6bENWa0FnYmV5MzlSRHRySld4bl9QUlRaeE53N3hiVU5yemlKLWJkTTZFRmM?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Conteúdo de entretenimento/Dia dos Pais sobre amor, sem fato de interesse racial."
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Busca - Antirracista",
+  "titulo": "Sou de Fé debate o papel dos jovens na Igreja e na sociedade",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVBtVUhoSVFaUFU1SXF0RUs5Y2M2M3d3MUFxZ0Q3eE1OdWlWaWFDaHFsaVdEX0xHNVVPLW9ZVk1nUExaTVd3TjlfZmg5U011YlJPQXlQd01ZRnVDOTJwQzh1WEo0a29va3YzNlp3eUthMVRGV0QzRnVUS0tKR1BoSlR4aXJEWl9lSENmWVdtZFctOWVWWE1IVXJSNVpXR1E?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Debate religioso sobre jovens na Igreja, sem recorte racial nem fato relevante."
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Busca - Antirracista",
+  "titulo": "‘Dia de Ser um Anjo’ e os gestos que espalham o bem",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSzBpSGhOX1k2eEUzMFB4WFp4anY4b2lnWGJ6RGJONldnUHVMSm9rT0htQmtMNThleEFkNUx2aGVkMHpTeEdGMENiNlk0MUY3OWZkSzhOUU9vcW85aGd4RXA3d05xM2Q1ZGQzLWV4aEM2dlBoaHdad2JwVXVuUTkyS1ZkbDBtWVlGZkRZNW1vX00?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Conteúdo de gestos e bondade sem relação com a temática racial."
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Busca semanal - Ludmilla",
+  "titulo": "Seis dígitos! Veja o valor dos ingressos para curtir o Carnaval 2027 na Sapucaí",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZ0cwdlRZQVYtQVdDX3dyRFd1UnRjZFRjVFJncW9BTHZHeG5QUk96YkhoQjU2SEtpV0tYZVZQS0N0blN4MVNNQ1ktV1Q3QUtrdDZ2Yl85WnVEZ0I0cmxQRzZTQm5BNnZjRmNQbWRkY3RaRDY2eGFCdXVPRkdOUUtsMEE1REd0SkR2RUZIdE1XN19GLVZNeHl0bXlSeWptdjJ1SUJiUFMzZVc1SmZsWmVqTm80djVJRWhxQmFLRGZHalpwNnUxLThYOER6X0duOWdsaFpaWEdidldKUU11VmpqQ1hQc0xsejAzOHVxemNqVmtXSldQTlZJRnd4SQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Venda de ingressos para o Carnaval 2027 é assunto comercial, sem fato de cultura negra relevante no resumo; a matéria trata de preço, não de escola ou artista."
+ },
+ {
+  "hora": "18:03",
+  "fonte": "Mundo Negro",
+  "titulo": "Jonathan Haagensen estreia na direção de longas com comédia romântica sobre amor e pagode",
+  "link": "https://mundonegro.inf.br/jonathan-haagensen-estreia-direcao-minha-primeira-namorada/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Estreia na direção de longa de ator negro, comédia com pagode; lançamento de filme de artista negro, chega à Tela Quente em 30/11. Ator negro cuja raça não está no resumo: manter nota alta por ser lançamento de obra com pagode e direção de estreia, mas o artista deve ser confirmado pela autodeclaração."
  }
 ]
