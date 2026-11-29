@@ -702,5 +702,38 @@
   "nota": "",
   "destino": "repetida",
   "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "04:02",
+  "fonte": "Busca semanal - Conceição Evaristo",
+  "titulo": "Conceição Evaristo 80 anos: a trajetória da criadora da escrevivência",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTG9FdU1IT0loUzVXbU5QdmRTeGhLbTUyVmNLdzlsRFdkdFZ6T05PaTM3TXZZMXlBSG1Hem1xRzNHRGljR1NyZHhJZTMwVEJMWXc3dzZnX2ExVVFOR1ZSeUN0R1ZFeUw1bk5WWUdva2FrWk9hTWVVVnoxMEl1WjNsMWxwcFUwUjFCMVdOTG82djg4bDhMZzRGQ0hnOGVlUV9xbFNQYTR2VVZtdF9U?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - União Africana",
+  "titulo": "Oceano Índico: Moçambique expõe desafios regionais e pede acção conjunta",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSEpiZ0MyRFVEd1k1eDFlU1Fqa08yU3JTZGFzWlk1Ui1DZnkxQ1JJc0xSTndsZWZlUjVKY2tBenRKTGoyVnV4T25pT2JDbm85NkJScWFQY2dLNlljdXlQWW9GekFIai1ja2tpaE5aMU90YTVSUEItSUR3VXY2Tms?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Fonte africana sobre Moçambique e cooperação regional no Oceano Índico; tema de política externa de país de língua portuguesa, mas o resumo é genérico e pouco ligado ao leitor brasileiro e à temática racial."
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - samba",
+  "titulo": "Público Aprova Estrutura Interna E Organização Dos Minidesfiles Na Cidade Do Samba",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3o4VDYyX0NvakpLbmI1YzlYM3hndS0xTXJWWkh4ekVOS1VqTUNLZUhQa0pIcDlBU21ybWI0MlhvMTBSVkxOcmNCX2U4Q0RvZWpuZHBiTzBIRmpOQTJFZjUxNTU4RTV2eHc1M3lnd083UDdtZjBvLWdQSmZ4a1NEYzNiSHBfaHpxX1luZGZGQmdsbGlkWVVtZnB2UVZYZl9FcU1Yc0pQQlpoenJJUGNKZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "repetida",
+  "detalhe": "Trata de organização interna dos minidesfiles na Cidade do Samba, tema já coberto pelo portal com matérias sobre os minidesfiles; fonte é release-like e sem fato novo relevante."
  }
 ]
