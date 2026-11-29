@@ -1061,7 +1061,7 @@ def foto_nao_pode(credito, veiculo, link, exigir_credito, imagem):
 FOTOS_USADAS = set()
 
 
-def foto_outra_cobertura(consulta, link_original):
+def foto_outra_cobertura(consulta, link_original, pessoa=""):
     """Procura o mesmo assunto em outros sites e usa a primeira foto que pode ser usada
     (crédito de divulgação, assessoria ou fotógrafo, que não seja do próprio site nem agência paga). (25/11/2026)"""
     if not consulta:
@@ -1083,8 +1083,22 @@ def foto_outra_cobertura(consulta, link_original):
             continue
         tentativas += 1
         outra = extrair_materia(link, it.get("titulo", ""), "")
-        candidatas = [(outra.get("imagem"), outra.get("credito_foto"))] + \
-                     [(f["url"], f["credito"]) for f in outra.get("fotos_corpo", [])]
+        if pessoa:
+            # Regra de Washington (29/11/2026, caso Celo Dut): foto de pessoa só de matéria que traz o nome dela
+            # no título (a foto principal) ou de foto cuja legenda cita o nome. Notícia que só menciona a pessoa
+            # no meio do texto pode ter a foto de outra pessoa.
+            nome = normalizar(pessoa)
+            candidatas = []
+            if nome in normalizar(it.get("titulo", "") + " " + (outra.get("titulo") or "")):
+                candidatas.append((outra.get("imagem"), outra.get("credito_foto")))
+            candidatas += [(f["url"], f["credito"]) for f in outra.get("fotos_corpo", [])
+                           if nome in normalizar(f.get("legenda", ""))]
+            if not candidatas:
+                log(f"  Outra cobertura sem o nome de {pessoa} no título ou na legenda: foto não usada ({urlparse(link).netloc})")
+                continue
+        else:
+            candidatas = [(outra.get("imagem"), outra.get("credito_foto"))] + \
+                         [(f["url"], f["credito"]) for f in outra.get("fotos_corpo", [])]
         for url, cred in candidatas:
             if url and url not in FOTOS_USADAS and not foto_nao_pode(cred, outra.get("veiculo"), link, True, url):
                 log(f"  Foto achada em outra cobertura: {outra.get('veiculo') or urlparse(link).netloc} ({cred})")
@@ -1100,7 +1114,7 @@ def foto_substituta(resultado, generica=True):
     achou = None
     # Ordem aprovada em 25/11/2026: foto de divulgação do mesmo assunto em outra cobertura,
     # foto livre da pessoa, foto livre do lugar e, só por último, foto ilustrativa de banco.
-    achou = foto_outra_cobertura(pessoa or resultado.get("titulo", ""), resultado.get("link_original", "")) \
+    achou = foto_outra_cobertura(pessoa or resultado.get("titulo", ""), resultado.get("link_original", ""), pessoa) \
         or (foto_da_pessoa(pessoa) if pessoa else None) or (foto_da_pessoa(local) if local else None)
     if achou:
         pass
