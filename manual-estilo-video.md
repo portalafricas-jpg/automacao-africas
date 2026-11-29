@@ -54,6 +54,24 @@ Técnicas das skills oficiais do HyperFrames (HeyGen, gratuitas): Ken Burns (ref
 - Abertura (gancho): sempre com foto de fundo (escurecida, com zoom lento), nunca tela preta vazia. Texto que já está escrito grande na tela não aparece de novo na legenda; a legenda começa na frase seguinte (pedido de Washington em 29/11/2026).
 - O teste de 29/11/2026 foi só um exemplo de efeitos, sem narração. O vídeo final sempre junta os efeitos com a narração, a legenda de até 3 palavras com a palavra falada em amarelo e as palavras-chave trocando por trás conforme a fala (seção 4), e o tempo de cada cena acompanha a narração.
 
+## 5.2 Calendário Afro: dois vídeos por episódio (aprovado por Washington em 29/11/2026)
+- Vertical (9:16): Reels, TikTok, Facebook e YouTube Shorts. Cerca de 1 minuto, roteiro curto. Modelo: video-hyperframes/piloto_calendario.py.
+- Deitado (16:9): canal do YouTube. Roteiro completo, mesma voz do locutor de FM. Modelo: video-hyperframes/piloto_calendario_deitado.py.
+- Mesmo projeto, mesmas fotos, mesma conferência foto × nome. O deitado reaproveita as vozes do vertical e grava só as frases que faltam.
+- Fim dos dois vídeos: "Baixe o app". Só o Short ganha o botão do YouTube que leva ao vídeo completo.
+- Rotina: o vertical é montado durante o dia; o deitado, de madrugada (por volta das 3h), para não disputar o robô com o portal e as redes.
+- Prévias: primeiro em foto (as telas principais), para aprovação rápida; o vídeo só depois. Nada é publicado sem o "sim" do Washington.
+
+## 5.3 Imagem em primeiro plano (pedido de Washington em 29/11/2026)
+- O nosso forte é a imagem. Não escurecer a foto inteira para pôr o texto em cima.
+- No deitado, a foto ocupa a tela toda (sem faixa preta embaixo); só um degradê leve atrás da legenda.
+- Foto pequena ou em pé: moldura nítida sobre a mesma foto ampliada e desfocada ao fundo (não estoura a imagem).
+- Cartelas (número ou frase forte) intercalam dois estilos:
+  - lateral: a foto nítida à direita, com a parte principal à mostra; o texto no lado esquerdo, escurecido;
+  - moldura: a foto inteira nítida numa moldura à direita, sobre ela mesma desfocada; o texto ao lado.
+- No máximo uma cartela toda escura por vídeo (ex.: uma citação), como exceção.
+- Moldura e texto sempre acima da legenda, sem encostar nela.
+
 ## 6. Texto dentro do vídeo
 - Nada de data nem de "hoje", "desta manhã" dentro do vídeo. Tempo e data só na legenda de cada rede.
 - No YouTube, data nem no título nem na descrição.
