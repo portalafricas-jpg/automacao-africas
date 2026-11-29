@@ -1,10 +1,12 @@
 name: Short de matéria única (YouTube)
 
 # Opção A aprovada por Washington em 29/11/2026: robô próprio, separado do robô das redes, para não atrasar
-# carrosséis e stories. Acionado pelo cron-job.org 1 hora antes de cada horário (8h, 14h e 20h para 9h, 15h e 21h).
+# carrosséis e stories. Acionado pelo agendador do próprio GitHub 1h15 antes de cada horário (9h, 15h e 21h).
 # Só publica com a chave "short_materia" ligada em video-config.json.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "45 10,16,22 * * *"   # 7h45, 13h45 e 19h45 em São Paulo, para publicar às 9h, 15h e 21h
 
 permissions:
   contents: write

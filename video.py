@@ -67,6 +67,33 @@ def foto_ilustrativa(post):
                 or "unsplash" in (m.get("imagem") or ""))
 
 
+_IGNORAR_DOMINIO = {"www", "com", "br", "org", "net", "gov", "m", "amp", "news", "noticias", "api", "img", "images",
+                    "imagens", "static", "cdn", "media", "thumb", "upload", "s2"}
+_MESMA_FAMILIA = [("globo", "glbimg"), ("uol", "imguol"), ("terra", "trrsf"), ("estadao", "estadao")]
+_PUBLICAS = ("ebc.com.br", "gov.br", "wikimedia.org", "wikipedia.org")
+
+
+def foto_de_outra_cobertura(post):
+    """Trava 1 (29/11/2026): matéria sobre uma pessoa com foto tirada de OUTRO site (busca de 'outra cobertura')
+    pode mostrar outra pessoa (caso Celo Dut). Essa foto não entra nos vídeos."""
+    from urllib.parse import urlparse
+    m = ficha(post)
+    if not m.get("imagem") or not m.get("link"):
+        return False
+    if str(m.get("gente")).lower() != "true" and not (m.get("artista") or "").strip():
+        return False                                   # não é matéria sobre uma pessoa
+    hi = urlparse(m["imagem"]).netloc.lower()
+    hl = urlparse(m["link"]).netloc.lower()
+    if any(p in hi for p in _PUBLICAS) or "africas" in hi:
+        return False
+    tokens = [t for t in hl.replace("-", ".").split(".") if t not in _IGNORAR_DOMINIO and len(t) > 2]
+    if any(t in hi for t in tokens):
+        return False
+    if any(a in hl and b in hi for a, b in _MESMA_FAMILIA):
+        return False
+    return True
+
+
 def escolher(posts, dias, quantas, agora_sp, excluir=()):
     limite = agora_sp - timedelta(days=dias)
     if dias == 1:
@@ -81,6 +108,9 @@ def escolher(posts, dias, quantas, agora_sp, excluir=()):
         if chave not in vistos and p.get("link") not in excluir:
             if foto_ilustrativa(p):
                 print(f"Vídeo: pulei (foto ilustrativa de banco): {p['titulo'][:60]}", flush=True)
+                continue
+            if foto_de_outra_cobertura(p):
+                print(f"Vídeo: pulei (foto de pessoa tirada de outro site): {p['titulo'][:60]}", flush=True)
                 continue
             vistos.add(chave)
             unicas.append(p)
@@ -187,7 +217,71 @@ def foto_do_post(post):
         log(f"Reels: sem foto legível; matéria fica fora do vídeo: {post['titulo'][:50]}")
         TF.registrar_fraca(post["titulo"], 0)
         return None
-    return TF.escolher(candidatas, post["titulo"])
+    return conferir_foto(TF.escolher(candidatas, post["titulo"]), post["titulo"])
+
+
+FERRAMENTA_FOTO = {
+    "name": "conferir_foto", "description": "Conferência editorial da foto antes do vídeo",
+    "input_schema": {"type": "object", "properties": {
+        "tem_pessoas": {"type": "boolean"},
+        "tem_pessoa_negra": {"type": "boolean"},
+        "pessoa_negra_em_destaque": {"type": "boolean", "description": "a pessoa negra já é a figura principal"},
+        "caixa_pessoa_negra": {"type": "array", "items": {"type": "number"},
+                               "description": "[x0, y0, x1, y1] de 0 a 1 da pessoa negra principal (rosto e tronco); vazio se não houver"},
+        "card_ou_print": {"type": "boolean", "description": "card com texto grande, arte, cartaz ou print de rede social"}},
+        "required": ["tem_pessoas", "tem_pessoa_negra", "pessoa_negra_em_destaque", "caixa_pessoa_negra", "card_ou_print"]}}
+INSTRUCAO_FOTO = (
+    "Você confere fotos para os vídeos do Áfricas Play, veículo de jornalismo negro. Olhe a foto e responda só o "
+    "que se vê, sem tentar dizer quem é a pessoa. Regra editorial: quando há pessoas negras e brancas, o foco vai "
+    "para a pessoa negra. Marque card_ou_print se a imagem for um card com texto grande, arte, cartaz, montagem "
+    "ou print de rede social (fotos com uma legenda pequena ou logotipo discreto não contam).")
+
+
+def conferir_foto(img, titulo):
+    """Trava 2 (29/11/2026): o Claude olha a foto. Card ou print: fora. Foto com pessoas e nenhuma pessoa negra: fora.
+    Pessoa negra fora de destaque: o recorte vertical passa a ser centrado nela. Se a conferência falhar, segue."""
+    if img is None:
+        return None
+    chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
+    if not chave:
+        return img
+    try:
+        import base64
+        import json as _json
+        p = img.copy()
+        p.thumbnail((768, 768))
+        b = io.BytesIO()
+        p.save(b, "JPEG", quality=85)
+        corpo = _json.dumps({"model": R.MODELO, "max_tokens": 400, "system": INSTRUCAO_FOTO,
+                             "tools": [FERRAMENTA_FOTO], "tool_choice": {"type": "tool", "name": "conferir_foto"},
+                             "messages": [{"role": "user", "content": [
+                                 {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                                              "data": base64.b64encode(b.getvalue()).decode()}},
+                                 {"type": "text", "text": f"Manchete da matéria: {titulo}"}]}]}).encode()
+        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=corpo, headers={
+            "x-api-key": chave, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            resp = _json.loads(r.read().decode("utf-8"))
+        d = next(x["input"] for x in resp.get("content", []) if x.get("type") == "tool_use")
+    except Exception as e:
+        log(f"Foto: conferência por IA falhou ({str(e)[:80]}); segue a foto escolhida.")
+        return img
+    if d.get("card_ou_print"):
+        log(f"Foto: card ou print de rede social; matéria fica fora do vídeo: {titulo[:50]}")
+        return None
+    if d.get("tem_pessoas") and not d.get("tem_pessoa_negra"):
+        log(f"Foto: nenhuma pessoa negra na foto; matéria fica fora do vídeo: {titulo[:50]}")
+        return None
+    caixa = d.get("caixa_pessoa_negra") or []
+    if d.get("tem_pessoas") and not d.get("pessoa_negra_em_destaque") and len(caixa) == 4:
+        x0, y0, x1, y1 = [max(0.0, min(1.0, float(c))) for c in caixa]
+        largura = min(img.width, int(img.height * 9 / 16))
+        if largura < img.width:
+            cx = (x0 + x1) / 2 * img.width
+            esq = int(max(0, min(img.width - largura, cx - largura / 2)))
+            log(f"Foto: recorte centrado na pessoa negra: {titulo[:50]}")
+            return img.crop((esq, 0, esq + largura, img.height))
+    return img
 
 
 def foto_do_post_antigo(post):
