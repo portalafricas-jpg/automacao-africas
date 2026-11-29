@@ -1,0 +1,54 @@
+name: Threads do Áfricas
+
+# Liga e mantém o Threads (@africasplay) pela API oficial.
+# - chave-publica: mostra a parte pública usada para trancar o segredo do app
+# - trocar-codigo: troca o código da autorização pela chave de 60 dias (guardada trancada)
+# - conferir: confere se a chave funciona
+# - previa: 3 exemplos de post, sem publicar
+# - renovar: renova a chave (roda sozinho toda segunda)
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [conferir, previa, chave-publica, trocar-codigo, renovar]
+        default: conferir
+      codigo:
+        description: "Código da autorização (só para trocar-codigo)"
+        required: false
+  schedule:
+    - cron: "17 13 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads
+  cancel-in-progress: false
+
+jobs:
+  threads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q cryptography
+      - name: Rodar
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CODIGO: ${{ github.event.inputs.codigo }}
+        run: python threads.py "${{ github.event.inputs.acao || 'renovar' }}"
+      - name: Salvar
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/threads-chave.json estado/previa-threads.md 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Threads: chave/prévia atualizada"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

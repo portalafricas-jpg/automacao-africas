@@ -928,6 +928,11 @@ def publicar_materia(item, token, pagina, ig):
         pessoal.copiar_carrossel(enderecos, alts, legenda_ig)
     except Exception as e:
         log(f"  Instagram pessoal: {e}")
+    try:  # Threads do Áfricas (28/11/2026): frase curta com opinião; só age se threads-config.json estiver ligado
+        import threads
+        threads.publicar_materia(item, textos)
+    except Exception as e:
+        log(f"  Threads: {e}")
     return {"titulo": item["titulo"], "link": item["link"], "ig_media": midia, "ig_link": permalink,
             "fb_post": fb_post, "prioridade": item.get("prioridade"),
             "foto": item.get("foto", ""), "categoria": item.get("categoria", ""),
