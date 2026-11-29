@@ -904,9 +904,11 @@ def da_fila(dados):
 
 def publicar_materia(item, token, pagina, ig):
     """Monta as telas, escreve os textos e publica no Facebook e no Instagram."""
-    capa = melhorar_foto(Image.open(io.BytesIO(baixar(item["arte_post"]))), leve=True)
+    import fotos   # plano B (29/11/2026): cópia no GitHub; se o site bloquear, foto da fonte original
+    capa = melhorar_foto(Image.open(io.BytesIO(fotos.obter(item["arte_post"]) or baixar(item["arte_post"]))), leve=True)
     try:
-        foto = melhorar_foto(Image.open(io.BytesIO(baixar(item["foto"])))) if item.get("foto") else None
+        foto = (melhorar_foto(Image.open(io.BytesIO(fotos.obter(item["foto"], item.get("titulo")) or baixar(item["foto"]))))
+                if item.get("foto") else None)
     except Exception:
         foto = None
     textos = gerar_textos(item)
@@ -1162,6 +1164,11 @@ def main_publicar():
     salvar_json(ARQ_REDES, estado)
     salvar_json(ARQ_POSTS, posts[-300:])
     gravar_mapa_instagram(posts)
+    try:
+        import fotos
+        fotos.guardar()   # cópias das fotos desta rodada no GitHub (7 dias)
+    except Exception as e:
+        log(f"Fotos: {e}")
     log("Fim da rodada.")
 
 

@@ -92,8 +92,13 @@ NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 def abrir(url):
     """Baixa a foto. Se o site devolver outra coisa (proteção contra muitos acessos), espera e tenta de novo
     como navegador comum, até 3 vezes."""
-    ultimo = ""
-    for tentativa in range(3):
+    import fotos   # plano B (29/11/2026): primeiro a cópia do GitHub, depois o site, guardando a cópia
+    dados = fotos.obter(url)
+    if dados:
+        img = Image.open(io.BytesIO(dados)).convert("RGB")
+        return img if img.width >= 400 and img.height >= 250 else None
+    ultimo, dados = "", b""
+    for tentativa in range(1, 3):
         try:
             if tentativa == 0:
                 dados = R.baixar(url)
@@ -102,6 +107,7 @@ def abrir(url):
                 with urllib.request.urlopen(urllib.request.Request(url, headers=NAVEGADOR), timeout=40) as r:
                     dados = r.read()
             img = Image.open(io.BytesIO(dados)).convert("RGB")
+            fotos.registrar(url, dados)
             return img if img.width >= 400 and img.height >= 250 else None
         except Exception as e:
             ultimo = f"{str(e)[:80]}; começo da resposta: {dados[:60]!r}" if "dados" in locals() else str(e)[:120]
@@ -141,6 +147,10 @@ def foto_do_post(post):
     if not TF.ligado():
         return foto_do_post_antigo(post)
     principal = abrir(post["foto"]) if post.get("foto") else None
+    if principal is None:   # site bloqueado: foto da fonte original da mesma matéria (plano B, 29/11/2026)
+        import fotos
+        orig = fotos.original_pelo_titulo(post.get("titulo"))
+        principal = abrir(orig) if orig else None
     candidatas = [principal]
     if principal is None or TF.fraca(principal) or brilho(principal) < BRILHO_MINIMO:
         for url in fotos_da_pagina(post["link"])[:4]:

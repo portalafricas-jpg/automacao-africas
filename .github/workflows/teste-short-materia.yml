@@ -31,6 +31,7 @@ jobs:
       - name: Montar o Short narrado
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python short_materia.py teste
       - name: Guardar no depósito de mídia (galho midia, apagado após 7 dias)
         if: always()

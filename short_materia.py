@@ -432,7 +432,17 @@ def rodar():
     R.salvar_json(ARQ_ESTADO, estado)
 
 
+def _fim():
+    try:
+        import fotos
+        fotos.guardar()
+    except Exception as erro:
+        log(f"Fotos: {erro}")
+
+
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "teste":
     teste()
+    _fim()
 elif __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "publicar":
     rodar()
+    _fim()

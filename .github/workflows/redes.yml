@@ -68,6 +68,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           MODO_REDES: publicar
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python redes.py
 
       - name: Salvar a fila e o registro das redes
