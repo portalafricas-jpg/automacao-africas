@@ -3372,5 +3372,38 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "Texto original insuficiente para matéria honesta: não informa data do ensaio, detalhes do encontro nem contexto além de uma frase de apresentação. Além disso, o conteúdo é curto, basicamente um chamado para vídeos de outro veículo, sem fatos suficientes (quando, quanto tempo, quem participou além do nome de liderança sem cargo claro). Não há como redigir matéria completa sem inventar informações."
+ },
+ {
+  "hora": "11:06",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Lula participa de corrida do MEC em Brasília",
+  "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-participa-de-corrida-do-mec-em-brasilia",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "11:07",
+  "fonte": "Notícia Preta",
+  "titulo": "DJ Tamy fala sobre parceria com BK: “ele acreditou na minha leitura musical e isso me deixa muito honrada”",
+  "link": "https://noticiapreta.com.br/dj-tamy-fala-sobre-parceria-com-bk-ele-acreditou-na-minha-leitura-musical-e-isso-me-deixa-muito-honrada/?utm_source=rss&utm_medium=rss&utm_campaign=dj-tamy-fala-sobre-parceria-com-bk-ele-acreditou-na-minha-leitura-musical-e-isso-me-deixa-muito-honrada",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "repetida",
+  "detalhe": "Conteúdo de parceria e divulgação do lançamento 'Castelos & Ruínas (Remix 10 Anos)' já publicado no portal nos últimos dias (BK' traz turnê de 10 anos de Castelos & Ruínas para BH). Trata-se do mesmo lançamento, sem fato novo."
+ },
+ {
+  "hora": "11:07",
+  "fonte": "Alma Preta",
+  "titulo": "Conheça Pitiko, jovem artista que mistura MPB, samba rock e pop em álbum de estreia",
+  "link": "https://almapreta.com.br/sessao/cultura/pitiko-mistura-mpb-samba-rock-pop/",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria publicada pelo AlmaPreta (veículo de outro veículo, com 'O post apareceu primeiro em AlmaPreta'), sem fato novo; conteúdo exclusivo de outro veículo. Não entra conforme a regra de conteúdo exclusivo."
  }
 ]
