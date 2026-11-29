@@ -74,8 +74,9 @@ CENAS = [
      "selo": "ILHA DAS COBRAS", "t1": "18 presos na cela", "t2": "Só 2 saíram vivos", "falas": ["b5_2", "b5_3"]},
     {"id": "c15", "tipo": "moldura", "foto": F["02"], "pessoa": True, "recorte": True, "mov": "aproxima",
      "rotulo": "João Cândido durante o julgamento · 1912", "kw": "ABSOLVIDO", "falas": ["b5_4"]},
-    {"id": "c16", "tipo": "cheia", "foto": F["10"], "pessoa": True, "recorte": True, "mov": "aproxima",
-     "origem": "50% 30%", "rotulo": "João Cândido · 1963 · Fundo Correio da Manhã", "kw": "TRABALHO",
+    # foto com um rapaz branco ao lado: corta para ficar só João Cândido (regra: foco na pessoa negra)
+    {"id": "c16", "tipo": "moldura", "foto": F["10"], "corte": (0, 0, 0.55, 1), "pessoa": True, "recorte": True,
+     "mov": "aproxima", "rotulo": "João Cândido · 1963 · Fundo Correio da Manhã", "kw": "TRABALHO",
      "falas": ["b6_0"]},
     {"id": "c17", "tipo": "moldura", "foto": F["11"], "pessoa": True, "recorte": True, "mov": "lento",
      "rotulo": "João Cândido · 1963 · Fundo Correio da Manhã", "kw": "MEMÓRIA", "falas": ["b6_1"]},
@@ -111,8 +112,11 @@ def conferir_fotos():
 
 
 # ---------------- Fotos ----------------
-def abrir(arq, margem=0):
+def abrir(arq, margem=0, corte=None):
     img = Image.open(os.path.join(FOTOS, arq)).convert("RGB")
+    if corte:   # (x0, y0, x1, y1) em fração da foto
+        img = img.crop((int(img.width * corte[0]), int(img.height * corte[1]),
+                        int(img.width * corte[2]), int(img.height * corte[3])))
     if margem:
         mx, my = int(img.width * margem), int(img.height * margem)
         img = img.crop((mx, my, img.width - mx, img.height - my))
@@ -131,7 +135,7 @@ def preparar(c, pasta):
         fundo_desfocado(img, c.get("origem", "50% 40%"), os.path.join(pasta, f"{cid}-bg.jpg"),
                         0.38 if c["tipo"] == "gancho" else 0.30)
         return
-    img = abrir(c["foto"], c.get("margem", 0))
+    img = abrir(c["foto"], c.get("margem", 0), c.get("corte"))
     if c["tipo"] == "cheia":
         w = int((2600 if c["mov"] == "passeia" else L) * SOBRA)
         c["w"], c["h"] = (2600 if c["mov"] == "passeia" else L), A
