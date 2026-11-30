@@ -318,5 +318,13 @@
   "busca": "\"Alison dos Santos\"",
   "grupo": 0,
   "auto": "2026-11-30"
+ },
+ {
+  "nome": "Busca - Pedro Emílio",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Pedro Emílio\"",
+  "grupo": 1,
+  "auto": "2026-11-30"
  }
 ]
