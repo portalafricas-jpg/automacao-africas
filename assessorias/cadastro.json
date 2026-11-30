@@ -1266,10 +1266,29 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": "parece e-mail de teste (conferir)"
+   "obs": "parece e-mail de teste (conferir)",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/podeducar-debate-o-papel-do-esporte-educacional-no-desenvolvimento-de-periferias",
+     "titulo": "PodEducar debate o papel do esporte educacional no desenvolvimento de periferias",
+     "quando": "2026-11-30T15:25:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/ja-e-lei-sabia-projeto-seta-lanca-campanha-para-ampliar-a-implementacao-da-educacao-antirracista-nas-escolas",
+     "titulo": "“Já é lei, sabia?”: Projeto SETA lança campanha para ampliar a implementação da educação antirracista nas escolas",
+     "quando": "2026-11-30T15:25:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/projeto-seta-lanca-painel-inedito-sobre-equidade-na-educacao-basica",
+     "titulo": "Projeto SETA lança painel inédito sobre equidade na educação básica",
+     "quando": "2026-11-30T15:24:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-11-30T15:24:00-03:00",
+   "ativo_desde": "2026-11-30T18:37:34+00:00"
   },
   {
    "email": "luciaoneves@gmail.com",
