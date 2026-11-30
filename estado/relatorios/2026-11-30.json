@@ -262,5 +262,60 @@
   "nota": 3,
   "destino": "nota baixa",
   "detalhe": "Anúncio de shows de banda sem relação com a temática racial e sem artista negro na notícia; não é Gente e Música."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Bloco Engrossa o Caldo estreia em BH com tributo a Beth Carvalho",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ndl8wbHQ3VEJxbGk0d0k1WG9FRVUtSENjdDJsa0tINEJRbWtiS3g1VHdYU19sRXE4dFJBbFloeUhrVXYxLU9na3ZldVdwcXhEUnNJZlhRcnRQdS0zbWJsN3l3SEhnbkY2bWR2NVlfaVIxaTA?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Anitta brilha como rainha de bateria em minidesfile da Grande Rio; veja",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVYydlhYVVc1UGpDZ0p4X0dxNmlUMk9kZk1oeVY1bWdnTkU5ckhwNk9XS2MwcmhpcGhmN2lUWkVrTTE5UlpvYkNCRWo5VU9EYnZLZ0xzX2pnbHhYUk9QU3lfUHczdDZ0clRRdjVKU25vM3ZnQzEzR1k3Q2lzSzBwVmFpWHhfbzNaQnZ5a2VORWszWXZ0aUxQWXJhUWUwRzFvUjNWdHpXV2pJTFNnYzQ1MXoyaWpBdlVqTVZybXUtd3hKS1FvWm5EQUduYWpZRjd6VFFjR01kOFk5eE55SGM3VXRuRUfSAeQBQVVfeXFMTVlWMnZYWFVXNVBqQ2dKeF9HcTZpVDJPZGZNaHlWNW1nZ05FOXJIcDZPV0tjMHJoaXBoZjdpVFpFa00xOVJab2JDQkVqOVVPRGJ2S2dMc19qZ2x4WFJPUFN5X1B3M3Q2dHJUUXY1SlNubzN2Z0MxM0dZN0Npc0swcFZhaVh4X28zWkJ2eWtlTkVrM1l2dGlMUFlyYVFlMEcxb1IzVnR6V1dqSUxTZ2M0NTF6MmlqQXZVak1Wcm11LXd4SktRb1puREFHbmFqWUY3elRRY0dNZDhZOXhOeUhjN1V0bkVH?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 8,
+  "destino": "repetida",
+  "detalhe": "Carnaval e samba com artista, mas o minidesfile da Grande Rio já foi coberto em várias matérias do portal nos últimos dias (minidesfiles da Cidade do Samba); Anitta não é pessoa negra informada no material, então artista vazio por dúvida de raça"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Shape trincado! Juju Salimeni rouba a cena com look brilhante em ensaio de rua em SP",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUVpRSWxWWkdhdWFXQ3pTM1YzVENkcnZwOUFYRFlMdkJpTUFGZlpoQ3I0N283UUJ2aC1qZE15RmxZclpUNGRBdFVMLTB1QTVlTVpoZU02d1F4ZVgtWjFuVU54eWtNbkpJZF9rRmdhbmFid0Y4TVBSb2ZqcEQxZkZHdWRnYlREeFE4anhHY0FRVjdGX1lqMFQwd05DVERaSWpRX0h1dFVvRGtwVGRsTDhGcXh4WE1rdGJWRnRCVkdpMk9PeENhOFhHVlBJSUh4RVIwTnk2dWdocnNMVmpGUmNN0gHfAUFVX3lxTFBRWlFJbFZaR2F1YVdDelMzVjNUQ2RydnA5QVhEWUx2QmlNQUZmWmhDcjQ3bzdRQnZoLWpkTXlGbFlyWlQ0ZEF0VUwtMHVBNWVNWmhlTTZ3UXhlWC1aMW5VTnh5a01uSklkX2tGZ2FuYWJ3RjhNUFJvZmpwRDFmRkd1ZGdiVER4UThqeEdjQVFWN0ZfWWowVDB3TkNURFpJalFfSHV0VW9Ea3BUZGxMOEZxeHhYTWt0YlZGdEJWR2kyT094Q2E4WEdWUElJSHhFUjBOeTZ1Z2hyc0xWakZSY00?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca e conteúdo de corpo e aparência, sem trabalho ou evento relevante; fica fora"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Ana Proença lança “Amor Sambista” no Dia Nacional do Samba",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tdGZEX3RVVWR3UEhzbHQ0aFhvdXRqS2lVY216SVp2YXZGa3lOTzNaU0N1QV9Dak15NVphTE1BQ1Y5MEV1TGpTaU9SQW5ta3NreHl1Z002U1czVkx4LVN1cVl3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de disco de artista negra no Dia Nacional do Samba (data da memória negra); a raça de Ana Proença não consta do material, então o campo de artista fica por dúvida"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Gloria Groove",
+  "titulo": "Pedro Sampaio vira alvo de homofobia após show inédito na final da Libertadores",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0FjMVhpRkdBYlpIRzBSNkl3d0VNOUU3RmNNRlpTUWl0ZHBNMWFsamlJd3gxM3hLMXlYM0lFS0JPSTVnRE1TeEY0enRBZlJPT1dIaFlkXzl4T3hlT2FzeWlHb09uZVRwSk12aV9MbFYwQkJQS0d2aEtTaFJZamlFMnN3T3pYZnMySE1tWEsxaWxTaE1iejd1Q0prLWFyMHVxaENZUzNwUUg5NkFlZmJSZVlLajhVWXVDdVJ5YTI4TlExcXVYSmdn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sobre homofobia contra artista, mas o foco é a violência contra o artista e o show; sem relação clara com a temática racial, e a raça de Pedro Sampaio não consta do material"
  }
 ]
