@@ -229,5 +229,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Matéria de entretenimento sobre aluguel de famosos; sem relação com a temática racial, conteúdo de fofoca."
+ },
+ {
+  "hora": "00:47",
+  "fonte": "Lista Preta",
+  "titulo": "Beton Casino offizielle Website – Was du wissen musst",
+  "link": "https://listapreta.com/beton-casino-offizielle-website-was-du-wissen-musst/",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: spam (casino)"
+ },
+ {
+  "hora": "00:47",
+  "fonte": "Busca - Os Garotin",
+  "titulo": "Resumo do dia no Paraná: Os principais fatos deste domingo",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPekxjbjBTUllMNWZZcUg2RXluekp6NE9QSHZ2NzVUMzctV29QUWhTWGp5MGxjTmZrY0l3QXBfS2w0WDNoYU9vTzh3Zi11OExZRlF6QnRYanhMMDNZbGhQemUtMkRlM3BNb2duYUlCeGVYSEtfZGNibXEwR1BzZTRocFk5OFM1REF6NUVYdA?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Resumo geral de notícias do Paraná, sem relação com a temática racial e sem fato específico para a população negra."
+ },
+ {
+  "hora": "00:47",
+  "fonte": "Busca - Os Garotin",
+  "titulo": "Australian Crawl anuncia cinco shows no Brasil em 2027",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1FEVVhJM3QxREtBSlBhSHJ2TG1UcVhYY2xJbHA0bFFPTkJCdmFHblAtMjJUaUlxc2J5OUFUVTNjeDhnWnVMcS1rUjU4dGh5d3ZOY2xYVThUTE82SUJsOFczVndPTGppM21BR1R4V3RrWlljRXl6cENXQldLb05BS0NUd3RudjVGMDM4?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de shows de banda sem relação com a temática racial e sem artista negro na notícia; não é Gente e Música."
  }
 ]
