@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # para acionar o robô do Short na hora certa (ferramentas/garantir_short.py)
 
 concurrency:
   group: robo-redes
@@ -21,6 +22,12 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main   # sempre a versão mais nova (com o registro da rodada anterior), para não publicar em dobro
+
+      - name: Garantir o Short de matéria na hora certa (o agendador do GitHub atrasa)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 ferramentas/garantir_short.py
 
       - name: Preparar o Python
         uses: actions/setup-python@v5
