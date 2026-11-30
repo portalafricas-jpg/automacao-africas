@@ -1263,5 +1263,171 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Cinquentenário de Angola na ONU com agenda do ministro; é celebração protocolar, com fórum de negócios e relações Brasil-África indiretas. Não é relevante o suficiente para o público."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Angola precisa de mais mestres e doutores em Matemática para fortalecer a investigação científica",
+  "link": "https://press.digi.ao/artigo/angola-precisa-de-mais-mestres-e-doutores-em-matematica-para-fortalecer-a-investigacao-cientifica/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Notícia interna de Angola sobre formação em Matemática, sem ligação direta com o Brasil; interessa ao leitor que acompanha a África (nota 7)."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Senegal recupera título da CAN 2025 após decisão favorável do Tribunal Arbitral do Desporto",
+  "link": "https://press.digi.ao/artigo/senegal-recupera-titulo-da-can-2025-apos-decisao-favoravel-do-tribunal-arbitral-do-desporto/",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Decisão do TAS sobre a CAN 2025 é notícia de grande repercussão, mas é esporte africano, que fica fora segundo a régua. Ajuste: esporte africano de seleções continua fora, portanto nota baixa."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Futebol de Praia: Angola vence Mauritânia no CAN",
+  "link": "https://www.giranoticias.com/desporto/2026/11/32863-futebol-de-praia-angola-vence-mauritania-no-can.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Esporte africano de seleções (futebol de praia) fica fora; também sem texto suficiente."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Programa da RNA \"Caldo do Poeira\" homenageia músicos do Huambo",
+  "link": "https://www.giranoticias.com/cultura/2026/11/32862-programa-da-rna-caldo-do-poeira-homenageia-musicos-do-huambo.html",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Programa de rádio de Angola homenageando músicos do Huambo, sem relação com a temática racial e sem texto suficiente."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Fundação Palmares",
+  "titulo": "Juventude negra e diálogo entre gerações marcam participação da Fundação Cultural Palmares na TV Cultne",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/juventude-negra-e-dialogo-entre-geracoes-marcam-participacao-da-fundacao-cultural-palmares-na-tv-cultne",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Participação da Fundação Cultural Palmares, órgão federal, sobre juventude negra e diálogo entre gerações; ação ligada à população negra, sem fato urgente."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Conheça a Carta dos Direitos Culturais para a Promoção da Cidadania",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/conheca-a-carta-dos-direitos-culturais-para-a-promocao-da-cidadania",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Carta de direitos culturais com pouca informação; a questão racial não é o centro e não há fato relevante claro."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Ministério da Cultura",
+  "titulo": "MinC divulga resultado da análise de recursos do 3º lote do Edital de Intercâmbio Cultural 2026",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 4,
+  "destino": "na fila",
+  "detalhe": "Resultado de edital de intercâmbio cultural do MinC sem relação direta com a população negra."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Ministério da Cultura",
+  "titulo": "MinC abre seleção para 24 vagas em equipes da Incubadora de Organizações Culturais Populares no Amazonas e em Rondônia",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 5,
+  "destino": "na fila",
+  "detalhe": "Seleção de vagas em incubadora de organizações culturais populares; ligação com a população negra não é explícita no resumo."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Busca - Racismo",
+  "titulo": "Prefeita Emília Corrêa apresenta o programa Ojá para fortalecer atenção socioassistencial a comunidades tradicionais e de terreiros de Aracaju",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeHk5c003dFhDU2hDTkJiR3J1bkNhVnBsc1RXdnJoQnBZU3VSeG05bzFmYzJuLXRaYTVLQURQNmhkWWdkVE44ZTFpa3VGNlBLQlhhZHd3N0ZnSGk0VGtaU3ZsOHcxcjNlTVFvdWRSdks4WGZiaDZWX2M1MkxxMVRCWlNDUl9yYTdoeVAzSXkxVVJkSXNnNmh4a0JyOFJKMmhrakg3VFpkRmlVSUpDdnI4TWVscllTQjR1ZkJRZVpuMjdGYV9yRThZSmRuYXJYNjBUbUlVMEU5R3d3X29kNl9iSUIzY1FZb2UyT1k3WkNPcw?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "RDC implementa suspensão das exportações de cobalto",
+  "link": "https://www.giranoticias.com/africa/2026/11/32861-rdc-implementa-suspensao-das-exportacoes-de-cobalto.html",
+  "categoria": "mundo",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por falta de relação com a temática racial e pauta da Agenda Preta. Trata-se de decisão econômica e de mercado sobre exportação de minério (cobalto) pela RDC, sem recorte de população negra, direitos ou políticas sociais. O editor-chefe marcou como [FONTE ÁFRICA], mas o conteúdo é de economia e mineração, sem ligação com o Brasil, diáspora ou direitos humanos. Além disso, o texto é de veículo de origem com dados de outros veículos (Lepoint.cd), mas o ponto central é a decisão de mercado. Não há informação suficiente para matéria com recorte que interesse ao leitor do Áfricas."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Senegal recupera título da CAN 2025 após decisão favorável do Tribunal Arbitral do Desporto",
+  "link": "https://press.digi.ao/artigo/senegal-recupera-titulo-da-can-2025-apos-decisao-favoravel-do-tribunal-arbitral-do-desporto/",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Notícia de esporte africano (futebol de seleções, CAN 2025), que a linha editorial manda ficar de fora (nota 0 a 4) na seção de notícias da África. Além disso, o texto é de um veículo angolano com elementos de nota conclusiva e posicionamento próprio, e o fato (decisão do TAS) não tem relação com a temática racial nem com a Agenda Preta."
+ },
+ {
+  "hora": "06:08",
+  "fonte": "Busca - Jorge Aragão",
+  "titulo": "L7nnon e Camila Damião surgem como protagonistas de comédia romântica da Netflix embalada por sambas de Jorge Aragão",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTXVxYm1hTExxMXA0RzBfeFVLbnpuWDdqelQzaUtwZDRJVmd4RXZiRUN3RVF3RjhSVGY3cmRlWEc0UDhVZFE3RzFTa1FteU5QS3NNVHVsYzUxbjhfUHJ2YUJEMDlqeC1mdU5SR1hOZWVvYzdUMU9WUUQtNUd4RzlRNDh1MlJadElIOUotSWNLcjE5XzJvYkxHZ1B6ZFZjNGN2dHR3VXE5dzVORHRJQWxabUJoWnNxNzQ3Z1lwbEtqaGdKWHYydG9kNU9CNVpHREJpWUdUUmQ2NmdZcHZtVloxeHNBRkEwQWJuZnZiSEE1VmNHN1k4LXB1bXJpdDR1dE1R0gGPAkFVX3lxTFAxc0xWcDl1SUNMQjBnNHBleWFZSi13Y0pZTGZlM2gyM1c1NXBpNC1PSTdCN3A4MDJuVVRkQlUyME9GaUlab0Y1SHdVVVpLQ21lS19hTmsxUHZuRTFzdDkwU1dkaHBnb2p3bFkxMTUtdG9kT2RHTjBSYkRzWFNqbTN3aERScGQ2TWtHMTVHQkt0OTZ3X3FlZ3M1N3NtRG9DZkhPTmc1bWZNcUc3aGd0WVpxZzJVcDU1aDdOYkZkVDBqSld1bUg5OUNZaWQ3WEoyT2FFYnR1QlBPUFIyYWoyanN3OUNjVVYyc1l5a19BamNjMGhOQkhSYjFHRlFMaWRjSy02S0pqZmlsLTFOdTFsM28?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
+ },
+ {
+  "hora": "06:09",
+  "fonte": "Busca - Fundo de Quintal",
+  "titulo": "A Trindade do Samba: Alcione, Zeca e Aragão fazem do Mineirão uma grande roda de samba",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeDFuQVN5dkQwWjRCZE9PTmRSNnNHcGZnNEhPdVIwOGI0Q016OGw0aHZaSVdSbHVfNHk2NTczMzZWNFRUOFhQWlVJR25DWFBXMkk0TTk4enZxRXFrRllQSmRBeUJQNXNqWlVpX2tOSFlIajczNk1vN3JHMWNXUmprd2lITDRJRVdyV3dLNjVuR0xQYnh0Tm5tZ2dvMVF2N3BGTU5KNy1BcUdQbG1rNk0wTEQxajNQQlMybEdnaE1icWJzSUl5dF9tLQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
+ },
+ {
+  "hora": "06:09",
+  "fonte": "Busca - samba",
+  "titulo": "Portela apresentou homenagem a Monarco na abertura da última noite dos minidesfiles",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGtnNkpMMTBRaXpESFlIelpJT3N3dDlvdHUwX0ZsUHlXZFhuVWYyVWdTQkhJTG4xOHFUeXBmbkhBTm1zRzBaZkc1Mk82aEU3ejVqNG1kQXhVblg0Z0F0R1NnMjUxMWtHRFF0bGVpdi1iRmZ2R2ZDM2wycFk2SzBxdXFxVlhKSmllQk5tRy05TVUzUkl0TVljRTJhQVJHV1YtOEFYcElaX1JNMVpQVUE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
+ },
+ {
+  "hora": "06:09",
+  "fonte": "Fundação Palmares",
+  "titulo": "Juventude negra e diálogo entre gerações marcam participação da Fundação Cultural Palmares na TV Cultne",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/juventude-negra-e-dialogo-entre-geracoes-marcam-participacao-da-fundacao-cultural-palmares-na-tv-cultne",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "publicada",
+  "detalhe": "Juventude negra e diálogo entre gerações na TV",
+  "foto": "Henrique Bertoldo / CCOM FCP"
  }
 ]
