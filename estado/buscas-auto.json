@@ -294,5 +294,21 @@
   "busca": "\"L7nnon\"",
   "grupo": 0,
   "auto": "2026-11-30"
+ },
+ {
+  "nome": "Busca - Mariana Goldfarb",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Mariana Goldfarb\"",
+  "grupo": 2,
+  "auto": "2026-11-30"
+ },
+ {
+  "nome": "Busca - Jonathan Haagensen",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Jonathan Haagensen\"",
+  "grupo": 1,
+  "auto": "2026-11-30"
  }
 ]
