@@ -966,5 +966,82 @@
   "nota": 2,
   "destino": "nota baixa",
   "detalhe": "Decisão judicial sobre receitas ligadas a Belo por dívida; assunto financeiro/pessoal sem relação com a temática racial."
+ },
+ {
+  "hora": "05:19",
+  "fonte": "Busca - Viviane Araújo",
+  "titulo": "Marido de Viviane Araujo fala sobre futuro da rainha no Carnaval e assusta fãs do Salgueiro; entenda",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNckVIZ3dSMFNhWjlVTWNXS2l6SkpkV1I3LWM1NHF4NEZZNnlMUDR5U3JvZ1Y2YkZZVzhLbzhDVU9VdF9jelhSa0RMNGxfcU1tQjJ2VzNZTkRqRkdyU2x4WDVTZnNjWGVneGR4RGdVZzhNeVF4Z0I1bXpKTThVdzg5QklXY3VQYnU0TG50QXVOTjFuaW5FcWRRX0xPM09tMG1xd1E3SnRxOUxIVTBRRGZQREhReGRQSnVWdFduMUpHZjlhMUcxZ3lHbzgwVWx4d05ZcXVGOWR2UFVOVl9IcWR4aVpUY29xcHl20gH3AUFVX3lxTE54RndFdkh6bEdRMVdGM2hvZ0w2elY5TWF2U2NpMGdEM3lJUlJrZzhJZTA3ZDZPUDIyS3U5Y1VxRjNMQ21uZ3U1RlRfRzNpRV9TX0w2bHN6Q0NYQmVrY2IybnlBYkYtY0lOUzNZamFNTEdRempwMTdlem5mX1dzSnllNEdXdi1uSzhLU1N6Rko5QnFMUGpXcW1mNFZoQ3I0d2ZGLS1VLUdZNEh2MHBranNKZXNCLTZXVUJpbGVmRVp6eW9JU2psQVRRVHRFWU5PZVRkM1Fwd1ZVZTlLUFplU241cDJiZVoxcHdOaldmMTI3NW1XWGpqdUU?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre a vida pessoal e o marido de Viviane Araujo; não é notícia de trabalho ou conquista."
+ },
+ {
+  "hora": "05:19",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Feira de Santana promove Feira da Igualdade Racial em alusão ao Novembro Negro",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1hBXzhBWnlLUmM0RDY5dXVoWUhDVkphbllScEtTZndCcGFXX0NsTVpGZDNhdXZ5N0NmdUlDT2U4Z1dIN3ZVdkdrYllNZHoyWXYtaG1uU0pZM2tJX2hKdjRsZlRFNkxsUlU4Q1FwbEItVnNtWmxQVXVGTG80eE9TSE50QUQ5X2RaVlZFVWZNWEJqUnV4N2MzZ1czeTgyZmZCeG1IR1R4bktVR3JNQ0R3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Evento municipal de Feira de Santana em alusão ao Novembro Negro; é local e sem personagem ou fato relevante, sendo mais um evento de pequeno porte. Nota ligada à data, mas evento local sem fato relevante fica abaixo de 7."
+ },
+ {
+  "hora": "05:19",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "RDC implementa suspensão das exportações de cobalto",
+  "link": "https://www.giranoticias.com/africa/2026/11/32861-rdc-implementa-suspensao-das-exportacoes-de-cobalto.html",
+  "categoria": "mundo",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Decisão de governo africano (RDC) com impacto econômico internacional; nota 8 por interesse ao leitor brasileiro que acompanha a África, sem ligação direta ao Brasil."
+ },
+ {
+  "hora": "05:19",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Refinaria Dangote estreia-se na Bolsa como maior oferta pública de África",
+  "link": "https://www.giranoticias.com/africa/2026/11/32860-refinaria-dangote-estreia-se-na-bolsa-como-maior-oferta-publica-de-africa.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Notícia econômica interna da África (oferta pública de empresa nigeriana) sem ligação com o Brasil."
+ },
+ {
+  "hora": "05:19",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Forças etíopes tomam Gual Gemhalo e aumenta a tensão com a Eritreia",
+  "link": "https://www.giranoticias.com/africa/2026/11/32859-forcas-etiopes-tomam-gual-gemhalo-e-aumenta-a-tensao-com-a-eritreia.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Conflito entre Etiópia e Eritreia; interesse internacional e africano, sem ligação direta com o Brasil."
+ },
+ {
+  "hora": "05:19",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Líder norte-coreano realiza visita de Estado à China",
+  "link": "https://www.giranoticias.com/mundo/2026/11/32858-lider-norte-coreano-realiza-visita-de-estado-a-china.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Visita de Estado da Coreia do Norte à China não é África nem diáspora; fora do interesse do portal."
+ },
+ {
+  "hora": "05:19",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Direita espanhola obtém maioria absoluta nas eleições legislativas",
+  "link": "https://www.giranoticias.com/mundo/2026/11/32857-direita-espanhola-obtem-maioria-absoluta-nas-eleicoes-legislativas.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Eleição legislativa da Espanha, sem relação com África, diáspora ou população negra."
  }
 ]
