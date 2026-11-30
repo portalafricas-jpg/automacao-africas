@@ -1596,5 +1596,50 @@
   "destino": "publicada",
   "detalhe": "Grande Rio apresenta enredo sobre comunidade Tabon",
   "foto": "Erik Ogan from San Francisco, CA, USA/Wikimedia Commons (CC BY-SA 2.0)"
+ },
+ {
+  "hora": "06:47",
+  "fonte": "Lista Preta",
+  "titulo": "Cryptorino App: Schritt‑für‑Schritt zur Konto‑Verifizierung für österreichische Spieler",
+  "link": "https://listapreta.com/cryptorino-app-schritt-fur-schritt-zur-konto-verifizierung-fur-osterreichische-spieler/",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: spam (casino)"
+ },
+ {
+  "hora": "06:48",
+  "fonte": "Busca - injúria racial",
+  "titulo": "TJSC participa de mutirão nacional para acelerar julgamentos de processos de racismo",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc3pYaW9XRk9FYnZlRVJCM1dMY0RydzhSb0xfQzVsVllMR0h3cWpfM3FnaVZaYjBvbVBlOXp6VGg4UWRPM08yOS1XTjJjakVhOENjVEFKSzR2UGNXWFhFUkRqd1IxUkJiREkzRjZlMzlSaDRyLVBnWU83YXMtOVhEYkpPUGV0a0RuZjlKaDBVUlFRcW4wczdkVmN5Z0RSZlBoUTBtQ1plZFhYdkw5dVZja2d1cnR6cE9yOUlpLS1qTVdKNGZJVDBUUXJFdFpyUFdFemc?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Mutirão nacional do Judiciário para julgar processos de racismo é relevante, mas o material é só título e chamada, sem informação suficiente para matéria honesta; registro de ação de tribunal estadual sem detalhes. Descartar."
+ },
+ {
+  "hora": "06:48",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Conselho de Ministros propõe agravamento das penas para crimes contra menores",
+  "link": "https://press.digi.ao/artigo/conselho-de-ministros-propoe-agravamento-das-penas-para-crimes-contra-menores/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Proposta de revisão do Código Penal de país africano sobre proteção de crianças, sem ligação com o Brasil nem com a população negra; não entra no interesse do leitor brasileiro sobre a África. Acima do limite de notícias, não há espaço."
+ },
+ {
+  "hora": "06:49",
+  "fonte": "Busca - samba",
+  "titulo": "Mangueira encerrou os minidesfiles com homenagem a Oyá e promoveu arrastão de sambistas na Cidade do Samba",
+  "link": "https://cn1brasil.com.br/mangueira-encerrou-os-minidesfiles-com-homenagem-a-oya-e-promoveu-arrastao-de-sambistas-na-cidade-do-samba/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Mangueira fecha minidesfiles com homenagem a Oyá",
+  "foto": "Erik Ogan from San Francisco, CA, USA/Wikimedia Commons (CC BY-SA 2.0)"
  }
 ]
