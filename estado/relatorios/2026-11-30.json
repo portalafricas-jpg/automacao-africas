@@ -10700,5 +10700,82 @@
   "destino": "publicada",
   "detalhe": "Jau celebra 40 anos de carreira na Concha Acústica",
   "foto": "Divulgação"
+ },
+ {
+  "hora": "14:47",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Superlotação e presença de Anitta marcam último dia de minidesfiles",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHpwanVvQzEwNVVRRVhoak9qdmdqVnVmRmxHWTF2c1dFVWh5eU5DdGlMZUExUmhBQmZadmhGNzg0bk9xSkM1cWcxLUM3R3M4VDhkcWdvS0tETHFCUmxtcFNIc1VmSWVFZ0kxUHkycF83Mi1RM0IybkduTS1IUmY1MlJIWHM2eGI4ekhuYXRUTHVCQ1BZTVE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "14:47",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Lula se reúne com Mauro Vieira e terá agenda sobre igualdade racial",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVZc3loZTZURXFCbTl2WVFmcnYyVmFUa195TDF2QjAtMVpoVlA4d1lwTzd2aURhOFJncHhEbFMybnZ4Mm9FcEtaaTg3dFhrY2hSLTVqUUJGdHotQWFUZmJWeldGRlUyN1JrRFpuaVVyZVR2b0ZLNWxmVkliS216SUdIR3cwZkZSeHdjaU9fNndra1VqLWlmNFBPQ1ZPaUdxN3J1TUthQXJFajd5ejVxWnRUNFhoekVvcEkySmxiNXctZ1dZZG1QeUkwTkNOVGli0gHWAUFVX3lxTE1keGFvMVhITWotNGN5SGphUHV4SnNnNUw1RXdVNmx3NDVRNXdybjFMSU1xbUR4VGZZakp2TGZDbkxGcXo4cGNRLUVuSXFkTXh6dXdRYlIxbUJlWXFiNWlyekJfdDdJY2FxdS1IMEhYMmxReko5U09OUzNoMHF6R3ZOZXQ0VERoeGNYbGJldmluX3ptWGswVEdLVXhHRnVOYmhiR21TOXlVVnhSVVhrNG9qYlVqMThITTJvOTFzd1NmTzRsd0JqLTZxSU9pMDMwcHdic2RGdXc?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "14:51",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "MPE pede desaprovação de contas de campanha de Michelle Bolsonaro",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/mpe-pede-desaprovacao-de-contas-de-campanha-de-michelle-bolsonaro",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "14:51",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Mais de 9 milhões de estudantes negros estão em escolas sem saneamento",
+  "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento",
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Relatório com dados sobre desigualdade racial na educação (9,1 milhões de estudantes negros sem saneamento básico pleno); estudo com dados sobre racismo e desigualdade racial, ligado a educação e saúde/território."
+ },
+ {
+  "hora": "14:51",
+  "fonte": "Mundo Negro",
+  "titulo": "Casa de Oxumarê aciona Justiça contra Meta após suspensão de perfil no Instagram",
+  "link": "https://mundonegro.inf.br/casa-oxumare-justica-meta-suspensao-instagram/",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Terreiro de matriz africana acionando a Justiça contra a Meta; liberdade religiosa e memória de comunidade tradicional, pilar ancestral."
+ },
+ {
+  "hora": "14:51",
+  "fonte": "Ministério da Cultura",
+  "titulo": "2º Seminário Cultura & Indústria debate caminhos para conectar economia criativa e desenvolvimento",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/2o-seminario-cultura-industria-debate-caminhos-para-conectar-economia-criativa-e-desenvolvimento",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Seminário sobre economia criativa sem relação com a temática racial no resumo disponível; informação insuficiente."
+ },
+ {
+  "hora": "14:51",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Com apoio da Lei Rouanet, Teatro Baccarelli recebe mais de 17 mil espectadores no primeiro ano de funcionamento",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/com-apoio-da-lei-rouanet-teatro-baccarelli-recebe-mais-de-17-mil-espectadores-no-primeiro-ano-de-funcionamento",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Balanço de teatro financiado pela Lei Rouanet sem relação com a população negra no resumo; fora da temática."
  }
 ]
