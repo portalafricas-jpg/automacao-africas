@@ -2535,5 +2535,160 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "Recusa: o material é reportagem de contexto histórico publicada originalmente em 2020, com trechos de entrevistas feitas pelo próprio veículo de origem (BBC News Brasil citada como fonte da fala de 2020 e falas de Juremir Machado e Luiz Mendes apuradas pelo Terra). A parte nova (tombamento aprovado pelo Iphan) é um fato de fonte oficial, mas o texto é majoritariamente um conteúdo de histórico e entrevistas próprias do veículo de origem, sem informação suficiente separada do restante para uma matéria nova e honesta. Além disso, a notícia do tombamento ocorreu em 25 de novembro, há mais de 48 horas em relação à data de publicação (30/11/2026), o que enfraquece o critério de atualidade. Recomenda-se descartar."
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Cantor de pagode é morto a tiros durante tentativa de assalto",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVdOX1duNVJzcG5JYmR1YzNVdUpnSjVaaDlDcUtpVm5JNUxsQUtkMHY2eGZicFNUdlVzMkx5dzZhcmNzbDFqYmUtaDg0VFZZYU1lWTZtelVEZTJIbmVBZXJEbGFMTUx2eE9YTGFKWGRvdTZvV0NNTmdGU2NqeHNaSzQ1R0RBT1JQaWMtbFVNUnVNUlRSX1FJaW4wdERxSGpWSllLN3FtZHZTNDlhRmplenUtd0ZhRk0?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - Anitta",
+  "titulo": "Avisa que é ela! 👑🔥 Anitta chegou com tudo no desfile da Grande Rio! A cantora celebrou a ancestralidade e a força da cultura de Gana em uma fantasia marcada pela beleza das cores. É a poderosa! (🎥: @anitta)",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yR0swdEJnaTZyMEY4blF3SURaQVRuZmp0TXpVUzdRQklPQ1VNVlFKU0lvVmN2ZmNESTBJM19jbXR4Nmd1Mm9LaXUtS0c0Rk5OTWVFbVdn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "repetida",
+  "detalhe": "Post de Instagram sobre desfile; conteúdo de rede social e fato já coberto pelo portal (repetida de outras notícias sobre o desfile). Fofoca/post, não notícia."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - Cineasta negro",
+  "titulo": "Woody Allen completa 91 anos: o cineasta que transformou as inquietações humanas em grandes clássicos",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2dnT2VMVmxxN1pKSG10VVRCREFuaFl2blNoQXdjcUpoLUdJNlc1VzRmaDJ1ekMzTG16VVNxa3gtM3hlVlJOeHYwYTB3NnZoMFlwVVlQcWlrZnREZG83MVg2QkRzQTBGa2x1S09ubzVmeEcwZldWVENzRGVONGtkeDMxbC1HV0liQnJGNnh4dW96eWN3S1VxMjVCbWNjNlRGMkF3YXpEeFlxbGpySFRka085cU40MVhMOEEwMGR1Y3ZPMVpKSUdpTE1KUnR3QXFx?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Aniversário de cineasta sem relação com a temática racial; não é do filtro."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - Anitta",
+  "titulo": "Anitta desfila pela Grande Rio no Rio após febre e ida a hospital",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmp3T3d0TmhvaFdLMVYzSG50eF9hRC1kQjBGNnlXVmtkSHBVNXVZZlRpcEZQc19LeGdCWUg0QlFRdjlzSmZqZGM1QWhaX28zcG1fNUc4OThzWU5Bbm5fUnBLYnVaQmtqZ29GUTZBcEpZUGd5b3ZZRGlhSkt3c1NNY2VsMVVXNVkzb0dVUlE5WTFUYVNVMUpFTE80NzBnWUE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "repetida",
+  "detalhe": "Assunto pessoal (febre e hospital) da cantora; saúde privada, sem fato racial. Desfile já coberto."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Lula participa do Ato Brasil pela Igualdade Racial, no Planalto, que encerra o Mês da Consciência Negra",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVF9NbldnZmlCX21qT0JnZXlVSkFuZHZHWWhnTVFDTkVDWXVZSC1WX1MxZnRJelhDM0ZBMkxlOEMxVWxoNTI1MHNjUlFQTG1VYlRUQndneDB5Sm51bkYwX3AyeGlzTmJHbkhIUVVJeWlyQ1JzXzBKT3dZZW9iSUJ6YnJ0eVFjOVVRR1NJVQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Lula em ato pela igualdade racial no Planalto encerrando o Mês da Consciência Negra; decisão de governo que envolve população negra."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Paranaguá avança no Pacto pela Igualdade de Gênero e define prioridades para 2027",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWtNSHo4SWQtV2pPVzh2dDZnZHpqMmxVVjNpM1Z2cnBJOVFfbEgtbzl6RFJmSUVsd0hkLVJFQ2hUS0hKWDdfbjVpcHZVN3FDTGp0YzJJdWY3M2J1Sy1nWno5Ym8yNzQ0MjNoVEZ5alltbjdoZmt0RWxqNjVhb0gwcHdHZXp6enF4RlpMcDdaVmFSQXkwV2RHNUVPYUUwUDRfdzA3Mk5nMldfemg1SjA4WWhqN1VYVUJiZEhRSXN3?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Pacto municipal pela igualdade de gênero sem recorte racial e sem fato relevante para a população negra."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - Pantera Negra 3",
+  "titulo": "Letitia Wright explica como a ameaça do Doutor Destino pesa sobre Shuri",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcmVaeFZTSUp3aWo5RmNvbHdIOVM3R3p1aTlIbm1YeHRVQkJfV1RsVjJIMFdmWUs2VHBkVkNDTVdoSlBsM2s0c3ZQRDB6MHVWNzdzRkg3V0FUbmh3QTlJdkd6RGx5ZWRZYjFteFIzT05lNGdYbFZqV2ItSzljWnRLQjlua3A5UkZxUDdrdXltTm9tZFZhWlVMbDRsWXYxcDZoa1p0YnFrUEcydzBRV3dqMUx3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Spoiler/enredo de filme de super-herói; sem relação com a temática racial e sem fato de carreira."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Câmara de Itajubá realiza 9ª Sessão Extraordinária",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1ZiWnU5NFJLc2I3WFNBdTRYTENUd051R045Y09RWVQwRl9ZT1JzbkEzVUZUdFVfWURUV0hrSmEyc3Z1LTdzZlZacVI1djFEMDdna09oVFdoRjdpQzBKQVI2dGpPbFpKbDFsZFJaeFJHUnBpeFlldXV4QXVoUG15N2ZkQllwd1pTQllPYzFBY1Y1Q0NITnc?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Sessão ordinária de câmara municipal sem relação com a temática racial."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "TJBA mobiliza unidades judiciárias e desenvolve ferramenta para acompanhar processos de temática racial",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNE5qa0dRWkVZbUFUbTJjWXlkc3FhZ1Jnd0l5MEc3cDRjNmh0U2s0WkhYY25lNFhRWjZYTHZtVUF4ZGFHNHRpU241LUdiRi1PbWd0U2E5cjN6R193WWhEenU3cERUeEtxQjlia0hwSGt3Rm0tWDFyTzZKdW1Zc2R0UlM3R2FMa1RDYzVrWS10NE0xMDZKYl9LekV4SThxUXVpVk45ekMxeDllSWpkN3pGRG9HVWNYNzBQUEtHRlpIR0ZFbEJMYmpHdGZoZjkyRTgt?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Tribunal mobiliza unidades para acompanhar processos de temática racial: ação do judiciário ligada à igualdade racial e à Agenda Preta (educação das relações/justiça)."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - Anitta",
+  "titulo": "Anitta canta, samba e destaca referências africanas na Grande Rio",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjBYMThXTVBIOER4SXNHd084ZlRLRjVnWGJUdGZoM0k3bXhqbTNzNjRKb295eDFHNElzWjhiejdpZ29XLXFkeGN5Q2tuZ2czTktpVmRRRWlWdUVfMXFrWlNvNFYxbkhEamdMNkJNbFdhcE1jUTNEaERlLXpSZXNDcWtQS25XSW5RbHZGcll6akVNa1RxQk9naDFYam9BX0tJc2N4X0wtLWlfelpJ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "repetida",
+  "detalhe": "Mesmo apresentação da Anitta no desfile já publicada; repetida."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - mulheres negras",
+  "titulo": "A mulher negra e o imaginário social",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmJxYmM2OWMzc19PNW81TmxZdkU1MDNZLVJ2cEwyd2tjWFBIbVRJb29HaFJFRkNGZ280THdFVDJwZHk0Skdrc2x3V1BlMWFMMG1zT09KUWNnRzd0dzNpNTIxMGhPOWNfUHNxRU9ranNnTzMyR2dDako0SnNyemtMLQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Texto opinativo/coluna de outro veículo; não entra."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - pagode",
+  "titulo": "Tela Quente :: Pagode, romance e uma loja de noivas em apuros: conheça Minha Primeira Namorada, filme desta",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YcWxkV0YwTWVqZUU0aTRvOVB5RVBTZE11ZXY2bkVnSHRmNWo4U2NNRUdCYlRsYUQtdVhIOV92Y0prNGo3enRQLXd3VDVSQVRveVd6QWRWZjVpWlRsWU5XVUtGZEpXcjNldzVfZnk3MNIBb0FVX3lxTE1YcWxkV0YwTWVqZUU0aTRvOVB5RVBTZE11ZXY2bkVnSHRmNWo4U2NNRUdCYlRsYUQtdVhIOV92Y0prNGo3enRQLXd3VDVSQVRveVd6QWRWZjVpWlRsWU5XVUtGZEpXcjNldzVfZnk3MA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Programação de TV de filme sem relação com a temática racial; é conteúdo de guia de programação, sem fato de carreira."
+ },
+ {
+  "hora": "08:19",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Lula participa do Ato Brasil pela Igualdade Racial, no Planalto, que encerra o Mês da Consciência Negra",
+  "link": "https://acritica.net/politica/lula-ato-brasil-igualdade-racial-planalto-30-novembro/",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "publicada",
+  "detalhe": "Lula participa de ato pela Igualdade Racial",
+  "foto": "Ricardo Stuckert/PR e de arquivo. Foto: Ricardo Stuckert/PR"
  }
 ]
