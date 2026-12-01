@@ -501,10 +501,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/choro-na-rua-comemora-10-anos-e-faz-edicao-especial-no-glorioso-cultural",
+     "titulo": "Choro na Rua comemora 10 anos e faz edição especial no Glorioso Cultural",
+     "quando": "2026-11-30T20:54:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-11-30T20:54:00-03:00",
+   "ativo_desde": "2026-12-01T00:07:42+00:00"
   },
   {
    "email": "corinacoradeassis@gmail.com",
