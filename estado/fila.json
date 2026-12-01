@@ -21,27 +21,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGQwWHR3WUQtMERkOGxRdVVxNmZvZzB4M3lxNE43YTFuamhQMzQtMVlZX01NTFlhaFJlaHdQYkVkQVBrY1E2U1B2ZGs3Q1Y2VG13dG1DZm1DWG1rdDBHQWVrd3J6M2VHZmdieEQ5ZTVxZkkyYkxiN2Q0eHloSUk2UHRiazdaTTlYVTRWTjgtVmdnQ2V2bXZrVkxVNDZDR0lHUU1Ca3BLSU5wZWhzNXc?oc=5",
-  "titulo_original": "Quadrinista baiano Anderson Shon leva literatura negra brasileira a eventos no México - ANF",
-  "descricao": "Quadrinista baiano Anderson Shon leva literatura negra brasileira a eventos no México    ANF - Agência de Notícias das Favelas",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Literatura negra",
-  "fonte_africa": false,
-  "categoria": "protagonista",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Quadrinista baiano negro levando literatura negra brasileira ao México; trajetória e obra de artista negro, nota 7 a 8.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-11-30T23:37:21+00:00",
-  "criado_em": "2026-12-01T01:02:21.878121+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW0tdnNGcnpzNFZuYmdQcTJMZGxra1lZRnpPT2U4dGVuanZrZ2lRRHJPcWIwdUthTXlnMDRMWGlSWVFsREpudDBDSGdON0oydDBZeTlHUFozWXRQQ2FraHdQX3o0WlIzUnRhckZ5UEx5ek5jWFR2UEpfaW9QZGNFR1hoMk05VEZnMlpYbXY3ampIMDRFQmRySnNuN3ZKSmlIZ2dLeGRRNA?oc=5",
   "titulo_original": "Felipe de Siqueira leva o prêmio Treinador do Ano da World Athletics",
   "descricao": "Felipe de Siqueira leva o prêmio Treinador do Ano da World Athletics    Surto Olímpico",
@@ -375,6 +354,27 @@
   "artista": "Solange Almeida",
   "data_original": "2026-12-01T00:59:00+00:00",
   "criado_em": "2026-12-01T03:32:18.135114+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0c1NxRVZiQXpRWFl2ZWxoZENXSjVHcUtYSnBldmlNeTlEek9lU1E4WXNOWlNOODZzOFR1NzhOZHEtTXg4d09URFBOVWwzdHhnU0E?oc=5",
+  "titulo_original": "Tá vindo aí! Zendaya, Timothée Chalamet e o diretor Denis Villeneuve participaram de uma entrevista na SiriusXM nesta segunda-feira (30), para divulgar “Duna: Parte Três”. O novo capítulo da franquia chega aos cinemas brasileiros em 17 de dezembro. Já",
+  "descricao": "Tá vindo aí! Zendaya, Timothée Chalamet e o diretor Denis Villeneuve participaram de uma entrevista na SiriusXM nesta segunda-feira (30), para divulgar “Duna: Parte Três”. O novo capítulo da franquia chega aos cinemas brasileiros em 17 de dezembro. Já    Instagram",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca semanal - Zendaya",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Divulgação de filme de franquia com elenco negro (Zendaya) e estreia nos cinemas em 17/12; é entrevista de divulgação de trabalho novo, mas o texto não traz fato novo sobre a pessoa negra de forma clara. Lançamento de filme de artista negra; nota mínima 7 pela linha Gente e Música.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Zendaya",
+  "data_original": "2026-12-01T03:00:04+00:00",
+  "criado_em": "2026-12-01T03:47:23.182933+00:00",
   "valido_ate": ""
  }
 ]
