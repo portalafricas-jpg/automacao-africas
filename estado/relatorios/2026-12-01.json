@@ -2059,5 +2059,116 @@
   "nota": 9,
   "destino": "recusada",
   "detalhe": "mesmo fato já publicado (título quase igual)"
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "A Eldorado está de volta e o primeiro grande encontro vai reunir música, alegria e os melhores foliões em uma festa para entrar na história.⁣ ⁣ Reúna o seu grupo de amigos e venha celebrar com a gente no maior evento de Pré-Carnaval paulistano.⁣ ⁣ Ad",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sdVpjUUVPQ0JhMXp1dGVoX1lsTDVYX2J6Z3VGMnN6dFpNRmJNSkl6UXlkZ2tmY2VhV2YxZm1uc25GRUhhWGRzNklpeEEyLTA2dnc?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Olodum",
+  "titulo": "Jau celebra 40 anos de carreira neste domingo com show na Concha Acústica do TCA",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeTI3d3lUWmRIQ3RDQmRyemFsZDltd3JQUjFoekhVbGJWRC1rbXljcVY0SGM2VXJ6VEJDQjF6dUxVNDNwcjNnTTRKaEhHc1FHT2hVSkpPbkFXLXZSWUdMeGFDZzFkRVdGcHBKSEFyLUJMa09abXFzT21nTkF0b1hmZTQ0OXRFX3hyYk0wMVhiYy1DUExuaVlKNnBhdU5fM0FXcmlid3FqTDRhZw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Busca - Theodoro",
+  "titulo": "Maiara posa com o namorado segurando bebê reborn",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41NkNQanBkMlA1NTRBNUZYZ0VxVXpuLWNXdU9rOWcxTVNHUVdneTYzNDEtWXBLVEpKbUlGay05TW9oM1F1VkhMTkpwVWxLT3lyRXRadXEtdWpodTBoVklNMlYyVW1vR0dUTzN3aHMyd2R3eG9qTnpUQXROb9IBe0FVX3lxTE41NkNQanBkMlA1NTRBNUZYZ0VxVXpuLWNXdU9rOWcxTVNHUVdneTYzNDEtWXBLVEpKbUlGay05TW9oM1F1VkhMTkpwVWxLT3lyRXRadXEtdWpodTBoVklNMlYyVW1vR0dUTzN3aHMyd2R3eG9qTnpUQXRObw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre vida pessoal de Maiara (bebê reborn com namorado). Não é notícia da temática racial."
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Busca - Alison dos Santos",
+  "titulo": "Federação de atletismo elege Alison dos Santos como Atleta do Ano",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEcwWjM2b0tsOXpoSjNpY0dKVVhldlR3S3k1QmVrUjRTRnlWN25zNHEwanJZQVl4T3hLM0QzdUIxbnVvQzNxY25wZTFSS2JwTHllWlg4TVBiRktZUnRuR2FrNmlienU4dnpMS1g4bkNSOVNSMWd0YlFrU3hWMDRjV2RLVG9UQWU0WkI3SkhwT0dPVllmemVSV1dDZTRSZmd4Q2ZJT255S0toMmNRZHc?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Conquista de atleta negro brasileiro: eleito melhor atleta do ano pela federação. Gente e Música, categoria protagonista. Já há outras matérias sobre o prêmio no portal; a notícia é mesma conquista, mas como ainda não consta no portal nos últimos 5 dias, entra como nova."
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Notícia Preta",
+  "titulo": "PF indicia Daniel Vorcaro e mais 13 por espionagem e coerção",
+  "link": "https://noticiapreta.com.br/pf-indicia-daniel-vorcaro-e-mais-13-por-espionagem-e-coercao/?utm_source=rss&utm_medium=rss&utm_campaign=pf-indicia-daniel-vorcaro-e-mais-13-por-espionagem-e-coercao",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Caso de espionagem e coerção envolvendo ex-banqueiro, sem relação com a temática racial nem com a Agenda Preta."
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Busca semanal - Seu Jorge",
+  "titulo": "Resumo Semanal: Novela “Maria Mercedes”: 02/12/2026 a 05/12/2026 (Globoplay Novelas)",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnp3RzEwYV9WUW4yVk9sRlFzRjVxYi1QZGhIQ2J1bHV5NzhhVVh0MUZJS0h5SWtLcTNtVHBENk1VNjdHeHVlbV9leksxOVprcTJiSzhNU0YxcFVXYXpvMTFuenN2cXdIUG0xRDNWVDlBRWdGdXlIMENGTVBpQlJuSmFFdnBoMHRwYmJ0UERhRXhXOEs0VUlSSGRSUlFud0xsb2VsVFlUdHdRZTI3UVZMdU51a2pQUQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Resumo de capítulos de novela (spoiler), conteúdo que não é notícia e sem relação com a temática racial."
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Busca - Alison dos Santos",
+  "titulo": "Federação de atletismo elege Alison dos Santos como Atleta do Ano",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEcwWjM2b0tsOXpoSjNpY0dKVVhldlR3S3k1QmVrUjRTRnlWN25zNHEwanJZQVl4T3hLM0QzdUIxbnVvQzNxY25wZTFSS2JwTHllWlg4TVBiRktZUnRuR2FrNmlienU4dnpMS1g4bkNSOVNSMWd0YlFrU3hWMDRjV2RLVG9UQWU0WkI3SkhwT0dPVllmemVSV1dDZTRSZmd4Q2ZJT255S0toMmNRZHc?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "repetida",
+  "detalhe": "mesmo fato já publicado: Piu é eleito Atleta do Ano pela World Athletics"
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Busca - Anitta",
+  "titulo": "Após Grammy Latino, Ferrugem quer cantar em espanhol: ‘Não sei quanto tempo vai levar, mas vou fazer’",
+  "link": "https://oglobo.globo.com/google/amp/rioshow/shows-e-concertos/guia/apos-grammy-latino-ferrugem-quer-cantar-em-espanhol-nao-sei-quanto-tempo-vai-levar-mas-vou-fazer.ghtml",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por exclusividade: o texto é uma entrevista concedida com exclusividade ao O Globo (\"em entrevista ao GLOBO por chamada de vídeo\"), com falas inéditas do artista. Não há fonte oficial nem release, e o Áfricas não se apropria de entrevista exclusiva de outro veículo. Além disso, o conteúdo é majoritariamente de fala pessoal e trajetória, sem fato novo de agenda como lançamento divulgado por fonte oficial."
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Busca - Fundação Cultural Palmares",
+  "titulo": "Mais três quilombos certificados na Bahia",
+  "link": "https://atarde.com.br/colunistas/tempopresente/mais-tres-quilombos-certificados-na-bahia-1411232",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Três quilombos são certificados em Maragojipe",
+  "foto": "Divulgação"
+ },
+ {
+  "hora": "07:04",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Começam as inscrições para a Corte de Momo do Carnaval 2027 de Corumbá",
+  "link": "https://g1.globo.com/ms/mato-grosso-do-sul/videos-mstv-1-edicao-corumba/video/comecam-as-inscricoes-para-a-corte-de-momo-do-carnaval-2027-de-corumba-15281409.ghtml",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusado: o texto original é apenas a chamada de página do G1 com menu de navegação. Não traz informações suficientes (regras, datas, local, critérios da inscrição) para uma matéria honesta sobre a Corte de Momo do Carnaval 2027 de Corumbá. Também não há texto informativo além do título, que menciona prêmios de até R$ 8 mil, o que sozinho não basta para uma matéria sem inventar fatos."
  }
 ]
