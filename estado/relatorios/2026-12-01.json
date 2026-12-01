@@ -2368,5 +2368,83 @@
   "nota": 8,
   "destino": "repetida",
   "detalhe": "mesmo fato já publicado: Quilombo Nova Batalhinha recebe título de domínio"
+ },
+ {
+  "hora": "07:48",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-88-milhoes-nesta-terca-feira",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Werder Bremen condena episódios de racismo e extremismo",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnJEeHV5czdQVi1LLTdmZnQ0MG5ZdGQ1WjJpMmFhbnJJcVcyVWIyYmNWMFo0S3FwSXhyLTQ4T3Y4Qm5CaWRBUFNfLVpzSzZhZGIzNk9JM0JwV0U3bEQ5eGx3M25XdVZKdXAwMzlYcUJEVTFxWHNGSjdBTE5VQXR5eXlFdTBCY2g0?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Clube alemão de futebol condenando racismo; fato sem relação direta com a população negra brasileira e sem informações suficientes para matéria honesta; não há fato de grande porte no resumo."
+ },
+ {
+  "hora": "07:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Há 71 anos, Rosa Parks mudava a história da luta contra o racismo",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2pyNjdyamQyanR5VEhvY21SUmZaMkVpM3pJRWNSdnBTWnpHZGhVdXFSeWNEaGhzVWpyajhMeFZ3aFFHbDR3WllVb2g5R3poaWZXZ2YzZVR5OW1rUUM2T2Q2Ym93THZhMVRyQzZXWHlyOTd3aHhrN19sdjF3MXdlSHN5MlhrOUEtZTVMR0xGYUFzZmRmRVhlc1BJdWlCYTFfUXc?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Data da memória negra ligada a Rosa Parks, símbolo da luta contra o racismo; matéria de contexto histórico publicada no dia da efeméride pode chegar a 7. Atenção: 1 de dezembro é a data do ato de 1955; o texto deve trazer fatos, não opinião."
+ },
+ {
+  "hora": "07:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Vídeo: Influenciador é acusado de racismo após chamar empresário de garçom",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTFpSFVkR2lVcjJPSFJRZmNOOXNXVTVrbDBya0c4WW9VOVA3OFdteVU0UjNQdnVJYnZXOEwtNTcydlBHVHlvOFZKZ2V1YUpXOXJyeW9lVWpxVHRFUjFQd3JJV1AzVFNfQzFwZmxQUGRrVjRsNWhzc2hvMno1SGhFUlhZczFUejNSVEVLNW54X25DcTNwX2N6c0lxbUdJYms0LVphZWpXMmo5X2xnRUhDcWQ2cw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Caso de racismo que envolve influenciador e empresário; a questão racial aparece mas é um caso de denúncia pontual nas redes, sem fato institucional relevante. Faixa 5 a 6."
+ },
+ {
+  "hora": "07:48",
+  "fonte": "Busca semanal - Nigéria",
+  "titulo": "Al-Bukiryah FC - Al-Ula FC, 01/12/2026 - Saudi First Division League - Ficha de jogo",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uMU1zOXFGdWFyVmRELU5ZakZJQk9paWxsQU9jbHJ5RVRxU1gwczdnaFA3UHNRTWNFWFE1QkotbzZjNXNCZUI1Rm5pUm9WZW1ibGZ2aU03anFaaFZqQ0c0dm03OHJ6M2JFQk9Dd1hzd1FwS3Jx?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Ficha de jogo de futebol da Arábia Saudita; esporte africano de seleções/clubes fora do escopo, sem relação com a temática."
+ },
+ {
+  "hora": "07:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Maranhão terá 170 novas moradias para quilombolas",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHVyMnVMVlJoUUJLN2hWcDd6TTNDRDJGWm13VHNXRWRpbk90M28wajAtenUzZjRvak5ySGtMSGoxeWtERTFpaGVfWjN2ZTFRMkVwV1BMNWlfNmtEa2p0aGN4OWlWVXdkSnFCYUNsMHJhNzlXNWhaYXQyRVlzRGZINS1xMzFDdEozeGtCSnB4dWdOUjU4?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Política de moradia para comunidades quilombolas no Maranhão, ligada ao eixo de território e quilombos da Agenda Preta; fato concreto de moradia. Não é release burocrático sem fato relevante."
+ },
+ {
+  "hora": "07:49",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Maranhão terá 170 novas moradias para quilombolas",
+  "link": "https://jornalpequeno.com.br/2026/12/01/maranhao-tera-170-novas-moradias-para-quilombolas/",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Maranhão terá 170 moradias para quilombolas",
+  "foto": "Ricardo Stuckert/PR/Wikimedia Commons (CC BY 2.0)"
  }
 ]
