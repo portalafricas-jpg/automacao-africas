@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-01",
  "canal": {
   "id": "UClLiXp2DGSk5YmBKNw3Z5dA",
   "titulo": "AfricasPlay ",
   "estatisticas": {
-   "viewCount": "114724",
+   "viewCount": "116530",
    "subscriberCount": "704",
    "hiddenSubscriberCount": false,
-   "videoCount": "110"
+   "videoCount": "114"
   },
   "status": {
    "privacyStatus": "public",
@@ -20,13 +20,99 @@
  },
  "videos": [
   {
+   "id": "2PvaOtXM64M",
+   "titulo": "Tiago Barbosa estreia no musical Black Legends em Paris",
+   "publicado": "2026-12-01",
+   "duracao": "PT24S",
+   "privacidade": "public",
+   "views": 131,
+   "likes": 4,
+   "comentarios": 0,
+   "tags": [
+    "Radar Áfricas",
+    "cultura negra",
+    "igualdade racial",
+    "movimento negro",
+    "notícias",
+    "notícias pretas",
+    "população negra",
+    "Áfricas Play"
+   ],
+   "descricao_tam": 1140,
+   "capa": "https://i.ytimg.com/vi/2PvaOtXM64M/maxresdefault.jpg",
+   "analytics_total": {},
+   "analytics_90d": {}
+  },
+  {
+   "id": "sofpWN1KaZc",
+   "titulo": "Choro na Rua comemora 10 anos e faz edição especial no Glorioso Cultural #Shorts",
+   "publicado": "2026-12-01",
+   "duracao": "PT53S",
+   "privacidade": "public",
+   "views": 22,
+   "likes": 3,
+   "comentarios": 0,
+   "tags": [
+    "Cultura",
+    "notícias pretas",
+    "Áfricas Play"
+   ],
+   "descricao_tam": 829,
+   "capa": "https://i.ytimg.com/vi/sofpWN1KaZc/maxresdefault.jpg",
+   "analytics_total": {},
+   "analytics_90d": {}
+  },
+  {
+   "id": "wsJx3CatRqM",
+   "titulo": "Surto de ebola na República Democrática do Congo passa de…",
+   "publicado": "2026-11-30",
+   "duracao": "PT34S",
+   "privacidade": "public",
+   "views": 281,
+   "likes": 2,
+   "comentarios": 0,
+   "tags": [
+    "Radar Áfricas",
+    "cultura negra",
+    "igualdade racial",
+    "movimento negro",
+    "notícias",
+    "notícias pretas",
+    "população negra",
+    "Áfricas Play"
+   ],
+   "descricao_tam": 1386,
+   "capa": "https://i.ytimg.com/vi/wsJx3CatRqM/maxresdefault.jpg",
+   "analytics_total": {},
+   "analytics_90d": {}
+  },
+  {
+   "id": "vKbK_yjRbCs",
+   "titulo": "Margareth Menezes canta com Lazzo Matumbi em Salvador #Shorts",
+   "publicado": "2026-11-30",
+   "duracao": "PT47S",
+   "privacidade": "public",
+   "views": 251,
+   "likes": 7,
+   "comentarios": 0,
+   "tags": [
+    "Cultura",
+    "notícias pretas",
+    "Áfricas Play"
+   ],
+   "descricao_tam": 838,
+   "capa": "https://i.ytimg.com/vi/vKbK_yjRbCs/maxresdefault.jpg",
+   "analytics_total": {},
+   "analytics_90d": {}
+  },
+  {
    "id": "G4VgU09_Krw",
    "titulo": "Morre Márcio Vieira, diretor cênico da Beija-Flor",
    "publicado": "2026-11-29",
    "duracao": "PT39S",
    "privacidade": "public",
-   "views": 1075,
-   "likes": 6,
+   "views": 1151,
+   "likes": 7,
    "comentarios": 0,
    "tags": [
     "Radar Áfricas",
@@ -40,8 +126,20 @@
    ],
    "descricao_tam": 1464,
    "capa": "https://i.ytimg.com/vi/G4VgU09_Krw/maxresdefault.jpg",
-   "analytics_total": {},
-   "analytics_90d": {}
+   "analytics_total": {
+    "views": 1076,
+    "estimatedMinutesWatched": 247,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 63.85000000000001,
+    "subscribersGained": 0
+   },
+   "analytics_90d": {
+    "views": 1076,
+    "estimatedMinutesWatched": 247,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 63.85000000000001,
+    "subscribersGained": 0
+   }
   },
   {
    "id": "IiijFY0DmF4",
@@ -49,8 +147,8 @@
    "publicado": "2026-11-29",
    "duracao": "PT56S",
    "privacidade": "public",
-   "views": 237,
-   "likes": 10,
+   "views": 343,
+   "likes": 14,
    "comentarios": 1,
    "tags": [
     "Cultura",
@@ -59,8 +157,20 @@
    ],
    "descricao_tam": 811,
    "capa": "https://i.ytimg.com/vi/IiijFY0DmF4/maxresdefault.jpg",
-   "analytics_total": {},
-   "analytics_90d": {}
+   "analytics_total": {
+    "views": 237,
+    "estimatedMinutesWatched": 32,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 29.710000000000004,
+    "subscribersGained": 2
+   },
+   "analytics_90d": {
+    "views": 237,
+    "estimatedMinutesWatched": 32,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 29.710000000000004,
+    "subscribersGained": 2
+   }
   },
   {
    "id": "nbZhs-04SO0",
@@ -68,7 +178,7 @@
    "publicado": "2026-11-29",
    "duracao": "PT29S",
    "privacidade": "private",
-   "views": 170,
+   "views": 166,
    "likes": 0,
    "comentarios": 0,
    "tags": [
@@ -82,9 +192,21 @@
     "Áfricas Play"
    ],
    "descricao_tam": 1180,
-   "capa": "https://i9.ytimg.com/vi/nbZhs-04SO0/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLD9llHY44ZGUf1e1a8vXRmcnWgMOw",
-   "analytics_total": {},
-   "analytics_90d": {}
+   "capa": "https://i9.ytimg.com/vi/nbZhs-04SO0/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLD4DgGqiT4MIi-T-oL8_AyU7IhqMQ",
+   "analytics_total": {
+    "views": 171,
+    "estimatedMinutesWatched": 40,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 124.75,
+    "subscribersGained": 0
+   },
+   "analytics_90d": {
+    "views": 171,
+    "estimatedMinutesWatched": 40,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 124.75,
+    "subscribersGained": 0
+   }
   },
   {
    "id": "_MsioI-ZIGQ",
@@ -92,7 +214,7 @@
    "publicado": "2026-11-29",
    "duracao": "PT29S",
    "privacidade": "private",
-   "views": 58,
+   "views": 55,
    "likes": 2,
    "comentarios": 0,
    "tags": [
@@ -106,9 +228,21 @@
     "Áfricas Play"
    ],
    "descricao_tam": 1180,
-   "capa": "https://i9.ytimg.com/vi/_MsioI-ZIGQ/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLD28OQVPuOWX3HiZLHq_aZB8-rWcw",
-   "analytics_total": {},
-   "analytics_90d": {}
+   "capa": "https://i9.ytimg.com/vi/_MsioI-ZIGQ/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLBqKOZ8EVcTKXxsirSGHuIw7l8zLA",
+   "analytics_total": {
+    "views": 58,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 62.2,
+    "subscribersGained": 0
+   },
+   "analytics_90d": {
+    "views": 58,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 62.2,
+    "subscribersGained": 0
+   }
   },
   {
    "id": "39xgs-zolJU",
@@ -116,7 +250,7 @@
    "publicado": "2026-11-29",
    "duracao": "PT20S",
    "privacidade": "public",
-   "views": 65,
+   "views": 72,
    "likes": 1,
    "comentarios": 0,
    "tags": [
@@ -130,8 +264,20 @@
    ],
    "descricao_tam": 1162,
    "capa": "https://i.ytimg.com/vi/39xgs-zolJU/maxresdefault.jpg",
-   "analytics_total": {},
-   "analytics_90d": {}
+   "analytics_total": {
+    "views": 70,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 65.3,
+    "subscribersGained": 0
+   },
+   "analytics_90d": {
+    "views": 70,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 65.3,
+    "subscribersGained": 0
+   }
   },
   {
    "id": "2MlKN-Vi9H0",
@@ -139,7 +285,7 @@
    "publicado": "2026-11-28",
    "duracao": "PT26S",
    "privacidade": "public",
-   "views": 120,
+   "views": 121,
    "likes": 1,
    "comentarios": 0,
    "tags": [
@@ -154,8 +300,20 @@
    ],
    "descricao_tam": 1230,
    "capa": "https://i.ytimg.com/vi/2MlKN-Vi9H0/maxresdefault.jpg",
-   "analytics_total": {},
-   "analytics_90d": {}
+   "analytics_total": {
+    "views": 122,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 40.5,
+    "subscribersGained": 0
+   },
+   "analytics_90d": {
+    "views": 122,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 40.5,
+    "subscribersGained": 0
+   }
   },
   {
    "id": "swf-hCBiH2s",
@@ -197,7 +355,7 @@
    "publicado": "2026-11-27",
    "duracao": "PT31S",
    "privacidade": "public",
-   "views": 166,
+   "views": 167,
    "likes": 2,
    "comentarios": 0,
    "tags": [
@@ -213,17 +371,17 @@
    "descricao_tam": 1315,
    "capa": "https://i.ytimg.com/vi/5U9e6yEZZYQ/maxresdefault.jpg",
    "analytics_total": {
-    "views": 158,
-    "estimatedMinutesWatched": 12,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 53.66,
+    "views": 169,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 51.55,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 158,
-    "estimatedMinutesWatched": 12,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 53.66,
+    "views": 169,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 51.55,
     "subscribersGained": 0
    }
   },
@@ -249,17 +407,17 @@
    "descricao_tam": 1352,
    "capa": "https://i.ytimg.com/vi/QJtEH-AC2UE/maxresdefault.jpg",
    "analytics_total": {
-    "views": 95,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 10,
-    "averageViewPercentage": 35.19,
+    "views": 181,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 40.05,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 95,
-    "estimatedMinutesWatched": 6,
-    "averageViewDuration": 10,
-    "averageViewPercentage": 35.19,
+    "views": 181,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 40.05,
     "subscribersGained": 0
    }
   },
@@ -284,17 +442,17 @@
    "descricao_tam": 1133,
    "capa": "https://i.ytimg.com/vi/CzUzSl9pDjM/maxresdefault.jpg",
    "analytics_total": {
-    "views": 41,
+    "views": 45,
     "estimatedMinutesWatched": 1,
-    "averageViewDuration": 9,
-    "averageViewPercentage": 70.32,
+    "averageViewDuration": 8,
+    "averageViewPercentage": 57.35,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 41,
+    "views": 45,
     "estimatedMinutesWatched": 1,
-    "averageViewDuration": 9,
-    "averageViewPercentage": 70.32,
+    "averageViewDuration": 8,
+    "averageViewPercentage": 57.35,
     "subscribersGained": 0
    }
   },
@@ -304,7 +462,7 @@
    "publicado": "2026-11-26",
    "duracao": "PT21S",
    "privacidade": "public",
-   "views": 107,
+   "views": 108,
    "likes": 1,
    "comentarios": 0,
    "tags": [
@@ -321,16 +479,16 @@
    "capa": "https://i.ytimg.com/vi/gwggOtYB5to/maxresdefault.jpg",
    "analytics_total": {
     "views": 107,
-    "estimatedMinutesWatched": 5,
+    "estimatedMinutesWatched": 6,
     "averageViewDuration": 25,
-    "averageViewPercentage": 123.31999999999998,
+    "averageViewPercentage": 123.65000000000002,
     "subscribersGained": 1
    },
    "analytics_90d": {
     "views": 107,
-    "estimatedMinutesWatched": 5,
+    "estimatedMinutesWatched": 6,
     "averageViewDuration": 25,
-    "averageViewPercentage": 123.31999999999998,
+    "averageViewPercentage": 123.65000000000002,
     "subscribersGained": 1
    }
   },
@@ -356,17 +514,17 @@
    "descricao_tam": 1296,
    "capa": "https://i.ytimg.com/vi/tYkGU8Y0viA/maxresdefault.jpg",
    "analytics_total": {
-    "views": 140,
+    "views": 143,
     "estimatedMinutesWatched": 8,
     "averageViewDuration": 12,
-    "averageViewPercentage": 49.89,
+    "averageViewPercentage": 49.32,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 140,
+    "views": 143,
     "estimatedMinutesWatched": 8,
     "averageViewDuration": 12,
-    "averageViewPercentage": 49.89,
+    "averageViewPercentage": 49.32,
     "subscribersGained": 0
    }
   },
@@ -376,7 +534,7 @@
    "publicado": "2026-11-26",
    "duracao": "PT35S",
    "privacidade": "public",
-   "views": 306,
+   "views": 307,
    "likes": 2,
    "comentarios": 0,
    "tags": [
@@ -391,17 +549,17 @@
    "descricao_tam": 1142,
    "capa": "https://i.ytimg.com/vi/2jFjgfUtOkA/maxresdefault.jpg",
    "analytics_total": {
-    "views": 305,
-    "estimatedMinutesWatched": 27,
+    "views": 308,
+    "estimatedMinutesWatched": 28,
     "averageViewDuration": 15,
-    "averageViewPercentage": 44.4,
+    "averageViewPercentage": 44.87,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 305,
-    "estimatedMinutesWatched": 27,
+    "views": 308,
+    "estimatedMinutesWatched": 28,
     "averageViewDuration": 15,
-    "averageViewPercentage": 44.4,
+    "averageViewPercentage": 44.87,
     "subscribersGained": 0
    }
   },
@@ -411,7 +569,7 @@
    "publicado": "2026-11-25",
    "duracao": "PT31S",
    "privacidade": "public",
-   "views": 1276,
+   "views": 1280,
    "likes": 2,
    "comentarios": 0,
    "tags": [
@@ -427,17 +585,17 @@
    "descricao_tam": 1316,
    "capa": "https://i.ytimg.com/vi/f1FodC67i10/maxresdefault.jpg",
    "analytics_total": {
-    "views": 1259,
-    "estimatedMinutesWatched": 139,
+    "views": 1276,
+    "estimatedMinutesWatched": 143,
     "averageViewDuration": 13,
-    "averageViewPercentage": 43.45,
+    "averageViewPercentage": 43.59,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 1259,
-    "estimatedMinutesWatched": 139,
+    "views": 1276,
+    "estimatedMinutesWatched": 143,
     "averageViewDuration": 13,
-    "averageViewPercentage": 43.45,
+    "averageViewPercentage": 43.59,
     "subscribersGained": 0
    }
   },
@@ -483,7 +641,7 @@
    "publicado": "2026-11-24",
    "duracao": "PT31S",
    "privacidade": "public",
-   "views": 236,
+   "views": 237,
    "likes": 6,
    "comentarios": 0,
    "tags": [
@@ -499,14 +657,14 @@
    "descricao_tam": 1319,
    "capa": "https://i.ytimg.com/vi/g6CSt3g-X4w/maxresdefault.jpg",
    "analytics_total": {
-    "views": 232,
+    "views": 236,
     "estimatedMinutesWatched": 15,
     "averageViewDuration": 15,
     "averageViewPercentage": 49.41,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 232,
+    "views": 236,
     "estimatedMinutesWatched": 15,
     "averageViewDuration": 15,
     "averageViewPercentage": 49.41,
@@ -519,7 +677,7 @@
    "publicado": "2026-11-24",
    "duracao": "PT31S",
    "privacidade": "public",
-   "views": 173,
+   "views": 175,
    "likes": 3,
    "comentarios": 0,
    "tags": [
@@ -535,17 +693,17 @@
    "descricao_tam": 1017,
    "capa": "https://i.ytimg.com/vi/bHh6LcDosKI/maxresdefault.jpg",
    "analytics_total": {
-    "views": 169,
+    "views": 173,
     "estimatedMinutesWatched": 9,
-    "averageViewDuration": 10,
-    "averageViewPercentage": 33.46,
+    "averageViewDuration": 11,
+    "averageViewPercentage": 36.55,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 169,
+    "views": 173,
     "estimatedMinutesWatched": 9,
-    "averageViewDuration": 10,
-    "averageViewPercentage": 33.46,
+    "averageViewDuration": 11,
+    "averageViewPercentage": 36.55,
     "subscribersGained": 0
    }
   },
@@ -560,7 +718,7 @@
    "comentarios": 0,
    "tags": [],
    "descricao_tam": 2094,
-   "capa": "https://i9.ytimg.com/vi/dX1jdsTo8G0/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLDSous7HnTxF8S8-bq3dMgMob5zrw",
+   "capa": "https://i9.ytimg.com/vi/dX1jdsTo8G0/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLDuMMR54ZnNwiNBAMvOxYy2ZRkCkA",
    "analytics_total": {
     "views": 0,
     "estimatedMinutesWatched": 0,
@@ -597,14 +755,14 @@
    "descricao_tam": 3459,
    "capa": "https://i.ytimg.com/vi/3gWRLRqmL0A/maxresdefault.jpg",
    "analytics_total": {
-    "views": 728,
+    "views": 730,
     "estimatedMinutesWatched": 618,
     "averageViewDuration": 51,
     "averageViewPercentage": 66.51,
     "subscribersGained": 35
    },
    "analytics_90d": {
-    "views": 34,
+    "views": 36,
     "estimatedMinutesWatched": 22,
     "averageViewDuration": 44,
     "averageViewPercentage": 57.89,
@@ -618,7 +776,7 @@
    "duracao": "PT2M23S",
    "privacidade": "public",
    "views": 230,
-   "likes": 32,
+   "likes": 33,
    "comentarios": 7,
    "tags": [
     "A Grande Travessia",
@@ -636,14 +794,14 @@
    "descricao_tam": 3388,
    "capa": "https://i.ytimg.com/vi/JWTsGAJrW2A/maxresdefault.jpg",
    "analytics_total": {
-    "views": 229,
+    "views": 230,
     "estimatedMinutesWatched": 228,
     "averageViewDuration": 64,
     "averageViewPercentage": 45.38,
     "subscribersGained": 25
    },
    "analytics_90d": {
-    "views": 50,
+    "views": 51,
     "estimatedMinutesWatched": 28,
     "averageViewDuration": 52,
     "averageViewPercentage": 36.97,
@@ -775,14 +933,14 @@
    "descricao_tam": 3994,
    "capa": "https://i.ytimg.com/vi/p5H1Wqk5Hbw/maxresdefault.jpg",
    "analytics_total": {
-    "views": 114,
+    "views": 115,
     "estimatedMinutesWatched": 115,
     "averageViewDuration": 68,
     "averageViewPercentage": 46.79,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 25,
+    "views": 26,
     "estimatedMinutesWatched": 15,
     "averageViewDuration": 66,
     "averageViewPercentage": 45.3,
@@ -907,7 +1065,7 @@
     "ONU Mulheres"
    ],
    "descricao_tam": 2902,
-   "capa": "https://i9.ytimg.com/vi/Fgyw3tu_kq0/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLBWYk6TxsPR6kcCUwF70k1mmfsXrg",
+   "capa": "https://i9.ytimg.com/vi/Fgyw3tu_kq0/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLAl16EfOoPMiak9t_lLgKSb9NIeoA",
    "analytics_total": {
     "views": 28,
     "estimatedMinutesWatched": 7,
@@ -1127,10 +1285,10 @@
     "subscribersGained": 4
    },
    "analytics_90d": {
-    "views": 81,
-    "estimatedMinutesWatched": 59,
+    "views": 79,
+    "estimatedMinutesWatched": 58,
     "averageViewDuration": 61,
-    "averageViewPercentage": 38.4,
+    "averageViewPercentage": 38.24,
     "subscribersGained": 1
    }
   },
@@ -1479,7 +1637,7 @@
     "cultura negra no Brasil"
    ],
    "descricao_tam": 2320,
-   "capa": "https://i9.ytimg.com/vi/IlgZ1StXa68/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLAiH3eKarJq-0U9mG9y4UMqIFxEfw",
+   "capa": "https://i9.ytimg.com/vi/IlgZ1StXa68/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLCBvOMXvOYEI9iOB9uTDg9D4CoTog",
    "analytics_total": {
     "views": 10,
     "estimatedMinutesWatched": 2,
@@ -1555,7 +1713,7 @@
     "carnaval São Paulo."
    ],
    "descricao_tam": 2343,
-   "capa": "https://i9.ytimg.com/vi/Yv3yn0-btK0/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLBtjEQCh7UkwEN4bNk454KqqpYiww",
+   "capa": "https://i9.ytimg.com/vi/Yv3yn0-btK0/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLB2XstMBC4IyjVktAomqcoCQx8dwA",
    "analytics_total": {
     "views": 19,
     "estimatedMinutesWatched": 6,
@@ -1667,17 +1825,17 @@
    "descricao_tam": 2653,
    "capa": "https://i.ytimg.com/vi/016gmwXMLG0/maxresdefault.jpg",
    "analytics_total": {
-    "views": 111,
-    "estimatedMinutesWatched": 196,
-    "averageViewDuration": 107,
-    "averageViewPercentage": 30.43,
+    "views": 112,
+    "estimatedMinutesWatched": 201,
+    "averageViewDuration": 108,
+    "averageViewPercentage": 30.79,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 3,
-    "estimatedMinutesWatched": 9,
-    "averageViewDuration": 296,
-    "averageViewPercentage": 84.12,
+    "views": 4,
+    "estimatedMinutesWatched": 14,
+    "averageViewDuration": 280,
+    "averageViewPercentage": 79.58,
     "subscribersGained": 0
    }
   },
@@ -1687,7 +1845,7 @@
    "publicado": "2025-01-20",
    "duracao": "PT5M3S",
    "privacidade": "public",
-   "views": 79,
+   "views": 81,
    "likes": 4,
    "comentarios": 0,
    "tags": [
@@ -1768,7 +1926,7 @@
    "publicado": "2025-01-18",
    "duracao": "PT5M42S",
    "privacidade": "public",
-   "views": 177,
+   "views": 178,
    "likes": 6,
    "comentarios": 1,
    "tags": [
@@ -1836,10 +1994,10 @@
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 3,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 87,
-    "averageViewPercentage": 74.85,
+    "views": 2,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 73,
+    "averageViewPercentage": 62.57,
     "subscribersGained": 0
    }
   },
@@ -2104,17 +2262,17 @@
    "descricao_tam": 2528,
    "capa": "https://i.ytimg.com/vi/kfmR-D8laOE/maxresdefault.jpg",
    "analytics_total": {
-    "views": 366,
-    "estimatedMinutesWatched": 995,
-    "averageViewDuration": 166,
-    "averageViewPercentage": 44.83,
+    "views": 367,
+    "estimatedMinutesWatched": 1003,
+    "averageViewDuration": 167,
+    "averageViewPercentage": 45.08,
     "subscribersGained": 5
    },
    "analytics_90d": {
     "views": 40,
-    "estimatedMinutesWatched": 107,
-    "averageViewDuration": 194,
-    "averageViewPercentage": 52.37,
+    "estimatedMinutesWatched": 115,
+    "averageViewDuration": 203,
+    "averageViewPercentage": 54.79999999999999,
     "subscribersGained": 1
    }
   },
@@ -2182,10 +2340,10 @@
     "subscribersGained": 11
    },
    "analytics_90d": {
-    "views": 12,
-    "estimatedMinutesWatched": 19,
-    "averageViewDuration": 115,
-    "averageViewPercentage": 34.03,
+    "views": 10,
+    "estimatedMinutesWatched": 16,
+    "averageViewDuration": 108,
+    "averageViewPercentage": 31.989999999999995,
     "subscribersGained": 0
    }
   },
@@ -2214,14 +2372,14 @@
    "descricao_tam": 987,
    "capa": "https://i.ytimg.com/vi/68vPPH2x9_o/maxresdefault.jpg",
    "analytics_total": {
-    "views": 3158,
+    "views": 3160,
     "estimatedMinutesWatched": 8473,
     "averageViewDuration": 161,
     "averageViewPercentage": 41.89,
     "subscribersGained": 15
    },
    "analytics_90d": {
-    "views": 9,
+    "views": 11,
     "estimatedMinutesWatched": 1,
     "averageViewDuration": 24,
     "averageViewPercentage": 6.34,
@@ -2330,7 +2488,7 @@
    "publicado": "2024-12-11",
    "duracao": "PT2M23S",
    "privacidade": "public",
-   "views": 606,
+   "views": 609,
    "likes": 13,
    "comentarios": 2,
    "tags": [
@@ -2344,17 +2502,17 @@
    "descricao_tam": 2176,
    "capa": "https://i.ytimg.com/vi/a4gP1SfMwDI/maxresdefault.jpg",
    "analytics_total": {
-    "views": 605,
-    "estimatedMinutesWatched": 437,
+    "views": 606,
+    "estimatedMinutesWatched": 438,
     "averageViewDuration": 45,
-    "averageViewPercentage": 31.69,
+    "averageViewPercentage": 31.65,
     "subscribersGained": 11
    },
    "analytics_90d": {
-    "views": 282,
+    "views": 283,
     "estimatedMinutesWatched": 188,
     "averageViewDuration": 43,
-    "averageViewPercentage": 30.61,
+    "averageViewPercentage": 30.54,
     "subscribersGained": 5
    }
   },
@@ -2502,14 +2660,14 @@
    "descricao_tam": 2253,
    "capa": "https://i.ytimg.com/vi/f3hiqreTDZc/maxresdefault.jpg",
    "analytics_total": {
-    "views": 140,
+    "views": 141,
     "estimatedMinutesWatched": 125,
     "averageViewDuration": 57,
     "averageViewPercentage": 40.77,
     "subscribersGained": 1
    },
    "analytics_90d": {
-    "views": 14,
+    "views": 15,
     "estimatedMinutesWatched": 7,
     "averageViewDuration": 76,
     "averageViewPercentage": 54.22,
@@ -2614,10 +2772,10 @@
     "subscribersGained": 2
    },
    "analytics_90d": {
-    "views": 33,
+    "views": 32,
     "estimatedMinutesWatched": 29,
     "averageViewDuration": 54,
-    "averageViewPercentage": 34.83,
+    "averageViewPercentage": 34.91,
     "subscribersGained": 0
    }
   },
@@ -2632,7 +2790,7 @@
    "comentarios": 0,
    "tags": [],
    "descricao_tam": 117,
-   "capa": "https://i9.ytimg.com/vi/WNEZrO6i658/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLA4_KXe_Gtrqt94Eg7jRluCHW13vQ",
+   "capa": "https://i9.ytimg.com/vi/WNEZrO6i658/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLCi2Mgtowv1VCT4EMcL7gAxLCXltw",
    "analytics_total": {
     "views": 4,
     "estimatedMinutesWatched": 1,
@@ -2680,7 +2838,7 @@
    "comentarios": 0,
    "tags": [],
    "descricao_tam": 204,
-   "capa": "https://i9.ytimg.com/vi/5iNJYLuGjR4/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLAPjgLXZ29YZfMHpkOZL1W-_y9B-w",
+   "capa": "https://i9.ytimg.com/vi/5iNJYLuGjR4/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLCMm27sYLzcykZl7I633HSNOqDSKQ",
    "analytics_total": {
     "views": 24,
     "estimatedMinutesWatched": 4,
@@ -2701,7 +2859,7 @@
    "comentarios": 0,
    "tags": [],
    "descricao_tam": 226,
-   "capa": "https://i9.ytimg.com/vi/G6IGH0LXX6s/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLBu90O2G9Wx_ZAIFpe46qyGE3L32A",
+   "capa": "https://i9.ytimg.com/vi/G6IGH0LXX6s/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLCQqyDjo2zwzYGffB38syGCdhxuvQ",
    "analytics_total": {
     "views": 6,
     "estimatedMinutesWatched": 3,
@@ -2722,7 +2880,7 @@
    "comentarios": 0,
    "tags": [],
    "descricao_tam": 229,
-   "capa": "https://i9.ytimg.com/vi/IXtA_LrUbG8/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLDVVpfgfsseEdeVkC5Hd3V1WiCGpg",
+   "capa": "https://i9.ytimg.com/vi/IXtA_LrUbG8/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLD4Kal4t7ya6N9IoxGfV5fKp6b4SQ",
    "analytics_total": {
     "views": 3,
     "estimatedMinutesWatched": 4,
@@ -2775,7 +2933,7 @@
    "comentarios": 0,
    "tags": [],
    "descricao_tam": 367,
-   "capa": "https://i9.ytimg.com/vi/8chRFo9Oun4/maxresdefault.jpg?sqp=CKigtdgG&rs=AOn4CLBZ0mAbjUWQvUS1EISfk8oGH2Pprw",
+   "capa": "https://i9.ytimg.com/vi/8chRFo9Oun4/maxresdefault.jpg?sqp=COCGvdgG&rs=AOn4CLBdeo34vDS5ch8CJzHS9r-LMdDtow",
    "analytics_total": {
     "views": 6,
     "estimatedMinutesWatched": 1,
@@ -2810,10 +2968,10 @@
     "subscribersGained": 2
    },
    "analytics_90d": {
-    "views": 41,
+    "views": 39,
     "estimatedMinutesWatched": 7,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 53.449999999999996,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 54.42,
     "subscribersGained": 2
    }
   },
@@ -2837,13 +2995,19 @@
    "descricao_tam": 2615,
    "capa": "https://i.ytimg.com/vi/8umLeWn21Oc/maxresdefault.jpg",
    "analytics_total": {
-    "views": 273,
-    "estimatedMinutesWatched": 158,
+    "views": 274,
+    "estimatedMinutesWatched": 159,
     "averageViewDuration": 34,
-    "averageViewPercentage": 42,
+    "averageViewPercentage": 41.97,
     "subscribersGained": 1
    },
-   "analytics_90d": {}
+   "analytics_90d": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 26,
+    "averageViewPercentage": 31.81,
+    "subscribersGained": 0
+   }
   },
   {
    "id": "elkYNFm2-Ns",
@@ -2881,7 +3045,7 @@
    "publicado": "2023-12-07",
    "duracao": "PT1M25S",
    "privacidade": "public",
-   "views": 382,
+   "views": 383,
    "likes": 4,
    "comentarios": 0,
    "tags": [
@@ -2894,17 +3058,17 @@
    "descricao_tam": 3032,
    "capa": "https://i.ytimg.com/vi/DeE24gypjdg/maxresdefault.jpg",
    "analytics_total": {
-    "views": 377,
+    "views": 382,
     "estimatedMinutesWatched": 197,
-    "averageViewDuration": 34,
-    "averageViewPercentage": 40.06,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 39.97,
     "subscribersGained": 3
    },
    "analytics_90d": {
-    "views": 53,
+    "views": 58,
     "estimatedMinutesWatched": 13,
-    "averageViewDuration": 33,
-    "averageViewPercentage": 39.41,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 38.05,
     "subscribersGained": 1
    }
   },
@@ -2972,7 +3136,7 @@
    "publicado": "2023-11-04",
    "duracao": "PT1M41S",
    "privacidade": "public",
-   "views": 300,
+   "views": 301,
    "likes": 4,
    "comentarios": 0,
    "tags": [
@@ -2986,17 +3150,17 @@
    "descricao_tam": 4857,
    "capa": "https://i.ytimg.com/vi/VdBLaj5Nniw/maxresdefault.jpg",
    "analytics_total": {
-    "views": 298,
+    "views": 300,
     "estimatedMinutesWatched": 196,
     "averageViewDuration": 43,
-    "averageViewPercentage": 43.36,
+    "averageViewPercentage": 43.21,
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 51,
+    "views": 52,
     "estimatedMinutesWatched": 19,
-    "averageViewDuration": 47,
-    "averageViewPercentage": 46.92,
+    "averageViewDuration": 45,
+    "averageViewPercentage": 44.82,
     "subscribersGained": 0
    }
   },
@@ -3027,7 +3191,7 @@
     "subscribersGained": 2
    },
    "analytics_90d": {
-    "views": 83,
+    "views": 81,
     "estimatedMinutesWatched": 17,
     "averageViewDuration": 23,
     "averageViewPercentage": 24.63,
@@ -3098,14 +3262,14 @@
    "descricao_tam": 1393,
    "capa": "https://i.ytimg.com/vi/ld59GHR6Pls/maxresdefault.jpg",
    "analytics_total": {
-    "views": 55035,
+    "views": 55036,
     "estimatedMinutesWatched": 37996,
     "averageViewDuration": 41,
     "averageViewPercentage": 57.54,
     "subscribersGained": 178
    },
    "analytics_90d": {
-    "views": 24,
+    "views": 25,
     "estimatedMinutesWatched": 5,
     "averageViewDuration": 22,
     "averageViewPercentage": 31.66,
@@ -3133,17 +3297,17 @@
    "descricao_tam": 3249,
    "capa": "https://i.ytimg.com/vi/uphlNld5i3I/maxresdefault.jpg",
    "analytics_total": {
-    "views": 137,
+    "views": 138,
     "estimatedMinutesWatched": 72,
-    "averageViewDuration": 34,
-    "averageViewPercentage": 50.25999999999999,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 50,
     "subscribersGained": 1
    },
    "analytics_90d": {
-    "views": 13,
+    "views": 14,
     "estimatedMinutesWatched": 3,
-    "averageViewDuration": 61,
-    "averageViewPercentage": 90.92,
+    "averageViewDuration": 49,
+    "averageViewPercentage": 72.27,
     "subscribersGained": 0
    }
   },
@@ -3271,17 +3435,17 @@
    "descricao_tam": 1088,
    "capa": "https://i.ytimg.com/vi/os1j5s0IN5k/maxresdefault.jpg",
    "analytics_total": {
-    "views": 980,
-    "estimatedMinutesWatched": 585,
+    "views": 981,
+    "estimatedMinutesWatched": 586,
     "averageViewDuration": 36,
-    "averageViewPercentage": 37.72,
+    "averageViewPercentage": 37.7,
     "subscribersGained": 7
    },
    "analytics_90d": {
     "views": 46,
     "estimatedMinutesWatched": 27,
-    "averageViewDuration": 45,
-    "averageViewPercentage": 47.11,
+    "averageViewDuration": 44,
+    "averageViewPercentage": 46.76,
     "subscribersGained": 0
    }
   },
@@ -3382,17 +3546,17 @@
    "descricao_tam": 976,
    "capa": "https://i.ytimg.com/vi/xzUulgW0ctI/maxresdefault.jpg",
    "analytics_total": {
-    "views": 1148,
-    "estimatedMinutesWatched": 579,
+    "views": 1149,
+    "estimatedMinutesWatched": 580,
     "averageViewDuration": 31,
-    "averageViewPercentage": 51.519999999999996,
+    "averageViewPercentage": 51.53,
     "subscribersGained": 9
    },
    "analytics_90d": {
     "views": 128,
     "estimatedMinutesWatched": 42,
     "averageViewDuration": 34,
-    "averageViewPercentage": 56.06,
+    "averageViewPercentage": 55.54,
     "subscribersGained": 0
    }
   },
@@ -3462,14 +3626,14 @@
    "descricao_tam": 2207,
    "capa": "https://i.ytimg.com/vi/mT-gBgbU5mA/maxresdefault.jpg",
    "analytics_total": {
-    "views": 99,
+    "views": 100,
     "estimatedMinutesWatched": 51,
     "averageViewDuration": 31,
     "averageViewPercentage": 45.61,
     "subscribersGained": 1
    },
    "analytics_90d": {
-    "views": 0,
+    "views": 1,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 0,
     "averageViewPercentage": 0,
@@ -3629,10 +3793,10 @@
     "subscribersGained": 10
    },
    "analytics_90d": {
-    "views": 39,
-    "estimatedMinutesWatched": 9,
+    "views": 38,
+    "estimatedMinutesWatched": 8,
     "averageViewDuration": 26,
-    "averageViewPercentage": 33.74,
+    "averageViewPercentage": 33.17,
     "subscribersGained": 0
    }
   },
@@ -3745,17 +3909,17 @@
    "descricao_tam": 1096,
    "capa": "https://i.ytimg.com/vi/rJLXTJrnVRU/maxresdefault.jpg",
    "analytics_total": {
-    "views": 804,
-    "estimatedMinutesWatched": 585,
+    "views": 808,
+    "estimatedMinutesWatched": 586,
     "averageViewDuration": 45,
-    "averageViewPercentage": 52.07000000000001,
+    "averageViewPercentage": 51.96000000000001,
     "subscribersGained": 8
    },
    "analytics_90d": {
-    "views": 58,
-    "estimatedMinutesWatched": 19,
-    "averageViewDuration": 35,
-    "averageViewPercentage": 40.24,
+    "views": 61,
+    "estimatedMinutesWatched": 20,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 39.46,
     "subscribersGained": 0
    }
   },
@@ -3851,7 +4015,7 @@
    "publicado": "2023-07-12",
    "duracao": "PT1M1S",
    "privacidade": "public",
-   "views": 239,
+   "views": 241,
    "likes": 5,
    "comentarios": 1,
    "tags": [],
@@ -3865,10 +4029,10 @@
     "subscribersGained": 0
    },
    "analytics_90d": {
-    "views": 60,
-    "estimatedMinutesWatched": 9,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 50.09,
+    "views": 59,
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 51.13999999999999,
     "subscribersGained": 0
    }
   },
@@ -3932,7 +4096,7 @@
    "publicado": "2023-07-10",
    "duracao": "PT1M9S",
    "privacidade": "public",
-   "views": 24132,
+   "views": 24144,
    "likes": 56,
    "comentarios": 4,
    "tags": [
@@ -3952,17 +4116,17 @@
    "descricao_tam": 1219,
    "capa": "https://i.ytimg.com/vi/boMTVnRjEO8/maxresdefault.jpg",
    "analytics_total": {
-    "views": 24113,
-    "estimatedMinutesWatched": 10347,
+    "views": 24132,
+    "estimatedMinutesWatched": 10351,
     "averageViewDuration": 25,
-    "averageViewPercentage": 37.68,
+    "averageViewPercentage": 37.67,
     "subscribersGained": 64
    },
    "analytics_90d": {
-    "views": 607,
-    "estimatedMinutesWatched": 173,
+    "views": 617,
+    "estimatedMinutesWatched": 175,
     "averageViewDuration": 26,
-    "averageViewPercentage": 38.13,
+    "averageViewPercentage": 37.91,
     "subscribersGained": 2
    }
   },
@@ -4079,7 +4243,7 @@
    "comentarios": 0,
    "tags": [],
    "descricao_tam": 818,
-   "capa": "https://i9.ytimg.com/vi/so0FaWhuCnA/hqdefault.jpg?sqp=CKigtdgG&rs=AOn4CLB774fdMUij2_vme9YWN_AekFjtjQ",
+   "capa": "https://i9.ytimg.com/vi/so0FaWhuCnA/hqdefault.jpg?sqp=COCGvdgG&rs=AOn4CLCjLn5g62G-dpzbsWo2YQshY1qQlw",
    "analytics_total": {
     "views": 13,
     "estimatedMinutesWatched": 4,
@@ -4121,11 +4285,11 @@
   ],
   "rows": [
    [
-    9210,
-    9117,
-    85,
-    10.55,
-    160
+    11110,
+    9464,
+    78,
+    10.87,
+    161
    ]
   ]
  },
@@ -4160,10 +4324,10 @@
   ],
   "rows": [
    [
-    3411,
-    706,
-    29,
-    41.02,
+    5293,
+    1058,
+    27,
+    45.69,
     16
    ]
   ]
@@ -4190,18 +4354,18 @@
   "rows": [
    [
     "liveStream",
-    70,
-    66
+    64,
+    60
    ],
    [
     "shorts",
-    2729,
-    248
+    4593,
+    597
    ],
    [
     "videoOnDemand",
-    2094,
-    1129
+    2116,
+    1137
    ],
    [
     "posts",
@@ -4232,18 +4396,18 @@
   "rows": [
    [
     "liveStream",
-    652,
-    4418
+    650,
+    4414
    ],
    [
     "shorts",
-    2953,
-    310
+    4819,
+    660
    ],
    [
     "videoOnDemand",
-    5603,
-    4388
+    5639,
+    4389
    ],
    [
     "posts",
@@ -4274,33 +4438,33 @@
   "rows": [
    [
     "SHORTS",
-    2420,
-    194
+    3985,
+    485
    ],
    [
     "YT_SEARCH",
-    1465,
-    366
+    1744,
+    417
    ],
    [
     "EXT_URL",
-    733,
-    691
+    741,
+    692
    ],
    [
     "NO_LINK_OTHER",
-    83,
-    39
+    85,
+    40
    ],
    [
     "SUBSCRIBER",
-    74,
+    77,
     48
    ],
    [
     "YT_CHANNEL",
-    46,
-    23
+    58,
+    25
    ],
    [
     "RELATED_VIDEO",
@@ -4309,17 +4473,17 @@
    ],
    [
     "YT_OTHER_PAGE",
-    23,
+    27,
     22
    ],
    [
     "PLAYLIST",
-    11,
-    33
+    12,
+    38
    ],
    [
     "NOTIFICATION",
-    6,
+    8,
     5
    ]
   ]
@@ -4341,11 +4505,15 @@
   "rows": [
    [
     "BR",
-    3288
+    5004
    ],
    [
     "US",
     96
+   ],
+   [
+    "PT",
+    24
    ],
    [
     "MZ",
@@ -4374,45 +4542,182 @@
   ],
   "rows": [
    [
+    "age13-17",
+    "female",
+    2
+   ],
+   [
+    "age13-17",
+    "male",
+    1.7
+   ],
+   [
+    "age25-34",
+    "female",
+    1.8
+   ],
+   [
+    "age25-34",
+    "male",
+    1.6
+   ],
+   [
+    "age35-44",
+    "female",
+    1.4
+   ],
+   [
     "age35-44",
     "male",
-    8
+    9
    ],
    [
     "age45-54",
     "female",
-    4.5
+    5
    ],
    [
     "age45-54",
     "male",
-    12.1
+    13
    ],
    [
     "age55-64",
     "female",
-    8
+    8.5
    ],
    [
     "age55-64",
     "male",
-    19.9
+    18.5
    ],
    [
     "age65-",
     "female",
-    17
+    14
    ],
    [
     "age65-",
     "male",
-    30.6
+    23.6
    ]
   ]
  },
  "mensal_365d": {
-  "erro": 400,
-  "texto": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Date range (2025-11-30) in field parameters.start-date does not align to chosen date dimension.\",\n    \"errors\": [\n      {\n        \"message\": \"Date range (2025-11-30) in field parameters.start-date does not align to chosen date dimension.\",\n        \"dom"
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "month",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "estimatedMinutesWatched",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "subscribersGained",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "subscribersLost",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "2025-12",
+    386,
+    580,
+    6,
+    0
+   ],
+   [
+    "2026-01",
+    354,
+    1195,
+    4,
+    0
+   ],
+   [
+    "2026-02",
+    331,
+    517,
+    4,
+    2
+   ],
+   [
+    "2026-03",
+    263,
+    385,
+    3,
+    1
+   ],
+   [
+    "2026-04",
+    260,
+    413,
+    3,
+    0
+   ],
+   [
+    "2026-05",
+    297,
+    481,
+    2,
+    0
+   ],
+   [
+    "2026-06",
+    634,
+    1748,
+    46,
+    2
+   ],
+   [
+    "2026-07",
+    1148,
+    1543,
+    39,
+    0
+   ],
+   [
+    "2026-08",
+    630,
+    783,
+    10,
+    0
+   ],
+   [
+    "2026-09",
+    693,
+    335,
+    9,
+    1
+   ],
+   [
+    "2026-10",
+    761,
+    380,
+    16,
+    1
+   ],
+   [
+    "2026-11",
+    5353,
+    1098,
+    19,
+    1
+   ]
+  ]
  },
  "dia_semana_90d": {
   "kind": "youtubeAnalytics#resultTable",
@@ -4429,10 +4734,6 @@
    }
   ],
   "rows": [
-   [
-    "2026-09-01",
-    32
-   ],
    [
     "2026-09-02",
     29
@@ -4775,11 +5076,19 @@
    ],
    [
     "2026-11-26",
-    516
+    512
    ],
    [
     "2026-11-27",
     416
+   ],
+   [
+    "2026-11-28",
+    309
+   ],
+   [
+    "2026-11-29",
+    1607
    ]
   ]
  }
