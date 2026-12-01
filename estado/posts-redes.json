@@ -1765,5 +1765,27 @@
   "categoria": "Cultura",
   "publicado_em": "2026-12-01T13:53:29.478793+00:00",
   "resumo": "Comédia romântica ambientada em Madureira, com trilha de sambas de Jorge Aragão, está sendo gravada no Rio de Janeiro. A Netflix prevê estreia em 2027."
+ },
+ {
+  "tipo": "reels_youtube",
+  "titulo": "Radar do meio-dia 01/12 (só YouTube)",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Tiago Barbosa estreia no musical Black Legends em Paris",
+    "link": "https://www.africas.com.br/noticia/tiago-barbosa-estreia-no-musical-black-legends-em-paris"
+   },
+   {
+    "titulo": "Piu é eleito Atleta do Ano pela World Athletics",
+    "link": "https://www.africas.com.br/noticia/piu-e-eleito-atleta-do-ano-pela-world-athletics"
+   },
+   {
+    "titulo": "Choro na Rua comemora 10 anos e faz edição especial no Glorioso Cultural",
+    "link": "https://www.africas.com.br/noticia/choro-na-rua-comemora-10-anos-e-faz-edicao-especial-no-glorioso-cultural"
+   }
+  ],
+  "yt_video": "2PvaOtXM64M",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-01T15:31:44.483032+00:00"
  }
 ]
