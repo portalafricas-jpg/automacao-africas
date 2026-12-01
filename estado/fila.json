@@ -126,27 +126,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNekZ1WHMzckg5a3BQZFR5QXRpbEJPd2FWLTFNb1VSMkJnMTVnRnhGZzRPbGxlQXkzTHBRczdkb1hJcHRJdkVycVlYbTAxVkd4aTVGOFdrWnpMaFRIVk55Zi1uTGlHOFNXRjlCUl9rVUpRS3UtTUxwN3I0NlNHbmF5MjV5N2xkdWc?oc=5",
-  "titulo_original": "IDPN lança plataforma para cobrar indicação de mulher negra ao STF",
-  "descricao": "IDPN lança plataforma para cobrar indicação de mulher negra ao STF    Alma Preta Jornalismo",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - mulheres negras",
-  "fonte_africa": false,
-  "categoria": "politica",
-  "prioridade": "alta",
-  "nota": 8,
-  "motivo_nota": "Lançamento de plataforma pelo movimento negro para cobrar indicação de mulher negra ao STF, ligado à pauta de justiça e representação. Não aparece como matéria recente sobre o mesmo fato (há só matéria sobre cotadas e pedido a Lula, que são ângulos diferentes; esta é a plataforma do IDPN).",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-12-01T19:15:51+00:00",
-  "criado_em": "2026-12-01T20:17:24.967994+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOck9MSGRmOWtXam5RZTVpTHJVck04NnhSMmtHenZLbnpsN1JiX25SU1ZRRGZrUzZZcU85LUpjSWFBaWtycGQ4eElTYUJ2LVRrUUp1SVB3MFhjZTVpVERaUnFmYUVidmNxVlNmQXFqaGhjRmFQUm5WYlJ6dVhmTDVTQmd0YVpLRVB0Zjd5Q3NiSQ?oc=5",
   "titulo_original": "Ludmilla anuncia EP “Fervo da Lud” para 7 de janeiro com Psirico, Dennis DJ e mais",
   "descricao": "Ludmilla anuncia EP “Fervo da Lud” para 7 de janeiro com Psirico, Dennis DJ e mais    POPLine",
@@ -921,6 +900,27 @@
   "artista": "Jovina Souza",
   "data_original": "2026-12-01T22:00:00+00:00",
   "criado_em": "2026-12-01T23:02:19.846022+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNHY1RjZGUFg0d29SS0FvRVFiRmp4aGk4ZnZCTlVMZmVsZFBScEl1VWNNTURNaUNXVWtDbFFlSzByM01JVTFnUE45NmpkUks4N2pBekFHaWVVWUJhaWp1NTZaZlpoUU81SERfUGV0QUprWVVHeGM3NnBiSURTOEZ2WkpFcFRqblBCZFdXT0wtZW5PN3B5RHBBVG5uT2VQTHQwc2UwbXBJQmhzVzZSOE1fZ2Y0OFByZnNkUnJHd0std3RJWkViRzdzbGdPRllfVU91QUxab1N5c3BDSDg2eGdEbDY3OURNajlGejlISWw2MEo3MENnMmVsbdIB_gFBVV95cUxOaEFGemxsVDQydDVLbWVDMk5QbjhEMTBYYnM1NlNqcE03WF9IenZiQzNRdHVETWJOcXhKTFNLN2FNaXVIaTZoWS05WmhSY0N1TmQ3TGU1MnRQaDZLek4zVFdpdEYybGhiVXBFcXpUS1J0Y0lMZ1lxbllRMFI2VVprV0pLT1NveUhzQ19kMFhUX09Ta0Ruc2VFaHM2OWxJQnpVZjJ5a3N0VTl6RFBFQkVHaGowb2N2NU1sVWpJX293NzlRVGYtSHNocnFoRDR5a1lQTkhjaFVYbVFybXdlTkhSa2lFNldENzJ4RjNlQ2pWM0hZLUgzT0pDU1pMYm5UUQ?oc=5",
+  "titulo_original": "Ludmilla anuncia lançamento do “Fervo da Lud” para 7 de janeiro e revela participações do EP",
+  "descricao": "Ludmilla anuncia lançamento do “Fervo da Lud” para 7 de janeiro e revela participações do EP    Grupo Jota Sidney",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - DENNIS",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Anúncio de lançamento de EP de artista negra (Ludmilla), linha Gente e Música; anúncio de lançamento com data é notícia de lançamento.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Ludmilla",
+  "data_original": "2026-12-01T22:44:21+00:00",
+  "criado_em": "2026-12-01T23:17:28.454235+00:00",
   "valido_ate": ""
  }
 ]
