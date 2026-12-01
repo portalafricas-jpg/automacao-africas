@@ -342,5 +342,13 @@
   "busca": "\"Diego & Victor Hugo\"",
   "grupo": 0,
   "auto": "2026-12-01"
+ },
+ {
+  "nome": "Busca - Puro Suco",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Puro Suco\"",
+  "grupo": 0,
+  "auto": "2026-12-01"
  }
 ]
