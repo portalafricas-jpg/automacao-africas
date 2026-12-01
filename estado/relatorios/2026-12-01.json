@@ -878,5 +878,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Notícia sem relação com a temática racial e sem conteúdo jornalístico claro: título e resumo apenas descrevem uma foto de um pagode (local no Vietnã), sem fato relevante para a população negra."
+ },
+ {
+  "hora": "02:32",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Comunidade quilombola liderada por Mãe Bernadete conquista direito de uso de parte do território",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGJYUWJuUnNRc0dmNmczY2x0dzBISTItVVRpZUs2S1U4QXFYVXVLZEx0Y085WkhseGxpczhHU29Ub1I3eWs1YzBOdjN0c1Y2WEJPbTZwU1luV0p3M0VhUUQ3a1RzY2VUeWM0d3AzTC1rYnhudFptQWJnSHhEZXFtU0dKN2JNX2kwZ3lWS2hnc2ZpVXFodFRUXzBZbWtzV09LbHExOElfN0NMdjBLUWJDNnRUNkI3c1NBaVd6R1ZVcVpncmRCcU1lQ01xbjNQbkhpbUttS2JXSkFIdFdi0gHiAUFVX3lxTE5VcmVxZWF4SEtYZ3VZVlAxMzhVQWhzQ05aU1hJRWlvWUJuMGhjTXRocE0wZDRFUGh6SUNnS2hsT1VSQVRJWlQtZnZ1cnl2OVJFdkNKdkVrVVZsQm5DUTB2ckktWlkyMHlXYWdtZFk1WmZzSTJvNnJsUTBNT2Zhd0lDRE5PR2ZSajdXZ3pST0o4V0JPY0p3UHFJZDEwc2pmQXZDWWJXVWJvb3VFbVliV3p1YXNRRThiYmQzRlFJNXZSZFpWTnIwXzU2R2dKZHZhS0QxdGZTU1o2UmY2MExubzBZb0E?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "retrospectiva 2026",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MRWt4aGtYYnhCejRjeDNTeU5FelZjb0daNGVpZGtsQUtCTTJILTFiank5MWpYeTFyTFUwU3RDMFFVOTVRY3NoNFNjdzNxYUdYTDNEV01COUcwalhp?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Matuê aparece com nova BMW S 1000 RR de R$ 140 mil",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yVmlpWkJvSkpXaXVYZF8zMVp2Uy0zbGtrbkNKbHpMM2RBR0praURDOTRkRmlaeXN3emhuX0ljZldncV8xSjNfR1RET05pVXZqd2dBQjRsWlpqc1p6?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sobre compra de moto de luxo por rapper, sem fato relevante para a temática racial nem trabalho artístico; é conteúdo de consumo e vida pessoal, próximo de fofoca."
  }
 ]
