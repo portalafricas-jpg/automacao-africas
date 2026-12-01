@@ -97,10 +97,10 @@ def foto_de_outra_cobertura(post):
 def escolher(posts, dias, quantas, agora_sp, excluir=()):
     limite = agora_sp - timedelta(days=dias)
     if dias == 1:
-        candidatas = [p for p in posts if p.get("tipo") != "reels" and p.get("publicado_em")
+        candidatas = [p for p in posts if not str(p.get("tipo") or "").startswith("reels") and p.get("publicado_em")
                       and R.dia_de_trabalho(data_sp(p["publicado_em"])) == R.dia_de_trabalho(agora_sp)]
     else:
-        candidatas = [p for p in posts if p.get("tipo") != "reels" and p.get("publicado_em")
+        candidatas = [p for p in posts if not str(p.get("tipo") or "").startswith("reels") and p.get("publicado_em")
                       and data_sp(p["publicado_em"]) >= limite]
     vistos, unicas = set(), []
     for p in sorted(candidatas, key=lambda p: (ORDEM.get(p.get("prioridade"), 9), p["publicado_em"])):
