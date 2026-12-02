@@ -84,8 +84,8 @@ def gravar(numeros):
     CURTO = {"instagram": "ig", "facebook": "fb", "youtube": "yt", "youtube_views": "ytv", "youtube_videos": "ytn",
              "site_hoje": "site", "redes_hoje": "redes", "instagram_ontem": "igo"}
     curto = {CURTO[k]: v for k, v in numeros.items() if k in CURTO}
-    curto["em"] = agora.strftime("%d/%m %H:%M")
-    msg["Subject"] = "painel-dados " + json.dumps(curto, separators=(",", ":"))   # o assunto é cortado em ~200 letras
+    # formato simples "chave=valor", com a hora primeiro: o assunto pode chegar cortado no fim
+    msg["Subject"] = "painel-dados em=" + agora.strftime("%d/%m_%H:%M") + " " + " ".join(f"{k}={v}" for k, v in curto.items())
     msg.set_content(json.dumps(numeros, ensure_ascii=False))
     imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
     imap.login(CONTA, senha)
