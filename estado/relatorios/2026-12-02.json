@@ -669,5 +669,60 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Filme 'Feito Pipa' sem indicação de ser de realizador ou elenco negro identificado no resumo; não há como confirmar a conexão racial, então não entra."
+ },
+ {
+  "hora": "01:32",
+  "fonte": "SRzd - Carnaval",
+  "titulo": "CARNAVAL: Organização mantém regulamento no RIO, mas prevê 13 escolas em 2028",
+  "link": "https://srzd.com/blog/carnaval/rio-de-janeiro/carnaval-organizacao-mantem-regulamento-no-rio-mas-preve-13-escolas-em-2028/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:32",
+  "fonte": "Busca - Kendrick Lamar",
+  "titulo": "BK’ revela que vai para Los Angeles gravar novo álbum e espera lançar disco em 2027",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xMW0tY2NRUzZoN2pvOEMxSzNJN25EQW1Cc01Rckt4RFhuSy1mTC1JdVlBelRmMkZkeHhwNDl2MEhKbFFUN3d2bUxJd2c3cC1hSm5pTzRWZnI0UHdLdFplSnI2VWVUSDZ2eXZROS16bHI0ajlsRl93?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:33",
+  "fonte": "Busca - Saúde da população negra",
+  "titulo": "Sespa faz ação pelo Novembro Negro com atendimentos gratuitos de saúde na Cremação, em Belém",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGJzdW9EMUgwZkhFLVQxd05rX2ZzaFhLaWFnam1FQW5uWjhpR0RGaDNpdDgzVEdGODF5b1R6dFJtUmxQNnFCRWlmMTJFWUZxSVBJYTdnZDRYOGtIV3A2UVZMVEtNamk3bmFhS1dvY2VBTFhmVjBwUTNpd3RWT0ZBeW9QZ3h0RVFIWUdRM2xFcnNXX0pERTZHMWJOYWE1dVRERV9xSVVpY1dGNmE5WXVWNVFBMFJoRm9XWnVDS2V4NWJGVVpDMHRnWVFQTzBzUEYwNnc?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Ação de saúde pelo Novembro Negro em Belém com atendimentos gratuitos; ligada à saúde e à data, mas é release de órgão estadual sem fato relevante de grande impacto e sem recorte racial central."
+ },
+ {
+  "hora": "01:33",
+  "fonte": "Busca - Solange Almeida",
+  "titulo": "Walkyria Santos mostra rosto inchado após cirurgias plásticas e revela o que a motivou a mudar a aparência",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa19JR2ZPUHdxSjFBVTZnTmprNW92WFVGWnpKMmdWYWZFbjF5STlZTVI3SmcwNzhaUXRocUJCTkxQcDltY0xzckp3MWhMUG1ta2NReUdvTEdsMzlISFp4a0ZjUy1xbmN6dUQtRjFRWDdzMXlhd0dYcGktMlFzLWM0VEhpYkg1VFBGSFV1YTBvTWt0MkRPNDNXU2VxZ1Z3RGFMZUdySUc3bi15RFlTak9heGlicGNMUkpWVTJXaW4zMi10T2w1MnhrRHhNUnNOa0Z2YS1DUnNRMS1aVG5neTJ2UHloZ2Zob2llbWdOSV9Jd0p3M1RKemJSSXFybHY?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre procedimentos estéticos e aparência de pessoa pública; assunto da vida privada, fora da temática racial."
+ },
+ {
+  "hora": "01:33",
+  "fonte": "Busca - racismo estrutural",
+  "titulo": "Primeira mulher negra no STF confirma o racismo estrutural no Brasil",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2VVaWswQVl1RnFSOFhraHFXMVBNMWtoZEg2V2hFdHBXRzAtNjhTaUpTTVh0WUZqdFl3Vll0ak90dWVFQ1RqalhVMGRxRHVzQXNIbFJocHUzMG9zVDN6REJfVnZtSmpUV1laT0NjbktlT2RRRFJLMV8yZmFJQkhQOHF2Sl9WdHgwYTNDVWlDb2RJRGVSc0syNmdIVEJEdzZ6RnZxcHd6T2E2Mm5oU2h1UkdtSmVSWHJNQlZwYm0wbnphNWc?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Conteúdo opinativo/entrevista exclusiva de outro veículo, sem fato novo; trata de afirmação de opinião, não é notícia."
  }
 ]
