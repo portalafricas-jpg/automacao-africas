@@ -1166,8 +1166,16 @@ def main_publicar():
                 posts.append(post)
                 if turno == "meio":
                     estado["reels_meio_links"] = [m["link"] for m in post["links"]]
-            estado[chave] = hoje
-            estado[chave_tent] = 0
+                estado[chave] = hoje
+                estado[chave_tent] = 0
+            else:
+                # 02/12/2026: sem matérias suficientes com foto boa, NÃO marca o dia como feito;
+                # tenta de novo nas próximas rodadas (até 3 vezes) para o vídeo não sumir do dia.
+                estado[chave_tent] = estado.get(chave_tent, 0) + 1
+                log(f"Reels do turno {turno}: ainda sem matérias suficientes (tentativa {estado[chave_tent]} de 3).")
+                if estado[chave_tent] >= 3:
+                    estado[chave] = hoje
+                    estado[chave_tent] = 0
         except Exception as e:
             estado[chave_tent] = estado.get(chave_tent, 0) + 1
             log(f"Erro no Reels do turno {turno} (tentativa {estado[chave_tent]} de 3): {e}")
