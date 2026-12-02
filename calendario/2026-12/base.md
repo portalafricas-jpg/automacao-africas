@@ -54,7 +54,9 @@ Regra: o robô só usa o que está nesta base. Nunca inventa data.
 - Pé no chão: parar de gastar créditos agora; nada de correr.
 - Estreia do Calendário Afro passa para 15/12 (não mais 10/12), sempre com uma semana de antecedência de vídeos prontos.
 - Vídeo deitado (YouTube) passa a ter de 3 a 4 minutos, para ganhar engajamento. O vertical continua curto.
-- Produção concentrada a partir das quartas-feiras (quando os créditos renovam); os robôs montam os vídeos à noite.
+- Ciclo semanal (os créditos renovam na terça às 18h): terça, a partir das 19h, o Claude faz as fichas, os roteiros e o levantamento de fotos da semana seguinte; quarta, Washington valida; sábado e domingo, os robôs montam os vídeos; Washington aprova; o robô agenda no YouTube; no dia seguinte ao envio, a cópia sai do galho midia.
+- Primeira rodada: terça, 8/12, às 19h, para os episódios de 15 a 21/12. Se não der para estrear em 15/12, a estreia passa para 20/12. Quando começar a publicar, já precisa haver estoque agendado no YouTube.
+- Shorts continuam sempre, na sequência de cada vídeo deitado (só o botão do Studio que liga um ao outro fica de fora).
 - Os episódios falam do personagem, nunca de "hoje é dia de". Depois de 15/12, os dias sem data histórica são preenchidos com os personagens (os que estavam nos dias 7 a 14 entram nesses buracos).
 - João Cândido lançado antes da estreia: agendado pela API para 6/12 (Short às 12h, vídeo deitado às 18h). Ids em aprovados/calendario-afro/2026-12-06-joao-candido/youtube.txt (galho midia).
 - Nada manual: agendamento só pela API (yt-agendar-aprovado.yml). O botão do Short para o vídeo completo (só existe no Studio) fica de fora.

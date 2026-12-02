@@ -38,8 +38,15 @@ for f in arquivos:
     if fim_evento and hoje > fim_evento:
         apagar.append(f)
         continue
-    if f.startswith("aprovados/") and not any(f.startswith(d + "/") for d in no_youtube):
-        continue  # aprovado que ainda não foi para o YouTube: não apaga
+    if f.startswith("aprovados/"):
+        pasta = next((d for d in no_youtube if f.startswith(d + "/")), None)
+        if not pasta:
+            continue  # aprovado que ainda não foi para o YouTube: não apaga
+        ts = git("log", "-1", "--format=%ct", "--", pasta + "/youtube.txt").strip()
+        enviado = datetime.fromtimestamp(int(ts)).date() if ts else hoje
+        if enviado < hoje:          # foi para o YouTube antes de hoje: apaga
+            apagar.append(f)
+        continue
     datas = re.findall(r"(20\d\d-\d\d-\d\d)", f)
     if datas:
         dia = max(datetime.strptime(d, "%Y-%m-%d").date() for d in datas)
