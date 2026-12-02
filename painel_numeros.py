@@ -1,8 +1,9 @@
 """Números do painel (02/12/2026), sem usar o Claude e sem gastar o crédito do plano.
 
 A cada 30 minutos: seguidores do Instagram e do Facebook (Meta), inscritos e visualizações do YouTube,
-e o que saiu hoje no site e nas redes. Grava no banco D1 "painel-africas" da Cloudflare (tabela numeros),
-que o painel lê quando Washington abre a página ou aperta "Atualizar agora".
+e o que saiu hoje no site e nas redes. Grava os números como uma mensagem na etiqueta "painel-dados" do Gmail do Áfricas (sem enviar e-mail:
+a mensagem é colocada direto na etiqueta, não chega na caixa de entrada nem notifica). O painel lê a mais
+recente quando Washington abre a página ou aperta "Atualizar agora". Ficam só as 3 últimas.
 Só leitura nas redes: não publica nem apaga nada."""
 import json, os
 from datetime import datetime, timezone, timedelta
@@ -11,8 +12,6 @@ import requests
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 SP = timezone(timedelta(hours=-3))
-CF = "https://api.cloudflare.com/client/v4"
-BANCO = "82e7f8ef-8d98-4718-881d-920546a6b1c0"   # D1 painel-africas
 
 
 def meta():
@@ -69,22 +68,34 @@ def historico(n):
     return {}
 
 
+ETIQUETA = "painel-dados"
+CONTA = "portalafricas@gmail.com"
+
+
 def gravar(numeros):
-    tok = os.environ["CLOUDFLARE_API_TOKEN"].strip()
-    h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}
-    conta = requests.get(f"{CF}/accounts", headers=h, timeout=30).json()["result"][0]["id"]
-    agora = datetime.now(SP).strftime("%d/%m/%Y %H:%M")
-    for chave, valor in numeros.items():
-        if valor is None:
-            continue
-        r = requests.post(f"{CF}/accounts/{conta}/d1/database/{BANCO}/query", headers=h, timeout=30,
-                          json={"sql": "INSERT INTO numeros (chave, valor, atualizado_em) VALUES (?, ?, ?) "
-                                       "ON CONFLICT(chave) DO UPDATE SET valor=excluded.valor, atualizado_em=excluded.atualizado_em",
-                                "params": [chave, str(valor), agora]})
-        if not r.ok or not r.json().get("success"):
-            raise SystemExit(f"D1 recusou a gravação ({r.status_code}): {r.text[:200]}")
-    print(f"Painel: {len(numeros)} números gravados às {agora}: " +
-          ", ".join(f"{k}={v}" for k, v in numeros.items()))
+    import imaplib, time
+    from email.message import EmailMessage
+    senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
+    agora = datetime.now(SP)
+    numeros = {k: v for k, v in numeros.items() if v is not None}
+    numeros["atualizado_em"] = agora.strftime("%d/%m/%Y %H:%M")
+    msg = EmailMessage()
+    msg["From"] = msg["To"] = CONTA
+    msg["Subject"] = "painel-dados " + agora.strftime("%d/%m/%Y %H:%M")
+    msg.set_content(json.dumps(numeros, ensure_ascii=False))
+    imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
+    imap.login(CONTA, senha)
+    imap.create(ETIQUETA)   # já existe = só ignora
+    ok, _ = imap.append(ETIQUETA, "(\\Seen)", imaplib.Time2Internaldate(time.time()), msg.as_bytes())
+    if ok != "OK":
+        raise SystemExit("Gmail recusou a gravação do painel")
+    imap.select(ETIQUETA)
+    _, ids = imap.search(None, "ALL")
+    velhos = ids[0].split()[:-3]
+    if velhos:
+        imap.store(b",".join(velhos), "+X-GM-LABELS", "\\Trash")
+    imap.logout()
+    print("Painel: números gravados: " + ", ".join(f"{k}={v}" for k, v in numeros.items()))
 
 
 if __name__ == "__main__":
