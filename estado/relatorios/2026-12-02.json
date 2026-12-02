@@ -4379,5 +4379,181 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Fofoca sobre relacionamento e boatos de famosos; não é notícia."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Levy Gasparian e Sapucaia são as mais afetadas por cheia do Paraibuna",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/levy-gasparian-e-sapucaia-sao-mais-afetadas-por-cheia-do-paraibuna",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "MGI autoriza nomeação adicional de 124 aprovados no CPNU 2",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "A Palestina tem direito a um futuro",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdEwwUkc5Ull0X3AtYXFVM1JBcDdyaVQ1NUgyQ0dnX1Rmc1I4eVBBY2dlNWQwRGlpS2ZDS3M1NmpvamFveWpBdEFseUhRbVlxcThFeTBORzhGWDh3V25HZDhfT0dSZi1KbnFYM3BuVmU2LUFCV3lqa1Vhdm93OHZwX2JBcmdVZw?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Texto de opinião/ativismo sem fato noticioso claro; tema internacional sem relação direta com a temática racial brasileira."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Família denuncia suspeita de racismo após abordagem a dois jovens em supermercado de Maceió",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR3lzSTJaMWJ1c0RDNlBpUW1jYmZfVUs4LTYzU3AtZG5vWUppMnNGSlN1TE9XdkI5a2xLVjFaU2VVZkxfUTdFS2hnbzBxUlhIYld0VmZ3WlY3SUQ0MWtQSzNxOS11eV9KemtCNERmaHdUQVhPR2MyQzZRSXRLM0xmazVsZ2FuTl9ta3VxSWxIVXN3dkFBaTZXWTd5ckpELUE2d2dxY2pRQ3BMTXIwRTBpSTROcjM3eWxIZEhkNHIwSEtBSlRNZGFzaVNWUHFONHU2Snp4andEbw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Denúncia de suspeita de racismo em supermercado com abordagem a dois jovens negros; fato concreto de violência racial."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "21 dias de ativismo: o machismo e a violência contra as mulheres na política - Sindipetro",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWZ0NDduT2c2RTdsc2VHY2QzRFRNbTNWd3VQZmpBeGhTU01SSUN5QlVzRkF3WDk5cjk1SzhmbEJjbHhBZEVlcWFyVkk2blNWOXJQMjEzUV9YQks0elVzdFpuNmhLdUxBUWNnNHpHUlg3dFByRG1rVHlVaHJFVXdha2F4VUUxYUtDNnlIOWR4RDljaTJfNThuX05QZFZxRTZCMUZ2WWliQ09CWWJFZHo2RkVSdENsUQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Tema de machismo na política sem recorte racial central; conteúdo de ativismo sindical."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Zé Felipe rompe interação com Karoline Lima após polêmica sobre racismo",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaU5WZTZtenhxVDNzM20wZ2dkc2VXc1RPc2pHZFAxdC1za2tlT1JlWWMzQ3Zoa0FscWFEejFmelZUTXZUb3VDaC16bWN2V0hWWW9tS3NnTnZNa3duWlFjbE5XSzQ5ZUNDSWFLSmhodlNkaHItelhGOGtfZDJ0d25fbDBEcHpHNTNDLVhTZXdtV3ppeWtfYXZieDRhaXFPbXlRMDB6bjFxMFFQdGFLTWRpVFB3Tmw3ZWNBbUtydXhxQndHbGlKaUNfQl9qaGxoWVVyaFRFQWhXWFJNSmNIZi1lOUl4N1FlR24yVGZhS2tB0gHuAUFVX3lxTE13UzIxbXV4dzVQSXR6Q0swVW1tYW01QWJ2SmJReUgybVdjXzFEZ2tFQURpWnFYdGVSRzlSNGFPdUpGc1dkYkpNSmVSV2ZxZWR5eWoyQk0wWUNXc2lwWjdRLWc4QXk3VWRWMkFfY0lXM2xhMjA4NEJOOWozakNlQUM5c3ZLaDZTdWQwODVhS0xrTGozTkRrUUdnZ3NEaUxzelFHaWhRTGZmejF4MEhONncydkg2WkNkaVNadjBIMlh2bHdNVHFPZFdTdC1WYXVOTzQ5aFdjV1loVmt6VGpadk9YeWNmcEJUd2p6ZTl3Z1E?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre relação entre famosos (rompimento de interação) fora da linha de notícia."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Acusada de racismo, Karoline Lima toma decisão drástica: 'Eu também senti nojo'",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdGE3U2ttOTlaVHJSR2laQkYtUWFSYWRnd1phNERqdUktVWE3dW9KcUlxaHVVYTFfaVpZTThrWkVaRkF5OU84RTVTWExMR2RUcnRBellDd1JoRzB4cFo2MDZXUHIwajJjdTIyd25mNzBuT3ZiTjFoQmdlSmZFaFcwUG9oTk1LRnJjSm92dWRzN3h1M3FmenNoeUxZenYyLWlIbFE4RGgzUl9ZQUlkV2VNM1llWWNSNWpTdG1qem5HbkRvMDBPb2xVX2xSck9jV2FFRzdSaUpmZ0FyNG5ib21YX3NLZmVOb09xZ2hMODBQY01aN0k?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Polêmica de rede social e declaração pessoal de influenciadora; fofoca, sem fato de interesse público racial."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Teatro negro",
+  "titulo": "Estudantes-artistas da Escola O Poste apresentam montagem teatral “NJILA” – O Caminho em Si - ANF",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVDc2RzNEMU9KelBfbXo1NmFOU1FoQk1fcmZ3WDhWejM2QlFoWnI4M2FtM2k1ZXZLdFl5a3MwOFFpNk5vWVB1bENRQ0d0M3l1U3hVUWdwRVJqM3pRb2s0ZUZrMXBZU1dWVXZRNDBJWlEwenBHaGc1OW9MUmFCX0p6WTVidFZ1M2gybHFBMERyNE4yZWZDREZibnk0SUZyal9KbGNUc19tbFlwbGhZUnU0bQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Montagem teatral de estudantes-artistas de escola de favela; cultura negra e periferia, mas sem personagem conhecido, nota na faixa de cultura de menor porte."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Notícia Preta",
+  "titulo": "Casos de dengue aumentam mais de 12 vezes no mundo e Brasil reúne quase metade das infecções",
+  "link": "https://noticiapreta.com.br/casos-de-dengue-aumentam-mais-de-12-vezes-no-mundo-e-brasil-reune-quase-metade-das-infeccoes/?utm_source=rss&utm_medium=rss&utm_campaign=casos-de-dengue-aumentam-mais-de-12-vezes-no-mundo-e-brasil-reune-quase-metade-das-infeccoes",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Dengue sem relação com a temática racial."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Teatro negro",
+  "titulo": "Grace Gianoukas estreia monólogo 'Dora' no Teatro Ruth Escobar em São Paulo",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMEg2eGd2X19CcjUzWTZlSFRMR0dkWHNwb3FKd2VPU1A0bUdBbUdPZDBpOWtveXdlVjBpNU9vNlpBYzZGS0JVbTU0X3ZzeUJidUdmWDBZQXZRTU9YUUJfRlowVHJIVm92SkMxLWloQ0pIMzY5NHZzdnJwNloyNEhRSWNnT1RremdqYlZtRVJBQnB2WjJMcHNIU3hBeGMzMFpCSTVaYnN3eDdjSHRKZURsMzdYYlhYUG9LRXVFMEpCN1ktZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Estreia de espetáculo teatral de artista; lançamento de trabalho de atriz. Pertencimento racial da atriz não informado no resumo, então não há como afirmar que é negra; avaliada pela regra de Gente e Música sem presumir raça."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Jorge Aragão",
+  "titulo": "Dia Nacional do Samba: parentes de bambas lutam para preservar a memória do gênero musical que é a cara do Rio",
+  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNc29aQWstZ2UtcVVZZUpZekJwZ2Fhc0ZfT2Z1U3FINXg0WEx3Y0ZUenc3bVZVbDV4dmtEYTI4anBhLVF3TjBhVWprdVo4eW5fcTlyOEoyOHZqSUZWNG9DMExCU3RuRWdGck5fVzNlNlN3UzdsaFAyTndCY24zLVQ1VFFqRDk5TjBucy1OaktYTmlQS1BpTzYyNW81X3ZzdU9PcDhtbXdIS2hiNDVOemQ1THYtWlFHQ0dFWjVsLUlWRXdWdEZicG9kMjlwMWV0Yk03b3ZCQlNoQ2RyYXVwNlp0REFWcWNEY2U4LWdkeml3OHlrX29rS2FoaVhXR21wX3pieUFwWA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Dia Nacional do Samba com foco na preservação da memória do gênero; tema de cultura negra com matéria de menor porte, mas tratada no dia da data."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Jorge Aragão",
+  "titulo": "Dia Nacional do Samba: Jorge Aragão foi o primeiro brasileiro a testar um iPhone no país",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajJKWGJ3ZG5pWXFLYm0xazJYb2w4eXU1bExqdGItRFJ6bWdmWHB2eEJkRmNYSkNVX1BjZ3VNbzZyWjY3bllGWG5Tdno0MGZGR052VVl6Rkp4RnBZWl80NFBaM01OOUdGcWh2aHBPR0Mtd1oxcjRqbGRqRnB0N05yby0zZnQyQ1ZWV3MzSzBSc2ZXRXZTVWc?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Conteúdo sobre Jorge Aragão de caráter curioso e sem fato de conquista racial; matéria de menor relevância, com pouco conteúdo além de anedota."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Teatro negro",
+  "titulo": "Otelo deixa de ter blackface no Teatro La Scala — só foram precisos 139 anos",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1ItNHpfejB5b3c1VElNaHh0aXJobHZZQVJmS0pfQkhmbTl6eTFDbzFfdDh3alIzb2FpRjlfTUNBT3dYVGRnRmdiZWdTNGlSbGw2M3BVcjRNcTk2dGtzckIzZTFMblFHbzBza3BmVGlVNXBhWlk2UUwyVWw0elM5a3FSMGdJS24ySGZNNm8zTDF1VnlBRG1fS1luR08tYUhMeDNzTHBJbExQNl9IVzAxeFJpX21qZlVCUmhTMg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Debate sobre blackface em ópera no Teatro La Scala, combate ao racismo na cultura; fato de interesse para a população negra."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Papa Leão XIV condena ataques a igrejas na Cisjordânia motivados por racismo",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXhud1hUUjF1dWhwTjFzTTc0WmNGajZ3QTZjZE5JVG1JUWh5NmhNcEk3UUFWZC05SnFnX2pSQzhwZkJuY042Z213MTNIbmNaekVPWS0tNFBVUUtPUmFxbmYwTUp1V0NGZl8tTC0tZUZEbkVzdkdqUkZ3T1hNLUFIZXRXanJmWktvMkVWakVxaGlUMmRzc2hUZXVVZTBWc0FqRWlVUXFQQTZFOUZmaFpxNHFuQnE3QQ?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "repetida",
+  "detalhe": "Mesmo fato coberto nas notícias 13 e 12 (condenação do Papa a ataques a igrejas); fica só a primeira. Questão religiosa na Cisjordânia sem ligação direta com população negra brasileira."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Papa Leão critica ataques “racistas” contra igrejas palestinas",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWJwREVUT0NKRy1SSnJDaDVaZDE0V1JqNU1ObkhDdHdMbGpJV0VLTlZBbEg1SElxMEYzN2huZTBIUDNwNFBtcmxBdEl0WU9meVc2Ui1Gd1MwYkxFMDUzLVlXR1ZxSFp2QTd5a21NM0hCeFFJcHhSdjFZbGtjbjhMRzJWckJJdXlaTU5GMEhKUXp4UGxGTDBfc0NnbW1mQm1qVktudktuN1FkRW5Ua1VhYkdYTmVLajY0cFVSZkRSdXg?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "repetida",
+  "detalhe": "Mesmo fato da notícia 12 (Papa e ataques a igrejas palestinas); repetida."
+ },
+ {
+  "hora": "10:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Enchente do Rio Miranda atinge 30 famílias quilombolas que contam com doações",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnhSRWxWTk5melhkRkphTkVBVHRCWVZpME55ODBfRkxCZ21DXzFDZmtJMjFHV0lMWGdxTTQxb3pXRDhvN3ZyUUJwSU80b3drZko0SWJXOGd6blIwSTdSQnN5aDdPX0V0RnkzNUQ1c1BFN0R3aFlVWDY2aThPX0ZiQ0taN21UekFZWFlHTkZNd1F3SERuU3VTX0d6QWZ2X0RhYkJMMXoyRUVTMjExZnotelpKY0dVTWhtZll6eEJwYmVSRTViXzJrTw?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Enchente atinge 30 famílias quilombolas que dependem de doações; território quilombola e vulnerabilidade, com emergência social."
  }
 ]
