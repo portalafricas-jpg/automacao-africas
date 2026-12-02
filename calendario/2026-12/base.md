@@ -50,5 +50,14 @@ Regra: o robô só usa o que está nesta base. Nunca inventa data.
 - Dia 5: "Constituição proíbe negros nas escolas (1824)" segue fora até aparecer fonte oficial.
 - Fotos de pessoas recentes (Mandela, Milton Gonçalves, Mãe Stella, Mestre Didi, Pelé) não são domínio público: entram só com o nome, em arte da casa.
 
+## Mudança de plano (Washington, 02/12/2026)
+- Pé no chão: parar de gastar créditos agora; nada de correr.
+- Estreia do Calendário Afro passa para 15/12 (não mais 10/12), sempre com uma semana de antecedência de vídeos prontos.
+- Vídeo deitado (YouTube) passa a ter de 3 a 4 minutos, para ganhar engajamento. O vertical continua curto.
+- Produção concentrada a partir das quartas-feiras (quando os créditos renovam); os robôs montam os vídeos à noite.
+- Os episódios falam do personagem, nunca de "hoje é dia de". Depois de 15/12, os dias sem data histórica são preenchidos com os personagens (os que estavam nos dias 7 a 14 entram nesses buracos).
+- João Cândido lançado antes da estreia: agendado pela API para 6/12 (Short às 12h, vídeo deitado às 18h). Ids em aprovados/calendario-afro/2026-12-06-joao-candido/youtube.txt (galho midia).
+- Nada manual: agendamento só pela API (yt-agendar-aprovado.yml). O botão do Short para o vídeo completo (só existe no Studio) fica de fora.
+
 ## Pendências
 - Calendário da OAB-AC (PDF) e do Senado 2026 (PDF): não abriram; aguardando o texto colado.
