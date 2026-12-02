@@ -28,7 +28,7 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 | Painel | Atualiza pela tarefa das 7h29 (seg a sex), que rodou hoje. Segunda não atualizou porque o crédito acabou. Botões ainda não aplicam nada (ver Terça). |
 | Calendário Afro | Modelo piloto aprovado = padrão. Ciclo semanal: roteiros na terça 19h05 (tarefa agendada), validação na quarta, montagem no fim de semana. Estreia em 15/12 (ou 20/12). |
 | Redes | Travas de foto e narração ligadas em 02/12. Repetição e prioridade por engajamento: terça. |
-| YouTube | Grade 12h/19h, contador de inscritos, capas antigas e vídeos com várias fotos: terça. |
+| YouTube | Grade 12h/19h, contador de inscritos e vídeos com várias fotos: terça. Capas antigas PAUSADAS (02/12): os 9 vídeos (pasta ensaio/capas-novas) estão com teste A/B de capas em andamento no YouTube Studio, e o YouTube recusa a troca (erro 403). Só tentar de novo depois que o Washington confirmar que os testes terminaram. |
 | Assessorias | Campanha parada: terça. |
 
 ## Biblioteca de fotos
