@@ -2207,5 +2207,49 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Participação de primeira-dama em cúpula no Dubai, ato protocolar sem relevância para a população negra."
+ },
+ {
+  "hora": "08:17",
+  "fonte": "Busca semanal - Erika Hilton",
+  "titulo": "Erika Hilton admite diálogo com PT, mas não confirma saída do PSOL",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQME5mU2dkcnc2ZUVpbU05NjIxbWdWVWw5S21UbDd0RUM5M1lxMFkta0lMOHk1am9Oc2dlZEZHMjRMQlBUR0dKRGx4T1B3N0xqTTVsMTFLREJQS0ZLaVk2OEZhaHhFNUF3ZUQ2WGJIZXFnVGp0eEJ2bkZvcUpLWDJYWjVVS2xVZXNGYnpPLXB6M3JhWkwtNXBzYQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "STF faz evento para reunir demandas de pessoas com deficiência",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de-pessoas-com-deficiencia",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Busca - Edún Àrá Sangô",
+  "titulo": "Programa Sem Censura, da TV Brasil, celebra Dia Nacional do Samba",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1RlckkyTG9xendqM3kxbHB1TEk4SzB5NjJXQk9INHpoQl9ZYkhpSzY4OVc1a3JETmFJcm1XWlB0eFZMaHlTMU1RbW1XVGlWc3BVOWp1YnVkbW9MLWFCaHR3TzV5emx6V2JMV0tRcUJwTXY4ZWIzcUo2MzA2NGs3N3ZWNlVod082M2g4RExGYmlOLXdIcWlLbjJJWDE1eEdRZE1CVXJhbWRPUdIBrwFBVV95cUxOVkt2WlR1UHE1QUdGVEdqVC0zdlRSYU1WbHl5U2lSc3AwSUtDVE5wanhnNHpPbDdodmJSejNTd2pwaGcxSzZOM01LYkFFVXdpMlRGMUZaS19fd0NxdE45cFdKMllyVXktUGdhY2lpRWpiVHZSSFZpdklVektlR3M0bFZrU0VlR0dQcWFDZk11QWhvTlEzR3A3aE5rbXhHTkVMM05DYUQwR0hpS2RSRnhF?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "08:18",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-denuncia-lutador-de-jiu-jitsu-por-tentativa-de-feminicidio",
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Denúncia de tentativa de feminicídio contra lutador; violência contra mulheres, mas sem recorte racial informado e sem relação direta com a Agenda Preta. Nota 0-4 por não ter relação com a temática racial."
  }
 ]
