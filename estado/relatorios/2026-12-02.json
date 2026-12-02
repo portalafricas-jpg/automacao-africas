@@ -1142,5 +1142,60 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Aviso de atualização de aplicativo do Spotify (Wrapped); conteúdo sem relação com a temática racial e sem fato de interesse da população negra."
+ },
+ {
+  "hora": "04:47",
+  "fonte": "Busca - Racismo",
+  "titulo": "EPTV condena racismo contra repórter Letícia Benedito",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWVnTGQ2Z2FndlhMOWZsZ0RIUXhWdW1jaWttaGxsOWFhWE95YS1fLWtjcHcwLWE3ZERRdU45NnpwaFZ0b2QxeFFCNkpGeEVlZFVDMUxLcVZrOWpMOHkwS29fb1NOOXRqOVVwUjFzUnpBVnhjdUFRbVNLRUtTelBsdnlSM3puVFdRQzNzQkhn?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Condenação de racismo contra repórter negra (Letícia Benedito) por emissora; caso de racismo no trabalho e na imprensa, com posicionamento institucional. Notícia relevante para a temática racial."
+ },
+ {
+  "hora": "04:47",
+  "fonte": "Busca - Teatro negro",
+  "titulo": "Projetos da Aldir Blanc terão R$ 1,15 milhão em Americana",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYk01WC1lekdEWHB4cGpyM2JYSGpjSm1FRkVhSlkzTmZQSm5QZWw5SXFwT01mVUg1cFJ1YXR5N1NUNVVCUjVUb29lVGxfZVJ5RDFxSF9GQlNlWmlHcjhSaUhocHZWYnE5d2NUU0kyMUNGNU4xS28yNkZnd2hYQlhfZA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Repasse de recursos da Lei Aldir Blanc em cidade do interior; sem recorte racial e sem personagem ou fato relevante para a população negra."
+ },
+ {
+  "hora": "04:47",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "João Lourenço e Aguiar-Branco reafirmam importância da diplomacia parlamentar entre Angola e Portugal",
+  "link": "https://press.digi.ao/artigo/joao-lourenco-e-aguiar-branco-reafirmam-importancia-da-diplomacia-parlamentar-entre-angola-e-portugal/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Fonte África: diplomacia parlamentar entre Angola e Portugal. Interna, protocolar e sem relação com a população negra brasileira; limite diário de fontes africanas não é o fator, mas o fato é burocrático."
+ },
+ {
+  "hora": "04:47",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Warren Buffett morre aos 96 anos e deixa legado histórico nos negócios e na filantropia",
+  "link": "https://press.digi.ao/artigo/warren-buffett-morre-aos-96-anos-e-deixa-legado-historico-nos-negocios-e-na-filantropia/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Fonte África: morte de Warren Buffett, sem relação com a temática racial nem com o continente africano."
+ },
+ {
+  "hora": "04:47",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Indústria cinematográfica angolana poderá gerar até cinco mil empregos por ano",
+  "link": "https://press.digi.ao/artigo/industria-cinematografica-angolana-podera-gerar-ate-cinco-mil-empregos-por-ano/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Fonte África: indústria audiovisual angolana com potencial de até cinco mil empregos por ano; cultura e economia criativa de país de língua portuguesa, interesse para o leitor brasileiro."
  }
 ]
