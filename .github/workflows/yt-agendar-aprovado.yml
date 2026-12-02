@@ -1,0 +1,39 @@
+name: YouTube - agendar vídeo aprovado
+# Fábrica: criar → aprovar → agendar → registrar. Só roda depois do "sim" do Washington.
+# Envia os vídeos da pasta de aprovados (galho midia) com publicação agendada e grava youtube.txt na pasta.
+on:
+  workflow_dispatch:
+    inputs:
+      arquivo:
+        description: "Arquivo JSON na pasta agendamentos"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: midia
+  cancel-in-progress: false
+jobs:
+  agendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Baixar a pasta do aprovado
+        run: |
+          PASTA=$(python -c "import json;print(json.load(open('agendamentos/${{ github.event.inputs.arquivo }}'))['pasta'])")
+          git clone -q --depth 1 --branch midia --filter=blob:none --sparse "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" m
+          git -C m sparse-checkout set "$PASTA"
+          ls -la "m/$PASTA"
+      - name: Agendar no YouTube e registrar
+        run: python yt_agendar.py "agendamentos/${{ github.event.inputs.arquivo }}"
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GIT_AUTHOR_NAME: robo-africas
+          GIT_AUTHOR_EMAIL: robo-africas@users.noreply.github.com
