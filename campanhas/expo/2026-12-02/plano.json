@@ -1,25 +1,28 @@
 {
- "aprovacao": "Washington deu o sim para esta campanha em 01/12/2026 (19h20 e de novo às 22h57, na conversa do Claude). Reels/Short segurados até o vídeo novo no padrão HyperFrames.",
  "colaboradores": [
   "expoafricabrasil",
   "joaocandaoficial"
  ],
  "stories": [
   {
-   "hora": "10:00",
+   "hora": "08:00",
    "arquivo": "story_capa.jpg"
   },
   {
-   "hora": "12:30",
-   "arquivo": "story_hannatu.jpg"
+   "hora": "10:00",
+   "arquivo": "story_painel3.jpg"
   },
   {
-   "hora": "15:00",
-   "arquivo": "story_bruno.jpg"
+   "hora": "12:00",
+   "arquivo": "story_bruno-frederico.jpg"
   },
   {
-   "hora": "17:30",
-   "arquivo": "story_brian.jpg"
+   "hora": "15:30",
+   "arquivo": "story_painel4.jpg"
+  },
+  {
+   "hora": "17:00",
+   "arquivo": "story_hannatu-musawa.jpg"
   },
   {
    "hora": "19:30",
@@ -30,34 +33,34 @@
   "hora": "20:00",
   "imagens": [
    "c1.jpg",
-   "c_hannatu.jpg",
-   "c_karine.jpg",
-   "c_bruno.jpg",
-   "c_brian.jpg",
+   "c_hannatu-musawa.jpg",
+   "c_karine-avelar.jpg",
+   "c_desalegn-seyoum.jpg",
+   "c_bruno-omori.jpg",
    "c_patro.jpg",
    "c_app.jpg"
   ],
-  "legenda": "🌍 Tarde do 1º dia da Expo África Brasil 2026: mineração, turismo e energia nos negócios Brasil–África.\n\n📅 3 de dezembro\n⛏️ 15h · Painel 3: mineração, infraestrutura e logística, com Bruno Frederico (FUPLASTIC), Marcelo Luiz Ribeiro Araujo (AMETO-TO) e Edna Adriana Caldas\n✈️ 16h30 · Painel 4: turismo e aviação, com a ministra nigeriana Hannatu Musa Musawa, Gabriel Gomes (South African Airways), Karine Avelar Câmara (Turismo de SP), Desalegn Seyoum (Embaixada da Etiópia) e Bruno Omori (IDT-CEMA)\n⚡ 17h30 · Painel 5: energia e transição sustentável, com Nelson Narciso (NNF Energy) e Brian Chiroodza (Bethel Energy, Zimbábue)\n\n📲 Programação completa e novidades ao vivo no Áfricas Play, app oficial do evento. Link na bio.\n📍 InvestSP, Av. Escola Politécnica, 82, Jaguaré, São Paulo\n🎟️ Ingressos: expoafricabrasil.com.br\n🤝 Patrocínio: Sebrae, South African Airways e Diaspora Ghana Cultural & Business Forum.\n\n@expoafricabrasil @joaocandaoficial\n#ExpoAfricaBrasil2026 #BrasilAfrica #Turismo #Energia #AfricasPlay",
-  "link": "https://expoafricabrasil.com.br/ingressos"
+  "legenda": "✈️ Painel 4 da Expo África Brasil 2026: Turismo, aviação e destinos, a conectividade que gera negócios entre Brasil e África.\n\n📅 3 de dezembro, às 16h30\n👥 Hannatu Musa Musawa (ministra federal da Arte, Cultura, Turismo e Economia Criativa da Nigéria), Gabriel Gomes (CEO da South African Airways), Karine Avelar Câmara (secretária municipal adjunta de Turismo de São Paulo), Desalegn Seyoum (Embaixada da Etiópia no Brasil) e Bruno Omori (IDT-CEMA)\n\n📲 Programação completa e novidades ao vivo no Áfricas Play, app oficial do evento. Link na bio.\n📍 InvestSP, Av. Escola Politécnica, 82, Jaguaré, São Paulo\n🎟️ Ingressos: expoafricabrasil.com.br\n🤝 Patrocínio: Sebrae, South African Airways e Diaspora Ghana Cultural & Business Forum.\n\n@expoafricabrasil @joaocandaoficial\n#ExpoAfricaBrasil2026 #BrasilAfrica #Turismo #AfricasPlay",
+  "link": "https://www.africas.com.br"
  },
- "reels_segurado": {
+ "reels": {
   "hora": "21:00",
   "arquivo": "reels.mp4",
-  "legenda": "🌍 Tarde do 1º dia da Expo África Brasil 2026: mineração, turismo e energia nos negócios Brasil–África.\n\n📅 3 de dezembro\n⛏️ 15h · Painel 3: mineração, infraestrutura e logística, com Bruno Frederico (FUPLASTIC), Marcelo Luiz Ribeiro Araujo (AMETO-TO) e Edna Adriana Caldas\n✈️ 16h30 · Painel 4: turismo e aviação, com a ministra nigeriana Hannatu Musa Musawa, Gabriel Gomes (South African Airways), Karine Avelar Câmara (Turismo de SP), Desalegn Seyoum (Embaixada da Etiópia) e Bruno Omori (IDT-CEMA)\n⚡ 17h30 · Painel 5: energia e transição sustentável, com Nelson Narciso (NNF Energy) e Brian Chiroodza (Bethel Energy, Zimbábue)\n\n📲 Programação completa e novidades ao vivo no Áfricas Play, app oficial do evento. Link na bio.\n📍 InvestSP, Av. Escola Politécnica, 82, Jaguaré, São Paulo\n🎟️ Ingressos: expoafricabrasil.com.br\n🤝 Patrocínio: Sebrae, South African Airways e Diaspora Ghana Cultural & Business Forum.\n\n@expoafricabrasil @joaocandaoficial\n#ExpoAfricaBrasil2026 #BrasilAfrica #Turismo #Energia #AfricasPlay"
+  "legenda": "🌍 A Expo África Brasil 2026 começa amanhã. No primeiro dia, mineração, infraestrutura e logística (15h) e turismo, aviação e destinos (16h30) estão entre os painéis.\n\n👥 Bruno Frederico (FUPLASTIC), Hannatu Musa Musawa (ministra do Turismo da Nigéria), Karine Avelar Câmara (Turismo de São Paulo), Desalegn Seyoum (Embaixada da Etiópia) e Bruno Omori (IDT-CEMA)\n\n📲 Programação completa e novidades ao vivo no Áfricas Play, app oficial do evento. Link na bio.\n📍 InvestSP, Av. Escola Politécnica, 82, Jaguaré, São Paulo\n🤝 Patrocínio: Sebrae, South African Airways e Diaspora Ghana Cultural & Business Forum.\n\n@expoafricabrasil @joaocandaoficial\n#ExpoAfricaBrasil2026 #BrasilAfrica"
  },
- "youtube_segurado": {
+ "youtube": {
   "hora": "21:00",
   "arquivo": "reels.mp4",
-  "titulo": "Expo África Brasil: mineração, turismo e energia",
-  "descricao": "Mineração, turismo, aviação e energia: os painéis 3, 4 e 5 da Expo África Brasil 2026 (3 de dezembro, à tarde) reúnem a ministra nigeriana Hannatu Musa Musawa, Gabriel Gomes (South African Airways), Karine Avelar Câmara (Turismo de São Paulo), Bruno Frederico (FUPLASTIC), Nelson Narciso (NNF Energy) e Brian Chiroodza (Bethel Energy, Zimbábue), entre outros.\n\n📍 InvestSP, Av. Escola Politécnica, 82, Jaguaré, São Paulo\n🎟️ Ingressos: https://expoafricabrasil.com.br/ingressos\n📲 Programação e novidades ao vivo no Áfricas Play, app oficial do evento.\n\n🤝 Patrocínio: Sebrae, South African Airways e Diaspora Ghana Cultural & Business Forum.\n\n#ExpoAfricaBrasil2026 #BrasilAfrica #Shorts",
+  "titulo": "Expo África Brasil: mineração, turismo e aviação",
+  "descricao": "Mineração, infraestrutura e logística (Painel 3, às 15h) e turismo, aviação e destinos (Painel 4, às 16h30) estão no primeiro dia da Expo África Brasil 2026, em 3 de dezembro, com Bruno Frederico (FUPLASTIC), Hannatu Musa Musawa (ministra federal da Arte, Cultura, Turismo e Economia Criativa da Nigéria), Karine Avelar Câmara (secretária municipal adjunta de Turismo de São Paulo), Desalegn Seyoum (Embaixada da Etiópia no Brasil) e Bruno Omori (IDT-CEMA).\n\n📍 InvestSP, Av. Escola Politécnica, 82, Jaguaré, São Paulo\n🎟️ Ingressos: https://expoafricabrasil.com.br/ingressos\n📲 Programação e novidades ao vivo no Áfricas Play, app oficial do evento.\n\n🤝 Patrocínio: Sebrae, South African Airways e Diaspora Ghana Cultural & Business Forum.\n\n#ExpoAfricaBrasil2026 #BrasilAfrica #Shorts",
   "tags": [
    "Expo África Brasil",
    "Expo África Brasil 2026",
    "Brasil África",
    "turismo África",
-   "energia África",
    "Áfricas Play",
-   "Hannatu Musa Musawa"
+   "Hannatu Musa Musawa",
+   "Bruno Frederico"
   ],
   "playlist": "Expo"
  }
