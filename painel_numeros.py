@@ -81,7 +81,7 @@ def gravar(numeros):
     numeros["atualizado_em"] = agora.strftime("%d/%m/%Y %H:%M")
     msg = EmailMessage()
     msg["From"] = msg["To"] = CONTA
-    msg["Subject"] = "painel-dados " + agora.strftime("%d/%m/%Y %H:%M")
+    msg["Subject"] = "painel-dados " + json.dumps(numeros, ensure_ascii=False, separators=(",", ":"))
     msg.set_content(json.dumps(numeros, ensure_ascii=False))
     imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
     imap.login(CONTA, senha)
