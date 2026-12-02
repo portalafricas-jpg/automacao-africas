@@ -14,6 +14,12 @@ PERMANENTE = ("banco-fotos/", "ensaio/piloto/voz/")  # banco de fotos e vozes gr
 DIAS_TESTE = 2
 TESTES = ("ensaio/", "video-ferramentas/")
 PILOTOS = ("ensaio/piloto",)
+# Eventos: tudo do evento sai no dia seguinte ao último dia, sem esperar os 10 dias (regra do Washington, 02/12/2026:
+# "a feira acabou, não precisamos salvar nada"). Evento novo: acrescente aqui a pasta e o último dia.
+EVENTOS_FIM = {
+    "campanhas/expo/": "2026-12-05",   # Expo África Brasil (3 e 4/12): apaga a partir de 6/12
+    "campanhas/case/": "2026-11-27",   # CASE 2026 (26 e 27/11)
+}
 hoje = date.today()
 limite = hoje - timedelta(days=DIAS)
 
@@ -27,6 +33,10 @@ no_youtube = {os.path.dirname(f) for f in arquivos if f.startswith("aprovados/")
 apagar = []
 for f in arquivos:
     if f.startswith(PERMANENTE):
+        continue
+    fim_evento = next((datetime.strptime(d, "%Y-%m-%d").date() for pasta, d in EVENTOS_FIM.items() if f.startswith(pasta)), None)
+    if fim_evento and hoje > fim_evento:
+        apagar.append(f)
         continue
     if f.startswith("aprovados/") and not any(f.startswith(d + "/") for d in no_youtube):
         continue  # aprovado que ainda não foi para o YouTube: não apaga
