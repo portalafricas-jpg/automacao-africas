@@ -438,5 +438,159 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Show de Ana Castela e caso no TCE não tem relação com a temática racial; é assunto de gestão pública e entretenimento sem recorte negro."
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Povos indígenas cobram medidas contra queimadas em Santarém",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/povos-indigenas-cobram-medidas-contra-queimadas-em-santarem",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Luciana Mello",
+  "titulo": "No Dia Nacional do Samba, Patrick Henrique leva o samba do Bixiga à Praça da Sé",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2lNOUpjWG9na1BMOU9CblhNMHdsNVBGVFlxOUtfZkZVeHBSNlFmdC1VUUo0ckprTFdDMzJqalBUVGgxSmplTE1wNzRiT1NkNjljN3RQOFRKVUVuOWktUXdwQVc4LTRKV2NsdDVtdjc3eElkOXlROGNjRlA1N1NDdXJpYWthbXpSMEhtZjVXRlc1cXZYbm5WbDduaWdDMVhQOTVmallRaDVKeUdNVTd5ME0zZW5jVTQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Papatinho",
+  "titulo": "Gabriel o Pensador lança vol. 2 do acústico no dia 04 de dezembro",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGNEY3YtczlSbEE3cWlLcEZTTHF1Qm9iWHh2WWpNZUM1WVRkNHRTZUhqZWtDRGRpM3YzUnRid1djcWlPaE5fUnF2Yk93VTZWNWotSHVuYzNfVDhMS2VxRWtycFJtdWZ6N185RFNpelBUSEZobVJkNmdseFh4aE9kNUJubFAwdlJ3V0loTjZRT1ZPeVFmVllfNUdabw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Ô Sorte Festival celebra oito anos com shows na Serraria",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XVWg3YXpOSTNQOVlQdkxUUlB2NktxR3dHOEFRRExEdVlzTEhNQmZEem5NeDZET0hfaVpLNnF5WVF3WXF1NHpILWlvZFdmN2FvcWFJaDIzUks?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Liesa mantém rebaixamento em 2027 e admite convite para o ano seguinte",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFhlenJ1MnlvUjAyX1BGVHNiMklSaFJzVDRBbEgxZ2hleHZrSWctN0hPTFFkN0hQblAwRlludmFDS1VUSWR6UnVaRXdfNDZpdEZuSE1GWGI1Y1BlOEpMQ2xtcW95U1p4RXdQU1hKOU9sVDBiM1FqcHNFVDg3MDZ4dFpQQm83dUg3LXc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sobre decisão interna da Liesa (escolas de samba) sobre rebaixamento; ligação com carnaval negro é indireta, sem recorte racial central. Sem repetição direta no portal."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Encerramento da programação do Novembro Negro – Celebração ao Dia Nacional do Samba",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3cxZW81STd1ZndsR0d2R05xZGZpRjNnODZVbXZrVlRIajFSTGJTbkwxSVBqRkZieFhiRTYtQnNQbm9OeEZwMy1Jc0pUWjI1SXA3XzRRUjR1RVRlVDVQVml0T19HVTRGNl91bVZoeU42aDRwNU0zdmpDN1JqMEN3dERrcU5uNDAxcXh0WGxBRVlBbFp1S3JtSFAxdHdmbjZ3dHZ2bVE4Vl9LXzJVODcxRg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Encerramento do Novembro Negro e celebração do Dia Nacional do Samba: evento ligado à data da memória negra e à cultura negra."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Viola Davis",
+  "titulo": "Quarteto de peso! Giulia Gam celebra fim das gravações de nova série do Globoplay",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONXoyWklYX0l6TS1tRGxsZGhBd0ZUUjBCQ0FGaHk4cG9vU3h6S1NNQTh0UVluQTk1aHNzaXFFeVdmMFpYR0czdkxWbHRBNUNsYkJaNVBSUjNkMUJ6a3FuQzRWYTBjb3dyS3J3QTA2TnFnSWdSY2t4QlJDSE5KVU1hUG5LSTE4STFWNUJUUUtpWkJnNG1NWmJsM0ZRaFdDTUpKdzNqOERkamc0dGxDLWtkcmJUVERSNXAyYnFYLUg0WFpOZzZ2WENSY0dmRGlHYkpETF95ZDQwSnFWZ9IB2gFBVV95cUxONXoyWklYX0l6TS1tRGxsZGhBd0ZUUjBCQ0FGaHk4cG9vU3h6S1NNQTh0UVluQTk1aHNzaXFFeVdmMFpYR0czdkxWbHRBNUNsYkJaNVBSUjNkMUJ6a3FuQzRWYTBjb3dyS3J3QTA2TnFnSWdSY2t4QlJDSE5KVU1hUG5LSTE4STFWNUJUUUtpWkJnNG1NWmJsM0ZRaFdDTUpKdzNqOERkamc0dGxDLWtkcmJUVERSNXAyYnFYLUg0WFpOZzZ2WENSY0dmRGlHYkpETF95ZDQwSnFWZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Giulia Gam não é pessoa negra pelo texto; celebração de gravações sem relação com a temática racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Camilly Victória",
+  "titulo": "Camilly Victória lança 1º EP com temática sáfica em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdE90Qmg4NkFvcl9xMWxVNWdLeXVoNzNxTVl1czI3Um5BOFBrUmt6bnBYNUNkRnNvbFBxdXBiMHdjQVdXZHFuLVhwSjBLdEtFalJSQjNQQUZFeDFFUm82OGlDdmxKcm0zY1EydDhsaTBscFhWcXY4V2ZGVlp4Q1BPc2hYSV9WOFFjeU1XUFRXZGF4cG9IRG9fcGI5SkZ0OWVPMjNmS25MZ3JGT2gwZDhfamphTUlmM3pFcnYxcjJDRkMtMkJlY3JseXcyNTV1eUI0cVkyZDVKNFMzcTZ4ZDJlMVV6N3lfMEduRTdJY25EY2lKT3FZaG5udlhIRTFoZ1U?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de EP de artista negra (Gente e Música, exceção nota 7). Pessoa negra não informada no resumo; mantida pela linha de lançamento de artista negra. Nota 8 por ser lançamento de primeiro EP."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Leci Brandão",
+  "titulo": "Trem do Samba 2026 reúne Leci Brandão, Neguinho da Beija-Flor e mais; veja a programação gratuita",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVFEyMTZZSUhhWjVwRGxmZUw1Q1F3YUpfZ0U3TVdaeUtwa3RoLUhLNElyRjZjaXhFV0ItenAyaDRUWkxwM2pNallTZm5mTGV6Um81bzVfYjdwSGY0R00wV3AxUDJ5SFBhb0l3RjZUUEJPdThsTGtsYjAxZEczcDVUUzh1LUNDQ25mb2IyMmUzSkJVaEdqaTYzNFV4TFhKQkp0UTAzZF9NX2lUdm1JS2hlMjN0bF9BMm5DSDhRb09VZEpIN2VDd3Uwc3NEenB6ci1lMHFjSWdqdmFlQ0ZmR2ZMdi1sUF8tSGZCbmtzZnFiNNIB7wFBVV95cUxPVFEyMTZZSUhhWjVwRGxmZUw1Q1F3YUpfZ0U3TVdaeUtwa3RoLUhLNElyRjZjaXhFV0ItenAyaDRUWkxwM2pNallTZm5mTGV6Um81bzVfYjdwSGY0R00wV3AxUDJ5SFBhb0l3RjZUUEJPdThsTGtsYjAxZEczcDVUUzh1LUNDQ25mb2IyMmUzSkJVaEdqaTYzNFV4TFhKQkp0UTAzZF9NX2lUdm1JS2hlMjN0bF9BMm5DSDhRb09VZEpIN2VDd3Uwc3NEenB6ci1lMHFjSWdqdmFlQ0ZmR2ZMdi1sUF8tSGZCbmtzZnFiNA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Programação do Trem do Samba com Leci Brandão e Neguinho da Beija-Flor, artistas negros, em evento ligado ao samba; relevante para Gente e Música."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "64º Dia do Samba é comemorado em Santos",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aEhuRHFjV1lUWS04alVXTmlGLXdiZUw1MDJ1RkktQ3F5S2ozVDhabWhNcFFWOC1jVnM0Tzl6cTdsUW5fb0VoSVRZLTdreWlRcW1vdmgwTmV1REVTNDFibkdFY3IxcEZ6NGN5bQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Celebração do Dia do Samba (2 de dezembro, data ligada ao samba) em Santos; evento local de cultura negra."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Alison dos Santos",
+  "titulo": "Prêmio Brasil Olímpico consagra destaques do ano nesta quarta; veja horário e onde assistir",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0Z5d0dUenlYYmd3WlZnM2o2OGpZTS1DWHI1RERadDgwOVFzQ2I3V1BROHVYX3IyQ0UzLUJ5Y2VZVXBrcnZ3M1VjVk5hRXZKYmY3YmNyODVWcjUwTGhNdGdCbUNjV01KeEh0XzUzbmt6aXkyQm9aQUNpRklJMmtOTXZOXy1WNl9aWnhQcWlsTEk0eVNaOEU2WXRfQmdjYkl4alFzbU1kbE5iOVRWc3pZZkFRMGJ2eDNFNmQ0OUZRaTYwMUV3LWVNZ2ZHeWxiT3k5WWdLS1VkQWFjODYzVVRhM9IB7wFBVV95cUxNaDgxSURvTnppd2dFRVhNYkRNVGU2NjRSVGs1SFdpY0RXZUh5NWVaYkh1N0k5VC1yYzlNanR2Yl9GU2xaYzNnNXdLN201d2NaWnpTSXRCRGw1bmVRWl9ienlESXVtUm15LWxLY3VuUHp6SFhpb1VRTlZBNE5IRklxNEFkd3pfcXBUYTRvT1RTT3A5Szd2bVlTamhaaG1TRWo1eDhabUNpSzEtVlRWdHIwU0ltc1Z2TG53Zi1EaktDOHlqZTltbjRwVG1iV191bllmQm5BSXgxczVZS0tPUkNOME5OdXd6QVF0M0J0a3hScw?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de premiação esportiva sem atleta negro específico no resumo; questão racial não é central. Informação insuficiente para nota maior."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Intolerância religiosa",
+  "titulo": "Recife autoriza proselitismo evangélico no recreio de escolas",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVR1VzhrSzhxMGdXUHZtblFTTlpnQkp5SlFCZzA0cklXZ1FhZm5ORFB6TDcwb090RlZvSXBERUY5RWVIRDVFVDlac3V0VkVzUTllU2NUZ0NYN0hid1M5MDlCZ2p5alI3MGZyUWhjSUZVb1hoQmtPSmczMGZRRWlhZUpDXzNucnJBX19Hekl0VQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Decisão municipal sobre proselitismo religioso em escolas; sem relação direta com a população negra no resumo."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Liesa mantém rebaixamento e amplia acesso ao Grupo Especial para duas escolas no carnaval 2027",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT1FfamxmRm9hVUdfc1BzdmFBVXRCYlNTU3lhRm5wLW5vZmlDUWlmQ2I3N2FSRTNqRFgzR3RRbmZPRnhPbEp3Y1JELWJiRmRvWFRxSWwtR09ieE9CanZSWnlKNlNpLTVSLXg2Yl8tOVhPRk9rU3ZieVhVM0pPNTBnRFA2aUxxQlVhcndKRkxnVGxxN1VRT0NuaEJaMlRGdVUxNXY3VWdrSmZfYWNRbEswRDdvTWREWjBDQUhxbGhpTnFVT2x4c1RTb1FFVlZRekVLM1lfMDN3cE1EeXF0czFtcUx3emlnSnVEcjAxdzRFRUw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "repetida",
+  "detalhe": "Mesmo fato da notícia 1 (Liesa mantém rebaixamento); repetida dentro da lista nova."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Conheça o Cidadão e a Cidadã-Samba do Carnaval de SP 2027",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVhaaFBENDg5LWRoWU1uVWxDQ1BBb2lIckFHRXVKam94ZDZWWldKaUJNclpNc1VlNDZKMmFSSnBaM1l2cDZDTUNkblFoM1JoVDF3Q3BJbmVFZElvT285VWItR2tDZmtoRkM1QUJORUc5aUNRQkVIRTFob0w2eXdBY3hRS012Y2s5Q1RUUjhxYTFoWHdEUmE1WjBhS0VkRDcwLW9BWVBHTV9SZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Samba-enredo/cidadão-samba do Carnaval de SP 2027: carnaval é cultura negra, mas resumo é apenas de divulgação, sem fato central ligado a pessoa negra. Nota de carnaval, abaixo de 7 por falta de detalhe."
  }
 ]
