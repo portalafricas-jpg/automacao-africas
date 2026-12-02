@@ -835,7 +835,7 @@ def revisor(resultado):
         valor = (revisado.get(campo) or "").strip()
         if valor and (campo != "corpo_html" or len(valor) > len(resultado.get("corpo_html", "")) * 0.4):
             novo[campo] = valor
-    mudou = [c for c in ("titulo", "linha_fina", "corpo_html") if novo[c] != resultado.get(c)]
+    mudou = [c for c in ("titulo", "linha_fina", "corpo_html") if novo.get(c) != resultado.get(c)]
     if mudou:
         log(f"  Revisor ajustou: {', '.join(mudou)}.")
     return novo
@@ -1265,6 +1265,10 @@ def publicar(materia_fila, linha_editorial, agora):
         log(f"  Recusada pelo redator: {resultado.get('motivo', '')}")
         registrar(materia_fila, "recusada pelo redator", resultado.get("motivo", ""))
         return None
+    faltando = [c for c in ("titulo", "linha_fina", "corpo_html") if not (resultado.get(c) or "").strip()]
+    if faltando:
+        log(f"  Redator aprovou mas não entregou: {', '.join(faltando)}. Tenta de novo na próxima rodada.")
+        return "tentar_de_novo"
     resultado = revisor(resultado)
     corpo = montar_corpo(resultado, original)
     imagem = original["imagem"] or materia_fila.get("imagem_rss", "")
