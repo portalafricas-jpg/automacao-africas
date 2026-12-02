@@ -165,7 +165,16 @@ def main():
             apagar.append(num)
             continue
         try:
-            resultado = publicar(dados, arquivo, tipo, token, pagina, ig)
+            if dados.get("conta") == "pessoal":  # páginas pessoais do Washington (02/12/2026)
+                import pessoal
+                ctx = pessoal.contexto()
+                if not ctx:
+                    raise RuntimeError("a chave das páginas pessoais não respondeu")
+                tk, ig_p = ctx
+                pag_p = R.meta("GET", "me", tk, {"fields": "id"})["id"]
+                resultado = "Pessoal: " + publicar(dados, arquivo, tipo, tk, pag_p, ig_p)
+            else:
+                resultado = publicar(dados, arquivo, tipo, token, pagina, ig)
             R.log(f"AO VIVO {envio}: {resultado}")
             gravar_status(imap, envio, "publicado", resultado)
             apagar.append(num)
