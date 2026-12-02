@@ -16,6 +16,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 ## Já conectado
 - Meta: Instagram @africasplay e Facebook da página Africas Play (publicar carrossel, story, Reels; ler comentários e métricas).
 - Meta, Instagram pessoal @washington_andrade1 (página "Washington Lúcio Andrade"): desde 28/11/2026 a chave META_USER_TOKEN (app AutoShareAfricas, id 3283028915244924) alcança essa página e esse Instagram, com permissão de publicar. As chaves de usuário e de página não vencem; o acesso aos dados vence em 20/02/2027 e se renova com o uso. Desde 28/11/2026 o robô copia carrossel e story no Instagram pessoal, com legenda em primeira pessoa (pessoal.py).
+- 02/12/2026: POSTAGEM RÁPIDA PESSOAL: a página Enviar material tem a escolha 'Áfricas' ou 'Pessoal'; o ao_vivo.py publica no Instagram @washington_andrade1 e na página do Facebook 'Washington Lúcio Andrade' quando o rascunho traz "conta":"pessoal" (chave tirada da META_USER_TOKEN). LinkedIn pessoal: publicado pelo Chrome dele (o app 'Áfricas Play – Perfil' ainda não foi criado). REGRA: conteúdo de evento em que Washington participa (CEO, palestrante, reunião) sai nas duas linhas: Áfricas e pessoal (Instagram, Facebook e LinkedIn pessoais, em primeira pessoa); conteúdo só do Áfricas sai só no Áfricas.
 - YouTube: canal @Africasplay (subir vídeos e Shorts, trocar capas, editar textos, playlists, privar).
 - API do Claude (robôs do portal, redes, comentários, grupos, assessorias).
 - Gmail dos robôs (envio e leitura dos e-mails das assessorias).
