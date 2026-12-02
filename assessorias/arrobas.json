@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27",
+ "atualizado_em": "2026-12-02",
  "como_funciona": "Dois espaços: 'assessoria' = @ que a assessoria mandou (formulário ou e-mail); 'sistema' = @ que o robô achou no texto das matérias. Antes de pedir @ à assessoria e ao montar o collab, o robô consulta esta tabela pelo nome (sem diferenciar maiúsculas e acentos). O que a assessoria manda vale mais que o do sistema.",
  "assessoria": [
   {
@@ -114,6 +114,24 @@
    "materia": "Pequena África celebra Dia do Samba com shows grátis",
    "link": "https://www.africas.com.br/noticia/pequena-africa-celebra-dia-do-samba-com-shows-gratis",
    "visto_em": "2026-12-02"
+  },
+  {
+   "arroba": "@cubo.network",
+   "nome": "Cubo Itaú",
+   "tipo": "hub de inovação",
+   "origem": "Washington, 02/12/2026: collab obrigatório no conteúdo do Afro Cubo Day"
+  },
+  {
+   "arroba": "@iambrunobrigida",
+   "nome": "Bruno Brigida",
+   "tipo": "consultor de Inovação do Sebrae-SP e gestor estadual do Ginga Afrotech Hub",
+   "origem": "Washington, 02/12/2026: collab obrigatório no conteúdo do Afro Cubo Day"
+  },
+  {
+   "arroba": "@sebraeforstartups",
+   "nome": "Sebrae for Startups",
+   "tipo": "programa do Sebrae",
+   "origem": "Washington, 02/12/2026: collab obrigatório no conteúdo do Afro Cubo Day"
   }
  ]
 }
