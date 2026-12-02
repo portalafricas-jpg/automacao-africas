@@ -422,5 +422,13 @@
   "busca": "\"Nilze Carvalho\"",
   "grupo": 2,
   "auto": "2026-12-02"
+ },
+ {
+  "nome": "Busca - Flor",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Flor\"",
+  "grupo": 3,
+  "auto": "2026-12-02"
  }
 ]
