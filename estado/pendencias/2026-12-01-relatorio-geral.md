@@ -53,7 +53,7 @@ Cada aba lê só a sua parte. Ao resolver um item, marque [x] e escreva uma linh
 - [x] Hub Central criado em 02/12 (`estado/ESTADO.md`).
 
 ## Terça 19h (bloco pesado, nesta ordem)
-1. Painel de verdade: números reais, botões aplicando, fila com imagem, upload por menu, Automático por menu, menu da Cubo.
+1. Painel de verdade: gráficos simples e coloridos de crescimento de TODOS os canais (dia a dia e semana, com histórico em estado/relatorios/numeros-historico.json desde 02/12) e, no fim, um relatório escrito de avaliação (cresceu, parou de crescer, caiu, o que fazer);  números reais, botões aplicando, fila com imagem, upload por menu, Automático por menu, menu da Cubo.
 2. Filtro de repetição e prioridade por engajamento.
 3. YouTube: grade 12h/19h, capas, vídeos com várias fotos.
 4. Avaliação do que traz seguidor.

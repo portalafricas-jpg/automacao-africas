@@ -102,7 +102,31 @@ def gravar(numeros):
     print("Painel: números gravados: " + ", ".join(f"{k}={v}" for k, v in numeros.items()))
 
 
+ARQ_HIST = os.path.join(PASTA, "estado", "relatorios", "numeros-historico.json")
+
+
+def guardar_dia(n):
+    """Uma linha por dia com o total de cada canal (02/12/2026), para os gráficos e o relatório de crescimento.
+    Grava só na primeira rodada do dia (não enche o GitHub). Canais novos entram aqui quando forem ligados."""
+    try:
+        hist = json.load(open(ARQ_HIST, encoding="utf-8"))
+    except Exception:
+        hist = []
+    hoje = datetime.now(SP).strftime("%Y-%m-%d")
+    if any(h.get("dia") == hoje for h in hist):
+        return False
+    linha = {"dia": hoje}
+    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos"):
+        if n.get(k) is not None:
+            linha[k] = n[k]
+    hist.append(linha)
+    json.dump(hist, open(ARQ_HIST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("Histórico do dia guardado:", linha)
+    return True
+
+
 if __name__ == "__main__":
     n = {**meta(), **youtube(), **hoje_no_ar()}
     n.update(historico(n))
     gravar(n)
+    guardar_dia(n)

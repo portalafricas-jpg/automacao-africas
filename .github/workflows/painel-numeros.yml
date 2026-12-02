@@ -8,7 +8,7 @@ on:
     - cron: "11,41 * * * *"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   numeros:
@@ -27,3 +27,12 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
         run: python painel_numeros.py
+      - name: Guardar o histórico do dia (uma vez por dia)
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/relatorios/numeros-historico.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Números do painel: histórico do dia"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
