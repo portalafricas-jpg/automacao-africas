@@ -1,0 +1,190 @@
+"""Postagem rápida (ao vivo) — página "Enviar material — Áfricas" (02/12/2026).
+
+Caminho: na página, Washington sobe a foto ou o vídeo, vê a prévia e toca em Aprovar.
+A página grava um RASCUNHO no Gmail (portalafricas@gmail.com), com assunto "AFRICAS-PUBLICAR <id>",
+o texto em JSON e o arquivo anexado. Rascunho não gera notificação nem aparece na caixa de entrada.
+
+Este robô (ao-vivo.yml, a cada 5 minutos, sem usar o Claude):
+  1. lê os rascunhos "AFRICAS-PUBLICAR";
+  2. publica: story (foto com arte do Áfricas), post no feed (foto + legenda no Instagram e no Facebook)
+     ou Reels (vídeo no Instagram e no Facebook);
+  3. apaga o rascunho e grava o resultado na etiqueta "aovivo-status" (a página lê para mostrar "publicado").
+Se der erro, o rascunho fica e o robô tenta de novo na rodada seguinte (no máximo 3 vezes).
+"""
+import email
+import imaplib
+import io
+import json
+import os
+import re
+import tempfile
+import time
+from email.message import EmailMessage
+
+from PIL import Image, ImageDraw, ImageOps
+
+import redes as R
+
+CONTA = "portalafricas@gmail.com"
+ASSUNTO = "AFRICAS-PUBLICAR"
+ETIQUETA_STATUS = "aovivo-status"
+ARQ_TENTATIVAS = os.path.join(R.PASTA_ESTADO, "aovivo-tentativas.json")
+MAX_TENTATIVAS = 3
+
+
+def conectar():
+    senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
+    imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
+    imap.login(CONTA, senha)
+    return imap
+
+
+def pasta_rascunhos(imap):
+    """Acha a pasta de rascunhos pelo marcador \\Drafts (o nome muda com o idioma da conta)."""
+    _, linhas = imap.list()
+    for l in linhas or []:
+        t = l.decode(errors="ignore")
+        if "\\Drafts" in t:
+            nome = t.rsplit(' "/" ', 1)[-1].strip()
+            return nome if nome.startswith('"') else f'"{nome}"'
+    return '"[Gmail]/Drafts"'
+
+
+def gravar_status(imap, envio, situacao, detalhe=""):
+    msg = EmailMessage()
+    msg["From"] = msg["To"] = CONTA
+    msg["Subject"] = f"aovivo-status {envio} {situacao}"
+    msg.set_content(json.dumps({"envio": envio, "situacao": situacao, "detalhe": detalhe[:500],
+                                "em": R.agora_sp().strftime("%d/%m %H:%M")}, ensure_ascii=False))
+    imap.create(ETIQUETA_STATUS)
+    imap.append(ETIQUETA_STATUS, "(\\Seen)", imaplib.Time2Internaldate(time.time()), msg.as_bytes())
+
+
+def ler_rascunho(bruto):
+    m = email.message_from_bytes(bruto)
+    dados, arquivo, tipo, nome = {}, None, "", ""
+    for parte in m.walk():
+        ct = parte.get_content_type()
+        disp = (parte.get("Content-Disposition") or "").lower()
+        if ct == "text/plain" and "attachment" not in disp and not dados:
+            texto = (parte.get_payload(decode=True) or b"").decode(parte.get_content_charset() or "utf-8", "ignore")
+            achado = re.search(r"\{.*\}", texto, re.S)
+            if achado:
+                try:
+                    dados = json.loads(achado.group(0))
+                except ValueError:
+                    pass
+        elif ct.startswith(("image/", "video/")) and arquivo is None:
+            arquivo, tipo, nome = parte.get_payload(decode=True), ct, parte.get_filename() or ""
+    return dados, arquivo, tipo, nome
+
+
+def arte_story(foto, frase):
+    """Story 1080x1920: a foto cobrindo a tela, logo no alto e a frase embaixo com a barra amarela."""
+    largura, altura = 1080, 1920
+    img = R.cobrir(foto, largura, altura)
+    img = R.degrade_escuro(img, inicio=0.5 if frase else 0.75)
+    R.colar_logo(img, 70, 90, 300)
+    if frase:
+        d = ImageDraw.Draw(img)
+        margem = 90
+        f, linhas = R.caber(d, frase, "forte", 66, largura - 2 * margem - 40, altura * 0.25)
+        passo = f.size * 1.18
+        y0 = altura - 260 - len(linhas) * passo
+        d.rectangle((margem, y0 + 6, margem + 12, y0 + len(linhas) * passo), fill=R.COR_AMARELO)
+        y = y0
+        for linha in linhas:
+            d.text((margem + 40, y), linha, font=f, fill=R.COR_TEXTO, stroke_width=2, stroke_fill=(0, 0, 0))
+            y += passo
+    return img
+
+
+def subir_foto_facebook(img, token, pagina, legenda="", publicada=False):
+    """Sobe a imagem na página do Facebook e devolve (id, endereço público da imagem para o Instagram)."""
+    dados = {"published": "true" if publicada else "false"}
+    if legenda:
+        dados["caption"] = legenda
+    r = R.meta("POST", f"{pagina}/photos", token, dados, {"source": ("foto.jpg", R.jpeg(img), "image/jpeg")})
+    info = R.meta("GET", r["id"], token, {"fields": "images"})
+    imgs = sorted(info.get("images", []), key=lambda x: x.get("width", 0), reverse=True)
+    return r["id"], (imgs[0]["source"] if imgs else "")
+
+
+def publicar(dados, arquivo, tipo, token, pagina, ig):
+    formato = dados.get("formato", "story")
+    legenda = (dados.get("legenda") or "").strip()
+    if tipo.startswith("video/"):
+        import video
+        caminho = os.path.join(tempfile.mkdtemp(), "aovivo.mp4")
+        with open(caminho, "wb") as f:
+            f.write(arquivo)
+        midia, link = video.publicar_instagram(caminho, legenda, token, ig)
+        try:
+            video.publicar_facebook(caminho, legenda, token, pagina)
+        except Exception as e:
+            R.log(f"  Reels no Facebook falhou: {e}")
+        return f"Reels publicado {link}".strip()
+    foto = ImageOps.exif_transpose(Image.open(io.BytesIO(arquivo))).convert("RGB")
+    if formato == "post":
+        _, url = subir_foto_facebook(foto, token, pagina, legenda, publicada=True)
+        c = R.meta("POST", f"{ig}/media", token, {"image_url": url, "caption": legenda})["id"]
+        R.esperar_container(c, token)
+        midia = R.meta("POST", f"{ig}/media_publish", token, {"creation_id": c})["id"]
+        try:
+            link = R.meta("GET", midia, token, {"fields": "permalink"}).get("permalink", "")
+        except R.ErroMeta:
+            link = ""
+        return f"Post publicado no Instagram e no Facebook {link}".strip()
+    arte = arte_story(foto, (dados.get("frase") or "").strip())
+    _, url = subir_foto_facebook(arte, token, pagina)
+    R.publicar_story(url, token, ig)
+    return "Story publicado no Instagram"
+
+
+def main():
+    token = os.environ["META_PAGE_TOKEN"]
+    pagina, ig = os.environ["FB_PAGE_ID"], os.environ["IG_USER_ID"]
+    tentativas = R.ler_json(ARQ_TENTATIVAS, {})
+    imap = conectar()
+    pasta = pasta_rascunhos(imap)
+    imap.select(pasta)
+    _, ids = imap.search(None, "SUBJECT", f'"{ASSUNTO}"')
+    lista = ids[0].split() if ids and ids[0] else []
+    if not lista:
+        print("Nenhuma postagem rápida esperando.")
+        imap.logout()
+        return
+    apagar = []
+    for num in lista:
+        _, partes = imap.fetch(num, "(RFC822)")
+        bruto = next((p[1] for p in partes if isinstance(p, tuple)), b"")
+        dados, arquivo, tipo, nome = ler_rascunho(bruto)
+        envio = str(dados.get("envio") or nome or num.decode())
+        if not arquivo:
+            gravar_status(imap, envio, "erro", "o rascunho chegou sem foto ou vídeo")
+            apagar.append(num)
+            continue
+        try:
+            resultado = publicar(dados, arquivo, tipo, token, pagina, ig)
+            R.log(f"AO VIVO {envio}: {resultado}")
+            gravar_status(imap, envio, "publicado", resultado)
+            apagar.append(num)
+            tentativas.pop(envio, None)
+        except Exception as e:
+            n = tentativas.get(envio, 0) + 1
+            tentativas[envio] = n
+            R.log(f"AO VIVO {envio}: erro (tentativa {n}): {e}")
+            if n >= MAX_TENTATIVAS:
+                gravar_status(imap, envio, "erro", str(e))
+                apagar.append(num)
+                tentativas.pop(envio, None)
+    imap.select(pasta)
+    for num in apagar:
+        imap.store(num, "+FLAGS", "\\Deleted")
+    imap.expunge()
+    imap.logout()
+    R.salvar_json(ARQ_TENTATIVAS, tentativas)
+
+
+if __name__ == "__main__":
+    main()

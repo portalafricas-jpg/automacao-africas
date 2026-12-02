@@ -1,0 +1,49 @@
+name: Postagem rápida (ao vivo)
+
+# Publica o que Washington aprovou na página "Enviar material — Áfricas" (rascunhos AFRICAS-PUBLICAR no Gmail).
+# A cada 5 minutos. Não usa o Claude (não gasta o crédito do plano). Sem nada esperando, termina em segundos.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ao-vivo
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: |
+          pip install -q pillow requests numpy
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Publicar as postagens aprovadas
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          MODO_REDES: publicar
+        run: python ao_vivo.py
+      - name: Guardar o controle de tentativas
+        if: always()
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/aovivo-tentativas.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Postagem rápida: controle de tentativas"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
