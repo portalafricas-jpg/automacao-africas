@@ -867,5 +867,27 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Evento de samba com shows e palcos no Trem do Samba; cultura negra, mas sem personagem negro identificado e a informação é apenas de programação e horários, sem fato relevante."
+ },
+ {
+  "hora": "02:17",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Liga-SP lança aplicativo “Carnaval Liga-SP” no Dia Nacional do Samba",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUDZMbEg4UXVnZjhxajNKYTNPQndLaldjaWR4Y1RRckpXd2xrYlRUY0pjUVl1dmczb0ItYkJyb0cxWUlQUTFuWHlDMjJoeWJsSXlFWWZueU9sVnZLbUprNXBZLWozSHBoQk80dGVBSFYxNFJKajN1cUxfaE5LanNPd2lwWWJiNXhwVk52cjNlclUwMWtUUGVxbmxSS0JScVFvTm1kcm51emdCaXA4T0hfN3pDNVZGZ00xMXFnN2RNaDd3NXFpTFJmcjNpenRCbVg3WUJLM0xXU3FtTFpnNXJoemtiRklvRWVCSXNuRDMzcw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:17",
+  "fonte": "Busca semanal - Erika Hilton",
+  "titulo": "Erika Hilton diz manter conversas com PT e PSol sobre futuro político",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU03bTRuZ2FSeW1leTVzSnVsczhnemtsSmVhSmpQSEZOampjRTRFR1lkbjJLUjJKXzRBWlAxNjcxcU01VWVOWFZmdm03V1pRRWZQUGxhbm1HajlTekVyeEJlQ20yV2N6RTFFUlZLbHdsVVh4NDZfcmpEcmpFRHJYZjVpMkd3M3BDOWJzLTk5LWM3aXhmb3ZlWVo0d0xKNlRPaE9tc2J3?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Assunto político sem relação com a temática racial no texto; notícia sobre futuro partidário, sem fato ligado à população negra. Fonte de baixa qualidade (PAIPEE) e título sem conteúdo verificável."
  }
 ]
