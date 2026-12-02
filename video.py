@@ -549,6 +549,10 @@ def radar_hyperframes_ligado():
         return False
 
 
+class SemNarracao(RuntimeError):
+    """Vídeo de formato narrado sem narração: não publica (02/12/2026)."""
+
+
 def narracao_ligada():
     """Chave da narração do Radar (video-config.json, aprovada em 29/11/2026)."""
     try:
@@ -606,6 +610,9 @@ def fazer_video(posts, semana, agora_sp, saida, excluir=(), turno="noite", saida
                         log("Reels: narração pronta.")
                 else:
                     log("Reels: motor de voz não instalado nesta rodada; sai sem narração.")
+            # Trava (02/12/2026, regra do Washington): formato narrado não sai sem narração.
+            if narracao_ligada() and not voz_ig:
+                raise SemNarracao("a narração não ficou pronta; o vídeo não sai só com música")
             duracao = hyperframes_radar.gerar(escolhidas, fotos, musica, saida, karaoke=karaoke, voz=voz_ig)
             log("Reels: montado no HyperFrames (visual novo).")
             if saida_yt:
@@ -617,8 +624,13 @@ def fazer_video(posts, semana, agora_sp, saida, excluir=(), turno="noite", saida
                     saida_yt = None
             log(f"Reels montado: {len(escolhidas)} matérias, {duracao:.0f}s, música {os.path.basename(musica)}")
             return escolhidas, duracao
+        except SemNarracao:
+            raise
         except Exception as e:
             log(f"Reels: HyperFrames falhou ({e}); usando o modelo antigo.")
+    if narracao_ligada():
+        # o modelo antigo não tem narração: com a narração ligada, melhor não publicar (02/12/2026)
+        raise SemNarracao("o vídeo narrado não pôde ser montado; não sai versão muda")
     duracao = montar_video(telas, musica, saida)
     if saida_yt:
         try:

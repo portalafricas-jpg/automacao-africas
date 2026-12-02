@@ -902,15 +902,34 @@ def da_fila(dados):
     return item
 
 
+class SemFotoBoa(Exception):
+    """Matéria sem foto boa: não vai para as redes (02/12/2026)."""
+
+
 def publicar_materia(item, token, pagina, ig):
     """Monta as telas, escreve os textos e publica no Facebook e no Instagram."""
     import fotos   # plano B (29/11/2026): cópia no GitHub; se o site bloquear, foto da fonte original
     capa = melhorar_foto(Image.open(io.BytesIO(fotos.obter(item["arte_post"]) or baixar(item["arte_post"]))), leve=True)
     try:
-        foto = (melhorar_foto(Image.open(io.BytesIO(fotos.obter(item["foto"], item.get("titulo")) or baixar(item["foto"]))))
-                if item.get("foto") else None)
+        bruta = Image.open(io.BytesIO(fotos.obter(item["foto"], item.get("titulo")) or baixar(item["foto"]))) \
+            if item.get("foto") else None
     except Exception:
-        foto = None
+        bruta = None
+    # Trava de qualidade (02/12/2026, regra inegociável): sem foto real, com foto de banco genérico,
+    # pequena, sem nitidez ou print de tela, o post NÃO sai.
+    if bruta is None:
+        raise SemFotoBoa("sem foto")
+    if item.get("ilustrativa"):
+        raise SemFotoBoa("foto ilustrativa de banco genérico")
+    try:
+        import tratamento_foto as TF
+        if TF.fraca(bruta.convert("RGB")):
+            raise SemFotoBoa("foto sem nitidez, pequena ou print de tela")
+    except SemFotoBoa:
+        raise
+    except Exception as e:
+        log(f"  Trava de nitidez não conferiu ({e}); segue com as outras travas.")
+    foto = melhorar_foto(bruta)
     textos = gerar_textos(item)
     tamanho = capa.size
     telas = [selo_deslize(capa),
@@ -1075,6 +1094,8 @@ def main_publicar():
             estado["feed_hoje"] += 1
             estado["ultimo_feed"] = datetime.now(timezone.utc).isoformat()
             log(f"PUBLICADO ({f['prioridade']}): {f['titulo'][:70]} {post['ig_link']}")
+        except SemFotoBoa as e:
+            log(f"BARRADA pela trava de foto ({e}): {f['titulo'][:70]}")
         except Exception as e:
             log(f"Erro ao publicar '{f['titulo'][:60]}': {e}")
             f["falhas"] = f.get("falhas", 0) + 1

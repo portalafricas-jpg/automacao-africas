@@ -1112,6 +1112,9 @@ def foto_outra_cobertura(consulta, link_original, pessoa=""):
     return None
 
 
+BANCO_GENERICO_LIGADO = False   # 02/12/2026: Unsplash suspenso (ver foto_substituta)
+
+
 def foto_substituta(resultado, generica=True):
     """Pessoa específica: foto livre dela; senão, foto do tema sem rosto. Tema geral: foto ilustrativa.
     Com generica=False, não usa a foto genérica de reserva: devolve None se não achar nada parecido."""
@@ -1122,19 +1125,20 @@ def foto_substituta(resultado, generica=True):
     # foto livre da pessoa, foto livre do lugar e, só por último, foto ilustrativa de banco.
     achou = foto_outra_cobertura(pessoa or resultado.get("titulo", ""), resultado.get("link_original", ""), pessoa) \
         or (foto_da_pessoa(pessoa) if pessoa else None) or (foto_da_pessoa(local) if local else None)
-    if achou:
-        pass
-    elif pessoa:
-        achou = foto_banco(resultado.get("busca_foto_sem_rosto"), FOTOS_USADAS)
-    else:
-        achou = foto_banco(resultado.get("busca_foto"), FOTOS_USADAS) or \
-            foto_banco(resultado.get("busca_foto_sem_rosto"), FOTOS_USADAS)
-    if not achou and not generica:
-        return None
-    achou = achou or foto_banco("african art pattern", FOTOS_USADAS)
+    # Banco de fotos genérico (Unsplash) SUSPENSO em 02/12/2026 por decisão do Washington:
+    # sem foto real da pessoa ou do fato, a matéria NÃO sai (melhor não publicar do que publicar errado).
+    # Para reativar depois de revisar a busca, trocar BANCO_GENERICO_LIGADO para True.
+    if not achou and BANCO_GENERICO_LIGADO:
+        if pessoa:
+            achou = foto_banco(resultado.get("busca_foto_sem_rosto"), FOTOS_USADAS)
+        else:
+            achou = foto_banco(resultado.get("busca_foto"), FOTOS_USADAS) or \
+                foto_banco(resultado.get("busca_foto_sem_rosto"), FOTOS_USADAS)
+        if not achou and generica:
+            achou = foto_banco("african art pattern", FOTOS_USADAS)
     if not achou:
-        log("  Aviso: não achou foto substituta; a matéria sai sem imagem.")
-        return "", "Divulgação"
+        log("  Sem foto real adequada: a matéria não sai (regra de 02/12/2026).")
+        return None
     FOTOS_USADAS.add(achou[0])
     return achou
 
@@ -1288,7 +1292,11 @@ def publicar(materia_fila, linha_editorial, agora):
                 log(f"  Capa: foto do corpo da própria matéria ({credito}).")
             else:
                 resultado["link_original"] = materia_fila["link"]
-                imagem, credito = foto_substituta(resultado)
+                achou = foto_substituta(resultado)
+                if not achou:
+                    registrar(materia_fila, "sem foto adequada", "sem foto real da pessoa ou do fato: não publicada")
+                    return None
+                imagem, credito = achou
     credito = credito or "Divulgação"
     fotos_extras = []
     for f in original.get("fotos_corpo", []):

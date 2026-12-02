@@ -2,7 +2,7 @@
 
 Cada arquivo materias/*.json traz uma matéria pronta. Na hora marcada (publicar_em),
 este script grava a matéria no RSS da categoria (feeds/<categoria>.xml) e o site publica.
-A capa vem do banco de fotos (Unsplash) pela busca indicada; as fotos das pessoas já vão no corpo.
+A capa é a foto real indicada na matéria (banco genérico suspenso em 02/12/2026); as fotos das pessoas já vão no corpo.
 Roda depois do robo.py, no mesmo workflow; se o robô acabou de gravar o mesmo RSS, espera a próxima rodada.
 """
 import glob, json, os, subprocess
@@ -36,8 +36,13 @@ def main():
             R.log(f"MATÉRIA MANUAL {nome}: o robô acabou de gravar {m['categoria']}; fica para a próxima rodada")
             return
         usadas = {p.get("imagem") for p in R.ler_json(R.ARQ_PUBLICADAS, [])} if hasattr(R, "ARQ_PUBLICADAS") else set()
-        foto = R.foto_banco(m.get("busca_foto", ""), usadas)
-        if foto:
+        # 02/12/2026: banco genérico (Unsplash) suspenso. A capa é a foto real já indicada na matéria;
+        # sem foto real, a matéria manual não sai (fica na pasta esperando a foto).
+        if not m.get("imagem"):
+            foto = R.foto_banco(m.get("busca_foto", ""), usadas) if R.BANCO_GENERICO_LIGADO else None
+            if not foto:
+                R.log(f"MATÉRIA MANUAL {nome}: sem foto real; não publicada até ter foto")
+                continue
             m["imagem"], m["credito_imagem"] = foto
         with open(feed, "w", encoding="utf-8") as f:
             f.write(R.montar_rss(m, m["categoria"]))
