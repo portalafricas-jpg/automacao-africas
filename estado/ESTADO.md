@@ -41,5 +41,6 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
 
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 02/12/2026 · Gerente · Painel com números reais: robô painel-numeros.yml (a cada 30 min, sem crédito do Claude) grava na etiqueta painel-dados do Gmail (sem enviar e-mail; ficam as 3 últimas); o painel lê ao abrir e no botão "Atualizar agora". Banco D1 "painel-africas" criado na Cloudflare (vazio; a chave da Cloudflare do GitHub não está valendo) · todas as abas.
 - 02/12/2026 · Gerente · Biblioteca de fotos criada (89 nomes, 118 fotos, 20 conferidas); tarefas agendadas enxugadas; pós-Expo definido · todas as abas.
 - 02/12/2026 · Gerente (conversa geral) · Travas de foto/narração e Unsplash suspenso no código; Hub Central criado; relatório de 01/12 organizado por frente · todas as abas.
