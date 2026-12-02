@@ -1,0 +1,43 @@
+name: Expo - Reels no padrão HyperFrames (só gera, não publica)
+
+# Pedido de Washington em 01/12/2026: Reels/Short da campanha da Expo no padrão do manual de vídeo.
+# Gera campanhas/expo/<dia>/reels.mp4 e guarda no galho midia. Quem publica é o robô das redes (plano.json).
+on:
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: "Dia da campanha (AAAA-MM-DD)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: expo-reels
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar ferramentas
+        run: |
+          pip install -q pillow requests numpy "opencv-contrib-python-headless<5"
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar e conferir o vídeo
+        run: python video-hyperframes/expo_reels.py "${{ inputs.dia }}"
+      - name: Guardar no depósito de mídia
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p ensaio/expo-reels-midia/${{ inputs.dia }}
+          cp ensaio/expo-reels/foto-*.jpg ensaio/expo-reels-midia/${{ inputs.dia }}/ || true
+          bash guardar_midia.sh "Expo ${{ inputs.dia }}: Reels HyperFrames" campanhas/expo/${{ inputs.dia }}/reels.mp4
