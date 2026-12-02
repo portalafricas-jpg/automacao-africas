@@ -38,7 +38,9 @@ Cada aba lê só a sua parte. Ao resolver um item, marque [x] e escreva uma linh
 
 ## Imagens e banco de mídia
 - [x] 02/12: Unsplash suspenso. Sem foto real = não publica.
-- [ ] Depois: criar o acervo próprio (3 a 4 fotos boas de cada personalidade recorrente: Margareth Menezes, Alcione, Liniker etc.).
+- [x] 02/12: lista da biblioteca criada (`biblioteca/indice.json`): 89 nomes, 118 fotos, 20 conferidas (Expo).
+- [ ] Terça: conferência foto × nome das fotos "a conferir", cópia para armazenamento fora do GitHub e alimentação automática a cada matéria (até 15 por nome).
+- [ ] Depois: completar o acervo próprio (3 a 4 fotos boas de cada personalidade recorrente: Margareth Menezes, Alcione, Liniker etc.).
 - [ ] Depois: reavaliar o Unsplash (inclusive vídeos) e o Canva (fotos e vídeos), com a busca certa.
 
 ## Calendário Afro

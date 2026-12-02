@@ -24,12 +24,22 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 ## Bloqueios e situação por frente
 | Frente | Situação em 02/12/2026 |
 |---|---|
-| Expo | Campanha no ar: 1/12 completa; 2/12 rodando (stories, matérias 9h e 15h, carrossel 20h, Reels 21h com vídeo pronto); 3/12 pronto (matéria 9h, Reels 13h); 4/12 sem Reels (sai do material do evento). |
+| Expo | Termina em 4/12 (sem programação a partir de 5/12; o menu Expo sai do site). Pós-evento pelo protocolo: matéria de fechamento em 5/12 (feita na aba Expo com o material de 4/12), prévia do balanço pessoal em 5/12 10h07, vídeos da Expo apagados do depósito de mídia a partir de 6/12 (limpar_midia.py). As fotos dos palestrantes ficam (assets/materias/expo) e já estão na biblioteca. Campanha no ar: 1/12 completa; 2/12 rodando (stories, matérias 9h e 15h, carrossel 20h, Reels 21h com vídeo pronto); 3/12 pronto (matéria 9h, Reels 13h); 4/12 sem Reels (sai do material do evento). |
 | Painel | Atualiza pela tarefa das 7h29 (seg a sex), que rodou hoje. Segunda não atualizou porque o crédito acabou. Botões ainda não aplicam nada (ver Terça). |
 | Calendário Afro | Modelo piloto aprovado = padrão. Ciclo semanal: roteiros na terça 19h05 (tarefa agendada), validação na quarta, montagem no fim de semana. Estreia em 15/12 (ou 20/12). |
 | Redes | Travas de foto e narração ligadas em 02/12. Repetição e prioridade por engajamento: terça. |
 | YouTube | Grade 12h/19h, contador de inscritos, capas antigas e vídeos com várias fotos: terça. |
 | Assessorias | Campanha parada: terça. |
 
+## Biblioteca de fotos
+- Lista em `biblioteca/indice.json` (montada por `ferramentas/biblioteca_montar.py`, sem usar o Claude): até 15 fotos por pessoa ou lugar.
+- Só usar foto com status "conferida". As "a conferir" passam pela conferência foto × nome na terça (robô com visão).
+
+## Tarefas agendadas do Claude (gastam o crédito do plano)
+- Atualização do painel 7h29: de segunda a quarta até terça 8/12 (pausada qui e sex). Na terça: virar robô do GitHub sem crédito; Claude só quando houver erro.
+- Cobranças de evento (qui e sex 16h59), Groover e vinheta (seg 9h): viraram alarmes no Google Agenda (sem crédito).
+- Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
+
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 02/12/2026 · Gerente · Biblioteca de fotos criada (89 nomes, 118 fotos, 20 conferidas); tarefas agendadas enxugadas; pós-Expo definido · todas as abas.
 - 02/12/2026 · Gerente (conversa geral) · Travas de foto/narração e Unsplash suspenso no código; Hub Central criado; relatório de 01/12 organizado por frente · todas as abas.

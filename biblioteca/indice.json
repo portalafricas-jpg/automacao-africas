@@ -1,0 +1,1344 @@
+{
+ "atualizado_em": "02/12/2026 09:37",
+ "regras": "Até 15 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Banco genérico não entra.",
+ "itens": {
+  "andre-todje": {
+   "nome": "André Todje",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/andre-todje.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "brian-chiroodza": {
+   "nome": "Brian Chiroodza",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/brian-chiroodza.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "bruno-frederico": {
+   "nome": "Bruno Frederico",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/bruno-frederico.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "bruno-omori": {
+   "nome": "Bruno Omori",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/bruno-omori.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "desalegn-seyoum": {
+   "nome": "Desalegn Seyoum",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/desalegn-seyoum.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "edinam-adjei-sika": {
+   "nome": "Edinam Adjei-Sika",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/edinam-adjei-sika.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "fabio-guasti": {
+   "nome": "Fábio Guasti",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/fabio-guasti.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "fau-ferreira": {
+   "nome": "Fau Ferreira",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/fau-ferreira.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "frederico-eurico": {
+   "nome": "Frederico Eurico",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/frederico-eurico.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "giovana-alves": {
+   "nome": "Giovana Alves",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/giovana-alves.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "hannatu-musawa": {
+   "nome": "Hannatu Musawa",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/hannatu-musawa.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "jota-roberto": {
+   "nome": "Jota Roberto",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/jota-roberto.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "karine-avelar": {
+   "nome": "Karine Avelar",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/karine-avelar.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "king-aurel-allagbe": {
+   "nome": "King Aurel Allagbe",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/king-aurel-allagbe.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "kupakwashe-midzi": {
+   "nome": "Kupakwashe Midzi",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/kupakwashe-midzi.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "maife-nduka": {
+   "nome": "Maife Nduka",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/maife-nduka.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "masresha-endalew": {
+   "nome": "Masresha Endalew",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/masresha-endalew.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "nelson-narciso": {
+   "nome": "Nelson Narciso",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/nelson-narciso.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "ninsao-lantame": {
+   "nome": "Ninsao Lantame",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/ninsao-lantame.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "perez-ochieng": {
+   "nome": "Perez Ochieng",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/perez-ochieng.jpg",
+     "credito": "Divulgação Expo África Brasil",
+     "origem": "Expo África Brasil 2026",
+     "status": "conferida"
+    }
+   ]
+  },
+  "dilsinho": {
+   "nome": "Dilsinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Marvvila_-_BBB_A_Elimina%C3%A7%C3%A3o_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Humor Multishow/Wikimedia Commons (CC BY 3.0)",
+     "origem": "Marvvila grava \"Vivências\" em comunidade do Rio",
+     "link": "https://billboard.com.br/marvvila-vivencias-comunidade-tavares-bastos/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "ms-lauryn-hill": {
+   "nome": "Ms. Lauryn Hill",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lauryn_Hill_-_2014.jpg/1280px-Lauryn_Hill_-_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "The Come Up Show from Canada/Wikimedia Commons (CC BY 2.0)",
+     "origem": "Lauryn Hill e Wyclef Jean em SP em janeiro de 2027",
+     "link": "https://concertsinbrazil.com/2026/11/25/ms-lauryn-hill-e-wyclef-jean-celebram-os-30-anos-do-iconico-album-dos-fugees-the-score-com-show-unico-em-sao-paulo-no-dia-16-de-janeiro-no-nubank-parque/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "juninho-bau": {
+   "nome": "Juninho Baú",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://static.plox.com.br/uploads/og/2026-11/img_6b06f1a5ceed3-q90_og.jpg",
+     "credito": "Arquivo pessoal Jorginho das Artes",
+     "origem": "Morre Juninho Baú, fundador da Nossa Roda",
+     "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/25/morre-juninho-bau-fundador-do-grupo-nossa-roda-apaixonado-por-samba-e-feijao-tropeiro.ghtml",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://midias.em.com.br/_midias/jpg/2026/11/25/1000x1000/1_juninho-bau-morre-em-bh-68300911.jpg",
+     "credito": "Redes sociais / Reprodução",
+     "origem": "Morre Juninho Baú, nome do samba de BH",
+     "link": "https://www.em.com.br/gerais/2026/11/7544302-morre-juninho-bau-importante-nome-do-samba-de-bh.html",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "coruja": {
+   "nome": "Coruja",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/6wcb4r5k0qKZr7S4BnOCR-Kk8GI=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/z/UyTy7LSpSgkSdZkdw0Gw/c-copyright-r-2026-diegoruahn-121.jpg",
+     "credito": "Diego Ruahn / Divulgação",
+     "origem": "Coruja lança álbum que vai além do rap",
+     "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/25/coruja-parte-do-samba-de-filme-do-cinema-novo-para-ir-alem-do-rap-no-album-o-que-nao-digo-tambem-e-meu.ghtml",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://culturapreta.com/wp-content/uploads/2026/11/©-Copyright-®-2026-@diegoruahn-15-e1795621610226.jpg",
+     "credito": "@diegoruahn",
+     "origem": "Coruja lança álbum \"O Que Não Digo Também É Meu\"",
+     "link": "https://culturapreta.com/2026/11/25/coruja-lanca-o-album-o-que-nao-digo-tambem-e-meu/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "lauryn-hill": {
+   "nome": "Lauryn Hill",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://rollingstone.com.br/wp-content/uploads/the_fugees_de_score_reproducao.jpg",
+     "credito": "Reprodução",
+     "origem": "Lauryn Hill e Wyclef Jean em show único em SP",
+     "link": "https://pipocamoderna.com.br/2026/11/lauryn-hill-wyclef-jean-show-sp/",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://p2.trrsf.com/image/fget/cf/774/0/images.terra.com/2026/12/01/1041988176-1796143361452-ct226m.jpg",
+     "credito": "Divulgação / The Music Journal",
+     "origem": "Lauryn Hill e Wyclef Jean em SP: show de The Score",
+     "link": "https://www.terra.com.br/diversao/musica/meu-sonora/rap-e-hip-hop/lauryn-hill-e-wyclef-jean-celebram-30-anos-de-the-score-em-sao-paulo,c2299afc63d9da1e7288534bbcfe7355gcfiuglg.html",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "lazaro-ramos": {
+   "nome": "Lázaro Ramos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-oglobo.glbimg.com/65IkQNoljYcWrA34R41LjD1-sws=/438x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/7/t/hrOKgBRGyEBAKpP3beAg/whatsapp-image-2026-11-23-at-10.09.18-am.jpeg",
+     "credito": "Reprodução/Instagram",
+     "origem": "Feito Pipa é inscrito em sete categorias do Globo de Ouro",
+     "link": "https://veja.abril.com.br/cultura/feito-pipa-mira-globo-de-ouro-e-e-inscrito-em-sete-categorias-da-premiacao/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "janine-mathias": {
+   "nome": "Janine Mathias",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://mid-noticias.curitiba.pr.gov.br/2026/thumb/00592273.jpg",
+     "credito": "Divulgação",
+     "origem": "Documentário sobre Janine Mathias estreia em Curitiba",
+     "link": "https://www.plural.jor.br/cultura/documentario-sobre-a-trajetoria-de-janine-mathias-estreia-na-cinemateca/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "dona-onete": {
+   "nome": "Dona Onete",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/gv-5M6p2H5vdT8KAIV-2h62aETo=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/e/B75LSqR4eqB0BLC4v1pg/credito-tereza-maciel-2-.jpg",
+     "credito": "Tereza Maciel / Divulgação",
+     "origem": "Documentário sobre Dona Onete estreia em 26/11",
+     "link": "https://claudia.abril.com.br/cultura/documentario-dona-onete-trajetoria/",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://s2-valor.glbimg.com/_yRGZ3Qdk13IFEM-fFjNDkfFMMc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/5/4/Xkr126TNOv648pXQBIIQ/dona-onete-meu-coracao-neste-pedacinho-aqui-07-credito-naiara-jinknss.jpg",
+     "credito": "Naiara Jinknss/Divulgação",
+     "origem": "Documentário mostra a trajetória de Dona Onete",
+     "link": "https://www1.folha.uol.com.br/ilustrissima/2026/11/sou-atrevida-e-abusada-resume-dona-onete-tema-de-documentario.shtml",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://f.i.uol.com.br/fotografia/2026/11/25/17956382696b0743fd0fa2f_1795638269_3x2_rt.jpg",
+     "credito": "Divulgação",
+     "origem": "Dona Onete recebe alta hospitalar em Belém",
+     "link": "https://parawebnews.com/alta-hospitalar-de-dona-onete/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "banda-dida": {
+   "nome": "Banda Didá",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://anotabahia.com/wp-content/uploads/2026/11/anotabahia-banda-dida-vai-celebrar-o-futebol-feminino-e-a-ex-jogadora-formiga-no-carnaval-2027-whatsapp-image-2026-11-25-at-16.38.40.jpeg",
+     "credito": "Divulgação",
+     "origem": "Banda Didá homenageia Formiga no Carnaval 2027",
+     "link": "https://seliguebahia.com.br/entretenimento/as-negas-vao-virar-o-jogo-banda-dida-homenageara-ex-jogadora-formiga-no-carnaval-2027/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "karol-conka": {
+   "nome": "Karol Conká",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://tmc.com.br/wp-content/uploads/2026/11/karol-conka-carnaval-sp-bloquinho.png",
+     "credito": "Divulgação/Karol Conká via Instagram",
+     "origem": "Karol Conká estreia bloco de rua em SP em 2027",
+     "link": "https://tmc.com.br/entretenimento/karol-conka-bloko-conka-estreia-carnaval-2027-sp/",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://f.i.uol.com.br/fotografia/2025/07/29/175382491468893e92bffcd_1753824914_3x2_rt.jpg",
+     "credito": "Divulgação",
+     "origem": "Karol Conká e Rincon Sapiência na SIM SP",
+     "link": "https://guia.folha.uol.com.br/shows/2026/11/karol-conka-e-rincon-sapiencia-fazem-shows-gratuitos-na-sim-sao-paulo.shtml",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://f.i.uol.com.br/fotografia/2025/07/29/175382491468893e92bffcd_1753824914_3x2_md.jpg",
+     "credito": "Divulgação",
+     "origem": "Karol Conká e Rincon Sapiência na SIM SP",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "edun-ara-sango": {
+   "nome": "Edún Àrá Sangô",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Antonio_Vaz_island_-_Recife%2C_Pernambuco%2C_Brazil_%28cropped%29.jpg/1280px-Antonio_Vaz_island_-_Recife%2C_Pernambuco%2C_Brazil_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Portal da Copa/ME/Wikimedia Commons (CC BY 3.0 br)",
+     "origem": "Edún Àrá Sangô lança álbum \"Elo\" em Pernambuco",
+     "link": "https://www.anf.org.br/grupo-pernambucano-edun-ara-sango-lanca-album-autoral-inspirado-na-ancestralidade-africana/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "wesley-noog": {
+   "nome": "Wesley Nóog",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/11/wesley-noog-mae-africa-tijuca.webp",
+     "credito": "Divulgação",
+     "origem": "Wesley Nóog celebra 20 anos com show no Rio",
+     "link": "https://cartaodevisita.r7.com/conteudo/63604/wesley-noog-celebra-20-anos-de-reinado-no-sambasoul",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "mc-hariel": {
+   "nome": "MC Hariel",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://cmsphoto.ww-cdn.com/resizeapi/e48ab5eb61438fc4c09682e8e9cd9178d3a126c5/3200/-1/",
+     "credito": "Divulgação",
+     "origem": "MC Hariel debate funk e preconceito na SIM SP",
+     "link": "https://billboard.com.br/mc-hariel-funk-preconceito-sim-sao-paulo-2026/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "jessica-areias": {
+   "nome": "Jéssica Areias",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-celebra-os-51-anos-da-independencia-de-angola-com-show-de-jessica-areias-e-lenna-bahule-em-sao-paulo/design-sem-nome-13.png/@@images/c664ef9d-0bf0-429a-b119-12398300f170.png",
+     "credito": "Divulgação",
+     "origem": "Jéssica Areias e Lenna Bahule fazem show em SP",
+     "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-celebra-os-51-anos-da-independencia-de-angola-com-show-de-jessica-areias-e-lenna-bahule-em-sao-paulo",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "marcia-castro": {
+   "nome": "Marcia Castro",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://midias.correio24horas.com.br/2026/11/25/marcia-castro-3488282.jpeg",
+     "credito": "Karina Zambrana",
+     "origem": "Marcia Castro lança EP UDD71 e faz show em Salvador",
+     "link": "https://www.correio24horas.com.br/entretenimento/marcia-castro-lanca-disco-na-sexta-27-e-faz-roda-de-samba-reggae-no-sabado-28-1126",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "dennis": {
+   "nome": "DENNIS",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://espacodopovo.com.br/wp-content/uploads/2026/11/f-funk-2.jpg",
+     "credito": "Kantoterror/Wikimedia Commons (CC BY-SA 4.0) e Jonas Weckschmied/Wikimedia Commons (CC BY 2.0)",
+     "origem": "DENNIS renova com a Sony e lança single \"Mangueira\"",
+     "link": "https://espacodopovo.com.br/dennis-renova-sony-music-mangueira-melody/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "seu-jorge": {
+   "nome": "Seu Jorge",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/26_-_Seu_Jorge-002_%2817133102915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Renan Katayama/Wikimedia Commons (CC BY-SA 2.0)",
+     "origem": "Seu Jorge se apresenta no Festival A Bossa em Juazeiro",
+     "link": "https://bahianapolitica.com.br/juazeiro-seu-jorge-vai-da-forca-do-samba-a-sofisticacao-da-mpb-artista-leva-sua-pluralidade-no-festival-a-bossa/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "bk": {
+   "nome": "BK'",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/Qvd0l6_GQrI8OEy189t7fIqacww=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/O/PEeMWGR7epvjwjdNnmqQ/capa-guia-bh.png",
+     "credito": "Divulgação",
+     "origem": "BK' faz show de 10 anos de Castelos & Ruínas em BH",
+     "link": "https://culturalizabh.com.br/index.php/2026/11/26/bk-traz-turne-de-10-anos-de-castelos-ruinas-para-bh-neste-sabado-28-no-arena-hall/",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://vejasp.abril.com.br/wp-content/uploads/2023/01/Design-sem-nome-26.png?quality=70&strip=info&resize=1200,630&crop=1",
+     "credito": "Divulgação",
+     "origem": "BK’ vai a Los Angeles gravar álbum com Interscope",
+     "link": "https://portalrapmais.com/bk-los-angeles-gravar-novo-album-2027/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "larissa-luz": {
+   "nome": "Larissa Luz",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salvadorpelourinho.jpg/1280px-Salvadorpelourinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Andrevruas/Wikimedia Commons (CC BY-SA 3.0)",
+     "origem": "Olodum e Larissa Luz em concerto contra o racismo",
+     "link": "https://aloalobahia.com/noticias/2026/11/26/olodum-larissa-luz-e-afrocidade-se-apresentam-concerto-contra-o-racismo-no-pelourinho/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "carol-santos": {
+   "nome": "Carol Santos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.brasildefato.com.br/wp-content/uploads/2026/09/protecao-das-mulheres-e4227e39-edited-ce12a2d3.webp",
+     "credito": "Reprodução/YouTube",
+     "origem": "Carol Santos lança livro com poesia e samba",
+     "link": "https://regionalzao.com.br/acontece/carol-santos-lanca-migalhas-poeticas-de-uma-vida-2-em-noite-gratuita-de-poesia-e-samba-em-uberlandia/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "leci-brandao": {
+   "nome": "Leci Brandão",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pretinho_da_Serrinha_2018_Abramus_-_Associa%C3%A7%C3%A3o_Brasileira_de_M%C3%BAsica_e_Artes_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Abramus - Associação Brasileira de Música e Artes/Wikimedia Commons (CC BY 3.0)",
+     "origem": "Batuke do Pretinho da Serrinha chega a Porto Alegre",
+     "link": "https://massa.com.br/policial/batuke-do-pretinho-da-serrinha-chega-a-porto-alegre-com-participacao-especial-de-leci-brandao/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "wall-cardozo": {
+   "nome": "Wall Cardozo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86355/IMAGEM_NOTICIA_9.jpg?checksum=1795693037",
+     "credito": "Stefano Gobira/ Divulgação",
+     "origem": "Wall Cardozo lança single contra violência policial",
+     "link": "https://portalsoteropreta.com.br/2026/11/26/rapper-wall-cardozo-transforma-violencia-policial-em-musica-e-denuncia/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "zeze-motta": {
+   "nome": "Zezé Motta",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/20.05.2025_-_Cerim%C3%B4nia_de_Entrega_da_Ordem_do_M%C3%A9rito_Cultural_%2854534551801%29_%28Zez%C3%A9_Motta%29.jpg/1280px-20.05.2025_-_Cerim%C3%B4nia_de_Entrega_da_Ordem_do_M%C3%A9rito_Cultural_%2854534551801%29_%28Zez%C3%A9_Motta%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Lula Oficial/Wikimedia Commons (CC BY-SA 2.0)",
+     "origem": "Zezé Motta é homenageada com mostra em Maceió",
+     "link": "https://www.eufemea.com/2026/11/zeze-motta-e-homenageada-em-maceio-e-se-emociona-ao-lembrar-caca-diegues-saudade-do-tamanho-do-mundo/",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://uploads.agorars.com/2026/11/70fc12f7-Filme-Xica-da-Silva-1976-dirigido-por-Carlos-Diegues-e-protagonizado-por-Zeze-Motta-tera-exibicao-em-versao-restaurada-credito-Vitrine-Filmes_Divulgacao-Iecine-1366x717.jpg",
+     "credito": "Divulgação",
+     "origem": "Zezé Motta é homenageada no Festival Cinema Negro",
+     "link": "https://agorars.com/cultura/zeze-motta-e-a-homenageada-da-setima-edicao-do-festival-cinema-negro-em-acao/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "katinguele": {
+   "nome": "Katinguelê",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.uberlandia.mg.gov.br/wp-content/uploads/2026/11/Governo-e-Seplan-Congresso-Era-BIM-inicio-1.jpg.jpeg",
+     "credito": "Divulgação",
+     "origem": "Katinguelê lança álbum Lei do Retorno",
+     "link": "https://www.folhape.com.br/cultura/katinguele-lanca-novo-album-lei-do-retorno-e-celebra-43-anos-de/526403/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "emicida": {
+   "nome": "Emicida",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.brasildefato.com.br/wp-content/uploads/2026/11/saveclipapp910821118181172725226184508223219699245512026n-58004ee2.webp",
+     "credito": "@c_rangel",
+     "origem": "Emicida se apresenta com a Brasil Jazz Sinfônica",
+     "link": "https://www.trambicast.com.br/2026/11/emicida-brasil-jazz-sinfonica-sala-sao-paulo.html",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://taroba.com.br/api/images/proxy?src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1685722807582_uel_aerea.jpg",
+     "credito": "José Fernando Ogura",
+     "origem": "UEL inclui álbum AmarElo, de Emicida, no vestibular",
+     "link": "https://taroba.com.br/noticias/cidade/uel-inclui-album-amarelo-de-emicida-no-vestibular",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/jaz_sinfonica.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+     "credito": "Divulgação",
+     "origem": "Emicida abre Crunchyroll Show na CCXP26",
+     "link": "https://espacodopovo.com.br/emicida-crunchyroll-show-ccxp26/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "marcos-southo": {
+   "nome": "Marcos Southo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://storage.tribunadonorte.com.br/2026/11/WhatsApp-Image-2026-11-25-at-15.00.27.jpeg",
+     "credito": "Divulgação",
+     "origem": "Marcos Southo celebra 27 anos com show no TAM",
+     "link": "https://papocultura.com.br/marcos-southo-celebra-27-anos-de-carreira-com-show-no-tam/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "karinah": {
+   "nome": "Karinah",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://boomerangmusic.com.br/wp-content/uploads/2026/11/Karinah-As-Damas-do-Samba_3-1024x1024.jpg",
+     "credito": "Leo Aversa",
+     "origem": "Karinah lança As Damas do Samba com 16 clássicos",
+     "link": "https://www.bra1.com.br/geral/id-733668/karinah_celebra_grandes_mulheres_do_samba_em_album_com_16_classicos",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "md-chefe": {
+   "nome": "MD Chefe",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/MD_Chefe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Jonathan Emerick/Wikimedia Commons (CC BY-SA 4.0)",
+     "origem": "MD Chefe assina com a Warner Music e lança single",
+     "link": "https://portalrapmais.com/md-chefe-assina-warner-music-brasil-single-duplo/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "iza": {
+   "nome": "IZA",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-oglobo.glbimg.com/HPM2u0PrwgJOicIvJeTVurs5m94=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/R/Q/f3eiACRBWyODqFrjlbdQ/whatsapp-image-2026-11-25-at-17.21.32-1-.jpeg",
+     "credito": "Divulgação",
+     "origem": "Minidesfiles na Cidade do Samba têm entrada gratuita",
+     "link": "https://oglobo.globo.com/rio/carnaval/noticia/2026/11/26/as-rainhas-sabrina-paolla-e-iza-instrumento-novo-na-imperatriz-e-show-do-menos-e-mais-veja-as-atracoes-do-minidesfile-na-cidade-do-samba.ghtml",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://s2-extra.glbimg.com/ic6Y1CUK-9IoHoAXVQ977RNzUtk=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_1f551ea7087a47f39ead75f64041559a/internal_photos/bs/2026/9/T/GAuyaHQ7CDavHdQAwFVg/whatsapp-image-2026-11-25-at-17.21.32-1-.jpeg",
+     "credito": "Paulo Nicacio/ Divulgação",
+     "origem": "Imperatriz leva ala de agbês só de mulheres negras",
+     "link": "https://oglobo.globo.com/rio/carnaval/noticia/2026/11/28/imperatriz-de-paolla-oliveira-e-iza-faz-minidesfile-na-cidade-do-samba-neste-sabado.ghtml",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://wp.africanizeoficial.com.br/wp-content/uploads/2026/11/Erykah-Badu-compartilha-arte-inspirada-em-ZAZA-novo-album-de-IZA-e-cantora-brasileira-reage.webp",
+     "credito": "@deaniechen",
+     "origem": "IZA: Erykah Badu compartilha arte de \"ZAZA\"",
+     "link": "https://africanizeoficial.com.br/erykah-badu-compartilha-arte-inspirada-em-zaza-novo-album-de-iza-e-cantora-brasileira-reage",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "alaide-costa": {
+   "nome": "Alaíde Costa",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/dQEYSuSGMRL07VrZFu3Z_vLWzVw=/1831x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/Z/CMgspAQRaGARLW6SntMA/album-meuvicionadordeamardemais.png",
+     "credito": "Fábio Audi / Divulgação",
+     "origem": "Alaíde Costa lança disco e faz show em BH",
+     "link": "https://www.hojeemdia.com.br/entretenimento/alaide-costa-reune-grandes-compositores-em-novo-disco-e-desembarca-em-bh-no-proximo-mes-para-show-1.1142355",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "rashid": {
+   "nome": "Rashid",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/11/tres-temores-enio-cesar-rolling-stone.jpg",
+     "credito": "Ênio César",
+     "origem": "Rashid, Emicida e Projota lançam clipe de Ouro, Mirra",
+     "link": "https://www.mthoje.com.br/cultura/id-733892/rashid__emicida_e_projota_lancam_clipe_emocionante_da_musica_e_39ouro__mirra_e_incensoe_39",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "ruxell": {
+   "nome": "Ruxell",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://espacodopovo.com.br/wp-content/uploads/2026/11/f-funk-3.jpg",
+     "credito": "Silly Little Man/Wikimedia Commons (CC BY-SA 2.0)",
+     "origem": "RUDEBAILE: Ruxell e Morello unem funk e dancehall",
+     "link": "https://www.zonasuburbana.com.br/ruxell-e-morello-conectam-o-funk-brasileiro-a-cultura-jamaicana-em-rudebaile-novo-album-com-gloria-groove-xama-e-mc-th/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "camilly-victoria": {
+   "nome": "Camilly Victória",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.faroldabahia.com.br/farol-arquivos-e-imagens/fotos/farol_noticias/247445/IMAGEM_NOTICIA_0.jpg?v=7715e1d65ec7d23dbf739f4ee1d4bc15",
+     "credito": "Divulgação",
+     "origem": "Camilly Victória lança EP \"Fique Mais um Pouco\"",
+     "link": "https://www.faroldabahia.com.br/noticia/cheia-de-estilo-camilly-victoria-une-r-and-b-samba-e-pagode-em-seu-primeiro-ep-fique-mais-um-pouco",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "martinho-da-vila": {
+   "nome": "Martinho da Vila",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/bDgTQfgjCNAj8XnV-huHd_DTpoc=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/S/vbVjACSkmSljCdjbjivg/martinhocriacoes88foto.jpg",
+     "credito": "Divulgação",
+     "origem": "Martinho da Vila lança álbum 'Criações 88'",
+     "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/martinho-da-vila-canta-musicas-de-gilberto-gil-jorge-ben-jor-pedro-luis-e-xande-de-pilares-entre-os-sambas-autorais-do-album-criacoes-88.ghtml",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "jaja": {
+   "nome": "Jajá",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/morre-aos-75-anos-jair-onofre-do-prado-o-jaja-icone-da-b-1795796114143-780x470.png",
+     "credito": "Rede social",
+     "origem": "Jajá, referência do samba de Goiânia, morre aos 75",
+     "link": "https://www.podergoias.com.br/materia/28089/jaja-referencia-do-samba-e-da-boemia-de-goiania-morre-aos-75-anos",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "conceicao-evaristo": {
+   "nome": "Conceição Evaristo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://imagens.ebc.com.br/-93nvEs-gnfc7juE-wmFGSxdduM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_mg_5617_0.jpg?itok=MrLPREWg",
+     "credito": "Divulgação",
+     "origem": "Conceição Evaristo completa 80 anos; escritores celebram",
+     "link": "https://www.estadao.com.br/amp/cultura/literatura/nos-80-anos-de-conceicao-evaristo-seus-herdeiros-leitores-contam-o-que-aprenderam-com-a-escritora/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "pedro-guimaraes": {
+   "nome": "Pedro Guimarães",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86381/IMAGEM_NOTICIA_9.jpg?checksum=1795865899",
+     "credito": "Reprodução",
+     "origem": "Cantor de pagode Pedro Guimarães é baleado e morre em SP",
+     "link": "https://www.bahianoticias.com.br/holofote/noticia/86381-cantor-de-pagode-pedro-guimaraes-morre-baleado-durante-tentativa-de-assalto-em-sao-paulo",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "ile-aiye": {
+   "nome": "Ilê Aiyê",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://api.metro1.com.br/noticias/192085,senzala-do-barro-preto-sede-do-ile-e-reinaugurada-nesta-sexta-apos-investimento-de-r-8-milhoes-3.jpg",
+     "credito": "Betto Jr./ Secom PMS",
+     "origem": "Ilê Aiyê reabre Senzala do Barro Preto em Salvador",
+     "link": "https://portalumbu.com.br/ile-aiye-celebra-reabertura-da-senzala-do-barro-preto-e-se-prepara-para-o-festival-de-musica-negra/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "ferrugem": {
+   "nome": "Ferrugem",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://culturapreta.com/wp-content/uploads/2026/11/1gZmpTOzQWMmRjOt92YuEGdlJHchJXd0xWdjB0b0FGdu92Y6cDMxkDMzgDO4EjOnVGcq5ydvxmMxQDM3ADNmJ2NxMmYjRGO1AzNhJTY3UTZkVWY0czN3YkMlczN3YkMlEDOyQTMGJTJ2kjN0EDN4MjNy8VL1ETLf9VLwITLfpTM.jpg",
+     "credito": "Divulgação",
+     "origem": "Ferrugem revela capa de projeto com Alcione",
+     "link": "https://culturapreta.com/2026/11/28/ferrugem-revela-capa-de-legado-ferrugem-canta-alcione-que-chega-as-plataformas-em-2-de-dezembro/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "ngks": {
+   "nome": "NGKS",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Cap%C3%A3o_Redondo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Rodrigo C Braga/Wikimedia Commons (Public domain)",
+     "origem": "NGKS faz 10 anos e prepara show com passinho",
+     "link": "https://billboard.com.br/ngks-10-anos-passinho-dos-maloka/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "os-garotin": {
+   "nome": "Os Garotin",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://pretonobranco.com.br/images/noticias/14130/79fec5a38056aa1398f7774c2476eac4.webp",
+     "credito": "Kiko Sierich / Itaipu Parquetec",
+     "origem": "Os Garotin agitam público no Festival Iguassu Inova",
+     "link": "https://pretonobranco.com.br/noticia/14130/os-garotin-agitam-o-publico-no-festival-iguassu-inova",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "leo-santana": {
+   "nome": "Léo Santana",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/7WiNyfKiYMuNjlb9VZHjZwl-o-g=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/1/Ereu65SQ2ysYWB5NbHIQ/a-carinha-e-a-mesma-levi-so-chegou-com-5-anos-de-atraso.-essa-genetica-do-papai-leosantana-vi-1-.jpg",
+     "credito": "Reprodução/Redes Sociais",
+     "origem": "Léo Santana apresenta paGGodin em São Vicente",
+     "link": "https://www.diariodolitoral.com.br/entretenimento/leo-santana-apresenta-o-projeto-paggodin-pela-primeira-vez-em-sao-vicente-neste-domingo-com-palco-360o-e-convidados-especiais/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "celo-dut": {
+   "nome": "Celo Dut",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.bahianoticias.com.br/fotos/hall_enjoy/2138/IMAGEM_ENJOY_9.jpg?checksum=1795793448",
+     "credito": "Divulgação",
+     "origem": "Celo Dut lança \"Rei das Ruas\" na Casa Rosa",
+     "link": "https://espacodopovo.com.br/celo-dut-rei-das-ruas-show-salvador/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "bando-teatro-olodum": {
+   "nome": "Bando Teatro Olodum",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.clickguarulhos.com.br/wp-content/uploads/2026/11/bando_plataforma_foto_lucas_malkut-62-scaled.jpg",
+     "credito": "Lucas Malkut e Paulo Coelho",
+     "origem": "Espetáculo Erê celebra 36 anos do Bando",
+     "link": "https://www.clickguarulhos.com.br/2026/11/29/sesc-espetaculo-ere-celebra-os-36-anos-do-bando-teatro-olodum-nas-unidades-de-guarulhos-e-vila-mariana/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "pitiko": {
+   "nome": "Pitiko",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://almapreta.com.br/images/2026/11/Pitiko-por-Rafael-Tenenbaum.webp",
+     "credito": "Divulgação/Pedro de Freitas",
+     "origem": "Pitiko lança álbum acústico com MPB e samba rock",
+     "link": "https://almapreta.com.br/sessao/cultura/pitiko-mistura-mpb-samba-rock-pop/",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://almapreta.com.br/images/2026/11/Pitiko-por-Pedro-de-Freitas-1024x768.webp",
+     "credito": "Divulgação/Pedro de Freitas",
+     "origem": "Pitiko lança álbum acústico com MPB e samba rock",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "alcione": {
+   "nome": "Alcione",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://imagens.ebc.com.br/Nip4vmYAxD6bsgwVgnz45hQjg8w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/recordar-tv-alcione-1986-eu-sou-o-show-02-credito-acervo-tve-rj.jpg?itok=vh5K_5o9",
+     "credito": "Divulgação",
+     "origem": "Alcione é tema de especial na TV Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://imagens.ebc.com.br/TX2xniI2lvZUG3CfO7_CHSXuyAI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/15/alcione-2019-promo-ao-vivo-fotos-marcoshermes-4-1-1.jpg?itok=b_gPy6Qx",
+     "credito": "Divulgação",
+     "origem": "Alcione completa 79 anos com homenagem na TV",
+     "link": "https://www.bra1.com.br/geral/id-735271/alcione_completa_79_anos_e_recebe_homenagem_especial_na_tv_brasil",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "olodum": {
+   "nome": "Olodum",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salvadorpelourinho.jpg/1280px-Salvadorpelourinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Andrevruas/Wikimedia Commons (CC BY-SA 3.0)",
+     "origem": "Olodum lota Pelourinho em show gratuito",
+     "link": "https://aloalobahia.com/noticias/2026/11/29/olodum-lota-pelourinho-com-show-gratuito-no-encerramento-do-novembro-negro/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "viviane-araujo": {
+   "nome": "Viviane Araújo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.bnews.com.br/media/uploads/2026/11/viviane-araujo.jpg",
+     "credito": "Reprodução / redes sociais @araujovivianne",
+     "origem": "Viviane Araújo é rainha do Camarote Atmosfera",
+     "link": "https://www.bnews.com.br/noticias/entretenimento/viviane-araujo-assume-posto-de-rainha-do-camarote-atmosfera-em-2027.html",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "margareth-menezes": {
+   "nome": "Margareth Menezes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "http://www.ba.gov.br/comunicacao/modules/custom/bagov_workflow_customizer/assets/images/placeholder.png",
+     "credito": "Divulgação",
+     "origem": "Margareth Menezes canta com Lazzo Matumbi em Salvador",
+     "link": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "tiri": {
+   "nome": "Tiri",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Salvador_BA_%28cropped%29_2.jpg/1280px-Salvador_BA_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Fotos Gov/Ba/Wikimedia Commons (CC BY 2.0)",
+     "origem": "Tiri lança álbum Ressaca de Saudade com ritmos baianos",
+     "link": "https://portalaltadefinicao.com/tiri-lanca-o-primeiro-album-ressaca-de-saudade-com-ritmos-baianos/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "mariene-de-castro": {
+   "nome": "Mariene de Castro",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://cdn.ibahia.com/img/inline/390000/ivete-sangalo-mariene-de-castro-xanddy-harmonia-e-0039391700202611301008.jpg?xid=2122955",
+     "credito": "Divulgação, Agatha Gameiro e William Rocha e s: Divulgação, Agatha Gameiro e William Rocha",
+     "origem": "Dia do Samba é celebrado na Concha Acústica",
+     "link": "https://www.ibahia.com/diversao/musica/ivete-sangalo-mariene-de-castro-xanddy-harmonia-e-nelson-rufino-celebram-o-dia-do-samba-na-concha-acustica-393917",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "jau": {
+   "nome": "Jau",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://newsba.com.br/wp-content/uploads/2026/11/IMG-20261130-WA0006.jpg",
+     "credito": "Divulgação",
+     "origem": "Jau celebra 40 anos de carreira na Concha Acústica",
+     "link": "https://newsba.com.br/2026/11/30/jau-celebra-40-anos-de-carreira-neste-domingo-com-show-na-concha-acustica-do-tca/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "liniker": {
+   "nome": "Liniker",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://conteudo.imguol.com.br/c/splash/82/2026/11/30/liniker-e-anunciada-como-destaque-da-mangueira-para-o-carnaval-2027-1796060761124_v2_615x300.jpg",
+     "credito": "Divulgação/@lyzaoliv",
+     "origem": "Liniker é anunciada como destaque da Mangueira",
+     "link": "https://www.uol.com.br/carnaval/noticias/redacao/2026/11/30/liniker-e-anunciada-como-destaque-da-mangueira-para-o-carnaval-2027.ghtm",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "gilberto-gil": {
+   "nome": "Gilberto Gil",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/11/anitta-Fred-Othero-rolling-stone.jpg",
+     "credito": "Fred Othero",
+     "origem": "Musical sobre Gilberto Gil faz temporada no Rio",
+     "link": "https://aloalobahia.com/noticias/2026/11/30/musical-sobre-gilberto-gil-confirma-temporada-em-salvador-apos-estreia-no-rio/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "tiago-barbosa": {
+   "nome": "Tiago Barbosa",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://entretetizei.com.br/wp-content/uploads/2026/11/Copia-de-Design-sem-nome.jpg",
+     "credito": "divulgação/Yei Phillip",
+     "origem": "Tiago Barbosa estreia no musical Black Legends em Paris",
+     "link": "https://entretetizei.com.br/tiago-barbosa-estreia-no-musical-black-legends-em-paris/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "fabi-bang": {
+   "nome": "Fabi Bang",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Fabi_Bang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Myra Ruiz/Wikimedia Commons (CC0)",
+     "origem": "Fabi Bang faz show acústico no Teatro Renault",
+     "link": "https://www.trambicast.com.br/2026/11/fabi-bang-acustico-20-anos-carreira-teatro-renault.html",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "alison-dos-santos": {
+   "nome": "Alison dos Santos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://imagens.ebc.com.br/jOpcc1OgIZMUx3VB-dFl7y3xcz0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/alison_dos_santos_atleta_do_ano_2026.jpg?itok=lzDlEgIJ",
+     "credito": "reprodução",
+     "origem": "Piu é eleito Atleta do Ano pela World Athletics",
+     "link": "https://www.terra.com.br/parceiros/woo-magazine/brasileiro-conquista-premio-inedito-de-melhor-atleta-do-mundo-e-faz-historia-no-atletismo,52125e228ab94f84bac5b0562cd6251ax8zdy0zs.html",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "l7nnon": {
+   "nome": "L7nnon",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/11/duquesa-deekapz-l7-divulgacao.jpg",
+     "credito": "Divulgação",
+     "origem": "L7nnon e Camila Damião estrelam filme da Netflix",
+     "link": "https://www.gazetaweb.com/noticias/diversao-variedades/l7nnon-e-camila-damiao-filmam-romance-da-netflix-com-jorge-aragao-952592",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "mari-fernandez": {
+   "nome": "Mari Fernandez",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/51beST4YBIFB8kyEMrZgexc-zj4=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/d/dzSDqpTB6rynBtpcyPXg/maridvd1.jpg",
+     "credito": "Dani Valverde / Divulgação",
+     "origem": "Mari Fernandez grava “Desobedeça” em Brasília",
+     "link": "https://www.tribunadosertao.com.br/variedades/2026/11/30/1033857-mari-fernandez-grava-desobedeca-em-brasilia-e-celebra-autorizacao-de-beyonce-para-versao-de-halo",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "baka": {
+   "nome": "BAKA",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Royal_Malaysian_Police.svg/1280px-Royal_Malaysian_Police.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Original by Fadzil Shah Extracted into SVG format by khalidrizuan91/Wikimedia Commons (Public domain)",
+     "origem": "BAKA lança “Conversa Boa” com Dustin DAB Bowie",
+     "link": "https://escutai.com/baka-conversa-boa-dustin-dab-bowie/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "milton-nascimento": {
+   "nome": "Milton Nascimento",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://odia.ig.com.br/_midias/jpg/2026/12/01/1200x1920/1_saveclip_app_868078221_18635127247035080_3063482334888745820_n-39794090.jpg?20261201080524",
+     "credito": "Reprodução/Instagram",
+     "origem": "Milton Nascimento recebe título da UFRJ",
+     "link": "https://odia.ig.com.br/diversao/celebridades/2026/12/amp/7327491-milton-nascimento-recebe-titulo-de-doutor-honoris-causa-da-ufrj.html",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "diogo-nogueira": {
+   "nome": "Diogo Nogueira",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://conteudo.imguol.com.br/c/entretenimento/00/2026/11/27/diogo-nogueira-e-patricia-abravanel-no-programa-silvio-santos-1795776175237_v2_615x300.jpg",
+     "credito": "Reprodução/Instagram",
+     "origem": "Diogo Nogueira grava Infinito Samba no Madureira",
+     "link": "https://www.spacemoney.com.br/celebridades/diogo-nogueira-infinito-samba/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "anitta": {
+   "nome": "Anitta",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://assets.papelpop.com/wp-content/uploads/2026/12/anitta-650x335.jpg",
+     "credito": "Divulgação; Reprodução/YouTube",
+     "origem": "Anitta abre Prêmio Multishow 2026 com show",
+     "link": "https://www.papelpop.com/2026/12/premio-multishow-2026-anitta-fara-show-de-abertura-com-era-equilibrivm-e-liniker-e-martnalia-como-convidadas/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "projota": {
+   "nome": "Projota",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/projota-single-nao-para-ecologyk.webp",
+     "credito": "Reprodução",
+     "origem": "Projota lança “Não Para” e celebra 20 anos de batalhas",
+     "link": "https://www.rapdab.com.br/2026/12/01/projota-nao-para-20-anos-batalhas-de-mc/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "gabriel-o-pensador": {
+   "nome": "Gabriel O Pensador",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gabriel_O_Pensador_%40_Sumol_Summer_Fest_-_8526105357_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "António Martins/Wikimedia Commons (CC BY 2.0)",
+     "origem": "Gabriel O Pensador lança Acústico 33 Anos Vol. 2",
+     "link": "https://www.trambicast.com.br/2026/12/gabriel-o-pensador-acustico-33-anos-volume-2.html",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "cartola": {
+   "nome": "Cartola",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-oglobo.glbimg.com/VKHHgxOn3BvOB2QEzve9o7QwiVk=/2586x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/h/0/XurSVrRkmls0yLfSfz0A/104643500-rio-de-janeiro-rj-09-04-1976-cartola-angenor-de-oliveira-compositor-gravacao-do-segund.jpg",
+     "credito": "Reprodução",
+     "origem": "Livro reconstitui gravação do 1º disco de Cartola",
+     "link": "https://oglobo.globo.com/google/amp/cultura/musica/noticia/2026/12/02/cartola-livro-registra-a-facanha-que-foi-o-processo-de-gravacao-do-primeiro-disco-do-sambista-aos-65-anos.ghtml",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "alexandre-peixe": {
+   "nome": "Alexandre Peixe",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://anotabahia.com/wp-content/uploads/2026/11/anotabahia-show-de-alexandre-peixe-e-churrasco-premium-vao-marcar-estreia-do-quintal-em-brasa-em-salvador-peixe-1.h-credito-roque-de-holanda.jpg",
+     "credito": "Roque de Holanda",
+     "origem": "Alexandre Peixe anuncia 45 shows e novo audiovisual",
+     "link": "https://atualizabahia.com.br/alexandre-peixe-anuncia-maratona-de-shows-no-verao-e-chega-ao-carnaval-2027-com-agenda-intensa/",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "mv-bill": {
+   "nome": "MV Bill",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://s2-g1.glbimg.com/RrL7f_-SDr2IQh69akUZS-WNmvg=/1443x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/L/c/kYn7iEQpKZI78AvDjBJw/chicofranciscoproner.jpg",
+     "credito": "Francisco Proner / Divulgação",
+     "origem": "Péricles homenageia Tim Maia com Os Gilsons e MV Bill",
+     "link": "https://www.mthoje.com.br/cultura/id-736792/pericles_convida_os_gilsons_e_mv_bill_para_cantar_e_homenagear_tim_maia",
+     "status": "a conferir"
+    }
+   ]
+  },
+  "ficha-de-pesquisa": {
+   "nome": "Ficha de pesquisa",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/01_Joao_Candido.jpg",
+     "credito": "Unknown author Unknown author (Public domain)",
+     "descricao": "João Cândido Felisberto (the tall man at the centre) with reporters, officers and sailors on the battleship Minas Geraes , 26 November 1910, the final day of th",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/02_Jo_o_Candido.png",
+     "credito": "Unknown author Unknown author (Public domain)",
+     "descricao": "João Cândido, o 'Almirante Negro', estava sendo julgado.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/03_Gazeta_de_noticias_31-12-1912_01.jpg",
+     "credito": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público. (Public domain)",
+     "descricao": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/04_Gazeta_de_noticias_31-12-1912_02.jpg",
+     "credito": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público. (Public domain)",
+     "descricao": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/05_Jo_o_C_ndido_lendo_o_manifesto_da_Revolta_da_Chibata.jpg",
+     "credito": "Unknown author Unknown author (Public domain)",
+     "descricao": "Ao lado de um dos Marinheiros, João Cândido lê o manifesto da Revolta: fim dos castigos corporais.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/06_Jo_o_C_ndido_entrega_o_comando_do_Minas_Geraes_ao_capit_o_Pe.jpg",
+     "credito": "Unknown author Unknown author (Public domain)",
+     "descricao": "João Cândido entrega o comando do Minas Geraes ao capitão Pereira Leite.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/07_Jornal_Correio_da_Manh_em_24_de_novembro_de_1910.jpg",
+     "credito": "Unknown author Unknown author (Public domain)",
+     "descricao": "Jornal Correio da Manhã em 24 de novembro de 1910.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/08_Gazeta_de_noticias_31-12-1912_02_cropped_.jpg",
+     "credito": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público. (Public domain)",
+     "descricao": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/09_Jo_o_C_ndido_em_viagem_a_Porto_Alegre_a_fim_de_receber_pens_.jpg",
+     "credito": "Unknown Unknown (Public domain)",
+     "descricao": "Imagem do Fundo Correio da Manhã.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/10_Jo_o_C_ndido_1963_.jpg",
+     "credito": "Unknown Unknown (Public domain)",
+     "descricao": "Imagem do Fundo Correio da Manhã.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/11_Jo_o_C_ndido_1963.jpg",
+     "credito": "Unknown Unknown (Public domain)",
+     "descricao": "Imagem do Fundo Correio da Manhã.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/12_Gazeta_de_noticias_31-12-1912_02_A_cropped_.jpg",
+     "credito": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público. (Public domain)",
+     "descricao": "Jornal Gazeta de Notícias de 31 de dezembro de 1912, publicada, manchete, há mais de 100 anos. Domínio Público.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/13_Revolta_Naval_vista_geral_do_Batalh_o_Naval_da_Ilha_das_Cobr.jpg",
+     "credito": "Núcleo de digitalização / IMS (Public domain)",
+     "descricao": "Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/14_Revolta_Naval_Arsenal_da_Marinha_001AN16001002_.jpg",
+     "credito": "Núcleo de digitalização / IMS (Public domain)",
+     "descricao": "Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/calendario/2026-12/06-joao-candido/imagens/15_Revolta_Naval_navio_durante_ataque_001AN16001004_.jpg",
+     "credito": "Núcleo de digitalização / IMS (Public domain)",
+     "descricao": "Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.",
+     "origem": "Calendário Afro",
+     "status": "a conferir"
+    }
+   ]
+  }
+ }
+}
