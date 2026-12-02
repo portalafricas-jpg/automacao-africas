@@ -64,8 +64,10 @@ def ja_enviado(titulo, horas=3, acesso=None):
     return ""
 
 
-def enviar_video(caminho, titulo, descricao, tags=(), privacidade=PRIVACIDADE):
+def enviar_video(caminho, titulo, descricao, tags=(), privacidade=PRIVACIDADE, publicar_em=None):
     """Envia o arquivo e devolve (id do vídeo, privacidade final).
+    publicar_em: data e hora (ex.: "2026-12-06T09:00:00-03:00") para o vídeo ficar privado e virar
+    público sozinho nesse horário (agendamento do YouTube; ninguém precisa lembrar de liberar).
     Se um vídeo com o mesmo título subiu nas últimas 3 horas, não envia de novo: devolve (id, "ja_enviado")."""
     acesso = token()
     existente = ja_enviado(titulo, acesso=acesso)
@@ -75,6 +77,13 @@ def enviar_video(caminho, titulo, descricao, tags=(), privacidade=PRIVACIDADE):
     meta = {"snippet": {"title": titulo[:100], "description": descricao[:4900], "tags": list(tags)[:15],
                         "categoryId": CATEGORIA, "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
             "status": {"privacyStatus": privacidade, "selfDeclaredMadeForKids": False, "embeddable": True}}
+    if publicar_em:
+        from datetime import datetime, timezone
+        quando = datetime.fromisoformat(str(publicar_em))
+        if quando.tzinfo is None:
+            raise ValueError("publicar_em precisa do fuso, ex.: 2026-12-06T09:00:00-03:00")
+        meta["status"]["privacyStatus"] = "private"
+        meta["status"]["publishAt"] = quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     tamanho = os.path.getsize(caminho)
     ini = requests.post(UPLOAD, params={"uploadType": "resumable", "part": "snippet,status"},
                         headers={"Authorization": f"Bearer {acesso}", "Content-Type": "application/json; charset=UTF-8",

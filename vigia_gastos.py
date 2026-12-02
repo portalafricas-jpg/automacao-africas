@@ -26,7 +26,8 @@ PRECO = {"novos": 0.10, "cache": 0.01, "guardados": 0.125, "escritos": 0.50}
 TETO_DIA = 10.0  # teto de gasto configurado na Anthropic
 
 # Limites do semáforo
-REPO_AMARELO, REPO_VERMELHO = 500, 900        # MB (o GitHub recomenda ficar abaixo de 1 GB)
+REPO_AMARELO, REPO_VERMELHO = 600, 900        # MB, total (o GitHub recomenda ficar abaixo de 1 GB)
+GAVETA_AMARELO, GAVETA_VERMELHO = 350, 500    # MB, gaveta de vídeos (galho midia)
 DIAS_AMARELO, DIAS_VERMELHO = 60, 21          # dias até chegar a 1 GB no ritmo atual
 API_AMARELO, API_VERMELHO = 2.0, 5.0          # US$ por dia
 FALHA_AMARELO, FALHA_VERMELHO = 0.10, 0.25    # fração de rodadas com erro
@@ -92,6 +93,15 @@ def saude_robos():
     return contagem
 
 
+def tamanho_gaveta():
+    """Tamanho atual (MB) do galho midia, somando os arquivos que estão nele."""
+    try:
+        arvore = gh("/git/trees/midia", params={"recursive": "1"}).json().get("tree", [])
+        return round(sum(i.get("size", 0) for i in arvore if i.get("type") == "blob") / 1048576, 1)
+    except Exception:
+        return 0.0
+
+
 def main():
     hoje = datetime.now(FUSO)
     info = gh("").json()
@@ -104,15 +114,18 @@ def main():
     except Exception:
         hist = []
     hist = [h for h in hist if h["data"] != hoje.strftime("%Y-%m-%d")]
-    hist.append({"data": hoje.strftime("%Y-%m-%d"), "repo_mb": tamanho})
+    gaveta = tamanho_gaveta()
+    principal = round(max(0.0, tamanho - gaveta), 1)
+    hist.append({"data": hoje.strftime("%Y-%m-%d"), "repo_mb": tamanho, "gaveta_mb": gaveta, "principal_mb": principal})
     hist = hist[-90:]
     base = next((h for h in hist if (hoje.date() - datetime.strptime(h["data"], "%Y-%m-%d").date()).days <= 7), hist[0])
     dias_base = (hoje.date() - datetime.strptime(base["data"], "%Y-%m-%d").date()).days
-    if dias_base >= 1:
-        ritmo = (tamanho - base["repo_mb"]) / dias_base
+    if dias_base >= 1 and "principal_mb" in base:
+        ritmo = (principal - base["principal_mb"]) / dias_base
     else:
         criado = datetime.strptime(info["created_at"][:10], "%Y-%m-%d").date()
-        ritmo = tamanho / max(1, (hoje.date() - criado).days)
+        ritmo = principal / max(1, (hoje.date() - criado).days)
+    # A gaveta não cresce para sempre (o vencido é apagado); o ritmo que importa é o do galho principal.
     dias_1gb = (1024 - tamanho) / ritmo if ritmo > 0 else 9999
 
     # Claude (API)
@@ -140,10 +153,11 @@ def main():
 
     c_repo = max(cor(tamanho, REPO_AMARELO, REPO_VERMELHO), cor(dias_1gb, DIAS_AMARELO, DIAS_VERMELHO, False),
                  key="🟢🟡🔴".index)
+    c_gaveta = cor(gaveta, GAVETA_AMARELO, GAVETA_VERMELHO)
     c_api = cor(gasto_dia, API_AMARELO, API_VERMELHO)
     c_robos = cor(pior, FALHA_AMARELO, FALHA_VERMELHO)
     c_min = "🟢" if publico else "🟡"
-    vermelho = "🔴" in (c_repo, c_api, c_robos)
+    vermelho = "🔴" in (c_repo, c_gaveta, c_api, c_robos)
 
     hist[-1].update({"api_dia_usd": round(gasto_dia, 2), "rodadas_7d": total_runs})
     os.makedirs("estado", exist_ok=True)
@@ -159,8 +173,12 @@ def main():
         for nome, c in sorted(saude.items(), key=lambda x: -x[1]["total"]))
     corpo = f"""## Semáforo de gastos — {hoje.strftime('%d/%m/%Y')}
 
-{c_repo} **Espaço do repositório:** {tamanho:.0f} MB (crescendo {ritmo:.1f} MB/dia). \
-No ritmo atual, chega a 1 GB em {dias_1gb:.0f} dias.
+{c_repo} **Espaço total no GitHub:** {tamanho:.0f} MB. Galho principal: cerca de {principal:.0f} MB, \
+crescendo {ritmo:.1f} MB/dia; nesse ritmo o total chega a 1 GB em {dias_1gb:.0f} dias.
+(O número do GitHub inclui sobras já apagadas que ele ainda não faxinou; cai sozinho com o tempo.)
+
+{c_gaveta} **Gaveta de vídeos (galho midia):** {gaveta:.0f} MB guardados agora. \
+Testes saem com 2 dias; campanhas com 15; aprovados 15 dias depois de irem para o YouTube.
 
 {c_api} **Claude (API) dos robôs:** cerca de US$ {gasto_dia:.2f} por dia \
 (≈ US$ {gasto_dia * 30:.0f} por mês). Teto configurado: US$ {TETO_DIA:.0f} por dia.
@@ -175,7 +193,8 @@ No ritmo atual, chega a 1 GB em {dias_1gb:.0f} dias.
 |---|---|---|---|
 {tabela_robos}
 
-Limites: espaço amarelo a partir de {REPO_AMARELO} MB e vermelho a partir de {REPO_VERMELHO} MB \
+Limites: gaveta amarela a partir de {GAVETA_AMARELO} MB e vermelha a partir de {GAVETA_VERMELHO} MB; \
+espaço total amarelo a partir de {REPO_AMARELO} MB e vermelho a partir de {REPO_VERMELHO} MB \
 (ou menos de {DIAS_VERMELHO} dias até 1 GB); Claude amarelo a partir de US$ {API_AMARELO:.0f}/dia \
 e vermelho a partir de US$ {API_VERMELHO:.0f}/dia; robôs vermelhos com mais de {FALHA_VERMELHO * 100:.0f}% de erro.
 O gasto do Claude é estimativa pelo registro dos robôs; o valor exato fica no painel da Anthropic.

@@ -2,12 +2,18 @@
 para que o que foi apagado deixe de ocupar espaço no GitHub.
 Idade: pela data AAAA-MM-DD no caminho (ex.: dia da campanha); se não houver, pela data em que entrou.
 Nunca apaga o banco de fotos de pessoas (banco-fotos/): fotos já conferidas (foto × nome) ficam guardadas para usar de novo.
-Nunca apaga aprovados/ (vídeos aprovados por Washington) nem ensaio/piloto/voz/ (vozes do Calendário Afro)."""
+Nunca apaga ensaio/piloto/voz/ (vozes do Calendário Afro).
+Testes (ensaio/ e video-ferramentas/) saem com 2 dias (regra do Washington, 02/12/2026), menos os pilotos (ensaio/piloto*), que ficam 15 dias.
+aprovados/: a pasta do vídeo aprovado sai 15 dias depois de entrar, MAS só se já foi para o YouTube
+(arquivo youtube.txt na pasta, com o id do vídeo, gravado por quem enviou). Sem youtube.txt, fica guardada."""
 import os, re, subprocess, sys
 from datetime import date, datetime, timedelta
 
 DIAS = 15
-PERMANENTE = ("banco-fotos/", "aprovados/", "ensaio/piloto/voz/")  # aprovados e vozes gravadas ficam
+PERMANENTE = ("banco-fotos/", "ensaio/piloto/voz/")  # banco de fotos e vozes gravadas ficam
+DIAS_TESTE = 2
+TESTES = ("ensaio/", "video-ferramentas/")
+PILOTOS = ("ensaio/piloto",)
 hoje = date.today()
 limite = hoje - timedelta(days=DIAS)
 
@@ -17,20 +23,24 @@ def git(*a):
 
 
 arquivos = [f for f in git("ls-files").splitlines() if f]
+no_youtube = {os.path.dirname(f) for f in arquivos if f.startswith("aprovados/") and os.path.basename(f) == "youtube.txt"}
 apagar = []
 for f in arquivos:
     if f.startswith(PERMANENTE):
         continue
+    if f.startswith("aprovados/") and not any(f.startswith(d + "/") for d in no_youtube):
+        continue  # aprovado que ainda não foi para o YouTube: não apaga
     datas = re.findall(r"(20\d\d-\d\d-\d\d)", f)
     if datas:
         dia = max(datetime.strptime(d, "%Y-%m-%d").date() for d in datas)
     else:
         ts = git("log", "-1", "--format=%ct", "--", f).strip()
         dia = datetime.fromtimestamp(int(ts)).date() if ts else hoje
-    if dia < limite:
+    teste = f.startswith(TESTES) and not f.startswith(PILOTOS)
+    if dia < (hoje - timedelta(days=DIAS_TESTE) if teste else limite):
         apagar.append(f)
 
-print(f"{len(arquivos)} arquivos no galho midia; {len(apagar)} com mais de {DIAS} dias.")
+print(f"{len(arquivos)} arquivos no galho midia; {len(apagar)} vencidos (testes: {DIAS_TESTE} dias; demais: {DIAS} dias).")
 for f in apagar:
     print("  apagar:", f)
     os.remove(f)
