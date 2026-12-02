@@ -1,15 +1,15 @@
-"""Apaga do galho "midia" o que tem mais de 15 dias (regra do Washington, 29/11/2026) e refaz o galho do zero,
+"""Apaga do galho "midia" o que tem mais de 10 dias (regra do Washington: 15 dias em 29/11/2026, reduzida para 10 em 02/12/2026) e refaz o galho do zero,
 para que o que foi apagado deixe de ocupar espaço no GitHub.
 Idade: pela data AAAA-MM-DD no caminho (ex.: dia da campanha); se não houver, pela data em que entrou.
 Nunca apaga o banco de fotos de pessoas (banco-fotos/): fotos já conferidas (foto × nome) ficam guardadas para usar de novo.
 Nunca apaga ensaio/piloto/voz/ (vozes do Calendário Afro).
-Testes (ensaio/ e video-ferramentas/) saem com 2 dias (regra do Washington, 02/12/2026), menos os pilotos (ensaio/piloto*), que ficam 15 dias.
-aprovados/: a pasta do vídeo aprovado sai 15 dias depois de entrar, MAS só se já foi para o YouTube
+Testes (ensaio/ e video-ferramentas/) saem com 2 dias (regra do Washington, 02/12/2026), menos os pilotos (ensaio/piloto*), que ficam 10 dias.
+aprovados/: a pasta do vídeo aprovado sai 10 dias depois de entrar, MAS só se já foi para o YouTube
 (arquivo youtube.txt na pasta, com o id do vídeo, gravado por quem enviou). Sem youtube.txt, fica guardada."""
 import os, re, subprocess, sys
 from datetime import date, datetime, timedelta
 
-DIAS = 15
+DIAS = 10
 PERMANENTE = ("banco-fotos/", "ensaio/piloto/voz/")  # banco de fotos e vozes gravadas ficam
 DIAS_TESTE = 2
 TESTES = ("ensaio/", "video-ferramentas/")
