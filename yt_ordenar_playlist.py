@@ -37,8 +37,9 @@ def main(nome):
     # Vídeo ainda agendado (sem data de publicação) conta como o mais novo.
     ordem = sorted(itens, key=lambda it: it["contentDetails"].get("videoPublishedAt", "9999"), reverse=True)
 
-    for pos, it in enumerate(ordem):
-        corpo = {"id": it["id"], "snippet": {"playlistId": pl, "position": pos,
+    # Do mais antigo ao mais novo, cada um vai para o topo: no fim, o mais novo fica em cima.
+    for it in reversed(ordem):
+        corpo = {"id": it["id"], "snippet": {"playlistId": pl, "position": 0,
                                              "resourceId": it["snippet"]["resourceId"]}}
         r = requests.put(f"{API}/playlistItems", params={"part": "snippet"}, headers=H, json=corpo, timeout=30)
         if r.status_code != 200:
