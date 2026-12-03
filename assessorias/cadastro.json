@@ -1873,10 +1873,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "hotmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/palestras-gratuitas-e-mais-de-70-expositores-integram-a-programacao-do-garimpashion",
+     "titulo": "Festival de moda circular reúne expositores e palestras gratuitas em Joinville",
+     "quando": "2026-12-03T13:48:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-03T13:48:00-03:00",
+   "ativo_desde": "2026-12-03T17:09:44+00:00"
   },
   {
    "email": "rosangelacn15@gmail.com",
