@@ -510,9 +510,14 @@
      "link": "https://www.africas.com.br/noticia/choro-na-rua-comemora-10-anos-e-faz-edicao-especial-no-glorioso-cultural",
      "titulo": "Choro na Rua comemora 10 anos e faz edição especial no Glorioso Cultural",
      "quando": "2026-11-30T20:54:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/jose-araujo-de-82-anos-acumula-10-premios-de-melhor-ator-em-festivais-de-cinema",
+     "titulo": "José Araújo, de 82 anos, acumula 10 prêmios de Melhor Ator em festivais de cinema",
+     "quando": "2026-12-03T12:14:00-03:00"
     }
    ],
-   "ultima_materia": "2026-11-30T20:54:00-03:00",
+   "ultima_materia": "2026-12-03T12:14:00-03:00",
    "ativo_desde": "2026-12-01T00:07:42+00:00"
   },
   {
@@ -1739,10 +1744,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/espetaculo-dede-de-ere-pra-ere-encerra-temporada-no-darue-malungo",
+     "titulo": "Espetáculo Dedé: De Erê pra Erê encerra temporada no Daruê Malungo",
+     "quando": "2026-12-03T12:14:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-03T12:14:00-03:00",
+   "ativo_desde": "2026-12-03T15:23:44+00:00"
   },
   {
    "email": "priscila.belchiorf@gmail.com",
@@ -3224,10 +3238,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/jazz-proibidao-agita-o-ccbb-rj-em-edicao-historica",
+     "titulo": "Jazz Proibidão agita o CCBB RJ em edição histórica",
+     "quando": "2026-12-03T12:14:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-03T12:14:00-03:00",
+   "ativo_desde": "2026-12-03T15:23:44+00:00"
   },
   {
    "email": "imprensa@nossasenhoradapauta.com.br",
@@ -3988,10 +4011,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "sicomunicacao.com.br",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/dia-nacional-do-samba-movimenta-a-noite-paulistana-com-homenagem-ao-centenario-de-geraldo-filme-vigilia-e-alvorada",
+     "titulo": "Dia Nacional do Samba movimenta a noite paulistana com homenagem ao centenário de Geraldo Filme, Vigília e Alvorada",
+     "quando": "2026-12-03T12:14:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-03T12:14:00-03:00",
+   "ativo_desde": "2026-12-03T15:23:44+00:00"
   },
   {
    "email": "guianegro@gmail.com",
