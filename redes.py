@@ -978,7 +978,7 @@ def gravar_mapa_instagram(posts):
     para mostrar o post no fim de cada matéria. Acumula (não apaga as antigas)."""
     mapa = ler_json(ARQ_MAPA_INSTAGRAM, {})
     for p in posts:
-        if p.get("tipo") == "reels" or not p.get("ig_link"):
+        if str(p.get("tipo") or "").startswith("reels") or not p.get("ig_link"):
             continue
         caminho = urlparse(p.get("link", "")).path
         caminho = "/" + caminho.strip("/")
@@ -1030,14 +1030,14 @@ def main_publicar():
             log(f"Sem arte de post, fora: {item['titulo'][:70]}")
             continue
         limite_rep = agora - timedelta(hours=24)
-        ja_saiu = [p.get("titulo", "") for p in posts if p.get("tipo") != "reels" and p.get("publicado_em")
+        ja_saiu = [p.get("titulo", "") for p in posts if not str(p.get("tipo") or "").startswith("reels") and p.get("publicado_em")
                    and datetime.fromisoformat(p["publicado_em"]) >= limite_rep]
         if any(mesmo_fato_palavras(item["titulo"], t) for t in ja_saiu + [f["titulo"] for f in fila]):
             log(f"Repetida (mesmo fato já publicado ou na fila), fora: {item['titulo'][:70]}")
             continue
         # Protocolo anti-repetição, trava 3 (27/11/2026): mesmo fato nos últimos 3 dias, com outras palavras
         limite_3d = agora - timedelta(days=3)
-        recentes_redes = [p for p in posts if p.get("tipo") != "reels" and p.get("publicado_em")
+        recentes_redes = [p for p in posts if not str(p.get("tipo") or "").startswith("reels") and p.get("publicado_em")
                           and datetime.fromisoformat(p["publicado_em"]) >= limite_3d] + fila
         rep, antiga = mesmo_fato.repetida(item, recentes_redes)
         if rep is not False:
@@ -1067,7 +1067,7 @@ def main_publicar():
         pode_feed = False  # fora das janelas de carrossel (só breaking)
     else:
         inicio_j = t.replace(hour=janela[0][0], minute=janela[0][1], second=0, microsecond=0)
-        na_janela = sum(1 for p in posts if p.get("tipo") != "reels" and p.get("publicado_em")
+        na_janela = sum(1 for p in posts if not str(p.get("tipo") or "").startswith("reels") and p.get("publicado_em")
                         and datetime.fromisoformat(p["publicado_em"]) >= inicio_j.astimezone(timezone.utc))
         if na_janela >= janela[2]:
             pode_feed = False  # janela já completa
@@ -1185,7 +1185,7 @@ def main_publicar():
     if horario:
         try:
             import campanha
-            campanha.rodar(token, pagina, ig, estado)
+            campanha.rodar(token, pagina, ig, estado, posts)
         except Exception as e:
             log(f"Campanhas: erro geral: {e}")
 

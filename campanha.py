@@ -34,7 +34,7 @@ def _ig_com_colab(fazer, colab):
         raise
 
 
-def rodar(token, pagina, ig, estado):
+def rodar(token, pagina, ig, estado, posts=None):
     agora = R.agora_sp()
     hoje = agora.strftime("%Y-%m-%d")
     feitos = set(estado.get("campanha_feitos", []))
@@ -105,6 +105,12 @@ def rodar(token, pagina, ig, estado):
                     R.log(f"CAMPANHA {nome}: Reels no Facebook falhou: {e}")
                 feitos.add(chave)
                 R.log(f"CAMPANHA {nome}: Reels publicado {link}")
+                if posts is not None:  # entra no Comente APP (direct com o link do app), 03/12/2026
+                    from datetime import datetime, timezone
+                    posts.append({"tipo": "reels_campanha", "titulo": r.get("titulo") or f"Campanha {nome}",
+                                  "link": "https://app.africas.com.br", "ig_media": midia, "ig_link": link,
+                                  "direct": r.get("direct", ""),
+                                  "publicado_em": datetime.now(timezone.utc).isoformat()})
             except Exception as e:
                 R.log(f"CAMPANHA {nome}: erro no Reels: {e}")
 

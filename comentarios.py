@@ -117,6 +117,14 @@ def mensagem_direct(post):
         reserva = (f"Oi! Aqui estão as matérias completas do {post['titulo']}:\n\n{lista}\n\n"
                    f"Baixe o app Áfricas Play: {APP_PAGINA}")
         return mensagem, reserva
+    if post.get("tipo") == "reels_campanha":  # vídeo de campanha/evento: link do app, sem "matéria" (03/12/2026)
+        texto = post.get("direct") or "Oi! 👋 Aqui está o Áfricas Play, o app de cultura e jornalismo negro."
+        texto += "\n\nE siga o Áfricas para não perder as próximas! 👇"
+        mensagem = {"attachment": {"type": "template", "payload": {
+            "template_type": "button", "text": texto[:640],
+            "buttons": [{"type": "web_url", "url": APP_PAGINA, "title": "Baixar o app"},
+                        {"type": "web_url", "url": PERFIL, "title": "Seguir o Áfricas"}]}}}
+        return mensagem, f"{texto}\n\nBaixe o app Áfricas Play: {APP_PAGINA}"
     texto = f"Oi! 👋 Aqui está a matéria completa:\n{post['titulo']}\n\n{CONVITE}"
     mensagem = {"attachment": {"type": "template", "payload": {
         "template_type": "button", "text": texto[:640],
