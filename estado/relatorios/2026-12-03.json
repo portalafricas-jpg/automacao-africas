@@ -1241,5 +1241,27 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Agenda de shows variados no Rio sem foco na população negra; não é notícia de Gente e Música sobre um artista negro específico."
+ },
+ {
+  "hora": "04:32",
+  "fonte": "Ministério da Cultura",
+  "titulo": "MinC divulga resultado final das eleições do Conselho Nacional de Política Cultural",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-final-das-eleicoes-do-conselho-nacional-de-politica-cultural",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 4,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "04:32",
+  "fonte": "Busca - samba",
+  "titulo": "Dia Nacional do Samba movimenta a noite paulistana com homenagem ao centenário de Geraldo Filme, Vigília e…",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSlZacG1FdEVtLVpFQUM5dGFjSHJFVXB5R0x1QmhrXzA5Z1JTcEQzY0g3X3ZZRUZtYzJEMGNUcGQ5ZExJNEVfRzRRd0Z4VlZHTmdSeXZJa0FwT1haelhUb1FKc3lHM1R1Z1dvUzVBSEdiQUZmU2FRWGhmdFdtQThndVNhc0hJZGFvNXpHRk12Y1FaX0xMNVZLcmI5eWFQY2ZUUV9ndHlDMXhja09jRHJ4LUp1V3VHc2N4QmRTN3FjRmIwTXVpa2NLOWxBU1RhRGlqSUpDY0JfNTd4bUd2SDhFaGRNN25XSWk1ODZpSHFnZW5FeWdUSkxR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
  }
 ]
