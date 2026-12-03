@@ -2772,5 +2772,126 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "Artigo de opinião (texto assinado pela PIPA, com tom opinativo e chamada para financiadores). Não é notícia factual; o editor-chefe classificou como nota baixa e o texto é conteúdo opinativo de outro veículo, que não entra."
+ },
+ {
+  "hora": "08:32",
+  "fonte": "Notícia Preta",
+  "titulo": "CCJ do Senado aprova cassação por violência de gênero e raça",
+  "link": "https://noticiapreta.com.br/ccj-do-senado-aprova-cassacao-por-violencia-de-genero-e-raca/?utm_source=rss&utm_medium=rss&utm_campaign=ccj-do-senado-aprova-cassacao-por-violencia-de-genero-e-raca",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Dona Onete",
+  "titulo": "Dona Onete: Meu Coração Neste Pedacinho Aqui em Pará",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFZieW9LSTAzOWlxRjZDSEVhMFZCUTBFMHc1dVAwSTRYUlI1eExJSl9xNTl3aXBkRk1LVVF0VE9HVTZibGpuZnBnalhRSF9VZmJfRDhCRXFLcUFmV1hpLWRFcThZZmRRYVNuZGlMdnk3RGNvR2xLR3ZiVG1lN0FMZUgwby1KWlU?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Matéria sobre a cantora Dona Onete, artista negra da música paraense; é notícia de trabalho/trajetória, não fofoca. Ponto: o título e o conteúdo parecem tratar de ligação com o Pará, sem fato novo de agenda claro; nota mínima 7 por ser artista negra. Verificar se é fato novo (há repetição de tema de saúde recente: 'recebe alta hospitalar' publicado no portal? Não consta)."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Daniel Cady nega favorecimento a filho após polêmica em campeonato de jiu-jítsu",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlgxMmlMLTA2aWk2UkZVUlh0VUlSTE9mWlJtZy12U01PZHFZRUI5NGk2bW5wdEJzMVZkT0hvRVpHN19yLVZTWWRONGJWVWFGbGZuMHZ6QW5CcjRGOVVSRkpZQm5SU3Btall2RXI3OXRZTGRyWDJiU2JXLXlqMHFLLVh2LVpOcnNDUnlDVE1SM2tZZFdrRTlaVFRVdWRaQ2c?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Polêmica de campeonato de jiu-jítsu envolvendo família; sem relação com a temática racial e de caráter de polêmica pessoal."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Jovem internado critica PEC da maioridade e cita abandono em periferia",
+  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/jovem-internado-critica-pec-da-maioridade-e-cita-abandono-em-periferia",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Debate sobre redução da maioridade penal, que atinge diretamente a juventude negra e periférica; a questão racial não é o centro do texto e não há dado racial no resumo. Nota intermediária pela pauta de violência de Estado e juventude."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Djamila Ribeiro",
+  "titulo": "Opinião - Ruy Castro: Bolsonaro, politicamente, já era",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHprUFFxRGpmT28tMTlGVnc4dzdhcVFIaXJsY2Vzbm1NbzZyOUNpYzAxYjE0OTh2NEhKWHhlbFpQTXhndnUxT1IxX24tOElwX19GdmtYZk43RXp5LUkteWc3MXlVTXk5b1RGRV9sUzJSaGVFaHlCYnJsRFVjb0habzdIa3lNZXh1RmdobTg1UmRhZXpFZmRJ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Artigo de opinião de outro veículo sobre política geral; não entra."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Mileide Mihaile",
+  "titulo": "Bloco de Daniela Mercury fica em último no Carnaval de Salvador",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbzNBQ3BfTUJ6WjhUU1JCcERleV85dncyT1hzLTEwMkdkRmd3OEJVZ205ZTVRSjc5Qi1qNll1bXBIWjNrMUpneWZxLVdIQ0hhSnVtaWhtRDdaMnl5ejdEeWRqeDZRaEwtOUxJOWI4VzdZemV2cW5DWE11MjZ6YzMxQ3N2TFg0SkdrUHZIdHdhRkZqbVRqLXVTMUxKV0dnSktsSkFDSWFwRndTTXlUTHlGOGtrY3dlbmhBcGRtRnVXVno5QnJFVXfSAcsBQVVfeXFMUHVSQks4LXhoNWRqTGxjWm02Zi0ycnVQNkRYMUVOZk80ODVBQkcyTC1qVkZHUXNCTVVPWloySm9LSHhsZnA2VW9BZ0NMckloekR3SWVIV20wQ2I3cU01N2lOX1ZOUWFRTEl0Q1FYbnBxMkwtbmxlZkJXQnJaTzROUmVQR1FtUlV6dkV5SFRwRFQtbTdPXzFCVFkxVWw1QzZsNUpzSS1CNFBwVWk0SzJ2Vlg3bmlaTFA1b0hLcnlGdnVaM1dKNnU1VlUwVkU?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Carnaval de Salvador e bloco de Daniela Mercury, artista negra; carnaval é cultura negra, nota mínima 7. Fato é o resultado do bloco no Carnaval."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Nilze Carvalho",
+  "titulo": "Ô Sorte Festival comemora 8 anos com grandes shows na Serraria Souza Pinto",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWXZ5ZE5xQ2syaTdaUG1SYmZ1UnlvMVMzNlB5dVdVdjZQWmlKQ3daZnE2NzFpRmtqVWZ5Tkp6LUtwb05LTkxEVnR1OGd1UXFQOC1QeV82aVN2ZUFJdTFJYXd4bW1PUDBmdC13dHZEMTJ1SUVXdDc1cUhCQlktdm5BOUdDaDV2UHR1MXBxSjJFM0lfRjgtWGlNQjB1clVTaXd6ZjktTWMtbHZlX2toYTE0TmMtVGctMloxREh1TlBnbjgxRU0?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Festival de música comemorando aniversário sem ligação explícita com a temática racial no resumo; evento de agenda sem recorte negro."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "O cantor e compositor Guilherme Arantes (@guilhermearantesoficial) é mais uma atração confirmada do #Natal das Estrelas 2026, projeto que une música e solidariedade em prol do Hospital Martagão Gesteira (@martagaogesteira). O artista dividirá o palco",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02Q0owZTl2UXNIUVgtR3JIYTR5SnZ4bHVjWEZOV09JaWhoUFY4LVpUV0RtVFpfOWZXM25pRTNHTG5rVDM4WHB4T1BsTzdvVzNJR3c?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Divulgação de atração de show beneficente; Guilherme Arantes não é tratado como artista negro no material, e é conteúdo publicitário de evento."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Paulo Flores destaca reconhecimento do Semba",
+  "link": "https://www.giranoticias.com/cultura/2026/12/32946-paulo-flores-destaca-reconhecimento-do-semba.html",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Semba é expressão cultural angolana e patrimônio em candidatura; notícia da África de interesse ao leitor brasileiro. Porém, o portal já publicou a UNESCO inscrevendo o Semba e a candidatura (repetição de tema), então a nota fica baixa e marcada como repetida."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Dona Onete",
+  "titulo": "Dona Onete: Meu Coração Neste Pedacinho Aqui em Pará",
+  "link": "https://www.adorocinema.com/filmes/filme-1000030457/programacao/?cgeocode=293137",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "O texto original é uma página de programação de cinema com menu, cookies e lista de cidades. Não traz fato, data de estreia, sinopse ou declaração que permitam uma matéria honesta (o quê, quem, onde e quando estão incompletos). Não há informação suficiente para redigir a notícia sem inventar dados."
+ },
+ {
+  "hora": "08:33",
+  "fonte": "Busca - Mileide Mihaile",
+  "titulo": "Bloco de Daniela Mercury fica em último no Carnaval de Salvador",
+  "link": "https://odia.ig.com.br/colunas/andrei-lara/2026/12/7328074-bloco-de-daniela-mercury-fica-em-ultimo-no-carnaval-de-salvador.html",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por ser artigo de opinião/coluna: o texto é de coluna do O Dia (Andrei Lara), com análise opinativa (\"engolir mais um sapo\", \"Ironia das ironias\", \"Pelo visto...\"). Além disso, o núcleo factual é curto e depende de comentário do colunista. Não é notícia para o Áfricas."
  }
 ]
