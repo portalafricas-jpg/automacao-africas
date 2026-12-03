@@ -31,7 +31,8 @@ jobs:
       - name: Guardar cópias leves no galho midia
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bash guardar_midia.sh "Material de evento: ${{ inputs.saida }}" $(ls ${{ inputs.saida }}-midia/*)
+        run: |
+          bash guardar_midia.sh "Material de evento - ${{ inputs.saida }}" $(ls ${{ inputs.saida }}-midia/*)
       - name: Guardar as prévias
         run: |
           git config user.name "robo-africas"
