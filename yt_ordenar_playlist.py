@@ -1,6 +1,7 @@
 # Reordena uma playlist do canal: o vídeo mais recente fica em cima (ordem decrescente de publicação).
 # Uso: python yt_ordenar_playlist.py "Expo"
 import sys
+import time
 import requests
 import youtube as Y
 
@@ -44,6 +45,9 @@ def main(nome):
         r = requests.put(f"{API}/playlistItems", params={"part": "snippet"}, headers=H, json=corpo, timeout=30)
         if r.status_code != 200:
             raise SystemExit(f"Erro ao mover '{it['snippet']['title']}' ({r.status_code}): {r.text[:300]}")
+        time.sleep(3)  # o YouTube demora a gravar cada mudança
+
+    time.sleep(15)
 
     print("DEPOIS:")
     for it in itens_da_playlist(pl, H):
