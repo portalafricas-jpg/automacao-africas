@@ -6,8 +6,9 @@ import json, os, subprocess, sys, glob
 
 PASTA, SAIDA = sys.argv[1], sys.argv[2]
 ORIG = "/tmp/material"
+MIDIA = SAIDA.rstrip("/") + "-midia"
 os.makedirs(ORIG, exist_ok=True); os.makedirs(SAIDA, exist_ok=True)
-subprocess.run(["gdown", "--folder", "--remaining-ok", "-O", ORIG,
+subprocess.run(["gdown", "--folder", "-O", ORIG,
                 f"https://drive.google.com/drive/folders/{PASTA}"], check=True)
 
 from PIL import Image, ImageOps  # noqa: E402
@@ -19,6 +20,8 @@ for f in arquivos:
     if n.lower().endswith((".jpg", ".jpeg", ".png")):
         im = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
         w, h = im.size
+        os.makedirs(MIDIA, exist_ok=True)
+        g = im.copy(); g.thumbnail((1600, 1600)); g.save(os.path.join(MIDIA, f"{base}.jpg"), quality=85)
         im.thumbnail((640, 640)); im.save(os.path.join(SAIDA, f"f_{base}.jpg"), quality=70)
         info["fotos"].append({"arquivo": n, "largura": w, "altura": h})
     elif n.lower().endswith((".mp4", ".mov")):
@@ -36,6 +39,10 @@ for f in arquivos:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vf",
                         f"fps=6/{max(dur,1):.2f},scale=-2:360,tile=6x1", "-frames:v", "1", "-q:v", "6",
                         os.path.join(SAIDA, f"v_{base}.jpg")], check=True)
+        os.makedirs(MIDIA, exist_ok=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vf", "scale='if(gt(iw,ih),-2,720)':'if(gt(iw,ih),720,-2)'",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-c:a", "aac", "-b:a", "128k",
+                        os.path.join(MIDIA, f"{base}.mp4")], check=True)
         info["videos"].append({"arquivo": n, "largura": w, "altura": h, "duracao": round(dur, 1)})
 
 from faster_whisper import WhisperModel  # noqa: E402

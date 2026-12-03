@@ -28,6 +28,10 @@ jobs:
           pip install -q gdown pillow faster-whisper
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - run: python ferramentas/material_evento.py "${{ inputs.pasta }}" "${{ inputs.saida }}"
+      - name: Guardar cópias leves no galho midia
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash guardar_midia.sh "Material de evento: ${{ inputs.saida }}" $(ls ${{ inputs.saida }}-midia/*)
       - name: Guardar as prévias
         run: |
           git config user.name "robo-africas"
