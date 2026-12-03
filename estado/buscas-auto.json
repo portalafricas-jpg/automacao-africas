@@ -430,5 +430,13 @@
   "busca": "\"Flor\"",
   "grupo": 3,
   "auto": "2026-12-02"
+ },
+ {
+  "nome": "Busca - Alicia Keys",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Alicia Keys\"",
+  "grupo": 3,
+  "auto": "2026-12-02"
  }
 ]
