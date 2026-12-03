@@ -149,15 +149,26 @@ def tirar_das_playlists(video_id):
             return tiradas
 
 
+NO_TOPO = ("expo", "afro cubo")
+
+
 def adicionar_na_playlist(video_id, nome="Radar"):
     """Coloca o vídeo na playlist indicada (a ordem segue a configuração da playlist). Devolve True se deu certo."""
     pl = id_playlist(nome)
     if not pl:
         raise RuntimeError(f"YouTube: playlist com '{nome}' no título não encontrada")
     corpo = {"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}
+    # Playlists de evento: o vídeo novo entra em cima (mais recente primeiro).
+    if any(p in nome.lower() for p in NO_TOPO):
+        corpo["snippet"]["position"] = 0
     r = requests.post("https://www.googleapis.com/youtube/v3/playlistItems", params={"part": "snippet"},
                       headers={"Authorization": f"Bearer {token()}", "Content-Type": "application/json"},
                       data=json.dumps(corpo), timeout=30)
+    if r.status_code >= 400 and "position" in corpo["snippet"]:
+        corpo["snippet"].pop("position")
+        r = requests.post("https://www.googleapis.com/youtube/v3/playlistItems", params={"part": "snippet"},
+                          headers={"Authorization": f"Bearer {token()}", "Content-Type": "application/json"},
+                          data=json.dumps(corpo), timeout=30)
     if r.status_code not in (200, 201):
         raise RuntimeError(f"YouTube: não consegui pôr na playlist ({r.status_code}: {r.text[:200]})")
     return True
