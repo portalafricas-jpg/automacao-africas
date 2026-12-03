@@ -462,5 +462,21 @@
   "busca": "\"Alexandre Pires\"",
   "grupo": 3,
   "auto": "2026-12-03"
+ },
+ {
+  "nome": "Busca - Valeria Valenssa",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Valeria Valenssa\"",
+  "grupo": 1,
+  "auto": "2026-12-03"
+ },
+ {
+  "nome": "Busca - Lua Miranda",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Lua Miranda\"",
+  "grupo": 2,
+  "auto": "2026-12-03"
  }
 ]
