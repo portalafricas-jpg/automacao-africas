@@ -3732,10 +3732,29 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/4-bienal-black-abre-segunda-fase-no-cais-do-sertao-em-recife",
+     "titulo": "4ª Bienal Black abre segunda fase no Cais do Sertão em Recife",
+     "quando": "2026-12-03T16:31:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/festival-cinema-negro-em-acao-chega-a-setima-edicao-em-porto-alegre",
+     "titulo": "Festival Cinema Negro em Ação chega à sétima edição em Porto Alegre",
+     "quando": "2026-12-03T16:31:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/ultimos-dias-para-visitar-a-exposicao-eu-afeto-em-porto-alegre",
+     "titulo": "Exposição eu afeto reúne arte negra em porto alegre até dezembro",
+     "quando": "2026-12-03T16:30:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-03T16:30:00-03:00",
+   "ativo_desde": "2026-12-03T19:37:48+00:00"
   },
   {
    "email": "contato@gicomunica.com",
