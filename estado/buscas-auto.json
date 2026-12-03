@@ -454,5 +454,13 @@
   "busca": "\"Tiago Barbosa\"",
   "grupo": 2,
   "auto": "2026-12-03"
+ },
+ {
+  "nome": "Busca - Alexandre Pires",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Alexandre Pires\"",
+  "grupo": 3,
+  "auto": "2026-12-03"
  }
 ]
