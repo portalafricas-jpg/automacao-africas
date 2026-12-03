@@ -438,5 +438,13 @@
   "busca": "\"Alicia Keys\"",
   "grupo": 3,
   "auto": "2026-12-02"
+ },
+ {
+  "nome": "Busca - Ivete Sangalo",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Ivete Sangalo\"",
+  "grupo": 2,
+  "auto": "2026-12-02"
  }
 ]
