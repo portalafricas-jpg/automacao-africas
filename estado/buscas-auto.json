@@ -478,5 +478,13 @@
   "busca": "\"Lua Miranda\"",
   "grupo": 2,
   "auto": "2026-12-03"
+ },
+ {
+  "nome": "Busca - Ilê Aiyê",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Ilê Aiyê\"",
+  "grupo": 0,
+  "auto": "2026-12-03"
  }
 ]
