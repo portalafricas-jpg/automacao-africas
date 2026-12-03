@@ -140,6 +140,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - yt-diagnostico.yml: Diagnóstico do YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - yt-editar.yml: Editar descrição e tags de vídeos do YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - yt-numeros.yml: YouTube - números dos vídeos (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+- yt-ordenar-playlist.yml: Ordenar playlist do YouTube (mais recente em cima) (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - yt-playlist.yml: Pôr vídeo na playlist Radar (avulso) (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - yt-privar.yml: Deixar vídeos privados no YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 
@@ -153,8 +154,8 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - META_PAGE_TOKEN: ao-vivo.yml, comentarios.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - META_USER_TOKEN: ao-vivo.yml, pessoal-previa.yml, redes.yml, teste-contas-meta.yml, teste-meta.yml, ver-post-instagram.yml
 - UNSPLASH_ACCESS_KEY: robo.yml
-- YT_CLIENT_ID: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-playlist.yml, yt-privar.yml
-- YT_CLIENT_SECRET: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-playlist.yml, yt-privar.yml
-- YT_REFRESH_TOKEN: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-playlist.yml, yt-privar.yml
+- YT_CLIENT_ID: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
+- YT_CLIENT_SECRET: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
+- YT_REFRESH_TOKEN: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 
 <!-- AUTOMATICO:FIM -->
