@@ -566,5 +566,21 @@
   "busca": "\"Marciele Albuquerque\"",
   "grupo": 2,
   "auto": "2026-12-04"
+ },
+ {
+  "nome": "Busca - Simaria",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Simaria\"",
+  "grupo": 2,
+  "auto": "2026-12-04"
+ },
+ {
+  "nome": "Busca - KADY",
+  "categoria": "mundo",
+  "tipo": "busca",
+  "busca": "\"KADY\"",
+  "grupo": 1,
+  "auto": "2026-12-04"
  }
 ]
