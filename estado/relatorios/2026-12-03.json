@@ -19177,5 +19177,104 @@
   "nota": 2,
   "destino": "nota baixa",
   "detalhe": "Agenda de shows de vários artistas sem recorte racial."
+ },
+ {
+  "hora": "22:32",
+  "fonte": "Fundação Palmares",
+  "titulo": "Juventude negra e diálogo entre gerações marcam participação da Fundação Cultural Palmares na TV Cultne",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/juventude-negra-e-dialogo-entre-geracoes-marcam-participacao-da-fundacao-cultural-palmares-na-tv-cultne",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "22:32",
+  "fonte": "Busca - SZA",
+  "titulo": "Justice lança músicas instrumentais de GTA 6 antes de álbum",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX0JKcXByRlN4eGlXUTA4V0tnUXQxRUhuS1NGRkc3M3NpaXlERnA2dk5zM2ZaVldObkNSTUlKaGN0R0RkTW4zTFlTUFAwcTk4Y0ttaG10eHZFQmNsWUxvU3pqRjhJSGg1Q1NLd1B1MG9WS2dvaVZzZkdJaklENXNGbUxFRTVlVkRaYVNJR1Bham8xOFpVZy1SdmxTZDNXZTdSdlRkZExCVDJNUXJteXJhS3piTl9fc2gxYjhoUktPOExlN0VOS2c?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: gta sem personagem ou artista negro"
+ },
+ {
+  "hora": "22:32",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Jung Kook, do BTS, gravou por quase 6 horas seguidas",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Cd1ZNOWNEY0Y4Q2FKV0NLeExfWk5Rdk8yWGxXemlnRGZPcUlQWWJXR2RvczI1MllRV18zcndwcXNxOVFiQ3Rma0hVM0ZGMzUwMHhLMFBGd3J3QUphX2JZN0doeWh2MXpVSTJJ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Ivete Sangalo viveu relacionamento com apresentador da Globo; relembre",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUhGbzFGWHB5MURVT1F1MTNKbl9ueW5jVWNIUVhrRy14WWtPNEY3aHBDVTktQ1BKVnZQTE54Vk1TaTRUOU93bkNpNUxGVEtoQmZXSEFZbGp2dm9hS2VVS2U2VkR0REQ4eS1YZFNDS3FlR1MyNWJXNWRsXzhUMmxKLVI0cHpDcFlkQ1k0RlpzTzc4cVJPLWNtaXlsdng5UXJfWFZQajhBVjZLdUMtVkRrY3lwWmVodw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre relacionamento amoroso de famosa; não é notícia."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Djamila Ribeiro",
+  "titulo": "Opinião - Djamila Ribeiro: Precisamos dedicar tempo a celebrar as mulheres que nos fazem bem",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMi1aak45YjBwVUVPVlY0VjVuX0EyN3BMLW1FVERtM2pkaHRpZDBNRndhNWlkTnIxMXktZ0x1Z2I3NDBtMWZ1d1ItN2R1RFZCM1RxUDdIZjloOTZGNjBFUlhjOUpJQUdsbEwtMTBMOVdkQ1haczJOcTczeUZuNzdtM0l6bTlDclZMZk11S2p6ZVJZZ2Fvcl93Rk9IdnlQbENST3I3R2IyRjBERHBOdHVlbHJSbldVTzBBM3A5bk8wbk96YVVfNnpfSElwV09Gdw?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Artigo de opinião de outro veículo; não entra."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Saúde da população negra",
+  "titulo": "Profissionais da Holiste participam do XXVI Encontro Brasileiro do Campo Freudiano",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkJtMmRIUlU3ZHE2WE1CVjVXSndDUXduZVRrT3FDcEp6cW1DOW1OT0x3QW1ERV8xTEZsUDJuek51alRHN1E1Skp0aUVnWHd3eGFUWGZfbU9JUDh2MGp2QmxwOXZnLV9QUkFXNF82YlN5MVhudU4zV0JQQmtOZ01nbXJ3QkF6bnBzM19Sd0pLRVo4eGlaS2trZzBuWHptYlRuSHpVWWdUTzRPbkVoUk15NDUtNnJjMVROT0Q0X3pfQUlETEU?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Sem relação com a temática racial; notícia institucional de encontro psicanalítico."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - religião de matriz africana",
+  "titulo": "Vice-reitora da Ufes recebe atlas com histórias de mulheres do Espírito Santo",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXdLcnlPMzQwTXBNeXNwMEZnbEhER2t5cWNBUzltZGZlV3g5TUtlUVFhX0ZQTDd3TGJ3ZGpuRVp6TzV1Wi1mdkdvQ0hLLWNRa05ZVThKVFg3VTFQVlNtSGdraTNtQlE4RTRFZEljZHpaWnd2V1NEanRUUWx0SFg5UFozQjhPdEgtNHZlVkhTYTc0dlh3TllycEh4RVFNeUlmSGs4NXJ3YXRtQQ?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Atlas sobre mulheres capixabas sem recorte racial evidente; não conecta com a Agenda Preta."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Lupita Nyong'o",
+  "titulo": "AFI anuncia os dez melhores filmes de 2026",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uMUNrZExkX29PVFRTWmpJVFlrblpSbzQta01tWWFTVHVqeXplbGRjTTdiSEJRVFdNZjFfRWdZRkdlVFNOMWlid0owYWVBNE1QYVFqYTdXUXF2NkliOTVaa1dfWndJZlJJVTF4VktOWWYwNlZvQ1J3UVpsVQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Lista de filmes sem relação com a temática racial."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Museu do Amanhã recebe Festival de Verão do Rio na virada para 2027",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRE5FdzY2Ykg3Tk1jV2RFcklTemlla1JGSEp5V2J6NU9YRG1EOE9VVGlUbGVoT1c0N0pLd21TZHQ5ci1CVktuLVM3UVhZaVNsWU00b0VBSVhEYjhITkxoeTNia01oUGNGVDZWRVVOUm42cDhWOXU4NWlEeDBfamwtRDBPSjZTSW8ydU1QWjVacWUydWhFdWw3ZVkzY3paWV9CWWtIMUdEcXJZTDYwWm5CSVZHR2t4OVpwbWlZeV9JZXB0UQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Festival de verão sem relação com a população negra."
  }
 ]
