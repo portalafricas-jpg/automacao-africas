@@ -12,7 +12,9 @@ import redes as R  # noqa: E402
 
 L, A, FPS = 1080, 1920, 30
 DIA = sys.argv[1] if len(sys.argv) > 1 else "2026-12-02"
-PASTA = os.path.join(RAIZ, "campanhas", "expo", DIA)
+CAMPANHA = sys.argv[2] if len(sys.argv) > 2 else "expo"   # ex.: expo-dia2 (04/12/2026)
+YOUTUBE = "--youtube" in sys.argv   # tela final do Short: sem "Comente APP" (link não é clicável)
+PASTA = os.path.join(RAIZ, "campanhas", CAMPANHA, DIA)
 CFG = json.load(open(os.path.join(PASTA, "video.json"), encoding="utf-8"))
 SAIDA = os.path.join(RAIZ, "ensaio", "expo-reels")
 PROJETO = os.path.join(RAIZ, "ensaio", "expo-reels-projeto")
@@ -51,7 +53,7 @@ def conferir_fotos():
 def preparar(c, destino):
     """Manual 5.3: foto em pé/pequena = moldura nítida sobre a mesma foto ampliada e desfocada."""
     card = Image.open(os.path.join(PASTA, c["card"])).convert("RGB")
-    pessoa = card.crop(tuple(c["recorte"]))
+    pessoa = card.crop(tuple(c["recorte"])) if c.get("recorte") else card
     W, H = int(L * 1.3), int(FOTO_A * 1.3)
     esc = max(W / pessoa.width, H / pessoa.height)
     fundo = pessoa.resize((int(pessoa.width * esc) + 1, int(pessoa.height * esc) + 1), Image.LANCZOS)
@@ -106,6 +108,17 @@ html, body { margin: 0; background: #0e0e0e; }
 .loja .s2 { font-weight: 800; font-size: 42px; line-height: 1.1; }
 .site { position: absolute; left: 90px; top: 1330px; font-weight: 800; font-size: 64px; }
 .site b { color: #ffcc00; }
+.final-txt { position: absolute; left: 110px; right: 110px; top: 560px; }
+.final-txt .f1 { font-weight: 700; font-size: 74px; line-height: 1.2; }
+.final-txt .f2 { font-weight: 800; font-size: 150px; line-height: 1; margin-top: 50px; }
+.final-txt .f3 { font-weight: 800; font-size: 280px; line-height: .95; color: #ffcc00; }
+.final-txt .f4 { font-weight: 700; font-size: 56px; margin-top: 40px; }
+.final-logo { position: absolute; left: 110px; top: 300px; width: 420px; }
+.lojas-final { position: absolute; left: 110px; top: 1480px; width: 860px; height: 150px; overflow: hidden; }
+.lojaf { position: absolute; left: 0; top: 0; height: 132px; padding: 0 44px; border-radius: 22px; background: #000;
+         border: 4px solid #c8c8c8; display: flex; flex-direction: column; justify-content: center; }
+.lojaf .s1 { font-weight: 500; font-size: 28px; color: #c8c8c8; }
+.lojaf .s2 { font-weight: 800; font-size: 50px; line-height: 1.1; }
 """
 
 
@@ -176,7 +189,10 @@ def montar_html():
     for c in CENAS:
         preparar(c, os.path.join(pasta, f"{c['id']}.jpg"))
         shutil.copy(os.path.join(pasta, f"{c['id']}.jpg"), os.path.join(SAIDA, f"foto-{c['id']}.jpg"))
-    shutil.copy(os.path.join(pasta, f"{CENAS[0]['id']}.jpg"), os.path.join(pasta, "gancho.jpg"))
+    if CFG.get("gancho_foto"):
+        shutil.copy(os.path.join(PASTA, CFG["gancho_foto"]), os.path.join(pasta, "gancho.jpg"))
+    else:
+        shutil.copy(os.path.join(pasta, f"{CENAS[0]['id']}.jpg"), os.path.join(pasta, "gancho.jpg"))
 
     g = CFG["gancho"]
     cenas, tl = [], []
@@ -212,7 +228,7 @@ def montar_html():
           <img src="./assets/{cid}.jpg" alt="{e(c['t1'])}" /></div></div>
         <div class="preto-leve"></div>
         <div class="barra"></div>
-        <div id="{cid}-rot" class="rotulo">Foto: Divulgação/Expo África Brasil</div>
+        <div id="{cid}-rot" class="rotulo">{e(c.get('credito', 'Foto: Divulgação/Expo África Brasil'))}</div>
         <div class="texto">
           <div id="{cid}-selo" class="selo">{e(c['selo'])}</div>
           <div id="{cid}-t1" class="t1">{e(c['t1'])}</div>
@@ -226,31 +242,40 @@ def montar_html():
         t += dur
         tl += saida_tl(SAIDAS[i + 1], cid, t)
 
+    # Tela final no padrão do Radar (regra de 03/12/2026): logo à esquerda, "Comente APP" em amarelo e lojas
+    if YOUTUBE:
+        l1, l2, l3, l4 = "Tudo sobre a Expo está no", "", "APP", "Áfricas Play"
+    else:
+        l1, l2, l3, l4 = "Quer a programação completa?", "Comente", "APP", "Receba o link no direct."
     ini = round(t, 2)
+    meio = ini + T_FINAL / 2
     cenas.append(f"""
     <div id="sf" class="clip" data-start="{ini}" data-duration="{T_FINAL}" data-track-index="0">
       <div id="sf-seam" class="seam">
         <div class="barra"></div>
-        <div class="caixa-app">
-          <div id="a1" class="a1">BAIXE</div>
-          <div id="a2" class="a2">O APP</div>
-          <div id="a3" class="a3">{e(CFG['final'])}</div>
-          <div class="lojas">
-            <div id="lg" class="loja"><span class="s1">DISPONÍVEL NO</span><span class="s2">Google Play</span></div>
-            <div id="la" class="loja"><span class="s1">BAIXAR NA</span><span class="s2">App Store</span></div>
-          </div>
+        <img id="fl" class="final-logo" src="./assets/logo.png" alt="Áfricas Play" />
+        <div class="final-txt">
+          <div id="fa" class="f1">{l1}</div>
+          <div id="fb" class="f2"{' style="display:none"' if YOUTUBE else ''}>{l2}</div>
+          <div id="fc" class="f3"{' style="font-size:330px;margin-top:30px"' if YOUTUBE else ''}>{l3}</div>
+          <div id="fd" class="f4"{' style="font-size:120px;font-weight:800;margin-top:20px;white-space:nowrap"' if YOUTUBE else ''}>{l4}</div>
         </div>
-        <div id="site" class="site">app.<b>africas</b>.com.br</div>
-        <img class="logo" src="./assets/logo.png" alt="Áfricas Play" />
+        <div class="lojas-final">
+          <div id="loja-g" class="lojaf"><span class="s1">DISPONÍVEL NO</span><span class="s2">Google Play</span></div>
+          <div id="loja-a" class="lojaf"><span class="s1">BAIXAR NA</span><span class="s2">App Store</span></div>
+        </div>
       </div>
     </div>""")
     tl += entrada_tl(SAIDAS[len(CENAS)], "sf", ini)
-    tl += ['tl.from("#a1", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, %.2f);' % (ini + 0.3),
-           'tl.from("#a2", {x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}, %.2f);' % (ini + 0.45),
-           'tl.from("#a3", {opacity: 0, duration: 0.4}, %.2f);' % (ini + 0.65),
-           'tl.from("#lg", {y: 40, opacity: 0, duration: 0.4, ease: "power3.out"}, %.2f);' % (ini + 0.85),
-           'tl.from("#la", {y: 40, opacity: 0, duration: 0.4, ease: "power3.out"}, %.2f);' % (ini + 1.0),
-           'tl.from("#site", {y: 40, opacity: 0, duration: 0.45, ease: "power2.out"}, %.2f);' % (ini + 1.15)]
+    tl += [f'tl.from("#fl", {{y: -40, opacity: 0, duration: 0.4}}, {ini + 0.1:.2f});',
+           f'tl.from("#fa", {{y: 40, opacity: 0, duration: 0.45, ease: "power3.out"}}, {ini + 0.25:.2f});',
+           f'tl.from("#fb", {{x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}}, {ini + 0.45:.2f});',
+           f'tl.from("#fc", {{x: -80, opacity: 0, duration: 0.4, ease: "power3.out"}}, {ini + 0.6:.2f});',
+           f'tl.from("#fd", {{opacity: 0, duration: 0.4}}, {ini + 0.9:.2f});',
+           f'tl.fromTo("#loja-g", {{x: 900}}, {{x: 0, duration: 0.5, ease: "power3.out"}}, {ini + 0.8:.2f});',
+           f'tl.fromTo("#loja-a", {{x: 900}}, {{x: 900, duration: 0.01}}, {ini:.2f});',
+           f'tl.to("#loja-g", {{x: -900, duration: 0.5, ease: "power3.in"}}, {meio + 0.2:.2f});',
+           f'tl.to("#loja-a", {{x: 0, duration: 0.5, ease: "power3.out"}}, {meio + 0.45:.2f});']
     total = round(t + T_FINAL, 2)
 
     pagina = f"""<!doctype html>
@@ -325,8 +350,9 @@ def main():
     log(rel)
     if abs(dv - da) > 0.3:
         raise SystemExit("Imagem e som com durações diferentes")
-    shutil.copy(final, os.path.join(PASTA, "reels.mp4"))
-    log("Copiado para " + os.path.join(PASTA, "reels.mp4"))
+    nome = "short.mp4" if YOUTUBE else "reels.mp4"
+    shutil.copy(final, os.path.join(PASTA, nome))
+    log("Copiado para " + os.path.join(PASTA, nome))
 
 
 if __name__ == "__main__":

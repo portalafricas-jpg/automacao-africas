@@ -1,0 +1,15 @@
+{
+ "musica": "afrobeat-2.mp3",
+ "gancho_foto": "v_plateia-dia1.jpg",
+ "gancho": {"selo": "EXPO ÁFRICA BRASIL 2026", "l1": "PEQUENAS", "l2": "EMPRESAS", "sub": "na rota da África: o Fórum Internacional das MPEs Brasil–África"},
+ "final": "Programação e cobertura da Expo",
+ "saidas": ["zoom", "curva-esq", "foco", "curva-esq", "zoom-inverso", "curva-cima", "zoom"],
+ "cenas": [
+  {"id": "c1", "card": "v_plateia-dia1.jpg", "chave": "plateia", "dur": 3.0, "selo": "EXPO ÁFRICA BRASIL", "t1": "Negócios entre", "t2": "Brasil e África", "credito": "Foto: Áfricas Play"},
+  {"id": "c2", "card": "v_fau-ferreira.jpg", "chave": "fau-ferreira", "dur": 3.2, "selo": "SEBRAE NACIONAL", "t1": "Fau Ferreira", "t2": "Afro Negócios"},
+  {"id": "c3", "card": "v_king-aurel-allagbe.jpg", "chave": "king-aurel-allagbe", "dur": 3.2, "selo": "BENIN", "t1": "King Aurel Allagbe", "t2": "Diretor do CREDA"},
+  {"id": "c4", "card": "v_frederico-eurico.jpg", "chave": "frederico-eurico", "dur": 3.2, "selo": "ANGOLA", "t1": "Frederico Eurico", "t2": "Vem Bumbar"},
+  {"id": "c5", "card": "v_jota-roberto.jpg", "chave": "jota-roberto", "dur": 3.0, "selo": "MODERAÇÃO", "t1": "Jota Roberto", "t2": "Clube dos Executivos"},
+  {"id": "c6", "card": "v_palco-dia1.jpg", "chave": "palco", "dur": 3.0, "selo": "APP OFICIAL DA EXPO", "t1": "Tudo sobre a Expo", "t2": "no Áfricas Play", "credito": "Foto: Áfricas Play"}
+ ]
+}
