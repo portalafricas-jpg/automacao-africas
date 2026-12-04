@@ -1,0 +1,28 @@
+name: Páginas pessoais - publicar Reels (com aprovação)
+
+# Publica nas páginas pessoais do Washington o Reels indicado em pessoal.json. Só roda à mão, depois do "sim" dele.
+on:
+  workflow_dispatch:
+    inputs:
+      config:
+        description: "Caminho do pessoal.json"
+        required: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -q pillow requests numpy
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Publicar
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODO_REDES: publicar
+        run: python pessoal_reels.py "${{ inputs.config }}"
