@@ -74,6 +74,7 @@ def pediu_app(texto):
 
 APP_PAGINA = "https://app.africas.com.br"          # página do portal com as duas lojas (Android e iPhone)
 PERFIL = "https://www.instagram.com/africasplay/"
+SITE = "https://africas.com.br"                  # botão "Visitar o site" (aprovado em 03/12/2026)
 CONVITE = "No app Áfricas Play ela abre direto. E siga o Áfricas para não perder as próximas! 👇"
 
 
@@ -122,15 +123,16 @@ def mensagem_direct(post):
         texto += "\n\nE siga o Áfricas para não perder as próximas! 👇"
         mensagem = {"attachment": {"type": "template", "payload": {
             "template_type": "button", "text": texto[:640],
-            "buttons": [{"type": "web_url", "url": APP_PAGINA, "title": "Baixar o app"},
-                        {"type": "web_url", "url": PERFIL, "title": "Seguir o Áfricas"}]}}}
+            "buttons": [{"type": "web_url", "url": LOJA_ANDROID, "title": "Baixar no Android"},
+                        {"type": "web_url", "url": LOJA_IPHONE, "title": "Baixar no iPhone"},
+                        {"type": "web_url", "url": com_utm(SITE, "site"), "title": "Visitar o site"}]}}}
         return mensagem, f"{texto}\n\nBaixe o app Áfricas Play: {APP_PAGINA}"
     texto = f"Oi! 👋 Aqui está a matéria completa:\n{post['titulo']}\n\n{CONVITE}"
     mensagem = {"attachment": {"type": "template", "payload": {
         "template_type": "button", "text": texto[:640],
         "buttons": [{"type": "web_url", "url": com_utm(post["link"], "materia"), "title": "Ler a matéria"},
                     {"type": "web_url", "url": APP_PAGINA, "title": "Baixar o app"},
-                    {"type": "web_url", "url": PERFIL, "title": "Seguir o Áfricas"}]}}}
+                    {"type": "web_url", "url": com_utm(SITE, "site"), "title": "Visitar o site"}]}}}
     reserva = (f"Oi! Aqui está a matéria completa: {post['titulo']}\n{post['link']}\n\n"
                f"Baixe o app Áfricas Play: {APP_PAGINA}")
     return mensagem, reserva
