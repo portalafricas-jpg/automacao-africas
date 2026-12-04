@@ -427,5 +427,71 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Publicidade institucional de empresa de seguros"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Moda afro",
+  "titulo": "Cortejo e oficinas da cultura afro-brasileira reúnem cerca de 150 jovens no Pelourinho",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLW1id0lxTDJCeUZzN1JYZ3VMXzFFOGw4OTd1b3V5ZlAwSTVrbC1ncDZEUEJwT29jck5oZTVUMW1haXVaSTFlUk1Rclh2N3kwZEZobFFvVk1KbHJFdHFrR2pOUUc5X18td3RJWWVkWC0wNFlLUVJSeF84X2h5UkRadEVzLU9XRk9qNXJHVm03aEtXbDFPUzNpczVxdTRaQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Governo cita desafios, mas vê conquistas para pessoas com deficiência",
+  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 5,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Prefeito de Brumado articula emendas e apoio do governo para financiar o Carnaval de 2027",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNDdkaHZjTWJHcHR3MTNSUGFPRlNpRV83R2NCMGpBWDNRc0FRODNMMmxHNDdRcnNLWkpLQUFncU9TeVItd0l4aVR6OF9lOTRrOGVnN21Nc3UxdWxiRGJvMVRiNzFpX0JLMndHZEs0V0JQR2k5UndVYlp3RFpJREhGXzA0Q3RLYlg1bF9naFkxdFNoNHlQOXZhNTc5eGFMeWN0SFB3QlhrYlZKQ3BhSU5LbGR3NkR3QldnSDAzSHZLNzV6Mlg3N3M2QWJScWdsRms0TVI3TTJR?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Olodum",
+  "titulo": "A música baiana deu o tom da celebração pelos 20 anos do Bahia Notícias (@bahianoticias) e cinco anos do BN Hall, realizada nesta quinta-feira (3), na Casa Pia de São Joaquim (@casapiacerimonial), em Salvador. O cantor Jau comandou a #apresentaçã",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6OGZFUmx1WE1BTHE1ZGJPTEtUYUtwZEszOEh2ZU1YbWMwVTh3cDFGcTJyRWFuYmoteXZJdTBPNEJQUE13MDM5VkE2bVFDQ0xmLWt5ZlBB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Celebração de aniversário do próprio veículo (Bahia Notícias) e evento social sem relação com a temática racial; conteúdo sobre o próprio veículo de imprensa."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - liberdade religiosa",
+  "titulo": "Prefeito de Sorocaba quer proibir burca e atacar a liberdade das mulheres muçulmanas",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1lFUWFkX093aVowODFKVGRDS21Lb1h0SG9zSmtDcVUwYXlNdDdXM0FaZGs5Rmd4Z08wc3I2LXZUWkJtdldPb1VLcUMxQmpMaDI0M1NtSDVrSXRzekt6dXRtNktwbmFhMGpTTVc4N211bUlUWEhaV2c5ZWxZajlFT3VLZzkzYzJiYjlfQklZSWtyYXhPZDA3ck1tczZfZW9GR1N0T29mMTVsQmdONUpJYVhJUS1YWU1QTjJv?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Proposta de prefeito de Sorocaba sobre burca é tema religioso/de liberdade, sem relação direta com a agenda da população negra; fonte opinativa de veículo partidário, sem fato racial central."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "TUPÃ: Escolha do Rei e da Rainha do Carnaval 2027 acontece neste domingo (6)",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3BPUmRYV2dESk9FZFF0dTdscjBGOWx1cDBCTGVhNGNrck83YTVpdkNLbGJneDNaOS1jRjVMQThjSUhBc09XMUhRTEhxTU5fTTZ6ODB0d0JUdl9FUHdWS2RTM1RQWWRxZVBiZXo0RXNVMUtPT29ZY0hLbTJGb1JGWjJfM1NXLTJaVmxXbWpsUVVYcEZrNWUxbV85T3hsckFqQlhHanF1MUQ1V19tU2I1UG1VV0cyUQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Carnaval e escolha de Rei e Rainha de escola de samba é cultura negra, mas é evento local de Tupã, sem personagem conhecido nem fato relevante; a nota fica abaixo de 7 por ser evento local pequeno."
  }
 ]
