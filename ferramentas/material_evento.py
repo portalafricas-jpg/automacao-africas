@@ -48,7 +48,11 @@ for f in arquivos:
 from faster_whisper import WhisperModel  # noqa: E402
 modelo = WhisperModel("small", device="cpu", compute_type="int8")
 for v in info["videos"]:
-    segs, _ = modelo.transcribe(os.path.join(ORIG, v["arquivo"]), language="pt", vad_filter=True)
+    import numpy as np
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(ORIG, v["arquivo"]), "-f", "s16le", "-ac", "1",
+                          "-ar", "16000", "-"], capture_output=True, check=True).stdout
+    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+    segs, _ = modelo.transcribe(audio, language="pt", vad_filter=True)
     v["fala"] = [{"ini": round(s.start, 1), "fim": round(s.end, 1), "texto": s.text.strip()} for s in segs]
     print(v["arquivo"], v["duracao"], " ".join(x["texto"] for x in v["fala"])[:300], flush=True)
 
