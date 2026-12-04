@@ -17,7 +17,11 @@ PILOTOS = ("ensaio/piloto",)
 # Eventos: tudo do evento sai no dia seguinte ao último dia, sem esperar os 10 dias (regra do Washington, 02/12/2026:
 # "a feira acabou, não precisamos salvar nada"). Evento novo: acrescente aqui a pasta e o último dia.
 EVENTOS_FIM = {
-    "campanhas/expo/": "2026-12-05",   # Expo África Brasil (3 e 4/12): apaga a partir de 6/12
+    # Expo África Brasil (3 e 4/12): "campanhas/expo" pega também expo-dia1, expo-dia2, expo-abertura,
+    # expo-cajamar e expo-correcao. Apaga a partir de 6/12 (aprovado pelo Washington em 04/12/2026).
+    "campanhas/expo": "2026-12-05",
+    "campanhas/afro-cubo-day/": "2026-12-05",   # Afro Cubo Day (4/12): apaga a partir de 6/12
+    "ensaio/expo-dia1-midia/": "2026-12-05",    # vídeos brutos do celular (originais no Drive)
     "campanhas/case/": "2026-11-27",   # CASE 2026 (26 e 27/11)
 }
 hoje = date.today()
