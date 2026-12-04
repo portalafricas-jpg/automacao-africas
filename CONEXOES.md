@@ -110,6 +110,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - paginas-publicar.yml: Publicar páginas de privacidade e termos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - painel-numeros.yml: Números do painel (agendado (UTC): 11,41 * * * *). Chaves: FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - pessoal-previa.yml: Instagram pessoal - prévia (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, META_USER_TOKEN
+- pessoal-reels.yml: Páginas pessoais - publicar Reels (com aprovação) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, META_USER_TOKEN
 - piloto-calendario-deitado.yml: Calendário Afro - piloto deitado para o YouTube (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - piloto-calendario.yml: Calendário Afro - piloto completo em Reels (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - previa-tratamento.yml: Prévia do tratamento de foto e do Radar novo (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, GMAIL_SENHA_APP
@@ -146,14 +147,14 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - yt-privar.yml: Deixar vídeos privados no YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
-- ANTHROPIC_API_KEY: alarme-repetidas.yml, comentarios.yml, grupos.yml, pessoal-previa.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml
+- ANTHROPIC_API_KEY: alarme-repetidas.yml, comentarios.yml, grupos.yml, pessoal-previa.yml, pessoal-reels.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml
 - CLOUDFLARE_API_TOKEN: formulario-publicar.yml, paginas-publicar.yml
 - FB_PAGE_ID: ao-vivo.yml, comentarios.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, short-materia.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
 - GMAIL_SENHA_APP: ao-vivo.yml, assessorias-envio.yml, comentarios.yml, painel-numeros.yml, previa-tratamento.yml, redes.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml
 - IG_USER_ID: ao-vivo.yml, comentarios.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - META_PAGE_TOKEN: ao-vivo.yml, comentarios.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
-- META_USER_TOKEN: ao-vivo.yml, pessoal-previa.yml, redes.yml, teste-contas-meta.yml, teste-meta.yml, ver-post-instagram.yml
+- META_USER_TOKEN: ao-vivo.yml, pessoal-previa.yml, pessoal-reels.yml, redes.yml, teste-contas-meta.yml, teste-meta.yml, ver-post-instagram.yml
 - UNSPLASH_ACCESS_KEY: robo.yml
 - YT_CLIENT_ID: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 - YT_CLIENT_SECRET: painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
