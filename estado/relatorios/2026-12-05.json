@@ -3453,5 +3453,104 @@
   "destino": "publicada",
   "detalhe": "Salgueiro anuncia enredo sobre Xica da Silva para 2027",
   "foto": "Reprodução"
+ },
+ {
+  "hora": "10:17",
+  "fonte": "Fundação Palmares",
+  "titulo": "Ministério da Cultura participa de encontro internacional em Cabo Verde para fortalecer cooperação cultural com a África.",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/ministerio-da-cultura-participa-de-encontro-internacional-em-cabo-verde-para-fortalecer-cooperacao-cultural-com-a-africa-1",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "10:20",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Parque Nacional da Tijuca planta espécies nativas no Dia do Voluntário",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parque-nacional-da-tijuca-planta-especies-nativas-no-dia-do-voluntario",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "10:20",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "10:23",
+  "fonte": "Fundação Palmares",
+  "titulo": "Fundação Cultural Palmares lança sistema nacional de informações quilombolas na Serra da Barriga",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-lanca-sistema-nacional-de-informacoes-quilombolas-na-serra-da-barriga",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de sistema nacional de informações quilombolas pela Fundação Cultural Palmares; território e quilombos, ligado à Agenda Preta, com ação federal."
+ },
+ {
+  "hora": "10:23",
+  "fonte": "Fundação Palmares",
+  "titulo": "Novembro Negro: João Jorge participa de encontro sobre as conexões entre o Caribe Negro e o Brasil Negro no Rio de Janeiro",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/novembro-negro-joao-jorge-participa-de-encontro-sobre-as-conexoes-entre-o-caribe-negro-e-o-brasil-negro-no-rio-de-janeiro",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "repetida",
+  "detalhe": "Novembro Negro com João Jorge; mesmo evento de agenda já publicado (Novembro Negro reúne ministérios com João Jorge). Repetida da matéria recente sobre a mesma mobilização."
+ },
+ {
+  "hora": "10:23",
+  "fonte": "Fundação Palmares",
+  "titulo": "Novembro Negro promove debates sobre direitos quilombolas, povos de terreiro e produção intelectual negra em Maceió",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/novembro-negro-promove-debates-sobre-direitos-quilombolas-povos-de-terreiro-e-producao-intelectual-negra-em-maceio",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Debates em Maceió sobre direitos quilombolas e povos de terreiro durante Novembro Negro; evento local, data da memória negra em novembro, mas sem fato central relevante."
+ },
+ {
+  "hora": "10:23",
+  "fonte": "Fundação Palmares",
+  "titulo": "Serra da Barriga reúne manifestações culturais e entregas institucionais no Dia Nacional de Zumbi e da Consciência Negra",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/serra-da-barriga-reune-manifestacoes-culturais-e-entregas-institucionais-no-dia-nacional-de-zumbi-e-da-consciencia-negra",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Dia Nacional de Zumbi e da Consciência Negra (20/11) é data da memória negra; entregas institucionais na Serra da Barriga, território quilombola simbólico. Dia 05/12 porém, matéria de cobertura de evento já passado; nota reduzida para 7."
+ },
+ {
+  "hora": "10:23",
+  "fonte": "Fundação Palmares",
+  "titulo": "Fundação Cultural Palmares integra programação dos 10 anos do Vamos Subir a Serra com mostra de cinema negro em Maceió",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-integra-programacao-dos-10-anos-do-vamos-subir-a-serra-com-mostra-de-cinema-negro-em-maceio",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Programação de cinema negro da Fundação Cultural Palmares em Maceió, ação federal ligada à cultura negra."
+ },
+ {
+  "hora": "10:23",
+  "fonte": "Fundação Palmares",
+  "titulo": "Fundação Cultural Palmares e MIR celebram a gastronomia de terreiro como patrimônio e resistência ancestral",
+  "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-e-mir-celebram-a-gastronomia-de-terreiro-como-patrimonio-e-resistencia-ancestral",
+  "categoria": "ancestralidade",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Fundação Cultural Palmares e MIR celebram gastronomia de terreiro como patrimônio e resistência ancestral; matriz africana e ação federal."
  }
 ]
