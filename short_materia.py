@@ -478,6 +478,12 @@ def rodar():
     video_id, privacidade = Y.enviar_video(caminho, titulo_youtube(post), descricao_youtube(post),
                                            tags=["Áfricas Play", "notícias pretas", post.get("categoria", "notícia")])
     log(f"SHORT PUBLICADO NO YOUTUBE ({privacidade}): https://youtube.com/shorts/{video_id}")
+    try:   # todo Short de matéria entra na playlist Radar (falha aqui não atrapalha a publicação)
+        if privacidade != "ja_enviado":
+            Y.adicionar_na_playlist(video_id, "Radar")
+            log("Short colocado na playlist Radar do YouTube.")
+    except Exception as erro:
+        log(f"Playlist Radar falhou: {erro}")
     estado.setdefault("feitos", []).append({"dia": hoje, "horario": alvo, "titulo": post["titulo"],
                                            "link": post["link"], "yt_video": video_id})
     estado["feitos"] = estado["feitos"][-300:]
