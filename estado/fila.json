@@ -1,26 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZDN1VtZXRSOHFVZGxpQTV4VERsVExCQjEwbDRldFlTdnJoSk1uUkpGN2p4Wmx5WXA4cWtWSVZ6TmQ4UGU3dHhzRGxsR0dlSVREbVVuNXJWSjRZNzFpSmFFVnVzbk44bHhGX0dBMUdoT3J0NUp2RVVZOGlsZGtBV1RubUtXNWZ6N3BxXzdoTmRoTmFMVDVzeGVLXzkyZGQ4akJN?oc=5",
-  "titulo_original": "Obra ‘Coração do Zumbi’ reúne contos de 20 alunos de escola estadual",
-  "descricao": "Obra ‘Coração do Zumbi’ reúne contos de 20 alunos de escola estadual    A Crítica",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Literatura negra",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Lançamento de obra literária com contos sobre Zumbi, de alunos de escola estadual; cultura negra e memória de Zumbi, lançamento de obra.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-12-05T15:45:12+00:00",
-  "criado_em": "2026-12-05T16:02:17.771771+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://almapreta.com.br/sessao/cultura/bienal-black-cais-do-sertao-recife/",
   "titulo_original": "Bienal Black chega ao Cais do Sertão, no Recife, com coco de roda e premiações",
   "descricao": "Inauguração será no dia 7 de dezembro, às 18h, com nova programação e anúncio dos artistas premiados, videoartes e performance ao vivo​ \n O post Bienal Black chega ao Cais do Sertão, no Recife, com coco de roda e premiações apareceu primeiro em AlmaPreta .",
@@ -333,6 +312,27 @@
   "artista": "Anitta",
   "data_original": "2026-12-05T19:02:35+00:00",
   "criado_em": "2026-12-05T19:17:16.899570+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-conclui-formacao-da-primeira-turma-de-agentes-territoriais-de-cultura-e-celebra-resultados-do-pncc-em-live-com-participacao-da-ministra",
+  "titulo_original": "MinC conclui formação da primeira turma de Agentes Territoriais de Cultura e celebra resultados em live com participação da ministra",
+  "descricao": "",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Ministério da Cultura",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Ministério da Cultura conclui formação de agentes territoriais de cultura; ação federal com potencial impacto em comunidades, sem fato de grande impacto.",
+  "ministerio": true,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "data_original": "2026-12-05T19:47:20.594697+00:00",
+  "criado_em": "2026-12-05T19:47:20.594697+00:00",
   "valido_ate": ""
  }
 ]
