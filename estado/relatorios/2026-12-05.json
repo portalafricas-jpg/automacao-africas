@@ -7896,5 +7896,159 @@
   "nota": 8,
   "destino": "sem foto adequada",
   "detalhe": "sem foto real da pessoa ou do fato: não publicada"
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Wesley Camilo se apresenta no ‘Bem Black Day’, iniciativa de Thiaguinho",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd0M1X3NlQTRMMTdBeFdLdEJkakFBUmZLNEZvNkdfc1Rhcmh1RjMxcDhnWGluREp2eHdNSllKeXVUb2g4ZndIOURxN184NDEyYlVMbEVNcDQzT2JUdlUxLVpjT1ZDTS1WMmZ6Z0R5YUMzVVFtTWI0Sko2eXdPOVBQTjdOYVdGQQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Lagum: veja a agenda de shows em dezembro/2026",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qeGlHbkh4Y1RGS2xtNzd1UGNVeklFaHdYejVmcGRxOUNMX0ZIM3hkNldmaVQtSERjbmpibnFtSDB6Q2c3bjVOeFRhcEppRkFjUVh5RkVyM0pJQWtCVS15YXRrYU54TWVWV3c?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Asia Artist Awards 2026: veja os vencedores do 1º dia",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FcjB5NjBVX2hiMUJ6X0N0VzFYaHNLOEFub0U2Z3BwS2p2aTdxanNyWkE0NXZ3QVJNLXZEOGlLU1hkMS15dUZsVEJoVDE1eWN0SllSWHpiU3dxX0N2dFZTbVJ4MjI1bFJNckJDQURpSlg1aDJLNkRTeTVB?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Claudia Leitte",
+  "titulo": "Carnatal 2026: Claudia Leitte, Bell Marques e Léo Santana comandam segundo dia de festa",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTJhb0Rjcm5aX0dsR0gxNktRU3BBOVB2emM1WmJPeWR4MENTZEZkeFEwT0x4ZTZGUFM0QmltWDlnYWdEVURYb2ZWcnRHREN2cWRHUWpPSC1CY0EySUhYUkdRMXZub2tGRkJaeE5jN3FfcldPZ0M2LUx0UGE1UzJ5OTRjeGRVNEtyWU92OVZTUWRjWFc0YkViZlJsaWZsdjF0UmZTaUlQQzNJLWFZUFRJUm5uYjF3TFlQbDdr?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Alaíde Costa",
+  "titulo": "China entra em cena para evitar que órgão científico da ONU sobre o clima fique sem dinheiro",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdUxCd05lY1hlU0ZkVXR1M09lQ2NobVpJaXhDSDd0MnMzQ3FDaERULXhleXhsOHNmZmNuV29wMXVwM0FDdnVjUkltdzhlSF90LXE1R0J5SkNJcGVUelhpaGt4TnBiMXZQWU84Nl9XenZWNDNOV3Vnek9JRHUxQUw0NXZqM3pUaHkwZllQbU1JX3VIVW9zb1ZpU0tNRWtHSG0wVFFwV3cxclc0aTlZOGsycGppWGVzM1hoR2RRY1NxbnF0UFp3bFlpcnJEZmpTRk55MGUwV1hfUjY0VklUdmRuWXh4LXRzSHNhdjdnNHNsYTI?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Financiamento climático da ONU sem relação com a temática racial."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Moda afro",
+  "titulo": "Tranças afro na era digital: conheça plataformas que conectam clientes a trancistas no Brasil",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UdUxrek9YaFV3aFdTaTRoTE5zMXNtTUVWWndyTmJLdnFjY0dNeHVIcFFqVXBySHA2cE1CZk5zOFN5MlRDdUNsb3kwSi0tbUxKdVlNajl0OHNLQmR5bE1NRkg4MXA3Y1JJUlBnb3BlUTdrV1I5M0VaLWRMUHhuNGPSAdMCQVVfeXFMT1ZTb1V6RF9pb0ZBb2gtS2N5ZHNiYWZsbk16UE1CUDl0aVNJTmwtcGlHSjhZMkxVREUwclhTdWQ5MjR5bkFqcjZUWTdyNFFOSExibHh1cXN5b05HS1VfM2N2clhja0ZneHk2bHpOMHpnVjVGNTZ2ZHZ1ZGtnRjhOVFZSTjlzeDlQa0hzbU5tTV9yYVNQdjdxT3lxb2tTZVdBcHFsZllGOXNrcWh2bVJNV2tzSzdDN3had0otTWQyazhMWXFUQVdyU0xrQmRPSVFBNTFlRV93cEljRl9pWFlfTEZxR3kta2xQdHNpUUhxMmF0djhWakVSTVBNTGZmWllaUmtfSE10eUxGYjBkZDNVak8ycy1FS2I4d3NkLV9sd3NobVNpYTlZcUJyYU1KcWdOQzR2RVRsNUVCNHFsV1c0UExZcHZ6S0JrYWo2eWpsMFZXQmo4?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Tranças afro e trancistas, tema de cultura negra, mas é matéria de serviço/plataformas sem fato relevante de impacto racial."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca semanal - Janelle Monáe",
+  "titulo": "Bruno Mars vai voltar a Portugal, 10 anos depois. A pré-venda de bilhetes começa para a semana",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWtDVXpaNUppVF9GbUR4b1ZsLVk3VS1ldUlob0UxTER0a0hCekpPcG5CMHhJcnlEX3NNOFpSUklwcUZoZjZUQVZTeVI1b2VkUWp0T0NMbGg1RVE1ZzR2OHdiOERpY2VseVBtZmpZSHg2eUZMTk9VdThmSk5UVzBnUWc5T2xHR0liWjlVNGhzWUJPMC1qY2wtZ0dLVEtLLU9aS0NBZHBUM0EyOExkRjFsNjNqREFMTEY4UTZDTw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Venda de ingressos de artista não negro em Portugal, sem relação com população negra."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "“A Bola Negra” e a Madrid de Lorca e dos seus amigos",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1lURTlFdmdwZ3RkU21sZS1SZnFFa25CNUdwSkx3N2tkNVltbGs2QThETUowclphejNETDIwN0tvV05hN3dZc1NWdnR0MFprQTYzekI4dFZOWEZKRlQwVEhucndSM1Y2NHVBZDhRT0hGV1FKRnhSV1hpNmZIN2Q0aFRzS3ZwdkNLNzU3NWJkWHljVW51Q05yZG5mT1B1dEE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre Lorca e Madrid, sem relação com a temática racial."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Elevador Lacerda, Mercado Modelo e mais: veja circuito de pré-carnaval proposto por Ivete Sangalo em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNREYzaXNTMlo0Ukp1VVo0VloxOF9VNktmeFpkZGlJdnZ1Q0s1RG9jSzhfWHV4andKckt6ejFqTk11dWNNaldBWF9JdFZIU3JaS2poMm9MbHRaS2pITklad2xiWllLZjNaY3N5TXZhbHFxMlZQdE01MzhlVVJxZmVSY2ZqN21fNzNxMjhCanFJaUNUcmxCTFNQRV90cFBTUWNiZXdGTVpRTnM0YmNvVnJ1THR5UUt6eXZKTk4zTXRsR1PSAc8BQVVfeXFMUDk4Tm1pYzZIdGhvQ2kwcGxSMk13MkZXeXkwRjdKbXZiN2k0aTl1cWN0TWdaOFZDTTdpSS1RbzYyZHhQa29ZTDlyR2NGbVhBbHRfYUNxdUZtWFpzR09xT3d3NGhEZXdpR1ZXendvRGNOMGJ1NWN1UXRaOG9vQzZQeUtkT0E2UzcyNzlyQ3hSU1BaSmlsZDBEYWx3QlZyRmJOY09mTFRrLVh1LTBRYk94TlJJV1lrM3hPQnRsRzVpcmlxVzEyNTg4WWxON0JBVlRF?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Carnaval de Salvador e circuito de pré-carnaval proposto por artista negra; cultura negra com nota mínima 7."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Djamila Ribeiro",
+  "titulo": "Painel: PSOL cogita apoiar reeleição de Motta após PL lançar candidato próprio",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSzFsNGp6dnlhNGk0LU9fQkV4aUVJRlA4OXNTLTVhMFlFcDJvWEVsZ1R5TENCV0FJOFlrRnRxWXlieWJqcVZtUWI3dWdMbEt3Y0ttSjlfUWN3X3d6aFVCZUUydEhoVXdpUndmYkJPaUVkQ24yLWJydEVwMXVEbTRZV0NzbXhCVENjRGN3SHduU1hzckV1dzRRVHQ4bHMwQzlnOXlqc0ltOWF5VzJGcnFKMDFUZFQ0U2hmbmhheHdtMFF4SUhUTmZTWQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Disputa política na Câmara sem recorte racial."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "RADIO LIDER FM 96,5",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYVRJSklsdGxMU1ZPazVNY2UzRkNrNUNxb3RfT1F0UHlBQ1oxYS16MGMtU2hkLXJ3aldsZVFYRWtmOHh1bEx1dGpVNkF4Z0dTQVJ5RktQZ2kzRXVlWjVCZklkMHhHUk5mRGdHd1BBN3c3QVh6ZlFZeU8zSENLR1Z2cHZOb2JpZTFBbXZwZTZIQkxlQndJYTE4MjRja2NQQzB3SVYyc0NmcTBtSTJyY2ZWNDZOcTNKZ3ppUnZxV3VSUnR1RkdCR2IzX2tuTkhDV2UzcW53WHBacklFWEg0YXlDaUlHbUowTm8?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Página institucional de rádio, sem notícia."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Drake encerra 2026 com show ao vivo no Fortnite e encerra história do Capítulo 7 do jogo",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2VDeXk1VlNuSktfRUJsSTczSzFGd0FoZWhxbUxhRW96WWRGRUNFd3ZBd1VrX04zRHZVekFuTmNMNU1HZThoRk5qUzAtZHhEUFVzVTFZSUFTaV8xSFhkNXc3XzRDTWh3bVI1V0tSdC1wM3RjLTFJdGZxYm4tOHFqbmRUMXByUDVzODRDVjRPRnpSM2xucWV5dkJfc0Ffa192ckszaENOM3pmR3NDcXdBY01YaEdMZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Show em jogo eletrônico; evento de entretenimento sem relação com a temática racial."
+ },
+ {
+  "hora": "15:32",
+  "fonte": "Busca - Simaria",
+  "titulo": "Simaria lança EP ‘Tô Bem, Vol. 1’ e publica um clipe diário no YouTube",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0JTMVc1d3ZVS2MtTmhaSjhOR3J6cDBQWHM0WFROalIzaGxjMGZ4X1FhbHU3VDJKMVlaSzE5TEYzN0lDS0pHRThUODZUUU5ReW5hWnQ3SkpIa3RyZFBxNjd5SzRCek9SZjZ4ZXBIMUN4aVJ1WHk0MDVCY05VLV9RWWNkc0ZxX2g1Wm0wR2t6dDFPM3htb25rSlpCYm50bWVYbmpfUmQ4QzhxTVdsVVdjcXJ6YzlCVHh4aG9zZg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de EP de artista negra (Simaria), linha Gente e Música; não consta matéria anterior do mesmo lançamento no portal."
+ },
+ {
+  "hora": "15:33",
+  "fonte": "Busca - Simaria",
+  "titulo": "Simaria lança EP ‘Tô Bem, Vol. 1’ e publica um clipe diário no YouTube",
+  "link": "https://entretenimento.r7.com/vanity-brasil/simaria-lanca-ep-to-bem-vol-1-e-publica-um-clipe-diario-no-youtube-05122026/",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada: o texto original é uma análise opinativa de estratégia de lançamento, sem fato jornalístico claro e verificável sobre a população negra, e traz trechos de opinião (\"demonstrando paciência na estratégia\", \"Simaria parece ter compreendido o recado\"). Além disso, o material é um texto de release/análise do veículo de origem com dado indefinido (\"18 de visualizações\"), sem informação suficiente para uma matéria honesta. A artista é de fato uma cantora baiana, mas a regra de artista negro exige que a raça esteja informada no original, e o texto não a informa."
  }
 ]
