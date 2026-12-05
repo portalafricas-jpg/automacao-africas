@@ -149,7 +149,7 @@ def tirar_das_playlists(video_id):
             return tiradas
 
 
-NO_TOPO = ("expo", "afro cubo")
+NO_TOPO = ("expo", "afro cubo", "radar")  # vídeo novo entra em cima
 
 
 def adicionar_na_playlist(video_id, nome="Radar"):
@@ -158,7 +158,7 @@ def adicionar_na_playlist(video_id, nome="Radar"):
     if not pl:
         raise RuntimeError(f"YouTube: playlist com '{nome}' no título não encontrada")
     corpo = {"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}
-    # Playlists de evento: o vídeo novo entra em cima (mais recente primeiro).
+    # Radar e playlists de evento: o vídeo novo entra em cima (mais recente primeiro).
     if any(p in nome.lower() for p in NO_TOPO):
         corpo["snippet"]["position"] = 0
     r = requests.post("https://www.googleapis.com/youtube/v3/playlistItems", params={"part": "snippet"},
