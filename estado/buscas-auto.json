@@ -662,5 +662,13 @@
   "busca": "\"Felipe Theodoro\"",
   "grupo": 1,
   "auto": "2026-12-06"
+ },
+ {
+  "nome": "Busca - Hyldon",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Hyldon\"",
+  "grupo": 2,
+  "auto": "2026-12-06"
  }
 ]
