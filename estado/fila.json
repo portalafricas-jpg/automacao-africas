@@ -21,27 +21,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTktsSWhndDdNTUZ0U0ZVWFFLQXFJLWxSbDJfdkhLUWEzMGd0SmZxUE1qZHNGRTI0NlpkdWZXaVlfS0l0N0JVSW5MZEtGM3NPMG12aXFBWkt4c1MyMlFncUNZWnFVZm9VRXBrUGRSV0pJN2VqYW85WTNCQnZ6WHV6Y2lTQS1uMkMwaXVSM0hSMDJVNExvbTZxWklkMnN6UmZCTVpMRVdOXzZ1MHUyX0ticA?oc=5",
-  "titulo_original": "Justiça determina consulta a quilombolas sobre impactos de hidrelétrica em Mato Grosso",
-  "descricao": "Justiça determina consulta a quilombolas sobre impactos de hidrelétrica em Mato Grosso    O Mato Grosso",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Fundação Cultural Palmares",
-  "fonte_africa": false,
-  "categoria": "ancestralidade",
-  "prioridade": "alta",
-  "nota": 8,
-  "motivo_nota": "Decisão judicial que determina consulta a quilombolas sobre impactos de hidrelétrica; território e quilombo, Agenda Preta.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-12-05T22:00:00+00:00",
-  "criado_em": "2026-12-05T23:32:18.102957+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3VmZlB4UnpoN3l4VmwzWVJvREZxVkFrck5nNjlTYlluaXgxNFRyU3dpUXBNMVFRY2RJN2lrSkVSb3ZxbWgycFlpUW9iSzRLZjdOdnVJTjFFcXpBX28tTjRId3lkckVONEF5MUc4X19YQnZxT2I0dVVBUzVOYjZGTGVVZG9pR0ZvRVlB?oc=5",
   "titulo_original": "\"Vogue Funk\" retorna a São Paulo no Festival Em Cena 2026",
   "descricao": "\"Vogue Funk\" retorna a São Paulo no Festival Em Cena 2026    Soda Pop",
@@ -249,6 +228,27 @@
   "artista": "Ivete Sangalo",
   "data_original": "2026-12-06T01:28:00+00:00",
   "criado_em": "2026-12-06T01:32:18.982389+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUDVkUlZjNWtiSXhpa2JWRkQ3Wnp2MndKWmtpM0p4Ymw5RVFHOWZKRnpBaF9rZFduWUVsMEdSUEM3YlNBSDJLcHQyQ0ZIVUhPTHNNRnBPendRZFU3LUpkMFVlZ3cwS3JhOTFGMWw2VEpLU2pRQmxsaHRZVXZLSkVQRGdwNVZLYmxUajAtZ3hFV2lrUVFzYjVFWjgzR3ZFUVo1YmFVR0NlVERYVnFzOUp2WUhySlBlVTN0ZjJGMDJOa0NXNEJTSGtwYURWRVB2MlphaEo5TEt4Rm5RaEhpS2gw?oc=5",
+  "titulo_original": "'Trem do Samba' parte em sua 31ª edição com Marquinho Oswaldo Cruz e velhas guardas",
+  "descricao": "'Trem do Samba' parte em sua 31ª edição com Marquinho Oswaldo Cruz e velhas guardas    Tribuna do Sertão",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - samba",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "motivo_nota": "Carnaval e samba: 31ª edição do Trem do Samba, com velhas guardas e rodas de samba, é cultura negra. Não é repetida: a cobertura do evento é anterior, mas o desdobramento do evento ainda não saiu no portal.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Marquinho Oswaldo Cruz",
+  "data_original": "2026-12-06T01:03:00+00:00",
+  "criado_em": "2026-12-06T02:02:19.041358+00:00",
   "valido_ate": ""
  }
 ]
