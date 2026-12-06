@@ -5590,5 +5590,192 @@
   "nota": 6,
   "destino": "repetida",
   "detalhe": "Mesmo evento da notícia 10 (painel de Frisco King na CCXP), duplicada."
+ },
+ {
+  "hora": "13:47",
+  "fonte": "Busca semanal - Oprah Winfrey",
+  "titulo": "Oprah Winfrey relaciona infância à decisão de não ter filhos: 'Bebês eram um fardo'",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUFpaRFVfeGZ0Z2lzMWlGbmk5M0Q0WDloQ0NCaUVObjY1VTY0OTc4bFBHN200QXNTTnppQm1kcjg2QXVpd19fZUd1NHhrWWl2SmZzcW82eDRxSEtwdVdBbmJodF9kUlRxN3FSSlNuRHpjMFVrSXJMbk1iQTEwVWtLcjhxeUpkc1NWanBXall2RzZSd0ZQS0N0UmNVbWVMZEFFcFVlcC1LNWRBVGx2OTgybERydkl6NzlWS0N6VFJLUERhcjVWMll5cg?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Carlinhos Brown",
+  "titulo": "Previsão indica predomínio de nuvens durante o dia em Belo Horizonte nesta quinta-feira (03/12)",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZHRCWlpCUjA4M0Vfd0pJbU9vbTBKR0UwOVhSR0psZE5QRXl1VEthSkxwclQ3eGVUU2hjNnBaWVgyb29sSlMxVXVpN3JDUUtsbjR5cDFjTlBObWFCcUhaS01jWGp4Y3ExVkVvUTRYSFhfOXU0NG9tYVNMa3RDX1RoR254N0sycDdsWVJaaGt5Z3JPMlNmRUp2WUZXUkk3ZkM5NFVyQXE2RmZ0aGF2T2V4ajRwaXZoNW4yRWh2SGVyZmFlTG9sNFpBMXliNjZXMnc?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Previsão do tempo sem relação com a temática racial."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Dani Morais",
+  "titulo": "BALARA apresenta nova fase de “Seu Anjo” em vídeo gravado no litoral paulista",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1NubWYtUU9hdlFXZFFFN1B1dXBzVmVjTDFsRWh0azRHbi1XRktLc3RqSGxJZTNLeVRKSUZpOTlTOW0teWhRcldwbTc1QzJpTVRCSlRnZFdJUGdLLTZ2N2JHajE3TDZKR0lqbHB0N2Q5a2dCVThpYnZmbVUwTU5CajBYR2FndTZwSHVmSk5TdFNXVkgxTWZUVmp1Uk5VLTlEV21KUXBTWlVLeDhYeEtOOUR4Qi1pNmtVR29Jd3NtRmcyTlk?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "BALARA é artista negro, mas 'Seu Anjo' em nova fase é divulgação de clipe sem fato relevante além do lançamento; não há confirmação de negritude no resumo e a nota fica baixa por falta de dados claros."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Lula retira lesão do braço direito e passa por cirurgia nas pálpebras",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzVtSEpGTzA0WW1Vd2lxbFkwTEtFNG8taUllM0g4dVR1b1NLVDlrZ2ljbFdrN0dsQXVfNFpOeTRoRThveEp4OWp5STBvU25zRVRvek1ienR3T0NpOVQzZFVpSlJGYzFIOElEd3d4VkpncFFMNFlCcUN4LXJDZFI1bVV0Qnp6NWNfUWdVcllnQ1dPUS0zclE?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de saúde pessoal do presidente sem relação com população negra."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Recordar TV resgata apresentação histórica de Belchior",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Exibição de apresentação histórica de Belchior na TV Brasil; é resgate de trabalho de artista negro, mas Belchior não é apresentado como negro no resumo e a relação racial é fraca."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Xanddy Harmonia",
+  "titulo": "Curitiba entra no clima de carnaval no próximo fim de semana",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnN2UHduWHJDY0lFLW9kZ1Vjc0JiTTVZUGM2MmdwSHA3c3F6TTI1SXlkMk5TNG9WdFh4WEIzLVV0VlFaZ1NoRWN0R01acmgxUTZCYmJnSlhjZmowanlvU1VBY1VUWlRXcUxWeE9UbHNmWXBkWFlvdlhKcmV4dlpFR0tlbW5lcV83eFIzb2tJSjBoeF9EaVhuQ1AyYTg0X1nSAaQBQVVfeXFMTzRaMExvU3kxYVFlX2pfRXB6MUp0ZGJYQWNzZVlqZlFFOW9nbmoxazllNlAzYkUxZmRKODRicW1RdWhaejcyUmh4cFVUY0hLWGdjbjUwWDB4NC1iUEhGRUJ2cVpBV1N4T0p1Q2ZQOXRpem9FNy1pbWk5WWFwaFR6S2g0cDhKczVhbEVrUVgxY0IzRnFnREpKdXkwRWRCbFhSQnQwY0c?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Notícia genérica sobre carnaval de Curitiba sem recorte racial ou fato relevante no resumo."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Simone Mendes",
+  "titulo": "Adolescente cria posse virtual de Lula no Roblox com shows de Anitta, Matuê e Lana Del Rey",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYmg2azJkaE41MnY0bWdmeXhESk52b0NIZXpXbGJNdUx3eHByTU5MN3h4UVM4UGEwcjVEWjVKRTZJR0dZU2VxaUx6djdBWDNNMmFSYzRYYWx0Mi1pckd2Uy1hLW9qVnl2YnpjckV1dlBYVGRYNXFJQVV6SFNoRXBybGlKZ1NweUl4cVh3eHZBTkwzVFdCd0RmZEJ0SVJ6MzFwQ2VRNnpUTHJlMEFOVWIxb1d0ZHpQVW5DeWIyeE4ycVl1WXJFV0MydkZ5bTgwS2F6Y0d0MUNB0gHbAUFVX3lxTE4zTU5aM3cwcmp4Q3ZEQnZGamcySG9FS1VLc2NyRDdlLW9QYTVMWVlBMjVfX0VfdmlYZ25IQ0JybEsxRm8wTzFXLXdZZkVqMGtFTjlYZzdBODB4WHZzd2Z4VUFVNjZlSU1jMGxnTjFOdXMzczhIZkgxSXdwcUVwTzR4bFZFRndVLTItb0xVV2lranJFZVdaNk1FblhFZmY2ZmtGNFpsc21BZV9fTjA5ZUp6QkRabXktZWp0VHZEZ2tHUkZEdThjYzFEc1hjTUZjQzBtNTR6NnYwbFVlWQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Posse virtual de Lula no Roblox, sem relação com a temática racial e com tom de entretenimento sem fato relevante."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Simone Mendes",
+  "titulo": "Posse de Lula no Roblox vira festival internacional com Anitta, Bad Bunny e Ariana Grande e seis dias de duração",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOTBEY1NPd3VIY0hQNy1pdk0xTGcxcVlQbjNNRzU1X21OMlNibzJnbWhjU1k3Z1lhY19tTkZiRGlZUDd4cndNQjhva254SkFfYlFyTWthUmY1cVRJZzFReVkzRmhFcU5HSHFaa29tSEUzZlV3TXhIZS1MVEJodVhmcXpReXdtTGlSaUpkSFpYb29GMllRWWxzOVVZZFM5YU5wcGxlMjRjNzdoeHc0M0xkdHp5aGZwTkNBVFBCWjdLbkVhZThXdjhSSUFVeXpIaVowZVBjU3M4cW9KbHM5QXg4?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Evento virtual sem relação com a temática racial; não é notícia para o portal."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Alexandre Pires",
+  "titulo": "Alexandre Pires retorna a Porto Alegre com o projeto “Pagonejo Bão”",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMkt1Znk2eDU5cUVQQl9Ibi1PUVNDSDNXR3FhaEdYSlk0VUtYQURqWm1CakhqNkE5OVhqclp1WndYc2FqaXVRUmlSSDh5bVY1azZCemV0aXFGTEJ1Mk9oNXpYYy1PNW0yZjFKdVMydWhvYnRDall1UGh1bkc1Z3l5b2JlcWZyNmdBbGdPRzZJdV9tWFI3RGV2aVpaMkJhWFFRdFd4WVBUR0VPTzNL?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Show de Alexandre Pires não é artista negro identificado no resumo como negro e é divulgação de agenda de shows sem fato relevante."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Vitória-régia com folhas de até 2 metros vira espécie própria do Pantanal e corre perigo",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnpjV19CbDBDcmlXdHJLeDQ0YXJpSkV1Q0VXQ2VpNGlzUTZfRVpGS2t5Rnc4dEh3TFF4NkFxdGtsbUM2WEJ6QkZqal9yV1V0ZFdUalhacXFjcEJkbVN3ZmMzc2ZfQUF5dkpVZElEQUxhbmJydnBBdWxKN0t4WE82eGhabi1MQQ?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia ambiental sobre vitória-régia no Pantanal, sem relação com a temática racial."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - MaLu",
+  "titulo": "Jornalistas homenageiam Miriam Leitão após saída da Globo depois de 31 anos",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMVpxVTY5ME4xcktUalBKazR3TDZsOFdEUGJ4VmgxMUotelkxdHhVYS1PSlhDdXZpNmxtS3lucWlncm9seWtBY3ZTN1Rva1ZRV2FwSEpWRUtPY1Nud2pMNzlWWWtPc3pPTUJYdEhZbldJTGxNejRYbVdOckttS24wZkxtU0pwWWxhRTJkWXIxTl9xSXNaNlcyMUtHSnBuT2owRmJwa1kxUDJOa0E?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Homenagem a Miriam Leitão após saída da Globo; assunto de bastidor da mídia sem relação com a temática racial."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Semana de nervos à flor da pele no Big Brother All Stars: ameaças de tribunal, guerras por comida e reviravolta na prova semanal",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLXhsaFFRZkpwcE5YS2NnRHlvVVFodUtzZW42ZVZLQ0p1cDZ3VlFmQkg4UGpjNHd3WXRKTi1zYTI0bnp5YmdUaUFxQ3A5WklSMEFYcXlkMDg5NFdRUkxENGJSUzNBZmxZLWlRU2xqZ2RRbmtPNUIyRGZvdElKQ3I2aFRrRWNReU13VEQwQ25ESm13VGpSSFNyWTl4R2h3dzJlNTlZZ1hqWVVzWTB0T3MwZ3JhYlU4anVPLUVvekNlbVg5UmFrQzFHOURscmpPMnVtRnN1ai13RHo3clVxSnBMMjEwdw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Resumo de reality show, conteúdo de entretenimento e briga entre participantes; fofoca."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca semanal - Oprah Winfrey",
+  "titulo": "Oprah Winfrey relaciona infância à decisão de não ter filhos: 'Bebês eram um fardo'",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxoN0tHbGtoRTlWWHVYM3YzTnFOcXhULXhlZnpFaWxUN29DTVJyeWVOUmVmTXV5TGFMTmxkYVpGdkMxY0hPak1SV3RWS19PNG5PdEJjUnVVbzlYamwycWtDYURYcGRLLTZNWHhYZDhaczB1RkFiV0huNG91SE5HY3N4OG16Z04wRExNbzk3Y1M3cUlsVVFCeTRFQXctMkhjNFZvQ3lB?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Declaração pessoal de Oprah Winfrey sobre filhos; vida privada, sem relação com a temática racial."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Busca - Dani Morais",
+  "titulo": "Receita Federal apreende canetas emagrecedoras ilegais avaliadas em R$ 157 milhões",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVlg4WkVIbVg5c2kzTjgxU2R1Z1J0QWZfVDN3aC1WeklHQWFpLWVKQkhYZEpRc2F2eTRMTVQxQ1FjdGU4bDlmTm8zeW9hZTlScTgwTVZ3b0U4MC01TWI1dWRPb0lZWVRIRFBHSWhsV1d1cWJkNzJSeGNWZjRzWmh2dkR5OWItY3RWcENfcWFjM24yRmJPYURZZWxhQUlzOTF6MnVkM3JLODFmOHM3cUNaa1ZhM1NVa0U?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Apreensão de canetas emagrecedoras pela Receita Federal, sem relação com a temática racial."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "PR rende homenagem ao nacionalista Benigno Vieira Dias \"Ingo\"",
+  "link": "https://www.giranoticias.com/politica/2026/12/32990-pr-rende-homenagem-ao-nacionalista-benigno-vieira-dias-ingo.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Homenagem protocolar a figura nacionalista angolana no contexto de Portugal; ato protocolar sem fato relevante para o leitor brasileiro."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Angola formaliza ratificação do Acordo sobre Subsídios à Pesca",
+  "link": "https://www.giranoticias.com/economia/2026/12/32991-angola-formaliza-ratificacao-do-acordo-sobre-subsidios-a-pesca.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Ratificação de acordo sobre subsídios à pesca; ato burocrático sem ligação clara com o Brasil ou interesse da população negra."
+ },
+ {
+  "hora": "13:48",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Téte António recebe Prémio Gandhi Mandela de Liderança na Índia",
+  "link": "https://www.giranoticias.com/africa/2026/12/32989-tete-antonio-recebe-premio-gandhi-mandela-de-lideranca-na-india.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Prêmio internacional a figura angolana conhecida, mas é premiação de liderança na Índia sem conexão direta com o Brasil; fica abaixo do limiar de nota 7 pela régua de fonte África."
  }
 ]
