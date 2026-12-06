@@ -6626,5 +6626,72 @@
   "destino": "publicada",
   "detalhe": "AJULLIACOSTA, BUDAH e Emicida no Grammy Latino",
   "foto": "@circovoador"
+ },
+ {
+  "hora": "15:17",
+  "fonte": "Busca - pagode",
+  "titulo": "Ensaios do Pagod’art reúne casa lotada no Alto do Andu, em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdzRmVG5aMG1NQkRxNWpXRXc3LWZkaUp0eXBEZ2dBY09JdGdQampPMzZsWnpyS1VpdlYyZlhYSkk2M0JwdnREenVoTG5oNzZtVXdZbi1sZ3BFNEFxaW5mNlRmM19hdnViQloxLTE4UElPWF9Fal9saHNXN0ZkRmVwblRqcWlwVUtncEd4MmpHVmZod0wwdkR0VDFVRjdlN0J1VWV1WTdNYw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "15:17",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "15:18",
+  "fonte": "Busca - João Nogueira",
+  "titulo": "Pela 1ª vez em 40 anos, Brasil registra queda simultânea de HIV, aids e mortalidade",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazVOTGVpT0ZNSlNzUGxwdHFnQmY1RWZSNGF0S09OaTlOM21POFhpT2NDcldfYmdvbjByMzR4T3ZDdG0tMzFoSzdZUjdCVTk3NHZnVHNKZ0p2LVdkNjVpdV9aVlF6MnBwTndkMGtFU1EyeTFyZ1dBY1IwVHdKMlhHUkJLUU5rS3JIQ0JENXRpZGlaT3pxa3hKTnl2R0E4eHNJNlRmNFJzb0xGN29ETVBoUVN5QlVyaUVLa001Z2VXSjhaU3M?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "15:18",
+  "fonte": "Busca - João Nogueira",
+  "titulo": "Estoril X V. Guimarães - AO MINUTO",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NRUp5NUZzZHFIeGNZVng5RkZNeGNHYmVQOERCNWVfVVhxeFVCODdyei1WVmZ3OVZUdzFCQ0lidFJETEhCVGtmamhpTmVQMzBSUVRuSjhuRHB0NVF2T21icGREYkcwemFsdUpSX2FZMEhNVU95T0tkcg?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Jogo de futebol entre Estoril e V. Guimarães, sem relação com a temática racial nem com a Agenda Preta."
+ },
+ {
+  "hora": "15:18",
+  "fonte": "Busca - Emílio Santiago",
+  "titulo": "Emílio Santiago completaria 80 anos; disputa por herança de R$ 10 milhões marcou a família",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkp2dUZ0Z1A2QkJKZE5kMWlqdVpvMkZjSnF0M3pmZWpmMGkyZGYzWmwyRmpaM0w1SXF0VjhVdWc2WXNyV0pZNVVMQUVMb2h2WEZVWkdNVFVQYm1hdFl6OThQN3A0bXJKZllDNjJRcVpETUZoRUNqQjFvMWtnb2lzT29VU3hnLWUxMFlMOFpkQU1oc0o3bW1JeWdma3dyckthYmhWcUpaOW5raXlZLUR6OGc2blZFNzZaWlFXd3NRS0dwZXhZYWRwVjkwSVFmV1RjMUV6YUFhYS1VSm9Rc2prR0RzRzJyenJk?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre disputa de herança da família do cantor Emílio Santiago, que é vida privada e fofoca, sem conquista ou fato de relevância racial. Descartada."
+ },
+ {
+  "hora": "15:18",
+  "fonte": "Busca semanal - Ludmilla",
+  "titulo": "Salvador recebe primeira edição da corrida oficial de Ludmilla em janeiro de 2027",
+  "link": "https://vozdabahia.com.br/corrida-oficial-ludmilla-salvador-2027/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "publicada",
+  "detalhe": "Ludmilla terá corrida oficial em Salvador em 2027",
+  "foto": "Reprodução"
  }
 ]
