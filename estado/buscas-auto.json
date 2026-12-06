@@ -638,5 +638,13 @@
   "busca": "\"Carlinhos Brown\"",
   "grupo": 3,
   "auto": "2026-12-06"
+ },
+ {
+  "nome": "Busca - Chris Martin",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Chris Martin\"",
+  "grupo": 0,
+  "auto": "2026-12-06"
  }
 ]
