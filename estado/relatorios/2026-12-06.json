@@ -1618,5 +1618,126 @@
   "nota": 8,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "07:32",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Primavera Sound São Paulo 2026: veja os horários deste domingo (6)",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5RHRrTkZKY1lMVDJZVTZZa2pCWVZzTGZnakhScElSQU5zX19EQU5GVDVPUFo0MTRaTjh4S3Q0MUljODR2NWNPU1NqVjRpRTJHT2dPRVdmUklMakVsOWlFaU02d0lyWXM3bW5jbUR6SWF2RVNE?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:32",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Pepeu Gomes recebe Frejat no Clássicos do Brasil, no Rio, neste domingo (6)",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zT0MwcVZKSlc0QmFiZ25qUTZ6OG1Sd1ctRGxnQnZ1Sno3WnFmeGhwY19Jd09mam9fSTB4QWxFT19VUUZBYjVwQTZwTnpuVHM0cTNRS3RCaEhJcWh4azFYc0pxNWJQdGt4cjRaV0dCUzlUcGM?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Entre políticos e empresários, evento da Setai tem momento inusitado com Ivete Sangalo e Leo Bezerra",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVVgzUDNsX1hoZDBtZlFHRlV4ZUN2WXZzN3NiX0VfeEVPZDJBRVhXN2Z5bGVaalozeUE5OUNuYUpicTBzRWkyTnhkbWZpXzJNUGJzUkVrWmp0MmNHWjJneFBFcGdIOFpNZEk4LVdCd2lwNEVDaTNVVjFLTmtMQnpSdGs0RVA1eUdhdkhVdnlxNTJVTEpOQjVOaG8xeW9PZFUyWkpQNXZrQWY4dng4dzItWTZveTR2OV9icGxEajJfb1lDdEdKVER0akpPeHB1ay1keVJ5d09xTndHbU0?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Cobertura social de evento empresarial com momento inusitado entre famosos; fofoca e sem relação com a temática racial."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Fundação Cultural Palmares",
+  "titulo": "Prefeito de Adamantina recebe família de homenageado pelo Exército",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEg0N2dJV3JkX2NGSFAwT1p2R2RGWWh0LTJ5ZGJwd19DZ2plYzVVcUIyY3RXT1VQa29QeDg1d3d3THFJM1oxblFoSHVwZUFsdU01NU1kTS1FWDlTVGozN0VlMjBvYm1pOTlBU1ZGQUFFWXlxUFp5SE9EczZYa1BZZHRxd0llVzkxZXVwd3NNa0pkUVNvMndEdFBUVUlWbktPWUl4OFJ6UzBXdm0yQTdN?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Ato protocolar de prefeitura do interior sem relação com a população negra."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Yung Lean faz show único no Brasil neste domingo, em Interlagos",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFZBUjVLaVlrOGk3RWFlWlh1aXJiYmF0TXZVa19sYWZxdkhkSGZ1NUt4ZFdXYWJWS2ZDcmREN3NhTWlVeW90elVXU2RVTDB2Ujl6ajRMd1Y4SGJqaUs3ZU0ybUo2OUhqTmMwNTBDM3diQzNtNjVldW5VY2MyYXdhQw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Show de artista sem ligação com a temática racial; Yung Lean não é artista negro."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Simaria",
+  "titulo": "Simaria lança um clipe por dia e aposta em EP com música de aniversário",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzYzlOQk4wTThKNUdleGJEMzNCNWtIWWtZV3VuVWoyTXR4RFpGVFV6eTQ4aVBvaVpORjFCcFVvNkpyNS1SNmw3U243TERLcGZuY29ub1Rwc2gwclFKSkZNbVBrWVdKdFdwZExhXw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de EP e clipes de artista negra da linha Gente e Música; não é matéria repetida nos últimos 5 dias."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Samuel L. Jackson",
+  "titulo": "CCXP26 | Samuel L. Jackson encerra terceiro dia do Palco Thunder com novidades de Tulsa King e Frisco King",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY29yOXJaZ3ZxVmtFQmVMOTdKa1FhWVZlb3Qyc3dMT3ZqWHVXaEJCaXdZS2pjbmFOdEZrcUxvU3NZbGFSY0NEbjhVMjBhYm9iMnVoTm1DRzFsSnF4U1UzMC1ZYjNwbllwX096cXN4R09oSGotVzdFa0l6X3lkSnE2TkZ0ekZveTRmb3l5X2ROby16WWJrVFEzMmc3V2szMFVWa2VtX3A0bUpiS3B3LWtIaUhFSVNFbUJhMnFZQUpFWmxYejRSblJycGdwMFZhcWd6U3lN?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Cobertura de painel de série com Samuel L. Jackson, sem fato ligado à temática racial e sem ser conquista de pessoa negra; conteúdo de evento de outro veículo sem relevância para o público do Áfricas."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Samuel L. Jackson",
+  "titulo": "CCXP26 | Frisco King, derivado de Tulsa King com Samuel L. Jackson, estreia em dezembro no Paramount+",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWkpBZExRN1BVcmxPcU1HZGdpc2ROMjBzNkw0YXpqV2Q0OV9zWV9TbjVrZzhjUzA3U2xHa0ZMVXdmTWNJc2E4WGdOakgzdVFQZ1h0WExnYmNPaURUYjVfTTRiT2xLT0RZT1NXLUhwSDlGaFdZa25MS3FBTkcwRlRvQ2VDX3FRbTFTTnY1V3dJdFVsZHIxQ3E4cnB6bG9acUZIVGxPb3I5NXlESHhBNV9IQ1NlQjYtNEdlZDcxS3NzR0RFbjJNMHpidA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Estreia de derivado de série sem ligação com a temática racial; mesmo assunto do CCXP26 já coberto por outras notícias da lista."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Mari Fernandez",
+  "titulo": "CARNATAL 2026: Ivete Sangalo, Bell Marques e Banda Grafith comandam os trios neste domingo (6); confira a programação",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV0hwdFMwUl9Rbk9IUGhHeHFVbEthZ2JNUi16U3lHN2ZNOFpGczhvdTEycXdMeGZ1OFpnSVJ2aGxIR3RfMUVqT0ZINEVEbEtqU2c5QlB3ZkRoalE1NkZWWjlXTERCNlE3eGlCb0xBN3BxcnRORXJoejNfdFY0WkoyeEsxMmx3dUYxdktNU0g5R3pKRGFUYWdTTlUyanMtZmJlUWdldm9HZ1lFTldYN2JxdFNOTU0yWGRuYk93Nl9aOFFLTWdMQ3BSbTR2S0M0OXpKNzI4RDY1dGY?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Carnaval fora de Salvador (Natal) com trios comandados por artistas negros, incluindo Ivete Sangalo e Bell Marques; carnaval e samba da linha Gente e Música. Não consta matéria repetida no portal."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Simaria",
+  "titulo": "Simaria lança um clipe por dia e aposta em EP com música de aniversário",
+  "link": "https://espacodopovo.com.br/simaria-ep-to-bem-clipe-por-dia/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por falta de relevância para a temática racial e por ser conteúdo sem fato de conquista negra ou ligação com a Agenda Preta. O texto trata de lançamento de EP e estratégia de divulgação de uma cantora, sem recorte racial, e a regra de Gente e Música exige que a pessoa seja negra, o que o texto original não informa. Também há trechos com detalhes de repercussão e agenda que não configuram informação suficiente e verificável para uma matéria honesta sobre o tema do portal."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Mari Fernandez",
+  "titulo": "CARNATAL 2026: Ivete Sangalo, Bell Marques e Banda Grafith comandam os trios neste domingo (6); confira a programação",
+  "link": "https://www.blogdobg.com.br/carnatal-2026-ivete-sangalo-bell-marques-e-banda-grafith-comandam-os-trios-neste-domingo-6-confira-a-programacao/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada. O material é uma agenda de programação do Carnatal (trios, camarotes) misturada com notícias de outros temas (posse de Lula, governo do RN, saúde, maconha e câncer). Não há fato ligado à temática racial que justifique a matéria: a programação do Carnatal não traz recorte racial nem conquista de pessoa negra, e os demais blocos não são relevantes para a população negra nem têm informação suficiente para uma matéria única e honesta. Além disso, a notícia já foi reunida de forma fragmentada, sem um fato central. Descartada."
  }
 ]
