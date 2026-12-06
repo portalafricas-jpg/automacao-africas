@@ -646,5 +646,13 @@
   "busca": "\"Chris Martin\"",
   "grupo": 0,
   "auto": "2026-12-06"
+ },
+ {
+  "nome": "Busca - Dani Morais",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Dani Morais\"",
+  "grupo": 3,
+  "auto": "2026-12-06"
  }
 ]
