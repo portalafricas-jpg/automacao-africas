@@ -4928,5 +4928,93 @@
   "nota": 8,
   "destino": "na fila",
   "detalhe": "Lançamento de EP de artista negra (Juyè), lançado em 3 de dezembro; é lançamento de artista negra, nota mínima 7. Lançado há três dias, ainda dentro do prazo, sem repetição no portal."
+ },
+ {
+  "hora": "12:47",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Maracatu Nação é reconhecido como Patrimônio Cultural Imaterial da Humanidade",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/maracatu-nacao-e-reconhecido-como-patrimonio-cultural-imaterial-da-humanidade",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "12:47",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Sete municípios têm eleições suplementares neste domingo",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "12:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Quilombolas de Conceição das Crioulas denunciam pressão de mineradora em Salgueiro",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjJUcHpkYi1mTGZJX21VX25pYkZ0d2hVRmRtZWxKcXVZMW0xYkk1aDRzWFVOUDZnODZubTY4dzROeFNya0IwekpDbzk3VUJkTnVqeVUwX1ZSSm53ZzlPbzJHT0tjcjZWdmFYcENRTmdacE41WXN6TEFhTHI1UDdub0gybVhVeEdaWkx5S25TelJxMWJnalBWQU5RUGVvdkZiOV9KbFhfUDRHbVpraFE?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Quilombolas denunciam pressão de mineradora sobre território tradicional; conexão direta com direito ao território (Agenda Preta). Fato novo, não repetido no portal."
+ },
+ {
+  "hora": "12:48",
+  "fonte": "Busca - Ryan Coogler",
+  "titulo": "Ryan Coogler se emociona ao agradecer Christopher Nolan por passagem de A Odisseia",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRPV2Z6bTdyU0FNVVNZRVBlUGxBQVp5WEJYT3FUTDg1R1VoQllYN01vQ09DX3d4N3dpZnFFZ0t3NEZOX2MwNnlGOUFJYzBMZDZUbHNDSmJacVFWSlo0NTVxZmVYLUtuOV9UTXkzbklyRXkzLUxzTGN6RmxGcDVCZ2oyaDBHVkFHbWowVTFqVTVlZWV6YUFqQkxBVVFvSGF1bUd5MVdTRFc0TzRZRS1EdXhkSHlwVkNqbDNLUDFaWmctR3RGOUpJ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Emoção de Ryan Coogler agradecendo Christopher Nolan é conteúdo de bastidor/fofoca de cinema, sem fato relevante para a temática racial."
+ },
+ {
+  "hora": "12:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Helicóptero com três pessoas cai e pega fogo em Gabriel Monteiro, interior de São Paulo",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXlPanJRRk9HSDEwRzEzUmJ1ckd5Wk1WLUNfNEdJN293MC04cEZzV3BVUGJha2g0MFZpazd5WUVnUHp0bFhmYXdSZTFrT0dLWjcxYWhyVnBzUFVQcmI2ZVhUTHRtR1JPYUxNZU5TQm9fZzZqakxGSjZFbWt3aUpuamxpRlM2Q1p6M3BhS3p3STJkYXdjT01qMWQzdjRkX3RsVGJv?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Acidente de helicóptero sem relação com a temática racial."
+ },
+ {
+  "hora": "12:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Justiça manda consultar quilombolas sobre hidrelétrica em Santo Antônio de Leverger",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQjJXbjNnY1FnNU1LQlJndWttWkthellPbDlhOU9FcEVLWVlqTW5RcVB3RE5zVW9HRFJoMlBpT1VmSm83bkJXNDZ2cEtMVWRrTUNSdF9NZXc4dEIzUDBHR0VPa0JpQVJMZHFTWTROdHJwQ2IyR2otUjBiejE1T2I1TU56RHBja2RoeFlTTms4WXFMUEJsdDZRdVNmbElEOE9MYWxpTFlnM2JvZE5XUVZjSnRRalpTdXotSFU5RkRCU1F5UTZucE1MUnlLb0dYOWwt?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Decisão judicial que obriga consulta a quilombolas sobre hidrelétrica que atinge território tradicional; direito ao território e decisão da Justiça."
+ },
+ {
+  "hora": "12:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Sertânia sedia seminário sobre saberes locais, território e resiliência climática em comunidade quilombola",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1dGTjI4UXg1cEw2OHR5RlJkVnBKWUFtdElKMkdiOHpRUGxWVXhqaTB3ZDZTY1R5aW80M01aOHhsNXJJcmpReXY3eEdORjlNZkdFZWdVZXZtQ1ZtdTAzRUNxempVdHFEUlFoMFBGTFc5ZkhEVlRlZEs4bjU2LWRXQTYxWmxwTmRxSDA4QkhNa1RicnRQNkZjSko2cTZXejdwcVRXbTZVZVZoSkNCYVZqX1JBWVRFTlNPRElPV0pEeU5yVVJsUkZyb05ENFg?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Seminário local em comunidade quilombola sobre saberes e território; evento pequeno, sem fato relevante além do encontro. Na dúvida, abaixo do corte."
+ },
+ {
+  "hora": "12:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Chris Martin, do Coldplay, canta carimbó em comunidade quilombola no PA",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTndtQ3g0SVFaTUFrNEQ3ZXB2dGVKeS1hS3FqX3pHdjU3YkhEemdHS01JdDZXMTlGNS1RZHZYRThsM0NINk5IVTNNUkNuZmJKMXRLdldkczFVT0dkZG9vMXRwZVhpRHh1cWg4eG4tWUt5UTQxZHFya0FITzVkOEMyRHF0ZzhWcmNxQ1RERC1KQjFzUnJQTy1GT3llMkh5M05zekFRRU5lMy1iSXMxWmJ6bWEzenZ3b2c3Tjc0?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Chris Martin canta carimbó em comunidade quilombola; artista não negro e a notícia é sobre ele, a questão racial não é o centro. Não há conquista de pessoa negra."
  }
 ]
