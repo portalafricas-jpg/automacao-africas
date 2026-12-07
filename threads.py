@@ -196,13 +196,15 @@ def frase(titulo, resumo):
     if not chave:
         return ""
     corpo = f"Título: {titulo}\nResumo: {resumo}"
-    dados = json.dumps({"model": MODELO, "max_tokens": 300, "system": INSTRUCAO,
+    dados = json.dumps({"model": MODELO, "max_tokens": 3000, "system": INSTRUCAO,
                         "messages": [{"role": "user", "content": corpo}]}).encode("utf-8")
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=dados, headers={
         "x-api-key": chave, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=60) as r:
         resp = json.loads(r.read().decode("utf-8"))
     texto = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text").strip()
+    if not texto:
+        log(f"  Threads: o Claude não devolveu texto (stop_reason={resp.get('stop_reason')})")
     texto = texto.strip('"“” ')
     if len(texto) > 260:  # frase curta: se o Claude passar do tamanho, corta na última frase inteira
         corte = texto[:260].rsplit('. ', 1)[0]
