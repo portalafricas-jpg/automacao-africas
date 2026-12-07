@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02",
+ "atualizado_em": "2026-12-07",
  "como_funciona": "Dois espaços: 'assessoria' = @ que a assessoria mandou (formulário ou e-mail); 'sistema' = @ que o robô achou no texto das matérias. Antes de pedir @ à assessoria e ao montar o collab, o robô consulta esta tabela pelo nome (sem diferenciar maiúsculas e acentos). O que a assessoria manda vale mais que o do sistema.",
  "assessoria": [
   {
@@ -8,6 +8,223 @@
    "tipo": "assessoria",
    "email": "limaprojetoforadecampo@gmail.com",
    "origem": "lista do Drive (27/11/2026)"
+  },
+  {
+   "arroba": "@gresuportodapedra",
+   "nome": "Unidos do Porto da Pedra",
+   "tipo": "escola de samba",
+   "email": "contato@portodapedra.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@imperatrizleopoldinenseoficial",
+   "nome": "Imperatriz Leopoldinense",
+   "tipo": "escola de samba",
+   "email": "contato@imperatrizleopoldinense.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@unidosdoviradouro",
+   "nome": "Unidos do Viradouro",
+   "tipo": "escola de samba",
+   "email": "contato@unidosdoviradouro.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@mangueira_oficial",
+   "nome": "Estação Primeira de Mangueira",
+   "tipo": "escola de samba",
+   "email": "imprensa@mangueira.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@gresutijuca",
+   "nome": "Unidos da Tijuca",
+   "tipo": "escola de samba",
+   "email": "unidosdatijuca.web@gmail.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@beijafloroficial",
+   "nome": "Beija-Flor de Nilópolis",
+   "tipo": "escola de samba",
+   "email": "beija-flor@ibeija-flor.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@salgueirooriginal",
+   "nome": "Acadêmicos do Salgueiro",
+   "tipo": "escola de samba",
+   "email": "secretaria@salgueiro.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@unidosdevilaisabel",
+   "nome": "Unidos de Vila Isabel",
+   "tipo": "escola de samba",
+   "email": "assessoria@unidosdevilaisabel.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@mocidadeoficial",
+   "nome": "Mocidade Independente de Padre Miguel",
+   "tipo": "escola de samba",
+   "email": "canalmocidade@gmail.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@paraisodotuiutioficial",
+   "nome": "Paraíso do Tuiuti",
+   "tipo": "escola de samba",
+   "email": "assessoriaparaisodotuiuti@gmail.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@granderio",
+   "nome": "Acadêmicos do Grande Rio",
+   "tipo": "escola de samba",
+   "email": "contato@academicosdogranderio.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@oficialportela",
+   "nome": "Portela",
+   "tipo": "escola de samba",
+   "email": "imprensa@gresportela.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@uniaodemaricaoficial",
+   "nome": "União de Maricá",
+   "tipo": "escola de samba",
+   "email": "imprensa@uniaodemarica.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@mocidadealegre",
+   "nome": "Mocidade Alegre",
+   "tipo": "escola de samba",
+   "email": "comunicacao@mocidadealegre.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@academicosdotatuape",
+   "nome": "Acadêmicos do Tatuapé",
+   "tipo": "escola de samba",
+   "email": "secretaria@academicosdotatuape.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@rosasdeouro",
+   "nome": "Sociedade Rosas de Ouro",
+   "tipo": "escola de samba",
+   "email": "imprensa@sociedaderosasdeouro.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@dragoescarnaval",
+   "nome": "Dragões da Real",
+   "tipo": "escola de samba",
+   "email": "comunicacao@escoladesambadragoes.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@imperiodecasaverde",
+   "nome": "Império de Casa Verde",
+   "tipo": "escola de samba",
+   "email": "pedromigliolli@uol.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@manchacarnaval",
+   "nome": "Mancha Verde",
+   "tipo": "escola de samba",
+   "email": "comunicacao@manchacarnaval.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@eusouvilamaria",
+   "nome": "Unidos de Vila Maria",
+   "tipo": "escola de samba",
+   "email": "secretaria@unidosdevilamaria.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@academicosdotucuruvi",
+   "nome": "Acadêmicos do Tucuruvi",
+   "tipo": "escola de samba",
+   "email": "contato@academicosdotucuruvi.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@camisaverdeweb",
+   "nome": "Camisa Verde e Branco",
+   "tipo": "escola de samba",
+   "email": "secretaria@camisaverdebranco.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@barrocazsoficial",
+   "nome": "Barroca Zona Sul",
+   "tipo": "escola de samba",
+   "email": "barrocazonasul@hotmail.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@terceiro_milenio",
+   "nome": "Estrela do Terceiro Milênio",
+   "tipo": "escola de samba",
+   "email": "estreladoterceiromilenio@gmail.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@coloradodobras_oficial",
+   "nome": "Colorado do Brás",
+   "tipo": "escola de samba",
+   "email": "comunicacao@coloradodobras.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@grestommaior",
+   "nome": "Tom Maior",
+   "tipo": "escola de samba",
+   "email": "tommaiorcomunicacao@gmail.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@domboscodeitaqueraoficial",
+   "nome": "Dom Bosco de Itaquera",
+   "tipo": "escola de samba",
+   "email": "imprensa@domboscoitaquera.org.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@perolanegracarnaval",
+   "nome": "Pérola Negra",
+   "tipo": "escola de samba",
+   "email": "oficialperolanegra@gmail.com",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@vaivaioficial",
+   "nome": "Vai-Vai",
+   "tipo": "escola de samba",
+   "email": "comunicacao@vaivai.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@aguiadeouro",
+   "nome": "Águia de Ouro",
+   "tipo": "escola de samba",
+   "email": "secretaria@aguiadeouro.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
+  },
+  {
+   "arroba": "@x9paulistanaoficial",
+   "nome": "X-9 Paulistana",
+   "tipo": "escola de samba",
+   "email": "imprensa@x9paulistana.com.br",
+   "origem": "lista das escolas (07/12/2026), conferido na Meta"
   }
  ],
  "sistema": [
