@@ -378,27 +378,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaXVEWGNzTGM3bndfMUNadTFkcm1rZEZIRUFnU0FiaGIwcmtKV3Nxb2liRDBaRTdTSXFfQWJhaW4wYzhZc2ZXLUhEOWdLVzNlWElMd3N1Nm1zeVpZVlpvYS1Lb2RkdXNha3NZQTRiMlpXSGl6Y2F2b0hFazdXT2dkQ0lESlFCTmk4RWxaY2tlamp6RW9UUUFJeTdsOHU2TGVIOWhLWFVRTDBXSi1iWkJBdWxOYUg2QTdF?oc=5",
-  "titulo_original": "Carlinhos Brown dá início à nova edição do Sarau du Brown no próximo domingo, 13 de dezembro",
-  "descricao": "Carlinhos Brown dá início à nova edição do Sarau du Brown no próximo domingo, 13 de dezembro    Dois Terços",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Olodum",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Evento cultural de artista negro (Sarau du Brown), agenda pública e trabalho de artista, sem fofoca. Não há matéria recente no portal sobre o sarau.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Carlinhos Brown",
-  "data_original": "2026-12-07T14:12:00+00:00",
-  "criado_em": "2026-12-07T17:02:18.771522+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFpyX21tcVRPMnhNMmEyWElsVlFSWFdtY0hOVXUyTGtRSWFvSGJsVnNCdTM1TFh1Z1k5VTNlbkNsOTEzZG5Pa0dkQWJQYjRsTnR0RjNWMlNFeUIxWXNKbVc4cVZzdVpvY3pMeHFaYlYtZ291SHZjTkNqZWI2bmtsTHhwNXdGZ0t5blo2XzdpZ2dVNjhsVFlCUDVWR1pZLVlhcHJr?oc=5",
   "titulo_original": "Simone Morena é uma das atrações do Arrocha Salomé, em Salvador",
   "descricao": "Simone Morena é uma das atrações do Arrocha Salomé, em Salvador    MundoBA",
@@ -774,6 +753,27 @@
   "artista": "",
   "data_original": "2026-12-07T17:49:41+00:00",
   "criado_em": "2026-12-07T18:02:18.390922+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://almapreta.com.br/sessao/cotidiano/negros-maioria-servico-publico-brancos-melhor-remunerados/",
+  "titulo_original": "Negros são maioria no serviço público, mas brancos predominam entre os mais bem remunerados",
+  "descricao": "Estudo da República.org mostra que pessoas negras representam 53% do funcionalismo público brasileiro \n O post Negros são maioria no serviço público, mas brancos predominam entre os mais bem remunerados apareceu primeiro em AlmaPreta .",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Alma Preta",
+  "fonte_africa": false,
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Estudo com dados sobre desigualdade racial no serviço público (negros 53% do funcionalismo, brancos predominam nas maiores remunerações).",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "data_original": "2026-12-07T17:25:17+00:00",
+  "criado_em": "2026-12-07T18:17:20.542515+00:00",
   "valido_ate": ""
  }
 ]
