@@ -515,9 +515,14 @@
      "link": "https://www.africas.com.br/noticia/jose-araujo-de-82-anos-acumula-10-premios-de-melhor-ator-em-festivais-de-cinema",
      "titulo": "José Araújo, de 82 anos, acumula 10 prêmios de Melhor Ator em festivais de cinema",
      "quando": "2026-12-03T12:14:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/olhares-digitais-encerra-edicao-2026-com-apresentacao-de-trabalhos-de-jovens-do-caju",
+     "titulo": "Projeto Olhares Digitais encerra edição de 2026 com mostra tecnológica no Caju",
+     "quando": "2026-12-06T23:51:00-03:00"
     }
    ],
-   "ultima_materia": "2026-12-03T12:14:00-03:00",
+   "ultima_materia": "2026-12-06T23:51:00-03:00",
    "ativo_desde": "2026-12-01T00:07:42+00:00"
   },
   {
@@ -1409,13 +1414,27 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "4fcom.com.br",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
    "obs": "",
    "grupos": [
     "museu"
-   ]
+   ],
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/ferias-em-sao-paulo-entre-sacis-eres-e-seres-encantados-museu-afro-brasil-emanoel-araujo-convida-familias-a-descobrir-as-culturas-afro-brasileiras",
+     "titulo": "Férias em São Paulo: entre sacis, erês e seres encantados, Museu Afro Brasil Emanoel Araujo convida famílias a descobrir as culturas afro-brasileiras",
+     "quando": "2026-12-06T23:52:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/museu-afro-brasil-emanoel-araujo-recebeu-embaixador-dos-paises-baixos-para-discutir-restituicao-de-bens-culturais",
+     "titulo": "Museu Afro Brasil debate a restituição de bens culturais com a diplomacia dos Países Baixos",
+     "quando": "2026-12-06T23:51:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-06T23:51:00-03:00",
+   "ativo_desde": "2026-12-07T03:07:38+00:00"
   },
   {
    "email": "marcele@alterconteudo.com.br",
