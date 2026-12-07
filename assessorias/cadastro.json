@@ -3818,10 +3818,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/oba-apetu-isoro-awo-ifasina-willer-almeida-viaja-a-nigeria",
+     "titulo": "Oba Apetu Isoro Awo Ifasina Willer Almeida viaja à Nigéria",
+     "quando": "2026-12-07T08:55:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-07T08:55:00-03:00",
+   "ativo_desde": "2026-12-07T12:07:35+00:00"
   },
   {
    "email": "silvana@sicomunicacao.com.br",
