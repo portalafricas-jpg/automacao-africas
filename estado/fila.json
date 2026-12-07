@@ -1,26 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWE9GZDB3bFR6UVVWUUJkNHJ0azI3YUVGdF9ycHBjcU9xQnJFVVl3SG5WUVYwbTBXZE1rODhWalBDcmpZcVhaUkplMlZyVVdkdWw0M05EYTFmaGpGWkJXczAzSHJLYmZNRXlETHRRT052WVlSOTRHOFFqUWp6SDVMRjF1Y3htQUlUazVv?oc=5",
-  "titulo_original": "Mumuzinho anuncia projeto audiovisual em homenagem a Emílio Santiago",
-  "descricao": "Mumuzinho anuncia projeto audiovisual em homenagem a Emílio Santiago    Muita Informação",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Ilê Aiyê",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Projeto audiovisual de artista negro em homenagem a Emílio Santiago, linha Gente e Música (música).",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Mumuzinho",
-  "data_original": "2026-12-06T23:55:00+00:00",
-  "criado_em": "2026-12-07T00:02:19.239539+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Q3ZOaEptbVN1VjBpd2ZxTXotbS11enhmeGV3d1l2cF9sLUhXYXYtZjhMRW15c0RTLUxqTm9ER3RvZUdlaXZJdXNlMTI5QVd4Ny0wakxR?oc=5",
   "titulo_original": "Vem, Carnaval! Ivete Sangalo levantou uma multidão com a aposta para o verão, #SalvadorCity, no Carnatal neste domingo (6). Puxa essa pipoca, mainha, que todo mundo já está pronto! (📹: @ivetesangalo)",
   "descricao": "Vem, Carnaval! Ivete Sangalo levantou uma multidão com a aposta para o verão, #SalvadorCity, no Carnatal neste domingo (6). Puxa essa pipoca, mainha, que todo mundo já está pronto! (📹: @ivetesangalo)    Instagram",
@@ -207,6 +186,27 @@
   "artista": "Duquesa",
   "data_original": "2026-12-07T03:00:00+00:00",
   "criado_em": "2026-12-07T03:32:28.259787+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHZoTGY3emNYYlJ4eDRNYnZPM0lfYTdwZ0MwVURjNGtFZFM5S2NwSU1VSTJtcTdlQ3BTMGJGOGE5VUFzemZtSXo1QXM3YUdTeUdlNDF3UEJUeEoxcDk3d1pZdHVUMnFvaEpESVNIN1M0cWVTR1dEcF82VVoyZlp3OU04NDRzY0wyakthR0FrWnlEZDUzc0c3bkV1dHpCN1hhTE1iQWNCR3J6MEsxMVFHOFRCNTl2T2VnYkVTZ3R6bVFGNXlIZ0lJbzlZSi0tRHJub1JZRA?oc=5",
+  "titulo_original": "Entidades pedem à Justiça Federal plano para proteger terras indígenas e rebatem defesa da União",
+  "descricao": "Entidades pedem à Justiça Federal plano para proteger terras indígenas e rebatem defesa da União    Gazeta Rondônia",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - discriminação racial",
+  "fonte_africa": false,
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Território indígena e pedido à Justiça Federal sobre proteção de terras; tema de território e direitos, mas não é diretamente sobre população negra, então nota alta por conexão de território e tradição, sem recorte negro.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "data_original": "2026-12-07T03:35:07+00:00",
+  "criado_em": "2026-12-07T04:02:18.597881+00:00",
   "valido_ate": ""
  }
 ]

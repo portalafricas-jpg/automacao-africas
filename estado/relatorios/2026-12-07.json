@@ -394,5 +394,60 @@
   "nota": 2,
   "destino": "nota baixa",
   "detalhe": "Agenda de show sem relação com a temática racial e sem artista negro identificado no resumo."
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Ilê Aiyê",
+  "titulo": "Mumuzinho anuncia projeto audiovisual em homenagem a Emílio Santiago",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWE9GZDB3bFR6UVVWUUJkNHJ0azI3YUVGdF9ycHBjcU9xQnJFVVl3SG5WUVYwbTBXZE1rODhWalBDcmpZcVhaUkplMlZyVVdkdWw0M05EYTFmaGpGWkJXczAzSHJLYmZNRXlETHRRT052WVlSOTRHOFFqUWp6SDVMRjF1Y3htQUlUazVv?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca semanal - Gilberto Gil",
+  "titulo": "Inauguração da Árvore de Natal de Botafogo tem ação especial de Gilberto Gil com o... ChatGPT",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZm03WXdZSXZEOEg5STd5c3RQOGRGRm0xR0t3VGl6b2dfYm5razk4TGttM2h6QVpOMWxhRFNqcGZRYk5kNURmcklzTEdmdVFvRVVmdUhYdWFaS2wyOEc1TjA2a2NUUHFheU91WDZVMXplaXBGYXJmanVrQmJFaEtvMU9sbjRLNGJXRHdnUFVPUzBCYlFEdEdIMnZNRm9tRzFpdG9VaDZsXzlGTTR0akx6bWotRG5ELTFWcU04VWxYamNUdHBCVUtVX2czRi1ucTNuNjVOS2J4VXVUNjlLSnM2SUpJSjJ2aVhOSHoyeHFYdGhGSWhCMUZJ0gH3AUFVX3lxTE1mbTdZd1lJdkQ4SDlJN3lzdFA4ZEZGbTFHS3dUaXpvZ19ibmtrOThMa20zaHpBWk4xbGFEU2pwZlFiTmQ1RGZySXNMR2Z1UW9FVWZ1SFh1YVpLbDI4RzVOMDZrY1RQcWF5T3VYNlUxemVpcEZhcmZqdWtCYkVoS28xT2xuNEs0YldEd2dQVU9TMEJiUUR0R0gydk1Gb21HMWl0b1VoNmxfOUZNNHRqTHptai1EbkQtMVZxTThVbFhqY1R0cEJVS1VfZzNGLW5xM242NU5LYnhVdVQ2OUtKczZJSklKMnZpWE5IejJ4cVh0aEZJaEIxRkk?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título com ruído de ferramenta (ChatGPT) e pauta sem relação clara com a temática racial; inauguração de árvore de Natal não é fato racial, e o conteúdo é de baixo valor jornalístico para o portal."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Paolla Oliveira",
+  "titulo": "Sunset com show de Marina Lima reúne plateia de famosos no Copacabana Palace - Portal IN",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDRkajNlc2dQRVNsZkR0aHlja1Z4V0E0QUh6ZDZ6Z3gtY1l1eUV4SXItYzdOeHlWV3dxS1ptTHlZRWtqdW9LT0hkRWRULVZpUWFFekFEazhwbko5N2dIRVI3UzdZT0o4T3lQTkN4WWsxUGttY1hnRXMtTGlESXpDU09OamtwN2J4S1paYTUxbXo3Z3pQZkhxbXRKdmZZRWZkd09jVVdLalhIMHFocENYamE1dTc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria de colunismo social sobre plateia de famosos em evento; sem fato racial e com caráter de fofoca/social."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Don Toliver",
+  "titulo": "Chitãozinho & Xororó recebem homenagem em navio temático",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVXl3cXZ1N2o5cUdTRV9kWkZybkFFUU9hWGktcnp6cGE2NFZXOWpfVWNsOEJHLVBidlZEZHEySExMOG8tU1NzZnYyQnFrZjFVb2NrcE9jR1U5cUFOcWtZTFhmZnlPaXk3c2ZhTmlvTmF0STRzR1g0R0ZkbnpGNTZsR2twMTJjeTZPanR0T1FPUUJQZmtpRUlR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Chitãozinho & Xororó não são artistas negros; a notícia não trata de artista negro nem de temática racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - discriminação racial",
+  "titulo": "Entidades pedem à Justiça Federal plano para proteger terras indígenas e rebatem defesa da União",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHZoTGY3emNYYlJ4eDRNYnZPM0lfYTdwZ0MwVURjNGtFZFM5S2NwSU1VSTJtcTdlQ3BTMGJGOGE5VUFzemZtSXo1QXM3YUdTeUdlNDF3UEJUeEoxcDk3d1pZdHVUMnFvaEpESVNIN1M0cWVTR1dEcF82VVoyZlp3OU04NDRzY0wyakthR0FrWnlEZDUzc0c3bkV1dHpCN1hhTE1iQWNCR3J6MEsxMVFHOFRCNTl2T2VnYkVTZ3R6bVFGNXlIZ0lJbzlZSi0tRHJub1JZRA?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Território indígena e pedido à Justiça Federal sobre proteção de terras; tema de território e direitos, mas não é diretamente sobre população negra, então nota alta por conexão de território e tradição, sem recorte negro."
  }
 ]
