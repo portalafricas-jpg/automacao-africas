@@ -46,7 +46,7 @@ REDIRECT = "https://aplicativo.africas.com.br/threads-retorno/"
 
 INSTRUCAO = """Você escreve para o Threads do Áfricas Play, app e portal de cultura e mídia preta.
 Recebe o título e o resumo de uma matéria e devolve UM post curto, em português do Brasil:
-- no máximo 2 linhas (até 220 caracteres), com um olhar opinativo e humano sobre o fato,
+- no máximo 2 linhas e NO MÁXIMO 220 caracteres no total (conte; se passar, corte), com um olhar opinativo e humano sobre o fato,
   do jeito que um perfil de mídia preta comenta a notícia (provoca reflexão, orgulho ou debate);
 - nunca invente dados, nomes, números ou falas que não estejam no título ou no resumo;
 - sem hashtags, sem emojis em excesso (no máximo 1), sem "clique no link", sem aspas em volta;
@@ -203,7 +203,11 @@ def frase(titulo, resumo):
     with urllib.request.urlopen(req, timeout=60) as r:
         resp = json.loads(r.read().decode("utf-8"))
     texto = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text").strip()
-    return texto.strip('"“” ')[:LIMITE]
+    texto = texto.strip('"“” ')
+    if len(texto) > 260:  # frase curta: se o Claude passar do tamanho, corta na última frase inteira
+        corte = texto[:260].rsplit('. ', 1)[0]
+        texto = corte if corte.endswith('.') else corte + '.'
+    return texto[:LIMITE]
 
 
 def publicar_materia(item, textos=None):
