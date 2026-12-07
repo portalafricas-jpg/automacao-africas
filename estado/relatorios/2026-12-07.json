@@ -559,5 +559,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Horóscopo: conteúdo que não é notícia e sem relação com a temática racial."
+ },
+ {
+  "hora": "01:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Justiça manda Estado consultar quilombolas sobre PCH em Leverger",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRjZIN1cxQXdfU2lXNlh2WC1HZlpDSkdtcEtiQmt2NUlCLS1kMXRMdk9paUlHNHN2MktNeWtuT3lKZHVxS0VndUdlM0VYVnAwb1R2M2xSSGpjTmVfRmhFcERaVm5mZE1jNW5kTi1JWnVGakE1ZDZqMEtSWThvS214RkplTl81UmNXRmg3QXFUVzU5YWotSEJRY0RWQ1REWklUUUNOejBrR1F4ZElXZERxbWhkQQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Programa de Promoção Industrial da Cidade de Ho Chi Minh: Capacitando os produtos vietnamitas para alcançarem o mundo.",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXJQZnNRcVFnQXA1SEwtbmR3MkZoM3lNM2tObjFaMG9tYXB5RUhRZXdiOER1ZVNqeTgwbEQzb3lxMS1veWdSRW11SHUxX08zTy1xbFMxUmpJYldmemJpek9YU1dhU05zRVl4LWgzcTZHZVNveHU5VmhPd1FOVWNDeDl4V1N5Wk11TkYwYjZIcmJLNTF0akhz?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Programa de promoção industrial no Vietnã, sem relação com a temática racial nem com a diáspora africana; não é notícia para o Áfricas."
+ },
+ {
+  "hora": "01:48",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Mulher é chamada de ‘macaca’ em loja em Lagoa Santa, MG",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM080YWx4eFNrQTlkS2FRak9xWHc2NldtOUlaQ1cxU2k5UGhtaTctdkFlRUJBMlpwSUNmMjlrNFF6bWpydEJJVzFwYUZSdHdqcDVSa2V5Q2NtY3YzdUtxbElTNGZDZmMtbzZLc0w2cHV2RTBtaFl2QWdOc0RNX0dNTFdkY05aT0VpV2ZoQzdLWUMzWk4ySHJ4bDNmVHhFSjZYck1ublo1SmNHeW1o?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Caso de injúria racial contra mulher em loja. A questão racial é o centro, mas é um fato isolado de ocorrência local, sem fato institucional relevante nem conquista de pessoa negra; fica na faixa 5 a 6 pela régua."
  }
 ]
