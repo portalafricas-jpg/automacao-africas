@@ -1,0 +1,52 @@
+name: LinkedIn pessoal
+
+# Perfil pessoal do Washington pela API oficial (app "Áfricas Play – Perfil").
+# - trocar-codigo: troca o código da autorização pela chave de 60 dias (guardada trancada)
+# - conferir: confere se a chave funciona
+# - publicar: publica o texto informado (só depois do "sim" do Washington)
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [conferir, trocar-codigo, publicar]
+        default: conferir
+      codigo:
+        description: "Código da autorização (só para trocar-codigo)"
+        required: false
+      texto:
+        description: "Texto do post (só para publicar)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linkedin
+  cancel-in-progress: false
+
+jobs:
+  linkedin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q cryptography
+      - name: Rodar
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
+          CODIGO: ${{ inputs.codigo }}
+          TEXTO: ${{ inputs.texto }}
+        run: python linkedin.py "${{ inputs.acao }}"
+      - name: Guardar a chave
+        if: ${{ inputs.acao == 'trocar-codigo' }}
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo@africas.com.br"
+          if [ -f estado/linkedin-chave.json ]; then git add estado/linkedin-chave.json; fi
+          git diff --cached --quiet || (git commit -m "LinkedIn pessoal autorizado" && git pull --rebase -q && git push)
