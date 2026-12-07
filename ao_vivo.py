@@ -63,6 +63,7 @@ def gravar_status(imap, envio, situacao, detalhe=""):
 def ler_rascunho(bruto):
     m = email.message_from_bytes(bruto)
     dados, arquivo, tipo, nome = {}, None, "", ""
+    fotos = []  # carrossel: todas as fotos anexadas, na ordem (07/12/2026)
     for parte in m.walk():
         ct = parte.get_content_type()
         disp = (parte.get("Content-Disposition") or "").lower()
@@ -74,8 +75,12 @@ def ler_rascunho(bruto):
                     dados = json.loads(achado.group(0))
                 except ValueError:
                     pass
-        elif ct.startswith(("image/", "video/")) and arquivo is None:
-            arquivo, tipo, nome = parte.get_payload(decode=True), ct, parte.get_filename() or ""
+        elif ct.startswith(("image/", "video/")):
+            if ct.startswith("image/"):
+                fotos.append(parte.get_payload(decode=True))
+            if arquivo is None:
+                arquivo, tipo, nome = parte.get_payload(decode=True), ct, parte.get_filename() or ""
+    dados["_fotos"] = fotos
     return dados, arquivo, tipo, nome
 
 
@@ -124,6 +129,25 @@ def publicar(dados, arquivo, tipo, token, pagina, ig):
         except Exception as e:
             R.log(f"  Reels no Facebook falhou: {e}")
         return f"Reels publicado {link}".strip()
+    if formato == "carrossel":  # várias fotos + collab (07/12/2026)
+        urls = []
+        for b in dados.get("_fotos") or [arquivo]:
+            img = ImageOps.exif_transpose(Image.open(io.BytesIO(b))).convert("RGB")
+            urls.append(subir_foto_facebook(img, token, pagina)[1])
+        colab = [c.lstrip("@") for c in (dados.get("colaboradores") or [])][:3]
+        midia, link = R.publicar_carrossel(urls, [dados.get("alt", "")] * len(urls), legenda, token, ig, colab)
+        try:
+            fotos_fb = [{"media_fbid": subir_foto_facebook(ImageOps.exif_transpose(Image.open(io.BytesIO(b))).convert("RGB"),
+                                                           token, pagina)[0]} for b in (dados.get("_fotos") or [arquivo])]
+            R.meta("POST", f"{pagina}/feed", token, {"message": legenda, "attached_media": json.dumps(fotos_fb)})
+        except Exception as e:
+            R.log(f"  álbum no Facebook falhou: {e}")
+        if dados.get("link"):  # entra no Comente APP: quem comentar APP recebe a matéria no direct
+            posts = R.ler_json(os.path.join(R.PASTA_ESTADO, "posts-redes.json"), [])
+            posts.append({"titulo": dados.get("titulo", ""), "link": dados["link"], "ig_media": midia, "ig_link": link,
+                          "prioridade": "manual", "publicado_em": R.datetime.now(R.timezone.utc).isoformat()})
+            R.salvar_json(os.path.join(R.PASTA_ESTADO, "posts-redes.json"), posts)
+        return f"Carrossel publicado no Instagram e no Facebook {link}".strip()
     foto = ImageOps.exif_transpose(Image.open(io.BytesIO(arquivo))).convert("RGB")
     if formato == "post":
         _, url = subir_foto_facebook(foto, token, pagina, legenda, publicada=True)
