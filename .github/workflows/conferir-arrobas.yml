@@ -1,0 +1,28 @@
+name: Conferir @ das escolas de samba (só leitura)
+
+# Pedido de Washington em 07/12/2026: conferir na Meta se cada @ do Instagram das escolas existe
+# antes de ligar a marcação automática. Não publica nada.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 ferramentas/conferir_arrobas.py
+      - name: Guardar o resultado
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add assessorias/escolas-samba.json
+          git commit -m "Conferência dos @ das escolas de samba" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done

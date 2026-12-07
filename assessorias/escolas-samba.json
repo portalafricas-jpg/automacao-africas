@@ -1,0 +1,407 @@
+{
+ "atualizado_em": "2026-12-07",
+ "origem": "lista do Washington (relatório do Gemini) + e-mails já cadastrados + remetentes reais",
+ "regra": "todos os e-mails de cada escola recebem o mesmo conteúdo; quando a escola disser qual é o e-mail certo, o robô ajusta. @ só vai para matéria depois de conferido (campo instagram_conferido).",
+ "escolas": [
+  {
+   "estado": "rj",
+   "nome": "Rio Carnaval (LIESA)",
+   "emails": [
+    "riocarnaval@riocarnaval.com.br"
+   ],
+   "instagram": [],
+   "facebook": "",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Unidos do Porto da Pedra",
+   "emails": [
+    "contato@portodapedra.com.br",
+    "gabrielcomunicacaoportodapedra@gmail.com"
+   ],
+   "instagram": [
+    "@gresuportodapedra"
+   ],
+   "facebook": "gresuportodapedra",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Imperatriz Leopoldinense",
+   "emails": [
+    "contato@imperatrizleopoldinense.com.br"
+   ],
+   "instagram": [
+    "@imperatrizleopoldinenseoficial"
+   ],
+   "facebook": "imperatrizleopoldinenseoficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Unidos do Viradouro",
+   "emails": [
+    "contato@unidosdoviradouro.com.br",
+    "presidencia@unidosdoviradouro.com.br"
+   ],
+   "instagram": [
+    "@unidosdoviradouro"
+   ],
+   "facebook": "unidosviradouro",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Estação Primeira de Mangueira",
+   "emails": [
+    "imprensa@mangueira.com.br"
+   ],
+   "instagram": [
+    "@mangueira_oficial"
+   ],
+   "facebook": "GRESEPMangueira",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Unidos da Tijuca",
+   "emails": [
+    "unidosdatijuca.web@gmail.com",
+    "contato@unidosdatijuca.com.br"
+   ],
+   "instagram": [
+    "@gresutijuca"
+   ],
+   "facebook": "gresu10",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Beija-Flor de Nilópolis",
+   "emails": [
+    "beija-flor@ibeija-flor.com.br"
+   ],
+   "instagram": [
+    "@beijafloroficial"
+   ],
+   "facebook": "GRES.BeijaFlordeNilopolisOficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Acadêmicos do Salgueiro",
+   "emails": [
+    "secretaria@salgueiro.com.br",
+    "imprensa@salgueiro.com.br"
+   ],
+   "instagram": [
+    "@salgueirooriginal"
+   ],
+   "facebook": "salgueirooriginal",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Unidos de Vila Isabel",
+   "emails": [
+    "assessoria@unidosdevilaisabel.com.br"
+   ],
+   "instagram": [
+    "@unidosdevilaisabel"
+   ],
+   "facebook": "unidosdevilaisabeloficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Mocidade Independente de Padre Miguel",
+   "emails": [
+    "canalmocidade@gmail.com",
+    "marinodiretordecarnaval@gmail.com",
+    "imprensamocidadeoficial@gmail.com"
+   ],
+   "instagram": [
+    "@mocidadeoficial"
+   ],
+   "facebook": "MocidadeOficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Paraíso do Tuiuti",
+   "emails": [
+    "assessoriaparaisodotuiuti@gmail.com"
+   ],
+   "instagram": [
+    "@paraisodotuiutioficial"
+   ],
+   "facebook": "gresparaisodotuiuti",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Acadêmicos do Grande Rio",
+   "emails": [
+    "contato@academicosdogranderio.com.br"
+   ],
+   "instagram": [
+    "@granderio"
+   ],
+   "facebook": "granderio",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "Portela",
+   "emails": [
+    "imprensa@gresportela.com.br"
+   ],
+   "instagram": [
+    "@oficialportela"
+   ],
+   "facebook": "PortelaNoAr",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "rj",
+   "nome": "União de Maricá",
+   "emails": [
+    "imprensa@uniaodemarica.com.br",
+    "gresuniaodemarica@gmail.com"
+   ],
+   "instagram": [
+    "@uniaodemaricaoficial"
+   ],
+   "facebook": "gresuniaodemarica",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Mocidade Alegre",
+   "emails": [
+    "comunicacao@mocidadealegre.com.br"
+   ],
+   "instagram": [
+    "@mocidadealegre"
+   ],
+   "facebook": "mocidadealegre",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Acadêmicos do Tatuapé",
+   "emails": [
+    "secretaria@academicosdotatuape.com.br",
+    "ouvidoria@academicosdotatuape.com.br"
+   ],
+   "instagram": [
+    "@academicosdotatuape",
+    "@galeriadotatuape"
+   ],
+   "facebook": "academicosdotatuape",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Sociedade Rosas de Ouro",
+   "emails": [
+    "imprensa@sociedaderosasdeouro.com.br",
+    "comunicacao@sociedaderosasdeouro.com.br"
+   ],
+   "instagram": [
+    "@rosasdeouro"
+   ],
+   "facebook": "SociedadeRosasdeOuro",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Dragões da Real",
+   "emails": [
+    "comunicacao@escoladesambadragoes.com.br"
+   ],
+   "instagram": [
+    "@dragoescarnaval"
+   ],
+   "facebook": "dragoescarnaval",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Império de Casa Verde",
+   "emails": [
+    "pedromigliolli@uol.com.br"
+   ],
+   "instagram": [
+    "@imperiodecasaverde"
+   ],
+   "facebook": "ImperioSP",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Mancha Verde",
+   "emails": [
+    "comunicacao@manchacarnaval.com.br"
+   ],
+   "instagram": [
+    "@manchacarnaval"
+   ],
+   "facebook": "manchacarnaval",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Unidos de Vila Maria",
+   "emails": [
+    "secretaria@unidosdevilamaria.com.br",
+    "videosvilamaria@gmail.com"
+   ],
+   "instagram": [
+    "@eusouvilamaria"
+   ],
+   "facebook": "eusouvilamaria",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Acadêmicos do Tucuruvi",
+   "emails": [
+    "contato@academicosdotucuruvi.com",
+    "renato.cipriano@gmail.com"
+   ],
+   "instagram": [
+    "@academicosdotucuruvi",
+    "@renatocipriano"
+   ],
+   "facebook": "AcademicosDoTucuruvi",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Camisa Verde e Branco",
+   "emails": [
+    "secretaria@camisaverdebranco.com"
+   ],
+   "instagram": [
+    "@camisaverdeweb"
+   ],
+   "facebook": "camisaverdeoficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Barroca Zona Sul",
+   "emails": [
+    "barrocazonasul@hotmail.com"
+   ],
+   "instagram": [
+    "@barrocazsoficial"
+   ],
+   "facebook": "barrocazonasuloficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Estrela do Terceiro Milênio",
+   "emails": [
+    "estreladoterceiromilenio@gmail.com"
+   ],
+   "instagram": [
+    "@terceiro_milenio"
+   ],
+   "facebook": "terceiromilenio",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Colorado do Brás",
+   "emails": [
+    "comunicacao@coloradodobras.com.br",
+    "diretoria@coloradodobras.com.br"
+   ],
+   "instagram": [
+    "@coloradodobras_oficial"
+   ],
+   "facebook": "ColoradoDoBras",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Tom Maior",
+   "emails": [
+    "tommaiorcomunicacao@gmail.com"
+   ],
+   "instagram": [
+    "@grestommaior",
+    "@tommaiorcultural"
+   ],
+   "facebook": "grestommaior",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Dom Bosco de Itaquera",
+   "emails": [
+    "imprensa@domboscoitaquera.org.br",
+    "comunicacao@domboscoitaquera.org.br",
+    "contato@domboscoitaquera.org.br"
+   ],
+   "instagram": [
+    "@domboscodeitaqueraoficial"
+   ],
+   "facebook": "domboscodeitaqueraoficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Pérola Negra",
+   "emails": [
+    "oficialperolanegra@gmail.com"
+   ],
+   "instagram": [
+    "@perolanegracarnaval"
+   ],
+   "facebook": "oficialperolanegra",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Vai-Vai",
+   "emails": [
+    "comunicacao@vaivai.com.br"
+   ],
+   "instagram": [
+    "@vaivaioficial"
+   ],
+   "facebook": "vaivaioficial",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "Águia de Ouro",
+   "emails": [
+    "secretaria@aguiadeouro.com.br"
+   ],
+   "instagram": [
+    "@aguiadeouro"
+   ],
+   "facebook": "aguiadeouro",
+   "instagram_conferido": {}
+  },
+  {
+   "estado": "sp",
+   "nome": "X-9 Paulistana",
+   "emails": [
+    "imprensa@x9paulistana.com.br",
+    "contato@x9paulistana.com.br"
+   ],
+   "instagram": [
+    "@x9paulistanaoficial"
+   ],
+   "facebook": "x9paulistanaoficial",
+   "instagram_conferido": {}
+  }
+ ]
+}
