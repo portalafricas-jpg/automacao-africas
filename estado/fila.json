@@ -21,27 +21,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbFNEQ0tJUF9XazlnNU0xaDBrUnZ2aWM3LTZFaGxHMHFJMGFmMTB5RE9QNDhnYmFOaWVNQUg1TUR3NjNIRks0eDFjdjgzUnQxZm4zOS1mbHpnbXNLMnBXcUZpNzhMdUJ5aHBpZ2FrUEhSdVdHWmFpX2FnWEQxWFg3c21WM0ZZVHE3d09pOTgzdHVTYlcwc01jdHVlaUc4TVFEcTBTVl9fMzJlVkRQUm1QRGVn?oc=5",
-  "titulo_original": "Chico, Caetano e Gil gravam homenagem a José Carlos Capinan",
-  "descricao": "Chico, Caetano e Gil gravam homenagem a José Carlos Capinan    Correio do Povo Penedo",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca semanal - Gilberto Gil",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Homenagem musical a José Carlos Capinan por Chico, Caetano e Gil; Gente e Música, marco de carreira. Raça de Capinan não consta no material, então artista vazio por precaução.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "José Carlos Capinan",
-  "data_original": "2026-12-07T18:31:05+00:00",
-  "criado_em": "2026-12-07T19:02:19.609695+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0JGRXlzUWFoVWdRNHdaZ3N1WUt0NjB3cXhiQTVHSFFHdGFTWU41bkRhSUJ3Y2kzQmZWaDlnaG1kRnhWdm15QWhMbUlXcjlTbV9FQVhwTnc3NkhtY2dUeXAteExKbGVON09rV1dPZzNXQ0JXQ2ZlU1Y4WW5US0ZuSVk2dzFKanJSNzd5TnpoVkZiV3A5Y25UaEN5SEs?oc=5",
   "titulo_original": "Samba das Cozinheiras agita rua Sapucaí, em BH, nesta segunda-feira",
   "descricao": "Samba das Cozinheiras agita rua Sapucaí, em BH, nesta segunda-feira    BHAZ",
@@ -921,6 +900,27 @@
   "artista": "Gaby Amarantos",
   "data_original": "2026-12-07T22:12:40+00:00",
   "criado_em": "2026-12-07T22:17:20.400898+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUE5DOHJYTGRVaWU3Nkd4WGZ6S2x0QWZhQ1k4ZHBHdGNiVFhIREdkemdmaEZXa0g0RXRleWNpTHdFSDc4dlRodjlzV0ZPRk5WZDdtSGlrbUF2X2ozbFl1RHNIRzVVZVMzN3V6bXYtTi16R0duRGdta2dZUjRwMDJQWnJ5WllETXhZa3RMOWM4SlJTc0szcktoNU1zYWFGT3JrWllvOGJiYklXd254YWYyVkNWRjRnVjNXenl4X0tUNjJhTFNZ?oc=5",
+  "titulo_original": "Negros são maioria no serviço público, mas ainda ganham menos",
+  "descricao": "Negros são maioria no serviço público, mas ainda ganham menos    Agência Brasil",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Saúde da população negra",
+  "fonte_africa": false,
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Dado sobre desigualdade racial no trabalho: negros são maioria no serviço público mas ganham menos (Agência Brasil). Eixo de desigualdade e equidade no trabalho.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "data_original": "2026-12-07T21:58:00+00:00",
+  "criado_em": "2026-12-07T22:32:19.275294+00:00",
   "valido_ate": ""
  }
 ]
