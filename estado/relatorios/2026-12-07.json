@@ -1715,5 +1715,50 @@
   "destino": "publicada",
   "detalhe": "Emicida homenageia Racionais MC's em Salvador",
   "foto": "Fabio Audi"
+ },
+ {
+  "hora": "06:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Faça o check-in na deslumbrante estrada ladeada por roseiras que está causando sensação em Bac Ninh.",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb2oydG5VNC1lbU9Rb0RoRkx1OGhJc1gyNThuLURNNjAxa0w1MWYzODRTTUZXcXRjM3RPLTNlS2ZhaEpDTWY4NURqR29IZmNJNnRPRUVUb2lrRkx0VkxOa0M2VWtfVVhjOF9TajA5aHZHckZHVFpxSEJ4aVJxV012VXgwVDg0WlU?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:18",
+  "fonte": "Busca - Gabriel o Pensador",
+  "titulo": "Como contaminação de praia na BA mudou a vida de centenas de moradores",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUNCSWVlb2cyNEtjUU12MkxQei0telV5a3JuOWJMUXhmVlRGLTZycERGZThRdW1ZV2JFb0xhaE1oMU1fR2pMZ2hRdmZZOFFfeGc0Nnk2WVZtVGhwaFJTejR2Z043amJhMVFycUNKaUkwemNqNW5QLXJvMDgtQnZBTkFMZjZLaXJ6b1lPVkE5SkhmN2JfbVNNMl91N1dXZUlBYUQyeV85T2ljRThKY2Qta3dwVmlobExNWlpSakpJcjl4a1F5U3V0TnQ3eUvSAcwBQVVfeXFMUGVDQkllZW9nMjRLY1FNdjJMUHotLXpVeWtybjliTFF4ZlZURi02cnBERmU4UXVtWVdiRW9MYWhNaDFNX0dqTGdoUXZmWThRX3hnNDZ5NllWbVRocGhSU3o0dmdON2piYTFRcnFDSmlJMHpjajVuUC1ybzA4LUJ2QU5BTGY2S2lyem9ZT1ZBOUpIZjdiX21TTTJfdTdXV2VJQWFEMnlfOU9pY0U4SmNkLWt3cFZpaGxMTVpaUmpKSXI5eGtReVN1dE50N3lL?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título e resumo não trazem nenhuma relação com a temática racial; a notícia sobre contaminação de praia na Bahia não tem recorte racial informado e o material é insuficiente para matéria honesta."
+ },
+ {
+  "hora": "06:19",
+  "fonte": "Busca - Emicida",
+  "titulo": "‘Eu tô de boa, como dizem os jovens’, diz Alaíde Costa, que celebra com leveza os 91 e mais um álbum",
+  "link": "https://www.estadao.com.br/cultura/musica/eu-to-de-boa-como-dizem-os-jovens-diz-alaide-costa-que-celebra-com-leveza-os-91-e-mais-um-album/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "repetida",
+  "detalhe": "mesmo fato já publicado: Alaíde Costa lança disco que encerra trilogia"
+ },
+ {
+  "hora": "06:19",
+  "fonte": "Busca - samba",
+  "titulo": "Carnaval 2027: escolas de samba em Uberaba já têm samba-enredo pronto",
+  "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/07/carnaval-2027-escolas-de-samba-em-uberaba-ja-tem-samba-enredo-pronto.ghtml",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "publicada",
+  "detalhe": "Carnaval 2027: escolas de Uberaba já têm sambas",
+  "foto": "Divulgação/PMU"
  }
 ]
