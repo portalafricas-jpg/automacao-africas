@@ -758,5 +758,21 @@
   "busca": "\"Arlindo Cruz\"",
   "grupo": 1,
   "auto": "2026-12-08"
+ },
+ {
+  "nome": "Busca - Duquesa",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Duquesa\"",
+  "grupo": 0,
+  "auto": "2026-12-08"
+ },
+ {
+  "nome": "Busca - Meraki Nina",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Meraki Nina\"",
+  "grupo": 3,
+  "auto": "2026-12-08"
  }
 ]
