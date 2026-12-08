@@ -1461,5 +1461,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Capa de jornal, conteúdo que não é notícia."
+ },
+ {
+  "hora": "05:17",
+  "fonte": "Busca - mulheres negras",
+  "titulo": "Mulheres negras são maioria no funcionalismo, mas minoria em chefias, mostram pesquisas",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcW14QUJPR0FISDdCVWZOZmJFdGZYZmpINzA5N2dzNUx1SlZveFZ4enJhV1ZoRzdUbXRKQlI5YnB6VVMwbl93T3NTV1BRNThxRVVFam0zZHpueGVxNll0QU1DYlBYdjR4TEZVR0toQ2dYN3QtcGRfY2w5dzB5QW5hLVpzd3VGbzRYZVQ4azcwZU5zazFPWWJBQklRWkNTa0s0eU1DSDkzcW5xeHNzSk9FX19aSHhtanZ3VW1HMHNMSHB0NTdCOE15NXVkVV9xVHMwWTZvQW9jYkhoNGtoaEtBMXZaMHpEazg?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Busca - mulheres negras",
+  "titulo": "Mulheres negras são maioria no funcionalismo, mas minoria em chefias, mostram pesquisas",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOckppaERaTGMzOHJXdG1UNVpDT1RrWlptby15N2s4a1hCTkZHS3hSODIyQkxsR0hRNjk5TUZKWmhlOVdDTTdKdDV2S2h1NlJqZVVvTVFyRnJKclVLSEw1UERrYmVxelpVaFkxdDFGdHR0SmR1TEdhbEhGQW1vc0QycVBmYU9tM0JhM2gxLU56SUV6clQ1aERFOFg3N0JiNXJTMFNFN1U2Nmsycjl3LVdTcEw3VFFzT2FFc3Y4V3Yxd01kUzhJaWtfZ29Dc0phaDFuSXlB?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Levantamento com dados sobre desigualdade racial no serviço público (mulheres negras maioria no funcionalismo, minoria em chefias); estudos com dados sobre racismo entram com nota mínima 7. Não é repetida: não há matéria igual nos últimos 5 dias."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Busca - Burna Boy",
+  "titulo": "Assista Golden Dream FC vs. Gardnersville FC ao vivo online | DAZN BR",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLXlWWGVrNk9IM2hEdXg1ZHp6QUp2Z2xmX1gxdi0zcXAxNWZYMUlRWXVrWHd1cjhka0dNOHpkNHMtNFM2YUxKM1ZyMlVGMTdzc0h4aFRjUGRqMjBmUlFOektCdGJwbDg1TkRjU2lXaWVWYjlHbTlZeUJNeDdZSWhMeGRkY1hSdGE1X0VxRHV3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Página de transmissão de futebol (DAZN) sem relação com a temática racial; conteúdo publicitário/sem notícia."
  }
 ]
