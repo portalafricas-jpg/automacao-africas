@@ -734,5 +734,21 @@
   "busca": "\"Jovelina Pérola Negra\"",
   "grupo": 0,
   "auto": "2026-12-08"
+ },
+ {
+  "nome": "Busca - Dendê Macêdo",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Dendê Macêdo\"",
+  "grupo": 3,
+  "auto": "2026-12-08"
+ },
+ {
+  "nome": "Busca - Márcio Victor",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Márcio Victor\"",
+  "grupo": 2,
+  "auto": "2026-12-08"
  }
 ]
