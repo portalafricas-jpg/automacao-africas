@@ -210,27 +210,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWVlBR1gyUXl6QmRtV1VFSWhETTFORF9GUHFlUXctWW82Nzd6bWNBNGVjOWlJdUcyOS1ONVE4WEhsVDE4WW5PRFVUdjJGcWx4bUo3cGpPeU5YRHZpV2JRdHlTWUtBTjJQRG9FdGJUeHlwcEU1SzFQRE9zS0VkNDFfRUI1Qld1R1ZhZlQxLUhPYS1rVXNPMXNlV3c2QXdZOFljSjFpcDdMNnZLMnlnczgwa1NWRGdOM21tTkE?oc=5",
-  "titulo_original": "MT veta cotas para indígenas e quilombolas nos concursos do Estado",
-  "descricao": "MT veta cotas para indígenas e quilombolas nos concursos do Estado    Fatos de Mato Grosso",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Quilombola",
-  "fonte_africa": false,
-  "categoria": "politica",
-  "prioridade": "alta",
-  "nota": 8,
-  "motivo_nota": "Veto do Estado de MT a cotas para indígenas e quilombolas em concursos; decisão de governo que atinge a população negra quilombola, ligada a educação e ações afirmativas.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "data_original": "2026-12-08T12:37:00+00:00",
-  "criado_em": "2026-12-08T12:47:15.968460+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON3VQbWZLN09ULVozMWo5LW00Q05EZWc3YjAyRVhRbjFVX19jSlNTS0JPQUpZckhFZVZTRGNNMW84ZmtNc01uZkZid0daeGExWUR6VnVLWl9tbllsdTJ4b3Y0elZKZkdXUWFxLUV0N0lGekZaNWFDMTN4ZEtEYTBIWHJ5b3l6SlZ2eHItc09YX2h2Y1drTDJ5ZkpJREpPN3cwUi11RFlaaDNXWkpLUk8yUlpDMFlhREhzUlNTRnFSa3Y1aTRHT2ZLN1BrWQ?oc=5",
   "titulo_original": "Karen Dió amplia carreira na Europa com punk e letras feministas",
   "descricao": "Karen Dió amplia carreira na Europa com punk e letras feministas    Repórter PB",
@@ -480,6 +459,27 @@
   "artista": "",
   "data_original": "2026-12-08T13:46:34+00:00",
   "criado_em": "2026-12-08T14:17:16.649794+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbWVtc0RRTzhZU3QzMFY1cnF1S2JocGFvbzNPdnpaSGN4cHRsLUd1UXR2Q0o5TlZHem1OV2dPTXVPdFdzM2NEZ2pYVV9ON2hQTl9sQTN0N3pxb3F6ZUcyb1pTTVppdi1jdlAzOEVTR3NwMTZzWkhYaTl2ZGJrY0JIVkxjR3BwNEtkMThmVElUSzZBQXNyYjF2b2dnNjFVdnZoSi1Qa2NlaW5NTWM?oc=5",
+  "titulo_original": "'O rap paraense é o rap nacional', afirma Maverick sobre novo álbum",
+  "descricao": "'O rap paraense é o rap nacional', afirma Maverick sobre novo álbum    O Liberal",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - rap nacional",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Lançamento de álbum de rapper negro (Maverick) entra como cultura negra; nota mínima 7. Pertencimento racial não confirmado no resumo, avaliar com cuidado.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Maverick",
+  "data_original": "2026-12-08T13:54:07+00:00",
+  "criado_em": "2026-12-08T14:32:22.281897+00:00",
   "valido_ate": ""
  }
 ]
