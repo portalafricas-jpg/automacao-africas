@@ -63,27 +63,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YUm94ZkowMVdIMU1jajF3LWVUSjBfX2VFZjdkZWo5eWRfOWlzRjAyb0Q4LWRCMnBUd2hkZHBkY09wY1NuUHNjdGNiM203RzBMQTBTbi1n?oc=5",
-  "titulo_original": "Mayara Lima mostrou todo o seu talento à frente da bateria da Super Som durante o ensaio de rua do Paraíso do Tuiuti, em São Cristóvão, nesta segunda-feira (7). Com muito samba no pé, como de costume, a rainha de bateria encantou o público e deu uma",
-  "descricao": "Mayara Lima mostrou todo o seu talento à frente da bateria da Super Som durante o ensaio de rua do Paraíso do Tuiuti, em São Cristóvão, nesta segunda-feira (7). Com muito samba no pé, como de costume, a rainha de bateria encantou o público e deu uma    Instagram",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - samba",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Ensaio de rua do Paraíso do Tuiuti com a rainha de bateria; carnaval e samba, linha Gente e Música, nota mínima 7. Atenção: a identidade racial da artista não consta do texto; o robô deve checar a autodeclaração antes de publicar.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": true,
-  "artista": "Mayara Lima",
-  "data_original": "2026-12-08T03:03:15+00:00",
-  "criado_em": "2026-12-08T05:02:19.654811+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hbGJYOTdLVnNQZjBNR1hNZll1TmtFVnVsSXdEdXBaS2JKT3hwbUJMOHU3SEdtVzg0Nl9sZkJQZC1fbEJiZGJ6Zmt6dkJ0VUhLRkZiX1VrX3ZBUDljSzdZb0NER0xOS0RTYVh3aDU0WjVGSUZTdGstMnIyTTE1Mkk?oc=5",
   "titulo_original": "Porto Velho prevê R$ 1 milhão para escolas de samba no Carnaval 2027",
   "descricao": "Porto Velho prevê R$ 1 milhão para escolas de samba no Carnaval 2027    oobservador.com",
@@ -166,5 +145,26 @@
   "data_original": "2026-12-08T06:37:28+00:00",
   "criado_em": "2026-12-08T07:02:17.911974+00:00",
   "valido_ate": ""
+ },
+ {
+  "link": "https://press.digi.ao/artigo/lunda-norte-e-zaire-projectam-crescimento-agricola-superior-a-60-na-campanha-2026-2027/",
+  "titulo_original": "Lunda-Norte e Zaire projectam crescimento agrícola superior a 60% na campanha 2026/2027",
+  "descricao": "As duas províncias preparam uma expansão significativa da produção, com metas que apontam para aumentos de cerca de 62% na Lunda-Norte e 78% no Zaire, envolvendo centenas de milhares de famílias camponesas e reforçando a aposta na segurança alimentar. Zaire prevê colher 2,5 milhões de toneladas A província do Zaire perspectiva alcançar uma produção de […]",
+  "imagem_rss": "https://admin.digi.ao/wp-content/uploads/2026/12/1_producao_agricola-357922.jpg",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "DigiPress (Angola)",
+  "fonte_africa": true,
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 8,
+  "motivo_nota": "Fonte África sobre Angola (Lunda-Norte e Zaire) com foco em segurança alimentar e milhares de famílias camponesas; conecta com a Agenda Preta de soberania alimentar e interessa ao leitor brasileiro que acompanha Angola. Não conta como repetida.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "data_original": "2026-12-08T06:57:42+00:00",
+  "criado_em": "2026-12-08T07:17:15.610632+00:00",
+  "valido_ate": "2026-12-08T15:00:00+00:00"
  }
 ]
