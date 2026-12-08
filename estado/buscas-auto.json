@@ -718,5 +718,13 @@
   "busca": "\"Virginia\"",
   "grupo": 1,
   "auto": "2026-12-08"
+ },
+ {
+  "nome": "Busca - Mariah Carey",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Mariah Carey\"",
+  "grupo": 2,
+  "auto": "2026-12-08"
  }
 ]
