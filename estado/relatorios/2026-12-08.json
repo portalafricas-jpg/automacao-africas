@@ -779,5 +779,38 @@
   "nota": 3,
   "destino": "nota baixa",
   "detalhe": "Vídeo de debate sobre minidesfiles sem fato concreto suficiente para matéria honesta; conteúdo de outro veículo sem notícia clara."
+ },
+ {
+  "hora": "02:17",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Cliente denuncia injúria racial após discussão na Grande BH; suspeita seria servidora pública",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM1dId3dRZ19EaXVmWEhXb1BhRDZ3NGlZakc3WlRPNjNpd25yQTJ3ZkhySDY1MC1seVFBay1zWXVFbXgtTjh4UEdQZE1sQUg1NHROVURfbzBOeVFYbVdHaGdXZmU0cWlST2ViaFNZVEprZlRzOHB4YWRiSHJMTDNJQlJ0cDA4Q3NSMm9NRHNqTnR0aUdiMjlURFp6SXVuNGZMODQxSnk0R09UVzQwQ1NHdWd4RWIxeVZKUzd5ZllzR25EWWxuLUZTbk1yVDFHR21WN3c?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:17",
+  "fonte": "Busca - samba",
+  "titulo": "Escolas do Grupo Especial receberão R$ 12 milhões para o Carnaval 2027",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZWNhRlF5UEtLZWlCZnJ1WERFVTVtZXR1QzNlbFppaVp1TGNQQlA2dHRlak9OTHlhTGQ1S29IUlNORG9mM0tHY0FQRWszZkluWm16cFJlTDB6OEN6U01WZGg1dE8zV3lCcTBiMU5JWEw0VkxXU0NyR2hVS0NOd05aMHNGS3lsbzV3ZmwzbUJKeGczbGozdmQyR0lnOUk?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:17",
+  "fonte": "Busca - Cineasta negro",
+  "titulo": "Zezé Motta será homenageada na 7ª edição do Festival Cinema Negro em Porto Alegre",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlctZnpKVm1HdWlrOXhOSUFxQ1ljNFNyOHBkQlp4ajRGSW1pTG9oRF9JTjRoODJRRXZZWU43OWRYVE9IbWhlcXhHSjYwU3pjTzBrLTZpTUdsRVV1N1BTdW9abGtXNUc3QjhSTExMSWpzbUhmX1NUMzFfenhJeXN2ejdGZG53NlJZSU9yRm8wcFFDZ1JzcWR6NjFOLTBNQkNxUTRMT1gwM1dEMXFYRDZQUl9RVlhzcjcw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
  }
 ]
