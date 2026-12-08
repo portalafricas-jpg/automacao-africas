@@ -284,5 +284,38 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Show de artista negra em festival (Primavera Sound SP) é linha Gente e Música, mas o texto traz um fato de apresentação sem marco forte; fica na faixa mínima de cobertura de show da artista."
+ },
+ {
+  "hora": "00:32",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Embratur destina R$ 12 milhões às escolas de samba do Rio para o Carnaval",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGI3bEpoU19DZEV3Z2ppYTduTlBidEJwYnJhN3FBUTE2cWRnSWdHeGRvVXNEZjFYVEFYWGJoVjF0X1lPWlJrMS1EbTlUXzdkbXVqMkdaakVoLUNRdGZTd3pFOUVtSnZiSkxSbGo2d0h0TzBFNTRoS1VvMTNDS1BXZVlRbGZmYzBtc0p0cWZJUWRoQ1dJNEVoS1U4OXFTX1kybFdPZFhqSnVYd3N2U3l1ekh0ckNLeGs4X0o5Tk93?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Ivete Sangalo recebe Título de Cidadã Natalense durante o Carnatal 2026",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaldFNlVTMTFBelpUbGpadF91RVNxLXJlbnpQX0RaMXZhTUZrZHJjd21XR1pZMkIzNTJDb2tZNW5hMS1fZFpCRlJWLXFSbmxQVlFqZE1qVzdsQnVGajBLS3hoTDU4eVhlYkZGN3BoZS1TM3lrTjIyTlM2elNEeHVnbnBZVTY0TnRJdEdXRHNvYnNvNHIwR25QQUdlRmxWLVF1U2c?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Fundação Cultural Palmares",
+  "titulo": "Pivetta veta cota para indígenas e quilombolas em concursos de MT",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczRGTnJpUTdCaFRrVVdzQS1fZFBSS08yYUpRQVRweWJSSGdnRkdCblJwd3gwLVpwbHA3X0RpbVp3SDhWbVBUaDBxbXJ0MnNUbjltaHlsRXFnN0hJMHJVMHpPblBKczNMd0RFX25lTXU2VFdZdkw1R09kZmU2dmRURmd3bGdrX0NGaFdaWmdUbGxEZw?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Decisão de governo estadual (Mato Grosso) que retira cota para indígenas e quilombolas em concursos públicos, atingindo diretamente populações tradicionais e a Agenda Preta (acesso à educação e ações afirmativas). Nenhuma matéria similar nos últimos 5 dias."
  }
 ]
