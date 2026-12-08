@@ -3247,5 +3247,39 @@
   "categoria": "Radar",
   "publicado_em": "2026-12-08T13:23:31.383351+00:00",
   "resumo": "Mais de 270 organizações, entre elas o Movimento Negro Unificado, pedem à Câmara dos Deputados que rejeite a PEC que permite responsabilização criminal a partir dos 16 anos."
+ },
+ {
+  "titulo": "Ataques deixam quase 100 mortos na Nigéria e em Moçambique",
+  "link": "https://www.africas.com.br/noticia/ataques-deixam-quase-100-mortos-na-nigeria-e-em-mocambique",
+  "ig_media": "18059917211591642",
+  "ig_link": "https://www.instagram.com/p/DgsSuUfoPxm/",
+  "fb_post": "103917485738096_1156512300478766",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/ataques-deixam-quase-100-mortos-na-nigeria-e-em-mocambique1796742091.jpg",
+  "categoria": "Mundo",
+  "publicado_em": "2026-12-08T15:09:51.351306+00:00",
+  "resumo": "Na Nigéria, ataques no estado de Plateau deixaram 98 mortos e 11 desaparecidos. Em Moçambique, dois homens foram executados em Cabo Delgado, segundo denúncia do bispo de Pemba."
+ },
+ {
+  "tipo": "reels_youtube",
+  "titulo": "Radar do meio-dia 08/12 (só YouTube)",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Ataques deixam quase 100 mortos na Nigéria e em Moçambique",
+    "link": "https://www.africas.com.br/noticia/ataques-deixam-quase-100-mortos-na-nigeria-e-em-mocambique"
+   },
+   {
+    "titulo": "Jau celebra 40 anos de carreira na Concha",
+    "link": "https://www.africas.com.br/noticia/jau-celebra-40-anos-de-carreira-na-concha"
+   },
+   {
+    "titulo": "Arismar do Espírito Santo lança álbum Vim da Linda",
+    "link": "https://www.africas.com.br/noticia/arismar-do-espirito-santo-lanca-album-vim-da-linda"
+   }
+  ],
+  "yt_video": "483euNMfYiI",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-08T15:30:05.969788+00:00"
  }
 ]
