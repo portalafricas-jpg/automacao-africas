@@ -1,0 +1,283 @@
+{
+ "episodio": "Maria Firmina dos Reis, a autora de Úrsula",
+ "dia": "2026-12-17",
+ "personagem": "Maria Firmina dos Reis",
+ "fato_principal": "Autora de Úrsula (1859), considerado o primeiro romance abolicionista do Brasil",
+ "status": "aguardando validação do Washington",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 176,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Mais de dez anos antes de Castro Alves escrever O Navio Negreiro, uma professora negra do Maranhão já denunciava a escravidão num romance.",
+      "legenda": "Mais de dez anos antes de Castro Alves escrever O Navio Negreiro, uma professora negra do Maranhão já denunciava a escravidão num romance."
+     },
+     {
+      "fala": "O nome dela: Maria Firmina dos Reis.",
+      "legenda": "O nome dela: Maria Firmina dos Reis."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Nasceu em mil oitocentos e vinte e dois, em São Luís, filha de uma mulher que tinha sido escravizada e conquistado a alforria.",
+      "legenda": "Nasceu em 1822, em São Luís, filha de uma mulher que tinha sido escravizada e conquistado a alforria."
+     },
+     {
+      "fala": "Aos oito anos, foi morar com uma tia em Guimarães, no interior do Maranhão.",
+      "legenda": "Aos 8 anos, foi morar com uma tia em Guimarães, no interior do Maranhão."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e quarenta e sete, passou em concurso público para professora.",
+      "legenda": "Em 1847, passou em concurso público para professora."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e cinquenta e nove, publicou Úrsula, assinado apenas como uma maranhense.",
+      "legenda": "Em 1859, publicou Úrsula, assinado apenas como \"Uma maranhense\"."
+     },
+     {
+      "fala": "É considerado o primeiro romance abolicionista do Brasil.",
+      "legenda": "É considerado o primeiro romance abolicionista do Brasil."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Por volta de mil oitocentos e oitenta, abriu uma escola gratuita para meninas e meninos pobres, juntos na mesma sala.",
+      "legenda": "Por volta de mil oitocentos e oitenta, abriu uma escola gratuita para meninas e meninos pobres, juntos na mesma sala."
+     },
+     {
+      "fala": "A ideia escandalizou a época.",
+      "legenda": "A ideia escandalizou a época."
+     },
+     {
+      "fala": "Ela também compôs um hino pela libertação dos escravizados.",
+      "legenda": "Ela também compôs um hino pela libertação dos escravizados."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Morreu em mil novecentos e dezessete, aos noventa e cinco anos.",
+      "legenda": "Morreu em 1917, aos 95 anos."
+     },
+     {
+      "fala": "Não existe nenhuma foto conhecida dela.",
+      "legenda": "Não existe nenhuma foto conhecida dela."
+     },
+     {
+      "fala": "Mas a obra sobreviveu e, décadas depois, foi redescoberta.",
+      "legenda": "Mas a obra sobreviveu e, décadas depois, foi redescoberta."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Histórias como a de Maria Firmina dos Reis você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Maria Firmina dos Reis você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 408,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Não existe nenhuma foto dela. Nenhum retrato pintado.",
+      "legenda": "Não existe nenhuma foto dela. Nenhum retrato pintado."
+     },
+     {
+      "fala": "Por muito tempo, nem o nome dela aparecia nos livros de literatura.",
+      "legenda": "Por muito tempo, nem o nome dela aparecia nos livros de literatura."
+     },
+     {
+      "fala": "Mas foi ela quem escreveu o primeiro romance abolicionista do Brasil.",
+      "legenda": "Mas foi ela quem escreveu o primeiro romance abolicionista do Brasil."
+     },
+     {
+      "fala": "Maria Firmina dos Reis.",
+      "legenda": "Maria Firmina dos Reis."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Maria Firmina nasceu em São Luís, no Maranhão, em mil oitocentos e vinte e dois.",
+      "legenda": "Maria Firmina nasceu em São Luís, no Maranhão, em 1822."
+     },
+     {
+      "fala": "Documentos encontrados por pesquisadores mostram que ela era filha de uma mulher que tinha sido escravizada e conquistado a alforria.",
+      "legenda": "Documentos encontrados por pesquisadores mostram que ela era filha de uma mulher que tinha sido escravizada e conquistado a alforria."
+     },
+     {
+      "fala": "Aos oito anos, foi morar com uma tia na vila de Guimarães, no interior do estado, onde viveu até o fim da vida.",
+      "legenda": "Aos 8 anos, foi morar com uma tia na vila de Guimarães, no interior do estado, onde viveu até o fim da vida."
+     },
+     {
+      "fala": "Não há registro de que tenha frequentado escola. Tudo indica que aprendeu sozinha.",
+      "legenda": "Não há registro de que tenha frequentado escola. Tudo indica que aprendeu sozinha."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e quarenta e sete, aos vinte e cinco anos, passou em concurso público para professora primária.",
+      "legenda": "Em 1847, aos 25 anos, passou em concurso público para professora primária."
+     },
+     {
+      "fala": "Numa sociedade escravista, uma mulher negra conquistava uma vaga pública por mérito.",
+      "legenda": "Numa sociedade escravista, uma mulher negra conquistava uma vaga pública por mérito."
+     },
+     {
+      "fala": "Deu aulas até se aposentar, em mil oitocentos e oitenta e um.",
+      "legenda": "Deu aulas até se aposentar, em 1881."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e cinquenta e nove, publicou Úrsula.",
+      "legenda": "Em 1859, publicou Úrsula."
+     },
+     {
+      "fala": "O livro não trazia o nome dela na capa, só a assinatura: uma maranhense.",
+      "legenda": "O livro não trazia o nome dela na capa, só a assinatura: uma maranhense."
+     },
+     {
+      "fala": "Nas páginas, personagens escravizados ganham voz própria.",
+      "legenda": "Nas páginas, personagens escravizados ganham voz própria."
+     },
+     {
+      "fala": "Úrsula é considerado o primeiro romance abolicionista do Brasil, mais de dez anos antes de O Navio Negreiro, de Castro Alves.",
+      "legenda": "Úrsula é considerado o primeiro romance abolicionista do Brasil, mais de dez anos antes de O Navio Negreiro, de Castro Alves."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Maria Firmina não parou aí.",
+      "legenda": "Maria Firmina não parou aí."
+     },
+     {
+      "fala": "Escreveu poemas, um romance em capítulos no jornal e um conto chamado A Escrava.",
+      "legenda": "Escreveu poemas, um romance em capítulos no jornal e um conto chamado A Escrava."
+     },
+     {
+      "fala": "Por volta de mil oitocentos e oitenta, fundou em Guimarães uma escola gratuita, onde meninas e meninos pobres estudavam juntos.",
+      "legenda": "Por volta de 1880, fundou em Guimarães uma escola gratuita, onde meninas e meninos pobres estudavam juntos."
+     },
+     {
+      "fala": "Foi a primeira escola mista e gratuita do Maranhão.",
+      "legenda": "Foi a primeira escola mista e gratuita do Maranhão."
+     },
+     {
+      "fala": "O escândalo foi tanto que ela durou menos de três anos.",
+      "legenda": "O escândalo foi tanto que ela durou menos de três anos."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e oitenta e oito, ano da abolição, compôs letra e música de um hino pela libertação dos escravizados.",
+      "legenda": "Em 1888, ano da abolição, compôs letra e música de um hino pela libertação dos escravizados."
+     },
+     {
+      "fala": "Morreu em Guimarães, em mil novecentos e dezessete, aos noventa e cinco anos.",
+      "legenda": "Morreu em Guimarães, em 1917, aos 95 anos."
+     },
+     {
+      "fala": "Segundo pesquisadores, pobre e cega.",
+      "legenda": "Segundo pesquisadores, pobre e cega."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Durante décadas, a obra ficou esquecida.",
+      "legenda": "Durante décadas, a obra ficou esquecida."
+     },
+     {
+      "fala": "Até que um exemplar de Úrsula foi encontrado num sebo do Rio de Janeiro, e o livro voltou a ser impresso.",
+      "legenda": "Até que um exemplar de Úrsula foi encontrado num sebo do Rio de Janeiro, e o livro voltou a ser impresso."
+     },
+     {
+      "fala": "Mas o apagamento deixou marcas.",
+      "legenda": "Mas o apagamento deixou marcas."
+     },
+     {
+      "fala": "Até dois mil e doze, um painel na Câmara de Vereadores de Guimarães mostrava Maria Firmina como uma mulher branca.",
+      "legenda": "Até 2012, um painel na Câmara de Vereadores de Guimarães mostrava Maria Firmina como uma mulher branca."
+     },
+     {
+      "fala": "E uma imagem que circula na internet como se fosse dela é, segundo pesquisadores, de outra escritora.",
+      "legenda": "E uma imagem que circula na internet como se fosse dela é, segundo pesquisadores, de outra escritora."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Úrsula já passou de vinte edições, e as obras completas dela foram publicadas pela Câmara dos Deputados.",
+      "legenda": "Úrsula já passou de 20 edições, e as obras completas dela foram publicadas pela Câmara dos Deputados."
+     },
+     {
+      "fala": "O rosto de Maria Firmina se perdeu. A voz, não.",
+      "legenda": "O rosto de Maria Firmina se perdeu. A voz, não."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "Histórias como a de Maria Firmina dos Reis você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Maria Firmina dos Reis você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

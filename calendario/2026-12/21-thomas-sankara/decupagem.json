@@ -1,0 +1,384 @@
+{
+ "episodio": "Thomas Sankara, o presidente que rebatizou Burkina Faso",
+ "assunto": "A história de Thomas Sankara",
+ "conferida": true,
+ "conferida_por": "Claude, olhando cada imagem, em 08/12/2026",
+ "regra": "Só entram fotos da lista 'fotos' (domínio público ou CC0, conferidas). Cena com 'pessoa' só usa foto conferida como sendo dessa pessoa. Pessoa sem foto em domínio público entra em arte da casa (tipo 'arte').",
+ "fotos": {
+  "01_M_morial_Thomas_Sankara_Ouagadougou.png": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Entrada do Memorial Thomas Sankara, Uagadugu, 2019"
+  },
+  "09_Thomas_Sankara_drawing_by_Bob_Allen.png": {
+   "mostra": "Thomas Sankara",
+   "conferida": true,
+   "descricao": "Thomas Sankara, desenho de Bob Allen (1988)"
+  },
+  "10_Thomas_Sankara_photo.png": {
+   "mostra": "Thomas Sankara",
+   "conferida": true,
+   "descricao": "Thomas Sankara de farda (foto publicada em 1987)"
+  },
+  "11_Thomas_Sankara_in_Harlem.png": {
+   "mostra": "Thomas Sankara",
+   "conferida": true,
+   "descricao": "Thomas Sankara discursa no Harlem, Nova York, 1984"
+  },
+  "13_Thomas_Sankara_in_the_Militant_1987.jpg": {
+   "mostra": "Thomas Sankara",
+   "conferida": true,
+   "descricao": "Thomas Sankara, foto do jornal The Militant, 1987"
+  }
+ },
+ "vertical": [
+  {
+   "tipo": "gancho",
+   "fundo": "11_Thomas_Sankara_in_Harlem.png",
+   "texto": [
+    "33 ANOS",
+    "e um país com nome novo"
+   ],
+   "falas": [
+    "b1_0"
+   ],
+   "origem": "40% 30%",
+   "id": "c01"
+  },
+  {
+   "foto": "10_Thomas_Sankara_photo.png",
+   "falas": [
+    "b1_1"
+   ],
+   "rotulo": "Thomas Sankara · 1987",
+   "pessoa": "Thomas Sankara",
+   "recorte": true,
+   "kw": "BURKINA FASO",
+   "selo": "CALENDÁRIO AFRO",
+   "origem": "50% 35%",
+   "id": "c02",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "13_Thomas_Sankara_in_the_Militant_1987.jpg",
+   "falas": [
+    "b2_0",
+    "b2_1"
+   ],
+   "rotulo": "Thomas Sankara · 1987",
+   "pessoa": "Thomas Sankara",
+   "origem": "45% 30%",
+   "id": "c03",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "11_Thomas_Sankara_in_Harlem.png",
+   "falas": [
+    "b3_0",
+    "b3_1"
+   ],
+   "rotulo": "Thomas Sankara discursa no Harlem, Nova York · 1984",
+   "pessoa": "Thomas Sankara",
+   "virada": true,
+   "origem": "40% 30%",
+   "id": "c04",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "11_Thomas_Sankara_in_Harlem.png",
+   "selo": "PRIMEIRO ANO",
+   "t1": "10 milhões",
+   "t2": "de árvores plantadas",
+   "falas": [
+    "b4_0"
+   ],
+   "id": "c05"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "10_Thomas_Sankara_photo.png",
+   "selo": "VACINAÇÃO",
+   "t1": "1 milhão",
+   "t2": "de crianças em três semanas",
+   "falas": [
+    "b4_1"
+   ],
+   "id": "c06"
+  },
+  {
+   "foto": "09_Thomas_Sankara_drawing_by_Bob_Allen.png",
+   "falas": [
+    "b4_2"
+   ],
+   "rotulo": "Thomas Sankara · desenho de 1988",
+   "pessoa": "Thomas Sankara",
+   "origem": "50% 30%",
+   "id": "c07",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "01_M_morial_Thomas_Sankara_Ouagadougou.png",
+   "falas": [
+    "b5_0",
+    "b5_1"
+   ],
+   "rotulo": "Memorial Thomas Sankara · Uagadugu",
+   "mov": "lento",
+   "desfecho": true,
+   "id": "c08"
+  },
+  {
+   "foto": "10_Thomas_Sankara_photo.png",
+   "falas": [
+    "b6_0"
+   ],
+   "rotulo": "Thomas Sankara",
+   "pessoa": "Thomas Sankara",
+   "origem": "50% 35%",
+   "id": "c09",
+   "mov": "aproxima"
+  }
+ ],
+ "deitado": [
+  {
+   "tipo": "gancho",
+   "fundo": "11_Thomas_Sankara_in_Harlem.png",
+   "texto": [
+    "UM CARRO SIMPLES",
+    "como carro oficial"
+   ],
+   "falas": [
+    "d1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "foto": "10_Thomas_Sankara_photo.png",
+   "falas": [
+    "d1_1",
+    "d1_2"
+   ],
+   "rotulo": "Thomas Sankara · 1987",
+   "pessoa": "Thomas Sankara",
+   "recorte": true,
+   "kw": "BURKINA FASO",
+   "id": "c02",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "13_Thomas_Sankara_in_the_Militant_1987.jpg",
+   "falas": [
+    "d1_3"
+   ],
+   "rotulo": "Thomas Sankara · 1987",
+   "pessoa": "Thomas Sankara",
+   "selo": "CALENDÁRIO AFRO",
+   "id": "c03",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "10_Thomas_Sankara_photo.png",
+   "selo": "NASCIMENTO",
+   "t1": "1949",
+   "t2": "Yako, Alto Volta",
+   "falas": [
+    "d2_0"
+   ],
+   "id": "c04"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Thomas Sankara",
+   "sub": "nascido no Alto Volta, então colônia francesa",
+   "falas": [
+    "d2_1",
+    "d2_2"
+   ],
+   "id": "c05"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Formação militar",
+   "sub": "Madagascar · França",
+   "falas": [
+    "d3_0",
+    "d3_1"
+   ],
+   "id": "c06"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Mali, 1974",
+   "sub": "uma guerra inútil e injusta, nas palavras dele",
+   "falas": [
+    "d3_2"
+   ],
+   "id": "c07"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "13_Thomas_Sankara_in_the_Militant_1987.jpg",
+   "selo": "1983",
+   "t1": "Primeiro-ministro",
+   "t2": "e, meses depois, preso",
+   "falas": [
+    "d4_0",
+    "d4_1"
+   ],
+   "virada": true,
+   "id": "c08"
+  },
+  {
+   "foto": "11_Thomas_Sankara_in_Harlem.png",
+   "falas": [
+    "d4_2",
+    "d4_3"
+   ],
+   "rotulo": "Thomas Sankara discursa no Harlem, Nova York · 1984",
+   "pessoa": "Thomas Sankara",
+   "id": "c09",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "11_Thomas_Sankara_in_Harlem.png",
+   "selo": "1984",
+   "t1": "Burkina Faso",
+   "t2": "terra dos homens íntegros",
+   "falas": [
+    "d5_0",
+    "d5_1"
+   ],
+   "id": "c10"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "10_Thomas_Sankara_photo.png",
+   "selo": "PRIMEIRO ANO",
+   "t1": "10 milhões",
+   "t2": "de árvores plantadas",
+   "falas": [
+    "d6_0"
+   ],
+   "id": "c11",
+   "estilo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "11_Thomas_Sankara_in_Harlem.png",
+   "selo": "VACINAÇÃO",
+   "t1": "1 milhão",
+   "t2": "de crianças em três semanas",
+   "falas": [
+    "d6_1"
+   ],
+   "id": "c12"
+  },
+  {
+   "foto": "09_Thomas_Sankara_drawing_by_Bob_Allen.png",
+   "falas": [
+    "d6_2",
+    "d6_3"
+   ],
+   "rotulo": "Thomas Sankara · desenho de 1988",
+   "pessoa": "Thomas Sankara",
+   "id": "c13",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "13_Thomas_Sankara_in_the_Militant_1987.jpg",
+   "falas": [
+    "d7_0",
+    "d7_1"
+   ],
+   "rotulo": "Thomas Sankara · 1987",
+   "pessoa": "Thomas Sankara",
+   "id": "c14",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Adis Abeba, 1987",
+   "sub": "cúpula da Organização da Unidade Africana",
+   "falas": [
+    "d7_2"
+   ],
+   "id": "c15"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "11_Thomas_Sankara_in_Harlem.png",
+   "selo": "DISCURSO DA DÍVIDA",
+   "t1": "Apagar a dívida",
+   "t2": "Thomas Sankara, 1987",
+   "falas": [
+    "d7_3"
+   ],
+   "escura": true,
+   "id": "c16"
+  },
+  {
+   "foto": "10_Thomas_Sankara_photo.png",
+   "falas": [
+    "d8_0",
+    "d8_1"
+   ],
+   "rotulo": "Thomas Sankara",
+   "pessoa": "Thomas Sankara",
+   "mov": "lento",
+   "desfecho": true,
+   "id": "c17",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Blaise Compaoré",
+   "sub": "condenado à prisão perpétua em 2022",
+   "falas": [
+    "d9_0",
+    "d9_1"
+   ],
+   "id": "c18"
+  },
+  {
+   "foto": "01_M_morial_Thomas_Sankara_Ouagadougou.png",
+   "falas": [
+    "d9_2"
+   ],
+   "rotulo": "Memorial Thomas Sankara · Uagadugu",
+   "tipo": "cheia",
+   "id": "c19",
+   "mov": "aproxima",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "09_Thomas_Sankara_drawing_by_Bob_Allen.png",
+   "falas": [
+    "d9_3"
+   ],
+   "rotulo": "Thomas Sankara · desenho de 1988",
+   "pessoa": "Thomas Sankara",
+   "id": "c20",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "11_Thomas_Sankara_in_Harlem.png",
+   "falas": [
+    "d10_0"
+   ],
+   "rotulo": "Thomas Sankara · 1984",
+   "pessoa": "Thomas Sankara",
+   "mov": "lento",
+   "id": "c21",
+   "tipo": "moldura"
+  }
+ ]
+}

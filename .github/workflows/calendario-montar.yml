@@ -1,0 +1,90 @@
+name: Calendário Afro - montar episódios aprovados (só gera vídeo, não publica)
+
+# Ciclo semanal decidido por Washington em 02/12/2026: terça o Claude faz fichas e roteiros; quarta Washington valida;
+# SÁBADO de madrugada os robôs montam os VERTICAIS (Reels e Shorts); DOMINGO de madrugada, os DEITADOS (YouTube),
+# reaproveitando as vozes do vertical. Só entram episódios com "aprovado": true no roteiro.json e decupagem conferida.
+# Nada é publicado nem agendado aqui: Washington aprova as prévias e o yt-agendar-aprovado.yml agenda.
+on:
+  schedule:
+    - cron: "0 5 * * 6"   # sábado, 2h de Brasília: verticais
+    - cron: "0 5 * * 0"   # domingo, 2h de Brasília: deitados
+  workflow_dispatch:
+    inputs:
+      formato:
+        description: "vertical ou deitado"
+        required: true
+        default: "vertical"
+      pasta:
+        description: "Só este episódio (ex.: calendario/2026-12/15-andre-reboucas); vazio = todos os aprovados"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.f.outputs.matriz }}
+      formato: ${{ steps.f.outputs.formato }}
+      tem: ${{ steps.f.outputs.tem }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        run: |
+          FORMATO="${{ github.event.inputs.formato }}"
+          if [ -z "$FORMATO" ]; then
+            if [ "$(date -u +%u)" = "6" ]; then FORMATO=vertical; else FORMATO=deitado; fi
+          fi
+          M=$(python ferramentas/calendario_fila.py "$FORMATO" "${{ github.event.inputs.pasta }}")
+          echo "Formato: $FORMATO"; echo "Fila: $M"
+          echo "matriz=$M" >> "$GITHUB_OUTPUT"
+          echo "formato=$FORMATO" >> "$GITHUB_OUTPUT"
+          if echo "$M" | grep -q '"pasta"'; then echo "tem=sim" >> "$GITHUB_OUTPUT"; else echo "tem=nao" >> "$GITHUB_OUTPUT"; fi
+
+  montar:
+    needs: fila
+    if: needs.fila.outputs.tem == 'sim'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: ${{ fromJSON(needs.fila.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Recuperar vozes já gravadas do episódio (se houver)
+        run: |
+          git fetch -q --depth 1 origin midia 2>/dev/null || exit 0
+          V="aprovados/calendario-afro/${{ matrix.id }}/voz"
+          git checkout FETCH_HEAD -- "$V" 2>/dev/null && git reset -q "$V" || true
+          ls "$V" 2>/dev/null | wc -l
+      - name: Instalar ferramentas (voz, legenda, recorte, imagem)
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "voxcpm>=2.0.3" soundfile faster-whisper mediapipe pillow requests numpy "opencv-contrib-python<5"
+          sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgles2 libgl1 ffmpeg
+      - name: Montar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ needs.fila.outputs.formato }}" = "vertical" ]; then
+            python video-hyperframes/calendario_episodio.py "${{ matrix.pasta }}"
+          else
+            python video-hyperframes/calendario_episodio_deitado.py "${{ matrix.pasta }}"
+          fi
+      - name: Guardar as vozes mesmo se a montagem falhar (para não gravar de novo)
+        if: failure()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          V="aprovados/calendario-afro/${{ matrix.id }}/voz"
+          ls $V/*.wav >/dev/null 2>&1 || exit 0
+          bash guardar_midia.sh "Calendário Afro: vozes de ${{ matrix.id }}" $(ls $V/*.wav)

@@ -1,0 +1,254 @@
+{
+ "episodio": "Carlos Alberto Caó, o deputado que levou o racismo para a lei",
+ "dia": "2026-12-20",
+ "personagem": "Carlos Alberto Caó",
+ "fato_principal": "Lei de 1985 (Lei 7.437) que passou a punir atos de preconceito de raça, cor, sexo ou estado civil",
+ "status": "aguardando validação do Washington",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 170,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Recusar um quarto de hotel, um emprego ou a matrícula numa escola por causa da cor da pele.",
+      "legenda": "Recusar um quarto de hotel, um emprego ou a matrícula numa escola por causa da cor da pele."
+     },
+     {
+      "fala": "Em mil novecentos e oitenta e cinco, uma lei passou a punir essas práticas. O autor era um deputado negro: Carlos Alberto Caó.",
+      "legenda": "Em 1985, uma lei passou a punir essas práticas. O autor era um deputado negro: Carlos Alberto Caó."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Baiano de Salvador, nascido em mil novecentos e quarenta e um, Caó foi jornalista, advogado e militante do movimento negro.",
+      "legenda": "Baiano de Salvador, nascido em 1941, Caó foi jornalista, advogado e militante do movimento negro."
+     },
+     {
+      "fala": "Foi preso pela ditadura em mil novecentos e setenta.",
+      "legenda": "Foi preso pela ditadura em 1970."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Como deputado federal, propôs a lei que ampliou a antiga Lei Afonso Arinos e passou a punir o preconceito de raça, de cor, de sexo e de estado civil.",
+      "legenda": "Como deputado federal, propôs a lei que ampliou a antiga Lei Afonso Arinos e passou a punir o preconceito de raça, de cor, de sexo e de estado civil."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Mas o preconceito ainda era só uma contravenção, uma infração menor.",
+      "legenda": "Mas o preconceito ainda era só uma contravenção, uma infração menor."
+     },
+     {
+      "fala": "Na Constituinte, Caó escreveu o trecho que torna o racismo crime inafiançável e imprescritível.",
+      "legenda": "Na Constituinte, Caó escreveu o trecho que torna o racismo crime inafiançável e imprescritível."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Em mil novecentos e oitenta e nove, veio a Lei Caó, que define os crimes de racismo e segue em vigor.",
+      "legenda": "Em 1989, veio a Lei Caó, que define os crimes de racismo e segue em vigor."
+     },
+     {
+      "fala": "Caó morreu em dois mil e dezoito, aos setenta e seis anos.",
+      "legenda": "Caó morreu em 2018, aos 76 anos."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Histórias como a de Carlos Alberto Caó você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Carlos Alberto Caó você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 389,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Um hotel que diz que não tem vaga. Um restaurante que não atende. Uma escola que recusa a matrícula.",
+      "legenda": "Um hotel que diz que não tem vaga. Um restaurante que não atende. Uma escola que recusa a matrícula."
+     },
+     {
+      "fala": "Até mil novecentos e oitenta e cinco, quem discriminava assim no Brasil tinha pouco a temer.",
+      "legenda": "Até 1985, quem discriminava assim no Brasil tinha pouco a temer."
+     },
+     {
+      "fala": "Quem mudou isso foi um deputado negro: Carlos Alberto Caó.",
+      "legenda": "Quem mudou isso foi um deputado negro: Carlos Alberto Caó."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Caó nasceu em Salvador, na Bahia, em mil novecentos e quarenta e um.",
+      "legenda": "Caó nasceu em Salvador, na Bahia, em 1941."
+     },
+     {
+      "fala": "Foi advogado e jornalista.",
+      "legenda": "Foi advogado e jornalista."
+     },
+     {
+      "fala": "Trabalhou em redações como as do Jornal do Brasil, da Tribuna da Imprensa e da TV Tupi.",
+      "legenda": "Trabalhou em redações como as do Jornal do Brasil, da Tribuna da Imprensa e da TV Tupi."
+     },
+     {
+      "fala": "E militou no movimento negro.",
+      "legenda": "E militou no movimento negro."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Em mil novecentos e setenta, durante a ditadura, foi preso.",
+      "legenda": "Em 1970, durante a ditadura, foi preso."
+     },
+     {
+      "fala": "Em mil novecentos e oitenta e dois, foi eleito deputado federal.",
+      "legenda": "Em 1982, foi eleito deputado federal."
+     },
+     {
+      "fala": "No Rio de Janeiro, também foi secretário do Trabalho nos governos de Leonel Brizola.",
+      "legenda": "No Rio de Janeiro, também foi secretário do Trabalho nos governos de Leonel Brizola."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Desde mil novecentos e cinquenta e um, o Brasil tinha a Lei Afonso Arinos, contra o preconceito de raça e de cor.",
+      "legenda": "Desde 1951, o Brasil tinha a Lei Afonso Arinos, contra o preconceito de raça e de cor."
+     },
+     {
+      "fala": "Caó propôs uma nova redação para ela.",
+      "legenda": "Caó propôs uma nova redação para ela."
+     },
+     {
+      "fala": "Em mil novecentos e oitenta e cinco, a mudança virou lei, assinada pelo presidente José Sarney.",
+      "legenda": "Em 1985, a mudança virou lei, assinada pelo presidente José Sarney."
+     },
+     {
+      "fala": "A lei passou a punir atos de preconceito de raça, de cor, de sexo e de estado civil.",
+      "legenda": "A lei passou a punir atos de preconceito de raça, de cor, de sexo e de estado civil."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Ela listava as situações, uma a uma.",
+      "legenda": "Ela listava as situações, uma a uma."
+     },
+     {
+      "fala": "Recusar hospedagem em hotel ou pensão dava prisão de três meses a um ano, além de multa.",
+      "legenda": "Recusar hospedagem em hotel ou pensão dava prisão de 3 meses a 1 ano, além de multa."
+     },
+     {
+      "fala": "Recusar atendimento em loja, restaurante ou local de diversão, de quinze dias a três meses.",
+      "legenda": "Recusar atendimento em loja, restaurante ou local de diversão, de 15 dias a 3 meses."
+     },
+     {
+      "fala": "Recusar matrícula numa escola ou negar emprego numa empresa privada, de três meses a um ano.",
+      "legenda": "Recusar matrícula numa escola ou negar emprego numa empresa privada, de três meses a um ano."
+     },
+     {
+      "fala": "No serviço público, quem discriminasse perdia o cargo.",
+      "legenda": "No serviço público, quem discriminasse perdia o cargo."
+     },
+     {
+      "fala": "E o estabelecimento que repetisse a prática podia ser fechado por até três meses.",
+      "legenda": "E o estabelecimento que repetisse a prática podia ser fechado por até 3 meses."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Ainda assim, o preconceito seguia sendo contravenção, uma infração menor, e não crime.",
+      "legenda": "Ainda assim, o preconceito seguia sendo contravenção, uma infração menor, e não crime."
+     },
+     {
+      "fala": "Caó levou a luta para a Assembleia Nacional Constituinte.",
+      "legenda": "Caó levou a luta para a Assembleia Nacional Constituinte."
+     },
+     {
+      "fala": "É dele o trecho da Constituição de mil novecentos e oitenta e oito que diz: a prática do racismo é crime inafiançável e imprescritível.",
+      "legenda": "É dele o trecho da Constituição de mil novecentos e oitenta e oito que diz: a prática do racismo é crime inafiançável e imprescritível."
+     },
+     {
+      "fala": "Quer dizer: não há fiança, e o crime não perde a validade com o tempo.",
+      "legenda": "Quer dizer: não há fiança, e o crime não perde a validade com o tempo."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Em janeiro de mil novecentos e oitenta e nove, um novo projeto dele virou a Lei Caó.",
+      "legenda": "Em janeiro de 1989, um novo projeto dele virou a Lei Caó."
+     },
+     {
+      "fala": "Ela define os crimes de preconceito de raça ou de cor e segue em vigor.",
+      "legenda": "Ela define os crimes de preconceito de raça ou de cor e segue em vigor."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Carlos Alberto Caó morreu em dois mil e dezoito, aos setenta e seis anos.",
+      "legenda": "Carlos Alberto Caó morreu em 2018, aos 76 anos."
+     },
+     {
+      "fala": "Deixou na lei uma certeza: no Brasil, racismo é crime.",
+      "legenda": "Deixou na lei uma certeza: no Brasil, racismo é crime."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "Histórias como a de Carlos Alberto Caó você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Carlos Alberto Caó você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

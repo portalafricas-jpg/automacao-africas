@@ -94,6 +94,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - assessorias-envio.yml: Assessorias - envio de e-mails (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_SENHA_APP
 - calendario-imagens.yml: Calendário Afro - pesquisar imagens (acionado sob demanda ou pelo cron-job.org)
+- calendario-montar.yml: Calendário Afro - montar episódios aprovados (agendado: sábado 5h UTC verticais, domingo 5h UTC deitados; só roteiro com "aprovado": true e decupagem conferida; guarda em aprovados/calendario-afro/ no galho midia; não publica). Chaves: GITHUB_TOKEN
 - calendario-voz-opcoes.yml: Calendário Afro - opções de voz (acionado sob demanda ou pelo cron-job.org)
 - calendario-voz-salvar.yml: Calendário Afro - guardar áudios de um teste (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - calendario-voz-teste.yml: Calendário Afro - teste da voz padrão (acionado sob demanda ou pelo cron-job.org)

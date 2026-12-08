@@ -1,0 +1,373 @@
+{
+ "episodio": "Dia da Reconciliação: a data que dividia a África do Sul",
+ "assunto": "A história da África do Sul",
+ "conferida": true,
+ "conferida_por": "Claude, olhando cada imagem, em 08/12/2026",
+ "regra": "Só entram fotos da lista 'fotos' (domínio público ou CC0, conferidas). Cena com 'pessoa' só usa foto conferida como sendo dessa pessoa. Pessoa sem foto em domínio público entra em arte da casa (tipo 'arte').",
+ "fotos": {
+  "01_Bloedrivier.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Batalha do rio Ncome (Blood River), gravura do século 19"
+  },
+  "03_Affaire_du_Dimanche_16_d_cembre_1838_Guerre_des_Amazoulous_f.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Batalha do rio Ncome (Blood River), 1838, gravura de livro francês de 1847"
+  },
+  "12_Blood_River.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Rio Ncome (Blood River) e a Ponte da Reconciliação (foto CC0, 2023)"
+  },
+  "13_Archbishop-Tutu-medium.jpg": {
+   "mostra": "Desmond Tutu",
+   "conferida": true,
+   "descricao": "Arcebispo Desmond Tutu, cerca de 2004"
+  },
+  "17_Desmond_Tutu_1986.jpg": {
+   "mostra": "Desmond Tutu",
+   "conferida": true,
+   "descricao": "Desmond Tutu em visita à Califórnia, janeiro de 1986"
+  },
+  "18_Desmond_Tutu_1986_Jan_cropped_.jpg": {
+   "mostra": "Desmond Tutu",
+   "conferida": true,
+   "descricao": "Desmond Tutu, janeiro de 1986 (recorte)"
+  }
+ },
+ "vertical": [
+  {
+   "tipo": "gancho",
+   "fundo": "12_Blood_River.jpg",
+   "texto": [
+    "UMA DATA",
+    "duas memórias"
+   ],
+   "falas": [
+    "b1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "foto": "12_Blood_River.jpg",
+   "falas": [
+    "b1_1"
+   ],
+   "rotulo": "Rio Ncome e a Ponte da Reconciliação · África do Sul",
+   "mov": "passeia",
+   "selo": "CALENDÁRIO AFRO",
+   "id": "c02"
+  },
+  {
+   "foto": "03_Affaire_du_Dimanche_16_d_cembre_1838_Guerre_des_Amazoulous_f.jpg",
+   "falas": [
+    "b2_0",
+    "b2_1"
+   ],
+   "rotulo": "Batalha do rio Ncome · gravura de 1847",
+   "mov": "passeia",
+   "id": "c03"
+  },
+  {
+   "foto": "01_Bloedrivier.jpg",
+   "falas": [
+    "b2_2"
+   ],
+   "rotulo": "Batalha do rio Ncome · gravura do século 19",
+   "id": "c04",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Nelson Mandela",
+   "sub": "propõe o braço armado do Congresso Nacional Africano · 1961",
+   "falas": [
+    "b3_0"
+   ],
+   "virada": true,
+   "id": "c05"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "12_Blood_River.jpg",
+   "selo": "FERIADO",
+   "t1": "1995",
+   "t2": "Dia da Reconciliação",
+   "falas": [
+    "b4_0",
+    "b4_1"
+   ],
+   "id": "c06"
+  },
+  {
+   "foto": "13_Archbishop-Tutu-medium.jpg",
+   "falas": [
+    "b5_0"
+   ],
+   "rotulo": "Arcebispo Desmond Tutu",
+   "pessoa": "Desmond Tutu",
+   "recorte": true,
+   "kw": "VERDADE",
+   "origem": "50% 30%",
+   "id": "c07",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "18_Desmond_Tutu_1986_Jan_cropped_.jpg",
+   "selo": "COMISSÃO DA VERDADE",
+   "t1": "22 mil",
+   "t2": "depoimentos de vítimas",
+   "falas": [
+    "b5_1"
+   ],
+   "desfecho": true,
+   "id": "c08"
+  },
+  {
+   "foto": "12_Blood_River.jpg",
+   "falas": [
+    "b6_0"
+   ],
+   "rotulo": "Rio Ncome e a Ponte da Reconciliação",
+   "mov": "lento",
+   "id": "c09"
+  }
+ ],
+ "deitado": [
+  {
+   "tipo": "gancho",
+   "fundo": "12_Blood_River.jpg",
+   "texto": [
+    "UMA DATA",
+    "duas memórias"
+   ],
+   "falas": [
+    "d1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "foto": "12_Blood_River.jpg",
+   "falas": [
+    "d1_1",
+    "d1_2"
+   ],
+   "rotulo": "Rio Ncome e a Ponte da Reconciliação · África do Sul",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "selo": "CALENDÁRIO AFRO",
+   "id": "c02",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "03_Affaire_du_Dimanche_16_d_cembre_1838_Guerre_des_Amazoulous_f.jpg",
+   "falas": [
+    "d2_0"
+   ],
+   "rotulo": "Batalha do rio Ncome · gravura de 1847",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c03",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "01_Bloedrivier.jpg",
+   "falas": [
+    "d2_1"
+   ],
+   "rotulo": "Batalha do rio Ncome · gravura do século 19",
+   "id": "c04",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "03_Affaire_du_Dimanche_16_d_cembre_1838_Guerre_des_Amazoulous_f.jpg",
+   "selo": "BATALHA DO RIO NCOME",
+   "t1": "3 mil",
+   "t2": "zulus mortos, segundo estimativas",
+   "falas": [
+    "d2_2"
+   ],
+   "id": "c05",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "01_Bloedrivier.jpg",
+   "falas": [
+    "d3_0",
+    "d3_1"
+   ],
+   "rotulo": "Batalha do rio Ncome · gravura do século 19",
+   "id": "c06",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "03_Affaire_du_Dimanche_16_d_cembre_1838_Guerre_des_Amazoulous_f.jpg",
+   "selo": "1952",
+   "t1": "Dia do Voto",
+   "t2": "o nome dado pelos colonos",
+   "falas": [
+    "d3_2"
+   ],
+   "id": "c07",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "12_Blood_River.jpg",
+   "falas": [
+    "d3_3"
+   ],
+   "rotulo": "Rio Ncome · África do Sul",
+   "tipo": "cheia",
+   "mov": "lento",
+   "id": "c08",
+   "origem": "50% 45%"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Sharpeville",
+   "sub": "massacre de 1960",
+   "falas": [
+    "d4_0",
+    "d4_1"
+   ],
+   "virada": true,
+   "id": "c09"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Nelson Mandela",
+   "sub": "propõe o braço armado do Congresso Nacional Africano",
+   "falas": [
+    "d4_2"
+   ],
+   "id": "c10"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Umkhonto we Sizwe",
+   "sub": "1961 · braço armado do Congresso Nacional Africano",
+   "falas": [
+    "d4_3",
+    "d4_4"
+   ],
+   "id": "c11"
+  },
+  {
+   "tipo": "arte",
+   "nome": "1963",
+   "sub": "líderes do grupo presos",
+   "falas": [
+    "d4_5"
+   ],
+   "id": "c12"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Nelson Mandela",
+   "sub": "presidente da África do Sul",
+   "falas": [
+    "d5_0",
+    "d5_1"
+   ],
+   "id": "c13"
+  },
+  {
+   "foto": "12_Blood_River.jpg",
+   "falas": [
+    "d5_2"
+   ],
+   "rotulo": "Rio Ncome e a Ponte da Reconciliação",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c14",
+   "origem": "50% 45%"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "12_Blood_River.jpg",
+   "selo": "FERIADO",
+   "t1": "1995",
+   "t2": "Dia da Reconciliação",
+   "falas": [
+    "d5_3"
+   ],
+   "id": "c15",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "13_Archbishop-Tutu-medium.jpg",
+   "falas": [
+    "d6_0",
+    "d6_1"
+   ],
+   "rotulo": "Arcebispo Desmond Tutu",
+   "pessoa": "Desmond Tutu",
+   "recorte": true,
+   "kw": "VERDADE",
+   "id": "c16",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "18_Desmond_Tutu_1986_Jan_cropped_.jpg",
+   "selo": "COMISSÃO DA VERDADE",
+   "t1": "22 mil",
+   "t2": "depoimentos de vítimas",
+   "falas": [
+    "d6_2"
+   ],
+   "id": "c17",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "17_Desmond_Tutu_1986.jpg",
+   "falas": [
+    "d6_3"
+   ],
+   "rotulo": "Desmond Tutu · 1986",
+   "pessoa": "Desmond Tutu",
+   "id": "c18",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Nelson Mandela",
+   "sub": "estátua de 9 metros · Pretória, 2013",
+   "falas": [
+    "d7_0"
+   ],
+   "desfecho": true,
+   "id": "c19"
+  },
+  {
+   "foto": "12_Blood_River.jpg",
+   "falas": [
+    "d7_1"
+   ],
+   "rotulo": "Rio Ncome e a Ponte da Reconciliação",
+   "tipo": "cheia",
+   "mov": "lento",
+   "id": "c20",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "03_Affaire_du_Dimanche_16_d_cembre_1838_Guerre_des_Amazoulous_f.jpg",
+   "falas": [
+    "d8_0"
+   ],
+   "rotulo": "Batalha do rio Ncome · gravura de 1847",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c21",
+   "origem": "50% 45%"
+  }
+ ]
+}

@@ -61,5 +61,22 @@ Regra: o robô só usa o que está nesta base. Nunca inventa data.
 - João Cândido lançado antes da estreia: agendado pela API para 6/12 (Short às 12h, vídeo deitado às 18h). Ids em aprovados/calendario-afro/2026-12-06-joao-candido/youtube.txt (galho midia).
 - Nada manual: agendamento só pela API (yt-agendar-aprovado.yml). O botão do Short para o vídeo completo (só existe no Studio) fica de fora.
 
+## Semana de 15 a 21/12 (rodada de terça, 08/12/2026 — aguardando validação de Washington)
+| Dia | Pasta | Personagem / tema | Fato principal |
+|---|---|---|---|
+| 15 (ter) | 15-andre-reboucas | André Rebouças | Primeiro engenheiro negro formado pela Escola Militar; articulador da abolição |
+| 16 (qua) | 16-dia-da-reconciliacao | Dia da Reconciliação (África do Sul) | Feriado comemorado pela primeira vez em 1995 |
+| 17 (qui) | 17-maria-firmina-dos-reis | Maria Firmina dos Reis | Úrsula (1859), considerado o primeiro romance abolicionista do Brasil |
+| 18 (sex) | 18-decima-terceira-emenda | 13ª Emenda (Estados Unidos) | Proclamada em 1865; a brecha "exceto como punição por crime" |
+| 19 (sáb) | 19-antonieta-de-barros | Antonieta de Barros | Primeira mulher negra eleita deputada no Brasil (posse em 1935) |
+| 20 (dom) | 20-carlos-alberto-cao | Carlos Alberto Caó | Lei 7.437/1985 contra atos de preconceito; autor da Lei Caó (1989) |
+| 21 (seg) | 21-thomas-sankara | Thomas Sankara | Nascido em 1949; presidente de Burkina Faso de 1983 a 1987 |
+
+- Correção da base (08/12/2026): a Lei 7.437/85 não é só "contra a discriminação racial no mercado de trabalho". Ela pune atos de preconceito de raça, cor, sexo ou estado civil (hospedagem, comércio, lazer, escola, cargo público e emprego) e manteve o preconceito como contravenção. "Lei Caó" é o nome da Lei 7.716/1989 (Planalto; Migalhas; Conjur).
+- Dias com data ficaram no seu dia (16, 18, 20 e 21); os dias sem data (15, 17 e 19) ficaram com os heróis já aprovados na base.
+- PROPOSTA para Washington decidir: os heróis que estavam nos dias 7 a 14 e não foram ao ar (Luiza Mahin, Abdias Nascimento e Carolina Maria de Jesus) não cabem em dezembro, porque todos os dias sem data já têm herói. Sugestão: entram nos primeiros dias sem data de janeiro de 2027 (ou trocam com 22, 23 e 24, se ele preferir).
+- Fotos: Maria Firmina (não existe foto conhecida), Carlos Alberto Caó, Nelson Mandela e Antonieta de Barros (nenhuma foto dela em domínio público conferida) entram em arte da casa, só com o nome.
+- Montagem: robô novo calendario-montar.yml (sábado 2h verticais; domingo 2h deitados), só para roteiro com "aprovado": true.
+
 ## Pendências
 - Calendário da OAB-AC (PDF) e do Senado 2026 (PDF): não abriram; aguardando o texto colado.

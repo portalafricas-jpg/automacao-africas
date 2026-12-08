@@ -1,0 +1,300 @@
+{
+ "episodio": "André Rebouças, o engenheiro que lutou pela abolição",
+ "dia": "2026-12-15",
+ "personagem": "André Rebouças",
+ "fato_principal": "Primeiro engenheiro negro formado pela Escola Militar e articulador da campanha abolicionista",
+ "status": "aguardando validação do Washington",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 164,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Em Nova York, vários hotéis se recusaram a hospedá-lo por causa da cor da pele.",
+      "legenda": "Em Nova York, vários hotéis se recusaram a hospedá-lo por causa da cor da pele."
+     },
+     {
+      "fala": "No Brasil, ele era um dos engenheiros mais importantes do país: André Rebouças.",
+      "legenda": "No Brasil, ele era um dos engenheiros mais importantes do país: André Rebouças."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Nasceu em mil oitocentos e trinta e oito, em Cachoeira, na Bahia.",
+      "legenda": "Nasceu em 1838, em Cachoeira, na Bahia."
+     },
+     {
+      "fala": "Foi o primeiro engenheiro negro formado pela Escola Militar.",
+      "legenda": "Foi o primeiro engenheiro negro formado pela Escola Militar."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Projetou portos e docas, como as Docas Dom Pedro Segundo, no Rio de Janeiro, erguidas sem mão de obra escravizada.",
+      "legenda": "Projetou portos e docas, como as Docas Dom Pedro Segundo, no Rio de Janeiro, erguidas sem mão de obra escravizada."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Nos anos mil oitocentos e oitenta, fundou com Joaquim Nabuco e José do Patrocínio a Sociedade Brasileira Contra a Escravidão.",
+      "legenda": "Nos anos 1880, fundou com Joaquim Nabuco e José do Patrocínio a Sociedade Brasileira Contra a Escravidão."
+     },
+     {
+      "fala": "Defendia a abolição imediata, com terra e educação para quem tinha sido escravizado.",
+      "legenda": "Defendia a abolição imediata, com terra e educação para quem tinha sido escravizado."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Com a chegada da República, partiu para o exílio com a família imperial e nunca mais voltou ao Brasil.",
+      "legenda": "Com a chegada da República, partiu para o exílio com a família imperial e nunca mais voltou ao Brasil."
+     },
+     {
+      "fala": "Morreu na Ilha da Madeira, em mil oitocentos e noventa e oito.",
+      "legenda": "Morreu na Ilha da Madeira, em 1898."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Em dois mil e vinte e quatro, o nome dele entrou no Livro dos Heróis e Heroínas da Pátria.",
+      "legenda": "Em 2024, o nome dele entrou no Livro dos Heróis e Heroínas da Pátria."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Histórias como a de André Rebouças você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de André Rebouças você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 513,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Mil oitocentos e setenta e três. Um engenheiro brasileiro desembarca em Nova York.",
+      "legenda": "1873. Um engenheiro brasileiro desembarca em Nova York."
+     },
+     {
+      "fala": "Hotel após hotel, a resposta é a mesma: não há quarto para ele.",
+      "legenda": "Hotel após hotel, a resposta é a mesma: não há quarto para ele."
+     },
+     {
+      "fala": "O motivo era a cor da pele.",
+      "legenda": "O motivo era a cor da pele."
+     },
+     {
+      "fala": "Esse homem era André Rebouças, um dos maiores engenheiros do Brasil e um dos líderes da luta pela abolição.",
+      "legenda": "Esse homem era André Rebouças, um dos maiores engenheiros do Brasil e um dos líderes da luta pela abolição."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "André Rebouças nasceu em mil oitocentos e trinta e oito, em Cachoeira, na Bahia.",
+      "legenda": "André Rebouças nasceu em 1838, em Cachoeira, na Bahia."
+     },
+     {
+      "fala": "O pai, Antônio Pereira Rebouças, era advogado, deputado e conselheiro do imperador Dom Pedro Segundo.",
+      "legenda": "O pai, Antônio Pereira Rebouças, era advogado, deputado e conselheiro do imperador Dom Pedro Segundo."
+     },
+     {
+      "fala": "A família se mudou para o Rio de Janeiro, e André entrou na Escola Militar junto com o irmão, Antônio.",
+      "legenda": "A família se mudou para o Rio de Janeiro, e André entrou na Escola Militar junto com o irmão, Antônio."
+     },
+     {
+      "fala": "Em mil oitocentos e sessenta, os dois se formaram engenheiros.",
+      "legenda": "Em 1860, os dois se formaram engenheiros."
+     },
+     {
+      "fala": "André foi o primeiro engenheiro negro formado pela Escola Militar.",
+      "legenda": "André foi o primeiro engenheiro negro formado pela Escola Militar."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Depois, estudou na França e na Inglaterra e se especializou em portos, estradas e ferrovias.",
+      "legenda": "Depois, estudou na França e na Inglaterra e se especializou em portos, estradas e ferrovias."
+     },
+     {
+      "fala": "De volta ao Brasil, reformou as fortalezas de Santos, de Paranaguá e de Santa Catarina.",
+      "legenda": "De volta ao Brasil, reformou as fortalezas de Santos, de Paranaguá e de Santa Catarina."
+     },
+     {
+      "fala": "Em mil oitocentos e sessenta e quatro, projetou o novo porto do Maranhão.",
+      "legenda": "Em 1864, projetou o novo porto do Maranhão."
+     },
+     {
+      "fala": "Lutou como voluntário na Guerra do Paraguai e voltou ao Rio de Janeiro doente.",
+      "legenda": "Lutou como voluntário na Guerra do Paraguai e voltou ao Rio de Janeiro doente."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "No Rio, projetou as Docas Dom Pedro Segundo, ao lado do Cais do Valongo, na região conhecida como Pequena África.",
+      "legenda": "No Rio, projetou as Docas Dom Pedro Segundo, ao lado do Cais do Valongo, na região conhecida como Pequena África."
+     },
+     {
+      "fala": "Por onde chegaram milhares de africanos escravizados, ele ergueu uma obra feita sem mão de obra escravizada.",
+      "legenda": "Por onde chegaram milhares de africanos escravizados, ele ergueu uma obra feita sem mão de obra escravizada."
+     },
+     {
+      "fala": "Em dois mil e vinte e cinco, o prédio ganhou um novo nome: Armazém Docas André Rebouças.",
+      "legenda": "Em 2025, o prédio ganhou um novo nome: Armazém Docas André Rebouças."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Nos Estados Unidos, o prestígio não bastou.",
+      "legenda": "Nos Estados Unidos, o prestígio não bastou."
+     },
+     {
+      "fala": "Só conseguiu um quarto com a ajuda do consulado, e com uma condição: fazer as refeições trancado no quarto.",
+      "legenda": "Só conseguiu um quarto com a ajuda do consulado, e com uma condição: fazer as refeições trancado no quarto."
+     },
+     {
+      "fala": "Foi barrado num espetáculo de ópera.",
+      "legenda": "Foi barrado num espetáculo de ópera."
+     },
+     {
+      "fala": "Na volta, de trem, o preconceito nas paradas o deixou dois dias sem comer.",
+      "legenda": "Na volta, de trem, o preconceito nas paradas o deixou dois dias sem comer."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Nos anos mil oitocentos e oitenta, André Rebouças mergulhou na campanha abolicionista.",
+      "legenda": "Nos anos 1880, André Rebouças mergulhou na campanha abolicionista."
+     },
+     {
+      "fala": "Com Joaquim Nabuco e José do Patrocínio, fundou a Sociedade Brasileira Contra a Escravidão.",
+      "legenda": "Com Joaquim Nabuco e José do Patrocínio, fundou a Sociedade Brasileira Contra a Escravidão."
+     },
+     {
+      "fala": "Participou da Confederação Abolicionista e publicou um folheto com um título direto: abolição imediata e sem indenização.",
+      "legenda": "Participou da Confederação Abolicionista e publicou um folheto com um título direto: abolição imediata e sem indenização."
+     },
+     {
+      "fala": "Pagava reuniões do próprio bolso.",
+      "legenda": "Pagava reuniões do próprio bolso."
+     },
+     {
+      "fala": "E ia além da liberdade: defendia terra e educação para quem tinha sido escravizado.",
+      "legenda": "E ia além da liberdade: defendia terra e educação para quem tinha sido escravizado."
+     },
+     {
+      "fala": "A socióloga Angela Alonso o chama de o mais importante articulador da campanha abolicionista.",
+      "legenda": "A socióloga Angela Alonso o chama de o mais importante articulador da campanha abolicionista."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Monarquista e amigo do imperador, viu a República ser proclamada e escolheu o exílio.",
+      "legenda": "Monarquista e amigo do imperador, viu a República ser proclamada e escolheu o exílio."
+     },
+     {
+      "fala": "Em mil oitocentos e oitenta e nove, partiu com a família imperial e nunca mais voltou ao Brasil.",
+      "legenda": "Em 1889, partiu com a família imperial e nunca mais voltou ao Brasil."
+     },
+     {
+      "fala": "Viveu na França e depois na África: passou por Luanda, por Moçambique e pelo Transvaal.",
+      "legenda": "Viveu na França e depois na África: passou por Luanda, por Moçambique e pelo Transvaal."
+     },
+     {
+      "fala": "Nas cartas desse tempo, se apresentava como o negro André.",
+      "legenda": "Nas cartas desse tempo, se apresentava como o negro André."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Os últimos anos foram na Ilha da Madeira, em Portugal.",
+      "legenda": "Os últimos anos foram na Ilha da Madeira, em Portugal."
+     },
+     {
+      "fala": "Em mil oitocentos e noventa e oito, aos sessenta anos, foi encontrado morto ao pé de um penhasco, à beira-mar.",
+      "legenda": "Em 1898, aos 60 anos, foi encontrado morto ao pé de um penhasco, à beira-mar."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "O Brasil demorou a reconhecer.",
+      "legenda": "O Brasil demorou a reconhecer."
+     },
+     {
+      "fala": "Só em dois mil e vinte e quatro, o nome de André Rebouças entrou no Livro dos Heróis e Heroínas da Pátria.",
+      "legenda": "Só em 2024, o nome de André Rebouças entrou no Livro dos Heróis e Heroínas da Pátria."
+     },
+     {
+      "fala": "Quem passa pelo Túnel Rebouças, no Rio, ou pela Avenida Rebouças, em São Paulo, cruza uma homenagem a ele e ao irmão.",
+      "legenda": "Quem passa pelo Túnel Rebouças, no Rio, ou pela Avenida Rebouças, em São Paulo, cruza uma homenagem a ele e ao irmão."
+     },
+     {
+      "fala": "Um engenheiro que construiu portos e ajudou a construir a liberdade.",
+      "legenda": "Um engenheiro que construiu portos e ajudou a construir a liberdade."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Histórias como a de André Rebouças você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de André Rebouças você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

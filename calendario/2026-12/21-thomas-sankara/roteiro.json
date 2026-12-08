@@ -1,0 +1,275 @@
+{
+ "episodio": "Thomas Sankara, o presidente que rebatizou Burkina Faso",
+ "dia": "2026-12-21",
+ "personagem": "Thomas Sankara",
+ "fato_principal": "Nascimento de Thomas Sankara, em Yako (1949); presidente de Burkina Faso de 1983 a 1987",
+ "status": "aguardando validação do Washington",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 160,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Aos trinta e três anos, ele chegou ao poder e mudou até o nome do país.",
+      "legenda": "Aos trinta e três anos, ele chegou ao poder e mudou até o nome do país."
+     },
+     {
+      "fala": "Thomas Sankara.",
+      "legenda": "Thomas Sankara."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Nasceu em mil novecentos e quarenta e nove, em Yako, no então Alto Volta, na África Ocidental.",
+      "legenda": "Nasceu em 1949, em Yako, no então Alto Volta, na África Ocidental."
+     },
+     {
+      "fala": "Os pais queriam que ele fosse padre. Ele escolheu a carreira militar.",
+      "legenda": "Os pais queriam que ele fosse padre. Ele escolheu a carreira militar."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Chegou ao poder em mil novecentos e oitenta e três.",
+      "legenda": "Chegou ao poder em 1983."
+     },
+     {
+      "fala": "Um ano depois, rebatizou o país de Burkina Faso, algo como terra dos homens íntegros.",
+      "legenda": "Um ano depois, rebatizou o país de Burkina Faso, algo como terra dos homens íntegros."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "No primeiro ano de governo, foram plantadas dez milhões de árvores contra o avanço do deserto.",
+      "legenda": "No primeiro ano de governo, foram plantadas 10 milhões de árvores contra o avanço do deserto."
+     },
+     {
+      "fala": "Uma campanha vacinou mais de um milhão de crianças em três semanas.",
+      "legenda": "Uma campanha vacinou mais de 1 milhão de crianças em três semanas."
+     },
+     {
+      "fala": "Ele proibiu a mutilação genital feminina e o casamento forçado.",
+      "legenda": "Ele proibiu a mutilação genital feminina e o casamento forçado."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Em mil novecentos e oitenta e sete, foi assassinado num golpe, aos trinta e sete anos.",
+      "legenda": "Em 1987, foi assassinado num golpe, aos 37 anos."
+     },
+     {
+      "fala": "Em dois mil e vinte e dois, a Justiça condenou o antigo aliado Blaise Compaoré à prisão perpétua, por cumplicidade no crime.",
+      "legenda": "Em 2022, a Justiça condenou o antigo aliado Blaise Compaoré à prisão perpétua, por cumplicidade no crime."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Histórias como a de Thomas Sankara você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Thomas Sankara você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 435,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Um presidente que fez de um carro pequeno e usado o carro oficial do governo.",
+      "legenda": "Um presidente que fez de um carro pequeno e usado o carro oficial do governo."
+     },
+     {
+      "fala": "Que mandou plantar milhões de árvores e mudou até o nome do país.",
+      "legenda": "Que mandou plantar milhões de árvores e mudou até o nome do país."
+     },
+     {
+      "fala": "Ele governou só quatro anos, mas virou símbolo para a África inteira.",
+      "legenda": "Ele governou só quatro anos, mas virou símbolo para a África inteira."
+     },
+     {
+      "fala": "Thomas Sankara.",
+      "legenda": "Thomas Sankara."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Sankara nasceu em mil novecentos e quarenta e nove, na cidade de Yako, no Alto Volta, então colônia francesa na África Ocidental.",
+      "legenda": "Sankara nasceu em 1949, na cidade de Yako, no Alto Volta, então colônia francesa na África Ocidental."
+     },
+     {
+      "fala": "Os pais eram católicos e queriam que ele fosse padre.",
+      "legenda": "Os pais eram católicos e queriam que ele fosse padre."
+     },
+     {
+      "fala": "Ele escolheu a carreira militar.",
+      "legenda": "Ele escolheu a carreira militar."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Aos vinte anos, foi estudar para oficial em Madagascar e lá viu de perto um levante de estudantes e trabalhadores.",
+      "legenda": "Aos 20 anos, foi estudar para oficial em Madagascar e lá viu de perto um levante de estudantes e trabalhadores."
+     },
+     {
+      "fala": "Depois, fez curso de paraquedismo na França.",
+      "legenda": "Depois, fez curso de paraquedismo na França."
+     },
+     {
+      "fala": "Ficou conhecido numa guerra de fronteira com o Mali, que mais tarde ele mesmo chamou de inútil e injusta.",
+      "legenda": "Ficou conhecido numa guerra de fronteira com o Mali, que mais tarde ele mesmo chamou de inútil e injusta."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Em janeiro de mil novecentos e oitenta e três, virou primeiro-ministro.",
+      "legenda": "Em janeiro de 1983, virou primeiro-ministro."
+     },
+     {
+      "fala": "Meses depois, foi afastado e preso.",
+      "legenda": "Meses depois, foi afastado e preso."
+     },
+     {
+      "fala": "Em agosto, um grupo liderado por Blaise Compaoré, seu amigo, o libertou e derrubou o governo.",
+      "legenda": "Em agosto, um grupo liderado por Blaise Compaoré, seu amigo, o libertou e derrubou o governo."
+     },
+     {
+      "fala": "Sankara assumiu o comando do país aos trinta e três anos.",
+      "legenda": "Sankara assumiu o comando do país aos 33 anos."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Um ano depois, mudou o nome do país.",
+      "legenda": "Um ano depois, mudou o nome do país."
+     },
+     {
+      "fala": "O Alto Volta, nome herdado da colônia, virou Burkina Faso, algo como terra dos homens íntegros, em duas línguas locais.",
+      "legenda": "O Alto Volta, nome herdado da colônia, virou Burkina Faso, algo como terra dos homens íntegros, em duas línguas locais."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "No primeiro ano de governo, foram plantadas dez milhões de árvores para conter o avanço do deserto.",
+      "legenda": "No primeiro ano de governo, foram plantadas 10 milhões de árvores para conter o avanço do deserto."
+     },
+     {
+      "fala": "Uma campanha de vacinação imunizou mais de um milhão de crianças em três semanas, contra sarampo, febre amarela e meningite.",
+      "legenda": "Uma campanha de vacinação imunizou mais de 1 milhão de crianças em três semanas, contra sarampo, febre amarela e meningite."
+     },
+     {
+      "fala": "A mortalidade infantil caiu, e mais crianças passaram a ir à escola.",
+      "legenda": "A mortalidade infantil caiu, e mais crianças passaram a ir à escola."
+     },
+     {
+      "fala": "Sankara proibiu a mutilação genital feminina e o casamento forçado, e levou mais mulheres para o governo.",
+      "legenda": "Sankara proibiu a mutilação genital feminina e o casamento forçado, e levou mais mulheres para o governo."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "No estilo, também quis dar exemplo.",
+      "legenda": "No estilo, também quis dar exemplo."
+     },
+     {
+      "fala": "Adotou um carro pequeno e usado e fez dele o modelo oficial de todo o governo.",
+      "legenda": "Adotou um carro pequeno e usado e fez dele o modelo oficial de todo o governo."
+     },
+     {
+      "fala": "Em julho de mil novecentos e oitenta e sete, numa cúpula da Organização da Unidade Africana, em Adis Abeba, discursou contra a dívida dos países africanos.",
+      "legenda": "Em julho de 1987, numa cúpula da Organização da Unidade Africana, em Adis Abeba, discursou contra a dívida dos países africanos."
+     },
+     {
+      "fala": "Perguntou: quem aqui não deseja que a dívida seja pura e simplesmente apagada?",
+      "legenda": "Perguntou: quem aqui não deseja que a dívida seja pura e simplesmente apagada?"
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Três meses depois, em outubro de mil novecentos e oitenta e sete, Sankara foi assassinado em Uagadugu, a capital, num golpe que levou Blaise Compaoré ao poder.",
+      "legenda": "Três meses depois, em outubro de 1987, Sankara foi assassinado em Uagadugu, a capital, num golpe que levou Blaise Compaoré ao poder."
+     },
+     {
+      "fala": "Tinha trinta e sete anos.",
+      "legenda": "Tinha 37 anos."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "A resposta da Justiça demorou trinta e quatro anos para começar.",
+      "legenda": "A resposta da Justiça demorou 34 anos para começar."
+     },
+     {
+      "fala": "Em dois mil e vinte e dois, um tribunal militar condenou Compaoré à prisão perpétua, à revelia, por cumplicidade no assassinato.",
+      "legenda": "Em 2022, um tribunal militar condenou Compaoré à prisão perpétua, à revelia, por cumplicidade no assassinato."
+     },
+     {
+      "fala": "Em dois mil e vinte e três, os restos de Sankara e de doze companheiros foram enterrados no lugar onde foram mortos, que virou memorial.",
+      "legenda": "Em 2023, os restos de Sankara e de 12 companheiros foram enterrados no lugar onde foram mortos, que virou memorial."
+     },
+     {
+      "fala": "Décadas depois, Thomas Sankara segue lembrado como um ícone pan-africano.",
+      "legenda": "Décadas depois, Thomas Sankara segue lembrado como um ícone pan-africano."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Histórias como a de Thomas Sankara você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Thomas Sankara você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

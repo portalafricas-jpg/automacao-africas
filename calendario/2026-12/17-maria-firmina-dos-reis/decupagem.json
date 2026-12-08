@@ -1,0 +1,390 @@
+{
+ "episodio": "Maria Firmina dos Reis, a autora de Úrsula",
+ "assunto": "A história de Maria Firmina dos Reis",
+ "conferida": true,
+ "conferida_por": "Claude, olhando cada imagem, em 08/12/2026",
+ "regra": "Só entram fotos da lista 'fotos' (domínio público ou CC0, conferidas). Cena com 'pessoa' só usa foto conferida como sendo dessa pessoa. Pessoa sem foto em domínio público entra em arte da casa (tipo 'arte').",
+ "fotos": {
+  "04_Ursula_Maria_Firmina_dos_Reis.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Folha de rosto da primeira edição de Úrsula (1859), assinada 'Uma maranhense'"
+  },
+  "05_Ursula_1859_.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Folha de rosto de Úrsula (1859), outra digitalização"
+  },
+  "06_Grave_of_Maria_Firmina_dos_Reis.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Túmulo de Maria Firmina dos Reis, Guimarães, Maranhão (foto CC0, 2023)"
+  },
+  "07_Schoolhouse_in_Guimaraes_of_Maria_Firmina_dos_Reis.png": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Ilustração da casa-escola de Maria Firmina em Guimarães (CC0; é desenho, não foto)"
+  },
+  "08_Church_of_S_o_Jos_in_Guimar_es_Maranh_o.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Igreja de São José, Guimarães, Maranhão (foto CC0, 2023)"
+  },
+  "10_Praia_de_Guimaraes.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Praia de Guimarães, Maranhão (foto CC0, 2023)"
+  },
+  "11_S_o_Lu_s_to_Guimar_es.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Mar entre São Luís e Guimarães (foto CC0, 2023)"
+  }
+ },
+ "vertical": [
+  {
+   "tipo": "gancho",
+   "fundo": "04_Ursula_Maria_Firmina_dos_Reis.jpg",
+   "texto": [
+    "ÚRSULA",
+    "um romance contra a escravidão"
+   ],
+   "falas": [
+    "b1_0"
+   ],
+   "origem": "50% 20%",
+   "id": "c01"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Maria Firmina dos Reis",
+   "sub": "escritora e professora · Maranhão",
+   "falas": [
+    "b1_1"
+   ],
+   "id": "c02"
+  },
+  {
+   "foto": "11_S_o_Lu_s_to_Guimar_es.jpg",
+   "falas": [
+    "b2_0"
+   ],
+   "rotulo": "Mar entre São Luís e Guimarães · Maranhão",
+   "mov": "passeia",
+   "id": "c03"
+  },
+  {
+   "foto": "08_Church_of_S_o_Jos_in_Guimar_es_Maranh_o.jpg",
+   "falas": [
+    "b2_1"
+   ],
+   "rotulo": "Igreja de São José · Guimarães, Maranhão",
+   "id": "c04",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "08_Church_of_S_o_Jos_in_Guimar_es_Maranh_o.jpg",
+   "selo": "CONCURSO PÚBLICO",
+   "t1": "1847",
+   "t2": "professora",
+   "falas": [
+    "b3_0"
+   ],
+   "id": "c05"
+  },
+  {
+   "foto": "04_Ursula_Maria_Firmina_dos_Reis.jpg",
+   "falas": [
+    "b4_0",
+    "b4_1"
+   ],
+   "rotulo": "Úrsula, primeira edição · 1859",
+   "virada": true,
+   "origem": "50% 25%",
+   "id": "c06",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "07_Schoolhouse_in_Guimaraes_of_Maria_Firmina_dos_Reis.png",
+   "falas": [
+    "b5_0",
+    "b5_1",
+    "b5_2"
+   ],
+   "rotulo": "Ilustração da casa-escola de Maria Firmina · Guimarães",
+   "id": "c07",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "06_Grave_of_Maria_Firmina_dos_Reis.jpg",
+   "falas": [
+    "b6_0",
+    "b6_1",
+    "b6_2"
+   ],
+   "rotulo": "Túmulo de Maria Firmina dos Reis · Guimarães",
+   "mov": "lento",
+   "desfecho": true,
+   "id": "c08"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Maria Firmina dos Reis",
+   "sub": "autora de Úrsula",
+   "falas": [
+    "b7_0"
+   ],
+   "id": "c09"
+  }
+ ],
+ "deitado": [
+  {
+   "tipo": "gancho",
+   "fundo": "04_Ursula_Maria_Firmina_dos_Reis.jpg",
+   "texto": [
+    "NENHUMA FOTO",
+    "nenhum retrato pintado"
+   ],
+   "falas": [
+    "d1_0",
+    "d1_1"
+   ],
+   "id": "c01"
+  },
+  {
+   "foto": "05_Ursula_1859_.jpg",
+   "falas": [
+    "d1_2"
+   ],
+   "rotulo": "Úrsula, primeira edição · 1859",
+   "id": "c02",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Maria Firmina dos Reis",
+   "sub": "escritora e professora · Maranhão",
+   "falas": [
+    "d1_3"
+   ],
+   "id": "c03"
+  },
+  {
+   "foto": "11_S_o_Lu_s_to_Guimar_es.jpg",
+   "falas": [
+    "d2_0"
+   ],
+   "rotulo": "Mar entre São Luís e Guimarães · Maranhão",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c04",
+   "origem": "50% 45%"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "10_Praia_de_Guimaraes.jpg",
+   "selo": "NASCIMENTO",
+   "t1": "1822",
+   "t2": "São Luís · Maranhão",
+   "falas": [
+    "d2_1"
+   ],
+   "id": "c05",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "08_Church_of_S_o_Jos_in_Guimar_es_Maranh_o.jpg",
+   "falas": [
+    "d2_2"
+   ],
+   "rotulo": "Igreja de São José · Guimarães, Maranhão",
+   "tipo": "cheia",
+   "id": "c06",
+   "mov": "aproxima",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "10_Praia_de_Guimaraes.jpg",
+   "falas": [
+    "d2_3"
+   ],
+   "rotulo": "Praia de Guimarães · Maranhão",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c07",
+   "origem": "50% 45%"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "08_Church_of_S_o_Jos_in_Guimar_es_Maranh_o.jpg",
+   "selo": "CONCURSO PÚBLICO",
+   "t1": "1847",
+   "t2": "professora primária aos 25 anos",
+   "falas": [
+    "d3_0",
+    "d3_1"
+   ],
+   "id": "c08"
+  },
+  {
+   "foto": "11_S_o_Lu_s_to_Guimar_es.jpg",
+   "falas": [
+    "d3_2"
+   ],
+   "rotulo": "Mar entre São Luís e Guimarães",
+   "tipo": "cheia",
+   "id": "c09",
+   "mov": "aproxima",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "04_Ursula_Maria_Firmina_dos_Reis.jpg",
+   "falas": [
+    "d4_0",
+    "d4_1"
+   ],
+   "rotulo": "Úrsula, primeira edição · 1859",
+   "virada": true,
+   "id": "c10",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "05_Ursula_1859_.jpg",
+   "falas": [
+    "d4_2"
+   ],
+   "rotulo": "Úrsula · assinado por \"Uma maranhense\"",
+   "id": "c11",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "05_Ursula_1859_.jpg",
+   "selo": "PRIMEIRO ROMANCE ABOLICIONISTA",
+   "t1": "Úrsula",
+   "t2": "mais de dez anos antes de O Navio Negreiro",
+   "falas": [
+    "d4_3"
+   ],
+   "id": "c12"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Maria Firmina dos Reis",
+   "sub": "poemas, romance em folhetim e o conto A Escrava",
+   "falas": [
+    "d5_0",
+    "d5_1"
+   ],
+   "id": "c13"
+  },
+  {
+   "foto": "07_Schoolhouse_in_Guimaraes_of_Maria_Firmina_dos_Reis.png",
+   "falas": [
+    "d5_2",
+    "d5_3"
+   ],
+   "rotulo": "Ilustração da casa-escola de Maria Firmina · Guimarães",
+   "tipo": "cheia",
+   "id": "c14",
+   "mov": "aproxima",
+   "origem": "50% 45%"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "07_Schoolhouse_in_Guimaraes_of_Maria_Firmina_dos_Reis.png",
+   "selo": "ESCOLA MISTA E GRATUITA",
+   "t1": "Menos de 3 anos",
+   "t2": "foi o tempo que a escola durou",
+   "falas": [
+    "d5_4"
+   ],
+   "id": "c15",
+   "estilo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "08_Church_of_S_o_Jos_in_Guimar_es_Maranh_o.jpg",
+   "selo": "ABOLIÇÃO",
+   "t1": "1888",
+   "t2": "um hino pela libertação",
+   "falas": [
+    "d6_0"
+   ],
+   "id": "c16"
+  },
+  {
+   "foto": "06_Grave_of_Maria_Firmina_dos_Reis.jpg",
+   "falas": [
+    "d6_1",
+    "d6_2"
+   ],
+   "rotulo": "Túmulo de Maria Firmina dos Reis · Guimarães",
+   "tipo": "cheia",
+   "mov": "lento",
+   "desfecho": true,
+   "id": "c17",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "05_Ursula_1859_.jpg",
+   "falas": [
+    "d7_0",
+    "d7_1"
+   ],
+   "rotulo": "Úrsula, primeira edição · 1859",
+   "id": "c18",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "04_Ursula_Maria_Firmina_dos_Reis.jpg",
+   "selo": "APAGAMENTO",
+   "t1": "Uma mulher branca",
+   "t2": "era como um painel em Guimarães a mostrava, até 2012",
+   "falas": [
+    "d7_2",
+    "d7_3",
+    "d7_4"
+   ],
+   "escura": true,
+   "id": "c19",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "04_Ursula_Maria_Firmina_dos_Reis.jpg",
+   "falas": [
+    "d8_0"
+   ],
+   "rotulo": "Úrsula, primeira edição · 1859",
+   "id": "c20",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Maria Firmina dos Reis",
+   "sub": "O rosto se perdeu. A voz, não.",
+   "falas": [
+    "d8_1"
+   ],
+   "id": "c21"
+  },
+  {
+   "foto": "10_Praia_de_Guimaraes.jpg",
+   "falas": [
+    "d9_0"
+   ],
+   "rotulo": "Praia de Guimarães · Maranhão",
+   "tipo": "cheia",
+   "mov": "lento",
+   "id": "c22",
+   "origem": "50% 45%"
+  }
+ ]
+}

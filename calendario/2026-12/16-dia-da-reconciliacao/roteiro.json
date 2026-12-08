@@ -1,0 +1,245 @@
+{
+ "episodio": "Dia da Reconciliação: a data que dividia a África do Sul",
+ "dia": "2026-12-16",
+ "personagem": "Dia da Reconciliação (África do Sul)",
+ "fato_principal": "Feriado criado no governo democrático, comemorado pela primeira vez em 1995",
+ "status": "aguardando validação do Washington",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 152,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Na África do Sul, uma mesma data já foi lembrada por lados opostos da história.",
+      "legenda": "Na África do Sul, uma mesma data já foi lembrada por lados opostos da história."
+     },
+     {
+      "fala": "Até que ganhou um nome novo: Dia da Reconciliação.",
+      "legenda": "Até que ganhou um nome novo: Dia da Reconciliação."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e trinta e oito, colonos bôeres venceram o exército do rei zulu Dingane, às margens do rio Ncome.",
+      "legenda": "Em 1838, colonos bôeres venceram o exército do rei zulu Dingane, às margens do rio Ncome."
+     },
+     {
+      "fala": "Milhares de zulus morreram.",
+      "legenda": "Milhares de zulus morreram."
+     },
+     {
+      "fala": "Para os colonos, a data virou um dia de ação de graças.",
+      "legenda": "Para os colonos, a data virou um dia de ação de graças."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Na mesma data, em mil novecentos e sessenta e um, nasceu o braço armado do Congresso Nacional Africano, proposto por Nelson Mandela para enfrentar o apartheid.",
+      "legenda": "Na mesma data, em 1961, nasceu o braço armado do Congresso Nacional Africano, proposto por Nelson Mandela para enfrentar o apartheid."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Com o fim do apartheid, o governo democrático decidiu reconhecer as duas memórias.",
+      "legenda": "Com o fim do apartheid, o governo democrático decidiu reconhecer as duas memórias."
+     },
+     {
+      "fala": "A data virou feriado da reconciliação, comemorado pela primeira vez em mil novecentos e noventa e cinco.",
+      "legenda": "A data virou feriado da reconciliação, comemorado pela primeira vez em 1995."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "No mesmo ano, nasceu a Comissão da Verdade e Reconciliação, presidida pelo arcebispo Desmond Tutu.",
+      "legenda": "No mesmo ano, nasceu a Comissão da Verdade e Reconciliação, presidida pelo arcebispo Desmond Tutu."
+     },
+     {
+      "fala": "Ela ouviu mais de vinte e dois mil depoimentos de vítimas.",
+      "legenda": "Ela ouviu mais de 22 mil depoimentos de vítimas."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Histórias como essa você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como essa você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 404,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Uma mesma data. Dois povos. Memórias opostas.",
+      "legenda": "Uma mesma data. Dois povos. Memórias opostas."
+     },
+     {
+      "fala": "Na África do Sul, um dia do calendário já foi símbolo de vitória para uns e de dor para outros.",
+      "legenda": "Na África do Sul, um dia do calendário já foi símbolo de vitória para uns e de dor para outros."
+     },
+     {
+      "fala": "Até que um país saído do apartheid decidiu dar a ele um novo sentido: reconciliação.",
+      "legenda": "Até que um país saído do apartheid decidiu dar a ele um novo sentido: reconciliação."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "A história começa em mil oitocentos e trinta e oito, às margens do rio Ncome, na atual província de KwaZulu-Natal.",
+      "legenda": "A história começa em 1838, às margens do rio Ncome, na atual província de KwaZulu-Natal."
+     },
+     {
+      "fala": "Cerca de quatrocentos e setenta colonos bôeres, os chamados voortrekkers, enfrentaram milhares de guerreiros do rei zulu Dingane.",
+      "legenda": "Cerca de 470 colonos bôeres, os chamados voortrekkers, enfrentaram milhares de guerreiros do rei zulu Dingane."
+     },
+     {
+      "fala": "Ao fim da batalha, cerca de três mil zulus estavam mortos.",
+      "legenda": "Ao fim da batalha, cerca de 3 mil zulus estavam mortos."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Antes do combate, os colonos tinham feito um voto: se vencessem, guardariam a data como dia de ação de graças.",
+      "legenda": "Antes do combate, os colonos tinham feito um voto: se vencessem, guardariam a data como dia de ação de graças."
+     },
+     {
+      "fala": "Por muito tempo, ela foi chamada de Dia de Dingane.",
+      "legenda": "Por muito tempo, ela foi chamada de Dia de Dingane."
+     },
+     {
+      "fala": "Em mil novecentos e cinquenta e dois, passou a se chamar Dia do Voto.",
+      "legenda": "Em 1952, passou a se chamar Dia do Voto."
+     },
+     {
+      "fala": "Para a maioria negra do país, era a lembrança de uma derrota.",
+      "legenda": "Para a maioria negra do país, era a lembrança de uma derrota."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Em mil novecentos e sessenta, a polícia do apartheid massacrou manifestantes em Sharpeville.",
+      "legenda": "Em 1960, a polícia do apartheid massacrou manifestantes em Sharpeville."
+     },
+     {
+      "fala": "Para muitos líderes negros, a resistência pacífica já não bastava.",
+      "legenda": "Para muitos líderes negros, a resistência pacífica já não bastava."
+     },
+     {
+      "fala": "Nelson Mandela propôs a criação de um braço armado do Congresso Nacional Africano.",
+      "legenda": "Nelson Mandela propôs a criação de um braço armado do Congresso Nacional Africano."
+     },
+     {
+      "fala": "Ele nasceu justamente nessa data, em mil novecentos e sessenta e um, com o nome de Umkhonto we Sizwe.",
+      "legenda": "Ele nasceu justamente nessa data, em 1961, com o nome de Umkhonto we Sizwe."
+     },
+     {
+      "fala": "Na estreia, fez atos de sabotagem contra prédios do governo em Joanesburgo, Port Elizabeth e Durban.",
+      "legenda": "Na estreia, fez atos de sabotagem contra prédios do governo em Joanesburgo, Port Elizabeth e Durban."
+     },
+     {
+      "fala": "Em mil novecentos e sessenta e três, os líderes do grupo foram presos.",
+      "legenda": "Em 1963, os líderes do grupo foram presos."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Décadas depois, o apartheid caiu e Mandela chegou à Presidência.",
+      "legenda": "Décadas depois, o apartheid caiu e Mandela chegou à Presidência."
+     },
+     {
+      "fala": "O governo democrático olhou para aquela data e viu as duas tradições: a dos africâneres e a da luta pela libertação.",
+      "legenda": "O governo democrático olhou para aquela data e viu as duas tradições: a dos africâneres e a da luta pela libertação."
+     },
+     {
+      "fala": "Em vez de apagar uma delas, decidiu reconhecer as duas.",
+      "legenda": "Em vez de apagar uma delas, decidiu reconhecer as duas."
+     },
+     {
+      "fala": "Assim nasceu o Dia da Reconciliação, comemorado como feriado pela primeira vez em mil novecentos e noventa e cinco.",
+      "legenda": "Assim nasceu o Dia da Reconciliação, comemorado como feriado pela primeira vez em 1995."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "No mesmo ano, uma lei criou a Comissão da Verdade e Reconciliação.",
+      "legenda": "No mesmo ano, uma lei criou a Comissão da Verdade e Reconciliação."
+     },
+     {
+      "fala": "À frente dela, o arcebispo Desmond Tutu, nomeado por Mandela.",
+      "legenda": "À frente dela, o arcebispo Desmond Tutu, nomeado por Mandela."
+     },
+     {
+      "fala": "A comissão ouviu mais de vinte e dois mil depoimentos de vítimas e recebeu mais de sete mil pedidos de anistia.",
+      "legenda": "A comissão ouviu mais de 22 mil depoimentos de vítimas e recebeu mais de 7 mil pedidos de anistia."
+     },
+     {
+      "fala": "Pela primeira vez, o país ouviu em público o que o apartheid tinha feito.",
+      "legenda": "Pela primeira vez, o país ouviu em público o que o apartheid tinha feito."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Em dois mil e treze, um dia depois do enterro de Nelson Mandela, o país inaugurou nessa data uma estátua de bronze dele, com nove metros de altura, em Pretória.",
+      "legenda": "Em 2013, um dia depois do enterro de Nelson Mandela, o país inaugurou nessa data uma estátua de bronze dele, com 9 metros de altura, em Pretória."
+     },
+     {
+      "fala": "A estátua virou um símbolo do que o feriado pede: lembrar a dor e escolher a convivência.",
+      "legenda": "A estátua virou um símbolo do que o feriado pede: lembrar a dor e escolher a convivência."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Histórias como essa você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como essa você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

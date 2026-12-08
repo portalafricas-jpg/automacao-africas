@@ -1,0 +1,450 @@
+{
+ "episodio": "André Rebouças, o engenheiro que lutou pela abolição",
+ "assunto": "A história de André Rebouças",
+ "conferida": true,
+ "conferida_por": "Claude, olhando cada imagem, em 08/12/2026",
+ "regra": "Só entram fotos da lista 'fotos' (domínio público ou CC0, conferidas). Cena com 'pessoa' só usa foto conferida como sendo dessa pessoa. Pessoa sem foto em domínio público entra em arte da casa (tipo 'arte').",
+ "fotos": {
+  "01_Rodolfo_Bernardelli_-_Retrato_de_Andr_Rebou_as.jpg": {
+   "mostra": "André Rebouças",
+   "conferida": true,
+   "descricao": "Retrato de André Rebouças, pintura de Rodolfo Bernardelli (1897)"
+  },
+  "02_Andre_rebou_as_00.jpg": {
+   "mostra": "André Rebouças",
+   "conferida": true,
+   "descricao": "André Rebouças em Paris, cerca de 1862 (fotografia)"
+  },
+  "04_Planta_do_acampamento_e_da_Batalha_de_Tuyuty_a_24_de_maio_de.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Planta do acampamento e da Batalha de Tuiuti, 1866 (mapa, sem pessoas)"
+  },
+  "07_Jovem_Andr_Rebou_as_em_Paris_01.jpg": {
+   "mostra": "André Rebouças",
+   "conferida": true,
+   "descricao": "André Rebouças jovem, em Paris, de corpo inteiro"
+  },
+  "08_Jovem_Andr_Rebou_as_em_Paris_02.jpg": {
+   "mostra": "André Rebouças",
+   "conferida": true,
+   "descricao": "Mesma foto, com a legenda impressa 'André Rebouças em Paris'"
+  },
+  "09_Retrato_do_Jovem_Andr_Rebou_as.jpg": {
+   "mostra": "André Rebouças",
+   "conferida": true,
+   "descricao": "Retrato pintado do jovem André Rebouças"
+  },
+  "10_Andr_Pinto_Rebou_as_da_cole_o_Museu_Hist_rico_Nacional_Brasi.jpg": {
+   "mostra": "André Rebouças",
+   "conferida": true,
+   "descricao": "Retrato de André Rebouças, coleção do Museu Histórico Nacional (Bernardelli)"
+  },
+  "13_Andr_Rebou_as_Img_-_O_Imp_rio_Brazileiro_.jpg": {
+   "mostra": "André Rebouças",
+   "conferida": true,
+   "descricao": "Desenho de André Rebouças publicado no livro 'O Império Brazileiro', de Oliveira Lima"
+  },
+  "14_Cais_do_Valongo_e_Armaz_m_das_Docas_Andr_Rebou_as.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Cais do Valongo e o Armazém Docas André Rebouças, Rio de Janeiro (foto CC0, 2026)"
+  },
+  "24_Missa_campal_celebrada_em_a_o_de_gra_as_pela_Aboli_o_da_Escr.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Missa campal pela Abolição, Campo de São Cristóvão, Rio, 17/05/1888 (multidão; ninguém identificado)"
+  }
+ },
+ "vertical": [
+  {
+   "tipo": "gancho",
+   "fundo": "02_Andre_rebou_as_00.jpg",
+   "texto": [
+    "SEM QUARTO",
+    "por causa da cor da pele"
+   ],
+   "falas": [
+    "b1_0"
+   ],
+   "origem": "50% 30%",
+   "id": "c01"
+  },
+  {
+   "foto": "10_Andr_Pinto_Rebou_as_da_cole_o_Museu_Hist_rico_Nacional_Brasi.jpg",
+   "falas": [
+    "b1_1"
+   ],
+   "rotulo": "André Rebouças · retrato de Rodolfo Bernardelli",
+   "pessoa": "André Rebouças",
+   "recorte": true,
+   "kw": "ENGENHEIRO",
+   "selo": "CALENDÁRIO AFRO",
+   "origem": "50% 30%",
+   "id": "c02",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "07_Jovem_Andr_Rebou_as_em_Paris_01.jpg",
+   "falas": [
+    "b2_0",
+    "b2_1"
+   ],
+   "rotulo": "André Rebouças em Paris",
+   "pessoa": "André Rebouças",
+   "origem": "50% 25%",
+   "id": "c03",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "14_Cais_do_Valongo_e_Armaz_m_das_Docas_Andr_Rebou_as.jpg",
+   "falas": [
+    "b3_0"
+   ],
+   "rotulo": "Cais do Valongo e Armazém Docas André Rebouças · Rio de Janeiro",
+   "id": "c04",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "24_Missa_campal_celebrada_em_a_o_de_gra_as_pela_Aboli_o_da_Escr.jpg",
+   "falas": [
+    "b4_0"
+   ],
+   "rotulo": "Missa campal pela abolição · Rio de Janeiro, 1888",
+   "mov": "passeia",
+   "virada": true,
+   "id": "c05"
+  },
+  {
+   "foto": "02_Andre_rebou_as_00.jpg",
+   "falas": [
+    "b4_1"
+   ],
+   "rotulo": "André Rebouças · Paris, cerca de 1862",
+   "pessoa": "André Rebouças",
+   "recorte": true,
+   "kw": "ABOLIÇÃO",
+   "origem": "50% 30%",
+   "id": "c06",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "09_Retrato_do_Jovem_Andr_Rebou_as.jpg",
+   "falas": [
+    "b5_0",
+    "b5_1"
+   ],
+   "rotulo": "André Rebouças",
+   "pessoa": "André Rebouças",
+   "mov": "lento",
+   "desfecho": true,
+   "origem": "50% 35%",
+   "id": "c07"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "01_Rodolfo_Bernardelli_-_Retrato_de_Andr_Rebou_as.jpg",
+   "selo": "HERÓI DA PÁTRIA",
+   "t1": "2024",
+   "t2": "Livro dos Heróis e Heroínas da Pátria",
+   "falas": [
+    "b6_0"
+   ],
+   "id": "c08"
+  },
+  {
+   "foto": "01_Rodolfo_Bernardelli_-_Retrato_de_Andr_Rebou_as.jpg",
+   "falas": [
+    "b7_0"
+   ],
+   "rotulo": "André Rebouças, o engenheiro da abolição",
+   "pessoa": "André Rebouças",
+   "selo": "CALENDÁRIO AFRO",
+   "origem": "50% 30%",
+   "id": "c09",
+   "mov": "aproxima"
+  }
+ ],
+ "deitado": [
+  {
+   "tipo": "gancho",
+   "fundo": "02_Andre_rebou_as_00.jpg",
+   "texto": [
+    "1873",
+    "Nova York"
+   ],
+   "falas": [
+    "d1_0",
+    "d1_1"
+   ],
+   "origem": "50% 30%",
+   "id": "c01"
+  },
+  {
+   "foto": "10_Andr_Pinto_Rebou_as_da_cole_o_Museu_Hist_rico_Nacional_Brasi.jpg",
+   "falas": [
+    "d1_2",
+    "d1_3"
+   ],
+   "rotulo": "André Rebouças · retrato de Rodolfo Bernardelli",
+   "pessoa": "André Rebouças",
+   "recorte": true,
+   "kw": "ENGENHEIRO",
+   "selo": "CALENDÁRIO AFRO",
+   "id": "c02",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "09_Retrato_do_Jovem_Andr_Rebou_as.jpg",
+   "selo": "NASCIMENTO",
+   "t1": "1838",
+   "t2": "Cachoeira · Bahia",
+   "falas": [
+    "d2_0",
+    "d2_1"
+   ],
+   "id": "c03",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "07_Jovem_Andr_Rebou_as_em_Paris_01.jpg",
+   "falas": [
+    "d2_2",
+    "d2_3"
+   ],
+   "rotulo": "André Rebouças jovem, em Paris",
+   "pessoa": "André Rebouças",
+   "id": "c04",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "02_Andre_rebou_as_00.jpg",
+   "selo": "ESCOLA MILITAR",
+   "t1": "1860",
+   "t2": "o primeiro engenheiro negro formado",
+   "falas": [
+    "d2_4"
+   ],
+   "id": "c05",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "02_Andre_rebou_as_00.jpg",
+   "falas": [
+    "d3_0"
+   ],
+   "rotulo": "André Rebouças · Paris, cerca de 1862",
+   "pessoa": "André Rebouças",
+   "id": "c06",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Portos e fortalezas",
+   "sub": "Santos · Paranaguá · Santa Catarina · Maranhão",
+   "falas": [
+    "d3_1",
+    "d3_2"
+   ],
+   "id": "c07"
+  },
+  {
+   "foto": "04_Planta_do_acampamento_e_da_Batalha_de_Tuyuty_a_24_de_maio_de.jpg",
+   "falas": [
+    "d3_3"
+   ],
+   "rotulo": "Planta da Batalha de Tuiuti, na Guerra do Paraguai · 1866",
+   "virada": true,
+   "id": "c08",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "14_Cais_do_Valongo_e_Armaz_m_das_Docas_Andr_Rebou_as.jpg",
+   "falas": [
+    "d4_0",
+    "d4_1"
+   ],
+   "rotulo": "Cais do Valongo e Armazém Docas André Rebouças · Rio de Janeiro",
+   "id": "c09",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "14_Cais_do_Valongo_e_Armaz_m_das_Docas_Andr_Rebou_as.jpg",
+   "selo": "PEQUENA ÁFRICA",
+   "t1": "2025",
+   "t2": "Armazém Docas André Rebouças",
+   "falas": [
+    "d4_2"
+   ],
+   "id": "c10"
+  },
+  {
+   "foto": "13_Andr_Rebou_as_Img_-_O_Imp_rio_Brazileiro_.jpg",
+   "falas": [
+    "d5_0",
+    "d5_1"
+   ],
+   "rotulo": "André Rebouças · desenho publicado em O Império Brazileiro",
+   "pessoa": "André Rebouças",
+   "virada": true,
+   "id": "c11",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "08_Jovem_Andr_Rebou_as_em_Paris_02.jpg",
+   "selo": "NOVA YORK · 1873",
+   "t1": "Dois dias",
+   "t2": "sem comer, na volta de trem",
+   "falas": [
+    "d5_2",
+    "d5_3"
+   ],
+   "escura": true,
+   "id": "c12"
+  },
+  {
+   "foto": "24_Missa_campal_celebrada_em_a_o_de_gra_as_pela_Aboli_o_da_Escr.jpg",
+   "falas": [
+    "d6_0",
+    "d6_1"
+   ],
+   "rotulo": "Missa campal pela abolição · Rio de Janeiro, 1888",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c13",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "10_Andr_Pinto_Rebou_as_da_cole_o_Museu_Hist_rico_Nacional_Brasi.jpg",
+   "falas": [
+    "d6_2",
+    "d6_3"
+   ],
+   "rotulo": "André Rebouças",
+   "pessoa": "André Rebouças",
+   "recorte": true,
+   "kw": "ABOLIÇÃO",
+   "id": "c14",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "02_Andre_rebou_as_00.jpg",
+   "selo": "TERRA E EDUCAÇÃO",
+   "t1": "Abolição imediata",
+   "t2": "e sem indenização",
+   "falas": [
+    "d6_4"
+   ],
+   "id": "c15",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "09_Retrato_do_Jovem_Andr_Rebou_as.jpg",
+   "falas": [
+    "d6_5"
+   ],
+   "rotulo": "André Rebouças",
+   "pessoa": "André Rebouças",
+   "id": "c16",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "01_Rodolfo_Bernardelli_-_Retrato_de_Andr_Rebou_as.jpg",
+   "falas": [
+    "d7_0",
+    "d7_1"
+   ],
+   "rotulo": "André Rebouças · retrato de Rodolfo Bernardelli",
+   "pessoa": "André Rebouças",
+   "virada": true,
+   "id": "c17",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "O negro André",
+   "sub": "Luanda · Moçambique · Transvaal",
+   "falas": [
+    "d7_2",
+    "d7_3"
+   ],
+   "id": "c18"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "09_Retrato_do_Jovem_Andr_Rebou_as.jpg",
+   "selo": "ILHA DA MADEIRA",
+   "t1": "1898",
+   "t2": "morre aos 60 anos",
+   "falas": [
+    "d8_0",
+    "d8_1"
+   ],
+   "desfecho": true,
+   "id": "c19",
+   "estilo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "01_Rodolfo_Bernardelli_-_Retrato_de_Andr_Rebou_as.jpg",
+   "selo": "HERÓI DA PÁTRIA",
+   "t1": "2024",
+   "t2": "Livro dos Heróis e Heroínas da Pátria",
+   "falas": [
+    "d9_0",
+    "d9_1"
+   ],
+   "id": "c20"
+  },
+  {
+   "foto": "08_Jovem_Andr_Rebou_as_em_Paris_02.jpg",
+   "falas": [
+    "d9_2"
+   ],
+   "rotulo": "André Rebouças em Paris",
+   "pessoa": "André Rebouças",
+   "id": "c21",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "01_Rodolfo_Bernardelli_-_Retrato_de_Andr_Rebou_as.jpg",
+   "falas": [
+    "d9_3"
+   ],
+   "rotulo": "André Rebouças, o engenheiro da abolição",
+   "pessoa": "André Rebouças",
+   "recorte": true,
+   "kw": "LIBERDADE",
+   "selo": "CALENDÁRIO AFRO",
+   "id": "c22",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "10_Andr_Pinto_Rebou_as_da_cole_o_Museu_Hist_rico_Nacional_Brasi.jpg",
+   "falas": [
+    "d10_0"
+   ],
+   "rotulo": "André Rebouças",
+   "pessoa": "André Rebouças",
+   "mov": "lento",
+   "id": "c23",
+   "tipo": "moldura"
+  }
+ ]
+}

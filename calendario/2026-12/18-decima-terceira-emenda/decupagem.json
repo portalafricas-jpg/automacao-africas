@@ -1,0 +1,412 @@
+{
+ "episodio": "A 13ª Emenda e a brecha que manteve o trabalho forçado",
+ "assunto": "A história da 13ª Emenda",
+ "conferida": true,
+ "conferida_por": "Claude, olhando cada imagem, em 08/12/2026",
+ "regra": "Só entram fotos da lista 'fotos' (domínio público ou CC0, conferidas). Cena com 'pessoa' só usa foto conferida como sendo dessa pessoa. Pessoa sem foto em domínio público entra em arte da casa (tipo 'arte').",
+ "fotos": {
+  "01_13th_Amendment_Pg1of1_AC.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Resolução da 13ª Emenda, documento original (1865)"
+  },
+  "02_AdoptionOf13thAmendment.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Harper's Weekly: celebração na Câmara após a aprovação da emenda (gravura, 1865)"
+  },
+  "04_Scene_in_the_House_on_the_passage_of_the_proposition_to_amen.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Harper's Weekly, 1865: cena na Câmara na aprovação da emenda (página do jornal)"
+  },
+  "05_13th_Amendment_signed_by_Abraham_Lincoln.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Cópia da 13ª Emenda assinada por Abraham Lincoln e congressistas (documento)"
+  },
+  "13_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Proclamação do secretário de Estado William Seward sobre a ratificação (1ª página, manuscrito)"
+  },
+  "14_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Proclamação de Seward: página com o texto da Seção 1 da emenda (manuscrito)"
+  },
+  "20_Emancipation_Day_celebration_-_1900-06-19.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Celebração do Dia da Emancipação no Texas, 1900 (pessoas negras não identificadas)"
+  },
+  "21_Juneteenth_Celebration_at_Emancipation_Park_1880.png": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Celebração da emancipação no Emancipation Park, Texas, 1880 (grupo não identificado)"
+  },
+  "25_A_Southern_chain_gang_c1903-restore.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Presos negros alugados para cortar madeira, sul dos Estados Unidos, cerca de 1903"
+  }
+ },
+ "vertical": [
+  {
+   "tipo": "gancho",
+   "fundo": "14_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "texto": [
+    "NEM A ESCRAVIDÃO",
+    "existirá nos Estados Unidos"
+   ],
+   "falas": [
+    "b1_0"
+   ],
+   "sem_legenda": [
+    "b1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "foto": "01_13th_Amendment_Pg1of1_AC.jpg",
+   "falas": [
+    "b1_1"
+   ],
+   "rotulo": "Décima Terceira Emenda · documento original, 1865",
+   "selo": "CALENDÁRIO AFRO",
+   "origem": "50% 25%",
+   "id": "c02",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "21_Juneteenth_Celebration_at_Emancipation_Park_1880.png",
+   "selo": "1861",
+   "t1": "4 milhões",
+   "t2": "de pessoas escravizadas",
+   "falas": [
+    "b2_0"
+   ],
+   "id": "c03"
+  },
+  {
+   "foto": "05_13th_Amendment_signed_by_Abraham_Lincoln.jpg",
+   "falas": [
+    "b2_1"
+   ],
+   "rotulo": "Cópia da emenda assinada por Abraham Lincoln",
+   "id": "c04",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "04_Scene_in_the_House_on_the_passage_of_the_proposition_to_amen.jpg",
+   "falas": [
+    "b3_0",
+    "b3_1"
+   ],
+   "rotulo": "Aprovação na Câmara · Harper's Weekly, 1865",
+   "origem": "50% 45%",
+   "id": "c05",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "13_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "falas": [
+    "b3_2"
+   ],
+   "rotulo": "Proclamação de William Seward sobre a ratificação · 1865",
+   "origem": "50% 25%",
+   "id": "c06",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "14_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "selo": "A EXCEÇÃO",
+   "t1": "Exceto",
+   "t2": "como punição por crime",
+   "falas": [
+    "b4_0"
+   ],
+   "virada": true,
+   "id": "c07"
+  },
+  {
+   "foto": "25_A_Southern_chain_gang_c1903-restore.jpg",
+   "falas": [
+    "b4_1"
+   ],
+   "rotulo": "Presos alugados para trabalhar · sul dos Estados Unidos, cerca de 1903",
+   "origem": "50% 35%",
+   "id": "c08",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "01_13th_Amendment_Pg1of1_AC.jpg",
+   "selo": "MISSISSIPPI",
+   "t1": "2013",
+   "t2": "ratificação oficial",
+   "falas": [
+    "b5_0"
+   ],
+   "desfecho": true,
+   "id": "c09"
+  },
+  {
+   "foto": "20_Emancipation_Day_celebration_-_1900-06-19.jpg",
+   "falas": [
+    "b6_0"
+   ],
+   "rotulo": "Celebração da emancipação no Texas · 1900",
+   "mov": "passeia",
+   "id": "c10"
+  }
+ ],
+ "deitado": [
+  {
+   "tipo": "gancho",
+   "fundo": "14_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "texto": [
+    "NEM A ESCRAVIDÃO",
+    "existirá nos Estados Unidos"
+   ],
+   "falas": [
+    "d1_0"
+   ],
+   "sem_legenda": [
+    "d1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "foto": "01_13th_Amendment_Pg1of1_AC.jpg",
+   "falas": [
+    "d1_1"
+   ],
+   "rotulo": "Décima Terceira Emenda · documento original, 1865",
+   "selo": "CALENDÁRIO AFRO",
+   "id": "c02",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "14_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "selo": "UMA EXCEÇÃO",
+   "t1": "Mas...",
+   "t2": "uma brecha no meio da frase",
+   "falas": [
+    "d1_2"
+   ],
+   "id": "c03",
+   "estilo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "21_Juneteenth_Celebration_at_Emancipation_Park_1880.png",
+   "selo": "1861",
+   "t1": "4 milhões",
+   "t2": "de pessoas escravizadas",
+   "falas": [
+    "d2_0"
+   ],
+   "id": "c04"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Guerra Civil",
+   "sub": "o Norte contra os estados do Sul · 1861",
+   "falas": [
+    "d2_1"
+   ],
+   "id": "c05"
+  },
+  {
+   "foto": "05_13th_Amendment_signed_by_Abraham_Lincoln.jpg",
+   "falas": [
+    "d2_2",
+    "d2_3",
+    "d2_4"
+   ],
+   "rotulo": "Cópia da emenda assinada por Abraham Lincoln",
+   "id": "c06",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "01_13th_Amendment_Pg1of1_AC.jpg",
+   "falas": [
+    "d3_0",
+    "d3_1"
+   ],
+   "rotulo": "Décima Terceira Emenda · documento original",
+   "id": "c07",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "02_AdoptionOf13thAmendment.jpg",
+   "falas": [
+    "d3_2",
+    "d3_3"
+   ],
+   "rotulo": "Celebração na Câmara após a aprovação · gravura de 1865",
+   "tipo": "cheia",
+   "id": "c08",
+   "mov": "aproxima",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "04_Scene_in_the_House_on_the_passage_of_the_proposition_to_amen.jpg",
+   "falas": [
+    "d3_4"
+   ],
+   "rotulo": "Harper's Weekly · 1865",
+   "id": "c09",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "13_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "selo": "RATIFICAÇÃO",
+   "t1": "27 estados",
+   "t2": "três quartos do país",
+   "falas": [
+    "d4_0",
+    "d4_1",
+    "d4_2"
+   ],
+   "id": "c10"
+  },
+  {
+   "foto": "13_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "falas": [
+    "d4_3"
+   ],
+   "rotulo": "Proclamação de William Seward sobre a ratificação · 1865",
+   "id": "c11",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "20_Emancipation_Day_celebration_-_1900-06-19.jpg",
+   "falas": [
+    "d4_4"
+   ],
+   "rotulo": "Celebração da emancipação no Texas · 1900",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c12",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "14_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "falas": [
+    "d5_0",
+    "d5_1"
+   ],
+   "rotulo": "O texto da emenda na proclamação de 1865",
+   "virada": true,
+   "id": "c13",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "14_Proclamation_of_the_Secretary_of_State_Regarding_the_Ratific.jpg",
+   "selo": "A BRECHA",
+   "t1": "Exceto",
+   "t2": "como punição por crime",
+   "falas": [
+    "d5_2"
+   ],
+   "escura": true,
+   "id": "c14"
+  },
+  {
+   "foto": "25_A_Southern_chain_gang_c1903-restore.jpg",
+   "falas": [
+    "d6_0",
+    "d6_1",
+    "d6_2"
+   ],
+   "rotulo": "Presos alugados para trabalhar · sul dos Estados Unidos, cerca de 1903",
+   "id": "c15",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "25_A_Southern_chain_gang_c1903-restore.jpg",
+   "selo": "VIRGÍNIA · 1871",
+   "t1": "Escravo do Estado",
+   "t2": "foi como a Justiça chamou o preso",
+   "falas": [
+    "d6_3"
+   ],
+   "id": "c16"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "25_A_Southern_chain_gang_c1903-restore.jpg",
+   "selo": "TEXAS",
+   "t1": "3.500",
+   "t2": "presos mortos entre 1866 e 1912",
+   "falas": [
+    "d6_4"
+   ],
+   "desfecho": true,
+   "id": "c17",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "01_13th_Amendment_Pg1of1_AC.jpg",
+   "falas": [
+    "d7_0",
+    "d7_1"
+   ],
+   "rotulo": "Décima Terceira Emenda · documento original",
+   "id": "c18",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "01_13th_Amendment_Pg1of1_AC.jpg",
+   "selo": "MISSISSIPPI",
+   "t1": "2013",
+   "t2": "ratificação oficial",
+   "falas": [
+    "d7_2",
+    "d7_3"
+   ],
+   "id": "c19",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "21_Juneteenth_Celebration_at_Emancipation_Park_1880.png",
+   "falas": [
+    "d8_0",
+    "d8_1"
+   ],
+   "rotulo": "Celebração da emancipação no Texas · 1880",
+   "tipo": "cheia",
+   "mov": "lento",
+   "id": "c20",
+   "origem": "50% 45%"
+  },
+  {
+   "foto": "20_Emancipation_Day_celebration_-_1900-06-19.jpg",
+   "falas": [
+    "d9_0"
+   ],
+   "rotulo": "Celebração da emancipação no Texas · 1900",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c21",
+   "origem": "50% 45%"
+  }
+ ]
+}

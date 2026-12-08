@@ -1,0 +1,267 @@
+{
+ "episodio": "Antonieta de Barros, a primeira deputada negra do Brasil",
+ "dia": "2026-12-19",
+ "personagem": "Antonieta de Barros",
+ "fato_principal": "Primeira mulher negra eleita deputada no Brasil (Santa Catarina, mandato a partir de 1935)",
+ "status": "aguardando validação do Washington",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 158,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Filha de uma lavadeira que tinha sido escravizada, ela se tornou a primeira mulher negra eleita deputada no Brasil.",
+      "legenda": "Filha de uma lavadeira que tinha sido escravizada, ela se tornou a primeira mulher negra eleita deputada no Brasil."
+     },
+     {
+      "fala": "Antonieta de Barros.",
+      "legenda": "Antonieta de Barros."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Nasceu em mil novecentos e um, em Florianópolis.",
+      "legenda": "Nasceu em 1901, em Florianópolis."
+     },
+     {
+      "fala": "Formou-se professora e, aos vinte e um anos, abriu um curso para alfabetizar.",
+      "legenda": "Formou-se professora e, aos 21 anos, abriu um curso para alfabetizar."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "No mesmo ano, fundou o jornal A Semana.",
+      "legenda": "No mesmo ano, fundou o jornal A Semana."
+     },
+     {
+      "fala": "Escrevia com o nome de Maria da Ilha.",
+      "legenda": "Escrevia com o nome de Maria da Ilha."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Disputou a eleição de mil novecentos e trinta e quatro e chegou à Assembleia Legislativa de Santa Catarina no ano seguinte.",
+      "legenda": "Disputou a eleição de 1934 e chegou à Assembleia Legislativa de Santa Catarina no ano seguinte."
+     },
+     {
+      "fala": "Ajudou a escrever o capítulo sobre educação e cultura da Constituição do estado.",
+      "legenda": "Ajudou a escrever o capítulo sobre educação e cultura da Constituição do estado."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Voltou à Assembleia em mil novecentos e quarenta e oito e criou, por lei, o Dia do Professor em Santa Catarina.",
+      "legenda": "Voltou à Assembleia em 1948 e criou, por lei, o Dia do Professor em Santa Catarina."
+     },
+     {
+      "fala": "Quinze anos antes da lei nacional.",
+      "legenda": "15 anos antes da lei nacional."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Morreu em mil novecentos e cinquenta e dois. Em dois mil e vinte e três, entrou para o Livro dos Heróis e Heroínas da Pátria.",
+      "legenda": "Morreu em 1952. Em 2023, entrou para o Livro dos Heróis e Heroínas da Pátria."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Histórias como a de Antonieta de Barros você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Antonieta de Barros você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 369,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Mil novecentos e trinta e cinco. Uma professora negra entra na Assembleia Legislativa de Santa Catarina, não como visitante, mas como deputada.",
+      "legenda": "1935. Uma professora negra entra na Assembleia Legislativa de Santa Catarina, não como visitante, mas como deputada."
+     },
+     {
+      "fala": "Ela foi a primeira mulher negra eleita deputada no Brasil.",
+      "legenda": "Ela foi a primeira mulher negra eleita deputada no Brasil."
+     },
+     {
+      "fala": "O nome dela: Antonieta de Barros.",
+      "legenda": "O nome dela: Antonieta de Barros."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Antonieta nasceu em Florianópolis, em mil novecentos e um.",
+      "legenda": "Antonieta nasceu em Florianópolis, em 1901."
+     },
+     {
+      "fala": "A mãe, Catarina de Barros, tinha sido escravizada e, depois da liberdade, trabalhou como lavadeira.",
+      "legenda": "A mãe, Catarina de Barros, tinha sido escravizada e, depois da liberdade, trabalhou como lavadeira."
+     },
+     {
+      "fala": "Foi com esse trabalho que criou os três filhos.",
+      "legenda": "Foi com esse trabalho que criou os três filhos."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Em mil novecentos e vinte e um, Antonieta se formou professora pela Escola Normal.",
+      "legenda": "Em 1921, Antonieta se formou professora pela Escola Normal."
+     },
+     {
+      "fala": "No ano seguinte, aos vinte e um anos, fundou o Curso Particular Antonieta de Barros, para alfabetizar.",
+      "legenda": "No ano seguinte, aos 21 anos, fundou o Curso Particular Antonieta de Barros, para alfabetizar."
+     },
+     {
+      "fala": "Ela dirigiu o curso até o fim da vida.",
+      "legenda": "Ela dirigiu o curso até o fim da vida."
+     },
+     {
+      "fala": "Para Antonieta, educação era o caminho da liberdade.",
+      "legenda": "Para Antonieta, educação era o caminho da liberdade."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Também foi jornalista.",
+      "legenda": "Também foi jornalista."
+     },
+     {
+      "fala": "Fundou o jornal A Semana e, mais tarde, dirigiu a revista Vida Ilhoa.",
+      "legenda": "Fundou o jornal A Semana e, mais tarde, dirigiu a revista Vida Ilhoa."
+     },
+     {
+      "fala": "Assinava artigos com o nome de Maria da Ilha.",
+      "legenda": "Assinava artigos com o nome de Maria da Ilha."
+     },
+     {
+      "fala": "Em mil novecentos e trinta e sete, reuniu suas crônicas no livro Farrapos de Ideias.",
+      "legenda": "Em 1937, reuniu suas crônicas no livro Farrapos de Ideias."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Em mil novecentos e trinta e quatro, as mulheres votavam havia pouco tempo no Brasil, e Antonieta decidiu concorrer.",
+      "legenda": "Em 1934, as mulheres votavam havia pouco tempo no Brasil, e Antonieta decidiu concorrer."
+     },
+     {
+      "fala": "Ficou como suplente e, em mil novecentos e trinta e cinco, assumiu a cadeira na Assembleia.",
+      "legenda": "Ficou como suplente e, em 1935, assumiu a cadeira na Assembleia."
+     },
+     {
+      "fala": "Foi também a primeira deputada da história de Santa Catarina.",
+      "legenda": "Foi também a primeira deputada da história de Santa Catarina."
+     },
+     {
+      "fala": "Na Constituinte do estado, escreveu os capítulos sobre educação e cultura e sobre o funcionalismo.",
+      "legenda": "Na Constituinte do estado, escreveu os capítulos sobre educação e cultura e sobre o funcionalismo."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Em mil novecentos e trinta e sete, presidiu uma sessão da Assembleia.",
+      "legenda": "Em 1937, presidiu uma sessão da Assembleia."
+     },
+     {
+      "fala": "Foi a primeira mulher no Brasil a ocupar a presidência de uma Assembleia Legislativa.",
+      "legenda": "Foi a primeira mulher no Brasil a ocupar a presidência de uma Assembleia Legislativa."
+     },
+     {
+      "fala": "Meses depois, o Estado Novo fechou os parlamentos, e o mandato acabou.",
+      "legenda": "Meses depois, o Estado Novo fechou os parlamentos, e o mandato acabou."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Antonieta voltou à Assembleia em mil novecentos e quarenta e oito.",
+      "legenda": "Antonieta voltou à Assembleia em 1948."
+     },
+     {
+      "fala": "Nesse mandato, uma lei criou em Santa Catarina o Dia do Professor, em quinze de outubro.",
+      "legenda": "Nesse mandato, uma lei criou em Santa Catarina o Dia do Professor, em quinze de outubro."
+     },
+     {
+      "fala": "A data só virou lei no país inteiro quinze anos depois.",
+      "legenda": "A data só virou lei no país inteiro 15 anos depois."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Antonieta de Barros morreu em Florianópolis, em mil novecentos e cinquenta e dois.",
+      "legenda": "Antonieta de Barros morreu em Florianópolis, em 1952."
+     },
+     {
+      "fala": "O nome dela está num túnel da cidade, num auditório da Assembleia e num mural no centro.",
+      "legenda": "O nome dela está num túnel da cidade, num auditório da Assembleia e num mural no centro."
+     },
+     {
+      "fala": "Em dois mil e vinte e três, entrou para o Livro dos Heróis e Heroínas da Pátria.",
+      "legenda": "Em 2023, entrou para o Livro dos Heróis e Heroínas da Pátria."
+     },
+     {
+      "fala": "A filha da lavadeira abriu caminho para todas as mulheres negras que vieram depois.",
+      "legenda": "A filha da lavadeira abriu caminho para todas as mulheres negras que vieram depois."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "Histórias como a de Antonieta de Barros você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Antonieta de Barros você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "episodio": "A 13ª Emenda e a brecha que manteve o trabalho forçado",
+ "dia": "2026-12-18",
+ "personagem": "13ª Emenda à Constituição dos Estados Unidos",
+ "fato_principal": "Emenda que aboliu a escravidão, proclamada em 1865",
+ "status": "aguardando validação do Washington",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 151,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Nem a escravidão, nem a servidão involuntária existirão nos Estados Unidos.",
+      "legenda": "Nem a escravidão, nem a servidão involuntária existirão nos Estados Unidos."
+     },
+     {
+      "fala": "Essa frase entrou na Constituição americana em mil oitocentos e sessenta e cinco. Mas trazia uma exceção.",
+      "legenda": "Essa frase entrou na Constituição americana em 1865. Mas trazia uma exceção."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e sessenta e um, mais de quatro milhões de pessoas viviam escravizadas no país.",
+      "legenda": "Em 1861, mais de 4 milhões de pessoas viviam escravizadas no país."
+     },
+     {
+      "fala": "A Proclamação de Emancipação, de Abraham Lincoln, só valia nos estados rebeldes do Sul.",
+      "legenda": "A Proclamação de Emancipação, de Abraham Lincoln, só valia nos estados rebeldes do Sul."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Por isso, Lincoln defendeu uma emenda à Constituição.",
+      "legenda": "Por isso, Lincoln defendeu uma emenda à Constituição."
+     },
+     {
+      "fala": "A Câmara aprovou por cento e dezenove votos a cinquenta e seis.",
+      "legenda": "A Câmara aprovou por 119 votos a 56."
+     },
+     {
+      "fala": "No fim de mil oitocentos e sessenta e cinco, a emenda alcançou três quartos dos estados e foi proclamada.",
+      "legenda": "No fim de 1865, a emenda alcançou três quartos dos estados e foi proclamada."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "A exceção: a escravidão continuava permitida como punição por crime.",
+      "legenda": "A exceção: a escravidão continuava permitida como punição por crime."
+     },
+     {
+      "fala": "Estados prendiam pessoas negras por delitos como vadiagem e alugavam os presos para trabalhar sem salário em fazendas, minas e ferrovias.",
+      "legenda": "Estados prendiam pessoas negras por delitos como vadiagem e alugavam os presos para trabalhar sem salário em fazendas, minas e ferrovias."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "O Mississippi só oficializou a ratificação da emenda em dois mil e treze.",
+      "legenda": "O Mississippi só oficializou a ratificação da emenda em 2013."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Histórias como essa você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como essa você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 481,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Nem a escravidão, nem a servidão involuntária existirão nos Estados Unidos.",
+      "legenda": "Nem a escravidão, nem a servidão involuntária existirão nos Estados Unidos."
+     },
+     {
+      "fala": "Com essa frase, em mil oitocentos e sessenta e cinco, a Constituição americana aboliu a escravidão.",
+      "legenda": "Com essa frase, em 1865, a Constituição americana aboliu a escravidão."
+     },
+     {
+      "fala": "Mas no meio dela havia uma exceção. E essa exceção mudou a vida de milhões de pessoas negras.",
+      "legenda": "Mas no meio dela havia uma exceção. E essa exceção mudou a vida de milhões de pessoas negras."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Em mil oitocentos e sessenta e um, mais de quatro milhões de pessoas viviam escravizadas nos Estados Unidos.",
+      "legenda": "Em 1861, mais de 4 milhões de pessoas viviam escravizadas nos Estados Unidos."
+     },
+     {
+      "fala": "No mesmo ano, começou a Guerra Civil, entre o Norte e os estados do Sul.",
+      "legenda": "No mesmo ano, começou a Guerra Civil, entre o Norte e os estados do Sul."
+     },
+     {
+      "fala": "Em mil oitocentos e sessenta e três, o presidente Abraham Lincoln assinou a Proclamação de Emancipação.",
+      "legenda": "Em 1863, o presidente Abraham Lincoln assinou a Proclamação de Emancipação."
+     },
+     {
+      "fala": "Só que ela valia apenas nos estados rebeldes.",
+      "legenda": "Só que ela valia apenas nos estados rebeldes."
+     },
+     {
+      "fala": "Nos estados da fronteira, que tinham ficado ao lado do governo, a escravidão continuava.",
+      "legenda": "Nos estados da fronteira, que tinham ficado ao lado do governo, a escravidão continuava."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Lincoln concluiu que só uma emenda à Constituição acabaria de vez com a escravidão.",
+      "legenda": "Lincoln concluiu que só uma emenda à Constituição acabaria de vez com a escravidão."
+     },
+     {
+      "fala": "Em abril de mil oitocentos e sessenta e quatro, o Senado aprovou por trinta e oito votos a seis.",
+      "legenda": "Em abril de 1864, o Senado aprovou por 38 votos a 6."
+     },
+     {
+      "fala": "Na Câmara, a primeira votação fracassou.",
+      "legenda": "Na Câmara, a primeira votação fracassou."
+     },
+     {
+      "fala": "A segunda, em janeiro de mil oitocentos e sessenta e cinco, passou por cento e dezenove votos a cinquenta e seis, pouco acima do mínimo exigido.",
+      "legenda": "A segunda, em janeiro de 1865, passou por 119 votos a 56, pouco acima do mínimo exigido."
+     },
+     {
+      "fala": "No dia seguinte, Lincoln assinou a resolução.",
+      "legenda": "No dia seguinte, Lincoln assinou a resolução."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Faltava a aprovação de três quartos dos estados.",
+      "legenda": "Faltava a aprovação de três quartos dos estados."
+     },
+     {
+      "fala": "Quando Lincoln foi assassinado, em abril de mil oitocentos e sessenta e cinco, vinte e um estados tinham ratificado.",
+      "legenda": "Quando Lincoln foi assassinado, em abril de 1865, 21 estados tinham ratificado."
+     },
+     {
+      "fala": "Em dezembro, a Geórgia foi o vigésimo sétimo estado e completou o número necessário.",
+      "legenda": "Em dezembro, a Geórgia foi o 27º estado e completou o número necessário."
+     },
+     {
+      "fala": "Dias depois, o secretário de Estado William Seward proclamou a emenda.",
+      "legenda": "Dias depois, o secretário de Estado William Seward proclamou a emenda."
+     },
+     {
+      "fala": "Ela libertou de imediato as pessoas que ainda estavam escravizadas nos estados da fronteira.",
+      "legenda": "Ela libertou de imediato as pessoas que ainda estavam escravizadas nos estados da fronteira."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Agora, a frase completa.",
+      "legenda": "Agora, a frase completa."
+     },
+     {
+      "fala": "Nem a escravidão, nem a servidão involuntária, exceto como punição por crime pelo qual a parte tenha sido devidamente condenada, existirão nos Estados Unidos.",
+      "legenda": "Nem a escravidão, nem a servidão involuntária, exceto como punição por crime pelo qual a parte tenha sido devidamente condenada, existirão nos Estados Unidos."
+     },
+     {
+      "fala": "Exceto como punição por crime.",
+      "legenda": "Exceto como punição por crime."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Os estados do Sul usaram a brecha.",
+      "legenda": "Os estados do Sul usaram a brecha."
+     },
+     {
+      "fala": "Leis novas transformaram em crime coisas como a vadiagem, e quem era preso, quase sempre negro, podia ser alugado.",
+      "legenda": "Leis novas transformaram em crime coisas como a vadiagem, e quem era preso, quase sempre negro, podia ser alugado."
+     },
+     {
+      "fala": "Fazendeiros e empresários pagavam aos estados e levavam os presos para trabalhar sem salário em plantações, minas, ferrovias e estradas.",
+      "legenda": "Fazendeiros e empresários pagavam aos estados e levavam os presos para trabalhar sem salário em plantações, minas, ferrovias e estradas."
+     },
+     {
+      "fala": "Em mil oitocentos e setenta e um, a Suprema Corte da Virgínia chegou a chamar o preso de escravo do Estado.",
+      "legenda": "Em 1871, a Suprema Corte da Virgínia chegou a chamar o preso de escravo do Estado."
+     },
+     {
+      "fala": "Só no Texas, mais de três mil e quinhentos presos morreram nesse sistema entre mil oitocentos e sessenta e seis e mil novecentos e doze.",
+      "legenda": "Só no Texas, mais de 3.500 presos morreram nesse sistema entre 1866 e 1912."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "E houve quem demorasse ainda mais.",
+      "legenda": "E houve quem demorasse ainda mais."
+     },
+     {
+      "fala": "O Mississippi rejeitou a emenda em mil oitocentos e sessenta e cinco e só votou a favor em mil novecentos e noventa e cinco.",
+      "legenda": "O Mississippi rejeitou a emenda em 1865 e só votou a favor em 1995."
+     },
+     {
+      "fala": "Mas o estado esqueceu de avisar o governo federal.",
+      "legenda": "Mas o estado esqueceu de avisar o governo federal."
+     },
+     {
+      "fala": "A ratificação só virou oficial em dois mil e treze, depois que um morador percebeu a falha ao assistir ao filme Lincoln.",
+      "legenda": "A ratificação só virou oficial em 2013, depois que um morador percebeu a falha ao assistir ao filme Lincoln."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "A décima terceira emenda foi uma vitória histórica de quem lutou contra a escravidão.",
+      "legenda": "A décima terceira emenda foi uma vitória histórica de quem lutou contra a escravidão."
+     },
+     {
+      "fala": "E a exceção dentro dela segue no centro do debate sobre prisões e trabalho forçado nos Estados Unidos.",
+      "legenda": "E a exceção dentro dela segue no centro do debate sobre prisões e trabalho forçado nos Estados Unidos."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "Histórias como essa você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como essa você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "episodio": "Carlos Alberto Caó, o deputado que levou o racismo para a lei",
+ "assunto": "Histórias da luta contra o racismo",
+ "conferida": true,
+ "conferida_por": "Claude, olhando cada imagem, em 08/12/2026",
+ "regra": "Só entram fotos da lista 'fotos' (domínio público ou CC0, conferidas). Cena com 'pessoa' só usa foto conferida como sendo dessa pessoa. Pessoa sem foto em domínio público entra em arte da casa (tipo 'arte').",
+ "fotos": {
+  "16_Constitui_o_1988_f_01.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Constituição de 1988, página 1 (preâmbulo)"
+  },
+  "17_Constitui_o_1988_f_02.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Constituição de 1988, página 2 (princípios fundamentais)"
+  },
+  "19_Constitui_o_1988_Capa_01.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Capa do original da Constituição de 1988"
+  },
+  "20_Constitui_o_1988_f_110.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Constituição de 1988, página com assinaturas dos constituintes"
+  },
+  "25_Constitui_o_1988_f_96V.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Constituição de 1988, página com assinaturas dos constituintes"
+  }
+ },
+ "vertical": [
+  {
+   "tipo": "gancho",
+   "fundo": "19_Constitui_o_1988_Capa_01.jpg",
+   "texto": [
+    "RECUSADO",
+    "por causa da cor da pele"
+   ],
+   "falas": [
+    "b1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Carlos Alberto Caó",
+   "sub": "jornalista, advogado e deputado federal",
+   "falas": [
+    "b1_1"
+   ],
+   "id": "c02"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "17_Constitui_o_1988_f_02.jpg",
+   "selo": "BAHIA",
+   "t1": "1941",
+   "t2": "nasce em Salvador",
+   "falas": [
+    "b2_0"
+   ],
+   "id": "c03"
+  },
+  {
+   "tipo": "arte",
+   "nome": "1970",
+   "sub": "preso pela ditadura",
+   "falas": [
+    "b2_1"
+   ],
+   "id": "c04"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "16_Constitui_o_1988_f_01.jpg",
+   "selo": "LEI DE 1985",
+   "t1": "Raça, cor, sexo",
+   "t2": "e estado civil",
+   "falas": [
+    "b3_0"
+   ],
+   "id": "c05"
+  },
+  {
+   "foto": "19_Constitui_o_1988_Capa_01.jpg",
+   "falas": [
+    "b4_0"
+   ],
+   "rotulo": "Original da Constituição de 1988",
+   "virada": true,
+   "id": "c06",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "25_Constitui_o_1988_f_96V.jpg",
+   "selo": "CONSTITUIÇÃO DE 1988",
+   "t1": "Inafiançável",
+   "t2": "e imprescritível",
+   "falas": [
+    "b4_1"
+   ],
+   "id": "c07"
+  },
+  {
+   "foto": "20_Constitui_o_1988_f_110.jpg",
+   "falas": [
+    "b5_0"
+   ],
+   "rotulo": "Assinaturas dos constituintes · Constituição de 1988",
+   "id": "c08",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Carlos Alberto Caó",
+   "sub": "1941 – 2018",
+   "falas": [
+    "b5_1"
+   ],
+   "desfecho": true,
+   "id": "c09"
+  },
+  {
+   "foto": "19_Constitui_o_1988_Capa_01.jpg",
+   "falas": [
+    "b6_0"
+   ],
+   "rotulo": "Constituição do Brasil · 1988",
+   "mov": "lento",
+   "id": "c10"
+  }
+ ],
+ "deitado": [
+  {
+   "tipo": "gancho",
+   "fundo": "19_Constitui_o_1988_Capa_01.jpg",
+   "texto": [
+    "RECUSADO",
+    "hotel, restaurante, escola"
+   ],
+   "falas": [
+    "d1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "16_Constitui_o_1988_f_01.jpg",
+   "selo": "ATÉ 1985",
+   "t1": "Pouco a temer",
+   "t2": "para quem discriminava",
+   "falas": [
+    "d1_1"
+   ],
+   "id": "c02"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Carlos Alberto Caó",
+   "sub": "deputado federal e militante do movimento negro",
+   "falas": [
+    "d1_2"
+   ],
+   "id": "c03"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Carlos Alberto Caó",
+   "sub": "Salvador, Bahia · 1941",
+   "falas": [
+    "d2_0",
+    "d2_1"
+   ],
+   "id": "c04"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Jornalista",
+   "sub": "Jornal do Brasil · Tribuna da Imprensa · TV Tupi",
+   "falas": [
+    "d2_2",
+    "d2_3"
+   ],
+   "id": "c05"
+  },
+  {
+   "tipo": "arte",
+   "nome": "1970",
+   "sub": "preso pela ditadura",
+   "falas": [
+    "d3_0"
+   ],
+   "virada": true,
+   "id": "c06"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Deputado federal",
+   "sub": "eleito em 1982",
+   "falas": [
+    "d3_1",
+    "d3_2"
+   ],
+   "id": "c07"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "16_Constitui_o_1988_f_01.jpg",
+   "selo": "LEI AFONSO ARINOS",
+   "t1": "1951",
+   "t2": "contra o preconceito de raça e de cor",
+   "falas": [
+    "d4_0",
+    "d4_1"
+   ],
+   "id": "c08"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "17_Constitui_o_1988_f_02.jpg",
+   "selo": "LEI DE 1985",
+   "t1": "Raça, cor, sexo",
+   "t2": "e estado civil",
+   "falas": [
+    "d4_2",
+    "d4_3"
+   ],
+   "id": "c09",
+   "estilo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Hospedagem",
+   "sub": "prisão de 3 meses a 1 ano, mais multa",
+   "falas": [
+    "d5_0",
+    "d5_1"
+   ],
+   "id": "c10"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Lojas e restaurantes",
+   "sub": "de 15 dias a 3 meses",
+   "falas": [
+    "d5_2"
+   ],
+   "id": "c11"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Escola e emprego",
+   "sub": "de 3 meses a 1 ano",
+   "falas": [
+    "d5_3"
+   ],
+   "id": "c12"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Serviço público",
+   "sub": "perda do cargo",
+   "falas": [
+    "d5_4"
+   ],
+   "id": "c13"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Repetição",
+   "sub": "estabelecimento fechado por até 3 meses",
+   "falas": [
+    "d5_5"
+   ],
+   "id": "c14"
+  },
+  {
+   "foto": "19_Constitui_o_1988_Capa_01.jpg",
+   "falas": [
+    "d6_0",
+    "d6_1"
+   ],
+   "rotulo": "Original da Constituição de 1988",
+   "id": "c15",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "25_Constitui_o_1988_f_96V.jpg",
+   "selo": "CONSTITUIÇÃO DE 1988",
+   "t1": "Inafiançável",
+   "t2": "e imprescritível",
+   "falas": [
+    "d6_2",
+    "d6_3"
+   ],
+   "escura": true,
+   "id": "c16"
+  },
+  {
+   "foto": "20_Constitui_o_1988_f_110.jpg",
+   "falas": [
+    "d7_0",
+    "d7_1"
+   ],
+   "rotulo": "Assinaturas dos constituintes · Constituição de 1988",
+   "id": "c17",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Carlos Alberto Caó",
+   "sub": "1941 – 2018",
+   "falas": [
+    "d8_0"
+   ],
+   "desfecho": true,
+   "id": "c18"
+  },
+  {
+   "foto": "19_Constitui_o_1988_Capa_01.jpg",
+   "falas": [
+    "d8_1"
+   ],
+   "rotulo": "Constituição do Brasil · 1988",
+   "mov": "lento",
+   "id": "c19",
+   "tipo": "moldura"
+  },
+  {
+   "foto": "16_Constitui_o_1988_f_01.jpg",
+   "falas": [
+    "d9_0"
+   ],
+   "rotulo": "Constituição de 1988 · preâmbulo",
+   "id": "c20",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  }
+ ]
+}

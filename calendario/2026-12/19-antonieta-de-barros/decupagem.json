@@ -1,0 +1,301 @@
+{
+ "episodio": "Antonieta de Barros, a primeira deputada negra do Brasil",
+ "assunto": "A história de Antonieta de Barros",
+ "conferida": true,
+ "conferida_por": "Claude, olhando cada imagem, em 08/12/2026",
+ "regra": "Só entram fotos da lista 'fotos' (domínio público ou CC0, conferidas). Cena com 'pessoa' só usa foto conferida como sendo dessa pessoa. Pessoa sem foto em domínio público entra em arte da casa (tipo 'arte').",
+ "fotos": {
+  "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Mural em homenagem a Antonieta de Barros na rua Tenente Silveira, Florianópolis (foto CC0, 2025; o rosto aparece pequeno, pintado no prédio)"
+  },
+  "03_Lei_de_Antonieta_de_Barros_do_Dia_dos_Professores.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Projeto de lei do Dia do Professor, com a assinatura de Antonieta de Barros (1948)"
+  },
+  "04_Constitui_o_Santa_Catarina_1935.jpg": {
+   "mostra": null,
+   "conferida": true,
+   "descricao": "Constituição de Santa Catarina de 1935, com as assinaturas dos deputados"
+  }
+ },
+ "vertical": [
+  {
+   "tipo": "gancho",
+   "fundo": "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg",
+   "texto": [
+    "A PRIMEIRA",
+    "deputada negra do Brasil"
+   ],
+   "falas": [
+    "b1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Antonieta de Barros",
+   "sub": "professora, jornalista e deputada · Santa Catarina",
+   "falas": [
+    "b1_1"
+   ],
+   "id": "c02"
+  },
+  {
+   "foto": "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg",
+   "falas": [
+    "b2_0",
+    "b2_1"
+   ],
+   "rotulo": "Mural em homenagem a Antonieta de Barros · Florianópolis",
+   "id": "c03",
+   "mov": "aproxima"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Maria da Ilha",
+   "sub": "o nome com que Antonieta assinava no jornal A Semana",
+   "falas": [
+    "b3_0",
+    "b3_1"
+   ],
+   "id": "c04"
+  },
+  {
+   "foto": "04_Constitui_o_Santa_Catarina_1935.jpg",
+   "falas": [
+    "b4_0",
+    "b4_1"
+   ],
+   "rotulo": "Constituição de Santa Catarina, assinada pelos deputados · 1935",
+   "virada": true,
+   "origem": "50% 30%",
+   "id": "c05",
+   "mov": "aproxima"
+  },
+  {
+   "foto": "03_Lei_de_Antonieta_de_Barros_do_Dia_dos_Professores.jpg",
+   "falas": [
+    "b5_0",
+    "b5_1"
+   ],
+   "rotulo": "Projeto de lei do Dia do Professor, assinado por Antonieta de Barros · 1948",
+   "mov": "passeia",
+   "id": "c06"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg",
+   "selo": "HEROÍNA DA PÁTRIA",
+   "t1": "2023",
+   "t2": "Livro dos Heróis e Heroínas da Pátria",
+   "falas": [
+    "b6_0"
+   ],
+   "desfecho": true,
+   "id": "c07"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Antonieta de Barros",
+   "sub": "a primeira deputada negra do Brasil",
+   "falas": [
+    "b7_0"
+   ],
+   "id": "c08"
+  }
+ ],
+ "deitado": [
+  {
+   "tipo": "gancho",
+   "fundo": "04_Constitui_o_Santa_Catarina_1935.jpg",
+   "texto": [
+    "1935",
+    "Assembleia de Santa Catarina"
+   ],
+   "falas": [
+    "d1_0"
+   ],
+   "id": "c01"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Antonieta de Barros",
+   "sub": "a primeira mulher negra eleita deputada no Brasil",
+   "falas": [
+    "d1_1",
+    "d1_2"
+   ],
+   "id": "c02"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg",
+   "selo": "NASCIMENTO",
+   "t1": "1901",
+   "t2": "Florianópolis",
+   "falas": [
+    "d2_0"
+   ],
+   "id": "c03",
+   "estilo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Catarina de Barros",
+   "sub": "mãe de Antonieta · lavadeira",
+   "falas": [
+    "d2_1",
+    "d2_2"
+   ],
+   "id": "c04"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Curso Particular Antonieta de Barros",
+   "sub": "fundado em 1922, para alfabetizar",
+   "falas": [
+    "d3_0",
+    "d3_1",
+    "d3_2"
+   ],
+   "id": "c05"
+  },
+  {
+   "foto": "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg",
+   "falas": [
+    "d3_3"
+   ],
+   "rotulo": "Mural em homenagem a Antonieta de Barros · Florianópolis",
+   "id": "c06",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Maria da Ilha",
+   "sub": "A Semana · Vida Ilhoa · Farrapos de Ideias",
+   "falas": [
+    "d4_0",
+    "d4_1",
+    "d4_2",
+    "d4_3"
+   ],
+   "id": "c07"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "04_Constitui_o_Santa_Catarina_1935.jpg",
+   "selo": "ELEIÇÃO",
+   "t1": "1934",
+   "t2": "suplente, com posse em 1935",
+   "falas": [
+    "d5_0",
+    "d5_1"
+   ],
+   "virada": true,
+   "id": "c08"
+  },
+  {
+   "foto": "04_Constitui_o_Santa_Catarina_1935.jpg",
+   "falas": [
+    "d5_2",
+    "d5_3"
+   ],
+   "rotulo": "Constituição de Santa Catarina, assinada pelos deputados · 1935",
+   "id": "c09",
+   "mov": "aproxima",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "04_Constitui_o_Santa_Catarina_1935.jpg",
+   "selo": "ASSEMBLEIA LEGISLATIVA",
+   "t1": "1937",
+   "t2": "a primeira mulher a presidir uma Assembleia no Brasil",
+   "falas": [
+    "d6_0",
+    "d6_1"
+   ],
+   "id": "c10"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Estado Novo",
+   "sub": "parlamentos fechados em 1937",
+   "falas": [
+    "d6_2"
+   ],
+   "id": "c11"
+  },
+  {
+   "foto": "03_Lei_de_Antonieta_de_Barros_do_Dia_dos_Professores.jpg",
+   "falas": [
+    "d7_0",
+    "d7_1"
+   ],
+   "rotulo": "Projeto de lei do Dia do Professor, assinado por Antonieta de Barros · 1948",
+   "tipo": "cheia",
+   "mov": "passeia",
+   "id": "c12",
+   "origem": "50% 45%"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "03_Lei_de_Antonieta_de_Barros_do_Dia_dos_Professores.jpg",
+   "selo": "DIA DO PROFESSOR",
+   "t1": "15 anos",
+   "t2": "antes da lei nacional",
+   "falas": [
+    "d7_2"
+   ],
+   "id": "c13",
+   "estilo": "moldura"
+  },
+  {
+   "foto": "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg",
+   "falas": [
+    "d8_0",
+    "d8_1"
+   ],
+   "rotulo": "Mural em homenagem a Antonieta de Barros · Florianópolis",
+   "mov": "lento",
+   "desfecho": true,
+   "id": "c14",
+   "tipo": "moldura"
+  },
+  {
+   "tipo": "cartela",
+   "fundo": "01_Grafite_de_Antonieta_de_Barros_-_Tenente_Silveira.jpg",
+   "selo": "HEROÍNA DA PÁTRIA",
+   "t1": "2023",
+   "t2": "Livro dos Heróis e Heroínas da Pátria",
+   "falas": [
+    "d8_2"
+   ],
+   "id": "c15",
+   "estilo": "moldura"
+  },
+  {
+   "tipo": "arte",
+   "nome": "Antonieta de Barros",
+   "sub": "1901 – 1952",
+   "falas": [
+    "d8_3"
+   ],
+   "id": "c16"
+  },
+  {
+   "foto": "04_Constitui_o_Santa_Catarina_1935.jpg",
+   "falas": [
+    "d9_0"
+   ],
+   "rotulo": "Constituição de Santa Catarina · 1935",
+   "mov": "lento",
+   "id": "c17",
+   "tipo": "moldura"
+  }
+ ]
+}
