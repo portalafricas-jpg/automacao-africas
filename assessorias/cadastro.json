@@ -4012,10 +4012,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "produzpontoguto.com.br",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/quando-trabalhar-nas-festas-vira-prova-de-competencia",
+     "titulo": "Quando trabalhar nas festas vira prova de competência",
+     "quando": "2026-12-08T11:57:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-08T11:57:00-03:00",
+   "ativo_desde": "2026-12-08T15:08:51+00:00"
   },
   {
    "email": "dpu.imprensa@gmail.com",
