@@ -710,5 +710,13 @@
   "busca": "\"Lucas dos Prazeres\"",
   "grupo": 2,
   "auto": "2026-12-08"
+ },
+ {
+  "nome": "Busca - Virginia",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Virginia\"",
+  "grupo": 1,
+  "auto": "2026-12-08"
  }
 ]
