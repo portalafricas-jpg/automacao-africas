@@ -878,5 +878,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Disputa judicial e de marca entre dois artistas, sem fato de interesse da temática racial; conflito de nomes artísticos tem tom de polêmica entre famosos, não é notícia para o portal."
+ },
+ {
+  "hora": "03:02",
+  "fonte": "Busca - Empreendedora negra",
+  "titulo": "Conecta Hub aproxima empreendedoras negras e afroindígenas de compradores em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUExPQlJaOTl4SjFxX05RQmk1THBTbDJsUnJqQU9VakFjSHlSNlJkV1FZeHg0cVlyN1NSdXc3Qno2Y1RnN2FFQTI3TDZjdnFqdkJhS3l3MlJDQXV3cldvZ0thQkQyNXV3MEVMcjMxQWg1MEc1WURjc3JXa0dFd0JHaHpnVGhZaVhjbXU1ZmpTenJHZ1o3LU9RTUIxUkVLWG5LcEY0ckpvV1dfbHUteHMydE41YXFBekh5dFNVbE1qSS1kcVU?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "03:03",
+  "fonte": "Busca - movimento negro",
+  "titulo": "Futuro e continuidade são temas da campanha comemorativa pelos 15 anos do Fundo Baobá",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS2lrNmlxVWVpNE9GcHhMcDZYWk9ZcnBTbUtDT21RdXlYMmM2anlJZEJkSGdrblNJclhJcS1GcGxTUy1ONk1jOHJ1UnZYRnJMRkVZaFFfc0ZlZGgwekRwSnpPNmJpYTM0UHhVUXBybHNtT0JoUVo1SzBzcXJwTi0xc2ZyOEFyY3Mwc1hsNEpiWHFtV0ctS1FVSkN0d016eEFDZmhEQ083d3BLSUpCVm9aRHFMUEkwdzZ3RWh3TzV0Zl94enVWVkRZZ1lwNEZpY250?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Campanha de comemoração do próprio Fundo Baobá (notícia sobre veículo/instituição, sem fato relevante para a população negra além de publicidade institucional)."
+ },
+ {
+  "hora": "03:03",
+  "fonte": "Busca - União Africana",
+  "titulo": "Angola diz que a África quer pagar pela paz, e a ONU precisa completar a conta",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CRzZvc21YOHJ6RHQ0bUpuMmFmblR0Rnk0VFlCSG41bDlZRVo1ZkJob3VuWWxlcHpZOEJ2bWVpR1A3aThaYnhTeGRaN0ZzNXJFRWExczViZw?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Fonte África sobre discurso de Angola na ONU sobre paz; sem ligação direta com o Brasil nem com a diáspora, e tema diplomático genérico, com pouco interesse para o leitor do Áfricas."
  }
 ]
