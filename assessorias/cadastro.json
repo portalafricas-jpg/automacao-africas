@@ -3021,10 +3021,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive, bloco \"atualizados\" (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/premio-sim-a-igualdade-racial-prorroga-inscricoes-ate-16-de-dezembro-e-oferece-premiacao-de-ate-r-25-mil",
+     "titulo": "Prêmio SIM à Igualdade Racial prorroga inscrições até 16 de dezembro e oferece premiação de até R$ 25 mil",
+     "quando": "2026-12-08T18:58:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-08T18:58:00-03:00",
+   "ativo_desde": "2026-12-08T22:06:58+00:00"
   },
   {
    "email": "andressasartori@indexconectada.com.br",
