@@ -1,0 +1,33 @@
+"""Envia os e-mails aprovados que estão em emails/fila-envio/*.json, pelo redacao@africas.com.br (09/12/2026).
+Cada arquivo: {"para": "...", "assunto": "...", "html": "...", "texto": "...", "assinatura": "Nome"}.
+Só entra na fila e-mail com o "sim" do Washington. Depois de enviado, o arquivo vai para emails/enviados/."""
+import glob, json, os, shutil, smtplib, ssl, sys
+from email.message import EmailMessage
+from email.utils import formatdate, make_msgid
+
+PASTA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
+if not senha:
+    sys.exit("Falta GMAIL_SENHA_APP no cofre.")
+arquivos = sorted(glob.glob(os.path.join(PASTA, "emails", "fila-envio", "*.json")))
+if not arquivos:
+    print("Nada na fila.")
+    sys.exit(0)
+smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=60)
+smtp.login("portalafricas@gmail.com", senha)
+for arq in arquivos:
+    e = json.load(open(arq, encoding="utf-8"))
+    msg = EmailMessage()
+    msg["From"] = f"{e.get('assinatura', 'Equipe Áfricas Play')} | Áfricas Play <redacao@africas.com.br>"
+    msg["To"] = e["para"]
+    msg["Subject"] = e["assunto"]
+    msg["Date"] = formatdate(localtime=False)
+    msg["Message-ID"] = make_msgid(domain="africas.com.br")
+    msg.set_content(e["texto"])
+    msg.add_alternative(e["html"], subtype="html")
+    smtp.send_message(msg)
+    e["message_id"], e["enviado_em"] = msg["Message-ID"], msg["Date"]
+    json.dump(e, open(arq, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    shutil.move(arq, os.path.join(PASTA, "emails", "enviados", os.path.basename(arq)))
+    print("Enviado para", e["para"], "|", e["assunto"])
+smtp.quit()

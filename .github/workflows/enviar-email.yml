@@ -1,0 +1,30 @@
+name: E-mail aprovado - enviar pelo redacao@
+
+# Envia os e-mails da pasta emails/fila-envio (só entram lá com o "sim" do Washington).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enviar
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python ferramentas/enviar_email.py
+      - name: Gravar o registro
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add -A emails
+          git diff --cached --quiet && exit 0
+          git commit -m "E-mail aprovado enviado"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
