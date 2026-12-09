@@ -129,6 +129,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - painel-acoes.yml: Botões do painel (agendado (UTC): 7,37 * * * *). Chaves: GMAIL_SENHA_APP, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - painel-numeros.yml: Números do painel (agendado (UTC): 11,41 * * * *). Chaves: FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - pedido-escolas.yml: Pedido de autorização às escolas de samba (DESLIGADO) (agendado (UTC): 37 13 * * 1-5). Chaves: GMAIL_SENHA_APP
+- perguntas-entrevista.yml: Perguntas de entrevista (6 por matéria) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN
 - pessoal-previa.yml: Instagram pessoal - prévia (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, META_USER_TOKEN
 - pessoal-reels.yml: Páginas pessoais - publicar Reels (com aprovação) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, META_USER_TOKEN
 - piloto-calendario-deitado.yml: Calendário Afro - piloto deitado para o YouTube (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
@@ -169,8 +170,8 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - yt-privar.yml: Deixar vídeos privados no YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
-- ANTHROPIC_API_KEY: alarme-repetidas.yml, campanha-convites.yml, comentarios.yml, grupos.yml, pessoal-previa.yml, pessoal-reels.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml
-- CLOUDFLARE_API_TOKEN: campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, robo.yml
+- ANTHROPIC_API_KEY: alarme-repetidas.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml
+- CLOUDFLARE_API_TOKEN: campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml
 - FB_PAGE_ID: ao-vivo.yml, comentarios.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, calendario-montar.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, robo.yml, short-materia.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
 - GMAIL_SENHA_APP: ao-vivo.yml, assessorias-envio.yml, campanha-convites.yml, comentarios.yml, enviar-email.yml, limpar-rascunhos.yml, linkedin.yml, painel-acoes.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, robo.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml, triagem.yml
