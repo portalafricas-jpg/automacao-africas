@@ -52,5 +52,24 @@
   "situacao": "ok",
   "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
   "em": "09/12/2026 16:22"
+ },
+ {
+  "id": "teste-mxgqtcvg",
+  "acao": "teste",
+  "alvo": {},
+  "situacao": "ok",
+  "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
+  "em": "09/12/2026 20:12"
+ },
+ {
+  "id": "p-olodum-panafro-femadum-mxgqtput",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/olodum-panafro-femadum.json",
+   "categoria": "cultura"
+  },
+  "situacao": "ok",
+  "detalhe": "aprovada em cultura: vai ao ar no site por volta das 20h17 (materias/2026-12-09-olodum-panafro-femadum.json)",
+  "em": "09/12/2026 20:12"
  }
 ]

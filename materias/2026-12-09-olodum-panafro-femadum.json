@@ -5,13 +5,12 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/olodum-femadum/olodum-femadum-1.jpg",
  "credito_imagem": "Foto: Nti Uira / Divulgação (edição de 2025)",
- "publicar_em": "",
+ "publicar_em": "2026-12-09T20:17:41-03:00",
  "assessoria": {
   "email": "laboratoriodanoticia2@gmail.com",
   "nome": "Laboratório da Notícia",
   "empresa": "Laboratório da Notícia (assessoria do Olodum)"
  },
- "pendente": [],
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/olodum-femadum/olodum-femadum-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/olodum-femadum/olodum-femadum-3.jpg"
@@ -24,5 +23,9 @@
   "Vera Eunice de Jesus",
   "Pelourinho",
   "Salvador"
- ]
+ ],
+ "aprovado": true,
+ "aprovado_em": "09/12/2026 20:12",
+ "aprovado_por": "painel",
+ "link": "https://www.africas.com.br/artigo/olodum-panafro-femadum"
 }
