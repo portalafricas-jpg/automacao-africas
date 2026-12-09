@@ -2212,5 +2212,61 @@
   "nota": 7,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "07:32",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Onça Cultural reúne música, ancestralidade e resistência em grande encontro artístico na Chapada dos Veadeiros",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMklQNVhiUHVoZERXUnJOVWJPXzFPY1NxT2NBNlNUV2t5Tkc0S2NBVlkycmFpUm9ndWRLZTVjb1VTY09YUUV1N0tZZTJXQWpRZ0NLSjdZbjNONkpxR1FEUTdLWDJwdVkzWXcxOTlwUk1XS3NRRVF2UFhEZ3NUV3R4dGZUU2pYNS11bkx0VWQ3YlhldE9GYy11U3oxdmgxdUllVEVXX0pPVm10X0ZzVHQ3Ymw4Z01DYkhvcV9WWk5oUDVXTm1pSEFnb0hfLXhxNzF2RlZEdTF5ejh3R2Y5a3dYbg?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Mariana Goldfarb",
+  "titulo": "Fim de Jornina? Débora Falabella abre futuro do casal em 'Avenida Brasil 2'",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOb2NIT1c3dnBsLXl0TFJobF9jazREMHdlYVh1MnhXSFhxOENGanl3LWFYVzhTUDBWb283ZFcxWkNSUVMwTXN1YThjN2hHODRvamhubFBNc3hoT1Q5LVNZNnBTT2ZwRlpVN2xRVnh3REdlZnczT2VWSjF2NHpRVWdOWjU1RHpVd0FxSmdxdExuQ2kwaTcwSU5femZDeUV6Tk9POTZXc1ItLXVhWmYwQVN2R1dPbFNRRXRYcWp0RG9aWXI1Zm1SU0tncGJiSlQ2REUxdlppd0I1endMaDVfUUtJRHFteEJjelZmV29Dd1l6WTdtZGdEbkdlOTk2QmNCdHhHdC1pWFpPQVhZZ9IBigJBVV95cUxOb2NIT1c3dnBsLXl0TFJobF9jazREMHdlYVh1MnhXSFhxOENGanl3LWFYVzhTUDBWb283ZFcxWkNSUVMwTXN1YThjN2hHODRvamhubFBNc3hoT1Q5LVNZNnBTT2ZwRlpVN2xRVnh3REdlZnczT2VWSjF2NHpRVWdOWjU1RHpVd0FxSmdxdExuQ2kwaTcwSU5femZDeUV6Tk9POTZXc1ItLXVhWmYwQVN2R1dPbFNRRXRYcWp0RG9aWXI1Zm1SU0tncGJiSlQ2REUxdlppd0I1endMaDVfUUtJRHFteEJjelZmV29Dd1l6WTdtZGdEbkdlOTk2QmNCdHhHdC1pWFpPQVhZZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre novela (futuro de casal em trama), sem relação com a temática racial."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Maverick lança \"NEW ERA\" com 23 faixas e diz que o rap paraense é nacional",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Nc2FfWU13QS0ycHkxNXR3NTFBc0FOeExvVThwa0dfUk4tNlR6NUVvV1hCd29nc3RaV0h0UWpsazBVbG1EM2ZVOVE0MTZPV2xjY0pMVjFvZmNQWkJyaklmU2RkSVFvRmFKcFpUWVlneDUxV1VXUVd3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de álbum de rap (23 faixas) de artista do rap paraense, linha Gente e Música; não há matéria recente sobre o mesmo lançamento no portal."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Presidente da República felicita Comunidade de Inteligência",
+  "link": "https://www.giranoticias.com/politica/2026/12/33041-presidente-da-republica-felicita-comunidade-de-inteligencia.html",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia da África sem texto suficiente e ato protocolar de felicitação, sem relação com a população negra; fica de fora."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Maverick lança \"NEW ERA\" com 23 faixas e diz que o rap paraense é nacional",
+  "link": "https://espacodopovo.com.br/maverick-new-era-23-faixas-rap-paraense/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Maverick lança NEW ERA, disco de estreia de 23 faixas",
+  "foto": "Carnaval.com Studios/CC BY 2.0 (Wikimedia Commons)"
  }
 ]
