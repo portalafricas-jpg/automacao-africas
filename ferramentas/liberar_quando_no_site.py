@@ -25,6 +25,7 @@ def main():
     esperando = sorted(glob.glob(os.path.join(ESPERA, "*.json")))
     if not esperando:
         print("Nenhum e-mail esperando matéria.")
+        criar_cobrancas()
         return
     try:
         rss = ler_rss()
@@ -47,6 +48,42 @@ def main():
         r = subprocess.run([sys.executable, os.path.join(PASTA, "ferramentas", "enviar_email.py")])
         if r.returncode:
             print("Envio falhou; os e-mails ficam na fila para a próxima tentativa.")
+    criar_cobrancas()
+
+
+def criar_cobrancas():
+    """09/12/2026: texto 1 enviado com o campo "cobranca" -> nasce a cobrança (texto 3) em emails/cobrar/,
+    24 horas depois do envio, na mesma conversa (ferramentas/cobranca_assessorias.py cuida do relógio)."""
+    import random
+    from datetime import datetime, timedelta, timezone
+    from email.utils import parsedate_to_datetime
+    sys.path.insert(0, os.path.join(PASTA, "ferramentas"))
+    import textos_assessoria as TX
+    for arq in sorted(glob.glob(os.path.join(PASTA, "emails", "enviados", "*.json"))):
+        e = json.load(open(arq, encoding="utf-8"))
+        c = e.get("cobranca")
+        if not c or e.get("cobranca_criada") or not e.get("message_id"):
+            continue
+        try:
+            enviado = parsedate_to_datetime(e["enviado_em"])
+            enviado = (enviado.replace(tzinfo=timezone.utc) if enviado.tzinfo is None else enviado).astimezone(timezone.utc)
+        except Exception:
+            enviado = datetime.now(timezone.utc)
+        versao = random.randint(1, 3)
+        assunto, texto, html = TX.texto3(c["saudacao"], c["materia"], c["pagina"], e["assunto"], e.get("assinatura", ""), versao)
+        z = lambda d: d.strftime("%Y-%m-%dT%H:%M:00Z")
+        cob = {"para": e["para"], "assunto": assunto, "html": html, "texto": texto, "assinatura": e.get("assinatura", ""),
+               "responder_a": e["message_id"], "token": e.get("token", ""), "assessoria": c.get("assessoria", ""),
+               "materia": c["materia"], "versao_texto3": versao, "texto1_em": z(enviado),
+               "enviar_em": z(enviado + timedelta(hours=24)), "liberar_em": z(enviado + timedelta(hours=48))}
+        if c.get("evento_em"):
+            cob["evento_em"] = c["evento_em"]
+        os.makedirs(os.path.join(PASTA, "emails", "cobrar"), exist_ok=True)
+        nome = (enviado + timedelta(hours=24)).strftime("%Y-%m-%d-") + os.path.basename(arq)[11:]
+        json.dump(cob, open(os.path.join(PASTA, "emails", "cobrar", nome), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        e["cobranca_criada"] = nome
+        json.dump(e, open(arq, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("Cobrança (texto 3) marcada para 24 horas depois:", nome)
 
 
 if __name__ == "__main__":

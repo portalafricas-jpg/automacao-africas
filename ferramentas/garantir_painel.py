@@ -46,7 +46,8 @@ def garantir(robo, minutos, nome):
 ROBOS = [(ROBO, 25, "Números do painel"),
          ("painel-acoes.yml", 5, "Botões do painel"),
          ("ao-vivo.yml", 10, "Postagem rápida"),
-         ("campanha-convites.yml", 6, "Campanha de convites")]   # 09/12/2026: 15 por hora, 2 por rodada
+         ("campanha-convites.yml", 6, "Campanha de convites"),
+         ("triagem.yml", 13, "Triagem automática do redacao@")]   # 09/12/2026: a cada 15 minutos   # 09/12/2026: 15 por hora, 2 por rodada
 
 if __name__ == "__main__":
     for robo, minutos, nome in ROBOS:

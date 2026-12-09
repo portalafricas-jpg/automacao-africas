@@ -143,6 +143,12 @@ function ouvir(n) {
 }
 
 function statusMateria(d, redesOk = "") {
+  // 09/12/2026: página de pedido de fotos (texto 5): a matéria ainda não está no site; entra quando as fotos chegarem.
+  if (d.pedido === "fotos" && !d.link) {
+    return `<div class="status">
+<div class="lin"><i>${redesOk ? "✅" : "⏳"}</i><div><span class="tit">${redesOk ? "Fotos recebidas" : "Sua matéria entra no site assim que as fotos chegarem"}</span>${d.materia ? `<br>"${esc(d.materia)}"` : ""}</div></div>
+<div class="lin"><i>${redesOk ? "✅" : "⏳"}</i><div><span class="tit">Nas redes:</span> ${redesOk || "falta você escolher abaixo"}</div></div></div>`;
+  }
   const ver = d.link ? `<br><a class="ver" href="${esc(d.link)}" target="_blank" rel="noopener">Ver a matéria</a>` : "";
   return `<div class="status">
 <div class="lin"><i>✅</i><div><span class="tit">Sua matéria já está no site</span>${d.materia ? `<br>"${esc(d.materia)}"` : ""}${ver}</div></div>
@@ -152,6 +158,12 @@ function statusMateria(d, redesOk = "") {
 // Bloco "O pedido para vocês" (09/12/2026): o e-mail só desperta a curiosidade; o roteiro ou as perguntas ficam aqui.
 function pedidoBloco(d) {
   const quem = esc(d.artista || "o artista");
+  if (d.pedido === "fotos") {
+    return `<div class="secao pedido"><h2><span class="n">★</span>O pedido para vocês: fotos de ${quem}</h2>
+<p>A pauta foi aprovada pela nossa redação. Para a matéria ir ao ar no site e no app Áfricas Play, só falta uma coisa: <b>fotos reais</b> de ${quem}.</p>
+<div class="conta">📸 <b>No mínimo ${MIN_FOTOS} fotos</b>, mais abaixo, no campo de fotos.<br>👤 Em cada foto, diga <b>quem aparece</b>.<br>©️ Informe o <b>crédito</b> (nome do fotógrafo ou de quem cedeu).</div>
+<p>Assim que as fotos chegarem, a matéria vai ao ar. Por e-mail não precisa.</p></div>`;
+  }
   if (d.pedido === "convite") {
     return `<div class="secao pedido"><h2><span class="n">★</span>O pedido para vocês: vídeo-convite</h2>${ouvir(5)}
 <p>Um vídeo curtinho, com o celular <b>em pé</b>, de ${quem} chamando o público do Áfricas${d.evento ? ` para <b>${esc(d.evento)}</b>` : ""}. De 20 a 60 segundos, sem editar. Ele vai para o nosso Instagram e o nosso TikTok.</p>
@@ -173,7 +185,11 @@ function formulario(t, d, erro = "") {
   const caixas = liberadas.map((r) => `<label class="rede"><input type="checkbox" name="redes" value="${r}" checked>
 <span>${REDES[r][0]}<small>${REDES[r][1]}</small></span></label>`).join("");
   const artista = esc(d.artista || "o artista");
-  const esq = `<div class="esq"><h1>Olá, ${esc(d.nome)}! Vamos levar a sua matéria para as redes?</h1>
+  const soFotos = d.pedido === "fotos" && !d.link;
+  const esq = soFotos
+    ? `<div class="esq"><h1>Olá, ${esc(d.nome)}! Falta pouco para a sua pauta entrar no Áfricas.</h1>
+<p>Recebemos a pauta da ${esc(d.assessoria || "sua assessoria")} e queremos publicar. Nesta página você manda as fotos, escolhe as redes e o collab. Tudo gratuito.</p>`
+    : `<div class="esq"><h1>Olá, ${esc(d.nome)}! Vamos levar a sua matéria para as redes?</h1>
 <p>A matéria da ${esc(d.assessoria || "sua assessoria")} já está no site. Nesta página você escolhe as redes, o collab e manda fotos e vídeos. Tudo gratuito.</p>
 ${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
   const dir = `<div class="dir">${erro ? `<div class="erro">${esc(erro)}</div>` : ""}${statusMateria(d)}${pedidoBloco(d)}
@@ -202,7 +218,7 @@ ${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
 <div class="secao"><h2><span class="n">3</span>Fotos de ${artista}</h2>${ouvir(3)}
 <div class="regra"><div><b>${MIN_FOTOS} a ${FOTOS_VIDEO - 1}</b><strong>Carrossel</strong> no Instagram e no Facebook. Algumas entram na matéria.</div>
 <div><b>${FOTOS_VIDEO} ou mais</b><strong>Carrossel + vídeo</strong> com as fotos no nosso canal do YouTube.</div></div>
-<p>As fotos são opcionais, mas quem mandar precisa mandar <b style="color:#fff">no mínimo ${MIN_FOTOS}</b>. JPG ou PNG, até ${MAX_MB_FOTO} MB cada, no mínimo 1080 pixels no lado menor, até ${MAX_FOTOS} fotos. Em cada uma, diga quem aparece. Todas ficam no banco de imagens do Áfricas, sempre com o crédito.</p>
+<p>${soFotos ? `As fotos são <b style="color:#fff">obrigatórias</b> para a matéria ir ao ar: <b style="color:#fff">no mínimo ${MIN_FOTOS}</b>.` : `As fotos são opcionais, mas quem mandar precisa mandar <b style="color:#fff">no mínimo ${MIN_FOTOS}</b>.`} JPG ou PNG, até ${MAX_MB_FOTO} MB cada, no mínimo 1080 pixels no lado menor, até ${MAX_FOTOS} fotos. Em cada uma, diga quem aparece. Todas ficam no banco de imagens do Áfricas, sempre com o crédito.</p>
 <label class="t">Crédito das fotos<span class="dica">Nome do fotógrafo ou de quem cedeu. Preencha uma vez aqui e vale para todas. Só use o crédito de cada foto se for diferente.</span></label>
 <input class="texto" id="credito" placeholder="Ex.: Foto: Maria Silva">
 <label class="escolher"><b>Escolher fotos</b>toque aqui<input type="file" id="arquivos" accept="image/jpeg,image/png" multiple></label>
@@ -228,13 +244,13 @@ ${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
 <div class="links"><a href="/recusar?t=${encodeURIComponent(t)}&tipo=sem_interesse">Não temos interesse</a>
 <a href="/recusar?t=${encodeURIComponent(t)}&tipo=descadastrar">Não quero mais receber e-mails</a></div>
 ${LOJAS}</div>
-<script>${scriptFormulario(t)}</script>`;
+<script>${scriptFormulario(t, d)}</script>`;
   return pagina(esq + dir);
 }
 
-function scriptFormulario(t) {
+function scriptFormulario(t, d = {}) {
   return `(function(){
-var T=${JSON.stringify(t)},MINF=${MIN_FOTOS},MAXF=${MAX_FOTOS},MBF=${MAX_MB_FOTO}*1048576,MAXV=${MAX_VIDEOS},GBV=${MAX_GB_VIDEO}*1073741824,PARTE=${PARTE_MB}*1048576;
+var T=${JSON.stringify(t)},OBRIG=${d.pedido === "fotos" && !d.link ? "true" : "false"},MINF=${MIN_FOTOS},MAXF=${MAX_FOTOS},MBF=${MAX_MB_FOTO}*1048576,MAXV=${MAX_VIDEOS},GBV=${MAX_GB_VIDEO}*1073741824,PARTE=${PARTE_MB}*1048576;
 var $=function(s){return document.querySelector(s)},fotos=[],videos=[],tocando=null;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 /* áudios */
@@ -277,6 +293,7 @@ $("#form").addEventListener("submit",async function(e){e.preventDefault();var m=
  var cs=document.querySelector("input[name=collab]:checked");if(!cs){m.textContent="Diga se quer collab (Sim ou Não).";return}
  if(cs.value==="sim"&&!$("#acollab").checked&&!fm.c1.value.trim()){m.textContent="Escreva pelo menos um perfil para o collab, marque a assessoria no collab ou escolha Não.";return}
  var boas=fotos.filter(function(f){return f.ok});
+ if(OBRIG&&boas.length<MINF){m.textContent="Para a matéria ir ao ar, mande no mínimo "+MINF+" fotos.";$("#arquivos").focus();return}
  if(boas.length&&boas.length<MINF){m.textContent="Mande no mínimo "+MINF+" fotos (ou nenhuma).";return}
  var cred=$("#credito").value.trim();if(!cred&&boas.some(function(f){return !f.el.querySelector(".cred").value.trim()})){m.textContent="Falta o crédito: preencha o crédito geral lá em cima ou o crédito em cada foto.";$("#credito").focus();return}
  for(var i=0;i<boas.length;i++){if(!boas[i].el.querySelector(".pessoa").value.trim()){m.textContent="Diga quem aparece em cada foto.";boas[i].el.querySelector(".pessoa").focus();return}}
@@ -355,10 +372,13 @@ export default {
       if (arq.size > MAX_MB_FOTO * 1048576) return json({ ok: false, erro: `Maior que ${MAX_MB_FOTO} MB.` }, 400);
       if (!pessoa || !credito) return json({ ok: false, erro: "Falta dizer quem aparece ou o crédito." }, 400);
       if ((await contar(env, `fotos/${tk}/`)) >= MAX_FOTOS) return json({ ok: false, erro: `Limite de ${MAX_FOTOS} fotos.` }, 400);
-      await env.R2.put(`fotos/${tk}/${carimbo()}.${arq.type === "image/png" ? "png" : "jpg"}`, arq.stream(), {
+      const chave = `fotos/${tk}/${carimbo()}.${arq.type === "image/png" ? "png" : "jpg"}`;
+      await env.R2.put(chave, arq.stream(), {
         httpMetadata: { contentType: arq.type },
         customMetadata: { email: d.email || "", pessoa, credito, nome: String(arq.name || "").slice(0, 120), materia: (d.materia || "").slice(0, 200) },
       });
+      // 09/12/2026: o robô da triagem lê quem aparece em cada foto por aqui (conferência foto × nome)
+      await env.KV.put(`f:${tk}:${chave}`, JSON.stringify({ key: chave, pessoa, credito, nome: String(arq.name || "").slice(0, 120) }));
       return json({ ok: true });
     }
 
@@ -434,6 +454,7 @@ export default {
       if (collab === "sim" && !collabs.length) return formulario(tk, d, "Escreva pelo menos um perfil para o collab, ou marque Não.");
       const nf = await contar(env, `fotos/${tk}/`);
       const nv = await contar(env, `videos/${tk}/`);
+      if (d.pedido === "fotos" && !d.link && nf < MIN_FOTOS) return formulario(tk, d, `Para a matéria ir ao ar, mande no mínimo ${MIN_FOTOS} fotos.`);
       await guardar(env, tk, d, {
         tipo: "redes", redes, instagram: ig, collab, assessoria_no_collab: comAssessoria, collabs,
         autoriza_collab: collab === "sim" && f.get("autoriza") === "sim",
@@ -446,7 +467,7 @@ export default {
 <div class="lista"><div>Redes: <b>${esc(nomes)}</b></div><div>Instagram da assessoria: <b>@${esc(ig)}</b></div>
 <div>Collab: <b>${collab === "sim" ? collabs.map((h) => "@" + esc(h)).join(" ") : "não"}</b></div>
 <div>Fotos: <b>${nf}${usoFotos ? " (" + usoFotos + ")" : ""}</b></div><div>Vídeos: <b>${nv}</b></div></div>
-<p>A matéria entra na programação da nossa redação.${collab === "sim" ? " Quando o post sair, é só aceitar o convite de collab que chega no Instagram." : ""}</p></div>`;
+<p>${d.pedido === "fotos" && !d.link ? "Com as fotos, a matéria vai ao ar no site e no app em breve. Avisamos por e-mail com o link." : "A matéria entra na programação da nossa redação."}${collab === "sim" ? " Quando o post sair, é só aceitar o convite de collab que chega no Instagram." : ""}</p></div>`;
       const dir = `<div class="dir">${statusMateria(d, "pedido recebido: " + esc(nomes))}${CAMINHO}${LOJAS}</div>`;
       return pagina(esq + dir, `<div class="rodape">Errou algum @? É só responder o nosso e-mail com o certo. Dúvidas: redacao@africas.com.br ou WhatsApp (11) 95606-0503.</div>`);
     }
