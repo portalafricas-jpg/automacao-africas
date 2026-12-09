@@ -36,5 +36,21 @@
   "situacao": "erro",
   "detalhe": "não achei materias/prontas/caren-cruz-ia-juros.json",
   "em": "09/12/2026 16:05"
+ },
+ {
+  "id": "teste-mxgilx6v",
+  "acao": "teste",
+  "alvo": {},
+  "situacao": "ok",
+  "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
+  "em": "09/12/2026 16:22"
+ },
+ {
+  "id": "teste-mxgim686",
+  "acao": "teste",
+  "alvo": {},
+  "situacao": "ok",
+  "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
+  "em": "09/12/2026 16:22"
  }
 ]
