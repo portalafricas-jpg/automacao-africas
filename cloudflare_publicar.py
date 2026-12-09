@@ -169,6 +169,12 @@ if __name__ == "__main__":
         publicar()
     elif modo == "paginas":
         publicar_paginas()
+    elif modo == "teste":
+        # Cria um link de teste (não envia e-mail). Respostas com e-mail portalafricas@gmail.com são de teste.
+        gravar_pagina("teste-washington", {"nome": "Washington", "assessoria": "Assessoria Teste Áfricas",
+                                           "email": "portalafricas@gmail.com", "materia": "Matéria de teste do Áfricas",
+                                           "sugestoes": ["africasplay", "washington_andrade1"]})
+        print("Link de teste:", _dados()["endereco"] + "/?t=teste-washington")
     elif modo == "verificar":
         # Só leitura: confere a chave, a conta e o acesso ao KV e aos Workers. Não publica nada.
         st = api("GET", "/user/tokens/verify")["result"].get("status")
