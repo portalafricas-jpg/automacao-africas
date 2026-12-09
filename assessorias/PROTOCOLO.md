@@ -75,3 +75,9 @@ Quem tem pressa é a assessoria; o Áfricas pode esperar para ter um conteúdo b
 8. WhatsApp: fica de fora por enquanto (o robô não tem acesso; será configurado mais à frente).
 9. Já recebeu o texto 4 e manda de novo por e-mail: recebemos e mandamos o lembrete educado de usar a plataforma (texto 2), toda vez; pauta muito importante vai para o painel.
 - REGRA DOS E-MAILS: nenhum e-mail nosso oferece "responder com anexo". Material só pela página.
+
+## Sequência depois do texto 1 (Washington, 09/12/2026): usar SEMPRE os modelos aprovados de emails/modelos.md
+- Pauta de evento: modelo 8 (vídeo-convite em pé, 20 a 60 segundos, com sugestão de fala; pedir um vídeo de cada artista, com "eu sou [nome do artista]" para a assessoria escolher) → no dia seguinte, modelo 11 (entrevista, perguntas tiradas da matéria) → na véspera, modelo 10, só se o vídeo não tiver chegado.
+- Pauta sem evento (lançamento, livro, projeto): modelo 11, com os lembretes do modelo 12.
+- Texto 3 é só a cobrança de fotos e collab. Não criar modelo novo quando já existe um aprovado.
+- Agendamento: emails/agendados/*.json com "enviar_em" (ferramentas/agendados.py, a cada rodada do robô).
