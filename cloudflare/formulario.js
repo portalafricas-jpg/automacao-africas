@@ -149,6 +149,25 @@ function statusMateria(d, redesOk = "") {
 <div class="lin"><i>${redesOk ? "✅" : "⏳"}</i><div><span class="tit">Nas redes:</span> ${redesOk || "falta você escolher abaixo"}</div></div></div>`;
 }
 
+// Bloco "O pedido para vocês" (09/12/2026): o e-mail só desperta a curiosidade; o roteiro ou as perguntas ficam aqui.
+function pedidoBloco(d) {
+  const quem = esc(d.artista || "o artista");
+  if (d.pedido === "convite") {
+    return `<div class="secao pedido"><h2><span class="n">★</span>O pedido para vocês: vídeo-convite</h2>${ouvir(5)}
+<p>Um vídeo curtinho, com o celular <b>em pé</b>, de ${quem} chamando o público do Áfricas${d.evento ? ` para <b>${esc(d.evento)}</b>` : ""}. De 20 a 60 segundos, sem editar. Ele vai para o nosso Instagram e o nosso TikTok.</p>
+${d.fala ? `<div class="conta"><b>Sugestão de fala</b> (pode usar as suas palavras):<br>"${esc(d.fala)}"</div>` : ""}
+<p>Mande o arquivo original no campo de vídeos, mais abaixo. Por e-mail não precisa.</p></div>`;
+  }
+  if (d.pedido === "entrevista") {
+    const lista = (d.perguntas || []).map((p) => `<li>${esc(p)}</li>`).join("");
+    return `<div class="secao pedido"><h2><span class="n">★</span>O pedido para vocês: entrevista para o YouTube</h2>${ouvir(6)}
+<p>Uma entrevista em vídeo sobre ${quem} para o nosso canal no YouTube, que vira também Reels e Shorts.</p>
+${lista ? `<div class="conta"><b>As perguntas que preparamos</b> (pode mudar ou acrescentar):<ol style="margin:6px 0 0 18px;padding:0">${lista}</ol></div>` : ""}
+<p><b>Como gravar:</b> celular <b>deitado</b>, quem fala no centro da imagem, lugar silencioso, no mínimo 2 minutos. Mande o arquivo original no campo de vídeos, mais abaixo. Por e-mail não precisa.</p></div>`;
+  }
+  return "";
+}
+
 function formulario(t, d, erro = "") {
   const liberadas = (d.redes && d.redes.length ? d.redes : Object.keys(REDES)).filter((r) => REDES[r]);
   const caixas = liberadas.map((r) => `<label class="rede"><input type="checkbox" name="redes" value="${r}" checked>
@@ -157,7 +176,7 @@ function formulario(t, d, erro = "") {
   const esq = `<div class="esq"><h1>Olá, ${esc(d.nome)}! Vamos levar a sua matéria para as redes?</h1>
 <p>A matéria da ${esc(d.assessoria || "sua assessoria")} já está no site. Nesta página você escolhe as redes, o collab e manda fotos e vídeos. Tudo gratuito.</p>
 ${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
-  const dir = `<div class="dir">${erro ? `<div class="erro">${esc(erro)}</div>` : ""}${statusMateria(d)}
+  const dir = `<div class="dir">${erro ? `<div class="erro">${esc(erro)}</div>` : ""}${statusMateria(d)}${pedidoBloco(d)}
 <form method="post" action="/enviar" id="form">
 <input type="hidden" name="t" value="${esc(t)}"><input type="hidden" name="fotos" value="0"><input type="hidden" name="videos" value="0">
 

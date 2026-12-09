@@ -75,24 +75,31 @@ def recebeu_recentemente():
 
 
 # ------------------------------------------------------------------ textos
-def texto_grupo1(it):
-    # 09/12/2026: as matérias já saíram há dias e muitos eventos já passaram: sempre a versão entrevista (sem vídeo-convite)
+def _assunto_de(it):
     art = (it.get("artista") or "").strip()
-    a = art if art and not re.search(r"identificad|unknown|desconhecid", art, re.I) else "vocês"
-    it = dict(it, evento=False, perguntas=[p for p in (it.get("perguntas") or []) if p and not re.search(r"unknown|<|>", p, re.I)])
-    linhas = [f"Olá, {it['primeiro']}!", (f"A matéria sobre {a}" if a != "vocês" else "A pauta de vocês") + f" já está no ar no site e no app Áfricas Play, que já passou de 5 mil downloads: {it['link']}",
-              f"🤝 Collab no Instagram: escolha até 3 perfis (a assessoria, o artista, o local do evento) para o post aparecer também no perfil de vocês 👉 {it['pagina']}"]
-    if it.get("evento") and it.get("nome_evento"):
-        fala = f"Oi, eu sou {a}! Dia {it.get('data_evento') or '[data]'} tem {it['nome_evento']}" + (f" em {it['local']}" if it.get("local") else "") + ". Vem com a gente! Mais informações no Áfricas Play."
-        linhas.append(f"🎤 Que tal {a} convidar o público do Áfricas para {it['nome_evento']}? Um vídeo curto, com o celular em pé, de 20 a 60 segundos. A gente sobe o convite nas nossas redes.\nSugestão de fala: \"{fala}\"")
-    elif it["perguntas"]:
-        perg = "\n".join(f"{i}. {p}" for i, p in enumerate(it.get("perguntas") or [], 1))
-        linhas.append(f"🎙️ Rola uma entrevista sobre {a} para o nosso canal no YouTube? Já preparamos as perguntas, e vocês podem mudar ou acrescentar:\n{perg}\n\nVocês mesmos gravam e enviam pela página, com o celular deitado e quem fala no centro da imagem, em no mínimo 2 minutos." if a != "vocês" else f"🎙️ Rola uma entrevista para o nosso canal no YouTube? Já preparamos as perguntas, e vocês podem mudar ou acrescentar:\n{perg}\n\nVocês mesmos gravam e enviam pela página, com o celular deitado e quem fala no centro da imagem, em no mínimo 2 minutos.")
-    linhas += [f"🎬 Tem o clipe ou um vídeo sobre {a}? Mande o arquivo original pela página e nós transformamos em Reels e Shorts narrados, com o crédito de quem autorizou.",
-               "Pode mandar sem editar, a nossa equipe cuida do resto.",
-               f"👉 Enviar fotos, vídeos e o collab: {it['pagina']}\n👉 Não temos interesse: {it['recusa']}\nSe não quiser mais receber esses e-mails, é só nos avisar.",
-               f"Um abraço,\n{it['assinatura']} | Equipe Áfricas Play\n{RODAPE}"]
-    return (f"{it['primeiro']}, a matéria sobre {a} está no Áfricas. Vamos além?" if a != "vocês" else f"{it['primeiro']}, a pauta de vocês está no Áfricas. Vamos além?"), "\n\n".join(linhas), [it["link"], it["pagina"], it["recusa"]]
+    return art if art and not re.search(r"identificad|unknown|desconhecid", art, re.I) else ""
+
+
+def texto_grupo1(it):
+    """Textos curtos aprovados em 09/12/2026: o e-mail desperta a curiosidade; roteiro, perguntas, áudio e envio ficam na página."""
+    a = _assunto_de(it)
+    sobre = f"sobre {a}" if a else "de vocês"
+    fim = (f"Um abraço,\n{it['assinatura']} | Equipe Áfricas Play\n{RODAPE}\n\n"
+           f"👉 Não temos interesse: {it['recusa']}\nSe não quiser mais receber esses e-mails, é só nos avisar.")
+    abre = f"Olá, {it['primeiro']}!\n\nA matéria {sobre} já está no site e no app Áfricas Play, que passou de 5 mil downloads 👉 {it['link']}"
+    if it.get("pedido") == "convite":
+        quem = a or "o artista"
+        ev = it.get("nome_evento") or "o evento"
+        t = (f"{abre}\n\nAgora queremos levar {ev} para o nosso Instagram e o nosso TikTok, e convite bom é na voz de quem vai estar no palco.\n\n"
+             f"🎥 Um vídeo curtinho, em pé, de {quem} chamando o público. Preparamos o roteiro e um áudio explicando tudo na página de vocês:\n👉 {it['pagina']}\n\n"
+             f"É por lá que vocês mandam o vídeo e escolhem o collab no Instagram. Por e-mail não precisa.\n\n{fim}")
+        return f"{it['primeiro']}, {quem} pode convidar o público do Áfricas para {ev}", t, [it["link"], it["pagina"], it["recusa"]]
+    perg = (it.get("perguntas") or [""])[0]
+    dica = f'Já separamos as perguntas a partir da matéria. Uma delas: "{perg}"\n\nAs outras, o jeito de gravar e o espaço para enviar estão na página de vocês 👉 {it["pagina"]}' if perg else \
+           f"O jeito de gravar e o espaço para enviar estão na página de vocês 👉 {it['pagina']}"
+    t = (f"{abre}\n\nQueremos ir além do texto: uma entrevista em vídeo para o nosso canal no YouTube, que vira também Reels e Shorts.\n\n"
+         f"{dica}\n\nO vídeo vai pela página, não por e-mail. Lá também dá para escolher o collab no Instagram.\n\n{fim}")
+    return f"{it['primeiro']}, uma entrevista {sobre} para o nosso canal no YouTube?", t, [it["link"], it["pagina"], it["recusa"]]
 
 
 def texto_escola(it):
@@ -151,6 +158,7 @@ FERRAMENTA = {"name": "dados_da_materia", "description": "Dados para o e-mail de
                   "artista": {"type": "string", "description": "Artista, autor, projeto ou pessoa central da matéria."},
                   "evento": {"type": "boolean", "description": "A matéria é sobre um evento que ainda vai acontecer?"},
                   "nome_evento": {"type": "string"}, "data_evento": {"type": "string", "description": "Ex.: 12 de dezembro"},
+                  "data_evento_iso": {"type": "string", "description": "AAAA-MM-DD do evento (o primeiro dia), se houver; vazio se não houver."},
                   "local": {"type": "string"},
                   "perguntas": {"type": "array", "items": {"type": "string"}, "description": "3 perguntas curtas de entrevista para o canal do YouTube, tiradas da matéria."}},
                   "required": ["artista", "evento", "perguntas"]}}
@@ -187,14 +195,22 @@ def montar():
             except Exception as e:
                 print("Dados da matéria falharam:", m.get("titulo"), type(e).__name__)
                 d = {"artista": "", "evento": False, "perguntas": []}
-            if not d.get("perguntas") and not d.get("evento"):
+            hoje = datetime.now(SP).strftime("%Y-%m-%d")
+            pedido = "convite" if d.get("evento") and d.get("nome_evento") and (d.get("data_evento_iso") or "") >= hoje else "entrevista"
+            perguntas = [q for q in (d.get("perguntas") or []) if q and not re.search(r"unknown|<|>", q, re.I)][:3]
+            fala = ""
+            if pedido == "convite":
+                quem = d.get("artista") or "o artista"
+                fala = f"Oi, eu sou {quem}! Dia {d.get('data_evento') or '[data]'} tem {d['nome_evento']}" + (f" em {d['local']}" if d.get("local") else "") + ". Vem com a gente! Mais informações no Áfricas Play."
+            if pedido == "entrevista" and not perguntas:
                 print("Sem perguntas: fica de fora por enquanto:", p["nome"])
                 continue
             token = secrets.token_urlsafe(10).replace("-", "x").replace("_", "y")[:14]
             novos.append({"grupo": 1, "email": em, "nome": p["nome"], "primeiro": primeiro_nome(p["nome"]),
                           "titulo": m.get("titulo", ""), "link": m.get("link", ""), "artista": d.get("artista", ""),
                           "evento": d.get("evento"), "nome_evento": d.get("nome_evento", ""), "data_evento": d.get("data_evento", ""),
-                          "local": d.get("local", ""), "perguntas": (d.get("perguntas") or [])[:3], "token": token,
+                          "local": d.get("local", ""), "perguntas": perguntas, "pedido": pedido, "fala": fala,
+                          "data_evento_iso": d.get("data_evento_iso", ""), "token": token,
                           "pagina": f"https://formulario-africas.africasplay.workers.dev/?t={token}",
                           "recusa": f"https://formulario-africas.africasplay.workers.dev/recusar?t={token}&tipo=sem_interesse",
                           "pagina_gravada": False})
@@ -225,8 +241,10 @@ def gravar_pagina(it):
         return
     import cloudflare_publicar as C
     C.gravar_pagina(it["token"], {"nome": it["primeiro"], "assessoria": it["nome"], "email": it["email"],
-                                  "materia": it["titulo"], "artista": it["artista"], "link": it["link"],
-                                  "redes": ["instagram", "facebook", "threads", "youtube"]})
+                                  "materia": it["titulo"], "artista": _assunto_de(it), "link": it["link"],
+                                  "redes": ["instagram", "facebook", "threads", "youtube"],
+                                  "pedido": it.get("pedido", "entrevista"), "fala": it.get("fala", ""),
+                                  "perguntas": it.get("perguntas", []), "evento": it.get("nome_evento", "")})
     it["pagina_gravada"] = True
 
 
@@ -235,7 +253,7 @@ def por_na_fila(it, teste=False):
     para = "portalafricas@gmail.com" if teste else it["email"]
     if teste:
         assunto = f"[TESTE grupo {it['grupo']} — iria para {it['email']}] " + assunto
-    nome = f"{datetime.now(SP).strftime('%Y-%m-%d')}-convite-g{it['grupo']}-{re.sub(r'[^a-z0-9]', '-', it['email'])[:40]}{'-teste' if teste else ''}.json"
+    nome = f"{datetime.now(SP).strftime('%Y-%m-%d')}-convite-g{it['grupo']}{'-entrevista' if it.get('pedido') == 'entrevista' and it.get('entrevista_em') is None and it.get('grupo') == 1 else ''}-{re.sub(r'[^a-z0-9]', '-', it['email'])[:40]}{'-teste' if teste else ''}.json"
     gravar(os.path.join(FILA, nome), {"para": para, "assunto": assunto, "texto": texto, "html": em_html(texto, links),
                                       "assinatura": it["assinatura"], "campanha": "convites", "grupo": it["grupo"], "teste": teste})
     return nome
@@ -273,6 +291,23 @@ def rodar():
             print(f"Convite grupo {it['grupo']}: {it['email']} ({it['assinatura']})")
         except Exception as e:
             print("Falhou:", it["email"], type(e).__name__, str(e)[:120])
+    # 2º e-mail do grupo 1: quem recebeu o pedido de vídeo-convite recebe o pedido de entrevista 3 dias depois
+    for it in est["itens"]:
+        if feitos >= vaga or it.get("grupo") != 1 or it.get("pedido") != "convite" or it.get("entrevista_em"):
+            continue
+        if not it.get("enviado_em") or datetime.fromisoformat(it["enviado_em"]) > agora - timedelta(days=3):
+            continue
+        if not (agora.weekday() < 5 and 9 <= agora.hour < 18) or not it.get("perguntas"):
+            continue
+        try:
+            seg = dict(it, pedido="entrevista", pagina_gravada=False)
+            gravar_pagina(seg)
+            por_na_fila(dict(seg, email=it["email"]))
+            it["entrevista_em"] = agora.isoformat(timespec="seconds")
+            feitos += 1
+            print(f"Entrevista (2º e-mail) grupo 1: {it['email']}")
+        except Exception as e:
+            print("Falhou a entrevista:", it["email"], type(e).__name__)
     gravar(ARQ, est)
     print(f"Rodada: {feitos} convite(s) na fila; {ultima_hora} na última hora (limite {POR_HORA}).")
 
@@ -296,6 +331,11 @@ def ligar(grupo):
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "rodar"
     if modo == "montar":
+        montar()
+    elif modo == "refazer1":
+        est = ler(ARQ, {})
+        est["itens"] = [x for x in est.get("itens", []) if not (x["grupo"] == 1 and x["status"] == "pendente")]
+        gravar(ARQ, est)
         montar()
     elif modo == "teste":
         teste(int(sys.argv[2]))
