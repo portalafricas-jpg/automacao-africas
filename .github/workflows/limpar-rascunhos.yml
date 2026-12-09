@@ -1,0 +1,23 @@
+name: Limpar rascunhos antigos do Gmail
+
+# Pedido do Washington em 09/12/2026: apagar os rascunhos parados anteriores a 02/12/2026.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar (só lista) ou apagar"
+        required: true
+        default: "verificar"
+
+jobs:
+  limpar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python ferramentas/limpar_rascunhos.py "${{ inputs.modo }}" 02-Dec-2026
