@@ -313,12 +313,15 @@ def rodar():
 
 
 def teste(grupo):
+    """Um exemplo do grupo para portalafricas@gmail.com; no grupo 1, um de cada tipo (vídeo-convite e entrevista).
+    Grava a página de verdade, para o link do teste abrir (ela é a mesma que a assessoria vai receber)."""
     est = ler(ARQ, {})
-    it = next((x for x in est.get("itens", []) if x["grupo"] == grupo and x["status"] == "pendente"), None)
-    if not it:
-        print("Nenhum item pendente no grupo", grupo)
-        return
-    print("Teste do grupo", grupo, "com os dados de", it["email"], "->", por_na_fila(it, teste=True))
+    pend = [x for x in est.get("itens", []) if x["grupo"] == grupo and x["status"] == "pendente"]
+    escolha = [next((x for x in pend if x.get("pedido") == p), None) for p in ("convite", "entrevista")] if grupo == 1 else pend[:1]
+    for it in [x for x in escolha if x]:
+        gravar_pagina(it)
+        print("Teste do grupo", grupo, it.get("pedido", ""), "com os dados de", it["email"], "->", por_na_fila(it, teste=True))
+    gravar(ARQ, est)
 
 
 def ligar(grupo):
