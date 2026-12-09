@@ -14,5 +14,27 @@
   "situacao": "ok",
   "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
   "em": "09/12/2026 15:51"
+ },
+ {
+  "id": "p-caren-cruz-ia-juros-mxghpglu",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/caren-cruz-ia-juros.json",
+   "categoria": "protagonista"
+  },
+  "situacao": "ok",
+  "detalhe": "aprovada em protagonista: vai ao ar no site por volta das 16h10 (materias/2026-12-09-caren-cruz-ia-juros.json)",
+  "em": "09/12/2026 16:05"
+ },
+ {
+  "id": "p-caren-cruz-ia-juros-mxghv14p",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/caren-cruz-ia-juros.json",
+   "categoria": "protagonista"
+  },
+  "situacao": "erro",
+  "detalhe": "não achei materias/prontas/caren-cruz-ia-juros.json",
+  "em": "09/12/2026 16:05"
  }
 ]

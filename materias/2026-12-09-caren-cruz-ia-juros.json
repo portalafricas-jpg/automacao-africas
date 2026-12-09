@@ -5,15 +5,15 @@
  "categoria": "protagonista",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/caren-cruz/caren-cruz-capa.jpg",
  "credito_imagem": "Cáren Cruz. Foto: Laila Andrade",
- "publicar_em": "",
+ "publicar_em": "2026-12-09T16:10:50-03:00",
  "assessoria": {
   "email": "jadson@criativospr.com.br",
   "nome": "Jadson Nascimento",
   "empresa": "Criativos PR",
   "fluxo": "release por e-mail (09/12/2026); PRONTA, espera o passo 4 (robô da triagem)"
  },
- "pendente": [
-  "confirmar categoria (sugestão: protagonista)",
-  "confirmar foto 2 (arquivo só com crédito Débora Monteiro) como Cáren Cruz"
- ]
+ "aprovado": true,
+ "aprovado_em": "09/12/2026 16:05",
+ "aprovado_por": "painel",
+ "link": "https://www.africas.com.br/artigo/caren-cruz-ia-juros"
 }
