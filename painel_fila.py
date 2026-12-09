@@ -7,7 +7,10 @@ próprio texto (o painel lê pelo conector do Gmail e mostra a imagem). Peça de
 De onde vêm as peças:
   1. estado/painel/fila/*.json  peças que os robôs ou o Claude preparam (ex.: o robô da triagem). Campos:
        id, tipo, titulo, texto, quando, aba, arq (arquivo que o botão Aprovar marca), fotos (caminhos no repositório),
-       categorias (true para pedir a categoria do site), decidido (true = sai da fila).
+       categorias (true para pedir a categoria do site), pacote (linha do painel, para a chave do Automático),
+       decidido (true = sai da fila).
+Chave do Automático ligada (estado/painel/config.json): a peça daquela linha é aprovada sozinha e não entra na fila.
+Matéria pronta nunca: a categoria do site é sempre escolhida pelo Washington.
   2. materias/prontas/*.json   matérias prontas que ainda não foram aprovadas: Aprovar pede a categoria do site.
   3. materias/*.json            matérias agendadas que ainda não saíram (e as pausadas): botões Pausar e Liberar.
   4. calendario/*/*/roteiro.json  episódios do Calendário Afro sem "aprovado".
@@ -90,6 +93,25 @@ def quando_txt(iso):
         return ""
 
 
+def automatico(pacote):
+    """Chave do Automático do painel (Parte B): ligada na linha (ou em "todos") = a peça é aprovada sozinha."""
+    a = (ler(os.path.join(PASTA, "estado", "painel", "config.json"), {}).get("automatico") or {})
+    return bool(a.get("todos") or (pacote and a.get(pacote)))
+
+
+def aprovar_sozinho(cam, pacote, decidir=False):
+    d = ler(cam, None)
+    if not isinstance(d, dict):
+        return False
+    d.update(aprovado=True, aprovado_em=datetime.now(SP).strftime("%d/%m/%Y %H:%M"), aprovado_por=f"automatico:{pacote}")
+    d.pop("pausado", None)
+    if decidir:
+        d["decidido"] = True
+    json.dump(d, open(cam, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"Automático ({pacote}): aprovado sozinho {rel(cam)}")
+    return True
+
+
 def coletar():
     itens = []
     # 1. peças preparadas pelos robôs ou pelo Claude
@@ -97,6 +119,12 @@ def coletar():
         d = ler(f, {})
         if not d or d.get("decidido") or d.get("aprovado"):
             continue
+        if not d.get("categorias") and not d.get("pausado") and automatico(d.get("pacote")):
+            alvo = os.path.join(PASTA, d["arq"]) if d.get("arq") and str(d["arq"]).endswith(".json") and os.path.isfile(os.path.join(PASTA, d["arq"])) else f
+            if aprovar_sozinho(alvo, d.get("pacote")):
+                if alvo != f:
+                    aprovar_sozinho(f, d.get("pacote"), decidir=True)
+                continue
         itens.append({
             "id": "f-" + os.path.basename(f)[:-5], "tipo": d.get("tipo", "Peça"), "titulo": d.get("titulo", ""),
             "texto": d.get("texto", ""), "quando": d.get("quando", ""), "aba": d.get("aba", ""),
@@ -143,6 +171,8 @@ def coletar():
     for f in sorted(glob.glob(os.path.join(PASTA, "calendario", "*", "*", "roteiro.json"))):
         r = ler(f, {})
         if not r or r.get("aprovado") not in (None, False):
+            continue
+        if not r.get("pausado") and automatico("cal") and aprovar_sozinho(f, "cal"):
             continue
         pasta = os.path.dirname(f)
         fotos = sorted(glob.glob(os.path.join(pasta, "imagens", "*.jpg")) + glob.glob(os.path.join(pasta, "imagens", "*.png")))
