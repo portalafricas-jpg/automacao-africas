@@ -1,17 +1,39 @@
-"""Números do painel (02/12/2026), sem usar o Claude e sem gastar o crédito do plano.
+"""Números do painel (02/12/2026; pacote completo em 09/12/2026), sem usar o Claude e sem gastar o crédito do plano.
 
-A cada 30 minutos: seguidores do Instagram e do Facebook (Meta), inscritos e visualizações do YouTube,
-e o que saiu hoje no site e nas redes. Grava os números como uma mensagem na etiqueta "painel-dados" do Gmail do Áfricas (sem enviar e-mail:
-a mensagem é colocada direto na etiqueta, não chega na caixa de entrada nem notifica). O painel lê a mais
-recente quando Washington abre a página ou aperta "Atualizar agora". Ficam só as 3 últimas.
-Só leitura nas redes: não publica nem apaga nada."""
+A cada 30 minutos: seguidores do Instagram e do Facebook (Meta), inscritos, visualizações e últimos vídeos do YouTube,
+o que saiu no site e nas redes, e o histórico de cada canal para os gráficos do painel.
+Grava tudo como uma mensagem na etiqueta "painel-dados" do Gmail do Áfricas (sem enviar e-mail: a mensagem é
+colocada direto na etiqueta, não chega na caixa de entrada nem notifica). O assunto leva os números principais
+(formato antigo, que o painel ainda entende); o corpo leva o pacote completo em JSON (formato 2), que o painel lê
+pelo conector do Gmail. Ficam só as 3 últimas mensagens.
+Só leitura nas redes: não publica nem apaga nada. Nenhum número é inventado: o que não foi lido fica de fora."""
 import json, os
+from collections import Counter, defaultdict
 from datetime import datetime, timezone, timedelta
 
 import requests
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 SP = timezone(timedelta(hours=-3))
+DIAS_GRAFICO = 60
+
+
+def ler(caminho, padrao):
+    try:
+        return json.load(open(os.path.join(PASTA, caminho), encoding="utf-8"))
+    except Exception:
+        return padrao
+
+
+def dia_sp(texto):
+    """Data (AAAA-MM-DD, horário de São Paulo) de um carimbo ISO; vazio se não der para ler."""
+    try:
+        d = datetime.fromisoformat(str(texto).replace("Z", "+00:00").replace("+0000", "+00:00"))
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        return d.astimezone(SP).strftime("%Y-%m-%d")
+    except Exception:
+        return ""
 
 
 def meta():
@@ -31,41 +53,112 @@ def meta():
 
 
 def youtube():
+    """Totais do canal e os 10 últimos vídeos enviados, com visualizações (gasta 3 unidades da cota de 10.000/dia)."""
     try:
         import youtube as Y
-        acesso = Y.token()
-        d = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "statistics", "mine": "true"},
-                         headers={"Authorization": f"Bearer {acesso}"}, timeout=30).json()
-        s = d["items"][0]["statistics"]
-        return {"youtube": int(s.get("subscriberCount", 0)), "youtube_views": int(s.get("viewCount", 0)),
-                "youtube_videos": int(s.get("videoCount", 0))}
+        H = {"Authorization": f"Bearer {Y.token()}"}
+        d = requests.get("https://www.googleapis.com/youtube/v3/channels",
+                         params={"part": "statistics,contentDetails", "mine": "true"}, headers=H, timeout=30).json()
+        canal = d["items"][0]
+        s = canal["statistics"]
+        out = {"youtube": int(s.get("subscriberCount", 0)), "youtube_views": int(s.get("viewCount", 0)),
+               "youtube_videos": int(s.get("videoCount", 0))}
+        try:
+            envios = canal["contentDetails"]["relatedPlaylists"]["uploads"]
+            itens = requests.get("https://www.googleapis.com/youtube/v3/playlistItems",
+                                 params={"part": "contentDetails", "playlistId": envios, "maxResults": 10},
+                                 headers=H, timeout=30).json().get("items", [])
+            ids = [i["contentDetails"]["videoId"] for i in itens]
+            if ids:
+                v = requests.get("https://www.googleapis.com/youtube/v3/videos",
+                                 params={"part": "snippet,statistics,status", "id": ",".join(ids)},
+                                 headers=H, timeout=30).json().get("items", [])
+                por_id = {x["id"]: x for x in v}
+                out["yt_ultimos"] = [{
+                    "id": i,
+                    "titulo": por_id[i]["snippet"]["title"],
+                    "dia": dia_sp(por_id[i]["snippet"].get("publishedAt", "")),
+                    "views": int(por_id[i]["statistics"].get("viewCount", 0)),
+                    "status": por_id[i]["status"].get("privacyStatus", ""),
+                } for i in ids if i in por_id]
+        except Exception as e:
+            print("YouTube (últimos vídeos):", type(e).__name__, str(e)[:120])
+        return out
     except Exception as e:
         print("YouTube:", type(e).__name__, str(e)[:120])
         return {}
 
 
-def hoje_no_ar():
+def por_dia(arq, campo):
+    """Quantas peças saíram por dia (horário de São Paulo), a partir do registro dos robôs."""
+    return Counter(dia_sp(x.get(campo)) for x in ler(os.path.join("estado", arq), []) if x.get(campo))
+
+
+def historico(n, site, redes):
+    """Uma linha por dia (últimos 60): seguidores e inscritos de cada canal, matérias no site e posts nas redes.
+    Junta o histórico do robô de resultados (Instagram e Facebook desde 26/11) com o do painel (desde 02/12).
+    O dia de hoje usa os números desta rodada."""
+    linhas = defaultdict(dict)
+    for h in ler("estado/relatorios/seguidores-historico.json", []):
+        for k in ("instagram", "facebook"):
+            if h.get(k) is not None:
+                linhas[h["dia"]][k] = h[k]
+    for h in ler("estado/relatorios/numeros-historico.json", []):
+        for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos"):
+            if h.get(k) is not None:
+                linhas[h["dia"]][k] = h[k]
     hoje = datetime.now(SP).strftime("%Y-%m-%d")
-    def conta(arq, campo):
-        try:
-            return sum(1 for x in json.load(open(os.path.join(PASTA, "estado", arq), encoding="utf-8"))
-                       if str(x.get(campo, "")).startswith(hoje) or
-                       (x.get(campo) and datetime.fromisoformat(x[campo]).astimezone(SP).strftime("%Y-%m-%d") == hoje))
-        except Exception:
-            return None
-    return {"site_hoje": conta("publicadas.json", "publicado_em"), "redes_hoje": conta("posts-redes.json", "publicado_em")}
+    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos"):
+        if n.get(k) is not None:
+            linhas[hoje][k] = n[k]
+    for dia, q in site.items():
+        if dia:
+            linhas[dia]["site"] = q
+    for dia, q in redes.items():
+        if dia:
+            linhas[dia]["redes"] = q
+    corte = (datetime.now(SP) - timedelta(days=DIAS_GRAFICO - 1)).strftime("%Y-%m-%d")
+    CURTO = {"instagram": "ig", "facebook": "fb", "youtube": "yt", "youtube_views": "ytv",
+             "youtube_videos": "ytn", "site": "site", "redes": "redes"}
+    return [{"dia": d, **{CURTO[k]: v for k, v in linhas[d].items()}} for d in sorted(linhas) if d >= corte]
 
 
-def historico(n):
-    """Variação do Instagram em relação a ontem (do histórico diário do robô de resultados)."""
-    try:
-        h = json.load(open(os.path.join(PASTA, "estado", "relatorios", "seguidores-historico.json"), encoding="utf-8"))
-        ontem = [x for x in h if x["dia"] < datetime.now(SP).strftime("%Y-%m-%d")]
-        if ontem and n.get("instagram"):
-            return {"instagram_ontem": ontem[-1]["instagram"]}
-    except Exception:
-        pass
-    return {}
+def instagram_detalhe():
+    """Do último relatório do robô de resultados (metricas.yml, uma vez por dia): seguidores novos por dia,
+    alcance médio por categoria e por formato, e os posts que mais alcançaram nos últimos 7 dias."""
+    m = ler("estado/relatorios/metricas-redes.json", {})
+    out = {}
+    if not m:
+        return out
+    out["ig_relatorio_em"] = dia_sp(m.get("gerado_em", ""))
+    novos = (m.get("seguidores_30_dias") or {}).get("instagram") or {}
+    if novos:
+        out["ig_novos_dia"] = [[d, novos[d]] for d in sorted(novos)[-14:]]
+    posts = m.get("posts") or []
+    limite = (datetime.now(SP) - timedelta(days=7)).strftime("%Y-%m-%d")
+    recentes = [p for p in posts if dia_sp(p.get("data", "")) >= limite and isinstance(p.get("reach"), (int, float))]
+
+    def media(chave):
+        g = defaultdict(list)
+        for p in recentes:
+            g[chave(p) or "Sem categoria"].append(p["reach"])
+        return sorted(([k, round(sum(v) / len(v)), len(v)] for k, v in g.items()), key=lambda x: -x[1])
+
+    if recentes:
+        FORMATO = {"CAROUSEL_ALBUM": "Carrossel", "IMAGE": "Foto", "VIDEO": "Vídeo"}
+        out["ig_alcance_categoria"] = media(lambda p: p.get("categoria"))
+        out["ig_alcance_formato"] = media(lambda p: "Reels" if p.get("formato") == "REELS"
+                                          else "Story" if p.get("formato") == "STORY"
+                                          else FORMATO.get(p.get("tipo"), p.get("tipo")))
+        out["ig_alcance_robo"] = media(lambda p: "Robô" if p.get("robo") else "Feito à mão")
+        top = sorted(recentes, key=lambda p: -p["reach"])[:5]
+        out["ig_top"] = [{"titulo": (p.get("titulo") or p.get("legenda") or "").strip().split("\n")[0][:90], "alcance": p["reach"],
+                          "dia": dia_sp(p.get("data", "")), "link": p.get("link", "")} for p in top]
+        out["ig_posts_7d"] = len(recentes)
+        datas = sorted(dia_sp(p.get("data", "")) for p in recentes)
+        out["ig_periodo"] = [datas[0], datas[-1]]   # o relatório guarda os 100 últimos posts: o período real
+        out["app_7d"] = sum(int(p.get("comentaram_app") or 0) for p in recentes)
+    return out
 
 
 ETIQUETA = "painel-dados"
@@ -79,6 +172,7 @@ def gravar(numeros):
     agora = datetime.now(SP)
     numeros = {k: v for k, v in numeros.items() if v is not None}
     numeros["atualizado_em"] = agora.strftime("%d/%m/%Y %H:%M")
+    numeros["formato"] = 2
     msg = EmailMessage()
     msg["From"] = msg["To"] = CONTA
     CURTO = {"instagram": "ig", "facebook": "fb", "youtube": "yt", "youtube_views": "ytv", "youtube_videos": "ytn",
@@ -86,7 +180,7 @@ def gravar(numeros):
     curto = {CURTO[k]: v for k, v in numeros.items() if k in CURTO}
     # formato simples "chave=valor", com a hora primeiro: o assunto pode chegar cortado no fim
     msg["Subject"] = "painel-dados em=" + agora.strftime("%d/%m_%H:%M") + " " + " ".join(f"{k}={v}" for k, v in curto.items())
-    msg.set_content(json.dumps(numeros, ensure_ascii=False))
+    msg.set_content(json.dumps(numeros, ensure_ascii=False, separators=(",", ":")))
     imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
     imap.login(CONTA, senha)
     imap.create(ETIQUETA)   # já existe = só ignora
@@ -99,7 +193,8 @@ def gravar(numeros):
     if velhos:
         imap.store(b",".join(velhos), "+X-GM-LABELS", "\\Trash")
     imap.logout()
-    print("Painel: números gravados: " + ", ".join(f"{k}={v}" for k, v in numeros.items()))
+    print("Painel: gravado ({} caracteres). Totais: {}".format(
+        len(msg.get_content()), ", ".join(f"{k}={v}" for k, v in curto.items())))
 
 
 ARQ_HIST = os.path.join(PASTA, "estado", "relatorios", "numeros-historico.json")
@@ -108,10 +203,7 @@ ARQ_HIST = os.path.join(PASTA, "estado", "relatorios", "numeros-historico.json")
 def guardar_dia(n):
     """Uma linha por dia com o total de cada canal (02/12/2026), para os gráficos e o relatório de crescimento.
     Grava só na primeira rodada do dia (não enche o GitHub). Canais novos entram aqui quando forem ligados."""
-    try:
-        hist = json.load(open(ARQ_HIST, encoding="utf-8"))
-    except Exception:
-        hist = []
+    hist = ler(ARQ_HIST, [])
     hoje = datetime.now(SP).strftime("%Y-%m-%d")
     if any(h.get("dia") == hoje for h in hist):
         return False
@@ -125,8 +217,27 @@ def guardar_dia(n):
     return True
 
 
+def montar():
+    n = {**meta(), **youtube()}
+    site, redes = por_dia("publicadas.json", "publicado_em"), por_dia("posts-redes.json", "publicado_em")
+    hoje = datetime.now(SP).strftime("%Y-%m-%d")
+    n["site_hoje"], n["redes_hoje"] = site.get(hoje, 0), redes.get(hoje, 0)
+    hist = historico(n, site, redes)
+    ontem = [h for h in hist if h["dia"] < hoje and h.get("ig") is not None]
+    if ontem and n.get("instagram"):
+        n["instagram_ontem"] = ontem[-1]["ig"]
+    n["hist"] = hist
+    n.update(instagram_detalhe())
+    # canais sem ligação: o painel mostra "não ligado" em vez de número
+    n["nao_ligados"] = ["LinkedIn", "TikTok", "Threads", "Site (visitas)", "App (downloads)"]
+    return n
+
+
 if __name__ == "__main__":
-    n = {**meta(), **youtube(), **hoje_no_ar()}
-    n.update(historico(n))
+    import sys
+    n = montar()
+    if "--ver" in sys.argv:          # teste local: mostra o pacote e não grava nada
+        print(json.dumps(n, ensure_ascii=False, indent=1)[:6000])
+        raise SystemExit
     gravar(n)
     guardar_dia(n)
