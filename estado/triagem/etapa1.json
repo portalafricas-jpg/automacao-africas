@@ -1,35 +1,311 @@
 {
- "gerado_em": "09/12/2026 16:09",
+ "gerado_em": "09/12/2026 16:14",
  "dias": 12,
- "lidos": 2,
+ "lidos": 60,
  "pulados": {
-  "respondida": 2,
-  "repetida": 0
+  "respondida": 10,
+  "repetida": 2,
+  "tratada": 4
  },
  "uso_api": {
-  "input_tokens": 5277,
+  "input_tokens": 176753,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 0,
-  "output_tokens": 691
+  "output_tokens": 24300
  },
- "custo_estimado_usd": 0.0087,
+ "custo_estimado_usd": 0.2983,
  "emails": [
   {
-   "conversa": "1884039049855377890",
-   "de": "favelapodcast2024@gmail.com",
-   "nome": "HERMESON DE MORAIS",
-   "assunto": "Convite: Áfricas Play no Favela Podcast 🎙️",
-   "data": "08/12/2026 16:54",
+   "conversa": "1884126353517073896",
+   "de": "tathiana.barbar@maquina.inf.br",
+   "nome": "Tathiana Barbar",
+   "assunto": "[Pauta] Sinais de piora clínica: quando esperar pode ser perigoso",
+   "data": "09/12/2026 16:01",
    "classificacao": {
-    "tipo": "nao_pauta",
-    "titulo_pauta": "Convite para o Favela Podcast receber a equipe do Áfricas Play para um bate-papo",
-    "resumo": "Ticano, do Favela Podcast (São Paulo, Paraisópolis), convida a equipe do Áfricas Play para gravar um episódio sobre bastidores do projeto, economia criativa e protagonismo negro. Pede para alinhar uma data nas próximas semanas, por e-mail ou WhatsApp.",
-    "categoria": "protagonista",
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Sinais de piora clínica: quando esperar pode ser perigoso (CEJAM / Hospital Municipal Evandro Freire)",
+    "resumo": "Assessoria da Máquina envia pauta pronta sobre sinais de agravamento de saúde (falta de ar, sonolência, confusão mental, AVC etc.), com orientações da coordenadora de Enfermagem Viviane Pinheiro, da CER Ilha (Hospital Municipal Evandro Freire, RJ, gerido pelo CEJAM). Inclui informações institucionais do CEJAM e oferece a especialista para mais informações. Não há relação com protagonismo negro nem com cultura afro-brasileira; é tema de saúde pública geral.",
+    "categoria": "cotidiano",
+    "importancia": "normal",
+    "evento": false,
+    "pessoa_principal": "Viviane Pinheiro",
+    "protagonismo_negro": false,
+    "pede_algo": "Espaço de publicação; a especialista está disponível para mais informações",
+    "data_evento": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1884126168387538307",
+   "de": "leandra.comunicacao.ale@gmail.com",
+   "nome": "leandra carvalho",
+   "assunto": "1º Encontro Axé Colorido reúne povos de axé e população LGBTQIA+ no Rio em defesa do acolhimento e do respeito",
+   "data": "09/12/2026 15:58",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "1º Encontro Axé Colorido reúne povos de axé e população LGBTQIA+ no Rio",
+    "resumo": "Assessoria envia release sobre o 1º Encontro Axé Colorido, que reúne povos de axé e população LGBTQIA+ no Rio de Janeiro em defesa do acolhimento e do respeito. O e-mail traz 6 fotos anexas, mas não informa data do evento no texto.",
+    "categoria": "ancestralidade",
+    "importancia": "normal",
+    "evento": false,
+    "protagonismo_negro": true,
+    "pessoa_principal": "Leandra Carvalho"
+   },
+   "material": {
+    "fotos_anexas": 6,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "1º Encontro Axé Colorido reúne povos de axé e popu_261208_125104.pdf",
+    "IMG-20261208-WA0098.jpg",
+    "IMG-20261208-WA0101.jpg",
+    "IMG-20261208-WA0099.jpg",
+    "IMG-20261208-WA0100.jpg",
+    "Screenshot_20261209_155822_Instagram.jpg",
+    "Screenshot_20261209_155340_Instagram.jpg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884126266055428755",
+   "de": "belisa.barga@2pro.com.br",
+   "nome": "Belisa Barga",
+   "assunto": "Prêmio Criativos 2026 reconhece seis projetos de estudantes que propõem uma internet mais inclusiva, justa e segura ",
+   "data": "09/12/2026 16:00",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Prêmio Criativos 2026 (Alana) premia seis projetos de estudantes sobre internet inclusiva, justa e segura",
+    "resumo": "O Prêmio Criativos 2026, iniciativa do Alana, reconheceu seis projetos de estudantes de 14 a 18 anos de seis estados, com temas como exclusão digital, autoestima, saúde feminina e ancestralidade. Cada projeto recebe R$ 12 mil, viagem a Recife e mentoria; o tema da edição é \"A internet é nossa\".",
+    "categoria": "cotidiano",
     "importancia": "baixa",
     "evento": false,
-    "pede_algo": "participação como convidados em gravação de podcast (bate-papo na bancada)",
+    "protagonismo_negro": false,
+    "pessoa_principal": "Ana Claudia Leite",
+    "data_evento": "2026-12-09",
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1884125157533773280",
+   "de": "laboratoriodanoticia4@gmail.com",
+   "nome": "Laboratorio da Noticia assessoria de Imprensa",
+   "assunto": "[SUGESTÃO DE PAUTA] - >>>>>>>O FUTURO TEM ENDEREÇO: Instituto Periferia do Futuro inaugura espaço de empreendedorismo negro no Parque Shopping Bahia – Periferia do Futuro Lab",
+   "data": "09/12/2026 15:42",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Instituto Periferia do Futuro inaugura loja de empreendedorismo negro no Parque Shopping Bahia em 19/12",
+    "resumo": "O Instituto Periferia do Futuro, idealizado por Carlos Cruz, inaugura em 19/12 no Parque Shopping Bahia (Lauro de Freitas) o Periferia do Futuro Lab, com três marcas autorais (YAME, ROSA MENINA e FAUNAH) e alunos do Instituto na equipe. A abertura terá desfile com crianças do Instituto.",
+    "categoria": "protagonista",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-19",
+    "pessoa_principal": "Carlos Cruz",
     "protagonismo_negro": true,
-    "pessoa_principal": "Ticano (Hermeson de Morais)"
+    "pede_algo": "cobertura/divulgação; alinhamento de detalhes com a organização"
+   },
+   "material": {
+    "fotos_anexas": 6,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "logo.jpg",
+    "Crédito da Foto Divulgação Modelo Emanoel Freitas e Amanda Veimrober (1).jpeg",
+    "Crédito da Foto Divulgação Modelos Emanoel Freitas e Amanda Veimrober (2).jpeg",
+    "Créditos Foto  Divulgação Carlos Cruz da Periferia do Futuro FAUNAH (3).jpeg",
+    "Créditos Foto  Divulgação Carlos Cruz da Periferia do Futuro FAUNAH (2).jpeg",
+    "ROSA MENINA.jpeg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884122576580123970",
+   "de": "anna.velasco@edelman.com",
+   "nome": "Velasco, Anna",
+   "assunto": "Prêmio Shell de Teatro: Inscrições para a categoria Destaque Nacional são prorrogadas",
+   "data": "09/12/2026 15:01",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Prêmio Shell de Teatro prorroga inscrições da categoria Destaque Nacional até 4 de janeiro de 2027",
+    "resumo": "Assessoria da Shell Brasil (Edelman) envia release pronto informando que as inscrições para a categoria Destaque Nacional do 37º Prêmio Shell de Teatro foram prorrogadas até 4 de janeiro de 2027. A categoria premia espetáculos de todo o país, exceto as capitais RJ e SP.",
+    "categoria": "cultura",
+    "importancia": "normal",
+    "evento": false,
+    "data_evento": "2027-01-04",
+    "protagonismo_negro": false,
+    "pessoa_principal": "Glauco Paiva",
+    "pede_algo": "divulgação da notícia de prorrogação das inscrições"
+   },
+   "material": {
+    "fotos_anexas": 1,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "image001.png",
+    "Destaque Nacional.JPEG"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884118246700502781",
+   "de": "falaiassessoria@gmail.com",
+   "nome": "Imprensa - Falaí Assessoria ",
+   "assunto": "EDUCAÇÃO E CULTURA: Dançando Para Não Dançar celebra encerramento do ano letivo com homenagem a Paulo Freire no Teatro Rival Petrobras",
+   "data": "09/12/2026 13:53",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Dançando Para Não Dançar encerra ano letivo com espetáculo Alfabedançando Paulo Freire no Teatro Rival Petrobras",
+    "resumo": "Release sobre o espetáculo Alfabedançando Paulo Freire, realizado em 7 de dezembro no Teatro Rival Petrobras, com participação de Geraldo Azevedo e homenagem a Paulo Freire. O projeto Dançando Para Não Dançar, criado por Thereza Aguilar, marca 32 anos e atende cerca de 150 crianças e jovens de comunidades do Rio de Janeiro.",
+    "categoria": "cultura",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-07",
+    "pessoa_principal": "Thereza Aguilar",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 8,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "image002.jpg",
+    "image006.jpg",
+    "foto_divulgacao1 (2).JPG",
+    "foto_divulgacao1 (3).JPG",
+    "foto_divulgacao1 (4).JPG",
+    "foto_divulgacao1 (5).JPG",
+    "foto_divulgacao1 (6).JPG",
+    "foto_divulgacao1 (7).JPG"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-12-07): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
+  },
+  {
+   "conversa": "1884119848412956730",
+   "de": "sarah.martins@observatoriodefavelas.org.br",
+   "nome": "Sarah Martins",
+   "assunto": "Ocupa Dicró 2027 abre inscrições para artistas e produtores culturais integrarem programação de verão",
+   "data": "09/12/2026 14:18",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Arena Dicró abre chamada pública para artistas e coletivos no Ocupa Dicró 2027 (programação de verão)",
+    "resumo": "A Arena Cultural Dicró, na Penha Circular, abre inscrições para artistas, coletivos e produtores ocuparem o palco com shows, rodas de samba, capoeira, comédia e outras atividades em janeiro e fevereiro de 2027. Inscrições pelo formulário, com retorno a partir de 6 de janeiro de 2027.",
+    "categoria": "cultura",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2027-01-29",
+    "protagonismo_negro": false,
+    "pessoa_principal": "",
+    "pede_algo": "inscrição de artistas e coletivos para a programação de verão (chamada pública)"
+   },
+   "material": {
+    "fotos_anexas": 1,
+    "videos_anexos": 0,
+    "links_nuvem": [
+     "https://drive.google.com/drive/folders/1FawijwkkjHRwQ-vSk6Xo1GyA80-3pYsc"
+    ],
+    "links_redes": []
+   },
+   "anexos": [
+    "image.jpeg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1883672094785701760",
+   "de": "anacarolina.morett@actionaid.org",
+   "nome": "ActionAid",
+   "assunto": "Pobreza cai no Brasil, mas ainda atinge sobretudo mulheres negras e populações rurais, alerta ActionAid",
+   "data": "04/12/2026 15:41",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "ActionAid alerta que pobreza cai no Brasil, mas segue atingindo sobretudo mulheres negras e população rural",
+    "resumo": "Release da ActionAid com dados da Síntese de Indicadores Sociais do IBGE: pobreza caiu de 26,5% para 24,8% em 2025, mas pretos e pardos concentram mais de 70% dos pobres e extremamente pobres, e mulheres negras têm índices mais que o dobro dos de homens brancos. Inclui falas de Ana Paula Brandão e Junior Aleixo.",
+    "categoria": "ancestralidade",
+    "importancia": "normal",
+    "evento": false,
+    "data_evento": "",
+    "pessoa_principal": "Ana Paula Brandão",
+    "protagonismo_negro": true,
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1883814096776596857",
+   "de": "martins.anna420@gmail.com",
+   "nome": "",
+   "assunto": "Oferta de cooperação",
+   "data": "06/12/2026 05:18",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Proposta comercial de post patrocinado com link dofollow sobre sinalética em Portugal",
+    "resumo": "Ana Martins pede orçamento para publicar um post patrocinado com link dofollow para signs-pt.com, sobre \"sinais\" na cultura, língua e sinalética urbana em Portugal. Também pergunta sobre outras plataformas para publicação. O e-mail é endereçado a outro portal (araraquaranews.com.br), não ao Áfricas.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "orçamento para publicação de post patrocinado com link dofollow",
+    "protagonismo_negro": false
    },
    "material": {
     "fotos_anexas": 0,
@@ -45,15 +321,295 @@
    "selo": "Resposta pronta"
   },
   {
-   "conversa": "1884107767581584137",
-   "de": "googlecloud-noreply@google.com",
-   "nome": "Google Cloud",
-   "assunto": "Novo guia: Gemini, seu agente universal para o trabalho",
-   "data": "09/12/2026 11:06",
+   "conversa": "1883860404292556423",
+   "de": "andreas@slotozilla.info",
+   "nome": "Andreas Schreiner",
+   "assunto": "Guest Post Request",
+   "data": "06/12/2026 17:34",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Proposta de guest post comercial do Slotozilla (site de apostas) para publicação paga no portal",
+    "resumo": "Andreas, do Slotozilla, pede valores e requisitos para publicar um artigo patrocinado no site, apontando o domínio araraquaranews.com.br, que não corresponde ao portal Áfricas. Não há pauta jornalística, release ou material anexo.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "orçamento para publicação de guest post (artigo patrocinado)",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1883910017640873580",
+   "de": "guestposter001@gmail.com",
+   "nome": "",
+   "assunto": "Paid Guest Post — City News Partnership",
+   "data": "07/12/2026 06:43",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Oferta de guest post pago com link dofollow",
+    "resumo": "Remetente pede tabela de preços para publicar guest posts pagos com link permanente e dofollow, citando o \"Araraquara News\" (e-mail parece ser genérico, sem relação com o Áfricas Play). Trata-se de proposta comercial/SEO, não de pauta jornalística.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "orçamento para guest post pago com link dofollow",
+    "pessoa_principal": "Rizwan Pervaiz",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1883932704681486303",
+   "de": "loreta@phideias.com.br",
+   "nome": "Loreta Fagionato",
+   "assunto": "Ícone do funk, Valesca Popozuda é confirmada na Carnadoze 2027",
+   "data": "07/12/2026 12:43",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Valesca Popozuda é confirmada na Carnadoze 2027, em Ribeirão Preto (SP)",
+    "resumo": "Assessoria da Phábrica de Ideias divulga que Valesca Popozuda, ex-vocalista da Gaiola das Popozudas, será atração da Carnadoze 2027, festa universitária em Ribeirão Preto (SP), no dia 15 de maio, no CHF Espaço Cultural. O e-mail traz programação em três festas, preços e a reabertura das vendas em 8 de dezembro.",
+    "categoria": "cultura",
+    "importancia": "alta",
+    "evento": true,
+    "data_evento": "2027-05-15",
+    "pessoa_principal": "Valesca Popozuda",
+    "protagonismo_negro": true
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1883935531865866500",
+   "de": "renata.jordao@ipeamarelocom.com.br",
+   "nome": "Renata Junqueira Pacheco Jordão",
+   "assunto": "Plataforma Afrikanizm chega ao Brasil reforçando a força potencial dos artistas afro descendentes",
+   "data": "07/12/2026 13:28",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Afrikanizm chega ao Brasil e apresenta a exposição Atlântico de Liberdade no Consulado de Angola (RJ)",
+    "resumo": "Plataforma Afrikanizm, dedicada à arte contemporânea africana, afro-americana e afro-brasileira, inaugura operação no Brasil com a exposição Atlântico de Liberdade (cerca de 40 obras de artistas do Brasil, Angola, Cabo Verde e Portugal), no Consulado-Geral de Angola no Rio de Janeiro, de 17/12 até o fim de março de 2027. O release traz texto curatorial de João Boavida sobre os 50 anos da independência de Angola e os laços com o Brasil.",
+    "categoria": "cultura",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-17",
+    "pessoa_principal": "Sylvia Ururahy",
+    "protagonismo_negro": true
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1883942050375047299",
+   "de": "joana.santos=cultura.gov.br@imxsnd99.com",
+   "nome": "Imprensa MinC",
+   "assunto": "Notícia MinC: Produção cultural natalina movimenta mais de R$ 37,9 milhões por meio da Lei Rouanet",
+   "data": "07/12/2026 15:12",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "MinC divulga que produção cultural natalina captou R$ 37,9 milhões via Lei Rouanet",
+    "resumo": "Release da Secretaria de Fomento e Incentivo à Cultura do MinC sobre 77 projetos natalinos financiados pela Lei Rouanet, com destaque para o Natal Luz de Gramado (41ª edição, R$ 3,82 milhões captados, de 22/10/2026 a 17/01/2027) e o Natal Encantado Equatorial, de Belém (PA). O texto está cortado e não traz contato de imprensa completo.",
+    "categoria": "cultura",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-10-22",
+    "pessoa_principal": "Thiago Rocha Leandro",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-10-22): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
+  },
+  {
+   "conversa": "1883942830582437230",
+   "de": "loreta@phideias.com.br",
+   "nome": "Loreta Fagionato",
+   "assunto": "Ícone do funk, Valesca Popozuda é confirmada na Carnadoze 2027",
+   "data": "07/12/2026 15:24",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Valesca Popozuda é confirmada na Carnadoze 2027, em Ribeirão Preto (SP)",
+    "resumo": "Assessoria da Carnadoze anuncia que Valesca Popozuda, fundadora da Gaiola das Popozudas, fará show em 15 de maio de 2027 no CHF Espaço Cultural, em Ribeirão Preto. O e-mail traz a programação em três festas (Esquenta, Carnadoze e After), valores e a reabertura de vendas em 8 de dezembro.",
+    "categoria": "cultura",
+    "importancia": "alta",
+    "evento": true,
+    "data_evento": "2027-05-15",
+    "pessoa_principal": "Valesca Popozuda",
+    "protagonismo_negro": true
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1883995713360738957",
+   "de": "guestposter001@gmail.com",
+   "nome": "",
+   "assunto": "Checking in — paid guest posts",
+   "data": "08/12/2026 05:25",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Proposta comercial de guest posts pagos com link dofollow",
+    "resumo": "Remetente pede tabela de preços para publicar guest posts pagos de forma recorrente, com confirmação de link permanente e dofollow. Não é pauta jornalística; é oferta comercial de SEO.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "orçamento/tabela de preços para guest posts pagos com link dofollow",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884114999543400048",
+   "de": "laboratoriodanoticia2@gmail.com",
+   "nome": "laboratório da noticia assessoria de imprensa",
+   "assunto": "[SUGESTÃO DE PAUTA] - >>>>>>>>>Olodum abre PanAfro FEMADUM nesta quinta-feira (10) com homenagem a Carolina Maria de Jesus",
+   "data": "09/12/2026 13:01",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Olodum abre PanAfro FEMADUM 2026 no Pelourinho com homenagem a Carolina Maria de Jesus",
+    "resumo": "Festival gratuito do Olodum, de 10 a 13 de dezembro de 2026, no Pelourinho (Salvador), homenageia Carolina Maria de Jesus com a presença de sua filha, Vera Eunice de Jesus. Há rodas de conversa, oficinas, cortejo de percussão feminina e feira com 30 empreendimentos negros.",
+    "categoria": "protagonista",
+    "importancia": "alta",
+    "evento": true,
+    "data_evento": "2026-12-10",
+    "pessoa_principal": "Carolina Maria de Jesus",
+    "protagonismo_negro": true,
+    "pede_algo": "convite para cobertura da abertura e demais atividades do festival"
+   },
+   "material": {
+    "fotos_anexas": 11,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "logo.jpg",
+    "image.png",
+    "image.png",
+    "image.png",
+    "image.png",
+    "image.png",
+    "image.png",
+    "image.png",
+    "FEMADUM 2025 Crédito da FotoDivulgação Créditos Nti Uira(1).jpeg",
+    "FEMADUM 2025 Crédito da FotoDivulgação Créditos Nti Uira(2).jpeg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884115321633200787",
+   "de": "vanessa.menezes@amotara.com",
+   "nome": "Vanessa Menezes",
+   "assunto": "PAUTA: Hackathon do Movimento Black Money desafia equipes a criar soluções em 56 horas para problemas das periferias",
+   "data": "09/12/2026 13:06",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Hackathon InovaHack Rio, do Movimento Black Money, em Niterói (11 a 13/12) com R$ 20 mil em prêmios para soluções a problemas das periferias",
+    "resumo": "O Movimento Black Money realiza o InovaHack Rio 2026, maratona de 56 horas no Instituto JCA, em Niterói, de 11 a 13 de dezembro, com cerca de 150 participantes. As equipes criam soluções para pesca artesanal, alagamentos, energia limpa e renda nas favelas, e três projetos dividem R$ 20 mil.",
+    "categoria": "protagonista",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-11",
+    "pessoa_principal": "Nina Silva",
+    "protagonismo_negro": true
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1884116224878313138",
+   "de": "linkedin@em.linkedin.com",
+   "nome": "LinkedIn",
+   "assunto": "4 ways people are getting started with their new LinkedIn accounts",
+   "data": "09/12/2026 13:20",
    "classificacao": {
     "tipo": "spam_newsletter",
-    "titulo_pauta": "Google Cloud divulga guia sobre o Gemini para o trabalho",
-    "resumo": "E-mail de marketing do Google Cloud com link para baixar um guia sobre o agente de IA Gemini. Não é pauta sobre cultura ou protagonismo negro.",
+    "titulo_pauta": "E-mail de marketing do LinkedIn com dicas para novos usuários",
+    "resumo": "Mensagem automática de marketing do LinkedIn, dando dicas para quem acabou de criar conta (seguir profissionais, reconectar com colegas, definir preferências de carreira). Não é pauta nem tem relação com cultura ou protagonismo negro.",
     "categoria": "",
     "importancia": "baixa",
     "evento": false,
@@ -71,6 +627,1298 @@
    "acao": "ignorar",
    "explica": "Ignorar (spam, newsletter ou aviso automático).",
    "selo": ""
+  },
+  {
+   "conversa": "1884115306829640345",
+   "de": "gp.orders@insert.link",
+   "nome": "Guest Post Orders",
+   "assunto": "Order request",
+   "data": "09/12/2026 13:06",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Proposta de guest post pago com link do Scannero (localizar celular pelo número) por US$ 19",
+    "resumo": "Remetente oferece pagamento de US$ 19 via PayPal por artigo patrocinado com link do-follow para o site scannero.net, com âncora \"Scannero\". O texto sugere publicação no domínio araraquaranews.com.br, não no Áfricas, e impõe termos de exclusividade e remoção sob reembolso.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false,
+    "pede_algo": "parceria (guest post pago com link)"
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884113216361164759",
+   "de": "soteropretacomunicacoes@gmail.com",
+   "nome": "Soteropreta Comunicações",
+   "assunto": "[GRATUITO] Coletivo Nosso Kilombo realiza cortejo e samba de boi em Itapuã",
+   "data": "09/12/2026 12:33",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Coletivo Nosso Kilombo realiza Cortejo Levanta Povo com samba de boi em Itapuã",
+    "resumo": "Assessoria divulga o Cortejo Levanta Povo – Celebrar para Insurgir, encerramento do projeto LEVANTA POVO! do Coletivo Nosso Kilombo, com samba chula, samba duro, reza, louvação a São Tomé (Sumé) e samba do Boi Boca de Ouro, no bairro de Itapuã, Salvador. O evento é aberto ao público e tem concentração na Praça da Igreja Matriz.",
+    "categoria": "ancestralidade",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-20",
+    "protagonismo_negro": true,
+    "pessoa_principal": "Coletivo Nosso Kilombo"
+   },
+   "material": {
+    "fotos_anexas": 4,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "Foto Pio Filho (1).jpg",
+    "Foto Fabíola Campos (1).jpg",
+    "Foto Fabíola Campos (3).jpg",
+    "Foto Pio Filho (1).jpg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884113389753269421",
+   "de": "thayssa.souza@conteudoink.com.br",
+   "nome": "Thayssa Souza",
+   "assunto": "PAUTA | Itaú Cultural homenageia Luiz Gonzaga, ícone negro da música popular brasileira, em nova exposição",
+   "data": "09/12/2026 12:35",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Itaú Cultural inaugura exposição Ocupação Luiz Gonzaga em 16/12/2026",
+    "resumo": "Assessoria do Itaú Cultural sugere pauta sobre a Ocupação Luiz Gonzaga, exposição que abre em 16/12 com fotos, documentos, discos e indumentárias do Rei do Baião, em cartaz até 11/04/2027. A remetente pede que a redação avalie a pauta sobre o legado de Gonzaga e a contribuição de artistas negros para a música e a identidade brasileiras.",
+    "categoria": "cultura",
+    "importancia": "alta",
+    "evento": true,
+    "data_evento": "2026-12-16",
+    "pessoa_principal": "Luiz Gonzaga",
+    "protagonismo_negro": true,
+    "pede_algo": "avaliação de pauta sobre a exposição e o legado de Luiz Gonzaga"
+   },
+   "material": {
+    "fotos_anexas": 1,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "image.png"
+   ],
+   "cadastro": {
+    "situacao": "parado",
+    "convite": "pendente",
+    "nome": "Júlia Rodrigues",
+    "empresa": "conteudoink.com.br",
+    "achado_por": "mesma empresa"
+   },
+   "ja_recebeu_do_robo": [],
+   "acao": "lembrete",
+   "explica": "Já recebeu convite ou e-mail nosso: NÃO publicar; mandar o texto 2 (lembrete educado da plataforma). É pauta forte: vai também para o painel, para você decidir se publica.",
+   "selo": "Pauta forte"
+  },
+  {
+   "conversa": "1884030425053087660",
+   "de": "imprensa.minc=cultura.gov.br@imxsnd91.com",
+   "nome": "Imprensa MinC",
+   "assunto": "Notícia: MinC e University College London firmam parceria para fortalecer o papel da cultura no desenvolvimento",
+   "data": "08/12/2026 14:37",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "MinC e University College London firmam memorando de entendimento sobre cultura e desenvolvimento",
+    "resumo": "A ministra Margareth Menezes e a economista Mariana Mazzucato (IIPP/UCL) assinaram memorando de cooperação em pesquisa sobre cultura, incluindo estudo sobre a Economia do Carnaval com o OBEC-BA. Release oficial do MinC com foto de Victor Vec/MinC, sem vídeos.",
+    "categoria": "cultura",
+    "importancia": "normal",
+    "evento": false,
+    "data_evento": "",
+    "pessoa_principal": "Margareth Menezes",
+    "protagonismo_negro": true,
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1884039049855377890",
+   "de": "favelapodcast2024@gmail.com",
+   "nome": "HERMESON DE MORAIS",
+   "assunto": "Convite: Áfricas Play no Favela Podcast 🎙️",
+   "data": "08/12/2026 16:54",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Convite para participar do Favela Podcast para bate-papo sobre o Áfricas Play",
+    "resumo": "Ticano, do Favela Podcast (São Paulo, Paraisópolis), convida a equipe do Áfricas Play para um bate-papo gravado na bancada do podcast sobre bastidores do portal, economia criativa e protagonismo negro. Pede alinhamento de data nas próximas semanas por e-mail ou WhatsApp.",
+    "categoria": "protagonista",
+    "importancia": "normal",
+    "evento": false,
+    "pede_algo": "entrevista/participação em podcast sobre os bastidores do Áfricas Play",
+    "pessoa_principal": "Ticano (Hermeson de Morais)",
+    "protagonismo_negro": true
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884043565152582300",
+   "de": "andreas@slotozilla.info",
+   "nome": "Andreas Schreiner",
+   "assunto": "Re: Guest Post Request",
+   "data": "08/12/2026 18:05",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Proposta comercial de guest post pago do site de apostas Slotozilla",
+    "resumo": "Andreas Schreiner, do Slotozilla (site de apostas/cassino), pergunta valores e requisitos para publicar um artigo patrocinado no portal, e envia um lembrete. Não é pauta jornalística nem tem relação com cultura ou protagonismo negro; trata-se de proposta comercial, e o e-mail cita o domínio errado do portal (araraquaranews.com.br).",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "Valores e requisitos para publicação de artigo (guest post) pago",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884066143353301799",
+   "de": "marketingpr.clara.rossi@gmail.com",
+   "nome": "",
+   "assunto": "A collaboration proposal for araraquaranews.com.br",
+   "data": "09/12/2026 00:04",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Proposta comercial de conteúdo patrocinado (WMLinks) para araraquaranews.com.br",
+    "resumo": "Clara Rossi, da agência WMLinks, propõe publicar artigos pagos e links patrocinados, incluindo apostas/gambling, e pede tabela de preços e condições. Não é pauta jornalística; é oferta comercial enviada a domínio que não corresponde ao portal Áfricas.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false,
+    "pede_algo": "orçamento e tabela de preços para conteúdo patrocinado e links",
+    "pessoa_principal": "Clara Rossi"
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884103699288551851",
+   "de": "imprensa.minc@cultura.gov.br",
+   "nome": "Imprensa MinC",
+   "assunto": "Notícia MinC: O brasileiro está lendo mais: varejo de livros cresce 12,6% em 2026",
+   "data": "09/12/2026 10:01",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "MinC divulga crescimento de 12,6% no varejo de livros em 2026 (Painel do Varejo, SNEL/Nielsen)",
+    "resumo": "Release do Ministério da Cultura informando que o varejo editorial cresceu 12,6% em 2026 em relação a 2025, com 49,5 milhões de exemplares vendidos, segundo o Painel do Varejo (Nielsen BookScan/SNEL). Traz falas do secretário Fabiano Piúba e do diretor Jéferson Assumção sobre políticas de leitura e a ficção como principal motor do setor.",
+    "categoria": "cultura",
+    "importancia": "normal",
+    "evento": false,
+    "protagonismo_negro": false,
+    "pessoa_principal": "Fabiano Piúba",
+    "data_evento": "",
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1884105111395481429",
+   "de": "rodrigoserrao.trafegopago@gmail.com",
+   "nome": "Rodrigo Serrão",
+   "assunto": "Parceria pro Araraquara News: um jogo de torcidas com São Paulo no mapa",
+   "data": "09/12/2026 10:24",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Proposta de parceria do jogo Domine com seu time (torcidas no mapa 3D do Brasil)",
+    "resumo": "Rodrigo Serrão, criador do jogo grátis Domine com seu time, propõe ao portal uma parceria comercial: sede no mapa, item com o nome do veículo e link de parceiro. Pede dias e horários para agendar uma reunião. Não é pauta jornalística nem material de assessoria.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "reunião para agendar parceria (dias e horários) e envio de link de parceiro",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884108355613296628",
+   "de": "imprensa.minc@cultura.gov.br",
+   "nome": "Imprensa MinC",
+   "assunto": "Notícia MinC: Ministra da Cultura destaca importância da participação social durante abertura do Seminário Governo do Povo",
+   "data": "09/12/2026 11:15",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "MinC divulga abertura do Seminário de Participação Social Governo do Povo, com a ministra Margareth Menezes",
+    "resumo": "Notícia da assessoria de imprensa do MinC sobre a abertura do Seminário de Participação Social Governo do Povo, realizado em Brasília (CICB), com discursos da ministra Margareth Menezes, de Guilherme Boulos e de ex-ministros. O evento segue até quarta-feira (9) e trata de participação popular, orçamento participativo e conselhos.",
+    "categoria": "politica",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-08",
+    "pessoa_principal": "Margareth Menezes",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-12-08): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
+  },
+  {
+   "conversa": "1884108535640935388",
+   "de": "lais@sinnyassessoria.com",
+   "nome": "Laís Nascimento",
+   "assunto": "PAUTA | O que os ossos podem contar? 5 motivos para assistir a “Sobre Memória e Esquecimento”",
+   "data": "09/12/2026 11:18",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Estreia do documentário \"Sobre Memória e Esquecimento\" sobre a vala clandestina de Perus, com estreia nos cinemas em 10/12/2026",
+    "resumo": "Assessoria de imprensa divulga o documentário dirigido por Ricardo Martensen, que estreia nos cinemas em 10 de dezembro. O filme aborda a vala clandestina de Perus, as 1.049 ossadas, três mulheres em busca de justiça (Vilma Teresa Padilha, Zodja Pereira e Débora Maria da Silva) e a conexão entre a ditadura e os Crimes de Maio de 2006. Traz trailer e material com fotos.",
+    "categoria": "ancestralidade",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-10",
+    "pessoa_principal": "Ricardo Martensen",
+    "protagonismo_negro": true,
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 2,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": [
+     "https://youtu.be/3dm6BlmcA7k"
+    ]
+   },
+   "anexos": [
+    "image.png",
+    "image.png"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884107588072373347",
+   "de": "team@info.onesignal.com",
+   "nome": "OneSignal",
+   "assunto": "Unwrap six new AI features for your team",
+   "data": "09/12/2026 11:11",
+   "classificacao": {
+    "tipo": "spam_newsletter",
+    "titulo_pauta": "Newsletter da OneSignal sobre novos recursos de IA para mensagens (Journeys, A/B testing, Check Message)",
+    "resumo": "Boletim promocional da OneSignal, plataforma de envio de notificações, anunciando seis novos recursos de IA para o time de marketing. Não tem relação com cultura, protagonismo negro ou pauta para o portal.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884107194466794576",
+   "de": "imprensa@alterconteudo.com.br",
+   "nome": "Marcele Ferraz - Imprensa",
+   "assunto": "Museu do Amanhã celebra 11 anos com segunda edição da corrida \"Corre dos Crias\" na Pequena África",
+   "data": "09/12/2026 10:57",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Museu do Amanhã realiza segunda edição da corrida gratuita \"Corre dos Crias\" na Pequena África, no dia 12/12",
+    "resumo": "O Museu do Amanhã celebra 11 anos com a segunda edição da corrida Corre dos Crias, em parceria com o movimento esportivo e social do Morro da Providência, no sábado (12). A largada é às 8h30, com encerramento às 11h, saindo do Balanço Terra, na Praça Mauá; a participação é gratuita e aberta a todas as idades.",
+    "categoria": "cotidiano",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-12",
+    "pessoa_principal": "",
+    "protagonismo_negro": true,
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": {
+    "situacao": "parado",
+    "convite": "pendente",
+    "nome": "Marcele Ferraz",
+    "empresa": "alterconteudo.com.br",
+    "achado_por": "mesma empresa"
+   },
+   "ja_recebeu_do_robo": [],
+   "acao": "lembrete",
+   "explica": "Já recebeu convite ou e-mail nosso: NÃO publicar; mandar o texto 2 (lembrete educado da plataforma).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884098400071166514",
+   "de": "jkaffe81@gmail.com",
+   "nome": "Johnny Guilherme",
+   "assunto": "O horário foi cancelado: Slots Ginga Afrotech Hub @johnnyguilherme (Washington Lúc... - qua. 9 dez. 2026 09:00 - 10:00 (BRT) (portalafricas@gmail.com)",
+   "data": "09/12/2026 08:37",
+   "classificacao": {
+    "tipo": "aviso_sistema",
+    "titulo_pauta": "Cancelamento de horário de mentoria \"Slots Ginga Afrotech Hub\" com Johnny Guilherme",
+    "resumo": "Aviso automático do Google Agenda informando que Johnny Guilherme cancelou o horário de 09/12/2026, 09h-10h, reservado no nome de Washington Lúcio Andrade. Não há pauta jornalística nem material anexo.",
+    "categoria": "\"\"",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-09",
+    "pessoa_principal": "Johnny Guilherme",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "invite.ics"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884093356877349442",
+   "de": "imprensa@comunicacao.sp.gov.br",
+   "nome": "Secretaria de Comunicação do Estado de São Paulo",
+   "assunto": "Agenda do governador Tarcísio de Freitas (9/12)",
+   "data": "09/12/2026 07:17",
+   "classificacao": {
+    "tipo": "spam_newsletter",
+    "titulo_pauta": "Agenda do governador Tarcísio de Freitas: formatura de novos soldados da PM e bombeiros (9/12)",
+    "resumo": "Agenda oficial da Secretaria de Comunicação de SP informando a formatura de mais de 1,2 mil soldados da PM e bombeiros na Praça Charles Miller, em São Paulo, com participação do governador. Trata-se de comunicado institucional automático, sem relação com a pauta de cultura e protagonismo negro.",
+    "categoria": "politica",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-09",
+    "pessoa_principal": "Tarcísio de Freitas",
+    "protagonismo_negro": false,
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884084341132926118",
+   "de": "juan@ozurich.net",
+   "nome": "Juan Jackson",
+   "assunto": "RE: Reintrodução de Publicação",
+   "data": "09/12/2026 04:54",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Oferta de venda de links patrocinados (artigos pagos) para o araraquaranews.com.br",
+    "resumo": "Juan Jackson, da agência OpenZurich, quer saber preços e regras para alocar links e conteúdo pago no site. Trata-se de proposta comercial de SEO, sem relação com pauta jornalística.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "orçamento de preços e regras para alocação de links pagos",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884070234873112486",
+   "de": "imprensa@camara-arq.sp.gov.br",
+   "nome": "Setor Imprensa",
+   "assunto": "Câmara elege composição da Mesa Diretora para o biênio 2027/2028",
+   "data": "09/12/2026 01:09",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Câmara Municipal elege Mesa Diretora para o biênio 2027/2028 e aprova projetos de lei",
+    "resumo": "A Câmara Municipal (Araraquara-SP, conforme os links) elegeu Aluisio Boi (MDB) como presidente e outros três vereadores para a Mesa Diretora 2027/2028, e aprovou projetos sobre rampas de acessibilidade, comércio ambulante de alimentos e prevenção à depressão em idosos. O texto está cortado no final.",
+    "categoria": "cotidiano",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false,
+    "pessoa_principal": "Aluisio Boi",
+    "data_evento": "",
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 2,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": [
+     "https://www.youtube.com/watch"
+    ]
+   },
+   "anexos": [
+    "image.png",
+    "IMG_9104.jpg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884047289349682017",
+   "de": "gabriel.oliveira@naccom.com.br",
+   "nome": "Gabriel Oliveira (Nacional)",
+   "assunto": "131560 | Detran SP | Campanha ISA | ARARAQUARA NEWS",
+   "data": "08/12/2026 19:05",
+   "classificacao": {
+    "tipo": "aviso_sistema",
+    "titulo_pauta": "Ordem de inserção (PI) da campanha ISA do Detran SP, com veiculação a partir de 10/12",
+    "resumo": "Agência Nacional envia o PI da campanha ISA do Detran SP, com material pelo adserver Start em 09/12 até 18h30. Pede conferência de dados e valores e emissão de nota fiscal só após validação do comprovante de veiculação, além de checagem das certidões (Cadin, FGTS, BEC, tributos federais, municipais e cadastro na Receita) antes da veiculação.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "conferência de dados e valores do PI, emissão de nota fiscal após validação do comprovante de veiculação e verificação das certidões",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 1,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "ass.jpg",
+    "131560_DEPARTAMENTO ESTADUAL DE TRANSITO - DETRAN\r\n SP_ARARAQUARA_ARARAQUARA NEWS.PDF"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884044402851524333",
+   "de": "igorbasilio@lupa.inf.br",
+   "nome": "Igor Basilio",
+   "assunto": "BaianaSystem é atração confirmada no Planeta Brasil",
+   "data": "08/12/2026 18:19",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "BaianaSystem é atração confirmada no Planeta Brasil 2027",
+    "resumo": "Assessoria anuncia que o BaianaSystem se apresentará no Planeta Brasil 2027 (11ª edição), em 15 e 16 de maio, com venda geral de passaportes via Ticketmaster nos próximos dias; local a divulgar. Inclui release com histórico da banda e do festival e link para fotos.",
+    "categoria": "cultura",
+    "importancia": "alta",
+    "evento": true,
+    "data_evento": "2027-05-15",
+    "pessoa_principal": "BaianaSystem",
+    "protagonismo_negro": true
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [
+     "https://drive.google.com/drive/folders/1Aoct3IeO3BUOLS3wPjp4n4OQeokb9Rwu"
+    ],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": {
+    "situacao": "novo",
+    "convite": "pendente",
+    "nome": "Igor Basilio",
+    "empresa": "lupa.inf.br",
+    "achado_por": "e-mail"
+   },
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884038894007102646",
+   "de": "lucas@phideias.com.br",
+   "nome": "",
+   "assunto": "Sugestões de pauta: Paradas de Natal ampliam experiências das famílias no RibeirãoShopping",
+   "data": "08/12/2026 16:51",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Paradas de Natal do RibeirãoShopping ampliam experiências das famílias com música, dança e teatro",
+    "resumo": "Assessoria da Phábrica de Ideias envia release sobre as Paradas de Natal do RibeirãoShopping (Ribeirão Preto), com espetáculos que misturam música, dança e teatro e participação do público. As apresentações seguem até 13 de dezembro, às sextas às 19h e sábados e domingos às 16h.",
+    "categoria": "cultura",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-13",
+    "pessoa_principal": "Maira Lisa Ferrari; Leonardo Rodrigues",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1884036893113573990",
+   "de": "fabianasobral@tjrj.jus.br",
+   "nome": "Fabiana Sobral",
+   "assunto": "Tribunal de Justiça dá posse a nova desembargadora",
+   "data": "08/12/2026 16:19",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "TJRJ dá posse à desembargadora Lysia Maria da Rocha Mesquita",
+    "resumo": "A juíza Lysia Maria da Rocha Mesquita tomou posse como desembargadora do TJRJ em 7/12/2026, promovida por antiguidade. Ela atuou 31 anos na primeira instância, com foco na proteção de crianças e adolescentes.",
+    "categoria": "protagonista",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-07",
+    "pessoa_principal": "Lysia Maria da Rocha Mesquita",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-12-07): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
+  },
+  {
+   "conversa": "1884036708444414060",
+   "de": "fabianasobral@tjrj.jus.br",
+   "nome": "Fabiana Sobral",
+   "assunto": "Retrato do desembargador Ricardo Cardozo passa a integrar Galeria dos\r\n Presidentes",
+   "data": "08/12/2026 16:17",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Retrato do desembargador Ricardo Cardozo é inaugurado na Galeria dos Presidentes do TJRJ",
+    "resumo": "Assessoria do TJRJ informa a inauguração do retrato do desembargador Ricardo Rodrigues Cardozo na Galeria dos Presidentes, no 10º andar do Fórum Central, em 8 de dezembro, com a cerimônia conduzida pelo presidente Ricardo Couto de Castro. O texto traz a trajetória do magistrado e as realizações de sua gestão (2023-2024), mas não é uma pauta de interesse para o público negro e não há protagonismo negro evidente.",
+    "categoria": "politica",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-08",
+    "pessoa_principal": "Ricardo Rodrigues Cardozo",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-12-08): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
+  },
+  {
+   "conversa": "1884032353566069191",
+   "de": "contato@comunicacao.serasaexperian.com.br",
+   "nome": "Serasa Experian",
+   "assunto": "🚨 Existe alguma informação importante sobre seu CNPJ?",
+   "data": "08/12/2026 15:07",
+   "classificacao": {
+    "tipo": "spam_newsletter",
+    "titulo_pauta": "Serasa Experian divulga campanha de marketing sobre monitoramento de CNPJ",
+    "resumo": "E-mail promocional da Serasa Experian incentivando empresas a consultar a situação do CNPJ e contratar serviços de acompanhamento. Não traz pauta jornalística nem material para publicação.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884032370448415459",
+   "de": "fernanda@moviecom.com.br",
+   "nome": "Fernanda - Moviecom",
+   "assunto": "Programação Araraquara - 10.12.2026 a 16.12.2026",
+   "data": "08/12/2026 15:08",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Moviecom envia programação de cinema de Araraquara (10 a 16/12/2026)",
+    "resumo": "Fernanda, do Departamento de Programação da Moviecom, envia a programação de Araraquara para 10 a 16 de dezembro de 2026, com 1 foto anexa. O texto está cortado e traz apenas a assinatura, sem detalhes de filmes ou sessões.",
+    "categoria": "cultura",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 1,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "image002.png",
+    "Programacao.pdf"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884030857242372736",
+   "de": "andre@moztarda.com",
+   "nome": "André Freitas",
+   "assunto": "Por que o azeite eleito o melhor do mundo e produzido no Brasil custa R$\r\n 1.140 o litro?",
+   "data": "08/12/2026 14:44",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Vinícola Essenza: azeite brasileiro Mantikir Summit Premium, eleito melhor azeite internacional no ESAO Awards 2026, custa R$ 1.140 o litro",
+    "resumo": "André Freitas, da Moztarda, propõe pauta sobre o azeite Mantikir Summit Premium, produzido na Serra da Mantiqueira (MG) em olival a até 1.910 m, com preço de R$ 285 por 250 ml. Sugere comparação com azeites de luxo europeus, ângulo de presente de Natal e entrevista com o produtor Herbert Sales, dono da vinícola.",
+    "categoria": "cotidiano",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false,
+    "pede_algo": "entrevista com o produtor Herbert Sales (proprietário da vinícola)",
+    "pessoa_principal": "Herbert Sales"
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).",
+   "selo": "Sem foto real"
+  },
+  {
+   "conversa": "1884028130849374255",
+   "de": "ajuda@notify.fabapp.ai",
+   "nome": "Felipe da Fabapp",
+   "assunto": "18 apps prontos para adaptar ao seu negócio",
+   "data": "08/12/2026 14:00",
+   "classificacao": {
+    "tipo": "spam_newsletter",
+    "titulo_pauta": "Fabapp lança Modelos de apps prontos para adaptar a negócios",
+    "resumo": "Newsletter de marketing da Fabapp, plataforma de criação de apps, anunciando 18 modelos prontos para negócios como barbearias, restaurantes e clínicas. Não tem relação com cultura, protagonismo negro ou pauta para o portal.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884026170899569682",
+   "de": "mediastar12x@gmail.com",
+   "nome": "BLS Media LLC",
+   "assunto": "seu artigo sobre seguidores do TikTok em araraquaranews.com.br",
+   "data": "08/12/2026 13:29",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "BuyLikesServices pede inclusão de link comercial em artigo sobre compra de seguidores do TikTok",
+    "resumo": "Empresa de venda de seguidores do TikTok pede para incluir link para sua página em artigo já publicado do araraquaranews.com.br, ou propõe artigo patrocinado, pago ou gratuito. Trata-se de proposta comercial/parceria, sem relação com a pauta do Áfricas.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "inclusão de link comercial em artigo publicado ou publicação de artigo patrocinado",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884023464688491747",
+   "de": "imprensa@comunicacao.sp.gov.br",
+   "nome": "Secretaria de Comunicação do Estado de São Paulo",
+   "assunto": "Tatuzão da Linha 2-Verde chegou nesta terça (8) a penúltima estação e se aproxima da conclusão dos túneis do novo trecho entre Vila Prudente e Penha",
+   "data": "08/12/2026 12:46",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Tatuzão Cora Coralina chega à futura Estação Guilherme Giorgi na expansão da Linha 2-Verde do Metrô",
+    "resumo": "A tuneladora Cora Coralina chegou à futura Estação Guilherme Giorgi, penúltima do primeiro trecho da ampliação da Linha 2-Verde (Vila Prudente–Penha), concluindo cerca de 85% do túnel. O projeto tem investimento de R$ 15,2 bilhões do Governo de SP e terá 8 km de extensão.",
+    "categoria": "cotidiano",
+    "importancia": "baixa",
+    "evento": false,
+    "data_evento": "2026-12-08",
+    "pessoa_principal": "",
+    "protagonismo_negro": false,
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [
+     "https://www.flickr.com/photos/201277055@N03/albums/72177720337228785/with/55697613650"
+    ],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884021525112947304",
+   "de": "imprensa@camara-arq.sp.gov.br",
+   "nome": "Setor Imprensa",
+   "assunto": "Escola do Legislativo realiza palestra sobre o fim da escala 6x1",
+   "data": "08/12/2026 12:15",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Escola do Legislativo de Araraquara realiza palestra sobre o fim da escala 6x1",
+    "resumo": "A Escola do Legislativo \"Dulce Whitaker\" da Câmara Municipal de Araraquara promove palestra gratuita sobre o fim da escala 6x1, com a advogada trabalhista Alessandra Barreto, no Plenário da Câmara. Inscrições pelo Sympla.",
+    "categoria": "cotidiano",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-14",
+    "pessoa_principal": "Alessandra Barreto",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 2,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "image.png",
+    "Fim da escala 6x1.png"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884019135395744511",
+   "de": "notices@dlvr.it",
+   "nome": "dlvr.it",
+   "assunto": "Set It, Forget It, Done — Your dlvr.it Weekly Recap",
+   "data": "08/12/2026 11:37",
+   "classificacao": {
+    "tipo": "spam_newsletter",
+    "titulo_pauta": "Resumo semanal automático da ferramenta dlvr.it (automação de posts)",
+    "resumo": "E-mail automático de resumo semanal da plataforma dlvr.it, com estatísticas de posts e sugestões de automações. Não há pauta jornalística nem pedido ao portal.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884015753199730804",
+   "de": "invoice+statements@mail.anthropic.com",
+   "nome": "Anthropic, PBC",
+   "assunto": "Your receipt from Anthropic, PBC #2788-8671-4572",
+   "data": "08/12/2026 10:43",
+   "classificacao": {
+    "tipo": "aviso_sistema",
+    "titulo_pauta": "Recibo de pagamento da Anthropic de US$ 10,00 (recarga automática de créditos)",
+    "resumo": "Recibo automático da Anthropic, PBC referente a recarga automática de créditos, pago em 8 de dezembro de 2026 no valor de US$ 10,00. Não é pauta nem pedido à redação.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "Invoice-NLA50CEG-0003.pdf",
+    "Receipt-2788-8671-4572.pdf"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1884015733331099379",
+   "de": "invoice+statements@mail.anthropic.com",
+   "nome": "Anthropic, PBC",
+   "assunto": "Your receipt from Anthropic, PBC #2348-3014-6134",
+   "data": "08/12/2026 10:43",
+   "classificacao": {
+    "tipo": "aviso_sistema",
+    "titulo_pauta": "Recibo de compra de créditos na Anthropic (US$ 5,00)",
+    "resumo": "Recibo automático da Anthropic, PBC referente a uma compra avulsa de créditos no valor de US$ 5,00, paga em 8 de dezembro de 2026. Não é pauta nem pedido à redação.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "Invoice-NLA50CEG-0002.pdf",
+    "Receipt-2348-3014-6134.pdf"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1883402658834791796",
+   "de": "marceloricards@gmail.com",
+   "nome": "Marcelo Ricardo",
+   "assunto": "(Sugestão de Pauta) Exposição digital “A memória sustenta a casa” celebra os herdeiros da ancestralidade e da cultura de Gameleira, na Ilha de Itaparica",
+   "data": "01/12/2026 16:19",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Exposição digital \"A memória sustenta a casa\" sobre a comunidade de Gameleira, Ilha de Itaparica, promovida pela Associação Katendê",
+    "resumo": "Release de exposição digital gratuita, integrante do Festival Màriwò L'Ònà, que reúne fotos, relatos e memórias de lideranças religiosas, famílias tradicionais e agentes culturais de Gameleira (Vera Cruz, BA). Realizada pela Associação Katendê em parceria com a Fundação Cultural Palmares, está disponível online.",
+    "categoria": "ancestralidade",
+    "importancia": "normal",
+    "evento": false,
+    "protagonismo_negro": true,
+    "pessoa_principal": "",
+    "data_evento": "",
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 4,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "Ft Thales Albieri_Expokatende3.jpg",
+    "(Sugestão de Pauta) Exposição digital “A memória sustenta a casa” celebra os herdeiros da ancestralidade e da cultura de Gameleira, na Ilha de Itaparica.docx",
+    "Ft Thales Albieri_Expokatende3.jpg",
+    "Ft Thales Albieri_expokatende2.jpg",
+    "Foto Thales Albieri_expokatende1.jpg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1883406442227149999",
+   "de": "imprensamarica@gmail.com",
+   "nome": "Prefeitura de Maricá",
+   "assunto": "(COM FOTOS) Maricá recebe complexo industrial de R$ 130 milhões e amplia investimentos em tecnologia e agricultura familiar",
+   "data": "01/12/2026 17:19",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Maricá recebe complexo industrial de R$ 130 milhões da holding OZ Inc. com fábrica de tratores, chocolates e sorvetes",
+    "resumo": "A Prefeitura de Maricá lançou a pedra fundamental da fábrica de tratores do complexo industrial de R$ 130 milhões da OZ Inc., em parceria com o MST e a fabricante chinesa YTO. O evento também marcou o lançamento do centro de testes da SpaceOZ Link e a abertura da primeira loja Amar Brasil, de produtos da agricultura familiar. O release traz fotos no Flickr, mas nenhuma anexada.",
+    "categoria": "politica",
+    "importancia": "normal",
+    "evento": false,
+    "data_evento": "2026-12-01",
+    "pessoa_principal": "Washington Quaquá",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [
+     "https://www.flickr.com/photos/prefeiturademarica/albums/72177720337178517"
+    ],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "publicar",
+   "explica": "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.",
+   "selo": ""
+  },
+  {
+   "conversa": "1884001955607519473",
+   "de": "imprensa@comunicacao.sp.gov.br",
+   "nome": "Secretaria de Comunicação do Estado de São Paulo",
+   "assunto": "Agenda do governador Tarcísio de Freitas (8/12)",
+   "data": "08/12/2026 07:04",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Agenda do governador Tarcísio de Freitas em Capivari (reunião com prefeitos e visita a abrigos após chuvas)",
+    "resumo": "A Secretaria de Comunicação de SP informa a agenda do governador na terça-feira (8/12/2026), às 9h, na Câmara Municipal de Capivari, com prefeitos da região de Campinas sobre municípios atingidos pelas chuvas. Depois, ele visita abrigos. Não tem relação com a pauta de cultura e protagonismo negro do portal.",
+    "categoria": "cotidiano",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-08",
+    "protagonismo_negro": false,
+    "pessoa_principal": "Tarcísio de Freitas"
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1883991621155710005",
+   "de": "elpais@novedades.elpais.com",
+   "nome": "EL PAÍS",
+   "assunto": "⏱️Termina pronto: 1€ por EL PAÍS",
+   "data": "08/12/2026 04:20",
+   "classificacao": {
+    "tipo": "spam_newsletter",
+    "titulo_pauta": "Promoção do EL PAÍS: 6 meses de assinatura por 1 euro",
+    "resumo": "Boletim promocional do EL PAÍS oferecendo os primeiros 6 meses de assinatura por 1 euro. Não é pauta sobre cultura negra nem pede nada do portal.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1883972761381016747",
+   "de": "daniella@veecee.ai",
+   "nome": "Daniella de Marco",
+   "assunto": "Convite de remetente desconhecido: Feedback Rodadas de Negócios Case 2026 - qua. 9 dez. 2026 19:00 - 21:00 (BRT) (portalafricas@gmail.com)",
+   "data": "07/12/2026 23:20",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Convite de reunião online: feedback de investidores das Rodadas de Negócios do CASE 2026",
+    "resumo": "Daniella de Marco convida founders para uma reunião online em 09/12/2026, às 19h, para compartilhar feedbacks de investidores das Rodadas de Negócios do CASE 2026. É um convite de agenda, sem pauta jornalística pronta nem material anexo.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-09",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "invite.ics"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1883966534498260798",
+   "de": "notices@dlvr.it",
+   "nome": "dlvr.it",
+   "assunto": "ALERT: X (Twitter) post limit reached - Posting Paused",
+   "data": "07/12/2026 21:41",
+   "classificacao": {
+    "tipo": "aviso_sistema",
+    "titulo_pauta": "Alerta do dlvr.it: limite mensal de posts no X atingido e publicação pausada",
+    "resumo": "Notificação automática do dlvr.it avisando que o limite mensal de posts de um perfil do X foi atingido e que as publicações estão pausadas até 01/01/2027. Oferece compra de pacotes extras de posts; não é pauta.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  },
+  {
+   "conversa": "1883966838665492848",
+   "de": "imprensa@camara-arq.sp.gov.br",
+   "nome": "Setor Imprensa",
+   "assunto": "Posto Cabbau, do Selmi Dei, recebe Diploma de Reconhecimento Público na Câmara",
+   "data": "07/12/2026 21:46",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Posto Cabbau, do Selmi Dei (Araraquara), recebe Diploma de Reconhecimento Público na Câmara Municipal",
+    "resumo": "A Câmara de Araraquara homenageou o Posto Cabbau, que completou 30 anos de funcionamento, com o Diploma de Reconhecimento Público em sessão solene, por indicação da vereadora Geani Trevisóli (PL). O sócio-administrador é Paulo Cabbau do Amaral; a empresa tem oito colaboradores.",
+    "categoria": "cotidiano",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-04",
+    "pessoa_principal": "Paulo Cabbau do Amaral",
+    "protagonismo_negro": false,
+    "pede_algo": ""
+   },
+   "material": {
+    "fotos_anexas": 2,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": [
+     "https://youtu.be/Vk0eCQmiLpo"
+    ]
+   },
+   "anexos": [
+    "image.png",
+    "Sessão Solene - Diploma de Reconhecimento Público ao Posto Cabbau (04-12-2026) (7) abre.jpg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-12-04): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
+  },
+  {
+   "conversa": "1883966242896146309",
+   "de": "imprensa@camara-arq.sp.gov.br",
+   "nome": "Setor Imprensa",
+   "assunto": "Câmara Municipal abre programação de Natal de Araraquara",
+   "data": "07/12/2026 21:36",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Câmara Municipal de Araraquara abre programação de Natal com apresentação do Coral da Uniara",
+    "resumo": "A Câmara Municipal de Araraquara realizou na sexta-feira (4) um \"Especial de Natal\" com o Coral da Uniara, regido pelo maestro Rogério Toledo, nas escadarias da Casa de Leis, com inauguração da iluminação natalina do Legislativo. Release oficial com 2 fotos anexas.",
+    "categoria": "cotidiano",
+    "importancia": "baixa",
+    "evento": true,
+    "data_evento": "2026-12-04",
+    "pessoa_principal": "Rogério Toledo",
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 2,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "image.png",
+    "1.JPG"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-12-04): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
+  },
+  {
+   "conversa": "1883964231677119412",
+   "de": "imprensa@camara-arq.sp.gov.br",
+   "nome": "Setor Imprensa",
+   "assunto": "Câmara elege nova Mesa Diretora na Sessão Ordinária desta terça-feira (8)",
+   "data": "07/12/2026 21:05",
+   "classificacao": {
+    "tipo": "pauta_assessoria",
+    "titulo_pauta": "Câmara de Araraquara elege nova Mesa Diretora (biênio 2027/2028) na sessão de terça-feira (8)",
+    "resumo": "Assessoria da Câmara Municipal de Araraquara informa a eleição da Mesa Diretora para 2027/2028 na 91ª Sessão Ordinária, além de projetos sobre rampas de acessibilidade, comércio ambulante de alimentos, transparência da saúde pública e depressão em idosos. Não há protagonismo negro nem tema de matriz africana no release.",
+    "categoria": "politica",
+    "importancia": "normal",
+    "evento": true,
+    "data_evento": "2026-12-08",
+    "protagonismo_negro": false,
+    "pessoa_principal": ""
+   },
+   "material": {
+    "fotos_anexas": 2,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [
+    "image.png",
+    "Câmara Natal 2026 site.jpg"
+   ],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel",
+   "explica": "O evento já passou (2026-12-08): não sai como agenda. Vai para o painel para você decidir.",
+   "selo": "Evento passado"
   }
  ]
 }
