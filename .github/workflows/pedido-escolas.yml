@@ -1,0 +1,43 @@
+name: Pedido de autorização às escolas de samba (DESLIGADO)
+
+# Preparado em 09/12/2026. DESLIGADO: sem agendamento, e o script só envia se
+# assessorias/pedido-escolas-config.json tiver "envio_ligado": true e "aprovado_por_washington": true.
+# Rodado à mão enquanto desligado, só gera a prévia em estado/relatorios/pedido-escolas-previa.md.
+# Quando o Washington der o "sim": ligar as duas chaves e acrescentar o agendamento abaixo.
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "37 13 * * 1-5"   # dias úteis, 10h37 (Brasília) — só depois do "sim"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pedido-escolas
+  cancel-in-progress: false
+
+jobs:
+  pedido:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prévia, respostas e envio (só se ligado)
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python3 ferramentas/pedido_escolas.py
+      - name: Guardar o resultado
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/relatorios/pedido-escolas-previa.md
+          for f in estado/relatorios/pedido-escolas.md assessorias/pedido-escolas.json assessorias/escolas-samba.json assessorias/cadastro.json; do
+            [ -f "$f" ] && git add "$f" || true
+          done
+          git diff --cached --quiet && exit 0
+          git commit -m "Pedido às escolas de samba: rodada"
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

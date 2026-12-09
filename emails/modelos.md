@@ -273,3 +273,86 @@ Washington, apareceu no site uma matéria de alguém que não está na lista de 
 - Matéria: [título] — [link]
 
 Responda este e-mail só com o e-mail da pessoa. Se forem vários, uma linha por pessoa: "Nome: e-mail". Se o e-mail já existir no cadastro, o robô entende que é a mesma pessoa e atualiza o nome.
+
+---
+
+## 14. Escolas de samba: pedido para usar fotos e vídeo de um post
+
+> ⏳ **AGUARDANDO APROVAÇÃO DO WASHINGTON** (escritos em 09/12/2026). O envio está DESLIGADO
+> (assessorias/pedido-escolas-config.json, "envio_ligado": false) até ele dar o "sim".
+
+**Regras do envio (quando for ligado):**
+- Sai de redacao@africas.com.br, para TODOS os e-mails cadastrados da escola (assessorias/escolas-samba.json), na mesma mensagem.
+- No máximo 1 e-mail por semana para cada escola. Nunca o mesmo modelo duas vezes seguidas para a mesma escola (o robô sorteia entre os outros).
+- Só vai para escola que ainda não autorizou, não disse "não temos interesse" e não pediu para parar.
+- Post escolhido: o mais recente marcado como "bom para pauta" pelo radar (estado/radar-escolas.json) que ainda não foi pedido.
+- Respostas: "pode usar" (ou "autorizamos", "autorizado", "podem usar") → "autorizada": true na escola. Escola indica o e-mail certo → o cadastro é ajustado (escolas-samba.json e assessorias/cadastro.json). "Não temos interesse" ou pedido para parar → a escola sai da lista. Resposta que o robô não entender → aviso ao Washington, sem chutar.
+- Campos preenchidos pelo robô, sem Claude: [escola], [o post] (ex.: "o vídeo do ensaio", "as fotos da fantasia", conforme o tipo e o tema achado na legenda), [data do post] e [link do post].
+
+### Versão A
+
+**Assunto:** [escola], podemos mostrar esse post no Áfricas?
+
+Olá, pessoal da [escola]!
+
+Aqui é da redação do Áfricas, portal e app de cultura negra. Vimos [o post] que vocês publicaram em [data do post] e ficamos encantados:
+[link do post]
+
+Podemos usar as fotos e o vídeo desse post no Áfricas? Sempre com o crédito da escola e com post em collab no Instagram, para o conteúdo aparecer também no perfil de vocês.
+
+É só responder este e-mail com "pode usar". Se preferirem que não, basta responder "não temos interesse", sem problema nenhum. E se quiserem que a gente não mande mais esse tipo de mensagem, é só avisar.
+
+Um abraço,
+Equipe Áfricas
+WhatsApp (11) 95606-0503
+
+### Versão B
+
+**Assunto:** Um pedido rápido sobre o post da [escola]
+
+Oi, tudo bem?
+
+Somos do Áfricas, um portal e aplicativo que valoriza a cultura negra, e o samba está no centro disso. O post de vocês com [o post] chamou a nossa atenção:
+[link do post]
+
+Vocês autorizam a gente a usar essas fotos e o vídeo no Áfricas? O crédito vai para a [escola] e a publicação sai em collab com o Instagram de vocês.
+
+Se puder, é só responder "pode usar". Se não tiverem interesse, responda "não temos interesse" que a gente entende. E, se não quiserem receber mais e-mails nossos, é só falar.
+
+Obrigado pela atenção!
+Equipe Áfricas
+WhatsApp (11) 95606-0503
+
+### Versão C
+
+**Assunto:** [escola] no Áfricas, com crédito e collab
+
+Olá, [escola]!
+
+Passando para fazer um pedido. Vimos este post de vocês e achamos que ele merece chegar a mais gente:
+[link do post]
+
+Gostaríamos de usar as fotos e o vídeo no Áfricas, portal e app de cultura negra, com crédito para a escola e post em collab no Instagram.
+
+Topam? Basta responder com "pode usar". Se não for do interesse de vocês, responda "não temos interesse". E, se preferirem não receber mais nossos contatos, é só pedir que a gente para.
+
+Um grande abraço,
+Equipe Áfricas
+WhatsApp (11) 95606-0503
+
+### Versão D
+
+**Assunto:** Vimos o post da [escola] e queremos compartilhar
+
+Oi, pessoal!
+
+Que trabalho bonito o de vocês. A gente acompanha a [escola] e se encantou com [o post]:
+[link do post]
+
+Podemos publicar essas fotos e esse vídeo no Áfricas? Damos o crédito à escola e marcamos vocês em collab, para o post aparecer nos dois perfis.
+
+Se estiver tudo certo, é só responder "pode usar". Se não, um "não temos interesse" já basta. E se não quiserem receber mais mensagens nossas, é só avisar.
+
+Com carinho,
+Equipe Áfricas
+WhatsApp (11) 95606-0503

@@ -1,0 +1,7 @@
+{
+ "envio_ligado": false,
+ "aprovado_por_washington": false,
+ "obs": "Pedido de autorização às escolas de samba (modelo 14 de emails/modelos.md). DESLIGADO até o 'sim' do Washington. Para ligar, as duas chaves precisam ser true.",
+ "dias_entre_envios_por_escola": 7,
+ "envios_por_rodada": 5
+}

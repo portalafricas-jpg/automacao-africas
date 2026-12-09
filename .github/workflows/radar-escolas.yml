@@ -1,0 +1,42 @@
+name: Radar das escolas de samba (só leitura)
+
+# Aprovado por Washington em 07/12/2026. Lê os últimos posts do Instagram oficial das escolas
+# pela consulta gratuita business_discovery da Meta. Não usa a API do Claude, não publica,
+# não envia e-mail e não baixa nada (só de escola com "autorizada": true, que por enquanto nenhuma tem).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 6 * * *"   # todo dia às 3h23 (Brasília)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-escolas
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler os posts das escolas
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 ferramentas/radar_escolas.py
+      - name: Guardar o resultado
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/radar-escolas.json estado/relatorios/radar-escolas.json estado/relatorios/radar-escolas.md
+          [ -d midia-escolas ] && git add midia-escolas
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar das escolas de samba: rodada"
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
