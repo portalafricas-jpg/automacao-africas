@@ -195,5 +195,47 @@
     "O que vocês querem que o público sinta ao visitar a exposição online?"
    ]
   }
+ },
+ {
+  "token": "txllK0sH7vWeAQ",
+  "dados": {
+   "nome": "Igor",
+   "assessoria": "Igor Basilio",
+   "email": "igorbasilio@lupa.inf.br",
+   "materia": "Gilberto Gil estreia no Planeta Brasil e é atração principal da edição 2027 do festival mineiro",
+   "artista": "Gilberto Gil",
+   "link": "https://www.africas.com.br/noticia/gilberto-gil-estreia-no-planeta-brasil-e-e-atracao-principal-da-edicao-2027-do-festival-mineiro",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ],
+   "pedido": "convite",
+   "evento": "o Planeta Brasil 2027",
+   "fala": "Oi, eu sou Gilberto Gil! Nos dias 15 e 16 de maio eu estreio no Planeta Brasil, em Minas Gerais. Vem com a gente! Mais informações no Áfricas Play.",
+   "perguntas": []
+  }
+ },
+ {
+  "token": "5xbldGi2NBD8rA",
+  "dados": {
+   "nome": "Sarah",
+   "assessoria": "Observatório de Favelas",
+   "email": "sarah.martins@observatoriodefavelas.org.br",
+   "materia": "Arena Dicró abre chamada para artistas e coletivos ocuparem o palco no verão de 2027",
+   "artista": "a Arena Cultural Dicró",
+   "link": "https://www.africas.com.br/noticia/arena-dicro-abre-chamada-para-artistas-e-coletivos-ocuparem-o-palco-no-verao-de-2027",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ],
+   "pedido": "convite",
+   "evento": "o Ocupa Dicró 2027",
+   "fala": "Oi, aqui é a Arena Cultural Dicró, na Penha, no Rio de Janeiro! Estão abertas as inscrições do Ocupa Dicró 2027 para artistas e coletivos ocuparem o nosso palco em janeiro e fevereiro. Vem com a gente! Mais informações no Áfricas Play.",
+   "perguntas": []
+  }
  }
 ]
