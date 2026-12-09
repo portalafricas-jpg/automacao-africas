@@ -76,20 +76,23 @@ def recebeu_recentemente():
 
 # ------------------------------------------------------------------ textos
 def texto_grupo1(it):
-    a = it["artista"] or "vocês"
-    linhas = [f"Olá, {it['primeiro']}!", f"A matéria de {a} já está no ar no site e no app Áfricas Play, que já passou de 5 mil downloads: {it['link']}",
+    # 09/12/2026: as matérias já saíram há dias e muitos eventos já passaram: sempre a versão entrevista (sem vídeo-convite)
+    art = (it.get("artista") or "").strip()
+    a = art if art and not re.search(r"identificad|unknown|desconhecid", art, re.I) else "vocês"
+    it = dict(it, evento=False, perguntas=[p for p in (it.get("perguntas") or []) if p and not re.search(r"unknown|<|>", p, re.I)])
+    linhas = [f"Olá, {it['primeiro']}!", (f"A matéria sobre {a}" if a != "vocês" else "A pauta de vocês") + f" já está no ar no site e no app Áfricas Play, que já passou de 5 mil downloads: {it['link']}",
               f"🤝 Collab no Instagram: escolha até 3 perfis (a assessoria, o artista, o local do evento) para o post aparecer também no perfil de vocês 👉 {it['pagina']}"]
     if it.get("evento") and it.get("nome_evento"):
         fala = f"Oi, eu sou {a}! Dia {it.get('data_evento') or '[data]'} tem {it['nome_evento']}" + (f" em {it['local']}" if it.get("local") else "") + ". Vem com a gente! Mais informações no Áfricas Play."
         linhas.append(f"🎤 Que tal {a} convidar o público do Áfricas para {it['nome_evento']}? Um vídeo curto, com o celular em pé, de 20 a 60 segundos. A gente sobe o convite nas nossas redes.\nSugestão de fala: \"{fala}\"")
-    else:
+    elif it["perguntas"]:
         perg = "\n".join(f"{i}. {p}" for i, p in enumerate(it.get("perguntas") or [], 1))
-        linhas.append(f"🎙️ Rola uma entrevista com {a} para o nosso canal no YouTube? Já preparamos as perguntas, e vocês podem mudar ou acrescentar:\n{perg}\n\nVocês mesmos gravam e enviam pela página, com o celular deitado e {a} no centro da imagem, em no mínimo 2 minutos.")
-    linhas += [f"🎬 Tem o clipe ou um vídeo de {a}? Mande o arquivo original pela página e nós transformamos em Reels e Shorts narrados, com o crédito de quem autorizou.",
+        linhas.append(f"🎙️ Rola uma entrevista sobre {a} para o nosso canal no YouTube? Já preparamos as perguntas, e vocês podem mudar ou acrescentar:\n{perg}\n\nVocês mesmos gravam e enviam pela página, com o celular deitado e quem fala no centro da imagem, em no mínimo 2 minutos." if a != "vocês" else f"🎙️ Rola uma entrevista para o nosso canal no YouTube? Já preparamos as perguntas, e vocês podem mudar ou acrescentar:\n{perg}\n\nVocês mesmos gravam e enviam pela página, com o celular deitado e quem fala no centro da imagem, em no mínimo 2 minutos.")
+    linhas += [f"🎬 Tem o clipe ou um vídeo sobre {a}? Mande o arquivo original pela página e nós transformamos em Reels e Shorts narrados, com o crédito de quem autorizou.",
                "Pode mandar sem editar, a nossa equipe cuida do resto.",
                f"👉 Enviar fotos, vídeos e o collab: {it['pagina']}\n👉 Não temos interesse: {it['recusa']}\nSe não quiser mais receber esses e-mails, é só nos avisar.",
                f"Um abraço,\n{it['assinatura']} | Equipe Áfricas Play\n{RODAPE}"]
-    return f"{it['primeiro']}, a matéria de {a} está no Áfricas. Vamos além?", "\n\n".join(linhas), [it["link"], it["pagina"], it["recusa"]]
+    return (f"{it['primeiro']}, a matéria sobre {a} está no Áfricas. Vamos além?" if a != "vocês" else f"{it['primeiro']}, a pauta de vocês está no Áfricas. Vamos além?"), "\n\n".join(linhas), [it["link"], it["pagina"], it["recusa"]]
 
 
 def texto_escola(it):
