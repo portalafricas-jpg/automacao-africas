@@ -177,7 +177,9 @@ def nomes_no_titulo(titulo):
 
 
 def foto_similar(post):
-    """Foto livre parecida: a da pessoa citada no título (Wikipédia, licença livre)."""
+    """Foto livre parecida: a da pessoa citada no título (Wikipédia, licença livre).
+    09/12/2026 (Washington): SUSPENSA. Wikipédia e Wikimedia Commons não entram em vídeo."""
+    return None
     try:
         import robo
     except Exception:
