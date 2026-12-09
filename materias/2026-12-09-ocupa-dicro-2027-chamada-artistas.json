@@ -5,7 +5,7 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/ocupa-dicro-2027-chamada-artistas/ocupa-dicro-2027-chamada-artistas-1.jpg",
  "credito_imagem": "Fotos: Arena Dicró, Ramon Vellasco e Keven de Oliveira / Divulgação",
- "publicar_em": "",
+ "publicar_em": "2026-12-09T21:05:16-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/ocupa-dicro-2027-chamada-artistas/ocupa-dicro-2027-chamada-artistas-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/ocupa-dicro-2027-chamada-artistas/ocupa-dicro-2027-chamada-artistas-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Observatório de Favelas",
   "empresa": "Observatório de Favelas"
  },
- "pendente": [],
- "origem": "triagem 09/12 (assessoria nova, primeira pauta)"
+ "origem": "triagem 09/12 (assessoria nova, primeira pauta)",
+ "aprovado": true,
+ "aprovado_em": "09/12/2026 20:35",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/ocupa-dicro-2027-chamada-artistas"
 }

@@ -115,5 +115,25 @@
   "situacao": "ok",
   "detalhe": "aprovada em ancestralidade: vai ao ar no site por volta das 20h27 (materias/2026-12-09-axe-colorido-encontro-engenho-novo.json)",
   "em": "09/12/2026 20:22"
+ },
+ {
+  "id": "auto-gilberto-gil-planeta-brasil-2027",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/gilberto-gil-planeta-brasil-2027.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 21h05 (materias/2026-12-09-gilberto-gil-planeta-brasil-2027.json)",
+  "em": "09/12/2026 20:35"
+ },
+ {
+  "id": "auto-ocupa-dicro-2027-chamada-artistas",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/ocupa-dicro-2027-chamada-artistas.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 21h05 (materias/2026-12-09-ocupa-dicro-2027-chamada-artistas.json)",
+  "em": "09/12/2026 20:35"
  }
 ]
