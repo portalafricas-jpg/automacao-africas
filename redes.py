@@ -715,9 +715,15 @@ def main_ensaio():
     novos.sort(key=lambda i: i["quando"] or agora, reverse=True)
 
     blocos, feitos = [], 0
+    # 09/12/2026 (Washington): matéria de assessoria SEGURADA para as redes até chegar o material (fotos, vídeos)
+    # pedido no e-mail. Lista em estado/redes-segurar.json (títulos); tirar o título da lista libera.
+    segurar = {normalizar(t) for t in ler_json(os.path.join(PASTA_ESTADO, "redes-segurar.json"), [])}
     for item in novos:
         if feitos >= LIMITE_POR_RODADA:
             break
+        if normalizar(item["titulo"]) in segurar:
+            log(f"Segurada para as redes (aguardando material da assessoria): {item['titulo'][:80]}")
+            continue
         info = classificar(item, registro)
         vistos.add(item["link"])
         if not info["entra"]:

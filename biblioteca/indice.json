@@ -921,6 +921,24 @@
      "status": "conferida"
     }
    ]
+  },
+  "suzana-coelho": {
+   "nome": "Suzana Coelho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/suzana-coelho/suzana-coelho-capa.jpg",
+     "credito": "Junior Gois",
+     "origem": "Criativos PR, e-mail de 09/12/2026",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/suzana-coelho/suzana-coelho-vertical.jpg",
+     "credito": "Junior Gois",
+     "origem": "Criativos PR, e-mail de 09/12/2026",
+     "status": "conferida"
+    }
+   ]
   }
  }
 }
