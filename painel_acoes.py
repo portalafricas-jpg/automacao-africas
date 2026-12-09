@@ -125,9 +125,9 @@ def publicar_pronta(rel, cam, alvo):
     cat = str(alvo.get("categoria") or m.get("categoria") or "").strip().lower()
     if cat not in CATEGORIAS:
         raise Recusado("a matéria está sem categoria válida do site")
-    quando = datetime.now(SP) + timedelta(minutes=5)
+    quando = datetime.now(SP) + timedelta(minutes=int(alvo.get("minutos") or 5))
     m.update(categoria=cat, publicar_em=quando.isoformat(timespec="seconds"), aprovado=True,
-             aprovado_em=agora_txt(), aprovado_por="painel")
+             aprovado_em=agora_txt(), aprovado_por=alvo.get("por") or "painel")
     for k in ("pendente", "pausado", "correcao"):
         m.pop(k, None)
     slug = os.path.basename(cam)[:-5]
@@ -349,5 +349,27 @@ def main():
     imap.logout()
 
 
+def publicar_prontas_sozinhas(minutos=30):
+    """09/12/2026 (Washington): matéria de assessoria entra direto, sem pedir aprovação. Fica agendada para daqui a
+    30 minutos e aparece no painel com o botão Pausar, para ele segurar se precisar. Pausada (campo "pausado") não sai."""
+    import glob
+    hist = ler(os.path.join(PASTA_PAINEL, "acoes.json"), [])
+    for cam in sorted(glob.glob(os.path.join(PASTA, "materias", "prontas", "*.json"))):
+        m = ler(cam, {})
+        if not isinstance(m, dict) or m.get("pausado") or m.get("aprovado") or m.get("segurar"):
+            continue
+        rel = rel_de(cam)
+        try:
+            det = publicar_pronta(rel, cam, {"minutos": minutos, "por": "automatico"})
+            sit = "ok"
+        except Recusado as e:
+            det, sit = str(e), "erro"
+        print(f"Automático: {rel}: {det}")
+        hist.append({"id": f"auto-{os.path.basename(cam)[:-5]}", "acao": "aprovar", "alvo": {"arquivo": rel},
+                     "situacao": sit, "detalhe": "automático: " + det, "em": agora_txt()})
+    gravar(os.path.join(PASTA_PAINEL, "acoes.json"), hist[-300:])
+
+
 if __name__ == "__main__":
     main()
+    publicar_prontas_sozinhas()

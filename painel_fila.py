@@ -10,7 +10,7 @@ De onde vêm as peças:
        categorias (true para pedir a categoria do site), pacote (linha do painel, para a chave do Automático),
        decidido (true = sai da fila).
 Chave do Automático ligada (estado/painel/config.json): a peça daquela linha é aprovada sozinha e não entra na fila.
-Matéria pronta nunca: a categoria do site é sempre escolhida pelo Washington.
+Matéria pronta de assessoria: o painel_acoes.py agenda sozinha (30 min, com botão Pausar), decisão do Washington em 09/12/2026.
   2. materias/prontas/*.json   matérias prontas que ainda não foram aprovadas: Aprovar pede a categoria do site.
   3. materias/*.json            matérias agendadas que ainda não saíram (e as pausadas): botões Pausar e Liberar.
   4. calendario/*/*/roteiro.json  episódios do Calendário Afro sem "aprovado".
