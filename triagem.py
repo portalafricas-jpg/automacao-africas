@@ -204,12 +204,12 @@ def acao_proposta(c, quem, como, recebeu, mat, hoje):
     # pauta de assessoria
     if not c.get("protagonismo_negro"):
         return "fora_linha", "Fora da linha editorial do Áfricas (sem protagonismo negro): não publica e não responde.", ""
-    if passou:
-        return "painel", f"O evento já passou ({c['data_evento']}): não sai como agenda. Vai para o painel para você decidir.", "Evento passado"
+    if passou:   # 09/12/2026 (Washington): o que já passou, esquecer
+        return "passou", f"O evento já passou ({c['data_evento']}): esquecer, sem publicar e sem responder.", ""
     nova = quem is None or (quem.get("situacao") == "novo")
     if nova and not recebeu:
         if not tem_foto:
-            return "painel", "Assessoria nova, mas sem foto real: a matéria não sai. Vai para o painel (pedir foto).", "Sem foto real"
+            return "pedir_fotos", "Assessoria nova, pauta boa sem foto real: pedir as fotos pela página (texto 5); a matéria sai quando chegarem.", ""
         return "publicar", "Assessoria nova, primeira pauta: publicar a matéria (categoria automática) e mandar o texto 1 quando ela aparecer no site.", ""
     extra = " É pauta forte: vai também para o painel, para você decidir se publica." if c.get("importancia") == "alta" else ""
     return "lembrete", "Já recebeu convite ou e-mail nosso: NÃO publicar; mandar o texto 2 (lembrete educado da plataforma)." + extra, ("Pauta forte" if extra else "")
@@ -303,7 +303,7 @@ def main():
     print(f"Triagem etapa 1: {len(saida)} e-mail(s) classificados; pulados {pulados}; API ~US$ {custo:.4f}.")
 
 
-ROTULO = {"ignorar": "Ignorar", "araraquara": "Araraquara News", "fora_linha": "Fora da linha", "painel_resposta": "Para responder", "material": "Material recebido",
+ROTULO = {"passou": "Já passou", "pedir_fotos": "Pedir fotos", "ignorar": "Ignorar", "araraquara": "Araraquara News", "fora_linha": "Fora da linha", "painel_resposta": "Para responder", "material": "Material recebido",
           "nada": "Só registrar", "painel": "Para decidir", "publicar": "Publicar + texto 1", "lembrete": "Texto 2 (lembrete)"}
 
 

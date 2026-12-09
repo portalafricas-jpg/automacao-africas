@@ -81,3 +81,11 @@ Quem tem pressa é a assessoria; o Áfricas pode esperar para ter um conteúdo b
 - Pauta sem evento (lançamento, livro, projeto): modelo 11, com os lembretes do modelo 12.
 - Texto 3 é só a cobrança de fotos e collab. Não criar modelo novo quando já existe um aprovado.
 - Agendamento: emails/agendados/*.json com "enviar_em" (ferramentas/agendados.py, a cada rodada do robô).
+
+## Decisões da triagem (Washington, 09/12/2026)
+- Caixa mista: o robô lê tudo o que chega no portalafricas@ (o redacao@ vem em cópia oculta, direto ou encaminhado do contato@araraquaranews). E-mail do Araraquara News, spam, post pago, newsletter e pauta sem protagonismo negro: ignorados, sem resposta.
+- Pauta boa SEM foto real: o robô pede as fotos pela página (texto 5); a matéria sai quando as fotos chegarem.
+- Evento ou notícia que JÁ PASSOU: esquecer (sem publicar e sem responder).
+- Pauta que o robô do portal já publicou por outra fonte: não publica de novo.
+- Convites de verdade (podcast, reunião, parceria): vão para um bloco "Convites para responder" na aba Hoje do painel, com resposta sugerida pelo Claude e botão para Washington só confirmar.
+- Categoria do site automática; aprovação em lote ("Aprovar todas"), nunca uma por uma.

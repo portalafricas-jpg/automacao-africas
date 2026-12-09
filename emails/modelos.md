@@ -515,3 +515,36 @@ Se vocês já fizeram o cadastro e estão esperando a liberação, é só respon
 Um abraço,
 [Nome] | Equipe Áfricas Play
 redacao@africas.com.br · WhatsApp (11) 95606-0503
+
+
+---
+
+## Texto 5. Pedido de fotos (pauta boa sem foto real) — texto ajustado por Washington em 09/12/2026, aguarda o "sim" final
+
+Para assessoria cuja pauta tem protagonismo negro mas chegou sem foto real. A matéria só vai ao ar quando as fotos chegarem pela página.
+
+**Assunto:** [Nome], a pauta de [artista] pode entrar no Áfricas
+
+Olá, [nome]!
+
+Recebemos a pauta "[título]" e queremos publicar no site e no app Áfricas Play. Para a matéria ir ao ar, só falta uma coisa: fotos de [artista ou projeto].
+
+Pela página feita para vocês, dá para mandar em poucos minutos:
+📸 pelo menos 4 fotos, com o nome de quem aparece e o crédito;
+🎥 vídeos em arquivo original, se tiverem;
+🤝 o Instagram de vocês e os perfis para o collab.
+
+👉 [link da página]
+
+Assim que as fotos chegarem, a matéria vai ao ar.
+
+Nas próximas pautas, vocês mesmos podem publicar na nossa plataforma, quando quiserem e de graça:
+Cadastro 👉 https://africas.com.br/cadastrar
+Passo a passo 👉 https://canva.link/dhdb9w5np8okd5p
+
+👉 Não temos interesse: [link de recusa]
+Se não quiser mais receber esses e-mails, é só nos avisar.
+
+Um abraço,
+[Nome] | Equipe Áfricas Play
+redacao@africas.com.br · WhatsApp (11) 95606-0503
