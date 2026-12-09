@@ -28,3 +28,23 @@ Os textos dos e-mails e as regras de envio estão em `emails/modelos.md`. Este a
 - **Espaço `sistema`:** os @ que o robô acha no texto das matérias (de artista, espaço cultural, evento ou projeto). Foi montado com as matérias já guardadas no GitHub, sem entrar no site.
 - O robô consulta a tabela pelo nome (sem diferenciar maiúsculas e acentos) antes de pedir @ à assessoria e ao montar o collab (até 3 perfis).
 - Nome marcado "a confirmar" não é usado na legenda até ser conferido.
+
+## Formulário das assessorias v3 e triagem do redacao@ (decidido por Washington em 09/12/2026)
+
+### Formulário (formulario-africas.africasplay.workers.dev, página única, com áudios na voz do Radar)
+1. A matéria primeiro: "já está no site" com o link; "nas redes" depende da escolha dela.
+2. Redes: a assessoria escolhe (Instagram, Facebook, Threads, YouTube; TikTok e LinkedIn quando forem liberados). O robô mostra só as redes em que a matéria faz sentido. O envio segue a programação da redação (urgência ou fila). Sem resposta em 24 horas, vai para as redes sem collab.
+3. Instagram da assessoria: obrigatório. Collab: Sim ou Não. Com "quero a assessoria no collab", sobram 2 espaços; sem, 3. Nada de sugestões nossas nos espaços. Da segunda vez em diante, o robô preenche o Instagram e a escolha anterior, e ela decide.
+4. Fotos: opcionais, mas no mínimo 4 para quem mandar (até 20, JPG ou PNG, até 10 MB, mínimo 1080 pixels). 4 a 7 = carrossel; 8 ou mais = carrossel e vídeo no YouTube. Quem aparece em cada foto é obrigatório; crédito geral ou por foto. Poucas e simétricas na matéria; todas vão para o banco de imagens de personalidades.
+5. Vídeos: só arquivo bruto (sem link do YouTube), em pé (Reels e Shorts) e deitado (canal do YouTube), até 6 de até 2 GB, com autorização para publicar no canal @Africasplay.
+6. Caixa de ideias (opcional): lida e avaliada toda semana.
+7. Guarda: KV (respostas) e R2 "africas-assessorias" (fotos/, videos/, audios/).
+
+### Triagem do redacao@ (modelo misto)
+- No redacao@ entram pautas de assessoria. A resposta segue este protocolo, não um simples "recebemos".
+- E-mail que não está no cadastro (assessoria nova), primeira pauta: o robô publica (ele escolhe a categoria, exceção aprovada) e responde com o link publicado, o convite para se cadastrar (africas.com.br/cadastrar + passo a passo canva.link/dhdb9w5np8okd5p) e o link do formulário. Se for evento, pede o vídeo do artista convidando os seguidores. Sai de "nova".
+- Alguns dias depois, para todas (inclusive as de evento): pedido de entrevista para o canal do YouTube (modelo 11).
+- E-mail que já está no cadastro e mandou pauta por e-mail: o robô NÃO publica; manda o lembrete educado de usar a plataforma (com o passo a passo), toda vez, com paciência. Pauta muito importante vai para o painel, para o Washington decidir.
+- Cadastrada de verdade = aparece publicando no RSS do site com nome que não é da equipe nem colunista.
+- Não é pauta de assessoria (convite, proposta comercial, entrevista com o Washington): vai para o painel com resposta pronta para aprovar. Spam e newsletter: ignorados.
+- Assinatura em rodízio da equipe ("[Nome] | Equipe Áfricas Play"), saindo pelo redacao@. Textos 1 (primeira pauta) e 2 (lembrete da plataforma) aprovados em 09/12/2026, com 3 ou 4 versões.

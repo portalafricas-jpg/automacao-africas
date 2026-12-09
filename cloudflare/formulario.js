@@ -197,6 +197,10 @@ ${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
 <div class="vlista" id="vlista"></div>
 <div class="conta">Até ${MAX_VIDEOS} vídeos, com até ${MAX_GB_VIDEO} GB cada. Vídeo grande demora: deixe a página aberta até terminar.</div></div>
 
+<div class="secao"><h2><span class="n">5</span>Sua ideia para o Áfricas</h2>
+<p>Tem uma sugestão para melhorar o Áfricas, esta página ou o jeito de trabalhar com as assessorias? Toda semana a nossa equipe lê e avalia as ideias.</p>
+<textarea class="texto" name="ideia" rows="3" maxlength="1500" placeholder="Opcional: escreva aqui a sua ideia"></textarea></div>
+
 <div class="secao"><label class="autoriza" style="margin-top:6px"><input type="checkbox" id="autoriza-midia"><span>Declaro que temos o direito de ceder as fotos e os vídeos enviados e autorizo o Áfricas Play a publicá-los na matéria, nas redes, no canal do YouTube e no banco de imagens, sempre com o crédito.</span></label>
 <input type="hidden" name="autoriza_midia" value="">
 <button class="botao" type="submit" id="enviar">Enviar tudo</button>
@@ -415,6 +419,7 @@ export default {
         tipo: "redes", redes, instagram: ig, collab, assessoria_no_collab: comAssessoria, collabs,
         autoriza_collab: collab === "sim" && f.get("autoriza") === "sim",
         fotos: nf, videos: nv, autoriza_midia: f.get("autoriza_midia") === "sim",
+        ideia: String(f.get("ideia") || "").trim().slice(0, 1500),
       });
       const nomes = redes.map((r) => REDES[r][0]).join(", ");
       const usoFotos = nf >= FOTOS_VIDEO ? "carrossel e vídeo no YouTube" : nf >= MIN_FOTOS ? "carrossel" : "";
