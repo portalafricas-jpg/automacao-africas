@@ -135,5 +135,13 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 21h05 (materias/2026-12-09-ocupa-dicro-2027-chamada-artistas.json)",
   "em": "09/12/2026 20:35"
+ },
+ {
+  "id": "teste-mxgrnbca",
+  "acao": "teste",
+  "alvo": {},
+  "situacao": "ok",
+  "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
+  "em": "09/12/2026 20:47"
  }
 ]
