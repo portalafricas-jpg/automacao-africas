@@ -5,7 +5,7 @@
  "categoria": "ancestralidade",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/nosso-kilombo-cortejo-itapua/nosso-kilombo-cortejo-itapua-1.jpg",
  "credito_imagem": "Fotos: Pio Filho e Fabíola Campos / Divulgação",
- "publicar_em": "",
+ "publicar_em": "2026-12-09T20:27:43-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/nosso-kilombo-cortejo-itapua/nosso-kilombo-cortejo-itapua-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/nosso-kilombo-cortejo-itapua/nosso-kilombo-cortejo-itapua-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Soteropreta Comunicações",
   "empresa": "Soteropreta Comunicações"
  },
- "pendente": [],
- "origem": "triagem 09/12 (assessoria nova, primeira pauta)"
+ "origem": "triagem 09/12 (assessoria nova, primeira pauta)",
+ "aprovado": true,
+ "aprovado_em": "09/12/2026 20:22",
+ "aprovado_por": "painel",
+ "link": "https://www.africas.com.br/artigo/nosso-kilombo-cortejo-itapua"
 }

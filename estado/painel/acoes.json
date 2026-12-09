@@ -71,5 +71,49 @@
   "situacao": "ok",
   "detalhe": "aprovada em cultura: vai ao ar no site por volta das 20h17 (materias/2026-12-09-olodum-panafro-femadum.json)",
   "em": "09/12/2026 20:12"
+ },
+ {
+  "id": "p-periferia-do-futuro-lab-loja-mxgqxg7d",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/periferia-do-futuro-lab-loja.json",
+   "categoria": "protagonista"
+  },
+  "situacao": "ok",
+  "detalhe": "aprovada em protagonista: vai ao ar no site por volta das 20h27 (materias/2026-12-09-periferia-do-futuro-lab-loja.json)",
+  "em": "09/12/2026 20:22"
+ },
+ {
+  "id": "p-nosso-kilombo-cortejo-itapua-mxgqxjdc",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/nosso-kilombo-cortejo-itapua.json",
+   "categoria": "ancestralidade"
+  },
+  "situacao": "ok",
+  "detalhe": "aprovada em ancestralidade: vai ao ar no site por volta das 20h27 (materias/2026-12-09-nosso-kilombo-cortejo-itapua.json)",
+  "em": "09/12/2026 20:22"
+ },
+ {
+  "id": "p-exposicao-memoria-sustenta-a-casa-game-mxgqxko9",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/exposicao-memoria-sustenta-a-casa-gameleira.json",
+   "categoria": "ancestralidade"
+  },
+  "situacao": "ok",
+  "detalhe": "aprovada em ancestralidade: vai ao ar no site por volta das 20h27 (materias/2026-12-09-exposicao-memoria-sustenta-a-casa-gameleira.json)",
+  "em": "09/12/2026 20:22"
+ },
+ {
+  "id": "p-axe-colorido-encontro-engenho-novo-mxgqxms9",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/axe-colorido-encontro-engenho-novo.json",
+   "categoria": "ancestralidade"
+  },
+  "situacao": "ok",
+  "detalhe": "aprovada em ancestralidade: vai ao ar no site por volta das 20h27 (materias/2026-12-09-axe-colorido-encontro-engenho-novo.json)",
+  "em": "09/12/2026 20:22"
  }
 ]
