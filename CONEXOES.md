@@ -134,7 +134,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - radar-escolas.yml: Radar das escolas de samba (só leitura) (agendado (UTC): 23 6 * * *). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - redes.yml: Robô das redes (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GITHUB_TOKEN, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - reels-agora.yml: Publicar Reels agora (teste) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
-- robo.yml: Robô Áfricas (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, UNSPLASH_ACCESS_KEY
+- robo.yml: Robô Áfricas (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GMAIL_SENHA_APP, UNSPLASH_ACCESS_KEY
 - short-materia.yml: Short de matéria única (YouTube) (agendado (UTC): 45 10,16,22 * * *). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - testar-fontes.yml: Testar fontes (acionado sob demanda ou pelo cron-job.org)
 - teste-contas-meta.yml: Teste das contas da Meta (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: META_PAGE_TOKEN, META_USER_TOKEN
@@ -169,7 +169,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - CLOUDFLARE_API_TOKEN: formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml
 - FB_PAGE_ID: ao-vivo.yml, comentarios.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, calendario-montar.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, short-materia.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
-- GMAIL_SENHA_APP: ao-vivo.yml, assessorias-envio.yml, comentarios.yml, enviar-email.yml, limpar-rascunhos.yml, linkedin.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml
+- GMAIL_SENHA_APP: ao-vivo.yml, assessorias-envio.yml, comentarios.yml, enviar-email.yml, limpar-rascunhos.yml, linkedin.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, robo.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml
 - IG_USER_ID: ao-vivo.yml, comentarios.yml, conferir-arrobas.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
 - META_PAGE_TOKEN: ao-vivo.yml, comentarios.yml, conferir-arrobas.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
