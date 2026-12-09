@@ -1,9 +1,9 @@
 """Envio dos e-mails das assessorias (aprovado por Washington em 27/11/2026).
 
-Sai pela conta portalafricas@gmail.com, com o remetente redacao@africas.com.br ("Enviar como").
+Sai pela conta do Gmail (Secret GMAIL_CONTA), com o remetente redacao@africas.com.br ("Enviar como").
 A senha de app fica só no cofre do GitHub (GMAIL_SENHA_APP).
 
-Por enquanto só envia o aviso interno de autor desconhecido (modelo 13) para portalafricas@gmail.com.
+Por enquanto só envia o aviso interno de autor desconhecido (modelo 13) para a conta.
 Os modelos para as assessorias entram depois do teste aprovado.
 """
 import email
@@ -20,16 +20,16 @@ from email.utils import make_msgid, formatdate, parseaddr
 from datetime import timedelta
 from datetime import datetime, timezone
 
-CONTA = "portalafricas@gmail.com"
+CONTA = os.environ.get("GMAIL_CONTA", "")  # e-mail da conta: Secret GMAIL_CONTA no GitHub
 REMETENTE = "Áfricas Play <redacao@africas.com.br>"
-AVISOS_PARA = "portalafricas@gmail.com"
+AVISOS_PARA = CONTA
 PASTA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assessorias")
 ARQ_AVISOS = os.path.join(PASTA, "avisos-pendentes.json")
 ARQ_ENVIADOS = os.path.join(PASTA, "enviados.json")
 ARQ_CADASTRO = os.path.join(PASTA, "cadastro.json")
 ARQ_ARROBAS = os.path.join(PASTA, "arrobas.json")
 ARQ_CAIXA = os.path.join(PASTA, "caixa.json")
-NOSSOS = {"portalafricas@gmail.com", "redacao@africas.com.br"}
+NOSSOS = {CONTA, "redacao@africas.com.br"}
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
 IG_RE = re.compile(r"instagram\.com/([A-Za-z0-9_.]{2,30})|(?<![\w.@])@([A-Za-z0-9_](?:[A-Za-z0-9_.]{0,28}[A-Za-z0-9_])?)")
 SEM_INTERESSE = ("não temos interesse", "nao temos interesse", "sem interesse")
@@ -108,13 +108,13 @@ def enviar_avisos():
     _salvar(ARQ_ENVIADOS, enviados)
 
 
-# ---------------- Modo teste (27-28/11/2026): tudo vai só para portalafricas@gmail.com ----------------
+# ---------------- Modo teste (27-28/11/2026): tudo vai só para a conta ----------------
 MODO_ENVIO = (os.environ.get("MODO_ENVIO") or "teste").strip().lower()
 
 
 def enviar_assessoria(smtp, para, assunto, texto, responder_a=None):
     """Único caminho de envio para as assessorias. Enquanto o Washington não aprovar o teste,
-    qualquer e-mail é desviado para portalafricas@gmail.com e marcado [TESTE]."""
+    qualquer e-mail é desviado para a conta e marcado [TESTE]."""
     if MODO_ENVIO != "real":
         texto = f"[TESTE — iria para: {para}]\n\n" + texto
         para, assunto = AVISOS_PARA, "[TESTE] " + assunto
@@ -122,7 +122,7 @@ def enviar_assessoria(smtp, para, assunto, texto, responder_a=None):
 
 
 def enviar_teste_completo():
-    """Manda os modelos 1 a 12 para portalafricas@gmail.com, com os lembretes na mesma conversa."""
+    """Manda os modelos 1 a 12 para a conta, com os lembretes na mesma conversa."""
     import time
     import modelos_email as me
     form = _ler(os.path.join(PASTA, "formulario.json"), {}).get("endereco") or "(formulário ainda não publicado)"

@@ -39,9 +39,9 @@ ARQ_MODELOS = os.path.join(RAIZ, "emails", "modelos.md")
 ARQ_PREVIA = os.path.join(RAIZ, "estado", "relatorios", "pedido-escolas-previa.md")
 ARQ_REL = os.path.join(RAIZ, "estado", "relatorios", "pedido-escolas.md")
 
-CONTA = "portalafricas@gmail.com"
+CONTA = os.environ.get("GMAIL_CONTA", "")  # e-mail da conta: Secret GMAIL_CONTA no GitHub
 REMETENTE = "Áfricas Play <redacao@africas.com.br>"
-NOSSOS = {"portalafricas@gmail.com", "redacao@africas.com.br"}
+NOSSOS = {CONTA, "redacao@africas.com.br"}
 BRT = timezone(timedelta(hours=-3))
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
 

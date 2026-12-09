@@ -28,7 +28,7 @@ L, A, FPS = 1080, 1920, 30
 SAIDA = os.path.join(RAIZ, "ensaio", "hyperframes")
 PROJETO = os.path.join(RAIZ, "ensaio", "hyperframes-projeto")
 MUSICA = os.path.join(RAIZ, "musicas", "afrobeat-1.mp3")
-EMAIL = "portalafricas@gmail.com"
+EMAIL = os.environ.get("GMAIL_CONTA", "")  # Secret GMAIL_CONTA no GitHub
 LIMITE_ANEXOS = 17 * 1024 * 1024   # o Gmail aceita 25 MB já convertidos; 17 MB de arquivo cabem com folga
 
 MATERIA = {

@@ -15,7 +15,7 @@ if not arquivos:
     print("Nada na fila.")
     sys.exit(0)
 smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=60)
-smtp.login("portalafricas@gmail.com", senha)
+smtp.login(os.environ["GMAIL_CONTA"], senha)  # Secret GMAIL_CONTA no GitHub
 for arq in arquivos:
     e = json.load(open(arq, encoding="utf-8"))
     msg = EmailMessage()

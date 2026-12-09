@@ -22,7 +22,7 @@ from email.message import EmailMessage
 import requests
 
 API = "https://graph.facebook.com/v26.0/"
-EMAIL_AVISOS = "portalafricas@gmail.com"
+EMAIL_AVISOS = os.environ.get("GMAIL_CONTA", "")  # Secret GMAIL_CONTA no GitHub
 PASTA = os.path.dirname(os.path.abspath(__file__))
 ARQ_POSTS = os.path.join(PASTA, "estado", "posts-redes.json")
 HORAS_OLHANDO = 72          # olha os comentários dos posts dos últimos 3 dias
@@ -210,7 +210,7 @@ def classificar(comentario, post):
 
 
 def avisar(titulo, texto):
-    """Manda o aviso só por e-mail (Gmail dos robôs) para portalafricas@gmail.com.
+    """Manda o aviso só por e-mail (Gmail dos robôs) para a conta.
     Não abre mais aviso (issue) no GitHub: o repositório é público e o @ da pessoa ficaria exposto."""
     senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
     if not senha:

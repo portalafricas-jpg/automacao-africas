@@ -1,6 +1,6 @@
 """Robô da triagem do redacao@ (Fase 2, 09/12/2026). ETAPA 1: só lê e separa. NÃO envia e-mail, NÃO publica.
 
-Lê a caixa do portalafricas@gmail.com (onde chega o redacao@africas.com.br), pega os e-mails para o redacao@ que
+Lê a caixa da conta do Gmail (Secret GMAIL_CONTA, onde chega o redacao@africas.com.br), pega os e-mails para o redacao@ que
 ainda não foram respondidos, classifica cada um pelo PROTOCOLO.md das assessorias e manda o resultado para a fila
 do painel (estado/painel/fila/tri-*.json, fase "info"): o que é, quem mandou, se está no cadastro e o que o robô
 FARIA na etapa 2. Washington confere no painel antes de qualquer envio.
@@ -23,8 +23,8 @@ from email.utils import parseaddr, parsedate_to_datetime, getaddresses
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 SP = timezone(timedelta(hours=-3))
-CONTA = "portalafricas@gmail.com"
-NOSSOS = {"portalafricas@gmail.com", "redacao@africas.com.br"}
+CONTA = os.environ.get("GMAIL_CONTA", "")  # e-mail da conta: Secret GMAIL_CONTA no GitHub
+NOSSOS = {CONTA, "redacao@africas.com.br"}
 DIAS = int(os.environ.get("TRIAGEM_DIAS", "12"))
 MAX_EMAILS = 150
 GENERICOS = {"gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.br", "icloud.com", "live.com", "uol.com.br", "bol.com.br", "terra.com.br"}

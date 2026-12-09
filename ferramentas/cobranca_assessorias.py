@@ -110,7 +110,7 @@ def respostas_por_email(cobrancas):
         raise RuntimeError("Falta GMAIL_SENHA_APP")
     achados = {}
     imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
-    imap.login("portalafricas@gmail.com", senha)
+    imap.login(os.environ["GMAIL_CONTA"], senha)  # Secret GMAIL_CONTA no GitHub
     try:
         imap.select("INBOX", readonly=True)
         desde = min(quando(c["texto1_em"]) for c in cobrancas).strftime("%d-%b-%Y")

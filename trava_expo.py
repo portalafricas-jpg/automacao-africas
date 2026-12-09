@@ -4,7 +4,7 @@ Roda em toda rodada do robô das redes. Confere o dia uma vez, a partir das 9h, 
 (o dia seguinte) uma vez, a partir das 18h.
 Até 2/12, confere se o dia tem: matéria da Expo agendada (materias/AAAA-MM-DD-*.json),
 pasta da campanha (campanhas/expo/AAAA-MM-DD/plano.json) com stories, carrossel, Reels e Short,
-e vídeo com áudio. Se faltar algo, manda e-mail para portalafricas@gmail.com na hora.
+e vídeo com áudio. Se faltar algo, manda e-mail para a conta (Secret GMAIL_CONTA) na hora.
 """
 import glob, json, os, subprocess
 from datetime import datetime, timezone, timedelta
@@ -13,7 +13,7 @@ PASTA = os.path.dirname(os.path.abspath(__file__))
 SP = timezone(timedelta(hours=-3))
 ARQ = os.path.join(PASTA, "estado", "trava-expo.json")
 ULTIMO_DIA = "2026-12-02"
-PARA = "portalafricas@gmail.com"
+PARA = os.environ.get("GMAIL_CONTA", "")
 
 
 def tem_audio(video):

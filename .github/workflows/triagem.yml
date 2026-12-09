@@ -32,11 +32,13 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           TRIAGEM_DIAS: ${{ inputs.dias }}
         run: python triagem.py
       - name: Mandar para a fila do painel
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
         run: python painel_fila.py
       - name: Guardar o resultado
         if: always()

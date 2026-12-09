@@ -250,7 +250,7 @@ def gravar_pagina(it):
 
 def por_na_fila(it, teste=False):
     assunto, texto, links = TEXTOS[it["grupo"]](it)
-    para = "portalafricas@gmail.com" if teste else it["email"]
+    para = os.environ.get("GMAIL_CONTA", "") if teste else it["email"]  # teste vai para a conta (Secret GMAIL_CONTA)
     # 09/12/2026 (Washington): o teste chega igual ao e-mail real, sem marca no assunto; o destino fica só no registro
     nome = f"{datetime.now(SP).strftime('%Y-%m-%d')}-convite-g{it['grupo']}{'-entrevista' if it.get('pedido') == 'entrevista' and it.get('entrevista_em') is None and it.get('grupo') == 1 else ''}-{re.sub(r'[^a-z0-9]', '-', it['email'])[:40]}{'-teste' if teste else ''}.json"
     gravar(os.path.join(FILA, nome), {"para": para, "assunto": assunto, "texto": texto, "html": em_html(texto, links),
@@ -313,7 +313,7 @@ def rodar():
 
 
 def teste(grupo):
-    """Um exemplo do grupo para portalafricas@gmail.com; no grupo 1, um de cada tipo (vídeo-convite e entrevista).
+    """Um exemplo do grupo para a conta do Gmail; no grupo 1, um de cada tipo (vídeo-convite e entrevista).
     Grava a página de verdade, para o link do teste abrir (ela é a mesma que a assessoria vai receber)."""
     est = ler(ARQ, {})
     pend = [x for x in est.get("itens", []) if x["grupo"] == grupo and x["status"] == "pendente"]

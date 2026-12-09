@@ -25,6 +25,7 @@ jobs:
       - name: Prévia, respostas e envio (só se ligado)
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
         run: python3 ferramentas/pedido_escolas.py
       - name: Guardar o resultado
         run: |

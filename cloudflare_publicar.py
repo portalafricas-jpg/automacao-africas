@@ -192,9 +192,9 @@ if __name__ == "__main__":
     elif modo == "paginas":
         publicar_paginas()
     elif modo == "teste":
-        # Cria um link de teste (não envia e-mail). Respostas com e-mail portalafricas@gmail.com são de teste.
+        # Cria um link de teste (não envia e-mail). Respostas com o e-mail da conta são de teste.
         gravar_pagina("teste-washington", {"nome": "Washington", "assessoria": "Assessoria Teste Áfricas",
-                                           "email": "portalafricas@gmail.com", "materia": "Matéria de teste do Áfricas", "artista": "Artista Teste",
+                                           "email": os.environ.get("GMAIL_CONTA", ""), "materia": "Matéria de teste do Áfricas", "artista": "Artista Teste",
                                            "link": "https://www.africas.com.br",
                                            "redes": ["instagram", "facebook", "threads", "youtube"]})
         print("Link de teste:", _dados()["endereco"] + "/?t=teste-washington")

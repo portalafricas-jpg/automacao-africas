@@ -39,6 +39,7 @@ jobs:
       - name: Rodar
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
           CODIGO: ${{ inputs.codigo }}
           TEXTO: ${{ inputs.texto }}

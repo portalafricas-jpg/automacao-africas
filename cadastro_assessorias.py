@@ -3,7 +3,7 @@
 A cada rodada do robô das redes, lê as matérias do RSS do site e:
 1. anota quem publicou cada matéria e passa a pessoa para "ativo";
 2. tira os @ e os e-mails do texto das matérias e guarda na tabela;
-3. separa os autores desconhecidos para o aviso (modelo 13) a portalafricas@gmail.com.
+3. separa os autores desconhecidos para o aviso (modelo 13) à conta do Gmail.
 
 Só lê e anota. Não manda nada para as assessorias.
 Regras completas: assessorias/PROTOCOLO.md e emails/modelos.md.
@@ -24,7 +24,7 @@ ARROBA_RE = re.compile(r"(?<![\w.@])@([A-Za-z0-9_](?:[A-Za-z0-9_.]{0,28}[A-Za-z0
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
 ARROBAS_DA_CASA = {"africasplay", "africas.play", "araraquaranews"}
 DOMINIOS_DA_CASA = ("africas.com.br", "africasplay.com.br")
-EMAILS_DA_CASA = {"portalafricas@gmail.com", "redacao@africas.com.br"}
+EMAILS_DA_CASA = {os.environ.get("GMAIL_CONTA", ""), "redacao@africas.com.br"} - {""}
 NOMES_GENERICOS = {"", "assessoria", "redacao", "redação", "admin", "africas", "áfricas", "africas play"}
 
 

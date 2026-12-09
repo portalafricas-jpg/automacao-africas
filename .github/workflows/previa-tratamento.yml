@@ -32,6 +32,7 @@ jobs:
       - name: Montar e conferir os vídeos
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: TRATAMENTO_FORCAR=1 python video-hyperframes/previa_tratamento.py
       - name: Guardar no depósito de mídia (galho midia, apagado após 7 dias)

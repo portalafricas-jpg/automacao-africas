@@ -30,7 +30,7 @@ from email.header import decode_header, make_header
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 SP = timezone(timedelta(hours=-3))
-CONTA = "portalafricas@gmail.com"
+CONTA = os.environ.get("GMAIL_CONTA", "")  # e-mail da conta: Secret GMAIL_CONTA no GitHub
 ASSUNTO = "AFRICAS-ACAO"
 ETIQUETA_STATUS = "painel-status"
 PASTA_PAINEL = os.path.join(PASTA, "estado", "painel")

@@ -2,7 +2,7 @@ name: Campanha de convites das assessorias
 
 # Põe os convites na fila de envio no ritmo combinado (15 por hora, 2 por rodada) e envia pelo redacao@.
 # Acionado a cada 7 ou 8 minutos pelos robôs do portal e das redes (ferramentas/garantir_painel.py).
-# Modos à mão: montar (monta a lista), teste (manda 1 exemplo do grupo para portalafricas@gmail.com), ligar (libera o grupo).
+# Modos à mão: montar (monta a lista), teste (manda 1 exemplo do grupo para a conta), ligar (libera o grupo).
 on:
   workflow_dispatch:
     inputs:
@@ -40,6 +40,7 @@ jobs:
       - name: Enviar o que está na fila
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
         run: python ferramentas/enviar_email.py
       - name: Guardar
         if: always()

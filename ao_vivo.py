@@ -1,7 +1,7 @@
 """Postagem rápida (ao vivo) — página "Enviar material — Áfricas" (02/12/2026).
 
 Caminho: na página, Washington sobe a foto ou o vídeo, vê a prévia e toca em Aprovar.
-A página grava um RASCUNHO no Gmail (portalafricas@gmail.com), com assunto "AFRICAS-PUBLICAR <id>",
+A página grava um RASCUNHO no Gmail (conta do Secret GMAIL_CONTA), com assunto "AFRICAS-PUBLICAR <id>",
 o texto em JSON e o arquivo anexado. Rascunho não gera notificação nem aparece na caixa de entrada.
 
 Este robô (ao-vivo.yml, a cada 5 minutos, sem usar o Claude):
@@ -25,7 +25,7 @@ from PIL import Image, ImageDraw, ImageOps
 
 import redes as R
 
-CONTA = "portalafricas@gmail.com"
+CONTA = os.environ.get("GMAIL_CONTA", "")  # e-mail da conta: Secret GMAIL_CONTA no GitHub
 ASSUNTO = "AFRICAS-PUBLICAR"
 ETIQUETA_STATUS = "aovivo-status"
 ARQ_TENTATIVAS = os.path.join(R.PASTA_ESTADO, "aovivo-tentativas.json")

@@ -71,22 +71,23 @@ def _gravar(falas, pasta):
 
 
 def avisar(motivo):
-    """E-mail para portalafricas@gmail.com quando o Radar sai sem narração."""
+    """E-mail para a conta do Gmail (Secret GMAIL_CONTA) quando o Radar sai sem narração."""
     import smtplib
     import ssl
     from email.message import EmailMessage
     senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
-    if not senha:
+    conta = os.environ.get("GMAIL_CONTA", "")
+    if not senha or not conta:
         return
     try:
         msg = EmailMessage()
-        msg["From"] = "Robô de vídeo · Áfricas Play <portalafricas@gmail.com>"
-        msg["To"] = "portalafricas@gmail.com"
+        msg["From"] = f"Robô de vídeo · Áfricas Play <{conta}>"
+        msg["To"] = conta
         msg["Subject"] = "Radar saiu sem narração"
         msg.set_content(f"O Radar foi publicado no horário, com música e sem a narração.\nMotivo: {motivo}\n\n"
                         "Nada precisa ser feito agora; o próximo Radar tenta narrar de novo.\n\nRobô de vídeo do Áfricas Play")
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=60) as smtp:
-            smtp.login("portalafricas@gmail.com", senha)
+            smtp.login(conta, senha)
             smtp.send_message(msg)
     except Exception as e:
         log(f"Narração: aviso por e-mail não foi enviado ({e})")

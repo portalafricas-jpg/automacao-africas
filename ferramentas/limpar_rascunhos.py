@@ -1,4 +1,4 @@
-"""Apaga os rascunhos antigos do Gmail portalafricas@gmail.com (pedido do Washington em 09/12/2026).
+"""Apaga os rascunhos antigos do Gmail da conta (Secret GMAIL_CONTA) (pedido do Washington em 09/12/2026).
 Apaga só rascunhos com data ANTES do dia indicado (padrão 02/12/2026). Não mexe nos AFRICAS-PUBLICAR.
 Uso: python ferramentas/limpar_rascunhos.py [verificar|apagar] [DD-Mon-AAAA]"""
 import email, imaplib, os, sys
@@ -10,7 +10,7 @@ senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
 if not senha:
     sys.exit("Falta GMAIL_SENHA_APP no cofre.")
 imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
-imap.login("portalafricas@gmail.com", senha)
+imap.login(os.environ["GMAIL_CONTA"], senha)
 pasta = '"[Gmail]/Drafts"'
 for linha in imap.list()[1]:
     t = linha.decode(errors="ignore")

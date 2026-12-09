@@ -82,6 +82,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           MODO_REDES: publicar
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python redes.py
@@ -108,6 +109,7 @@ jobs:
         timeout-minutes: 3
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
         run: |
           python trava_expo.py
           git add estado/trava-expo.json 2>/dev/null || true
@@ -125,6 +127,7 @@ jobs:
         timeout-minutes: 5
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
         run: python envio_assessorias.py tudo
 
       - name: Salvar o registro das assessorias

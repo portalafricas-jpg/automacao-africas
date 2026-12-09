@@ -181,7 +181,7 @@ def instagram_detalhe():
 
 
 ETIQUETA = "painel-dados"
-CONTA = "portalafricas@gmail.com"
+CONTA = os.environ.get("GMAIL_CONTA", "")  # e-mail da conta: Secret GMAIL_CONTA no GitHub
 
 
 def gravar(numeros):

@@ -30,7 +30,7 @@ from email.message import EmailMessage
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 SP = timezone(timedelta(hours=-3))
-CONTA = "portalafricas@gmail.com"
+CONTA = os.environ.get("GMAIL_CONTA", "")  # e-mail da conta: Secret GMAIL_CONTA no GitHub
 ETIQUETA = "painel-fila"
 RAW = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/"
 CATEGORIAS = [["protagonista", "Protagonistas"], ["cultura", "Cultura"], ["ancestralidade", "Ancestralidade"],
