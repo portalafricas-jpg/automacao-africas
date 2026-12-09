@@ -146,5 +146,54 @@
    "fala": "Oi, eu sou Carlos Cruz! No dia 19 de dezembro, o Instituto Periferia do Futuro inaugura a sua loja no Parque Shopping Bahia, em Lauro de Freitas, com desfile das nossas marcas. Vem com a gente! Mais informações no Áfricas Play.",
    "perguntas": []
   }
+ },
+ {
+  "token": "QyxEgvQZETNopg",
+  "dados": {
+   "nome": "Leandra",
+   "assessoria": "Leandra Carvalho Comunicação",
+   "email": "leandra.comunicacao.ale@gmail.com",
+   "materia": "1º Encontro Axé Colorido reúne terreiros e população LGBTQIA+ no Rio contra a intolerância",
+   "artista": "o Axé Colorido",
+   "link": "https://www.africas.com.br/noticia/1o-encontro-axe-colorido-reune-terreiros-e-populacao-lgbtqia-no-rio-contra-a-intolerancia",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ],
+   "pedido": "convite",
+   "evento": "o 1º Encontro Axé Colorido",
+   "fala": "Oi, eu sou o Pai Ale de Oxóssi! No domingo, 13 de dezembro, às 11 horas, tem o 1º Encontro Axé Colorido, no Engenho Novo, no Rio de Janeiro. Onde há axé, há lugar para todas as cores. Vem com a gente! Mais informações no Áfricas Play.",
+   "perguntas": []
+  }
+ },
+ {
+  "token": "FCuy9eGQ2gcUOA",
+  "dados": {
+   "nome": "Marcelo",
+   "assessoria": "Marcelo Ricardo",
+   "email": "marceloricards@gmail.com",
+   "materia": "Exposição digital “A memória sustenta a casa” conta a história de quem mantém viva a cultura de Gameleira, na Ilha de Itaparica",
+   "artista": "a Associação Katendê",
+   "link": "https://www.africas.com.br/noticia/exposicao-digital-a-memoria-sustenta-a-casa-conta-a-historia-de-quem-mantem-viva-a-cultura-de-gameleira-na-ilha-de-itaparica",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ],
+   "pedido": "entrevista",
+   "evento": "a exposição “A memória sustenta a casa”",
+   "fala": "",
+   "perguntas": [
+    "Como nasceu a ideia da exposição “A memória sustenta a casa”?",
+    "Quem são as pessoas retratadas e como vocês chegaram até elas?",
+    "O que Gameleira guarda de mais forte nos terreiros, no samba de roda e nas festas?",
+    "Como as mudanças urbanas e os projetos de desenvolvimento ameaçam a Ilha de Itaparica?",
+    "Qual é o papel da Associação Katendê e do Festival Màrìwò L’Ònà na comunidade?",
+    "O que vocês querem que o público sinta ao visitar a exposição online?"
+   ]
+  }
  }
 ]
