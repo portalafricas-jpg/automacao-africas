@@ -119,6 +119,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - instagram-antigos.yml: Ligar posts antigos do Instagram às matérias (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN
 - legenda-teste.yml: Legenda (transcrever) (acionado sob demanda ou pelo cron-job.org)
 - limpa-midia.yml: Limpar depósito de mídia (agendado (UTC): 0 6 * * *). Chaves: GITHUB_TOKEN
+- limpar-rascunhos.yml: Limpar rascunhos antigos do Gmail (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_SENHA_APP
 - linkedin.yml: LinkedIn pessoal (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_SENHA_APP, LINKEDIN_CLIENT_SECRET
 - material-evento.yml: Material de evento - baixar do Drive e gerar prévias (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - metricas.yml: Resultados das redes (agendado (UTC): 0 10 * * *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
@@ -168,7 +169,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - CLOUDFLARE_API_TOKEN: formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml
 - FB_PAGE_ID: ao-vivo.yml, comentarios.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, calendario-montar.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, short-materia.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
-- GMAIL_SENHA_APP: ao-vivo.yml, assessorias-envio.yml, comentarios.yml, enviar-email.yml, linkedin.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml
+- GMAIL_SENHA_APP: ao-vivo.yml, assessorias-envio.yml, comentarios.yml, enviar-email.yml, limpar-rascunhos.yml, linkedin.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml
 - IG_USER_ID: ao-vivo.yml, comentarios.yml, conferir-arrobas.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
 - META_PAGE_TOKEN: ao-vivo.yml, comentarios.yml, conferir-arrobas.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
