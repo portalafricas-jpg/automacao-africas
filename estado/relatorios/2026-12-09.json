@@ -1263,5 +1263,60 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Fofoca sobre affair e comparações de aparência; não é notícia."
+ },
+ {
+  "hora": "04:32",
+  "fonte": "Agência Gov - Igualdade racial",
+  "titulo": "▶️ Direitos Ato Brasil pela Igualdade Racial apresenta entregas para comunidades quilombolas e políticas contra o racismo",
+  "link": "https://agenciagov.ebc.com.br/noticias/202611/ato-brasil-pela-igualdade-racial-apresenta-entregas-para-comunidades-quilombolas-e-novas-politicas-de-combate-ao-racismo-1",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "04:32",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Embratur e Liesa renovam acordo e confirmam repasse de R$ 12 milhões às escolas de samba para o Carnaval 2027",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmlXbWEtY1ppa3ZqSmRpYkJWb2huckpISFoyWXc5WmVWSUQyUnJtTXdrX3JmSlRvZ0VCYTRweGtlWG5jQVJtTkJlLVVkMksyRGRTc21vdm01MkdkYk45U2xYRm5HaXExeV9rTzFycUVUTHNCclZtbmpGTkw4bFdhVHpQeWlxNEpjUWpGYW5FSXUtdi1l?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "04:33",
+  "fonte": "Busca - Melody",
+  "titulo": "Elenco The Melody of Love T01",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0Z3d3lSaU9TWlZhRnRTanpaYlZLcGVQX0laVmlmMmg0WGVhMEJzVXNmQVFHWGx6NV9ISnAzMjBsdnpsYU12YXNxbTJCVk5YV0dGNnFZSEVHaWVzZDhLaU5jZUR0ZEZyWmFIdmhZZU9Ma28yWVE5NzVFVC1NYlpIV1RKdkhtbm8?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Listagem de elenco de série sem fato jornalístico nem recorte racial informado."
+ },
+ {
+  "hora": "04:33",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Manual de Procedimentos estabelece orientação para projectos de Parcerias Público-Privadas em Angola",
+  "link": "https://press.digi.ao/artigo/manual-de-procedimentos-estabelece-orientacao-para-projectos-de-parcerias-publico-privadas-em-angola/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Manual administrativo de PPP em Angola, sem relação com a temática racial nem com a população negra; interesse baixo para o leitor brasileiro."
+ },
+ {
+  "hora": "04:33",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "Fátima Viegas apresenta obra sobre as relações entre o Estado e as Igrejas em Angola",
+  "link": "https://press.digi.ao/artigo/fatima-viegas-apresenta-obra-sobre-as-relacoes-entre-o-estado-e-as-igrejas-em-angola/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Lançamento de livro sobre Estado e Igrejas em Angola, com investigação e memória histórica; interesse para leitor que acompanha a África, nota 7 por ser fonte África de temática interna."
  }
 ]
