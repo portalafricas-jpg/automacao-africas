@@ -97,21 +97,21 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 ### Robôs (gerado automaticamente a partir de .github/workflows)
 - ajuste-buscas.yml: Ajuste semanal das buscas (agendado (UTC): 0 12 * * 1). Chaves: GITHUB_TOKEN
 - alarme-repetidas.yml: Alarme de matérias repetidas (agendado (UTC): 30 10 * * *). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN
-- ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
-- assessorias-envio.yml: Assessorias - envio de e-mails (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_SENHA_APP
+- ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
+- assessorias-envio.yml: Assessorias - envio de e-mails (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
 - calendario-imagens.yml: Calendário Afro - pesquisar imagens (acionado sob demanda ou pelo cron-job.org)
 - calendario-montar.yml: Calendário Afro - montar episódios aprovados (só gera vídeo, não publica) (agendado (UTC): 0 5 * * 6, 0 5 * * 0). Chaves: GITHUB_TOKEN
 - calendario-voz-opcoes.yml: Calendário Afro - opções de voz (acionado sob demanda ou pelo cron-job.org)
 - calendario-voz-salvar.yml: Calendário Afro - guardar áudios de um teste (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - calendario-voz-teste.yml: Calendário Afro - teste da voz padrão (acionado sob demanda ou pelo cron-job.org)
 - calendario-voz.yml: Calendário Afro - gravar narração (acionado sob demanda ou pelo cron-job.org)
-- campanha-convites.yml: Campanha de convites das assessorias (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GMAIL_SENHA_APP
-- comentarios.yml: Comente APP (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN
+- campanha-convites.yml: Campanha de convites das assessorias (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP
+- comentarios.yml: Comente APP (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN
 - conexoes.yml: Atualizar conexões (agendado (UTC): 17 11 * * 1)
 - conferir-arrobas.yml: Conferir @ das escolas de samba (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - diagnostico-bing.yml: Diagnóstico do Bing (acionado sob demanda ou pelo cron-job.org)
 - diagnostico-site.yml: Diagnóstico do site (fotos para os robôs) (acionado sob demanda ou pelo cron-job.org)
-- enviar-email.yml: E-mail aprovado - enviar pelo redacao@ (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_SENHA_APP
+- enviar-email.yml: E-mail aprovado - enviar pelo redacao@ (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
 - expo-reels.yml: Expo - Reels no padrão HyperFrames (só gera, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - fb-apagar.yml: Facebook - apagar posts (só com autorização do Washington) (acionado sob demanda ou pelo cron-job.org). Chaves: META_PAGE_TOKEN
 - ferramentas-video.yml: Ferramentas de vídeo (transcrição e máscara) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
@@ -121,40 +121,40 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - instagram-antigos.yml: Ligar posts antigos do Instagram às matérias (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN
 - legenda-teste.yml: Legenda (transcrever) (acionado sob demanda ou pelo cron-job.org)
 - limpa-midia.yml: Limpar depósito de mídia (agendado (UTC): 0 6 * * *). Chaves: GITHUB_TOKEN
-- limpar-rascunhos.yml: Limpar rascunhos antigos do Gmail (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_SENHA_APP
-- linkedin.yml: LinkedIn pessoal (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_SENHA_APP, LINKEDIN_CLIENT_SECRET
+- limpar-rascunhos.yml: Limpar rascunhos antigos do Gmail (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
+- linkedin.yml: LinkedIn pessoal (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, LINKEDIN_CLIENT_SECRET
 - material-evento.yml: Material de evento - baixar do Drive e gerar prévias (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - metricas.yml: Resultados das redes (agendado (UTC): 0 10 * * *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
 - paginas-publicar.yml: Publicar páginas de privacidade e termos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
-- painel-acoes.yml: Botões do painel (agendado (UTC): 7,37 * * * *). Chaves: GMAIL_SENHA_APP, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-- painel-numeros.yml: Números do painel (agendado (UTC): 11,41 * * * *). Chaves: FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-- pedido-escolas.yml: Pedido de autorização às escolas de samba (DESLIGADO) (agendado (UTC): 37 13 * * 1-5). Chaves: GMAIL_SENHA_APP
+- painel-acoes.yml: Botões do painel (agendado (UTC): 7,37 * * * *). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+- painel-numeros.yml: Números do painel (agendado (UTC): 11,41 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+- pedido-escolas.yml: Pedido de autorização às escolas de samba (DESLIGADO) (agendado (UTC): 37 13 * * 1-5). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
 - perguntas-entrevista.yml: Perguntas de entrevista (6 por matéria) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN
 - pessoal-previa.yml: Instagram pessoal - prévia (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, META_USER_TOKEN
 - pessoal-reels.yml: Páginas pessoais - publicar Reels (com aprovação) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, META_USER_TOKEN
 - piloto-calendario-deitado.yml: Calendário Afro - piloto deitado para o YouTube (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - piloto-calendario.yml: Calendário Afro - piloto completo em Reels (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
-- previa-tratamento.yml: Prévia do tratamento de foto e do Radar novo (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, GMAIL_SENHA_APP
+- previa-tratamento.yml: Prévia do tratamento de foto e do Radar novo (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP
 - radar-escolas.yml: Radar das escolas de samba (só leitura) (agendado (UTC): 23 6 * * *). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
-- redes.yml: Robô das redes (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GITHUB_TOKEN, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+- redes.yml: Robô das redes (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - reels-agora.yml: Publicar Reels agora (teste) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
-- robo.yml: Robô Áfricas (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GITHUB_TOKEN, GMAIL_SENHA_APP, UNSPLASH_ACCESS_KEY
+- robo.yml: Robô Áfricas (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP, UNSPLASH_ACCESS_KEY
 - short-materia.yml: Short de matéria única (YouTube) (agendado (UTC): 45 10,16,22 * * *). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - testar-fontes.yml: Testar fontes (acionado sob demanda ou pelo cron-job.org)
 - teste-contas-meta.yml: Teste das contas da Meta (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: META_PAGE_TOKEN, META_USER_TOKEN
 - teste-direct.yml: Teste do direct com botões (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
 - teste-efeitos.yml: Teste de efeitos (zoom e transições, só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
-- teste-hyperframes.yml: Teste do HyperFrames (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN, GMAIL_SENHA_APP
+- teste-hyperframes.yml: Teste do HyperFrames (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP
 - teste-meta.yml: Teste da chave da Meta (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - teste-narracao-radar.yml: Teste do Radar com narração e legenda (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN
-- teste-radar-hyperframes.yml: Teste do Radar com HyperFrames (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, GMAIL_SENHA_APP
+- teste-radar-hyperframes.yml: Teste do Radar com HyperFrames (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP
 - teste-reels.yml: Teste do Reels (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN
 - teste-repetidas.yml: Teste do protocolo anti-repetição (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY
 - teste-short-materia.yml: Teste do Short de matéria única (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN
 - teste-voz.yml: Teste de vozes gratuitas (só gera áudio) (acionado sob demanda ou pelo cron-job.org)
 - teste-youtube.yml: Teste do Radar no YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-- threads.yml: Threads do Áfricas (agendado (UTC): 17 13 * * 1). Chaves: ANTHROPIC_API_KEY, GMAIL_SENHA_APP
-- triagem.yml: Triagem do redacao@ (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GMAIL_SENHA_APP
+- threads.yml: Threads do Áfricas (agendado (UTC): 17 13 * * 1). Chaves: ANTHROPIC_API_KEY, GMAIL_CONTA, GMAIL_SENHA_APP
+- triagem.yml: Triagem do redacao@ (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GMAIL_CONTA, GMAIL_SENHA_APP
 - ver-post-instagram.yml: Ver post do Instagram (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - vigia-gastos.yml: Vigia de gastos (agendado (UTC): 0 12 * * 1-5). Chaves: GITHUB_TOKEN
 - yt-agendar-aprovado.yml: YouTube - agendar vídeo aprovado (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
@@ -174,6 +174,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - CLOUDFLARE_API_TOKEN: campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml
 - FB_PAGE_ID: ao-vivo.yml, comentarios.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, calendario-montar.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, robo.yml, short-materia.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
+- GMAIL_CONTA: ao-vivo.yml, assessorias-envio.yml, campanha-convites.yml, comentarios.yml, enviar-email.yml, limpar-rascunhos.yml, linkedin.yml, painel-acoes.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, robo.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml, triagem.yml
 - GMAIL_SENHA_APP: ao-vivo.yml, assessorias-envio.yml, campanha-convites.yml, comentarios.yml, enviar-email.yml, limpar-rascunhos.yml, linkedin.yml, painel-acoes.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, robo.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml, triagem.yml
 - IG_USER_ID: ao-vivo.yml, comentarios.yml, conferir-arrobas.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
