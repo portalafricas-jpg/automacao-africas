@@ -27,20 +27,28 @@ def api(caminho, dados=None):
         return json.loads(corpo) if corpo else {}
 
 
-def main():
+def garantir(robo, minutos, nome):
     agora = dt.datetime.now(dt.timezone.utc)
-    runs = api(f"actions/workflows/{ROBO}/runs?per_page=3").get("workflow_runs", [])
+    runs = api(f"actions/workflows/{robo}/runs?per_page=3").get("workflow_runs", [])
     for r in runs:
         criado = dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
-        if r.get("status") != "completed" or agora - criado < dt.timedelta(minutes=25):
-            print(f"Números do painel em dia (última rodada {r['created_at']}, {r.get('status')}).")
+        if r.get("status") != "completed" or agora - criado < dt.timedelta(minutes=minutos):
+            print(f"{nome}: em dia (última rodada {r['created_at']}, {r.get('status')}).")
             return
-    api(f"actions/workflows/{ROBO}/dispatches", {"ref": "main"})
-    print("Robô dos números do painel acionado (o agendador do GitHub não tinha rodado).")
+    api(f"actions/workflows/{robo}/dispatches", {"ref": "main"})
+    print(f"{nome}: acionado (o agendador do GitHub não tinha rodado).")
 
+
+# (robô, de quantos em quantos minutos no mínimo, nome)
+# 09/12/2026: também os botões do painel (Parte B) e a postagem rápida da página Enviar material,
+# que o agendador do GitHub rodava só a cada 12 horas.
+ROBOS = [(ROBO, 25, "Números do painel"),
+         ("painel-acoes.yml", 10, "Botões do painel"),
+         ("ao-vivo.yml", 10, "Postagem rápida")]
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception as e:
-        print("Garantir painel: ignorado (" + type(e).__name__ + ")")
+    for robo, minutos, nome in ROBOS:
+        try:
+            garantir(robo, minutos, nome)
+        except Exception as e:
+            print(f"Garantir {nome}: ignorado ({type(e).__name__})")

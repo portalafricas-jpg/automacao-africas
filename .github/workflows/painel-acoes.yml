@@ -1,0 +1,43 @@
+name: Botões do painel
+
+# Aplica os botões do painel (rascunhos AFRICAS-ACAO no Gmail) e grava o resultado na etiqueta painel-status.
+# Acionado pelo robô das redes a cada 15 minutos (ferramentas/garantir_painel.py), porque o agendador do GitHub atrasa.
+# Não usa o Claude (não gasta o crédito do plano). Sem nada esperando, termina em segundos.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,37 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: painel-acoes
+  cancel-in-progress: false
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - name: Aplicar os botões
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python painel_acoes.py
+      - name: Guardar o que mudou
+        if: always()
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add -A estado/painel materias calendario campanhas 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Painel: botões aplicados"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
