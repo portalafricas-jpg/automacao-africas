@@ -1,5 +1,23 @@
 [
- {"acao": "pedir_fotos", "conversa": "1883932704681486303", "outras_conversas": ["1883942830582437230"], "de": "loreta@phideias.com.br", "artista": "Valesca Popozuda"},
- {"acao": "pedir_fotos", "conversa": "1883935531865866500", "de": "renata.jordao@ipeamarelocom.com.br", "artista": "Afrikanizm"},
- {"acao": "pedir_fotos", "conversa": "1884115321633200787", "de": "vanessa.menezes@amotara.com", "artista": "InovaHack Rio, do Movimento Black Money"}
+ {
+  "acao": "pedir_fotos",
+  "conversa": "1883932704681486303",
+  "outras_conversas": [
+   "1883942830582437230"
+  ],
+  "de": "loreta@phideias.com.br",
+  "artista": "Valesca Popozuda"
+ },
+ {
+  "acao": "pedir_fotos",
+  "conversa": "1883935531865866500",
+  "de": "renata.jordao@ipeamarelocom.com.br",
+  "artista": "Afrikanizm"
+ },
+ {
+  "acao": "pedir_fotos",
+  "conversa": "1884115321633200787",
+  "de": "vanessa.menezes@amotara.com",
+  "artista": "InovaHack Rio, do Movimento Black Money"
+ }
 ]
