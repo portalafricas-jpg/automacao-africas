@@ -1340,5 +1340,49 @@
   "nota": 2,
   "destino": "na fila",
   "detalhe": "Webinário sobre racismo algorítmico no SUS apoiado pelo Ministério da Saúde; tema racial relevante, mas é apenas divulgação de evento de um dia sem fato novo de impacto, e não há texto original suficiente para matéria honesta. Nota baixa por ser release de evento sem desdobramento. Não há repetida no portal nos últimos 5 dias."
+ },
+ {
+  "hora": "05:02",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Ivete Sangalo vai levar a folia do pré-Carnaval às ruas do Comércio em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWlpQXFMbjhIdVNVX0g5dzRVcTctMUxvM0dqQzNoWGs0UWpkTzJRWUNHT0RDWEJMa0xjY0VISGpzaVZHcGd4c3BsS0JtamM0WV9mUlhXRDB4OHZmVGgyc1FzQXZ5MU5CWFJ2U09PVFViWnctZmxDM2dVU3lLX1pZcHNOU2Q3R1JJdUVtcVV0dzl5SjZKVUFIbjA0SVRITlFhVjNkeFJ2WU5OTW5pd2gtWUFtZnpRMlNtcXc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "05:03",
+  "fonte": "Busca - liberdade religiosa",
+  "titulo": "Santa Sé defende liberdade religiosa na OEA e alerta para discriminação e perseguição nas Américas",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOajlsN1hKcDJnQlpuLVFCbEhocmVLZHVfZzdoUEF2bGMtbXUwNW84eENkV3pUY2FaR1paa1JmVEcyY1ZJWldoQms3Z0NuVzdNS25FeTJaZjJpQVFBQ1NHQ1FSNTFZZnlQckE1dnFLdlhCdVNqY2oxT1p5MXZrOTZaQkRTZmtHcEhZb0w2NmJneVJLN21OcmJCb0hzUGlwMC0wSnl2VDlacVpwajEwTXJ2SldYUW5HRHd4SzNsSEU5ZHk3d0x1TWNVMjVCaE5Qc1otazRRYUpqUQ?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Liberdade religiosa em debate na OEA; tema geral sem relação direta com a população negra nem com matrizes africanas no texto."
+ },
+ {
+  "hora": "05:03",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "UIF defende maior articulação institucional para retirar Angola da lista cinzenta do GAFI",
+  "link": "https://press.digi.ao/artigo/uif-defende-maior-articulacao-institucional-para-retirar-angola-da-lista-cinzenta-do-gafi/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de Angola sobre combate a crimes financeiros e lista cinzenta do GAFI; país de língua portuguesa, interesse geral do leitor que acompanha a África, sem ligação direta com o Brasil."
+ },
+ {
+  "hora": "05:03",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "China procura preservar parceria estratégica com o Níger em meio a tensões no sector petrolífero",
+  "link": "https://press.digi.ao/artigo/china-procura-preservar-parceria-estrategica-com-o-niger-em-meio-a-tensoes-no-sector-petrolifero/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Diplomacia China–Níger sobre petróleo; interesse internacional geral, sem ligação com Brasil nem com a Agenda Preta."
  }
 ]
