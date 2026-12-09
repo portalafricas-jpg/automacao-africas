@@ -897,6 +897,30 @@
      "status": "a conferir"
     }
    ]
+  },
+  "oswaldo-de-camargo": {
+   "nome": "Oswaldo de Camargo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/oswaldo-de-camargo/oswaldo-de-camargo-1.jpg",
+     "credito": "a confirmar",
+     "origem": "enviada pelo Washington (09/12/2026)",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/oswaldo-de-camargo/oswaldo-de-camargo-2.jpg",
+     "credito": "a confirmar",
+     "origem": "enviada pelo Washington (09/12/2026)",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/oswaldo-de-camargo/oswaldo-de-camargo-3.jpg",
+     "credito": "a confirmar",
+     "origem": "enviada pelo Washington (09/12/2026)",
+     "status": "conferida"
+    }
+   ]
   }
  }
 }
