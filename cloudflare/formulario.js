@@ -215,7 +215,7 @@ var T=${JSON.stringify(t)},MINF=${MIN_FOTOS},MAXF=${MAX_FOTOS},MBF=${MAX_MB_FOTO
 var $=function(s){return document.querySelector(s)},fotos=[],videos=[],tocando=null;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 /* áudios */
-document.querySelectorAll(".ouvir").forEach(function(b){var a=new Audio();a.preload="none";a.src=b.dataset.audio;
+document.querySelectorAll(".ouvir").forEach(function(b){b.style.display="none";fetch(b.dataset.audio,{method:"HEAD"}).then(function(r){if(r.ok)b.style.display="inline-flex"}).catch(function(){});var a=new Audio();a.preload="none";a.src=b.dataset.audio;
  a.onerror=function(){b.style.display="none"};a.onended=function(){b.textContent="▶ Ouça a explicação"};
  b.addEventListener("click",function(){if(tocando&&tocando!==a){tocando.pause();tocando.currentTime=0;document.querySelectorAll(".ouvir").forEach(function(x){x.textContent="▶ Ouça a explicação"})}
   if(a.paused){a.play();tocando=a;b.textContent="❚❚ Pausar"}else{a.pause();b.textContent="▶ Ouça a explicação"}})});
