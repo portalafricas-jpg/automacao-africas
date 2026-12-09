@@ -6,5 +6,13 @@
   "situacao": "ok",
   "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
   "em": "09/12/2026 15:37"
+ },
+ {
+  "id": "teste-mxghcnko",
+  "acao": "teste",
+  "alvo": {},
+  "situacao": "ok",
+  "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
+  "em": "09/12/2026 15:51"
  }
 ]
