@@ -251,11 +251,11 @@ def gravar_pagina(it):
 def por_na_fila(it, teste=False):
     assunto, texto, links = TEXTOS[it["grupo"]](it)
     para = "portalafricas@gmail.com" if teste else it["email"]
-    if teste:
-        assunto = f"[TESTE grupo {it['grupo']} — iria para {it['email']}] " + assunto
+    # 09/12/2026 (Washington): o teste chega igual ao e-mail real, sem marca no assunto; o destino fica só no registro
     nome = f"{datetime.now(SP).strftime('%Y-%m-%d')}-convite-g{it['grupo']}{'-entrevista' if it.get('pedido') == 'entrevista' and it.get('entrevista_em') is None and it.get('grupo') == 1 else ''}-{re.sub(r'[^a-z0-9]', '-', it['email'])[:40]}{'-teste' if teste else ''}.json"
     gravar(os.path.join(FILA, nome), {"para": para, "assunto": assunto, "texto": texto, "html": em_html(texto, links),
-                                      "assinatura": it["assinatura"], "campanha": "convites", "grupo": it["grupo"], "teste": teste})
+                                      "assinatura": it["assinatura"], "campanha": "convites", "grupo": it["grupo"], "teste": teste,
+                                      "iria_para": it["email"] if teste else ""})
     return nome
 
 
