@@ -266,7 +266,9 @@ def main():
             data = parsedate_to_datetime(msg.get("Date")).astimezone(SP).strftime("%d/%m/%Y %H:%M")
         except Exception:
             data = ""
-        if ja_tratada(recebeu.get(de, []), data):
+        dom = de.split("@")[-1]
+        rec_empresa = recebeu.get(de, []) + ([n for e, ns in recebeu.items() if dom not in GENERICOS and e.endswith("@" + dom) for n in ns])
+        if ja_tratada(rec_empresa, data):
             pulados["tratada"] = pulados.get("tratada", 0) + 1
             print(f"- {data} | {de} | já tratada pelo robô | {assunto[:70]}")
             continue
@@ -295,7 +297,9 @@ def main():
               "pulados": pulados, "uso_api": uso, "custo_estimado_usd": round(custo, 4), "emails": saida}
     os.makedirs(os.path.dirname(ARQ_RESULTADO), exist_ok=True)
     json.dump(resumo, open(ARQ_RESULTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    gravar_no_painel(saida, resumo)
+    # 09/12/2026 (Washington): a leitura não vai mais para o painel; fica só em estado/triagem/etapa1.json
+    for f in glob.glob(os.path.join(PASTA_FILA, "tri-*.json")):
+        os.remove(f)
     print(f"Triagem etapa 1: {len(saida)} e-mail(s) classificados; pulados {pulados}; API ~US$ {custo:.4f}.")
 
 
