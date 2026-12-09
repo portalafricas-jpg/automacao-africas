@@ -167,3 +167,4 @@ Em novembro inteiro (Mês da Consciência Negra) e nas datas abaixo, eventos e a
 - Matéria com poucas fotos: completa com fotos CONFERIDAS da biblioteca (biblioteca/indice.json) da mesma pessoa ou do mesmo lugar, sempre depois das fotos da matéria, com o crédito guardado.
 - Sem nada na biblioteca: sai com as telas que tiver. Nunca foto de outra pessoa nem fora de contexto.
 - Código: fotos_para_carrossel() em redes.py.
+- Vale para TODAS as redes e para o YouTube (Washington, 09/12/2026): Facebook e Instagram pessoal já usam as mesmas telas; Shorts, Reels e vídeos deitados devem alternar todas as fotos da matéria (hoje o Short de matéria usa uma foto só: ajuste pendente, com prévia antes de valer).
