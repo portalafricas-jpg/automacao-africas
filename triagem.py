@@ -26,7 +26,7 @@ SP = timezone(timedelta(hours=-3))
 CONTA = "portalafricas@gmail.com"
 NOSSOS = {"portalafricas@gmail.com", "redacao@africas.com.br"}
 DIAS = int(os.environ.get("TRIAGEM_DIAS", "12"))
-MAX_EMAILS = 60
+MAX_EMAILS = 150
 GENERICOS = {"gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.br", "icloud.com", "live.com", "uol.com.br", "bol.com.br", "terra.com.br"}
 AUTOMATICO = re.compile(r"no-?reply|mailer-daemon|postmaster|notifica|notification|newsletter|^news@|marketing@|@mail\.instagram|@facebookmail|@accounts\.google|calendar-notification|@github\.com|@linkedin\.com|@youtube\.com|@google\.com$")
 PASTA_FILA = os.path.join(PASTA, "estado", "painel", "fila")
@@ -152,7 +152,7 @@ FERRAMENTA = {
         "properties": {
             "tipo": {"type": "string", "enum": ["pauta_assessoria", "resposta_com_material", "resposta_sem_material",
                                                  "nao_pauta", "spam_newsletter", "aviso_sistema"],
-                     "description": "pauta_assessoria = release/pauta pronta para publicar; resposta_* = resposta a e-mail nosso; nao_pauta = convite, proposta comercial, pedido de entrevista com o CEO, parceria; spam_newsletter = propaganda, boletim automático; aviso_sistema = login, cobrança, notificação."},
+                     "description": "pauta_assessoria = release/pauta pronta para publicar; resposta_* = resposta a e-mail nosso; nao_pauta = convite, proposta comercial séria, pedido de entrevista com o CEO, parceria; spam_newsletter = propaganda, boletim automático, pedido de post pago, guest post, venda de links ou de seguidores, golpe; aviso_sistema = login, cobrança, notificação."},
             "titulo_pauta": {"type": "string", "description": "Em 1 linha, do que se trata (ex.: 'BaianaSystem lança álbum X')."},
             "pessoa_principal": {"type": "string", "description": "Artista, autor ou pessoa central da pauta, se houver."},
             "protagonismo_negro": {"type": "boolean"},
@@ -163,8 +163,10 @@ FERRAMENTA = {
                             "description": "alta = artista ou fato muito conhecido, pauta forte para o público negro."},
             "resumo": {"type": "string", "description": "1 ou 2 frases, em português simples."},
             "pede_algo": {"type": "string", "description": "Se o remetente pede algo específico (entrevista, parceria, orçamento), qual; vazio se não."},
+            "veiculo": {"type": "string", "enum": ["africas", "araraquara_news", "ambos"],
+                        "description": "araraquara_news = assunto local de Araraquara e região (câmara, prefeitura, comércio local, cinema da cidade) ou e-mail dirigido ao Araraquara News; africas = cultura e protagonismo negro, África e diáspora."},
         },
-        "required": ["tipo", "titulo_pauta", "resumo", "categoria", "importancia", "evento"],
+        "required": ["tipo", "titulo_pauta", "resumo", "categoria", "importancia", "evento", "protagonismo_negro", "veiculo"],
     },
 }
 
@@ -197,7 +199,11 @@ def acao_proposta(c, quem, como, recebeu, mat, hoje):
         return "material", "Baixar o material, agradecer e mandar o texto 4 (convite ao cadastro); liberar carrossel e vídeo.", ""
     if tipo == "resposta_sem_material":
         return "nada", "Só registrar: resposta sem material não para o relógio da cobrança.", ""
+    if c.get("araraquara") or c.get("veiculo") == "araraquara_news":
+        return "araraquara", "É do Araraquara News, não do Áfricas: fica de fora desta triagem.", ""
     # pauta de assessoria
+    if not c.get("protagonismo_negro"):
+        return "fora_linha", "Fora da linha editorial do Áfricas (sem protagonismo negro): não publica e não responde.", ""
     if passou:
         return "painel", f"O evento já passou ({c['data_evento']}): não sai como agenda. Vai para o painel para você decidir.", "Evento passado"
     nova = quem is None or (quem.get("situacao") == "novo")
@@ -223,7 +229,7 @@ def main():
     nums = ids[0].split() if ids and ids[0] else []
     candidatos = []
     for i in range(0, len(nums), 100):
-        _, resp = imap.fetch(b",".join(nums[i:i + 100]), "(X-GM-THRID BODY.PEEK[HEADER.FIELDS (FROM SUBJECT)])")
+        _, resp = imap.fetch(b",".join(nums[i:i + 100]), "(X-GM-THRID BODY.PEEK[HEADER.FIELDS (FROM SUBJECT TO CC BCC DELIVERED-TO X-FORWARDED-TO X-ORIGINAL-TO)])")
         for r in resp:
             if not isinstance(r, tuple):
                 continue
@@ -235,13 +241,14 @@ def main():
             assunto = texto_cab(cab.get("Subject", ""))
             if (de in NOSSOS or AUTOMATICO.search(de) or assunto.startswith(("painel-", "aovivo-status", "AFRICAS-"))):
                 continue
-            candidatos.append((m.group(1), m.group(2).decode(), de))
+            destinos = " ".join(cab.get(h, "") for h in ("To", "Cc", "Bcc", "Delivered-To", "X-Forwarded-To", "X-Original-To")).lower()
+            candidatos.append((m.group(1), m.group(2).decode(), de, "araraquaranews" in destinos and "africas" not in destinos))
     cadastro = ler(os.path.join(PASTA, "assessorias", "cadastro.json"), {}).get("pessoas", [])
     recebeu = ja_recebeu_do_robo()
     hoje = datetime.now(SP).strftime("%Y-%m-%d")
     vistos_conversa, saida, uso = set(), [], {}
     pulados = {"respondida": 0, "repetida": 0}
-    for num, tid, de in reversed(candidatos):          # mais novos primeiro
+    for num, tid, de, para_arq in reversed(candidatos):          # mais novos primeiro
         if tid in respondidas:
             pulados["respondida"] += 1
             continue
@@ -270,6 +277,8 @@ def main():
         except Exception as e:
             c = {"tipo": "erro", "titulo_pauta": assunto, "resumo": f"não consegui classificar ({type(e).__name__})",
                  "categoria": "", "importancia": "normal", "evento": False}
+        if para_arq and c.get("tipo") in ("pauta_assessoria", "nao_pauta"):
+            c["araraquara"] = True
         quem, como = no_cadastro(de, cadastro)
         rec = recebeu.get(de, [])
         acao, explica, selo = acao_proposta(c, quem, como, bool(rec), mat, hoje) if c.get("tipo") != "erro" else ("painel", "Não consegui classificar: vai para o painel.", "Conferir")
@@ -290,7 +299,7 @@ def main():
     print(f"Triagem etapa 1: {len(saida)} e-mail(s) classificados; pulados {pulados}; API ~US$ {custo:.4f}.")
 
 
-ROTULO = {"ignorar": "Ignorar", "painel_resposta": "Para responder", "material": "Material recebido",
+ROTULO = {"ignorar": "Ignorar", "araraquara": "Araraquara News", "fora_linha": "Fora da linha", "painel_resposta": "Para responder", "material": "Material recebido",
           "nada": "Só registrar", "painel": "Para decidir", "publicar": "Publicar + texto 1", "lembrete": "Texto 2 (lembrete)"}
 
 
@@ -300,7 +309,7 @@ def gravar_no_painel(saida, resumo):
     for f in glob.glob(os.path.join(PASTA_FILA, "tri-*.json")):
         os.remove(f)
     for it in saida:
-        if it["acao"] == "ignorar":
+        if it["acao"] in ("ignorar", "araraquara", "fora_linha", "nada"):
             continue
         c = it["classificacao"]
         cad = it["cadastro"]
@@ -317,9 +326,15 @@ def gravar_no_painel(saida, resumo):
                    "texto": texto, "quando": it["data"][:5], "aba": "assessorias", "fase": "info",
                    "selo": it["selo"] or ROTULO.get(it["acao"], ""), "fotos": []},
                   open(os.path.join(PASTA_FILA, f"tri-{chave}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    ign = sum(1 for it in saida if it["acao"] == "ignorar")
+    from collections import Counter
+    cont = Counter(it["acao"] for it in saida)
+    ign = cont["ignorar"]
     json.dump({"tipo": "Triagem · resumo da etapa 1", "titulo": f"Triagem do redacao@: {len(saida)} e-mails não respondidos ({resumo['dias']} dias)",
-               "texto": f"Nada foi enviado nem publicado. {ign} ignorados (spam, newsletter, avisos). Os outros estão logo abaixo, cada um com o que o robô faria na etapa 2. Custo da API nesta leitura: cerca de US$ {resumo['custo_estimado_usd']}.",
+               "texto": (f"Nada foi enviado nem publicado. Fora da fila: {ign} spam, newsletter ou aviso; {cont['araraquara']} do Araraquara News; "
+                         f"{cont['fora_linha']} fora da linha editorial (sem protagonismo negro); {cont['nada']} respostas sem material. "
+                         f"Na fila, abaixo: {cont['publicar']} para publicar + texto 1; {cont['lembrete']} para o texto 2 (lembrete); "
+                         f"{cont['painel']} para você decidir; {cont['painel_resposta']} para responder; {cont['material']} com material recebido. "
+                         f"Custo da API nesta leitura: cerca de US$ {resumo['custo_estimado_usd']}."),
                "quando": resumo["gerado_em"][:5], "aba": "assessorias", "fase": "info", "selo": "Etapa 1", "fotos": []},
               open(os.path.join(PASTA_FILA, "tri-0-resumo.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
