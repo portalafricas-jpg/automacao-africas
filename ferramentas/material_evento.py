@@ -2,7 +2,7 @@
 # miniaturas das fotos, 6 quadros de cada vídeo, duração, orientação e transcrição das falas.
 # Uso: python ferramentas/material_evento.py <id_pasta_drive> <saida_previas>
 # Os originais ficam em /tmp/material (não vão para o repositório).
-import json, os, subprocess, sys, glob
+import json, os, re, subprocess, sys, glob
 
 PASTA, SAIDA = sys.argv[1], sys.argv[2]
 ORIG = "/tmp/material"
@@ -16,7 +16,7 @@ from PIL import Image, ImageOps  # noqa: E402
 info = {"fotos": [], "videos": []}
 arquivos = sorted(glob.glob(os.path.join(ORIG, "**", "*"), recursive=True))
 for f in arquivos:
-    n = os.path.basename(f); base = os.path.splitext(n)[0]
+    n = os.path.basename(f); base = re.sub(r"[^A-Za-z0-9._-]+", "_", os.path.splitext(n)[0]).strip("_")  # sem espaços (09/12/2026)
     if n.lower().endswith((".jpg", ".jpeg", ".png")):
         im = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
         w, h = im.size
