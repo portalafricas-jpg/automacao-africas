@@ -89,3 +89,11 @@ Quem tem pressa é a assessoria; o Áfricas pode esperar para ter um conteúdo b
 - Pauta que o robô do portal já publicou por outra fonte: não publica de novo.
 - Convites de verdade (podcast, reunião, parceria): vão para um bloco "Convites para responder" na aba Hoje do painel, com resposta sugerida pelo Claude e botão para Washington só confirmar.
 - Categoria do site automática; aprovação em lote ("Aprovar todas"), nunca uma por uma.
+
+## Triagem automática (etapa 2, ligada em 09/12/2026, noite)
+- Robô: ferramentas/triagem_auto.py, a cada 15 minutos (triagem.yml). Conversas já tratadas: estado/triagem/processados.json.
+- Assessoria nova com foto real que passa na conferência foto × nome: matéria em materias/prontas/ (entra sozinha em 30 minutos, botão Pausar no painel) e texto 1 esperando o RSS geral. Carrossel e story ficam segurados (estado/redes-segurar.json); a cobrança (texto 3) nasce sozinha 24 horas depois do envio do texto 1.
+- Sem foto real, ou fotos que não passam: texto 5 com a página de pedido de fotos (pedido "fotos" no formulario.js). A pauta espera em estado/triagem/espera-fotos/; quando as fotos chegam pela página (quem aparece em cada uma vem da página), a matéria é montada e entra sozinha. Recusa pela página encerra; 20 dias ou evento passado, vence.
+- Já recebeu e-mail nosso: texto 2. Pauta forte: também cartão no painel. Convite de verdade: cartão "Convite para responder" no painel com resposta sugerida.
+- Pedidos à mão para o robô: estado/triagem/forcar.json.
+
