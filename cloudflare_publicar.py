@@ -218,6 +218,11 @@ if __name__ == "__main__":
         for o in objs:
             print("R2:", o.get("key"), o.get("size"), "bytes")
         print("Total no R2:", len(objs), "arquivo(s)")
+    elif modo == "paginas-kv":
+        # Grava no KV as páginas pessoais listadas em assessorias/paginas-novas.json e esvazia a lista.
+        arq = os.path.join(PASTA, "assessorias", "paginas-novas.json")
+        for p in json.load(open(arq, encoding="utf-8")):
+            gravar_pagina(p["token"], p["dados"]); print("Página:", _dados()["endereco"] + "/?t=" + p["token"])
     elif modo == "limpar-teste":
         # Apaga tudo do link de teste (respostas, fotos e vídeos). Só o token teste-washington.
         d = _dados(); base = f"/accounts/{d['conta']}/storage/kv/namespaces/{d['kv']}"
