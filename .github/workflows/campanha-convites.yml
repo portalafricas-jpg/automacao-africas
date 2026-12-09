@@ -1,0 +1,53 @@
+name: Campanha de convites das assessorias
+
+# Põe os convites na fila de envio no ritmo combinado (15 por hora, 2 por rodada) e envia pelo redacao@.
+# Acionado a cada 7 ou 8 minutos pelos robôs do portal e das redes (ferramentas/garantir_painel.py).
+# Modos à mão: montar (monta a lista), teste (manda 1 exemplo do grupo para portalafricas@gmail.com), ligar (libera o grupo).
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "rodar, montar, teste ou ligar"
+        default: "rodar"
+      grupo:
+        description: "Grupo (1 a 4), para teste ou ligar"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: campanha-convites
+  cancel-in-progress: false
+
+jobs:
+  convites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests trafilatura googlenewsdecoder
+      - name: Campanha
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python campanha_convites.py "${{ inputs.modo || 'rodar' }}" "${{ inputs.grupo || '1' }}"
+      - name: Enviar o que está na fila
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python ferramentas/enviar_email.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add -A estado/campanha emails 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Campanha de convites: rodada"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

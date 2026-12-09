@@ -45,7 +45,8 @@ def garantir(robo, minutos, nome):
 # e pelo robô do portal (:02, :17, :32, :47): os botões rodam a cada 7 ou 8 minutos.
 ROBOS = [(ROBO, 25, "Números do painel"),
          ("painel-acoes.yml", 5, "Botões do painel"),
-         ("ao-vivo.yml", 10, "Postagem rápida")]
+         ("ao-vivo.yml", 10, "Postagem rápida"),
+         ("campanha-convites.yml", 6, "Campanha de convites")]   # 09/12/2026: 15 por hora, 2 por rodada
 
 if __name__ == "__main__":
     for robo, minutos, nome in ROBOS:
