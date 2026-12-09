@@ -1,0 +1,3306 @@
+{
+ "ligado": {
+  "1": false,
+  "2": false,
+  "3": false,
+  "4": false
+ },
+ "itens": [
+  {
+   "grupo": 1,
+   "email": "cloviscorrea1@gmail.com",
+   "nome": "Clóvis Corrêa de Andrade",
+   "primeiro": "Clóvis",
+   "titulo": "Projeto Olhares Digitais encerra edição de 2026 com mostra tecnológica no Caju",
+   "link": "https://www.africas.com.br/noticia/olhares-digitais-encerra-edicao-2026-com-apresentacao-de-trabalhos-de-jovens-do-caju",
+   "artista": "Projeto Olhares Digitais",
+   "evento": false,
+   "nome_evento": "Mostra tecnológica do Projeto Olhares Digitais (edição de 2026)",
+   "data_evento": "",
+   "local": "Caju",
+   "perguntas": [
+    "O que é o Projeto Olhares Digitais?",
+    "Como foi a edição de 2026 do projeto?",
+    "O que o público encontrou na mostra tecnológica no Caju?"
+   ],
+   "token": "H79TZQIW0z6a6A",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=H79TZQIW0z6a6A",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=H79TZQIW0z6a6A&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "jaaimprensa@gmail.com",
+   "nome": "Jaqueline Alves",
+   "primeiro": "Jaqueline",
+   "titulo": "Cortejo do Balaio das Yabás celebra a ancestralidade feminina com alegria e entrega de oferendas sustentáveis na Praça Mauá",
+   "link": "https://www.africas.com.br/noticia/cortejo-do-balaio-das-yabas-celebra-a-ancestralidade-feminina-com-alegria-e-entrega-de-oferendas-sustentaveis-na-praca-maua",
+   "artista": "Balaio das Yabás",
+   "evento": false,
+   "nome_evento": "",
+   "data_evento": "",
+   "local": "Praça Mauá",
+   "perguntas": [
+    "Como foi o cortejo do Balaio das Yabás na Praça Mauá?",
+    "Qual é o significado da ancestralidade feminina para o grupo?",
+    "Como funciona a entrega de oferendas sustentáveis?"
+   ],
+   "token": "xnz4gl4gK7x43Q",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=xnz4gl4gK7x43Q",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=xnz4gl4gK7x43Q&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 1,
+   "email": "marcela@4fcom.com.br",
+   "nome": "Marcela Souza",
+   "primeiro": "Marcela",
+   "titulo": "Férias em São Paulo: entre sacis, erês e seres encantados, Museu Afro Brasil Emanoel Araujo convida famílias a descobrir as culturas afro-brasileiras",
+   "link": "https://www.africas.com.br/noticia/ferias-em-sao-paulo-entre-sacis-eres-e-seres-encantados-museu-afro-brasil-emanoel-araujo-convida-familias-a-descobrir-as-culturas-afro-brasileiras",
+   "artista": "Museu Afro Brasil Emanoel Araujo",
+   "evento": true,
+   "nome_evento": "Férias em São Paulo: entre sacis, erês e seres encantados",
+   "data_evento": "<UNKNOWN>",
+   "local": "Museu Afro Brasil Emanoel Araujo, São Paulo",
+   "perguntas": [
+    "Quais atividades o Museu Afro Brasil Emanoel Araujo preparou para as férias em São Paulo?",
+    "Quais seres encantados, como sacis e erês, aparecem nas atividades para as famílias?",
+    "Por que é importante que as famílias conheçam as culturas afro-brasileiras?"
+   ],
+   "token": "OsmNbeAyl06epw",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=OsmNbeAyl06epw",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=OsmNbeAyl06epw&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 1,
+   "email": "pamela.psassuncao@gmail.com",
+   "nome": "Pamela Silva",
+   "primeiro": "Pamela",
+   "titulo": "Grupo soulblack celebra dez anos com identidade musical marcada pela cultura negra",
+   "link": "https://www.africas.com.br/noticia/grupo-soulblack-celebra-dez-anos-com-identidade-musical-marcada-pela-cultura-negra",
+   "artista": "Grupo Soulblack",
+   "evento": false,
+   "nome_evento": "",
+   "data_evento": "",
+   "local": "",
+   "perguntas": [
+    "Como a cultura negra influencia a identidade musical do Soulblack?",
+    "O que significa para o grupo celebrar dez anos de carreira?",
+    "Quais são os planos do Soulblack para os próximos anos?"
+   ],
+   "token": "9pkv8zabmarUAw",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=9pkv8zabmarUAw",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=9pkv8zabmarUAw&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "pflima85@gmail.com",
+   "nome": "Priscila Ferraz",
+   "primeiro": "Priscila",
+   "titulo": "Espetáculo Dedé: De Erê pra Erê encerra temporada no Daruê Malungo",
+   "link": "https://www.africas.com.br/noticia/espetaculo-dede-de-ere-pra-ere-encerra-temporada-no-darue-malungo",
+   "artista": "Dedé",
+   "evento": false,
+   "nome_evento": "Dedé: De Erê pra Erê",
+   "data_evento": "",
+   "local": "Daruê Malungo",
+   "perguntas": [
+    "<UNKNOWN>",
+    "<UNKNOWN>",
+    "<UNKNOWN>"
+   ],
+   "token": "DhSyJMn10o9B1Q",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=DhSyJMn10o9B1Q",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=DhSyJMn10o9B1Q&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "rodrigocomunica@hotmail.com",
+   "nome": "Rodrigo Domingos",
+   "primeiro": "Rodrigo",
+   "titulo": "Festival de moda circular reúne expositores e palestras gratuitas em Joinville",
+   "link": "https://www.africas.com.br/noticia/palestras-gratuitas-e-mais-de-70-expositores-integram-a-programacao-do-garimpashion",
+   "artista": "Festival de moda circular",
+   "evento": true,
+   "nome_evento": "Festival de moda circular",
+   "data_evento": "",
+   "local": "Joinville",
+   "perguntas": [
+    "Qual é o objetivo do festival de moda circular?",
+    "Quem são os expositores e palestrantes confirmados?",
+    "Como o público pode participar das palestras gratuitas?"
+   ],
+   "token": "ce2keDQ2G8ng8w",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=ce2keDQ2G8ng8w",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=ce2keDQ2G8ng8w&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "mayara.osilveira@gmail.com",
+   "nome": "Mayara Silveira",
+   "primeiro": "Mayara",
+   "titulo": "Prêmio SIM à Igualdade Racial prorroga inscrições até 16 de dezembro e oferece premiação de até R$ 25 mil",
+   "link": "https://www.africas.com.br/noticia/premio-sim-a-igualdade-racial-prorroga-inscricoes-ate-16-de-dezembro-e-oferece-premiacao-de-ate-r-25-mil",
+   "artista": "Prêmio SIM à Igualdade Racial",
+   "evento": true,
+   "nome_evento": "Prêmio SIM à Igualdade Racial",
+   "data_evento": "16 de dezembro",
+   "local": "",
+   "perguntas": [
+    "Quais são as regras e os critérios de inscrição do Prêmio SIM à Igualdade Racial?",
+    "Como funciona a premiação de até R$ 25 mil?",
+    "Até quando as inscrições estão abertas e como participar?"
+   ],
+   "token": "CYdtcCqe99MhLw",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=CYdtcCqe99MhLw",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=CYdtcCqe99MhLw&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "fatocoletivo@gmail.com",
+   "nome": "Carlos Pinho",
+   "primeiro": "Carlos",
+   "titulo": "Dendê Macêdo apresenta “Afro Bossa Jazz” no Beco das Garrafas com participação de Thaís Fraga",
+   "link": "https://www.africas.com.br/noticia/dende-macedo-apresenta-afro-bossa-jazz-no-beco-das-garrafas-com-participacao-de-thais-fraga",
+   "artista": "Dendê Macêdo",
+   "evento": true,
+   "nome_evento": "Afro Bossa Jazz",
+   "data_evento": "",
+   "local": "Beco das Garrafas",
+   "perguntas": [
+    "Como surgiu a ideia do show Afro Bossa Jazz?",
+    "Qual é o papel de Thaís Fraga no espetáculo?",
+    "O que o público pode esperar da apresentação no Beco das Garrafas?"
+   ],
+   "token": "bEhkgyJh5sX7lg",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=bEhkgyJh5sX7lg",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=bEhkgyJh5sX7lg&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 1,
+   "email": "higordesouzasantana@gmail.com",
+   "nome": "Higor Souza",
+   "primeiro": "Higor",
+   "titulo": "Prêmio Sankofa do Impossível reconhece a produção teatral negra no Rio e homenageia grandes referências artísticas com Projeto Legados",
+   "link": "https://www.africas.com.br/noticia/premio-sankofa-do-impossivel-reconhece-a-producao-teatral-negra-no-rio-e-homenageia-grandes-referencias-artisticas-com-projeto-legados",
+   "artista": "Prêmio Sankofa do Impossível",
+   "evento": true,
+   "nome_evento": "Prêmio Sankofa do Impossível",
+   "data_evento": "<UNKNOWN>",
+   "local": "<UNKNOWN>",
+   "perguntas": [
+    "Qual é a proposta do Prêmio Sankofa do Impossível?",
+    "Como o Projeto Legados homenageia grandes referências artísticas?",
+    "Por que é importante reconhecer a produção teatral negra no Rio?"
+   ],
+   "token": "mBQVWdvsMjq1ew",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=mBQVWdvsMjq1ew",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=mBQVWdvsMjq1ew&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "isidoro.guggiana@gmail.com",
+   "nome": "Isidoro B. Guggiana",
+   "primeiro": "Isidoro",
+   "titulo": "Três longas-metragens disputam a mostra competitiva do 7º Festival Cinema Negro em Ação",
+   "link": "https://www.africas.com.br/noticia/tres-longas-metragens-disputam-a-mostra-competitiva-do-7-festival-cinema-negro-em-acao",
+   "artista": "Três longas-metragens da mostra competitiva do 7º Festival Cinema Negro em Ação",
+   "evento": true,
+   "nome_evento": "7º Festival Cinema Negro em Ação",
+   "data_evento": "<UNKNOWN>",
+   "local": "<UNKNOWN>",
+   "perguntas": [
+    "Quais são os três longas-metragens selecionados para a mostra competitiva?",
+    "O que torna esses filmes relevantes para o 7º Festival Cinema Negro em Ação?",
+    "Qual é a expectativa para a edição deste ano do festival?"
+   ],
+   "token": "7Ptg52hUmaVkvg",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=7Ptg52hUmaVkvg",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=7Ptg52hUmaVkvg&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "biasaldanhaareas@gmail.com",
+   "nome": "Bi&Ro Assessoria de Imprensa",
+   "primeiro": "Bi&Ro Assessoria de Imprensa",
+   "titulo": "Oba Apetu Isoro Awo Ifasina Willer Almeida viaja à Nigéria",
+   "link": "https://www.africas.com.br/noticia/oba-apetu-isoro-awo-ifasina-willer-almeida-viaja-a-nigeria",
+   "artista": "Willer Almeida",
+   "evento": false,
+   "nome_evento": "",
+   "data_evento": "",
+   "local": "",
+   "perguntas": [
+    "Como foi a experiência de Willer Almeida ao viajar à Nigéria?",
+    "O que significa para você o título de Oba Apetu Isoro Awo Ifasina?",
+    "Qual foi o momento mais marcante dessa viagem à Nigéria?"
+   ],
+   "token": "kIXks7LVrLdDWg",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=kIXks7LVrLdDWg",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=kIXks7LVrLdDWg&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 1,
+   "email": "contato@produzpontoguto.com.br",
+   "nome": "Produz Ponto Guto",
+   "primeiro": "Produz Ponto Guto",
+   "titulo": "Quando trabalhar nas festas vira prova de competência",
+   "link": "https://www.africas.com.br/noticia/quando-trabalhar-nas-festas-vira-prova-de-competencia",
+   "artista": "Não identificado",
+   "evento": false,
+   "nome_evento": "",
+   "data_evento": "",
+   "local": "",
+   "perguntas": [
+    "Quando trabalhar nas festas vira prova de competência?",
+    "Quais desafios surgem para quem trabalha nas festas?",
+    "Como você lida com a pressão de provar sua competência nas festas?"
+   ],
+   "token": "796Vx9luPQxYEA",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=796Vx9luPQxYEA",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=796Vx9luPQxYEA&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "atendimento@sicomunicacao.com.br",
+   "nome": "SI Comunicação",
+   "primeiro": "SI Comunicação",
+   "titulo": "Dia Nacional do Samba movimenta a noite paulistana com homenagem ao centenário de Geraldo Filme, Vigília e Alvorada",
+   "link": "https://www.africas.com.br/noticia/dia-nacional-do-samba-movimenta-a-noite-paulistana-com-homenagem-ao-centenario-de-geraldo-filme-vigilia-e-alvorada",
+   "artista": "Geraldo Filme",
+   "evento": false,
+   "nome_evento": "Dia Nacional do Samba",
+   "data_evento": "",
+   "local": "",
+   "perguntas": [
+    "Qual é a importância da homenagem ao centenário de Geraldo Filme no Dia Nacional do Samba?",
+    "Como a noite paulistana celebra o Dia Nacional do Samba nesta edição?",
+    "O que o público pode esperar das apresentações inspiradas em Filme, Vigília e Alvorada?"
+   ],
+   "token": "a89FyH0NfXUxcQ",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=a89FyH0NfXUxcQ",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=a89FyH0NfXUxcQ&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 1,
+   "email": "projetoforadecampo@gmail.com",
+   "nome": "Daniel Lima",
+   "primeiro": "Daniel",
+   "titulo": "3ª Mostra Cine Rua Infantil proporciona encontros de audiovisual e arte urbana ao ar livre nas periferias do Recife",
+   "link": "https://www.africas.com.br/noticia/3-mostra-cine-rua-infantil-proporciona-encontros-de-audiovisual-e-arte-urbana-ao-ar-livre-nas-periferias-do-recife",
+   "artista": "Kalor Pacheco",
+   "evento": true,
+   "nome_evento": "3ª Mostra Cine Rua Infantil",
+   "data_evento": "19 de dezembro",
+   "local": "Vila dos Milagres, no Ibura, e Pilar, no centro do Recife",
+   "perguntas": [
+    "Como foi o processo de curadoria das sessões da 3ª Mostra Cine Rua Infantil?",
+    "Quais são os principais temas dos filmes produzidos pelas crianças da Vila dos Milagres e do Pilar?",
+    "Qual a importância de levar audiovisual e arte urbana para as periferias do Recife?"
+   ],
+   "token": "Xsy2y0S6H6gglA",
+   "pagina": "https://formulario-africas.africasplay.workers.dev/?t=Xsy2y0S6H6gglA",
+   "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=Xsy2y0S6H6gglA&tipo=sem_interesse",
+   "pagina_gravada": false,
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "riocarnaval@riocarnaval.com.br",
+   "nome": "Rio Carnaval (LIESA)",
+   "primeiro": "Rio Carnaval (LIESA)",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "contato@imperatrizleopoldinense.com.br",
+   "nome": "Imperatriz Leopoldinense",
+   "primeiro": "Imperatriz Leopoldinense",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "contato@unidosdoviradouro.com.br",
+   "nome": "Unidos do Viradouro",
+   "primeiro": "Unidos do Viradouro",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "presidencia@unidosdoviradouro.com.br",
+   "nome": "Unidos do Viradouro",
+   "primeiro": "Unidos do Viradouro",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensa@mangueira.com.br",
+   "nome": "Estação Primeira de Mangueira",
+   "primeiro": "Estação Primeira de Mangueira",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "unidosdatijuca.web@gmail.com",
+   "nome": "Unidos da Tijuca",
+   "primeiro": "Unidos da Tijuca",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "contato@unidosdatijuca.com.br",
+   "nome": "Unidos da Tijuca",
+   "primeiro": "Unidos da Tijuca",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "beija-flor@ibeija-flor.com.br",
+   "nome": "Beija-Flor de Nilópolis",
+   "primeiro": "Beija-Flor de Nilópolis",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "secretaria@salgueiro.com.br",
+   "nome": "Acadêmicos do Salgueiro",
+   "primeiro": "Acadêmicos do Salgueiro",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensa@salgueiro.com.br",
+   "nome": "Acadêmicos do Salgueiro",
+   "primeiro": "Acadêmicos do Salgueiro",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "assessoria@unidosdevilaisabel.com.br",
+   "nome": "Unidos de Vila Isabel",
+   "primeiro": "Unidos de Vila Isabel",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "canalmocidade@gmail.com",
+   "nome": "Mocidade Independente de Padre Miguel",
+   "primeiro": "Mocidade Independente de Padre Miguel",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "marinodiretordecarnaval@gmail.com",
+   "nome": "Mocidade Independente de Padre Miguel",
+   "primeiro": "Mocidade Independente de Padre Miguel",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensamocidadeoficial@gmail.com",
+   "nome": "Mocidade Independente de Padre Miguel",
+   "primeiro": "Mocidade Independente de Padre Miguel",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "assessoriaparaisodotuiuti@gmail.com",
+   "nome": "Paraíso do Tuiuti",
+   "primeiro": "Paraíso do Tuiuti",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 2,
+   "email": "contato@academicosdogranderio.com.br",
+   "nome": "Acadêmicos do Grande Rio",
+   "primeiro": "Acadêmicos do Grande Rio",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensa@gresportela.com.br",
+   "nome": "Portela",
+   "primeiro": "Portela",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensa@uniaodemarica.com.br",
+   "nome": "União de Maricá",
+   "primeiro": "União de Maricá",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "gresuniaodemarica@gmail.com",
+   "nome": "União de Maricá",
+   "primeiro": "União de Maricá",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 2,
+   "email": "comunicacao@mocidadealegre.com.br",
+   "nome": "Mocidade Alegre",
+   "primeiro": "Mocidade Alegre",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 2,
+   "email": "secretaria@academicosdotatuape.com.br",
+   "nome": "Acadêmicos do Tatuapé",
+   "primeiro": "Acadêmicos do Tatuapé",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "ouvidoria@academicosdotatuape.com.br",
+   "nome": "Acadêmicos do Tatuapé",
+   "primeiro": "Acadêmicos do Tatuapé",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensa@sociedaderosasdeouro.com.br",
+   "nome": "Sociedade Rosas de Ouro",
+   "primeiro": "Sociedade Rosas de Ouro",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "comunicacao@sociedaderosasdeouro.com.br",
+   "nome": "Sociedade Rosas de Ouro",
+   "primeiro": "Sociedade Rosas de Ouro",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "comunicacao@escoladesambadragoes.com.br",
+   "nome": "Dragões da Real",
+   "primeiro": "Dragões da Real",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "pedromigliolli@uol.com.br",
+   "nome": "Império de Casa Verde",
+   "primeiro": "Império de Casa Verde",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "comunicacao@manchacarnaval.com.br",
+   "nome": "Mancha Verde",
+   "primeiro": "Mancha Verde",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "secretaria@unidosdevilamaria.com.br",
+   "nome": "Unidos de Vila Maria",
+   "primeiro": "Unidos de Vila Maria",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 2,
+   "email": "videosvilamaria@gmail.com",
+   "nome": "Unidos de Vila Maria",
+   "primeiro": "Unidos de Vila Maria",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 2,
+   "email": "contato@academicosdotucuruvi.com",
+   "nome": "Acadêmicos do Tucuruvi",
+   "primeiro": "Acadêmicos do Tucuruvi",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 2,
+   "email": "renato.cipriano@gmail.com",
+   "nome": "Acadêmicos do Tucuruvi",
+   "primeiro": "Acadêmicos do Tucuruvi",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "secretaria@camisaverdebranco.com",
+   "nome": "Camisa Verde e Branco",
+   "primeiro": "Camisa Verde e Branco",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "barrocazonasul@hotmail.com",
+   "nome": "Barroca Zona Sul",
+   "primeiro": "Barroca Zona Sul",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "estreladoterceiromilenio@gmail.com",
+   "nome": "Estrela do Terceiro Milênio",
+   "primeiro": "Estrela do Terceiro Milênio",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "comunicacao@coloradodobras.com.br",
+   "nome": "Colorado do Brás",
+   "primeiro": "Colorado do Brás",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "diretoria@coloradodobras.com.br",
+   "nome": "Colorado do Brás",
+   "primeiro": "Colorado do Brás",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 2,
+   "email": "tommaiorcomunicacao@gmail.com",
+   "nome": "Tom Maior",
+   "primeiro": "Tom Maior",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensa@domboscoitaquera.org.br",
+   "nome": "Dom Bosco de Itaquera",
+   "primeiro": "Dom Bosco de Itaquera",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "comunicacao@domboscoitaquera.org.br",
+   "nome": "Dom Bosco de Itaquera",
+   "primeiro": "Dom Bosco de Itaquera",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "contato@domboscoitaquera.org.br",
+   "nome": "Dom Bosco de Itaquera",
+   "primeiro": "Dom Bosco de Itaquera",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "oficialperolanegra@gmail.com",
+   "nome": "Pérola Negra",
+   "primeiro": "Pérola Negra",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "comunicacao@vaivai.com.br",
+   "nome": "Vai-Vai",
+   "primeiro": "Vai-Vai",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "secretaria@aguiadeouro.com.br",
+   "nome": "Águia de Ouro",
+   "primeiro": "Águia de Ouro",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "imprensa@x9paulistana.com.br",
+   "nome": "X-9 Paulistana",
+   "primeiro": "X-9 Paulistana",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 2,
+   "email": "contato@x9paulistana.com.br",
+   "nome": "X-9 Paulistana",
+   "primeiro": "X-9 Paulistana",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "marpin.abia@gmail.com",
+   "nome": "Ábia Marpin",
+   "primeiro": "Ábia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "pontoleitura@gmail.com",
+   "nome": "Adelina Maria Martins",
+   "primeiro": "Adelina",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "adriana.balsanelli@gmail.com",
+   "nome": "Adriana Balsanelli",
+   "primeiro": "Adriana",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "ailtonazevedo@yahoo.com.br",
+   "nome": "Ailton Azevedo",
+   "primeiro": "Ailton",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "aldoovieira@gmail.com",
+   "nome": "Aldo Vieira",
+   "primeiro": "Aldo",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "alessandra@rsvprp.com",
+   "nome": "Alessandra Dayrell",
+   "primeiro": "Alessandra",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "andreavitoriaalesandronissel@gmail.com",
+   "nome": "Alex Nissel",
+   "primeiro": "Alex",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "emoriocomunicacao@gmail.com",
+   "nome": "Aline Sou",
+   "primeiro": "Aline",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "silvasantosah20@gmail.com",
+   "nome": "Allan Henrique Santos",
+   "primeiro": "Allan",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "altamiza@gmail.com",
+   "nome": "Altamiza da Favela",
+   "primeiro": "Altamiza",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "amandalima.aml@gmail.com",
+   "nome": "Amanda Lima",
+   "primeiro": "Amanda",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "amanda@comtato.co",
+   "nome": "Amanda Magalhães",
+   "primeiro": "Amanda",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "amandamagajor@gmail.com",
+   "nome": "Amanda Magalhães",
+   "primeiro": "Amanda",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "anacmcalves@gmail.com",
+   "nome": "Ana Alves",
+   "primeiro": "Ana",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "anacmcalves02@gmail.com",
+   "nome": "Ana Claudia Mendes da Cunha Alves",
+   "primeiro": "Ana Claudia Mendes da Cunha Alves",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "ana@comtato.co",
+   "nome": "Ana Laura Ferrari",
+   "primeiro": "Ana",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "anogueira.ana@gmail.com",
+   "nome": "Ana Nogueira",
+   "primeiro": "Ana",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "apmbsantos@gmail.com",
+   "nome": "Ana Paula Menezes Bragança dos Santos",
+   "primeiro": "Ana Paula Menezes Bragança dos Santos",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "andreaalmeida179@gmail.com",
+   "nome": "Andrea Almeida",
+   "primeiro": "Andrea",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "andreia.ssilva@gmail.com",
+   "nome": "Andreia Sousa da Silva",
+   "primeiro": "Andreia",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "ans.antonio15@gmail.com",
+   "nome": "Antonio Anselmo",
+   "primeiro": "Antonio",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "marques.ac1976@gmail.com",
+   "nome": "Antonio Carlos Marques dos Santos",
+   "primeiro": "Antonio Carlos Marques dos Santos",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "pery.camillo@gmail.com",
+   "nome": "Aparecida Carneiro",
+   "primeiro": "Aparecida",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "monalisa@assessoriabianco.com",
+   "nome": "Assessoria Bianco",
+   "primeiro": "Assessoria Bianco",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "bruno@comtato.co",
+   "nome": "Bruno Inácio",
+   "primeiro": "Bruno",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "prates1976@hotmail.com",
+   "nome": "Caio prates",
+   "primeiro": "Caio",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "camilac_n@hotmail.com",
+   "nome": "Camila Costa do Nascimento",
+   "primeiro": "Camila",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "camilamanhaes.contato@gmail.com",
+   "nome": "Camila Manhaes",
+   "primeiro": "Camila",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "xaracamisa@yahoo.com.br",
+   "nome": "Carlos Alberto Dias de Mello",
+   "primeiro": "Carlos Alberto Dias de Mello",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "casadospneusararaquara@gmail.com",
+   "nome": "Carlos Correa",
+   "primeiro": "Carlos",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "acarolina.paula23@gmail.com",
+   "nome": "Carolina de Paula",
+   "primeiro": "Carolina",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "caroline.zeferino@gmail.com",
+   "nome": "Caroline Zeferino",
+   "primeiro": "Caroline",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "diasscamila222@gmail.com",
+   "nome": "Carrefour Brasil",
+   "primeiro": "Carrefour",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "celso.alima456@gmail.com",
+   "nome": "Celso Alves Lima",
+   "primeiro": "Celso",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "chrismidlej@hotmail.com",
+   "nome": "Christiane Midlej",
+   "primeiro": "Christiane",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "claircurvelloproducao@gmail.com",
+   "nome": "Clair Curvello de França",
+   "primeiro": "Clair",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "medusaclair198@gmail.com",
+   "nome": "Clair Santos",
+   "primeiro": "Clair",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "tatyercomunicacao@gmail.com",
+   "nome": "Clarice Tatyer Ribeiro",
+   "primeiro": "Clarice",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "claudiaalexandre.jornalista@gmail.com",
+   "nome": "Claudia Alexandre",
+   "primeiro": "Claudia",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "cleia.pereira@udesc.br",
+   "nome": "Cleia Pereira",
+   "primeiro": "Cleia",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "corinacoradeassis@gmail.com",
+   "nome": "Corina Cora de Assis Maria",
+   "primeiro": "Corina Cora de Assis Maria",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "imprensa@gruposummus.com.br",
+   "nome": "Cristiane Del Gaudio",
+   "primeiro": "Cristiane",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "cristina.imprensa@gmail.com",
+   "nome": "Cristin Cruz",
+   "primeiro": "Cristin",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "barbosademelocyntiajussara@gmail.com",
+   "nome": "Cyntia de melo",
+   "primeiro": "Cyntia",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "limaprojetoforadecampo@gmail.com",
+   "nome": "Daniel",
+   "primeiro": "Daniel",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "danivilasboas06@gmail.com",
+   "nome": "Danielle Vilas Bôas",
+   "primeiro": "Danielle",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "danira.jaques@gmail.com",
+   "nome": "Danira Jaques",
+   "primeiro": "Danira",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "daniaugusto1@gmail.com",
+   "nome": "Dany Araujo",
+   "primeiro": "Dany",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "dloureni@gmail.com",
+   "nome": "Deia Loureni",
+   "primeiro": "Deia",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "delsonguimaraes@gmail.com",
+   "nome": "Delson Guimaraes",
+   "primeiro": "Delson",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "diogolocci@gmail.com",
+   "nome": "Diogo Locci",
+   "primeiro": "Diogo",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "elaine.rodrigues@educararaquara.com",
+   "nome": "Elaine Felicio",
+   "primeiro": "Elaine",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "lyzpereira.ep@gmail.com",
+   "nome": "Elisabeth Pereira",
+   "primeiro": "Elisabeth",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "erika.artmann@dialetto.com.br",
+   "nome": "Erika Artmann",
+   "primeiro": "Erika",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ewerton.renann15@gmail.com",
+   "nome": "Ewerton Renann",
+   "primeiro": "Ewerton",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "fabio.farias@danthi.com.br",
+   "nome": "Fábio Farias",
+   "primeiro": "Fábio",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "arma201526@gmail.com",
+   "nome": "Fausto S. Machado",
+   "primeiro": "Fausto",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "felipe.ruffino6@gmail.com",
+   "nome": "Felipe Ruffino",
+   "primeiro": "Felipe",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "felipeiphone39@gmail.com",
+   "nome": "Felipe Selau de Oliveira",
+   "primeiro": "Felipe",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "fernando@matilhacomunica.com.br",
+   "nome": "Fernando Costa",
+   "primeiro": "Fernando",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "flavia@f4marketing.com.br",
+   "nome": "Flavia de Freitas",
+   "primeiro": "Flavia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "flavia@lupa.inf.br",
+   "nome": "Flavia Motta",
+   "primeiro": "Flavia",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "kiambaflavio@hotmail.com",
+   "nome": "Flavio Cavalcanti dos Santos",
+   "primeiro": "Flavio",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "gabriel.aquino@agencialema.com.br",
+   "nome": "Gabriel Aquino",
+   "primeiro": "Gabriel",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "gabriel_pacheco_victal@hotmail.com",
+   "nome": "Gabriel de Oliveira",
+   "primeiro": "Gabriel",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "g4musicmgmt@outlook.com.br",
+   "nome": "Gabriel Oliveira",
+   "primeiro": "Gabriel",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "gabriel.paixao@usp.br",
+   "nome": "Gabriel Paixão",
+   "primeiro": "Gabriel",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "geraldojosemurta@gmail.com",
+   "nome": "Geraldo Jose Murta",
+   "primeiro": "Geraldo",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "gisaelenasoares@yahoo.com.br",
+   "nome": "Gisa Elena Soares de Freiras",
+   "primeiro": "Gisa Elena Soares de Freiras",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "imprensa.vilamariana@sescsp.org.br",
+   "nome": "Glaucio Souza",
+   "primeiro": "Glaucio",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "jornalista.graziela@gmail.com",
+   "nome": "Graziela Delalibera",
+   "primeiro": "Graziela",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "contato@gpresscomunicacao.com.br",
+   "nome": "Grazy Pisacane",
+   "primeiro": "Grazy",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "helder@bizcomunicacao.com.br",
+   "nome": "Helder Azevedo | Biz Comunicação",
+   "primeiro": "Helder Azevedo | Biz Comunicação",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "gidmarketingecomunicacao@gmail.com",
+   "nome": "Heliberton Cesca",
+   "primeiro": "Heliberton",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "adidofallon@gmail.com",
+   "nome": "Houéfa Adido",
+   "primeiro": "Houéfa",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "femininal@hotmail.com",
+   "nome": "Iara Aparecida Ferreira",
+   "primeiro": "Iara",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ivanamaral@yahoo.com",
+   "nome": "Ivana Aparecida Amaral dos Santos",
+   "primeiro": "Ivana Aparecida Amaral dos Santos",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "271856@profe.sed.sc.gov.br",
+   "nome": "Ivana Santos",
+   "primeiro": "Ivana",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ivone.costa@ufpr.br",
+   "nome": "Ivone Da Costa Rosa",
+   "primeiro": "Ivone",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "pierredecristo3@gmail.com",
+   "nome": "Jean Pierre Jean Pierre",
+   "primeiro": "Jean",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "jessicadacpereiradacruz@gmail.com",
+   "nome": "Jessica Cruz",
+   "primeiro": "Jessica",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "jonathan.pedprof@gmail.com",
+   "nome": "Jonathan Mendes de Oliveira dos Santos",
+   "primeiro": "Jonathan Mendes de Oliveira dos Santos",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "engenheirojoseclaudio@gmail.com",
+   "nome": "José Cláudio Nascimento de Souza",
+   "primeiro": "José Cláudio Nascimento de Souza",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "joseanebat@gmail.com",
+   "nome": "joseane Batista da Silva Alves",
+   "primeiro": "joseane Batista da Silva Alves",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "dlyraassesoria@gmail.com",
+   "nome": "Júlia David Lyra",
+   "primeiro": "Júlia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "dlyraassesoriadeimprensa@gmail.com",
+   "nome": "Júlia Lyra",
+   "primeiro": "Júlia",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "julia.rodrigues@conteudoink.com.br",
+   "nome": "Júlia Rodrigues",
+   "primeiro": "Júlia",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "julia.sabino1607@gmail.com",
+   "nome": "Julia Sabino",
+   "primeiro": "Julia",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "profjurema@hotmail.com",
+   "nome": "Jurema Gomes da Silva",
+   "primeiro": "Jurema",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "kelly.santos@conteudoink.com.br",
+   "nome": "Kelly Santos",
+   "primeiro": "Kelly",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ketreycomunica@gmail.com",
+   "nome": "Ketrey Aquino",
+   "primeiro": "Ketrey",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "alokika@live.com",
+   "nome": "Kika Silva",
+   "primeiro": "Kika",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "kalmeidanissel@gmail.com",
+   "nome": "Kimberly Vitória Almeida Nissel",
+   "primeiro": "Kimberly",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "laisellen28@hotmail.com",
+   "nome": "Lais Ellen Miguel de Oliveira",
+   "primeiro": "Lais Ellen Miguel de Oliveira",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "leidynarateatro@gmail.com",
+   "nome": "Leidy Nara R. Brito",
+   "primeiro": "Leidy",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "leticiapr3@gmail.com",
+   "nome": "Letícia Peixoto Rosado",
+   "primeiro": "Letícia",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "leydiannetenorio@gmail.com",
+   "nome": "Leydianne tenorio",
+   "primeiro": "Leydianne",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "cwearte1@gmail.com",
+   "nome": "Lilian Diniz",
+   "primeiro": "Lilian",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "lilireisernesto@gmail.com",
+   "nome": "Lilian Ernesto",
+   "primeiro": "Lilian",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "kicasinfaes@hotmail.com",
+   "nome": "Lua Erica Costa",
+   "primeiro": "Lua",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "luciaoneves@gmail.com",
+   "nome": "Lúcia Helena de Oliveira Neves",
+   "primeiro": "Lúcia Helena de Oliveira Neves",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "lucianabuarquelc@gmail.com",
+   "nome": "Luciana Buarque Lins Costa",
+   "primeiro": "Luciana",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "lucianagrossi1102@gmail.com",
+   "nome": "Luciana Costa",
+   "primeiro": "Luciana",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "luciana.lgfpress@gmail.com",
+   "nome": "Luciana G. Frei",
+   "primeiro": "Luciana",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "luizpedr8@gmail.com",
+   "nome": "Luiz Pedro",
+   "primeiro": "Luiz",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "manoelamayrink@gmail.com",
+   "nome": "Manoela Mayrink",
+   "primeiro": "Manoela",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "mar.imprensa@gmail.com",
+   "nome": "Mar Comunicação",
+   "primeiro": "Mar Comunicação",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "marcele@alterconteudo.com.br",
+   "nome": "Marcele Ferraz",
+   "primeiro": "Marcele",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ramosmarcia@ymail.com",
+   "nome": "Marcia Ramos",
+   "primeiro": "Marcia",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "marcoacemc@gmail.com",
+   "nome": "Marco Pereira",
+   "primeiro": "Marco",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "mariadaguias.64@hotmail.com",
+   "nome": "Maria da Guia Santos",
+   "primeiro": "Maria",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "maria@criativospr.com.br",
+   "nome": "Maria eduarda pereira de souza",
+   "primeiro": "Maria eduarda pereira de souza",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "dudspdss@gmail.com",
+   "nome": "Maria eduarda pereira de souza",
+   "primeiro": "Maria eduarda pereira de souza",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "maemiliasilveira@gmail.com",
+   "nome": "Maria Emília Silveira",
+   "primeiro": "Maria",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "helenaluz3@gmail.com",
+   "nome": "Maria Helena dos Santos",
+   "primeiro": "Maria",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "maria.tomaz@udesc.br",
+   "nome": "Maria Helena Tomaz",
+   "primeiro": "Maria",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "luizacostafogari@gmail.com",
+   "nome": "Maria Luísa da Costa Fogari",
+   "primeiro": "Maria Luísa da Costa Fogari",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "maria-antonio@pc.sc.gov.br",
+   "nome": "Maria Luísa Da Rosa Corrêa Crispim Antônio",
+   "primeiro": "Maria Luísa Da Rosa Corrêa Crispim Antônio",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "marjorie.moura1964@gmail.com",
+   "nome": "Marjorie Moura",
+   "primeiro": "Marjorie",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "s78667049@gmail.com",
+   "nome": "Mauro",
+   "primeiro": "Mauro",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "micael.a.oliveira.a@gmail.com",
+   "nome": "Micael Abner De Oliveira Antônio",
+   "primeiro": "Micael Abner De Oliveira Antônio",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "mfsouza.souza@gmail.com",
+   "nome": "Milena Fernandes",
+   "primeiro": "Milena",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "miriamgsantiago@gmail.com",
+   "nome": "Miriam Guedes Santiago Krindges",
+   "primeiro": "Miriam",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "monca.aniceto@gmail.com",
+   "nome": "Monica Aniceto Barros",
+   "primeiro": "Monica",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "nattana.mp@gmail.com",
+   "nome": "Nattana Marques Pires",
+   "primeiro": "Nattana",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "toquedemidia@gmail.com",
+   "nome": "Nayra Cezari",
+   "primeiro": "Nayra",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "museudasfavelas@oliverpress.com.br",
+   "nome": "Oliver Press",
+   "primeiro": "Oliver Press",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "pamelaferreirarocha@hotmail.com",
+   "nome": "Pamela Rocha",
+   "primeiro": "Pamela",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "patriciaferraz007@gmail.com",
+   "nome": "Patrícia Ferraz da Cruz",
+   "primeiro": "Patrícia",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "phcproducao@gmail.com",
+   "nome": "Paulo henrique cristiano da Silva",
+   "primeiro": "Paulo henrique cristiano da Silva",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "mariana.franca@grupovirta.com.br",
+   "nome": "Plan International Brasil",
+   "primeiro": "Plan",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "priscila.pesca.ufal@hotmail.com",
+   "nome": "Priscila Costa Rezende",
+   "primeiro": "Priscila",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "priscila.belchiorf@gmail.com",
+   "nome": "Priscila Gomes de Freitas",
+   "primeiro": "Priscila",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "rayucomunicacao@gmail.com",
+   "nome": "Raynaia Uchôa",
+   "primeiro": "Raynaia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "renata.rodrigues@unilab.edu.br",
+   "nome": "Renata de Oliveira Batista Rodrigues",
+   "primeiro": "Renata de Oliveira Batista Rodrigues",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "renatacrisrocha@gmail.com",
+   "nome": "Renata Rocha",
+   "primeiro": "Renata",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "jaiceamanda@gmail.com",
+   "nome": "Repórter JB",
+   "primeiro": "Repórter",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "mattoso.roberta@gmail.com",
+   "nome": "Roberta Brito",
+   "primeiro": "Roberta",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "robertaclarkson1@hotmail.com",
+   "nome": "Roberta Clarkson",
+   "primeiro": "Roberta",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "robertaccmota@gmail.com",
+   "nome": "Roberta cristina Celso Mota",
+   "primeiro": "Roberta",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "robson.spereira@hotmail.com",
+   "nome": "Robson Da Silva Pereira",
+   "primeiro": "Robson",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "rosangelacn15@gmail.com",
+   "nome": "Rosangela Fatima Alves de Sá",
+   "primeiro": "Rosangela Fatima Alves de Sá",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "rozangelas@gmail.com",
+   "nome": "Rozangela Silva",
+   "primeiro": "Rozangela",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "oryanreis@gmail.com",
+   "nome": "Ryan Reis",
+   "primeiro": "Ryan",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "sabrina@casadobomconteudo.com.br",
+   "nome": "Sabrina Bombonatti",
+   "primeiro": "Sabrina",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "souzasandrasds@gmail.com",
+   "nome": "Sandra de Souza",
+   "primeiro": "Sandra",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "smartins3.jor@gmail.com",
+   "nome": "Sandra Martins",
+   "primeiro": "Sandra",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "sandrarocha964@gmail.com",
+   "nome": "Sandra Rocha",
+   "primeiro": "Sandra",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "sarahmartinsprocult@gmail.com",
+   "nome": "Sarah Martins",
+   "primeiro": "Sarah",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "falecomprysmedia@gmail.com",
+   "nome": "Scila Brito",
+   "primeiro": "Scila",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "silviadevens@yahoo.com.br",
+   "nome": "Silvia da Silva",
+   "primeiro": "Silvia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "sonialageo@gmail.com",
+   "nome": "Sonia da Silva",
+   "primeiro": "Sonia",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "tendainaie@gmail.com",
+   "nome": "Tenda Inaê",
+   "primeiro": "Tenda",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "teresinhamarciano01@gmail.com",
+   "nome": "Teresinha de Oliveira Marciano Costa",
+   "primeiro": "Teresinha de Oliveira Marciano Costa",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "thiagoalmeidaj@outlook.com",
+   "nome": "Thiago Almeida",
+   "primeiro": "Thiago",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "thiago.costa@unesp.br",
+   "nome": "Thiago Rodrigues",
+   "primeiro": "Thiago",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "thomasfono@hotmail.com",
+   "nome": "Thomas Miranda",
+   "primeiro": "Thomas",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "tuccofreitas@gmail.com",
+   "nome": "Tucco Pitanga",
+   "primeiro": "Tucco",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ubiratano44@gmail.com",
+   "nome": "Ubiratã Fernandes de Oliveira",
+   "primeiro": "Ubiratã",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "dvlg2009@yahoo.com.br",
+   "nome": "Valéria Cristina de Jesus Lopes Gomes",
+   "primeiro": "Valéria Cristina de Jesus Lopes Gomes",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "vanessaro.adv@gmail.com",
+   "nome": "Vanessa Romualdo de Oliveira",
+   "primeiro": "Vanessa",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "vania.narciso@nnfenergy.com.br",
+   "nome": "Vania Narciso",
+   "primeiro": "Vania",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "veridicosta@gmail.com",
+   "nome": "Veridiana Costa do Nascimento",
+   "primeiro": "Veridiana",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "victoriaabreuds@gmail.com",
+   "nome": "Victória Abreu",
+   "primeiro": "Victória",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "pleindevie73@gmail.com",
+   "nome": "Viviane Prates",
+   "primeiro": "Viviane",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "carllosalacomunicacao@gmail.com",
+   "nome": "Wagner dos Santos",
+   "primeiro": "Wagner",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "amatine13@gmail.com",
+   "nome": "Aida Matine",
+   "primeiro": "Aida",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "apassos189@yahoo.com",
+   "nome": "Antonio Carlos Passos",
+   "primeiro": "Antonio",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "dobbs.scarpa@gmail.com",
+   "nome": "Dobbs Scarpa",
+   "primeiro": "Dobbs",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "lucas.barbosa1@gmail.com",
+   "nome": "Connect Press Assessoria de Imprensa Ltda.",
+   "primeiro": "Connect Press Assessoria de Imprensa Ltda.",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "jnflausino@gmail.com",
+   "nome": "Jéssica Flausino",
+   "primeiro": "Jéssica",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "jadielluz@gmail.com",
+   "nome": "Jadiel da Luz",
+   "primeiro": "Jadiel",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "tati@cais.art.br",
+   "nome": "Cais Comunicação e Cultura",
+   "primeiro": "Cais Comunicação e Cultura",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "mhseletrica14@gmail.com",
+   "nome": "Márcio Henrique Silvério",
+   "primeiro": "Márcio",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "eduardo@casadobomconteudo.com.br",
+   "nome": "Casa do Bom Conteúdo",
+   "primeiro": "Casa",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "cristianooliveiraprodutor@gmail.com",
+   "nome": "Cristiano Produtor Produções e assessoria Artísticas",
+   "primeiro": "Cristiano Produtor Produções e assessoria Artísticas",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "caetanosabrinakelly@gmail.com",
+   "nome": "Sabrina Kelly Caetano",
+   "primeiro": "Sabrina",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "angelassessoria.contato@gmail.com",
+   "nome": "Angel Comunicação e Assessoria",
+   "primeiro": "Angel Comunicação e Assessoria",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "assessoria.rodrigodeode@gmail.com",
+   "nome": "Rodrigo de Odé",
+   "primeiro": "Rodrigo",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "systharcoragem@gmail.com",
+   "nome": "Systhar Coragem",
+   "primeiro": "Systhar",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "guilhermevaldivino53@gmail.com",
+   "nome": "Guilherme Valdivino",
+   "primeiro": "Guilherme",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "falacrioulo2019@gmail.com",
+   "nome": "Lincoln Magalhçaes",
+   "primeiro": "Lincoln",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "guedesalaide73@gmail.com",
+   "nome": "Alaide Guedes",
+   "primeiro": "Alaide",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "patriciadornelas.news@gmail.com",
+   "nome": "News Assessoria",
+   "primeiro": "News Assessoria",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "angelagom@gmail.com",
+   "nome": "Angela Gomes Leopoldino",
+   "primeiro": "Angela",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ttrevisani@hotmail.com",
+   "nome": "Tathiana Trevisani Gamal",
+   "primeiro": "Tathiana",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "contato.favorite@gmail.com",
+   "nome": "Favorite Assessoria",
+   "primeiro": "Favorite Assessoria",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "m.lourdeslieje@gmail.com",
+   "nome": "Lourdes Lieje",
+   "primeiro": "Lourdes",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "claralyrx1@gmail.com",
+   "nome": "Clara Lyra",
+   "primeiro": "Clara",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "comunicacaojornalistaspretos@gmail.com",
+   "nome": "Rede Jornalistas Pretos",
+   "primeiro": "Rede",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "marlenefranciscoredacao@gmail.com",
+   "nome": "Marlene Francisco",
+   "primeiro": "Marlene",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "aepir@araraquara.sp.gov.br",
+   "nome": "Subsecretaria de Políticas Étnico-Raciais",
+   "primeiro": "Subsecretaria",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "fernandacportella@gmail.com",
+   "nome": "Alessandra Costa",
+   "primeiro": "Alessandra",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "patricia@marreseassessoria.com.br",
+   "nome": "Marrese Assessoria",
+   "primeiro": "Marrese Assessoria",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ana.magal@gmail.com",
+   "nome": "Ana Magal",
+   "primeiro": "Ana",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "agenciazappnews@gmail.com",
+   "nome": "Agência Zapp News",
+   "primeiro": "Agência Zapp News",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "neymotta@gmail.com",
+   "nome": "Josenei Pinto Motta",
+   "primeiro": "Josenei",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "lais.araujo@mynd8.com.br",
+   "nome": "Laís Araújo",
+   "primeiro": "Laís",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "ruy.siqueirarj@gmail.com",
+   "nome": "Ruy dos Santos Siqueira",
+   "primeiro": "Ruy",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "paraochico@outlook.com",
+   "nome": "Wilse Ricardo Francisco",
+   "primeiro": "Wilse",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "edersonbackup1@gmail.com",
+   "nome": "Ederson Gouvea",
+   "primeiro": "Ederson",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "patriciavicentedutra@gmail.com",
+   "nome": "Patrícia Dutra",
+   "primeiro": "Patrícia",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "ana.magal@proton.me",
+   "nome": "Ana Magal",
+   "primeiro": "Ana",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "camiladeavilacomunicacao@gmail.com",
+   "nome": "Camila de Ávila",
+   "primeiro": "Camila",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "fabiolalimpezas@gmail.com",
+   "nome": "Fabiola Viaro",
+   "primeiro": "Fabiola",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "liliane@melinatavares.com.br",
+   "nome": "Liliane Cavalcante",
+   "primeiro": "Liliane",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "oghaikaz@gmail.com",
+   "nome": "Joao Lucas",
+   "primeiro": "Joao",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "sixelangelica@gmail.com",
+   "nome": "Angelica Sixel",
+   "primeiro": "Angelica",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "krpcomunica@gmail.com",
+   "nome": "Camila Nascimento David",
+   "primeiro": "Camila",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "flaviaferreira.press@gmail.com",
+   "nome": "Flavia de Freitas",
+   "primeiro": "Flavia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "ascom@funceb.ba.gov.br",
+   "nome": "Funceb Fundação Cultural Do Estado Da Bahia",
+   "primeiro": "Funceb Fundação Cultural Do Estado Da Bahia",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "imperiodatijuca.ascom@gmail.com",
+   "nome": "Império da Tijuca",
+   "primeiro": "Império",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "andressasartori@indexconectada.com.br",
+   "nome": "Andressa Faggiani",
+   "primeiro": "Andressa",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "diney.isidoro@gmail.com",
+   "nome": "Odirley Isidoro",
+   "primeiro": "Odirley",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "profalinenajara@gmail.com",
+   "nome": "Aline Najara Goncalves",
+   "primeiro": "Aline",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "bruna.velupta@gmail.com",
+   "nome": "Bruna Ribeiro",
+   "primeiro": "Bruna",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "douglasperfil@gmail.com",
+   "nome": "Foka Elu Kanwa Tembe",
+   "primeiro": "Foka",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "atoshenriquefila@gmail.com",
+   "nome": "Atos Fila",
+   "primeiro": "Atos",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "cs8066717@gmail.com",
+   "nome": "Maria Clara Sousa Silva",
+   "primeiro": "Maria",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "rozanafn13@gmail.com",
+   "nome": "Rozana Ferreira Nascimento",
+   "primeiro": "Rozana",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "beatriz.nogueira@unesp.br",
+   "nome": "BEATRIZ Nogueira",
+   "primeiro": "BEATRIZ",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "decamposjor@hotmail.com",
+   "nome": "Debora de Campos",
+   "primeiro": "Debora",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "patricia.rocha@myn8.com.br",
+   "nome": "Patrícia Rocha",
+   "primeiro": "Patrícia",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "interludioag@gmail.com",
+   "nome": "Fábio Farias",
+   "primeiro": "Fábio",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "adriano@pressway.com.br",
+   "nome": "Adriano Cornélio",
+   "primeiro": "Adriano",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "assisf.adriane@gmail.com",
+   "nome": "Adriane Assis Fonseca",
+   "primeiro": "Adriane",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "rd.lemos@hotmail.com",
+   "nome": "Rodrigo Lemos da Silva",
+   "primeiro": "Rodrigo",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "caribordalo@gmail.com",
+   "nome": "Carina Bordalo",
+   "primeiro": "Carina",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "toppjef@gmail.com",
+   "nome": "Jeferson Sants",
+   "primeiro": "Jeferson",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "kellymatias@gmail.com",
+   "nome": "Kelly Aparecida Matias De Souza",
+   "primeiro": "Kelly Aparecida Matias De Souza",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "negralle@hotmail.com",
+   "nome": "Alessandra Laurindo",
+   "primeiro": "Alessandra",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "edgardfr31@gmail.com",
+   "nome": "Edgard França",
+   "primeiro": "Edgard",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "henriquefquinze@hotmail.com",
+   "nome": "Henrique Conceicao",
+   "primeiro": "Henrique",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "imprensa@nossasenhoradapauta.com.br",
+   "nome": "Frederico Paula",
+   "primeiro": "Frederico",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "tainarabatinifazanaro@gmail.com",
+   "nome": "Taina Fazanaro",
+   "primeiro": "Taina",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "suburbiansbyz@gmail.com",
+   "nome": "Jeniffer Zenezi",
+   "primeiro": "Jeniffer",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "leticia@aletscomunica.com",
+   "nome": "Leticia Tie",
+   "primeiro": "Leticia",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "daniele@canalaberto.com.br",
+   "nome": "Daniele Valerio",
+   "primeiro": "Daniele",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "vanescatm@yahoo.com.br",
+   "nome": "Vanesca Tomé Paulino",
+   "primeiro": "Vanesca",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "ra.ccriativa@gmail.com",
+   "nome": "Letícia Soussa",
+   "primeiro": "Letícia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "rfcomex@outlook.com",
+   "nome": "Rivelino Flórido",
+   "primeiro": "Rivelino",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "farias.junior@gmail.com",
+   "nome": "Samuel Junior",
+   "primeiro": "Samuel",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "cornelioadrianojasc@gmail.com",
+   "nome": "Adriano Cornélio",
+   "primeiro": "Adriano",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "miriam@bemelmans.com.br",
+   "nome": "Miriam Bemelmans",
+   "primeiro": "Miriam",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "monteiro.emmanuel@hotmail.com",
+   "nome": "Emmanuel Pinto Monteiro",
+   "primeiro": "Emmanuel",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "admmardencesarsilva@gmail.com",
+   "nome": "Marden Cesar Silva",
+   "primeiro": "Marden",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "coelhoaaa@hotmail.com",
+   "nome": "Aroldo Coelho",
+   "primeiro": "Aroldo",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "bogedj@gmail.com",
+   "nome": "DjBoge Boge",
+   "primeiro": "DjBoge",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "dayanespavani@gmail.com",
+   "nome": "Dayane Pavani",
+   "primeiro": "Dayane",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "douglas.cabeca@gmail.com",
+   "nome": "Douglas jose anacleto Anacleto",
+   "primeiro": "Douglas",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "marquinhocavaco@hotmail.com",
+   "nome": "Marco Antonio Pereira dos Santos",
+   "primeiro": "Marco Antonio Pereira dos Santos",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "angelo@bacuricomunica.com",
+   "nome": "Bacuri Comunicação",
+   "primeiro": "Bacuri Comunicação",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "geiceoliveirasilva@outlook.com",
+   "nome": "Geice Oliveira Oliveira",
+   "primeiro": "Geice",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "zereinalldo@gmail.com",
+   "nome": "José Reinaldo",
+   "primeiro": "José",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "fortalecencia@gmail.com",
+   "nome": "Mariana Cordeiro",
+   "primeiro": "Mariana",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "porqueassessoria@gmail.com",
+   "nome": "Porque Assessoria",
+   "primeiro": "Porque Assessoria",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "annepinto01@gmail.com",
+   "nome": "Anne Pinto",
+   "primeiro": "Anne",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "brunaribeiro@a4eholofote.com.br",
+   "nome": "Bruna Ribeiro",
+   "primeiro": "Bruna",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "dejasmimcomunicacao@gmail.com",
+   "nome": "Manu Vergamini",
+   "primeiro": "Manu",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "luciana.gandelini@gmail.com",
+   "nome": "Luciana Gandelini",
+   "primeiro": "Luciana",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "comunicacao.samenina@agenciarace.com.br",
+   "nome": "Sá Menina Plataforma de Artes",
+   "primeiro": "Sá Menina Plataforma de Artes",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "imprensa@mam.org.br",
+   "nome": "MAM - Museu de Arte Moderna de São Paulo",
+   "primeiro": "MAM - Museu de Arte Moderna de São Paulo",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "imprensa.24demaio@sescsp.org.br",
+   "nome": "Sesc 24 de Maio",
+   "primeiro": "Sesc",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "prensalucassilva@gmail.com",
+   "nome": "Lucas Silva LS",
+   "primeiro": "Lucas",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "salatielcicerooficial@gmail.com",
+   "nome": "Salatiel Cícero",
+   "primeiro": "Salatiel",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "c.esmaltada@gmail.com",
+   "nome": "Sandra Mara",
+   "primeiro": "Sandra",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "contato@lapresse.com.br",
+   "nome": "LaPresse Comunicação",
+   "primeiro": "LaPresse Comunicação",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "comunicacaonsanga@gmail.com",
+   "nome": "Nsanga Comunica",
+   "primeiro": "Nsanga Comunica",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "verbena@verbena.com.br",
+   "nome": "Verbena Assessoria",
+   "primeiro": "Verbena Assessoria",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "thiago@amaisassessoria.com.br",
+   "nome": "A+ assessoria Soluções Estratégicas",
+   "primeiro": "A+ assessoria Soluções Estratégicas",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "contato@gicomunica.com",
+   "nome": "Gi Santana",
+   "primeiro": "Gi",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "silvana@sicomunicacao.com.br",
+   "nome": "Silvana Inácio",
+   "primeiro": "Silvana",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "marketing@cinemanosso.org.br",
+   "nome": "Cinema Nosso",
+   "primeiro": "Cinema",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "jorgericardosg@gmail.com",
+   "nome": "Jorge Ricardo Santos Gonçalves",
+   "primeiro": "Jorge",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "lucasariprensa@gmail.com",
+   "nome": "Lucas Silva",
+   "primeiro": "Lucas",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "andressa@target.inf.br",
+   "nome": "Target Assessoria de Comunicação",
+   "primeiro": "Target Assessoria de Comunicação",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "alberto.montecastro@gmail.com",
+   "nome": "Alberto Monteiro de Castro",
+   "primeiro": "Alberto",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "kelly.santos@midiapentefino.com.br",
+   "nome": "Midia Pente Fino",
+   "primeiro": "Midia",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "ingrid.ferreira@avivcomunicacao.com.br",
+   "nome": "Ingrid Ferreira",
+   "primeiro": "Ingrid",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "laisnascimento.rp@gmail.com",
+   "nome": "Laís Nascimento",
+   "primeiro": "Laís",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "camila.costa.diass@gmail.com",
+   "nome": "XP Inc",
+   "primeiro": "XP",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "diasscamila@hotmail.com",
+   "nome": "Mover (Movimento pela Equidade Racial)",
+   "primeiro": "Mover (Movimento pela Equidade Racial)",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "jessicaamaral@depropositocomunica.com",
+   "nome": "DePropósito Comunicação",
+   "primeiro": "DePropósito Comunicação",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "carlosromero26@gmail.com",
+   "nome": "Carlos Romero",
+   "primeiro": "Carlos",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "observatoriopopnegra@gmail.com",
+   "nome": "Aliança Pró-Saúde da População Negra",
+   "primeiro": "Aliança Pró-Saúde da População Negra",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "dpu.imprensa@gmail.com",
+   "nome": "DPU Defensoria Pública da União",
+   "primeiro": "DPU Defensoria Pública da União",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "sandra@lcagencia.com.br",
+   "nome": "LC Agência de Comunicação",
+   "primeiro": "LC Agência de Comunicação",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 3,
+   "email": "lhsilveira@piracicaba.sp.gov.br",
+   "nome": "Centro de Documentação Cultura e e Políticas Negra",
+   "primeiro": "Centro de Documentação Cultura e e Políticas Negra",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "hoximokumbepro@gmail.com",
+   "nome": "Hoxi Mokumbe",
+   "primeiro": "Hoxi",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "contato@rapnarua.com.br",
+   "nome": "Rap Na Rua",
+   "primeiro": "Rap",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "gabrielawiller@outlook.com",
+   "nome": "Gabriela Willer",
+   "primeiro": "Gabriela",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 3,
+   "email": "guianegro@gmail.com",
+   "nome": "Guia Negro",
+   "primeiro": "Guia",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "conteudoic@gmail.com",
+   "nome": "Conteúdo Comunicação",
+   "primeiro": "Conteúdo Comunicação",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "griot.assessoria@gmail.com",
+   "nome": "Griot Assessoria",
+   "primeiro": "Griot Assessoria",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 3,
+   "email": "divulgacultura@gmail.com",
+   "nome": "Renato Guima",
+   "primeiro": "Renato",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "faleconosco@museuafrobrasil.org.br",
+   "nome": "Museu Afro Brasil Emanoel Araujo (institucional)",
+   "primeiro": "Museu Afro Brasil Emanoel Araujo (institucional)",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "contato@museudasfavelas.org.br",
+   "nome": "Museu das Favelas",
+   "primeiro": "Museu",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "comunicacao@muncab.org",
+   "nome": "Muncab - Museu Nacional da Cultura Afro-Brasileira (comunicação)",
+   "primeiro": "Muncab - Museu Nacional da Cultura Afro-Brasileira (comunicação)",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "pautas@muncab.org",
+   "nome": "Muncab (pautas)",
+   "primeiro": "Muncab",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "contato@muncab.org",
+   "nome": "Muncab (geral)",
+   "primeiro": "Muncab",
+   "status": "pendente",
+   "assinatura": "Washington Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "muhcab.cultura@prefeitura.rio",
+   "nome": "MUHCAB - Museu da História e da Cultura Afro-Brasileira",
+   "primeiro": "MUHCAB - Museu da História e da Cultura Afro-Brasileira",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "mab@museus.gov.br",
+   "nome": "Museu da Abolição",
+   "primeiro": "Museu",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "contato@laboratoriofantasma.com",
+   "nome": "Laboratório Fantasma",
+   "primeiro": "Laboratório",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@laboratoriofantasma.com",
+   "nome": "Laboratório Fantasma (imprensa)",
+   "primeiro": "Laboratório Fantasma (imprensa)",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "contato@boogienaipe.com.br",
+   "nome": "Boogie Naipe",
+   "primeiro": "Boogie",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@warnermusic.com",
+   "nome": "Warner Music Brasil",
+   "primeiro": "Warner",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@companhiadasletras.com.br",
+   "nome": "Companhia das Letras",
+   "primeiro": "Companhia",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@todavialivros.com.br",
+   "nome": "Editora Todavia",
+   "primeiro": "Editora",
+   "status": "pendente",
+   "assinatura": "Thays Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@record.com.br",
+   "nome": "Grupo Editorial Record",
+   "primeiro": "Grupo",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@planetadelivros.com.br",
+   "nome": "Editora Planeta",
+   "primeiro": "Editora",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@boitempoeditorial.com.br",
+   "nome": "Editora Boitempo",
+   "primeiro": "Editora",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "contato@editoramale.com.br",
+   "nome": "Editora Malê",
+   "primeiro": "Editora",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "pallas@pallaseditora.com.br",
+   "nome": "Pallas Editora",
+   "primeiro": "Pallas",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "monica@belmira.com.br",
+   "nome": "Pallas Editora (Belmira Comunicação)",
+   "primeiro": "Pallas Editora (Belmira Comunicação)",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "nandyala@nandyalalivros.com.br",
+   "nome": "Nandyala Livros",
+   "primeiro": "Nandyala",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "pedidos@mazzaedicoes.com.br",
+   "nome": "Mazza Edições",
+   "primeiro": "Mazza",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "quilombhoje@quilombhoje.com.br",
+   "nome": "Quilombhoje Literatura",
+   "primeiro": "Quilombhoje",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "kitemboliteratura@gmail.com",
+   "nome": "Editora Kitembo",
+   "primeiro": "Editora",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "editoraogums@gmail.com",
+   "nome": "Editora Ogum's Toques Negros",
+   "primeiro": "Editora",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "contato@apan.com.br",
+   "nome": "TodesPlay / APAN",
+   "primeiro": "TodesPlay",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 4,
+   "email": "afroflix@gmail.com",
+   "nome": "Afroflix",
+   "primeiro": "Afroflix",
+   "status": "pendente",
+   "assinatura": "Maria Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "info@kweli.tv",
+   "nome": "KweliTV",
+   "primeiro": "KweliTV",
+   "status": "pendente",
+   "assinatura": "Ricardo Martins"
+  },
+  {
+   "grupo": 4,
+   "email": "imprensa@gavioes.com.br",
+   "nome": "Gaviões da Fiel",
+   "primeiro": "Gaviões",
+   "status": "pendente",
+   "assinatura": "Larissa Mariano"
+  },
+  {
+   "grupo": 4,
+   "email": "contato@mocidadeunidadamooca.com.br",
+   "nome": "Mocidade Unida da Mooca",
+   "primeiro": "Mocidade",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  },
+  {
+   "grupo": 4,
+   "email": "comunicacao@ligasp.com.br",
+   "nome": "Liga-SP (comunicação, contato centralizado)",
+   "primeiro": "Liga-SP (comunicação, contato centralizado)",
+   "status": "pendente",
+   "assinatura": "Vitor Lúcio Andrade"
+  }
+ ]
+}
