@@ -1636,9 +1636,11 @@
    "grupo": 3,
    "email": "maria@criativospr.com.br",
    "nome": "Maria eduarda pereira de souza",
-   "primeiro": "Maria eduarda pereira de souza",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "primeiro": "Maria Eduarda",
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "enviado_em": "2026-12-09T17:33:56-03:00",
+   "obs": "pedido direto do Washington em 09/12 17h33"
   },
   {
    "grupo": 3,
