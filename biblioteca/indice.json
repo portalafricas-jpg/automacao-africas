@@ -1,273 +1,7 @@
 {
  "atualizado_em": "02/12/2026 09:37",
- "regras": "Até 15 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Banco genérico não entra.",
+ "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
-  "andre-todje": {
-   "nome": "André Todje",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/andre-todje.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "brian-chiroodza": {
-   "nome": "Brian Chiroodza",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/brian-chiroodza.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "bruno-frederico": {
-   "nome": "Bruno Frederico",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/bruno-frederico.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "bruno-omori": {
-   "nome": "Bruno Omori",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/bruno-omori.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "desalegn-seyoum": {
-   "nome": "Desalegn Seyoum",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/desalegn-seyoum.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "edinam-adjei-sika": {
-   "nome": "Edinam Adjei-Sika",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/edinam-adjei-sika.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "fabio-guasti": {
-   "nome": "Fábio Guasti",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/fabio-guasti.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "fau-ferreira": {
-   "nome": "Fau Ferreira",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/fau-ferreira.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "frederico-eurico": {
-   "nome": "Frederico Eurico",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/frederico-eurico.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "giovana-alves": {
-   "nome": "Giovana Alves",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/giovana-alves.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "hannatu-musawa": {
-   "nome": "Hannatu Musawa",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/hannatu-musawa.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "jota-roberto": {
-   "nome": "Jota Roberto",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/jota-roberto.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "karine-avelar": {
-   "nome": "Karine Avelar",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/karine-avelar.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "king-aurel-allagbe": {
-   "nome": "King Aurel Allagbe",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/king-aurel-allagbe.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "kupakwashe-midzi": {
-   "nome": "Kupakwashe Midzi",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/kupakwashe-midzi.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "maife-nduka": {
-   "nome": "Maife Nduka",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/maife-nduka.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "masresha-endalew": {
-   "nome": "Masresha Endalew",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/masresha-endalew.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "nelson-narciso": {
-   "nome": "Nelson Narciso",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/nelson-narciso.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "ninsao-lantame": {
-   "nome": "Ninsao Lantame",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/ninsao-lantame.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "perez-ochieng": {
-   "nome": "Perez Ochieng",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/expo/perez-ochieng.jpg",
-     "credito": "Divulgação Expo África Brasil",
-     "origem": "Expo África Brasil 2026",
-     "status": "conferida"
-    }
-   ]
-  },
-  "dilsinho": {
-   "nome": "Dilsinho",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Marvvila_-_BBB_A_Elimina%C3%A7%C3%A3o_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Humor Multishow/Wikimedia Commons (CC BY 3.0)",
-     "origem": "Marvvila grava \"Vivências\" em comunidade do Rio",
-     "link": "https://billboard.com.br/marvvila-vivencias-comunidade-tavares-bastos/",
-     "status": "a conferir"
-    }
-   ]
-  },
-  "ms-lauryn-hill": {
-   "nome": "Ms. Lauryn Hill",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lauryn_Hill_-_2014.jpg/1280px-Lauryn_Hill_-_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "The Come Up Show from Canada/Wikimedia Commons (CC BY 2.0)",
-     "origem": "Lauryn Hill e Wyclef Jean em SP em janeiro de 2027",
-     "link": "https://concertsinbrazil.com/2026/11/25/ms-lauryn-hill-e-wyclef-jean-celebram-os-30-anos-do-iconico-album-dos-fugees-the-score-com-show-unico-em-sao-paulo-no-dia-16-de-janeiro-no-nubank-parque/",
-     "status": "a conferir"
-    }
-   ]
-  },
   "juninho-bau": {
    "nome": "Juninho Baú",
    "tipo": "pessoa",
@@ -420,19 +154,6 @@
     }
    ]
   },
-  "edun-ara-sango": {
-   "nome": "Edún Àrá Sangô",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Antonio_Vaz_island_-_Recife%2C_Pernambuco%2C_Brazil_%28cropped%29.jpg/1280px-Antonio_Vaz_island_-_Recife%2C_Pernambuco%2C_Brazil_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Portal da Copa/ME/Wikimedia Commons (CC BY 3.0 br)",
-     "origem": "Edún Àrá Sangô lança álbum \"Elo\" em Pernambuco",
-     "link": "https://www.anf.org.br/grupo-pernambucano-edun-ara-sango-lanca-album-autoral-inspirado-na-ancestralidade-africana/",
-     "status": "a conferir"
-    }
-   ]
-  },
   "wesley-noog": {
    "nome": "Wesley Nóog",
    "tipo": "pessoa",
@@ -485,32 +206,6 @@
     }
    ]
   },
-  "dennis": {
-   "nome": "DENNIS",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://espacodopovo.com.br/wp-content/uploads/2026/11/f-funk-2.jpg",
-     "credito": "Kantoterror/Wikimedia Commons (CC BY-SA 4.0) e Jonas Weckschmied/Wikimedia Commons (CC BY 2.0)",
-     "origem": "DENNIS renova com a Sony e lança single \"Mangueira\"",
-     "link": "https://espacodopovo.com.br/dennis-renova-sony-music-mangueira-melody/",
-     "status": "a conferir"
-    }
-   ]
-  },
-  "seu-jorge": {
-   "nome": "Seu Jorge",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/26_-_Seu_Jorge-002_%2817133102915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Renan Katayama/Wikimedia Commons (CC BY-SA 2.0)",
-     "origem": "Seu Jorge se apresenta no Festival A Bossa em Juazeiro",
-     "link": "https://bahianapolitica.com.br/juazeiro-seu-jorge-vai-da-forca-do-samba-a-sofisticacao-da-mpb-artista-leva-sua-pluralidade-no-festival-a-bossa/",
-     "status": "a conferir"
-    }
-   ]
-  },
   "bk": {
    "nome": "BK'",
    "tipo": "pessoa",
@@ -531,19 +226,6 @@
     }
    ]
   },
-  "larissa-luz": {
-   "nome": "Larissa Luz",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salvadorpelourinho.jpg/1280px-Salvadorpelourinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Andrevruas/Wikimedia Commons (CC BY-SA 3.0)",
-     "origem": "Olodum e Larissa Luz em concerto contra o racismo",
-     "link": "https://aloalobahia.com/noticias/2026/11/26/olodum-larissa-luz-e-afrocidade-se-apresentam-concerto-contra-o-racismo-no-pelourinho/",
-     "status": "a conferir"
-    }
-   ]
-  },
   "carol-santos": {
    "nome": "Carol Santos",
    "tipo": "pessoa",
@@ -553,19 +235,6 @@
      "credito": "Reprodução/YouTube",
      "origem": "Carol Santos lança livro com poesia e samba",
      "link": "https://regionalzao.com.br/acontece/carol-santos-lanca-migalhas-poeticas-de-uma-vida-2-em-noite-gratuita-de-poesia-e-samba-em-uberlandia/",
-     "status": "a conferir"
-    }
-   ]
-  },
-  "leci-brandao": {
-   "nome": "Leci Brandão",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pretinho_da_Serrinha_2018_Abramus_-_Associa%C3%A7%C3%A3o_Brasileira_de_M%C3%BAsica_e_Artes_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Abramus - Associação Brasileira de Música e Artes/Wikimedia Commons (CC BY 3.0)",
-     "origem": "Batuke do Pretinho da Serrinha chega a Porto Alegre",
-     "link": "https://massa.com.br/policial/batuke-do-pretinho-da-serrinha-chega-a-porto-alegre-com-participacao-especial-de-leci-brandao/",
      "status": "a conferir"
     }
    ]
@@ -587,13 +256,6 @@
    "nome": "Zezé Motta",
    "tipo": "pessoa",
    "fotos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/20.05.2025_-_Cerim%C3%B4nia_de_Entrega_da_Ordem_do_M%C3%A9rito_Cultural_%2854534551801%29_%28Zez%C3%A9_Motta%29.jpg/1280px-20.05.2025_-_Cerim%C3%B4nia_de_Entrega_da_Ordem_do_M%C3%A9rito_Cultural_%2854534551801%29_%28Zez%C3%A9_Motta%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Lula Oficial/Wikimedia Commons (CC BY-SA 2.0)",
-     "origem": "Zezé Motta é homenageada com mostra em Maceió",
-     "link": "https://www.eufemea.com/2026/11/zeze-motta-e-homenageada-em-maceio-e-se-emociona-ao-lembrar-caca-diegues-saudade-do-tamanho-do-mundo/",
-     "status": "a conferir"
-    },
     {
      "url": "https://uploads.agorars.com/2026/11/70fc12f7-Filme-Xica-da-Silva-1976-dirigido-por-Carlos-Diegues-e-protagonizado-por-Zeze-Motta-tera-exibicao-em-versao-restaurada-credito-Vitrine-Filmes_Divulgacao-Iecine-1366x717.jpg",
      "credito": "Divulgação",
@@ -669,19 +331,6 @@
     }
    ]
   },
-  "md-chefe": {
-   "nome": "MD Chefe",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/MD_Chefe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Jonathan Emerick/Wikimedia Commons (CC BY-SA 4.0)",
-     "origem": "MD Chefe assina com a Warner Music e lança single",
-     "link": "https://portalrapmais.com/md-chefe-assina-warner-music-brasil-single-duplo/",
-     "status": "a conferir"
-    }
-   ]
-  },
   "iza": {
    "nome": "IZA",
    "tipo": "pessoa",
@@ -731,19 +380,6 @@
      "credito": "Ênio César",
      "origem": "Rashid, Emicida e Projota lançam clipe de Ouro, Mirra",
      "link": "https://www.mthoje.com.br/cultura/id-733892/rashid__emicida_e_projota_lancam_clipe_emocionante_da_musica_e_39ouro__mirra_e_incensoe_39",
-     "status": "a conferir"
-    }
-   ]
-  },
-  "ruxell": {
-   "nome": "Ruxell",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://espacodopovo.com.br/wp-content/uploads/2026/11/f-funk-3.jpg",
-     "credito": "Silly Little Man/Wikimedia Commons (CC BY-SA 2.0)",
-     "origem": "RUDEBAILE: Ruxell e Morello unem funk e dancehall",
-     "link": "https://www.zonasuburbana.com.br/ruxell-e-morello-conectam-o-funk-brasileiro-a-cultura-jamaicana-em-rudebaile-novo-album-com-gloria-groove-xama-e-mc-th/",
      "status": "a conferir"
     }
    ]
@@ -839,19 +475,6 @@
     }
    ]
   },
-  "ngks": {
-   "nome": "NGKS",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Cap%C3%A3o_Redondo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Rodrigo C Braga/Wikimedia Commons (Public domain)",
-     "origem": "NGKS faz 10 anos e prepara show com passinho",
-     "link": "https://billboard.com.br/ngks-10-anos-passinho-dos-maloka/",
-     "status": "a conferir"
-    }
-   ]
-  },
   "os-garotin": {
    "nome": "Os Garotin",
    "tipo": "pessoa",
@@ -943,19 +566,6 @@
     }
    ]
   },
-  "olodum": {
-   "nome": "Olodum",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salvadorpelourinho.jpg/1280px-Salvadorpelourinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Andrevruas/Wikimedia Commons (CC BY-SA 3.0)",
-     "origem": "Olodum lota Pelourinho em show gratuito",
-     "link": "https://aloalobahia.com/noticias/2026/11/29/olodum-lota-pelourinho-com-show-gratuito-no-encerramento-do-novembro-negro/",
-     "status": "a conferir"
-    }
-   ]
-  },
   "viviane-araujo": {
    "nome": "Viviane Araújo",
    "tipo": "pessoa",
@@ -978,19 +588,6 @@
      "credito": "Divulgação",
      "origem": "Margareth Menezes canta com Lazzo Matumbi em Salvador",
      "link": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
-     "status": "a conferir"
-    }
-   ]
-  },
-  "tiri": {
-   "nome": "Tiri",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Salvador_BA_%28cropped%29_2.jpg/1280px-Salvador_BA_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Fotos Gov/Ba/Wikimedia Commons (CC BY 2.0)",
-     "origem": "Tiri lança álbum Ressaca de Saudade com ritmos baianos",
-     "link": "https://portalaltadefinicao.com/tiri-lanca-o-primeiro-album-ressaca-de-saudade-com-ritmos-baianos/",
      "status": "a conferir"
     }
    ]
@@ -1060,19 +657,6 @@
     }
    ]
   },
-  "fabi-bang": {
-   "nome": "Fabi Bang",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Fabi_Bang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Myra Ruiz/Wikimedia Commons (CC0)",
-     "origem": "Fabi Bang faz show acústico no Teatro Renault",
-     "link": "https://www.trambicast.com.br/2026/11/fabi-bang-acustico-20-anos-carreira-teatro-renault.html",
-     "status": "a conferir"
-    }
-   ]
-  },
   "alison-dos-santos": {
    "nome": "Alison dos Santos",
    "tipo": "pessoa",
@@ -1108,19 +692,6 @@
      "credito": "Dani Valverde / Divulgação",
      "origem": "Mari Fernandez grava “Desobedeça” em Brasília",
      "link": "https://www.tribunadosertao.com.br/variedades/2026/11/30/1033857-mari-fernandez-grava-desobedeca-em-brasilia-e-celebra-autorizacao-de-beyonce-para-versao-de-halo",
-     "status": "a conferir"
-    }
-   ]
-  },
-  "baka": {
-   "nome": "BAKA",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Royal_Malaysian_Police.svg/1280px-Royal_Malaysian_Police.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Original by Fadzil Shah Extracted into SVG format by khalidrizuan91/Wikimedia Commons (Public domain)",
-     "origem": "BAKA lança “Conversa Boa” com Dustin DAB Bowie",
-     "link": "https://escutai.com/baka-conversa-boa-dustin-dab-bowie/",
      "status": "a conferir"
     }
    ]
@@ -1173,19 +744,6 @@
      "credito": "Reprodução",
      "origem": "Projota lança “Não Para” e celebra 20 anos de batalhas",
      "link": "https://www.rapdab.com.br/2026/12/01/projota-nao-para-20-anos-batalhas-de-mc/",
-     "status": "a conferir"
-    }
-   ]
-  },
-  "gabriel-o-pensador": {
-   "nome": "Gabriel O Pensador",
-   "tipo": "pessoa",
-   "fotos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gabriel_O_Pensador_%40_Sumol_Summer_Fest_-_8526105357_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "António Martins/Wikimedia Commons (CC BY 2.0)",
-     "origem": "Gabriel O Pensador lança Acústico 33 Anos Vol. 2",
-     "link": "https://www.trambicast.com.br/2026/12/gabriel-o-pensador-acustico-33-anos-volume-2.html",
      "status": "a conferir"
     }
    ]

@@ -1123,8 +1123,9 @@ def foto_substituta(resultado, generica=True):
     achou = None
     # Ordem aprovada em 25/11/2026: foto de divulgação do mesmo assunto em outra cobertura,
     # foto livre da pessoa, foto livre do lugar e, só por último, foto ilustrativa de banco.
-    achou = foto_outra_cobertura(pessoa or resultado.get("titulo", ""), resultado.get("link_original", ""), pessoa) \
-        or (foto_da_pessoa(pessoa) if pessoa else None) or (foto_da_pessoa(local) if local else None)
+    # 09/12/2026 (Washington): Wikipédia e Wikimedia Commons SUSPENSOS (fotos fora de contexto, caso Oswaldo de Camargo).
+    # Sem foto real do fato, a matéria não sai.
+    achou = foto_outra_cobertura(pessoa or resultado.get("titulo", ""), resultado.get("link_original", ""), pessoa)
     # Banco de fotos genérico (Unsplash) SUSPENSO em 02/12/2026 por decisão do Washington:
     # sem foto real da pessoa ou do fato, a matéria NÃO sai (melhor não publicar do que publicar errado).
     # Para reativar depois de revisar a busca, trocar BANCO_GENERICO_LIGADO para True.

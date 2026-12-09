@@ -64,13 +64,13 @@ def foto_ilustrativa(post):
     m = ficha(post)
     credito = (m.get("credito_imagem") or post.get("credito") or "").lower()
     return bool(m.get("imagem_banco") is True or "ilustrativa" in credito or "unsplash" in credito
-                or "unsplash" in (m.get("imagem") or ""))
+                or "unsplash" in (m.get("imagem") or "") or "wikimedia" in credito or "wikip" in credito)
 
 
 _IGNORAR_DOMINIO = {"www", "com", "br", "org", "net", "gov", "m", "amp", "news", "noticias", "api", "img", "images",
                     "imagens", "static", "cdn", "media", "thumb", "upload", "s2"}
 _MESMA_FAMILIA = [("globo", "glbimg"), ("uol", "imguol"), ("terra", "trrsf"), ("estadao", "estadao")]
-_PUBLICAS = ("ebc.com.br", "gov.br", "wikimedia.org", "wikipedia.org")
+_PUBLICAS = ("ebc.com.br", "gov.br")  # 09/12/2026: Wikimedia e Wikipédia fora
 
 
 def foto_de_outra_cobertura(post):

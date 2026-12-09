@@ -11,7 +11,7 @@ import glob, json, os, re, unicodedata
 PASTA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/"
 SAIDA = os.path.join(PASTA, "biblioteca", "indice.json")
-MAXIMO = 15
+MAXIMO = 20  # 09/12/2026: até 20 fotos por pessoa ou espaço (Washington)
 
 
 def slug(t):
@@ -52,10 +52,10 @@ def nomes_expo():
 
 def main():
     bib = carregar()
-    bib["regras"] = ("Até 15 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). "
+    bib["regras"] = ("Até 20 fotos por pessoa ou lugar. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026). Só usar foto com status 'conferida' (foto x nome). "
                      "Não repetir a mesma foto em peças seguidas. Banco genérico não entra.")
     nomes = nomes_expo()
-    for arq in sorted(glob.glob(os.path.join(PASTA, "assets", "materias", "expo", "*.jpg"))):
+    for arq in []:  # 09/12/2026: palestrantes da Expo saíram da biblioteca (Washington)
         base = os.path.splitext(os.path.basename(arq))[0]
         if base.endswith("-capa") or base.startswith(("painel", "paineis", "delegacoes", "sebrae")):
             continue
@@ -65,7 +65,7 @@ def main():
     for m in json.load(open(os.path.join(PASTA, "estado", "publicadas.json"), encoding="utf-8")):
         nome = (m.get("artista") or "").strip()
         cred = m.get("credito_imagem") or ""
-        if not nome or not m.get("imagem") or m.get("imagem_banco") or "ilustrativa" in cred.lower() or "unsplash" in cred.lower():
+        if not nome or not m.get("imagem") or m.get("imagem_banco") or "ilustrativa" in cred.lower() or "unsplash" in cred.lower() or "wikimedia" in cred.lower() or "wikip" in cred.lower():
             continue
         acrescentar(bib, nome, "pessoa", {"url": m["imagem"], "credito": cred, "origem": m.get("titulo", ""),
                                           "link": m.get("link", ""), "status": "a conferir"})
