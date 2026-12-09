@@ -428,3 +428,31 @@ O prazo vai até amanhã neste horário. Depois, a pauta segue para as redes com
 Um abraço,
 [Nome] | Equipe Áfricas Play
 redacao@africas.com.br · WhatsApp (11) 95606-0503
+
+
+---
+
+## Texto 4. Convite ao cadastro (quem mandou material por e-mail) — aprovado por Washington em 09/12/2026
+
+E-mail separado, depois de receber o material. Mesma assinatura do rodízio. Primeiro uso: Marcele (Alter Conteúdo).
+
+**Assunto:** [Nome], [o material] chegou, e tem mais espaço para [pauta]
+
+Olá, [nome]!
+
+Recebemos [o material], obrigado! [Pauta] vai sair no site e no app Áfricas Play.
+
+Para as próximas pautas, e para esta ganhar ainda mais espaço, o caminho é a página de vocês. Por lá dá para:
+🎥 mandar vídeos em arquivo original, que viram Reels, Shorts e vídeo no nosso canal do YouTube;
+🤝 escolher o collab no Instagram com o perfil de vocês e o do evento;
+📸 mandar até 20 fotos, com o nome de quem aparece.
+
+👉 [link da página]
+
+E com o cadastro, vocês mesmos publicam na nossa plataforma, quando quiserem e de graça:
+Cadastro 👉 https://africas.com.br/cadastrar
+Passo a passo 👉 https://canva.link/dhdb9w5np8okd5p
+
+Um abraço,
+[Nome] | Equipe Áfricas Play
+redacao@africas.com.br · WhatsApp (11) 95606-0503
