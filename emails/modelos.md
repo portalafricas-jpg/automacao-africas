@@ -456,3 +456,62 @@ Passo a passo 👉 https://canva.link/dhdb9w5np8okd5p
 Um abraço,
 [Nome] | Equipe Áfricas Play
 redacao@africas.com.br · WhatsApp (11) 95606-0503
+
+
+---
+
+## Texto 1. Primeira pauta de assessoria nova (matéria já publicada) — aprovado por Washington em 09/12/2026
+
+Sai pelo robô quando a matéria aparece no RSS geral do site (emails/aguardando-site/, ferramentas/liberar_quando_no_site.py). Mesma assinatura do rodízio na conversa toda. Base: os envios de 09/12 (Cíntia/AUR e Bia/BriefCom). Versões variadas: a montar com as mesmas ideias e mostrar ao Washington antes do automático.
+
+**Assunto:** [Nome], a pauta de [artista] já está no Áfricas
+
+Olá, [nome]!
+
+A matéria "[título]" já está no ar no site e no app Áfricas Play, na seção [categoria]:
+[link da matéria]
+
+Agora queremos levar a pauta para as nossas redes, e fazer bonito. Para isso, precisamos de vocês:
+
+📸 [Fotos: agradecer as que vieram, com o nome de quem aparece, ou pedir mais fotos com o nome de quem aparece.] Elas vão virar carrossel no Instagram e no Facebook e um vídeo para o nosso canal no YouTube.
+🎥 Vídeos em arquivo original, sem editar: em pé para Reels e Shorts, deitado para o YouTube.
+[Só se for evento] 🎤 Um vídeo curto de [artista] convidando o público do Áfricas, com o celular em pé, de 20 a 60 segundos. Sugestão de fala: "Oi, eu sou [artista]! Dia [data] tem [evento] em [local]. Vem com a gente! Mais informações no Áfricas Play."
+
+Tudo é enviado por esta página, feita para vocês, onde também dá para escolher as redes e o collab no Instagram:
+👉 [link da página]
+
+Aguardamos o envio pela página em até 24 horas. Quanto mais material, mais espaço a pauta ganha nas redes.
+
+Nas próximas pautas, vocês mesmos podem publicar na nossa plataforma, quando quiserem e de graça:
+Cadastro 👉 https://africas.com.br/cadastrar
+Passo a passo 👉 https://canva.link/dhdb9w5np8okd5p
+
+👉 Não temos interesse: [link de recusa]
+Se não quiser mais receber esses e-mails, é só nos avisar.
+
+Um abraço,
+[Nome] | Equipe Áfricas Play
+redacao@africas.com.br · WhatsApp (11) 95606-0503
+
+Regras: o pedido de entrevista NÃO vai neste e-mail; vai dias depois para todas, inclusive as de evento (modelo 11, para o canal do YouTube).
+
+---
+
+## Texto 2. Lembrete educado: use a plataforma (o robô não publica) — aprovado por Washington em 09/12/2026
+
+Para quem já recebeu o convite (ou o texto 1, ou o texto 4) e mandou pauta de novo por e-mail. Toda vez, com paciência. Pauta muito importante vai também para o painel, para o Washington decidir se publica.
+
+**Assunto:** Re: [assunto do e-mail deles]
+
+Olá, [nome]!
+
+Obrigado por mandar mais uma pauta para o Áfricas. As matérias das assessorias são publicadas por vocês mesmos na nossa plataforma. Assim ela entra no site e sai também nas nossas redes, em collab com o Instagram de vocês.
+
+O cadastro é rápido e gratuito 👉 https://africas.com.br/cadastrar
+Passo a passo para cadastrar e publicar 👉 https://canva.link/dhdb9w5np8okd5p
+
+Se vocês já fizeram o cadastro e estão esperando a liberação, é só responder este e-mail que a gente agiliza.
+
+Um abraço,
+[Nome] | Equipe Áfricas Play
+redacao@africas.com.br · WhatsApp (11) 95606-0503
