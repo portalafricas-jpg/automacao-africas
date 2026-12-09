@@ -340,6 +340,15 @@ def pedir_fotos(p, motivo):
              "link": "", "redes": ["instagram", "facebook", "threads", "youtube"], "pedido": "fotos"}
     CF.gravar_pagina(token, dados)
     pag, rec = f"{FORM}/?t={token}", f"{FORM}/recusar?t={token}&tipo=sem_interesse"
+    # trava: o texto 5 só sai se o formulário no ar já tem a página de pedido de fotos (versão de 09/12/2026)
+    try:
+        req = urllib.request.Request(pag, headers={"User-Agent": "Mozilla/5.0 (robo-africas)"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            no_ar = "Falta pouco para a sua pauta" in r.read().decode("utf-8", "ignore")
+    except Exception:
+        no_ar = False
+    if not no_ar:
+        raise RuntimeError("o formulário no ar ainda não tem a página de pedido de fotos; o texto 5 espera")
     assunto, texto, html = TX.texto5(p["saudacao"], p.get("titulo_email") or titulo, artista, pag, rec, p["assinatura"])
     na_fila(f"texto5-{slug(titulo, 40)}", p["de"], assunto, texto, html, p["assinatura"], extra={"token": token})
     gravar(os.path.join(PASTA_ESPERA, f"{token}.json"), {**p, "token": token, "pagina": pag, "motivo": motivo,
@@ -508,7 +517,11 @@ def cuidar_forcados(imap, proc):
                  "assinatura": TX.assinatura(it["de"]), "classificacao": c, "message_id": msg.get("Message-ID", ""),
                  "contexto": f"Assunto: {assunto}\nDe: {nome_rem} <{it['de']}>\n\n{texto}",
                  "links_uteis": sorted({l.split('"')[0][:200] for l in links if LINK_UTIL.search(l)})[:6]}
-            pedir_fotos(p, "pauta boa sem foto real (lista de 09/12)")
+            try:
+                pedir_fotos(p, "pauta boa sem foto real (lista de 09/12)")
+            except RuntimeError as e:
+                print("Forçado fica para a próxima rodada:", e)
+                continue
         quando = agora().isoformat(timespec="seconds")
         for t in [it["conversa"]] + it.get("outras_conversas", []):
             proc[t] = {"em": quando, "acao": "forçado: " + it.get("acao", ""), "de": it.get("de", "")}
