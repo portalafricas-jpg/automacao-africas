@@ -28,6 +28,7 @@ NOSSOS = {"portalafricas@gmail.com", "redacao@africas.com.br"}
 DIAS = int(os.environ.get("TRIAGEM_DIAS", "12"))
 MAX_EMAILS = 60
 GENERICOS = {"gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.br", "icloud.com", "live.com", "uol.com.br", "bol.com.br", "terra.com.br"}
+AUTOMATICO = re.compile(r"no-?reply|mailer-daemon|postmaster|notifica|notification|newsletter|^news@|marketing@|@mail\.instagram|@facebookmail|@accounts\.google|calendar-notification|@github\.com|@linkedin\.com|@youtube\.com|@google\.com$")
 PASTA_FILA = os.path.join(PASTA, "estado", "painel", "fila")
 ARQ_RESULTADO = os.path.join(PASTA, "estado", "triagem", "etapa1.json")
 
@@ -215,13 +216,14 @@ def main():
     desde_dt = datetime.now(SP) - timedelta(days=DIAS)
     desde = desde_dt.strftime("%d-%b-%Y")
     respondidas = conversas_respondidas(imap, desde)
-    imap.select("INBOX", readonly=True)
-    _, ids = imap.search(None, f'(SINCE "{desde}")')
+    # 09/12/2026: as pautas chegam com o redacao@ em cópia oculta, direto para o portalafricas@ ou encaminhadas do
+    # contato@araraquaranews; por isso o robô lê tudo o que chegou (menos promoções e redes sociais) e a classificação decide.
+    imap.select(pasta_por_marcador(imap, "\\All", '"[Gmail]/All Mail"'), readonly=True)
+    _, ids = imap.search(None, "X-GM-RAW", f'"newer_than:{DIAS}d -in:sent -in:drafts -in:spam -in:trash -category:promotions -category:social"')
     nums = ids[0].split() if ids and ids[0] else []
     candidatos = []
     for i in range(0, len(nums), 100):
-        _, resp = imap.fetch(b",".join(nums[i:i + 100]),
-                             "(X-GM-THRID BODY.PEEK[HEADER.FIELDS (FROM TO CC DELIVERED-TO SUBJECT DATE)])")
+        _, resp = imap.fetch(b",".join(nums[i:i + 100]), "(X-GM-THRID BODY.PEEK[HEADER.FIELDS (FROM SUBJECT)])")
         for r in resp:
             if not isinstance(r, tuple):
                 continue
@@ -229,9 +231,9 @@ def main():
             if not m:
                 continue
             cab = email.message_from_bytes(r[1])
-            para = " ".join(a for _, a in getaddresses([cab.get("To", ""), cab.get("Cc", ""), cab.get("Delivered-To", "")])).lower()
             de = parseaddr(cab.get("From", ""))[1].lower()
-            if "redacao@africas.com.br" not in para or de in NOSSOS:
+            assunto = texto_cab(cab.get("Subject", ""))
+            if (de in NOSSOS or AUTOMATICO.search(de) or assunto.startswith(("painel-", "aovivo-status", "AFRICAS-"))):
                 continue
             candidatos.append((m.group(1), m.group(2).decode(), de))
     cadastro = ler(os.path.join(PASTA, "assessorias", "cadastro.json"), {}).get("pessoas", [])
