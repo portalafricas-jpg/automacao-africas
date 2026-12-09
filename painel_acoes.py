@@ -251,12 +251,17 @@ def main():
     imap = conectar()
     pasta = pasta_rascunhos(imap)
     ok, info = imap.select(pasta)
-    _, ids = imap.search(None, "SUBJECT", f'"{ASSUNTO}"')
-    nums = ids[0].split() if ids and ids[0] else []
-    if not nums:   # plano B: busca do próprio Gmail (rascunho recém-criado pela página às vezes demora no SUBJECT)
-        _, ids = imap.search(None, "X-GM-RAW", f'"in:drafts subject:{ASSUNTO}"')
-        nums = ids[0].split() if ids and ids[0] else []
-    print(f"Rascunhos: pasta {pasta} ({ok}, {info[0].decode(errors='ignore') if info and info[0] else '?'} mensagens), botões esperando: {len(nums)}")
+    # lê o assunto de cada rascunho (a busca do IMAP por assunto falhou com os rascunhos da página)
+    _, todos = imap.search(None, "ALL")
+    nums, assuntos = [], []
+    for num in (todos[0].split() if todos and todos[0] else []):
+        _, cab = imap.fetch(num, "(BODY.PEEK[HEADER.FIELDS (SUBJECT)])")
+        bruto = cab[0][1] if cab and isinstance(cab[0], tuple) else b""
+        assunto = str(make_header(decode_header(email.message_from_bytes(bruto).get("Subject", ""))))
+        assuntos.append(assunto[:40])
+        if assunto.strip().upper().startswith(ASSUNTO):
+            nums.append(num)
+    print(f"Rascunhos: pasta {pasta} ({ok}), {len(assuntos)} no total, botões esperando: {len(nums)}. Assuntos: {assuntos[:5]}")
     if not nums:
         print("Nenhum botão do painel esperando.")
         imap.logout()
