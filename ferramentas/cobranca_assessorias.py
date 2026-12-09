@@ -12,10 +12,16 @@ A cada rodada do robô (:02, :17, :32, :47):
      redacao@, na mesma conversa do texto 1.
   3. Chegou liberar_em sem resposta: tira a matéria de estado/redes-segurar.json (carrossel e story
      saem com o que temos, sem collab) e marca o vídeo como liberado em estado/espera-material.json.
+Casos aprovados em 09/12/2026 (assessorias/PROTOCOLO.md):
+  - só conta como resposta quem MANDOU material (anexo ou link de arquivo no e-mail, fotos ou vídeos pela
+    página) ou recusou ("Não temos interesse"); um "obrigada" sem material não para o relógio;
+  - recusa: libera as redes na hora, sem collab;
+  - outra pessoa da mesma assessoria vale (mesmo domínio de e-mail, menos Gmail, Hotmail e afins);
+  - evento ("evento_em", AAAA-MM-DD): a espera vai no máximo até a véspera, às 12h de Brasília.
 Se o Cloudflare ou a caixa não abrirem, não faz nada e tenta na próxima rodada.
 """
-import email, glob, imaplib, json, os, shutil, subprocess, sys, unicodedata
-from datetime import datetime, timezone
+import email, email.utils, glob, imaplib, json, os, shutil, subprocess, sys, unicodedata
+from datetime import datetime, timedelta, timezone
 from email.utils import parseaddr
 
 PASTA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -47,19 +53,62 @@ def quando(iso):
     return datetime.fromisoformat(iso.replace("Z", "+00:00"))
 
 
-def tokens_que_responderam():
+GENERICOS = {"gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.br", "icloud.com",
+             "uol.com.br", "bol.com.br", "live.com", "terra.com.br", "msn.com", "ig.com.br"}
+LINKS_DE_ARQUIVO = ("drive.google.com", "docs.google.com", "wetransfer.com", "we.tl", "dropbox.com",
+                    "youtube.com", "youtu.be", "instagram.com", "onedrive", "1drv.ms", "icloud.com/", "mega.nz",
+                    "photos.app.goo.gl", "flickr.com", "vimeo.com")
+
+
+def dominio(endereco):
+    return endereco.lower().rsplit("@", 1)[-1]
+
+
+def mesma_assessoria(de, para):
+    if de == para.lower():
+        return True
+    d = dominio(para)
+    return d not in GENERICOS and dominio(de) == d
+
+
+def respostas_pela_pagina():
+    """token -> "material" (mandou fotos ou vídeos) ou "recusou"."""
     import cloudflare_publicar
-    return {r.get("token") for r in cloudflare_publicar.ler_respostas() if r.get("token")}
+    achado = {}
+    for r in cloudflare_publicar.ler_respostas():
+        t = r.get("token")
+        if not t:
+            continue
+        if r.get("tipo") in ("sem_interesse", "descadastrar"):
+            achado[t] = "recusou"
+        elif (r.get("fotos") or 0) or (r.get("videos") or 0):
+            achado.setdefault(t, "material")
+    return achado
 
 
-def emails_que_responderam(cobrancas):
-    """Endereços que escreveram para o redacao@ (ou responderam ao texto 1) desde o texto 1."""
+def tem_material(msg):
+    for parte in msg.walk():
+        if parte.get_filename() and not parte.get_content_type().startswith("text/"):
+            if parte.get("Content-ID") and "attachment" not in (parte.get("Content-Disposition") or ""):
+                continue  # logo da assinatura
+            return True
+    corpo = ""
+    for parte in msg.walk():
+        if parte.get_content_type() in ("text/plain", "text/html"):
+            try:
+                corpo += parte.get_payload(decode=True).decode(parte.get_content_charset() or "utf-8", "ignore")
+            except Exception:
+                pass
+    corpo = corpo.split("escreveu:")[0].lower()  # ignora o nosso e-mail citado embaixo
+    return any(l in corpo for l in LINKS_DE_ARQUIVO)
+
+
+def respostas_por_email(cobrancas):
+    """para -> True se alguém da assessoria mandou material por e-mail desde o texto 1."""
     senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
     if not senha:
         raise RuntimeError("Falta GMAIL_SENHA_APP")
-    alvos = {c["para"].lower() for c in cobrancas}
-    ids = {c.get("responder_a", "") for c in cobrancas if c.get("responder_a")}
-    achados = set()
+    achados = {}
     imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
     imap.login("portalafricas@gmail.com", senha)
     try:
@@ -67,21 +116,40 @@ def emails_que_responderam(cobrancas):
         desde = min(quando(c["texto1_em"]) for c in cobrancas).strftime("%d-%b-%Y")
         _, dados = imap.search(None, f'(SINCE "{desde}")')
         nums = dados[0].split()
-        if nums:
-            _, resp = imap.fetch(b",".join(nums), "(BODY.PEEK[HEADER.FIELDS (FROM IN-REPLY-TO REFERENCES)])")
-            for item in resp:
-                if isinstance(item, tuple):
-                    m = email.message_from_bytes(item[1])
-                    de = parseaddr(m.get("From", ""))[1].lower()
-                    refs = (m.get("In-Reply-To") or "") + " " + (m.get("References") or "")
-                    if de in alvos:
-                        achados.add(de)
-                    for c in cobrancas:
-                        if c.get("responder_a") and c["responder_a"] in refs:
-                            achados.add(c["para"].lower())
+        if not nums:
+            return achados
+        _, resp = imap.fetch(b",".join(nums), "(BODY.PEEK[HEADER.FIELDS (FROM IN-REPLY-TO REFERENCES DATE)])")
+        for item in resp:
+            if not isinstance(item, tuple):
+                continue
+            num = item[0].split()[0]
+            m = email.message_from_bytes(item[1])
+            de = parseaddr(m.get("From", ""))[1].lower()
+            refs = (m.get("In-Reply-To") or "") + " " + (m.get("References") or "")
+            try:
+                data = email.utils.parsedate_to_datetime(m.get("Date"))
+            except Exception:
+                data = None
+            for c in cobrancas:
+                if achados.get(c["para"]):
+                    continue
+                if data and data < quando(c["texto1_em"]):
+                    continue
+                if mesma_assessoria(de, c["para"]) or (c.get("responder_a") and c["responder_a"] in refs):
+                    _, partes = imap.fetch(num, "(BODY.PEEK[])")
+                    if tem_material(email.message_from_bytes(partes[0][1])):
+                        achados[c["para"]] = True
     finally:
         imap.logout()
     return achados
+
+
+def limite_evento(c):
+    """Evento: no máximo até a véspera, às 12h de Brasília (15h UTC)."""
+    if not c.get("evento_em"):
+        return None
+    dia = datetime.fromisoformat(c["evento_em"]).replace(hour=15, tzinfo=timezone.utc)
+    return dia - timedelta(days=1)
 
 
 def marcar_espera(c, situacao):
@@ -114,37 +182,46 @@ def main():
     cobrancas = [(a, ler(a, None)) for a in arquivos]
     cobrancas = [(a, c) for a, c in cobrancas if c]
     agora = datetime.now(timezone.utc)
-    # só consulta Cloudflare e caixa quando há algo vencendo (não gasta à toa)
-    vencendo = [(a, c) for a, c in cobrancas if agora >= quando(c["enviar_em"]) or agora >= quando(c["liberar_em"])]
-    if not vencendo:
-        print("Cobranças aguardando o horário:", ", ".join(os.path.basename(a) for a, _ in cobrancas))
-        return
+    for _, c in cobrancas:
+        lim = limite_evento(c)
+        c["_liberar"] = min(quando(c["liberar_em"]), lim) if lim else quando(c["liberar_em"])
+        c["_enviar"] = min(quando(c["enviar_em"]), lim - timedelta(hours=12)) if lim else quando(c["enviar_em"])
+    # só consulta Cloudflare e caixa a cada rodada se há cobrança ativa (as respostas param o relógio)
     try:
-        tokens = tokens_que_responderam()
-        enderecos = emails_que_responderam([c for _, c in vencendo])
+        pagina = respostas_pela_pagina()
+        por_email = respostas_por_email([c for _, c in cobrancas])
     except Exception as erro:
         print("Não consegui conferir as respostas agora; tento na próxima rodada:", erro)
         return
     enviar = False
-    for arq, c in vencendo:
-        respondeu = c.get("token") in tokens or c["para"].lower() in enderecos
-        if respondeu:
-            marcar_espera(c, "respondeu: montar carrossel e vídeo com o material dela (segue segurada nas redes)")
-            encerrar(arq, c, "assessoria respondeu")
-            print("Assessoria respondeu, cobrança cancelada:", c["para"])
+    for arq, c in cobrancas:
+        tirar = lambda d: {k: v for k, v in d.items() if not k.startswith("_")}
+        situacao = pagina.get(c.get("token")) or ("material" if por_email.get(c["para"]) else None)
+        if situacao == "recusou":
+            liberar_redes(c["materia"])
+            marcar_espera(c, "recusou: redes liberadas sem collab; vídeo com o que temos (prévia no painel)")
+            encerrar(arq, tirar(c), "assessoria recusou")
+            print("Assessoria recusou; redes liberadas:", c["para"])
             continue
-        if not c.get("cobranca_enviada") and agora >= quando(c["enviar_em"]):
+        if situacao == "material":
+            marcar_espera(c, "mandou material: montar carrossel e vídeo com ele (segue segurada nas redes)")
+            encerrar(arq, tirar(c), "assessoria mandou material")
+            print("Assessoria mandou material, cobrança encerrada:", c["para"])
+            continue
+        if not c.get("cobranca_enviada") and agora >= c["_enviar"] and agora < c["_liberar"]:
             os.makedirs(FILA, exist_ok=True)
             envio = {k: c[k] for k in ("para", "assunto", "html", "texto", "assinatura", "responder_a")}
             gravar(os.path.join(FILA, "cobranca-" + os.path.basename(arq)), envio)
             c["cobranca_enviada"] = agora.isoformat(timespec="minutes")
-            gravar(arq, c)
+            gravar(arq, tirar(c))
             enviar = True
             print("Cobrança na fila de envio:", c["para"])
-        if c.get("cobranca_enviada") and agora >= quando(c["liberar_em"]):
+        elif agora >= c["_liberar"]:
             liberar_redes(c["materia"])
-            marcar_espera(c, "sem resposta: carrossel liberado sem collab; vídeo liberado com o que temos (prévia no painel)")
-            encerrar(arq, c, "prazo vencido sem resposta")
+            marcar_espera(c, "sem material no prazo: carrossel liberado sem collab; vídeo com o que temos (prévia no painel)")
+            encerrar(arq, tirar(c), "prazo vencido sem material")
+        else:
+            print("Aguardando:", os.path.basename(arq))
     if enviar:
         r = subprocess.run([sys.executable, os.path.join(PASTA, "ferramentas", "enviar_email.py")])
         if r.returncode:

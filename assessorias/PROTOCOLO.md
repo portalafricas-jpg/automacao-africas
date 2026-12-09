@@ -63,3 +63,15 @@ Quem tem pressa é a assessoria; o Áfricas pode esperar para ter um conteúdo b
 5. Vídeo (deitado e em pé): só depois disso. Chegou material: vídeo com tudo (inclusive trechos do vídeo bruto enviado). Não chegou nada 24 horas depois da cobrança: carrossel e vídeo com o que temos, sem collab. A prévia do vídeo vai para o painel.
 6. Crédito em todo vídeo, em todas as redes onde for usado (YouTube, Instagram, Facebook, Threads, TikTok, LinkedIn), na descrição ou legenda: "Vídeo cedido e autorizado por [nome], [assessoria] (@assessoria)". Só com fotos do release: "Imagens autorizadas por [nome], [assessoria]".
 7. Quem controla o relógio é o robô (hora de envio do texto 1 em emails/enviados/, campo enviado_em). Nada disso se decide na conversa.
+
+## Casos que se repetem (aprovados por Washington em 09/12/2026)
+1. Material por e-mail (anexo, Drive, WeTransfer) em vez da página: recebemos e usamos. O robô agradece e manda, em outro e-mail, o texto 4 (convite ao cadastro com as vantagens: vídeo no YouTube, collab, Reels e Shorts, publicar sozinha).
+2. Link do YouTube ou do Instagram em vez do arquivo bruto: não baixamos; entra incorporado na matéria; o texto 4 pede o arquivo original pela página.
+3. Link que vence ou pede login (WeTransfer vence em 7 dias): o robô baixa na hora; se pedir login, responde pedindo de novo pela página.
+4. Fotos sem o nome de quem aparece: entram as que mostram o evento sem ninguém em destaque; retrato de uma pessoa só entra com o nome; para as outras, o robô pede os nomes.
+5. Resposta sem material ("obrigada"): não para o relógio. Só conta quem mandou material (anexo, link de arquivo ou envio pela página) ou recusou ("Não temos interesse": redes liberadas na hora, sem collab).
+6. Evento antes de vencer o prazo: a espera vai no máximo até a véspera do evento, às 12h (campo "evento_em" na cobrança).
+7. Outra pessoa da mesma assessoria responde: vale pelo mesmo domínio de e-mail (menos Gmail, Hotmail e afins).
+8. WhatsApp: fica de fora por enquanto (o robô não tem acesso; será configurado mais à frente).
+9. Já recebeu o texto 4 e manda de novo por e-mail: recebemos e mandamos o lembrete educado de usar a plataforma (texto 2), toda vez; pauta muito importante vai para o painel.
+- REGRA DOS E-MAILS: nenhum e-mail nosso oferece "responder com anexo". Material só pela página.

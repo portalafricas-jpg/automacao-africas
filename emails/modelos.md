@@ -15,6 +15,7 @@ Campos entre colchetes são preenchidos pelo robô. Nada de data ou "hoje" dentr
 - Os lembretes param na hora em que a pessoa responde ou clica em "Não temos interesse". Todos saem na mesma conversa do e-mail original.
 - Vídeos: só baixar o arquivo original enviado pela assessoria, com autorização. Nada de baixar do YouTube.
 - Descrição de todo vídeo publicado: "Vídeo cedido e autorizado por [nome], [assessoria] (@assessoria)" Vale para todas as redes onde o vídeo for usado. Só com fotos do release: "Imagens autorizadas por [nome], [assessoria]" (09/12/2026).
+- **Material só pela página (09/12/2026):** nenhum e-mail oferece "pode responder com anexo"; se a assessoria mandar por e-mail, recebemos e vai o texto 4 (convite ao cadastro). Casos em assessorias/PROTOCOLO.md.
 - **Espera pelo material (09/12/2026):** carrossel, story e vídeo esperam a resposta da assessoria: 24 horas depois do texto 1, cobrança (texto 3); mais 24 horas sem resposta, sai com o que temos. Detalhes em assessorias/PROTOCOLO.md.
 - Clipes de música: Reels e Shorts sem o som original, só imagem e narração. O piloto fica para depois.
 - Anexo de enquadramento: imagem de celular em pé (vídeo-convite) e de celular deitado com a pessoa no centro (entrevista). Mostrar ao Washington antes de usar.
