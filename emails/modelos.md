@@ -519,7 +519,7 @@ redacao@africas.com.br · WhatsApp (11) 95606-0503
 
 ---
 
-## Texto 5. Pedido de fotos (pauta boa sem foto real) — texto ajustado por Washington em 09/12/2026, aguarda o "sim" final
+## Texto 5. Pedido de fotos (pauta boa sem foto real) — aprovado por Washington em 09/12/2026
 
 Para assessoria cuja pauta tem protagonismo negro mas chegou sem foto real. A matéria só vai ao ar quando as fotos chegarem pela página.
 
