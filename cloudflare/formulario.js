@@ -162,8 +162,8 @@ ${d.fala ? `<div class="conta"><b>Sugestão de fala</b> (pode usar as suas palav
     const lista = (d.perguntas || []).map((p) => `<li>${esc(p)}</li>`).join("");
     return `<div class="secao pedido"><h2><span class="n">★</span>O pedido para vocês: entrevista para o YouTube</h2>${ouvir(6)}
 <p>Uma entrevista em vídeo sobre ${quem} para o nosso canal no YouTube, que vira também Reels e Shorts.</p>
-${lista ? `<div class="conta"><b>As perguntas que preparamos</b> (pode mudar ou acrescentar):<ol style="margin:6px 0 0 18px;padding:0">${lista}</ol></div>` : ""}
-<p><b>Como gravar:</b> celular <b>deitado</b>, quem fala no centro da imagem, lugar silencioso, no mínimo 2 minutos. Mande o arquivo original no campo de vídeos, mais abaixo. Por e-mail não precisa.</p></div>`;
+${lista ? `<div class="conta"><b>As perguntas que preparamos</b><ol style="margin:8px 0 8px 18px;padding:0;line-height:1.6">${lista}</ol>✏️ <b>Vocês podem mudar estas perguntas e acrescentar outras.</b></div>` : ""}
+<p><b>Como gravar:</b> celular <b>deitado</b>, quem fala no centro da imagem, lugar silencioso, <b>de 3 a 4 minutos</b> (pode ser mais). Mande o arquivo original no campo de vídeos, mais abaixo. Por e-mail não precisa.</p></div>`;
   }
   return "";
 }
