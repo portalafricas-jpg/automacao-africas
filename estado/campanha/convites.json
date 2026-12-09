@@ -203,9 +203,11 @@
    "token": "fSVmGVotRbxRFg",
    "pagina": "https://formulario-africas.africasplay.workers.dev/?t=fSVmGVotRbxRFg",
    "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=fSVmGVotRbxRFg&tipo=sem_interesse",
-   "pagina_gravada": false,
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "pagina_gravada": true,
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-09-convite-g1-entrevista-mayara-osilveira-gmail-com.json",
+   "enviado_em": "2026-12-09T18:17:39-03:00"
   },
   {
    "grupo": 1,
@@ -230,9 +232,11 @@
    "token": "A1anwiK1kCutYA",
    "pagina": "https://formulario-africas.africasplay.workers.dev/?t=A1anwiK1kCutYA",
    "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=A1anwiK1kCutYA&tipo=sem_interesse",
-   "pagina_gravada": false,
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "pagina_gravada": true,
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-09-convite-g1-entrevista-fatocoletivo-gmail-com.json",
+   "enviado_em": "2026-12-09T18:17:39-03:00"
   },
   {
    "grupo": 1,
