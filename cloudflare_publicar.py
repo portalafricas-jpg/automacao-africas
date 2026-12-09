@@ -73,6 +73,16 @@ def balde(cid):
     if NOME_R2 not in nomes:
         api("POST", f"/accounts/{cid}/r2/buckets", {"name": NOME_R2})
         print("Balde do R2 criado:", NOME_R2)
+    # Regra de 09/12/2026 (Washington): vídeos brutos saem 7 dias depois de publicados (robô) e, sem uso, em no máximo 30 dias.
+    # Fotos NÃO têm prazo: vão para a biblioteca de personalidades e espaços.
+    try:
+        api("PUT", f"/accounts/{cid}/r2/buckets/{NOME_R2}/lifecycle", {"rules": [
+            {"id": "videos-30-dias", "enabled": True, "conditions": {"prefix": "videos/"},
+             "deleteObjectsTransition": {"condition": {"type": "Age", "maxAge": 30 * 86400}},
+             "abortMultipartUploadsTransition": {"condition": {"type": "Age", "maxAge": 7 * 86400}}}]})
+        print("Regra do R2: vídeos apagados com 30 dias")
+    except SystemExit as e:
+        print("Regra do R2 não gravada:", e)
     return NOME_R2
 
 
