@@ -14,7 +14,8 @@ Campos entre colchetes são preenchidos pelo robô. Nada de data ou "hoje" dentr
 - Ordem: primeiro os ativos (aparecem no RSS do site), depois os parados.
 - Os lembretes param na hora em que a pessoa responde ou clica em "Não temos interesse". Todos saem na mesma conversa do e-mail original.
 - Vídeos: só baixar o arquivo original enviado pela assessoria, com autorização. Nada de baixar do YouTube.
-- Descrição de todo vídeo publicado: "Vídeo cedido e autorizado por [nome], [assessoria] (@assessoria)".
+- Descrição de todo vídeo publicado: "Vídeo cedido e autorizado por [nome], [assessoria] (@assessoria)" Vale para todas as redes onde o vídeo for usado. Só com fotos do release: "Imagens autorizadas por [nome], [assessoria]" (09/12/2026).
+- **Espera pelo material (09/12/2026):** carrossel, story e vídeo esperam a resposta da assessoria: 24 horas depois do texto 1, cobrança (texto 3); mais 24 horas sem resposta, sai com o que temos. Detalhes em assessorias/PROTOCOLO.md.
 - Clipes de música: Reels e Shorts sem o som original, só imagem e narração. O piloto fica para depois.
 - Anexo de enquadramento: imagem de celular em pé (vídeo-convite) e de celular deitado com a pessoa no centro (entrevista). Mostrar ao Washington antes de usar.
 - **Assinatura em rodízio (27/11/2026):** cada assessoria recebe de uma pessoa da equipe, sorteada entre todas: Thays Andrade, Maria Andrade, Washington Andrade, Larissa Mariano, Ricardo Martins e Vitor Lúcio Andrade. Formato: "[Nome] | Equipe Áfricas Play". Na mesma conversa (convite e lembretes), sempre o mesmo nome; o rodízio é entre assessorias.

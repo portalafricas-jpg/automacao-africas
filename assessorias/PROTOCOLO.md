@@ -53,3 +53,13 @@ Os textos dos e-mails e as regras de envio estão em `emails/modelos.md`. Este a
 - Conferir se a matéria está no site: SEMPRE pelo RSS geral do site (https://www.africas.com.br/noticias.xml), pelo robô no GitHub. Nunca abrir página do site pelo navegador, nunca pedir ao Washington para abrir link ou confirmar publicação, nunca gastar crédito com isso.
 - Texto 1 aprovado espera em emails/aguardando-site/ com o campo "aguardar_link". A cada rodada do robô (:02, :17, :32, :47), ferramentas/liberar_quando_no_site.py lê o RSS geral e, se a matéria está lá, envia o e-mail pelo redacao@. Sem nenhuma ação do Washington.
 - O que já foi aprovado segue sozinho; só vai ao Washington (painel) o que precisa de decisão nova ou prévia de peça visual.
+
+## Regra da espera pelo material (Washington, 09/12/2026, vale para todas as assessorias)
+Quem tem pressa é a assessoria; o Áfricas pode esperar para ter um conteúdo bem melhor e não gastar crédito duas vezes.
+1. Matéria: sai com o que tem (como sempre).
+2. Texto 1: traz a linha de prazo "Aguardamos o envio pela página em até 24 horas".
+3. Carrossel e story: ESPERAM. A matéria entra em estado/redes-segurar.json no momento em que o texto 1 é preparado (os collabs e os endereços vêm pela página, junto com as fotos).
+4. 24 horas depois do texto 1 sem resposta: o robô manda sozinho a cobrança (texto 3), mesma assinatura do rodízio, na mesma conversa, dando mais 24 horas.
+5. Vídeo (deitado e em pé): só depois disso. Chegou material: vídeo com tudo (inclusive trechos do vídeo bruto enviado). Não chegou nada 24 horas depois da cobrança: carrossel e vídeo com o que temos, sem collab. A prévia do vídeo vai para o painel.
+6. Crédito em todo vídeo, em todas as redes onde for usado (YouTube, Instagram, Facebook, Threads, TikTok, LinkedIn), na descrição ou legenda: "Vídeo cedido e autorizado por [nome], [assessoria] (@assessoria)". Só com fotos do release: "Imagens autorizadas por [nome], [assessoria]".
+7. Quem controla o relógio é o robô (hora de envio do texto 1 em emails/enviados/, campo enviado_em). Nada disso se decide na conversa.
