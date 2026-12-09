@@ -1,5 +1,6 @@
 name: Botões do painel
 
+# Aplica os botões do painel e monta a fila de aprovação com foto (etiqueta painel-fila).
 # Aplica os botões do painel (rascunhos AFRICAS-ACAO no Gmail) e grava o resultado na etiqueta painel-status.
 # Acionado pelo robô das redes a cada 15 minutos (ferramentas/garantir_painel.py), porque o agendador do GitHub atrasa.
 # Não usa o Claude (não gasta o crédito do plano). Sem nada esperando, termina em segundos.
@@ -23,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: pip install -q requests
+      - run: pip install -q requests pillow
       - name: Aplicar os botões
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
@@ -31,6 +32,11 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python painel_acoes.py
+      - name: Montar a fila de aprovação com as fotos
+        if: always()
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python painel_fila.py
       - name: Guardar o que mudou
         if: always()
         run: |

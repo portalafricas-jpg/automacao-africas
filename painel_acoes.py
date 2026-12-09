@@ -92,8 +92,44 @@ def aprovar(alvo, pedido):
             os.rename(cam + ".pausada", cam)
             return f"liberada: {rel} volta a sair no horário marcado"
         raise Recusado(f"não achei {rel}")
-    mudar_json(cam, aprovado=True, pausado=None, aprovado_em=agora_txt(), aprovado_por="painel")
+    if rel.startswith("materias/prontas/"):
+        return publicar_pronta(rel, cam, alvo)
+    campos = dict(aprovado=True, pausado=None, aprovado_em=agora_txt(), aprovado_por="painel")
+    if rel.startswith("estado/painel/fila/"):
+        campos["decidido"] = True
+        if alvo.get("categoria"):
+            campos["categoria"] = alvo["categoria"]
+    mudar_json(cam, **campos)
     return f"aprovado em {rel}"
+
+
+CATEGORIAS = {"protagonista", "cultura", "ancestralidade", "cotidiano", "mundo", "politica"}
+
+
+def publicar_pronta(rel, cam, alvo):
+    """Matéria pronta aprovada no painel (Parte C): grava a categoria escolhida e agenda para daqui a 5 minutos
+    em materias/ (o materia_manual.py publica no RSS da categoria e o site publica). Regra: sem categoria, não sai."""
+    m = ler(cam, None)
+    if not isinstance(m, dict) or not m.get("titulo"):
+        raise Recusado("a matéria pronta não pôde ser lida")
+    cat = str(alvo.get("categoria") or "").strip().lower()
+    if cat not in CATEGORIAS:
+        raise Recusado("escolha a categoria do site antes de aprovar")
+    quando = datetime.now(SP) + timedelta(minutes=5)
+    m.update(categoria=cat, publicar_em=quando.isoformat(timespec="seconds"), aprovado=True,
+             aprovado_em=agora_txt(), aprovado_por="painel")
+    for k in ("pendente", "pausado", "correcao"):
+        m.pop(k, None)
+    slug = os.path.basename(cam)[:-5]
+    if not m.get("link"):     # mesmo padrão das matérias da redação (ex.: Ouro de Tolo)
+        m["link"] = f"https://www.africas.com.br/artigo/{slug}"
+    destino_rel = f"materias/{quando.strftime('%Y-%m-%d')}-{slug}.json"
+    destino = os.path.join(PASTA, destino_rel)
+    if os.path.exists(destino):
+        raise Recusado(f"já existe {destino_rel}")
+    gravar(destino, m)
+    os.remove(cam)
+    return f"aprovada em {cat}: vai ao ar no site por volta das {quando.strftime('%Hh%M')} ({destino_rel})"
 
 
 def pausar(alvo, pedido):
