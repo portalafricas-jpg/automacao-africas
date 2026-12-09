@@ -169,3 +169,14 @@ if __name__ == "__main__":
         publicar()
     elif modo == "paginas":
         publicar_paginas()
+    elif modo == "verificar":
+        # Só leitura: confere a chave, a conta e o acesso ao KV e aos Workers. Não publica nada.
+        st = api("GET", "/user/tokens/verify")["result"].get("status")
+        print("Chave:", st)
+        cid = conta()
+        print("Conta encontrada: sim")
+        kvs = api("GET", f"/accounts/{cid}/storage/kv/namespaces?per_page=100")["result"]
+        print("KV acessível: sim,", len(kvs), "espaço(s):", ", ".join(n["title"] for n in kvs) or "nenhum ainda")
+        ws = api("GET", f"/accounts/{cid}/workers/scripts")["result"]
+        print("Workers acessível: sim,", len(ws), "robô(s):", ", ".join(w["id"] for w in ws) or "nenhum ainda")
+        print("RESULTADO: chave da Cloudflare OK")
