@@ -124,11 +124,11 @@ function limpar(h) {
   return h.replace(/^@+/, "").replace(/\/+$/, "").trim();
 }
 
-function statusMateria(d, redesOk = "") {
+function statusMateria(d, redesOk = "", falta = "falta você escolher abaixo") {
   const ver = d.link ? `<br><a class="ver" href="${esc(d.link)}" target="_blank" rel="noopener">Ver a matéria</a>` : "";
   return `<div class="status">
 <div class="lin"><i>✅</i><div><span class="tit">Sua matéria já está no site</span>${d.materia ? `<br>"${esc(d.materia)}"` : ""}${ver}</div></div>
-<div class="lin"><i>${redesOk ? "✅" : "⏳"}</i><div><span class="tit">Nas redes:</span> ${redesOk || "falta você escolher abaixo"}</div></div></div>`;
+<div class="lin"><i>${redesOk ? "✅" : "⏳"}</i><div><span class="tit">Nas redes:</span> ${redesOk || falta}</div></div></div>`;
 }
 
 function formulario(t, d, erro = "", v = {}) {
@@ -179,7 +179,7 @@ function paginaFotos(t, d, ja) {
 <div class="usos"><div class="uso"><b>Na matéria</b>um conjunto pequeno e bem montado</div>
 <div class="uso"><b>No carrossel</b>Instagram e Facebook</div><div class="uso"><b>No YouTube</b>vídeo com as melhores fotos</div></div>
 <p style="margin-top:12px">Regras: JPG ou PNG, até ${MAX_MB} MB cada, no mínimo 1080 pixels no lado menor, até ${MAX_FOTOS} fotos por matéria. Em cada foto, diga quem aparece. Isso evita foto com o nome errado.</p>
-${statusMateria(d)}</div>`;
+${statusMateria(d, "", "a escolha das redes fica no link “Voltar para a escolha das redes”")}</div>`;
   const dir = `<div class="dir">${resta === 0 ? `<div class="erro">Já recebemos ${MAX_FOTOS} fotos desta matéria. Obrigado!</div>` : `
 <label class="t">Crédito das fotos<span class="dica">Obrigatório. Nome do fotógrafo ou de quem cedeu. Vale para todas; dá para mudar em cada foto.</span></label>
 <input class="texto" id="credito" placeholder="Ex.: Foto: Maria Silva">
