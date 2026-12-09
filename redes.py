@@ -1022,8 +1022,16 @@ def main_publicar():
     cadastro_assessorias.registrar(itens, log)  # assessorias: só lê e anota (27/11/2026)
     limite_inicio = datetime.fromisoformat(estado["inicio"]) - timedelta(hours=3)
     novas = 0
+    # 09/12/2026: trava das assessorias também no modo publicar (antes só valia no ensaio).
+    # Matéria em estado/redes-segurar.json espera o material; tirar o título da lista libera.
+    segurar = {normalizar(t) for t in ler_json(os.path.join(PASTA_ESTADO, "redes-segurar.json"), [])}
+    fila = [f for f in fila if normalizar(f.get("titulo", "")) not in segurar]
+    fila_stories = [f for f in fila_stories if normalizar(f.get("titulo", "")) not in segurar]
     for item in sorted(itens, key=lambda i: i["quando"] or agora):
         if not item["link"] or item["link"] in vistos:
+            continue
+        if normalizar(item["titulo"]) in segurar:
+            log(f"Segurada para as redes (aguardando material da assessoria): {item['titulo'][:70]}")
             continue
         vistos.add(item["link"])
         if not item["quando"] or item["quando"] < limite_inicio:
