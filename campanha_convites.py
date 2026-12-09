@@ -132,7 +132,45 @@ def texto_modelo1(it):
     return f"{it['primeiro']}, sentimos falta das pautas de vocês no Áfricas", t, [CADASTRO_URL, PASSO_URL]
 
 
-TEXTOS = {1: texto_grupo1, 2: texto_escola, 3: texto_modelo1, 4: texto_modelo1}
+def saudacao(it):
+    """Grupo 4: o nome da instituição, sem as anotações entre parênteses; os outros: o primeiro nome de sempre."""
+    n = it["nome"] if it.get("grupo") == 4 else it["primeiro"]
+    return re.sub(r"\s*\([^)]*\)", "", n).strip() or "tudo bem"
+
+
+def texto_convidado(it):
+    """Grupo 4 (convidados, em geral instituições): o texto das escolas adaptado (09/12/2026)."""
+    p = saudacao(it)
+    t = (f"Olá, {p}!\n\n"
+         "O Áfricas Play é o portal e app de cultura e protagonismo negro, com mais de 5 mil downloads, e queremos dar espaço às ações, aos projetos e aos eventos de vocês.\n\n"
+         "Por isso, convidamos vocês a publicar as notícias direto na nossa plataforma, de graça:\n"
+         "✨ matéria no site e no app Áfricas Play, com notificação no celular;\n"
+         "✨ post nas nossas redes em collab com o Instagram de vocês;\n"
+         "✨ vídeos no nosso canal do YouTube, em Reels e em Shorts. A nossa equipe edita.\n\n"
+         f"Cadastro 👉 {CADASTRO_URL}\nPasso a passo 👉 {PASSO_URL}\n\n"
+         "Qualquer dúvida, é só responder este e-mail ou chamar no WhatsApp (11) 95606-0503.\n"
+         "Se não quiser mais receber esses e-mails, é só nos avisar.\n\n"
+         f"Um abraço,\n{it['assinatura']} | Equipe Áfricas Play\nredacao@africas.com.br")
+    return f"{p}, as notícias de vocês no Áfricas Play", t, [CADASTRO_URL, PASSO_URL]
+
+
+def texto_lembrete(it, n):
+    """Lembretes 2 e 3 do modelo 1 (emails/modelos.md), com o caminho novo: cadastro e passo a passo (09/12/2026)."""
+    fim = f"Um abraço,\n{it['assinatura']} | Equipe Áfricas Play\nredacao@africas.com.br"
+    if n == 1:
+        t = (f"Oi, {saudacao(it)}, tudo bem?\n\nVocê chegou a receber o nosso e-mail sobre as novidades? Ainda não recebemos o retorno de vocês.\n\n"
+             f"É rapidinho: basta entrar na plataforma e publicar a próxima pauta.\nCadastro 👉 {CADASTRO_URL}\nPasso a passo 👉 {PASSO_URL}\n\n"
+             "Depois disso, as matérias de vocês já saem em collab nas nossas redes.\n"
+             "Se não quiser mais receber esses e-mails, é só nos avisar.\n\n" + fim)
+    else:
+        t = (f"Olá, {saudacao(it)}!\n\nPassando só para não deixar vocês de fora: as novidades do Áfricas (collab no Instagram, vídeos no YouTube e edição feita pela nossa equipe) continuam esperando por vocês.\n\n"
+             f"Cadastro 👉 {CADASTRO_URL}\nPasso a passo 👉 {PASSO_URL}\n\n"
+             "Qualquer dificuldade, é só chamar no WhatsApp (11) 95606-0503.\n"
+             "Se não quiser mais receber esses e-mails, é só nos avisar.\n\n" + fim)
+    return t, [CADASTRO_URL, PASSO_URL]
+
+
+TEXTOS = {1: texto_grupo1, 2: texto_escola, 3: texto_modelo1, 4: texto_convidado}
 
 
 # ------------------------------------------------------------------ montar a lista
@@ -160,7 +198,7 @@ FERRAMENTA = {"name": "dados_da_materia", "description": "Dados para o e-mail de
                   "nome_evento": {"type": "string"}, "data_evento": {"type": "string", "description": "Ex.: 12 de dezembro"},
                   "data_evento_iso": {"type": "string", "description": "AAAA-MM-DD do evento (o primeiro dia), se houver; vazio se não houver."},
                   "local": {"type": "string"},
-                  "perguntas": {"type": "array", "items": {"type": "string"}, "description": "3 perguntas curtas de entrevista para o canal do YouTube, tiradas da matéria."}},
+                  "perguntas": {"type": "array", "items": {"type": "string"}, "description": "6 perguntas curtas de entrevista para o canal do YouTube, tiradas da matéria."}},
                   "required": ["artista", "evento", "perguntas"]}}
 
 
@@ -197,7 +235,7 @@ def montar():
                 d = {"artista": "", "evento": False, "perguntas": []}
             hoje = datetime.now(SP).strftime("%Y-%m-%d")
             pedido = "convite" if d.get("evento") and d.get("nome_evento") and (d.get("data_evento_iso") or "") >= hoje else "entrevista"
-            perguntas = [q for q in (d.get("perguntas") or []) if q and not re.search(r"unknown|<|>", q, re.I)][:3]
+            perguntas = [q for q in (d.get("perguntas") or []) if q and not re.search(r"unknown|<|>", q, re.I)][:6]
             fala = ""
             if pedido == "convite":
                 quem = d.get("artista") or "o artista"
@@ -270,6 +308,8 @@ def rodar():
         print("Campanha ainda não montada.")
         return
     agora = datetime.now(SP)
+    respostas(est, agora)
+    encadear(est)
     ultima_hora = sum(1 for it in est["itens"] if it.get("enviado_em") and
                       datetime.fromisoformat(it["enviado_em"]) > agora - timedelta(hours=1))
     vaga = min(POR_RODADA, POR_HORA - ultima_hora)
@@ -293,7 +333,7 @@ def rodar():
             print("Falhou:", it["email"], type(e).__name__, str(e)[:120])
     # 2º e-mail do grupo 1: quem recebeu o pedido de vídeo-convite recebe o pedido de entrevista 3 dias depois
     for it in est["itens"]:
-        if feitos >= vaga or it.get("grupo") != 1 or it.get("pedido") != "convite" or it.get("entrevista_em"):
+        if feitos >= vaga or it.get("grupo") != 1 or it.get("pedido") != "convite" or it.get("entrevista_em") or it.get("status") != "na fila de envio":
             continue
         if not it.get("enviado_em") or datetime.fromisoformat(it["enviado_em"]) > agora - timedelta(days=3):
             continue
@@ -308,8 +348,159 @@ def rodar():
             print(f"Entrevista (2º e-mail) grupo 1: {it['email']}")
         except Exception as e:
             print("Falhou a entrevista:", it["email"], type(e).__name__)
+    feitos += lembretes(est, vaga - feitos, agora)
     gravar(ARQ, est)
     print(f"Rodada: {feitos} convite(s) na fila; {ultima_hora} na última hora (limite {POR_HORA}).")
+
+
+# ------------------------------------------------------------------ sequência, respostas e lembretes (09/12/2026)
+SAIR = ("não tenho interesse", "nao tenho interesse", "não temos interesse", "nao temos interesse", "sem interesse",
+        "não quero mais receber", "nao quero mais receber", "não quero receber", "nao quero receber", "descadastr",
+        "remover meu", "parar de receber", "não enviar mais", "nao enviar mais", "unsubscribe")
+
+
+def encadear(est):
+    """Washington (09/12/2026): acabou um grupo, começa o próximo, sem pedir o sim dele. Ordem 1 > 2 > 3 > 4."""
+    for a, b in ((1, 2), (2, 3), (3, 4)):
+        if est["ligado"].get(str(a)) and not est["ligado"].get(str(b)) and \
+                not any(it["grupo"] == a and it["status"] == "pendente" for it in est["itens"]):
+            est["ligado"][str(b)] = True
+            print(f"Grupo {a} terminou: grupo {b} ligado.")
+
+
+def dias_uteis(desde, ate):
+    d, n = desde.date(), 0
+    while d < ate.date():
+        d += timedelta(days=1)
+        n += d.weekday() < 5
+    return n
+
+
+def lembretes(est, vaga, agora):
+    """Grupos 3 e 4: lembrete 2 (4 dias úteis depois) e lembrete 3 (5 dias úteis depois do 2), na mesma conversa."""
+    if vaga <= 0 or not (agora.weekday() < 5 and 9 <= agora.hour < 18):
+        return 0
+    feitos = 0
+    for it in est["itens"]:
+        if feitos >= vaga:
+            break
+        if it.get("grupo") not in (3, 4) or it.get("status") != "na fila de envio" or not it.get("enviado_em"):
+            continue
+        n = len(it.get("lembretes", []))
+        if n >= 2:
+            continue
+        base = datetime.fromisoformat(it["lembretes"][-1] if n else it["enviado_em"])
+        if dias_uteis(base, agora) < (4 if n == 0 else 5):
+            continue
+        orig = ler(os.path.join(PASTA, "emails", "enviados", it.get("arquivo") or "-"), {})
+        if not orig.get("message_id"):
+            continue
+        t, links = texto_lembrete(it, n + 1)
+        nome = f"{agora.strftime('%Y-%m-%d')}-convite-g{it['grupo']}-lembrete{n + 1}-{re.sub(r'[^a-z0-9]', '-', it['email'])[:40]}.json"
+        gravar(os.path.join(FILA, nome), {"para": it["email"], "assunto": "Re: " + orig.get("assunto", ""), "texto": t,
+                                          "html": em_html(t, links), "assinatura": it["assinatura"], "campanha": "convites",
+                                          "grupo": it["grupo"], "teste": False, "responder_a": orig["message_id"]})
+        it.setdefault("lembretes", []).append(agora.isoformat(timespec="seconds"))
+        feitos += 1
+        print(f"Lembrete {n + 1} grupo {it['grupo']}: {it['email']}")
+    return feitos
+
+
+def _sair_do_cadastro(email):
+    arq = os.path.join(PASTA, "assessorias", "cadastro.json")
+    cad = ler(arq, None)
+    if not cad:
+        return
+    for p in cad.get("pessoas", []):
+        if (p.get("email") or "").lower() == email:
+            p["convite"] = "descadastrado"
+    gravar(arq, cad)
+
+
+def _card_resposta(it, assunto, trecho, agora):
+    """Resposta por e-mail que não é recusa: vai para o painel (só informação), para Washington ver."""
+    pasta = os.path.join(PASTA, "estado", "painel", "fila")
+    os.makedirs(pasta, exist_ok=True)
+    cid = "camp-" + hashlib.sha1(it["email"].encode()).hexdigest()[:10]
+    gravar(os.path.join(pasta, cid + ".json"), {
+        "id": cid, "tipo": "Resposta da campanha", "fase": "info", "aba": "hoje", "quando": agora.isoformat(timespec="seconds"),
+        "titulo": f"{it['nome']} respondeu o convite (grupo {it['grupo']})",
+        "texto": f"Assunto: {assunto}\n\n{trecho}\n\nOs lembretes para esse contato pararam."})
+
+
+def respostas(est, agora):
+    """Olha as respostas na página (KV do formulário) e por e-mail; quem respondeu não recebe mais lembrete."""
+    enviados = [it for it in est["itens"] if it.get("enviado_em") and it.get("status") == "na fila de envio"]
+    if not enviados:
+        return
+    try:
+        import cloudflare_publicar as C
+        por_token = {it["token"]: it for it in enviados if it.get("token")}
+        for r in C.ler_respostas():
+            it = por_token.get(r.get("token"))
+            if it:
+                recusa = (r.get("tipo") or "").lower() in FORA
+                it["status"] = "recusou (página)" if recusa else "respondeu pela página"
+                it["respondeu_em"] = agora.isoformat(timespec="seconds")
+                if recusa:
+                    _sair_do_cadastro(it["email"])
+                print("Resposta na página:", it["email"], it["status"])
+    except (Exception, SystemExit) as e:  # o cloudflare_publicar avisa erro com SystemExit
+        print("Respostas da página: não li agora", type(e).__name__)
+    conta = os.environ.get("GMAIL_CONTA", "")
+    senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
+    if not conta or not senha:
+        return
+    import email as E
+    import imaplib
+    from email.header import decode_header, make_header
+    from email.utils import parseaddr, parsedate_to_datetime
+    por_email = {it["email"]: it for it in enviados if it.get("status") == "na fila de envio"}
+    desde = min(datetime.fromisoformat(it["enviado_em"]) for it in enviados).strftime("%d-%b-%Y")
+    try:
+        im = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
+        im.login(conta, senha)
+        im.select("INBOX", readonly=True)
+        ids = im.search(None, "SINCE", desde)[1][0].split()[-500:]
+        if not ids:
+            im.logout()
+            return
+        _, dados = im.fetch(b",".join(ids), "(BODY.PEEK[HEADER.FIELDS (FROM DATE)])")
+        achados = []
+        for i, parte in zip(ids, [d for d in dados if isinstance(d, tuple)]):
+            m = E.message_from_bytes(parte[1])
+            de = parseaddr(m.get("From", ""))[1].lower()
+            it = por_email.get(de)
+            if not it:
+                continue
+            try:
+                quando = parsedate_to_datetime(m.get("Date"))
+                if quando < datetime.fromisoformat(it["enviado_em"]):
+                    continue
+            except Exception:
+                pass
+            achados.append((i, it))
+        for i, it in achados:
+            m = E.message_from_bytes(im.fetch(i, "(BODY.PEEK[])")[1][0][1])
+            assunto = str(make_header(decode_header(m.get("Subject", ""))))
+            corpo = ""
+            for p in (m.walk() if m.is_multipart() else [m]):
+                if p.get_content_type() == "text/plain":
+                    corpo = p.get_payload(decode=True).decode(p.get_content_charset() or "utf-8", "replace")
+                    break
+            novo = re.split(r"\n\s*(?:Em .{5,80}escreveu:|On .{5,80}wrote:|-----)", corpo)[0].strip()
+            low = (assunto + " " + novo).lower()
+            it["respondeu_em"] = agora.isoformat(timespec="seconds")
+            if any(s in low for s in SAIR):
+                it["status"] = "recusou (e-mail)"
+                _sair_do_cadastro(it["email"])
+            else:
+                it["status"] = "respondeu por e-mail"
+                _card_resposta(it, assunto, novo[:900], agora)
+            print("Resposta por e-mail:", it["email"], it["status"])
+        im.logout()
+    except Exception as e:
+        print("Respostas por e-mail: não li agora", type(e).__name__, str(e)[:120])
 
 
 def teste(grupo):
