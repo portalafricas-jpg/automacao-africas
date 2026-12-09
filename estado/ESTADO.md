@@ -14,6 +14,15 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - **Ter 8/12, 19h (crédito renova às 18h):** bloco pesado (lista em `estado/pendencias/2026-12-01-relatorio-geral.md`, parte "Terça 19h").
 - **Economia de crédito:** não colar relatórios longos em várias abas; material do evento em blocos; texto copiado em vez de print; nada de navegador quando há API.
 
+## Ordem das fases (Fase 2 em diante, definida por Washington em 09/12/2026)
+1. Painel de verdade: FECHADO em 09/12 (números reais, botões que aplicam, fila com foto, categoria automática).
+2. Robô da triagem do redacao@ (lê, responde pelos modelos, segura as redes, manda prévias para a fila do painel). Primeiro teste: todas as pautas não respondidas.
+3. DIVULGAÇÃO do que estamos criando (pedido de Washington, 09/12): mostrar que o Áfricas oferece ferramentas exclusivas entre os sites negros, por exemplo o atendimento às assessorias (cadastro, formulário, collab, cobrança automática), como ferramenta do portal criada pelo Áfricas para formar uma comunidade. Onde: Instagram pessoal e LinkedIn pessoal do Washington (primeira pessoa, como CEO) e LinkedIn do Áfricas. Junto: estudar o que sai em cada rede para aproveitar todo o conteúdo diário. Entra logo depois da triagem, ou dentro de uma fase em que se encaixe (ex.: redes).
+4. Redes: filtro de repetição, prioridade por engajamento, cortar posts sem apelo.
+5. YouTube: grade das 12h e 19h, Shorts e vídeos com várias fotos, capas antigas.
+6. Biblioteca: conferir as fotos "a conferir".
+7. Por último: Política dentro do Radar e a categoria Carnaval.
+
 ## Regras inegociáveis em vigor (02/12/2026)
 - Sem foto real e adequada da pessoa ou do fato: **não publica** (portal, redes e matéria manual). Trava no código.
 - Foto sem nitidez, pequena, print de tela ou fora do tema: **não sai** nas redes. Trava no código (`redes.py`, `SemFotoBoa`).
@@ -41,6 +50,7 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
 
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 09/12/2026 · Fase 2 · Painel · Washington: categoria do site AUTOMÁTICA (vale a do robô; troca só se quiser) e botão "Aprovar todas" na fila; não aprovar uma por uma. Fase nova 3 (Divulgação das ferramentas exclusivas) na Ordem das fases · todas as abas.
 - 09/12/2026 · Fase 2 · Painel e robô da triagem · Painel de verdade FECHADO (A números e gráficos reais; B botões que aplicam em até 15 min; C fila com foto, matéria pronta aprovada com escolha da categoria e publicada 5 min depois, agendadas com Pausar/Liberar, chaves do Automático valendo; matéria pronta nunca no automático). Acionador no redes.yml (cron-job.org) garante painel-numeros, painel-acoes e ao-vivo, que o agendador do GitHub rodava só a cada 12 h. Threads sem permissão de números. Próximo: robô da triagem (põe as prévias em estado/painel/fila) · todas as abas.
 - 09/12/2026 · Fase 2 (assessorias) · Regra da espera pelo material (carrossel/story/vídeo esperam a assessoria; texto 3 cobrança; agendados), trava das redes corrigida no modo publicar, carrossel com todas as fotos + biblioteca, casos das assessorias no PROTOCOLO.md, textos 3 e 4 aprovados. Corre dos Crias publicado (redes até a véspera 11/12 12h). Cáren Cruz pronta em materias/prontas. Calendário Afro 15–21/12 APROVADO (robôs montam sáb e dom 2h). Lote de pautas espera o robô da triagem · todas as abas.
 - 08/12/2026 · Calendário Afro (tarefa de terça) · Semana 15–21/12: 7 pastas com ficha.md (fatos com fonte), roteiro.json (curto e completo), busca.json, imagens conferidas e decupagem.json. Robôs genéricos video-hyperframes/calendario_episodio.py e calendario_episodio_deitado.py + calendario-montar.yml (sáb/dom de madrugada, só aprovados; Reels e Shorts em arquivos separados com a tela final padrão). E-mail de validação enviado; item no painel. Nada publicado nem agendado · Washington (validar na quarta).
