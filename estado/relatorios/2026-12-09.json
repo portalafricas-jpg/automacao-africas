@@ -922,5 +922,49 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Bastidores de set de filme com fotos de atores, sem fato relevante nem conexão com a temática racial; mais próximo de 'famoso visto em lugar' do que de trabalho noticiado."
+ },
+ {
+  "hora": "02:32",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "vevo",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5sSFlMdVZLMnUyczE5ZWEtYzYyeDVqSldfbWtjRWpSUEJHZUt6NXdzSDlPbGdNRExXR2VFQTUwTzBpTGtxSnVXa0dB?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Hyldon",
+  "titulo": "A Virada - Ignição Da Alma",
+  "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNWTNXbldPSXBsc3FHczRjMzZtX3RBaURuNWJUdldGcDlBR3NFZ0NhM3ZMS0lpR0ZZRVRuWnBjSVQyUjZfRzAtQTdjd01wQVBvODIwUndUVjF0YXdySWtOVnlJOUJ0eXdnU0tFZElpb3dNZkp6UnZVZFhmX1VqTC1TSXNyMnNubkE2Qzhmd2JWUjhXV1JFZ25zOTZ2azFjbmtIOFdZS1l4aEFZS2tEM0swNGFfMTAwaHVySjMydDVDTm4xQk1YQzZuenJoUWU4cTk2SDB1VE9fS1pOczhNb19QSDVvNzhrY09MQy1hd3hpbXh5N2Q3anBiZElyeloxMWxZSzdZU0ZKNW5KZUlQMWpPTDZxb3dFUTJ6QlRBcmk3aS1LY0pDM3pzTHdzajc0THBxa01nLUlCbF9sa2pEWkFHUnJfWUdPZkhJZ2pHUzBISVZscFdhd2xZNDI1RWg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Página de venda de ingressos (A Virada - Ignição Da Alma), conteúdo publicitário sem informação suficiente para matéria."
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Carnaval de Salvador é eleito a “Gaydeira Mais Gostosa do Ano” pelo público LGBTQIA+ em 2026",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMEFYbjR0a05BVlViaF8zSi1HRG9VZzlHQmtDMEJ4c09ueDhJMVdqTkp0QlR2NjV5S3g3azVwQVZOWUIzbmZ1Z1UzQUt0NEJ1SkxpbTF4SExVM1haQXZEeF8wbnlSS0dyUmNOSjBCR002NFNQMHZYNkZ0Qk9NVlJzdEppME5sY1RpTDZubkdERlNZcXBVMGxzNmViWVhzYW1hNHltb1lLWDJNMFJpOTRwZ2lJN2ZXRzIxcVBzRXg2MA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Eleição do Carnaval de Salvador pelo público LGBTQIA+ é enquete de público sem relação com a temática racial nem fato relevante para a população negra."
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Mari Fernandez",
+  "titulo": "Rafa Kalimann volta a ser loira e compartilha novo visual com seguidores",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObnBYMkNjUmh3LXlOQkk3ekpGSVNBc0t4dDlyQ0Uwam03ZWNjTWdVMXEzd1ZWa0FzUlBBdEppdkxTcUhIUVBmb2RDTjl0X19NOTBXSUpMVDhCUzRKdnNOcUdxYmFhdmJoUWtYWG1kWXl4a2M3TGViN0lMaDVpUXBZbExHTUJvWVVIVHBqaFd2MVlxM2RmYTVJSWMxbGdGQkN1TVpGTllDbw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Mudança de visual de Rafa Kalimann é vida pessoal e aparência, não é notícia nem tem relação com a temática racial."
  }
 ]
