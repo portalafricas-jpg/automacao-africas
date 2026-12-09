@@ -838,5 +838,13 @@
   "busca": "\"Lincoln Senna\"",
   "grupo": 0,
   "auto": "2026-12-09"
+ },
+ {
+  "nome": "Busca - Brô MC's",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Brô MC's\"",
+  "grupo": 2,
+  "auto": "2026-12-09"
  }
 ]
