@@ -335,6 +335,23 @@ if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "rodar"
     if modo == "montar":
         montar()
+    elif modo == "conferir":
+        # confere a página de um token: o que está no KV e o que o site mostra
+        import cloudflare_publicar as Cf, urllib.parse
+        tok = sys.argv[2]
+        dd = Cf._dados()
+        chave = urllib.parse.quote(f"p:{tok}", safe="")
+        try:
+            v = Cf.api("GET", f"/accounts/{dd['conta']}/storage/kv/namespaces/{dd['kv']}/values/{chave}", cru=True)
+            print("KV:", str(v)[:300])
+        except Exception as e:
+            print("KV falhou:", type(e).__name__, str(e)[:200])
+        print("Endereço gravado no formulario.json:", dd.get("endereco"), "| kv:", dd.get("kv"))
+        for ua in ("Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36",):
+            req = urllib.request.Request(f"https://formulario-africas.africasplay.workers.dev/?t={tok}", headers={"User-Agent": ua})
+            h = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+            print("Página:", len(h), "bytes | tem 'O pedido para vocês':", "O pedido para vocês" in h, "| tem 'Olá,':", "Olá," in h)
+            print(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))[:400])
     elif modo == "refazer1":
         est = ler(ARQ, {})
         est["itens"] = [x for x in est.get("itens", []) if not (x["grupo"] == 1 and x["status"] == "pendente")]
