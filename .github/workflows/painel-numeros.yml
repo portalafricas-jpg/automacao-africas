@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests
+      - run: pip install -q requests cryptography
       - name: Buscar e gravar os números
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}

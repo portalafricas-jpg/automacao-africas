@@ -89,6 +89,25 @@ def youtube():
         return {}
 
 
+def threads():
+    """Seguidores do Threads (conectado em 07/12/2026). Precisa da permissão de números (threads_manage_insights);
+    se a autorização não tiver essa permissão, fica de fora e o painel mostra só "conectado"."""
+    try:
+        import threads as T
+        tok, uid = T._token()
+        d = T._get(f"{uid}/threads_insights", {"metric": "followers_count", "access_token": tok})
+        for m in d.get("data", []):
+            if m.get("name") == "followers_count":
+                v = (m.get("total_value") or {}).get("value")
+                if v is None and m.get("values"):
+                    v = m["values"][-1].get("value")
+                if v is not None:
+                    return {"threads": int(v)}
+    except Exception as e:
+        print("Threads:", type(e).__name__, str(e)[:120])
+    return {}
+
+
 def por_dia(arq, campo):
     """Quantas peças saíram por dia (horário de São Paulo), a partir do registro dos robôs."""
     return Counter(dia_sp(x.get(campo)) for x in ler(os.path.join("estado", arq), []) if x.get(campo))
@@ -104,11 +123,11 @@ def historico(n, site, redes):
             if h.get(k) is not None:
                 linhas[h["dia"]][k] = h[k]
     for h in ler("estado/relatorios/numeros-historico.json", []):
-        for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos"):
+        for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads"):
             if h.get(k) is not None:
                 linhas[h["dia"]][k] = h[k]
     hoje = datetime.now(SP).strftime("%Y-%m-%d")
-    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos"):
+    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads"):
         if n.get(k) is not None:
             linhas[hoje][k] = n[k]
     for dia, q in site.items():
@@ -119,7 +138,7 @@ def historico(n, site, redes):
             linhas[dia]["redes"] = q
     corte = (datetime.now(SP) - timedelta(days=DIAS_GRAFICO - 1)).strftime("%Y-%m-%d")
     CURTO = {"instagram": "ig", "facebook": "fb", "youtube": "yt", "youtube_views": "ytv",
-             "youtube_videos": "ytn", "site": "site", "redes": "redes"}
+             "youtube_videos": "ytn", "threads": "th", "site": "site", "redes": "redes"}
     return [{"dia": d, **{CURTO[k]: v for k, v in linhas[d].items()}} for d in sorted(linhas) if d >= corte]
 
 
@@ -208,7 +227,7 @@ def guardar_dia(n):
     if any(h.get("dia") == hoje for h in hist):
         return False
     linha = {"dia": hoje}
-    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos"):
+    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads"):
         if n.get(k) is not None:
             linha[k] = n[k]
     hist.append(linha)
@@ -218,7 +237,7 @@ def guardar_dia(n):
 
 
 def montar():
-    n = {**meta(), **youtube()}
+    n = {**meta(), **youtube(), **threads()}
     site, redes = por_dia("publicadas.json", "publicado_em"), por_dia("posts-redes.json", "publicado_em")
     hoje = datetime.now(SP).strftime("%Y-%m-%d")
     n["site_hoje"], n["redes_hoje"] = site.get(hoje, 0), redes.get(hoje, 0)
@@ -229,7 +248,9 @@ def montar():
     n["hist"] = hist
     n.update(instagram_detalhe())
     # canais sem ligação: o painel mostra "não ligado" em vez de número
-    n["nao_ligados"] = ["LinkedIn", "TikTok", "Threads", "Site (visitas)", "App (downloads)"]
+    n["nao_ligados"] = ["LinkedIn", "TikTok", "Site (visitas)", "App (downloads)"]
+    if n.get("threads") is None:
+        n["conectados_sem_numero"] = ["Threads"]
     return n
 
 

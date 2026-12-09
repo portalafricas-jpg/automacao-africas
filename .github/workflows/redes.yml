@@ -29,6 +29,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 ferramentas/garantir_short.py
 
+      - name: Garantir os números do painel a cada 30 minutos (o agendador do GitHub atrasa)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 ferramentas/garantir_painel.py
+
       - name: Preparar o Python
         uses: actions/setup-python@v5
         with:
