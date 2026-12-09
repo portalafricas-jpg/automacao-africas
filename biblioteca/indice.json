@@ -223,6 +223,13 @@
      "origem": "BK’ vai a Los Angeles gravar álbum com Interscope",
      "link": "https://portalrapmais.com/bk-los-angeles-gravar-novo-album-2027/",
      "status": "a conferir"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/luedji-luna/bk.jpg",
+     "credito": "Fellipe do Ó",
+     "origem": "Lançamento de Total Arte Vol. 1 (AUR, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
     }
    ]
   },
@@ -990,6 +997,106 @@
      "status": "conferida",
      "origem": "Festival Libert+ (Assessoria Bianco, Drive de divulgação, 09/12/2026)",
      "link": "https://drive.google.com/drive/folders/1SlVo61e6_kSBi_ItNyyo3Zykhu_Sgogv"
+    }
+   ]
+  },
+  "luedji-luna": {
+   "nome": "Luedji Luna",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/luedji-luna/luedji-luna-capa.jpg",
+     "credito": "Fellipe do Ó",
+     "origem": "Lançamento de Total Arte Vol. 1 (AUR, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/luedji-luna/luedji-luna-2.jpg",
+     "credito": "Fellipe do Ó",
+     "origem": "Lançamento de Total Arte Vol. 1 (AUR, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    }
+   ]
+  },
+  "renata-leoa": {
+   "nome": "Renata Leoa",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/luedji-luna/renata-leoa.jpg",
+     "credito": "Fellipe do Ó",
+     "origem": "Lançamento de Total Arte Vol. 1 (AUR, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    }
+   ]
+  },
+  "jotape": {
+   "nome": "JotaPê",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/luedji-luna/jotape.jpg",
+     "credito": "Fellipe do Ó",
+     "origem": "Lançamento de Total Arte Vol. 1 (AUR, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    }
+   ]
+  },
+  "hodari": {
+   "nome": "Hodari",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/luedji-luna/hodari.jpg",
+     "credito": "Fellipe do Ó",
+     "origem": "Lançamento de Total Arte Vol. 1 (AUR, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    }
+   ]
+  },
+  "exposicao-afromayores": {
+   "nome": "Exposição Afromayores (Centro Cultural Pretos Novos)",
+   "tipo": "lugar",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/afromayores/afromayores-capa.jpg",
+     "credito": "Laurent Leger-Adame",
+     "origem": "Afromayores (BriefCom, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/afromayores/olga.jpg",
+     "credito": "Laurent Leger-Adame",
+     "origem": "Afromayores (BriefCom, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/afromayores/hafida.jpg",
+     "credito": "Laurent Leger-Adame",
+     "origem": "Afromayores (BriefCom, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/afromayores/jose.jpg",
+     "credito": "Laurent Leger-Adame",
+     "origem": "Afromayores (BriefCom, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/afromayores/batata.jpg",
+     "credito": "Laurent Leger-Adame",
+     "origem": "Afromayores (BriefCom, 08/12/2026)",
+     "link": "",
+     "status": "conferida"
     }
    ]
   }
