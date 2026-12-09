@@ -357,3 +357,73 @@ Se estiver tudo certo, é só responder "pode usar". Se não, um "não temos int
 Com carinho,
 Equipe Áfricas
 WhatsApp (11) 95606-0503
+
+
+---
+
+## Texto 3. Cobrança do material (aprovado por Washington em 09/12/2026)
+
+Sai 24 horas depois do texto 1 sem resposta, na mesma conversa (Re:), com a mesma assinatura. Robô: ferramentas/cobranca_assessorias.py (fila em emails/cobrar/). O robô sorteia uma das 3 versões.
+
+### Versão 1
+
+**Assunto:** Re: [assunto do texto 1]
+
+Olá, [nome]!
+
+Passando para lembrar: a matéria "[título]" já está no ar no site e no app Áfricas Play, e estamos segurando a ida para as redes para ela sair completa.
+
+Pela página de vocês dá para mandar, em poucos minutos:
+📸 mais fotos, com o nome de quem aparece;
+🎥 vídeos em arquivo original, sem editar;
+🤝 o Instagram de vocês e os perfis para o collab.
+
+👉 [link da página]
+
+Aguardamos até amanhã neste horário. Depois disso, a pauta vai para as redes com o material que já temos, sem collab.
+
+Um abraço,
+[Nome] | Equipe Áfricas Play
+redacao@africas.com.br · WhatsApp (11) 95606-0503
+
+### Versão 2
+
+**Assunto:** Re: [assunto do texto 1]
+
+Olá, [nome]!
+
+A matéria "[título]" segue no ar no site e no app Áfricas Play, e a ida para as redes está guardada esperando o material de vocês.
+
+Em poucos minutos, pela página de vocês, dá para enviar:
+📸 mais fotos, com o nome de quem aparece;
+🎥 vídeos em arquivo original, sem editar;
+🤝 o Instagram de vocês e os perfis para o collab.
+
+👉 [link da página]
+
+Esperamos até amanhã, neste mesmo horário. Passado esse prazo, a pauta sai nas redes com o que já temos, sem collab.
+
+Um abraço,
+[Nome] | Equipe Áfricas Play
+redacao@africas.com.br · WhatsApp (11) 95606-0503
+
+### Versão 3
+
+**Assunto:** Re: [assunto do texto 1]
+
+Olá, [nome]!
+
+Só um lembrete rápido: "[título]" já está publicada no site e no app Áfricas Play, e queremos levar a pauta para as redes do jeito certo, completa.
+
+É rápido, tudo pela página de vocês:
+📸 mais fotos, com o nome de quem aparece;
+🎥 vídeos em arquivo original, sem editar;
+🤝 o Instagram de vocês e os perfis para o collab.
+
+👉 [link da página]
+
+O prazo vai até amanhã neste horário. Depois, a pauta segue para as redes com o material que temos, sem collab.
+
+Um abraço,
+[Nome] | Equipe Áfricas Play
+redacao@africas.com.br · WhatsApp (11) 95606-0503

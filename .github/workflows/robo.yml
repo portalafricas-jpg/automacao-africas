@@ -42,6 +42,12 @@ jobs:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
         run: python ferramentas/liberar_quando_no_site.py || true
 
+      - name: Cobrança das assessorias (24 horas depois do texto 1; libera as redes 24 horas depois da cobrança)
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python ferramentas/cobranca_assessorias.py || true
+
       - name: Salvar os RSS atualizados
         run: |
           git config user.name "robo-africas"

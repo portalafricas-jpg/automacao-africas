@@ -24,6 +24,9 @@ for arq in arquivos:
     msg["Subject"] = e["assunto"]
     msg["Date"] = formatdate(localtime=False)
     msg["Message-ID"] = make_msgid(domain="africas.com.br")
+    if e.get("responder_a"):  # mesma conversa do e-mail anterior (cobrança, 09/12/2026)
+        msg["In-Reply-To"] = e["responder_a"]
+        msg["References"] = e["responder_a"]
     msg.set_content(e["texto"])
     msg.add_alternative(e["html"], subtype="html")
     # tira da fila ANTES de enviar: se algo quebrar depois, o e-mail não sai duas vezes
