@@ -247,6 +247,9 @@ def montar():
         n["instagram_ontem"] = ontem[-1]["ig"]
     n["hist"] = hist
     n.update(instagram_detalhe())
+    # estado dos botões do painel (Parte B): chaves do Automático e eventos realizados
+    n["painel_config"] = ler("estado/painel/config.json", {})
+    n["painel_eventos"] = ler("estado/painel/eventos.json", {})
     # canais sem ligação: o painel mostra "não ligado" em vez de número
     n["nao_ligados"] = ["LinkedIn", "TikTok", "Site (visitas)", "App (downloads)"]
     if n.get("threads") is None:
