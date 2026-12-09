@@ -119,7 +119,7 @@ def coletar():
         d = ler(f, {})
         if not d or d.get("decidido") or d.get("aprovado"):
             continue
-        if not d.get("categorias") and not d.get("pausado") and automatico(d.get("pacote")):
+        if d.get("fase") != "info" and not d.get("categorias") and not d.get("pausado") and automatico(d.get("pacote")):
             alvo = os.path.join(PASTA, d["arq"]) if d.get("arq") and str(d["arq"]).endswith(".json") and os.path.isfile(os.path.join(PASTA, d["arq"])) else f
             if aprovar_sozinho(alvo, d.get("pacote")):
                 if alvo != f:
@@ -128,7 +128,8 @@ def coletar():
         itens.append({
             "id": "f-" + os.path.basename(f)[:-5], "tipo": d.get("tipo", "Peça"), "titulo": d.get("titulo", ""),
             "texto": d.get("texto", ""), "quando": d.get("quando", ""), "aba": d.get("aba", ""),
-            "arq": d.get("arq") or rel(f), "fase": "pausada" if d.get("pausado") else "aprovar",
+            "arq": d.get("arq") or rel(f), "fase": d.get("fase") or ("pausada" if d.get("pausado") else "aprovar"),
+            "selo": d.get("selo", ""),
             "categorias": CATEGORIAS if d.get("categorias") else None, "sugestao": d.get("categoria", ""),
             "_fotos": [c for c in (local(x) for x in d.get("fotos", [])) if c][:MAX_FOTOS]})
     # 2. matérias prontas sem aprovação
