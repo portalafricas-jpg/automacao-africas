@@ -1,5 +1,5 @@
 {
- "atualizado_em": "02/12/2026 09:37",
+ "atualizado_em": "2026-12-09",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -937,6 +937,59 @@
      "credito": "Junior Gois",
      "origem": "Criativos PR, e-mail de 09/12/2026",
      "status": "conferida"
+    }
+   ]
+  },
+  "bia-ferreira": {
+   "nome": "Bia Ferreira",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/festival-libert/bia-ferreira-capa.jpg",
+     "credito": "Juh Almeida",
+     "status": "conferida",
+     "origem": "Festival Libert+ (Assessoria Bianco, Drive de divulgação, 09/12/2026)",
+     "link": "https://drive.google.com/drive/folders/1SlVo61e6_kSBi_ItNyyo3Zykhu_Sgogv"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/festival-libert/bia-ferreira-2.jpg",
+     "credito": "Juh Almeida",
+     "status": "conferida",
+     "origem": "Festival Libert+ (Assessoria Bianco, Drive de divulgação, 09/12/2026)",
+     "link": "https://drive.google.com/drive/folders/1SlVo61e6_kSBi_ItNyyo3Zykhu_Sgogv"
+    }
+   ]
+  },
+  "ludom": {
+   "nome": "Ludom",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/festival-libert/ludom.jpg",
+     "credito": "Marcos Hermes",
+     "status": "conferida",
+     "origem": "Festival Libert+ (Assessoria Bianco, Drive de divulgação, 09/12/2026)",
+     "link": "https://drive.google.com/drive/folders/1SlVo61e6_kSBi_ItNyyo3Zykhu_Sgogv"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/festival-libert/ludom-2.jpg",
+     "credito": "Marcos Hermes",
+     "status": "conferida",
+     "origem": "Festival Libert+ (Assessoria Bianco, Drive de divulgação, 09/12/2026)",
+     "link": "https://drive.google.com/drive/folders/1SlVo61e6_kSBi_ItNyyo3Zykhu_Sgogv"
+    }
+   ]
+  },
+  "luaa-florah": {
+   "nome": "Luaa Florah",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/festival-libert/luaa-florah.jpg",
+     "credito": "Jaya Joaum",
+     "status": "conferida",
+     "origem": "Festival Libert+ (Assessoria Bianco, Drive de divulgação, 09/12/2026)",
+     "link": "https://drive.google.com/drive/folders/1SlVo61e6_kSBi_ItNyyo3Zykhu_Sgogv"
     }
    ]
   }
