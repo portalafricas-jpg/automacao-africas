@@ -9,6 +9,7 @@ PASTA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
 if not senha:
     sys.exit("Falta GMAIL_SENHA_APP no cofre.")
+os.makedirs(os.path.join(PASTA, "emails", "enviados"), exist_ok=True)
 arquivos = sorted(glob.glob(os.path.join(PASTA, "emails", "fila-envio", "*.json")))
 if not arquivos:
     print("Nada na fila.")
@@ -25,9 +26,12 @@ for arq in arquivos:
     msg["Message-ID"] = make_msgid(domain="africas.com.br")
     msg.set_content(e["texto"])
     msg.add_alternative(e["html"], subtype="html")
+    # tira da fila ANTES de enviar: se algo quebrar depois, o e-mail não sai duas vezes
+    destino = os.path.join(PASTA, "emails", "enviados", os.path.basename(arq))
+    shutil.move(arq, destino)
+    arq = destino
     smtp.send_message(msg)
     e["message_id"], e["enviado_em"] = msg["Message-ID"], msg["Date"]
     json.dump(e, open(arq, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    shutil.move(arq, os.path.join(PASTA, "emails", "enviados", os.path.basename(arq)))
     print("Enviado para", e["para"], "|", e["assunto"])
 smtp.quit()
