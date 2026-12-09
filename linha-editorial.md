@@ -161,3 +161,9 @@ Em novembro inteiro (Mês da Consciência Negra) e nas datas abaixo, eventos e a
 - Parágrafos curtos, com uma ideia por parágrafo.
 - Palavras-chave: escolher, a partir do próprio texto da matéria, de 3 a 5 assuntos curtos, do tipo que vira tag no site (1 a 3 palavras, até 4 se for nome próprio), como "consciência negra", "quilombos", "injúria racial" ou "Lázaro Ramos". Nada de frase longa nem palavra solta sem sentido ("hoje", "caso"), e sem repetir assunto. Escrever cada uma no corpo exatamente como na lista, de preferência em parágrafos diferentes, porque o robô transforma cada uma em link vermelho (no máximo um link por parágrafo).
 - Usar de forma natural as palavras-chave do portal quando fizerem sentido: igualdade racial, direitos humanos, cultura negra, política racial, empreendedorismo negro.
+
+## Carrossel: aproveitar todas as fotos (Washington, 09/12/2026)
+- O carrossel usa a capa e as fotos do corpo da matéria, cada tela com uma frase diferente, até completar no mínimo 4 telas de foto.
+- Matéria com poucas fotos: completa com fotos CONFERIDAS da biblioteca (biblioteca/indice.json) da mesma pessoa ou do mesmo lugar, sempre depois das fotos da matéria, com o crédito guardado.
+- Sem nada na biblioteca: sai com as telas que tiver. Nunca foto de outra pessoa nem fora de contexto.
+- Código: fotos_para_carrossel() em redes.py.

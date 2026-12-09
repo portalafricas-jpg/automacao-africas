@@ -5,6 +5,7 @@
 # MODO "ensaio": não publica nada. Salva tudo na pasta "ensaio" para aprovação.
 # MODO "publicar": publica no Instagram (carrossel + story) e no Facebook (álbum + link no 1º comentário).
 
+import glob
 import html
 import io
 import time
@@ -908,6 +909,50 @@ def da_fila(dados):
     return item
 
 
+def fotos_para_carrossel(item, registro):
+    """Fotos das telas extras do carrossel (regra do Washington, 09/12/2026):
+    1) as fotos do corpo da matéria (robô do portal: fotos_extras; matéria manual: <figure> do materias/*.json);
+    2) se faltar, fotos CONFERIDAS da biblioteca (biblioteca/indice.json) da mesma pessoa ou lugar citado no
+       título (ou, depois, no texto), sempre depois das fotos da matéria. Nunca foto de outra pessoa."""
+    fotos, vistas = [], {item.get("foto", "")}
+
+    def juntar(url, credito, legenda=""):
+        if url and url not in vistas:
+            vistas.add(url)
+            fotos.append({"url": url, "credito": credito, "legenda": legenda})
+
+    for f in (registro.get(normalizar(item.get("titulo", ""))) or {}).get("fotos_extras", []):
+        juntar(f.get("url"), f.get("credito", ""), f.get("legenda", ""))
+    slug = (item.get("link") or "").rstrip("/").rsplit("/", 1)[-1]
+    for arq in glob.glob(os.path.join(PASTA, "materias", "*.json")):
+        try:
+            m = json.load(open(arq, encoding="utf-8"))
+        except Exception:
+            continue
+        if slug and (m.get("link") or "").rstrip("/").endswith(slug):
+            for url, leg in re.findall(r'<img[^>]+src="([^"]+)"[^>]*>.*?<figcaption>(.*?)</figcaption>',
+                                       m.get("corpo_html", ""), flags=re.S):
+                leg = html.unescape(re.sub("<[^>]+>", "", leg)).strip()
+                cred = leg.split("Foto:")[-1].strip().rstrip(".") if "Foto:" in leg else ""
+                juntar(url, cred, leg.split(" Foto:")[0])
+            break
+    if len(fotos) >= 3:
+        return fotos
+    try:
+        itens = ler_json(os.path.join(PASTA, "biblioteca", "indice.json"), {}).get("itens", {})
+    except Exception:
+        itens = {}
+    titulo, texto = normalizar(item.get("titulo", "")), normalizar(item.get("texto", ""))
+    achados = [(0 if normalizar(v.get("nome", "")) in titulo else 1, v) for v in itens.values()
+               if len(normalizar(v.get("nome", ""))) >= 4 and
+               (normalizar(v.get("nome", "")) in titulo or normalizar(v.get("nome", "")) in texto)]
+    for _, v in sorted(achados, key=lambda x: x[0]):
+        for f in v.get("fotos", []):
+            if f.get("status") == "conferida":
+                juntar(f.get("url"), f.get("credito", ""), v.get("nome", ""))
+    return fotos
+
+
 class SemFotoBoa(Exception):
     """Matéria sem foto boa: não vai para as redes (02/12/2026)."""
 
@@ -945,7 +990,7 @@ def publicar_materia(item, token, pagina, ig):
     # fotos do corpo da matéria original (guardadas pelo robô do portal), até 3 telas a mais
     registro = {normalizar(m.get("titulo", "")): m for m in ler_json(ARQ_PUBLICADAS, [])}
     frases = [x for x in (textos.get("frases_extras") or []) if x.get("frase")]
-    for n, f in enumerate((registro.get(normalizar(item.get("titulo", ""))) or {}).get("fotos_extras", [])[:3]):
+    for n, f in enumerate(fotos_para_carrossel(item, registro)[:3]):
         fx = frases[n] if n < len(frases) else {}
         try:
             telas.append(tela_foto(melhorar_foto(Image.open(io.BytesIO(baixar(f["url"])))),
