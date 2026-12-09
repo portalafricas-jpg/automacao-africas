@@ -37,11 +37,16 @@ jobs:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: python materia_manual.py
 
+      - name: Texto 1 das assessorias (sai quando a matéria aparece no RSS geral do site)
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python ferramentas/liberar_quando_no_site.py || true
+
       - name: Salvar os RSS atualizados
         run: |
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add feeds estado
+          git add feeds estado emails
           git diff --cached --quiet || git commit -m "Robô: atualização dos RSS"
           # Se outro robô gravou ao mesmo tempo, espera e tenta de novo (até 5 vezes)
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done

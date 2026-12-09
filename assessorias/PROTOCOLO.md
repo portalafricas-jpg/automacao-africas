@@ -48,3 +48,8 @@ Os textos dos e-mails e as regras de envio estão em `emails/modelos.md`. Este a
 - Cadastrada de verdade = aparece publicando no RSS do site com nome que não é da equipe nem colunista.
 - Não é pauta de assessoria (convite, proposta comercial, entrevista com o Washington): vai para o painel com resposta pronta para aprovar. Spam e newsletter: ignorados.
 - Assinatura em rodízio da equipe ("[Nome] | Equipe Áfricas Play"), saindo pelo redacao@. Textos 1 (primeira pauta) e 2 (lembrete da plataforma) aprovados em 09/12/2026, com 3 ou 4 versões.
+
+## Regra de autonomia (Washington, 09/12/2026): nada para se ele não estiver perto do computador
+- Conferir se a matéria está no site: SEMPRE pelo RSS geral do site (https://www.africas.com.br/noticias.xml), pelo robô no GitHub. Nunca abrir página do site pelo navegador, nunca pedir ao Washington para abrir link ou confirmar publicação, nunca gastar crédito com isso.
+- Texto 1 aprovado espera em emails/aguardando-site/ com o campo "aguardar_link". A cada rodada do robô (:02, :17, :32, :47), ferramentas/liberar_quando_no_site.py lê o RSS geral e, se a matéria está lá, envia o e-mail pelo redacao@. Sem nenhuma ação do Washington.
+- O que já foi aprovado segue sozinho; só vai ao Washington (painel) o que precisa de decisão nova ou prévia de peça visual.

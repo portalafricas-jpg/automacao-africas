@@ -49,5 +49,39 @@
     "youtube"
    ]
   }
+ },
+ {
+  "token": "H9Xv8UxYvog1AZ",
+  "dados": {
+   "nome": "Cíntia",
+   "assessoria": "AUR",
+   "email": "naomikcintia@gmail.com",
+   "materia": "Luedji Luna lança Estrelas Caídas em noite com BK e JotaPê",
+   "artista": "Luedji Luna",
+   "link": "https://www.africas.com.br/noticia/luedji-luna-lanca-estrelas-caidas-em-noite-com-bk-e-jotape",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ]
+  }
+ },
+ {
+  "token": "0Lke6rGmCICXVs",
+  "dados": {
+   "nome": "Bia",
+   "assessoria": "BriefCom",
+   "email": "biasampaio@briefcom.com.br",
+   "materia": "Afromayores, sobre idosos negros na Espanha, fica até janeiro no Rio",
+   "artista": "Afromayores",
+   "link": "https://www.africas.com.br/noticia/afromayores-sobre-idosos-negros-na-espanha-fica-ate-janeiro-no-rio",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ]
+  }
  }
 ]
