@@ -1,10 +1,12 @@
 // Formulário das assessorias do Áfricas Play.
-// Versão 2 (09/12/2026, pedido do Washington): matéria primeiro, escolha das redes, collab opcional com 3 espaços livres,
-// Instagram da assessoria obrigatório (só para o cadastro), página de fotos e tela larga no computador.
-// Roda no Cloudflare Workers (grátis). Os dados ficam no KV "assessorias":
-//   p:<token>               -> dados da página (nome, assessoria, e-mail, matéria, link, redes liberadas), gravados pelo robô
-//   r:<data>:<token>        -> respostas (redes, collab, Instagram), lidas e apagadas pelo robô
-//   f:<token>:<data>:<n>    -> fotos enviadas (arquivo + metadados: quem aparece, crédito), lidas e apagadas pelo robô
+// Versão 3 (09/12/2026, pedidos do Washington): página única com a matéria, as redes, o collab (com ou sem a assessoria),
+// fotos (0 ou no mínimo 4; 8 ou mais viram vídeo no YouTube), vídeos brutos em pé e deitados, e áudios explicativos.
+// Roda no Cloudflare Workers (grátis). Onde fica cada coisa:
+//   KV  p:<token>              -> dados da página, gravados pelo robô (nome, assessoria, e-mail, matéria, link, artista, redes)
+//   KV  r:<data>:<token>       -> respostas, lidas e apagadas pelo robô
+//   R2  fotos/<token>/...      -> fotos (com quem aparece e crédito nos metadados)
+//   R2  videos/<token>/...     -> vídeos brutos (em pé ou deitado), enviados em partes
+//   R2  audios/N.mp3           -> áudios explicativos (voz do Radar)
 // O robô publica este arquivo pelo GitHub (cloudflare_publicar.py).
 
 const CORES = `:root{--fundo:#0e0e0e;--cartao:#1a1a1a;--amarelo:#ffcc00;--vermelho:#dc1e26;--verde:#2fbf71;--texto:#fff;--cinza:#c8c8c8;--linha:#333}
@@ -59,6 +61,17 @@ label.t{display:block;font-weight:700;font-size:14px;margin:18px 0 6px}.dica{fon
 .escolher b{display:block;color:var(--amarelo);font-size:16px;margin-bottom:4px}.escolher input{display:none}
 .usos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 4px}.uso{background:var(--cartao);border:1px solid var(--linha);border-radius:10px;padding:10px 8px;text-align:center;font-size:11px;color:var(--cinza);line-height:1.3}
 .uso b{display:block;color:var(--texto);font-size:12px;margin-bottom:2px}
+.secao{border-top:1px solid var(--linha);margin-top:24px;padding-top:6px}.secao>h2{display:flex;align-items:center;gap:8px;margin-top:16px}
+.secao>h2 .n{width:24px;height:24px;border-radius:50%;background:var(--amarelo);color:#000;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ouvir{display:inline-flex;align-items:center;gap:6px;background:#262626;border:1px solid #444;color:var(--amarelo);font-size:12px;font-weight:700;border-radius:20px;padding:5px 10px;cursor:pointer;margin:2px 0 8px}
+.regra{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.regra div{background:var(--cartao);border:1px solid var(--linha);border-radius:10px;padding:10px;font-size:12px;color:var(--cinza);line-height:1.35}
+.regra b{display:block;color:var(--amarelo);font-size:20px}.regra strong{color:#fff}
+.contador{font-size:13px;font-weight:700;margin-top:8px}.contador.ok{color:var(--verde)}.contador.falta{color:#ff8a8a}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:8px}.vid{background:var(--cartao);border:2px dashed #555;border-radius:12px;padding:14px 8px;text-align:center;cursor:pointer;font-size:12px;color:var(--cinza)}
+.vid b{display:block;color:var(--amarelo);font-size:14px;margin:6px 0 2px}.vid input{display:none}.vid .cel{margin:0 auto;border:3px solid var(--amarelo);border-radius:6px}
+.vid .pe{width:22px;height:38px}.vid .deit{width:44px;height:24px;margin-top:7px;margin-bottom:7px}
+.vlista{margin-top:8px;font-size:13px}.vlista div{background:var(--cartao);border-radius:8px;padding:8px 10px;margin-top:6px;display:flex;justify-content:space-between;gap:8px}
+.barra{height:6px;background:#2a2a2a;border-radius:4px;overflow:hidden;margin-top:10px;display:none}.barra i{display:block;height:100%;width:0;background:var(--amarelo)}
 @media (min-width:900px){
   .pag{max-width:1040px}.topo{padding:22px 32px 16px}.corpo{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:32px;align-items:start}
   .corpo.uma{display:block;max-width:560px;margin:0 auto}.esq{position:sticky;top:24px}h1{font-size:26px}.tela-app{width:240px}.rodape{padding:16px 32px 22px}
@@ -95,9 +108,10 @@ const REDES = {
   threads: ["Threads", "post com o link"],
   youtube: ["YouTube", "Shorts e vídeos"],
 };
+const CANAL = "https://www.youtube.com/@Africasplay";
 const ARROBA = /^[a-z0-9_](?:[a-z0-9_.]{0,28}[a-z0-9_])?$/;
-const MAX_FOTOS = 20;
-const MAX_MB = 10;
+const MIN_FOTOS = 4, FOTOS_VIDEO = 8, MAX_FOTOS = 20, MAX_MB_FOTO = 10;
+const MAX_VIDEOS = 6, MAX_GB_VIDEO = 2, PARTE_MB = 50;
 
 function esc(t) {
   return String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -124,103 +138,144 @@ function limpar(h) {
   return h.replace(/^@+/, "").replace(/\/+$/, "").trim();
 }
 
-function statusMateria(d, redesOk = "", falta = "falta você escolher abaixo") {
+function ouvir(n) {
+  return `<button type="button" class="ouvir" data-audio="/audio/${n}.mp3">▶ Ouça a explicação</button>`;
+}
+
+function statusMateria(d, redesOk = "") {
   const ver = d.link ? `<br><a class="ver" href="${esc(d.link)}" target="_blank" rel="noopener">Ver a matéria</a>` : "";
   return `<div class="status">
 <div class="lin"><i>✅</i><div><span class="tit">Sua matéria já está no site</span>${d.materia ? `<br>"${esc(d.materia)}"` : ""}${ver}</div></div>
-<div class="lin"><i>${redesOk ? "✅" : "⏳"}</i><div><span class="tit">Nas redes:</span> ${redesOk || falta}</div></div></div>`;
+<div class="lin"><i>${redesOk ? "✅" : "⏳"}</i><div><span class="tit">Nas redes:</span> ${redesOk || "falta você escolher abaixo"}</div></div></div>`;
 }
 
-function formulario(t, d, erro = "", v = {}) {
+function formulario(t, d, erro = "") {
   const liberadas = (d.redes && d.redes.length ? d.redes : Object.keys(REDES)).filter((r) => REDES[r]);
-  const marcadas = v.redes || liberadas;
-  const caixas = liberadas.map((r) => `<label class="rede"><input type="checkbox" name="redes" value="${r}" ${marcadas.includes(r) ? "checked" : ""}>
+  const caixas = liberadas.map((r) => `<label class="rede"><input type="checkbox" name="redes" value="${r}" checked>
 <span>${REDES[r][0]}<small>${REDES[r][1]}</small></span></label>`).join("");
-  const collabSim = v.collab === "sim";
-  const c = v.collabs || [];
+  const artista = esc(d.artista || "o artista");
   const esq = `<div class="esq"><h1>Olá, ${esc(d.nome)}! Vamos levar a sua matéria para as redes?</h1>
-<p>A matéria da ${esc(d.assessoria || "sua assessoria")} já está no site. Agora você escolhe em quais redes ela sai e se quer collab no Instagram. Continua gratuito.</p>
-${ilustracao()}${CAMINHO}</div>`;
+<p>A matéria da ${esc(d.assessoria || "sua assessoria")} já está no site. Nesta página você escolhe as redes, o collab e manda fotos e vídeos. Tudo gratuito.</p>
+${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
   const dir = `<div class="dir">${erro ? `<div class="erro">${esc(erro)}</div>` : ""}${statusMateria(d)}
-<form method="post" action="/enviar">
-<input type="hidden" name="t" value="${esc(t)}">
-<label class="t">Em quais redes a matéria deve sair?<span class="dica">Marque pelo menos uma.</span></label>
+<form method="post" action="/enviar" id="form">
+<input type="hidden" name="t" value="${esc(t)}"><input type="hidden" name="fotos" value="0"><input type="hidden" name="videos" value="0">
+
+<div class="secao"><h2><span class="n">1</span>Redes</h2>
+<label class="t" style="margin-top:4px">Em quais redes a matéria deve sair?<span class="dica">Marque pelo menos uma.</span></label>
 <div class="redes">${caixas}</div>
-<div class="conta">O envio segue a programação da nossa redação: pode sair logo ou entrar na fila, conforme o assunto e a rede.</div>
+<div class="conta">O envio segue a programação da nossa redação: pode sair logo ou entrar na fila, conforme o assunto e a rede.</div></div>
 
-<label class="t">Instagram da assessoria<span class="dica">Obrigatório. É para o nosso cadastro e não ocupa vaga no collab.</span></label>
-<div class="campo"><b>@</b><input name="ig" required placeholder="instagram.da.assessoria" value="${esc(v.ig ?? d.instagram ?? "")}" autocapitalize="none" autocomplete="off"></div>
-
-<label class="t">Quer que o post saia em collab no Instagram?<span class="dica">Com collab, o post aparece também no perfil de quem você indicar.</span></label>
-<div class="simnao"><label><input type="radio" name="collab" value="sim" ${collabSim ? "checked" : ""}> Sim</label>
-<label><input type="radio" name="collab" value="nao" ${v.collab === "nao" ? "checked" : ""}> Não</label></div>
+<div class="secao"><h2><span class="n">2</span>Instagram e collab</h2>${ouvir(2)}
+<label class="t" style="margin-top:4px">Instagram da assessoria<span class="dica">Obrigatório.</span></label>
+<div class="campo"><b>@</b><input name="ig" required placeholder="instagram.da.assessoria" value="${esc(d.instagram || "")}" autocapitalize="none" autocomplete="off"></div>
+<label class="t">Quer que o post saia em collab no Instagram?<span class="dica">Com collab, o post aparece também no perfil de quem você indicar. No máximo 3 perfis: é limite do Instagram.</span></label>
+<div class="simnao"><label><input type="radio" name="collab" value="sim"> Sim</label><label><input type="radio" name="collab" value="nao"> Não</label></div>
 <div id="collab-campos">
-<label class="t">Até 3 perfis no collab<span class="dica">Você escolhe: a assessoria, o artista, o local ou o evento. É limite do Instagram.</span></label>
-<div class="campo"><b>@</b><input name="c1" placeholder="perfil 1" value="${esc(c[0] || "")}" autocapitalize="none" autocomplete="off"></div>
-<div class="campo"><b>@</b><input name="c2" placeholder="perfil 2 (opcional)" value="${esc(c[1] || "")}" autocapitalize="none" autocomplete="off"></div>
-<div class="campo"><b>@</b><input name="c3" placeholder="perfil 3 (opcional)" value="${esc(c[2] || "")}" autocapitalize="none" autocomplete="off"></div>
+<label class="autoriza" style="margin-top:12px"><input type="checkbox" name="assessoria_collab" value="sim" id="acollab"><span><b style="color:#fff">Quero a assessoria no collab.</b> Assim sobram 2 espaços para os outros perfis.</span></label>
+<label class="t" id="tit-perfis">Outros perfis no collab<span class="dica">O artista, o local ou o evento.</span></label>
+<div class="campo"><b>@</b><input name="c1" placeholder="perfil" autocapitalize="none" autocomplete="off"></div>
+<div class="campo"><b>@</b><input name="c2" placeholder="perfil (opcional)" autocapitalize="none" autocomplete="off"></div>
+<div class="campo" id="c3"><b>@</b><input name="c3" placeholder="perfil (opcional)" autocapitalize="none" autocomplete="off"></div>
 <label class="autoriza"><input type="checkbox" name="autoriza" value="sim" checked><span>Autorizo o Áfricas Play a marcar esses perfis e a convidá-los para collab nas publicações das nossas matérias.</span></label>
-</div>
-<button class="botao" type="submit">Enviar para as redes</button>
+</div></div>
+
+<div class="secao"><h2><span class="n">3</span>Fotos de ${artista}</h2>${ouvir(3)}
+<div class="regra"><div><b>${MIN_FOTOS} a ${FOTOS_VIDEO - 1}</b><strong>Carrossel</strong> no Instagram e no Facebook. Algumas entram na matéria.</div>
+<div><b>${FOTOS_VIDEO} ou mais</b><strong>Carrossel + vídeo</strong> com as fotos no nosso canal do YouTube.</div></div>
+<p>As fotos são opcionais, mas quem mandar precisa mandar <b style="color:#fff">no mínimo ${MIN_FOTOS}</b>. JPG ou PNG, até ${MAX_MB_FOTO} MB cada, no mínimo 1080 pixels no lado menor, até ${MAX_FOTOS} fotos. Em cada uma, diga quem aparece. Todas ficam no banco de imagens do Áfricas, sempre com o crédito.</p>
+<label class="t">Crédito das fotos<span class="dica">Nome do fotógrafo ou de quem cedeu. Vale para todas; dá para mudar em cada foto.</span></label>
+<input class="texto" id="credito" placeholder="Ex.: Foto: Maria Silva">
+<label class="escolher"><b>Escolher fotos</b>toque aqui<input type="file" id="arquivos" accept="image/jpeg,image/png" multiple></label>
+<div class="contador" id="cont-fotos"></div>
+<div class="galeria" id="galeria"></div></div>
+
+<div class="secao"><h2><span class="n">4</span>Vídeos prontos de ${artista}</h2>${ouvir(4)}
+<p>Tem vídeo do lançamento, do show, do clipe ou de bastidores? Mande o <b style="color:#fff">arquivo original, sem editar</b>. A nossa equipe corta, edita e publica, sempre com o crédito de quem cedeu. Veja o nosso canal: <a href="${CANAL}" target="_blank" rel="noopener" style="color:var(--amarelo)">youtube.com/@Africasplay</a></p>
+<div class="vids"><label class="vid"><div class="cel pe"></div><b>Celular em pé</b>para Instagram, Reels e Shorts<input type="file" accept="video/*" multiple data-formato="em_pe"></label>
+<label class="vid"><div class="cel deit"></div><b>Celular deitado</b>para o nosso canal do YouTube<input type="file" accept="video/*" multiple data-formato="deitado"></label></div>
+<div class="vlista" id="vlista"></div>
+<div class="conta">Até ${MAX_VIDEOS} vídeos, com até ${MAX_GB_VIDEO} GB cada. Vídeo grande demora: deixe a página aberta até terminar.</div></div>
+
+<div class="secao"><label class="autoriza" style="margin-top:6px"><input type="checkbox" id="autoriza-midia"><span>Declaro que temos o direito de ceder as fotos e os vídeos enviados e autorizo o Áfricas Play a publicá-los na matéria, nas redes, no canal do YouTube e no banco de imagens, sempre com o crédito.</span></label>
+<input type="hidden" name="autoriza_midia" value="">
+<button class="botao" type="submit" id="enviar">Enviar tudo</button>
+<div class="barra" id="barra"><i></i></div><div class="conta" id="msg"></div></div>
 </form>
-<a class="botao sec" href="/fotos?t=${encodeURIComponent(t)}">Mandar mais fotos de ${esc(d.artista || "seu artista")}</a>
 <div class="links"><a href="/recusar?t=${encodeURIComponent(t)}&tipo=sem_interesse">Não temos interesse</a>
 <a href="/recusar?t=${encodeURIComponent(t)}&tipo=descadastrar">Não quero mais receber e-mails</a></div>
 ${LOJAS}</div>
-<script>(function(){var b=document.getElementById("collab-campos");function a(){var s=document.querySelector('input[name=collab]:checked');b.style.display=s&&s.value==="sim"?"block":"none"}
-document.querySelectorAll('input[name=collab]').forEach(function(r){r.addEventListener("change",a)});a()})();</script>`;
+<script>${scriptFormulario(t)}</script>`;
   return pagina(esq + dir);
 }
 
-function paginaFotos(t, d, ja) {
-  const resta = Math.max(0, MAX_FOTOS - ja);
-  const esq = `<div class="esq"><h1>Mande mais fotos de ${esc(d.artista || "seu artista")}</h1>
-<p>Com boas fotos, a matéria fica mais bonita e o artista ganha mais espaço no Áfricas.</p>
-<div class="usos"><div class="uso"><b>Na matéria</b>um conjunto pequeno e bem montado</div>
-<div class="uso"><b>No carrossel</b>Instagram e Facebook</div><div class="uso"><b>No YouTube</b>vídeo com as melhores fotos</div></div>
-<p style="margin-top:12px">Regras: JPG ou PNG, até ${MAX_MB} MB cada, no mínimo 1080 pixels no lado menor, até ${MAX_FOTOS} fotos por matéria. Em cada foto, diga quem aparece. Isso evita foto com o nome errado.</p>
-${statusMateria(d, "", "a escolha das redes fica no link “Voltar para a escolha das redes”")}</div>`;
-  const dir = `<div class="dir">${resta === 0 ? `<div class="erro">Já recebemos ${MAX_FOTOS} fotos desta matéria. Obrigado!</div>` : `
-<label class="t">Crédito das fotos<span class="dica">Obrigatório. Nome do fotógrafo ou de quem cedeu. Vale para todas; dá para mudar em cada foto.</span></label>
-<input class="texto" id="credito" placeholder="Ex.: Foto: Maria Silva">
-<label class="escolher"><b>Escolher fotos</b>toque aqui (ainda dá para mandar ${resta})<input type="file" id="arquivos" accept="image/jpeg,image/png" multiple></label>
-<div class="galeria" id="galeria"></div>
-<label class="autoriza"><input type="checkbox" id="autoriza"><span>Declaro que temos o direito de ceder estas fotos e autorizo o Áfricas Play a usá-las na matéria, nas redes, no YouTube e no banco de imagens do Áfricas, sempre com o crédito.</span></label>
-<button class="botao" id="enviar" type="button">Enviar fotos</button>
-<div class="conta" id="msg"></div>`}
-<div class="links"><a href="/?t=${encodeURIComponent(t)}">Voltar para a escolha das redes</a></div></div>
-<script>(function(){
-var T=${JSON.stringify(t)},RESTA=${resta},MAX=${MAX_MB}*1048576,itens=[];
-var g=document.getElementById("galeria"),inp=document.getElementById("arquivos"),msg=document.getElementById("msg"),bt=document.getElementById("enviar");
-if(!inp)return;
+function scriptFormulario(t) {
+  return `(function(){
+var T=${JSON.stringify(t)},MINF=${MIN_FOTOS},MAXF=${MAX_FOTOS},MBF=${MAX_MB_FOTO}*1048576,MAXV=${MAX_VIDEOS},GBV=${MAX_GB_VIDEO}*1073741824,PARTE=${PARTE_MB}*1048576;
+var $=function(s){return document.querySelector(s)},fotos=[],videos=[],tocando=null;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-inp.addEventListener("change",function(){Array.prototype.forEach.call(inp.files,function(f){
- if(itens.length>=RESTA){msg.textContent="Limite de fotos atingido.";return}
- var it={f:f,ok:true,av:""};itens.push(it);var el=document.createElement("div");el.className="fotoitem";it.el=el;
- var url=URL.createObjectURL(f);
- el.innerHTML='<img src="'+url+'"><div class="cs"><div class="st">'+esc(f.name)+'</div><input class="texto pessoa" placeholder="Quem aparece na foto? (obrigatório)"><input class="texto cred" placeholder="Crédito (se for diferente)"><div class="aviso"></div></div>';
- g.appendChild(el);
- function erro(t){it.ok=false;el.classList.add("ruim");el.querySelector(".aviso").textContent=t}
- if(!/^image\\/(jpeg|png)$/.test(f.type))erro("Só JPG ou PNG.");else if(f.size>MAX)erro("Maior que ${MAX_MB} MB.");
- var im=new Image();im.onload=function(){if(Math.min(im.naturalWidth,im.naturalHeight)<1080)erro("Pequena demais: precisa de 1080 pixels no lado menor.")};im.src=url;
-});inp.value=""});
-bt.addEventListener("click",async function(){
- var cred=document.getElementById("credito").value.trim(),boas=itens.filter(function(i){return i.ok&&!i.feito});
- if(!boas.length){msg.textContent="Escolha pelo menos uma foto válida.";return}
- if(!cred){msg.textContent="Preencha o crédito das fotos.";return}
- for(var i=0;i<boas.length;i++){if(!boas[i].el.querySelector(".pessoa").value.trim()){msg.textContent="Diga quem aparece em cada foto.";boas[i].el.querySelector(".pessoa").focus();return}}
- if(!document.getElementById("autoriza").checked){msg.textContent="Marque a autorização de uso.";return}
- bt.disabled=true;var enviadas=0;
- for(var j=0;j<boas.length;j++){var it=boas[j],fd=new FormData();
-  fd.append("t",T);fd.append("foto",it.f);fd.append("pessoa",it.el.querySelector(".pessoa").value.trim());
-  fd.append("credito",it.el.querySelector(".cred").value.trim()||cred);fd.append("autoriza","sim");
-  msg.textContent="Enviando "+(j+1)+" de "+boas.length+"...";
-  try{var r=await fetch("/foto",{method:"POST",body:fd}),d=await r.json();
-   if(d.ok){it.feito=true;enviadas++;it.el.querySelector(".aviso").style.color="#2fbf71";it.el.querySelector(".aviso").textContent="Enviada ✓"}
-   else{it.el.querySelector(".aviso").textContent=d.erro||"Não foi possível enviar."}}catch(e){it.el.querySelector(".aviso").textContent="Falha na conexão. Tente de novo."}}
- bt.disabled=false;msg.textContent=enviadas?("Pronto! "+enviadas+" foto(s) recebida(s). Obrigado!"):"Nenhuma foto foi enviada.";
-});})();</script>`;
-  return pagina(esq + dir);
+/* áudios */
+document.querySelectorAll(".ouvir").forEach(function(b){var a=new Audio();a.preload="none";a.src=b.dataset.audio;
+ a.onerror=function(){b.style.display="none"};a.onended=function(){b.textContent="▶ Ouça a explicação"};
+ b.addEventListener("click",function(){if(tocando&&tocando!==a){tocando.pause();tocando.currentTime=0;document.querySelectorAll(".ouvir").forEach(function(x){x.textContent="▶ Ouça a explicação"})}
+  if(a.paused){a.play();tocando=a;b.textContent="❚❚ Pausar"}else{a.pause();b.textContent="▶ Ouça a explicação"}})});
+/* collab */
+function collab(){var s=document.querySelector("input[name=collab]:checked");$("#collab-campos").style.display=s&&s.value==="sim"?"block":"none";
+ var ac=$("#acollab").checked;$("#c3").style.display=ac?"none":"flex";if(ac)$("#c3 input").value="";
+ $("#tit-perfis").firstChild.textContent=ac?"Mais 2 perfis no collab":"Até 3 perfis no collab"}
+document.querySelectorAll("input[name=collab]").forEach(function(r){r.addEventListener("change",collab)});$("#acollab").addEventListener("change",collab);collab();
+/* fotos */
+function contar(){var n=fotos.filter(function(f){return f.ok}).length,c=$("#cont-fotos");
+ if(!n){c.textContent="";c.className="contador";return}
+ if(n<MINF){c.textContent=n+" foto(s). Faltam "+(MINF-n)+" para o mínimo de "+MINF+".";c.className="contador falta"}
+ else{c.textContent=n+" fotos: "+(n>=${FOTOS_VIDEO}?"carrossel + vídeo no YouTube ✓":"carrossel ✓ (com ${FOTOS_VIDEO} ou mais, também vira vídeo)");c.className="contador ok"}}
+$("#arquivos").addEventListener("change",function(){var inp=this;Array.prototype.forEach.call(inp.files,function(f){
+ if(fotos.length>=MAXF)return;var it={f:f,ok:true};fotos.push(it);var el=document.createElement("div");el.className="fotoitem";it.el=el;var url=URL.createObjectURL(f);
+ el.innerHTML='<img src="'+url+'"><div class="cs"><div class="st">'+esc(f.name)+' · <a href="#" style="color:var(--cinza)">tirar</a></div><input class="texto pessoa" placeholder="Quem aparece na foto? (obrigatório)"><input class="texto cred" placeholder="Crédito (se for diferente)"><div class="aviso"></div></div>';
+ $("#galeria").appendChild(el);el.querySelector("a").onclick=function(e){e.preventDefault();fotos.splice(fotos.indexOf(it),1);el.remove();contar()};
+ function erro(t){it.ok=false;el.classList.add("ruim");el.querySelector(".aviso").textContent=t;contar()}
+ if(!/^image\\/(jpeg|png)$/.test(f.type))erro("Só JPG ou PNG.");else if(f.size>MBF)erro("Maior que ${MAX_MB_FOTO} MB.");
+ var im=new Image();im.onload=function(){if(Math.min(im.naturalWidth,im.naturalHeight)<1080)erro("Pequena demais: precisa de 1080 pixels no lado menor.")};im.src=url;});inp.value="";contar()});
+/* vídeos */
+function listarV(){$("#vlista").innerHTML="";videos.forEach(function(v,i){var d=document.createElement("div");
+ d.innerHTML="<span>"+(v.formato==="em_pe"?"📱 Em pé":"🖥️ Deitado")+" · "+esc(v.f.name)+" ("+Math.round(v.f.size/1048576)+" MB)</span><a href='#' style='color:var(--cinza)'>tirar</a>";
+ d.querySelector("a").onclick=function(e){e.preventDefault();videos.splice(i,1);listarV()};v.el=d;$("#vlista").appendChild(d)})}
+document.querySelectorAll(".vid input").forEach(function(inp){inp.addEventListener("change",function(){Array.prototype.forEach.call(inp.files,function(f){
+ if(videos.length>=MAXV){$("#msg").textContent="Limite de "+MAXV+" vídeos.";return}
+ if(f.size>GBV){$("#msg").textContent=f.name+": maior que ${MAX_GB_VIDEO} GB.";return}
+ if(!/^video\\//.test(f.type)){$("#msg").textContent=f.name+": não é vídeo.";return}
+ videos.push({f:f,formato:inp.dataset.formato})});inp.value="";listarV()})});
+/* envio */
+async function post(url,corpo){var r=await fetch(url,{method:"POST",body:corpo});var d=await r.json();if(!d.ok)throw new Error(d.erro||"falhou");return d}
+function barra(p){$("#barra").style.display="block";$("#barra i").style.width=Math.round(p*100)+"%"}
+$("#form").addEventListener("submit",async function(e){e.preventDefault();var m=$("#msg"),fm=this;
+ if(!fm.querySelectorAll("input[name=redes]:checked").length){m.textContent="Marque pelo menos uma rede.";return}
+ if(!fm.ig.value.trim()){m.textContent="Preencha o Instagram da assessoria.";fm.ig.focus();return}
+ var cs=document.querySelector("input[name=collab]:checked");if(!cs){m.textContent="Diga se quer collab (Sim ou Não).";return}
+ if(cs.value==="sim"&&!$("#acollab").checked&&!fm.c1.value.trim()){m.textContent="Escreva pelo menos um perfil para o collab, marque a assessoria no collab ou escolha Não.";return}
+ var boas=fotos.filter(function(f){return f.ok});
+ if(boas.length&&boas.length<MINF){m.textContent="Mande no mínimo "+MINF+" fotos (ou nenhuma).";return}
+ var cred=$("#credito").value.trim();if(boas.length&&!cred){m.textContent="Preencha o crédito das fotos.";$("#credito").focus();return}
+ for(var i=0;i<boas.length;i++){if(!boas[i].el.querySelector(".pessoa").value.trim()){m.textContent="Diga quem aparece em cada foto.";boas[i].el.querySelector(".pessoa").focus();return}}
+ if((boas.length||videos.length)&&!$("#autoriza-midia").checked){m.textContent="Marque a autorização de uso das fotos e dos vídeos.";return}
+ var bt=$("#enviar");bt.disabled=true;
+ var total=boas.reduce(function(s,f){return s+f.f.size},0)+videos.reduce(function(s,v){return s+v.f.size},0),feito=0,nf=0,nv=0;
+ try{
+  for(var j=0;j<boas.length;j++){var it=boas[j];if(it.feito){nf++;continue}m.textContent="Enviando foto "+(j+1)+" de "+boas.length+"...";
+   var fd=new FormData();fd.append("t",T);fd.append("foto",it.f);fd.append("pessoa",it.el.querySelector(".pessoa").value.trim());fd.append("credito",it.el.querySelector(".cred").value.trim()||cred);
+   await post("/foto",fd);it.feito=true;nf++;feito+=it.f.size;barra(total?feito/total:1);it.el.querySelector(".aviso").style.color="#2fbf71";it.el.querySelector(".aviso").textContent="Enviada ✓"}
+  for(var k=0;k<videos.length;k++){var v=videos[k];if(v.feito){nv++;continue}
+   var ini=new FormData();ini.append("t",T);ini.append("nome",v.f.name);ini.append("tipo",v.f.type);ini.append("formato",v.formato);ini.append("tamanho",v.f.size);
+   var up=await post("/video/iniciar",ini),partes=[],n=Math.ceil(v.f.size/PARTE)||1;
+   for(var p=0;p<n;p++){m.textContent="Enviando vídeo "+(k+1)+" de "+videos.length+" (parte "+(p+1)+" de "+n+")... deixe a página aberta.";
+    var pedaco=v.f.slice(p*PARTE,Math.min(v.f.size,(p+1)*PARTE));
+    var r=await fetch("/video/parte?t="+encodeURIComponent(T)+"&key="+encodeURIComponent(up.key)+"&id="+encodeURIComponent(up.id)+"&n="+(p+1),{method:"PUT",body:pedaco});
+    var dp=await r.json();if(!dp.ok)throw new Error(dp.erro||"falha no vídeo");partes.push({partNumber:p+1,etag:dp.etag});feito+=pedaco.size;barra(total?feito/total:1)}
+   var fim=new FormData();fim.append("t",T);fim.append("key",up.key);fim.append("id",up.id);fim.append("partes",JSON.stringify(partes));
+   await post("/video/concluir",fim);v.feito=true;nv++;v.el.style.borderLeft="3px solid #2fbf71"}
+ }catch(err){bt.disabled=false;m.textContent="Parou no meio: "+err.message+". Aperte Enviar tudo de novo para continuar (o que já foi não é enviado outra vez).";return}
+ fm.fotos.value=nf;fm.videos.value=nv;fm.autoriza_midia.value=$("#autoriza-midia").checked?"sim":"";m.textContent="Finalizando...";fm.submit()});
+})();`;
 }
 
 async function guardar(env, t, d, resposta) {
@@ -228,9 +283,27 @@ async function guardar(env, t, d, resposta) {
   await env.KV.put(`r:${quando}:${t}`, JSON.stringify({ token: t, email: d.email, quando, ...resposta }));
 }
 
-async function contarFotos(env, t) {
-  const l = await env.KV.list({ prefix: `f:${t}:`, limit: 1000 });
-  return l.keys.length;
+async function contar(env, prefixo) {
+  let n = 0, cursor;
+  do {
+    const l = await env.R2.list({ prefix: prefixo, cursor, limit: 1000 });
+    n += l.objects.length;
+    cursor = l.truncated ? l.cursor : undefined;
+  } while (cursor);
+  return n;
+}
+
+function carimbo() {
+  return new Date().toISOString().replace(/[:.]/g, "-") + "-" + Math.random().toString(36).slice(2, 7);
+}
+
+function extensao(nome, padrao) {
+  const m = String(nome || "").toLowerCase().match(/\.([a-z0-9]{2,5})$/);
+  return m ? m[1] : padrao;
+}
+
+async function pagDados(env, t) {
+  return t ? await env.KV.get(`p:${t}`, "json") : null;
 }
 
 export default {
@@ -238,71 +311,124 @@ export default {
     const url = new URL(request.url);
     const t = (url.searchParams.get("t") || "").trim();
 
-    if (request.method === "POST" && url.pathname === "/enviar") {
-      const f = await request.formData();
-      const tk = String(f.get("t") || "");
-      const d = tk && (await env.KV.get(`p:${tk}`, "json"));
-      if (!d) return pagina(`<h1>Link expirado ou inválido.</h1><p>Responda o nosso e-mail que a gente resolve.</p>`, RODAPE, true);
-      const liberadas = (d.redes && d.redes.length ? d.redes : Object.keys(REDES)).filter((r) => REDES[r]);
-      const redes = f.getAll("redes").map(String).filter((r) => liberadas.includes(r));
-      const ig = limpar(f.get("ig"));
-      const collab = f.get("collab") === "sim" ? "sim" : f.get("collab") === "nao" ? "nao" : "";
-      const collabs = [];
-      for (const s of [f.get("c1"), f.get("c2"), f.get("c3")]) {
-        const h = limpar(s);
-        if (h && !collabs.includes(h)) collabs.push(h);
-      }
-      const v = { redes, ig, collab, collabs };
-      if (!redes.length) return formulario(tk, d, "Marque pelo menos uma rede.", v);
-      if (!ARROBA.test(ig)) return formulario(tk, d, "Confira o Instagram da assessoria: use só o @, sem espaços.", v);
-      if (!collab) return formulario(tk, d, "Diga se quer collab (Sim ou Não).", v);
-      if (collab === "sim") {
-        if (!collabs.length) return formulario(tk, d, "Escreva pelo menos um perfil para o collab, ou marque Não.", v);
-        const ruim = collabs.find((h) => !ARROBA.test(h));
-        if (ruim) return formulario(tk, d, `Confira o perfil @${ruim}: use só o @, sem espaços.`, v);
-      }
-      const autoriza = collab === "sim" && f.get("autoriza") === "sim";
-      await guardar(env, tk, d, { tipo: "redes", redes, instagram: ig, collab, collabs: collab === "sim" ? collabs : [], autoriza });
-      const nomes = redes.map((r) => REDES[r][0]).join(", ");
-      const esq = `<div class="esq"><div class="ok">✓</div><h1>Pronto, ${esc(d.nome)}! Recebemos a sua escolha.</h1>
-<div class="lista"><div>Redes: <b>${esc(nomes)}</b></div><div>Instagram da assessoria: <b>@${esc(ig)}</b></div>
-<div>Collab: <b>${collab === "sim" ? collabs.map((h) => "@" + esc(h)).join(" ") : "não"}</b></div></div>
-<p>A matéria entra na programação da nossa redação.${collab === "sim" ? " Quando o post sair, é só aceitar o convite de collab que chega no Instagram." : ""}</p>${CAMINHO}</div>`;
-      const dir = `<div class="dir">${statusMateria(d, "pedido recebido: " + esc(nomes))}
-<h2>Que tal mandar mais fotos?</h2><p>Elas entram na matéria, no carrossel e no vídeo do YouTube, sempre com o crédito.</p>
-<a class="botao" href="/fotos?t=${encodeURIComponent(tk)}">Mandar fotos</a>${LOJAS}</div>`;
-      return pagina(esq + dir, `<div class="rodape">Errou algum @? É só responder o nosso e-mail com o certo. Dúvidas: redacao@africas.com.br ou WhatsApp (11) 95606-0503.</div>`);
+    // Áudios explicativos (voz do Radar), servidos do R2
+    const ma = url.pathname.match(/^\/audio\/(\d{1,2})\.mp3$/);
+    if (ma) {
+      const o = await env.R2.get(`audios/${ma[1]}.mp3`);
+      if (!o) return new Response("", { status: 404 });
+      return new Response(o.body, { headers: { "content-type": "audio/mpeg", "cache-control": "public, max-age=3600" } });
     }
 
     if (request.method === "POST" && url.pathname === "/foto") {
       const f = await request.formData();
       const tk = String(f.get("t") || "");
-      const d = tk && (await env.KV.get(`p:${tk}`, "json"));
+      const d = await pagDados(env, tk);
       if (!d) return json({ ok: false, erro: "Link expirado ou inválido." }, 400);
       const arq = f.get("foto");
       const pessoa = String(f.get("pessoa") || "").trim().slice(0, 200);
       const credito = String(f.get("credito") || "").trim().slice(0, 200);
       if (!arq || typeof arq === "string") return json({ ok: false, erro: "Arquivo não recebido." }, 400);
       if (!/^image\/(jpeg|png)$/.test(arq.type)) return json({ ok: false, erro: "Só JPG ou PNG." }, 400);
-      if (arq.size > MAX_MB * 1048576) return json({ ok: false, erro: `Maior que ${MAX_MB} MB.` }, 400);
+      if (arq.size > MAX_MB_FOTO * 1048576) return json({ ok: false, erro: `Maior que ${MAX_MB_FOTO} MB.` }, 400);
       if (!pessoa || !credito) return json({ ok: false, erro: "Falta dizer quem aparece ou o crédito." }, 400);
-      if (f.get("autoriza") !== "sim") return json({ ok: false, erro: "Falta a autorização de uso." }, 400);
-      if ((await contarFotos(env, tk)) >= MAX_FOTOS) return json({ ok: false, erro: `Limite de ${MAX_FOTOS} fotos.` }, 400);
-      const quando = new Date().toISOString();
-      const n = Math.random().toString(36).slice(2, 8);
-      await env.KV.put(`f:${tk}:${quando}:${n}`, await arq.arrayBuffer(), {
-        metadata: { email: d.email, pessoa, credito, tipo: arq.type, nome: String(arq.name || "").slice(0, 120), quando, materia: d.materia || "" },
+      if ((await contar(env, `fotos/${tk}/`)) >= MAX_FOTOS) return json({ ok: false, erro: `Limite de ${MAX_FOTOS} fotos.` }, 400);
+      await env.R2.put(`fotos/${tk}/${carimbo()}.${arq.type === "image/png" ? "png" : "jpg"}`, arq.stream(), {
+        httpMetadata: { contentType: arq.type },
+        customMetadata: { email: d.email || "", pessoa, credito, nome: String(arq.name || "").slice(0, 120), materia: (d.materia || "").slice(0, 200) },
       });
       return json({ ok: true });
     }
 
-    if (url.pathname === "/fotos" && t) {
-      const d = await env.KV.get(`p:${t}`, "json");
-      if (d) return paginaFotos(t, d, await contarFotos(env, t));
+    if (request.method === "POST" && url.pathname === "/video/iniciar") {
+      const f = await request.formData();
+      const tk = String(f.get("t") || "");
+      const d = await pagDados(env, tk);
+      if (!d) return json({ ok: false, erro: "Link expirado ou inválido." }, 400);
+      const tipo = String(f.get("tipo") || "");
+      const tamanho = Number(f.get("tamanho") || 0);
+      const formato = f.get("formato") === "deitado" ? "deitado" : "em_pe";
+      if (!/^video\//.test(tipo)) return json({ ok: false, erro: "Não é vídeo." }, 400);
+      if (tamanho > MAX_GB_VIDEO * 1073741824) return json({ ok: false, erro: `Maior que ${MAX_GB_VIDEO} GB.` }, 400);
+      if ((await contar(env, `videos/${tk}/`)) >= MAX_VIDEOS) return json({ ok: false, erro: `Limite de ${MAX_VIDEOS} vídeos.` }, 400);
+      const key = `videos/${tk}/${formato}-${carimbo()}.${extensao(f.get("nome"), "mp4")}`;
+      const up = await env.R2.createMultipartUpload(key, {
+        httpMetadata: { contentType: tipo },
+        customMetadata: { email: d.email || "", formato, nome: String(f.get("nome") || "").slice(0, 120), materia: (d.materia || "").slice(0, 200) },
+      });
+      return json({ ok: true, key, id: up.uploadId });
+    }
+
+    if (request.method === "PUT" && url.pathname === "/video/parte") {
+      const key = url.searchParams.get("key") || "";
+      const id = url.searchParams.get("id") || "";
+      const n = Number(url.searchParams.get("n") || 0);
+      if (!t || !key.startsWith(`videos/${t}/`) || !(await pagDados(env, t))) return json({ ok: false, erro: "Link inválido." }, 400);
+      if (!(n >= 1 && n <= 10000)) return json({ ok: false, erro: "Parte inválida." }, 400);
+      try {
+        const up = env.R2.resumeMultipartUpload(key, id);
+        const parte = await up.uploadPart(n, request.body);
+        return json({ ok: true, etag: parte.etag });
+      } catch (e) {
+        return json({ ok: false, erro: "Falha ao guardar esta parte. Tente de novo." }, 500);
+      }
+    }
+
+    if (request.method === "POST" && url.pathname === "/video/concluir") {
+      const f = await request.formData();
+      const tk = String(f.get("t") || "");
+      const key = String(f.get("key") || "");
+      if (!key.startsWith(`videos/${tk}/`) || !(await pagDados(env, tk))) return json({ ok: false, erro: "Link inválido." }, 400);
+      try {
+        const up = env.R2.resumeMultipartUpload(key, String(f.get("id") || ""));
+        await up.complete(JSON.parse(String(f.get("partes") || "[]")));
+        return json({ ok: true });
+      } catch (e) {
+        return json({ ok: false, erro: "Não foi possível juntar o vídeo. Tente de novo." }, 500);
+      }
+    }
+
+    if (request.method === "POST" && url.pathname === "/enviar") {
+      const f = await request.formData();
+      const tk = String(f.get("t") || "");
+      const d = await pagDados(env, tk);
+      if (!d) return pagina(`<h1>Link expirado ou inválido.</h1><p>Responda o nosso e-mail que a gente resolve.</p>`, RODAPE, true);
+      const liberadas = (d.redes && d.redes.length ? d.redes : Object.keys(REDES)).filter((r) => REDES[r]);
+      const redes = f.getAll("redes").map(String).filter((r) => liberadas.includes(r));
+      const ig = limpar(f.get("ig"));
+      const collab = f.get("collab") === "sim" ? "sim" : f.get("collab") === "nao" ? "nao" : "";
+      const comAssessoria = collab === "sim" && f.get("assessoria_collab") === "sim";
+      const outros = [];
+      for (const s of [f.get("c1"), f.get("c2"), comAssessoria ? "" : f.get("c3")]) {
+        const h = limpar(s);
+        if (h && h !== ig && !outros.includes(h)) outros.push(h);
+      }
+      if (!redes.length) return formulario(tk, d, "Marque pelo menos uma rede.");
+      if (!ARROBA.test(ig)) return formulario(tk, d, "Confira o Instagram da assessoria: use só o @, sem espaços.");
+      if (!collab) return formulario(tk, d, "Diga se quer collab (Sim ou Não).");
+      const ruim = outros.find((h) => !ARROBA.test(h));
+      if (ruim) return formulario(tk, d, `Confira o perfil @${ruim}: use só o @, sem espaços.`);
+      const collabs = collab === "sim" ? (comAssessoria ? [ig, ...outros] : outros).slice(0, 3) : [];
+      if (collab === "sim" && !collabs.length) return formulario(tk, d, "Escreva pelo menos um perfil para o collab, ou marque Não.");
+      const nf = await contar(env, `fotos/${tk}/`);
+      const nv = await contar(env, `videos/${tk}/`);
+      await guardar(env, tk, d, {
+        tipo: "redes", redes, instagram: ig, collab, assessoria_no_collab: comAssessoria, collabs,
+        autoriza_collab: collab === "sim" && f.get("autoriza") === "sim",
+        fotos: nf, videos: nv, autoriza_midia: f.get("autoriza_midia") === "sim",
+      });
+      const nomes = redes.map((r) => REDES[r][0]).join(", ");
+      const usoFotos = nf >= FOTOS_VIDEO ? "carrossel e vídeo no YouTube" : nf >= MIN_FOTOS ? "carrossel" : "";
+      const esq = `<div class="esq"><div class="ok">✓</div><h1>Pronto, ${esc(d.nome)}! Recebemos tudo.</h1>
+<div class="lista"><div>Redes: <b>${esc(nomes)}</b></div><div>Instagram da assessoria: <b>@${esc(ig)}</b></div>
+<div>Collab: <b>${collab === "sim" ? collabs.map((h) => "@" + esc(h)).join(" ") : "não"}</b></div>
+<div>Fotos: <b>${nf}${usoFotos ? " (" + usoFotos + ")" : ""}</b></div><div>Vídeos: <b>${nv}</b></div></div>
+<p>A matéria entra na programação da nossa redação.${collab === "sim" ? " Quando o post sair, é só aceitar o convite de collab que chega no Instagram." : ""}</p></div>`;
+      const dir = `<div class="dir">${statusMateria(d, "pedido recebido: " + esc(nomes))}${CAMINHO}${LOJAS}</div>`;
+      return pagina(esq + dir, `<div class="rodape">Errou algum @? É só responder o nosso e-mail com o certo. Dúvidas: redacao@africas.com.br ou WhatsApp (11) 95606-0503.</div>`);
     }
 
     if (url.pathname === "/recusar") {
-      const d = t && (await env.KV.get(`p:${t}`, "json"));
+      const d = await pagDados(env, t);
       if (!d) return pagina(`<h1>Link expirado ou inválido.</h1><p>Responda o nosso e-mail que a gente resolve.</p>`, RODAPE, true);
       const tipo = url.searchParams.get("tipo") === "descadastrar" ? "descadastrar" : "sem_interesse";
       await guardar(env, t, d, { tipo });
@@ -312,7 +438,7 @@ export default {
     }
 
     if (url.pathname === "/" && t) {
-      const d = await env.KV.get(`p:${t}`, "json");
+      const d = await pagDados(env, t);
       if (d) return formulario(t, d);
     }
     return pagina(`<h1>Parceria Multimídia Preta</h1><p>Este endereço é aberto pelo link que enviamos por e-mail. Dúvidas? Escreva para redacao@africas.com.br.</p>`, RODAPE, true);

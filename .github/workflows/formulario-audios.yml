@@ -1,0 +1,33 @@
+name: Assessorias - gravar áudios do formulário
+
+# Grava os áudios explicativos (voz do Radar) e sobe para o R2 do formulário. Só com o "sim" do Washington nos textos.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar motor de voz (CPU) e ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install "voxcpm>=2.0.3" soundfile
+      - name: Gravar
+        run: python audios_formulario/gravar.py
+      - name: Subir para o R2
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python cloudflare_publicar.py audios
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audios-formulario
+          path: audios_formulario/*.mp3

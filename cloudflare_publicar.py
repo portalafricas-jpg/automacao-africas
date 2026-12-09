@@ -16,6 +16,7 @@ import uuid
 API = "https://api.cloudflare.com/client/v4"
 NOME_WORKER = "formulario-africas"
 NOME_KV = "assessorias"
+NOME_R2 = "africas-assessorias"  # fotos, vídeos brutos e áudios do formulário (09/12/2026)
 SUBDOMINIO_PREFERIDO = "africasplay"
 PASTA = os.path.dirname(os.path.abspath(__file__))
 ARQ_FORMULARIO = os.path.join(PASTA, "assessorias", "formulario.json")
@@ -66,6 +67,15 @@ def namespace(cid):
     return api("POST", f"/accounts/{cid}/storage/kv/namespaces", {"title": NOME_KV})["result"]["id"]
 
 
+def balde(cid):
+    """Cria o balde do R2 se ainda não existir (exige o R2 ativado na conta)."""
+    nomes = [b["name"] for b in (api("GET", f"/accounts/{cid}/r2/buckets").get("result") or {}).get("buckets", [])]
+    if NOME_R2 not in nomes:
+        api("POST", f"/accounts/{cid}/r2/buckets", {"name": NOME_R2})
+        print("Balde do R2 criado:", NOME_R2)
+    return NOME_R2
+
+
 def subdominio(cid):
     try:
         r = api("GET", f"/accounts/{cid}/workers/subdomain")
@@ -81,9 +91,11 @@ def subdominio(cid):
 def publicar():
     cid = conta()
     ns = namespace(cid)
+    r2 = balde(cid)
     codigo = open(ARQ_CODIGO, "rb").read()
     meta = {"main_module": "formulario.js", "compatibility_date": "2024-11-01",
-            "bindings": [{"type": "kv_namespace", "name": "KV", "namespace_id": ns}]}
+            "bindings": [{"type": "kv_namespace", "name": "KV", "namespace_id": ns},
+                         {"type": "r2_bucket", "name": "R2", "bucket_name": r2}]}
     fronteira = "----africas" + uuid.uuid4().hex
     partes = [
         f"--{fronteira}\r\nContent-Disposition: form-data; name=\"metadata\"\r\nContent-Type: application/json\r\n\r\n".encode()
@@ -98,7 +110,7 @@ def publicar():
     api("POST", f"/accounts/{cid}/workers/scripts/{NOME_WORKER}/subdomain", {"enabled": True})
     endereco = f"https://{NOME_WORKER}.{sub}.workers.dev"
     with open(ARQ_FORMULARIO, "w", encoding="utf-8") as f:
-        json.dump({"endereco": endereco, "conta": cid, "kv": ns}, f, ensure_ascii=False, indent=1)
+        json.dump({"endereco": endereco, "conta": cid, "kv": ns, "r2": r2}, f, ensure_ascii=False, indent=1)
     print(f"Formulário publicado: {endereco}")
     return endereco
 
@@ -192,7 +204,15 @@ if __name__ == "__main__":
         d = _dados(); base = f"/accounts/{d['conta']}/storage/kv/namespaces/{d['kv']}"
         for r in ler_respostas():
             print("RESPOSTA:", json.dumps(r, ensure_ascii=False))
-        fotos = api("GET", f"{base}/keys?prefix=f:&limit=1000")["result"]
-        for k in fotos:
-            print("FOTO:", k["name"], json.dumps(k.get("metadata", {}), ensure_ascii=False))
-        print("Total:", len(fotos), "foto(s)")
+        objs = (api("GET", f"/accounts/{d['conta']}/r2/buckets/{NOME_R2}/objects?per_page=1000").get("result") or [])
+        for o in objs:
+            print("R2:", o.get("key"), o.get("size"), "bytes")
+        print("Total no R2:", len(objs), "arquivo(s)")
+    elif modo == "audios":
+        # Sobe os áudios explicativos (pasta audios_formulario/N.mp3) para o R2.
+        d = _dados(); pasta = os.path.join(PASTA, "audios_formulario")
+        for nome in sorted(os.listdir(pasta)):
+            if nome.endswith(".mp3"):
+                api("PUT", f"/accounts/{d['conta']}/r2/buckets/{NOME_R2}/objects/audios/{nome}",
+                    open(os.path.join(pasta, nome), "rb").read(), {"Content-Type": "audio/mpeg"})
+                print("Áudio no ar:", d["endereco"] + "/audio/" + nome)
