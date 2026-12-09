@@ -67,6 +67,10 @@ def caminho_seguro(rel):
     return rel, os.path.join(PASTA, rel)
 
 
+def rel_de(cam):
+    return os.path.relpath(cam, PASTA).replace(os.sep, "/")
+
+
 def mudar_json(cam, **campos):
     dados = ler(cam, None)
     if not isinstance(dados, dict):
@@ -87,6 +91,11 @@ def aprovar(alvo, pedido):
         novo = cam[: -len(".pausada")]
         os.rename(cam, novo)
         return f"liberada: {rel[:-len('.pausada')]} volta a sair no horário marcado"
+    if not os.path.exists(cam) and rel.startswith("materias/prontas/"):
+        import glob as _g
+        ja = _g.glob(os.path.join(PASTA, "materias", "*-" + os.path.basename(cam)))
+        if ja:
+            return f"já estava aprovada ({rel_de(ja[0])})"
     if not os.path.exists(cam):
         if os.path.exists(cam + ".pausada"):
             os.rename(cam + ".pausada", cam)
