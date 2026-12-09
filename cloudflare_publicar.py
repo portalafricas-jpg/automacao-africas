@@ -172,8 +172,9 @@ if __name__ == "__main__":
     elif modo == "teste":
         # Cria um link de teste (não envia e-mail). Respostas com e-mail portalafricas@gmail.com são de teste.
         gravar_pagina("teste-washington", {"nome": "Washington", "assessoria": "Assessoria Teste Áfricas",
-                                           "email": "portalafricas@gmail.com", "materia": "Matéria de teste do Áfricas",
-                                           "sugestoes": ["africasplay", "washington_andrade1"]})
+                                           "email": "portalafricas@gmail.com", "materia": "Matéria de teste do Áfricas", "artista": "Artista Teste",
+                                           "link": "https://www.africas.com.br",
+                                           "redes": ["instagram", "facebook", "threads", "youtube"]})
         print("Link de teste:", _dados()["endereco"] + "/?t=teste-washington")
     elif modo == "verificar":
         # Só leitura: confere a chave, a conta e o acesso ao KV e aos Workers. Não publica nada.
@@ -186,3 +187,12 @@ if __name__ == "__main__":
         ws = api("GET", f"/accounts/{cid}/workers/scripts")["result"]
         print("Workers acessível: sim,", len(ws), "robô(s):", ", ".join(w["id"] for w in ws) or "nenhum ainda")
         print("RESULTADO: chave da Cloudflare OK")
+    elif modo == "respostas":
+        # Só leitura: mostra respostas e fotos guardadas no KV (sem apagar).
+        d = _dados(); base = f"/accounts/{d['conta']}/storage/kv/namespaces/{d['kv']}"
+        for r in ler_respostas():
+            print("RESPOSTA:", json.dumps(r, ensure_ascii=False))
+        fotos = api("GET", f"{base}/keys?prefix=f:&limit=1000")["result"]
+        for k in fotos:
+            print("FOTO:", k["name"], json.dumps(k.get("metadata", {}), ensure_ascii=False))
+        print("Total:", len(fotos), "foto(s)")
