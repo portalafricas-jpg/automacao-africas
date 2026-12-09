@@ -4,7 +4,7 @@
  "personagem": "Carlos Alberto Caó",
  "fato_principal": "Lei de 1985 (Lei 7.437) que passou a punir atos de preconceito de raça, cor, sexo ou estado civil",
  "status": "aguardando validação do Washington",
- "aprovado": false,
+ "aprovado": true,
  "aprovado_em": null,
  "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
  "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
@@ -250,5 +250,6 @@
     ]
    }
   ]
- }
+ },
+ "aprovado_por": "Washington, 09/12/2026 15h10"
 }

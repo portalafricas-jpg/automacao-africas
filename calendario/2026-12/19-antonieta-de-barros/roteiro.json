@@ -4,7 +4,7 @@
  "personagem": "Antonieta de Barros",
  "fato_principal": "Primeira mulher negra eleita deputada no Brasil (Santa Catarina, mandato a partir de 1935)",
  "status": "aguardando validação do Washington",
- "aprovado": false,
+ "aprovado": true,
  "aprovado_em": null,
  "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
  "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
@@ -263,5 +263,6 @@
     ]
    }
   ]
- }
+ },
+ "aprovado_por": "Washington, 09/12/2026 15h10"
 }
