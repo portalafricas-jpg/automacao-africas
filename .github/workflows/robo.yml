@@ -5,6 +5,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # para acionar os botões do painel (ferramentas/garantir_painel.py)
 
 concurrency:
   group: robo-africas
@@ -17,6 +18,12 @@ jobs:
     steps:
       - name: Pegar os arquivos da pasta
         uses: actions/checkout@v4
+
+      - name: Garantir os botões do painel (o agendador do GitHub atrasa)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 ferramentas/garantir_painel.py
 
       - name: Preparar o Python
         uses: actions/setup-python@v5

@@ -41,9 +41,10 @@ def garantir(robo, minutos, nome):
 
 # (robô, de quantos em quantos minutos no mínimo, nome)
 # 09/12/2026: também os botões do painel (Parte B) e a postagem rápida da página Enviar material,
-# que o agendador do GitHub rodava só a cada 12 horas.
+# que o agendador do GitHub rodava só a cada 12 horas. Chamado pelo robô das redes (:07, :22, :37, :52)
+# e pelo robô do portal (:02, :17, :32, :47): os botões rodam a cada 7 ou 8 minutos.
 ROBOS = [(ROBO, 25, "Números do painel"),
-         ("painel-acoes.yml", 10, "Botões do painel"),
+         ("painel-acoes.yml", 5, "Botões do painel"),
          ("ao-vivo.yml", 10, "Postagem rápida")]
 
 if __name__ == "__main__":
