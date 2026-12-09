@@ -208,6 +208,17 @@ if __name__ == "__main__":
         for o in objs:
             print("R2:", o.get("key"), o.get("size"), "bytes")
         print("Total no R2:", len(objs), "arquivo(s)")
+    elif modo == "limpar-teste":
+        # Apaga tudo do link de teste (respostas, fotos e vídeos). Só o token teste-washington.
+        d = _dados(); base = f"/accounts/{d['conta']}/storage/kv/namespaces/{d['kv']}"
+        for r in ler_respostas():
+            if r.get("token") == "teste-washington":
+                apagar_resposta(r["_chave"]); print("apagada resposta", r["_chave"])
+        for pre in ("fotos/teste-washington/", "videos/teste-washington/"):
+            objs = api("GET", f"/accounts/{d['conta']}/r2/buckets/{NOME_R2}/objects?prefix={urllib.parse.quote(pre)}&per_page=1000").get("result") or []
+            for o in objs:
+                api("DELETE", f"/accounts/{d['conta']}/r2/buckets/{NOME_R2}/objects/{urllib.parse.quote(o['key'])}")
+                print("apagado", o["key"])
     elif modo == "audios":
         # Sobe os áudios explicativos (pasta audios_formulario/N.mp3) para o R2.
         d = _dados(); pasta = os.path.join(PASTA, "audios_formulario")

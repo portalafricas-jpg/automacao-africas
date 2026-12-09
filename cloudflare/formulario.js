@@ -167,12 +167,12 @@ ${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
 <div class="conta">O envio segue a programação da nossa redação: pode sair logo ou entrar na fila, conforme o assunto e a rede.</div></div>
 
 <div class="secao"><h2><span class="n">2</span>Instagram e collab</h2>${ouvir(2)}
-<label class="t" style="margin-top:4px">Instagram da assessoria<span class="dica">Obrigatório.</span></label>
+<label class="t" style="margin-top:4px">Instagram da assessoria<span class="dica">${d.instagram ? "Já preenchido com o que vocês mandaram da última vez. Confira." : "Obrigatório."}</span></label>
 <div class="campo"><b>@</b><input name="ig" required placeholder="instagram.da.assessoria" value="${esc(d.instagram || "")}" autocapitalize="none" autocomplete="off"></div>
 <label class="t">Quer que o post saia em collab no Instagram?<span class="dica">Com collab, o post aparece também no perfil de quem você indicar. No máximo 3 perfis: é limite do Instagram.</span></label>
-<div class="simnao"><label><input type="radio" name="collab" value="sim"> Sim</label><label><input type="radio" name="collab" value="nao"> Não</label></div>
+<div class="simnao"><label><input type="radio" name="collab" value="sim"${d.collab === "sim" ? " checked" : ""}> Sim</label><label><input type="radio" name="collab" value="nao"${d.collab === "nao" ? " checked" : ""}> Não</label></div>
 <div id="collab-campos">
-<label class="autoriza" style="margin-top:12px"><input type="checkbox" name="assessoria_collab" value="sim" id="acollab"><span><b style="color:#fff">Quero a assessoria no collab.</b> Assim sobram 2 espaços para os outros perfis.</span></label>
+<label class="autoriza" style="margin-top:12px"><input type="checkbox" name="assessoria_collab" value="sim" id="acollab"${d.assessoria_collab ? " checked" : ""}><span><b style="color:#fff">Quero a assessoria no collab.</b> Assim sobram 2 espaços para os outros perfis.</span></label>
 <label class="t" id="tit-perfis">Outros perfis no collab<span class="dica">O artista, o local ou o evento.</span></label>
 <div class="campo"><b>@</b><input name="c1" placeholder="perfil" autocapitalize="none" autocomplete="off"></div>
 <div class="campo"><b>@</b><input name="c2" placeholder="perfil (opcional)" autocapitalize="none" autocomplete="off"></div>
@@ -184,7 +184,7 @@ ${ouvir(1)}${ilustracao()}${CAMINHO}</div>`;
 <div class="regra"><div><b>${MIN_FOTOS} a ${FOTOS_VIDEO - 1}</b><strong>Carrossel</strong> no Instagram e no Facebook. Algumas entram na matéria.</div>
 <div><b>${FOTOS_VIDEO} ou mais</b><strong>Carrossel + vídeo</strong> com as fotos no nosso canal do YouTube.</div></div>
 <p>As fotos são opcionais, mas quem mandar precisa mandar <b style="color:#fff">no mínimo ${MIN_FOTOS}</b>. JPG ou PNG, até ${MAX_MB_FOTO} MB cada, no mínimo 1080 pixels no lado menor, até ${MAX_FOTOS} fotos. Em cada uma, diga quem aparece. Todas ficam no banco de imagens do Áfricas, sempre com o crédito.</p>
-<label class="t">Crédito das fotos<span class="dica">Nome do fotógrafo ou de quem cedeu. Vale para todas; dá para mudar em cada foto.</span></label>
+<label class="t">Crédito das fotos<span class="dica">Nome do fotógrafo ou de quem cedeu. Preencha uma vez aqui e vale para todas. Só use o crédito de cada foto se for diferente.</span></label>
 <input class="texto" id="credito" placeholder="Ex.: Foto: Maria Silva">
 <label class="escolher"><b>Escolher fotos</b>toque aqui<input type="file" id="arquivos" accept="image/jpeg,image/png" multiple></label>
 <div class="contador" id="cont-fotos"></div>
@@ -255,7 +255,7 @@ $("#form").addEventListener("submit",async function(e){e.preventDefault();var m=
  if(cs.value==="sim"&&!$("#acollab").checked&&!fm.c1.value.trim()){m.textContent="Escreva pelo menos um perfil para o collab, marque a assessoria no collab ou escolha Não.";return}
  var boas=fotos.filter(function(f){return f.ok});
  if(boas.length&&boas.length<MINF){m.textContent="Mande no mínimo "+MINF+" fotos (ou nenhuma).";return}
- var cred=$("#credito").value.trim();if(boas.length&&!cred){m.textContent="Preencha o crédito das fotos.";$("#credito").focus();return}
+ var cred=$("#credito").value.trim();if(!cred&&boas.some(function(f){return !f.el.querySelector(".cred").value.trim()})){m.textContent="Falta o crédito: preencha o crédito geral lá em cima ou o crédito em cada foto.";$("#credito").focus();return}
  for(var i=0;i<boas.length;i++){if(!boas[i].el.querySelector(".pessoa").value.trim()){m.textContent="Diga quem aparece em cada foto.";boas[i].el.querySelector(".pessoa").focus();return}}
  if((boas.length||videos.length)&&!$("#autoriza-midia").checked){m.textContent="Marque a autorização de uso das fotos e dos vídeos.";return}
  var bt=$("#enviar");bt.disabled=true;
