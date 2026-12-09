@@ -1,0 +1,76 @@
+{
+ "gerado_em": "09/12/2026 16:09",
+ "dias": 12,
+ "lidos": 2,
+ "pulados": {
+  "respondida": 2,
+  "repetida": 0
+ },
+ "uso_api": {
+  "input_tokens": 5277,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 691
+ },
+ "custo_estimado_usd": 0.0087,
+ "emails": [
+  {
+   "conversa": "1884039049855377890",
+   "de": "favelapodcast2024@gmail.com",
+   "nome": "HERMESON DE MORAIS",
+   "assunto": "Convite: Áfricas Play no Favela Podcast 🎙️",
+   "data": "08/12/2026 16:54",
+   "classificacao": {
+    "tipo": "nao_pauta",
+    "titulo_pauta": "Convite para o Favela Podcast receber a equipe do Áfricas Play para um bate-papo",
+    "resumo": "Ticano, do Favela Podcast (São Paulo, Paraisópolis), convida a equipe do Áfricas Play para gravar um episódio sobre bastidores do projeto, economia criativa e protagonismo negro. Pede para alinhar uma data nas próximas semanas, por e-mail ou WhatsApp.",
+    "categoria": "protagonista",
+    "importancia": "baixa",
+    "evento": false,
+    "pede_algo": "participação como convidados em gravação de podcast (bate-papo na bancada)",
+    "protagonismo_negro": true,
+    "pessoa_principal": "Ticano (Hermeson de Morais)"
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "painel_resposta",
+   "explica": "Vai para o painel com uma resposta pronta para você aprovar.",
+   "selo": "Resposta pronta"
+  },
+  {
+   "conversa": "1884107767581584137",
+   "de": "googlecloud-noreply@google.com",
+   "nome": "Google Cloud",
+   "assunto": "Novo guia: Gemini, seu agente universal para o trabalho",
+   "data": "09/12/2026 11:06",
+   "classificacao": {
+    "tipo": "spam_newsletter",
+    "titulo_pauta": "Google Cloud divulga guia sobre o Gemini para o trabalho",
+    "resumo": "E-mail de marketing do Google Cloud com link para baixar um guia sobre o agente de IA Gemini. Não é pauta sobre cultura ou protagonismo negro.",
+    "categoria": "",
+    "importancia": "baixa",
+    "evento": false,
+    "protagonismo_negro": false
+   },
+   "material": {
+    "fotos_anexas": 0,
+    "videos_anexos": 0,
+    "links_nuvem": [],
+    "links_redes": []
+   },
+   "anexos": [],
+   "cadastro": null,
+   "ja_recebeu_do_robo": [],
+   "acao": "ignorar",
+   "explica": "Ignorar (spam, newsletter ou aviso automático).",
+   "selo": ""
+  }
+ ]
+}
