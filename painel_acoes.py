@@ -107,14 +107,15 @@ CATEGORIAS = {"protagonista", "cultura", "ancestralidade", "cotidiano", "mundo",
 
 
 def publicar_pronta(rel, cam, alvo):
-    """Matéria pronta aprovada no painel (Parte C): grava a categoria escolhida e agenda para daqui a 5 minutos
+    """Matéria pronta aprovada no painel (Parte C): grava a categoria (automática: a do robô, salvo troca no painel) e agenda para daqui a 5 minutos
     em materias/ (o materia_manual.py publica no RSS da categoria e o site publica). Regra: sem categoria, não sai."""
     m = ler(cam, None)
     if not isinstance(m, dict) or not m.get("titulo"):
         raise Recusado("a matéria pronta não pôde ser lida")
-    cat = str(alvo.get("categoria") or "").strip().lower()
+    # 09/12/2026 (Washington): a categoria é automática; vale a escolhida no painel ou, sem escolha, a do robô
+    cat = str(alvo.get("categoria") or m.get("categoria") or "").strip().lower()
     if cat not in CATEGORIAS:
-        raise Recusado("escolha a categoria do site antes de aprovar")
+        raise Recusado("a matéria está sem categoria válida do site")
     quando = datetime.now(SP) + timedelta(minutes=5)
     m.update(categoria=cat, publicar_em=quando.isoformat(timespec="seconds"), aprovado=True,
              aprovado_em=agora_txt(), aprovado_por="painel")
