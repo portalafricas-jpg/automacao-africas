@@ -261,9 +261,11 @@
    "token": "j55QVvoSlZbFvw",
    "pagina": "https://formulario-africas.africasplay.workers.dev/?t=j55QVvoSlZbFvw",
    "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=j55QVvoSlZbFvw&tipo=sem_interesse",
-   "pagina_gravada": false,
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "pagina_gravada": true,
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-09-convite-g1-entrevista-higordesouzasantana-gmail-com.json",
+   "enviado_em": "2026-12-09T18:32:42-03:00"
   },
   {
    "grupo": 1,
@@ -288,9 +290,11 @@
    "token": "QPc2wqbNP1XDYw",
    "pagina": "https://formulario-africas.africasplay.workers.dev/?t=QPc2wqbNP1XDYw",
    "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=QPc2wqbNP1XDYw&tipo=sem_interesse",
-   "pagina_gravada": false,
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "pagina_gravada": true,
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-09-convite-g1-entrevista-isidoro-guggiana-gmail-com.json",
+   "enviado_em": "2026-12-09T18:32:42-03:00"
   },
   {
    "grupo": 1,
