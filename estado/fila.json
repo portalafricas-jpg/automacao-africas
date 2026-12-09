@@ -1,26 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdE1SNVE2YWFCbEduTXlDcFFGVlRHQk92NU5GSGd1OTh5UmJSZFN0YUF0SUhERHA4Z1NuMHRBLXkzWmNFQ2hoZmNwempoZXZmNl9pa1l4M25Fdy1lc2p1eVE2b1hNbjVnMzhPQnBVTUhKdUlGMG4wbk00RVRCUUo4Q2drR2VNcnUzUWpwX3FORF9fb3dvYnBwYkZnMlBMdWJYSkM1YU4wVlNVOTJreThCVklqbw?oc=5",
-  "titulo_original": "Ivan Lins celebra 80 anos com show no Teatro do Bourbon Country",
-  "descricao": "Ivan Lins celebra 80 anos com show no Teatro do Bourbon Country    Jornal da Capital",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Emílio Santiago",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Show de aniversário de 80 anos de artista negro (marco de carreira) em Gente e Música; nota mínima 7. Pertencimento racial de Ivan Lins não consta no texto e não é presumido.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Ivan Lins",
-  "data_original": "2026-12-09T03:46:27+00:00",
-  "criado_em": "2026-12-09T04:17:18.700778+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWlpQXFMbjhIdVNVX0g5dzRVcTctMUxvM0dqQzNoWGs0UWpkTzJRWUNHT0RDWEJMa0xjY0VISGpzaVZHcGd4c3BsS0JtamM0WV9mUlhXRDB4OHZmVGgyc1FzQXZ5MU5CWFJ2U09PVFViWnctZmxDM2dVU3lLX1pZcHNOU2Q3R1JJdUVtcVV0dzl5SjZKVUFIbjA0SVRITlFhVjNkeFJ2WU5OTW5pd2gtWUFtZnpRMlNtcXc?oc=5",
   "titulo_original": "Ivete Sangalo vai levar a folia do pré-Carnaval às ruas do Comércio em Salvador",
   "descricao": "Ivete Sangalo vai levar a folia do pré-Carnaval às ruas do Comércio em Salvador    Bahia sem Fronteiras",
@@ -81,6 +60,27 @@
   "artista": "",
   "data_original": "2026-12-09T06:00:12+00:00",
   "criado_em": "2026-12-09T07:17:17.046034+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNckltdFpYaldQeEJhZFh1X3NSbTVYTHpzQ2xIMWlENENtYTJWdllnRzEwbjMxcHVpellodTdRb3REMWR6b0JhWkRGYmlhLTJlX0YtbjBNT1c2TTdYQTBNa3dqY1lHSTdOYWs4UTEwdnBiaUJQczM4ZWlia3hsWTJBSWR4SWRadldYdnJxWm9TX0dUNnZ6UEhlbEdGdHgxRUxfeGQzY3FMUG9VcGdiYm55Zkw4UFZjMmRJMmo0cHNKOHVuOGdWd2tjblJlYw?oc=5",
+  "titulo_original": "Ministério da Saúde apoia debate sobre racismo algorítmico no SUS em webinário no dia 10",
+  "descricao": "Ministério da Saúde apoia debate sobre racismo algorítmico no SUS em webinário no dia 10    Sou Enfermagem",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Racismo",
+  "fonte_africa": false,
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 2,
+  "motivo_nota": "Webinário sobre racismo algorítmico no SUS apoiado pelo Ministério da Saúde; tema racial relevante, mas é apenas divulgação de evento de um dia sem fato novo de impacto, e não há texto original suficiente para matéria honesta. Nota baixa por ser release de evento sem desdobramento. Não há repetida no portal nos últimos 5 dias.",
+  "ministerio": true,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "data_original": "2026-12-09T06:24:04+00:00",
+  "criado_em": "2026-12-09T07:47:17.664939+00:00",
   "valido_ate": ""
  }
 ]
