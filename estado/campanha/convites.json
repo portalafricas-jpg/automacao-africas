@@ -29,7 +29,7 @@
    "token": "gfxxFs200oWxDA",
    "pagina": "https://formulario-africas.africasplay.workers.dev/?t=gfxxFs200oWxDA",
    "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=gfxxFs200oWxDA&tipo=sem_interesse",
-   "pagina_gravada": false,
+   "pagina_gravada": true,
    "status": "pendente",
    "assinatura": "Washington Andrade"
   },
@@ -380,7 +380,7 @@
    "token": "azUPRJVWPXcxxw",
    "pagina": "https://formulario-africas.africasplay.workers.dev/?t=azUPRJVWPXcxxw",
    "recusa": "https://formulario-africas.africasplay.workers.dev/recusar?t=azUPRJVWPXcxxw&tipo=sem_interesse",
-   "pagina_gravada": false,
+   "pagina_gravada": true,
    "status": "pendente",
    "assinatura": "Maria Andrade"
   },
