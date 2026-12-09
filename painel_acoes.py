@@ -201,9 +201,10 @@ def conectar():
 def pasta_rascunhos(imap):
     _, linhas = imap.list()
     for l in linhas or []:
-        t = l.decode("utf-8", "replace")
+        t = l.decode(errors="ignore")
         if "\\Drafts" in t:
-            return t.split(' "/" ')[-1]
+            nome = t.rsplit(' "/" ', 1)[-1].strip()
+            return nome if nome.startswith('"') else f'"{nome}"'
     return '"[Gmail]/Drafts"'
 
 
@@ -249,9 +250,13 @@ def limpar_status(imap, ficam=40):
 def main():
     imap = conectar()
     pasta = pasta_rascunhos(imap)
-    imap.select(pasta)
+    ok, info = imap.select(pasta)
     _, ids = imap.search(None, "SUBJECT", f'"{ASSUNTO}"')
-    nums = ids[0].split()
+    nums = ids[0].split() if ids and ids[0] else []
+    if not nums:   # plano B: busca do próprio Gmail (rascunho recém-criado pela página às vezes demora no SUBJECT)
+        _, ids = imap.search(None, "X-GM-RAW", f'"in:drafts subject:{ASSUNTO}"')
+        nums = ids[0].split() if ids and ids[0] else []
+    print(f"Rascunhos: pasta {pasta} ({ok}, {info[0].decode(errors='ignore') if info and info[0] else '?'} mensagens), botões esperando: {len(nums)}")
     if not nums:
         print("Nenhum botão do painel esperando.")
         imap.logout()
