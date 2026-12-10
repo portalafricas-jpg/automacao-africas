@@ -32,10 +32,17 @@ WMO = {0: ("Céu limpo", "sol"), 1: ("Poucas nuvens", "sol_nuvem"), 2: ("Parcial
 
 
 def baixar(url, json_=True):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        dados = r.read().decode("utf-8", errors="replace")
-    return json.loads(dados) if json_ else dados
+    import time
+    for tentativa in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                dados = r.read().decode("utf-8", errors="replace")
+            return json.loads(dados) if json_ else dados
+        except Exception:
+            if tentativa == 3:
+                raise
+            time.sleep(5 * (tentativa + 1))
 
 
 def coordenadas(cidade):
