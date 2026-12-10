@@ -3176,12 +3176,28 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (cândido rodrigues, tema nenhum)"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Previsão do Tempo: Ouro Preto/MG tem pancadas de chuva e máxima de 29°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Ouro Preto/MG, cidade de outro estado, sem ligação com Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Santos encaminha acordo com Palmieri e negocia saída do Olympique",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Santos (um dos quatro grandes de SP) mas é negociação de contrato e saída de jogador para o Olympique, sem data de jogo, escalação ou resultado. Bastidor de mercado, fora da régua de nota 6."
   }
  ],
  "resumo": {
   "repetida": 157,
   "na fila": 70,
-  "nota baixa": 141,
+  "nota baixa": 143,
   "sem foto": 6,
   "publicada": 12,
   "não abriu": 5,
