@@ -4216,16 +4216,32 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Trabiju ganha praça decorada para o Natal"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "10/12/2026 - Câmara Municipal realiza 10ª Sessão Extraordinária nesta segunda-feira, 14 de dezembro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia marcada [REGIÃO-OFICIAL] de Câmara de outra cidade sem identificação no resumo; aviso de sessão extraordinária sem pauta relevante informada, classificado como aviso de sessão ordinária/ext"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Motorista passa mal ao volante, perde o controle e bate contra poste na Vila Nery",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Acidente em São Carlos, cidade fora da lista de cobertura regular (região de Araraquara). Pela régua, só entram tragédias, mortes, crimes, incêndios e casos de engajamento grave. O caso é um motorista"
   }
  ],
  "resumo": {
   "repetida": 181,
   "na fila": 96,
-  "nota baixa": 197,
+  "nota baixa": 198,
   "sem foto": 6,
   "publicada": 25,
   "não abriu": 10,
   "esperando foto": 2,
-  "recusada pelo redator": 10
+  "recusada pelo redator": 11
  }
 }
