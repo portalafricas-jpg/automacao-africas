@@ -519,6 +519,12 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     if vai_an:
         res_an = AN.tratar(msg, de, assunto, p["contexto"], links, preparar(fotos_email), conferir_fotos,
                            f"e-mail de {de} ({data})")
+        # 10/12/2026: o Araraquara News não responde ninguém, mas proposta comercial, anúncio e convite de verdade vão
+        # para o painel do Washington (caso DPZ / Governo de SP pedindo valores de anúncio)
+        if c.get("convite_real") or (c.get("tipo") == "nao_pauta" and re.search(r"anúnci|anunci|m[ií]dia|cpm|or[cç]amento|valores|tabela|proposta|patroc|publicidade|campanha", assunto + " " + texto[:3000], re.I)):
+            cartao_painel(tid, "Araraquara News: para você responder", c.get("titulo_pauta") or assunto,
+                          f"{c.get('resumo', '')} · De: {nome_rem} <{de}>, {data}. Resposta sugerida: {c.get('resposta_sugerida') or '—'}", "Para responder")
+            return "an:painel"
         if acao in ("araraquara", "fora_linha") or de in T.NOSSOS:
             return res_an
 
