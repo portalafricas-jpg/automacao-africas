@@ -191,9 +191,24 @@ def fotos_do_banco(tema, agora):
             fotos += [f"https://lh3.googleusercontent.com/d/{i}" for i in dict.fromkeys(ids)]
         except Exception as e:
             log(f"  Banco de fotos ({tema}) não abriu: {e}")
-    cache[tema] = {"dia": agora.date().isoformat(), "fotos": fotos}
-    robo.salvar_json(ARQ_BANCO_CACHE, cache)
+    if fotos:  # lista vazia não fica guardada: tenta de novo na próxima rodada
+        cache[tema] = {"dia": agora.date().isoformat(), "fotos": fotos}
+        robo.salvar_json(ARQ_BANCO_CACHE, cache)
+    else:
+        log(f"  Banco de fotos ({tema}): nenhuma foto encontrada na pasta.")
     return fotos
+
+
+def imagem_abre(url):
+    """Confere se o endereço da foto abre de verdade (o site não aceita foto quebrada)."""
+    if not url.startswith("http"):
+        return False
+    try:
+        req = robo.urllib.request.Request(url, headers={"User-Agent": robo.NAVEGADORES[0]}, method="GET")
+        with robo.urllib.request.urlopen(req, timeout=20) as r:
+            return r.status == 200 and r.headers.get("content-type", "").startswith("image")
+    except Exception:
+        return False
 
 
 def foto_reserva(tema, usadas, agora):
@@ -273,10 +288,11 @@ def publicar(mf, linha, agora, usadas):
         return "tentar_de_novo"
     imagem = original["imagem"] or mf.get("imagem_rss", "")
     credito = original["credito_foto"]
-    motivo = foto_proibida(credito, mf["link"], imagem)
+    imagem = re.sub(r"(\.br)(\d{2,5})/", r"\1:\2/", imagem or "")  # conserta endereço com a porta sem ":" (Câmara)
+    motivo = foto_proibida(credito, mf["link"], imagem) or ("" if imagem_abre(imagem) else "a foto não abre")
     if motivo:
         log(f"  Foto trocada: {motivo}.")
-        do_corpo = next((f for f in original.get("fotos_corpo", []) if not foto_proibida(f["credito"], mf["link"], f["url"])), None)
+        do_corpo = next((f for f in original.get("fotos_corpo", []) if not foto_proibida(f["credito"], mf["link"], f["url"]) and imagem_abre(f["url"])), None)
         if do_corpo:
             imagem, credito = do_corpo["url"], do_corpo["credito"]
         else:
