@@ -3136,16 +3136,56 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "IFSP divulga resultado preliminar; recursos até sexta"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Estação Natal 2026 segue neste fim de semana com passeio de trenzinho, shows musicais e Caravana Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de evento gratuito de fim de ano (Estação Natal 2026) com trenzinho, shows e Caravana Santa Lúcia; é agenda útil com data e local. Não é das notas do portal sobre Estação Natal nos últi"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "STJD denuncia Vitor Roque por expulsão na final da Copa do Brasil",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de SP, mas a notícia é sobre denúncia do STJD após expulsão na final da Copa do Brasil, não é próximo jogo, resultado nem pós-jogo. Pela régua, esse tipo de n"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "STJD denuncia Vitor Roque por expulsão na final da Copa do Brasil",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de esporte nacional (STJD denuncia jogador do Palmeiras por expulsão na final da Copa do Brasil em Brasília), sem ligação direta com Araraquara e região. Pela régua editorial, notícia nacional"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Estação Natal 2026 segue neste fim de semana com passeio de trenzinho, shows musicais e Caravana Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre a Estação Natal de Santa Maria (RS), cidade fora da região de governo de Araraquara e sem ligação com Araraquara ou Ibaté. Evento de cultura de outro estado não tem efeito direto no mora"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "19/11/2026 - Prefeitura de Cândido Rodrigues abre inscrições para o Concurso Público 01/2026.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (cândido rodrigues, tema nenhum)"
   }
  ],
  "resumo": {
   "repetida": 157,
-  "na fila": 68,
+  "na fila": 70,
   "nota baixa": 141,
-  "sem foto": 5,
+  "sem foto": 6,
   "publicada": 12,
   "não abriu": 5,
   "esperando foto": 2,
-  "recusada pelo redator": 2
+  "recusada pelo redator": 4
  }
 }
