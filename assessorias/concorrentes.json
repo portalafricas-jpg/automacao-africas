@@ -1,11 +1,84 @@
 {
  "_nota": "Perfis comparados pelo robô concorrentes.yml (aprovado por Washington em 09/12/2026). Se o primeiro @ falhar, o robô tenta os seguintes.",
  "perfis": [
-  {"nome": "Áfricas Play", "instagram": ["africasplay"]},
-  {"nome": "Africanize", "instagram": ["africanizeoficial"]},
-  {"nome": "Mundo Negro", "instagram": ["sitemundonegro"]},
-  {"nome": "Alma Preta", "instagram": ["almapretajornalismo"]},
-  {"nome": "Notícia Preta", "instagram": ["noticiapreta", "portalnoticiapreta", "noticiapretaoficial"]},
-  {"nome": "AFRO.TV", "instagram": ["afrotvbr"]}
+  {
+   "nome": "Áfricas Play",
+   "instagram": [
+    "africasplay"
+   ],
+   "grupo": "nos"
+  },
+  {
+   "nome": "Africanize",
+   "instagram": [
+    "africanizeoficial"
+   ],
+   "grupo": "nicho"
+  },
+  {
+   "nome": "Mundo Negro",
+   "instagram": [
+    "sitemundonegro"
+   ],
+   "grupo": "nicho"
+  },
+  {
+   "nome": "Alma Preta",
+   "instagram": [
+    "almapretajornalismo"
+   ],
+   "grupo": "nicho"
+  },
+  {
+   "nome": "Notícia Preta",
+   "instagram": [
+    "noticiapreta",
+    "portalnoticiapreta",
+    "noticiapretaoficial"
+   ],
+   "grupo": "nicho"
+  },
+  {
+   "nome": "AFRO.TV",
+   "instagram": [
+    "afrotvbr"
+   ],
+   "grupo": "nicho"
+  },
+  {
+   "nome": "g1",
+   "instagram": [
+    "portalg1"
+   ],
+   "grupo": "fora do nicho"
+  },
+  {
+   "nome": "CNN Brasil",
+   "instagram": [
+    "cnnbrasil"
+   ],
+   "grupo": "fora do nicho"
+  },
+  {
+   "nome": "Metrópoles",
+   "instagram": [
+    "metropoles"
+   ],
+   "grupo": "fora do nicho"
+  },
+  {
+   "nome": "UOL",
+   "instagram": [
+    "uol"
+   ],
+   "grupo": "fora do nicho"
+  },
+  {
+   "nome": "Choquei",
+   "instagram": [
+    "choquei"
+   ],
+   "grupo": "fora do nicho"
+  }
  ]
 }

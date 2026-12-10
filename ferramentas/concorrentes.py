@@ -145,7 +145,7 @@ def main():
     agora = datetime.now(BRT)
     hoje = agora.strftime("%Y-%m-%d")
     rel = {"atualizado_em": agora.strftime("%Y-%m-%d %H:%M"), "perfis": {}, "falhas": [], "geral_formatos": {}}
-    geral = defaultdict(list)
+    geral = defaultdict(lambda: defaultdict(list))
 
     for p in lista:
         dados, erro = None, "sem @"
@@ -165,13 +165,15 @@ def main():
         if len(datas) > 1:
             a["crescimento_desde"] = {"data": datas[0], "seguidores": hist[datas[-1]] - hist[datas[0]]}
         rel["perfis"][p["nome"]] = a
-        if p["nome"] != "Áfricas Play":
+        a["grupo"] = p.get("grupo", "nicho")
+        if a["grupo"] != "nos":
             for f, v in a["formatos"].items():
-                geral[f].append(v["engajamento_pct"])
+                geral[a["grupo"]][f].append(v["engajamento_pct"])
         print(f"OK {p['nome']} {a['instagram']}: {a['seguidores']} seguidores, {a['posts_por_dia']} posts/dia")
         time.sleep(2)
 
-    rel["geral_formatos"] = {f: round(sum(v) / len(v), 3) for f, v in sorted(geral.items(), key=lambda x: -sum(x[1]) / len(x[1]))}
+    rel["geral_formatos"] = {g: {f: round(sum(v) / len(v), 3) for f, v in sorted(fs.items(), key=lambda x: -sum(x[1]) / len(x[1]))}
+                             for g, fs in geral.items()}
     salvar(ARQ_ESTADO, estado)
     salvar(ARQ_REL_JSON, rel)
 
@@ -180,8 +182,9 @@ def main():
           "| Perfil | Seguidores | Posts/dia | Interação média | Engajamento/post |", "|---|---|---|---|---|"]
     for nome, a in rel["perfis"].items():
         md.append(f"| {nome} ({a['instagram']}) | {a['seguidores']:,} | {a['posts_por_dia']} | {a['interacao_media']} | {a['engajamento_por_post_pct']}% |".replace(",", "."))
-    md += ["", "## Formato que mais engaja (média dos concorrentes)", ""]
-    md += [f"- {f}: {v}%" for f, v in rel["geral_formatos"].items()]
+    for g, fs in rel["geral_formatos"].items():
+        md += ["", f"## Formato que mais engaja (média — {g})", ""]
+        md += [f"- {f}: {v}%" for f, v in fs.items()]
     for nome, a in rel["perfis"].items():
         md += ["", f"## {nome} ({a['instagram']})", ""]
         md += [f"- {f}: {v['posts']} posts ({v['parte_pct']}%), interação média {v['interacao_media']}, engajamento {v['engajamento_pct']}%"
