@@ -560,15 +560,719 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Osmar Stabile pede licença da presidência do Corinthians"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "Nova Funerária informa notas de falecimento",
+   "fonte": "São Carlos Agora",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "Terezinha de Jesus informa nota de falecimento",
+   "fonte": "São Carlos Agora",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "Carro voador brasileiro realiza novo teste em São Paulo",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "UBS do Santa Lúcia has completed works after investment of R$ 300 thousand",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "Manutenção da Cesama pode impactar no abastecimento de água em bairros na Zona Norte",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "02/12/2026 - Cândido Rodrigues recebe dois triciclos de carga.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "30/11/2026 - Sub-12 de Cândido Rodrigues vence semifinal e está na final da MDB Cup.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "20/11/2026 - Saúde do homem é tema de roda de conversa em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "20/11/2026 - Show da Virada terá duas duplas em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "18/11/2026 - Educação de Cândido Rodrigues recebe novos equipamentos.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "17/11/2026 - Cândido Rodrigues promove ações para futuras mães.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "17/11/2026 - Cândido Rodrigues inicia planejamento da rede municipal de ensino para 2027.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "17/11/2026 - Sub-10 de Cândido Rodrigues fica em terceiro na MDB Cup.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "11/11/2026 - Câmara Municipal realiza 8ª Sessão Ordinária nesta quinta-feira, 12 de novembro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "28/10/2026 - Câmara Municipal realiza 9ª Sessão Extraordinária nesta quinta-feira, 29 de outubro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "09/10/2026 - Câmara Municipal realiza 7ª Sessão Ordinária nesta terça-feira, 13 de outubro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "09/09/2026 - Câmara Municipal realiza 6ª Sessão Ordinária nesta sexta-feira, 11 de setembro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "21/08/2026 - Câmara Municipal realiza 8ª Sessão Extraordinária nesta segunda-feira, 24 de agosto.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "07/08/2026 - Câmara Municipal realiza 5ª Sessão Ordinária nesta segunda-feira, 10 de agosto.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "30/06/2026 - Câmara Municipal realiza 6ª Sessão Extraordinária para deliberar sobre importantes projetos.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "10/06/2026 - Câmara Municipal antecipa 4ª Sessão Ordinária de 2026 para esta sexta-feira, dia 12.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "11/05/2026 - 05ª Sessão Extraordinária - 2026, a Realizar-se no dia 18/05/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "08/05/2026 - 03ª Sessão Ordinária - 2026, a Realizar-se no dia 11/05/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "13/04/2026 - 02ª Sessão Ordinária - 2026, a Realizar-se no dia 20/04/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "07/04/2026 - Câmara Municipal adia Sessão Ordinária para o dia 20 de abril.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "07/04/2026 - 04ª Sessão Extraordinária - 2026, a Realizar-se no dia 16/04/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "25/03/2026 - 03ª Sessão Extraordinária - 2026, a Realizar-se no dia 02/04/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "19/03/2026 - 02ª Sessão Extraordinária - 2026, a Realizar-se no dia 20/03/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:40",
+   "titulo": "03/03/2026 - 01ª Sessão Ordinária - 2026, a Realizar-se no dia 16/03/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "AGO 20 EDITAL DE HOMOLOGAÇÃO",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "AGO 07 EDITAL DE DIVULGAÇÃO DA LISTA DE CLASSIFICAÇÃO COM AS NOTAS DE TÍTULOS E NOTAS DAS PROVAS...",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "JUL 29 EDITAL DE CONVOCAÇÃO PARA A PROVA PRÁTICA",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "JUL 16 EDITAL DE DIVULGAÇÃO DA LISTA DE CLASSIFICAÇÃO COM A NOTA DE TÍTULOS",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "JUL 03 EDITAL DE DIVULGAÇÃO DOS GABARITOS DAS PROVAS OBJETIVAS - Professor de Ed. Básica II Artes (30...",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "01 DEZ 2026 - 14h56 DEZ 01 Comunicados de Audiência Pública Comunicado: Audiência Pública precedente à votação do Projet",
+   "fonte": "Câmara de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "19 NOV 2026 - 12h14 NOV 19 Matérias Institucionais Câmara elege nova mesa diretora para o biênio 2027-2028 na próxima te",
+   "fonte": "Câmara de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Câmara Municipal de Rincão transfere Sessão Ordinária para o dia 3 de novembro",
+   "fonte": "Câmara de Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "USF Munique-Astolpho retoma atendimento normal às 13h desta quarta-feira",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: São Carlos, não é Araraquara nem região de governo; USF alagada, já normalizada. Notícia de serviço de saúde de cidade vizinha, mas fato já resolvido e distante. Fica fora da régua de região (São C"
+  },
+  {
+   "hora": "11:41",
+   "titulo": "O Grupo Sinsef se despede de Ercilio Batista Junior",
+   "fonte": "Busca falecimento região",
+   "categoria": "falecimento",
+   "destino": "na fila",
+   "detalhe": "nota 10: Nota de falecimento; entra sempre com nota 10 se for de Araraquara e região. Não há indicação de cidade no título; a origem é Araraquara News, tratar como nota de falecimento regional."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Cesama reprograma manutenção no booster Santa Lúcia em Juiz de Fora",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Manutenção do Cesama em Juiz de Fora (MG) – o título é de cidade de outro estado, e o booster Santa Lúcia não identificado com Araraquara. Sem ligação com a região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Treinamento de filosofia para professores motiva debate na Câmara",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Moção de apelo da Câmara de São Carlos sobre treinamento de professores; político de cidade vizinha, sem efeito direto comprovado para o morador de Araraquara."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Vídeo: carro voador da Embraer passa por novo teste em SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Teste do carro voador da Embraer em SP; notícia nacional sem efeito direto na região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Tragédia Familiar: Menina de 1 Ano Morre Após Acidente com Macarrão Quente em Maceió e Família Enfrenta Ataques nas Rede",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Caso de Maceió (AL), sem ligação com a região; tom sensacionalista e foco em ataques à família."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Engavetamento envolvendo cinco veículos deixa feridos na Washington Luís",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Engavetamento com feridos na Washington Luís em Corumbataí, cidade vizinha da região de governo de Araraquara; acidente grave envolvendo cinco veículos."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Prefeitura instala placas de proibido estacionar na rua Rui Barbosa",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Placas de estacionamento em São Carlos; serviço local de outra cidade, utilidade baixa e restrita a uma rua."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Com apoio do BNDES, protótipo de carro voador da Embraer realiza demonstração de voo em SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo tema do carro voador da Embraer (itens 5 e 27 e 39); não é Araraquara. Repetida entre itens da lista."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Pastoral do Menor promove manhã de acolhida e oração no Centro Socioeducativo Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Ação pastoral em centro socioeducativo de Juiz de Fora (MG); fora da região e sem utilidade."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Mãe relata como bebê morreu após acidente com macarrão quente em Maceió e pede respeito",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo caso de Maceió do item 6; sem ligação com a região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Mamamóvel realiza 280 exames de mamografia em São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Serviço de saúde (mamografias) de São Carlos, já realizado entre 1º e 4 de dezembro; notícia de balanço, utilidade limitada."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Manutenção da Cesama na ETA Marechal Castelo Branco pode afetar",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Manutenção da Cesama em Juiz de Fora (MG) – reaparece como item 50 e 3 com outra cidade; sem ligação com a região. Repetida com item 3."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Serra do Aracy será interditada para recape e linhas de ônibus terão alteração",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Obras de recapeamento e interdição da Avenida Integração (Serra do Aracy) com alteração de linhas de ônibus; serviço de trânsito de São Carlos com prazo a partir de quinta-feira."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Bazar da Paróquia São José celebra quatro anos com edição especial de fim de ano",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Bazar beneficente de paróquia de cidade não identificada (provável São Carlos); pouca utilidade e sem data precisa."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Prefeitura conclui obras de modernização em UBS no Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Obra de modernização da UBS do Santa Lúcia, mesmo fato dos itens 17 e 16; repetida, cidade não identificada como da região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "UBS do Santa Lúcia tem obras concluídas após investimento de R$ 300 mil - BNT",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da UBS do Santa Lúcia (itens 16 e 17); repetida."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Christmas Fair of ACIPG will have Santa Claus and special attractions; check the schedule",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "4: Feira de Natal da ACIPG, texto em inglês de site de Ibaté/região; agenda com utilidade, mas sem data e local no resumo, e fonte em inglês. Nota baixa por falta de dados."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "SESI promove Esquenta Super Férias neste sábado com atividades gratuitas",
+   "fonte": "São Carlos Agora",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Esquenta Super Férias do SESI São Carlos, gratuito, sábado, das 14h às 18h; agenda cultural gratuita com data e horário, cidade vizinha."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Copasa supera meta de 2026 e leva tratamento de esgoto a 60 mil moradores em Divinópolis",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia de empresa em Divinópolis (MG); fora da região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Acidente envolvendo quatro veículos deixa homem ferido no bairro Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Acidente com homem ferido no bairro Santa Lúcia, sem indicação de cidade (provável Aracaju, SE); caso de outra cidade sem ligação com a região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Homem de 51 anos fica ferido após engavetamento envolvendo quatro veículos na Zona Oeste de Aracaju",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Engavetamento em Aracaju (SE), fora da região; mesmo tipo de caso do item 21 e 46."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Caravana de Natal da Coca-Cola percorre Ibaté nesta segunda; confira o trajeto",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caravana de Natal da Coca-Cola em Ibaté, segunda-feira, 14 de dezembro; agenda gratuita com data e local na região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Caminhão tomba na Rodovia Washington Luís em Ibaté e motorista sofre ferimentos leves - São Carlos no Toque",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caminhão tombou na Washington Luís em Ibaté; acidente com ferimentos leves, ocorrência de trânsito na região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Praça Central de Ibaté recebe Papai Noel nesta sexta (11) às 20h com LED e alimentação",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Papai Noel na Praça Central de Ibaté, sexta-feira (11), às 20h; agenda gratuita com data, horário e local."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Ação conjunta interdita ferro-velho clandestino em Ibaté e aplica multa de R$ 1.536",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Operação que interditou ferro-velho clandestino em Ibaté com multa; mesmo fato dos itens 34. Ocorrência de fiscalização na região, repetida com item 34."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Carro voador Eve faz demonstração em Gavião Peixoto com BNDES",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Demonstração do carro voador Eve com BNDES, mesmo tema dos itens 5, 9 e 39; repetida."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "\"Ele perdeu o controle e passou reto na curva\"; testemunha fala do acidente fatal da BR-163",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Acidente fatal na BR-163 (rodovia do Mato Grosso/Paraná), fora da região de governo de Araraquara."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Falsos funcionários de empresa de telefonia de São Carlos acabam presos pelo TOR com 250 metros de fios furtados em via ",
+   "fonte": "São Carlos Agora",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Prisão de dois homens com fios furtados em São Carlos por falsos funcionários; ocorrência policial da cidade vizinha, utilidade moderada, sem nomes."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Pessoas com deficiência visual recebem óculos inteligentes com inteligência artificial",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Entrega de óculos inteligentes para pessoas com deficiência visual pela Prefeitura de São Carlos; ação social de cidade vizinha, utilidade limitada."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Paranatação conquista dois títulos brasileiros e nove medalhas para São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Resultados de paranatação de equipe de São Carlos; esporte amador de cidade vizinha, sem efeito direto para Araraquara."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Resumo do Dia em Juiz de Fora (09/12): ônibus, água e Bolsa Família",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Resumo de Juiz de Fora (MG); fora da região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "GCM apreende mais de 200 porções de drogas após homem fugir em praça de Ibaté",
+   "fonte": "São Carlos Agora",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Apreensão de mais de 200 porções de drogas pela GCM em Ibaté, com homem que fugiu; ocorrência policial na região, nota 7."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Polícia Civil, GCM e Fiscalização Municipal interditam ferro-velho clandestino em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Interdição de ferro-velho clandestino em Ibaté por Polícia Civil, GCM e Fiscalização; mesmo fato do item 26. Repetida, mantida a nota de ocorrência regional."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Confira o Olhar Digital News na íntegra (09/12/2026)",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Íntegra de telejornal de outro veículo, sem informação útil identificável."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "A maior pista de pouso das Américas, com 4.967 metros, fica na cidade paulista que lidera o ranking de qualidade de vida",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Matéria de qualidade de vida e pista de pouso de cidade paulista (Ribeirão Preto/Ribeirão Preto não identificada); sem utilidade e sem fato novo."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Guarda Municipal localiza motocicleta furtada no Antenor Garcia",
+   "fonte": "São Carlos Agora",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "5: Motocicleta furtada localizada pela GCM em São Carlos; ocorrência de cidade vizinha de pouca relevância."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Casa SP Afro celebra o teatro e a arte da palhaçaria",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "1: Evento cultural de São José do Rio Preto, fora da região de governo."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "BNDES soma R$ 1,8 bi à Eve Air Mobility e acompanha voo do eVTOL",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Aporte do BNDES à Eve, mesmo tema dos itens 5, 9 e 27; repetida."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Homem é preso por porte ilegal de arma no Antenor Garcia",
+   "fonte": "São Carlos Agora",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Prisão por porte ilegal de arma em São Carlos, Antenor Garcia; ocorrência policial de cidade vizinha, utilidade moderada."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Ibaté terá chuva forte e céu fechado nesta quinta-feira, 10/12",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão de chuva forte em Ibaté para quinta-feira (10/12); serviço útil de clima na região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Matrículas da EJA para 2027 seguem abertas em Araraquara",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matrículas da EJA 2027 abertas em Araraquara; serviço de educação com prazo."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "25% dos idosos de São Carlos continuam trabalhando",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Dados de ocupação de idosos em São Carlos; estatística sem ação para o leitor de Araraquara."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "PAT de Araraquara abre 37 vagas em 11 funções nesta quinta",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: PAT de Araraquara com 37 vagas em 11 funções nesta quinta; emprego com prazo e cidade."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Duplicação de quatro quilômetros da SP-215 deve começar em 2028",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Duplicação da SP-215 em São Carlos prevista para 2028; obra futura, utilidade baixa para hoje."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Novas imagens mostram momento de acidente que deixou homem de 54 anos ferido no Santa Lúcia, em Aracaju",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acidente em Aracaju (SE), mesmo caso do item 21/22; fora da região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Tomografia revela estado de saúde do Patriarca, maior jequitibá-rosa de SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Saúde do Patriarca, jequitibá-rosa de Campinas/SP; notícia de interesse ambiental, sem ligação direta com a região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Santa de Casa poderá fazer cirurgias robóticas a partir de 2027",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Santa Casa de São Carlos anuncia cirurgias robóticas para 2027; novidade de saúde de cidade vizinha, sem prazo imediato."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Edital de convocação Associação Esportiva Rugby São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Edital burocrático de associação esportiva de São Carlos, sem utilidade; texto é só redirecionamento técnico."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "Obras de manutenção da Cesama podem afetar abastecimento de água na Zona Norte nesta quinta (11)",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Manutenção da Cesama em Juiz de Fora (MG), mesmo tema do item 3; fora da região."
+  },
+  {
+   "hora": "11:41",
+   "titulo": "O Grupo Sinsef se despede de Ercilio Batista Junior",
+   "fonte": "Busca falecimento região",
+   "categoria": "falecimento",
+   "destino": "não abriu",
+   "detalhe": "link do Google Notícias"
   }
  ],
  "resumo": {
-  "repetida": 5,
-  "na fila": 12,
-  "nota baixa": 39,
+  "repetida": 54,
+  "na fila": 27,
+  "nota baixa": 62,
   "sem foto": 5,
   "publicada": 5,
-  "não abriu": 2,
+  "não abriu": 3,
   "esperando foto": 2
  }
 }
