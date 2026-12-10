@@ -1,0 +1,41 @@
+name: Concorrentes no Instagram (só leitura)
+
+# Aprovado por Washington em 09/12/2026. Lê seguidores e os últimos 50 posts de cada concorrente
+# (assessorias/concorrentes.json) pela consulta gratuita business_discovery da Meta.
+# Não usa a API do Claude, não publica e não envia e-mail. Relatório em estado/relatorios/concorrentes.*
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 6 * * *"   # todo dia às 3h47 (Brasília)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: concorrentes
+  cancel-in-progress: false
+
+jobs:
+  concorrentes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler os perfis
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 ferramentas/concorrentes.py
+      - name: Guardar o resultado
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/concorrentes.json estado/relatorios/concorrentes.json estado/relatorios/concorrentes.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Concorrentes no Instagram: rodada"
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
