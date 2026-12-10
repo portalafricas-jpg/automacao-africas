@@ -2928,15 +2928,160 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Palmeiras é um dos quatro grandes de São Paulo, mas a notícia é repercussão de imprensa estrangeira sobre jogo já disputado, sem resultado novo, data ou escalação do próximo jogo. Não se encai"
+  },
+  {
+   "hora": "13:02",
+   "titulo": "Previsão do Tempo: Potengi/CE tem quinta com chuva isolada e máxima de 38°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Operação prende cinco por tráfico e apreende 14 pés de maconha em Matão",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Operação policial em Matão (região). Crime com prisões de cinco pessoas e apreensão de drogas; fato útil e de interesse regional, mas sem efeito direto em Araraquara. Nota moderada para regiao"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "27 NOV 2026 - 12h28 NOV 27 Matérias Institucionais Câmara define Mesa Diretora que vai conduzir o Legislativo em 2027 e ",
+   "fonte": "Câmara de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesa Diretora da Câmara de Cândido Rodrigues: a notícia é de 27/11 e a Câmara de Araraquara já elegeu sua Mesa para 2027/2028 (matéria do portal nos últimos 3 dias). Trata-se de matéria institucional "
+  },
+  {
+   "hora": "13:03",
+   "titulo": "01/12/2026 - Confira a programação de fim de ano em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Programação de fim de ano em Cândido Rodrigues. Agenda cultural/festas, mas aviso genérico sem data e local detalhados no resumo; a régua pede agenda com data, horário e local para nota 7. Nota bai"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "19/11/2026 - Prefeitura de Cândido Rodrigues abre inscrições para o Concurso Público 01/2026.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Inscrições para concurso público da Prefeitura de Cândido Rodrigues. Serviço útil (emprego), mas a notícia é de 19/11 e o resumo não traz prazo ou local; é fato da região com valor de emprego."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "24/03/2026 - Câmara Municipal de Cândido Rodrigues manifesta pesar pelo falecimento de Nelsinho Rozani e sua esposa Fáti",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de pesar por falecimento: regra fixa, nota 0. Notícia também antiga (março de 2026)."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Previsão do Tempo: Itápolis/SP tem pancadas de chuva e máxima de 32°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Previsão do tempo para Itápolis (cidade da região) com pancadas de chuva e máxima de 32°C. Não é alerta de temporal com estragos; é previsão genérica de cidade da região, sem grande utilidade ao mo"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Cursinho gratuito da UFSCar oferece 220 vagas no interior de SP; saiba como participar",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Cursinho gratuito da UFSCar com 220 vagas: serviço útil com prazo, porém é o mesmo fato já publicado pelo portal (Inscrições para 220 vagas gratuitas no Cursinho da UFSCar começam nesta quinta-feira)."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Torneio de Art Bets é remarcado para domingo no Parque do Bicão",
+   "fonte": "São Carlos Agora",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Torneio de Art Bets (projeto social/evento esportivo-cultural) remarcado para domingo, 13/12, no Parque do Bicão. Evento local com data e horário, útil como agenda; localização em Araraquara. "
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Concerto de violão será realizado no CDCC da USP neste sábado",
+   "fonte": "São Carlos Agora",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Concerto de violão gratuito? Não consta gratuidade; evento no CDCC da USP em São Carlos, sábado, 12/12, às 20h. Por ser em São Carlos e sem tragédia, pela régua não é notícia de interesse; pel"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Imprensa espanhola diz que herói do Palmeiras assusta o PSG",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Imprensa espanhola sobre atuação de jogador do Palmeiras e possível rival (PSG): repercussão e especulação, sem resultado de jogo, contratação ou informação de próximo jogo. Fora da régua."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Corinthians aumenta receita da Arena em mais de R$ 30 milhões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Balanço financeiro do Corinthians (receita da Arena) referente a 2023 e 2024: notícia institucional/financeira do clube, sem informação de jogo ou fato urgente. Fora da régua."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "CRRC reforça laços de amizade e parceria com a Prefeitura de Araraquara em visita de fim de ano",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Visita de fim de ano da CRRC à Prefeitura de Araraquara: fato envolvendo a prefeitura de Araraquara (sempre entra, nota mínima 7). Pode ser considerado release institucional, mas a régua manda"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Palmeiras estabelece preço para negociar Arthur após investida inglesa",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação de jogador do Palmeiras (Arthur) com clube inglês: mercado/bastidor de clube, sem jogo, resultado ou contratação concluída. Fora da régua."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "CRRC reforça laços de amizade e parceria com a Prefeitura de Araraquara em visita de fim de ano",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Empresa chinesa CRRC visita prefeito de Araraquara"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Concerto de violão será realizado no CDCC da USP neste sábado",
+   "fonte": "São Carlos Agora",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Evento cultural em São Carlos, cidade fora da região de governo de Araraquara sem tragédia, crime, problema de estrada ou caso de engajamento. Pela régua editorial, notícia comum do dia a dia de São C"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Torneio de Art Bets é remarcado para domingo no Parque do Bicão",
+   "fonte": "São Carlos Agora",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Evento de lazer em São Carlos (Parque do Bicão), cidade fora da região de governo de Araraquara. A régua editorial só aceita de São Carlos tragédias, problemas em rodovias, crimes e casos de engajamen"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Operação prende cinco por tráfico e apreende 14 pés de maconha em Matão",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Operação prende cinco por tráfico em Matão"
   }
  ],
  "resumo": {
-  "repetida": 152,
-  "na fila": 61,
-  "nota baixa": 133,
+  "repetida": 155,
+  "na fila": 66,
+  "nota baixa": 139,
   "sem foto": 5,
-  "publicada": 9,
+  "publicada": 11,
   "não abriu": 4,
-  "esperando foto": 2
+  "esperando foto": 2,
+  "recusada pelo redator": 2
  }
 }

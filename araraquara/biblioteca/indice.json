@@ -1,0 +1,23 @@
+{
+ "regras": "Fotos liberadas das matérias do Araraquara News, por tema e cidade. Polícia e trânsito ficam guardadas, mas não são reusadas em outro fato.",
+ "itens": {
+  "prefeitura|araraquara": [
+   {
+    "url": "https://ecrie.com.br/sistema/conteudos/imagem/m_286_0_1_10122026093955.jpeg",
+    "credito": "Divulgação",
+    "titulo": "Empresa chinesa CRRC visita prefeito de Araraquara",
+    "link": "https://grupoportaldenoticias.com.br/crrc-reforca-lacos-de-amizade-e-parceria-com-a-prefeitura-de-araraquara-em-visita-de-fim-de-ano/",
+    "data": "2026-12-10"
+   }
+  ],
+  "nenhum|matao": [
+   {
+    "url": "https://araraquaraagora.com/cartao/_uploads/2026/12/operacao-prende-cinco-por-trafico-e-apreende-14-pes-de-maconha-em-matao-5391c6243bfe5aff.jpg?foco=50,50",
+    "credito": "Maury Júnior/Matão Urgente",
+    "titulo": "Operação prende cinco por tráfico em Matão",
+    "link": "https://araraquaraagora.com/noticia/65236/operacao-prende-cinco-por-trafico-e-apreende-14-pes-de-maconha-em-matao",
+    "data": "2026-12-10"
+   }
+  ]
+ }
+}
