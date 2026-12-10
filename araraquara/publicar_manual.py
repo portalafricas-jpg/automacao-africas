@@ -6,6 +6,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import robo_an
 pasta = os.path.join(robo_an.AQUI, "materias", sys.argv[1])
 m = json.load(open(os.path.join(pasta, "materia.json"), encoding="utf-8"))
+# espera a matéria anterior da mesma categoria ficar 25 minutos no RSS, para o site ler as duas (até 40 minutos)
+import re, time, subprocess
+from email.utils import parsedate_to_datetime
+arq_feed = os.path.join(robo_an.PASTA_FEEDS, f"{m['categoria']}.xml")
+for _ in range(40):
+    subprocess.run(["git", "pull", "-q", "--rebase"], check=False)
+    txt = open(arq_feed, encoding="utf-8").read()
+    d = re.search(r"<pubDate>(.*?)</pubDate>", txt.split("<item>", 1)[1]) if "<item>" in txt else None
+    if not d or (datetime.now(timezone.utc) - parsedate_to_datetime(d.group(1))).total_seconds() > 25 * 60:
+        break
+    print("Esperando a matéria anterior ser lida pelo site...")
+    time.sleep(60)
 corpo = m["corpo_html"]
 for f in m.get("fotos_extras", []):
     corpo += f'<p><img src="{f["url"]}" alt="{f["legenda"]}"></p><p><em>{f["legenda"]} (Foto: {f["credito"]})</em></p>'
