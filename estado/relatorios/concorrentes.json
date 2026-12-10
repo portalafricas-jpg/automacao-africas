@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09 23:54",
+ "atualizado_em": "2026-12-10 00:03",
  "perfis": {
   "Áfricas Play": {
    "seguidores": 3916,
@@ -97,33 +97,38 @@
      "link": "https://www.instagram.com/p/DgvRJItoHuO/"
     }
    ],
-   "instagram": "@africasplay"
+   "instagram": "@africasplay",
+   "crescimento_desde": {
+    "data": "2026-12-09",
+    "seguidores": 0
+   },
+   "grupo": "nos"
   },
   "Africanize": {
-   "seguidores": 2527011,
+   "seguidores": 2527009,
    "posts_total": 21149,
    "posts_lidos": 50,
    "periodo_dias": 6.1,
    "posts_por_dia": 8.3,
-   "interacao_media": 4239.7,
+   "interacao_media": 4244.0,
    "engajamento_por_post_pct": 0.168,
    "formatos": {
     "Carrossel": {
      "posts": 29,
      "parte_pct": 58,
-     "interacao_media": 4559.6,
-     "engajamento_pct": 0.18
+     "interacao_media": 4566.4,
+     "engajamento_pct": 0.181
     },
     "Reels": {
      "posts": 19,
      "parte_pct": 38,
-     "interacao_media": 4089.6,
+     "interacao_media": 4090.4,
      "engajamento_pct": 0.162
     },
     "Foto": {
      "posts": 2,
      "parte_pct": 4,
-     "interacao_media": 1026.0,
+     "interacao_media": 1028.5,
      "engajamento_pct": 0.041
     }
    },
@@ -134,7 +139,7 @@
     },
     "09h-12h": {
      "posts": 12,
-     "interacao_media": 5607.9
+     "interacao_media": 5615.4
     },
     "12h-15h": {
      "posts": 5,
@@ -142,11 +147,11 @@
     },
     "15h-18h": {
      "posts": 18,
-     "interacao_media": 2282.2
+     "interacao_media": 2283.0
     },
     "18h-21h": {
      "posts": 12,
-     "interacao_media": 7389.2
+     "interacao_media": 7398.6
     },
     "21h-24h": {
      "posts": 2,
@@ -165,8 +170,8 @@
     {
      "formato": "Carrossel",
      "data": "09/12 10:13",
-     "curtidas": 20026,
-     "comentarios": 396,
+     "curtidas": 20106,
+     "comentarios": 398,
      "legenda": "💔 FIM DE UMA ERA! A Vevo anunciou o encerramento de suas operações a partir de 30 de março de 2027, após mais de 17 anos",
      "link": "https://www.instagram.com/p/DguqRJ_m2_L/"
     },
@@ -181,7 +186,7 @@
     {
      "formato": "Reels",
      "data": "08/12 18:57",
-     "curtidas": 15841,
+     "curtidas": 15849,
      "comentarios": 177,
      "legenda": "É MUITA EXCELÊNCIA NEGRA EM UM ÚNICO VÍDEO! 😱 O elenco de Filhos de S4ngu3 e Osso reunido em Lagos, na Nigéria, para a p",
      "link": "https://www.instagram.com/reel/DgtBQAqhkdm/"
@@ -189,69 +194,74 @@
     {
      "formato": "Carrossel",
      "data": "07/12 15:30",
-     "curtidas": 15437,
+     "curtidas": 15439,
      "comentarios": 157,
      "legenda": "O monumento, localizado no calçadão da Rua XV de Novembro, foi pichado com tinta vermelha. A ação foi registrada pelas c",
      "link": "https://www.instagram.com/p/DgqE-VJEWFE/"
     }
    ],
-   "instagram": "@africanizeoficial"
+   "instagram": "@africanizeoficial",
+   "crescimento_desde": {
+    "data": "2026-12-09",
+    "seguidores": -2
+   },
+   "grupo": "nicho"
   },
   "Mundo Negro": {
-   "seguidores": 1123011,
+   "seguidores": 1123013,
    "posts_total": 24103,
    "posts_lidos": 50,
    "periodo_dias": 6.4,
    "posts_por_dia": 7.8,
-   "interacao_media": 4247.9,
+   "interacao_media": 4249.1,
    "engajamento_por_post_pct": 0.378,
    "formatos": {
     "Foto": {
      "posts": 6,
      "parte_pct": 12,
-     "interacao_media": 6701.2,
+     "interacao_media": 6701.8,
      "engajamento_pct": 0.597
     },
     "Reels": {
      "posts": 12,
      "parte_pct": 24,
-     "interacao_media": 5258.6,
+     "interacao_media": 5259.6,
      "engajamento_pct": 0.468
     },
     "Carrossel": {
      "posts": 32,
      "parte_pct": 64,
-     "interacao_media": 3408.9,
+     "interacao_media": 3410.3,
      "engajamento_pct": 0.304
     }
    },
    "faixas_horario": {
     "09h-12h": {
      "posts": 10,
-     "interacao_media": 3912.2
+     "interacao_media": 3912.8
     },
     "12h-15h": {
      "posts": 9,
-     "interacao_media": 5317.2
+     "interacao_media": 5319.7
     },
     "15h-18h": {
      "posts": 12,
-     "interacao_media": 3462.6
+     "interacao_media": 3463.5
     },
     "18h-21h": {
      "posts": 9,
-     "interacao_media": 2915.4
+     "interacao_media": 2916.0
     },
     "21h-24h": {
      "posts": 10,
-     "interacao_media": 5762.8
+     "interacao_media": 5764.5
     }
    },
    "top5": [
     {
      "formato": "Foto",
      "data": "03/12 23:00",
-     "curtidas": 27965,
+     "curtidas": 27967,
      "comentarios": 164,
      "legenda": "Rihanna fez uma reflexão sobre a pressão estética enfrentada pelas mulheres após a gravidez e os desafios de conciliar a",
      "link": "https://www.instagram.com/p/DgggDnhDUPT/"
@@ -259,7 +269,7 @@
     {
      "formato": "Reels",
      "data": "07/12 16:30",
-     "curtidas": 24242,
+     "curtidas": 24245,
      "comentarios": 249,
      "legenda": "Um jovem padre negro enviado a um vilarejo de imigrantes europeus no sul do Brasil, poucos anos após a abolição da escra",
      "link": "https://www.instagram.com/reel/DgqJ13ohLQx/"
@@ -267,7 +277,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 11:01",
-     "curtidas": 19136,
+     "curtidas": 19140,
      "comentarios": 85,
      "legenda": "Neste 8 de dezembro, terreiros de candomblé e umbanda de todo o Brasil celebram Oxum, iabá das águas doces, da riqueza e",
      "link": "https://www.instagram.com/p/DgsK8xpESty/"
@@ -283,33 +293,38 @@
     {
      "formato": "Carrossel",
      "data": "07/12 12:38",
-     "curtidas": 14868,
+     "curtidas": 14869,
      "comentarios": 779,
      "legenda": "⚠️ Alerta de conteúdo sensível: esta publicação traz imagens e relatos de violência contra mulheres. Um grupo com cerca ",
      "link": "https://www.instagram.com/p/DgpxHNPE4sa/"
     }
    ],
-   "instagram": "@sitemundonegro"
+   "instagram": "@sitemundonegro",
+   "crescimento_desde": {
+    "data": "2026-12-09",
+    "seguidores": 2
+   },
+   "grupo": "nicho"
   },
   "Alma Preta": {
-   "seguidores": 775047,
-   "posts_total": 18925,
+   "seguidores": 775045,
+   "posts_total": 18926,
    "posts_lidos": 50,
    "periodo_dias": 7.2,
    "posts_por_dia": 6.9,
-   "interacao_media": 1211.8,
+   "interacao_media": 1212.2,
    "engajamento_por_post_pct": 0.156,
    "formatos": {
     "Foto": {
      "posts": 34,
      "parte_pct": 68,
-     "interacao_media": 1590.7,
+     "interacao_media": 1591.2,
      "engajamento_pct": 0.205
     },
     "Carrossel": {
      "posts": 9,
      "parte_pct": 18,
-     "interacao_media": 613.6,
+     "interacao_media": 613.9,
      "engajamento_pct": 0.079
     },
     "Reels": {
@@ -322,19 +337,19 @@
    "faixas_horario": {
     "09h-12h": {
      "posts": 9,
-     "interacao_media": 1411.4
+     "interacao_media": 1411.7
     },
     "12h-15h": {
      "posts": 8,
-     "interacao_media": 531.4
+     "interacao_media": 532.0
     },
     "15h-18h": {
      "posts": 14,
-     "interacao_media": 496.5
+     "interacao_media": 496.8
     },
     "18h-21h": {
      "posts": 18,
-     "interacao_media": 2014.8
+     "interacao_media": 2015.2
     },
     "21h-24h": {
      "posts": 1,
@@ -345,7 +360,7 @@
     {
      "formato": "Foto",
      "data": "05/12 20:00",
-     "curtidas": 18253,
+     "curtidas": 18258,
      "comentarios": 340,
      "legenda": "O Comum Viver, desenvolvido pela Uniperiferias, deu início a um clube do livro voltado para pessoas em situação de rua a",
      "link": "https://www.instagram.com/p/DglaL-xMcl_/"
@@ -353,7 +368,7 @@
     {
      "formato": "Foto",
      "data": "06/12 09:00",
-     "curtidas": 9353,
+     "curtidas": 9354,
      "comentarios": 99,
      "legenda": "O Ministério da Cultura (MinC) e a Universidade Federal de Minas Gerais (UFMG) farão um convênio para o restauro, a cons",
      "link": "https://www.instagram.com/p/DgmzdBzRlh3/"
@@ -377,16 +392,21 @@
     {
      "formato": "Foto",
      "data": "04/12 09:00",
-     "curtidas": 2062,
+     "curtidas": 2063,
      "comentarios": 73,
      "legenda": "A Justiça Federal de São Paulo autorizou, na quarta-feira (2), uma investigação pela Polícia Federal (PF) contra o verea",
      "link": "https://www.instagram.com/p/Dghp4P6BOxS/"
     }
    ],
-   "instagram": "@almapretajornalismo"
+   "instagram": "@almapretajornalismo",
+   "crescimento_desde": {
+    "data": "2026-12-09",
+    "seguidores": -2
+   },
+   "grupo": "nicho"
   },
   "AFRO.TV": {
-   "seguidores": 276926,
+   "seguidores": 276925,
    "posts_total": 3975,
    "posts_lidos": 50,
    "periodo_dias": 67.3,
@@ -485,7 +505,382 @@
      "link": "https://www.instagram.com/reel/DezQ0KohCta/"
     }
    ],
-   "instagram": "@afrotvbr"
+   "instagram": "@afrotvbr",
+   "crescimento_desde": {
+    "data": "2026-12-09",
+    "seguidores": -1
+   },
+   "grupo": "nicho"
+  },
+  "g1": {
+   "seguidores": 13344157,
+   "posts_total": 65109,
+   "posts_lidos": 50,
+   "periodo_dias": 1,
+   "posts_por_dia": 50.0,
+   "interacao_media": 21766.5,
+   "engajamento_por_post_pct": 0.163,
+   "formatos": {
+    "Reels": {
+     "posts": 32,
+     "parte_pct": 64,
+     "interacao_media": 29599.5,
+     "engajamento_pct": 0.222
+    },
+    "Carrossel": {
+     "posts": 1,
+     "parte_pct": 2,
+     "interacao_media": 22219.0,
+     "engajamento_pct": 0.167
+    },
+    "Foto": {
+     "posts": 17,
+     "parte_pct": 34,
+     "interacao_media": 6995.5,
+     "engajamento_pct": 0.052
+    }
+   },
+   "faixas_horario": {
+    "09h-12h": {
+     "posts": 7,
+     "interacao_media": 18096.9
+    },
+    "12h-15h": {
+     "posts": 13,
+     "interacao_media": 41584.9
+    },
+    "15h-18h": {
+     "posts": 9,
+     "interacao_media": 13287.1
+    },
+    "18h-21h": {
+     "posts": 11,
+     "interacao_media": 18707.9
+    },
+    "21h-24h": {
+     "posts": 10,
+     "interacao_media": 9567.2
+    }
+   },
+   "top5": [
+    {
+     "formato": "Reels",
+     "data": "09/12 14:32",
+     "curtidas": 135189,
+     "comentarios": 2388,
+     "legenda": "Entrega rápida só até o portão 🐢 - O entregador Ramon Souza protagonizou uma situação inusitada durante sua rotina de tr",
+     "link": "https://www.instagram.com/reel/DgvHwbYhJAZ/"
+    },
+    {
+     "formato": "Reels",
+     "data": "09/12 18:02",
+     "curtidas": 118861,
+     "comentarios": 2714,
+     "legenda": "💫 Brilhou! - O momento em que Felipe Brandão Souto, de 19 anos, descobriu que conquistou o primeiro lugar no vestibular ",
+     "link": "https://www.instagram.com/reel/Dgvf5NijVs6/"
+    },
+    {
+     "formato": "Reels",
+     "data": "09/12 14:20",
+     "curtidas": 116305,
+     "comentarios": 4672,
+     "legenda": "Mato Grosso do Sul - Um vídeo despretensioso, gravado durante um churrasco em Campo Grande, mudou a rotina do cantor sul",
+     "link": "https://www.instagram.com/reel/DgvGbBohLeT/"
+    },
+    {
+     "formato": "Reels",
+     "data": "09/12 12:29",
+     "curtidas": 107862,
+     "comentarios": 2605,
+     "legenda": "🎶Hit versão BR - A cantora de rock Dahlia viralizou nas redes sociais após o público trocar a letra de \"Alone\", da banda",
+     "link": "https://www.instagram.com/reel/Dgu5tAFjAni/"
+    },
+    {
+     "formato": "Reels",
+     "data": "09/12 21:10",
+     "curtidas": 80398,
+     "comentarios": 2361,
+     "legenda": "Temporal em SP - O vídeo de um jovem entrando em uma área alagada para resgatar um cachorro durante as fortes chuvas que",
+     "link": "https://www.instagram.com/reel/Dgv1WL8iKNt/"
+    }
+   ],
+   "instagram": "@portalg1",
+   "grupo": "fora do nicho"
+  },
+  "CNN Brasil": {
+   "seguidores": 6086106,
+   "posts_total": 32093,
+   "posts_lidos": 50,
+   "periodo_dias": 5.2,
+   "posts_por_dia": 9.5,
+   "interacao_media": 11852.8,
+   "engajamento_por_post_pct": 0.195,
+   "formatos": {
+    "Reels": {
+     "posts": 26,
+     "parte_pct": 52,
+     "interacao_media": 14395.2,
+     "engajamento_pct": 0.237
+    },
+    "Carrossel": {
+     "posts": 12,
+     "parte_pct": 24,
+     "interacao_media": 10943.8,
+     "engajamento_pct": 0.18
+    },
+    "Foto": {
+     "posts": 12,
+     "parte_pct": 24,
+     "interacao_media": 7253.4,
+     "engajamento_pct": 0.119
+    }
+   },
+   "faixas_horario": {
+    "06h-09h": {
+     "posts": 4,
+     "interacao_media": 4724.0
+    },
+    "09h-12h": {
+     "posts": 12,
+     "interacao_media": 11980.4
+    },
+    "12h-15h": {
+     "posts": 6,
+     "interacao_media": 15918.8
+    },
+    "15h-18h": {
+     "posts": 9,
+     "interacao_media": 10364.0
+    },
+    "18h-21h": {
+     "posts": 10,
+     "interacao_media": 16405.5
+    },
+    "21h-24h": {
+     "posts": 9,
+     "interacao_media": 8570.8
+    }
+   },
+   "top5": [
+    {
+     "formato": "Reels",
+     "data": "05/12 19:00",
+     "curtidas": 59907,
+     "comentarios": 5021,
+     "legenda": "TRUMP DIZ QUE CUBA ESTÁ PRÓXIMA DO FIM O presidente dos Estados Unidos, Donald Trump, afirmou que Cuba poderá ser livre ",
+     "link": "https://www.instagram.com/reel/DglTWHghZC6/"
+    },
+    {
+     "formato": "Reels",
+     "data": "08/12 13:33",
+     "curtidas": 37850,
+     "comentarios": 9296,
+     "legenda": "HOMEM AMEAÇOU EXPLODIR VEÍCULO NA ESPLANADA DOS MINISTÉRIOS Forças de segurança e o Corpo de Bombeiros Militar do Distri",
+     "link": "https://www.instagram.com/reel/DgscQX9qiZy/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "06/12 10:01",
+     "curtidas": 41839,
+     "comentarios": 3572,
+     "legenda": "MINISTÉRIO PÚBLICO ALEGA IRREGULARIDADES NA CONSTRUÇÃO A prefeitura de São Luís informou, em nota publicada neste sábado",
+     "link": "https://www.instagram.com/p/Dgm6cJACsus/"
+    },
+    {
+     "formato": "Reels",
+     "data": "06/12 22:00",
+     "curtidas": 42603,
+     "comentarios": 517,
+     "legenda": "PROJETO BUSCA REDUZIR TENSÕES E OFERECER CONFORTO EMOCIONAL ÀS VÍTIMAS Chloe, uma cadela da raça Golden retriever, receb",
+     "link": "https://www.instagram.com/reel/DgoMvp9RMiC/"
+    },
+    {
+     "formato": "Reels",
+     "data": "05/12 12:30",
+     "curtidas": 27316,
+     "comentarios": 290,
+     "legenda": "ESTIGMA AINDA DIMINUI BUSCA POR AJUDA O tratamento da depressão com antidepressivos tem eficácia muito grande, mas o est",
+     "link": "https://www.instagram.com/reel/Dgkmsv4z5hM/"
+    }
+   ],
+   "instagram": "@cnnbrasil",
+   "grupo": "fora do nicho"
+  },
+  "Metrópoles": {
+   "seguidores": 7795314,
+   "posts_total": 357576,
+   "posts_lidos": 50,
+   "periodo_dias": 1,
+   "posts_por_dia": 50.0,
+   "interacao_media": 1615.5,
+   "engajamento_por_post_pct": 0.021,
+   "formatos": {
+    "Carrossel": {
+     "posts": 3,
+     "parte_pct": 6,
+     "interacao_media": 5956.0,
+     "engajamento_pct": 0.076
+    },
+    "Foto": {
+     "posts": 18,
+     "parte_pct": 36,
+     "interacao_media": 2036.2,
+     "engajamento_pct": 0.026
+    },
+    "Reels": {
+     "posts": 29,
+     "parte_pct": 58,
+     "interacao_media": 905.3,
+     "engajamento_pct": 0.012
+    }
+   },
+   "faixas_horario": {
+    "18h-21h": {
+     "posts": 18,
+     "interacao_media": 2558.8
+    },
+    "21h-24h": {
+     "posts": 32,
+     "interacao_media": 1084.8
+    }
+   },
+   "top5": [
+    {
+     "formato": "Carrossel",
+     "data": "09/12 20:17",
+     "curtidas": 11017,
+     "comentarios": 1404,
+     "legenda": "A Polícia Civil do Espírito Santo (PCES) divulgou, nesta quarta-feira (9/12), o nome e as imagens de Romulo Teixeira Pin",
+     "link": "https://www.instagram.com/p/DgvvT3TEYzg/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 20:17",
+     "curtidas": 8830,
+     "comentarios": 151,
+     "legenda": "O CEO da Nvidia, Jensen Huang, terá o salário-base anual reduzido para apenas US$ 1 até o fim do ano fiscal de 2028 da c",
+     "link": "https://www.instagram.com/p/DgvvV7nx4xg/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 20:15",
+     "curtidas": 5649,
+     "comentarios": 598,
+     "legenda": "Um homem identificado como Cauã de Paula Souza foi preso nessa terça-feira (8/12), após destruir o banheiro de uma deleg",
+     "link": "https://www.instagram.com/p/DgvvKefxysI/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 21:49",
+     "curtidas": 3907,
+     "comentarios": 1508,
+     "legenda": "A pergunta “Por que Bolsonaro foi preso?” liderou o ranking de buscas iniciadas com “por que” no Google no Brasil em 202",
+     "link": "https://www.instagram.com/p/Dgv51e9R6Cy/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "09/12 21:53",
+     "curtidas": 4002,
+     "comentarios": 445,
+     "legenda": "O humorista Afonso Padilha acionou a Justiça do Paraná após levar um calote do empresário Luiz Carlos Justino, com quem ",
+     "link": "https://www.instagram.com/p/Dgv6X4oEeD5/"
+    }
+   ],
+   "instagram": "@metropoles",
+   "grupo": "fora do nicho"
+  },
+  "Choquei": {
+   "seguidores": 26372620,
+   "posts_total": 83194,
+   "posts_lidos": 50,
+   "periodo_dias": 1.2,
+   "posts_por_dia": 41.5,
+   "interacao_media": 80199.6,
+   "engajamento_por_post_pct": 0.304,
+   "formatos": {
+    "Carrossel": {
+     "posts": 23,
+     "parte_pct": 46,
+     "interacao_media": 99162.7,
+     "engajamento_pct": 0.376
+    },
+    "Foto": {
+     "posts": 27,
+     "parte_pct": 54,
+     "interacao_media": 64046.0,
+     "engajamento_pct": 0.243
+    }
+   },
+   "faixas_horario": {
+    "06h-09h": {
+     "posts": 2,
+     "interacao_media": 118605.0
+    },
+    "09h-12h": {
+     "posts": 7,
+     "interacao_media": 64803.7
+    },
+    "12h-15h": {
+     "posts": 8,
+     "interacao_media": 124183.1
+    },
+    "15h-18h": {
+     "posts": 7,
+     "interacao_media": 107388.9
+    },
+    "18h-21h": {
+     "posts": 11,
+     "interacao_media": 76159.4
+    },
+    "21h-24h": {
+     "posts": 15,
+     "interacao_media": 49080.4
+    }
+   },
+   "top5": [
+    {
+     "formato": "Carrossel",
+     "data": "09/12 14:42",
+     "curtidas": 311611,
+     "comentarios": 1012,
+     "legenda": "Mel Maia mostrou que borboletas têm aparecido com frequência em sua vida. Nos comentários, internautas associaram o fenô",
+     "link": "https://www.instagram.com/p/DgvJEJDEqCZ/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "09/12 17:55",
+     "curtidas": 261283,
+     "comentarios": 4123,
+     "legenda": "QUE LINDO! 👏👏 (vídeo: reprodução internet / instagram)",
+     "link": "https://www.instagram.com/p/DgvfFiZEghN/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "09/12 08:43",
+     "curtidas": 208571,
+     "comentarios": 1351,
+     "legenda": "Isabella Dervalli, filha do fundador da Cacau Show, Alê Costa, viraliza ao revelar que ofereceu a própria casa para hosp",
+     "link": "https://www.instagram.com/p/Dguf431kfKR/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "08/12 21:27",
+     "curtidas": 206055,
+     "comentarios": 2825,
+     "legenda": "Paulinha Nunes, que ganhou destaque nas redes sociais pelo talento musical, viveu um momento especial após a repercussão",
+     "link": "https://www.instagram.com/p/DgtSioEEYTY/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 14:28",
+     "curtidas": 197927,
+     "comentarios": 4380,
+     "legenda": "Após perder o filho, Whindersson Nunes revelou ter enfrentado um período de profunda revolta, chegando a questionar sua ",
+     "link": "https://www.instagram.com/p/DgvHcinyfRh/"
+    }
+   ],
+   "instagram": "@choquei",
+   "grupo": "fora do nicho"
   }
  },
  "falhas": [
@@ -497,11 +892,25 @@
     "noticiapretaoficial"
    ],
    "motivo": "Invalid user id"
+  },
+  {
+   "nome": "UOL",
+   "tentados": [
+    "uol"
+   ],
+   "motivo": "Invalid user id"
   }
  ],
  "geral_formatos": {
-  "Foto": 0.213,
-  "Reels": 0.192,
-  "Carrossel": 0.141
+  "nicho": {
+   "Foto": 0.213,
+   "Reels": 0.192,
+   "Carrossel": 0.142
+  },
+  "fora do nicho": {
+   "Carrossel": 0.2,
+   "Reels": 0.157,
+   "Foto": 0.11
+  }
  }
 }
