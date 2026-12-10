@@ -46,12 +46,15 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   ouvidoria, edital burocrático, nota institucional, homenagem protocolar, "Outubro Rosa" genérico.
 
 ## Categorias do site
-- Regra fixa (10/12/2026): crime, prisão, operação policial e acidente grave vão sempre para "policial", de qualquer
-  cidade, com a cidade no título. Os outros fatos de outra cidade vão para "regiao" (nunca cotidiano, politica ou cultura).
+- Regra fixa (10/12/2026, corrigida): CRIME vai sempre para "policial", de qualquer cidade, com a cidade no título
+  (assalto, roubo, furto, homicídio, facada, tiro, violência contra a mulher, tráfico, prisão, operação policial).
+  ACIDENTE NÃO É CASO DE POLÍCIA: acidente em rodovia ou estrada vai para "regiao"; acidente dentro de Araraquara vai
+  para "cotidiano" (só vai para "policial" se envolver crime, e só em Araraquara); acidente em outra cidade vai para "regiao".
+  Os outros fatos de outra cidade vão para "regiao" (nunca cotidiano, politica ou cultura).
   Esporte mantém a categoria esporte.
 - Do Araraquara Agora não entra a coluna "História de Araraquara".
 - cotidiano: cidade, serviços, saúde, educação, trânsito, emprego, clima, prefeitura (quando não for política).
-- policial: crimes, prisões, acidentes, ocorrências, Guarda Municipal, Polícia Militar e Civil, bombeiros.
+- policial: crimes, prisões, ocorrências policiais, Guarda Municipal, Polícia Militar e Civil. Acidente não entra aqui (ver regra acima).
 - politica: Câmara Municipal, prefeito, vereadores, leis, orçamento, eleições e política que afeta o morador.
 - esporte: Ferroviária (masculino e Guerreiras Grenás) e os quatro grandes de São Paulo dentro da régua acima; esporte amador da cidade.
 - cultura: shows, teatro, cinema, exposições, SESI, Sesc, festas, cultura negra da cidade.
