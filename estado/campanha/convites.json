@@ -761,16 +761,20 @@
    "email": "renato.cipriano@gmail.com",
    "nome": "Acadêmicos do Tucuruvi",
    "primeiro": "Acadêmicos do Tucuruvi",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-10-convite-g2-renato-cipriano-gmail-com.json",
+   "enviado_em": "2026-12-10T12:37:38-03:00"
   },
   {
    "grupo": 2,
    "email": "secretaria@camisaverdebranco.com",
    "nome": "Camisa Verde e Branco",
    "primeiro": "Camisa Verde e Branco",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-10-convite-g2-secretaria-camisaverdebranco-com.json",
+   "enviado_em": "2026-12-10T12:37:38-03:00"
   },
   {
    "grupo": 2,
