@@ -120,6 +120,7 @@ FERRAMENTA_REDATOR = {
         "linha_fina": {"type": "string", "description": "até 350 caracteres"},
         "corpo_html": {"type": "string", "description": "HTML só com h2, p, strong e a href dos links úteis; sem crédito ao site de origem"},
         "tema_foto": {"type": "string", "enum": TEMAS_FOTO, "description": "tema da foto de reserva, caso a foto original não possa ser usada"},
+        "cidade_do_fato": {"type": "string", "description": "cidade onde o fato aconteceu, exatamente como no texto original (ex.: São Carlos, Araraquara, Corumbataí)"},
     }, "required": ["aprovada", "motivo"]},
 }
 
@@ -140,6 +141,10 @@ A decisão de publicar já foi tomada. Recuse somente se o texto original não t
 (o quê, quem, onde, quando), se for publicidade ou artigo de opinião. Não invente nada. Confira os limites
 (título 60, linha fina 350, corpo 3.500 caracteres). Escolha tema_foto: policia, educacao, saude, prefeitura,
 regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum).
+NUNCA troque a cidade do fato: se o original fala de São Carlos, a matéria é de São Carlos. Não escreva "Araraquara"
+se o fato não aconteceu em Araraquara. Informe a cidade em cidade_do_fato.
+tema_foto: policia só para crime, prisão ou ação policial; acidente de trânsito ou rodovia = nenhum; cidade, prefeitura,
+saude, educacao e emprego só para fatos em Araraquara; fato de outra cidade = nenhum.
 A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres) com a informação mais útil que não coube no título. Entregue com a ferramenta entregar_materia."""
 
 
@@ -215,7 +220,7 @@ def imagem_abre(url):
 
 
 def foto_reserva(tema, usadas, agora):
-    for t in ([tema] if tema in TEMAS_FOTO and tema != "nenhum" else []) + ["cidade"]:
+    for t in ([tema] if tema in TEMAS_FOTO and tema != "nenhum" else []):
         fotos = [f for f in fotos_do_banco(t, agora) if f not in usadas] or fotos_do_banco(t, agora)
         if fotos:
             return random.choice(fotos)
@@ -295,6 +300,11 @@ def publicar(mf, linha, agora, usadas):
         registrar(mf, "recusada pelo redator", r.get("motivo", ""))
         return None
     corpo = robo.limpar_html(r.get("corpo_html"), [l["url"] for l in original["links_uteis"]])
+    if "araraquara" not in original["texto"].lower() and "araraquara" not in mf["titulo_original"].lower() and \
+            "araraquara" in (corpo + " " + (r.get("titulo") or "")).lower():
+        registrar(mf, "recusada", "o texto reescrito pôs Araraquara num fato de outra cidade")
+        log("  Recusada: a reescrita pôs Araraquara num fato de outra cidade.")
+        return None
     titulo = robo.decodificar(r.get("titulo"))
     if not titulo or not corpo:
         return "tentar_de_novo"
@@ -311,10 +321,22 @@ def publicar(mf, linha, agora, usadas):
     if motivo:
         log(f"  Foto trocada: {motivo}.")
         do_corpo = next((f for f in original.get("fotos_corpo", []) if not foto_proibida(f["credito"], mf["link"], f["url"]) and imagem_abre(f["url"])), None)
+        outra = None
+        if not do_corpo:
+            try:
+                outra = robo.foto_outra_cobertura(mf["titulo_original"], mf["link"])
+            except Exception as e:
+                log(f"  Busca de foto em outra cobertura falhou: {e}")
+        cidade = (r.get("cidade_do_fato") or "").strip().lower()
         if do_corpo:
             imagem, credito = do_corpo["url"], do_corpo["credito"]
+        elif outra:
+            imagem, credito = outra
+        elif "araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, ""):
+            imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora), "Arquivo Araraquara News"
         else:
-            imagem, credito = foto_reserva(r.get("tema_foto", "cidade"), usadas, agora), "Arquivo Araraquara News"
+            registrar(mf, "sem foto", f"sem foto liberada e sem foto de banco adequada ({cidade or 'cidade?'}, tema {r.get('tema_foto')})")
+            return None
             if not imagem:
                 mf["rascunho"] = {"titulo": titulo, "linha_fina": robo.cortar_linha_fina(robo.decodificar(r.get("linha_fina"))),
                                   "corpo_html": corpo, "tema_foto": r.get("tema_foto", "cidade"), "veiculo": original["veiculo"]}

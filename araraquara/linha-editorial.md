@@ -20,7 +20,8 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   mutirões, interdição de ruas, previsão de chuva forte, programação gratuita), cultura da cidade (SESI, Sesc, eventos, shows,
   cinema), notícias úteis das cidades da região.
 - 6: esporte dos quatro grandes de São Paulo (Corinthians, Palmeiras, Santos e São Paulo) somente quando for informação do próximo jogo (data, horário, adversário, escalação),
-  resultado de jogo, pós-jogo, final de campeonato, contratação ou notícia urgente. Dia a dia de treino e fofoca: nota 0.
+  resultado de jogo, pós-jogo, final de campeonato, contratação ou notícia urgente. Dia a dia de treino, fofoca,
+  bastidor e política interna do clube (presidente, eleição, licença, conselho): nota 0.
 - 0 a 5: o que não tem ligação com Araraquara e região, notícia nacional sem efeito direto aqui, fofoca, horóscopo,
   publicidade, notícia velha, release sem informação útil.
 - Política: praticamente 100% da cidade (Câmara Municipal, prefeitura, vereadores, orçamento, leis municipais).
@@ -47,11 +48,15 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - cultura: shows, teatro, cinema, exposições, SESI, Sesc, festas, cultura negra da cidade.
 - regiao: o que acontece nas outras 18 cidades da região de governo de Araraquara (Américo Brasiliense, Boa Esperança do Sul,
   Borborema, Cândido Rodrigues, Dobrada, Fernando Prestes, Gavião Peixoto, Ibitinga, Itápolis, Matão, Motuca, Nova Europa,
-  Rincão, Santa Ernestina, Santa Lúcia, Tabatinga, Taquaritinga e Trabiju), em Ibaté e em São Carlos (vizinha), com a mesma régua de utilidade.
-  Fato policial ou político dessas cidades vai para "regiao", não para "policial" ou "politica".
-  Ocorrência policial (prisão, operação, tráfico, acidente grave) nas cidades da região vale nota 7.
-  Cidade que NÃO está nesta lista (ex.: Corumbataí, Santa Cruz das Palmeiras, Rio Claro, Ribeirão Preto) não é região: nota 0,
-  a não ser que o fato atinja diretamente Araraquara (ex.: rodovia usada pelos moradores interditada).
+  Rincão, Santa Ernestina, Santa Lúcia, Tabatinga, Taquaritinga e Trabiju) e em Ibaté.
+  Nessas cidades entra o que é útil (serviços, saúde, obras, emprego, agenda, decisões) e tudo o que dá engajamento.
+- São Carlos e outras cidades vizinhas fora da lista (ex.: Corumbataí, Rio Claro, Descalvado, Santa Cruz das Palmeiras):
+  só entram TRAGÉDIAS E CASOS DE ENGAJAMENTO: acidente grave, morte, crime, prisão, incêndio, golpe com vítima,
+  desaparecimento, temporal com estragos (nota 7, categoria regiao), ou o que atinge diretamente o morador de Araraquara
+  (rodovia, UFSCar com vagas para a região, hospital de referência). Notícia comum do dia a dia de São Carlos (obra de rua,
+  linha de ônibus, evento local, Sesi de São Carlos, serviço da prefeitura de São Carlos) NÃO interessa: nota 0.
+  Notas de falecimento de qualquer cidade: nota 0.
+  Ocorrência policial e acidente nas cidades da região valem nota 7.
 
 ## Prioridade
 - breaking: fato grave acontecendo agora ou serviço essencial interrompido na cidade; resultado de jogo da Ferroviária.
