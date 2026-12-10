@@ -4112,14 +4112,38 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Colisão entre carro e moto deixa jovem ferido em cruzamento de São Carlos",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: São Carlos é cidade vizinha fora da lista: só entra tragédia/acidente grave. Colisão carro e moto com jovem ferido é acidente de trânsito sem gravidade relatada, notícia de rotina; em rodovia ou es"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Rafael Guanaes veta saída de meia do São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre bastidor e contratação de meia do São Paulo (Danielzinho, Athletico-PR, técnico, veto de saída): fofoca e bastidor de clube grande, sem informação de jogo, resultado ou contratação co"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Motociclista fica ferido após colisão com carro no Parque Delta",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Motociclista fica ferido em colisão no Parque Delta"
   }
  ],
  "resumo": {
   "repetida": 176,
   "na fila": 96,
-  "nota baixa": 192,
+  "nota baixa": 194,
   "sem foto": 6,
-  "publicada": 22,
+  "publicada": 23,
   "não abriu": 10,
   "esperando foto": 2,
   "recusada pelo redator": 10
