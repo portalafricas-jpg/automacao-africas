@@ -4264,14 +4264,54 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Sesa de Araraquara passa a integrar a FMBRU da USP"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Sesa de Araraquara passa a integrar a FMBRU da USP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Assaí abre cinco vagas de emprego em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Trabiju ganha praça decorada para o Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Sorocaba encerra campanha contra violência à mulher com ação no Centro",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sorocaba fica fora da região de governo de Araraquara e da lista de cidades vizinhas; campanha contra violência à mulher não é tragédia, crime ou problema de estrada, e não tem ligação com Araraqua"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Consórcio regional Prefeito de Gavião Peixoto é reeleito presidente do Concen até 2028 Adriano Marçal foi reconduzido po",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Prefeito de Gavião Peixoto é reeleito no Concen"
   }
  ],
  "resumo": {
-  "repetida": 181,
+  "repetida": 184,
   "na fila": 97,
-  "nota baixa": 200,
+  "nota baixa": 201,
   "sem foto": 6,
-  "publicada": 26,
+  "publicada": 27,
   "não abriu": 10,
   "esperando foto": 2,
   "recusada pelo redator": 11
