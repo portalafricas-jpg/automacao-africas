@@ -701,16 +701,20 @@
    "email": "comunicacao@escoladesambadragoes.com.br",
    "nome": "Dragões da Real",
    "primeiro": "Dragões da Real",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-comunicacao-escoladesambadragoes-com-br.json",
+   "enviado_em": "2026-12-10T12:02:40-03:00"
   },
   {
    "grupo": 2,
    "email": "pedromigliolli@uol.com.br",
    "nome": "Império de Casa Verde",
    "primeiro": "Império de Casa Verde",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-pedromigliolli-uol-com-br.json",
+   "enviado_em": "2026-12-10T12:02:40-03:00"
   },
   {
    "grupo": 2,
