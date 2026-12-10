@@ -353,7 +353,8 @@ def main():
             vazias.add(c)
     if vazias:
         log(f"RSS ainda sem matéria: {', '.join(sorted(vazias))} (janela de 24 horas para essas fontes).")
-    ja_publicados = {m.get("link") for m in publicadas}
+    ja_publicados = {m.get("link") for m in publicadas} | {m.get("link") for m in fila}
+    revistos = set(robo.ler_json(os.path.join(PASTA_ESTADO, "revistos.json"), []))  # já reavaliados para RSS vazio
 
     # A: buscar
     candidatas = []
@@ -374,7 +375,8 @@ def main():
             log(f"Fonte nova sem data ({nome}): {len(sem_data) - forcados} antigas anotadas, {forcados} prioritária(s) mantida(s).")
         for item in itens:
             semente = fonte.get("categoria") in vazias
-            if (item["link"] in vistos_set and not (semente and item["link"] not in ja_publicados)) or \
+            if item["link"] in ja_publicados or (semente and item["link"] in revistos) or \
+                    (item["link"] in vistos_set and not semente) or \
                     any(c["link"] == item["link"] for c in candidatas):
                 continue
             if not item["data"]:
@@ -387,6 +389,8 @@ def main():
                 registrar(dict(item, fonte_nome=nome), "repetida", "título quase igual")
                 marcar(item["link"])
                 continue
+            if semente:
+                revistos.add(item["link"])
             candidatas.append(dict(item, titulo_original=item["titulo"], fonte_nome=nome,
                                    categoria_fonte=fonte.get("categoria", ""), sempre=bool(fonte.get("sempre")), regional=bool(fonte.get("regional"))))
     candidatas.sort(key=lambda i: (not i["sempre"], i["data"]))
@@ -477,7 +481,10 @@ def main():
                 no_teto += 1
             break
 
+    vistos_fila = set()
+    fila = [m for m in fila if not (m["link"] in vistos_fila or vistos_fila.add(m["link"]))]  # sem duplicadas
     robo.salvar_json(ARQ_FILA, fila)
+    robo.salvar_json(os.path.join(PASTA_ESTADO, "revistos.json"), list(revistos)[-3000:])
     robo.salvar_json(ARQ_VISTOS, vistos[-5000:])
     robo.salvar_json(ARQ_PUBLICADAS, publicadas[-500:])
     lim = (agora - timedelta(days=3)).isoformat()
