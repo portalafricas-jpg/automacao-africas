@@ -78,19 +78,6 @@
   "semente": true
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDQ2SUY0VXZDdEdUQXVxNnVNUjVLNjRYSVlma001a01vTThGdkcydUhKYkhqQWwtTHoyMF85Tlk2dEtSQi1iOWNUSlZnelJsQ1ZnX0tQOWpVQWZtSGZvTDlOWmdmcmRwYmxCMEozMTdrQkhHVGdETmczemVBSXhLczZtQm40OUFZZW9qOW8zS1JqTV81X2pPTWoybG5rVTVRNGRwWmljRmY?oc=5",
-  "titulo_original": "Matrículas da EJA para 2027 seguem abertas em Araraquara",
-  "descricao": "Matrículas da EJA para 2027 seguem abertas em Araraquara    Araraquara Agora",
-  "imagem_rss": "",
-  "fonte_nome": "Busca Ibaté",
-  "categoria": "cotidiano",
-  "prioridade": "alta",
-  "nota": 7,
-  "data_original": "2026-12-10T09:44:00+00:00",
-  "criado_em": "2026-12-10T14:40:35.275655+00:00",
-  "semente": false
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEd2eXhYS0VxSEdyaXphaTdQcGZheDFKSi1GaDB6R0FVaEtEOXFFRmVSbUhnTU1fZWJKNjAzT2hSX3FqVWEwcHlRSm1PaWJvTjByYnJNTWY5VUh0dDkzX3NGMVlZdTlHc1N1U1RzREFrRHM2R3diYks2cElvNmJBUzg1X1hzY2RaR2ZoNXlUdmFPN0RMMGJVUzVkdTJlTFJ4bVE?oc=5",
   "titulo_original": "PAT de Araraquara abre 37 vagas em 11 funções nesta quinta",
   "descricao": "PAT de Araraquara abre 37 vagas em 11 funções nesta quinta    Araraquara Agora",
@@ -141,19 +128,6 @@
   "data_original": "2026-12-09T22:25:00+00:00",
   "criado_em": "2026-12-10T14:42:39.118620+00:00",
   "semente": true
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjB6MHpxX2RqbE01ZHFxNUxOY3NPM3VfendsSkxzbDRfS3hDY0NxVGthajNyUEtmbGdiTFBjaHpWMTg2QTBPZllQUGJFZFZfRkJmeDYyVUQ2YzBSYUhYM0FpaGx0LTZxaEM5WTdhNmVHRHdNMHMzZVVJXzRPWXBRWWJka1hpZ3lZQ3pQZHBrV2RmMTFoaTlwMmZmSkh2X2pzR0FVVGNTQkFRZw?oc=5",
-  "titulo_original": "Dupla é presa por furto de cabos em obra",
-  "descricao": "Dupla é presa por furto de cabos em obra    Araraquara Agora",
-  "imagem_rss": "",
-  "fonte_nome": "Busca Ibaté",
-  "categoria": "policial",
-  "prioridade": "alta",
-  "nota": 7,
-  "data_original": "2026-12-10T09:37:00+00:00",
-  "criado_em": "2026-12-10T14:42:39.118620+00:00",
-  "semente": false
  },
  {
   "link": "https://www.saocarlosagora.com.br/saude/2026/12/10/santa-de-casa-podera-fazer-cirurgias-roboticas-a-partir-de-2027.html",
@@ -413,6 +387,45 @@
   "nota": 7,
   "data_original": "2026-12-10T14:50:11+00:00",
   "criado_em": "2026-12-10T15:32:52.000055+00:00",
+  "semente": false
+ },
+ {
+  "link": "https://www.saocarlosagora.com.br/entretenimento/2026/12/10/torneio-de-art-bets-e-remarcado-para-domingo-no-parque-do-bicao.html",
+  "titulo_original": "Torneio de Art Bets é remarcado para domingo no Parque do Bicão",
+  "descricao": "O 6º Torneio de Art Bets – Projeto Reviver: Resgatando Valores, que estava previsto para o último sábado (5), foi adiado em razão das chuvas e remarcado para este domingo (13), a partir das 9h, no Par...",
+  "imagem_rss": "https://cdn1.saocarlosagora.com.br/Folder/2026/09/58bdc7cd-8cc0-4fbe-a32a-222fb3b452b0/conversions/whatsapp-image-2022-04-26-at-102632-large.webp",
+  "fonte_nome": "São Carlos Agora",
+  "categoria": "regiao",
+  "prioridade": "media",
+  "nota": 7,
+  "data_original": "2026-12-10T15:25:00+00:00",
+  "criado_em": "2026-12-10T15:46:11.920994+00:00",
+  "semente": false
+ },
+ {
+  "link": "https://www.saocarlosagora.com.br/entretenimento/2026/12/10/concerto-de-violao-sera-realizado-no-cdcc-da-usp-neste-sabado.html",
+  "titulo_original": "Concerto de violão será realizado no CDCC da USP neste sábado",
+  "descricao": "O Auditório do Centro de Divulgação Científica e Cultural (CDCC), da Universidade de São Paulo (USP), em São Carlos, receberá neste sábado, 12 de dezembro, às 20h, o Concerto Musical de Violão – Encer...",
+  "imagem_rss": "https://cdn1.saocarlosagora.com.br/Folder/2026/12/36de864d-e84a-491e-86d6-3cae8eed0458/conversions/violao-classico-sob-luzes-de-palco-large.webp",
+  "fonte_nome": "São Carlos Agora",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "data_original": "2026-12-10T15:34:00+00:00",
+  "criado_em": "2026-12-10T15:46:11.920994+00:00",
+  "semente": false
+ },
+ {
+  "link": "https://esporte.ig.com.br/futebol/2026-12-10/imprensa-espanhola-diz-que-heroi-do-palmeiras-assusta-o-psg.html",
+  "titulo_original": "Imprensa espanhola diz que herói do Palmeiras assusta o PSG",
+  "descricao": "Após decidir contra o Toluca, Ramón Sosa ganha destaque no jornal AS e surge como uma das principais preocupações para o possível rival francês",
+  "imagem_rss": "",
+  "fonte_nome": "iG Esporte",
+  "categoria": "esporte",
+  "prioridade": "media",
+  "nota": 6,
+  "data_original": "2026-12-10T15:44:04+00:00",
+  "criado_em": "2026-12-10T15:46:11.920994+00:00",
   "semente": false
  }
 ]

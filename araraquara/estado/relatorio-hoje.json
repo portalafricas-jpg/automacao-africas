@@ -2896,12 +2896,44 @@
    "categoria": "cultura",
    "destino": "na fila",
    "detalhe": "nota 7: Agenda de fim de semana da Estação Natal 2026 com trenzinho, shows gratuitos e Caravana Santa Lúcia. Agenda cultural de evento de fim de ano com efeito na região; útil ao leitor. Evento vincul"
+  },
+  {
+   "hora": "12:46",
+   "titulo": "Torneio de Art Bets é remarcado para domingo no Parque do Bicão",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Torneio de Art Bets em Araraquara? O evento é no Parque do Bicão, que fica em Araraquara, mas o conteúdo é esporte/evento local de pouca relevância; remarcado por chuva com data e horário útei"
+  },
+  {
+   "hora": "12:46",
+   "titulo": "Concerto de violão será realizado no CDCC da USP neste sábado",
+   "fonte": "São Carlos Agora",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Concerto de violão no CDCC da USP em São Carlos: evento gratuito de cultura em outra cidade, com data, horário e local. Fora de Araraquara e sem efeito direto aqui; a régua manda usar regiao p"
+  },
+  {
+   "hora": "12:46",
+   "titulo": "Paróquia Santo Antônio promove noite de louvor e adoração neste sábado",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Evento religioso de paróquia sem indicação de cidade; sem utilidade ampla, não é agenda cultural pública relevante. Release de evento paroquial."
+  },
+  {
+   "hora": "12:46",
+   "titulo": "Imprensa espanhola diz que herói do Palmeiras assusta o PSG",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de São Paulo, mas a notícia é repercussão de imprensa estrangeira sobre jogo já disputado, sem resultado novo, data ou escalação do próximo jogo. Não se encai"
   }
  ],
  "resumo": {
   "repetida": 152,
-  "na fila": 58,
-  "nota baixa": 132,
+  "na fila": 61,
+  "nota baixa": 133,
   "sem foto": 5,
   "publicada": 9,
   "não abriu": 4,
