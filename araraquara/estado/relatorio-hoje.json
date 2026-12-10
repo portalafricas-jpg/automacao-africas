@@ -3592,12 +3592,28 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária vence Bragantino e fica perto da final"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Itápolis reforça compromisso com a modernização e a eficiência da gestão pública 10 Dezembro 2026 Saiba mais",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Matéria institucional genérica de Itápolis sobre modernização e eficiência da gestão, sem serviço, obra, decisão ou informação útil ao morador. Release sem informação útil."
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Consórcio regional Prefeito de Gavião Peixoto é reeleito presidente do Concen até 2028 Adriano Marçal foi reconduzido po",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Consórcio regional Concen (prefeitos da região): reeleição do presidente Adriano Marçal, prefeito de Gavião Peixoto, e entrada de Matão e Américo Brasiliense nos conselhos. Decisão de consórci"
   }
  ],
  "resumo": {
   "repetida": 162,
-  "na fila": 83,
-  "nota baixa": 164,
+  "na fila": 84,
+  "nota baixa": 165,
   "sem foto": 6,
   "publicada": 16,
   "não abriu": 7,
