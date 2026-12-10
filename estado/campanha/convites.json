@@ -2,7 +2,7 @@
  "ligado": {
   "1": true,
   "2": true,
-  "3": false,
+  "3": true,
   "4": false
  },
  "itens": [
@@ -912,16 +912,20 @@
    "email": "marpin.abia@gmail.com",
    "nome": "Ábia Marpin",
    "primeiro": "Ábia",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-10-convite-g3-marpin-abia-gmail-com.json",
+   "enviado_em": "2026-12-10T14:32:43-03:00"
   },
   {
    "grupo": 3,
    "email": "pontoleitura@gmail.com",
    "nome": "Adelina Maria Martins",
    "primeiro": "Adelina",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g3-pontoleitura-gmail-com.json",
+   "enviado_em": "2026-12-10T14:32:43-03:00"
   },
   {
    "grupo": 3,
