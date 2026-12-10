@@ -488,14 +488,54 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Estudante de 19 anos morre após atropelamento em Taquaritinga"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Operação prende cinco por tráfico e apreende 14 pés de maconha em Matão",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Tráfico em Matão (região), mas é operação policial de rotina sem efeito direto no morador de Araraquara; fica no limite. Fonte de veículo de Araraquara, fato local da região, sem indicação de servi"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Marcelinho Portugal será confirmado na presidência do São Paulo; veja perfil",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Eleição interna do São Paulo, clube da capital, sem relação com Araraquara e região; fora da régua."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Corinthians faz manobra financeira e levanta R$ 65 milhões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Manobra financeira e pendências do Corinthians são bastidor financeiro, sem jogo, escalação ou informação útil ao torcedor local; fora da régua."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Stabile pede licença e vice contestado assume Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Crise interna do Corinthians (licença de técnico, denúncias, desgaste com elenco) é fofoca/bastidor sem informação de jogo; fora da régua."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Inscrições para 220 vagas gratuitas no Cursinho da UFSCar começam nesta quinta-feira",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Cursinho da UFSCar abre 220 vagas gratuitas"
   }
  ],
  "resumo": {
   "repetida": 4,
   "na fila": 11,
-  "nota baixa": 34,
+  "nota baixa": 38,
   "sem foto": 5,
-  "publicada": 3,
+  "publicada": 4,
   "não abriu": 2,
   "esperando foto": 2
  }
