@@ -1,0 +1,21 @@
+name: Araraquara News - testar @
+
+on:
+  workflow_dispatch:
+    inputs:
+      nomes:
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  arrobas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python araraquara/arrobas_teste.py "${{ github.event.inputs.nomes }}"
