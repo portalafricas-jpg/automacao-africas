@@ -503,8 +503,14 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     quem, como = T.no_cadastro(de, cadastro)
     hoje = agora().strftime("%Y-%m-%d")
     acao, explica, _ = T.acao_proposta(c, quem, como, bool(rec), mat, hoje)
+    # 10/12/2026: pedido comercial ao Araraquara News (agência de mídia, governo) vai sempre para o painel, mesmo se o
+    # classificador achar que é newsletter (caso DPZ / Governo de SP: confirmação de valores de anúncio)
+    if para_arq and re.search(r"confirma[cç][aã]o de valores|\bcpm\b|or[cç]amento|cota[cç][aã]o|pedido de inser|\bPI\b|m[ií]dia ?kit|tabela de (pre[cç]os|valores)|autoriza[cç][aã]o de (veicula|m[ií]dia)", assunto, re.I) \
+            and not T.AUTOMATICO.search(de):
+        c["convite_real"], c["tipo"] = True, "nao_pauta"
+        c.setdefault("resumo", "Pedido comercial de mídia para o Araraquara News.")
     # Araraquara News: e-mail do Araraquara News, dos dois veículos, ou fora da linha do Áfricas mas da região
-    vai_an = acao == "araraquara" or c.get("veiculo") == "ambos" or \
+    vai_an = acao == "araraquara" or c.get("veiculo") == "ambos" or (para_arq and c.get("convite_real")) or \
         (acao in ("fora_linha", "painel_resposta") and c.get("tipo") in ("pauta_assessoria", "nao_pauta") and AN.e_da_regiao(assunto + " " + texto))
     if de in T.NOSSOS:          # encaminhado pelo Washington para o Araraquara News: só o Araraquara News
         acao, vai_an = "araraquara", True
@@ -517,14 +523,14 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     print(f"- {data} | {de} | {c.get('tipo')} | {acao}{' + Araraquara News' if vai_an else ''} | {assunto[:70]}")
     res_an = ""
     if vai_an:
-        res_an = AN.tratar(msg, de, assunto, p["contexto"], links, preparar(fotos_email), conferir_fotos,
-                           f"e-mail de {de} ({data})")
         # 10/12/2026: o Araraquara News não responde ninguém, mas proposta comercial, anúncio e convite de verdade vão
         # para o painel do Washington (caso DPZ / Governo de SP pedindo valores de anúncio)
         if c.get("convite_real") or (c.get("tipo") == "nao_pauta" and re.search(r"anúnci|anunci|m[ií]dia|cpm|or[cç]amento|valores|tabela|proposta|patroc|publicidade|campanha", assunto + " " + texto[:3000], re.I)):
             cartao_painel(tid, "Araraquara News: para você responder", c.get("titulo_pauta") or assunto,
                           f"{c.get('resumo', '')} · De: {nome_rem} <{de}>, {data}. Resposta sugerida: {c.get('resposta_sugerida') or '—'}", "Para responder")
             return "an:painel"
+        res_an = AN.tratar(msg, de, assunto, p["contexto"], links, preparar(fotos_email), conferir_fotos,
+                           f"e-mail de {de} ({data})")
         if acao in ("araraquara", "fora_linha") or de in T.NOSSOS:
             return res_an
 
