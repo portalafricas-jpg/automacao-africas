@@ -48,12 +48,6 @@
   "exigir": "corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor"
  },
  {
-  "nome": "Câmara dos Deputados",
-  "categoria": "politica",
-  "tipo": "rss",
-  "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias"
- },
- {
   "nome": "Busca Prefeitura de Araraquara",
   "categoria": "cotidiano",
   "tipo": "busca",

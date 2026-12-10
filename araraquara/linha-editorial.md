@@ -24,8 +24,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - 0 a 5: o que não tem ligação com Araraquara e região, notícia nacional sem efeito direto aqui, fofoca, horóscopo,
   publicidade, notícia velha, release sem informação útil.
 - Política: praticamente 100% da cidade (Câmara Municipal, prefeitura, vereadores, orçamento, leis municipais).
-  Notícia da Câmara dos Deputados só entra se citar Araraquara ou a região ou se mexer direto no bolso ou na vida do morador
-  (salário mínimo, impostos, aposentadoria, programas sociais); nesse caso, nota 7.
+  Notícias da Câmara dos Deputados não entram.
 
 ## Agenda e Natal
 - Agenda cultural e eventos gratuitos em Araraquara e na região (shows, Auto de Natal, trem iluminado, feiras, teatro, cinema,
