@@ -102,6 +102,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-descobrir.yml: Araraquara News - testar fontes (acionado sob demanda ou pelo cron-job.org)
 - an-ponte.yml: Araraquara News - ponte Cloudflare (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - an-tempo.yml: Araraquara News - previsão do tempo (modelo, não publica) (acionado sob demanda ou pelo cron-job.org)
+- an-transito.yml: Araraquara News - fotos de trânsito (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
 - an-verificar.yml: Araraquara News - verificar acesso e fotos (acionado sob demanda ou pelo cron-job.org)
 - ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - apagar-duplicados.yml: Apagar cópias repetidas (uso único, 10/12/2026) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
@@ -191,7 +192,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
 - META_PAGE_TOKEN: ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - META_USER_TOKEN: ao-vivo.yml, apagar-duplicados.yml, concorrentes.yml, conferir-arrobas.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, teste-contas-meta.yml, teste-meta.yml, ver-post-instagram.yml
-- UNSPLASH_ACCESS_KEY: robo.yml
+- UNSPLASH_ACCESS_KEY: an-transito.yml, robo.yml
 - YT_CLIENT_ID: painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 - YT_CLIENT_SECRET: painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 - YT_REFRESH_TOKEN: painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
