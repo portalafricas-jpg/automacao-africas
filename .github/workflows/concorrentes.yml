@@ -5,6 +5,12 @@ name: Concorrentes no Instagram (só leitura)
 # Não usa a API do Claude, não publica e não envia e-mail. Relatório em estado/relatorios/concorrentes.*
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assessorias/concorrentes.json
+      - ferramentas/concorrentes.py
+      - .github/workflows/concorrentes.yml
   schedule:
     - cron: "47 6 * * *"   # todo dia às 3h47 (Brasília)
 
