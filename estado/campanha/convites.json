@@ -591,10 +591,11 @@
    "email": "imprensamocidadeoficial@gmail.com",
    "nome": "Mocidade Independente de Padre Miguel",
    "primeiro": "Mocidade Independente de Padre Miguel",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Thays Andrade",
    "arquivo": "2026-12-10-convite-g2-imprensamocidadeoficial-gmail-com.json",
-   "enviado_em": "2026-12-10T10:32:40-03:00"
+   "enviado_em": "2026-12-10T10:32:40-03:00",
+   "respondeu_em": "2026-12-10T13:47:39-03:00"
   },
   {
    "grupo": 2,
@@ -861,16 +862,20 @@
    "email": "oficialperolanegra@gmail.com",
    "nome": "Pérola Negra",
    "primeiro": "Pérola Negra",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-10-convite-g2-oficialperolanegra-gmail-com.json",
+   "enviado_em": "2026-12-10T13:47:39-03:00"
   },
   {
    "grupo": 2,
    "email": "comunicacao@vaivai.com.br",
    "nome": "Vai-Vai",
    "primeiro": "Vai-Vai",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-comunicacao-vaivai-com-br.json",
+   "enviado_em": "2026-12-10T13:47:39-03:00"
   },
   {
    "grupo": 2,
