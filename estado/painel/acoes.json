@@ -183,5 +183,25 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em ancestralidade: vai ao ar no site por volta das 18h47 (materias/2026-12-10-sete-terreiros-de-sp-recebem-primeiro-tombamento.json)",
   "em": "10/12/2026 18:17"
+ },
+ {
+  "id": "auto-giovana-cordeiro-segue-como-musa-do-porto-da-pedra",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/giovana-cordeiro-segue-como-musa-do-porto-da-pedra.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 19h17 (materias/2026-12-10-giovana-cordeiro-segue-como-musa-do-porto-da-pedra.json)",
+  "em": "10/12/2026 18:47"
+ },
+ {
+  "id": "auto-manifesto-mulheres-negras-no-centro-do-poder-em-sp",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/manifesto-mulheres-negras-no-centro-do-poder-em-sp.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em politica: vai ao ar no site por volta das 19h17 (materias/2026-12-10-manifesto-mulheres-negras-no-centro-do-poder-em-sp.json)",
+  "em": "10/12/2026 18:47"
  }
 ]
