@@ -292,9 +292,10 @@ def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
             continue  # foto com nome de outra cidade (ex.: pedágio de Bueno de Andrada num acidente em São Carlos)
         pontos = len(palavras & set(re.findall(r"[a-z]{4,}", nome))) + (2 if cid and cid in nome else 0)
         boas.append((pontos, f["url"] not in usadas, random.random(), f["url"]))
-    if not boas:
-        return ""
-    return max(boas)[3]
+    for b in sorted(boas, reverse=True)[:6]:
+        if imagem_abre(b[3]):  # pula arquivo que não é foto ou não abre
+            return b[3]
+    return ""
 
 
 # ---------------- RSS ----------------
