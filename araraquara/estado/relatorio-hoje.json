@@ -344,12 +344,28 @@
    "categoria": "policial",
    "destino": "esperando foto",
    "detalhe": "foto original proibida e banco de fotos do Drive fechado"
+  },
+  {
+   "hora": "10:26",
+   "titulo": "Sinal vermelho: fiscalização da ANP",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Título genérico sobre fiscalização da ANP (agência nacional de petróleo), sem ligação com Araraquara ou região e sem informação útil identificável no resumo disponível. Não entra."
+  },
+  {
+   "hora": "10:26",
+   "titulo": "Empresário diz que Bidon só deixará o Corinthians negociado em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fofoca/declaração de empresário sobre jogador do Corinthians, sem jogo, escalação ou fato de interesse local. Dia a dia de bastidor da fofoca: nota 0."
   }
  ],
  "resumo": {
   "repetida": 1,
   "na fila": 9,
-  "nota baixa": 24,
+  "nota baixa": 26,
   "sem foto": 5,
   "publicada": 1,
   "não abriu": 1,
