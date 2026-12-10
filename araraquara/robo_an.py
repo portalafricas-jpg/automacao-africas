@@ -213,7 +213,14 @@ def fotos_do_banco(tema, agora):
             and isinstance(cache[tema]["fotos"][0], dict):
         return cache[tema]["fotos"]
     fotos = []
-    for pasta in robo.ler_json(ARQ_BANCO, {}).get(tema, []):
+    extras = []
+    try:
+        import drive_an
+        if drive_an.pastas_biblioteca().get(tema):
+            extras = [drive_an.pastas_biblioteca()[tema]]
+    except Exception:
+        pass
+    for pasta in robo.ler_json(ARQ_BANCO, {}).get(tema, []) + extras:
         try:
             pagina = robo.baixar(f"https://drive.google.com/embeddedfolderview?id={pasta}#grid")
             achados = re.findall(r'id="entry-([A-Za-z0-9_-]{20,})".*?flip-entry-title">(.*?)<', pagina, re.S)
@@ -267,6 +274,14 @@ def guardar_na_biblioteca(m):
     bib["itens"][chave] = lista[-MAX_POR_ASSUNTO:]
     os.makedirs(os.path.dirname(ARQ_BIBLIOTECA), exist_ok=True)
     robo.salvar_json(ARQ_BIBLIOTECA, bib)
+    # cópia no Drive, pasta "Biblioteca Araraquara News/<tema>", com cidade e assunto no nome do arquivo
+    try:
+        import drive_an
+        nome = re.sub(r"[^a-z0-9]+", "-", _sem_acento(f"{tema} {cidade} {m.get('titulo', '')}")).strip("-")
+        if drive_an.gravar_foto(m["imagem"], tema, nome):
+            log(f"  Foto guardada no Drive (Biblioteca Araraquara News/{tema}).")
+    except Exception as e:
+        log(f"  Drive: não guardou a foto ({str(e)[:80]}).")
 
 
 def foto_da_biblioteca(tema, cidade, usadas):
