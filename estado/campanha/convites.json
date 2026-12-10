@@ -620,16 +620,20 @@
    "email": "imprensa@gresportela.com.br",
    "nome": "Portela",
    "primeiro": "Portela",
-   "status": "pendente",
-   "assinatura": "Ricardo Martins"
+   "status": "na fila de envio",
+   "assinatura": "Ricardo Martins",
+   "arquivo": "2026-12-10-convite-g2-imprensa-gresportela-com-br.json",
+   "enviado_em": "2026-12-10T11:02:43-03:00"
   },
   {
    "grupo": 2,
    "email": "imprensa@uniaodemarica.com.br",
    "nome": "União de Maricá",
    "primeiro": "União de Maricá",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-imprensa-uniaodemarica-com-br.json",
+   "enviado_em": "2026-12-10T11:02:43-03:00"
   },
   {
    "grupo": 2,
