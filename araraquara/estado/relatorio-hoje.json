@@ -3504,16 +3504,88 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Rio Claro inicia reparos em avenida danificada por cratera",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Rio Claro é cidade fora da lista da região de governo; reparo de avenida é notícia do dia a dia sem tragédia, interdição grande ou efeito para Araraquara. Não entra."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Carro voador da Embraer avança nos testes e se aproxima da fase de certificação",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/tecnológica da Embraer sem efeito direto em Araraquara e região. Não entra."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Polícia Civil apreende drogas e prende homem de 28 anos no Antenor Garcia",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Prisão por tráfico em São Carlos: crime fora de Araraquara e sem ligação direta com a cidade; cidade vizinha fora da lista só entra com tragédia ou problema de estrada. Não entra."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Princípio de incêndio em quadro de força mobiliza Corpo de Bombeiros na Vila Prado",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Princípio de incêndio em estabelecimento na Vila Prado, em São Carlos. Cidade vizinha fora da lista; incêndio é tragédia pela régua, mas aqui é ocorrência pequena sem vítima ou grande dano, sem rel"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Palmeiras faz trabalho técnico e físico antes de enfrentar o Mamelodi",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Treino e preparação do Palmeiras (dia a dia de treino) sem informação de jogo, data ou resultado. Régua dá nota 0."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Justiça suspende posse de presidente do Corinthians e determina perícia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de bastidor político interno do Corinthians (eleição e posse do presidente do clube), sem ligação com Araraquara e região. Pela régua editorial, política interna de clube de futebol de São Pau"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Guarda Municipal registra primeira prisão durante Operação Natal Seguro em São Carlos",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de São Carlos, cidade fora da região de governo de Araraquara. Não é tragédia, problema de estrada, crime grave com efeito em Araraquara nem caso de engajamento regional: é um caso de furto co"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Edinho será diplomado deputado federal em cerimônia no Tribunal Regional Eleitoral de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre diplomação de deputado federal eleito (Câmara dos Deputados, Brasília), sem efeito direto na cidade de Araraquara nem serviço útil ao morador. Pela régua editorial, notícias da Câmara do"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Prefeitura de ibitinga anuncia refis 2026 com condicoes especiais para a populacao",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Ibitinga lança REFIS 2026 com descontos em dívidas"
   }
  ],
  "resumo": {
   "repetida": 162,
   "na fila": 82,
-  "nota baixa": 159,
+  "nota baixa": 164,
   "sem foto": 6,
-  "publicada": 14,
+  "publicada": 15,
   "não abriu": 7,
   "esperando foto": 2,
-  "recusada pelo redator": 6
+  "recusada pelo redator": 9
  }
 }
