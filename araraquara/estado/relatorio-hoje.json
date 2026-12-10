@@ -528,14 +528,46 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Cursinho da UFSCar abre 220 vagas gratuitas"
+  },
+  {
+   "hora": "11:32",
+   "titulo": "Câmara de Araraquara elege Mesa Diretora para 2027/2028",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Osmar Stabile pede licença da presidência do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians é um dos quatro grandes de SP, mas a notícia é sobre gestão e crise financeira do clube, sem data, horário, adversário ou escalação de jogo. Não se enquadra em próximo jogo, result"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Corinthians obtém R$ 65 milhões com a XP para aliviar crise financeira",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Corinthians: notícia de bastidor financeiro (patrocínio/empréstimo com a XP para pagar salários e transferências). Não é próximo jogo, resultado ou contratação; sem ligação direta com Araraquara e "
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Osmar Stabile pede licença da presidência do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Osmar Stabile pede licença da presidência do Corinthians"
   }
  ],
  "resumo": {
-  "repetida": 4,
-  "na fila": 11,
-  "nota baixa": 38,
+  "repetida": 5,
+  "na fila": 12,
+  "nota baixa": 39,
   "sem foto": 5,
-  "publicada": 4,
+  "publicada": 5,
   "não abriu": 2,
   "esperando foto": 2
  }
