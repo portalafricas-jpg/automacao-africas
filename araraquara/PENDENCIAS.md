@@ -1,5 +1,12 @@
 # Araraquara News: pendências (lembrar o Washington)
 
+- [ ] PRIMEIRA TAREFA DE 11/12/2026 (pedido do Washington, 10/12 19h): robô com login e senha do painel do site
+      (Araraquara News e Áfricas, guardados só nos Secrets do GitHub, colocados pelo Washington; nunca pedir a senha na conversa)
+      para entrar sozinho, achar a matéria e apagar ou ajustar (foto, crédito, texto) quando sair algo errado e ele não
+      estiver perto do computador. Motivo: matéria do acidente no Parque Delta saiu com foto do São Carlos Agora como
+      "Divulgação" (ele apagou à mão). Botão "Tirar do ar / corrigir" no painel do Áfricas aciona esse robô.
+- [ ] São Carlos Agora (Região e Segurança) PAUSADO em 10/12/2026 até o Washington mandar voltar.
+
 - [ ] REDES SOCIAIS (fase das redes): pegar o @ do Instagram (e a página do Facebook) de TODOS os vereadores de Araraquara
       e do prefeito, e dos prefeitos da região, para marcar nas postagens. Lembrar o Washington no início da fase das redes.
 - [x] Autorização do Google Drive (10/12): fotos novas vão para "Biblioteca Araraquara News".

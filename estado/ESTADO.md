@@ -8,6 +8,7 @@ O que os robôs publicam fica registrado sozinho em `estado/publicadas.json` (po
 Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmoMx2c8hexoTGu (dados na planilha "Painel Áfricas Play — dados (não apagar)").
 
 ## Prioridade da semana (definida por Washington em 02/12/2026)
+- 10/12/2026 (noite) · Triagem dos e-mails · Áfricas e Araraquara News automáticos (araraquara/triagem_an.py, agenda_sesc.py; conversa inteira, Word/PDF, foto sem nome = Divulgação, comercial do Araraquara News vai ao painel). PRIMEIRA TAREFA DE 11/12: robô com login do painel dos sites (Secrets) para apagar/ajustar matéria errada sozinho (ver araraquara/PENDENCIAS.md). São Carlos Agora pausado · todas as abas.
 - **Qua 2/12:** só o que protege a Expo (travas de qualidade, Expo no ar, painel conferido).
 - **Qui 3 e Sex 4/12:** só o protocolo de eventos (Expo África Brasil e Afro Cubo Day). Todo o resto congelado.
 - **Sáb 5 a Seg 7/12:** sem crédito do Claude; robôs rodam sozinhos; aprovação de segunda de manhã.
