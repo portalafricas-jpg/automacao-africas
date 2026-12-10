@@ -130,7 +130,7 @@ def candidatos(imap):
                 continue
             # 10/12/2026: o contato@araraquaranews repassa para o portalafricas@gmail; por isso vale só o Para/Cc do e-mail
             para_cc = " ".join(cab.get(h, "") for h in ("To", "Cc")).lower()
-            e_an = "araraquaranews" in para_cc and not re.search(r"africas\.com\.br|portalafricas", para_cc)
+            e_an = "araraquaranews" in destinos and not re.search(r"africas\.com\.br|portalafricas@gmail", para_cc)  # Para/Cc ou cópia oculta
             saida.append((m.group(1), m.group(2).decode(), de, e_an))
     return list(reversed(saida))   # mais novos primeiro
 
