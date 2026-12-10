@@ -3296,14 +3296,70 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Caravana de Natal da Coca-Cola passa por Araraquara"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Primeiro Saab Gripen E da FAB retornará para a Suécia",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional da Força Aérea Brasileira (Gripen E retornando à Suécia) sem efeito direto em Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Dia d da saude acontece neste sabado ",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Dia D da saúde na região, mas o resumo não traz município, horário nem local. Sem informação útil suficiente para publicar; depende de checagem na origem. Marcado como região-oficial sem cidade ide"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Campanha do agasalho 2026 mobiliza arrecadacoes em fernando prestes",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Campanha do agasalho 2026 em Fernando Prestes: serviço útil e de interesse social na região de governo de Araraquara."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Prefeitura de ibitinga anuncia refis 2026 com condicoes especiais para a populacao",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Refis 2026 da Prefeitura de Ibitinga com condições especiais: tem efeito no bolso do morador, mas é tema financeiro local com pouca informação no resumo (prazos e valores não informados). Nota"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Transporte publico gratuito  novos horarios a partir de 5 de outubro",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Transporte público gratuito com novos horários a partir de 5 de outubro: data já passou (hoje é 10/12/2026) e não há cidade identificada. Notícia possivelmente velha; fora da régua se não for atual"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Cronograma dos servicos de zeladoria urbana",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Cronograma de zeladoria urbana: possível serviço útil, mas o resumo não traz cidade, datas nem locais. Informação insuficiente para publicar."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Campanha do agasalho 2026 mobiliza arrecadacoes em fernando prestes",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Campanha do Agasalho 2026 em Fernando Prestes"
   }
  ],
  "resumo": {
   "repetida": 159,
-  "na fila": 73,
-  "nota baixa": 148,
+  "na fila": 75,
+  "nota baixa": 152,
   "sem foto": 6,
-  "publicada": 13,
+  "publicada": 14,
   "não abriu": 6,
   "esperando foto": 2,
   "recusada pelo redator": 5
