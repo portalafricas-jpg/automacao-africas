@@ -500,16 +500,20 @@
    "email": "imprensa@mangueira.com.br",
    "nome": "Estação Primeira de Mangueira",
    "primeiro": "Estação Primeira de Mangueira",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-10-convite-g2-imprensa-mangueira-com-br.json",
+   "enviado_em": "2026-12-10T09:32:43-03:00"
   },
   {
    "grupo": 2,
    "email": "unidosdatijuca.web@gmail.com",
    "nome": "Unidos da Tijuca",
    "primeiro": "Unidos da Tijuca",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-unidosdatijuca-web-gmail-com.json",
+   "enviado_em": "2026-12-10T09:32:43-03:00"
   },
   {
    "grupo": 2,
