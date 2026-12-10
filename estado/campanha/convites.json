@@ -661,16 +661,20 @@
    "email": "secretaria@academicosdotatuape.com.br",
    "nome": "Acadêmicos do Tatuapé",
    "primeiro": "Acadêmicos do Tatuapé",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-10-convite-g2-secretaria-academicosdotatuape-com-br.json",
+   "enviado_em": "2026-12-10T11:32:45-03:00"
   },
   {
    "grupo": 2,
    "email": "ouvidoria@academicosdotatuape.com.br",
    "nome": "Acadêmicos do Tatuapé",
    "primeiro": "Acadêmicos do Tatuapé",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-10-convite-g2-ouvidoria-academicosdotatuape-com-br.json",
+   "enviado_em": "2026-12-10T11:32:45-03:00"
   },
   {
    "grupo": 2,
