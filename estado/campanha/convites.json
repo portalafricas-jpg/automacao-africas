@@ -781,16 +781,20 @@
    "email": "barrocazonasul@hotmail.com",
    "nome": "Barroca Zona Sul",
    "primeiro": "Barroca Zona Sul",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-10-convite-g2-barrocazonasul-hotmail-com.json",
+   "enviado_em": "2026-12-10T12:47:41-03:00"
   },
   {
    "grupo": 2,
    "email": "estreladoterceiromilenio@gmail.com",
    "nome": "Estrela do Terceiro Milênio",
    "primeiro": "Estrela do Terceiro Milênio",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-estreladoterceiromilenio-gmail-com.json",
+   "enviado_em": "2026-12-10T12:47:41-03:00"
   },
   {
    "grupo": 2,
