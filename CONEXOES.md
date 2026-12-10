@@ -100,6 +100,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-descobrir.yml: Araraquara News - testar fontes (acionado sob demanda ou pelo cron-job.org)
 - ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - apagar-duplicados.yml: Apagar cópias repetidas (uso único, 10/12/2026) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
+- araraquara.yml: Robô Araraquara News (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY
 - assessorias-envio.yml: Assessorias - envio de e-mails (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
 - calendario-imagens.yml: Calendário Afro - pesquisar imagens (acionado sob demanda ou pelo cron-job.org)
 - calendario-montar.yml: Calendário Afro - montar episódios aprovados (só gera vídeo, não publica) (agendado (UTC): 0 5 * * 6, 0 5 * * 0). Chaves: GITHUB_TOKEN
@@ -175,7 +176,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - yt-privar.yml: Deixar vídeos privados no YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
-- ANTHROPIC_API_KEY: alarme-repetidas.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml
+- ANTHROPIC_API_KEY: alarme-repetidas.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml
 - CLOUDFLARE_API_TOKEN: campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, triagem.yml
 - FB_PAGE_ID: ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, calendario-montar.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, robo.yml, short-materia.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
