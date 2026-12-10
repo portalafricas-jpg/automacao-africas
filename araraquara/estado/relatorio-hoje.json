@@ -416,15 +416,79 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Conteúdo institucional antigo (set/2024) sobre Urna da Cidadania, sem novidade nem utilidade atual. Notícia velha."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Bragantinas perdem no 1º jogo das semifinais do Paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Derrota do Bragantino (Paulista), clube fora dos quatro grandes; não é resultado da Ferroviária nem informação do próximo jogo. Só interessa como contexto do jogo da Ferroviária; a régua não c"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Ferroviária vence Bragantino e fica mais perto da final do Paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 10: Resultado de jogo da Ferroviária nas semifinais do Paulista, com a equipe mais perto da final. Resultado da Ferroviária é nota 9 a 10 e prioridade breaking."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Fala do presidente da Câmara dos Deputados sobre ajuste fiscal nacional, sem citar Araraquara ou região. Não mexe direto no bolso do morador de forma concreta; fica abaixo do corte de nota 7."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Possível rival do Palmeiras, PSG recebe bronca de Luis Enrique",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: PSG é clube estrangeiro; bronca de técnico após empate não tem ligação com Araraquara. Não entra."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Corinthians encaminha renovação com BMG e reorganiza patrocínios para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Corinthians, mas trata de renovação de patrocínio e negociações comerciais, sem jogo, resultado ou contratação de jogador. Fora da régua de esporte; nota baixa."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Novo ajuste fiscal altera regras de crédito presumido para instituições financeiras",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Projeto de ajuste fiscal aprovado na Câmara dos Deputados, de alcance nacional e sem citar a região. Afeta instituições financeiras, não o morador diretamente; fica abaixo do corte."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Ferroviária vence Bragantino e fica mais perto da final do Paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Bragantinas perdem no 1º jogo das semifinais do Paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária vence Bragantino por 1 a 0 na semifinal"
   }
  ],
  "resumo": {
   "repetida": 4,
-  "na fila": 9,
-  "nota baixa": 30,
+  "na fila": 11,
+  "nota baixa": 34,
   "sem foto": 5,
-  "publicada": 1,
-  "não abriu": 1,
+  "publicada": 2,
+  "não abriu": 2,
   "esperando foto": 2
  }
 }
