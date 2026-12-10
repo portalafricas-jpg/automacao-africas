@@ -1,66 +1,62 @@
 {
- "camara_pagina": {
-  "tamanho": 66202,
-  "materias": [
-   "/noticias/subtenente-rodrigo-durante-recebe-titulo-de-cidadao-araraquarense",
-   "/noticias/vacina-covid-19-0912",
-   "/noticias/parada-cultural-de-natal",
-   "/noticias/palestra-gratis-1112"
-  ]
- },
  "https://www.camara-arq.sp.gov.br/noticias/subtenente-rodrigo-durante-recebe-titulo-de-cidadao-araraquarense": {
-  "texto_caracteres": 7662,
-  "foto_original": "http://www.camara-arq.sp.gov.br83/Arquivos/Noticias/1796858550215-536.jpg",
-  "foto_corrigida": "http://www.camara-arq.sp.gov.br:83/Arquivos/Noticias/1796858550215-536.jpg",
-  "abre_original": false,
-  "abre_corrigida": false,
-  "credito": "",
-  "fotos_corpo": []
+  "imagens_no_html": [
+   "http://www.camara-arq.sp.gov.br83/Arquivos/Noticias/1796858550215-536.jpg",
+   "/Arquivos/Uploads/favicon.ico",
+   "/Arquivos/Uploads/Brasao-Araraquara1.png",
+   "/Arquivos/Uploads/Redes Sociais/instagram.png",
+   "/Arquivos/Uploads/Redes Sociais/facebook.png",
+   "/Arquivos/Uploads/Redes Sociais/youtube.png"
+  ],
+  "testes": {
+   "https://www.camara-arq.sp.gov.br/Arquivos/Noticias/1796858550215-536.jpg": true,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Noticias/1796858550215-536.jpg": true,
+   "https://camara-arq.sp.gov.br/Arquivos/Noticias/1796858550215-536.jpg": true,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/favicon.ico": true,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/favicon.ico": true,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/favicon.ico": true,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Brasao-Araraquara1.png": true,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Brasao-Araraquara1.png": true,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Brasao-Araraquara1.png": true,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/instagram.png": false,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/instagram.png": false,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/instagram.png": false,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/facebook.png": false,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/facebook.png": false,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/facebook.png": false,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/youtube.png": false,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/youtube.png": false,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/youtube.png": false
+  }
  },
- "https://www.camara-arq.sp.gov.br/noticias/vacina-covid-19-0912": {
-  "texto_caracteres": 2431,
-  "foto_original": "http://www.camara-arq.sp.gov.br83/Content/css/images/imagem-facebook.jpg",
-  "foto_corrigida": "http://www.camara-arq.sp.gov.br:83/Content/css/images/imagem-facebook.jpg",
-  "abre_original": false,
-  "abre_corrigida": false,
-  "credito": "",
-  "fotos_corpo": []
- },
- "https://www.camara-arq.sp.gov.br/noticias/parada-cultural-de-natal": {
-  "texto_caracteres": 2349,
-  "foto_original": "http://www.camara-arq.sp.gov.br83/Content/css/images/imagem-facebook.jpg",
-  "foto_corrigida": "http://www.camara-arq.sp.gov.br:83/Content/css/images/imagem-facebook.jpg",
-  "abre_original": false,
-  "abre_corrigida": false,
-  "credito": "",
-  "fotos_corpo": []
- },
- "banco_cidade": {
-  "fotos": 9,
-  "primeira_abre": true
- },
- "banco_educacao": {
-  "fotos": 8,
-  "primeira_abre": true
- },
- "banco_policia": {
-  "fotos": 19,
-  "primeira_abre": true
- },
- "banco_saude": {
-  "fotos": 141,
-  "primeira_abre": true
- },
- "banco_prefeitura": {
-  "fotos": 145,
-  "primeira_abre": true
- },
- "banco_regiao": {
-  "fotos": 6,
-  "primeira_abre": true
- },
- "banco_emprego": {
-  "fotos": 26,
-  "primeira_abre": true
+ "https://www.camara-arq.sp.gov.br/noticias/camara-elege-composicao-da-mesa-diretora-para-o-bienio-20272028": {
+  "imagens_no_html": [
+   "http://www.camara-arq.sp.gov.br83/Arquivos/Noticias/1796789105009-62.jpg",
+   "/Arquivos/Uploads/favicon.ico",
+   "/Arquivos/Uploads/Brasao-Araraquara1.png",
+   "/Arquivos/Uploads/Redes Sociais/instagram.png",
+   "/Arquivos/Uploads/Redes Sociais/facebook.png",
+   "/Arquivos/Uploads/Redes Sociais/youtube.png"
+  ],
+  "testes": {
+   "https://www.camara-arq.sp.gov.br/Arquivos/Noticias/1796789105009-62.jpg": true,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Noticias/1796789105009-62.jpg": true,
+   "https://camara-arq.sp.gov.br/Arquivos/Noticias/1796789105009-62.jpg": true,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/favicon.ico": true,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/favicon.ico": true,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/favicon.ico": true,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Brasao-Araraquara1.png": true,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Brasao-Araraquara1.png": true,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Brasao-Araraquara1.png": true,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/instagram.png": false,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/instagram.png": false,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/instagram.png": false,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/facebook.png": false,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/facebook.png": false,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/facebook.png": false,
+   "https://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/youtube.png": false,
+   "http://www.camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/youtube.png": false,
+   "https://camara-arq.sp.gov.br/Arquivos/Uploads/Redes Sociais/youtube.png": false
+  }
  }
 }
