@@ -143,11 +143,30 @@ def main():
     if not token or not ig:
         sys.exit("Faltam META_PAGE_TOKEN/META_USER_TOKEN e IG_USER_ID (Secrets do GitHub).")
 
+    # contas do Instagram ligadas às páginas da mesma conta Meta (para achar o @ certo dos nossos perfis)
+    proprias = {}
+    tok_u = os.environ.get("META_USER_TOKEN")
+    if tok_u:
+        try:
+            url = ("https://graph.facebook.com/v21.0/me/accounts?fields=name,instagram_business_account{username}"
+                   f"&limit=50&access_token={urllib.parse.quote(tok_u)}")
+            for pg in json.loads(urllib.request.urlopen(url, timeout=60).read()).get("data", []):
+                u = (pg.get("instagram_business_account") or {}).get("username")
+                if u:
+                    proprias[pg.get("name", "")] = u
+        except Exception as e:
+            print("Contas próprias: não deu para ler", e)
+    print("Contas próprias:", proprias)
     lista = ler(ARQ_LISTA, {"perfis": []})["perfis"]
+    for p in lista:  # nome da página igual ao do perfil: usa o @ da conta ligada
+        for nome_pg, u in proprias.items():
+            if p["nome"].lower().replace(" ", "") in nome_pg.lower().replace(" ", "") and u not in p["instagram"]:
+                p["instagram"] = [u] + p["instagram"]
     estado = ler(ARQ_ESTADO, {"historico": {}})
     agora = datetime.now(BRT)
     hoje = agora.strftime("%Y-%m-%d")
-    rel = {"atualizado_em": agora.strftime("%Y-%m-%d %H:%M"), "perfis": {}, "falhas": [], "geral_formatos": {}}
+    rel = {"atualizado_em": agora.strftime("%Y-%m-%d %H:%M"), "perfis": {}, "falhas": [], "geral_formatos": {},
+           "contas_proprias": proprias}
     geral = defaultdict(lambda: defaultdict(list))
 
     for p in lista:
