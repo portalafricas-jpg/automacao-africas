@@ -30,6 +30,11 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 ## Falecimentos
 - Notas de falecimento não entram pelo robô (as funerárias cadastram direto no site): nota 0.
 
+## Resultados e editais
+- Resultado preliminar, prazo de recurso, lista de classificação, convocação e edital burocrático (IFSP, UFSCar, Unesp, concursos,
+  processos seletivos) NÃO interessam: nota 0. Só entra a ABERTURA de inscrições com muitas vagas ou o resultado de concurso
+  grande da cidade (ex.: concurso da Prefeitura com centenas de vagas).
+
 ## Agenda e Natal
 - Agenda cultural e eventos gratuitos em Araraquara e na região (shows, Auto de Natal, trem iluminado, feiras, teatro, cinema,
   festas de fim de ano) é conteúdo útil: nota 7, com data, horário e local.

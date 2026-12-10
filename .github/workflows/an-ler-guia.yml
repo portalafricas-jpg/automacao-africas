@@ -1,0 +1,28 @@
+name: Araraquara News - ler guia mensal do Sesc
+
+on:
+  workflow_dispatch:
+    inputs:
+      arquivo:
+        default: "Guia__DEZEMBRO"
+
+permissions:
+  contents: write
+
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y poppler-utils >/dev/null
+      - env:
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python araraquara/ler_guia.py "${{ github.event.inputs.arquivo }}"
+      - run: |
+          git config user.name "robo-araraquara"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add araraquara/guias
+          git commit -m "Araraquara News: texto do guia do Sesc" || true
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
