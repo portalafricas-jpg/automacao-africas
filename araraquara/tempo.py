@@ -91,7 +91,30 @@ def fonte(peso, tam):
     return ImageFont.truetype(caminho, tam)
 
 
-AZUL_ESCURO, AZUL, AMARELO, BRANCO, CINZA = (8, 32, 66), (18, 86, 160), (255, 196, 0), (255, 255, 255), (200, 214, 232)
+# Cores da marca Araraquara News: vermelho (azul é do concorrente). O tom é tirado do logo no Drive quando possível.
+VERMELHO_PADRAO = (200, 16, 46)
+LOGO_BRANCO = "https://lh3.googleusercontent.com/d/1fxZmGd2Xuhg5HOXjfa_pBto3goqBapw0"   # Banner ANews/logoBco.png
+LOGO_COR = "https://lh3.googleusercontent.com/d/1vDgaWFPoewG0V6iZgSik8dHA-ZggxCDT"      # logo anews.jpg (para tirar o vermelho)
+
+
+def vermelho_da_marca():
+    try:
+        caminho = "/tmp/logo-cor.jpg"
+        urllib.request.urlretrieve(LOGO_COR, caminho)
+        im = Image.open(caminho).convert("RGB").resize((200, 200))
+        vermelhos = [px for px in im.getdata() if px[0] > 140 and px[1] < 80 and px[2] < 90]
+        if len(vermelhos) > 200:
+            vermelhos.sort()
+            return vermelhos[len(vermelhos) // 2]
+    except Exception:
+        pass
+    return VERMELHO_PADRAO
+
+
+VERMELHO = vermelho_da_marca()
+AZUL = tuple(int(c * 0.55) for c in VERMELHO)   # tom escuro do vermelho (nome antigo mantido para o desenho)
+AZUL_ESCURO = (28, 8, 12)
+AMARELO, BRANCO, CINZA = (255, 210, 60), (255, 255, 255), (240, 215, 215)
 
 
 def fundo():
@@ -99,7 +122,7 @@ def fundo():
     d = ImageDraw.Draw(im)
     for y in range(1350):
         t = y / 1350
-        cor = tuple(int(AZUL[c] * (1 - t) + AZUL_ESCURO[c] * t) for c in range(3))
+        cor = tuple(int(VERMELHO[c] * (1 - t) * 0.9 + AZUL_ESCURO[c] * t) for c in range(3))
         d.line([(0, y), (1080, y)], fill=cor)
     return im, d
 
@@ -141,9 +164,20 @@ def centro(d, y, texto, f, cor=BRANCO):
     d.text(((1080 - w) / 2, y), texto, font=f, fill=cor)
 
 
-def rodape(d):
-    d.rectangle([0, 1250, 1080, 1350], fill=AMARELO)
-    centro(d, 1272, "ARARAQUARA NEWS", fonte("ExtraBold", 44), AZUL_ESCURO)
+def rodape(d, im=None):
+    d.rectangle([0, 1250, 1080, 1350], fill=VERMELHO)
+    logo = None
+    try:
+        if not os.path.exists("/tmp/logo-branco.png"):
+            urllib.request.urlretrieve(LOGO_BRANCO, "/tmp/logo-branco.png")
+        logo = Image.open("/tmp/logo-branco.png").convert("RGBA")
+    except Exception:
+        pass
+    if logo is not None and im is not None:
+        logo.thumbnail((420, 76))
+        im.paste(logo, ((1080 - logo.width) // 2, 1300 - logo.height // 2), logo)
+    else:
+        centro(d, 1272, "ARARAQUARA NEWS", fonte("ExtraBold", 44), BRANCO)
 
 
 def data_extenso(dia):
@@ -163,7 +197,7 @@ def arte(ara, regiao, pasta):
     centro(d, 980, f"mínima de {ara['min']}°", fonte("Medium", 52), CINZA)
     centro(d, 1060, ara["texto"], fonte("Bold", 60), AMARELO)
     centro(d, 1150, f"Chance de chuva: {ara['chuva_prob']}%", fonte("Medium", 46))
-    rodape(d)
+    rodape(d, im)
     im.save(os.path.join(pasta, "1.png"))
     # 2. ao longo do dia
     im, d = fundo()
@@ -172,14 +206,14 @@ def arte(ara, regiao, pasta):
     for k, (nome, rot) in enumerate((("manha", "Manhã"), ("tarde", "Tarde"), ("noite", "Noite"))):
         y = 260 + k * 300
         h = ara["horas"][nome]
-        d.rounded_rectangle([70, y, 1010, y + 260], radius=36, fill=(22, 62, 120), outline=(60, 110, 170), width=3)
+        d.rounded_rectangle([70, y, 1010, y + 260], radius=36, fill=(70, 14, 22), outline=(150, 60, 70), width=3)
         icone(d, WMO.get(h["codigo"], ("", "sol_nuvem"))[1], 210, y + 120, 70)
         d.text((340, y + 40), rot, font=fonte("Bold", 58), fill=BRANCO)
         d.text((340, y + 130), f"Chuva: {h['chuva']}%", font=fonte("Medium", 40), fill=CINZA)
         t = f"{h['temp']}°"
         d.text((970 - d.textlength(t, font=fonte("ExtraBold", 120)), y + 55), t, font=fonte("ExtraBold", 120), fill=AMARELO)
     centro(d, 1170, f"Umidade de {ara['umidade_min']}% a {ara['umidade_max']}%  •  Vento até {ara['vento']} km/h", fonte("Medium", 34), CINZA)
-    rodape(d)
+    rodape(d, im)
     im.save(os.path.join(pasta, "2.png"))
     # 3. região
     im, d = fundo()
@@ -190,14 +224,14 @@ def arte(ara, regiao, pasta):
     d.text((890, 250), "chuva", font=fonte("Medium", 34), fill=CINZA)
     for k, c in enumerate(regiao):
         y = 310 + k * 145
-        d.line([(70, y - 12), (1010, y - 12)], fill=(60, 100, 150), width=2)
+        d.line([(70, y - 12), (1010, y - 12)], fill=(150, 60, 70), width=2)
         icone(d, WMO.get(c["codigo"], ("", "sol_nuvem"))[1], 130, y + 55, 42)
         nome = c["cidade"] if len(c["cidade"]) <= 16 else c["cidade"].replace("Américo", "Am.")
         d.text((200, y + 22), nome, font=fonte("Bold", 46), fill=BRANCO)
         d.text((620, y + 22), f"{c['min']}°", font=fonte("Bold", 50), fill=CINZA)
         d.text((760, y + 22), f"{c['max']}°", font=fonte("ExtraBold", 50), fill=AMARELO)
         d.text((900, y + 22), f"{c['chuva_prob']}%", font=fonte("Bold", 46), fill=BRANCO)
-    rodape(d)
+    rodape(d, im)
     im.save(os.path.join(pasta, "3.png"))
     # 4. final
     im, d = fundo()
@@ -205,7 +239,7 @@ def arte(ara, regiao, pasta):
     centro(d, 470, "e região, todo dia", fonte("Bold", 64))
     centro(d, 640, "araraquaranews.com.br", fonte("ExtraBold", 70), AMARELO)
     centro(d, 1150, "Previsão: Open-Meteo", fonte("Medium", 30), CINZA)
-    rodape(d)
+    rodape(d, im)
     im.save(os.path.join(pasta, "4.png"))
 
 
@@ -227,7 +261,42 @@ def materia(ara, regiao):
     return titulo[:60], linha, corpo
 
 
+RAW = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/"
+
+
+def publicar_no_rss(dados, pasta):
+    """Grava a matéria da previsão no RSS de Cidade (cotidiano) do Araraquara News."""
+    sys.path.insert(0, AQUI)
+    import robo_an
+    rel = os.path.relpath(pasta, AQUI).replace(os.sep, "/")
+    corpo = open(os.path.join(pasta, "corpo.html"), encoding="utf-8").read()
+    m = {"titulo": dados["titulo"], "linha_fina": dados["linha_fina"], "corpo_html": corpo, "categoria": "cotidiano",
+         "link": f"https://www.araraquaranews.com.br/previsao-do-tempo/{dados['araraquara']['dia']}",
+         "imagem": RAW + rel + "/1.png", "credito_imagem": "Arte Araraquara News", "titulo_original": dados["titulo"],
+         "fonte_nome": "Previsão do tempo", "prioridade": "alta", "nota": 8,
+         "data_original": datetime.now(timezone.utc).isoformat(), "publicado_em": datetime.now(timezone.utc).isoformat()}
+    open(os.path.join(robo_an.PASTA_FEEDS, "cotidiano.xml"), "w", encoding="utf-8").write(robo_an.montar_rss(m))
+    pub = robo_an.robo.ler_json(robo_an.ARQ_PUBLICADAS, [])
+    pub.append(m)
+    robo_an.robo.salvar_json(robo_an.ARQ_PUBLICADAS, pub[-500:])
+    json.dump({"dia": dados["araraquara"]["dia"], "publicado_em": m["publicado_em"]},
+              open(os.path.join(robo_an.PASTA_ESTADO, "tempo-feito.json"), "w"))
+    print("Previsão publicada no RSS de Cidade:", m["titulo"])
+
+
 def main():
+    modo = sys.argv[1] if len(sys.argv) > 1 else "previa"
+    agora = datetime.now(FUSO)
+    if modo == "automatico":
+        feito = {}
+        try:
+            feito = json.load(open(os.path.join(AQUI, "estado", "tempo-feito.json")))
+        except Exception:
+            pass
+        amanha = (agora + timedelta(days=1)).strftime("%Y-%m-%d")
+        if not (agora.hour == 18 and agora.minute < 15) or feito.get("dia") == amanha:
+            print("Previsão do tempo: fora do horário (18h) ou já publicada.")
+            return
     ara = previsao("Araraquara")
     ct = climatempo_araraquara()
     regiao = [previsao(c) for c in CIDADES_REGIAO]
@@ -235,11 +304,14 @@ def main():
     os.makedirs(pasta, exist_ok=True)
     arte(ara, regiao, pasta)
     titulo, linha, corpo = materia(ara, regiao)
+    open(os.path.join(pasta, "corpo.html"), "w", encoding="utf-8").write(corpo)
     open(os.path.join(pasta, "materia.html"), "w", encoding="utf-8").write(
         f"<h1>{titulo}</h1>\n<p><em>{linha}</em></p>\n{corpo}\n")
     json.dump({"araraquara": ara, "climatempo": ct, "regiao": regiao, "titulo": titulo, "linha_fina": linha},
               open(os.path.join(pasta, "dados.json"), "w"), ensure_ascii=False, indent=1)
-    print(json.dumps({"titulo": titulo, "climatempo": {k: v for k, v in ct.items() if k != "trecho"}}, ensure_ascii=False))
+    print(json.dumps({"titulo": titulo, "vermelho": VERMELHO, "climatempo": {k: v for k, v in ct.items() if k != "trecho"}}, ensure_ascii=False))
+    if modo in ("publicar", "automatico"):
+        publicar_no_rss({"araraquara": ara, "titulo": titulo, "linha_fina": linha}, pasta)
 
 
 if __name__ == "__main__":

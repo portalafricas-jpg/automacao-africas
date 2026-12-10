@@ -19,16 +19,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install trafilatura googlenewsdecoder
+      - run: pip install trafilatura googlenewsdecoder pillow
       - name: Rodar o robô do Araraquara News
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python araraquara/robo_an.py
+      - name: Previsão do tempo (todo dia às 18h, para o dia seguinte)
+        continue-on-error: true
+        run: python araraquara/tempo.py automatico
       - name: Salvar os RSS do Araraquara News
         run: |
           git config user.name "robo-araraquara"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add araraquara/feeds araraquara/estado
+          git add araraquara/feeds araraquara/estado araraquara/previas
           git diff --cached --quiet || git commit -m "Robô Araraquara News: atualização dos RSS"
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
           exit 1

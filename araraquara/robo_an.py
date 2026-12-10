@@ -19,7 +19,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 import robo  # noqa: E402
 
-CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao", "falecimento"]
+CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao"]
 PRIORIDADES = ["breaking", "alta", "media"]
 TEMAS_FOTO = ["policia", "educacao", "saude", "prefeitura", "regiao", "emprego", "cidade", "nenhum"]
 NOTA_MINIMA = 6
@@ -139,8 +139,8 @@ Reescreva a notícia original seguindo a linha editorial acima à risca: factual
 A decisão de publicar já foi tomada. Recuse somente se o texto original não tiver informação suficiente
 (o quê, quem, onde, quando), se for publicidade ou artigo de opinião. Não invente nada. Confira os limites
 (título 60, linha fina 350, corpo 3.500 caracteres). Escolha tema_foto: policia, educacao, saude, prefeitura,
-regiao, emprego, cidade ou nenhum (esporte, cultura e falecimento = nenhum).
-Nota de falecimento: texto curto e respeitoso com nome, idade, cidade, velório, sepultamento e horários; nunca recuse. Entregue com a ferramenta entregar_materia."""
+regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum).
+A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres) com a informação mais útil que não coube no título. Entregue com a ferramenta entregar_materia."""
 
 
 def editor_chefe(linha, noticias, recentes):
@@ -254,13 +254,22 @@ RSS_VAZIO = f"""<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channe
 <link>{SITE}</link><description>Sem postagens no momento</description><language>pt-br</language></channel></rss>"""
 
 
+def garantir_linha_fina(linha_fina, corpo):
+    """Linha fina é obrigatória no site: se vier vazia ou curta demais, sai do primeiro parágrafo do texto."""
+    lf = (linha_fina or "").strip()
+    if len(lf) >= 40:
+        return robo.cortar_linha_fina(lf)
+    texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", (corpo or "").split("</p>")[0])).strip()
+    return robo.cortar_linha_fina(texto)
+
+
 def publicar(mf, linha, agora, usadas):
     if mf.get("rascunho"):  # já reescrita, esperando foto do banco: não gasta o Claude de novo
         rs = mf["rascunho"]
         imagem = foto_reserva(rs["tema_foto"], usadas, agora)
         if not imagem:
             return "esperar_foto"
-        return dict(mf, titulo=rs["titulo"], linha_fina=rs["linha_fina"], corpo_html=rs["corpo_html"], imagem=imagem,
+        return dict(mf, titulo=rs["titulo"], linha_fina=garantir_linha_fina(rs["linha_fina"], rs["corpo_html"]), corpo_html=rs["corpo_html"], imagem=imagem,
                     credito_imagem="Arquivo Araraquara News", veiculo=rs.get("veiculo", ""), publicado_em=agora.isoformat())
     if "news.google.com" in mf["link"]:
         real = robo.link_real_google(mf["link"])
@@ -311,7 +320,7 @@ def publicar(mf, linha, agora, usadas):
                                   "corpo_html": corpo, "tema_foto": r.get("tema_foto", "cidade"), "veiculo": original["veiculo"]}
                 registrar(mf, "esperando foto", "foto original proibida e banco de fotos do Drive fechado")
                 return "esperar_foto"
-    return dict(mf, titulo=titulo, linha_fina=robo.cortar_linha_fina(robo.decodificar(r.get("linha_fina"))),
+    return dict(mf, titulo=titulo, linha_fina=garantir_linha_fina(robo.decodificar(r.get("linha_fina")), corpo),
                 corpo_html=corpo, imagem=imagem, credito_imagem=credito or "Divulgação", veiculo=original["veiculo"],
                 publicado_em=agora.isoformat())
 
@@ -414,8 +423,6 @@ def main():
             nota = a.get("nota") or 0
             if c["sempre"]:
                 nota = max(nota, 7)
-            if a.get("categoria") == "falecimento":
-                nota = 10  # regra do Washington (10/12/2026): todo falecimento entra
             if a.get("repetida") and not c["sempre"]:
                 registrar(c, "repetida", a.get("motivo", ""))
                 continue
@@ -446,12 +453,15 @@ def main():
         return (PRIORIDADES.index(m["prioridade"]), -(m.get("nota") or 0), m["data_original"])
 
     feitas = 0
+    reservado_tempo = agora_sp.hour == 18 and agora_sp.minute < 15  # a previsão do tempo sai no RSS de Cidade às 18h
     for categoria in CATEGORIAS:
+        if reservado_tempo and categoria == "cotidiano":
+            continue
         if not pode:
             break
         for mf in sorted([m for m in fila if m["categoria"] == categoria], key=ordem)[:3]:
             breaking = mf["prioridade"] == "breaking"
-            fora_teto = breaking or categoria in ("falecimento",) or categoria in vazias  # RSS vazio ganha a primeira matéria logo
+            fora_teto = breaking or categoria in vazias  # RSS vazio ganha a primeira matéria logo
             if not fora_teto and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
                 break
             try:

@@ -2,6 +2,10 @@ name: Araraquara News - previsão do tempo (modelo, não publica)
 
 on:
   workflow_dispatch:
+    inputs:
+      modo:
+        description: "previa (só gera) ou publicar (grava no RSS de Cidade)"
+        default: "previa"
 
 permissions:
   contents: write
@@ -16,11 +20,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - run: python araraquara/tempo.py
+      - run: pip install trafilatura googlenewsdecoder
+      - run: python araraquara/tempo.py ${{ github.event.inputs.modo }}
       - name: Salvar a prévia
         run: |
           git config user.name "robo-araraquara"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add araraquara/previas
+          git add araraquara/previas araraquara/feeds araraquara/estado
           git diff --cached --quiet || git commit -m "Araraquara News: prévia da previsão do tempo"
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
