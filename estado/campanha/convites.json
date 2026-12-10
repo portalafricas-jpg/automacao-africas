@@ -1032,16 +1032,20 @@
    "email": "amandamagajor@gmail.com",
    "nome": "Amanda Magalhães",
    "primeiro": "Amanda",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g3-amandamagajor-gmail-com.json",
+   "enviado_em": "2026-12-10T16:02:41-03:00"
   },
   {
    "grupo": 3,
    "email": "anacmcalves@gmail.com",
    "nome": "Ana Alves",
    "primeiro": "Ana",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-10-convite-g3-anacmcalves-gmail-com.json",
+   "enviado_em": "2026-12-10T16:02:41-03:00"
   },
   {
    "grupo": 3,
