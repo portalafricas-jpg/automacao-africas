@@ -86,3 +86,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 ## Sesc Araraquara
 - Todo conteúdo do Sesc (matéria, post, carrossel) cita e marca o Instagram do Sesc: @sescararaquara
   (https://www.instagram.com/sescararaquara/), além do @ de cada artista ou grupo, para compartilhar e fazer collab.
+
+## Uniara (assessoria de imprensa)
+- E-mails de assimprensa@uniara.com.br: entra evento aberto ao público e fato relevante para a cidade; não entra divulgação de curso nem participação acadêmica institucional (palestras, seminários de docentes).
+- Todo conteúdo da Uniara cita e marca @uniara (https://www.instagram.com/uniara/), mais o @ do grupo ou curso citado (ex.: @conjuntouniara).

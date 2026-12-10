@@ -11,5 +11,18 @@
    "nome": "Zumbiarte Capoeira",
    "status": "achado pela API (Adalu Oriki, Sesc 12/12)"
   }
+ },
+ "sempre_uniara": "@uniara (https://www.instagram.com/uniara/) em todo conteúdo da Uniara: matéria, post e collab; mais o @ do grupo ou curso citado",
+ "instituicoes": {
+  "uniara": {
+   "arroba": "@uniara",
+   "nome": "Uniara - Universidade",
+   "status": "conferido pela API"
+  },
+  "conjuntouniara": {
+   "arroba": "@conjuntouniara",
+   "nome": "Conjunto Instrumental UNIARA",
+   "status": "conferido pela API"
+  }
  }
 }
