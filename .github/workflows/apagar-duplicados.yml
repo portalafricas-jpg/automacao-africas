@@ -1,0 +1,37 @@
+name: Apagar cópias repetidas (uso único, 10/12/2026)
+
+# Autorizado por Washington em 10/12/2026: apagar as cópias do post do Olodum (PanAfro) publicadas pela falha
+# do robô, mantendo só a primeira. Roda só quando este arquivo ou o script mudam, ou pelo botão.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ferramentas/apagar_duplicados.py
+      - .github/workflows/apagar-duplicados.yml
+
+permissions:
+  contents: write
+
+jobs:
+  apagar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apagar as cópias
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 ferramentas/apagar_duplicados.py
+      - name: Guardar o resultado
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/relatorios/apagar-duplicados.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Cópias repetidas: resultado"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
