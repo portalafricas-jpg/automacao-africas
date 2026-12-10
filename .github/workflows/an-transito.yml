@@ -1,0 +1,23 @@
+name: Araraquara News - fotos de trânsito
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: python araraquara/baixar_transito.py
+      - run: |
+          git config user.name "robo-araraquara"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add araraquara/banco-transito
+          git commit -m "Araraquara News: fotos de trânsito para o banco" || true
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
