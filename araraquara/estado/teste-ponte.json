@@ -1,0 +1,63 @@
+{
+ "ponte": "https://ponte-araraquara-news.africasplay.workers.dev/?url=",
+ "https://www.araraquara.sp.gov.br/noticias": {
+  "ok": false,
+  "erro": "HTTP Error 403: Forbidden"
+ },
+ "https://www.araraquara.sp.gov.br/": {
+  "ok": false,
+  "erro": "HTTP Error 403: Forbidden"
+ },
+ "https://www.matao.sp.gov.br/feed/": {
+  "ok": false,
+  "erro": "HTTP Error 403: Forbidden"
+ },
+ "https://www.matao.sp.gov.br/noticias/": {
+  "ok": false,
+  "erro": "HTTP Error 403: Forbidden"
+ },
+ "https://www.ibate.sp.gov.br/site/": {
+  "ok": false,
+  "erro": "HTTP Error 404: Not Found"
+ },
+ "https://ibate.sp.gov.br/site/": {
+  "ok": true,
+  "tamanho": 445,
+  "rss_itens": [],
+  "links_noticia": [],
+  "rss_declarado": []
+ },
+ "https://www.ibate.sp.gov.br/site/feed/": {
+  "ok": false,
+  "erro": "HTTP Error 404: Not Found"
+ },
+ "https://www.camaraibate.sp.gov.br/": {
+  "ok": true,
+  "tamanho": 100089,
+  "rss_itens": [],
+  "links_noticia": [
+   "https://camaraibate.sp.gov.br/noticia",
+   "/noticias/resumo-da-sessao-ordinaria",
+   "/noticias/pauta-da-sessao-ordinaria",
+   "/noticias/contas-prefeitura-municipal---exercicio-de-2023",
+   "/noticias/lotacao-no-plenario"
+  ],
+  "rss_declarado": []
+ },
+ "https://www.ibate.sp.leg.br/": {
+  "ok": false,
+  "erro": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ "https://ibate.sp.leg.br/": {
+  "ok": false,
+  "erro": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ "https://www.camaraibate.sp.gov.br/RSS": {
+  "ok": false,
+  "erro": "HTTP Error 404: Not Found"
+ },
+ "https://www.ibate.sp.leg.br/RSS": {
+  "ok": false,
+  "erro": "<urlopen error [Errno -2] Name or service not known>"
+ }
+}
