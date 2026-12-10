@@ -343,13 +343,17 @@
   "nome": "São Carlos Agora - Região",
   "categoria": "regiao",
   "tipo": "rss",
-  "url": "https://www.saocarlosagora.com.br/regiao/feed"
+  "url": "https://www.saocarlosagora.com.br/regiao/feed",
+  "pausada": true,
+  "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
  },
  {
   "nome": "São Carlos Agora - Segurança",
   "categoria": "policial",
   "tipo": "rss",
-  "url": "https://www.saocarlosagora.com.br/seguranca/feed"
+  "url": "https://www.saocarlosagora.com.br/seguranca/feed",
+  "pausada": true,
+  "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
  },
  {
   "nome": "Araraquara Agora - Polícia",

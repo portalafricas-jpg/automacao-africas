@@ -199,6 +199,11 @@ def foto_proibida(credito, link, imagem, categoria=""):
         return ""
     if not c.strip() and "araraquaraagora.com" in urlparse(link).netloc:
         return "foto sem crédito do Araraquara Agora (é do próprio site)"
+    # 10/12/2026 (Washington, caso do acidente no Parque Delta): foto sem crédito hospedada no próprio jornal é do jornal
+    # (São Carlos Agora, Portal Morada, Araraquara Agora, g1/Globo, EPTV): não usa e nunca vira "Divulgação"
+    host_foto = urlparse(imagem).netloc.lower()
+    if not c.strip() and re.search(r"saocarlosagora|portalmorada|araraquaraagora|globo|g1\.|eptv|tvtem", host_foto):
+        return f"foto sem crédito hospedada no próprio jornal ({host_foto})"
     if not c.strip():
         # Sem crédito pode usar (Washington, 10/12/2026), MENOS foto de arquivo do próprio site: quando o endereço
         # da foto tem uma data mais de 30 dias antes da matéria (ex.: São Carlos Agora reaproveita foto de setembro).
