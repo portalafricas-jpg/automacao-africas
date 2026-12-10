@@ -520,16 +520,20 @@
    "email": "contato@unidosdatijuca.com.br",
    "nome": "Unidos da Tijuca",
    "primeiro": "Unidos da Tijuca",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-10-convite-g2-contato-unidosdatijuca-com-br.json",
+   "enviado_em": "2026-12-10T09:47:48-03:00"
   },
   {
    "grupo": 2,
    "email": "beija-flor@ibeija-flor.com.br",
    "nome": "Beija-Flor de Nilópolis",
    "primeiro": "Beija-Flor de Nilópolis",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-10-convite-g2-beija-flor-ibeija-flor-com-br.json",
+   "enviado_em": "2026-12-10T09:47:48-03:00"
   },
   {
    "grupo": 2,
