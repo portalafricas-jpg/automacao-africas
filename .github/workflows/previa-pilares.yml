@@ -1,0 +1,45 @@
+name: Prévia da linha equilibrada do Instagram (não publica)
+
+# Aprovado por Washington em 10/12/2026. Simula o feed de um dia pelas cotas dos pilares. Só leitura.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ferramentas/previa_pilares.py
+      - .github/workflows/previa-pilares.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: previa-pilares
+  cancel-in-progress: false
+
+jobs:
+  previa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar o básico
+        run: pip install -q requests pillow numpy "opencv-contrib-python-headless<5" cryptography
+      - name: Simular o dia
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 ferramentas/previa_pilares.py
+      - name: Guardar a prévia
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/relatorios/previa-pilares.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Prévia da linha equilibrada do Instagram"
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

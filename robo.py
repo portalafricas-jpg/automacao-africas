@@ -666,6 +666,8 @@ def enviar_claude(sistema, pedido, ferramenta, max_tokens=8000, fixo=None):
     raise ValueError(f"resposta sem os campos (motivo de parada: {resposta.get('stop_reason')}; início: {texto[:150]!r})")
 
 
+# Pilares do Instagram (linha editorial equilibrada aprovada por Washington em 10/12/2026)
+PILARES = ["base", "fe_ancestralidade", "gente_historia", "justica", "pop_leve", "agenda", "noticia_dura"]
 FERRAMENTA_EDITOR = {
     "name": "avaliar_noticias",
     "description": "Registra a avaliação do editor-chefe para cada notícia nova.",
@@ -687,9 +689,10 @@ FERRAMENTA_EDITOR = {
                         "ministerio": {"type": "boolean", "description": "true se for ação, anúncio ou decisão do Ministério da Igualdade Racial, da Fundação Cultural Palmares ou de outro ministério do governo federal que atinja a população negra"},
                         "gente_musica": {"type": "boolean", "description": "true se for da linha Gente e Música: artista negro (música, TV, cinema, teatro), carnaval e samba, ou atleta negro, sem ser fofoca"},
                         "artista": {"type": "string", "description": "nome do artista ou atleta negro principal da notícia de Gente e Música; senão, vazio"},
+                        "pilar": {"type": "string", "enum": PILARES, "description": "pilar do Instagram (linha equilibrada de 10/12/2026)"},
                         "motivo": {"type": "string"},
                     },
-                    "required": ["id", "nota", "categoria", "prioridade", "repetida", "excecao_nota7", "evento_local_pequeno", "ministerio", "gente_musica", "artista", "motivo"],
+                    "required": ["id", "nota", "categoria", "prioridade", "repetida", "excecao_nota7", "evento_local_pequeno", "ministerio", "gente_musica", "artista", "pilar", "motivo"],
                 },
             }
         },
@@ -734,6 +737,18 @@ Para cada notícia nova, dê:
 - ministerio: true para ação, anúncio ou decisão do Ministério da Igualdade Racial, da Fundação Cultural Palmares ou de qualquer ministério do governo federal que atinja a população negra.
 - gente_musica: true para a linha "Gente e Música" da linha editorial (artista negro, carnaval e samba, atleta negro), sem fofoca. Nessa linha a nota mínima é 7.
 - artista: nome da pessoa negra principal da notícia de Gente e Música (ex.: "Ludmilla", "Zeca Pagodinho"); vazio nos outros casos.
+- pilar (para o Instagram; não muda a nota):
+  base = cultura de base e comunidade: carnaval visto por dentro (fantasia, ensaio, barracão), cultura popular e local
+    (maracatu, jongo, capoeira, sarau, cinema na periferia, festa de comunidade), artista independente, quilombo, coletivo;
+  fe_ancestralidade = religiões de matriz africana, datas dos orixás, terreiros, ancestralidade, história negra resgatada;
+  gente_historia = pessoa (famosa ou anônima) com história, emoção, reflexão ou superação: o foco é a pessoa e o que ela
+    vive ou pensa, não a agenda dela;
+  justica = denúncia de racismo, direitos, decisão da Justiça ou do Congresso, política pública, sempre com gente concreta;
+  pop_leve = cultura pop negra (cinema, séries, música global), entretenimento leve, humor;
+  agenda = anúncio de show, turnê, lançamento de disco, single ou clipe, prêmio, indicação, ranking, programação de evento,
+    sem história humana por trás;
+  noticia_dura = o resto (política geral, economia, violência sem rosto, notícia internacional sem personagem).
+  Na dúvida entre agenda e gente_historia: se o texto só anuncia data, local ou lançamento, é agenda.
 - motivo: frase curta explicando a nota com base na régua.
 Release de órgão público (prefeitura, governo estadual, secretaria, assembleia) só merece nota 8 ou mais se trouxer fato relevante de verdade para a população negra.
 Notícia sobre o próprio veículo de imprensa (parceria comercial ou de conteúdo entre veículos, prêmio do veículo, aniversário, nova edição, nova equipe, evento ou campanha do veículo, como "RAÇA Brasil e UOL anunciam parceria") não interessa ao público do Áfricas: nota 0.
@@ -1491,6 +1506,7 @@ def main():
                     "categoria": categoria, "prioridade": prioridade,
                     "nota": nota, "motivo_nota": a.get("motivo", ""), "ministerio": ministerio, "excecao_nota7": bool(a.get("excecao_nota7")),
                     "gente": gente, "artista": (a.get("artista") or "").strip()[:60],
+                    "pilar": a.get("pilar") if a.get("pilar") in PILARES else "",
                     "data_original": (c["data"] or agora).astimezone(timezone.utc).isoformat(),
                     "criado_em": agora.isoformat(),
                     "valido_ate": (agora_sp.replace(hour=12, minute=0, second=0, microsecond=0).astimezone(timezone.utc).isoformat()

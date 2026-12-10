@@ -78,17 +78,15 @@ VALIDADE_FILA_HORAS = 12      # matéria que espera mais que isso na fila sai de
 ARQ_POSTS = os.path.join(PASTA_ESTADO, "posts-redes.json")   # o que foi publicado (usado pelo comente APP)
 PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}
 # 10/12/2026 (aprovado por Washington): REGRA DE CONTEÚDO do Instagram, a partir da análise dos 50 últimos posts
-# e dos concorrentes. Campeões: assessoria, comunidade, ancestralidade e posts feitos à mão. Fracassos: matéria
-# copiada de outros sites, sobretudo celebridade (média de 1,5 interação). Com a regra ligada:
-# - assessoria, equipe e coluna vão na frente; ancestralidade do robô (nota 8+) entra, até 2 por dia;
-# - celebridade do robô (Gente e Música): no máximo 1 por dia no feed;
-# - o resto do robô (cópia de outros sites) não vai para o feed: fica no site e nos stories (breaking entra sempre);
-# - não completa o dia com nota 7: só entra o que é bom;
-# - as janelas puxam o feed para a noite, quando o público está on-line.
+# e dos concorrentes. Campeões: assessoria, comunidade, fé e ancestralidade, gente com história, posts feitos à mão.
+# Fracassos: agenda copiada de outros sites (show, turnê, lançamento), média de 1 interação. Com a regra ligada
+# (estado/regra-conteudo.json), o feed segue a linha equilibrada por pilar (COTAS_PILAR), assessoria na frente,
+# sem completar o dia com sobra, janelas puxadas para a noite e legenda terminando com pergunta.
 ARQ_REGRA_CONTEUDO = os.path.join(PASTA_ESTADO, "regra-conteudo.json")
-PRIORIDADE_REGRA = {"breaking": 0, "parceiro": 1, "ancestralidade": 2, "celebridade": 3}
-ANCESTRALIDADE_ROBO_MAX_DIA = 2
-CELEBRIDADE_MAX_DIA = 1
+# 10/12/2026: LINHA EQUILIBRADA (aprovada por Washington). Cota por dia de cada pilar no feed (14 no total).
+# Assessoria, equipe e coluna contam como "base" e vão sempre na frente. Agenda (show, turnê, lançamento) e
+# notícia dura sem rosto não vão para o feed (ficam no site e nos stories); breaking entra sempre.
+COTAS_PILAR = {"base": 4, "fe_ancestralidade": 3, "gente_historia": 2, "justica": 2, "pop_leve": 2}
 JANELAS_FEED_REGRA = [((9, 0), (12, 0), 3), ((12, 0), (15, 0), 3), ((15, 0), (18, 0), 2), ((18, 0), (23, 0), 6)]
 
 
@@ -96,22 +94,31 @@ def regra_conteudo_ligada():
     return bool(ler_json(ARQ_REGRA_CONTEUDO, {}).get("ligada"))
 
 
-def tipo_regra(f):
-    """Classe da matéria na regra de conteúdo: breaking, parceiro, ancestralidade, celebridade ou fora_feed."""
+def pilar_de(f):
+    """Pilar da matéria na linha equilibrada. Matéria antiga, sem pilar marcado pelo editor, usa a categoria."""
     if f.get("breaking") or f.get("prioridade") == "breaking":
         return "breaking"
     if f.get("origem") != "robô":
         return "parceiro"
-    if (f.get("categoria_robo") or f.get("categoria") or "").lower().startswith("ancestral") and f.get("prioridade") == "alta":
-        return "ancestralidade"
-    if f.get("gente") and f.get("prioridade") == "alta":
-        return "celebridade"
-    return "fora_feed"  # colunistas e assessorias à frente da nota 8 (23/11)
-HORA_REELS = 19               # Resumo do dia (domingo: Resumo da semana), a partir das 19h
-REELS_MEIO_DIA = 12 * 60 + 30   # Radar do meio-dia, a partir das 12h30 (aprovado em 23/11)
-ANTECEDENCIA_NARRACAO = 30      # com narração, começa 30 min antes e publica no horário (29/11/2026)
-RADAR_MEIO_DIA_LIGADO = True    # 29/11/2026: saiu do Instagram e do Facebook (alcance médio de 11 contas)
-RADAR_MEIO_DIA_SO_YOUTUBE = True  # e ficou só no YouTube, narrado (média de 132 visualizações por Short)
+    if f.get("prioridade") not in ("alta",):
+        return "fora_feed"
+    pilar = f.get("pilar") or ""
+    if not pilar:
+        cat = (f.get("categoria_robo") or f.get("categoria") or "").lower()
+        pilar = "fe_ancestralidade" if cat.startswith("ancestral") else ("agenda" if f.get("gente") else "noticia_dura")
+    return pilar if pilar in COTAS_PILAR else "fora_feed"
+
+
+def ordem_regra(f, feitos):
+    """Breaking, depois parceiro, depois o pilar mais atrasado na cota do dia; foto real antes de ilustrativa."""
+    p = pilar_de(f)
+    if p == "breaking":
+        grupo, atraso = 0, 0
+    elif p == "parceiro":
+        grupo, atraso = 1, 0
+    else:
+        grupo, atraso = 2, feitos.get(p, 0) / COTAS_PILAR[p]
+    return (grupo, atraso, bool(f.get("ilustrativa")), -(f.get("nota") or 0), f.get("quando") or "")
 
 
 def narracao_ligada():
@@ -551,7 +558,7 @@ def classificar(item, registro):
         entra = breaking or nota >= NOTA_MINIMA_REDES or (gente and nota >= 7)
         ilustrativa = (m.get("credito_imagem") or "").lower().startswith("foto ilustrativa")
         return {"origem": "robô", "nota": nota, "breaking": breaking, "entra": entra, "gente": gente,
-                "categoria_robo": m.get("categoria") or "",
+                "categoria_robo": m.get("categoria") or "", "pilar": m.get("pilar") or "",
                 "ilustrativa": ilustrativa,
                 "nota7": (not entra) and nota >= 7,
                 "palavras_chave": m.get("palavras_chave") or [], "hashtags": m.get("hashtags") or []}
@@ -937,7 +944,7 @@ def para_fila(item, info):
     dados["quando"] = item["quando"].isoformat() if item["quando"] else None
     dados.update({"prioridade": prioridade, "nota": info["nota"], "origem": info["origem"],
                   "gente": info.get("gente", False), "ilustrativa": info.get("ilustrativa", False),
-                  "categoria_robo": info.get("categoria_robo", ""),
+                  "categoria_robo": info.get("categoria_robo", ""), "pilar": info.get("pilar", ""),
                   "breaking": info["breaking"], "entrou_na_fila": datetime.now(timezone.utc).isoformat()})
     return dados
 
@@ -1094,7 +1101,7 @@ def main_publicar():
         estado = {"modo": "publicar", "vistos": [], "fila": [], "fila_stories": [],
                   "inicio": agora.isoformat()}
     if estado.get("dia") != hoje:
-        estado.update({"dia": hoje, "feed_hoje": 0, "stories_hoje": 0, "celebridade_hoje": 0, "ancestralidade_robo_hoje": 0})
+        estado.update({"dia": hoje, "feed_hoje": 0, "stories_hoje": 0, "pilares_hoje": {}})
     regra = regra_conteudo_ligada()
     vistos = set(estado.get("vistos", []))
     fila = estado.get("fila", [])
@@ -1178,10 +1185,9 @@ def main_publicar():
     # foto real antes de foto ilustrativa; dentro da mesma prioridade, Gente e Música primeiro (25/11)
     if regra:
         # regra de conteúdo (10/12/2026): sai do feed o que é cópia de outros sites; celebridade não fura a fila
-        estado.setdefault("celebridade_hoje", 0)
-        estado.setdefault("ancestralidade_robo_hoje", 0)
-        fila = [f for f in fila if tipo_regra(f) != "fora_feed"]
-        fila.sort(key=lambda f: (PRIORIDADE_REGRA.get(tipo_regra(f), 9), bool(f.get("ilustrativa")), f.get("quando") or ""))
+        feitos = estado.setdefault("pilares_hoje", {})
+        fila = [f for f in fila if pilar_de(f) != "fora_feed"]
+        fila.sort(key=lambda f: ordem_regra(f, feitos))
     else:
         fila.sort(key=lambda f: (PRIORIDADE.get(f["prioridade"], 9), bool(f.get("ilustrativa")),
                                  not f.get("gente"), f.get("quando") or ""))
@@ -1189,11 +1195,9 @@ def main_publicar():
     if not a_publicar and horario and pode_feed and estado["feed_hoje"] < FEED_MAXIMO_DIA:
         for f in fila:
             if regra:
-                tipo = tipo_regra(f)
-                if tipo == "celebridade" and estado["celebridade_hoje"] >= CELEBRIDADE_MAX_DIA:
-                    continue
-                if tipo == "ancestralidade" and estado["ancestralidade_robo_hoje"] >= ANCESTRALIDADE_ROBO_MAX_DIA:
-                    continue
+                p = pilar_de(f)
+                if p in COTAS_PILAR and feitos.get(p, 0) >= COTAS_PILAR[p]:
+                    continue  # cota do pilar cheia hoje
             elif f["prioridade"] == "nota7" and estado["feed_hoje"] >= FEED_MINIMO_DIA:
                 continue
             a_publicar = [f]
@@ -1205,10 +1209,11 @@ def main_publicar():
                 post.setdefault("resumo", (f.get("resumo") or "")[:400])  # usado pela trava anti-repetição
             posts.append(post)
             estado["feed_hoje"] += 1
-            if regra and tipo_regra(f) == "celebridade":
-                estado["celebridade_hoje"] = estado.get("celebridade_hoje", 0) + 1
-            if regra and tipo_regra(f) == "ancestralidade":
-                estado["ancestralidade_robo_hoje"] = estado.get("ancestralidade_robo_hoje", 0) + 1
+            if regra:
+                p = pilar_de(f)
+                p = "base" if p == "parceiro" else p
+                if p in COTAS_PILAR:
+                    estado.setdefault("pilares_hoje", {})[p] = estado.get("pilares_hoje", {}).get(p, 0) + 1
             estado["ultimo_feed"] = datetime.now(timezone.utc).isoformat()
             log(f"PUBLICADO ({f['prioridade']}): {f['titulo'][:70]} {post['ig_link']}")
         except SemFotoBoa as e:
