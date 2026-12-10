@@ -4064,16 +4064,64 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Savegnago abre dez vagas de emprego em Araraquara"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Onde assistir: Fluminense decide Copinha Feminina neste sábado",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Fluminense e Copinha Feminina não têm ligação com Araraquara nem com os quatro grandes de SP; notícia nacional sem efeito direto na cidade. Release de transmissão (onde assistir) sem informação úti"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Grêmio envia proposta para renovar contrato com Renato Gaúcho",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Renovação de contrato do técnico do Grêmio é notícia de clube gaúcho, sem relação com Araraquara e região. Bastidor e negociação interna sem informação útil local."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Jazz, chorinho e rock: festival gratuito celebra música instrumental em Araraquara",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Festival gratuito de música instrumental agita Araraquara"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Prefeitura conclui obras de modernização em Unidade de Saúde no Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto original trata de obra em Unidade de Saúde de Ponta Grossa (PR), cidade fora da região de governo de Araraquara e sem ligação direta com o morador de Araraquara. Não há efeito direto"
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Programação de Natal de Matão começa no dia 11 de dezembro",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Orquestra Jovem e Coro de Matão levam Concerto de Natal à Paróquia São Sebastião",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "repetida": 176,
   "na fila": 96,
-  "nota baixa": 190,
+  "nota baixa": 192,
   "sem foto": 6,
-  "publicada": 21,
-  "não abriu": 8,
+  "publicada": 22,
+  "não abriu": 10,
   "esperando foto": 2,
-  "recusada pelo redator": 9
+  "recusada pelo redator": 10
  }
 }
