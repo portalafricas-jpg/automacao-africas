@@ -447,7 +447,7 @@ def main():
             break
         for mf in sorted([m for m in fila if m["categoria"] == categoria], key=ordem)[:3]:
             breaking = mf["prioridade"] == "breaking"
-            fora_teto = breaking or categoria == "falecimento"
+            fora_teto = breaking or categoria in ("falecimento",) or categoria in vazias  # RSS vazio ganha a primeira matéria logo
             if not fora_teto and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
                 break
             try:
