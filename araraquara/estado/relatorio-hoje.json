@@ -360,12 +360,68 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Fofoca/declaração de empresário sobre jogador do Corinthians, sem jogo, escalação ou fato de interesse local. Dia a dia de bastidor da fofoca: nota 0."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "19 NOV 2026 - 12h14 NOV 19 Matérias Institucionais Câmara elege nova mesa diretora para o biênio 2027-2028 na próxima te",
+   "fonte": "Câmara de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Novas imagens mostram momento de acidente que deixou homem de 54 anos ferido no Santa Lúcia, em Aracaju",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Acidente em Aracaju (SE), cidade sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Obras de manutenção da Cesama podem afetar abastecimento de água na Zona Norte nesta quinta (11)",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Manutenção da Cesama é de Juiz de Fora (MG) pelo domínio da fonte (radiocatedraljf), sem ligação com Araraquara e região. Não entra."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Candidato no São Paulo revela câncer raro; tratamento pode embranquecer cabelos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fofoca/saúde de candidato do São Paulo sem utilidade para o morador de Araraquara. Abaixo da régua."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "27 NOV 2026 - 12h28 NOV 27 Matérias Institucionais Câmara define Mesa Diretora que vai conduzir o Legislativo em 2027 e ",
+   "fonte": "Câmara de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Notícia de 27/11/2026 sobre eleição da Mesa Diretora: notícia velha, já coberta pela matéria 'Câmara elege composição da Mesa Diretora para o biênio 2027/2028' dos últimos 3 dias. Release instituciona"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Há 5 dias DEZ 04 ELEIÇÃO DA MESA DIRETORA - BIÊNIO 2027/2028. ELEIÇÃO DA MESA DIRETORA - BIÊNIO 2027/2028. 62 visualizaç",
+   "fonte": "Câmara de Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Aviso de eleição de Mesa Diretora de outra câmara, sem pauta de efeito direto para o morador e sem fato novo. Mesmo tema já coberto pelo portal."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "02 SET 2024 - 08h24 SET 02 URNA DA CIDADANIA A URNA DA CIDADANIA FOI CRIADA COM OBJETIVO DE RECOLHER RECLAMAÇÕES, SUGEST",
+   "fonte": "Câmara de Motuca",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo institucional antigo (set/2024) sobre Urna da Cidadania, sem novidade nem utilidade atual. Notícia velha."
   }
  ],
  "resumo": {
-  "repetida": 1,
+  "repetida": 4,
   "na fila": 9,
-  "nota baixa": 26,
+  "nota baixa": 30,
   "sem foto": 5,
   "publicada": 1,
   "não abriu": 1,
