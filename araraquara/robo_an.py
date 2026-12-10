@@ -242,6 +242,41 @@ def imagem_abre(url):
         return False
 
 
+ARQ_BIBLIOTECA = os.path.join(AQUI, "biblioteca", "indice.json")
+TEMAS_BIBLIOTECA = ("prefeitura", "saude", "educacao", "cidade", "emprego", "regiao")  # lugares e serviços; nunca crime ou acidente
+MAX_POR_ASSUNTO = 30
+
+
+def guardar_na_biblioteca(m):
+    """Regra (Washington, 10/12/2026): toda foto liberada de matéria nova entra na biblioteca do Araraquara News,
+    separada por tema e cidade, para termos sempre fotos novas e atualizadas."""
+    if not m.get("imagem") or "googleusercontent.com/d/" in m["imagem"] or m.get("credito_imagem") == "Arquivo Araraquara News":
+        return
+    bib = robo.ler_json(ARQ_BIBLIOTECA, {"regras": "Fotos liberadas das matérias do Araraquara News, por tema e cidade. "
+                                         "Polícia e trânsito ficam guardadas, mas não são reusadas em outro fato.", "itens": {}})
+    tema = m.get("tema_foto") or "nenhum"
+    cidade = m.get("cidade_do_fato") or ""
+    chave = f"{tema}|{_sem_acento(cidade) or 'sem-cidade'}"
+    lista = bib["itens"].setdefault(chave, [])
+    if any(f["url"] == m["imagem"] for f in lista):
+        return
+    lista.append({"url": m["imagem"], "credito": m.get("credito_imagem", ""), "titulo": m.get("titulo", ""),
+                  "link": m.get("link", ""), "data": m.get("publicado_em", "")[:10]})
+    bib["itens"][chave] = lista[-MAX_POR_ASSUNTO:]
+    os.makedirs(os.path.dirname(ARQ_BIBLIOTECA), exist_ok=True)
+    robo.salvar_json(ARQ_BIBLIOTECA, bib)
+
+
+def foto_da_biblioteca(tema, cidade, usadas):
+    if tema not in TEMAS_BIBLIOTECA or not cidade:
+        return None
+    bib = robo.ler_json(ARQ_BIBLIOTECA, {"itens": {}})
+    for f in reversed(bib["itens"].get(f"{tema}|{_sem_acento(cidade)}", [])):
+        if f["url"] not in usadas and imagem_abre(f["url"]):
+            return f["url"], f.get("credito") or "Arquivo Araraquara News"
+    return None
+
+
 def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
     """Escolhe a foto do banco: nunca uma com nome de outra cidade; prefere a que tem palavras do título no nome."""
     if tema not in TEMAS_FOTO or tema == "nenhum":
@@ -365,6 +400,9 @@ def publicar(mf, linha, agora, usadas):
             imagem, credito = do_corpo["url"], do_corpo["credito"]
         elif outra:
             imagem, credito = outra
+        elif foto_da_biblioteca(r.get("tema_foto"), cidade, usadas):
+            imagem, credito = foto_da_biblioteca(r.get("tema_foto"), cidade, usadas)
+            log("  Foto da biblioteca do Araraquara News (mesmo tema e mesma cidade).")
         elif r.get("tema_foto") == "transito" or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
             imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora, cidade, titulo), "Arquivo Araraquara News"
         else:
@@ -380,7 +418,7 @@ def publicar(mf, linha, agora, usadas):
     if cidade_fato and "araraquara" not in cidade_fato.lower() and categoria in ("cotidiano", "policial", "politica", "cultura"):
         log(f"  Fato de {cidade_fato}: vai para o RSS de Região (não {categoria}).")
         categoria = "regiao"
-    mf = dict(mf, categoria=categoria, cidade_do_fato=cidade_fato)
+    mf = dict(mf, categoria=categoria, cidade_do_fato=cidade_fato, tema_foto=r.get("tema_foto", ""))
     return dict(mf, titulo=titulo, linha_fina=garantir_linha_fina(robo.decodificar(r.get("linha_fina")), corpo),
                 corpo_html=corpo, imagem=imagem, credito_imagem=credito or "Divulgação", veiculo=original["veiculo"],
                 publicado_em=agora.isoformat())
@@ -543,6 +581,10 @@ def main():
                 continue
             open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
             publicadas.append(pronta)
+            try:
+                guardar_na_biblioteca(pronta)
+            except Exception as e:
+                log(f"  Biblioteca: não guardou a foto ({e}).")
             usadas.add(pronta["imagem"])
             registrar(pronta, "publicada", pronta["titulo"])
             log(f"  RSS {pronta['categoria']} (Araraquara News): {pronta['titulo']}")

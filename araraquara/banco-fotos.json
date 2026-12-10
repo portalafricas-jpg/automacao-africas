@@ -1,7 +1,6 @@
 {
- "_explicacao": "Pastas de fotos do Drive por tema (Araraquara News). A pasta precisa estar como 'qualquer pessoa com o link'.",
+ "_explicacao": "Pastas de fotos do Drive por tema (Araraquara News), todas dentro de 'Fotos Geral' (qualquer pessoa com o link). O nome do arquivo ajuda o robô a escolher (cidade e assunto).",
  "policia": [
-  "1UWhcVo0g-QuIHNzwqLCJTbQODyffZKY0",
   "1bSmvMrX502_r4iYOkwwgW5U9ZXpegMtK"
  ],
  "educacao": [
