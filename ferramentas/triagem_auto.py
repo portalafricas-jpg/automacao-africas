@@ -292,7 +292,10 @@ Aprovar (usar = true) só se TODAS valerem:
    nesse caso a regra 1 e o tamanho pequeno não barram a capa, desde que dê para ler o título. Legenda: "Capa do livro <título>".
 2. Tem a ver com a pauta (a pessoa, o grupo, o lugar ou o evento de que a matéria trata).
 3. Está nítida e não pixelada.
-4. Retrato com uma pessoa em destaque só entra se o e-mail, o nome do arquivo ou a legenda informada disser quem é, e essa pessoa for da pauta. Foto do evento ou do lugar sem ninguém em destaque pode entrar.
+4. Fotos mandadas pela própria assessoria junto com a pauta valem, mesmo sem o nome de quem aparece (10/12/2026, Washington:
+   não travar a matéria por isso; os nomes são pedidos depois, no e-mail que avisa que a matéria subiu). Nesse caso:
+   legenda "Divulgação" (sem nome nenhum) e "quem" vazio. Só ponha nome na legenda se o e-mail, o nome do arquivo ou a
+   legenda informada disser quem é. Continua proibido: foto que claramente não é da pauta, ou dar a uma pessoa o nome de outra.
 Não invente nomes: use só o que está no texto, no nome do arquivo ou na legenda informada."""
 
 
@@ -533,6 +536,9 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
         return "ja_publicada"
     fotos = preparar(fotos_email)
     aprovadas, credito = conferir_fotos(fotos, p["contexto"]) if fotos else ([], "")
+    if aprovadas and any(not (leg or "").strip() or "divulga" in (leg or "").lower() for _, leg in aprovadas):
+        p["fotos_texto"] = ("Obrigado pelas fotos que vieram no release; publicamos com crédito de Divulgação. Para a legenda ficar "
+                            "completa, pode nos dizer o nome de quem aparece em cada uma? Se tiverem mais fotos, mandem também.")
     if not aprovadas and ja_espera_fotos(tid, de):     # o pedido de fotos já foi para esta pauta: não manda de novo
         return "espera_fotos"
     if not aprovadas:
