@@ -952,16 +952,20 @@
    "email": "aldoovieira@gmail.com",
    "nome": "Aldo Vieira",
    "primeiro": "Aldo",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-10-convite-g3-aldoovieira-gmail-com.json",
+   "enviado_em": "2026-12-10T15:02:56-03:00"
   },
   {
    "grupo": 3,
    "email": "alessandra@rsvprp.com",
    "nome": "Alessandra Dayrell",
    "primeiro": "Alessandra",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-10-convite-g3-alessandra-rsvprp-com.json",
+   "enviado_em": "2026-12-10T15:02:56-03:00"
   },
   {
    "grupo": 3,
@@ -1808,10 +1812,11 @@
    "email": "maria@criativospr.com.br",
    "nome": "Maria eduarda pereira de souza",
    "primeiro": "Maria Eduarda",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Thays Andrade",
    "enviado_em": "2026-12-09T17:33:56-03:00",
-   "obs": "pedido direto do Washington em 09/12 17h33"
+   "obs": "pedido direto do Washington em 09/12 17h33",
+   "respondeu_em": "2026-12-10T15:02:56-03:00"
   },
   {
    "grupo": 3,
