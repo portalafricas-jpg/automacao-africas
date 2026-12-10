@@ -87,6 +87,7 @@ ARQ_REGRA_CONTEUDO = os.path.join(PASTA_ESTADO, "regra-conteudo.json")
 # Assessoria, equipe e coluna contam como "base" e vão sempre na frente. Agenda (show, turnê, lançamento) e
 # notícia dura sem rosto não vão para o feed (ficam no site e nos stories); breaking entra sempre.
 COTAS_PILAR = {"base": 4, "fe_ancestralidade": 3, "gente_historia": 2, "justica": 2, "pop_leve": 2}
+FE_VAGAS_FIXAS = 2  # vagas garantidas por dia para fé e ancestralidade, mesmo em dia cheio de assessoria
 JANELAS_FEED_REGRA = [((9, 0), (12, 0), 3), ((12, 0), (15, 0), 3), ((15, 0), (18, 0), 2), ((18, 0), (23, 0), 6)]
 
 
@@ -114,6 +115,8 @@ def ordem_regra(f, feitos):
     p = pilar_de(f)
     if p == "breaking":
         grupo, atraso = 0, 0
+    elif p == "fe_ancestralidade" and feitos.get(p, 0) < FE_VAGAS_FIXAS:
+        grupo, atraso = 1, -1  # vaga fixa: passa até na frente da assessoria
     elif p == "parceiro":
         grupo, atraso = 1, 0
     else:

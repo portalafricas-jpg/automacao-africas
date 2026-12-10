@@ -749,6 +749,10 @@ Para cada notícia nova, dê:
     sem história humana por trás;
   noticia_dura = o resto (política geral, economia, violência sem rosto, notícia internacional sem personagem).
   Na dúvida entre agenda e gente_historia: se o texto só anuncia data, local ou lançamento, é agenda.
+  CARNAVAL (cobertura do carnaval do Rio e de São Paulo): o que vale é o lado humano das escolas. Passista,
+    costureira do barracão, ritmista, baiana, velha guarda, aderecista, mestre-sala e porta-bandeira, comunidade,
+    história do enredo contada pelas pessoas: base ou gente_historia. Data de ensaio técnico, ordem dos desfiles,
+    divulgação de samba-enredo, venda de ingresso ou de fantasia, sem pessoa e sem história: agenda.
 - motivo: frase curta explicando a nota com base na régua.
 Release de órgão público (prefeitura, governo estadual, secretaria, assembleia) só merece nota 8 ou mais se trouxer fato relevante de verdade para a população negra.
 Notícia sobre o próprio veículo de imprensa (parceria comercial ou de conteúdo entre veículos, prêmio do veículo, aniversário, nova edição, nova equipe, evento ou campanha do veículo, como "RAÇA Brasil e UOL anunciam parceria") não interessa ao público do Áfricas: nota 0.

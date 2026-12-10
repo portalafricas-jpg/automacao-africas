@@ -1,4 +1,6 @@
 {
- "ligada": false,
- "_nota": "Regra de conteúdo do Instagram (aprovada por Washington em 10/12/2026). Fica desligada até ele ver a prévia e dizer sim. Para ligar: true."
+ "ligada": true,
+ "ligada_em": "2026-12-10",
+ "avaliar_em": "2026-12-24",
+ "_nota": "Linha equilibrada do feed (Instagram e Facebook), aprovada e ligada por Washington em 10/12/2026: cotas por pilar, 2 vagas fixas de fé e ancestralidade, assessoria na frente, agenda e notícia dura fora do feed (ficam no site e nos stories), horários puxados para a noite, legenda com pergunta. Vale por no mínimo duas semanas; em 24/12 comparar com o robô de concorrentes. Para desligar: false."
 }
