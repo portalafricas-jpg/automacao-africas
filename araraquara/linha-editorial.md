@@ -93,3 +93,19 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 ## Uniara (assessoria de imprensa)
 - E-mails de assimprensa@uniara.com.br: entra evento aberto ao público e fato relevante para a cidade; não entra divulgação de curso nem participação acadêmica institucional (palestras, seminários de docentes).
 - Todo conteúdo da Uniara cita e marca @uniara (https://www.instagram.com/uniara/), mais o @ do grupo ou curso citado (ex.: @conjuntouniara).
+
+## Cultura: séries fixas e fotos (10/12/2026, aprovado por Washington)
+- Títulos pelo assunto, não pela marca. Três séries fixas:
+  - "Agenda cultural de Araraquara" (segunda-feira): junta Sesc, Prefeitura, Teatro Municipal, Uniara, shoppings e tudo o que chegar.
+  - "Cinema em Araraquara" (semana do Moviecom, de quinta a quarta): Moviecom, filmes do Sesc e Mostra, com trailers.
+  - "Fim de semana em Araraquara" (sexta de manhã): destaques de sábado e domingo.
+  Sesc, Moviecom, Prefeitura etc. continuam citados e marcados (@) no texto e nas redes; só saem do título.
+- Cinema: toda semana, além da matéria geral, 1 ou 2 matérias próprias do lançamento da semana, contando a história
+  do filme (elenco, diretor, o que esperar, recordes), com trailer e as sessões em Araraquara. Semana sem lançamento forte: só a geral.
+  No Instagram, o lançamento da semana ganha grande destaque (carrossel e Reels próprios).
+- Evento grande e isolado (show, concerto) continua com matéria própria.
+- Fotos: toda foto que vier na pauta entra no corpo da matéria, cada uma com legenda e crédito, perto do trecho que ilustra.
+  A capa é sempre a foto mais forte da própria matéria, nunca foto emprestada de outra matéria. Agenda com vários eventos
+  leva uma foto de cada atração que tiver foto.
+- Carrossel: usa todas as fotos da matéria (mínimo 4 telas, cada uma com texto diferente); com poucas fotos, completa com
+  fotos conferidas da biblioteca do mesmo lugar ou artista.
