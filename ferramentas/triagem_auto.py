@@ -128,7 +128,10 @@ def candidatos(imap):
             if encaminhado_an:
                 saida.append((m.group(1), m.group(2).decode(), de, True))
                 continue
-            saida.append((m.group(1), m.group(2).decode(), de, "araraquaranews" in destinos and "africas" not in destinos))
+            # 10/12/2026: o contato@araraquaranews repassa para o portalafricas@gmail; por isso vale só o Para/Cc do e-mail
+            para_cc = " ".join(cab.get(h, "") for h in ("To", "Cc")).lower()
+            e_an = "araraquaranews" in para_cc and not re.search(r"africas\.com\.br|portalafricas", para_cc)
+            saida.append((m.group(1), m.group(2).decode(), de, e_an))
     return list(reversed(saida))   # mais novos primeiro
 
 
@@ -277,7 +280,9 @@ FERR_FOTOS = {
             "usar": {"type": "boolean"},
             "quem": {"type": "string", "description": "Quem aparece, só se o e-mail, o nome do arquivo ou a legenda informada disser; 'cena do evento, sem ninguém em destaque' quando for o caso; vazio se não dá para saber."},
             "legenda": {"type": "string", "description": "Legenda curta para a matéria (ex.: 'Gilberto Gil'); sem inventar."},
-            "motivo": {"type": "string"}}, "required": ["indice", "usar", "motivo"]}},
+            "problema": {"type": "string", "enum": ["nenhum", "sem_identificacao", "nao_e_foto_real", "fora_da_pauta", "ruim"],
+                         "description": "sem_identificacao = foto real e da pauta, só falta saber o nome de quem aparece"},
+            "motivo": {"type": "string"}}, "required": ["indice", "usar", "problema", "motivo"]}},
         "capa": {"type": "integer", "description": "Índice da melhor foto para capa entre as aprovadas (pessoa negra principal em foco); -1 se nenhuma."},
         "credito": {"type": "string", "description": "Crédito das fotos se o e-mail ou a página informar (ex.: 'Foto: Maria Silva'); vazio se não informar."}},
         "required": ["fotos", "capa"]},
@@ -321,6 +326,9 @@ def conferir_fotos(fotos, contexto, nomes_informados=None):
     for f in r.get("fotos", []):     # registro do motivo de cada foto (para conferir por que uma foi recusada)
         if isinstance(f.get("indice"), int) and 0 <= f["indice"] < len(fotos[:8]):
             print(f"    foto {fotos[f['indice']][0][:50]}: {'usar' if f.get('usar') else 'NÃO usar'} ({(f.get('motivo') or '')[:300]})")
+    for f in r.get("fotos", []):     # 10/12/2026 (Washington): falta de nome não trava; entra com crédito Divulgação, sem nome
+        if not f.get("usar") and f.get("problema") == "sem_identificacao":
+            f["usar"], f["legenda"] = True, "Divulgação"
     ok = {f["indice"]: f for f in r.get("fotos", []) if f.get("usar") and isinstance(f.get("indice"), int) and 0 <= f["indice"] < len(fotos[:8])}
     ordem = sorted(ok, key=lambda i: (i != r.get("capa"), i))
     return [(fotos[i][1], ok[i].get("legenda") or "") for i in ordem], (r.get("credito") or "").strip()
