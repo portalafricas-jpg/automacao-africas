@@ -1,0 +1,36 @@
+name: Teste Sesc Araraquara (só leitura)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - testes/sesc_araraquara.py
+
+permissions:
+  contents: write
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Pegar os arquivos da pasta
+        uses: actions/checkout@v4
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ler o site do Sesc Araraquara
+        run: python testes/sesc_araraquara.py
+
+      - name: Salvar o relatório
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add testes/relatorio-sesc-araraquara.md
+          git diff --cached --quiet || git commit -m "Relatório do teste do Sesc Araraquara"
+          git pull --rebase
+          git push
