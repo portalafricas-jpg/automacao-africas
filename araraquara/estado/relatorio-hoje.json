@@ -3576,14 +3576,30 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Ibitinga lança REFIS 2026 com descontos em dívidas"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Ferroviária vence Red Bull Bragantino e avança na semifinal do PAULISTÃO",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Resultado de jogo da Ferroviária (vitória sobre o Red Bull Bragantino e classificação à semifinal do Paulistão). Resultado de jogo da Ferroviária é nota 9 e prioridade breaking. Não há matéria"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Ferroviária vence Red Bull Bragantino e avança na semifinal do PAULISTÃO",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária vence Bragantino e fica perto da final"
   }
  ],
  "resumo": {
   "repetida": 162,
-  "na fila": 82,
+  "na fila": 83,
   "nota baixa": 164,
   "sem foto": 6,
-  "publicada": 15,
+  "publicada": 16,
   "não abriu": 7,
   "esperando foto": 2,
   "recusada pelo redator": 9
