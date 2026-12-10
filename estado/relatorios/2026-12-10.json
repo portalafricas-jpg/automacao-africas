@@ -2740,5 +2740,71 @@
   "destino": "publicada",
   "detalhe": "Marcos Lessa homenageia Emílio Santiago no Caravaggio",
   "foto": "Douglas Filho"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Ricardo Piedade: “Houve uma altura na minha infância em que só ouvia a voz do meu pai pelo telefone. Ele foi cozinheiro nos cargueiros”",
+  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxON1VyMjl6RzVtdmRyWXloYzV5Y2FJRDlGdXgwdXhwNlF4UGJpWFRZNzJCUlo4OVl5NmRxUDNPUk9mcTFVSmYxR1FTRUpCalJCczBkWnBmM0hvUm1xNDgwamVqUnhvYWVzZGF2RW9mRy0yVEZKallEQk4zdWRlQm9vLUMyTnlHQkhFem05eV8tTm5XT09UWFVNODh3QkZlX2piWmRPMEFWdllRNEFMRnNZUzQ4Zm5pSXNVdWdwSUdSMVFhcUhEUmVlNlhCTmszNHNkcmhrTmxwd2gzQk9nRExLSTZiNnpaamVhaFpaQTFPUEtidF9aZUc5OUpxRGZ0bFRHX2h2ek9Wd01sUS1SQlROakxJY2VlQnpqYk53dTJiRzQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Estudo aponta padrão de atuação policial baseado em prisões",
+  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Filho de Ivete Sangalo estreia como DJ de música eletrônica em festa na Bahia",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnhDWlNOckhsSmRNSG5uY3EwZU1yRTFYLVNYZGhrY1JQTmhFZHpvcjI1VjBzTXNOWk5xS2lueGZQbWNNT2k0dzc2WmY1SDZlMTI0SVVNdEVzOHJsVm0tY0VuUktMZ2FZM0FpUDNfSHlvaW4xZGN1TlRLa1dsU0pLQkVTczNFYlgxVVBKZll6cWpCZDdWbktNbzlwcFU0OU9paTY0ekFPWDNYVG41MWJKbG0wZ01Rak1oZmthcWNoRXp0My1UdENFUERsc9IB2gFBVV95cUxOdkloYlZqZWxFTVlQVGUtcGhzZzVKdzdFYk5NcHFOYmVUSkRkZU1MSXpqWkN1bGVCWm44S1VwRTU0c1hJMmViV3VqSGx0bFRzNlVOQXFHd216UkZYSEJKSGZHVEtQdE84cUlyeVAwWjZ6S25XazJZaWwxLTBRbU5yWnZPQXh6OWhpYnFlN2QwTmF6SDR1ZFhvZWRNTmQxTjIwUFJtbWc1M0tPLVJkZmFsMEVnOUd2SE05UG02Y0ZTY1k0ZWxtV2FzU1E5NE1pM3hjaFlQb3oxMkJwQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Filho de Ivete Sangalo estreando como DJ: vida familiar e assunto sem relação com a temática racial; não é trabalho de artista negro com relevância para a agenda."
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - racismo estrutural",
+  "titulo": "Estudo aponta padrão de atuação policial baseado em prisões",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmVEX3B0TEtDa0xKdlVrZ3dkRUE1NlMxZnAwekhnalQ3SEpxSmp5XzhzaUFhTF8xRFNEU2cxd3ZKNE95RGNtNnppTDNfWWpfLURfZ1lhenFBang4R3RyRzQ5WXpPZkV5eGd0NTQyaUhVa1Y5MFVfUnJYY2lHdlJOR3pEcmc3OER6MDdMWm01ZTd6OUU2TFlwd0lxR3ZGSDJLbEhlaFBVRm00UDhMUlJ3cHM0SHhjbW0zMFdhamZ2TmhwWWM?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Estudo sobre padrão de atuação policial baseado em prisões: tema de violência de Estado, mas o título não traz o recorte racial e o fato é genérico; sem dados raciais no resumo, fica na faixa de 5 a 6."
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Navio atacado pelos EUA sem ligação com Angola",
+  "link": "https://www.giranoticias.com/sociedade/2026/12/33056-navio-atacado-pelos-eua-sem-ligacao-com-angola.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Material sem resumo e sem informação suficiente para matéria honesta; notícia de conflito internacional sem ligação com Angola ou com a temática racial."
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - samba",
+  "titulo": "Niterói: Délcio Luiz e Kinho Malta fazem pagode com entrada cortesia na BatuQ em 27 de dezembro",
+  "link": "https://abihrj.com.br/noticias/niteroi-delcio-luiz-kinho-malta-batuq-niteroi-27-dezembro-2026",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por publicidade/conteúdo promocional: o texto original é um anúncio de show com ingresso cortesia, indicações de serviço e promoção da casa (BatuQ), sem fato noticioso relevante para a população negra. Além disso, o material traz blocos publicitários (oferta de pacotes de hotéis) e a informação central é a divulgação de um evento comercial."
  }
 ]
