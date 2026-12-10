@@ -76,7 +76,37 @@ HORA_INICIO = (7, 0)          # publica das 7h...
 HORA_FIM = (0, 30)            # ...até 0h30; de madrugada, só breaking
 VALIDADE_FILA_HORAS = 12      # matéria que espera mais que isso na fila sai dela (notícia velha)
 ARQ_POSTS = os.path.join(PASTA_ESTADO, "posts-redes.json")   # o que foi publicado (usado pelo comente APP)
-PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}  # colunistas e assessorias à frente da nota 8 (23/11)
+PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}
+# 10/12/2026 (aprovado por Washington): REGRA DE CONTEÚDO do Instagram, a partir da análise dos 50 últimos posts
+# e dos concorrentes. Campeões: assessoria, comunidade, ancestralidade e posts feitos à mão. Fracassos: matéria
+# copiada de outros sites, sobretudo celebridade (média de 1,5 interação). Com a regra ligada:
+# - assessoria, equipe e coluna vão na frente; ancestralidade do robô (nota 8+) entra, até 2 por dia;
+# - celebridade do robô (Gente e Música): no máximo 1 por dia no feed;
+# - o resto do robô (cópia de outros sites) não vai para o feed: fica no site e nos stories (breaking entra sempre);
+# - não completa o dia com nota 7: só entra o que é bom;
+# - as janelas puxam o feed para a noite, quando o público está on-line.
+ARQ_REGRA_CONTEUDO = os.path.join(PASTA_ESTADO, "regra-conteudo.json")
+PRIORIDADE_REGRA = {"breaking": 0, "parceiro": 1, "ancestralidade": 2, "celebridade": 3}
+ANCESTRALIDADE_ROBO_MAX_DIA = 2
+CELEBRIDADE_MAX_DIA = 1
+JANELAS_FEED_REGRA = [((9, 0), (12, 0), 3), ((12, 0), (15, 0), 3), ((15, 0), (18, 0), 2), ((18, 0), (23, 0), 6)]
+
+
+def regra_conteudo_ligada():
+    return bool(ler_json(ARQ_REGRA_CONTEUDO, {}).get("ligada"))
+
+
+def tipo_regra(f):
+    """Classe da matéria na regra de conteúdo: breaking, parceiro, ancestralidade, celebridade ou fora_feed."""
+    if f.get("breaking") or f.get("prioridade") == "breaking":
+        return "breaking"
+    if f.get("origem") != "robô":
+        return "parceiro"
+    if (f.get("categoria_robo") or f.get("categoria") or "").lower().startswith("ancestral") and f.get("prioridade") == "alta":
+        return "ancestralidade"
+    if f.get("gente") and f.get("prioridade") == "alta":
+        return "celebridade"
+    return "fora_feed"  # colunistas e assessorias à frente da nota 8 (23/11)
 HORA_REELS = 19               # Resumo do dia (domingo: Resumo da semana), a partir das 19h
 REELS_MEIO_DIA = 12 * 60 + 30   # Radar do meio-dia, a partir das 12h30 (aprovado em 23/11)
 ANTECEDENCIA_NARRACAO = 30      # com narração, começa 30 min antes e publica no horário (29/11/2026)
@@ -521,6 +551,7 @@ def classificar(item, registro):
         entra = breaking or nota >= NOTA_MINIMA_REDES or (gente and nota >= 7)
         ilustrativa = (m.get("credito_imagem") or "").lower().startswith("foto ilustrativa")
         return {"origem": "robô", "nota": nota, "breaking": breaking, "entra": entra, "gente": gente,
+                "categoria_robo": m.get("categoria") or "",
                 "ilustrativa": ilustrativa,
                 "nota7": (not entra) and nota >= 7,
                 "palavras_chave": m.get("palavras_chave") or [], "hashtags": m.get("hashtags") or []}
@@ -586,6 +617,13 @@ Nunca invente. Se a matéria não tiver material, devolva menos frases ou a list
 """
 
 
+INSTRUCAO_PERGUNTA = """
+5) Regra de conteúdo (10/12/2026): a legenda termina com UMA pergunta curta e aberta ao público, ligada ao fato,
+que convide a comentar (ex.: "Você já foi a uma roda de samba assim?"). Nada de pergunta genérica ou
+sensacionalista. A pergunta conta nos 350 a 650 caracteres.
+"""
+
+
 def gerar_textos(item):
     chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
     if not chave:
@@ -595,7 +633,7 @@ def gerar_textos(item):
     corpo = json.dumps({
         "model": MODELO,
         "max_tokens": 2000,
-        "system": INSTRUCAO,
+        "system": INSTRUCAO + (INSTRUCAO_PERGUNTA if regra_conteudo_ligada() else ""),
         "messages": [{"role": "user", "content": pedido}],
         "tools": [FERRAMENTA],
         "tool_choice": {"type": "tool", "name": FERRAMENTA["name"]},
@@ -899,6 +937,7 @@ def para_fila(item, info):
     dados["quando"] = item["quando"].isoformat() if item["quando"] else None
     dados.update({"prioridade": prioridade, "nota": info["nota"], "origem": info["origem"],
                   "gente": info.get("gente", False), "ilustrativa": info.get("ilustrativa", False),
+                  "categoria_robo": info.get("categoria_robo", ""),
                   "breaking": info["breaking"], "entrou_na_fila": datetime.now(timezone.utc).isoformat()})
     return dados
 
@@ -1055,7 +1094,8 @@ def main_publicar():
         estado = {"modo": "publicar", "vistos": [], "fila": [], "fila_stories": [],
                   "inicio": agora.isoformat()}
     if estado.get("dia") != hoje:
-        estado.update({"dia": hoje, "feed_hoje": 0, "stories_hoje": 0})
+        estado.update({"dia": hoje, "feed_hoje": 0, "stories_hoje": 0, "celebridade_hoje": 0, "ancestralidade_robo_hoje": 0})
+    regra = regra_conteudo_ligada()
     vistos = set(estado.get("vistos", []))
     fila = estado.get("fila", [])
     fila_stories = estado.get("fila_stories", [])
@@ -1121,7 +1161,8 @@ def main_publicar():
     # tolerância de 3 minutos: o post sai 1 ou 2 minutos depois de o robô acordar, e sem ela
     # os 45 minutos viravam 60 na prática (o robô acorda de 15 em 15)
     pode_feed = ultimo is None or (agora - ultimo) >= timedelta(minutes=INTERVALO_FEED_MIN - 3)
-    janela = next((j for j in JANELAS_FEED if j[0] <= (t.hour, t.minute) < j[1]), None)
+    janelas = JANELAS_FEED_REGRA if regra else JANELAS_FEED
+    janela = next((j for j in janelas if j[0] <= (t.hour, t.minute) < j[1]), None)
     if janela is None:
         pode_feed = False  # fora das janelas de carrossel (só breaking)
     else:
@@ -1135,12 +1176,25 @@ def main_publicar():
 
     # 3) Feed: breaking sempre na hora; o resto respeita horário, intervalo e limite do dia
     # foto real antes de foto ilustrativa; dentro da mesma prioridade, Gente e Música primeiro (25/11)
-    fila.sort(key=lambda f: (PRIORIDADE.get(f["prioridade"], 9), bool(f.get("ilustrativa")),
-                             not f.get("gente"), f.get("quando") or ""))
+    if regra:
+        # regra de conteúdo (10/12/2026): sai do feed o que é cópia de outros sites; celebridade não fura a fila
+        estado.setdefault("celebridade_hoje", 0)
+        estado.setdefault("ancestralidade_robo_hoje", 0)
+        fila = [f for f in fila if tipo_regra(f) != "fora_feed"]
+        fila.sort(key=lambda f: (PRIORIDADE_REGRA.get(tipo_regra(f), 9), bool(f.get("ilustrativa")), f.get("quando") or ""))
+    else:
+        fila.sort(key=lambda f: (PRIORIDADE.get(f["prioridade"], 9), bool(f.get("ilustrativa")),
+                                 not f.get("gente"), f.get("quando") or ""))
     a_publicar = [f for f in fila if f["prioridade"] == "breaking"]
     if not a_publicar and horario and pode_feed and estado["feed_hoje"] < FEED_MAXIMO_DIA:
         for f in fila:
-            if f["prioridade"] == "nota7" and estado["feed_hoje"] >= FEED_MINIMO_DIA:
+            if regra:
+                tipo = tipo_regra(f)
+                if tipo == "celebridade" and estado["celebridade_hoje"] >= CELEBRIDADE_MAX_DIA:
+                    continue
+                if tipo == "ancestralidade" and estado["ancestralidade_robo_hoje"] >= ANCESTRALIDADE_ROBO_MAX_DIA:
+                    continue
+            elif f["prioridade"] == "nota7" and estado["feed_hoje"] >= FEED_MINIMO_DIA:
                 continue
             a_publicar = [f]
             break
@@ -1151,6 +1205,10 @@ def main_publicar():
                 post.setdefault("resumo", (f.get("resumo") or "")[:400])  # usado pela trava anti-repetição
             posts.append(post)
             estado["feed_hoje"] += 1
+            if regra and tipo_regra(f) == "celebridade":
+                estado["celebridade_hoje"] = estado.get("celebridade_hoje", 0) + 1
+            if regra and tipo_regra(f) == "ancestralidade":
+                estado["ancestralidade_robo_hoje"] = estado.get("ancestralidade_robo_hoje", 0) + 1
             estado["ultimo_feed"] = datetime.now(timezone.utc).isoformat()
             log(f"PUBLICADO ({f['prioridade']}): {f['titulo'][:70]} {post['ig_link']}")
         except SemFotoBoa as e:
