@@ -48,6 +48,8 @@ MAX_POR_RODADA = 8
 FORM = "https://formulario-africas.africasplay.workers.dev"
 ARQ_PROC = os.path.join(PASTA, "estado", "triagem", "processados.json")
 ARQ_FORCAR = os.path.join(PASTA, "estado", "triagem", "forcar.json")
+# 10/12/2026: páginas de pedido de fotos já enviadas por e-mail numa rodada que não salvou; o robô só recria a espera
+ARQ_RECUPERAR = os.path.join(PASTA, "estado", "triagem", "recuperar.json")
 PASTA_ESPERA = os.path.join(PASTA, "estado", "triagem", "espera-fotos")
 PASTA_FILA_PAINEL = os.path.join(PASTA, "estado", "painel", "fila")
 FILA_EMAIL = os.path.join(PASTA, "emails", "fila-envio")
@@ -344,6 +346,14 @@ def pedir_fotos(p, motivo):
     """Texto 5 + página de pedido de fotos; a pauta fica esperando em estado/triagem/espera-fotos/."""
     import cloudflare_publicar as CF
     c = p["classificacao"]
+    rec = ler(ARQ_RECUPERAR, {})
+    if p["de"] in rec:       # já recebeu o texto 5: só recria a espera para os links que ele recebeu, sem e-mail novo
+        for tk in rec.pop(p["de"]):
+            gravar(os.path.join(PASTA_ESPERA, f"{tk}.json"), {**p, "token": tk, "pagina": f"{FORM}/?t={tk}", "motivo": motivo,
+                                                             "criado_em": agora().isoformat(timespec="seconds"), "recuperada": True})
+        gravar(ARQ_RECUPERAR, rec)
+        print(f"  Espera recuperada (sem e-mail novo) para {p['de']}")
+        return
     token = novo_token()
     artista = c.get("pessoa_principal") or p.get("artista") or "vocês"
     titulo = c.get("titulo_pauta") or p.get("assunto", "")
