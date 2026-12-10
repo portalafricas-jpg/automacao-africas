@@ -3832,14 +3832,30 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "SP repassa R$ 400,2 mi e cria 378 leitos na região"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Neto coloca Yuri Alberto na mira do Bayern de Munique",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Fofoca e briga judicial de jogador com clube de São Paulo; notícia de bastidor sem informação do próximo jogo, resultado ou contratação confirmada. Régua manda nota 0 para bastidor do clube; mantid"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Escola do Legislativo de Araraquara recebe Selo Apel 2026",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Escola do Legislativo de Araraquara recebe Selo Apel 2026"
   }
  ],
  "resumo": {
   "repetida": 170,
   "na fila": 90,
-  "nota baixa": 175,
+  "nota baixa": 176,
   "sem foto": 6,
-  "publicada": 19,
+  "publicada": 20,
   "não abriu": 8,
   "esperando foto": 2,
   "recusada pelo redator": 9
