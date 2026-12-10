@@ -3432,15 +3432,87 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Fluminense e Santos: bastidor de contratação futura sem jogo, data ou escalação. Notícia de futebol de quatro grandes sem informação do próximo jogo; nota 0 (contratação sem urgência)."
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Agenda do Sesc Araraquara tem games, dublagem e cinema",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Conjunto Instrumental da Uniara faz Concerto de Natal grátis no Shopping Lupo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Campanha do Agasalho 2026 em Fernando Prestes",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Edinho será diplomado deputado federal em cerimônia no Tribunal Regional Eleitoral de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 7: Diplomação de Edinho como deputado federal: notícia da Câmara dos Deputados, sem efeito direto na vida do morador de Araraquara, mas o político é da região e a diplomação tem ligação com Arara"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Ponte Preta pode ser excluída de competições após denúncia de clubes",
+   "fonte": "Busca Matão",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Ponte Preta não está entre os quatro grandes de SP; sem ligação direta com Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "De drama histórico a musical: veja as estreias em Araraquara e São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de estreias de cinema em Araraquara e São Carlos: conteúdo útil de cinema, com lançamentos locais. Entra como matéria da semana de cinema."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Temporal com ventos de até 100 km/h deixa rastro de destruição em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Temporal com ventos de até 100 km/h e destruição em Araraquara: fato grave acontecendo agora, com efeito direto na cidade."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Paulistão A2: Linense oficializa meia ex-Taubaté e que disputou a Série D",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Linense e Paulistão A2 não são dos quatro grandes; contratação de time de outra cidade sem ligação com Araraquara. Fora da régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Temporal com ventos de até 100 km/h deixa rastro de destruição em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 159,
-  "na fila": 79,
-  "nota baixa": 157,
+  "repetida": 162,
+  "na fila": 82,
+  "nota baixa": 159,
   "sem foto": 6,
   "publicada": 14,
-  "não abriu": 6,
+  "não abriu": 7,
   "esperando foto": 2,
   "recusada pelo redator": 6
  }
