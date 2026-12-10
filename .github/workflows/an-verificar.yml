@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install trafilatura googlenewsdecoder
+      - run: pip install trafilatura googlenewsdecoder pillow
       - run: python araraquara/verificar.py
       - name: Salvar
         run: |
