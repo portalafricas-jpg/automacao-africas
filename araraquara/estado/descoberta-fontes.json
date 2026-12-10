@@ -1,0 +1,180 @@
+[
+ {
+  "site": "https://esporte.ig.com.br/",
+  "rss": [
+   "https://esporte.ig.com.br/rss/"
+  ],
+  "erro": "",
+  "pagina_itens": 0,
+  "exemplos": [],
+  "rss_itens": {
+   "https://esporte.ig.com.br/rss/": [
+    "Torcedores do Botafogo são presos por suspeita de morte de santista | 2026-12-10T12:48:44+00:00",
+    "Imprensa africana revela ambição do Mamelodi contra Palmeiras | 2026-12-10T12:47:10+00:00",
+    "Botafogo pede R$ 154 milhões por Danilo, que prioriza volta ao Palmeiras | 2026-12-10T12:34:29+00:00",
+    "FPF divulga a tabela e o regulamento do Paulistão A3 de 2027 | 2026-12-10T12:25:00+00:00"
+   ]
+  }
+ },
+ {
+  "site": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
+  "rss": [
+   "https://www.camara.leg.br/noticias/rss/ultimas-noticias"
+  ],
+  "erro": "",
+  "pagina_itens": 3,
+  "exemplos": [
+   "Saiba mais sobre a tramitação de projetos de lei -> https://www.camara.leg.br/noticias/573454-SAIBA-MAIS-SOBRE-A-TRAMITACAO-DE-PROJETOS-DE-LEI",
+   "Projeto de Lei Complementar (PLP) 41/26 -> https://www.camara.leg.br/noticias/1251505-projeto-cria-sistema-nacional-e-destina-r-5-bilhoes-para-combate-ao-feminicidio",
+   "Conheça a tramitação de projetos de decreto legislativo -> https://www.camara.leg.br/noticias/606437-conheca-a-tramitacao-de-projetos-de-decreto-legislativo"
+  ],
+  "rss_itens": {
+   "https://www.camara.leg.br/noticias/rss/ultimas-noticias": [
+    "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo | 2026-12-10T12:54:00+00:00",
+    "Cancelado debate sobre participação social no acompanhamento de recomendações da ONU ao Br | 2026-12-10T12:00:00+00:00",
+    "Comissão cancela debate sobre regras para a produção e venda de suplementos alimentares | 2026-12-10T11:49:00+00:00",
+    "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e | 2026-12-10T11:40:00+00:00"
+   ]
+  }
+ },
+ {
+  "site": "https://www.futebolinterior.com.br/",
+  "rss": [
+   "https://www.futebolinterior.com.br/rss/"
+  ],
+  "erro": "",
+  "pagina_itens": 3,
+  "exemplos": [
+   "CALENDÁRIO Veja detalhes Federação Paulista define tabela do Paulistão A3 de 2027 -> https://www.futebolinterior.com.br/federacao-paulista-define-tabela-do-paulistao-a3-de-2027/",
+   "FGF divulga tabela do Gauchão 2027; veja os jogos da primeira fase -> https://www.futebolinterior.com.br/fgf-divulga-tabela-gauchao-2027/",
+   "Libertadores: Conmebol confirma data e horário do sorteio da fase preliminar -> https://www.futebolinterior.com.br/conmebol-sorteio-libertadores-2027/"
+  ],
+  "rss_itens": {
+   "https://www.futebolinterior.com.br/rss/": [
+    "Jornal espanhol destaca Real Madrid com Vini Jr no banco: ‘Nova realidade’ | 2026-12-10T13:04:59+00:00",
+    "Paulistão A1: Primavera é recebido pelo presidente da Federação Paulista | 2026-12-10T13:02:11+00:00",
+    "Ceará acerta com lateral ex-São Bernardo para 2027 | 2026-12-10T12:56:42+00:00",
+    "Muito além de formar jogadores: o papel do futebol na construção de cidadãos | 2026-12-10T12:45:26+00:00"
+   ]
+  }
+ },
+ {
+  "site": "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/",
+  "rss": [
+   "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/"
+  ],
+  "erro": "",
+  "pagina_itens": 3,
+  "exemplos": [
+   "Ferroviária anuncia o primeiro reforço visando 2027 -> https://www.futebolinterior.com.br/ferroviaria-primeiro-reforco-2027/",
+   "FPF divulga tabela da 1ª fase do Campeonato Paulista 2027 -> https://www.futebolinterior.com.br/fpf-divulga-tabela-campeonato-paulista-2027/",
+   "Copinha 2027: 5 passos para valorizarem a base na maior vitrine do país -> https://www.futebolinterior.com.br/copinha-2027-base-maior-vitrine-pais/"
+  ],
+  "rss_itens": {
+   "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/": [
+    "PAULISTÃO FEMININO: Ferroviária vence o Red Bull Bragantino e fica perto da final | 2026-12-10T02:04:57+00:00",
+    "São Paulo domina ranking da CBF e lidera com folga entre federações | 2026-12-07T15:39:38+00:00",
+    "Luto! Morre ex-atacante conhecido do interior paulista nos anos 1960 | 2026-12-06T21:53:14+00:00",
+    "Paulistão: Ferroviária acerta com meia Jaderson, ex-Remo | 2026-12-04T21:39:30+00:00"
+   ]
+  }
+ },
+ {
+  "site": "https://www.sesisp.org.br/eventos?data=0&codigoUnidade=8551cafc-9590-44c5-80f8-839e7986ff50&search=",
+  "rss": [],
+  "erro": "",
+  "pagina_itens": 0,
+  "exemplos": []
+ },
+ {
+  "site": "https://www.saocarlosagora.com.br/",
+  "rss": [
+   "https://www.saocarlosagora.com.br/feed",
+   "https://www.saocarlosagora.com.br/feed/atom"
+  ],
+  "erro": "",
+  "pagina_itens": 20,
+  "exemplos": [
+   "Trabalho 25% dos idosos de São Carlos continuam trabalhando -> https://www.saocarlosagora.com.br/cidade/2026/12/10/25-dos-idosos-de-sao-carlos-continuam-trabalhando.html",
+   "Moto x carro Motociclista sofre fratura exposta após forte colisão com carro no Centro de  -> https://www.saocarlosagora.com.br/seguranca/2026/12/10/motociclista-sofre-fratura-exposta-apos-forte-colisao-com-carro-no-centro-de-sao-carlos.html",
+   "Segurança Homem é preso por porte ilegal de arma no Antenor Garcia -> https://www.saocarlosagora.com.br/seguranca/2026/12/10/homem-e-preso-por-porte-ilegal-de-arma-no-antenor-garcia.html",
+   "Cidade Prefeitura instala placas de proibido estacionar na rua Rui Barbosa -> https://www.saocarlosagora.com.br/cidade/2026/12/09/prefeitura-instala-placas-de-proibido-estacionar-na-rua-rui-barbosa.html"
+  ],
+  "rss_itens": {
+   "https://www.saocarlosagora.com.br/feed": [
+    "Funerária Fernandes informa nota de falecimento | 2026-12-10T11:59:00+00:00",
+    "Motociclista sofre fratura exposta após forte colisão com carro no Centro de São Carlos | 2026-12-10T11:43:00+00:00",
+    "Idoso perde mais de R$ 12 mil em golpe na compra de peça automotiva em São Carlos | 2026-12-10T11:23:00+00:00",
+    "Mulher é assaltada na praça do Mercadão em São Carlos | 2026-12-10T11:14:00+00:00"
+   ],
+   "https://www.saocarlosagora.com.br/feed/atom": [
+    "Funerária Fernandes informa nota de falecimento | 2026-12-10T11:59:00+00:00",
+    "Motociclista sofre fratura exposta após forte colisão com carro no Centro de São Carlos | 2026-12-10T11:43:00+00:00",
+    "Idoso perde mais de R$ 12 mil em golpe na compra de peça automotiva em São Carlos | 2026-12-10T11:23:00+00:00",
+    "Mulher é assaltada na praça do Mercadão em São Carlos | 2026-12-10T11:14:00+00:00"
+   ]
+  }
+ },
+ {
+  "site": "https://g1.globo.com/sp/sao-carlos-regiao/",
+  "rss": [],
+  "erro": "",
+  "pagina_itens": 10,
+  "exemplos": [
+   "📺 VÍDEOS: Perdeu o Bom Dia Cidade desta quinta? Veja aqui!👀 -> https://g1.globo.com/sp/sao-carlos-regiao/playlist/videos-tudo-sobre-sao-carlos-araraquara-rio-claro-e-regiao.ghtml",
+   "Sarna humana: médico explica riscos da doença e cuidados para evitar contágio -> https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/suspeita-de-sarna-humana-em-cidades-do-interior-de-sp-veja-sintomas-tratamento-e-prevencao.ghtml",
+   "Casa Branca registra 118 atendimentos em uma semana -> https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/08/cidade-do-interior-de-sp-registra-118-atendimentos-por-suspeita-de-sarna-humana-em-uma-semana.ghtml",
+   "Porto Ferreira investiga possível surto após 380 notificações -> https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/03/surto-de-sarna-humana-e-investigado-apos-380-notificacoes-no-interior-de-sp.ghtml"
+  ]
+ },
+ {
+  "site": "https://site.mataourgente.com.br/",
+  "rss": [],
+  "erro": "",
+  "pagina_itens": 0,
+  "exemplos": []
+ },
+ {
+  "site": "https://portalmorada.com.br/",
+  "rss": [
+   "https://portalmorada.com.br/feed/",
+   "https://portalmorada.com.br/comments/feed/",
+   "https://portalmorada.com.br/home/feed/",
+   "https://portalmorada.com.br/web-stories/feed/",
+   "https://portalmorada.com.br/feed/podcast"
+  ],
+  "erro": "",
+  "pagina_itens": 1,
+  "exemplos": [
+   "Aluísio Boi volta ao comando da Câmara de Araraquara em 2027 -> https://portalmorada.com.br/aluisio-boi-volta-ao-comando-da-camara-de-araraquara-em-2027/"
+  ],
+  "rss_itens": {
+   "https://portalmorada.com.br/feed/": [
+    "Ferroviária vence o Bragantino e fica a um empate da final do Paulistão Feminino | 2026-12-10T03:03:19+00:00",
+    "Posto de combustíveis sofre golpe de mais de R$ 47 mil em Araraquara | 2026-12-10T00:37:01+00:00",
+    "Mulher tem bolsa furtada dentro de boate em Araraquara | 2026-12-10T00:32:58+00:00",
+    "Homem é atacado com faca e tem mochila roubada no Centro de Araraquara | 2026-12-10T00:24:11+00:00"
+   ],
+   "https://portalmorada.com.br/comments/feed/": [],
+   "https://portalmorada.com.br/home/feed/": []
+  }
+ },
+ {
+  "site": "https://www.araraquara.sp.gov.br/noticias",
+  "rss": [],
+  "erro": "HTTP Error 403: Forbidden",
+  "pagina_itens": 0,
+  "exemplos": []
+ },
+ {
+  "site": "https://www.camara-arq.sp.gov.br/Noticia",
+  "rss": [],
+  "erro": "",
+  "pagina_itens": 3,
+  "exemplos": [
+   "Concurso Público / Processo Seletivo -> https://www.camara-arq.sp.gov.br/Pagina/Listar/685",
+   "Escola do Legislativo de Araraquara recebe Selo Apel 2026 por ações de formação cidadã -> https://www.camara-arq.sp.gov.br/noticias/escola-do-legislativo-de-araraquara-recebe-selo-apel-2026-por-acoes-de-formacao-cidada",
+   "Câmara elege composição da Mesa Diretora para o biênio 2027/2028 -> https://www.camara-arq.sp.gov.br/noticias/camara-elege-composicao-da-mesa-diretora-para-o-bienio-20272028"
+  ]
+ }
+]
