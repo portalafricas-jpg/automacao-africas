@@ -2,7 +2,7 @@
 import email, imaplib, os, subprocess, sys
 assunto = sys.argv[1] if len(sys.argv) > 1 else "Guia__DEZEMBRO"
 conta, senha = os.environ["GMAIL_CONTA"], os.environ["GMAIL_SENHA_APP"].replace(" ", "").strip()
-m = imaplib.IMAP4_SSL("imap.gmail.com"); m.login(conta, senha); m.select('"[Gmail]/All Mail"')
+m = imaplib.IMAP4_SSL("imap.gmail.com"); m.login(conta, senha); m.select("INBOX")
 typ, ids = m.search(None, "X-GM-RAW", f'"has:attachment filename:{assunto}"')
 ids = ids[0].split()
 print("e-mails achados:", len(ids))
