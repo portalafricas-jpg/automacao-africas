@@ -143,5 +143,25 @@
   "situacao": "ok",
   "detalhe": "ligação funcionando: o robô leu o seu botão e respondeu",
   "em": "09/12/2026 20:47"
+ },
+ {
+  "id": "auto-exposicao-atlantico-de-liberdade-abre-no-rio-em-dezembro",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/exposicao-atlantico-de-liberdade-abre-no-rio-em-dezembro.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 17h07 (materias/2026-12-10-exposicao-atlantico-de-liberdade-abre-no-rio-em-dezembro.json)",
+  "em": "10/12/2026 16:37"
+ },
+ {
+  "id": "auto-valesca-popozuda-e-confirmada-na-carnadoze-2027",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/valesca-popozuda-e-confirmada-na-carnadoze-2027.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 17h07 (materias/2026-12-10-valesca-popozuda-e-confirmada-na-carnadoze-2027.json)",
+  "em": "10/12/2026 16:37"
  }
 ]
