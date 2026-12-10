@@ -2,4 +2,4 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import drive_an
-print("gravado:", drive_an.gravar_foto("https://lh3.googleusercontent.com/d/1hbj_sY8aR3T9xo43OIkaFiW", "teste", "teste-de-gravacao-do-robo"))
+print("gravado:", drive_an.gravar_foto("https://lh3.googleusercontent.com/d/10WS339MK84iDbQsslxLH5RCzyqMX0Aci", "teste", "teste-de-gravacao-do-robo"))
