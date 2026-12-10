@@ -163,5 +163,25 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 17h07 (materias/2026-12-10-valesca-popozuda-e-confirmada-na-carnadoze-2027.json)",
   "em": "10/12/2026 16:37"
+ },
+ {
+  "id": "auto-maioridade-penal-e-juventude-negra-em-debate",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/maioridade-penal-e-juventude-negra-em-debate.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 18h47 (materias/2026-12-10-maioridade-penal-e-juventude-negra-em-debate.json)",
+  "em": "10/12/2026 18:17"
+ },
+ {
+  "id": "auto-sete-terreiros-de-sp-recebem-primeiro-tombamento",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/sete-terreiros-de-sp-recebem-primeiro-tombamento.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em ancestralidade: vai ao ar no site por volta das 18h47 (materias/2026-12-10-sete-terreiros-de-sp-recebem-primeiro-tombamento.json)",
+  "em": "10/12/2026 18:17"
  }
 ]

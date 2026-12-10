@@ -5,7 +5,7 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/maioridade-penal-e-juventude-negra-em-debate/maioridade-penal-e-juventude-negra-em-debate-1.jpg",
  "credito_imagem": "Fotos: Divulgação Pensar Africanamente",
- "publicar_em": "",
+ "publicar_em": "2026-12-10T18:47:40-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/maioridade-penal-e-juventude-negra-em-debate/maioridade-penal-e-juventude-negra-em-debate-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/maioridade-penal-e-juventude-negra-em-debate/maioridade-penal-e-juventude-negra-em-debate-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Pensar Africanamente",
   "empresa": "Pensar Africanamente"
  },
- "pendente": [],
- "origem": "triagem automática 10/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 10/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "10/12/2026 18:17",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/maioridade-penal-e-juventude-negra-em-debate"
 }
