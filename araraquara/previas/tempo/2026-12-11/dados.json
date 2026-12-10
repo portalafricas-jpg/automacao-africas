@@ -1,0 +1,232 @@
+{
+ "araraquara": {
+  "cidade": "Araraquara",
+  "dia": "2026-12-11",
+  "max": 29,
+  "min": 21,
+  "chuva_prob": 85,
+  "chuva_mm": 10.5,
+  "vento": 13,
+  "umidade_min": 63,
+  "umidade_max": 98,
+  "codigo": 95,
+  "texto": "Tempestade",
+  "horas": {
+   "manha": {
+    "temp": 26,
+    "chuva": 0,
+    "codigo": 3
+   },
+   "tarde": {
+    "temp": 28,
+    "chuva": 49,
+    "codigo": 51
+   },
+   "noite": {
+    "temp": 22,
+    "chuva": 78,
+    "codigo": 80
+   }
+  },
+  "fonte": "Open-Meteo"
+ },
+ "climatempo": {
+  "ok": true,
+  "tamanho": 768142,
+  "achou_data": true,
+  "trecho": "11/12): Semana termina com chuva intensa no Sul e temporais pelo Brasil\" class=\"featured-news-main-image\" /> Primavera Previsão Brasil (11/12): Semana termina com chuva intensa no Sul e temporais pelo Brasil Sudeste Instabilidades não dão trégua em SP e temporais devem continuar nos próximos dias Educação Climática Entenda por que as chuvas de dezembro são tão irregulares no Brasil Calor Rio de Janeiro terá calor intenso, com máximas de até 36°C na capital Ver mais notícias Consulte a previsão do tempo e clima para a agricultura e boletins especiais para Araraquara. Acesse Recomendados para você Índices Churrasco<",
+  "temperaturas": [
+   "36"
+  ]
+ },
+ "regiao": [
+  {
+   "cidade": "Matão",
+   "dia": "2026-12-11",
+   "max": 30,
+   "min": 21,
+   "chuva_prob": 84,
+   "chuva_mm": 11.0,
+   "vento": 12,
+   "umidade_min": 62,
+   "umidade_max": 97,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 2,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 28,
+     "chuva": 47,
+     "codigo": 95
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 78,
+     "codigo": 81
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Américo Brasiliense",
+   "dia": "2026-12-11",
+   "max": 30,
+   "min": 21,
+   "chuva_prob": 85,
+   "chuva_mm": 10.2,
+   "vento": 14,
+   "umidade_min": 63,
+   "umidade_max": 99,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 28,
+     "chuva": 37,
+     "codigo": 95
+    },
+    "noite": {
+     "temp": 21,
+     "chuva": 80,
+     "codigo": 80
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "São Carlos",
+   "dia": "2026-12-11",
+   "max": 28,
+   "min": 20,
+   "chuva_prob": 87,
+   "chuva_mm": 6.9,
+   "vento": 14,
+   "umidade_min": 64,
+   "umidade_max": 98,
+   "codigo": 80,
+   "texto": "Pancadas de chuva",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 2,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 27,
+     "chuva": 55,
+     "codigo": 53
+    },
+    "noite": {
+     "temp": 21,
+     "chuva": 84,
+     "codigo": 55
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibaté",
+   "dia": "2026-12-11",
+   "max": 29,
+   "min": 20,
+   "chuva_prob": 87,
+   "chuva_mm": 10.2,
+   "vento": 15,
+   "umidade_min": 65,
+   "umidade_max": 99,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 2,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 27,
+     "chuva": 55,
+     "codigo": 53
+    },
+    "noite": {
+     "temp": 21,
+     "chuva": 84,
+     "codigo": 80
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Taquaritinga",
+   "dia": "2026-12-11",
+   "max": 30,
+   "min": 21,
+   "chuva_prob": 79,
+   "chuva_mm": 13.7,
+   "vento": 13,
+   "umidade_min": 62,
+   "umidade_max": 98,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 29,
+     "chuva": 49,
+     "codigo": 51
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 73,
+     "codigo": 95
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibitinga",
+   "dia": "2026-12-11",
+   "max": 30,
+   "min": 21,
+   "chuva_prob": 79,
+   "chuva_mm": 18.2,
+   "vento": 13,
+   "umidade_min": 65,
+   "umidade_max": 98,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 4,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 30,
+     "chuva": 55,
+     "codigo": 51
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 78,
+     "codigo": 95
+    }
+   },
+   "fonte": "Open-Meteo"
+  }
+ ],
+ "titulo": "Previsão: sexta-feira de tempestade em Araraquara",
+ "linha_fina": "Máxima de 29 graus e mínima de 21 graus, com 85% de chance de chuva. Veja como fica o tempo nas cidades da região."
+}
