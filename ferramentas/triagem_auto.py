@@ -50,6 +50,8 @@ ARQ_PROC = os.path.join(PASTA, "estado", "triagem", "processados.json")
 ARQ_FORCAR = os.path.join(PASTA, "estado", "triagem", "forcar.json")
 # 10/12/2026: páginas de pedido de fotos já enviadas por e-mail numa rodada que não salvou; o robô só recria a espera
 ARQ_RECUPERAR = os.path.join(PASTA, "estado", "triagem", "recuperar.json")
+# conversas para tratar de novo mesmo já tendo resposta nossa (ex.: receberam só o texto 2 e agora a pauta deve ser publicada)
+ARQ_REPROCESSAR = os.path.join(PASTA, "estado", "triagem", "reprocessar.json")
 PASTA_ESPERA = os.path.join(PASTA, "estado", "triagem", "espera-fotos")
 PASTA_FILA_PAINEL = os.path.join(PASTA, "estado", "painel", "fila")
 FILA_EMAIL = os.path.join(PASTA, "emails", "fila-envio")
@@ -388,7 +390,7 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
         data = ""
     dom = de.split("@")[-1]
     rec = recebeu.get(de, []) + [n for e, ns in recebeu.items() if dom not in T.GENERICOS and e.endswith("@" + dom) for n in ns]
-    if T.ja_tratada(rec, data):
+    if T.ja_tratada(rec, data) and tid not in ler(ARQ_REPROCESSAR, []):
         return "ja_tratada"
     texto, anexos, links = T.corpo_e_anexos(msg)
     mat = T.material(anexos, links)
@@ -582,10 +584,11 @@ def main():
         cadastro = ler(os.path.join(PASTA, "assessorias", "cadastro.json"), {}).get("pessoas", [])
         respondidas = T.conversas_respondidas(imap, (agora() - timedelta(days=DIAS + 1)).strftime("%d-%b-%Y"))
         lista = candidatos(imap)
+        reproc = set(ler(ARQ_REPROCESSAR, []))
         for num, tid, de, para_arq in lista:
             if tid in proc:
                 continue
-            if tid in respondidas:
+            if tid in respondidas and tid not in reproc:
                 proc[tid] = {"em": agora().isoformat(timespec="seconds"), "acao": "já respondida por nós"}
                 continue
             if feitos >= MAX_POR_RODADA:
@@ -597,6 +600,9 @@ def main():
                 print(f"  Erro em {de}: {type(e).__name__}: {e}; tento de novo na próxima rodada")
                 continue
             proc[tid] = {"em": agora().isoformat(timespec="seconds"), "acao": r, "de": de}
+            if tid in reproc:
+                reproc.discard(tid)
+                gravar(ARQ_REPROCESSAR, sorted(reproc))
         cuidar_esperas(imap)
     finally:
         try:
