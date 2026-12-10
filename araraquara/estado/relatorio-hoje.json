@@ -2760,12 +2760,20 @@
    "categoria": "falecimento",
    "destino": "publicada",
    "detalhe": "Falecimentos em Santa Cruz das Palmeiras e São Carlos"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "André Luiz assumirá risco ao deixar o Corinthians; entenda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia sobre André Luiz, volante que saiu do Corinthians; é assunto de transferência e liminar na justiça, sem data de jogo, escalação ou resultado. Não se encaixa na régua de nota 6 para os grand"
   }
  ],
  "resumo": {
   "repetida": 147,
   "na fila": 53,
-  "nota baixa": 126,
+  "nota baixa": 127,
   "sem foto": 5,
   "publicada": 9,
   "não abriu": 3,
