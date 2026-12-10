@@ -224,6 +224,13 @@ RSS_VAZIO = f"""<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channe
 
 
 def publicar(mf, linha, agora, usadas):
+    if mf.get("rascunho"):  # já reescrita, esperando foto do banco: não gasta o Claude de novo
+        rs = mf["rascunho"]
+        imagem = foto_reserva(rs["tema_foto"], usadas, agora)
+        if not imagem:
+            return "esperar_foto"
+        return dict(mf, titulo=rs["titulo"], linha_fina=rs["linha_fina"], corpo_html=rs["corpo_html"], imagem=imagem,
+                    credito_imagem="Arquivo Araraquara News", veiculo=rs.get("veiculo", ""), publicado_em=agora.isoformat())
     if "news.google.com" in mf["link"]:
         real = robo.link_real_google(mf["link"])
         if not real:
@@ -262,8 +269,10 @@ def publicar(mf, linha, agora, usadas):
         else:
             imagem, credito = foto_reserva(r.get("tema_foto", "cidade"), usadas, agora), "Arquivo Araraquara News"
             if not imagem:
-                registrar(mf, "sem foto", "foto original proibida e banco de fotos do Drive indisponível")
-                return None
+                mf["rascunho"] = {"titulo": titulo, "linha_fina": robo.cortar_linha_fina(robo.decodificar(r.get("linha_fina"))),
+                                  "corpo_html": corpo, "tema_foto": r.get("tema_foto", "cidade"), "veiculo": original["veiculo"]}
+                registrar(mf, "esperando foto", "foto original proibida e banco de fotos do Drive fechado")
+                return "esperar_foto"
     return dict(mf, titulo=titulo, linha_fina=robo.cortar_linha_fina(robo.decodificar(r.get("linha_fina"))),
                 corpo_html=corpo, imagem=imagem, credito_imagem=credito or "Divulgação", veiculo=original["veiculo"],
                 publicado_em=agora.isoformat())
@@ -391,6 +400,8 @@ def main():
                 log(f"Claude indisponível ({e}); a matéria continua na fila.")
                 pode = False
                 break
+            if pronta == "esperar_foto":
+                continue  # fica na fila até o banco de fotos abrir (ou vencer em 6 horas)
             if pronta == "tentar_de_novo":
                 mf["tentativas"] = mf.get("tentativas", 0) + 1
                 if mf["tentativas"] >= 2:
