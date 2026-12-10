@@ -256,13 +256,103 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "foto original proibida e banco de fotos do Drive indisponível"
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Estudante de 19 anos morre após ser atropelado por caminhonete - São Carlos em Rede",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Atropelamento fatal de estudante de 19 anos em São Carlos (vizinha, região). Fato grave, mas em cidade vizinha, com nota de utilidade para a região; não é serviço nem caso de Araraquara."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Auto de Natal leva música a São Carlos, Araraquara e Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "5: Auto de Natal com apresentações em São Carlos, Araraquara e Matão. Evento cultural com algum interesse, mas o texto da lista é genérico e sem data, local ou serviço claro."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Inscrições abertas para o City Tour deste fim de semana (12 e 13)",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: City Tour de Sorocaba, cidade fora da região de governo de Araraquara e de São Carlos. Sem ligação com a região."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Falecimento de Francisco Benedito Castro, aos 75 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Nota de falecimento de Francisco Benedito Castro, 75 anos. Sem informação de cidade nem relevância pública explícita; pouca utilidade para o leitor."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Concursos do TJSP: inscrições terminam em 10 de dezembro",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Concursos do TJSP, nacional/estadual, sem ligação direta com Araraquara. Prazo encerra amanhã, o que dá algum uso, mas o alcance local é baixo."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Temporal derruba árvores e postes e deixa casas sem luz em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Temporal derrubando árvores e postes e deixando casas sem luz em Araraquara. Interrupção de energia na cidade e previsão de chuva forte: fato grande e serviço essencial interrompido, em andame"
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Inscrições para 220 vagas gratuitas no Cursinho da UFSCar começam nesta quinta-feira",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Inscrições para 220 vagas gratuitas no Cursinho Popular da UFSCar (São Carlos), com processo seletivo começando nesta quinta-feira, 10. Serviço útil com prazo, da região."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Veja quando o trem iluminado de Natal passa por sua cidade",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "4: Trem iluminado de Natal, programação de passagem por cidades. Só entra se a lista de cidades incluir Araraquara ou região; o texto veio vazio, sem informação útil suficiente."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Temporal derruba árvores e postes e deixa casas sem luz em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Inscrições para 220 vagas gratuitas no Cursinho da UFSCar começam nesta quinta-feira",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "esperando foto",
+   "detalhe": "foto original proibida e banco de fotos do Drive fechado"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Estudante de 19 anos morre após ser atropelado por caminhonete - São Carlos em Rede",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "esperando foto",
+   "detalhe": "foto original proibida e banco de fotos do Drive fechado"
   }
  ],
  "resumo": {
   "repetida": 1,
-  "na fila": 6,
-  "nota baixa": 19,
+  "na fila": 9,
+  "nota baixa": 24,
   "sem foto": 5,
-  "publicada": 1
+  "publicada": 1,
+  "não abriu": 1,
+  "esperando foto": 2
  }
 }
