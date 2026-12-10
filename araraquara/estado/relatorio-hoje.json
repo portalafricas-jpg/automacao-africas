@@ -3352,16 +3352,48 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Campanha do Agasalho 2026 em Fernando Prestes"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "10/12/2026",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Item institucional sem conteúdo informativo identificável (título genérico 'Institucional Conasems'), sem fato útil para o morador de Araraquara e região."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Criminosos rendem mãe e filha, roubam joias e dinheiro e fogem após cerco policial na Vila Prado",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Roubo com mãe e filha rendidas e cerco policial na Vila Prado, em Araraquara. Crime na cidade, fato em andamento; vai para policial com prioridade breaking. Não é repetido: não há matéria simi"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Santos lança nova coleção com Umbro e resgata momentos históricos de Pelé",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Lançamento de coleção de marca esportiva com referências a Pelé. Santos é dos quatro grandes, mas notícia de produto/marketing não é jogo, contratação nem notícia urgente; fora da régua (nota 0)."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Criminosos rendem mãe e filha, roubam joias e dinheiro e fogem após cerco policial na Vila Prado",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato ocorreu em São Carlos (Vila Prado, bairro de São Carlos), fora da região de governo de Araraquara e sem ligação direta com Araraquara. Pela régua, crimes de cidades vizinhas fora da l"
   }
  ],
  "resumo": {
   "repetida": 159,
-  "na fila": 75,
-  "nota baixa": 152,
+  "na fila": 76,
+  "nota baixa": 154,
   "sem foto": 6,
   "publicada": 14,
   "não abriu": 6,
   "esperando foto": 2,
-  "recusada pelo redator": 5
+  "recusada pelo redator": 6
  }
 }
