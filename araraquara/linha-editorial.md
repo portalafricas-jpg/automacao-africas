@@ -26,6 +26,11 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - Política: praticamente 100% da cidade (Câmara Municipal, prefeitura, vereadores, orçamento, leis municipais).
   Notícias da Câmara dos Deputados não entram.
 
+## Falecimentos
+- Toda nota de falecimento de Araraquara e região entra, sempre com nota 10, na categoria "falecimento":
+  nome, idade, cidade, local e horário do velório e do sepultamento. Texto curto e respeitoso, sem causa da morte
+  se não estiver no original e sem adjetivos.
+
 ## Agenda e Natal
 - Agenda cultural e eventos gratuitos em Araraquara e na região (shows, Auto de Natal, trem iluminado, feiras, teatro, cinema,
   festas de fim de ano) é conteúdo útil: nota 7, com data, horário e local.
@@ -46,6 +51,8 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   Borborema, Cândido Rodrigues, Dobrada, Fernando Prestes, Gavião Peixoto, Ibitinga, Itápolis, Matão, Motuca, Nova Europa,
   Rincão, Santa Ernestina, Santa Lúcia, Tabatinga, Taquaritinga e Trabiju), em Ibaté e em São Carlos (vizinha), com a mesma régua de utilidade.
   Fato policial ou político dessas cidades vai para "regiao", não para "policial" ou "politica".
+  Ocorrência policial (prisão, operação, tráfico, acidente grave) nas cidades da região vale nota 7.
+- falecimento: notas de falecimento, velório e sepultamento de Araraquara e região.
 
 ## Prioridade
 - breaking: fato grave acontecendo agora ou serviço essencial interrompido na cidade; resultado de jogo da Ferroviária.

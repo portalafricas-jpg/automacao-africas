@@ -19,7 +19,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 import robo  # noqa: E402
 
-CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao"]
+CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao", "falecimento"]
 PRIORIDADES = ["breaking", "alta", "media"]
 TEMAS_FOTO = ["policia", "educacao", "saude", "prefeitura", "regiao", "emprego", "cidade", "nenhum"]
 NOTA_MINIMA = 6
@@ -139,7 +139,8 @@ Reescreva a notícia original seguindo a linha editorial acima à risca: factual
 A decisão de publicar já foi tomada. Recuse somente se o texto original não tiver informação suficiente
 (o quê, quem, onde, quando), se for publicidade ou artigo de opinião. Não invente nada. Confira os limites
 (título 60, linha fina 350, corpo 3.500 caracteres). Escolha tema_foto: policia, educacao, saude, prefeitura,
-regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum). Entregue com a ferramenta entregar_materia."""
+regiao, emprego, cidade ou nenhum (esporte, cultura e falecimento = nenhum).
+Nota de falecimento: texto curto e respeitoso com nome, idade, cidade, velório, sepultamento e horários; nunca recuse. Entregue com a ferramenta entregar_materia."""
 
 
 def editor_chefe(linha, noticias, recentes):
@@ -159,10 +160,12 @@ def redator(linha, noticia):
 
 
 # ---------------- Fotos ----------------
-def foto_proibida(credito, link, imagem):
+def foto_proibida(credito, link, imagem, categoria=""):
     if not imagem:
         return "sem foto"
     c = credito or ""
+    if categoria == "falecimento" and not CREDITO_PROPRIO_JORNAL.search(c):
+        return ""  # nota de falecimento: a foto vem da família ou da funerária
     if CREDITO_ILUSTRATIVA.search(c):
         return f"foto ilustrativa ({c})"
     if CREDITO_LIBERADO.search(c) and not CREDITO_PROPRIO_JORNAL.search(re.sub(CREDITO_LIBERADO, "", c)):
@@ -295,7 +298,7 @@ def publicar(mf, linha, agora, usadas):
         imagem = ""
     if "camara-arq.sp.gov.br" in imagem and not credito:
         credito = "Câmara Municipal de Araraquara"
-    motivo = foto_proibida(credito, mf["link"], imagem) or ("" if imagem_abre(imagem) else "a foto não abre")
+    motivo = foto_proibida(credito, mf["link"], imagem, mf["categoria"]) or ("" if imagem_abre(imagem) else "a foto não abre")
     if motivo:
         log(f"  Foto trocada: {motivo}.")
         do_corpo = next((f for f in original.get("fotos_corpo", []) if not foto_proibida(f["credito"], mf["link"], f["url"]) and imagem_abre(f["url"])), None)
@@ -337,8 +340,20 @@ def main():
             vistos.append(link)
 
     limite = (agora - timedelta(hours=VALIDADE_HORAS)).isoformat()
-    fila = [m for m in fila if m.get("data_original", "") >= limite]
+    limite_24 = (agora - timedelta(hours=24)).isoformat()
+    fila = [m for m in fila if m.get("data_original", "") >= limite or (m.get("semente") and m.get("data_original", "") >= limite_24)]
     recentes = [m for m in fila + publicadas if m.get("data_original", "") >= (agora - timedelta(days=3)).isoformat()]
+
+    vazias = set()
+    for c in CATEGORIAS:
+        try:
+            if "<item>" not in open(os.path.join(PASTA_FEEDS, f"{c}.xml"), encoding="utf-8").read():
+                vazias.add(c)
+        except Exception:
+            vazias.add(c)
+    if vazias:
+        log(f"RSS ainda sem matéria: {', '.join(sorted(vazias))} (janela de 24 horas para essas fontes).")
+    ja_publicados = {m.get("link") for m in publicadas}
 
     # A: buscar
     candidatas = []
@@ -358,11 +373,13 @@ def main():
             primeira["fontes_iniciadas"].append(nome)
             log(f"Fonte nova sem data ({nome}): {len(sem_data) - forcados} antigas anotadas, {forcados} prioritária(s) mantida(s).")
         for item in itens:
-            if item["link"] in vistos_set or any(c["link"] == item["link"] for c in candidatas):
+            semente = fonte.get("categoria") in vazias
+            if (item["link"] in vistos_set and not (semente and item["link"] not in ja_publicados)) or \
+                    any(c["link"] == item["link"] for c in candidatas):
                 continue
             if not item["data"]:
                 item["data"] = datetime.fromisoformat(primeira["links"].setdefault(item["link"], agora.isoformat()))
-            if agora - item["data"] > timedelta(hours=JANELA_HORAS):
+            if agora - item["data"] > timedelta(hours=24 if semente else JANELA_HORAS):
                 marcar(item["link"])
                 continue
             if any(robo.mesmo_fato_palavras(item["titulo"], m.get("titulo_original") or "") for m in recentes) or \
@@ -393,6 +410,8 @@ def main():
             nota = a.get("nota") or 0
             if c["sempre"]:
                 nota = max(nota, 7)
+            if a.get("categoria") == "falecimento":
+                nota = 10  # regra do Washington (10/12/2026): todo falecimento entra
             if a.get("repetida") and not c["sempre"]:
                 registrar(c, "repetida", a.get("motivo", ""))
                 continue
@@ -405,7 +424,8 @@ def main():
             fila.append({"link": c["link"], "titulo_original": c["titulo"], "descricao": c.get("descricao", ""),
                          "imagem_rss": c.get("imagem", ""), "fonte_nome": c["fonte_nome"], "categoria": categoria,
                          "prioridade": a.get("prioridade") if a.get("prioridade") in PRIORIDADES else "media",
-                         "nota": nota, "data_original": c["data"].astimezone(timezone.utc).isoformat(), "criado_em": agora.isoformat()})
+                         "nota": nota, "data_original": c["data"].astimezone(timezone.utc).isoformat(), "criado_em": agora.isoformat(),
+                         "semente": categoria in vazias})
             registrar(fila[-1], "na fila", f"nota {nota}: {a.get('motivo', '')}")
 
     # C: publicar (uma por categoria por rodada)
@@ -427,7 +447,8 @@ def main():
             break
         for mf in sorted([m for m in fila if m["categoria"] == categoria], key=ordem)[:3]:
             breaking = mf["prioridade"] == "breaking"
-            if not breaking and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
+            fora_teto = breaking or categoria == "falecimento"
+            if not fora_teto and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
                 break
             try:
                 pronta = publicar(mf, linha, agora, usadas)
@@ -452,7 +473,7 @@ def main():
             log(f"  RSS {categoria} (Araraquara News): {pronta['titulo']}")
             feitas += 1
             ultima_hora += 1
-            if not breaking:
+            if not fora_teto:
                 no_teto += 1
             break
 

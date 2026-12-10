@@ -344,5 +344,19 @@
   "tipo": "busca",
   "busca": "\"Prefeitura de Matão\"",
   "grupo": 3
+ },
+ {
+  "nome": "Busca falecimento Araraquara",
+  "categoria": "falecimento",
+  "tipo": "busca",
+  "busca": "falecimento Araraquara OR velório Araraquara",
+  "grupo": 0
+ },
+ {
+  "nome": "Busca falecimento região",
+  "categoria": "falecimento",
+  "tipo": "busca",
+  "busca": "\"nota de falecimento\" Matão OR Américo Brasiliense OR Ibitinga OR Taquaritinga OR Itápolis",
+  "grupo": 2
  }
 ]
