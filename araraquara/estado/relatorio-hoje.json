@@ -4192,14 +4192,38 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Assaí abre cinco vagas de emprego em Araraquara"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Motta destina R$ 4,8 milhões em emendas a 19 municípios paulistas",
+   "fonte": "Busca Ibaté",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Emendas parlamentares do deputado federal para 19 municípios paulistas; notícia da Câmara dos Deputados (fora da régua), sem efeito direto identificado em Araraquara. Não é da Câmara Municipal nem "
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Gilmar Santos fala da eleição da Câmara de Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Fala de vereador/político sobre eleição da Câmara de Ibaté, sem fato útil ao morador e sem informação de peso. Cidade da região, mas o conteúdo é declaração sem efeito prático."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "TRABIJU JÁ ESTÁ ILUMINADA PARA O NATAL!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Trabiju ganha praça decorada para o Natal"
   }
  ],
  "resumo": {
   "repetida": 181,
   "na fila": 96,
-  "nota baixa": 195,
+  "nota baixa": 197,
   "sem foto": 6,
-  "publicada": 24,
+  "publicada": 25,
   "não abriu": 10,
   "esperando foto": 2,
   "recusada pelo redator": 10
