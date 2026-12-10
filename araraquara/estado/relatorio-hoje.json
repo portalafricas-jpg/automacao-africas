@@ -3384,12 +3384,60 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o fato ocorreu em São Carlos (Vila Prado, bairro de São Carlos), fora da região de governo de Araraquara e sem ligação direta com Araraquara. Pela régua, crimes de cidades vizinhas fora da l"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Guarda Municipal registra primeira prisão durante Operação Natal Seguro em São Carlos",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime/prisão em São Carlos vai para policial com a cidade no título. Fora de Araraquara, só entra com ocorrência policial, que vale nota 7 na região; aqui São Carlos é cidade vizinha fora da l"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "VICE-CAMPEÕES DA COPA REIS!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia da região sem conteúdo informativo (título sem texto, possivelmente post de comemoração de time amador). Sem fato útil identificável para o morador; release sem informação útil."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "TRABIJU JÁ ESTÁ ILUMINADA PARA O NATAL!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Iluminação de Natal de Trabiju, cidade da região, de Prefeitura oficial. Entra só como notícia de engajamento/agenda leve; sem data, horário ou serviço, abaixo da nota de corte útil. Pouco con"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Justiça suspende posse de presidente do Corinthians e determina perícia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians é um dos quatro grandes, mas é decisão de bastidor e política interna do clube (posse de presidente, eleição, perícia de votação). Pela régua, política interna do clube vale nota 0"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "VÔLEI FEMININO DE TRABIJU CONQUISTA O 3º LUGAR NA REGIÃO!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Vôlei feminino de Trabiju em 3º lugar regional: resultado sem informação útil ao morador, release esportivo sem texto. Não atende régua de esporte amador da cidade nem serviço útil."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Meia emprestado pelo Fluminense retorna após fim de vínculo com Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense e Santos: bastidor de contratação futura sem jogo, data ou escalação. Notícia de futebol de quatro grandes sem informação do próximo jogo; nota 0 (contratação sem urgência)."
   }
  ],
  "resumo": {
   "repetida": 159,
-  "na fila": 76,
-  "nota baixa": 154,
+  "na fila": 79,
+  "nota baixa": 157,
   "sem foto": 6,
   "publicada": 14,
   "não abriu": 6,
