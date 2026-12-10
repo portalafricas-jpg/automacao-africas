@@ -560,16 +560,20 @@
    "email": "assessoria@unidosdevilaisabel.com.br",
    "nome": "Unidos de Vila Isabel",
    "primeiro": "Unidos de Vila Isabel",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-10-convite-g2-assessoria-unidosdevilaisabel-com-br.json",
+   "enviado_em": "2026-12-10T10:17:36-03:00"
   },
   {
    "grupo": 2,
    "email": "canalmocidade@gmail.com",
    "nome": "Mocidade Independente de Padre Miguel",
    "primeiro": "Mocidade Independente de Padre Miguel",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-10-convite-g2-canalmocidade-gmail-com.json",
+   "enviado_em": "2026-12-10T10:17:36-03:00"
   },
   {
    "grupo": 2,
