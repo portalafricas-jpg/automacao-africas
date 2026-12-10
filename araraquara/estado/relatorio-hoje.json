@@ -3792,14 +3792,54 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Câmara de Araraquara concede título de cidadão a subtenente"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Programação de Natal de Matão começa no dia 11 de dezembro",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Programação de Natal de Matão: agenda cultural/festiva gratuita em cidade da região, com data útil. Nota 7 pela régua de agenda e Natal."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Descarte irregular de resíduos atípicos provoca obstruções e prejudica o tratamento do esgoto",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Descarte irregular de resíduos em Matão ou região; assunto de serviço de esgoto sem urgência nem prazo para o morador. Fica abaixo da linha de entrada, nota baixa."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Futebol de base Escolinha de Trabiju é vice-campeã da Copa Reis Sub-14 A escolinha chegou à final da Copa Reis Sub-14 em",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Futebol de base de Trabiju, vice-campeonato em torneio amador de Borborema. Não é Ferroviária nem grande de SP e não tem efeito amplo na cidade."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "SURTO NA REGIÃO Sarna humana avança em cidades do interior paulista Matão e Casa Branca somam dezenas de casos, e a auto",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Surto de sarna humana em Matão e Casa Branca (Casa Branca fora da região de governo, mas Matão é da região). Tema de saúde pública com alerta à população, útil ao morador da região; nota moder"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "SP repassa R$ 400,2 milhões e amplia oferta de saúde na região de Araraquara com 378 novos leitos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "SP repassa R$ 400,2 mi e cria 378 leitos na região"
   }
  ],
  "resumo": {
   "repetida": 170,
-  "na fila": 88,
-  "nota baixa": 173,
+  "na fila": 90,
+  "nota baixa": 175,
   "sem foto": 6,
-  "publicada": 18,
+  "publicada": 19,
   "não abriu": 8,
   "esperando foto": 2,
   "recusada pelo redator": 9
