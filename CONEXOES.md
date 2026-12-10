@@ -101,6 +101,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - alarme-repetidas.yml: Alarme de matérias repetidas (agendado (UTC): 30 10 * * *). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN
 - an-descobrir-regiao.yml: Araraquara News - testar fontes da regiao (acionado sob demanda ou pelo cron-job.org)
 - an-descobrir.yml: Araraquara News - testar fontes (acionado sob demanda ou pelo cron-job.org)
+- an-drive-codigo.yml: Araraquara News - guardar autorização do Drive (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET
 - an-drive-link.yml: Araraquara News - link de autorização do Drive (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, YT_CLIENT_ID
 - an-ponte.yml: Araraquara News - ponte Cloudflare (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - an-tempo.yml: Araraquara News - previsão do tempo (modelo, não publica) (acionado sob demanda ou pelo cron-job.org)
@@ -185,7 +186,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
 - ANTHROPIC_API_KEY: alarme-repetidas.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml
-- CLOUDFLARE_API_TOKEN: an-ponte.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, triagem.yml
+- CLOUDFLARE_API_TOKEN: an-drive-codigo.yml, an-ponte.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, triagem.yml
 - FB_PAGE_ID: ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, calendario-montar.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, robo.yml, short-materia.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
 - GMAIL_CONTA: an-drive-link.yml, ao-vivo.yml, assessorias-envio.yml, campanha-convites.yml, comentarios.yml, enviar-email.yml, limpar-rascunhos.yml, linkedin.yml, painel-acoes.yml, painel-numeros.yml, pedido-escolas.yml, previa-tratamento.yml, redes.yml, robo.yml, teste-hyperframes.yml, teste-radar-hyperframes.yml, threads.yml, triagem.yml
@@ -195,8 +196,8 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - META_PAGE_TOKEN: ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - META_USER_TOKEN: ao-vivo.yml, apagar-duplicados.yml, concorrentes.yml, conferir-arrobas.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, teste-contas-meta.yml, teste-meta.yml, ver-post-instagram.yml
 - UNSPLASH_ACCESS_KEY: an-transito.yml, robo.yml
-- YT_CLIENT_ID: an-drive-link.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
-- YT_CLIENT_SECRET: painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
+- YT_CLIENT_ID: an-drive-codigo.yml, an-drive-link.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
+- YT_CLIENT_SECRET: an-drive-codigo.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 - YT_REFRESH_TOKEN: painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 
 <!-- AUTOMATICO:FIM -->
