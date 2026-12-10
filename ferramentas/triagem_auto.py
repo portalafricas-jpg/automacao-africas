@@ -143,6 +143,88 @@ def mensagem_da_conversa(imap, tid, de=""):
     return None
 
 
+# ---------------------------------------------------------------- conversa inteira + documentos anexos (10/12/2026)
+def mensagens_do_remetente(imap, tid, de):
+    """Todas as mensagens da conversa enviadas pela assessoria (ex.: texto num e-mail, fotos no "Re:" seguinte)."""
+    _, ids = imap.search(None, "X-GM-THRID", tid)
+    saida = []
+    for n in (ids[0].split() if ids and ids[0] else []):
+        _, partes = imap.fetch(n, "(BODY.PEEK[])")
+        m = email.message_from_bytes(partes[0][1])
+        if parseaddr(m.get("From", ""))[1].lower() == de:
+            saida.append(m)
+    return saida
+
+
+def documentos(msg):
+    """Texto e fotos de dentro dos anexos .docx e .pdf (o release muitas vezes vem só no Word). Devolve (texto, [(nome, bytes)])."""
+    import zipfile
+    textos, fotos = [], []
+    for p in msg.walk():
+        nome = T.texto_cab(p.get_filename() or "")
+        low = nome.lower()
+        if not low.endswith((".docx", ".pdf")):
+            continue
+        dados = p.get_payload(decode=True) or b""
+        try:
+            if low.endswith(".docx"):
+                z = zipfile.ZipFile(io.BytesIO(dados))
+                xml = z.read("word/document.xml").decode("utf-8", "ignore")
+                xml = re.sub(r"</w:p>", "\n", xml)
+                txt = re.sub(r"<[^>]+>", "", xml)
+                for arq in z.namelist():
+                    if arq.startswith("word/media/") and arq.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
+                        fotos.append((f"{nome} - {arq.rsplit('/', 1)[-1]}", z.read(arq)))
+            else:
+                from pypdf import PdfReader
+                txt = "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(dados)).pages[:15])
+            import html as H
+            txt = re.sub(r"\n{3,}", "\n\n", H.unescape(txt)).strip()
+            if txt:
+                textos.append(f"[Anexo: {nome}]\n{txt[:12000]}")
+        except Exception as e:
+            print(f"  Anexo {nome} não abriu: {type(e).__name__}")
+    return "\n\n".join(textos), fotos
+
+
+def conteudo_completo(imap, msg, tid, de):
+    """Junta corpo, anexos, links e fotos de todas as mensagens da assessoria na conversa, mais o texto dos .docx/.pdf."""
+    try:
+        msgs = mensagens_do_remetente(imap, tid, de) or [msg]
+    except Exception:
+        msgs = [msg]
+    textos, anexos, links, fotos = [], [], [], []
+    for m in msgs:
+        t, a, l = T.corpo_e_anexos(m)
+        dt, df = documentos(m)
+        textos.append("\n\n".join(x for x in (t, dt) if x))
+        anexos += a
+        links += l
+        fotos += imagens_do_email(m, l) + df
+    vistos, unicas = set(), []
+    for nome, dados in fotos:
+        h = hashlib.sha1(dados).hexdigest()
+        if h not in vistos:
+            vistos.add(h)
+            unicas.append((nome, dados))
+    return "\n\n--- mensagem seguinte da mesma conversa ---\n\n".join(x for x in textos if x), anexos, links, unicas[:12]
+
+
+def ja_espera_fotos(tid, de=""):
+    """Já existe pedido de fotos para esta conversa (ou para este remetente): não manda outro."""
+    for arq in glob.glob(os.path.join(PASTA_ESPERA, "*.json")):
+        e = ler(arq, {})
+        if e.get("conversa") == tid or (de and e.get("de") == de):
+            return True
+    return False
+
+
+def encerrar_esperas(tid):
+    for arq in glob.glob(os.path.join(PASTA_ESPERA, "*.json")):
+        if ler(arq, {}).get("conversa") == tid:
+            os.remove(arq)
+
+
 def imagens_do_email(msg, links):
     """Fotos anexas (e inline com nome) e arquivos únicos do Google Drive. Devolve [(nome, bytes)]."""
     out = []
@@ -150,7 +232,7 @@ def imagens_do_email(msg, links):
         if p.is_multipart() or not p.get_content_type().startswith("image/"):
             continue
         dados = p.get_payload(decode=True) or b""
-        if len(dados) < 40_000:      # ícones, logos e assinaturas
+        if len(dados) < 12_000:      # ícones, logos e assinaturas (10/12: foto do WhatsApp é leve e tem de passar)
             continue
         out.append((T.texto_cab(p.get_filename() or "") or f"imagem-{len(out) + 1}.jpg", dados))
     for l in links:
@@ -177,7 +259,7 @@ def preparar(fotos):
             im = ImageOps.exif_transpose(Image.open(io.BytesIO(dados))).convert("RGB")
         except Exception:
             continue
-        if min(im.size) < 700:
+        if min(im.size) < 480:       # 10/12/2026: antes 700, barrava foto de WhatsApp
             continue
         cam = os.path.join(TMP, hashlib.sha1(dados).hexdigest()[:12] + ".jpg")
         im.save(cam, "JPEG", quality=90)
@@ -392,8 +474,9 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     rec = recebeu.get(de, []) + [n for e, ns in recebeu.items() if dom not in T.GENERICOS and e.endswith("@" + dom) for n in ns]
     if T.ja_tratada(rec, data) and tid not in ler(ARQ_REPROCESSAR, []):
         return "ja_tratada"
-    texto, anexos, links = T.corpo_e_anexos(msg)
+    texto, anexos, links, fotos_email = conteudo_completo(imap, msg, tid, de)
     mat = T.material(anexos, links)
+    mat["fotos_anexas"] = max(mat["fotos_anexas"], len(fotos_email))
     c, _ = T.classificar(f"{nome_rem} <{de}>", assunto, data, texto, mat)
     if para_arq and c.get("tipo") in ("pauta_assessoria", "nao_pauta"):
         c["araraquara"] = True
@@ -417,7 +500,7 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     print(f"- {data} | {de} | {c.get('tipo')} | {acao}{' + Araraquara News' if vai_an else ''} | {assunto[:70]}")
     res_an = ""
     if vai_an:
-        res_an = AN.tratar(msg, de, assunto, p["contexto"], links, preparar(imagens_do_email(msg, links)), conferir_fotos,
+        res_an = AN.tratar(msg, de, assunto, p["contexto"], links, preparar(fotos_email), conferir_fotos,
                            f"e-mail de {de} ({data})")
         if acao in ("araraquara", "fora_linha") or de in T.NOSSOS:
             return res_an
@@ -442,8 +525,10 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
         return res_an or acao          # ignorar, araraquara, fora_linha, passou, nada, material
     if ja_publicada(c.get("titulo_pauta", ""), c.get("resumo", "")):
         return "ja_publicada"
-    fotos = preparar(imagens_do_email(msg, links))
+    fotos = preparar(fotos_email)
     aprovadas, credito = conferir_fotos(fotos, p["contexto"]) if fotos else ([], "")
+    if not aprovadas and ja_espera_fotos(tid, de):     # o pedido de fotos já foi para esta pauta: não manda de novo
+        return "espera_fotos"
     if not aprovadas:
         pedir_fotos(p, "sem foto real" if not fotos else "fotos não passaram na conferência foto × nome")
         return "texto5"
@@ -451,6 +536,7 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     if not s:
         print("  Não montada:", motivo)
         return "recusada:" + motivo[:60]
+    encerrar_esperas(tid)      # a matéria saiu: o pedido de fotos antigo desta pauta não vale mais
     print("  Matéria pronta (entra sozinha em 30 minutos):", s)
     return "publicada:" + s
 
