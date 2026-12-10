@@ -1,0 +1,210 @@
+[
+ {
+  "nome": "Câmara Municipal de Araraquara",
+  "categoria": "politica",
+  "tipo": "pagina",
+  "url": "https://www.camara-arq.sp.gov.br/Noticia",
+  "padrao_link": "/noticias/",
+  "sempre": true
+ },
+ {
+  "nome": "Portal Morada",
+  "categoria": "cotidiano",
+  "tipo": "rss",
+  "url": "https://portalmorada.com.br/feed/"
+ },
+ {
+  "nome": "São Carlos Agora",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://www.saocarlosagora.com.br/feed"
+ },
+ {
+  "nome": "g1 São Carlos e Araraquara",
+  "categoria": "cotidiano",
+  "tipo": "pagina",
+  "url": "https://g1.globo.com/sp/sao-carlos-regiao/",
+  "padrao_link": "/sao-carlos-regiao/noticia/"
+ },
+ {
+  "nome": "Futebol Interior - Ferroviária",
+  "categoria": "esporte",
+  "tipo": "rss",
+  "url": "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/",
+  "exigir": "ferrovi|guerreira|gren[aá]"
+ },
+ {
+  "nome": "Futebol Interior",
+  "categoria": "esporte",
+  "tipo": "rss",
+  "url": "https://www.futebolinterior.com.br/rss/",
+  "exigir": "ferrovi|guerreira|gren[aá]"
+ },
+ {
+  "nome": "iG Esporte",
+  "categoria": "esporte",
+  "tipo": "rss",
+  "url": "https://esporte.ig.com.br/rss/",
+  "exigir": "corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor"
+ },
+ {
+  "nome": "Câmara dos Deputados",
+  "categoria": "politica",
+  "tipo": "rss",
+  "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias"
+ },
+ {
+  "nome": "Busca Prefeitura de Araraquara",
+  "categoria": "cotidiano",
+  "tipo": "busca",
+  "busca": "\"Prefeitura de Araraquara\"",
+  "grupo": 0
+ },
+ {
+  "nome": "Busca Araraquara",
+  "categoria": "cotidiano",
+  "tipo": "busca",
+  "busca": "Araraquara",
+  "grupo": 1
+ },
+ {
+  "nome": "Busca Câmara de Araraquara",
+  "categoria": "politica",
+  "tipo": "busca",
+  "busca": "\"Câmara de Araraquara\" OR \"vereador\" Araraquara",
+  "grupo": 2
+ },
+ {
+  "nome": "Busca Ferroviária",
+  "categoria": "esporte",
+  "tipo": "busca",
+  "busca": "Ferroviária Araraquara OR \"Guerreiras Grenás\"",
+  "grupo": 3
+ },
+ {
+  "nome": "Busca Américo Brasiliense",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Américo Brasiliense\" SP",
+  "grupo": 0
+ },
+ {
+  "nome": "Busca Boa Esperança do Sul",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Boa Esperança do Sul\" SP",
+  "grupo": 1
+ },
+ {
+  "nome": "Busca Borborema",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Borborema\" SP",
+  "grupo": 2
+ },
+ {
+  "nome": "Busca Cândido Rodrigues",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Cândido Rodrigues\" SP",
+  "grupo": 3
+ },
+ {
+  "nome": "Busca Dobrada",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Dobrada\" SP",
+  "grupo": 0
+ },
+ {
+  "nome": "Busca Fernando Prestes",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Fernando Prestes\" SP",
+  "grupo": 1
+ },
+ {
+  "nome": "Busca Gavião Peixoto",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Gavião Peixoto\" SP",
+  "grupo": 2
+ },
+ {
+  "nome": "Busca Ibitinga",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Ibitinga\" SP",
+  "grupo": 3
+ },
+ {
+  "nome": "Busca Itápolis",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Itápolis\" SP",
+  "grupo": 0
+ },
+ {
+  "nome": "Busca Matão",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Matão\" SP",
+  "grupo": 1
+ },
+ {
+  "nome": "Busca Motuca",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Motuca\" SP",
+  "grupo": 2
+ },
+ {
+  "nome": "Busca Nova Europa",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Nova Europa\" SP",
+  "grupo": 3
+ },
+ {
+  "nome": "Busca Rincão",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Rincão\" SP",
+  "grupo": 0
+ },
+ {
+  "nome": "Busca Santa Ernestina",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Santa Ernestina\" SP",
+  "grupo": 1
+ },
+ {
+  "nome": "Busca Santa Lúcia",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Santa Lúcia\" SP",
+  "grupo": 2
+ },
+ {
+  "nome": "Busca Tabatinga",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Tabatinga\" SP",
+  "grupo": 3
+ },
+ {
+  "nome": "Busca Taquaritinga",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Taquaritinga\" SP",
+  "grupo": 0
+ },
+ {
+  "nome": "Busca Trabiju",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Trabiju\" SP",
+  "grupo": 1
+ }
+]

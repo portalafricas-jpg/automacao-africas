@@ -1,0 +1,430 @@
+"""Robô do Araraquara News (fase 1, 10/12/2026).
+
+Lê as fontes de araraquara/fontes.json, o editor-chefe (Claude) dá nota e categoria, o redator reescreve
+na linha editorial do Araraquara News (factual, local, antirracista) e o robô grava um RSS por categoria
+em araraquara/feeds/<categoria>.xml, que o site lê. Usa as ferramentas do robô do Áfricas (robo.py),
+mas com arquivos, regras e categorias próprios: um não mexe no outro.
+"""
+import html
+import json
+import os
+import random
+import re
+import sys
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urljoin, urlparse
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(AQUI))
+import robo  # noqa: E402
+
+CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao"]
+PRIORIDADES = ["breaking", "alta", "media"]
+TEMAS_FOTO = ["policia", "educacao", "saude", "prefeitura", "regiao", "emprego", "cidade", "nenhum"]
+NOTA_MINIMA = 6
+JANELA_HORAS = 3            # notícia com mais de 3 horas não entra (sites locais publicam menos)
+VALIDADE_HORAS = 6          # na fila, vale até 6 horas
+TETO_DIA = 30               # no máximo 30 matérias por dia (breaking fora do teto)
+TETO_HORA = 4
+HORA_INICIO = 6
+MINUTO_PARTIDA = 2          # o robô do Áfricas parte em :02, :17, :32, :47 e aciona este junto
+MINUTOS_PARA_PUBLICAR = 9
+MAX_TRIAGEM = 50
+SITE = "https://www.araraquaranews.com.br"
+FUSO_SP = robo.FUSO_SP
+
+ARQ_FONTES = os.path.join(AQUI, "fontes.json")
+ARQ_LINHA = os.path.join(AQUI, "linha-editorial.md")
+ARQ_BANCO = os.path.join(AQUI, "banco-fotos.json")
+PASTA_ESTADO = os.path.join(AQUI, "estado")
+PASTA_FEEDS = os.path.join(AQUI, "feeds")
+ARQ_FILA = os.path.join(PASTA_ESTADO, "fila.json")
+ARQ_VISTOS = os.path.join(PASTA_ESTADO, "vistos.json")
+ARQ_PUBLICADAS = os.path.join(PASTA_ESTADO, "publicadas.json")
+ARQ_PRIMEIRA = os.path.join(PASTA_ESTADO, "primeira-vez.json")
+ARQ_BANCO_CACHE = os.path.join(PASTA_ESTADO, "banco-fotos-cache.json")
+ARQ_RELATORIO = os.path.join(PASTA_ESTADO, "relatorio-hoje.json")
+
+# Fotos destes créditos não podem ser usadas (regra do Washington, 10/12/2026): troca pela foto do banco do Drive.
+CREDITO_PROIBIDO = re.compile(r"g1|globo|s[aã]o carlos agora|portal morada|araraquara agora|willian oliveira|tv tem|eptv", re.I)
+DOMINIO_PROIBIDO = ("g1.globo.com", "globo.com", "saocarlosagora.com.br", "portalmorada.com.br", "araraquaraagora.com")
+# Na primeira leitura de uma página sem data, o que casar com isto entra mesmo assim (fatos de ontem que são prioridade).
+FORCAR_PRIMEIRA_VEZ = re.compile(r"mesa diretora|comando da c[aâ]mara|presid[eê]ncia da c[aâ]mara", re.I)
+
+log = robo.log
+RELATORIO = []
+
+
+def registrar(item, destino, detalhe=""):
+    RELATORIO.append({"hora": datetime.now(FUSO_SP).strftime("%H:%M"), "titulo": (item.get("titulo_original") or item.get("titulo") or "")[:120],
+                      "fonte": item.get("fonte_nome", ""), "categoria": item.get("categoria", ""), "destino": destino, "detalhe": detalhe[:200]})
+
+
+def ler_pagina(fonte):
+    """Página de notícias sem RSS: pega os links que casam com o padrão da fonte."""
+    url, padrao = fonte["url"], fonte.get("padrao_link", "")
+    try:
+        pagina = robo.baixar(url)
+    except Exception as e:
+        log(f"  Erro ao ler {url}: {e}")
+        return []
+    itens, vistos = [], set()
+    for href, texto in re.findall(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', pagina, flags=re.S | re.I):
+        link = urljoin(url, html.unescape(href))
+        titulo = re.sub(r"\s+", " ", robo.decodificar(re.sub(r"<[^>]+>", " ", texto))).strip()
+        if padrao and padrao not in link:
+            continue
+        if link in vistos or len(titulo) < 25 or urlparse(link).netloc != urlparse(url).netloc:
+            continue
+        vistos.add(link)
+        itens.append({"titulo": titulo, "link": link, "data": None, "imagem": "", "descricao": ""})
+    return itens[:25]
+
+
+def ler_fonte(fonte, rodada):
+    if fonte.get("tipo") == "pagina":
+        itens = ler_pagina(fonte)
+    else:
+        itens = robo.ler_fonte(fonte, rodada)
+    if fonte.get("exigir"):
+        r = re.compile(fonte["exigir"], re.I)
+        itens = [i for i in itens if r.search(i["titulo"] + " " + i.get("descricao", ""))]
+    return itens
+
+
+# ---------------- Claude ----------------
+FERRAMENTA_EDITOR = {
+    "name": "avaliar_noticias",
+    "description": "Registra a avaliação do editor-chefe para cada notícia nova.",
+    "input_schema": {"type": "object", "properties": {"avaliacoes": {"type": "array", "items": {"type": "object", "properties": {
+        "id": {"type": "integer"},
+        "nota": {"type": "integer", "minimum": 0, "maximum": 10},
+        "categoria": {"type": "string", "enum": CATEGORIAS},
+        "prioridade": {"type": "string", "enum": PRIORIDADES},
+        "repetida": {"type": "boolean"},
+        "motivo": {"type": "string"},
+    }, "required": ["id", "nota", "categoria", "prioridade", "repetida", "motivo"]}}}, "required": ["avaliacoes"]},
+}
+
+FERRAMENTA_REDATOR = {
+    "name": "entregar_materia",
+    "description": "Entrega a matéria reescrita (ou a recusa).",
+    "input_schema": {"type": "object", "properties": {
+        "aprovada": {"type": "boolean"},
+        "motivo": {"type": "string"},
+        "titulo": {"type": "string", "description": "até 60 caracteres"},
+        "linha_fina": {"type": "string", "description": "até 350 caracteres"},
+        "corpo_html": {"type": "string", "description": "HTML só com h2, p, strong e a href dos links úteis; sem crédito ao site de origem"},
+        "tema_foto": {"type": "string", "enum": TEMAS_FOTO, "description": "tema da foto de reserva, caso a foto original não possa ser usada"},
+    }, "required": ["aprovada", "motivo"]},
+}
+
+INSTRUCAO_EDITOR = """
+
+## Sua função agora: EDITOR-CHEFE do Araraquara News (decide, não escreve)
+Para cada notícia nova (título e resumo), dê nota de 0 a 10 pela régua da linha editorial acima, a categoria,
+a prioridade e diga se é repetida (mesmo fato de outra notícia da lista ou de matéria do portal dos últimos 3 dias;
+só não é repetida se trouxer fato novo de verdade). Notícias marcadas [SEMPRE] são da Câmara ou da Prefeitura de
+Araraquara: entram sempre, nota mínima 7. Use a ferramenta avaliar_noticias."""
+
+INSTRUCAO_REDATOR = """
+
+## Sua função agora: REDATOR do Araraquara News
+Reescreva a notícia original seguindo a linha editorial acima à risca: factual, útil, local, antirracista.
+A decisão de publicar já foi tomada. Recuse somente se o texto original não tiver informação suficiente
+(o quê, quem, onde, quando), se for publicidade ou artigo de opinião. Não invente nada. Confira os limites
+(título 60, linha fina 350, corpo 3.500 caracteres). Escolha tema_foto: policia, educacao, saude, prefeitura,
+regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum). Entregue com a ferramenta entregar_materia."""
+
+
+def editor_chefe(linha, noticias, recentes):
+    lista = "\n".join(f"{n['id']}. {'[SEMPRE] ' if n.get('sempre') else ''}{n['titulo']} | {n.get('descricao', '')[:250]}" for n in noticias)
+    portal = "\n".join(f"- {r.get('titulo_original') or r.get('titulo')}" for r in recentes[-120:]) or "nenhuma"
+    pedido = (f"DATA DE HOJE: {datetime.now(FUSO_SP):%d/%m/%Y %H:%M}\n\nNOTÍCIAS NOVAS:\n{lista}\n\n"
+              f"MATÉRIAS DO PORTAL NOS ÚLTIMOS 3 DIAS:\n{portal}")
+    r = robo.enviar_claude(INSTRUCAO_EDITOR, pedido, FERRAMENTA_EDITOR, fixo=linha)
+    return {a.get("id"): a for a in r.get("avaliacoes", []) if isinstance(a, dict)}
+
+
+def redator(linha, noticia):
+    pedido = (f"Veículo de origem: {noticia['veiculo']}\nLink: {noticia['link']}\nData: {noticia['data_texto']}\n"
+              f"Título original: {noticia['titulo']}\nLinks úteis: {json.dumps(noticia['links_uteis'], ensure_ascii=False)}\n\n"
+              f"Texto original:\n{noticia['texto'][:10000]}")
+    return robo.enviar_claude(INSTRUCAO_REDATOR, pedido, FERRAMENTA_REDATOR, fixo=linha)
+
+
+# ---------------- Fotos ----------------
+def foto_proibida(credito, link, imagem):
+    if not imagem:
+        return "sem foto"
+    dominio = urlparse(link).netloc.lower()
+    if any(dominio.endswith(d) for d in DOMINIO_PROIBIDO):
+        return "foto de site parceiro/concorrente (regra do Araraquara News)"
+    if CREDITO_PROIBIDO.search(credito or ""):
+        return f"crédito proibido ({credito})"
+    if dominio.endswith("sp.gov.br") or dominio.endswith("leg.br") or dominio.endswith("gov.br"):
+        return ""  # fotos de prefeitura e câmara: uso livre com crédito
+    return robo.foto_nao_pode(credito, "", link, False, imagem)
+
+
+def fotos_do_banco(tema, agora):
+    """Lista as fotos das pastas do Drive (só funciona com a pasta como 'qualquer pessoa com o link')."""
+    cache = robo.ler_json(ARQ_BANCO_CACHE, {})
+    if tema in cache and cache[tema].get("dia") == agora.date().isoformat():
+        return cache[tema]["fotos"]
+    pastas = robo.ler_json(ARQ_BANCO, {}).get(tema, [])
+    fotos = []
+    for pasta in pastas:
+        try:
+            pagina = robo.baixar(f"https://drive.google.com/embeddedfolderview?id={pasta}#grid")
+            ids = re.findall(r"/file/d/([A-Za-z0-9_-]{20,})", pagina)
+            fotos += [f"https://lh3.googleusercontent.com/d/{i}" for i in dict.fromkeys(ids)]
+        except Exception as e:
+            log(f"  Banco de fotos ({tema}) não abriu: {e}")
+    cache[tema] = {"dia": agora.date().isoformat(), "fotos": fotos}
+    robo.salvar_json(ARQ_BANCO_CACHE, cache)
+    return fotos
+
+
+def foto_reserva(tema, usadas, agora):
+    for t in ([tema] if tema in TEMAS_FOTO and tema != "nenhum" else []) + ["cidade"]:
+        fotos = [f for f in fotos_do_banco(t, agora) if f not in usadas] or fotos_do_banco(t, agora)
+        if fotos:
+            return random.choice(fotos)
+    return ""
+
+
+# ---------------- RSS ----------------
+def montar_rss(m):
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>Araraquara News</title>
+<link>{SITE}</link>
+<description>Araraquara News</description>
+<language>pt-br</language>
+<item>
+<title><![CDATA[{robo.cdata(m['titulo'])}]]></title>
+<link>{html.escape(m['link'], quote=False)}</link>
+<guid isPermaLink="true">{html.escape(m['link'], quote=False)}</guid>
+<description><![CDATA[{robo.cdata(m['linha_fina'])}]]></description>
+<content:encoded><![CDATA[{robo.cdata(m['corpo_html'])}]]></content:encoded>
+<category>{m['categoria']}</category>
+<media:content url="{html.escape(m['imagem'] or '', quote=True)}" medium="image" />
+<media:description type="plain">{html.escape(m['credito_imagem'] or 'Divulgação', quote=False)}</media:description>
+<pubDate>{robo.data_rss(datetime.now(timezone.utc))}</pubDate>
+</item>
+</channel>
+</rss>"""
+
+
+RSS_VAZIO = f"""<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Araraquara News</title>
+<link>{SITE}</link><description>Sem postagens no momento</description><language>pt-br</language></channel></rss>"""
+
+
+def publicar(mf, linha, agora, usadas):
+    if "news.google.com" in mf["link"]:
+        real = robo.link_real_google(mf["link"])
+        if not real:
+            registrar(mf, "não abriu", "link do Google Notícias")
+            return None
+        mf["link"] = real
+    original = robo.extrair_materia(mf["link"], mf["titulo_original"], mf.get("descricao", ""))
+    if len(original["texto"]) < 400:
+        registrar(mf, "não abriu", "texto original curto ou bloqueado")
+        return None
+    data = datetime.fromisoformat(mf["data_original"])
+    noticia = {"titulo": mf["titulo_original"], "link": mf["link"], "veiculo": original["veiculo"], "texto": original["texto"],
+               "links_uteis": original["links_uteis"], "data_texto": data.astimezone(FUSO_SP).strftime("%d/%m/%Y %H:%M")}
+    try:
+        r = redator(linha, noticia)
+    except robo.ErroAPI:
+        raise
+    except Exception as e:
+        log(f"  Resposta inválida do redator: {e}")
+        return "tentar_de_novo"
+    if not r.get("aprovada"):
+        registrar(mf, "recusada pelo redator", r.get("motivo", ""))
+        return None
+    corpo = robo.limpar_html(r.get("corpo_html"), [l["url"] for l in original["links_uteis"]])
+    titulo = robo.decodificar(r.get("titulo"))
+    if not titulo or not corpo:
+        return "tentar_de_novo"
+    imagem = original["imagem"] or mf.get("imagem_rss", "")
+    credito = original["credito_foto"]
+    motivo = foto_proibida(credito, mf["link"], imagem)
+    if motivo:
+        log(f"  Foto trocada: {motivo}.")
+        do_corpo = next((f for f in original.get("fotos_corpo", []) if not foto_proibida(f["credito"], mf["link"], f["url"])), None)
+        if do_corpo:
+            imagem, credito = do_corpo["url"], do_corpo["credito"]
+        else:
+            imagem, credito = foto_reserva(r.get("tema_foto", "cidade"), usadas, agora), "Arquivo Araraquara News"
+            if not imagem:
+                registrar(mf, "sem foto", "foto original proibida e banco de fotos do Drive indisponível")
+                return None
+    return dict(mf, titulo=titulo, linha_fina=robo.cortar_linha_fina(robo.decodificar(r.get("linha_fina"))),
+                corpo_html=corpo, imagem=imagem, credito_imagem=credito or "Divulgação", veiculo=original["veiculo"],
+                publicado_em=agora.isoformat())
+
+
+def main():
+    agora = datetime.now(timezone.utc)
+    agora_sp = agora.astimezone(FUSO_SP)
+    os.makedirs(PASTA_ESTADO, exist_ok=True)
+    os.makedirs(PASTA_FEEDS, exist_ok=True)
+    for c in CATEGORIAS:
+        arq = os.path.join(PASTA_FEEDS, f"{c}.xml")
+        if not os.path.exists(arq):
+            open(arq, "w", encoding="utf-8").write(RSS_VAZIO)
+    linha = open(ARQ_LINHA, encoding="utf-8").read()
+    fontes = robo.ler_json(ARQ_FONTES, [])
+    fila = robo.ler_json(ARQ_FILA, [])
+    vistos = robo.ler_json(ARQ_VISTOS, [])
+    publicadas = robo.ler_json(ARQ_PUBLICADAS, [])
+    primeira = robo.ler_json(ARQ_PRIMEIRA, {"fontes_iniciadas": [], "links": {}})
+    vistos_set = set(vistos)
+    rodada = int(agora.timestamp() // 900)
+
+    def marcar(link):
+        if link not in vistos_set:
+            vistos_set.add(link)
+            vistos.append(link)
+
+    limite = (agora - timedelta(hours=VALIDADE_HORAS)).isoformat()
+    fila = [m for m in fila if m.get("data_original", "") >= limite]
+    recentes = [m for m in fila + publicadas if m.get("data_original", "") >= (agora - timedelta(days=3)).isoformat()]
+
+    # A: buscar
+    candidatas = []
+    for fonte in fontes:
+        if fonte.get("pausada"):
+            continue
+        nome = fonte.get("nome", "")
+        itens = ler_fonte(fonte, rodada)
+        sem_data = [i for i in itens if not i["data"]]
+        if sem_data and nome not in primeira["fontes_iniciadas"]:
+            forcados = 0
+            for i in sem_data:
+                if FORCAR_PRIMEIRA_VEZ.search(i["titulo"]):
+                    forcados += 1
+                    continue
+                marcar(i["link"])
+            primeira["fontes_iniciadas"].append(nome)
+            log(f"Fonte nova sem data ({nome}): {len(sem_data) - forcados} antigas anotadas, {forcados} prioritária(s) mantida(s).")
+        for item in itens:
+            if item["link"] in vistos_set or any(c["link"] == item["link"] for c in candidatas):
+                continue
+            if not item["data"]:
+                item["data"] = datetime.fromisoformat(primeira["links"].setdefault(item["link"], agora.isoformat()))
+            if agora - item["data"] > timedelta(hours=JANELA_HORAS):
+                marcar(item["link"])
+                continue
+            if any(robo.mesmo_fato_palavras(item["titulo"], m.get("titulo_original") or "") for m in recentes) or \
+                    robo.mesmo_fato(item["titulo"], recentes, 0.85) or robo.mesmo_fato(item["titulo"], candidatas, 0.62):
+                registrar(dict(item, fonte_nome=nome), "repetida", "título quase igual")
+                marcar(item["link"])
+                continue
+            candidatas.append(dict(item, titulo_original=item["titulo"], fonte_nome=nome,
+                                   categoria_fonte=fonte.get("categoria", ""), sempre=bool(fonte.get("sempre"))))
+    candidatas.sort(key=lambda i: (not i["sempre"], i["data"]))
+    candidatas = candidatas[:MAX_TRIAGEM]
+    log(f"Araraquara News: {len(candidatas)} notícias novas para avaliar.")
+
+    # B: editor-chefe
+    if candidatas:
+        for n, c in enumerate(candidatas, 1):
+            c["id"] = n
+        try:
+            av = editor_chefe(linha, candidatas, recentes)
+        except Exception as e:
+            log(f"Editor-chefe não respondeu ({e}); tenta na próxima rodada.")
+            av = None
+        for c in candidatas if av is not None else []:
+            a = av.get(c["id"])
+            if not a:
+                continue
+            marcar(c["link"])
+            nota = a.get("nota") or 0
+            if c["sempre"]:
+                nota = max(nota, 7)
+            if a.get("repetida") and not c["sempre"]:
+                registrar(c, "repetida", a.get("motivo", ""))
+                continue
+            if nota < NOTA_MINIMA:
+                registrar(dict(c, categoria=a.get("categoria", "")), "nota baixa", f"{nota}: {a.get('motivo', '')}")
+                continue
+            categoria = a.get("categoria") if a.get("categoria") in CATEGORIAS else c["categoria_fonte"]
+            if categoria not in CATEGORIAS:
+                continue
+            fila.append({"link": c["link"], "titulo_original": c["titulo"], "descricao": c.get("descricao", ""),
+                         "imagem_rss": c.get("imagem", ""), "fonte_nome": c["fonte_nome"], "categoria": categoria,
+                         "prioridade": a.get("prioridade") if a.get("prioridade") in PRIORIDADES else "media",
+                         "nota": nota, "data_original": c["data"].astimezone(timezone.utc).isoformat(), "criado_em": agora.isoformat()})
+            registrar(fila[-1], "na fila", f"nota {nota}: {a.get('motivo', '')}")
+
+    # C: publicar (uma por categoria por rodada)
+    hoje = agora_sp.date().isoformat()
+    do_dia = [m for m in publicadas if datetime.fromisoformat(m["publicado_em"]).astimezone(FUSO_SP).date().isoformat() == hoje]
+    no_teto = sum(1 for m in do_dia if m.get("prioridade") != "breaking")
+    ultima_hora = sum(1 for m in do_dia if agora - datetime.fromisoformat(m["publicado_em"]) < timedelta(hours=1))
+    pode = (agora_sp.minute - MINUTO_PARTIDA) % 15 <= MINUTOS_PARA_PUBLICAR
+    usadas = {m.get("imagem") for m in publicadas[-100:]}
+    if not pode:
+        log("Fora da janela de publicação: publica na próxima rodada.")
+
+    def ordem(m):
+        return (PRIORIDADES.index(m["prioridade"]), -(m.get("nota") or 0), m["data_original"])
+
+    feitas = 0
+    for categoria in CATEGORIAS:
+        if not pode:
+            break
+        for mf in sorted([m for m in fila if m["categoria"] == categoria], key=ordem)[:3]:
+            breaking = mf["prioridade"] == "breaking"
+            if not breaking and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
+                break
+            try:
+                pronta = publicar(mf, linha, agora, usadas)
+            except robo.ErroAPI as e:
+                log(f"Claude indisponível ({e}); a matéria continua na fila.")
+                pode = False
+                break
+            if pronta == "tentar_de_novo":
+                mf["tentativas"] = mf.get("tentativas", 0) + 1
+                if mf["tentativas"] >= 2:
+                    fila.remove(mf)
+                continue
+            fila.remove(mf)
+            if not pronta:
+                continue
+            open(os.path.join(PASTA_FEEDS, f"{categoria}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
+            publicadas.append(pronta)
+            usadas.add(pronta["imagem"])
+            registrar(pronta, "publicada", pronta["titulo"])
+            log(f"  RSS {categoria} (Araraquara News): {pronta['titulo']}")
+            feitas += 1
+            ultima_hora += 1
+            if not breaking:
+                no_teto += 1
+            break
+
+    robo.salvar_json(ARQ_FILA, fila)
+    robo.salvar_json(ARQ_VISTOS, vistos[-5000:])
+    robo.salvar_json(ARQ_PUBLICADAS, publicadas[-500:])
+    lim = (agora - timedelta(days=3)).isoformat()
+    primeira["links"] = {l: d for l, d in primeira["links"].items() if d >= lim}
+    robo.salvar_json(ARQ_PRIMEIRA, primeira)
+    rel = robo.ler_json(ARQ_RELATORIO, {})
+    if rel.get("dia") != hoje:
+        rel = {"dia": hoje, "itens": []}
+    rel["itens"] = (rel["itens"] + RELATORIO)[-1500:]
+    rel["resumo"] = dict(Counter(i["destino"] for i in rel["itens"]))
+    robo.salvar_json(ARQ_RELATORIO, rel)
+    log(f"Fim Araraquara News: {feitas} publicada(s) nesta rodada, {no_teto} hoje, {len(fila)} na fila. "
+        f"Uso do Claude: {robo.USO['input_tokens']} entrada, {robo.USO['cache_read_input_tokens']} cache, {robo.USO['output_tokens']} saída.")
+
+
+if __name__ == "__main__":
+    main()
