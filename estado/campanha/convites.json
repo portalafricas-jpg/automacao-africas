@@ -480,16 +480,20 @@
    "email": "contato@unidosdoviradouro.com.br",
    "nome": "Unidos do Viradouro",
    "primeiro": "Unidos do Viradouro",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-10-convite-g2-contato-unidosdoviradouro-com-br.json",
+   "enviado_em": "2026-12-10T09:17:41-03:00"
   },
   {
    "grupo": 2,
    "email": "presidencia@unidosdoviradouro.com.br",
    "nome": "Unidos do Viradouro",
    "primeiro": "Unidos do Viradouro",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-10-convite-g2-presidencia-unidosdoviradouro-com-br.json",
+   "enviado_em": "2026-12-10T09:17:41-03:00"
   },
   {
    "grupo": 2,
