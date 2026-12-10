@@ -288,7 +288,13 @@ def publicar(mf, linha, agora, usadas):
         return "tentar_de_novo"
     imagem = original["imagem"] or mf.get("imagem_rss", "")
     credito = original["credito_foto"]
-    imagem = re.sub(r"(\.br)(\d{2,5})/", r"\1:\2/", imagem or "")  # conserta endereço com a porta sem ":" (Câmara)
+    # Câmara de Araraquara: o site publica a foto como "http://www.camara-arq.sp.gov.br83/...", que não abre;
+    # o endereço certo é sem o 83 e com https. A foto padrão do site (imagem-facebook) não é foto da matéria.
+    imagem = re.sub(r"^https?://(www\.)?camara-arq\.sp\.gov\.br(:?\d{2,5})?/", "https://www.camara-arq.sp.gov.br/", imagem or "")
+    if "imagem-facebook" in imagem:
+        imagem = ""
+    if "camara-arq.sp.gov.br" in imagem and not credito:
+        credito = "Câmara Municipal de Araraquara"
     motivo = foto_proibida(credito, mf["link"], imagem) or ("" if imagem_abre(imagem) else "a foto não abre")
     if motivo:
         log(f"  Foto trocada: {motivo}.")
