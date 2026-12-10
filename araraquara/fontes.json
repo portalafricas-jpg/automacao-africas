@@ -14,12 +14,6 @@
   "url": "https://portalmorada.com.br/feed/"
  },
  {
-  "nome": "São Carlos Agora",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://www.saocarlosagora.com.br/feed"
- },
- {
   "nome": "g1 São Carlos e Araraquara",
   "categoria": "cotidiano",
   "tipo": "pagina",
@@ -344,5 +338,33 @@
   "tipo": "busca",
   "busca": "\"Prefeitura de Matão\"",
   "grupo": 3
+ },
+ {
+  "nome": "São Carlos Agora - Região",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://www.saocarlosagora.com.br/regiao/feed"
+ },
+ {
+  "nome": "São Carlos Agora - Segurança",
+  "categoria": "policial",
+  "tipo": "rss",
+  "url": "https://www.saocarlosagora.com.br/seguranca/feed"
+ },
+ {
+  "nome": "Araraquara Agora - Polícia",
+  "categoria": "policial",
+  "tipo": "pagina",
+  "url": "https://araraquaraagora.com/policia",
+  "padrao_link": "/noticia/",
+  "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
+ },
+ {
+  "nome": "Araraquara Agora - Região",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://araraquaraagora.com/editoria/9/regiao",
+  "padrao_link": "/noticia/",
+  "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
  }
 ]

@@ -76,6 +76,10 @@ def ler_pagina(fonte):
     for href, texto in re.findall(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', pagina, flags=re.S | re.I):
         link = urljoin(url, html.unescape(href))
         titulo = re.sub(r"\s+", " ", robo.decodificar(re.sub(r"<[^>]+>", " ", texto))).strip()
+        if len(titulo) < 25:  # site que só tem foto no link: o título sai do endereço (ex.: /noticia/123/titulo-da-materia)
+            pedaco = urlparse(link).path.rstrip("/").split("/")[-1]
+            if pedaco.count("-") >= 4:
+                titulo = pedaco.replace("-", " ").capitalize()
         if padrao and padrao not in link:
             continue
         if link in vistos or len(titulo) < 25 or urlparse(link).netloc != urlparse(url).netloc:
@@ -90,6 +94,9 @@ def ler_fonte(fonte, rodada):
         itens = ler_pagina(fonte)
     else:
         itens = robo.ler_fonte(fonte, rodada)
+    if fonte.get("excluir"):  # ex.: coluna "História de Araraquara" do Araraquara Agora não entra
+        r = re.compile(fonte["excluir"], re.I)
+        itens = [i for i in itens if not r.search(i["titulo"] + " " + i["link"])]
     if fonte.get("exigir"):
         r = re.compile(fonte["exigir"], re.I)
         itens = [i for i in itens if r.search(i["titulo"] + " " + i.get("descricao", ""))]
@@ -129,8 +136,9 @@ INSTRUCAO_EDITOR = """
 ## Sua função agora: EDITOR-CHEFE do Araraquara News (decide, não escreve)
 Para cada notícia nova (título e resumo), dê nota de 0 a 10 pela régua da linha editorial acima, a categoria,
 a prioridade e diga se é repetida (mesmo fato de outra notícia da lista ou de matéria do portal dos últimos 3 dias;
-só não é repetida se trouxer fato novo de verdade). Fato que aconteceu fora de Araraquara vai SEMPRE para a categoria
-regiao (nunca cotidiano, policial, politica ou cultura); só esporte mantém a categoria esporte. Notícias marcadas [SEMPRE] são da Câmara ou da Prefeitura de
+só não é repetida se trouxer fato novo de verdade). Crime, prisão, operação policial e acidente grave vão SEMPRE para policial, de qualquer cidade
+(o título diz a cidade). Os outros fatos de fora de Araraquara vão para regiao (nunca cotidiano, politica ou cultura);
+esporte mantém a categoria esporte. Notícias marcadas [SEMPRE] são da Câmara ou da Prefeitura de
 Araraquara: entram sempre, nota mínima 7. Notícias marcadas [REGIÃO-OFICIAL] vêm de prefeituras e
 câmaras das outras cidades: filtre pela seção "Prefeituras e câmaras da região". Use a ferramenta avaliar_noticias."""
 
@@ -182,6 +190,8 @@ def foto_proibida(credito, link, imagem, categoria=""):
     dominio = urlparse(link).netloc.lower()
     if dominio.endswith("gov.br") or dominio.endswith("leg.br"):
         return ""
+    if not c.strip() and "araraquaraagora.com" in urlparse(link).netloc:
+        return "foto sem crédito do Araraquara Agora (é do próprio site)"
     if not c.strip():
         # Sem crédito pode usar (Washington, 10/12/2026), MENOS foto de arquivo do próprio site: quando o endereço
         # da foto tem uma data mais de 30 dias antes da matéria (ex.: São Carlos Agora reaproveita foto de setembro).
@@ -433,7 +443,7 @@ def publicar(mf, linha, agora, usadas):
                 return "esperar_foto"
     categoria = mf["categoria"]
     cidade_fato = (r.get("cidade_do_fato") or "").strip()
-    if cidade_fato and "araraquara" not in cidade_fato.lower() and categoria in ("cotidiano", "policial", "politica", "cultura"):
+    if cidade_fato and "araraquara" not in cidade_fato.lower() and categoria in ("cotidiano", "politica", "cultura"):
         log(f"  Fato de {cidade_fato}: vai para o RSS de Região (não {categoria}).")
         categoria = "regiao"
     mf = dict(mf, categoria=categoria, cidade_do_fato=cidade_fato, tema_foto=r.get("tema_foto", ""))
