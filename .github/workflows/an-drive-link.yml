@@ -1,0 +1,16 @@
+name: Araraquara News - link de autorização do Drive
+
+on:
+  workflow_dispatch:
+
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python araraquara/drive_link.py

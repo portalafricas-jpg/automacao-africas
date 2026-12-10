@@ -252,8 +252,10 @@ def guardar_na_biblioteca(m):
     separada por tema e cidade, para termos sempre fotos novas e atualizadas."""
     if not m.get("imagem") or "googleusercontent.com/d/" in m["imagem"] or m.get("credito_imagem") == "Arquivo Araraquara News":
         return
+    if m.get("tema_foto") in ("policia", "transito") or m.get("categoria") == "policial":
+        return  # foto de crime e de acidente não é gravada (Washington, 10/12/2026)
     bib = robo.ler_json(ARQ_BIBLIOTECA, {"regras": "Fotos liberadas das matérias do Araraquara News, por tema e cidade. "
-                                         "Polícia e trânsito ficam guardadas, mas não são reusadas em outro fato.", "itens": {}})
+                                         "Foto de crime e de acidente não é gravada.", "itens": {}})
     tema = m.get("tema_foto") or "nenhum"
     cidade = m.get("cidade_do_fato") or ""
     chave = f"{tema}|{_sem_acento(cidade) or 'sem-cidade'}"
