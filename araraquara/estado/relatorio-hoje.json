@@ -3072,15 +3072,79 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Operação prende cinco por tráfico em Matão"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Empresa chinesa CRRC visita prefeito de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Operação prende cinco por tráfico em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "IFSP divulga resultados em São Carlos e Araraquara; recursos até sexta",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: IFSP em São Carlos e Araraquara: resultados de processo seletivo com prazo de recurso até sexta. Informação útil para candidatos da região, mas São Carlos é cidade fora da lista e o tema é de "
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Caminhoneiro é preso com 540 kg de cocaína na rodovia Washington Luís",
+   "fonte": "Busca Matão",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prisão de caminhoneiro com 540 kg de cocaína na Washington Luís, rodovia que corta a região e atinge o morador de Araraquara. Crime grave com efeito direto na região; fato ocorreu na rodovia, "
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Santos acerta bases com Claudinho e negocia liberação junto ao Al-Sadd",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de negociação de transferência e liberação de jogador do Santos, sem data, horário ou resultado de jogo. Dia a dia de clube e negociação de contratação sem caráter urgente ficam fora da ré"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Cruzeiro trava acordo com o Santos por Gabriel Barbosa",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de negociação entre Cruzeiro e Santos por empréstimo de atacante; não é o próximo jogo, resultado ou contratação concluída. Não é de clube da régua (quatro grandes de SP) em sentido de not"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Caminhoneiro é preso com 540 kg de cocaína na rodovia Washington Luís",
+   "fonte": "Busca Matão",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "link do Google Notícias"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "IFSP divulga resultados em São Carlos e Araraquara; recursos até sexta",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "IFSP divulga resultado preliminar; recursos até sexta"
   }
  ],
  "resumo": {
-  "repetida": 155,
-  "na fila": 66,
-  "nota baixa": 139,
+  "repetida": 157,
+  "na fila": 68,
+  "nota baixa": 141,
   "sem foto": 5,
-  "publicada": 11,
-  "não abriu": 4,
+  "publicada": 12,
+  "não abriu": 5,
   "esperando foto": 2,
   "recusada pelo redator": 2
  }
