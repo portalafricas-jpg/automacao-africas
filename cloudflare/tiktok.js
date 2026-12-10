@@ -1,0 +1,227 @@
+// Mesa de postagem do TikTok do Áfricas Play (Cloudflare Worker, grátis).
+// A tela fica em https://aplicativo.africas.com.br/tiktok/ e conversa com este Worker.
+// Segredos (postos pelo robô tiktok.py ao publicar): CLIENT_KEY, CLIENT_SECRET, CHAVE.
+// KV: chaves "tiktok:token" e "tiktok:fila:<id>". R2: vídeos em "tiktok/<id>.mp4".
+
+const ORIGENS = ["https://aplicativo.africas.com.br", "https://www.africas.com.br", "https://africas.com.br"];
+const REDIRECT = "https://aplicativo.africas.com.br/tiktok-retorno/";
+const ESCOPOS = "user.info.basic,video.publish,video.upload";
+const API = "https://open.tiktokapis.com";
+
+function cors(req) {
+  const o = req.headers.get("Origin") || "";
+  return {
+    "Access-Control-Allow-Origin": ORIGENS.includes(o) ? o : ORIGENS[0],
+    "Access-Control-Allow-Headers": "Content-Type, X-Chave",
+    "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
+    "Vary": "Origin",
+  };
+}
+
+function json(req, dados, status = 200) {
+  return new Response(JSON.stringify(dados), {
+    status, headers: { "Content-Type": "application/json; charset=utf-8", ...cors(req) },
+  });
+}
+
+function autorizado(req, env, url) {
+  const c = req.headers.get("X-Chave") || url.searchParams.get("k") || "";
+  return env.CHAVE && c === env.CHAVE;
+}
+
+async function tiktok(caminho, token, corpo) {
+  const r = await fetch(API + caminho, {
+    method: "POST",
+    headers: { "Authorization": "Bearer " + token, "Content-Type": "application/json; charset=UTF-8" },
+    body: JSON.stringify(corpo || {}),
+  });
+  const d = await r.json().catch(() => ({}));
+  return { status: r.status, ...d };
+}
+
+async function trocarToken(env, params) {
+  const corpo = new URLSearchParams({ client_key: env.CLIENT_KEY, client_secret: env.CLIENT_SECRET, ...params });
+  const r = await fetch(API + "/v2/oauth/token/", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded", "Cache-Control": "no-cache" },
+    body: corpo.toString(),
+  });
+  const d = await r.json().catch(() => ({}));
+  if (!d.access_token) throw new Error("TikTok recusou a chave: " + JSON.stringify(d).slice(0, 300));
+  const agora = Date.now();
+  const tok = {
+    access_token: d.access_token, refresh_token: d.refresh_token, open_id: d.open_id, scope: d.scope,
+    expira: agora + (d.expires_in || 86400) * 1000,
+    refresh_expira: agora + (d.refresh_expires_in || 31536000) * 1000,
+  };
+  await env.KV.put("tiktok:token", JSON.stringify(tok));
+  return tok;
+}
+
+async function token(env) {
+  const bruto = await env.KV.get("tiktok:token");
+  if (!bruto) return null;
+  let tok = JSON.parse(bruto);
+  if (Date.now() > tok.expira - 10 * 60 * 1000) {
+    tok = await trocarToken(env, { grant_type: "refresh_token", refresh_token: tok.refresh_token });
+  }
+  return tok;
+}
+
+async function conta(env) {
+  const tok = await token(env);
+  if (!tok) return { conectado: false };
+  const u = await fetch(API + "/v2/user/info/?fields=open_id,avatar_url,display_name", {
+    headers: { "Authorization": "Bearer " + tok.access_token },
+  }).then(r => r.json()).catch(() => ({}));
+  const c = await tiktok("/v2/post/publish/creator_info/query/", tok.access_token, {});
+  return {
+    conectado: true,
+    escopos: tok.scope,
+    renovar_ate: new Date(tok.refresh_expira).toISOString().slice(0, 10),
+    usuario: (u.data && u.data.user) || {},
+    criador: c.data || {},
+    erro_criador: c.error && c.error.code !== "ok" ? c.error : null,
+  };
+}
+
+async function fila(env) {
+  const lista = await env.KV.list({ prefix: "tiktok:fila:" });
+  const itens = [];
+  for (const k of lista.keys) {
+    const v = await env.KV.get(k.name);
+    if (v) itens.push(JSON.parse(v));
+  }
+  itens.sort((a, b) => (b.criado || "").localeCompare(a.criado || ""));
+  return itens;
+}
+
+async function enfileirar(req, env) {
+  // Vem do robô (GitHub): multipart com "video" (mp4), "titulo" e "origem".
+  const form = await req.formData();
+  const arq = form.get("video");
+  if (!arq || typeof arq === "string") throw new Error("faltou o vídeo");
+  const id = (form.get("id") || crypto.randomUUID().slice(0, 8)).toString().replace(/[^a-zA-Z0-9_-]/g, "");
+  const dados = await arq.arrayBuffer();
+  await env.R2.put("tiktok/" + id + ".mp4", dados, { httpMetadata: { contentType: "video/mp4" } });
+  const item = {
+    id, titulo: (form.get("titulo") || "").toString().slice(0, 2200),
+    origem: (form.get("origem") || "").toString(), tamanho: dados.byteLength,
+    duracao: Number(form.get("duracao") || 0), criado: new Date().toISOString(), estado: "na_fila",
+  };
+  await env.KV.put("tiktok:fila:" + id, JSON.stringify(item));
+  return item;
+}
+
+async function publicar(req, env) {
+  const p = await req.json();
+  const bruto = await env.KV.get("tiktok:fila:" + p.id);
+  if (!bruto) throw new Error("vídeo não está na fila");
+  const item = JSON.parse(bruto);
+  if (!p.privacy_level) throw new Error("escolha quem pode ver");
+  if (p.brand_content_toggle && p.privacy_level === "SELF_ONLY") throw new Error("conteúdo de marca não pode ser privado");
+  const tok = await token(env);
+  if (!tok) throw new Error("TikTok não conectado");
+  const obj = await env.R2.get("tiktok/" + item.id + ".mp4");
+  if (!obj) throw new Error("arquivo do vídeo não encontrado");
+  const video = await obj.arrayBuffer();
+  const tamanho = video.byteLength;
+  const LIMITE = 64 * 1024 * 1024;
+  const pedaco = tamanho <= LIMITE ? tamanho : 10 * 1024 * 1024;
+  const total = tamanho <= LIMITE ? 1 : Math.floor(tamanho / pedaco);
+  const ini = await tiktok("/v2/post/publish/video/init/", tok.access_token, {
+    post_info: {
+      title: (p.titulo || item.titulo || "").slice(0, 2200),
+      privacy_level: p.privacy_level,
+      disable_comment: !!p.disable_comment, disable_duet: !!p.disable_duet, disable_stitch: !!p.disable_stitch,
+      brand_content_toggle: !!p.brand_content_toggle, brand_organic_toggle: !!p.brand_organic_toggle,
+    },
+    source_info: { source: "FILE_UPLOAD", video_size: tamanho, chunk_size: pedaco, total_chunk_count: total },
+  });
+  if (!ini.data || !ini.data.upload_url) throw new Error("TikTok recusou o envio: " + JSON.stringify(ini.error || ini).slice(0, 300));
+  for (let i = 0; i < total; i++) {
+    const de = i * pedaco;
+    const ate = i === total - 1 ? tamanho : de + pedaco;
+    const r = await fetch(ini.data.upload_url, {
+      method: "PUT",
+      headers: { "Content-Type": "video/mp4", "Content-Range": `bytes ${de}-${ate - 1}/${tamanho}` },
+      body: video.slice(de, ate),
+    });
+    if (r.status >= 300) throw new Error("falha ao subir o vídeo (parte " + (i + 1) + "): " + r.status);
+  }
+  item.estado = "enviado";
+  item.publish_id = ini.data.publish_id;
+  item.enviado = new Date().toISOString();
+  item.escolhas = { privacy_level: p.privacy_level, disable_comment: !!p.disable_comment, disable_duet: !!p.disable_duet,
+                    disable_stitch: !!p.disable_stitch, brand_content_toggle: !!p.brand_content_toggle,
+                    brand_organic_toggle: !!p.brand_organic_toggle };
+  await env.KV.put("tiktok:fila:" + item.id, JSON.stringify(item));
+  return item;
+}
+
+async function situacao(env, id) {
+  const bruto = await env.KV.get("tiktok:fila:" + id);
+  if (!bruto) throw new Error("não encontrado");
+  const item = JSON.parse(bruto);
+  if (!item.publish_id) return item;
+  const tok = await token(env);
+  const s = await tiktok("/v2/post/publish/status/fetch/", tok.access_token, { publish_id: item.publish_id });
+  item.status_tiktok = (s.data && s.data.status) || (s.error && s.error.code) || "";
+  if (s.data && s.data.fail_reason) item.motivo = s.data.fail_reason;
+  if (item.status_tiktok === "PUBLISH_COMPLETE") {
+    item.estado = "publicado";
+    await env.R2.delete("tiktok/" + item.id + ".mp4");  // não guardar vídeo já publicado
+  } else if (item.status_tiktok === "FAILED") item.estado = "falhou";
+  await env.KV.put("tiktok:fila:" + item.id, JSON.stringify(item));
+  return item;
+}
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    const c = url.pathname;
+    if (req.method === "OPTIONS") return new Response(null, { headers: cors(req) });
+    try {
+      if (c === "/" ) return Response.redirect("https://aplicativo.africas.com.br/tiktok/", 302);
+      if (c === "/api/config") {
+        return json(req, { client_key: env.CLIENT_KEY, redirect_uri: REDIRECT, escopos: ESCOPOS });
+      }
+      if (!autorizado(req, env, url)) return json(req, { erro: "acesso negado" }, 401);
+      if (c === "/api/conectar" && req.method === "POST") {
+        const p = await req.json();
+        const tok = await trocarToken(env, { code: decodeURIComponent(p.code || ""), grant_type: "authorization_code", redirect_uri: REDIRECT });
+        return json(req, { ok: true, open_id: tok.open_id, escopos: tok.scope });
+      }
+      if (c === "/api/desconectar" && req.method === "POST") {
+        const tok = await token(env);
+        if (tok) {
+          await fetch(API + "/v2/oauth/revoke/", { method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: new URLSearchParams({ client_key: env.CLIENT_KEY, client_secret: env.CLIENT_SECRET, token: tok.access_token }).toString() });
+        }
+        await env.KV.delete("tiktok:token");
+        return json(req, { ok: true });
+      }
+      if (c === "/api/conta") return json(req, await conta(env));
+      if (c === "/api/fila" && req.method === "GET") return json(req, { itens: await fila(env) });
+      if (c === "/api/fila" && req.method === "POST") return json(req, await enfileirar(req, env));
+      if (c.startsWith("/api/fila/") && req.method === "DELETE") {
+        const id = c.split("/").pop();
+        await env.KV.delete("tiktok:fila:" + id);
+        await env.R2.delete("tiktok/" + id + ".mp4");
+        return json(req, { ok: true });
+      }
+      if (c.startsWith("/api/video/")) {
+        const id = c.split("/").pop().replace(".mp4", "");
+        const obj = await env.R2.get("tiktok/" + id + ".mp4");
+        if (!obj) return json(req, { erro: "sem vídeo" }, 404);
+        return new Response(obj.body, { headers: { "Content-Type": "video/mp4", ...cors(req) } });
+      }
+      if (c === "/api/publicar" && req.method === "POST") return json(req, await publicar(req, env));
+      if (c.startsWith("/api/status/")) return json(req, await situacao(env, c.split("/").pop()));
+      return json(req, { erro: "não encontrado" }, 404);
+    } catch (e) {
+      return json(req, { erro: String(e.message || e) }, 400);
+    }
+  },
+};

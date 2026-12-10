@@ -1,0 +1,65 @@
+name: TikTok do Áfricas
+
+# TikTok (@africasplay) pela API oficial, com a mesa de postagem em aplicativo.africas.com.br/tiktok/
+# - publicar-worker: publica/atualiza o Worker do Cloudflare com os segredos (trancados no repositório)
+# - conferir: mostra se a conta está conectada e as opções de privacidade do TikTok
+# - fila: lista a fila de vídeos
+# - enfileirar: põe na fila um vídeo do galho "midia" (caminho) com a legenda informada
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [conferir, publicar-worker, fila, enfileirar]
+        default: conferir
+      video:
+        description: "Caminho do vídeo no galho midia (só para enfileirar)"
+        required: false
+      titulo:
+        description: "Legenda do TikTok (só para enfileirar)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok
+  cancel-in-progress: false
+
+jobs:
+  tiktok:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q cryptography
+      - name: Baixar o vídeo do galho midia
+        if: ${{ inputs.acao == 'enfileirar' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CAMINHO: ${{ inputs.video }}
+        run: |
+          git fetch --depth 1 origin midia
+          git show "origin/midia:${CAMINHO}" > /tmp/video.mp4
+          ls -la /tmp/video.mp4
+      - name: Rodar
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VIDEO: /tmp/video.mp4
+          TITULO: ${{ inputs.titulo }}
+          ORIGEM: ${{ inputs.video }}
+        run: python tiktok.py "${{ inputs.acao }}"
+      - name: Salvar
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          [ -f tiktok-config.json ] && git add tiktok-config.json
+          git diff --cached --quiet && exit 0
+          git commit -m "TikTok: endereço do Worker"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
