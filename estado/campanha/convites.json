@@ -681,16 +681,20 @@
    "email": "imprensa@sociedaderosasdeouro.com.br",
    "nome": "Sociedade Rosas de Ouro",
    "primeiro": "Sociedade Rosas de Ouro",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-10-convite-g2-imprensa-sociedaderosasdeouro-com-br.json",
+   "enviado_em": "2026-12-10T11:47:48-03:00"
   },
   {
    "grupo": 2,
    "email": "comunicacao@sociedaderosasdeouro.com.br",
    "nome": "Sociedade Rosas de Ouro",
    "primeiro": "Sociedade Rosas de Ouro",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-10-convite-g2-comunicacao-sociedaderosasdeouro-com-br.json",
+   "enviado_em": "2026-12-10T11:47:48-03:00"
   },
   {
    "grupo": 2,
