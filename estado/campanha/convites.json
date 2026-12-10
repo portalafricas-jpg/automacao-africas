@@ -882,16 +882,20 @@
    "email": "secretaria@aguiadeouro.com.br",
    "nome": "Águia de Ouro",
    "primeiro": "Águia de Ouro",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-10-convite-g2-secretaria-aguiadeouro-com-br.json",
+   "enviado_em": "2026-12-10T14:02:46-03:00"
   },
   {
    "grupo": 2,
    "email": "imprensa@x9paulistana.com.br",
    "nome": "X-9 Paulistana",
    "primeiro": "X-9 Paulistana",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-imprensa-x9paulistana-com-br.json",
+   "enviado_em": "2026-12-10T14:02:46-03:00"
   },
   {
    "grupo": 2,
