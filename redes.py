@@ -76,7 +76,12 @@ HORA_INICIO = (7, 0)          # publica das 7h...
 HORA_FIM = (0, 30)            # ...até 0h30; de madrugada, só breaking
 VALIDADE_FILA_HORAS = 12      # matéria que espera mais que isso na fila sai dela (notícia velha)
 ARQ_POSTS = os.path.join(PASTA_ESTADO, "posts-redes.json")   # o que foi publicado (usado pelo comente APP)
-PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}
+PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}  # colunistas e assessorias à frente da nota 8 (23/11)
+HORA_REELS = 19               # Resumo do dia (domingo: Resumo da semana), a partir das 19h
+REELS_MEIO_DIA = 12 * 60 + 30   # Radar do meio-dia, a partir das 12h30 (aprovado em 23/11)
+ANTECEDENCIA_NARRACAO = 30      # com narração, começa 30 min antes e publica no horário (29/11/2026)
+RADAR_MEIO_DIA_LIGADO = True    # 29/11/2026: saiu do Instagram e do Facebook (alcance médio de 11 contas)
+RADAR_MEIO_DIA_SO_YOUTUBE = True  # e ficou só no YouTube, narrado (média de 132 visualizações por Short)
 # 10/12/2026 (aprovado por Washington): REGRA DE CONTEÚDO do Instagram, a partir da análise dos 50 últimos posts
 # e dos concorrentes. Campeões: assessoria, comunidade, fé e ancestralidade, gente com história, posts feitos à mão.
 # Fracassos: agenda copiada de outros sites (show, turnê, lançamento), média de 1 interação. Com a regra ligada
