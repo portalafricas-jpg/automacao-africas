@@ -42,27 +42,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1puM01BTnh4STVraklUdE8zcUFPMzZHQ2ZmUzl3VDVkRkwzX0pxSkFEX00yQjVjT1hQcnFaYjlsbVptRnRWRTBpYkNFV3VLeWZiOVdaOEZjaktWc2szNXpFcjl0RE5oVl9heDgzeWJXdk5veVVKOGtwZk51ckFVaFBTcWs1aEVj0gGIAUFVX3lxTFBnWm4zTUFOeHhJNWtqSVR0TzNxQU8zNkdDZmZTOXdUNWRGTDNfSnFKQURfTTJCNWNPWFBycVpiOWxtWm1GdFZFMGliQ0VXdUt5ZmI5V1o4RmNqS1ZzazM1ekVyOXRETmhWX2F4ODN5Yld2Tm95VUo4a3BmTnVyQVVoUFNxazVoRWM?oc=5",
-  "titulo_original": "Djonga na europa: rapper abre o La Linea Festival 2027 com apresentação em Londres",
-  "descricao": "Djonga na europa: rapper abre o La Linea Festival 2027 com apresentação em Londres    Portal Rap Dab",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - rap nacional",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Agenda de rapper negro em festival internacional, linha Gente e Música (show/festival).",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Djonga",
-  "data_original": "2026-12-10T00:38:00+00:00",
-  "criado_em": "2026-12-10T01:32:26.562766+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS1JZQkN3VFc5c1p3MTZ3NVJkVzIzM2E1N3QxaF84ei1FUjh0dVFNYVNveGxubDBBZldNWGFrTm9MODBkX1ptYmV1cGI0LXp3M29JbFA5WEVkaC1CeUt6NndfMWdyQzVFallaNTRKR3VKc2RfX3AxdmNOR2pOeWRMZ25MV0tGQmFidllhcGdFSGZvYVhiNkVMVGN1WHNfeFhRUTZDZU5nRDJKYzRRYzRCZXpPQl9jay1WdURGT1JmZU9TMzROanloaTlHSWw4SmZWdnFGRVFUbWE1WG1sQUE?oc=5",
   "titulo_original": "Antes de assumir a Banda EVA, Biel Brito canta ‘Traz Axé’ na gravação do novo audiovisual de Saulo Fernandes",
   "descricao": "Antes de assumir a Banda EVA, Biel Brito canta ‘Traz Axé’ na gravação do novo audiovisual de Saulo Fernandes    Muita Informação",
@@ -672,6 +651,28 @@
   "pilar": "gente_historia",
   "data_original": "2026-12-10T04:04:00+00:00",
   "criado_em": "2026-12-10T04:17:26.606818+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0lobVB4Q215VDE3Mmo2VzV6NWxjQlNrejNaY0xXNWd3R2k2TkV5NU5oQkJtZnRJOVh2WWltX3l2QzlNNmN0SW1kLXBYVWM1a2w4Y3g2N0ZSclE1SWFHak0wOWlLbkY5d205eFA4Tmt0VXNUcXBGZ0dPWk1Ed3FZSlhaTE1XcEJhQTB0Q2kteXpFcllycVoydQ?oc=5",
+  "titulo_original": "Paraty: espetáculo infantil Raízes celebra a ancestralidade negra em 18 de dezembro, com Libras",
+  "descricao": "Paraty: espetáculo infantil Raízes celebra a ancestralidade negra em 18 de dezembro, com Libras    ABIH-RJ",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Quilombola",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Espetáculo infantil que celebra a ancestralidade negra, com Libras; evento cultural ligado à cultura negra, não repetido no portal. Nota 7 por ser evento de menor porte com foco em ancestralidade.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": false,
+  "artista": "",
+  "pilar": "agenda",
+  "data_original": "2026-12-10T04:31:23+00:00",
+  "criado_em": "2026-12-10T04:47:27.427848+00:00",
   "valido_ate": ""
  }
 ]
