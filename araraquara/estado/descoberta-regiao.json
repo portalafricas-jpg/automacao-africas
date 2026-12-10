@@ -1,0 +1,317 @@
+{
+ "cidades": [
+  {
+   "cidade": "Américo Brasiliense",
+   "prefeitura": {
+    "url": "https://www.americobrasiliense.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   },
+   "camara": {
+    "url": "https://www.camaraamericobrasiliense.sp.gov.br/",
+    "rss": [
+     "https://www.camaraamericobrasiliense.sp.gov.br/RSS",
+     "https://www.camaraamericobrasiliense.sp.gov.br/rss.xml",
+     "https://www.camaraamericobrasiliense.sp.gov.br/atom.xml"
+    ],
+    "noticias": [
+     "https://www.camaraamericobrasiliense.sp.gov.br/institucional/noticias",
+     "https://www.camaraamericobrasiliense.sp.gov.br/institucional/noticias/audiencia-publica-e-realizada-na-camara-de-vereadores",
+     "https://www.camaraamericobrasiliense.sp.gov.br/institucional/noticias/expediente-suspenso-ate-dia-27-01-2022"
+    ]
+   }
+  },
+  {
+   "cidade": "Boa Esperança do Sul",
+   "prefeitura": null,
+   "camara": null
+  },
+  {
+   "cidade": "Borborema",
+   "prefeitura": null,
+   "camara": {
+    "url": "https://www.camaraborborema.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   }
+  },
+  {
+   "cidade": "Cândido Rodrigues",
+   "prefeitura": {
+    "url": "https://www.candidorodrigues.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.candidorodrigues.sp.gov.br/noticias",
+     "https://www.candidorodrigues.sp.gov.br/noticias/feira-do-cras-tera-venda-de-pecas-artesanais",
+     "https://www.candidorodrigues.sp.gov.br/noticias/sub-12-de-candido-rodrigues-fica-com-o-vice-campeonato-da-mdb-cup"
+    ]
+   },
+   "camara": {
+    "url": "https://www.camaracandidorodrigues.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.camaracandidorodrigues.sp.gov.br/noticias",
+     "https://www.camaracandidorodrigues.sp.gov.br/noticias/camara-municipal-realiza-9a-sessao-ordinaria-nesta-segunda-feira-30-de-novembro",
+     "https://www.camaracandidorodrigues.sp.gov.br/noticias/camara-municipal-realiza-8a-sessao-ordinaria-nesta-quinta-feira-12-de-novembro"
+    ]
+   }
+  },
+  {
+   "cidade": "Dobrada",
+   "prefeitura": {
+    "url": "https://www.dobrada.sp.gov.br/",
+    "rss": [
+     "https://www.dobrada.sp.gov.br/index.php?format=feed&amp;type=rss",
+     "https://www.dobrada.sp.gov.br/index.php?format=feed&amp;type=atom"
+    ],
+    "noticias": []
+   },
+   "camara": {
+    "url": "https://www.camaradobrada.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   }
+  },
+  {
+   "cidade": "Fernando Prestes",
+   "prefeitura": {
+    "url": "https://www.fernandoprestes.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.fernandoprestes.sp.gov.br/modulos/noticias/p_noticias9GBP.css?1737723500",
+     "https://www.fernandoprestes.sp.gov.br/portal/noticias/0/3/1272/prefeitura-convida-comunidade-para-escuta-publica-sobre-a-politica-nacional-aldir-blanc",
+     "https://www.fernandoprestes.sp.gov.br/portal/noticias/0/3/1228/dia-d-da-saude-acontece-neste-sabado-"
+    ]
+   },
+   "camara": null
+  },
+  {
+   "cidade": "Gavião Peixoto",
+   "prefeitura": null,
+   "camara": {
+    "url": "https://www.camaragaviaopeixoto.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   }
+  },
+  {
+   "cidade": "Ibitinga",
+   "prefeitura": {
+    "url": "https://www.ibitinga.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.ibitinga.sp.gov.br/modulos/noticias/p_noticias9GBP.css?1709579534",
+     "https://www.ibitinga.sp.gov.br/portal/noticias/0/3/3848/prefeitura-de-ibitinga-anuncia-refis-2026-com-condicoes-especiais-para-a-populacao/",
+     "https://www.ibitinga.sp.gov.br/portal/noticias/0/3/3915/transporte-publico-gratuito--novos-horarios-a-partir-de-5-de-outubro"
+    ]
+   },
+   "camara": {
+    "url": "https://www.ibitinga.sp.leg.br/",
+    "rss": [
+     "https://www.ibitinga.sp.leg.br/RSS",
+     "https://www.ibitinga.sp.leg.br/rss.xml",
+     "https://www.ibitinga.sp.leg.br/atom.xml"
+    ],
+    "noticias": [
+     "https://www.ibitinga.sp.leg.br/imprensa/noticias",
+     "https://www.ibitinga.sp.leg.br/imprensa/agenda-de-eventos",
+     "https://www.ibitinga.sp.leg.br/imprensa/tv-web"
+    ]
+   }
+  },
+  {
+   "cidade": "Itápolis",
+   "prefeitura": {
+    "url": "https://www.itapolis.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.itapolis.sp.gov.br/portal/noticias/0/3/12169/ouvidoria-municipal/",
+     "https://www.itapolis.sp.gov.br/portal/noticias/0/3/12005/programa-desconto-ao-servidor/",
+     "https://www.itapolis.sp.gov.br/portal/noticias/3"
+    ]
+   },
+   "camara": null
+  },
+  {
+   "cidade": "Matão",
+   "prefeitura": null,
+   "camara": {
+    "url": "https://www.camaramatao.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.camaramatao.sp.gov.br/modulos/noticias/p_noticias9GBP.css?1709579509",
+     "https://www.camaramatao.sp.gov.br/portal/noticias",
+     "https://www.camaramatao.sp.gov.br/portal/noticias/0/3/8370/comunicado-publicacoes-dos-atos-oficiais-no-diario-oficial-da-camara-municipal-de-matao"
+    ]
+   }
+  },
+  {
+   "cidade": "Motuca",
+   "prefeitura": {
+    "url": "https://www.motuca.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   },
+   "camara": {
+    "url": "https://www.camaramotuca.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.camaramotuca.sp.gov.br/portal/noticias/3",
+     "https://www.camaramotuca.sp.gov.br/portal/noticias",
+     "https://www.camaramotuca.sp.gov.br/portal/noticias/0/3/27/eleicao-da-mesa-diretora---bienio-20272028"
+    ]
+   }
+  },
+  {
+   "cidade": "Nova Europa",
+   "prefeitura": {
+    "url": "https://www.novaeuropa.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   },
+   "camara": {
+    "url": "https://www.camaranovaeuropa.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   }
+  },
+  {
+   "cidade": "Rincão",
+   "prefeitura": {
+    "url": "https://www.rincao.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.rincao.sp.gov.br/noticia/denuncias-cipa",
+     "https://www.rincao.sp.gov.br/noticia/documentos-oficiais-itr-vtn-dipam",
+     "https://www.rincao.sp.gov.br/noticia/otima-oportunidade-para-regularizar-seus-debitos-com-a-prefeitura"
+    ]
+   },
+   "camara": {
+    "url": "https://www.camararincao.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.camararincao.sp.gov.br/noticia/38814/sesso-ordinria.html",
+     "https://www.camararincao.sp.gov.br/noticia/38812/outubro-rosa.html",
+     "https://www.camararincao.sp.gov.br/noticia/38836/sesso-solene-entrega-de-titulo-de-cidado-rinconense.html"
+    ]
+   }
+  },
+  {
+   "cidade": "Santa Ernestina",
+   "prefeitura": {
+    "url": "https://www.santaernestina.sp.gov.br/",
+    "rss": [],
+    "noticias": [
+     "https://www.santaernestina.sp.gov.br/portal/noticias/0/3/500/lei-aldir-blanc---edital-de-chamamento-publico-n-022025",
+     "https://www.santaernestina.sp.gov.br/portal/noticias/3",
+     "https://www.santaernestina.sp.gov.br/portal/noticias/0/3/508/comunicado-as-pessoas-juridicas"
+    ]
+   },
+   "camara": {
+    "url": "https://www.camarasantaernestina.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   }
+  },
+  {
+   "cidade": "Santa Lúcia",
+   "prefeitura": null,
+   "camara": {
+    "url": "https://www.camarasantalucia.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   }
+  },
+  {
+   "cidade": "Tabatinga",
+   "prefeitura": null,
+   "camara": null
+  },
+  {
+   "cidade": "Taquaritinga",
+   "prefeitura": null,
+   "camara": {
+    "url": "https://www.camarataquaritinga.sp.gov.br/",
+    "rss": [
+     "https://www.camarataquaritinga.sp.gov.br/RSS",
+     "https://www.camarataquaritinga.sp.gov.br/rss.xml",
+     "https://www.camarataquaritinga.sp.gov.br/atom.xml"
+    ],
+    "noticias": [
+     "https://www.camarataquaritinga.sp.gov.br/imprensa/tv-camara",
+     "https://www.camarataquaritinga.sp.gov.br/imprensa/noticias",
+     "https://www.camarataquaritinga.sp.gov.br/imprensa/eventos"
+    ]
+   }
+  },
+  {
+   "cidade": "Trabiju",
+   "prefeitura": {
+    "url": "https://www.trabiju.sp.gov.br/",
+    "rss": [
+     "https://trabiju.sp.gov.br/feed/",
+     "https://trabiju.sp.gov.br/comments/feed/"
+    ],
+    "noticias": []
+   },
+   "camara": {
+    "url": "https://www.camaratrabiju.sp.gov.br/",
+    "rss": [
+     "https://trabiju.sp.leg.br/feed/",
+     "https://trabiju.sp.leg.br/comments/feed/"
+    ],
+    "noticias": []
+   }
+  },
+  {
+   "cidade": "São Carlos",
+   "prefeitura": null,
+   "camara": {
+    "url": "https://www.camarasaocarlos.sp.gov.br/",
+    "rss": [],
+    "noticias": []
+   }
+  }
+ ],
+ "prefeitura_araraquara": [
+  {
+   "caminho": "direto",
+   "ok": false,
+   "erro": "HTTP Error 403: Forbidden"
+  },
+  {
+   "caminho": "rss1",
+   "ok": false,
+   "erro": "HTTP Error 403: Forbidden"
+  },
+  {
+   "caminho": "feed",
+   "ok": false,
+   "erro": "HTTP Error 403: Forbidden"
+  },
+  {
+   "caminho": "sitemap",
+   "ok": false,
+   "erro": "HTTP Error 403: Forbidden"
+  },
+  {
+   "caminho": "leitor jina",
+   "ok": true,
+   "tamanho": 792,
+   "inicio": "Title: Attention Required! | Cloudflare URL Source: https://www.araraquara.sp.gov.br/noticias Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: ## Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just perfo",
+   "titulos": []
+  },
+  {
+   "caminho": "google noticias",
+   "ok": true,
+   "tamanho": 5586,
+   "inicio": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel><generator>NFE/5.0</generator><title>\"site:araraquara.sp.gov.br when:1d\" - Google Notícias</title><link>https://news.google.com/search?q=site:araraquara.sp.gov.br+when:1d&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR:pt-419</link><language>pt-BR</language><webMaster>news-webmaster@go",
+   "titulos": [
+    "Sistema Cidadão Online - Prefeitura de Araraquara",
+    "Ginástica artística masculina da Fundesport de Araraquara conquista títulos e soma resulta",
+    "- Prefeitura de Araraquara",
+    "- Prefeitura de Araraquara"
+   ]
+  }
+ ]
+}
