@@ -37,17 +37,26 @@ Responda SÓ com JSON: {"pilares": {"<id>": "<pilar>", ...}}"""
 
 
 def classificar(itens):
+    """Uma chamada ao Haiku, com ferramenta obrigatória (resposta sempre estruturada)."""
     chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
     texto = "\n".join(f"{i}: {m['titulo']} — {(m.get('linha_fina') or '')[:200]}" for i, m in enumerate(itens))
-    corpo = {"model": "claude-haiku-5-5", "max_tokens": 2000, "system": REGUA,
+    ferramenta = {"name": "pilares", "description": "Registra o pilar de cada matéria.",
+                  "input_schema": {"type": "object", "properties": {"itens": {"type": "array", "items": {
+                      "type": "object", "properties": {"id": {"type": "integer"},
+                                                       "pilar": {"type": "string", "enum": PILARES}},
+                      "required": ["id", "pilar"]}}}, "required": ["itens"]}}
+    corpo = {"model": "claude-haiku-5-5", "max_tokens": 4000, "system": REGUA.split("Responda SÓ")[0],
+             "tools": [ferramenta], "tool_choice": {"type": "tool", "name": "pilares"},
              "messages": [{"role": "user", "content": texto}]}
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=json.dumps(corpo).encode(),
                                  headers={"x-api-key": chave, "anthropic-version": "2023-06-01",
                                           "content-type": "application/json"})
     r = json.loads(urllib.request.urlopen(req, timeout=120).read())
-    bruto = "".join(b.get("text", "") for b in r.get("content", []))
-    bruto = bruto[bruto.find("{"):bruto.rfind("}") + 1]
-    return {int(k): v for k, v in json.loads(bruto).get("pilares", {}).items()}
+    for b in r.get("content", []):
+        if b.get("type") == "tool_use":
+            return {int(x["id"]): x["pilar"] for x in b["input"].get("itens", [])}
+    print("Resposta sem pilares:", json.dumps(r)[:500])
+    return {}
 
 
 def main():
