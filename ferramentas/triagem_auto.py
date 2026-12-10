@@ -259,7 +259,7 @@ def preparar(fotos):
             im = ImageOps.exif_transpose(Image.open(io.BytesIO(dados))).convert("RGB")
         except Exception:
             continue
-        if min(im.size) < 480:       # 10/12/2026: antes 700, barrava foto de WhatsApp
+        if min(im.size) < 360:       # 10/12/2026: antes 700, barrava foto de WhatsApp e capa de livro
             continue
         cam = os.path.join(TMP, hashlib.sha1(dados).hexdigest()[:12] + ".jpg")
         im.save(cam, "JPEG", quality=90)
@@ -287,6 +287,8 @@ REGRAS_FOTOS = """Você confere fotos para uma matéria do Áfricas Play (portal
 Regra inegociável: foto de uma pessoa com o nome de outra não pode acontecer. Em qualquer dúvida, NÃO use a foto.
 Aprovar (usar = true) só se TODAS valerem:
 1. É foto real (não é cartaz, flyer, card de divulgação com texto, logo, arte gráfica, print de tela nem montagem).
+   EXCEÇÃO: a capa oficial de um livro, disco, EP, single ou filme PODE ser usada quando a pauta é exatamente sobre esse
+   livro, disco ou filme (lançamento, debate, resenha); a legenda diz "Capa do livro <título>" (ou do disco/filme).
 2. Tem a ver com a pauta (a pessoa, o grupo, o lugar ou o evento de que a matéria trata).
 3. Está nítida e não pixelada.
 4. Retrato com uma pessoa em destaque só entra se o e-mail, o nome do arquivo ou a legenda informada disser quem é, e essa pessoa for da pauta. Foto do evento ou do lugar sem ninguém em destaque pode entrar.
@@ -312,6 +314,9 @@ def conferir_fotos(fotos, contexto, nomes_informados=None):
         blocos.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}})
     blocos.append({"type": "text", "text": "PAUTA E E-MAIL (pode estar cortado):\n" + contexto[:5000]})
     r = R.enviar_claude(REGRAS_FOTOS, blocos, FERR_FOTOS, max_tokens=1500)
+    for f in r.get("fotos", []):     # registro do motivo de cada foto (para conferir por que uma foi recusada)
+        if isinstance(f.get("indice"), int) and 0 <= f["indice"] < len(fotos[:8]):
+            print(f"    foto {fotos[f['indice']][0][:50]}: {'usar' if f.get('usar') else 'NÃO usar'} ({(f.get('motivo') or '')[:120]})")
     ok = {f["indice"]: f for f in r.get("fotos", []) if f.get("usar") and isinstance(f.get("indice"), int) and 0 <= f["indice"] < len(fotos[:8])}
     ordem = sorted(ok, key=lambda i: (i != r.get("capa"), i))
     return [(fotos[i][1], ok[i].get("legenda") or "") for i in ordem], (r.get("credito") or "").strip()
