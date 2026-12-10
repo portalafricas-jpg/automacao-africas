@@ -44,7 +44,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - cultura: shows, teatro, cinema, exposições, SESI, Sesc, festas, cultura negra da cidade.
 - regiao: o que acontece nas outras 18 cidades da região de governo de Araraquara (Américo Brasiliense, Boa Esperança do Sul,
   Borborema, Cândido Rodrigues, Dobrada, Fernando Prestes, Gavião Peixoto, Ibitinga, Itápolis, Matão, Motuca, Nova Europa,
-  Rincão, Santa Ernestina, Santa Lúcia, Tabatinga, Taquaritinga e Trabiju) e em São Carlos (vizinha), com a mesma régua de utilidade.
+  Rincão, Santa Ernestina, Santa Lúcia, Tabatinga, Taquaritinga e Trabiju), em Ibaté e em São Carlos (vizinha), com a mesma régua de utilidade.
   Fato policial ou político dessas cidades vai para "regiao", não para "policial" ou "politica".
 
 ## Prioridade

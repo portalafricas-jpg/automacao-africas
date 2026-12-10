@@ -324,11 +324,25 @@
   "padrao_link": "/noticia/"
  },
  {
-  "nome": "Busca site da Prefeitura de Araraquara",
-  "categoria": "cotidiano",
+  "nome": "Câmara de Ibaté",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.camaraibate.sp.gov.br/",
+  "padrao_link": "/noticias/",
+  "regional": true
+ },
+ {
+  "nome": "Busca Ibaté",
+  "categoria": "regiao",
   "tipo": "busca",
-  "busca": "site:araraquara.sp.gov.br",
-  "grupo": 0,
-  "sempre": true
+  "busca": "\"Ibaté\" SP",
+  "grupo": 2
+ },
+ {
+  "nome": "Busca Prefeitura de Matão",
+  "categoria": "regiao",
+  "tipo": "busca",
+  "busca": "\"Prefeitura de Matão\"",
+  "grupo": 3
  }
 ]
