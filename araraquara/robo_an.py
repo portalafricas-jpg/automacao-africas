@@ -183,25 +183,46 @@ def foto_proibida(credito, link, imagem, categoria=""):
     if dominio.endswith("gov.br") or dominio.endswith("leg.br"):
         return ""
     if not c.strip():
-        return ""  # sem crédito: pode usar (decisão do Washington, 10/12/2026; regra em discussão)
+        # Sem crédito pode usar (Washington, 10/12/2026), MENOS foto de arquivo do próprio site: quando o endereço
+        # da foto tem uma data mais de 30 dias antes da matéria (ex.: São Carlos Agora reaproveita foto de setembro).
+        dm = re.search(r"/(20\d{2})/(\d{1,2})/", imagem)
+        dl = re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/", link) or re.search(r"/(20\d{2})/(\d{1,2})/", link)
+        if dm:
+            foto_mes = int(dm.group(1)) * 12 + int(dm.group(2))
+            ref = (int(dl.group(1)) * 12 + int(dl.group(2))) if dl else (datetime.now(FUSO_SP).year * 12 + datetime.now(FUSO_SP).month)
+            if ref - foto_mes >= 2 or (ref - foto_mes == 1 and not dl):
+                return "foto de arquivo do próprio site (sem crédito e antiga)"
+        return ""
     return robo.foto_nao_pode(c, "", link, False, imagem)
 
 
+CIDADES_CONHECIDAS = ["araraquara", "sao carlos", "matao", "americo", "ibate", "ibitinga", "itapolis", "taquaritinga", "bueno de andrada",
+                      "rincao", "motuca", "dobrada", "trabiju", "borborema", "tabatinga", "gaviao", "nova europa", "boa esperanca",
+                      "santa lucia", "santa ernestina", "fernando prestes", "candido rodrigues"]
+
+
+def _sem_acento(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", (t or "").lower()) if unicodedata.category(c) != "Mn")
+
+
 def fotos_do_banco(tema, agora):
-    """Lista as fotos das pastas do Drive (só funciona com a pasta como 'qualquer pessoa com o link')."""
+    """Lista as fotos (endereço e nome do arquivo) das pastas do Drive do tema ('qualquer pessoa com o link')."""
     cache = robo.ler_json(ARQ_BANCO_CACHE, {})
-    if tema in cache and cache[tema].get("dia") == agora.date().isoformat():
+    if tema in cache and cache[tema].get("dia") == agora.date().isoformat() and cache[tema]["fotos"] \
+            and isinstance(cache[tema]["fotos"][0], dict):
         return cache[tema]["fotos"]
-    pastas = robo.ler_json(ARQ_BANCO, {}).get(tema, [])
     fotos = []
-    for pasta in pastas:
+    for pasta in robo.ler_json(ARQ_BANCO, {}).get(tema, []):
         try:
             pagina = robo.baixar(f"https://drive.google.com/embeddedfolderview?id={pasta}#grid")
-            ids = re.findall(r"/file/d/([A-Za-z0-9_-]{20,})", pagina)
-            fotos += [f"https://lh3.googleusercontent.com/d/{i}" for i in dict.fromkeys(ids)]
+            achados = re.findall(r'id="entry-([A-Za-z0-9_-]{20,})".*?flip-entry-title">(.*?)<', pagina, re.S)
+            if not achados:
+                achados = [(i, "") for i in dict.fromkeys(re.findall(r"/file/d/([A-Za-z0-9_-]{20,})", pagina))]
+            fotos += [{"url": f"https://lh3.googleusercontent.com/d/{i}", "nome": html.unescape(n)} for i, n in achados]
         except Exception as e:
             log(f"  Banco de fotos ({tema}) não abriu: {e}")
-    if fotos:  # lista vazia não fica guardada: tenta de novo na próxima rodada
+    if fotos:
         cache[tema] = {"dia": agora.date().isoformat(), "fotos": fotos}
         robo.salvar_json(ARQ_BANCO_CACHE, cache)
     else:
@@ -221,12 +242,22 @@ def imagem_abre(url):
         return False
 
 
-def foto_reserva(tema, usadas, agora):
-    for t in ([tema] if tema in TEMAS_FOTO and tema != "nenhum" else []):
-        fotos = [f for f in fotos_do_banco(t, agora) if f not in usadas] or fotos_do_banco(t, agora)
-        if fotos:
-            return random.choice(fotos)
-    return ""
+def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
+    """Escolhe a foto do banco: nunca uma com nome de outra cidade; prefere a que tem palavras do título no nome."""
+    if tema not in TEMAS_FOTO or tema == "nenhum":
+        return ""
+    cid = _sem_acento(cidade)
+    palavras = {w for w in re.findall(r"[a-z]{4,}", _sem_acento(titulo))}
+    boas = []
+    for f in fotos_do_banco(tema, agora):
+        nome = _sem_acento(f["nome"]).replace("-", " ").replace("_", " ")
+        if any(c in nome and c not in cid for c in CIDADES_CONHECIDAS):
+            continue  # foto com nome de outra cidade (ex.: pedágio de Bueno de Andrada num acidente em São Carlos)
+        pontos = len(palavras & set(re.findall(r"[a-z]{4,}", nome))) + (2 if cid and cid in nome else 0)
+        boas.append((pontos, f["url"] not in usadas, random.random(), f["url"]))
+    if not boas:
+        return ""
+    return max(boas)[3]
 
 
 # ---------------- RSS ----------------
@@ -273,7 +304,7 @@ def garantir_linha_fina(linha_fina, corpo):
 def publicar(mf, linha, agora, usadas):
     if mf.get("rascunho"):  # já reescrita, esperando foto do banco: não gasta o Claude de novo
         rs = mf["rascunho"]
-        imagem = foto_reserva(rs["tema_foto"], usadas, agora)
+        imagem = foto_reserva(rs["tema_foto"], usadas, agora, rs.get("cidade", ""), rs["titulo"])
         if not imagem:
             return "esperar_foto"
         return dict(mf, titulo=rs["titulo"], linha_fina=garantir_linha_fina(rs["linha_fina"], rs["corpo_html"]), corpo_html=rs["corpo_html"], imagem=imagem,
@@ -335,7 +366,7 @@ def publicar(mf, linha, agora, usadas):
         elif outra:
             imagem, credito = outra
         elif r.get("tema_foto") == "transito" or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
-            imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora), "Arquivo Araraquara News"
+            imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora, cidade, titulo), "Arquivo Araraquara News"
         else:
             registrar(mf, "sem foto", f"sem foto liberada e sem foto de banco adequada ({cidade or 'cidade?'}, tema {r.get('tema_foto')})")
             return None
