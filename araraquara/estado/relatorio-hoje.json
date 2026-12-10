@@ -480,6 +480,14 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária vence Bragantino por 1 a 0 na semifinal"
+  },
+  {
+   "hora": "10:54",
+   "titulo": "Estudante de 19 anos morre após ser atropelado por caminhonete - São Carlos em Rede",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Estudante de 19 anos morre após atropelamento em Taquaritinga"
   }
  ],
  "resumo": {
@@ -487,7 +495,7 @@
   "na fila": 11,
   "nota baixa": 34,
   "sem foto": 5,
-  "publicada": 2,
+  "publicada": 3,
   "não abriu": 2,
   "esperando foto": 2
  }
