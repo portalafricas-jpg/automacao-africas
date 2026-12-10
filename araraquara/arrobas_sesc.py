@@ -9,6 +9,10 @@ c.POSTS = 60
 dados, erro = c.consultar(token, ig, "sescararaquara")
 if erro:
     sys.exit("Erro: " + erro)
+posts = dados.get("media", {}).get("data", [])
+print("conta:", dados.get("username"), "| posts lidos:", len(posts))
+for p in posts[:3]:
+    print("EXEMPLO:", (p.get("caption") or "")[:300].replace("\n", " "))
 arq = "araraquara/arrobas.json"
 try:
     base = json.load(open(arq))
