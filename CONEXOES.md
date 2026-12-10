@@ -105,6 +105,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-drive-codigo.yml: Araraquara News - guardar autorização do Drive (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET
 - an-drive-link.yml: Araraquara News - link de autorização do Drive (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, YT_CLIENT_ID
 - an-ponte.yml: Araraquara News - ponte Cloudflare (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
+- an-publicar-materia.yml: Araraquara News - publicar matéria pronta (acionado sob demanda ou pelo cron-job.org)
 - an-tempo.yml: Araraquara News - previsão do tempo (modelo, não publica) (acionado sob demanda ou pelo cron-job.org)
 - an-transito.yml: Araraquara News - fotos de trânsito (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
 - an-verificar.yml: Araraquara News - verificar acesso e fotos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET
