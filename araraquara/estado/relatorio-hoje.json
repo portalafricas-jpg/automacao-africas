@@ -2768,15 +2768,127 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Notícia sobre André Luiz, volante que saiu do Corinthians; é assunto de transferência e liminar na justiça, sem data de jogo, escalação ou resultado. Não se encaixa na régua de nota 6 para os grand"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Previsão: sexta-feira de tempestade em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Cursinho da UFSCar abre 220 vagas gratuitas",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Serrinha da Aracy será interditada para recape",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Osmar Stabile pede licença da presidência do Corinthians",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Estudante de 19 anos morre após atropelamento em Taquaritinga",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Temporal derruba árvores e postes e deixa casas sem luz em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Temporal derruba árvores e postes e deixa casas sem luz em Araraquara: serviço essencial (energia) interrompido na cidade, fato grave agora."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Operação Cartão Vermelho prende dois por morte de santista na Imigrantes",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prisão de dois suspeitos por morte de santista na Rodovia Imigrantes. Rodovia que atinge moradores da região; ocorrência policial com prisões. Fato ocorreu fora de Araraquara (Imigrantes, Gran"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Governo libera calendário do Abono salarial 2027 a partir de 15 de fevereiro",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Calendário do Abono salarial é nacional, sem efeito direto específico em Araraquara; prazo federal de pouca relevância local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "IFSP divulga resultados em São Carlos e Araraquara; recursos até sexta",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Resultados do IFSP em São Carlos e Araraquara com prazo de recurso: serviço educacional com prazo, mas origem de portal regional e fato de Araraquara tem utilidade para candidatos."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Livro revela como a visão influencia a aprendizagem, o comportamento e a saúde mental",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "1: Livro sobre visão e aprendizagem: conteúdo genérico, sem ligação com Araraquara e região, sem informação útil local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Naomi Kawahara é campeã do ranking estadual de karatê da Fedeesp",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Ranking estadual de karatê: esporte amador, sem ligação clara com Araraquara na chamada; baixa relevância."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Tenistas de Araraquara são vice da Copa das Federações de Masters",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Tenistas de Araraquara vice da Copa das Federações: esporte amador da cidade, resultado de competição, mas de interesse limitado para o portal."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Cursinho gratuito da UFSCar oferece 220 vagas no interior de SP; saiba como participar",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Cursinho gratuito da UFSCar com 220 vagas: serviço útil com prazo de inscrição, relevante para a região; a lista de matérias já traz 'Inscrições para 220 vagas gratuitas no Cursinho da UFSCar "
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Temporal derruba árvores e postes e deixa casas sem luz em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 147,
-  "na fila": 53,
-  "nota baixa": 127,
+  "repetida": 152,
+  "na fila": 57,
+  "nota baixa": 131,
   "sem foto": 5,
   "publicada": 9,
-  "não abriu": 3,
+  "não abriu": 4,
   "esperando foto": 2
  }
 }
