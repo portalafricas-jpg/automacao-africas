@@ -2880,12 +2880,28 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Casa SP Afro celebra o teatro e a arte da palhaçaria",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Matéria institucional sobre evento da Casa SP Afro (Rede Brasil de Televisão), sem data, horário ou local claros no resumo e sem ligação direta com Araraquara ou região. Conteúdo genérico, fora da "
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Estação Natal 2026 segue neste fim de semana com passeio de trenzinho, shows musicais e Caravana Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de fim de semana da Estação Natal 2026 com trenzinho, shows gratuitos e Caravana Santa Lúcia. Agenda cultural de evento de fim de ano com efeito na região; útil ao leitor. Evento vincul"
   }
  ],
  "resumo": {
   "repetida": 152,
-  "na fila": 57,
-  "nota baixa": 131,
+  "na fila": 58,
+  "nota baixa": 132,
   "sem foto": 5,
   "publicada": 9,
   "não abriu": 4,
