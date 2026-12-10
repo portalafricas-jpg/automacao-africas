@@ -3744,15 +3744,63 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Microexplosão derruba árvores e danos em Araraquara"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Prefeitura conclui obras de modernização em Unidade de Saúde no Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Obra concluída em Unidade de Saúde no Santa Lúcia, cidade da região de governo de Araraquara. Serviço de saúde com efeito direto para o morador da região."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Polícia Militar apreende arma de fogo e R$ 11 mil durante abordagem em Divinópolis",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Divinópolis não é cidade da região de governo de Araraquara nem tem ligação direta com a região. Ocorrência policial fora da área de cobertura."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Arthur explica como estrutura do Palmeiras ajudou contra o Toluca no Catar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: bastidor e declaração de jogador sobre a viagem, sem informação de próximo jogo, resultado ou contratação. Fica abaixo da régua de nota 6."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Abordagem da Polícia Militar termina com apreensão de arma e dinheiro em Divinópolis",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (abordagem da PM em Divinópolis com arma e dinheiro), cidade fora da região. Fora da linha editorial."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "De drama histórico a musical: veja as estreias em Araraquara e São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Câmara de Araraquara concede título de cidadão a subtenente",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara de Araraquara concede título de cidadão a subtenente"
   }
  ],
  "resumo": {
-  "repetida": 169,
-  "na fila": 87,
-  "nota baixa": 171,
+  "repetida": 170,
+  "na fila": 88,
+  "nota baixa": 173,
   "sem foto": 6,
-  "publicada": 17,
-  "não abriu": 7,
+  "publicada": 18,
+  "não abriu": 8,
   "esperando foto": 2,
   "recusada pelo redator": 9
  }
