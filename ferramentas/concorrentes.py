@@ -102,7 +102,7 @@ def analisar(perfil):
         inter = (m.get("like_count") or 0) + (m.get("comments_count") or 0)
         linhas.append({"formato": formato(m), "data": d, "curtidas": m.get("like_count") or 0,
                        "comentarios": m.get("comments_count") or 0, "interacao": inter,
-                       "legenda": re.sub(r"\s+", " ", m.get("caption") or "")[:120],
+                       "legenda": re.sub(r"\s+", " ", m.get("caption") or "")[:220],
                        "link": m.get("permalink", "")})
     datas = [l["data"] for l in linhas if l["data"]]
     dias = max((max(datas) - min(datas)).total_seconds() / 86400, 1) if len(datas) > 1 else 1
@@ -128,6 +128,9 @@ def analisar(perfil):
                      for f, v in sorted(por_fmt.items(), key=lambda x: -media(x[1]))},
         "faixas_horario": {f: {"posts": len(v), "interacao_media": media(v)}
                            for f, v in sorted(por_faixa.items())},
+        "todos": [{"formato": l["formato"], "data": l["data"].strftime("%d/%m %H:%M") if l["data"] else "",
+                   "interacao": l["interacao"], "comentarios": l["comentarios"], "legenda": l["legenda"], "link": l["link"]}
+                  for l in sorted(linhas, key=lambda x: -x["interacao"])],
         "top5": [{k: (l[k].strftime("%d/%m %H:%M") if k == "data" and l[k] else l[k])
                   for k in ("formato", "data", "curtidas", "comentarios", "legenda", "link")}
                  for l in sorted(linhas, key=lambda x: -x["interacao"])[:5]],
