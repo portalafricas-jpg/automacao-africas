@@ -129,7 +129,8 @@ INSTRUCAO_EDITOR = """
 ## Sua função agora: EDITOR-CHEFE do Araraquara News (decide, não escreve)
 Para cada notícia nova (título e resumo), dê nota de 0 a 10 pela régua da linha editorial acima, a categoria,
 a prioridade e diga se é repetida (mesmo fato de outra notícia da lista ou de matéria do portal dos últimos 3 dias;
-só não é repetida se trouxer fato novo de verdade). Notícias marcadas [SEMPRE] são da Câmara ou da Prefeitura de
+só não é repetida se trouxer fato novo de verdade). Fato que aconteceu fora de Araraquara vai SEMPRE para a categoria
+regiao (nunca cotidiano, policial, politica ou cultura); só esporte mantém a categoria esporte. Notícias marcadas [SEMPRE] são da Câmara ou da Prefeitura de
 Araraquara: entram sempre, nota mínima 7. Notícias marcadas [REGIÃO-OFICIAL] vêm de prefeituras e
 câmaras das outras cidades: filtre pela seção "Prefeituras e câmaras da região". Use a ferramenta avaliar_noticias."""
 
@@ -342,6 +343,12 @@ def publicar(mf, linha, agora, usadas):
                                   "corpo_html": corpo, "tema_foto": r.get("tema_foto", "cidade"), "veiculo": original["veiculo"]}
                 registrar(mf, "esperando foto", "foto original proibida e banco de fotos do Drive fechado")
                 return "esperar_foto"
+    categoria = mf["categoria"]
+    cidade_fato = (r.get("cidade_do_fato") or "").strip()
+    if cidade_fato and "araraquara" not in cidade_fato.lower() and categoria in ("cotidiano", "policial", "politica", "cultura"):
+        log(f"  Fato de {cidade_fato}: vai para o RSS de Região (não {categoria}).")
+        categoria = "regiao"
+    mf = dict(mf, categoria=categoria, cidade_do_fato=cidade_fato)
     return dict(mf, titulo=titulo, linha_fina=garantir_linha_fina(robo.decodificar(r.get("linha_fina")), corpo),
                 corpo_html=corpo, imagem=imagem, credito_imagem=credito or "Divulgação", veiculo=original["veiculo"],
                 publicado_em=agora.isoformat())
@@ -502,11 +509,11 @@ def main():
             fila.remove(mf)
             if not pronta:
                 continue
-            open(os.path.join(PASTA_FEEDS, f"{categoria}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
+            open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
             publicadas.append(pronta)
             usadas.add(pronta["imagem"])
             registrar(pronta, "publicada", pronta["titulo"])
-            log(f"  RSS {categoria} (Araraquara News): {pronta['titulo']}")
+            log(f"  RSS {pronta['categoria']} (Araraquara News): {pronta['titulo']}")
             feitas += 1
             ultima_hora += 1
             if not fora_teto:
