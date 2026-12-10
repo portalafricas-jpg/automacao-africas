@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-10 08:40",
+ "atualizado_em": "2026-12-10 08:49",
  "perfis": {
   "Áfricas Play": {
    "seguidores": 3917,
-   "posts_total": 12713,
+   "posts_total": 12710,
    "posts_lidos": 50,
-   "periodo_dias": 3.6,
-   "posts_por_dia": 13.7,
-   "interacao_media": 4.7,
-   "engajamento_por_post_pct": 0.12,
+   "periodo_dias": 3.7,
+   "posts_por_dia": 13.3,
+   "interacao_media": 4.6,
+   "engajamento_por_post_pct": 0.117,
    "formatos": {
     "Foto": {
      "posts": 2,
@@ -19,8 +19,8 @@
     "Carrossel": {
      "posts": 46,
      "parte_pct": 92,
-     "interacao_media": 4.1,
-     "engajamento_pct": 0.105
+     "interacao_media": 4.0,
+     "engajamento_pct": 0.102
     },
     "Reels": {
      "posts": 2,
@@ -31,7 +31,7 @@
    },
    "faixas_horario": {
     "06h-09h": {
-     "posts": 11,
+     "posts": 8,
      "interacao_media": 0.9
     },
     "09h-12h": {
@@ -39,12 +39,12 @@
      "interacao_media": 1.0
     },
     "12h-15h": {
-     "posts": 10,
-     "interacao_media": 3.7
+     "posts": 12,
+     "interacao_media": 3.1
     },
     "15h-18h": {
-     "posts": 6,
-     "interacao_media": 10.7
+     "posts": 7,
+     "interacao_media": 9.1
     },
     "18h-21h": {
      "posts": 16,
@@ -178,14 +178,6 @@
     },
     {
      "formato": "Carrossel",
-     "data": "10/12 07:23",
-     "interacao": 2,
-     "comentarios": 0,
-     "legenda": "O Olodum abre o PanAfro FEMADUM 2026 nesta quinta-feira, 10 de dezembro, no Pelourinho, em Salvador, com homenagem à escritora Carolina Maria de Jesus e a presença da filha dela, Vera Eunice de Jesus. A programação reúne",
-     "link": "https://www.instagram.com/p/Dgw7lc1F461/"
-    },
-    {
-     "formato": "Carrossel",
      "data": "09/12 19:53",
      "interacao": 2,
      "comentarios": 0,
@@ -223,14 +215,6 @@
      "comentarios": 0,
      "legenda": "Museu Afro Brasil debate restituição de bens culturais com a diplomacia dos Países Baixos em São Paulo. O encontro reuniu especialistas brasileiros e neerlandeses para discutir a devolução de objetos e a relação entre mu",
      "link": "https://www.instagram.com/p/DgpO5MUmqNp/"
-    },
-    {
-     "formato": "Carrossel",
-     "data": "10/12 07:38",
-     "interacao": 1,
-     "comentarios": 1,
-     "legenda": "O Olodum abre o PanAfro FEMADUM 2026 nesta quinta-feira (10), no Pelourinho, em Salvador, com homenagem a Carolina Maria de Jesus e presença da filha da escritora. O festival é gratuito e reúne rodas de conversa sobre li",
-     "link": "https://www.instagram.com/p/Dgw9Te1lJTs/"
     },
     {
      "formato": "Reels",
@@ -287,14 +271,6 @@
      "comentarios": 0,
      "legenda": "Facções criminosas ampliam o controle sobre terras indígenas na Amazônia Legal, segundo estudo do Fórum Brasileiro de Segurança Pública. O levantamento Cartografias da Violência na Amazônia mostra impactos na saúde, na a",
      "link": "https://www.instagram.com/p/DgpJw_6l-Nq/"
-    },
-    {
-     "formato": "Carrossel",
-     "data": "10/12 07:53",
-     "interacao": 0,
-     "comentarios": 0,
-     "legenda": "O Olodum abre o PanAfro FEMADUM 2026 nesta quinta-feira (10), no Pelourinho, em Salvador, com homenagem à escritora Carolina Maria de Jesus e presença da filha dela, Vera Eunice de Jesus. O festival gratuito tem rodas de",
-     "link": "https://www.instagram.com/p/Dgw_BmLkUsJ/"
     },
     {
      "formato": "Carrossel",
@@ -455,6 +431,30 @@
      "comentarios": 0,
      "legenda": "Bloco da Velha volta ao Carnaval de Caxias do Sul em 2027, na 14ª edição, com entrada gratuita e tema \"Roda de Samba\". O bloco anunciou o retorno às ruas após a pausa deste ano. A festa será no domingo de Carnaval, dia 7",
      "link": "https://www.instagram.com/p/DgnmKC4De75/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "06/12 15:23",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Pérola Negra elege rainha do Carnaval de Caxias do Sul 2027. A escola de samba tem a nova soberana do Carnaval caxiense, eleita na noite de sábado, no Clube Juvenil. A corte vai representar a cidade até o fim de 2027. No",
+     "link": "https://www.instagram.com/p/DgnfTVLEqr9/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "06/12 14:08",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Jeniffer Nascimento será protagonista do longa de horror social Ventre Aberto, filme que se passa na reta final da escravidão no Brasil. A atriz, que hoje está na novela Quem Ama Cuida, dará vida a Naná no projeto dirigi",
+     "link": "https://www.instagram.com/p/DgnWt23Gkxy/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "06/12 13:09",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Belo Horizonte recebe o festival O Último Samba do Ano em 12 de dezembro de 2026, com Alexandre Pires, Belo e Ferrugem no palco. É o retorno do evento à capital mineira depois de dois anos sem edição na cidade. A reunião",
+     "link": "https://www.instagram.com/p/DgnP7yAj0ty/"
     }
    ],
    "top5": [
@@ -506,32 +506,521 @@
    },
    "grupo": "nos"
   },
+  "Araraquara News": {
+   "seguidores": 15487,
+   "posts_total": 39517,
+   "posts_lidos": 50,
+   "periodo_dias": 1.8,
+   "posts_por_dia": 27.4,
+   "interacao_media": 12.4,
+   "engajamento_por_post_pct": 0.08,
+   "formatos": {
+    "Foto": {
+     "posts": 50,
+     "parte_pct": 100,
+     "interacao_media": 12.4,
+     "engajamento_pct": 0.08
+    }
+   },
+   "faixas_horario": {
+    "00h-03h": {
+     "posts": 1,
+     "interacao_media": 2.0
+    },
+    "06h-09h": {
+     "posts": 4,
+     "interacao_media": 2.0
+    },
+    "09h-12h": {
+     "posts": 4,
+     "interacao_media": 13.2
+    },
+    "12h-15h": {
+     "posts": 23,
+     "interacao_media": 20.3
+    },
+    "15h-18h": {
+     "posts": 6,
+     "interacao_media": 9.2
+    },
+    "18h-21h": {
+     "posts": 12,
+     "interacao_media": 3.1
+    }
+   },
+   "todos": [
+    {
+     "formato": "Foto",
+     "data": "08/12 12:45",
+     "interacao": 276,
+     "comentarios": 14,
+     "legenda": "Carreta da Perdomo Doces chega a Araraquara com os grandes sucessos da marca Após percorrer 43 cidades brasileiras em seu primeiro ano, a carreta da Perdomo Doces chega ao Shopping Jaraguá Araraquara, reforçando a expans",
+     "link": "https://www.instagram.com/p/DgsW2zCFj5_/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:27",
+     "interacao": 102,
+     "comentarios": 9,
+     "legenda": "O Grupo Sinsef se despede de Ercilio Batista Junior Com pesar, o Grupo Sinsef comunica o falecimento de Ercilio Batista Junior 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/Dgu5jG7lm1b/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:09",
+     "interacao": 66,
+     "comentarios": 0,
+     "legenda": "Caminhões iluminados da Coca-Cola saem do Shopping Jaraguá no dia 13 de dezembro Caravana de Natal terá concentração no estacionamento do shopping, com saída prevista para a partir das 18h. O público pode acompanhar grat",
+     "link": "https://www.instagram.com/p/Dgu3foPFrDl/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 19:51",
+     "interacao": 27,
+     "comentarios": 0,
+     "legenda": "Porto Ferreira registra 380 notificações suspeitas de sarna humana Especialista em saúde alerta sobre o perigo da coceira noturna e reforça a importância de buscar atendimento médico antes de iniciar o tratamento. 👉 Maté",
+     "link": "https://www.instagram.com/p/DgvsaJKFvRX/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 17:15",
+     "interacao": 25,
+     "comentarios": 0,
+     "legenda": "Com pesar, nos despedimos da Sra. Ivonete Leal Carvalho. Com pesar, nos despedimos da Sra. Sra. Ivonete Leal Carvalho. Sua partida ocorreu no dia 08 de dezembro de 2026. 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/Dgs1vlulolZ/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 09:27",
+     "interacao": 21,
+     "comentarios": 0,
+     "legenda": "Com pesar, nos despedimos da Sra. Sonia Regina Borges Olhier Com pesar, nos despedimos da Sra. Sonia Regina Borges Olhier. Sua partida ocorreu no dia 07 de dezembro de 2026. 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/Dguk95IljOt/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 10:39",
+     "interacao": 18,
+     "comentarios": 0,
+     "legenda": "COMUNICAMOS O FALECIMENTO DA SRA. MARINA CASSEMIRO DA CUNHA FUNERÁRIA ALMEIDA 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/DgsIaCOlhYq/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 17:39",
+     "interacao": 16,
+     "comentarios": 1,
+     "legenda": "Com pesar, nos despedimos do Sr. Jose Alves Com pesar, nos despedimos do Sr. Jose Alves, sua partida ocorreu no dia 08 de dezembro de 2026. 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/Dgs4daIltzX/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 15:09",
+     "interacao": 14,
+     "comentarios": 2,
+     "legenda": "O Grupo Sinsef se despede de Nil Rossoni Com pesar, o Grupo Sinsef comunica o falecimento de Nil Rossoni 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/DgvMFaTls2h/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:21",
+     "interacao": 10,
+     "comentarios": 1,
+     "legenda": "O Grupo Sinsef se despede da Sra. Rita Migloria Com pesar, o Grupo Sinsef comunica o falecimento da Sra. Rita Migloria 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/Dgu451pFv6E/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 11:21",
+     "interacao": 8,
+     "comentarios": 1,
+     "legenda": "Comunicamos o falecimento do SR. RAYMUNDO RODRIGUES DO NASCIMENTO Funerária Almeida 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/DguyBVKjHpK/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 11:15",
+     "interacao": 6,
+     "comentarios": 1,
+     "legenda": "O Grupo Sinsef se despede de Thor Silveira de Andrade Com pesar, o Grupo Sinsef comunica o falecimento de Thor 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/DguxUhFltaE/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 08:21",
+     "interacao": 6,
+     "comentarios": 0,
+     "legenda": "ONG de Descalvado recebe ajuda do exterior após enxurrada matar 5 animais Atingida por um temporal no mês de novembro, a entidade registra que parte dos animais atingidos ainda está fora da associação. 👉 Matéria completa",
+     "link": "https://www.instagram.com/p/DgudZ3wlgfR/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 18:21",
+     "interacao": 4,
+     "comentarios": 0,
+     "legenda": "Guerreiras Grenás enfrentam o Red Bull Bragantino no Paulistão F Petrobras O confronto de ida acontece na quarta-feira (09/12), às 20h30, no estádio Cícero de Souza Marques, em Bragança Paulista, com transmissão ao vivo.",
+     "link": "https://www.instagram.com/p/Dgs9R-EFnie/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 14:45",
+     "interacao": 2,
+     "comentarios": 0,
+     "legenda": "São Paulo e Palmeiras se enfrentam na semifinal do Paulistão Feminino em Campinas Primeira partida do Choque-Rainha será disputada nesta quinta-feira, enquanto o duelo de volta está marcado para domingo em Barueri. 👉 Mat",
+     "link": "https://www.instagram.com/p/DgvJXIQlqy2/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 08:27",
+     "interacao": 2,
+     "comentarios": 0,
+     "legenda": "Palmeiras enfrenta o Toluca pela Copa Intercontinental com alerta de histórico Retrospecto recente contra mexicanos inclui tropeços do Verdão e do Botafogo em Mundiais, mas o saldo geral favorece os times da América do S",
+     "link": "https://www.instagram.com/p/DgueFT6lm4J/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 01:39",
+     "interacao": 2,
+     "comentarios": 0,
+     "legenda": "Palmeiras enfrenta o Toluca nesta quarta-feira em duelo realizado no Qatar Após conquistar a Copa do Brasil no último domingo, o time comandado por Abel Ferreira volta a campo para um compromisso internacional decisivo. ",
+     "link": "https://www.instagram.com/p/DgtvYqFlijB/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 19:03",
+     "interacao": 2,
+     "comentarios": 0,
+     "legenda": "Corinthians define saída de André Carrillo e atrai interesse de rivais Meio-campista peruano de 35 anos desperta interesse de Fluminense e Vasco da Gama para a próxima temporada 👉 Matéria completa no link da bio! #Corint",
+     "link": "https://www.instagram.com/p/DgtCE3LFtlI/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 14:39",
+     "interacao": 2,
+     "comentarios": 0,
+     "legenda": "Corinthians contrata Ricardinho como novo executivo de futebol para 2027 O ex-jogador deixará o trabalho na Globo para assumir a função em 4 de janeiro e integrar as categorias de base ao profissional. 👉 Matéria completa",
+     "link": "https://www.instagram.com/p/Dgsj5kmFqPG/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 12:39",
+     "interacao": 2,
+     "comentarios": 0,
+     "legenda": "Corinthians inicia conversas para renovar o contrato de Fabrizio Angileri Lateral-esquerdo argentino tem vínculo com o clube até 31 de dezembro e virou titular após a chegada do técnico Clarence Seedorf. 👉 Matéria comple",
+     "link": "https://www.instagram.com/p/DgsWKHLFkxz/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 19:21",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Ramón Sosa justifica investimento do Palmeiras com gol decisivo na Copa Intercontinental Atacante paraguaio, contratado por até 14 milhões de euros, garantiu a classificação do clube para a semifinal do torneio disputado",
+     "link": "https://www.instagram.com/p/Dgvo9e_FkBs/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 14:39",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Imprensa do 7 a 1 recebe críticas após rebaixamento do Botafogo no Brasileirão Análise contesta argumentos sobre o uso de receitas e destaca conquistas da equipe como os títulos da Libertadores e do Brasileirão em 2024. ",
+     "link": "https://www.instagram.com/p/DgvItCalo1x/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 14:21",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Palmeiras inicia busca pelo título do Mundial contra o Toluca no Catar Após o tetracampeonato da Libertadores, a equipe comandada por Abel Ferreira reencontra o zagueiro Luan na estreia da competição. 👉 Matéria completa ",
+     "link": "https://www.instagram.com/p/DgvGoUmFl24/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 13:45",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Clarence Seedorf é mantido no Corinthians para 2027 após blindar o elenco Técnico teve o trabalho garantido pelo presidente eleito Sérgio Janikian após alcançar 62,5% de aproveitamento e vaga na Copa Sul-Americana. 👉 Mat",
+     "link": "https://www.instagram.com/p/DgvCgawFohF/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 13:39",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Palmeiras e Toluca se enfrentam na Copa Intercontinental da FIFA 2026 no Catar Partida das quartas de final acontece nesta quarta-feira em Doha com transmissão ao vivo na TV aberta, fechada e plataformas de streaming. 👉 ",
+     "link": "https://www.instagram.com/p/DgvByqOFqpe/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 13:03",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Tigres prepara oferta de 12 milhões de euros por Léo Pereira, zagueiro do Flamengo A investida do clube mexicano pelo zagueiro pode chegar a R$ 74,4 milhões; atleta tem contrato com o Flamengo até dezembro de 2027. 👉 Mat",
+     "link": "https://www.instagram.com/p/Dgu9q5klkD6/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 20:21",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Santos negocia contratação de Claudinho e aguarda resposta do Al-Sadd Meia de 29 anos manifestou interesse em defender a equipe e diretoria do Peixe já apresentou duas propostas oficiais pelo atleta. 👉 Matéria completa n",
+     "link": "https://www.instagram.com/p/DgtLBePFrPD/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 19:39",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Krasnodar faz nova proposta oficial para tentar a contratação de Carrascal Clube russo demonstra forte interesse no meia-atacante, mas diretoria rubro-negra não tem a intenção de negociar o jogador colombiano 👉 Matéria c",
+     "link": "https://www.instagram.com/p/DgtGPDilpgB/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 19:27",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Danilo explica permanência no Flamengo e aponta 2027 como provável despedida Lateral-direito renovou com o clube até o fim de 2027 e detalhou os motivos que o fizeram mudar de ideia sobre a aposentadoria 👉 Matéria comple",
+     "link": "https://www.instagram.com/p/DgtE0_iGUGI/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 13:09",
+     "interacao": 1,
+     "comentarios": 0,
+     "legenda": "Ex-jogador Thando Mngomeni é encontrado morto em Joanesburgo, na África do Sul A polícia sul-africana investiga o caso como homicídio após o corpo do ex-atleta de 43 anos ser achado com ferimentos de arma branca. 👉 Matér",
+     "link": "https://www.instagram.com/p/DgsZjyWlq8v/"
+    },
+    {
+     "formato": "Foto",
+     "data": "10/12 06:27",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Gestão de assinantes digitais em 2026: vantagens do painel pré-pago Com o avanço dos serviços digitais sob demanda no Brasil, microempreendedores adotam sistemas pré-pagos sem prazo de expiração para organizar usuários, ",
+     "link": "https://www.instagram.com/p/Dgw1LPwlgaN/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 20:39",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Dominic Thiem acerta com o Badener AC para disputar a oitava divisão da Áustria Campeão do US Open de 2020, o ex-tenista se aposentou em outubro de 2024 e agora defenderá a equipe onde jogam seu irmão e amigos. 👉 Matéria",
+     "link": "https://www.instagram.com/p/Dgvx4wCFocU/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 19:45",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Palmeiras vence o Toluca por 2 a 1 e avança na Copa Intercontinental da FIFA Equipe paulista agora enfrenta o Mamelodi Sundowns na semifinal do torneio em Doha, em busca de vaga na grande decisão contra o Paris Saint-Ger",
+     "link": "https://www.instagram.com/p/Dgvrr3dFje-/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 18:45",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Cruzeiro lidera média de público fora do eixo Rio-São Paulo no Brasileirão Clube mineiro registrou média de 34.459 torcedores por partida em 2026 e garantiu a terceira posição geral no torneio nacional 👉 Matéria completa",
+     "link": "https://www.instagram.com/p/Dgvk1XWFrxT/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 18:39",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Corinthians define Marcelo Borsio para chefiar diretoria de combate à corrupção O presidente eleito Sergio Janikian nomeou o ex-delegado para liderar a nova pasta de integridade e governança do clube durante o triênio 20",
+     "link": "https://www.instagram.com/p/DgvkInPlmkd/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 18:21",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Jogadores do Flamengo com contrato encerrando em 2027 O clube rubro-negro já monitora a situação de nove atletas com vínculos até o fim da próxima temporada, incluindo titulares e ídolos. 👉 Matéria completa no link da bi",
+     "link": "https://www.instagram.com/p/DgviGwKlrf6/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 15:21",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Meio-campista André aciona a Justiça contra o Corinthians e pede rescisão Atleta alega atrasos salariais no momento em que negociava transferência para o Napoli por até 20 milhões de euros. 👉 Matéria completa no link da ",
+     "link": "https://www.instagram.com/p/DgvNe7yFrJW/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 15:03",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "O volante André move ação contra o Corinthians e pode travar venda ao Napoli Atleta cobra verbas salariais e FGTS na Justiça, o que ameaça a transferência que renderia cerca de R$ 94 milhões ao clube paulista. 👉 Matéria ",
+     "link": "https://www.instagram.com/p/DgvLcQglhvo/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 14:09",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "André Jardine recusa proposta do Flamengo e acerta com o Orlando City O treinador brasileiro optou por um contrato de três anos nos Estados Unidos após encerrar as negociações com a diretoria rubro-negra. 👉 Matéria compl",
+     "link": "https://www.instagram.com/p/DgvFQmcFueU/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 14:03",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Flamengo encerra negociações com André Jardine após impasse contratual Treinador de 47 anos recusou proposta de um ano do clube carioca e aceitou oferta do Orlando City por três temporadas. 👉 Matéria completa no link da ",
+     "link": "https://www.instagram.com/p/DgvEkg-loh1/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 13:21",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "O Corinthians encaminha patrocínio com a empresa Ademicon até a temporada de 2027 A negociação prevê um contrato de três anos no valor total de R$ 24 milhões, superando o acordo atual para a região do tórax do uniforme. ",
+     "link": "https://www.instagram.com/p/Dgu_xpqFjdG/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:45",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Palmeiras estreia na Copa Intercontinental da Fifa contra o Toluca em Doha O vencedor do duelo encara o Mamelodi Sundowns no dia 12 e quem avançar disputa a grande decisão da competição contra o PSG no dia 16. 👉 Matéria ",
+     "link": "https://www.instagram.com/p/Dgu7o7uFriR/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:39",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Neymar encerra o Brasileirão de 2026 como líder em tentativas de drible Mesmo atuando em apenas 19 partidas pelo Santos, o atacante registrou média de 3,26 fintas por jogo em levantamento da Footstats. 👉 Matéria completa",
+     "link": "https://www.instagram.com/p/Dgu69zelgUN/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:33",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Fluminense recusa propostas da Europa e barra a saída do volante Martinelli O clube carioca exige entre 25 e 30 milhões de euros pelo jogador, que despertou interesse de times da Inglaterra e da Itália. 👉 Matéria complet",
+     "link": "https://www.instagram.com/p/Dgu6RfXFh3g/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:03",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Natal solidário entra nas últimas semanas com doações para crianças, idosos e pets Campanha do Shopping Jaraguá segue até 21 de dezembro e apoia as instituições Morada da Luz Jerônimo Mendonça e Amor em Patas 👉 Matéria c",
+     "link": "https://www.instagram.com/p/Dgu20sTFrXr/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 08:39",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Santos planeja elenco para 2027 com Neymar, Ganso e Alan Patrick no radar Um convite público feito por Neymar ao meia do Fluminense movimentou o mercado da equipe paulista, que busca reforçar o setor de criação. 👉 Matéri",
+     "link": "https://www.instagram.com/p/Dguff7Zlv9Y/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 15:03",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Corinthians negocia a venda do jovem André ao Napoli por R$ 92,5 milhões Proposta do clube italiano prevê a transferência do jogador para o sul da Itália e depende de acerto sobre a divisão dos direitos econômicos. 👉 Mat",
+     "link": "https://www.instagram.com/p/DgsmnA-ljWi/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 13:03",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Série D do Campeonato Brasileiro de 2027 reunirá 96 clubes com 6 paulistas Torneio começa em 4 de abril e será paralisado durante a Copa do Mundo Feminina no Brasil por conta do uso de estádios como CTs. 👉 Matéria comple",
+     "link": "https://www.instagram.com/p/DgsY61cFk-p/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 12:51",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Crise financeira ameaça provocar desmanche no elenco do Corinthians para 2027 Clube tem quatro meses de salários atrasados, seis transfer bans para quitar até 31 de dezembro e risco de perder jogadores na Justiça. 👉 Maté",
+     "link": "https://www.instagram.com/p/DgsXiI1ljFh/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 12:21",
+     "interacao": 0,
+     "comentarios": 0,
+     "legenda": "Cruzeiro tenta acordo com o Palmeiras para manter atacante Bruno Rodrigues Equipe paulista aceita novo empréstimo se time mineiro pagar 100% dos salários, enquanto passe definitivo tem valor fixado em 5 milhões de dólare",
+     "link": "https://www.instagram.com/p/DgsUGV6Frrk/"
+    }
+   ],
+   "top5": [
+    {
+     "formato": "Foto",
+     "data": "08/12 12:45",
+     "curtidas": 262,
+     "comentarios": 14,
+     "legenda": "Carreta da Perdomo Doces chega a Araraquara com os grandes sucessos da marca Após percorrer 43 cidades brasileiras em seu primeiro ano, a carreta da Perdomo Doces chega ao Shopping Jaraguá Araraquara, reforçando a expans",
+     "link": "https://www.instagram.com/p/DgsW2zCFj5_/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:27",
+     "curtidas": 93,
+     "comentarios": 9,
+     "legenda": "O Grupo Sinsef se despede de Ercilio Batista Junior Com pesar, o Grupo Sinsef comunica o falecimento de Ercilio Batista Junior 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/Dgu5jG7lm1b/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 12:09",
+     "curtidas": 66,
+     "comentarios": 0,
+     "legenda": "Caminhões iluminados da Coca-Cola saem do Shopping Jaraguá no dia 13 de dezembro Caravana de Natal terá concentração no estacionamento do shopping, com saída prevista para a partir das 18h. O público pode acompanhar grat",
+     "link": "https://www.instagram.com/p/Dgu3foPFrDl/"
+    },
+    {
+     "formato": "Foto",
+     "data": "09/12 19:51",
+     "curtidas": 27,
+     "comentarios": 0,
+     "legenda": "Porto Ferreira registra 380 notificações suspeitas de sarna humana Especialista em saúde alerta sobre o perigo da coceira noturna e reforça a importância de buscar atendimento médico antes de iniciar o tratamento. 👉 Maté",
+     "link": "https://www.instagram.com/p/DgvsaJKFvRX/"
+    },
+    {
+     "formato": "Foto",
+     "data": "08/12 17:15",
+     "curtidas": 25,
+     "comentarios": 0,
+     "legenda": "Com pesar, nos despedimos da Sra. Ivonete Leal Carvalho. Com pesar, nos despedimos da Sra. Sra. Ivonete Leal Carvalho. Sua partida ocorreu no dia 08 de dezembro de 2026. 👉 Matéria completa no link da bio!",
+     "link": "https://www.instagram.com/p/Dgs1vlulolZ/"
+    }
+   ],
+   "instagram": "@araraquara_news",
+   "grupo": "referência (nosso)"
+  },
   "Africanize": {
-   "seguidores": 2526962,
+   "seguidores": 2526964,
    "posts_total": 21149,
    "posts_lidos": 50,
    "periodo_dias": 6.1,
    "posts_por_dia": 8.3,
-   "interacao_media": 4366.0,
+   "interacao_media": 4369.5,
    "engajamento_por_post_pct": 0.173,
    "formatos": {
     "Carrossel": {
      "posts": 29,
      "parte_pct": 58,
-     "interacao_media": 4752.2,
+     "interacao_media": 4757.3,
      "engajamento_pct": 0.188
     },
     "Reels": {
      "posts": 19,
      "parte_pct": 38,
-     "interacao_media": 4117.7,
+     "interacao_media": 4118.9,
      "engajamento_pct": 0.163
     },
     "Foto": {
      "posts": 2,
      "parte_pct": 4,
-     "interacao_media": 1123.5,
-     "engajamento_pct": 0.044
+     "interacao_media": 1126.5,
+     "engajamento_pct": 0.045
     }
    },
    "faixas_horario": {
@@ -541,19 +1030,19 @@
     },
     "09h-12h": {
      "posts": 12,
-     "interacao_media": 5812.3
+     "interacao_media": 5817.8
     },
     "12h-15h": {
      "posts": 5,
-     "interacao_media": 740.8
+     "interacao_media": 741.2
     },
     "15h-18h": {
      "posts": 18,
-     "interacao_media": 2306.1
+     "interacao_media": 2306.7
     },
     "18h-21h": {
      "posts": 12,
-     "interacao_media": 7673.2
+     "interacao_media": 7681.2
     },
     "21h-24h": {
      "posts": 2,
@@ -572,7 +1061,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 10:13",
-     "interacao": 22642,
+     "interacao": 22699,
      "comentarios": 436,
      "legenda": "💔 FIM DE UMA ERA! A Vevo anunciou o encerramento de suas operações a partir de 30 de março de 2027, após mais de 17 anos de história. A decisão marca o fim de uma fase importante da distribuição de videoclipes na interne",
      "link": "https://www.instagram.com/p/DguqRJ_m2_L/"
@@ -580,7 +1069,7 @@
     {
      "formato": "Reels",
      "data": "08/12 18:57",
-     "interacao": 16425,
+     "interacao": 16445,
      "comentarios": 181,
      "legenda": "É MUITA EXCELÊNCIA NEGRA EM UM ÚNICO VÍDEO! 😱 O elenco de Filhos de S4ngu3 e Osso reunido em Lagos, na Nigéria, para a première mundial do longa. O filme chega aos cinemas brasileiros em 14 de janeiro de 2027. 🎥 Reproduç",
      "link": "https://www.instagram.com/reel/DgtBQAqhkdm/"
@@ -604,7 +1093,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 10:45",
-     "interacao": 10041,
+     "interacao": 10047,
      "comentarios": 196,
      "legenda": "Carlinhos Brown se pronunciou após a repercussão de um pedido de anulação do registro da marca “Mano Brown” no INPI e afirmou que não tinha conhecimento da iniciativa. “Tenho um enorme carinho, respeito e admiração por M",
      "link": "https://www.instagram.com/p/DgsJIwflgCS/"
@@ -612,7 +1101,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 19:00",
-     "interacao": 9577,
+     "interacao": 9582,
      "comentarios": 143,
      "legenda": "30 anos de The Score 🎶🔥 Em 1996, os Fugees lançaram um álbum que juntou hip-hop, soul, reggae e Caribe, subiu ao topo da Billboard 200 e fez história no Grammy. Três décadas depois, ele segue como referência da música ne",
      "link": "https://www.instagram.com/p/DgtBy5XoA1X/"
@@ -620,7 +1109,7 @@
     {
      "formato": "Carrossel",
      "data": "07/12 17:33",
-     "interacao": 8402,
+     "interacao": 8403,
      "comentarios": 27,
      "legenda": "🎓❤️ Uma conquista, muitas lembranças e uma homenagem especial à mãe. Maria Matta, filha da jornalista Glória Maria, concluiu o ensino médio aos 18 anos e escolheu dividir esse momento com uma lembrança emocionante da com",
      "link": "https://www.instagram.com/p/DgqTBRxoAT0/"
@@ -660,8 +1149,8 @@
     {
      "formato": "Carrossel",
      "data": "09/12 20:34",
-     "interacao": 5571,
-     "comentarios": 197,
+     "interacao": 5620,
+     "comentarios": 199,
      "legenda": "ABSURDO! DJ Umiranda relatou ter sido abordado por um homem enquanto participava de uma reunião em uma praça pública de Brasília. Segundo o artista, o homem afirmou que sua voz estaria atrapalhando o treino que fazia no ",
      "link": "https://www.instagram.com/p/DgvxSSYIF4y/"
     },
@@ -676,7 +1165,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 18:10",
-     "interacao": 4560,
+     "interacao": 4582,
      "comentarios": 24,
      "legenda": "🎬🔥 ELE CONSEGUIU O ACESSO! O streamer recebeu autorização especial da Marvel para transmitir 15 filmes do estúdio em uma maratona antes de Avengers: Doomsday. Batizado de “Road to Doomsday”, o evento começa nesta quarta-",
      "link": "https://www.instagram.com/p/Dgvg2B7oCPN/"
@@ -684,7 +1173,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 15:02",
-     "interacao": 4347,
+     "interacao": 4349,
      "comentarios": 34,
      "legenda": "O HIT DO MOMENTO! 🗣️ Depois de conquistar as redes sociais e os estádios de futebol pelo mundo, “Kakalika”, do duo ganês DopeNation, agora integra oficialmente a seleção musical de GTA VI. O hit, que combina influências ",
      "link": "https://www.instagram.com/p/DgsmkrLILlc/"
@@ -692,7 +1181,7 @@
     {
      "formato": "Reels",
      "data": "07/12 11:56",
-     "interacao": 3964,
+     "interacao": 3965,
      "comentarios": 28,
      "legenda": "🕷️ MILES ESTÁ DE VOLTA! Homem-Aranha: Além do Aranhaverso ganhou seu primeiro trailer e já prepara o público para o capítulo final da trilogia. A animação chega aos cinemas brasileiros em 17 de junho de 2027. 🎬 #Africani",
      "link": "https://www.instagram.com/reel/DgpsObMB1t8/"
@@ -708,7 +1197,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 11:54",
-     "interacao": 3337,
+     "interacao": 3339,
      "comentarios": 8,
      "legenda": "DIVA FAZ ASSIM NÉ? ❤️‍🔥 Zendaya recebeu duas indicações ao Globo de Ouro 2027 e vai disputar a premiação com trabalhos diferentes no cinema e na televisão. A atriz concorre a Melhor Atriz em Filme de Comédia ou Musical p",
      "link": "https://www.instagram.com/p/DgsRDkrFvV4/"
@@ -716,7 +1205,7 @@
     {
      "formato": "Carrossel",
      "data": "04/12 17:10",
-     "interacao": 2994,
+     "interacao": 2995,
      "comentarios": 107,
      "legenda": "Os influenciadores receberam honrarias da Câmara Municipal de Salvador durante uma sessão solene realizada na quarta-feira (2). As homenagens foram propostas pelo presidente da Casa, vereador Carlos Muniz, e reconheceram",
      "link": "https://www.instagram.com/p/Dgih-bqILyb/"
@@ -748,7 +1237,7 @@
     {
      "formato": "Carrossel",
      "data": "04/12 14:55",
-     "interacao": 2301,
+     "interacao": 2302,
      "comentarios": 23,
      "legenda": "VEM AÍ! 🤩 Thiaguinho anunciou um show especial em São Paulo para celebrar seus 25 anos de carreira! A apresentação acontece em 17 de abril de 2027, na Arena Mercado Livre Pacaembu, e contará com a gravação de um audiovis",
      "link": "https://www.instagram.com/p/DgiLsDtIGry/"
@@ -756,7 +1245,7 @@
     {
      "formato": "Reels",
      "data": "08/12 17:58",
-     "interacao": 1947,
+     "interacao": 1948,
      "comentarios": 41,
      "legenda": "NOSSO CASAL! 😍 Idris Elba (idriselba) e sua esposa, Sabrina Elba (sabrinaelba), marcaram presença na première mundial de Filhos de S4ngu3 e Osso, em Lagos, na Nigéria. O ator também integra o elenco da superprodução. 🎥 V",
      "link": "https://www.instagram.com/reel/Dgs6nUVhVAy/"
@@ -788,7 +1277,7 @@
     {
      "formato": "Foto",
      "data": "08/12 12:31",
-     "interacao": 1306,
+     "interacao": 1307,
      "comentarios": 35,
      "legenda": "NOSSA! 💔 Morreu aos 20 anos a atleta etíope Firehiwot Gesese, medalhista dos 3.000 m com obstáculos no Mundial Sub-20 de 2024. A jovem foi encontrada morta no domingo (6), em Addis Abeba, na Etiópia. Segundo a polícia lo",
      "link": "https://www.instagram.com/p/DgsVM8dlngH/"
@@ -804,7 +1293,7 @@
     {
      "formato": "Foto",
      "data": "09/12 17:20",
-     "interacao": 941,
+     "interacao": 946,
      "comentarios": 17,
      "legenda": "💔 Nove integrantes da Agape Gospel Band m\\*rr5ram após um acidente de trânsito na Tanzânia, enquanto o grupo seguia para um compromisso em Arusha, no norte do país. A colisão aconteceu no distrito de Mwanga, na região de",
      "link": "https://www.instagram.com/p/DgvbEk5hK7W/"
@@ -812,7 +1301,7 @@
     {
      "formato": "Carrossel",
      "data": "04/12 16:47",
-     "interacao": 720,
+     "interacao": 721,
      "comentarios": 7,
      "legenda": "O nadador Gabriel Araújo, conhecido como Gabrielzinho, foi reconhecido na principal premiação esportiva internacional, realizada em Madri, na Espanha, no dia 20 de abril. O brasileiro levou o prêmio após uma sequência de",
      "link": "https://www.instagram.com/p/DgifVz3oInC/"
@@ -974,7 +1463,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 10:13",
-     "curtidas": 22206,
+     "curtidas": 22263,
      "comentarios": 436,
      "legenda": "💔 FIM DE UMA ERA! A Vevo anunciou o encerramento de suas operações a partir de 30 de março de 2027, após mais de 17 anos de história. A decisão marca o fim de uma fase importante da distribuição de videoclipes na interne",
      "link": "https://www.instagram.com/p/DguqRJ_m2_L/"
@@ -982,7 +1471,7 @@
     {
      "formato": "Reels",
      "data": "08/12 18:57",
-     "curtidas": 16244,
+     "curtidas": 16264,
      "comentarios": 181,
      "legenda": "É MUITA EXCELÊNCIA NEGRA EM UM ÚNICO VÍDEO! 😱 O elenco de Filhos de S4ngu3 e Osso reunido em Lagos, na Nigéria, para a première mundial do longa. O filme chega aos cinemas brasileiros em 14 de janeiro de 2027. 🎥 Reproduç",
      "link": "https://www.instagram.com/reel/DgtBQAqhkdm/"
@@ -1007,65 +1496,65 @@
    "instagram": "@africanizeoficial",
    "crescimento_desde": {
     "data": "2026-12-09",
-    "seguidores": -49
+    "seguidores": -47
    },
    "grupo": "nicho"
   },
   "Mundo Negro": {
-   "seguidores": 1123011,
+   "seguidores": 1123013,
    "posts_total": 24103,
    "posts_lidos": 50,
    "periodo_dias": 6.4,
    "posts_por_dia": 7.8,
-   "interacao_media": 4295.7,
+   "interacao_media": 4297.5,
    "engajamento_por_post_pct": 0.383,
    "formatos": {
     "Foto": {
      "posts": 6,
      "parte_pct": 12,
-     "interacao_media": 6739.8,
+     "interacao_media": 6741.7,
      "engajamento_pct": 0.6
     },
     "Reels": {
      "posts": 12,
      "parte_pct": 24,
-     "interacao_media": 5292.1,
+     "interacao_media": 5292.8,
      "engajamento_pct": 0.471
     },
     "Carrossel": {
      "posts": 32,
      "parte_pct": 64,
-     "interacao_media": 3463.8,
-     "engajamento_pct": 0.308
+     "interacao_media": 3466.1,
+     "engajamento_pct": 0.309
     }
    },
    "faixas_horario": {
     "09h-12h": {
      "posts": 10,
-     "interacao_media": 3945.0
+     "interacao_media": 3946.7
     },
     "12h-15h": {
      "posts": 9,
-     "interacao_media": 5450.0
+     "interacao_media": 5454.3
     },
     "15h-18h": {
      "posts": 12,
-     "interacao_media": 3489.8
+     "interacao_media": 3491.0
     },
     "18h-21h": {
      "posts": 9,
-     "interacao_media": 2933.3
+     "interacao_media": 2933.6
     },
     "21h-24h": {
      "posts": 10,
-     "interacao_media": 5801.0
+     "interacao_media": 5802.7
     }
    },
    "todos": [
     {
      "formato": "Foto",
      "data": "03/12 23:00",
-     "interacao": 28196,
+     "interacao": 28201,
      "comentarios": 164,
      "legenda": "Rihanna fez uma reflexão sobre a pressão estética enfrentada pelas mulheres após a gravidez e os desafios de conciliar a maternidade com a carreira. Em entrevista à revista Closer, a cantora e empresária, mãe de três fil",
      "link": "https://www.instagram.com/p/DgggDnhDUPT/"
@@ -1073,7 +1562,7 @@
     {
      "formato": "Reels",
      "data": "07/12 16:30",
-     "interacao": 24592,
+     "interacao": 24594,
      "comentarios": 249,
      "legenda": "Um jovem padre negro enviado a um vilarejo de imigrantes europeus no sul do Brasil, poucos anos após a abolição da escravidão, é o protagonista de ‘Nova Éden’, novo filme do diretor Aly Muritiba, que mistura terror folcl",
      "link": "https://www.instagram.com/reel/DgqJ13ohLQx/"
@@ -1081,7 +1570,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 11:01",
-     "interacao": 19363,
+     "interacao": 19373,
      "comentarios": 85,
      "legenda": "Neste 8 de dezembro, terreiros de candomblé e umbanda de todo o Brasil celebram Oxum, iabá das águas doces, da riqueza e da fertilidade, em uma data ligada pelo sincretismo a Nossa Senhora da Conceição, padroeira da Bahi",
      "link": "https://www.instagram.com/p/DgsK8xpESty/"
@@ -1089,7 +1578,7 @@
     {
      "formato": "Carrossel",
      "data": "04/12 13:26",
-     "interacao": 17550,
+     "interacao": 17551,
      "comentarios": 1147,
      "legenda": "O deputado federal eleito Jones Manoel (jones.manoel), historiador formado pela Universidade Federal de Pernambuco, citou o ativista americano Malcolm X ao defender, em entrevista à BBC News Brasil, que a classe trabalha",
      "link": "https://www.instagram.com/p/DgiIXsrEb9Z/"
@@ -1105,7 +1594,7 @@
     {
      "formato": "Reels",
      "data": "07/12 18:50",
-     "interacao": 14044,
+     "interacao": 14046,
      "comentarios": 235,
      "legenda": "A ancestralidade marcou presença na celebração do amor de Camila Pitanga e Patrick Pessoa. 💍 A atriz e o dramaturgo se casaram neste domingo (6), em uma cerimônia na Vila Áurea, casarão histórico em São Conrado, na Zona ",
      "link": "https://www.instagram.com/reel/DgqbpmsAEB8/"
@@ -1121,7 +1610,7 @@
     {
      "formato": "Carrossel",
      "data": "04/12 10:13",
-     "interacao": 9418,
+     "interacao": 9422,
      "comentarios": 76,
      "legenda": "E é essa dança que os terreiros celebram neste 4 de dezembro, dia de Oyá, também conhecida como Iansã, orixá dos ventos, dos raios e das tempestades. Reverenciada como uma das grandes guerreiras entre as iabás, as orixás",
      "link": "https://www.instagram.com/p/DghyOaQkQK1/"
@@ -1129,7 +1618,7 @@
     {
      "formato": "Reels",
      "data": "07/12 23:00",
-     "interacao": 9014,
+     "interacao": 9016,
      "comentarios": 133,
      "legenda": "Erykah Badu (erykahbadu) cantou “Didn't Cha Know”, um dos grandes clássicos de sua carreira, em sua segunda participação no Tiny Desk Concert, da NPR Music (nprmusic), publicada nesta segunda-feira (7). Ao lado do produt",
      "link": "https://www.instagram.com/reel/Dgqzv07TWBd/"
@@ -1137,8 +1626,8 @@
     {
      "formato": "Carrossel",
      "data": "09/12 13:13",
-     "interacao": 6754,
-     "comentarios": 183,
+     "interacao": 6792,
+     "comentarios": 184,
      "legenda": "A magia de #FilhosdeSangueeOsso nem chegou aos cinemas e já enfeitiçou o tapete vermelho de Lagos! ✨👑 O Teatro Nacional da cidade nigeriana recebeu na terça-feira (8) a pré-estreia mundial do filme, primeiro lançamento g",
      "link": "https://www.instagram.com/p/Dgu-0wuEUFQ/"
     },
@@ -1201,7 +1690,7 @@
     {
      "formato": "Reels",
      "data": "08/12 16:48",
-     "interacao": 2314,
+     "interacao": 2316,
      "comentarios": 27,
      "legenda": "🚨 ALERTA DE FOFURA! 🥹🩷 Rihanna encantou a internet ao compartilhar um registro da pequena Rocki Irish Mayers, sua filha caçula com o rapper A$AP Rocky, engatinhando sozinha! A bebê, que nasceu em setembro de 2025, aparec",
      "link": "https://www.instagram.com/reel/DgsyiMjhNT7/"
@@ -1209,7 +1698,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 16:30",
-     "interacao": 1945,
+     "interacao": 1955,
      "comentarios": 81,
      "legenda": "Erika Hilton (hilton_erika) completa 34 anos nesta quarta-feira (9). Mulher negra e trans, a deputada federal tem uma trajetória política marcada pela atuação na defesa dos direitos humanos, trabalhistas e sociais. Da Câ",
      "link": "https://www.instagram.com/p/DgvTq49F8SA/"
@@ -1233,8 +1722,8 @@
     {
      "formato": "Foto",
      "data": "08/12 21:00",
-     "interacao": 1821,
-     "comentarios": 90,
+     "interacao": 1826,
+     "comentarios": 91,
      "legenda": "Onde estão os pais negros presentes, afetuosos e responsáveis nas novelas brasileiras? Em artigo de opinião para o Mundo Negro, Ivair Augusto Alves dos Santos (eusouivair) parte da interpretação de Humberto Morais como A",
      "link": "https://www.instagram.com/p/DgtKTELm5lx/"
     },
@@ -1281,7 +1770,7 @@
     {
      "formato": "Carrossel",
      "data": "07/12 09:46",
-     "interacao": 1137,
+     "interacao": 1138,
      "comentarios": 37,
      "legenda": "A escritora Tomi Adeyemi, autora do livro Filhos de Sangue e Osso, pediu desculpas publicamente pelas críticas que fez ao longo do ano à adaptação da obra para o cinema. Em publicação no Instagram na última sexta-feira (",
      "link": "https://www.instagram.com/p/DgpddHfF0lx/"
@@ -1289,7 +1778,7 @@
     {
      "formato": "Foto",
      "data": "08/12 22:00",
-     "interacao": 1129,
+     "interacao": 1130,
      "comentarios": 12,
      "legenda": "Geração “nem-nem” ou geração “sem-sem”? O que os dados sobre a juventude brasileira revelam sobre a desigualdade racial no país? Em artigo para o Mundo Negro, a colunista Kelly Baptista (eukellybaptista) questiona o rótu",
      "link": "https://www.instagram.com/p/DgtRKncDa3s/"
@@ -1313,7 +1802,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 11:36",
-     "interacao": 775,
+     "interacao": 777,
      "comentarios": 33,
      "legenda": "\"A vivência de um profissional negro vira habilidade no mundo corporativo.\" Quem diz isso é Alberto Cordeiro, diretor de Estratégia e Transformação da Natura. Ele está na terceira carreira: foi advogado de fusões e aquis",
      "link": "https://www.instagram.com/p/DguzruSl_KA/"
@@ -1417,7 +1906,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 23:00",
-     "interacao": 213,
+     "interacao": 217,
      "comentarios": 7,
      "legenda": "Após contribuírem para a conquista do título geral da Bahia no Campeonato Brasileiro de Karatê, 17 atletas da LVG Karatê Clube serão homenageados nesta quinta-feira (10), em Salvador. Entre os homenageados está Anderson ",
      "link": "https://www.instagram.com/p/Dgv82skl7HO/"
@@ -1441,7 +1930,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 17:30",
-     "interacao": 112,
+     "interacao": 113,
      "comentarios": 3,
      "legenda": "A economista Luana Ozemela (luana.ozemela) acaba de conquistar mais um espaço de atuação internacional. Vice-presidente de Impacto e Sustentabilidade do iFood, ela foi nomeada para o Comitê Consultivo de um novo fundo de",
      "link": "https://www.instagram.com/p/DgvXMdfF-Lo/"
@@ -1467,7 +1956,7 @@
     {
      "formato": "Foto",
      "data": "03/12 23:00",
-     "curtidas": 28032,
+     "curtidas": 28037,
      "comentarios": 164,
      "legenda": "Rihanna fez uma reflexão sobre a pressão estética enfrentada pelas mulheres após a gravidez e os desafios de conciliar a maternidade com a carreira. Em entrevista à revista Closer, a cantora e empresária, mãe de três fil",
      "link": "https://www.instagram.com/p/DgggDnhDUPT/"
@@ -1475,7 +1964,7 @@
     {
      "formato": "Reels",
      "data": "07/12 16:30",
-     "curtidas": 24343,
+     "curtidas": 24345,
      "comentarios": 249,
      "legenda": "Um jovem padre negro enviado a um vilarejo de imigrantes europeus no sul do Brasil, poucos anos após a abolição da escravidão, é o protagonista de ‘Nova Éden’, novo filme do diretor Aly Muritiba, que mistura terror folcl",
      "link": "https://www.instagram.com/reel/DgqJ13ohLQx/"
@@ -1483,7 +1972,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 11:01",
-     "curtidas": 19278,
+     "curtidas": 19288,
      "comentarios": 85,
      "legenda": "Neste 8 de dezembro, terreiros de candomblé e umbanda de todo o Brasil celebram Oxum, iabá das águas doces, da riqueza e da fertilidade, em uma data ligada pelo sincretismo a Nossa Senhora da Conceição, padroeira da Bahi",
      "link": "https://www.instagram.com/p/DgsK8xpESty/"
@@ -1491,7 +1980,7 @@
     {
      "formato": "Carrossel",
      "data": "04/12 13:26",
-     "curtidas": 16403,
+     "curtidas": 16404,
      "comentarios": 1147,
      "legenda": "O deputado federal eleito Jones Manoel (jones.manoel), historiador formado pela Universidade Federal de Pernambuco, citou o ativista americano Malcolm X ao defender, em entrevista à BBC News Brasil, que a classe trabalha",
      "link": "https://www.instagram.com/p/DgiIXsrEb9Z/"
@@ -1508,29 +1997,29 @@
    "instagram": "@sitemundonegro",
    "crescimento_desde": {
     "data": "2026-12-09",
-    "seguidores": 0
+    "seguidores": 2
    },
    "grupo": "nicho"
   },
   "Alma Preta": {
-   "seguidores": 775040,
+   "seguidores": 775038,
    "posts_total": 18929,
    "posts_lidos": 50,
    "periodo_dias": 7.2,
    "posts_por_dia": 6.9,
-   "interacao_media": 1222.5,
+   "interacao_media": 1222.8,
    "engajamento_por_post_pct": 0.158,
    "formatos": {
     "Foto": {
      "posts": 34,
      "parte_pct": 68,
-     "interacao_media": 1605.9,
+     "interacao_media": 1606.3,
      "engajamento_pct": 0.207
     },
     "Carrossel": {
      "posts": 9,
      "parte_pct": 18,
-     "interacao_media": 614.9,
+     "interacao_media": 615.0,
      "engajamento_pct": 0.079
     },
     "Reels": {
@@ -1547,15 +2036,15 @@
     },
     "12h-15h": {
      "posts": 8,
-     "interacao_media": 539.1
+     "interacao_media": 539.4
     },
     "15h-18h": {
      "posts": 14,
-     "interacao_media": 517.7
+     "interacao_media": 518.4
     },
     "18h-21h": {
      "posts": 18,
-     "interacao_media": 2022.1
+     "interacao_media": 2022.3
     },
     "21h-24h": {
      "posts": 1,
@@ -1566,7 +2055,7 @@
     {
      "formato": "Foto",
      "data": "05/12 20:00",
-     "interacao": 18647,
+     "interacao": 18651,
      "comentarios": 340,
      "legenda": "O Comum Viver, desenvolvido pela Uniperiferias, deu início a um clube do livro voltado para pessoas em situação de rua atendidas pelo projeto. O lançamento aconteceu no Albergue Martin Luther King Jr., na região da Peque",
      "link": "https://www.instagram.com/p/DglaL-xMcl_/"
@@ -1582,7 +2071,7 @@
     {
      "formato": "Foto",
      "data": "03/12 20:30",
-     "interacao": 5186,
+     "interacao": 5187,
      "comentarios": 829,
      "legenda": "A Comissão de Direitos Humanos (CDH) do Senado aprovou, nesta quarta-feira (2), um projeto de lei que proíbe a reserva de vagas e a concessão de pontuação adicional por meio de ações afirmativas nos processos de seleção ",
      "link": "https://www.instagram.com/p/DggUCSEIW4Z/"
@@ -1622,7 +2111,7 @@
     {
      "formato": "Foto",
      "data": "08/12 16:54",
-     "interacao": 1171,
+     "interacao": 1172,
      "comentarios": 112,
      "legenda": "O Movimento Negro Unificado (MNU) realizou, nesta terça-feira (8), um protesto na cidade de São Paulo contra a redução da maioridade penal no Brasil. A manifestação ocorreu na data prevista para a votação do relatório fa",
      "link": "https://www.instagram.com/p/DgszS_VB6An/"
@@ -1654,7 +2143,7 @@
     {
      "formato": "Carrossel",
      "data": "07/12 14:39",
-     "interacao": 942,
+     "interacao": 943,
      "comentarios": 47,
      "legenda": "Em artigo de opinião para a Alma Preta, a Pâmera Carvalho, discute a possibilidade de um encontro entre o presidente Lula e representantes dos movimentos negros, colocando em pauta as reivindicações históricas dessas org",
      "link": "https://www.instagram.com/p/Dgp_IlrBr8X/"
@@ -1726,7 +2215,7 @@
     {
      "formato": "Foto",
      "data": "09/12 16:01",
-     "interacao": 623,
+     "interacao": 627,
      "comentarios": 153,
      "legenda": "A Justiça espanhola confirmou a absolvição de Daniel Alves, ex-jogador da Seleção Brasileira e do Barcelona, da acusação de agressão sexual contra uma jovem em uma boate de Barcelona, em 2022. A decisão foi tomada nesta ",
      "link": "https://www.instagram.com/p/DgvSGa1uVSq/"
@@ -1758,7 +2247,7 @@
     {
      "formato": "Foto",
      "data": "09/12 15:00",
-     "interacao": 386,
+     "interacao": 387,
      "comentarios": 6,
      "legenda": "Mesmo sendo 55,5% da população brasileira, pessoas pretas e pardas representam, em média, apenas 44% dos moradores das áreas onde vivem pessoas brancas. O dado faz parte da primeira nota técnica do Mapa da Segregação, in",
      "link": "https://www.instagram.com/p/DgvLCoCTZue/"
@@ -1798,7 +2287,7 @@
     {
      "formato": "Foto",
      "data": "09/12 16:23",
-     "interacao": 327,
+     "interacao": 328,
      "comentarios": 24,
      "legenda": "A Comissão Interamericana de Direitos Humanos (CIDH) pediu que o Brasil não avance com propostas de redução da maioridade penal. A manifestação foi divulgada na terça-feira (8), mesmo dia em que a Câmara dos Deputados ap",
      "link": "https://www.instagram.com/p/DgvUk_sN2Gc/"
@@ -1822,7 +2311,7 @@
     {
      "formato": "Foto",
      "data": "09/12 17:00",
-     "interacao": 296,
+     "interacao": 298,
      "comentarios": 22,
      "legenda": "A aprovação da PEC que reduz a maioridade penal de 18 para 16 anos na comissão especial da Câmara dos Deputados gerou críticas de parlamentares negros. A proposta prevê a responsabilização penal de adolescentes a partir ",
      "link": "https://www.instagram.com/p/DgvWPUxtKsH/"
@@ -1870,7 +2359,7 @@
     {
      "formato": "Foto",
      "data": "09/12 13:00",
-     "interacao": 153,
+     "interacao": 154,
      "comentarios": 7,
      "legenda": "As Polícias Municipais poderão ter de oferecer acompanhamento psicológico e avaliações periódicas da aptidão profissional de seus integrantes. A medida está prevista no Projeto de Lei (PL) 6.109/2026, apresentado pelo de",
      "link": "https://www.instagram.com/p/Dgu9T-1B01N/"
@@ -1968,7 +2457,7 @@
     {
      "formato": "Foto",
      "data": "05/12 20:00",
-     "curtidas": 18307,
+     "curtidas": 18311,
      "comentarios": 340,
      "legenda": "O Comum Viver, desenvolvido pela Uniperiferias, deu início a um clube do livro voltado para pessoas em situação de rua atendidas pelo projeto. O lançamento aconteceu no Albergue Martin Luther King Jr., na região da Peque",
      "link": "https://www.instagram.com/p/DglaL-xMcl_/"
@@ -1984,7 +2473,7 @@
     {
      "formato": "Foto",
      "data": "03/12 20:30",
-     "curtidas": 4357,
+     "curtidas": 4358,
      "comentarios": 829,
      "legenda": "A Comissão de Direitos Humanos (CDH) do Senado aprovou, nesta quarta-feira (2), um projeto de lei que proíbe a reserva de vagas e a concessão de pontuação adicional por meio de ações afirmativas nos processos de seleção ",
      "link": "https://www.instagram.com/p/DggUCSEIW4Z/"
@@ -2009,7 +2498,7 @@
    "instagram": "@almapretajornalismo",
    "crescimento_desde": {
     "data": "2026-12-09",
-    "seguidores": -7
+    "seguidores": -9
    },
    "grupo": "nicho"
   },
@@ -2523,232 +3012,224 @@
    "grupo": "nicho"
   },
   "g1": {
-   "seguidores": 13345155,
-   "posts_total": 65126,
+   "seguidores": 13345199,
+   "posts_total": 65128,
    "posts_lidos": 50,
    "periodo_dias": 1,
    "posts_por_dia": 50.0,
-   "interacao_media": 22371.8,
-   "engajamento_por_post_pct": 0.168,
+   "interacao_media": 22110.8,
+   "engajamento_por_post_pct": 0.166,
    "formatos": {
     "Reels": {
      "posts": 33,
      "parte_pct": 66,
-     "interacao_media": 29050.5,
-     "engajamento_pct": 0.218
+     "interacao_media": 29367.3,
+     "engajamento_pct": 0.22
     },
     "Carrossel": {
      "posts": 1,
      "parte_pct": 2,
-     "interacao_media": 25945.0,
-     "engajamento_pct": 0.194
+     "interacao_media": 26073.0,
+     "engajamento_pct": 0.195
     },
     "Foto": {
      "posts": 16,
      "parte_pct": 32,
-     "interacao_media": 8373.6,
-     "engajamento_pct": 0.063
+     "interacao_media": 6896.6,
+     "engajamento_pct": 0.052
     }
    },
    "faixas_horario": {
     "00h-03h": {
      "posts": 2,
-     "interacao_media": 4253.5
+     "interacao_media": 4327.0
     },
     "06h-09h": {
-     "posts": 9,
-     "interacao_media": 864.2
+     "posts": 10,
+     "interacao_media": 944.8
     },
     "12h-15h": {
-     "posts": 9,
-     "interacao_media": 50380.9
+     "posts": 8,
+     "interacao_media": 53931.9
     },
     "15h-18h": {
      "posts": 9,
-     "interacao_media": 16269.9
+     "interacao_media": 16352.9
     },
     "18h-21h": {
      "posts": 11,
-     "interacao_media": 22217.5
+     "interacao_media": 22356.2
     },
     "21h-24h": {
      "posts": 10,
-     "interacao_media": 25805.5
+     "interacao_media": 26288.7
     }
    },
    "todos": [
     {
      "formato": "Reels",
      "data": "09/12 21:10",
-     "interacao": 225496,
-     "comentarios": 5554,
+     "interacao": 229869,
+     "comentarios": 5674,
      "legenda": "Temporal em SP - O vídeo de um jovem entrando em uma área alagada para resgatar um cachorro durante as fortes chuvas que atingiram Lençóis Paulista (SP) na segunda-feira (7) viralizou nas redes sociais e já soma milhares",
      "link": "https://www.instagram.com/reel/Dgv1WL8iKNt/"
     },
     {
      "formato": "Reels",
      "data": "09/12 14:32",
-     "interacao": 157326,
-     "comentarios": 2680,
+     "interacao": 158138,
+     "comentarios": 2695,
      "legenda": "Entrega rápida só até o portão 🐢 - O entregador Ramon Souza protagonizou uma situação inusitada durante sua rotina de trabalho. Ao chegar ao endereço para realizar uma entrega, em vez de ser atendido pelo morador da resi",
      "link": "https://www.instagram.com/reel/DgvHwbYhJAZ/"
     },
     {
      "formato": "Reels",
      "data": "09/12 14:20",
-     "interacao": 151360,
-     "comentarios": 5651,
+     "interacao": 152373,
+     "comentarios": 5693,
      "legenda": "Mato Grosso do Sul - Um vídeo despretensioso, gravado durante um churrasco em Campo Grande, mudou a rotina do cantor sul-mato-grossense Gabriel Noah. Ao interpretar a música Blackbird, da banda norte-americana Alter Brid",
      "link": "https://www.instagram.com/reel/DgvGbBohLeT/"
     },
     {
      "formato": "Reels",
      "data": "09/12 18:02",
-     "interacao": 143822,
-     "comentarios": 3162,
+     "interacao": 144864,
+     "comentarios": 3189,
      "legenda": "💫 Brilhou! - O momento em que Felipe Brandão Souto, de 19 anos, descobriu que conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA), em São José dos Campos (SP), foi registrado em v",
      "link": "https://www.instagram.com/reel/Dgvf5NijVs6/"
     },
     {
      "formato": "Reels",
      "data": "09/12 14:14",
-     "interacao": 73679,
-     "comentarios": 445,
+     "interacao": 74064,
+     "comentarios": 446,
      "legenda": "Trilhas submersas - As fortes chuvas que atingiram a cidade de Jardim, em Mato Grosso do Sul, elevaram o nível do Rio da Prata e deixaram trilhas e passarelas do Recanto Ecológico Rio da Prata completamente submersas. O ",
      "link": "https://www.instagram.com/reel/DgvFucADqgh/"
     },
     {
      "formato": "Reels",
      "data": "09/12 15:32",
-     "interacao": 35735,
-     "comentarios": 7671,
+     "interacao": 35832,
+     "comentarios": 7662,
      "legenda": "Não prestou socorro - Uma viatura da Guarda Civil Metropolitana (GCM) atropelou um morador de rua na Avenida do Estado, no Centro de São Paulo, na manhã desta quarta-feira (9), e foi embora sem prestar socorro. O atropel",
      "link": "https://www.instagram.com/reel/DgvOqf3lO01/"
     },
     {
      "formato": "Reels",
      "data": "09/12 18:09",
-     "interacao": 31832,
-     "comentarios": 2545,
+     "interacao": 31970,
+     "comentarios": 2559,
      "legenda": "'Pânico generalizado' - Uma churrascaria precisou ser evacuada após o piso do primeiro andar estufar e quebrar durante o horário de almoço desta quarta-feira (9), na Rua 87, no Setor Sul, em Goiânia. Vídeos gravados pelo",
      "link": "https://www.instagram.com/reel/Dgvgr57lJCx/"
     },
     {
      "formato": "Reels",
      "data": "09/12 17:31",
-     "interacao": 29851,
-     "comentarios": 10355,
+     "interacao": 30184,
+     "comentarios": 10482,
      "legenda": "São Paulo - Novos vídeos mostram, por diferentes ângulos, cerca de 40 homens arrebentando o portão de um prédio ocupado por um movimento feminista e agredindo pessoas com paus e barras de ferro, no Bom Retiro, Centro de ",
      "link": "https://www.instagram.com/reel/DgvcRAvoZ39/"
     },
     {
      "formato": "Foto",
      "data": "09/12 15:34",
-     "interacao": 28302,
-     "comentarios": 597,
+     "interacao": 28380,
+     "comentarios": 599,
      "legenda": "Mundo - A família da adolescente Celeste Rivas Hernandez, morta aos 14 anos, desistiu do processo civil contra o cantor D4vd, acusado do crime. D4vd, o cantor de 21 anos cujo nome verdadeiro é David Burke e cuja carreira",
      "link": "https://www.instagram.com/p/DgvO-cFhAF-/"
     },
     {
      "formato": "Foto",
      "data": "09/12 17:46",
-     "interacao": 26510,
-     "comentarios": 886,
+     "interacao": 26695,
+     "comentarios": 890,
      "legenda": "Texto vai a plenário - A comissão especial da Câmara dos Deputados aprovou nesta quarta-feira (9) um parecer que altera regras do Código de Trânsito Brasileiro (CTB). Entre as medidas previstas estão a autorização para j",
      "link": "https://www.instagram.com/p/DgveDB2MDPA/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 18:43",
-     "interacao": 25945,
-     "comentarios": 421,
+     "interacao": 26073,
+     "comentarios": 422,
      "legenda": "🎄Simplicidade e criatividade - Bonecos de neve, renas e árvores de Natal desenhados por crianças ganharam versões luminosas e estão enfeitando as ruas de um bairro de Praga, na República Tcheca. A iniciativa viralizou na",
      "link": "https://www.instagram.com/p/DgvknefhYjN/"
     },
     {
-     "formato": "Foto",
-     "data": "09/12 13:06",
-     "interacao": 24304,
-     "comentarios": 729,
-     "legenda": "Crimes imprescritíveis - A Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (9), um projeto de lei que torna os crimes de estupro, estupro de vulnerável e feminicídio imprescritíveis. Na prá",
-     "link": "https://www.instagram.com/p/Dgu-F09heD0/"
-    },
-    {
      "formato": "Reels",
      "data": "09/12 18:32",
-     "interacao": 16315,
-     "comentarios": 600,
+     "interacao": 16422,
+     "comentarios": 606,
      "legenda": "🐶Resgate - Um filhote de cachorro foi resgatado de um poço artesiano de aproximadamente 20 metros de profundidade após ficar cerca de duas horas preso no local, em Parintins, no interior do Amazonas. O resgate foi feito ",
      "link": "https://www.instagram.com/reel/DgvjO6BmdhO/"
     },
     {
      "formato": "Reels",
      "data": "09/12 14:39",
-     "interacao": 14787,
-     "comentarios": 561,
+     "interacao": 14846,
+     "comentarios": 563,
      "legenda": "Caíram no mar - A Coreia do Norte disparou \"vários\" mísseis balísticos em direção ao mar na costa leste do país nesta quarta-feira (9), informou o Exército da Coreia do Sul. O Japão também relatou dois possíveis lançamen",
      "link": "https://www.instagram.com/reel/DgvIl2tEd9i/"
     },
     {
      "formato": "Reels",
      "data": "09/12 17:48",
-     "interacao": 12659,
-     "comentarios": 314,
+     "interacao": 12676,
+     "comentarios": 316,
      "legenda": "Rio Grande do Sul - Um forte temporal atingiu a estrutura de um evento tradicionalista em Uruguaiana, na Fronteira Oeste do Rio Grande do Sul, próximo à Argentina. Segundo a Defesa Civil da cidade, a força dos ventos ati",
      "link": "https://www.instagram.com/reel/DgveT3LDXX4/"
     },
     {
      "formato": "Foto",
      "data": "09/12 13:34",
-     "interacao": 11222,
-     "comentarios": 1949,
+     "interacao": 11237,
+     "comentarios": 1954,
      "legenda": "Texto vai a plenário - A Comissão de Assuntos Econômicos (CAE) do Senado Federal aprovou nesta quarta-feira (9) que a alíquota de referência do futuro imposto sobre consumo do governo federal, a Contribuição sobre Bens e",
      "link": "https://www.instagram.com/p/DgvBSpohyEQ/"
     },
     {
      "formato": "Foto",
      "data": "09/12 13:57",
-     "interacao": 9769,
-     "comentarios": 865,
+     "interacao": 9790,
+     "comentarios": 866,
      "legenda": "A Nasa e a Agência Espacial Italiana firmaram um acordo para desenvolver a primeira estrutura habitacional para astronautas na superfície da Lua. A Itália ficará responsável pela construção do módulo, enquanto a agência ",
      "link": "https://www.instagram.com/p/DgvD62eho_j/"
     },
     {
      "formato": "Reels",
      "data": "10/12 00:36",
-     "interacao": 7691,
-     "comentarios": 697,
+     "interacao": 7825,
+     "comentarios": 708,
      "legenda": "🎓 Nova honraria - O cantor e compositor baiano Gilberto Gil recebeu o título de doutor honoris causa pela Universidade de São Paulo (USP) nesta quarta-feira (9). Esta é a 14ª vez que o músico recebe a homenagem de uma un",
      "link": "https://www.instagram.com/reel/DgwM8ZmAYXM/"
     },
     {
      "formato": "Reels",
      "data": "09/12 15:05",
-     "interacao": 7666,
-     "comentarios": 304,
+     "interacao": 7690,
+     "comentarios": 305,
      "legenda": "De boa na lagoa - Uma cena impressionante registrada no Pantanal mostra capivaras descansando tranquilamente ao lado de jacarés. Apesar de parecer uma situação inusitada, é comum encontrar as duas espécies compartilhando",
      "link": "https://www.instagram.com/reel/DgvLXb5xAqW/"
     },
     {
-     "formato": "Reels",
-     "data": "09/12 18:42",
-     "interacao": 7407,
-     "comentarios": 416,
-     "legenda": "Flagrado pelas câmeras - Uma mulher se assustou ao se ir a uma agência para sacar dinheiro e encontrar um homem dentro do caixa eletrônico em uma agência da Caixa Econômica Federal (CEF) , em Goiânia. Ela registrou a sit",
-     "link": "https://www.instagram.com/reel/DgvkbLFCr8E/"
-    },
-    {
      "formato": "Foto",
      "data": "09/12 23:36",
-     "interacao": 7343,
-     "comentarios": 234,
+     "interacao": 7471,
+     "comentarios": 237,
      "legenda": "Não receberá bônus nem ações - O presidente e CEO da Nvidia, Jensen Huang, terá seu salário-base anual reduzido para US$ 1 (cerca de R$ 5,80) até o fim do ano fiscal de 2028, segundo documento enviado pela fabricante de ",
      "link": "https://www.instagram.com/p/DgwGKkksr0u/"
     },
     {
      "formato": "Reels",
+     "data": "09/12 18:42",
+     "interacao": 7452,
+     "comentarios": 418,
+     "legenda": "Flagrado pelas câmeras - Uma mulher se assustou ao se ir a uma agência para sacar dinheiro e encontrar um homem dentro do caixa eletrônico em uma agência da Caixa Econômica Federal (CEF) , em Goiânia. Ela registrou a sit",
+     "link": "https://www.instagram.com/reel/DgvkbLFCr8E/"
+    },
+    {
+     "formato": "Reels",
      "data": "09/12 19:50",
-     "interacao": 7150,
+     "interacao": 7162,
      "comentarios": 300,
      "legenda": "Enchente - O temporal que caiu durante a tarde desta quarta-feira (9) em São Paulo gerou muitos estragos. A região mais atingida foi a Zona Sul da capital. Na Avenida Ellis Maas, no Capão Redondo, os carros chegaram a fi",
      "link": "https://www.instagram.com/reel/DgvsO6fiGpQ/"
@@ -2756,63 +3237,63 @@
     {
      "formato": "Foto",
      "data": "09/12 13:38",
-     "interacao": 5771,
+     "interacao": 5777,
      "comentarios": 66,
      "legenda": "👗De quando Charles confessou traição - O famoso \"vestido da vingança\", usado pela princesa Diana na mesma noite em que o então príncipe Charles admitiu publicamente ter sido infiel durante o casamento, foi leiloado nesta",
      "link": "https://www.instagram.com/p/DgvBvLlht6-/"
     },
     {
      "formato": "Reels",
+     "data": "09/12 23:14",
+     "interacao": 5233,
+     "comentarios": 275,
+     "legenda": "Enxurrada - A forte chuva que atingiu São Paulo nesta quarta-feira (9) provocou alagamentos em diferentes regiões da capital e deixou um cenário de destruição no Capão Redondo, na Zona Sul. Na região do piscinão — em obr",
+     "link": "https://www.instagram.com/reel/DgwDk7gG_7X/"
+    },
+    {
+     "formato": "Reels",
      "data": "09/12 14:55",
-     "interacao": 5210,
+     "interacao": 5230,
      "comentarios": 242,
      "legenda": "Então é Natal? 🐱🎄- Um dos maiores desafios dos gateiros durante o Natal é manter a árvore de pé e com os enfeites intactos. Agora, imagine essa missão em uma casa com 30 gatos e quatro cachorros? Na manhã seguinte à mont",
      "link": "https://www.instagram.com/reel/DgvKZSVBSMe/"
     },
     {
      "formato": "Reels",
-     "data": "09/12 23:14",
-     "interacao": 5171,
-     "comentarios": 271,
-     "legenda": "Enxurrada - A forte chuva que atingiu São Paulo nesta quarta-feira (9) provocou alagamentos em diferentes regiões da capital e deixou um cenário de destruição no Capão Redondo, na Zona Sul. Na região do piscinão — em obr",
-     "link": "https://www.instagram.com/reel/DgwDk7gG_7X/"
-    },
-    {
-     "formato": "Reels",
      "data": "09/12 23:17",
-     "interacao": 4427,
-     "comentarios": 274,
+     "interacao": 4502,
+     "comentarios": 278,
      "legenda": "Fiscalização - Todos os 268 passageiros de um voo da Air France que partiu de Guarulhos, na Grande São Paulo, com destino a Paris, foram submetidos a uma fiscalização antidrogas no Aeroporto Roissy-Charles de Gaulle, na ",
      "link": "https://www.instagram.com/reel/DgwD8BslQ-g/"
     },
     {
      "formato": "Foto",
      "data": "09/12 23:06",
-     "interacao": 3637,
+     "interacao": 3700,
      "comentarios": 41,
      "legenda": "Invasão armada a hospital - Cinco brasileiros foram presos por suspeita de participar de uma invasão armada em um hospital na Bolívia para tentar resgatar Engri Júnior de Almeida Maia, de 38 anos, conhecido como 'Pablo E",
      "link": "https://www.instagram.com/p/DgwCv7MMr5f/"
     },
     {
      "formato": "Foto",
-     "data": "09/12 19:00",
-     "interacao": 3610,
-     "comentarios": 430,
-     "legenda": "Taxa de juros - O Comitê de Política Monetária (Copom) do Banco Central (BC) decidiu, nesta quarta-feira (9), manter a taxa básica de juros da economia em 13,75% ao ano. Com isso, a Selic encerra o terceiro mandato do pr",
-     "link": "https://www.instagram.com/p/DgvmmLhsCTx/"
-    },
-    {
-     "formato": "Foto",
      "data": "09/12 23:29",
-     "interacao": 3581,
-     "comentarios": 470,
+     "interacao": 3644,
+     "comentarios": 486,
      "legenda": "Mídia - O Senado Federal aprovou nesta quarta-feira (9) o projeto que regulamenta os serviços de streaming de vídeo no Brasil. O texto segue para sanção presidencial. A proposta obriga as plataformas a manter um percentu",
      "link": "https://www.instagram.com/p/DgwFUV_sMdz/"
     },
     {
+     "formato": "Foto",
+     "data": "09/12 19:00",
+     "interacao": 3627,
+     "comentarios": 433,
+     "legenda": "Taxa de juros - O Comitê de Política Monetária (Copom) do Banco Central (BC) decidiu, nesta quarta-feira (9), manter a taxa básica de juros da economia em 13,75% ao ano. Com isso, a Selic encerra o terceiro mandato do pr",
+     "link": "https://www.instagram.com/p/DgvmmLhsCTx/"
+    },
+    {
      "formato": "Reels",
      "data": "09/12 17:27",
-     "interacao": 3470,
+     "interacao": 3474,
      "comentarios": 406,
      "legenda": "Caso Master - A Polícia Federal (PF) entregou nesta quarta-feira (9) ao Supremo Tribunal Federal (STF) um novo relatório sobre menções ao ministro André Mendonça no celular do ex-banqueiro Daniel Vorcaro, do Banco Master",
      "link": "https://www.instagram.com/reel/Dgvb1RiAAHP/"
@@ -2820,55 +3301,55 @@
     {
      "formato": "Reels",
      "data": "09/12 21:24",
-     "interacao": 2723,
+     "interacao": 2741,
      "comentarios": 42,
      "legenda": "Temporal em SP - Um homem foi resgatado por vizinhos depois de ser arrastado por uma enxurrada na Rua 15 de Novembro durante a forte chuva que atingiu Agudos (SP), na tarde desta quarta-feira (9). Em um vídeo registrado ",
      "link": "https://www.instagram.com/reel/Dgv275KDpxr/"
     },
     {
-     "formato": "Foto",
-     "data": "09/12 22:27",
-     "interacao": 2381,
-     "comentarios": 433,
-     "legenda": "Contas públicas - A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base do projeto de lei que faz parte do pacote de ajuste fiscal enviado pelo governo Lula ao Congresso. O projeto ainda pode ter trechos alt",
-     "link": "https://www.instagram.com/p/Dgv-PPNMWAH/"
-    },
-    {
      "formato": "Reels",
      "data": "10/12 07:37",
-     "interacao": 2346,
-     "comentarios": 46,
+     "interacao": 2593,
+     "comentarios": 49,
      "legenda": "Minas Gerais - Um jacaré-de-papo-amarelo de 1,6 metro de comprimento foi encontrado em uma piscina desativada em Patos de Minas, no Alto Paranaíba. O animal foi resgatado sem ferimentos pelo Corpo de Bombeiros na quarta-",
      "link": "https://www.instagram.com/reel/Dgw9HcFjaQV/"
     },
     {
      "formato": "Foto",
+     "data": "09/12 22:27",
+     "interacao": 2397,
+     "comentarios": 437,
+     "legenda": "Contas públicas - A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base do projeto de lei que faz parte do pacote de ajuste fiscal enviado pelo governo Lula ao Congresso. O projeto ainda pode ter trechos alt",
+     "link": "https://www.instagram.com/p/Dgv-PPNMWAH/"
+    },
+    {
+     "formato": "Reels",
+     "data": "10/12 07:44",
+     "interacao": 2360,
+     "comentarios": 53,
+     "legenda": "Fuga de tigre na Índia - A fuga de um tigre de um zoológico deu início a uma megaoperação de busca no sul da Índia. Os esforços de recaptura contam com dois elefantes treinados, animais-isca, drones e mais de 300 pessoas",
+     "link": "https://www.instagram.com/reel/Dgw99hxDHNd/"
+    },
+    {
+     "formato": "Foto",
      "data": "09/12 18:16",
-     "interacao": 2343,
-     "comentarios": 103,
+     "interacao": 2350,
+     "comentarios": 104,
      "legenda": "Uma pessoa morreu - O helicóptero utilizado pelo presidente da Colômbia, Abelardo de la Espriella, foi alvo de um atentado terrorista nesta quarta-feira (9), segundo comunicado divulgado pelo próprio presidente em suas r",
      "link": "https://www.instagram.com/p/Dgvhh06hw0y/"
     },
     {
      "formato": "Foto",
      "data": "09/12 20:26",
-     "interacao": 2239,
+     "interacao": 2251,
      "comentarios": 86,
      "legenda": "Ajuste fiscal - O deputado Cláudio Cajado (PP-BA), relator do projeto que taxa as big techs, recuou da proposta de legalizar os cigarros eletrônicos no Brasil. O relator apresentou uma nova versão do relatório em que aut",
      "link": "https://www.instagram.com/p/DgvwZJjMCaR/"
     },
     {
      "formato": "Reels",
-     "data": "10/12 07:44",
-     "interacao": 2231,
-     "comentarios": 51,
-     "legenda": "Fuga de tigre na Índia - A fuga de um tigre de um zoológico deu início a uma megaoperação de busca no sul da Índia. Os esforços de recaptura contam com dois elefantes treinados, animais-isca, drones e mais de 300 pessoas",
-     "link": "https://www.instagram.com/reel/Dgw99hxDHNd/"
-    },
-    {
-     "formato": "Reels",
      "data": "09/12 22:06",
-     "interacao": 2058,
+     "interacao": 2080,
      "comentarios": 43,
      "legenda": "Espionagem - A Agência Central de Inteligência dos Estados Unidos (CIA) tem compartilhado informações secretas sobre o uso da inteligência artificial pela China com grandes empresas americanas de tecnologia, segundo repo",
      "link": "https://www.instagram.com/reel/Dgv7tpPgGe0/"
@@ -2876,7 +3357,7 @@
     {
      "formato": "Reels",
      "data": "09/12 18:52",
-     "interacao": 1964,
+     "interacao": 1975,
      "comentarios": 173,
      "legenda": "🔎Dados do IBGE - O Brasil registrou mais nascimentos e mais casamentos em 2025, enquanto o número de divórcios caiu, segundo as Estatísticas do Registro Civil divulgadas nesta quarta-feira (9) pelo IBGE. Foram 2.447.694 ",
      "link": "https://www.instagram.com/reel/Dgvll3VgVtw/"
@@ -2884,23 +3365,31 @@
     {
      "formato": "Reels",
      "data": "09/12 15:58",
-     "interacao": 1851,
-     "comentarios": 363,
+     "interacao": 1859,
+     "comentarios": 364,
      "legenda": "Tribunal na Espanha - O ex-jogador brasileiro Daniel Alves foi absolvido nesta quarta-feira (9) pelo Supremo Tribunal da Espanha da acusação de estupro de uma jovem espanhola, encerrando o caso no âmbito judicial. Na nov",
      "link": "https://www.instagram.com/reel/DgvRsvNDODE/"
     },
     {
      "formato": "Foto",
      "data": "09/12 18:09",
-     "interacao": 1765,
+     "interacao": 1772,
      "comentarios": 68,
      "legenda": "Banco Central dos EUA - O Federal Reserve (Fed), banco central dos Estados Unidos, elevou a taxa de juros do país em 0,25 ponto percentual, para a faixa de 4% a 4,25% ao ano — maior nível desde setembro de 2025. A decisã",
      "link": "https://www.instagram.com/p/Dgvgt4WsNOD/"
     },
     {
      "formato": "Reels",
+     "data": "10/12 08:22",
+     "interacao": 1270,
+     "comentarios": 85,
+     "legenda": "A Polícia Militar de São Paulo testa, nesta quinta-feira (10), dois novos veículos blindados durante a Operação Impacto, na Zona Oeste da capital. Os modelos, fabricados em Israel e no Canadá, serão avaliados quanto à pr",
+     "link": "https://www.instagram.com/reel/DgxCR4yGaK_/"
+    },
+    {
+     "formato": "Reels",
      "data": "09/12 23:52",
-     "interacao": 1238,
+     "interacao": 1250,
      "comentarios": 72,
      "legenda": "Ficou de fora - O plenário da Câmara dos Deputados rejeitou o trecho do projeto de taxação das big techs que liberava os cigarros eletrônicos e vapes no Brasil. Com isso, o governo perde até R$ 13,7 bilhões de arrecadaçã",
      "link": "https://www.instagram.com/reel/DgwH3o-nFW2/"
@@ -2908,55 +3397,55 @@
     {
      "formato": "Reels",
      "data": "10/12 08:03",
-     "interacao": 1073,
-     "comentarios": 25,
+     "interacao": 1219,
+     "comentarios": 28,
      "legenda": "Um suspeito morreu após uma troca de tiros durante uma tentativa de abordagem policial na alça de acesso da Rodovia Fernão Dias para a Avenida João Simão de Castro, na Zona Norte de São Paulo. Ele chegou a ser socorrido,",
      "link": "https://www.instagram.com/reel/DgxAHg9gE1p/"
     },
     {
      "formato": "Reels",
-     "data": "10/12 08:22",
-     "interacao": 877,
-     "comentarios": 58,
-     "legenda": "A Polícia Militar de São Paulo testa, nesta quinta-feira (10), dois novos veículos blindados durante a Operação Impacto, na Zona Oeste da capital. Os modelos, fabricados em Israel e no Canadá, serão avaliados quanto à pr",
-     "link": "https://www.instagram.com/reel/DgxCR4yGaK_/"
+     "data": "10/12 08:19",
+     "interacao": 899,
+     "comentarios": 53,
+     "legenda": "Uma passarela ficou pendurada após a queda de uma barreira em Guarulhos, na Grande São Paulo. As águas do rio Baquirivu-Guaçu, que passa ao lado do Aeroporto de Guarulhos, subiram e provocaram o desabamento de uma barrei",
+     "link": "https://www.instagram.com/reel/DgxB3PWgD_j/"
     },
     {
      "formato": "Foto",
      "data": "10/12 02:20",
-     "interacao": 816,
+     "interacao": 829,
      "comentarios": 42,
      "legenda": "Contas públicas - O Senado adiou para a manhã desta quinta-feira (10) a votação da Proposta de Emenda à Constituição (PEC) que compõe o novo pacote fiscal do governo, com ações de contenção de gastos. A proposta enfrento",
      "link": "https://www.instagram.com/p/DgwY6LiOQJV/"
     },
     {
      "formato": "Reels",
-     "data": "10/12 08:19",
-     "interacao": 687,
-     "comentarios": 40,
-     "legenda": "Uma passarela ficou pendurada após a queda de uma barreira em Guarulhos, na Grande São Paulo. As águas do rio Baquirivu-Guaçu, que passa ao lado do Aeroporto de Guarulhos, subiram e provocaram o desabamento de uma barrei",
-     "link": "https://www.instagram.com/reel/DgxB3PWgD_j/"
+     "data": "10/12 08:31",
+     "interacao": 669,
+     "comentarios": 48,
+     "legenda": "O Ministério Público do Rio de Janeiro realiza, nesta quinta-feira (10), uma operação contra oito auditores fiscais suspeitos de favorecer a Refit, refinaria ligada ao empresário Ricardo Magro, e outras empresas do grupo",
+     "link": "https://www.instagram.com/reel/DgxDRdAlNvR/"
     },
     {
      "formato": "Foto",
      "data": "09/12 15:28",
-     "interacao": 385,
+     "interacao": 386,
      "comentarios": 23,
      "legenda": "🎧É amanhã! - Rogério Flausino, vocalista do Jota Quest, será entrevistado ao vivo no #g1Ouviu, o podcast e videocast de música do g1, nesta quinta-feira (10), a partir das 14h. ➡️A conversa ficará disponível em vídeo e p",
      "link": "https://www.instagram.com/p/DgvOVYaBrHb/"
     },
     {
      "formato": "Reels",
-     "data": "10/12 08:31",
-     "interacao": 373,
-     "comentarios": 27,
-     "legenda": "O Ministério Público do Rio de Janeiro realiza, nesta quinta-feira (10), uma operação contra oito auditores fiscais suspeitos de favorecer a Refit, refinaria ligada ao empresário Ricardo Magro, e outras empresas do grupo",
-     "link": "https://www.instagram.com/reel/DgxDRdAlNvR/"
+     "data": "10/12 08:40",
+     "interacao": 182,
+     "comentarios": 12,
+     "legenda": "Mundo - O Parlamento de Israel (Knesset) vota nesta quinta-feira (10) a formação de um novo governo que pode encerrar o longo período de Benjamin Netanyahu no poder. A votação acontece após o líder da oposição, Gadi Eise",
+     "link": "https://www.instagram.com/reel/DgxELGcBHvg/"
     },
     {
      "formato": "Reels",
      "data": "10/12 08:09",
-     "interacao": 113,
+     "interacao": 119,
      "comentarios": 18,
      "legenda": "🎧 O Assunto - Menos de 20 dias depois da reeleição de Lula, o governo apresentou sua primeira medida para equilibrar as contas públicas. O chamado Plano Moretti foi aprovado no Congresso ainda em novembro e prevê economi",
      "link": "https://www.instagram.com/reel/DgxAwgxAU6o/"
@@ -2964,58 +3453,58 @@
     {
      "formato": "Reels",
      "data": "10/12 08:17",
-     "interacao": 77,
-     "comentarios": 7,
+     "interacao": 98,
+     "comentarios": 9,
      "legenda": "🎧 O Assunto - Como os três Poderes podem ajudar no ajuste fiscal? Neste episódio, Natuza Nery conversa com o jornalista Fabio Graner sobre as negociações em torno do teor dos textos do PL e da PEC. Graner também comenta ",
      "link": "https://www.instagram.com/reel/DgxBr12HA9i/"
     },
     {
-     "formato": "Reels",
-     "data": "10/12 08:40",
-     "interacao": 1,
-     "comentarios": 0,
-     "legenda": "Mundo - O Parlamento de Israel (Knesset) vota nesta quinta-feira (10) a formação de um novo governo que pode encerrar o longo período de Benjamin Netanyahu no poder. A votação acontece após o líder da oposição, Gadi Eise",
-     "link": "https://www.instagram.com/reel/DgxELGcBHvg/"
+     "formato": "Foto",
+     "data": "10/12 08:48",
+     "interacao": 39,
+     "comentarios": 6,
+     "legenda": "São Paulo - O governo de São Paulo decretou situação de emergência em 10 municípios do estado após as fortes chuvas registradas nos dias 6 e 7 de dezembro. A medida foi oficializada nesta quinta-feira (10), com a publica",
+     "link": "https://www.instagram.com/p/DgxFRe3NAtO/"
     }
    ],
    "top5": [
     {
      "formato": "Reels",
      "data": "09/12 21:10",
-     "curtidas": 219942,
-     "comentarios": 5554,
+     "curtidas": 224195,
+     "comentarios": 5674,
      "legenda": "Temporal em SP - O vídeo de um jovem entrando em uma área alagada para resgatar um cachorro durante as fortes chuvas que atingiram Lençóis Paulista (SP) na segunda-feira (7) viralizou nas redes sociais e já soma milhares",
      "link": "https://www.instagram.com/reel/Dgv1WL8iKNt/"
     },
     {
      "formato": "Reels",
      "data": "09/12 14:32",
-     "curtidas": 154646,
-     "comentarios": 2680,
+     "curtidas": 155443,
+     "comentarios": 2695,
      "legenda": "Entrega rápida só até o portão 🐢 - O entregador Ramon Souza protagonizou uma situação inusitada durante sua rotina de trabalho. Ao chegar ao endereço para realizar uma entrega, em vez de ser atendido pelo morador da resi",
      "link": "https://www.instagram.com/reel/DgvHwbYhJAZ/"
     },
     {
      "formato": "Reels",
      "data": "09/12 14:20",
-     "curtidas": 145709,
-     "comentarios": 5651,
+     "curtidas": 146680,
+     "comentarios": 5693,
      "legenda": "Mato Grosso do Sul - Um vídeo despretensioso, gravado durante um churrasco em Campo Grande, mudou a rotina do cantor sul-mato-grossense Gabriel Noah. Ao interpretar a música Blackbird, da banda norte-americana Alter Brid",
      "link": "https://www.instagram.com/reel/DgvGbBohLeT/"
     },
     {
      "formato": "Reels",
      "data": "09/12 18:02",
-     "curtidas": 140660,
-     "comentarios": 3162,
+     "curtidas": 141675,
+     "comentarios": 3189,
      "legenda": "💫 Brilhou! - O momento em que Felipe Brandão Souto, de 19 anos, descobriu que conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA), em São José dos Campos (SP), foi registrado em v",
      "link": "https://www.instagram.com/reel/Dgvf5NijVs6/"
     },
     {
      "formato": "Reels",
      "data": "09/12 14:14",
-     "curtidas": 73234,
-     "comentarios": 445,
+     "curtidas": 73618,
+     "comentarios": 446,
      "legenda": "Trilhas submersas - As fortes chuvas que atingiram a cidade de Jardim, em Mato Grosso do Sul, elevaram o nível do Rio da Prata e deixaram trilhas e passarelas do Recanto Ecológico Rio da Prata completamente submersas. O ",
      "link": "https://www.instagram.com/reel/DgvFucADqgh/"
     }
@@ -3024,64 +3513,64 @@
    "grupo": "fora do nicho"
   },
   "CNN Brasil": {
-   "seguidores": 6086652,
+   "seguidores": 6086683,
    "posts_total": 32096,
    "posts_lidos": 50,
    "periodo_dias": 5.4,
    "posts_por_dia": 9.3,
-   "interacao_media": 12448.9,
+   "interacao_media": 12492.7,
    "engajamento_por_post_pct": 0.205,
    "formatos": {
     "Reels": {
      "posts": 25,
      "parte_pct": 50,
-     "interacao_media": 16213.7,
-     "engajamento_pct": 0.266
+     "interacao_media": 16291.4,
+     "engajamento_pct": 0.268
     },
     "Carrossel": {
      "posts": 12,
      "parte_pct": 24,
-     "interacao_media": 11241.2,
+     "interacao_media": 11252.2,
      "engajamento_pct": 0.185
     },
     "Foto": {
      "posts": 13,
      "parte_pct": 26,
-     "interacao_media": 6323.8,
+     "interacao_media": 6332.5,
      "engajamento_pct": 0.104
     }
    },
    "faixas_horario": {
     "06h-09h": {
      "posts": 6,
-     "interacao_media": 3238.7
+     "interacao_media": 3257.5
     },
     "09h-12h": {
      "posts": 12,
-     "interacao_media": 12015.9
+     "interacao_media": 12016.9
     },
     "12h-15h": {
      "posts": 6,
-     "interacao_media": 15972.8
+     "interacao_media": 15974.8
     },
     "15h-18h": {
      "posts": 8,
-     "interacao_media": 11027.5
+     "interacao_media": 11029.5
     },
     "18h-21h": {
      "posts": 9,
-     "interacao_media": 16635.6
+     "interacao_media": 16641.2
     },
     "21h-24h": {
      "posts": 9,
-     "interacao_media": 13894.1
+     "interacao_media": 14114.7
     }
    },
    "todos": [
     {
      "formato": "Reels",
      "data": "05/12 19:00",
-     "interacao": 64970,
+     "interacao": 64972,
      "comentarios": 5027,
      "legenda": "TRUMP DIZ QUE CUBA ESTÁ PRÓXIMA DO FIM O presidente dos Estados Unidos, Donald Trump, afirmou que Cuba poderá ser livre em breve e disse que o país está próximo do fim. A declaração foi feita durante o Reagan National De",
      "link": "https://www.instagram.com/reel/DglTWHghZC6/"
@@ -3089,8 +3578,8 @@
     {
      "formato": "Reels",
      "data": "09/12 23:30",
-     "interacao": 49951,
-     "comentarios": 2430,
+     "interacao": 51860,
+     "comentarios": 2550,
      "legenda": "CNN AUTO Seminovos ganharam volume em 2026, mas a queda nos valores anunciados e a concorrência dos chineses apertaram a conta de quem precisa girar estoque. O grande desafio é que o mercado está se movimentando mais rap",
      "link": "https://www.instagram.com/reel/DgwFbzNtmN0/"
     },
@@ -3113,7 +3602,7 @@
     {
      "formato": "Reels",
      "data": "06/12 22:00",
-     "interacao": 43250,
+     "interacao": 43257,
      "comentarios": 520,
      "legenda": "PROJETO BUSCA REDUZIR TENSÕES E OFERECER CONFORTO EMOCIONAL ÀS VÍTIMAS Chloe, uma cadela da raça Golden retriever, recebe crianças e adolescentes que chegam ao Fórum Criminal da Barra Funda, em São Paulo, para prestar de",
      "link": "https://www.instagram.com/reel/DgoMvp9RMiC/"
@@ -3121,16 +3610,16 @@
     {
      "formato": "Reels",
      "data": "05/12 12:30",
-     "interacao": 27688,
-     "comentarios": 291,
+     "interacao": 27692,
+     "comentarios": 292,
      "legenda": "ESTIGMA AINDA DIMINUI BUSCA POR AJUDA O tratamento da depressão com antidepressivos tem eficácia muito grande, mas o estigma ainda faz muitas pessoas sofrerem por anos sem buscar ajuda, de acordo com os especialistas con",
      "link": "https://www.instagram.com/reel/Dgkmsv4z5hM/"
     },
     {
      "formato": "Reels",
      "data": "07/12 11:30",
-     "interacao": 25416,
-     "comentarios": 5303,
+     "interacao": 25418,
+     "comentarios": 5304,
      "legenda": "NOVE MULHERES FICARAM FERIDAS Um grupo armado atacou, no domingo (6), um prédio ocupado pelo Movimento de Mulheres Olga Benario, no Bom Retiro, região central de São Paulo. Segundo a coordenação do movimento, o grupo che",
      "link": "https://www.instagram.com/reel/Dgppbh4zNVe/"
     },
@@ -3153,7 +3642,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 17:01",
-     "interacao": 20535,
+     "interacao": 20545,
      "comentarios": 416,
      "legenda": "TERCEIRA MAIOR ÁREA JÁ REGISTRADA O terceiro maior buraco na camada de ozônio já registrado pelo serviço europeu Copernicus Atmosphere Monitoring Service (CAMS) se fechou abruptamente em 5 de dezembro, na Antártida. A re",
      "link": "https://www.instagram.com/p/Dgs0F8NCloR/"
@@ -3161,7 +3650,7 @@
     {
      "formato": "Foto",
      "data": "07/12 16:38",
-     "interacao": 20123,
+     "interacao": 20125,
      "comentarios": 1563,
      "legenda": "CASO DEOLANE BEZERRA O ministro André Mendonça, do STF, negou o pedido de prisão domiciliar da advogada e influenciadora Deolane Bezerra, acusada de integrar o núcleo financeiro de uma organização criminosa ligada ao PCC",
      "link": "https://www.instagram.com/p/DgqMsYnjfL-/"
@@ -3169,7 +3658,7 @@
     {
      "formato": "Reels",
      "data": "07/12 18:33",
-     "interacao": 19618,
+     "interacao": 19620,
      "comentarios": 1359,
      "legenda": "TAPA NA CARA EM TRIBUNAL FRANCÊS O magnata da mídia francesa Vincent Bolloré levou um tapa na cara de um homem não identificado ao chegar a um tribunal em Paris, nesta segunda-feira (7), para enfrentar um julgamento sob ",
      "link": "https://www.instagram.com/reel/DgqZzrtRroA/"
@@ -3177,7 +3666,7 @@
     {
      "formato": "Reels",
      "data": "08/12 10:03",
-     "interacao": 14997,
+     "interacao": 14998,
      "comentarios": 774,
      "legenda": "373.813 CHAMADOS REGISTRADOS EM 2026 A Claro lidera o ranking de reclamações de clientes à Anatel (Agência Nacional de Telecomunicações) ao longo de 2026. De janeiro a outubro, a operadora registrou 373.813 chamados no c",
      "link": "https://www.instagram.com/reel/DgsD_6WHr5_/"
@@ -3185,7 +3674,7 @@
     {
      "formato": "Carrossel",
      "data": "07/12 15:01",
-     "interacao": 13672,
+     "interacao": 13675,
      "comentarios": 153,
      "legenda": "USO DE ÓCULOS INTELIGENTES É PROIBIDO NA PROVA O primeiro dia de provas da segunda fase do vestibular da Fuvest 2027 aconteceu neste domingo (6). O índice de abstenção foi de 6,5%, superior ao registrado no ano passado, ",
      "link": "https://www.instagram.com/p/DgqBkE9CvkI/"
@@ -3209,7 +3698,7 @@
     {
      "formato": "Reels",
      "data": "07/12 21:30",
-     "interacao": 10894,
+     "interacao": 10895,
      "comentarios": 127,
      "legenda": "CHUVAS NO ESTADO DE SÃO PAULO As chuvas durante o fim de semana no estado de São Paulo elevaram o nível do Rio Tietê, que ganhou um grande volume de água e correnteza intensa nesta segunda-feira (7), no trecho que corta ",
      "link": "https://www.instagram.com/reel/DgquI54p4Bh/"
@@ -3225,7 +3714,7 @@
     {
      "formato": "Reels",
      "data": "05/12 16:01",
-     "interacao": 9563,
+     "interacao": 9564,
      "comentarios": 339,
      "legenda": "ATAQUE DEIXOU 5 PESSOAS FERIDAS, INCLUINDO CRIANÇAS Um drone russo atingiu a praça dos artistas na cidade de Zaporizhia neste sábado (5), deixando cinco feridos, incluindo duas crianças, segundo o presidente ucraniano Vo",
      "link": "https://www.instagram.com/reel/Dgk-wPaCVfO/"
@@ -3233,7 +3722,7 @@
     {
      "formato": "Reels",
      "data": "08/12 09:14",
-     "interacao": 8825,
+     "interacao": 8827,
      "comentarios": 300,
      "legenda": "RIO CAPIVARI SOBE 4,48 METROS Centenas de pessoas estão desalojadas em cidades do interior de São Paulo após enchentes causadas pelas fortes chuvas. O Rio Capivari e Piracicaba subiram diversos metros e deixaram municípi",
      "link": "https://www.instagram.com/reel/Dgr-phATCG5/"
@@ -3241,7 +3730,7 @@
     {
      "formato": "Reels",
      "data": "08/12 11:54",
-     "interacao": 8343,
+     "interacao": 8344,
      "comentarios": 984,
      "legenda": "BREAKING NEWS Forças de segurança e o Corpo de Bombeiros Militar do Distrito Federal foram mobilizados nesta terça-feira (8) após um homem ameaçar explodir um veículo na Esplanada dos Ministérios, próximo ao Palácio do I",
      "link": "https://www.instagram.com/reel/DgsQzqEJOgw/"
@@ -3249,7 +3738,7 @@
     {
      "formato": "Carrossel",
      "data": "05/12 10:31",
-     "interacao": 7923,
+     "interacao": 7924,
      "comentarios": 145,
      "legenda": "CAUSAS DO ACIDENTE ESTÃO SENDO INVESTIGADAS Um caça F-16 dos Estados Unidos caiu perto do Estreito de Ormuz na sexta-feira (4), e as Forças Armadas americanas realizaram uma operação bem-sucedida para resgatar o piloto, ",
      "link": "https://www.instagram.com/p/DgkZCmkistT/"
@@ -3257,7 +3746,7 @@
     {
      "formato": "Reels",
      "data": "09/12 07:50",
-     "interacao": 7574,
+     "interacao": 7576,
      "comentarios": 84,
      "legenda": "ATAQUE DEIXOU 13 FERIDOS A Torre Kingdom, um dos edifícios mais conhecidos de Riad, foi danificada em um suposto ataque atribuído aos houthis na madrugada desta quarta-feira (9). Segundo a Defesa Civil saudita, 13 pessoa",
      "link": "https://www.instagram.com/reel/DguZzgHIHkl/"
@@ -3281,8 +3770,8 @@
     {
      "formato": "Reels",
      "data": "07/12 20:31",
-     "interacao": 7108,
-     "comentarios": 254,
+     "interacao": 7112,
+     "comentarios": 256,
      "legenda": "TREMORES NO CHILE Em balanço divulgado em 1º de dezembro, a Rede Geocientífica do Chile informou ter registrado 104 tremores em 24 horas nas montanhas a sudeste de Santiago. Essa é a terceira sequência sísmica desde sete",
      "link": "https://www.instagram.com/reel/DgqnRthFwcx/"
     },
@@ -3305,8 +3794,8 @@
     {
      "formato": "Carrossel",
      "data": "09/12 20:45",
-     "interacao": 5936,
-     "comentarios": 1289,
+     "interacao": 5974,
+     "comentarios": 1303,
      "legenda": "NÚMERO TOTAL DE CASAMENTOS CRESCEU 1,9% O Brasil registrou 13.259 casamentos civis entre pessoas do mesmo sexo em 2025, o maior número desde o início da série histórica do IBGE (Instituto Brasileiro de Geografia e Estatí",
      "link": "https://www.instagram.com/p/DgvymJ3kccG/"
     },
@@ -3321,7 +3810,7 @@
     {
      "formato": "Foto",
      "data": "04/12 23:51",
-     "interacao": 5595,
+     "interacao": 5596,
      "comentarios": 168,
      "legenda": "TESTE ALARMOU AUTORIDADES DOS EUA A China tentou abater um míssil usando uma arma disparada de um satélite em órbita, disseram três pessoas familiarizadas com o teste. Esta é a primeira demonstração pública de uma capaci",
      "link": "https://www.instagram.com/p/DgjP3Pitb51/"
@@ -3377,7 +3866,7 @@
     {
      "formato": "Carrossel",
      "data": "09/12 13:02",
-     "interacao": 2840,
+     "interacao": 2848,
      "comentarios": 154,
      "legenda": "NASCIMENTOS EM ALTA O número de nascimentos no Brasil aumentou 3% em 2025, interrompendo uma sequência de seis anos consecutivos de queda. Ao todo, foram registrados 2.447.694 nascidos vivos no país, 70.793 a mais do que",
      "link": "https://www.instagram.com/p/Dgu9l_miDOw/"
@@ -3399,6 +3888,14 @@
      "link": "https://www.instagram.com/reel/Dgkf1DVzYMh/"
     },
     {
+     "formato": "Carrossel",
+     "data": "09/12 23:00",
+     "interacao": 2266,
+     "comentarios": 47,
+     "legenda": "AS PRINCIPAIS BUSCAS DO BRASILEIRO EM 2026 As buscas do ano no Google foram divulgados nesta quarta-feira (9) pelo levantamento Google Trends, e o tema mais pesquisado em 2026 pelos brasileiros foi a Copa do Mundo de Fut",
+     "link": "https://www.instagram.com/p/DgwB-0njxBZ/"
+    },
+    {
      "formato": "Foto",
      "data": "08/12 18:00",
      "interacao": 2249,
@@ -3408,16 +3905,8 @@
     },
     {
      "formato": "Carrossel",
-     "data": "09/12 23:00",
-     "interacao": 2199,
-     "comentarios": 46,
-     "legenda": "AS PRINCIPAIS BUSCAS DO BRASILEIRO EM 2026 As buscas do ano no Google foram divulgados nesta quarta-feira (9) pelo levantamento Google Trends, e o tema mais pesquisado em 2026 pelos brasileiros foi a Copa do Mundo de Fut",
-     "link": "https://www.instagram.com/p/DgwB-0njxBZ/"
-    },
-    {
-     "formato": "Carrossel",
      "data": "09/12 10:00",
-     "interacao": 1818,
+     "interacao": 1823,
      "comentarios": 24,
      "legenda": "“O QUE É MISANTROPIA”? Essa foi a pergunta mais popular entre os brasileiros no Google ao longo de 2026, segundo levantamento divulgado pela empresa nesta quarta-feira (9). Despertaram também a curiosidade a expressão “f",
      "link": "https://www.instagram.com/p/DguouA0ClwS/"
@@ -3457,7 +3946,7 @@
     {
      "formato": "Reels",
      "data": "09/12 20:03",
-     "interacao": 513,
+     "interacao": 518,
      "comentarios": 5,
      "legenda": "VOCÊ FAZ BACKUP? O backup do WhatsApp é uma ferramenta importante para evitar a perda de mensagens, fotos, vídeos e conversas importantes. Adriano Pontes, parceiro do canaltech, explica como funciona o armazenamento das ",
      "link": "https://www.instagram.com/reel/Dgvtiu_hlTE/"
@@ -3465,7 +3954,7 @@
     {
      "formato": "Foto",
      "data": "10/12 07:30",
-     "interacao": 329,
+     "interacao": 384,
      "comentarios": 17,
      "legenda": "QUEIMADAS NA REGIÃO NORTE A Força Aérea Brasileira alcançou a marca de 1 milhão de litros de água lançados sobre áreas atingidas por incêndios florestais em Santarém, no oeste do Pará. A operação foi realizada com duas a",
      "link": "https://www.instagram.com/p/Dgw8bKxG76-/"
@@ -3473,8 +3962,8 @@
     {
      "formato": "Foto",
      "data": "10/12 08:36",
-     "interacao": 40,
-     "comentarios": 3,
+     "interacao": 96,
+     "comentarios": 10,
      "legenda": "OPERAÇÃO RADAMANTO O MPRJ (Ministério Público do Estado do Rio de Janeiro) cumpre, na manhã desta quinta-feira (10), 12 mandados de busca e apreensão contra investigados por um suposto esquema de corrupção envolvendo aud",
      "link": "https://www.instagram.com/p/DgxD49FCrGq/"
     }
@@ -3483,7 +3972,7 @@
     {
      "formato": "Reels",
      "data": "05/12 19:00",
-     "curtidas": 59943,
+     "curtidas": 59945,
      "comentarios": 5027,
      "legenda": "TRUMP DIZ QUE CUBA ESTÁ PRÓXIMA DO FIM O presidente dos Estados Unidos, Donald Trump, afirmou que Cuba poderá ser livre em breve e disse que o país está próximo do fim. A declaração foi feita durante o Reagan National De",
      "link": "https://www.instagram.com/reel/DglTWHghZC6/"
@@ -3491,8 +3980,8 @@
     {
      "formato": "Reels",
      "data": "09/12 23:30",
-     "curtidas": 47521,
-     "comentarios": 2430,
+     "curtidas": 49310,
+     "comentarios": 2550,
      "legenda": "CNN AUTO Seminovos ganharam volume em 2026, mas a queda nos valores anunciados e a concorrência dos chineses apertaram a conta de quem precisa girar estoque. O grande desafio é que o mercado está se movimentando mais rap",
      "link": "https://www.instagram.com/reel/DgwFbzNtmN0/"
     },
@@ -3515,7 +4004,7 @@
     {
      "formato": "Reels",
      "data": "06/12 22:00",
-     "curtidas": 42730,
+     "curtidas": 42737,
      "comentarios": 520,
      "legenda": "PROJETO BUSCA REDUZIR TENSÕES E OFERECER CONFORTO EMOCIONAL ÀS VÍTIMAS Chloe, uma cadela da raça Golden retriever, recebe crianças e adolescentes que chegam ao Fórum Criminal da Barra Funda, em São Paulo, para prestar de",
      "link": "https://www.instagram.com/reel/DgoMvp9RMiC/"
@@ -3525,156 +4014,132 @@
    "grupo": "fora do nicho"
   },
   "Metrópoles": {
-   "seguidores": 7798144,
-   "posts_total": 357619,
+   "seguidores": 7798228,
+   "posts_total": 357625,
    "posts_lidos": 50,
    "periodo_dias": 1,
    "posts_por_dia": 50.0,
-   "interacao_media": 1899.2,
-   "engajamento_por_post_pct": 0.024,
+   "interacao_media": 1628.6,
+   "engajamento_por_post_pct": 0.021,
    "formatos": {
-    "Carrossel": {
-     "posts": 4,
-     "parte_pct": 8,
-     "interacao_media": 2601.5,
-     "engajamento_pct": 0.033
-    },
     "Reels": {
-     "posts": 27,
-     "parte_pct": 54,
-     "interacao_media": 1939.3,
+     "posts": 23,
+     "parte_pct": 46,
+     "interacao_media": 1934.4,
      "engajamento_pct": 0.025
     },
     "Foto": {
-     "posts": 19,
-     "parte_pct": 38,
-     "interacao_media": 1694.5,
-     "engajamento_pct": 0.022
+     "posts": 24,
+     "parte_pct": 48,
+     "interacao_media": 1414.1,
+     "engajamento_pct": 0.018
+    },
+    "Carrossel": {
+     "posts": 3,
+     "parte_pct": 6,
+     "interacao_media": 1000.3,
+     "engajamento_pct": 0.013
     }
    },
    "faixas_horario": {
     "00h-03h": {
      "posts": 3,
-     "interacao_media": 645.0
+     "interacao_media": 659.3
     },
     "06h-09h": {
-     "posts": 23,
-     "interacao_media": 1549.9
+     "posts": 28,
+     "interacao_media": 1421.1
     },
     "21h-24h": {
-     "posts": 24,
-     "interacao_media": 2390.8
+     "posts": 19,
+     "interacao_media": 2087.4
     }
    },
    "todos": [
     {
      "formato": "Reels",
      "data": "10/12 07:24",
-     "interacao": 8768,
-     "comentarios": 235,
+     "interacao": 9284,
+     "comentarios": 256,
      "legenda": "🐶💍 Uma cena especial emocionou os convidados de um casamento em Passo Fundo, no Rio Grande do Sul. O golden retriever dos noivos, Boltinho, foi escolhido para levar as alianças do casal até o altar e participar de um dos",
      "link": "https://www.instagram.com/reel/Dgw7iynxOM5/"
     },
     {
      "formato": "Reels",
      "data": "10/12 07:17",
-     "interacao": 8354,
-     "comentarios": 1564,
+     "interacao": 9028,
+     "comentarios": 1710,
      "legenda": "João Pedro Pereira Silva, de 23 anos, preso por m4tar a própria mãe, Irani Pereira da Silva, de 58, não esboçou reação ao ouvir os detalhes do crime durante a audiência de custódia, realizada nessa quarta-feira (9/12). N",
      "link": "https://www.instagram.com/reel/Dgw6wLlRb5j/"
     },
     {
-     "formato": "Carrossel",
-     "data": "09/12 21:53",
-     "interacao": 8236,
-     "comentarios": 850,
-     "legenda": "O humorista Afonso Padilha acionou a Justiça do Paraná após levar um calote do empresário Luiz Carlos Justino, com quem mantinha uma relação de amizade. Em abril deste ano, o comediante emprestou R$ 17 mil ao amigo, que ",
-     "link": "https://www.instagram.com/p/Dgv6X4oEeD5/"
-    },
-    {
      "formato": "Foto",
      "data": "09/12 23:03",
-     "interacao": 7868,
-     "comentarios": 1779,
+     "interacao": 8042,
+     "comentarios": 1838,
      "legenda": "Dezenove deputados do PL votaram a favor do projeto de lei que integra o pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), aprovado pela Câmara dos Deputados nesta quarta-feira (9/12). A pr",
      "link": "https://www.instagram.com/p/DgwCTahxp1Q/"
     },
     {
+     "formato": "Foto",
+     "data": "10/12 07:58",
+     "interacao": 3909,
+     "comentarios": 438,
+     "legenda": "Clientes da Caixa Econômica Federal relataram instabilidade no aplicativo da instituição financeira na manhã desta quinta-feirta (10/12). Usuários enfrentam dificuldades para fazer transações via Pix, ver o saldo e pagar",
+     "link": "https://www.instagram.com/p/Dgw_hw-xBIw/"
+    },
+    {
      "formato": "Reels",
      "data": "09/12 22:47",
-     "interacao": 3824,
+     "interacao": 3854,
      "comentarios": 33,
      "legenda": "Um casal de onças-pintadas foi flagrado por uma câmera de monitoramento acionada por sensor de movimento. O registro revela toda a beleza e a imponência desses felinos em seu habitat natural. A presença dos dois animais ",
      "link": "https://www.instagram.com/reel/DgwASqhR6oR/"
     },
     {
-     "formato": "Reels",
-     "data": "09/12 21:55",
-     "interacao": 3793,
-     "comentarios": 48,
-     "legenda": "A Serra do Rio do Rastro, trecho da SC-390 entre Lauro Müller (SC) e Bom Jardim da Serra (SC), ficou totalmente bloqueada entre 7h e 8h30 desta quarta-feira (9), na altura do km 404,6. Segundo as informações fornecidas, ",
-     "link": "https://www.instagram.com/reel/Dgv6gOIRN7f/"
-    },
-    {
      "formato": "Foto",
      "data": "09/12 23:58",
-     "interacao": 3733,
-     "comentarios": 302,
+     "interacao": 3795,
+     "comentarios": 310,
      "legenda": "O homem flagrado se m4stvrb4ndo enquanto observava uma mulher treinar em uma academia de um condomínio em Feira de Santana, na Bahia, foi condenado pela Justiça, nesta quarta-feira (9/12), a pagar R$ 25 mil de indenizaçã",
      "link": "https://www.instagram.com/p/DgwIns4RNHf/"
     },
     {
      "formato": "Reels",
-     "data": "09/12 22:03",
-     "interacao": 3536,
-     "comentarios": 78,
-     "legenda": "🐁 Após viralizar nas redes sociais com a saga de um rato, o criador de conteúdo Miguel Papangu decidiu compartilhar os bastidores da verdadeira missão para capturar o roedor, que estava causando transtornos e ameaçava da",
-     "link": "https://www.instagram.com/reel/Dgv7T4tRNxo/"
-    },
-    {
-     "formato": "Reels",
      "data": "09/12 22:19",
-     "interacao": 3517,
-     "comentarios": 101,
+     "interacao": 3559,
+     "comentarios": 105,
      "legenda": "🐶 O ativista e protetor da causa animal Guilherme Webkoski resgatou uma cadelinha em situação de abandono em Porto Alegre (RS). Além de apresentar grandes tumores pelo corpo, o animal havia sido atropelado por um motocic",
      "link": "https://www.instagram.com/reel/Dgv9RpuxKRC/"
     },
     {
      "formato": "Foto",
-     "data": "10/12 07:58",
-     "interacao": 3406,
-     "comentarios": 364,
-     "legenda": "Clientes da Caixa Econômica Federal relataram instabilidade no aplicativo da instituição financeira na manhã desta quinta-feirta (10/12). Usuários enfrentam dificuldades para fazer transações via Pix, ver o saldo e pagar",
-     "link": "https://www.instagram.com/p/Dgw_hw-xBIw/"
-    },
-    {
-     "formato": "Foto",
      "data": "09/12 22:30",
-     "interacao": 3218,
-     "comentarios": 696,
+     "interacao": 3269,
+     "comentarios": 709,
      "legenda": "Deputados distritais aprovaram, por 17 votos a favor e sete contra, o projeto de lei que permite a venda do Banco de Brasília (BRB). A autorização é para federalização ou privatização. A votação em primeiro turno ocorreu",
      "link": "https://www.instagram.com/p/Dgv-lv7xqhB/"
     },
     {
      "formato": "Foto",
      "data": "09/12 22:46",
-     "interacao": 2818,
-     "comentarios": 925,
+     "interacao": 2890,
+     "comentarios": 952,
      "legenda": "A Câmara Municipal do Rio de Janeiro aprovou, em primeira discussão, nesta quarta-feira (9/12), o projeto de lei que cria uma taxa para turistas hospedados na cidade. A proposta prevê cobrança de R$ 20 por pessoa e por d",
      "link": "https://www.instagram.com/p/DgwAZ5kR2tX/"
     },
     {
      "formato": "Reels",
      "data": "09/12 23:28",
-     "interacao": 2437,
-     "comentarios": 413,
+     "interacao": 2484,
+     "comentarios": 422,
      "legenda": "“Essa direita do PL vai tirar diploma de asno”, afirma Pavinatto ⏯️ Veja mais no YouTube do Metrópoles 🤳 Metrópoles",
      "link": "https://www.instagram.com/reel/DgwFHafRO1K/"
     },
     {
      "formato": "Reels",
      "data": "09/12 22:28",
-     "interacao": 2084,
+     "interacao": 2106,
      "comentarios": 37,
      "legenda": "Um grupo de cavaleiros de diversas cidades do Sul de Minas Gerais chegou a Aparecida, no interior de São Paulo, após realizar uma romaria montada a cavalo em homenagem a Nossa Senhora Aparecida, padroeira do Brasil. A pe",
      "link": "https://www.instagram.com/reel/Dgv-OYkx1iY/"
@@ -3682,167 +4147,159 @@
     {
      "formato": "Foto",
      "data": "10/12 07:27",
-     "interacao": 1767,
-     "comentarios": 467,
+     "interacao": 1964,
+     "comentarios": 526,
      "legenda": "Felipe Cecílio, que ganhou visibilidade por prometer uma recompensa a quem comprovasse fraude nas urnas no segundo turno da eleição, reconheceu nesta terça-feira (8/12) que era falso um vídeo divulgado por ele com uma su",
      "link": "https://www.instagram.com/p/Dgw78IlxgiE/"
     },
     {
      "formato": "Foto",
      "data": "10/12 07:30",
-     "interacao": 1751,
-     "comentarios": 58,
+     "interacao": 1851,
+     "comentarios": 60,
      "legenda": "Seis pessoas da mesma família m0rr3ram em um acidente de trânsito na BA-099, no litoral norte da Bahia. A batida entre dois carros aconteceu na terça-feira (8/12). A Prefeitura de Irará, a cerca de 128 km de Salvador, la",
      "link": "https://www.instagram.com/p/Dgw8aW8RLov/"
     },
     {
      "formato": "Reels",
      "data": "09/12 23:46",
-     "interacao": 1727,
-     "comentarios": 130,
+     "interacao": 1759,
+     "comentarios": 133,
      "legenda": "“Flávio tentou fingir que está tudo normal e perdeu emendas”. ⏯️ Veja mais no YouTube do Metrópoles 🤳 Metrópoles",
      "link": "https://www.instagram.com/reel/DgwGwmDRt95/"
     },
     {
      "formato": "Carrossel",
      "data": "10/12 07:00",
-     "interacao": 1591,
+     "interacao": 1651,
      "comentarios": 8,
      "legenda": "🌟 Um encontro inesperado, uma oportunidade profissional ou uma decisão importante? O que será que o zodíaco indica para hoje? Confira as previsões astrológicas e descubra quais tendências podem movimentar seu dia! 🤩 O Me",
      "link": "https://www.instagram.com/p/Dgw46yXCHCn/"
     },
     {
      "formato": "Reels",
-     "data": "09/12 22:05",
-     "interacao": 1518,
-     "comentarios": 35,
-     "legenda": "Uma jiboia foi flagrada descansando sobre o galho de uma árvore. O registro chama a atenção pela imponência da serpente, que aparece acomodada em meio à vegetação. A jiboia (Boa constrictor) é uma serpente de grande port",
-     "link": "https://www.instagram.com/reel/Dgv7nllxpcX/"
-    },
-    {
-     "formato": "Reels",
      "data": "10/12 07:43",
-     "interacao": 1453,
-     "comentarios": 17,
+     "interacao": 1597,
+     "comentarios": 21,
      "legenda": "🐐😂 Muito se fala que, quando uma criança fica quieta demais, é porque está aprontando. Mas e quando o suspeito é um cabrito? Para os tutores de Petruccio, a regra também vale! Desconfiada do silêncio do bichinho, a tutor",
      "link": "https://www.instagram.com/reel/Dgw9wyzxEu8/"
     },
     {
      "formato": "Foto",
      "data": "09/12 22:26",
-     "interacao": 1353,
-     "comentarios": 255,
+     "interacao": 1366,
+     "comentarios": 262,
      "legenda": "A Câmara dos Deputados aprovou nesta quarta-feira (9/12) o projeto de lei (PL) que integra a segunda rodada de medidas de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). A expectativa do Executivo ",
      "link": "https://www.instagram.com/p/Dgv-JM6RJwe/"
     },
     {
-     "formato": "Reels",
-     "data": "09/12 22:43",
-     "interacao": 1314,
-     "comentarios": 48,
-     "legenda": "🚗 O motorista de aplicativo e criador de conteúdo André Pereira passou por uma situação desagradável durante uma corrida. Ao chegar ao local de embarque, o passageiro afirmou que havia esquecido a carteira em casa e que ",
-     "link": "https://www.instagram.com/reel/DgwAA93R2mY/"
-    },
-    {
      "formato": "Foto",
      "data": "10/12 07:03",
-     "interacao": 1266,
-     "comentarios": 217,
+     "interacao": 1364,
+     "comentarios": 234,
      "legenda": "Pela quarta vez, o presidente Luiz Inácio Lula da Silva (PT) será diplomado para ocupar a chefia do Palácio do Planalto. A cerimônia será realizada na tarde desta quinta-feira (10/12), no Tribunal Superior Eleitoral (TSE",
      "link": "https://www.instagram.com/p/Dgw5SNqRABR/"
     },
     {
      "formato": "Reels",
-     "data": "09/12 21:56",
-     "interacao": 1251,
-     "comentarios": 361,
-     "legenda": "“Flávio Bolsonaro não tem direito de soltar emenda nenhuma”, diz Matheus Leitão. ⏯️😎 Veja mais no YouTube do Metrópoles! 🤳 Metrópoles",
-     "link": "https://www.instagram.com/reel/Dgv6fMMRNXH/"
+     "data": "09/12 22:43",
+     "interacao": 1321,
+     "comentarios": 49,
+     "legenda": "🚗 O motorista de aplicativo e criador de conteúdo André Pereira passou por uma situação desagradável durante uma corrida. Ao chegar ao local de embarque, o passageiro afirmou que havia esquecido a carteira em casa e que ",
+     "link": "https://www.instagram.com/reel/DgwAA93R2mY/"
+    },
+    {
+     "formato": "Reels",
+     "data": "10/12 08:08",
+     "interacao": 1246,
+     "comentarios": 5,
+     "legenda": "🎄🎅 O Theatro Municipal do Rio de Janeiro recebeu uma projeção especial de O Quebra-Nozes durante a abertura da programação de Natal, na noite desta quarta-feira (9). A fachada do prédio histórico foi iluminada com imagen",
+     "link": "https://www.instagram.com/reel/DgxAjvfxE21/"
     },
     {
      "formato": "Reels",
      "data": "10/12 01:07",
-     "interacao": 1182,
-     "comentarios": 255,
+     "interacao": 1219,
+     "comentarios": 262,
      "legenda": "Deputados distritais aprovaram, por 17 votos a favor e sete contra, o projeto de lei que permite a venda do Banco de Brasília (BRB). A autorização é para federalização ou privatização. A votação em primeiro turno ocorreu",
      "link": "https://www.instagram.com/reel/DgwQb8dREbU/"
     },
     {
      "formato": "Foto",
      "data": "10/12 07:25",
-     "interacao": 1152,
-     "comentarios": 30,
+     "interacao": 1214,
+     "comentarios": 31,
      "legenda": "A Justiça de São Paulo determinou a busca e apreensão de um helicóptero de luxo ligado ao banqueiro Daniel Vorcaro, ex-controlador do Banco Master, a pedido da financeira norte-americana SFG Aircraft. Além da apreensão, ",
      "link": "https://www.instagram.com/p/Dgw7ycFx_Nf/"
     },
     {
      "formato": "Reels",
      "data": "09/12 22:30",
-     "interacao": 1145,
-     "comentarios": 101,
+     "interacao": 1157,
+     "comentarios": 102,
      "legenda": "Senado aprova projeto que torna crime o uso de celular por presos. ➡️ Veja mais em metropoles.com 🤳 Torgan Magalhães/Metrópoles",
      "link": "https://www.instagram.com/reel/Dgv-UrQxymZ/"
     },
     {
-     "formato": "Reels",
-     "data": "10/12 08:08",
-     "interacao": 1054,
-     "comentarios": 4,
-     "legenda": "🎄🎅 O Theatro Municipal do Rio de Janeiro recebeu uma projeção especial de O Quebra-Nozes durante a abertura da programação de Natal, na noite desta quarta-feira (9). A fachada do prédio histórico foi iluminada com imagen",
-     "link": "https://www.instagram.com/reel/DgxAjvfxE21/"
-    },
-    {
      "formato": "Foto",
      "data": "10/12 07:21",
-     "interacao": 1039,
-     "comentarios": 172,
+     "interacao": 1099,
+     "comentarios": 177,
      "legenda": "O senador Flávio Bolsonaro (PL-RJ) contratou, nos Estados Unidos, um escritório de advocacia especializado em imigração que já ajudou uma atriz de uma minissérie da Netflix a obter um green card. Flávio está fora do Bras",
      "link": "https://www.instagram.com/p/Dgw7NrzRxC8/"
     },
     {
+     "formato": "Carrossel",
+     "data": "10/12 08:36",
+     "interacao": 1069,
+     "comentarios": 56,
+     "legenda": "As seis pessoas da mesma família que morreram após um acidente entre dois carros na BA-099, no município de Entre Rios, a 142 km de Salvador, na terça-feira (8/12), eram naturais de Irará, cidade localizada no Portal do ",
+     "link": "https://www.instagram.com/p/DgxD548EXKx/"
+    },
+    {
      "formato": "Reels",
      "data": "09/12 23:32",
-     "interacao": 1034,
-     "comentarios": 309,
+     "interacao": 1059,
+     "comentarios": 312,
      "legenda": "“O Nikolas é um fenômeno, goste de você ou não”, afirma Pavinatto. ⏯️ Veja mais no YouTube do Metrópoles 🤳 Metrópoles",
      "link": "https://www.instagram.com/reel/DgwFgcgRm2W/"
     },
     {
      "formato": "Reels",
      "data": "10/12 07:33",
-     "interacao": 775,
-     "comentarios": 39,
+     "interacao": 825,
+     "comentarios": 41,
      "legenda": "🤦‍♂️😂 O que era para ser mais um dia de trabalho terminou em um banho inesperado em Divino, Minas Gerais, nesta terça-feira (8). Uma câmera de segurança registrou o momento em que um trabalhador caiu dentro de uma piscin",
      "link": "https://www.instagram.com/reel/Dgw8s6exO_M/"
     },
     {
      "formato": "Foto",
      "data": "09/12 22:46",
-     "interacao": 756,
-     "comentarios": 42,
+     "interacao": 764,
+     "comentarios": 43,
      "legenda": "O relator do pacote de ajuste fiscal na Câmara, deputado Cláudio Cajado (PP-BA), sinaliza que vai manter no texto uma medida que permite aos bancos usar créditos tributários decorrentes da inadimplência de clientes para ",
      "link": "https://www.instagram.com/p/DgwAckDRHIQ/"
     },
     {
      "formato": "Reels",
      "data": "09/12 22:11",
-     "interacao": 721,
-     "comentarios": 38,
+     "interacao": 730,
+     "comentarios": 40,
      "legenda": "Mulher m0rre após inalar fumaça de #incêndios florestais em Santarém (PA). ➡️ Veja mais em metropoles.com 🤳 Torgan Magalhães/#Metrópoles",
      "link": "https://www.instagram.com/reel/Dgv8TiDR4Xw/"
     },
     {
      "formato": "Reels",
      "data": "10/12 08:29",
-     "interacao": 511,
-     "comentarios": 12,
+     "interacao": 713,
+     "comentarios": 14,
      "legenda": "🎄🎅 Tem gente que coloca um pisca-pisca na janela e acha que já fez muito, mas Seu Lauro Pedro Müller, de 79 anos, e Dona Marli Lourdes Müller, de 74, levaram o amor por essa época do ano a outro nível! Moradores da comun",
      "link": "https://www.instagram.com/reel/DgxDAeZRqua/"
     },
     {
      "formato": "Reels",
      "data": "09/12 23:20",
-     "interacao": 470,
+     "interacao": 476,
      "comentarios": 31,
      "legenda": "Ajuste fiscal adiado para 2028, segundo o economista Segré. ⏯️ Veja mais no YouTube do Metrópoles 🤳 Metrópoles",
      "link": "https://www.instagram.com/reel/DgwEPdZxhqX/"
@@ -3850,39 +4307,39 @@
     {
      "formato": "Reels",
      "data": "10/12 07:49",
-     "interacao": 441,
+     "interacao": 463,
      "comentarios": 3,
      "legenda": "🦜🥰 Juju, uma ave da espécie ararajuba, tem um cantinho especial dedicado a ela dentro de casa. Em um registro feito pela tutora, Ana Paula, a avezinha aparece brincando no poleiro e, ao perceber a presença dela, parece f",
      "link": "https://www.instagram.com/reel/Dgw-dG7RU5O/"
     },
     {
      "formato": "Foto",
-     "data": "10/12 00:44",
-     "interacao": 382,
-     "comentarios": 86,
-     "legenda": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou o projeto de lei que autoriza a venda do Banco de Brasília (BRB). A proposta que permite federalização ou privatização foi aprovada por 17 votos favoráveis a sete c",
-     "link": "https://www.instagram.com/p/DgwN0wKROZt/"
+     "data": "10/12 07:24",
+     "interacao": 426,
+     "comentarios": 29,
+     "legenda": "A advogada Anne Caroline Marciquevik Alves, “sócia” do ex-ministro da Economia Paulo Guedes, entrou na mira da Polícia Federal (PF) no âmbito de uma investigação que apura suposto esquema de pirâmide financeira operado p",
+     "link": "https://www.instagram.com/p/Dgw7p_YRznd/"
     },
     {
      "formato": "Reels",
      "data": "10/12 07:57",
-     "interacao": 379,
-     "comentarios": 8,
+     "interacao": 409,
+     "comentarios": 10,
      "legenda": "🐶😂 A cadela Kali parece ter um verdadeiro amor por chinelos, principalmente os da tutora. Depois de perceber que mais um par havia desaparecido, Ana Paula encontrou a cachorrinha deitada tranquilamente no sofá, enquanto ",
      "link": "https://www.instagram.com/reel/Dgw_a3TRYRB/"
     },
     {
      "formato": "Foto",
-     "data": "10/12 07:24",
-     "interacao": 377,
-     "comentarios": 26,
-     "legenda": "A advogada Anne Caroline Marciquevik Alves, “sócia” do ex-ministro da Economia Paulo Guedes, entrou na mira da Polícia Federal (PF) no âmbito de uma investigação que apura suposto esquema de pirâmide financeira operado p",
-     "link": "https://www.instagram.com/p/Dgw7p_YRznd/"
+     "data": "10/12 00:44",
+     "interacao": 385,
+     "comentarios": 87,
+     "legenda": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou o projeto de lei que autoriza a venda do Banco de Brasília (BRB). A proposta que permite federalização ou privatização foi aprovada por 17 votos favoráveis a sete c",
+     "link": "https://www.instagram.com/p/DgwN0wKROZt/"
     },
     {
      "formato": "Foto",
      "data": "10/12 01:17",
-     "interacao": 371,
+     "interacao": 374,
      "comentarios": 16,
      "legenda": "O Senado adiou na madruga desta quinta-feira (10/12) a votação da Proposta de Emenda à Constituição (PEC) do ajuste fiscal do governo Lula. Segundo o presidente da Casa, Davi Alcolumbre (União-AP), o texto será apreciado",
      "link": "https://www.instagram.com/p/DgwRo5LR52M/"
@@ -3890,7 +4347,7 @@
     {
      "formato": "Reels",
      "data": "09/12 22:58",
-     "interacao": 371,
+     "interacao": 372,
      "comentarios": 9,
      "legenda": "🇮🇳 Um SUV perdeu o controle e acertou o muro de uma residência em Manipuram, no distrito de Kozhikode, no estado de Kerala, no sul da Índia. O acidente ocorreu no dia 8 de novembro, por volta das 12h, no horário local. A",
      "link": "https://www.instagram.com/reel/DgwBuBPRJem/"
@@ -3898,113 +4355,145 @@
     {
      "formato": "Reels",
      "data": "09/12 23:52",
-     "interacao": 352,
+     "interacao": 355,
      "comentarios": 47,
      "legenda": "“Caso Master corre grande risco de acabar em um acordão.” ⏯️ Veja mais no YouTube do Metrópoles 🤳 Metrópoles",
      "link": "https://www.instagram.com/reel/DgwHM1ERphi/"
     },
     {
-     "formato": "Carrossel",
-     "data": "10/12 08:36",
-     "interacao": 320,
-     "comentarios": 10,
-     "legenda": "As seis pessoas da mesma família que morreram após um acidente entre dois carros na BA-099, no município de Entre Rios, a 142 km de Salvador, na terça-feira (8/12), eram naturais de Irará, cidade localizada no Portal do ",
-     "link": "https://www.instagram.com/p/DgxD548EXKx/"
+     "formato": "Foto",
+     "data": "10/12 07:34",
+     "interacao": 338,
+     "comentarios": 22,
+     "legenda": "A Polícia Federal (PF) deflagrou, na manhã desta quinta-feira (10/12), uma nova fase da Operação Sisamnes, que investiga um suposto esquema de venda de decisões judiciais no Superior Tribunal de Justiça (STJ). Batizada d",
+     "link": "https://www.instagram.com/p/Dgw8weOxLAp/"
     },
     {
      "formato": "Foto",
      "data": "10/12 07:11",
-     "interacao": 302,
-     "comentarios": 30,
+     "interacao": 329,
+     "comentarios": 33,
      "legenda": "Uma emenda aprovada pelos deputados distritais, na madrugada desta quinta-feira (10/12), modifica o projeto de lei do Governo do Distrito Federal (GDF) com o objetivo de manter os servidores do Banco de Brasília (BRB) em",
      "link": "https://www.instagram.com/p/Dgw6Oj0R1ur/"
     },
     {
      "formato": "Reels",
      "data": "09/12 23:39",
-     "interacao": 302,
+     "interacao": 303,
      "comentarios": 15,
      "legenda": "“A briga tá tão feia no PL, que Valdemar virou o bombeiro da turma” ⏯️ Veja mais no YouTube do Metrópoles 🤳 Metrópoles",
      "link": "https://www.instagram.com/reel/DgwGU1bxCxr/"
     },
     {
-     "formato": "Foto",
-     "data": "10/12 07:34",
-     "interacao": 293,
-     "comentarios": 20,
-     "legenda": "A Polícia Federal (PF) deflagrou, na manhã desta quinta-feira (10/12), uma nova fase da Operação Sisamnes, que investiga um suposto esquema de venda de decisões judiciais no Superior Tribunal de Justiça (STJ). Batizada d",
-     "link": "https://www.instagram.com/p/Dgw8weOxLAp/"
-    },
-    {
      "formato": "Carrossel",
      "data": "10/12 08:09",
-     "interacao": 259,
-     "comentarios": 23,
+     "interacao": 281,
+     "comentarios": 25,
      "legenda": "Pela primeira vez, a temperatura média da Terra ultrapassou 2ºC acima dos níveis pré-industriais em um mês. Novembro de 2026 também foi o mais quente já registrado, com uma anomalia de 2,05ºC, segundo dados preliminares ",
      "link": "https://www.instagram.com/p/DgxA2JCEYGe/"
     },
     {
      "formato": "Foto",
      "data": "10/12 07:38",
-     "interacao": 217,
-     "comentarios": 12,
+     "interacao": 240,
+     "comentarios": 17,
      "legenda": "O deputado estadual eleito pela Bahia Neto Coelho (PDT) e o pai dele, Jailson Silva Oliveira, vereador em Paulo Afonso (BA), foram presos na manhã desta quinta-feira (10/12), durante a Operação Duas Caras, deflagrada pel",
      "link": "https://www.instagram.com/p/Dgw9VZqxvuu/"
     },
     {
+     "formato": "Reels",
+     "data": "10/12 08:38",
+     "interacao": 172,
+     "comentarios": 15,
+     "legenda": "🇺🇸 RECADO DIRETO AO IRÃ A posição de Washington para o programa nuclear iraniano ganhou um limite ainda mais claro no balanço de fim de ano da diplomacia americana. O secretário de Estado dos Estados Unidos, Marco Rubio,",
+     "link": "https://www.instagram.com/reel/DgxD7vyx8S-/"
+    },
+    {
      "formato": "Foto",
      "data": "10/12 07:01",
-     "interacao": 126,
-     "comentarios": 10,
+     "interacao": 138,
+     "comentarios": 11,
      "legenda": "Sem acordo, o Senado adiou a votação da Proposta de Emenda à Constituição (PEC ) do ajuste fiscal para esta quinta-feira (10/12), com a votação do texto-base e de dois destaques. A Casa também pretende analisar o Projeto",
      "link": "https://www.instagram.com/p/Dgw5AHHxM3l/"
     },
     {
-     "formato": "Reels",
-     "data": "10/12 08:38",
-     "interacao": 47,
-     "comentarios": 5,
-     "legenda": "🇺🇸 RECADO DIRETO AO IRÃ A posição de Washington para o programa nuclear iraniano ganhou um limite ainda mais claro no balanço de fim de ano da diplomacia americana. O secretário de Estado dos Estados Unidos, Marco Rubio,",
-     "link": "https://www.instagram.com/reel/DgxD7vyx8S-/"
+     "formato": "Foto",
+     "data": "10/12 08:42",
+     "interacao": 72,
+     "comentarios": 2,
+     "legenda": "A Polícia Civil da Bahia (PCBA) deflagrou, nesta quinta-feira (10/12), uma operação para desarticular um grupo criminoso suspeito de operar um esquema de golpes que causou prejuízo superior a R$ 11,8 milhões. As investig",
+     "link": "https://www.instagram.com/p/DgxEkr7R8Hx/"
+    },
+    {
+     "formato": "Foto",
+     "data": "10/12 08:44",
+     "interacao": 44,
+     "comentarios": 1,
+     "legenda": "Na manhã desta quinta-feira (10/12), a Polícia Civil do Paraná (PCPR) deflagrou operação contra uma organização criminosa interestadual suspeita de movimentar R$ 100 milhões por meio de golpes de extorsão contra idosos. ",
+     "link": "https://www.instagram.com/p/DgxE2IgxdaG/"
+    },
+    {
+     "formato": "Foto",
+     "data": "10/12 08:46",
+     "interacao": 35,
+     "comentarios": 1,
+     "legenda": "Nesta quinta-feira (10/12), a Polícia Federal (PF) deflagrou a Operação Procedência para aprofundar as investigações sobre o furto de equipamentos eletrônicos nas dependências da Universidade Federal da Paraíba (UFPB), e",
+     "link": "https://www.instagram.com/p/DgxFCKfRy4W/"
+    },
+    {
+     "formato": "Foto",
+     "data": "10/12 08:47",
+     "interacao": 17,
+     "comentarios": 0,
+     "legenda": "A Polícia Federal (PF) deflagrou, nesta quinta-feira (10/12), uma operação para investigar suspeitas de irregularidades em uma licitação e na execução de um contrato administrativo destinado à conservação, manutenção, re",
+     "link": "https://www.instagram.com/p/DgxFJyoxsRh/"
+    },
+    {
+     "formato": "Foto",
+     "data": "10/12 08:48",
+     "interacao": 13,
+     "comentarios": 0,
+     "legenda": "Um analista judiciário do Supremo Tribunal Federal (STF) foi alvo de uma nova fase da Operação Sisamnes, deflagrada pela Polícia Federal (PF) nesta quinta-feira (10/12). A investigação apura um suposto esquema de venda d",
+     "link": "https://www.instagram.com/p/DgxFS0PR42w/"
     }
    ],
    "top5": [
     {
      "formato": "Reels",
      "data": "10/12 07:24",
-     "curtidas": 8533,
-     "comentarios": 235,
+     "curtidas": 9028,
+     "comentarios": 256,
      "legenda": "🐶💍 Uma cena especial emocionou os convidados de um casamento em Passo Fundo, no Rio Grande do Sul. O golden retriever dos noivos, Boltinho, foi escolhido para levar as alianças do casal até o altar e participar de um dos",
      "link": "https://www.instagram.com/reel/Dgw7iynxOM5/"
     },
     {
      "formato": "Reels",
      "data": "10/12 07:17",
-     "curtidas": 6790,
-     "comentarios": 1564,
+     "curtidas": 7318,
+     "comentarios": 1710,
      "legenda": "João Pedro Pereira Silva, de 23 anos, preso por m4tar a própria mãe, Irani Pereira da Silva, de 58, não esboçou reação ao ouvir os detalhes do crime durante a audiência de custódia, realizada nessa quarta-feira (9/12). N",
      "link": "https://www.instagram.com/reel/Dgw6wLlRb5j/"
     },
     {
-     "formato": "Carrossel",
-     "data": "09/12 21:53",
-     "curtidas": 7386,
-     "comentarios": 850,
-     "legenda": "O humorista Afonso Padilha acionou a Justiça do Paraná após levar um calote do empresário Luiz Carlos Justino, com quem mantinha uma relação de amizade. Em abril deste ano, o comediante emprestou R$ 17 mil ao amigo, que ",
-     "link": "https://www.instagram.com/p/Dgv6X4oEeD5/"
-    },
-    {
      "formato": "Foto",
      "data": "09/12 23:03",
-     "curtidas": 6089,
-     "comentarios": 1779,
+     "curtidas": 6204,
+     "comentarios": 1838,
      "legenda": "Dezenove deputados do PL votaram a favor do projeto de lei que integra o pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), aprovado pela Câmara dos Deputados nesta quarta-feira (9/12). A pr",
      "link": "https://www.instagram.com/p/DgwCTahxp1Q/"
     },
     {
+     "formato": "Foto",
+     "data": "10/12 07:58",
+     "curtidas": 3471,
+     "comentarios": 438,
+     "legenda": "Clientes da Caixa Econômica Federal relataram instabilidade no aplicativo da instituição financeira na manhã desta quinta-feirta (10/12). Usuários enfrentam dificuldades para fazer transações via Pix, ver o saldo e pagar",
+     "link": "https://www.instagram.com/p/Dgw_hw-xBIw/"
+    },
+    {
      "formato": "Reels",
      "data": "09/12 22:47",
-     "curtidas": 3791,
+     "curtidas": 3821,
      "comentarios": 33,
      "legenda": "Um casal de onças-pintadas foi flagrado por uma câmera de monitoramento acionada por sensor de movimento. O registro revela toda a beleza e a imponência desses felinos em seu habitat natural. A presença dos dois animais ",
      "link": "https://www.instagram.com/reel/DgwASqhR6oR/"
@@ -4014,98 +4503,98 @@
    "grupo": "fora do nicho"
   },
   "Choquei": {
-   "seguidores": 26371078,
+   "seguidores": 26371069,
    "posts_total": 83196,
    "posts_lidos": 50,
    "periodo_dias": 1.5,
    "posts_por_dia": 32.7,
-   "interacao_media": 88993.9,
-   "engajamento_por_post_pct": 0.337,
+   "interacao_media": 89512.5,
+   "engajamento_por_post_pct": 0.339,
    "formatos": {
     "Carrossel": {
      "posts": 22,
      "parte_pct": 44,
-     "interacao_media": 113203.7,
-     "engajamento_pct": 0.429
+     "interacao_media": 113608.2,
+     "engajamento_pct": 0.431
     },
     "Foto": {
      "posts": 28,
      "parte_pct": 56,
-     "interacao_media": 69971.9,
-     "engajamento_pct": 0.265
+     "interacao_media": 70580.1,
+     "engajamento_pct": 0.268
     }
    },
    "faixas_horario": {
     "06h-09h": {
      "posts": 4,
-     "interacao_media": 74297.8
+     "interacao_media": 77452.8
     },
     "09h-12h": {
      "posts": 7,
-     "interacao_media": 67355.4
+     "interacao_media": 67417.6
     },
     "12h-15h": {
      "posts": 8,
-     "interacao_media": 132896.0
+     "interacao_media": 133211.8
     },
     "15h-18h": {
      "posts": 7,
-     "interacao_media": 120536.3
+     "interacao_media": 121007.0
     },
     "18h-21h": {
      "posts": 9,
-     "interacao_media": 90785.4
+     "interacao_media": 91098.0
     },
     "21h-24h": {
      "posts": 15,
-     "interacao_media": 63801.7
+     "interacao_media": 64084.3
     }
    },
    "todos": [
     {
      "formato": "Carrossel",
      "data": "09/12 14:42",
-     "interacao": 336479,
-     "comentarios": 1096,
+     "interacao": 337829,
+     "comentarios": 1097,
      "legenda": "Mel Maia mostrou que borboletas têm aparecido com frequência em sua vida. Nos comentários, internautas associaram o fenômeno a possíveis visitas espirituais de pessoas queridas que já partiram. A atriz perdeu a mãe há um",
      "link": "https://www.instagram.com/p/DgvJEJDEqCZ/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 17:55",
-     "interacao": 317490,
-     "comentarios": 5145,
+     "interacao": 319739,
+     "comentarios": 5200,
      "legenda": "QUE LINDO! 👏👏 (vídeo: reprodução internet / instagram)",
      "link": "https://www.instagram.com/p/DgvfFiZEghN/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 08:43",
-     "interacao": 228728,
-     "comentarios": 1480,
+     "interacao": 229284,
+     "comentarios": 1485,
      "legenda": "Isabella Dervalli, filha do fundador da Cacau Show, Alê Costa, viraliza ao revelar que ofereceu a própria casa para hospedar o namorado que conheceu pela internet, mas esqueceu de contar ao pai sobre a visita. O rapaz es",
      "link": "https://www.instagram.com/p/Dguf431kfKR/"
     },
     {
      "formato": "Foto",
      "data": "09/12 14:28",
-     "interacao": 216102,
-     "comentarios": 4687,
+     "interacao": 216409,
+     "comentarios": 4701,
      "legenda": "Após perder o filho, Whindersson Nunes revelou ter enfrentado um período de profunda revolta, chegando a questionar sua fé. Segundo o humorista, foram cerca de dois anos sem encontrar sentido nas coisas, até conseguir se",
      "link": "https://www.instagram.com/p/DgvHcinyfRh/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 18:45",
-     "interacao": 212229,
-     "comentarios": 2866,
+     "interacao": 213630,
+     "comentarios": 2888,
      "legenda": "O universo de Castelo Rá-Tim-Bum, um dos maiores clássicos da televisão brasileira, ganhará uma continuação inédita em formato de musical. Intitulado “Castelo Rá-Tim-Bum: A Nova Era Stradivarius”, o espetáculo contará co",
      "link": "https://www.instagram.com/p/DgvkyiWkns-/"
     },
     {
      "formato": "Carrossel",
      "data": "08/12 21:27",
-     "interacao": 210685,
+     "interacao": 210727,
      "comentarios": 2840,
      "legenda": "Paulinha Nunes, que ganhou destaque nas redes sociais pelo talento musical, viveu um momento especial após a repercussão de seu vídeo. Ela foi convidada para cantar a música “Nossa Senhora” no altar de uma igreja, durant",
      "link": "https://www.instagram.com/p/DgtSioEEYTY/"
@@ -4113,47 +4602,47 @@
     {
      "formato": "Carrossel",
      "data": "09/12 09:45",
-     "interacao": 161243,
-     "comentarios": 1264,
+     "interacao": 161314,
+     "comentarios": 1265,
      "legenda": "Soso Careca contou que seus pais não receberam bem o relacionamento com MC Paiva, mas acabaram aceitando a notícia da gravidez. A influenciadora também revelou que chegou a mentir durante uma entrevista ao esconder que o",
      "link": "https://www.instagram.com/p/DgunFVwkSHF/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 19:03",
-     "interacao": 142098,
-     "comentarios": 2662,
+     "interacao": 142464,
+     "comentarios": 2668,
      "legenda": "As ex-BBBs Samira e Chaiany aproveitaram esta quarta-feira (9) para curtir um dia de sol e praia no Rio de Janeiro. As duas foram fotografadas juntas em clima de descontração e aproveitaram o momento de lazer fora da cas",
      "link": "https://www.instagram.com/p/Dgvm6ImknvW/"
     },
     {
      "formato": "Foto",
      "data": "09/12 15:27",
-     "interacao": 138578,
-     "comentarios": 6828,
+     "interacao": 138822,
+     "comentarios": 6841,
      "legenda": "Um homem de 58 anos foi indiciado por m4us-tratos após a morte de um cachorro de oito anos, chamado Pablo, em Juiz de Fora (MG). O animal havia sido adotado por ele e morreu no mesmo dia, após ser encontrado gravemente f",
      "link": "https://www.instagram.com/p/DgvOF19SWSm/"
     },
     {
      "formato": "Foto",
      "data": "09/12 15:06",
-     "interacao": 131104,
-     "comentarios": 2723,
+     "interacao": 131290,
+     "comentarios": 2725,
      "legenda": "O body splash da WePink, marca de Virgínia Fonseca, alcançou a sexta posição entre os produtos mais buscados no Brasil em 2026, segundo levantamento do Google. O item de beleza superou buscas por eletrodomésticos, como g",
      "link": "https://www.instagram.com/p/DgvLvR8yXBV/"
     },
     {
      "formato": "Foto",
      "data": "09/12 13:29",
-     "interacao": 130006,
-     "comentarios": 1847,
+     "interacao": 130295,
+     "comentarios": 1852,
      "legenda": "O Rio de Janeiro foi a única capital brasileira a registrar mais mortes do que nascimentos em 2025. O dado é do IBGE. A capital fluminense registrou 60.345 óbitos e 58.674 nascimentos. Desse total de mortes, 1.537 foram ",
      "link": "https://www.instagram.com/p/DgvAlOaPw_x/"
     },
     {
      "formato": "Foto",
      "data": "09/12 12:00",
-     "interacao": 127710,
+     "interacao": 127869,
      "comentarios": 904,
      "legenda": "A atriz Mel Maia está confirmada como Jussiele na continuação de “Avenida Brasil”, e o Papelpop divulgou, em primeira mão, a imagem oficial da personagem. Descrita como carismática, ambiciosa e dona de uma língua afiada,",
      "link": "https://www.instagram.com/p/Dgu2ehRx-Nq/"
@@ -4161,15 +4650,15 @@
     {
      "formato": "Foto",
      "data": "09/12 18:10",
-     "interacao": 114308,
-     "comentarios": 878,
+     "interacao": 114705,
+     "comentarios": 884,
      "legenda": "A comissão especial da Câmara aprovou uma proposta que altera o Código de Trânsito Brasileiro. Entre as mudanças estão a possibilidade de jovens de 16 e 17 anos dirigirem carros sob regras específicas, a redução de 21 pa",
      "link": "https://www.instagram.com/p/DgvgqTNyeW4/"
     },
     {
      "formato": "Carrossel",
      "data": "08/12 19:54",
-     "interacao": 113696,
+     "interacao": 113735,
      "comentarios": 664,
      "legenda": "Um momento de superação e emoção. Natália Lins Peixoto Recco, de 29 anos, única sobrevivente do acid3nte que m4tou quatro pessoas em Ipojuca, no Litoral Sul de Pernambuco, emocionou os seguidores ao compartilhar registro",
      "link": "https://www.instagram.com/p/DgtH4nokq0s/"
@@ -4177,7 +4666,7 @@
     {
      "formato": "Carrossel",
      "data": "08/12 22:56",
-     "interacao": 111485,
+     "interacao": 111521,
      "comentarios": 1146,
      "legenda": "A fé e a devoção marcaram a tarde desta terça-feira (8) no Recife. Milhares de fiéis participaram da procissão de encerramento da 122ª Festa de Nossa Senhora da Conceição do Morro, em homenagem à padroeira afetiva da cap",
      "link": "https://www.instagram.com/p/DgtcvFpEXlH/"
@@ -4185,31 +4674,31 @@
     {
      "formato": "Foto",
      "data": "09/12 17:38",
-     "interacao": 100604,
-     "comentarios": 2489,
+     "interacao": 100968,
+     "comentarios": 2497,
      "legenda": "O salário mínimo pode subir dos atuais R$ 1.621 para R$ 1.744 em 2027. O reajuste estimado é de 7,6%, o que representa uma elevação de R$ 123 no piso nacional. A mudança decorre da nova avaliação do Instituto Brasileiro ",
      "link": "https://www.instagram.com/p/DgvdNHIy5wM/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 23:15",
-     "interacao": 89481,
-     "comentarios": 1111,
+     "interacao": 90721,
+     "comentarios": 1117,
      "legenda": "Durante seu discurso no Prêmio Multishow, Anitta se posicionou contra o uso da inteligência artificial na criação musical e defendeu a valorização dos artistas humanos. “A gente precisa lutar contra essa inteligência art",
      "link": "https://www.instagram.com/p/DgwDyhxEVaM/"
     },
     {
      "formato": "Foto",
      "data": "09/12 15:51",
-     "interacao": 86345,
-     "comentarios": 1473,
+     "interacao": 86473,
+     "comentarios": 1476,
      "legenda": "A AGU entrou na Justiça contra 10 influenciadores digitais e cobra R$ 29,5 milhões por divulgação de sites de apostas, mesmo após restrições à publicidade de bets no Brasil. valor pedido para cada um varia de acordo com ",
      "link": "https://www.instagram.com/p/DgvQpZkSs_T/"
     },
     {
      "formato": "Foto",
      "data": "08/12 21:10",
-     "interacao": 77721,
+     "interacao": 77741,
      "comentarios": 1217,
      "legenda": "Quem planeja visitar os Lençóis Maranhenses terá que incluir uma nova despesa no orçamento da viagem. A Prefeitura de Barreirinhas, no Maranhão, anunciou a criação de uma taxa diária para turistas que visitam o município",
      "link": "https://www.instagram.com/p/DgtQduaBSmn/"
@@ -4217,15 +4706,15 @@
     {
      "formato": "Foto",
      "data": "09/12 12:17",
-     "interacao": 73721,
-     "comentarios": 1252,
+     "interacao": 73832,
+     "comentarios": 1254,
      "legenda": "O Brasil registrou 2.447.694 nascimentos em 2025, um crescimento de 3% em comparação com o ano anterior, o equivalente a 70.793 bebês a mais. O resultado representa a primeira alta após seis anos consecutivos de queda, s",
      "link": "https://www.instagram.com/p/Dgu4cJphm_b/"
     },
     {
      "formato": "Foto",
      "data": "09/12 09:05",
-     "interacao": 72267,
+     "interacao": 72321,
      "comentarios": 579,
      "legenda": "Xuxa se emociona ao contar que o neto começou a se mexer durante o ultrassom enquanto ela cantava músicas que marcaram sua carreira, como “Lua de Cristal” e “Doce Mel”. Segundo a apresentadora, Sasha percebeu os moviment",
      "link": "https://www.instagram.com/p/DguiZrMJXRv/"
@@ -4233,7 +4722,7 @@
     {
      "formato": "Foto",
      "data": "09/12 12:57",
-     "interacao": 70400,
+     "interacao": 70506,
      "comentarios": 405,
      "legenda": "A TV Globo voltou atrás na decisão de cancelar o tradicional vale-presente de Natal dos funcionários e confirmou que distribuirá o benefício neste ano. A suspensão havia provocado insatisfação entre os colaboradores, que",
      "link": "https://www.instagram.com/p/Dgu89R2J1Rc/"
@@ -4241,15 +4730,15 @@
     {
      "formato": "Foto",
      "data": "09/12 16:53",
-     "interacao": 69437,
-     "comentarios": 1766,
+     "interacao": 69561,
+     "comentarios": 1770,
      "legenda": "O Palmeiras venceu o Toluca por 2 a 1, no Dérbi das Américas, pela Copa Intercontinental, e garantiu sua classificação na competição. O mundial não deixa de ser o sonho para a presidente do time, que garantiu estar esper",
      "link": "https://www.instagram.com/p/DgvX5RrSMB5/"
     },
     {
      "formato": "Carrossel",
      "data": "08/12 20:37",
-     "interacao": 62198,
+     "interacao": 62221,
      "comentarios": 170,
      "legenda": "Em entrevista ao portal Leo Dias, Mari Menezes falou sobre os rumores de uma suposta rivalidade com MC Melody após as duas dividirem o palco no Teleton, do SBT. A influenciadora explicou que não tem tanta proximidade com",
      "link": "https://www.instagram.com/p/DgtM53qkYVj/"
@@ -4257,15 +4746,15 @@
     {
      "formato": "Carrossel",
      "data": "09/12 20:36",
-     "interacao": 61137,
-     "comentarios": 162,
+     "interacao": 61378,
+     "comentarios": 165,
      "legenda": "Soso Careca contou que, no mesmo dia em que descobriu que estava grávida, teve um sonho que a marcou. Segundo ela, uma menina apareceu sentada na ponta de sua cama e disse que se chamava Cecília. O relato chamou a atençã",
      "link": "https://www.instagram.com/p/DgvxgCwEZVL/"
     },
     {
      "formato": "Foto",
      "data": "09/12 21:16",
-     "interacao": 60512,
+     "interacao": 60855,
      "comentarios": 186,
      "legenda": "O famoso “Revenge Dress”, usado pela Princesa Diana em 1994, voltou a chamar atenção e entrou para a história dos leilões. A peça, que ficou marcada como um dos looks mais emblemáticos da realeza britânica, teria sido ar",
      "link": "https://www.instagram.com/p/Dgv15sHRHLo/"
@@ -4273,39 +4762,39 @@
     {
      "formato": "Foto",
      "data": "09/12 12:29",
-     "interacao": 60180,
-     "comentarios": 1794,
+     "interacao": 60267,
+     "comentarios": 1796,
      "legenda": "Os cartórios brasileiros registraram 13.259 casamentos entre pessoas do mesmo sexo em 2025, o maior número desde o início da série histórica, em 2013. O resultado representa um aumento de 8,8% em relação ao ano anterior,",
      "link": "https://www.instagram.com/p/Dgu5gRLRjbf/"
     },
     {
      "formato": "Foto",
      "data": "09/12 21:51",
-     "interacao": 59031,
-     "comentarios": 1261,
+     "interacao": 59551,
+     "comentarios": 1269,
      "legenda": "Fortaleza, no Ceará, é o destino nacional mais procurado pelos brasileiros para as viagens de Natal e Réveillon de 2026. Apesar da preferência dos turistas, os preços das passagens aéreas estão, em média, 36% mais altos ",
      "link": "https://www.instagram.com/p/Dgv5-2XRRu7/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 23:07",
-     "interacao": 56454,
-     "comentarios": 8826,
+     "interacao": 57027,
+     "comentarios": 8983,
      "legenda": "Durante seu discurso de vitória no Prêmio Multishow, Daniela Mercury aproveitou o momento para defender pautas sociais e políticas. “Não à mudança da maioridade penal. Mulheres no Supremo, mulheres em todos os lugares de",
      "link": "https://www.instagram.com/p/DgwCzoiETK7/"
     },
     {
      "formato": "Foto",
      "data": "09/12 11:45",
-     "interacao": 56077,
-     "comentarios": 581,
+     "interacao": 56158,
+     "comentarios": 582,
      "legenda": "Animada com a chegada do primeiro neto, Xuxa revelou que gostaria de passar alguns dias sozinha com o bebê, mas acredita que Sasha e João Lucas serão pais protetores. “Acho que a minha filha e o João vão ser muito protet",
      "link": "https://www.instagram.com/p/Dgu0rdRRC92/"
     },
     {
      "formato": "Carrossel",
      "data": "08/12 22:37",
-     "interacao": 55305,
+     "interacao": 55315,
      "comentarios": 1324,
      "legenda": "MARAVILHOSAA! 😍🎥 (vídeo: reprodução internet / instagram)",
      "link": "https://www.instagram.com/p/DgtanNGkR5h/"
@@ -4313,23 +4802,23 @@
     {
      "formato": "Carrossel",
      "data": "09/12 10:48",
-     "interacao": 54626,
-     "comentarios": 1262,
+     "interacao": 54701,
+     "comentarios": 1265,
      "legenda": "Uma técnica de enfermagem, de 50 anos, foi mort4 a tir0s por uma funcionária da limpeza, de 44, dentro do Hospital do Servidor Público Estadual, na Zona Sul de São Paulo, na noite de terça-feira (8). Após o crim3, a susp",
      "link": "https://www.instagram.com/p/DguuNpTkdUp/"
     },
     {
      "formato": "Foto",
      "data": "09/12 09:22",
-     "interacao": 54083,
-     "comentarios": 2130,
+     "interacao": 54126,
+     "comentarios": 2131,
      "legenda": "O ex-jogador Daniel Alves foi absolvido nesta quarta-feira (9) pelo Supremo Tribunal da Espanha da acusação de agr3ssã0 s3xu4l contra uma jovem espanhola. Por unanimidade, os magistrados confirmaram a decisão que anulou ",
      "link": "https://www.instagram.com/p/Dguka3xsibq/"
     },
     {
      "formato": "Carrossel",
      "data": "08/12 22:21",
-     "interacao": 51153,
+     "interacao": 51180,
      "comentarios": 226,
      "legenda": "Uma inteligência artificial pode ter ajudado a solucionar um dos problemas mais famosos e desafiadores da matemática, que permanece sem resposta desde 1859. A descoberta foi anunciada pelo matemático Levent Alpöge, pesqu",
      "link": "https://www.instagram.com/p/DgtYz_zEZXq/"
@@ -4337,23 +4826,31 @@
     {
      "formato": "Carrossel",
      "data": "09/12 13:48",
-     "interacao": 48570,
-     "comentarios": 1661,
+     "interacao": 48687,
+     "comentarios": 1664,
      "legenda": "A última reunião pública da diretoria da Agência Nacional de Energia Elétrica (Aneel ) foi interrompida nessa terça-feira (8/12). Uma queda de energia na sede da reguladora, em Brasília (DF), deixou a diretoria da agênci",
      "link": "https://www.instagram.com/p/DgvC0kykckp/"
     },
     {
      "formato": "Foto",
+     "data": "10/12 08:13",
+     "interacao": 47094,
+     "comentarios": 1522,
+     "legenda": "Virginia Fonseca passou cerca de 20 horas no salão de beleza para mudar o visual. Na manhã desta quinta-feira (10), ao deixar o estabelecimento em São Paulo, a influenciadora tentou esconder o resultado da transformação ",
+     "link": "https://www.instagram.com/p/DgxBTiCyI-r/"
+    },
+    {
+     "formato": "Foto",
      "data": "09/12 21:00",
-     "interacao": 40178,
-     "comentarios": 2564,
+     "interacao": 40562,
+     "comentarios": 2597,
      "legenda": "A Câmara Municipal do Rio de Janeiro aprovou, em primeira discussão, uma proposta que prevê a cobrança de uma taxa diária para turistas hospedados na cidade. Pelo texto, brasileiros que residem fora do estado pagarão R$ ",
      "link": "https://www.instagram.com/p/Dgv0OY_Rwz3/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 18:28",
-     "interacao": 39858,
+     "interacao": 39950,
      "comentarios": 128,
      "legenda": "É do Brasil para o mundo. Yasmin Sensação está vivendo um momento especial com o sucesso de “Deixa Eu Te Chamar de Meu Amor”, que ultrapassou 7 milhões de publicações no TikTok e alcançou o top 1 da plataforma, segundo o",
      "link": "https://www.instagram.com/p/Dgvi2IAkrgW/"
@@ -4361,79 +4858,71 @@
     {
      "formato": "Carrossel",
      "data": "09/12 11:27",
-     "interacao": 39834,
-     "comentarios": 1332,
+     "interacao": 39893,
+     "comentarios": 1333,
      "legenda": "O campeão do BBB 24, Davi Brito, surpreendeu ao agradecer ao presidente Luiz Inácio Lula da Silva pela medida provisória que prevê o fim das bets no país. Durante participação no podcast Sem Rasura, no YouTube, na última",
      "link": "https://www.instagram.com/p/DguyqfHEaXQ/"
     },
     {
      "formato": "Foto",
      "data": "09/12 19:57",
-     "interacao": 38938,
-     "comentarios": 289,
+     "interacao": 39102,
+     "comentarios": 290,
      "legenda": "Gilberto Gil recebeu nesta quarta-feira (9) o título de Doutor Honoris Causa, uma das mais importantes honrarias concedidas pela Universidade de São Paulo (USP). A homenagem reconhece a contribuição do cantor e composito",
      "link": "https://www.instagram.com/p/DgvtFwpyA_H/"
     },
     {
-     "formato": "Foto",
-     "data": "10/12 08:13",
-     "interacao": 38169,
-     "comentarios": 1292,
-     "legenda": "Virginia Fonseca passou cerca de 20 horas no salão de beleza para mudar o visual. Na manhã desta quinta-feira (10), ao deixar o estabelecimento em São Paulo, a influenciadora tentou esconder o resultado da transformação ",
-     "link": "https://www.instagram.com/p/DgxBTiCyI-r/"
-    },
-    {
      "formato": "Carrossel",
      "data": "09/12 22:50",
-     "interacao": 36116,
-     "comentarios": 486,
+     "interacao": 36332,
+     "comentarios": 492,
      "legenda": "Anitta iniciando o PrêmioMultishow ao som de “Caminhador”, com participação de Liniker. (tvglobo) MARAVILHOSAAS! 👏👏",
      "link": "https://www.instagram.com/p/DgwA6B5kd2D/"
     },
     {
      "formato": "Foto",
      "data": "09/12 10:27",
-     "interacao": 33358,
-     "comentarios": 202,
+     "interacao": 33410,
+     "comentarios": 203,
      "legenda": "Segundo a Folha de S.Paulo, o Brasil receberá, em maio de 2027, sua primeira usina de fertilizante verde em escala industrial da América Latina. A unidade será instalada em Sidrolândia, no Mato Grosso do Sul, e faz parte",
      "link": "https://www.instagram.com/p/Dgurz9atl3d/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 19:31",
-     "interacao": 32607,
-     "comentarios": 669,
+     "interacao": 32697,
+     "comentarios": 672,
      "legenda": "Após a vitória do Palmeiras por 2 a 1 sobre o Toluca, pela Copa Intercontinental, a presidente Leila Pereira comemorou o resultado e fez questão de reconhecer o trabalho de todos os envolvidos na conquista. Mas a dirigen",
      "link": "https://www.instagram.com/p/DgvqE0ZEgLZ/"
     },
     {
      "formato": "Foto",
      "data": "09/12 23:56",
-     "interacao": 30517,
-     "comentarios": 225,
+     "interacao": 30857,
+     "comentarios": 226,
      "legenda": "OLHA ELEES! 📸😍 (imagem: reprodução internet / agnews)",
      "link": "https://www.instagram.com/p/DgwIUO9x_vj/"
     },
     {
      "formato": "Foto",
      "data": "09/12 22:40",
-     "interacao": 29505,
-     "comentarios": 526,
+     "interacao": 29725,
+     "comentarios": 533,
      "legenda": "OLHA ELAA! 📸😍 (imagem: reprodução internet / brazilnews)",
      "link": "https://www.instagram.com/p/Dgv_t5ORDhY/"
     },
     {
      "formato": "Foto",
      "data": "09/12 22:06",
-     "interacao": 29250,
-     "comentarios": 292,
+     "interacao": 29378,
+     "comentarios": 294,
      "legenda": "Anitta já está no Prêmio Multishow 2026. A cantora cruzou o tapete vermelho da premiação nesta quarta-feira (9), no Rio de Janeiro, usando um vestido longo vermelho com aplicações de pedrarias e um crucifixo como acessór",
      "link": "https://www.instagram.com/p/Dgv7wERxw3O/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 08:11",
-     "interacao": 29010,
+     "interacao": 29036,
      "comentarios": 296,
      "legenda": "Paulo Vieira fez uma crítica à Globo ao comparar a relação da emissora com seus profissionais à de um homem que se casa com uma mulher e, depois, tenta mudar seu comportamento. “Sabe aquele cara que casa com a mulher que",
      "link": "https://www.instagram.com/p/DgucUAukZ8L/"
@@ -4441,16 +4930,16 @@
     {
      "formato": "Foto",
      "data": "09/12 23:10",
-     "interacao": 19632,
-     "comentarios": 361,
+     "interacao": 19773,
+     "comentarios": 362,
      "legenda": "Anitta é a grande vencedora da categoria “Show do Ano” no Prêmio Multishow com a “EQUILIBRIVM Tour”. A cantora conquistou o reconhecimento pela turnê e celebrou mais uma vitória em sua trajetória. GOSTARAM?! 👏👏",
      "link": "https://www.instagram.com/p/DgwDG0eR2Qd/"
     },
     {
      "formato": "Foto",
      "data": "10/12 08:38",
-     "interacao": 1284,
-     "comentarios": 15,
+     "interacao": 4397,
+     "comentarios": 32,
      "legenda": "OLHA ELAS! 📸👀 (imagem: reprodução internet / instagram)",
      "link": "https://www.instagram.com/p/DgxEHj2yeaT/"
     },
@@ -4467,40 +4956,40 @@
     {
      "formato": "Carrossel",
      "data": "09/12 14:42",
-     "curtidas": 335383,
-     "comentarios": 1096,
+     "curtidas": 336732,
+     "comentarios": 1097,
      "legenda": "Mel Maia mostrou que borboletas têm aparecido com frequência em sua vida. Nos comentários, internautas associaram o fenômeno a possíveis visitas espirituais de pessoas queridas que já partiram. A atriz perdeu a mãe há um",
      "link": "https://www.instagram.com/p/DgvJEJDEqCZ/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 17:55",
-     "curtidas": 312345,
-     "comentarios": 5145,
+     "curtidas": 314539,
+     "comentarios": 5200,
      "legenda": "QUE LINDO! 👏👏 (vídeo: reprodução internet / instagram)",
      "link": "https://www.instagram.com/p/DgvfFiZEghN/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 08:43",
-     "curtidas": 227248,
-     "comentarios": 1480,
+     "curtidas": 227799,
+     "comentarios": 1485,
      "legenda": "Isabella Dervalli, filha do fundador da Cacau Show, Alê Costa, viraliza ao revelar que ofereceu a própria casa para hospedar o namorado que conheceu pela internet, mas esqueceu de contar ao pai sobre a visita. O rapaz es",
      "link": "https://www.instagram.com/p/Dguf431kfKR/"
     },
     {
      "formato": "Foto",
      "data": "09/12 14:28",
-     "curtidas": 211415,
-     "comentarios": 4687,
+     "curtidas": 211708,
+     "comentarios": 4701,
      "legenda": "Após perder o filho, Whindersson Nunes revelou ter enfrentado um período de profunda revolta, chegando a questionar sua fé. Segundo o humorista, foram cerca de dois anos sem encontrar sentido nas coisas, até conseguir se",
      "link": "https://www.instagram.com/p/DgvHcinyfRh/"
     },
     {
      "formato": "Carrossel",
      "data": "09/12 18:45",
-     "curtidas": 209363,
-     "comentarios": 2866,
+     "curtidas": 210742,
+     "comentarios": 2888,
      "legenda": "O universo de Castelo Rá-Tim-Bum, um dos maiores clássicos da televisão brasileira, ganhará uma continuação inédita em formato de musical. Intitulado “Castelo Rá-Tim-Bum: A Nova Era Stradivarius”, o espetáculo contará co",
      "link": "https://www.instagram.com/p/DgvkyiWkns-/"
     }
@@ -4510,15 +4999,6 @@
   }
  },
  "falhas": [
-  {
-   "nome": "Araraquara News",
-   "tentados": [
-    "araraquaranews",
-    "araraquara.news",
-    "araraquaranewsoficial"
-   ],
-   "motivo": "Invalid user id"
-  },
   {
    "nome": "Notícia Preta",
    "tentados": [
@@ -4537,15 +5017,18 @@
   }
  ],
  "geral_formatos": {
+  "referência (nosso)": {
+   "Foto": 0.08
+  },
   "nicho": {
    "Foto": 0.215,
    "Reels": 0.194,
-   "Carrossel": 0.144
+   "Carrossel": 0.145
   },
   "fora do nicho": {
-   "Carrossel": 0.21,
-   "Reels": 0.17,
-   "Foto": 0.114
+   "Carrossel": 0.206,
+   "Reels": 0.171,
+   "Foto": 0.111
   }
  },
  "contas_proprias": {
