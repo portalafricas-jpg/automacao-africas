@@ -11,7 +11,7 @@ on:
       acao:
         description: "O que fazer"
         type: choice
-        options: [conferir, publicar-worker, fila, enfileirar]
+        options: [conferir, publicar-worker, fila, enfileirar, enviar-link]
         default: conferir
       video:
         description: "Caminho do vídeo no galho midia (só para enfileirar)"
@@ -49,6 +49,7 @@ jobs:
       - name: Rodar
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           VIDEO: /tmp/video.mp4
           TITULO: ${{ inputs.titulo }}

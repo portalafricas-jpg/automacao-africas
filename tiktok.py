@@ -16,7 +16,9 @@ Ações (python tiktok.py <acao>):
 - conferir        : mostra se a conta está conectada, o nome e as opções de privacidade
 - enfileirar      : põe um vídeo na fila (env VIDEO=caminho.mp4, TITULO=legenda, ORIGEM=texto)
 - fila            : lista a fila
-- link            : mostra o link da mesa de postagem (com a chave)
+- link            : mostra o endereço da mesa de postagem (sem a chave)
+- enviar-link     : manda ao Washington, por e-mail, o link da mesa já com a chave de acesso
+                    (a chave não passa pela conversa com o Claude)
 """
 import json
 import os
@@ -162,6 +164,20 @@ def listar():
         log(f"{i['id']} · {i.get('estado')} · {i.get('status_tiktok', '')} · {i.get('titulo', '')[:60]}")
 
 
+def enviar_link():
+    import envio_assessorias as ea
+    link = MESA + "#k=" + _chave_painel()
+    texto = ("Washington, este é o link da mesa de postagem do TikTok do Áfricas Play.\n\n"
+             f"{link}\n\n"
+             "Abra no computador, no Chrome (o mesmo em que o Claude trabalha). O link grava a chave de acesso "
+             "no navegador; depois disso basta abrir aplicativo.africas.com.br/tiktok/.\n"
+             "Não encaminhe este e-mail: quem tiver o link consegue publicar no TikTok do Áfricas.\n")
+    smtp = ea.conectar()
+    ea.enviar(smtp, ea.CONTA, "TikTok: link da mesa de postagem (não encaminhar)", texto)
+    smtp.quit()
+    log("Link enviado por e-mail.")
+
+
 if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "conferir"
     if acao == "publicar-worker":
@@ -170,6 +186,8 @@ if __name__ == "__main__":
         enfileirar(os.environ["VIDEO"], os.environ.get("TITULO", ""), os.environ.get("ORIGEM", ""))
     elif acao == "fila":
         listar()
+    elif acao == "enviar-link":
+        enviar_link()
     elif acao == "link":
         log(MESA)
     else:
