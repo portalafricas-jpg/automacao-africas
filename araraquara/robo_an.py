@@ -579,10 +579,22 @@ def main():
     def ordem(m):
         return (PRIORIDADES.index(m["prioridade"]), -(m.get("nota") or 0), m["data_original"])
 
+    def recente_demais(cat):
+        """Não sobrescreve matéria que entrou no RSS há menos de 20 minutos: o site precisa ler antes (caso Sesc, 10/12)."""
+        try:
+            txt = open(os.path.join(PASTA_FEEDS, f"{cat}.xml"), encoding="utf-8").read()
+            m = re.search(r"<pubDate>(.*?)</pubDate>", txt.split("<item>", 1)[1]) if "<item>" in txt else None
+            from email.utils import parsedate_to_datetime
+            return bool(m) and agora - parsedate_to_datetime(m.group(1)) < timedelta(minutes=20)
+        except Exception:
+            return False
+
     feitas = 0
     reservado_tempo = agora_sp.hour == 18 and agora_sp.minute < 15  # a previsão do tempo sai no RSS de Cidade às 18h
     for categoria in CATEGORIAS:
         if reservado_tempo and categoria == "cotidiano":
+            continue
+        if recente_demais(categoria):
             continue
         if not pode:
             break
