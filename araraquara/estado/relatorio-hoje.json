@@ -4328,12 +4328,28 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Palmeiras no Mundial/Intercontinental: informação sobre disponibilidade de jogador para a competição, sem data, horário ou escalação do próximo jogo; é bastidor de lesão, então fica na faixa m"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Defesa Civil estende alerta para risco de chuvas em Matão",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alerta da Defesa Civil de risco de chuvas em Matão (região de governo). Previsão de chuva forte é serviço útil ao morador; nota 7. Não é repetida: o portal publicou sobre chuva em Araraquara e"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Conmebol abre investigação contra Barboza após xingamento a Mauro Cezar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Briga de bastidor e polêmica (xingamento, investigação da Conmebol) sem informação útil de jogo, resultado ou escalação. Dentro da régua de esporte dos grandes de SP, bastidor e polêmica fora de jo"
   }
  ],
  "resumo": {
   "repetida": 185,
-  "na fila": 98,
-  "nota baixa": 202,
+  "na fila": 99,
+  "nota baixa": 203,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
