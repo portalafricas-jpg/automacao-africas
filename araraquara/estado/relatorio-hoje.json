@@ -3192,16 +3192,120 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "4: Santos (um dos quatro grandes de SP) mas é negociação de contrato e saída de jogador para o Olympique, sem data de jogo, escalação ou resultado. Bastidor de mercado, fora da régua de nota 6."
+  },
+  {
+   "hora": "14:17",
+   "titulo": "Cão com características de pit bull é visto solto no Jardim Universal",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Grupo Savegnago prepara novo Centro de Distribuição no interior de São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia de varejo nacional/corporativa sem efeito direto em Araraquara; centro de distribuição no interior de SP sem localização na região."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "De drama histórico a musical: veja as estreias em Araraquara e São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de estreias de cinema em Araraquara e São Carlos; conteúdo útil e cultural para a região."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Sesc Araraquara tem shows gratuitos de samba, rock e sertanejo aos domingos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Shows gratuitos do Sesc Araraquara aos domingos é agenda útil, mas se sobrepõe à matéria 'Fim de semana no Sesc Araraquara tem samba, circo e jazz' dos últimos 3 dias; só cabe como matéria nova se tro"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Mais um pit bull é encontrado solto e ferido no Jardim Universal",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Caso de maus-tratos a animal em Araraquara; é 'mais um' caso, sem fato grave novo de grande impacto. Interesse local moderado, mas não é grave nem útil com prazo."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Caravana de Natal da Coca-Cola passa por Araraquara no domingo; veja o trajeto",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caravana de Natal com passagem por Araraquara no domingo e trajeto; evento gratuito com data e local, útil ao leitor."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Saúde SP repassa R$ 400,2 milhões na região de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Repasse estadual de verba à saúde na região; informação institucional genérica, sem serviço ao morador nem efeito direto imediato."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Troca de pneus de R$ 2,1 mil vira conta de R$ 21,5 mil; veja seus direitos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Orientação de direitos do consumidor em troca de pneus; útil, mas sem vínculo local específico e sem ser caso de Araraquara identificado."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Gigante da celulose é suspeita de adquirir irregularmente 74 mil hectares no Brasil",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Suspeita de aquisição irregular de terras por empresa de celulose no Brasil; tema nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Imposto Seletivo vai encarecer cigarros, bebidas alcoólicas e refrigerantes a partir de 2027",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Imposto Seletivo é tema nacional de política tributária, sem efeito local direto; vigência só em 2027 e sem fato local."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Troca de pneus de R$ 2,1 mil vira conta de R$ 21,5 mil; veja seus direitos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em Ribeirão Preto, cidade fora da região de governo de Araraquara e fora da lista de cidades vizinhas que entram. O caso não é tragédia, crime grave com efeito direto em Araraquara nem pr"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "De drama histórico a musical: veja as estreias em Araraquara e São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Caravana de Natal da Coca-Cola passa por Araraquara no domingo; veja o trajeto",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Caravana de Natal da Coca-Cola passa por Araraquara"
   }
  ],
  "resumo": {
-  "repetida": 157,
-  "na fila": 70,
-  "nota baixa": 143,
+  "repetida": 159,
+  "na fila": 73,
+  "nota baixa": 148,
   "sem foto": 6,
-  "publicada": 12,
-  "não abriu": 5,
+  "publicada": 13,
+  "não abriu": 6,
   "esperando foto": 2,
-  "recusada pelo redator": 4
+  "recusada pelo redator": 5
  }
 }
