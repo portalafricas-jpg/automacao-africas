@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: an-publicar-materia
+  cancel-in-progress: false
+
 jobs:
   publicar:
     runs-on: ubuntu-latest
