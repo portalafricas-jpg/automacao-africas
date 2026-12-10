@@ -795,32 +795,110 @@
  "emprego": {
   "dia": "2026-12-10",
   "fotos": [
-   "https://lh3.googleusercontent.com/d/1Z2GCxLy_yjPpy_BQTDMCGfqEcUtEf6JI",
-   "https://lh3.googleusercontent.com/d/1UloXz7K2sdcfdMg2lSLP_L1S65jeIHM8",
-   "https://lh3.googleusercontent.com/d/1Q8xKLakZrshxAv-MAEsZBSlNb_xBrPfC",
-   "https://lh3.googleusercontent.com/d/1QLxE_O-BeHQ9A-40eHPJ6eC9toS24Xn4",
-   "https://lh3.googleusercontent.com/d/1F8ZI-54DRfPbtQR-J-VRB6StI53I53Yf",
-   "https://lh3.googleusercontent.com/d/14iZLa5hJfwpQwfvte58wMFRRY1dVSZFx",
-   "https://lh3.googleusercontent.com/d/16rtjL7DoOXN2P0SnDT1Y8KHyljUC-Hcu",
-   "https://lh3.googleusercontent.com/d/1-2xnYbLLXwXZSFbbJjjFz7NArGtRwTVi",
-   "https://lh3.googleusercontent.com/d/1QTGPBKRQ6DUtbcrXYFa-xTjWuATcgNoK",
-   "https://lh3.googleusercontent.com/d/1O5oFeW6S9GqRKmnkazq1Oz3RFDPBH0yQ",
-   "https://lh3.googleusercontent.com/d/1XUJCGagWnTl_Pgqxt5-ZHh1rGvN4ZHuF",
-   "https://lh3.googleusercontent.com/d/1Qgex6LSXMSaH6V4ERwKJ2lLn6Z3CkNbM",
-   "https://lh3.googleusercontent.com/d/1QYUR_kN5mhIURSLh5Cq1WKN2L2_uzwXP",
-   "https://lh3.googleusercontent.com/d/1qCjPyTCYP7HQZAlH5w2LBgKc8Q6gqNUQ",
-   "https://lh3.googleusercontent.com/d/14mQSmZJ1jEWd5cLAOJplnQtU7XPN7SlE",
-   "https://lh3.googleusercontent.com/d/14l8FOwExprEC7ZmqtNRRnwap_1DN0IiH",
-   "https://lh3.googleusercontent.com/d/14r5aYM81_U3jZdy-xHf1-faSBxtdVzpB",
-   "https://lh3.googleusercontent.com/d/1T1kt8ZdHNgqhjNQeykOCrM3Ljm9clMQP",
-   "https://lh3.googleusercontent.com/d/1duOKLHhthaCn2ZmAXAiH6x4nv6vQahP_",
-   "https://lh3.googleusercontent.com/d/11qaTw6PZtO-dY5Us0Q2EqkYCjZTM4VfI",
-   "https://lh3.googleusercontent.com/d/12iYv7FmONNdn1-eU6XZhd__o_v7eDtjV",
-   "https://lh3.googleusercontent.com/d/1rkaOBldf5QY4aqtBPr2o2jxHGCAS8aw-",
-   "https://lh3.googleusercontent.com/d/1r4IEQdYTuBqKd_QI61p4izhLhe2-xFDy",
-   "https://lh3.googleusercontent.com/d/1GI3jOrGiwL3jaRerVQ91u1-pcqxpSo8v",
-   "https://lh3.googleusercontent.com/d/1QXQx_KD3A8XmgAMqQ4JH5mflsMujr_E9",
-   "https://lh3.googleusercontent.com/d/1QDZihUy42mFg2vNHk5qyGO_OgdmXZjaH"
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Z2GCxLy_yjPpy_BQTDMCGfqEcUtEf6JI",
+    "nome": "02132853866f14ec2f4f5a6464ff3d7d.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1UloXz7K2sdcfdMg2lSLP_L1S65jeIHM8",
+    "nome": "07.01.20-ha-vagas.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Q8xKLakZrshxAv-MAEsZBSlNb_xBrPfC",
+    "nome": "10142407_10278_GD.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1QLxE_O-BeHQ9A-40eHPJ6eC9toS24Xn4",
+    "nome": "50403164132_2f754c5b80_o.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1F8ZI-54DRfPbtQR-J-VRB6StI53I53Yf",
+    "nome": "Abertas.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/14iZLa5hJfwpQwfvte58wMFRRY1dVSZFx",
+    "nome": "Araraquara Empregos Vagas Atuais e Como Candidatar-se.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/16rtjL7DoOXN2P0SnDT1Y8KHyljUC-Hcu",
+    "nome": "cabelereiro.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1-2xnYbLLXwXZSFbbJjjFz7NArGtRwTVi",
+    "nome": "CHEFE DE COZINHA.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1QTGPBKRQ6DUtbcrXYFa-xTjWuATcgNoK",
+    "nome": "dfa76d67397d95427b2e449d3ea18614.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1O5oFeW6S9GqRKmnkazq1Oz3RFDPBH0yQ",
+    "nome": "emprego (1).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1XUJCGagWnTl_Pgqxt5-ZHh1rGvN4ZHuF",
+    "nome": "Gemini_Generated_Image_ic6k94ic6k94ic6k.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Qgex6LSXMSaH6V4ERwKJ2lLn6Z3CkNbM",
+    "nome": "home-office.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1QYUR_kN5mhIURSLh5Cq1WKN2L2_uzwXP",
+    "nome": "Mais-de-135-vagas-de-emprego-nas-agncias-do-Sine-a-partir-desta-segunda-29.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1qCjPyTCYP7HQZAlH5w2LBgKc8Q6gqNUQ",
+    "nome": "mecanico.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/14mQSmZJ1jEWd5cLAOJplnQtU7XPN7SlE",
+    "nome": "Oportunidades de Carreira Vagas Variadas Aguardam por Você! (1).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/14l8FOwExprEC7ZmqtNRRnwap_1DN0IiH",
+    "nome": "Oportunidades de Carreira Vagas Variadas Aguardam por Você!.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/14r5aYM81_U3jZdy-xHf1-faSBxtdVzpB",
+    "nome": "Oportunidades de Emprego Santa Casa e Unimed Contratando.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1T1kt8ZdHNgqhjNQeykOCrM3Ljm9clMQP",
+    "nome": "pat.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1duOKLHhthaCn2ZmAXAiH6x4nv6vQahP_",
+    "nome": "pedreiro 3.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/11qaTw6PZtO-dY5Us0Q2EqkYCjZTM4VfI",
+    "nome": "pedreiro.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/12iYv7FmONNdn1-eU6XZhd__o_v7eDtjV",
+    "nome": "PIZZAIOLO.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1rkaOBldf5QY4aqtBPr2o2jxHGCAS8aw-",
+    "nome": "serralheiro.mp4"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1r4IEQdYTuBqKd_QI61p4izhLhe2-xFDy",
+    "nome": "Trabalho em Araraquara Encontre sua Oportunidade!.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1GI3jOrGiwL3jaRerVQ91u1-pcqxpSo8v",
+    "nome": "Vagas abertas.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1QXQx_KD3A8XmgAMqQ4JH5mflsMujr_E9",
+    "nome": "vagas-de-emprego-750x482-2.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1QDZihUy42mFg2vNHk5qyGO_OgdmXZjaH",
+    "nome": "vagas-de-emprego-abertas.jpg"
+   }
   ]
  }
 }

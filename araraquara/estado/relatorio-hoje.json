@@ -4000,14 +4000,78 @@
    "categoria": "cultura",
    "destino": "na fila",
    "detalhe": "nota 6: Festival gratuito de música instrumental em Araraquara: agenda cultural gratuita da cidade. Sem título completo e resumo vazio, nota moderada por falta de data, horário e local."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Falha deixa câmeras do Smart Sampa inoperantes por mais de 75 mil horas em São Paulo",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Falha de câmeras do Smart Sampa em São Paulo capital, sem ligação direta com Araraquara e região. Notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Pesquisadora destaca papel da educação contra violência à mulher, mas diz que patriarcado é desafio: ‘Enfrenta a própria",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Entrevista de pesquisadora sobre violência contra a mulher, sem fato local nem utilidade prática para Araraquara. Opinião genérica."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Exportações de Ibaté sobem 12,4% até novembro de 2026",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Dado econômico de Ibaté (cidade da região). Informação de baixo impacto para o morador, mas tem ligação com a região."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "UBS Santa Lúcia conclui reforma de mais de R$ 300 mil em Ponta Grossa",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Reforma de UBS em Ponta Grossa, cidade fora da região de governo de Araraquara. Não se enquadra como útil para o morador da região. Não é Santa Lúcia de Araraquara; o nome da cidade indica outro mu"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "PM apreende arma de fogo e R$ 11 mil em Divinópolis",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Apreensão de arma e dinheiro em Divinópolis (MG), fora de Araraquara e região. Sem ligação com a cidade."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Motorista passa mal ao volante, perde o controle e bate contra poste na Vila Nery",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Acidente dentro de Araraquara (Vila Nery), motorista com mal súbito, ferimento leve. Acidente sem crime vai para cotidiano; nota moderada por ser ocorrência local de trânsito sem gravidade."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "São Paulo termina de pagar conta de Daniel Alves",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fofoca/assunto financeiro de clube e ex-jogador sem relação com Araraquara e região."
+  },
+  {
+   "hora": "17:34",
+   "titulo": "Savegnago abre dez vagas de emprego em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Savegnago abre dez vagas de emprego em Araraquara"
   }
  ],
  "resumo": {
   "repetida": 176,
-  "na fila": 95,
-  "nota baixa": 184,
+  "na fila": 96,
+  "nota baixa": 190,
   "sem foto": 6,
-  "publicada": 20,
+  "publicada": 21,
   "não abriu": 8,
   "esperando foto": 2,
   "recusada pelo redator": 9
