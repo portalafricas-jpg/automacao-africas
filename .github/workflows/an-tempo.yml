@@ -1,0 +1,26 @@
+name: Araraquara News - previsão do tempo (modelo, não publica)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tempo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python araraquara/tempo.py
+      - name: Salvar a prévia
+        run: |
+          git config user.name "robo-araraquara"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add araraquara/previas
+          git diff --cached --quiet || git commit -m "Araraquara News: prévia da previsão do tempo"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
