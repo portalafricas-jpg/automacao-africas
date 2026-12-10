@@ -4352,12 +4352,36 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: Agenda cultural gratuita em Cândido Rodrigues (cidade da região de governo de Araraquara), com data e entrada gratuita. Serviço/agenda útil; nota 7 pela régua de agenda de fim de ano. Não há m"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Entenda por que o Grêmio segue com transfer ban",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Grêmio é clube fora dos quatro grandes de SP e não tem ligação direta com Araraquara; assunto de bastidor financeiro, sem efeito local."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras acerta transferência de zagueiro para time de Lionel Messi",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes, mas é contratação/venda de jogador, não informação de próximo jogo; régua permite nota 6 em contratação."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras abre mão de premiações da antiga patrocinadora",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor financeiro e política interna do clube (acordo de patrocínio, receitas); sem informação útil ao leitor."
   }
  ],
  "resumo": {
   "repetida": 185,
-  "na fila": 100,
-  "nota baixa": 203,
+  "na fila": 101,
+  "nota baixa": 205,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
