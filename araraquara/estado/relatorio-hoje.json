@@ -3848,12 +3848,164 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Escola do Legislativo de Araraquara recebe Selo Apel 2026"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Escola do Legislativo de Araraquara recebe Selo Apel 2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Câmara de Araraquara concede título de cidadão a subtenente",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Sarna humana avança em cidades do interior paulista",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Microexplosão derruba árvores e danos em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "SP repassa R$ 400,2 mi e cria 378 leitos na região",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Rock Solidário de Natal arrecada brinquedos e materiais escolares",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Ação solidária de Natal em Matão (Jornal Momento Interior). Não é de Araraquara nem de cidade com engajamento claro; notícia de pouca utilidade para o morador da região."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Filmes de Natal para entrar no clima festivo",
+   "fonte": "Busca Matão",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "3: Lista de filmes de Natal sem informação útil de agenda local; conteúdo genérico, fora da linha do portal. Categoria cultura por ser tema de entretenimento."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Orquestra Jovem e Coro de Matão levam Concerto de Natal à Paróquia São Sebastião",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Concerto de Natal gratuito em Matão (Paróquia São Sebastião): agenda cultural gratuita com efeito para o leitor da região."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Matão conquista destaque nas corridas de rua da região e do estado",
+   "fonte": "Busca Matão",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Destaque de corredores de Matão em corridas de rua; esporte amador de outra cidade, sem informação útil de serviço."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Amei.com oferece produtos para a saúde e beleza capilar",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Publicidade de loja de produtos capilares (Amei.com); release comercial sem informação útil."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Matonenses brilham na capoeira e conquistam títulos em competição nacional",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Títulos de capoeira de matonenses em competição nacional; conquista local sem efeito direto no leitor de Araraquara."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Savegnago abre dez vagas de emprego em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas de emprego em Araraquara (dez vagas): serviço útil com prazo."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Assaí Atacadista abre cinco vagas de operador e atendente em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas de emprego em Araraquara (cinco vagas no Assaí): serviço útil."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Escolinha de Trabiju é vice-campeã da Copa Reis Sub-14",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Escolinha de Trabiju vice-campeã de copa sub-14; esporte amador de cidade da região, interesse limitado."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Concurso da SP-Águas abre 190 vagas com salário de até R$ 12 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Concurso da SP-Águas com 190 vagas: abertura de inscrições com muitas vagas, mas de órgão estadual com salário atraente; vale algo de utilidade para a região. Nota moderada por ser órgão estadual, "
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Motociclista fica ferido após colisão com carro no Parque Delta",
+   "fonte": "São Carlos Agora - Segurança",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente em São Carlos com motociclista ferido. Fora da lista de cidades da região; é acidente com vítima, entra como tragédia de cidade vizinha, em categoria regiao (acidente em outra cidade)"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sorocaba encerra campanha de ativismo contra a violência feminina",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Campanha de ativismo contra violência feminina em Sorocaba: cidade fora da região, sem efeito direto para o morador de Araraquara."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Microexplosão com queda de árvores e veículos atingidos. Já há matéria no portal 'Microexplosão causa queda de árvores e danos em Araraquara nesta quarta-feira' dos últimos 3 dias: é o mesmo fato. Mar"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Jazz, chorinho e rock: festival gratuito celebra música instrumental em Araraquara",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Festival gratuito de música instrumental em Araraquara: agenda cultural gratuita da cidade. Sem título completo e resumo vazio, nota moderada por falta de data, horário e local."
   }
  ],
  "resumo": {
-  "repetida": 170,
-  "na fila": 90,
-  "nota baixa": 176,
+  "repetida": 176,
+  "na fila": 95,
+  "nota baixa": 184,
   "sem foto": 6,
   "publicada": 20,
   "não abriu": 8,
