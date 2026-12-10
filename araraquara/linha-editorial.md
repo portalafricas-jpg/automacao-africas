@@ -75,3 +75,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - Nunca inventar fato, número, nome, aspas ou horário. Só o que está no texto original.
 - Não citar o veículo de origem e não pôr parágrafo de crédito ao site de origem.
 - Datas por extenso no texto ("nesta quinta-feira, 10 de dezembro").
+
+## Sesc Araraquara
+- Todo conteúdo do Sesc (matéria, post, carrossel) cita e marca o Instagram do Sesc: @sescararaquara
+  (https://www.instagram.com/sescararaquara/), além do @ de cada artista ou grupo, para compartilhar e fazer collab.

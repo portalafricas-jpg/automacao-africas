@@ -1,4 +1,15 @@
 {
- "sempre_sesc": "@sescararaquara",
- "artistas": {}
+ "sempre_sesc": "@sescararaquara (https://www.instagram.com/sescararaquara/) em todo conteúdo do Sesc: matéria, post e collab",
+ "artistas": {
+  "sambadosamigosoficial": {
+   "arroba": "@sambadosamigosoficial",
+   "nome": "Samba dos Amigos - Oficial",
+   "status": "achado pela API, confirmar se é o mesmo grupo"
+  },
+  "zumbiarte": {
+   "arroba": "@zumbiarte",
+   "nome": "Zumbiarte Capoeira",
+   "status": "achado pela API (Adalu Oriki, Sesc 12/12)"
+  }
+ }
 }
