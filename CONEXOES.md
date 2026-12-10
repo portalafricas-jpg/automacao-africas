@@ -100,6 +100,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-descobrir-regiao.yml: Araraquara News - testar fontes da regiao (acionado sob demanda ou pelo cron-job.org)
 - an-descobrir.yml: Araraquara News - testar fontes (acionado sob demanda ou pelo cron-job.org)
 - an-ponte.yml: Araraquara News - ponte Cloudflare (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
+- an-tempo.yml: Araraquara News - previsão do tempo (modelo, não publica) (acionado sob demanda ou pelo cron-job.org)
 - an-verificar.yml: Araraquara News - verificar acesso e fotos (acionado sob demanda ou pelo cron-job.org)
 - ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - apagar-duplicados.yml: Apagar cópias repetidas (uso único, 10/12/2026) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
