@@ -4304,12 +4304,36 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Prefeito de Gavião Peixoto é reeleito no Concen"
+  },
+  {
+   "hora": "19:32",
+   "titulo": "Prefeito de Gavião Peixoto é reeleito no Concen",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Motta destina R$ 4,8 milhões em emendas a 19 municípios paulistas",
+   "fonte": "Busca Ibaté",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Emendas de deputado federal (Câmara dos Deputados) a 19 municípios paulistas; notícia nacional/estadual sem efeito direto específico em Araraquara. Não é Câmara nem prefeitura de Araraquara."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Piquerez joga? Palmeiras fala sobre chance do lateral no Intercontinental",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras no Mundial/Intercontinental: informação sobre disponibilidade de jogador para a competição, sem data, horário ou escalação do próximo jogo; é bastidor de lesão, então fica na faixa m"
   }
  ],
  "resumo": {
-  "repetida": 184,
-  "na fila": 97,
-  "nota baixa": 201,
+  "repetida": 185,
+  "na fila": 98,
+  "nota baixa": 202,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
