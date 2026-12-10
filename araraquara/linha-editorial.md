@@ -19,8 +19,8 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - 7 a 8: prefeitura e Câmara de Araraquara (sempre entram), serviço útil (vagas de emprego, vacinação, matrículas, concursos,
   mutirões, interdição de ruas, previsão de chuva forte, programação gratuita), cultura da cidade (SESI, Sesc, eventos, shows,
   cinema), notícias úteis das cidades da região.
-- 6: esporte dos quatro grandes de São Paulo (Corinthians, Palmeiras, Santos e São Paulo) somente quando for urgente,
-  resultado de jogo, pós-jogo, final de campeonato ou contratação. Dia a dia de treino e fofoca: nota 0.
+- 6: esporte dos quatro grandes de São Paulo (Corinthians, Palmeiras, Santos e São Paulo) somente quando for informação do próximo jogo (data, horário, adversário, escalação),
+  resultado de jogo, pós-jogo, final de campeonato, contratação ou notícia urgente. Dia a dia de treino e fofoca: nota 0.
 - 0 a 5: o que não tem ligação com Araraquara e região, notícia nacional sem efeito direto aqui, fofoca, horóscopo,
   publicidade, notícia velha, release sem informação útil.
 - Política: praticamente 100% da cidade (Câmara Municipal, prefeitura, vereadores, orçamento, leis municipais).

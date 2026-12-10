@@ -46,9 +46,12 @@ ARQ_PRIMEIRA = os.path.join(PASTA_ESTADO, "primeira-vez.json")
 ARQ_BANCO_CACHE = os.path.join(PASTA_ESTADO, "banco-fotos-cache.json")
 ARQ_RELATORIO = os.path.join(PASTA_ESTADO, "relatorio-hoje.json")
 
-# Fotos destes créditos não podem ser usadas (regra do Washington, 10/12/2026): troca pela foto do banco do Drive.
-CREDITO_PROIBIDO = re.compile(r"g1|globo|s[aã]o carlos agora|portal morada|araraquara agora|willian oliveira|tv tem|eptv", re.I)
-DOMINIO_PROIBIDO = ("g1.globo.com", "globo.com", "saocarlosagora.com.br", "portalmorada.com.br", "araraquaraagora.com")
+# Regra de fotos (Washington, 10/12/2026): pode usar foto de divulgação, rede social, colaboração ou de outra fonte.
+# Só não usa a foto que é do próprio jornal (crédito g1, São Carlos Agora, Portal Morada, Araraquara Agora,
+# "Arquivo Araraquara Agora" ou Willian Oliveira) nem foto ilustrativa de banco: nesses casos, foto do nosso Drive.
+CREDITO_PROPRIO_JORNAL = re.compile(r"\bg1\b|globo|s[aã]o carlos agora|portal morada|araraquara agora|willian oliveira|tv tem|eptv", re.I)
+CREDITO_ILUSTRATIVA = re.compile(r"ilustrativ|freepik|pixabay|shutterstock|adobe ?stock|istock|depositphotos|unsplash|pexels|canva|banco de imagens", re.I)
+CREDITO_LIBERADO = re.compile(r"divulga[cç][aã]o|reprodu[cç][aã]o|redes? socia|instagram|facebook|colabora|arquivo pessoal|prefeitura|c[aâ]mara|governo|pol[ií]cia|assessoria|leitor|whatsapp", re.I)
 # Na primeira leitura de uma página sem data, o que casar com isto entra mesmo assim (fatos de ontem que são prioridade).
 FORCAR_PRIMEIRA_VEZ = re.compile(r"mesa diretora|comando da c[aâ]mara|presid[eê]ncia da c[aâ]mara", re.I)
 
@@ -158,14 +161,19 @@ def redator(linha, noticia):
 def foto_proibida(credito, link, imagem):
     if not imagem:
         return "sem foto"
+    c = credito or ""
+    if CREDITO_ILUSTRATIVA.search(c):
+        return f"foto ilustrativa ({c})"
+    if CREDITO_LIBERADO.search(c) and not CREDITO_PROPRIO_JORNAL.search(re.sub(CREDITO_LIBERADO, "", c)):
+        return ""  # divulgação, rede social, colaboração, órgão público: pode usar
+    if CREDITO_PROPRIO_JORNAL.search(c):
+        return f"foto do próprio jornal ({c})"
     dominio = urlparse(link).netloc.lower()
-    if any(dominio.endswith(d) for d in DOMINIO_PROIBIDO):
-        return "foto de site parceiro/concorrente (regra do Araraquara News)"
-    if CREDITO_PROIBIDO.search(credito or ""):
-        return f"crédito proibido ({credito})"
-    if dominio.endswith("sp.gov.br") or dominio.endswith("leg.br") or dominio.endswith("gov.br"):
-        return ""  # fotos de prefeitura e câmara: uso livre com crédito
-    return robo.foto_nao_pode(credito, "", link, False, imagem)
+    if dominio.endswith("gov.br") or dominio.endswith("leg.br"):
+        return ""
+    if not c.strip():
+        return "foto sem crédito (provavelmente do próprio jornal)"
+    return robo.foto_nao_pode(c, "", link, False, imagem)
 
 
 def fotos_do_banco(tema, agora):
