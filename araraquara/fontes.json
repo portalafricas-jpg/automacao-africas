@@ -206,5 +206,135 @@
   "tipo": "busca",
   "busca": "\"Trabiju\" SP",
   "grupo": 1
+ },
+ {
+  "nome": "Câmara de Américo Brasiliense",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://www.camaraamericobrasiliense.sp.gov.br/RSS",
+  "regional": true
+ },
+ {
+  "nome": "Câmara de Ibitinga",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://www.ibitinga.sp.leg.br/RSS",
+  "regional": true
+ },
+ {
+  "nome": "Câmara de Taquaritinga",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://www.camarataquaritinga.sp.gov.br/RSS",
+  "regional": true
+ },
+ {
+  "nome": "Prefeitura de Dobrada",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://www.dobrada.sp.gov.br/index.php?format=feed&type=rss",
+  "regional": true
+ },
+ {
+  "nome": "Prefeitura de Trabiju",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://trabiju.sp.gov.br/feed/",
+  "regional": true
+ },
+ {
+  "nome": "Câmara de Trabiju",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://trabiju.sp.leg.br/feed/",
+  "regional": true
+ },
+ {
+  "nome": "Prefeitura de Cândido Rodrigues",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.candidorodrigues.sp.gov.br/noticias",
+  "regional": true,
+  "padrao_link": "/noticias/"
+ },
+ {
+  "nome": "Câmara de Cândido Rodrigues",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.camaracandidorodrigues.sp.gov.br/noticias",
+  "regional": true,
+  "padrao_link": "/noticias/"
+ },
+ {
+  "nome": "Prefeitura de Fernando Prestes",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.fernandoprestes.sp.gov.br/",
+  "regional": true,
+  "padrao_link": "/portal/noticias/0/3/"
+ },
+ {
+  "nome": "Prefeitura de Ibitinga",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.ibitinga.sp.gov.br/",
+  "regional": true,
+  "padrao_link": "/portal/noticias/0/3/"
+ },
+ {
+  "nome": "Prefeitura de Itápolis",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.itapolis.sp.gov.br/",
+  "regional": true,
+  "padrao_link": "/portal/noticias/0/3/"
+ },
+ {
+  "nome": "Prefeitura de Santa Ernestina",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.santaernestina.sp.gov.br/",
+  "regional": true,
+  "padrao_link": "/portal/noticias/0/3/"
+ },
+ {
+  "nome": "Câmara de Matão",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.camaramatao.sp.gov.br/portal/noticias",
+  "regional": true,
+  "padrao_link": "/portal/noticias/0/"
+ },
+ {
+  "nome": "Câmara de Motuca",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.camaramotuca.sp.gov.br/portal/noticias",
+  "regional": true,
+  "padrao_link": "/portal/noticias/0/"
+ },
+ {
+  "nome": "Prefeitura de Rincão",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.rincao.sp.gov.br/",
+  "regional": true,
+  "padrao_link": "/noticia/"
+ },
+ {
+  "nome": "Câmara de Rincão",
+  "categoria": "regiao",
+  "tipo": "pagina",
+  "url": "https://www.camararincao.sp.gov.br/",
+  "regional": true,
+  "padrao_link": "/noticia/"
+ },
+ {
+  "nome": "Busca site da Prefeitura de Araraquara",
+  "categoria": "cotidiano",
+  "tipo": "busca",
+  "busca": "site:araraquara.sp.gov.br",
+  "grupo": 0,
+  "sempre": true
  }
 ]

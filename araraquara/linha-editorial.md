@@ -27,6 +27,16 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   Notícia da Câmara dos Deputados só entra se citar Araraquara ou a região ou se mexer direto no bolso ou na vida do morador
   (salário mínimo, impostos, aposentadoria, programas sociais); nesse caso, nota 7.
 
+## Agenda e Natal
+- Agenda cultural e eventos gratuitos em Araraquara e na região (shows, Auto de Natal, trem iluminado, feiras, teatro, cinema,
+  festas de fim de ano) é conteúdo útil: nota 7, com data, horário e local.
+
+## Prefeituras e câmaras da região (filtrar)
+- Da Câmara e da Prefeitura de Araraquara entra tudo. Das prefeituras e câmaras das outras cidades, só entra o que for útil
+  ou relevante para o morador: serviços, saúde, obras, emprego, agenda cultural, decisões e leis aprovadas com efeito na vida
+  das pessoas, denúncias e fatos políticos de peso. Fica fora (nota 0 a 4): aviso de sessão ordinária sem pauta relevante,
+  ouvidoria, edital burocrático, nota institucional, homenagem protocolar, "Outubro Rosa" genérico.
+
 ## Categorias do site
 - cotidiano: cidade, serviços, saúde, educação, trânsito, emprego, clima, prefeitura (quando não for política).
 - policial: crimes, prisões, acidentes, ocorrências, Guarda Municipal, Polícia Militar e Civil, bombeiros.

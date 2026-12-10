@@ -129,7 +129,8 @@ INSTRUCAO_EDITOR = """
 Para cada notícia nova (título e resumo), dê nota de 0 a 10 pela régua da linha editorial acima, a categoria,
 a prioridade e diga se é repetida (mesmo fato de outra notícia da lista ou de matéria do portal dos últimos 3 dias;
 só não é repetida se trouxer fato novo de verdade). Notícias marcadas [SEMPRE] são da Câmara ou da Prefeitura de
-Araraquara: entram sempre, nota mínima 7. Use a ferramenta avaliar_noticias."""
+Araraquara: entram sempre, nota mínima 7. Notícias marcadas [REGIÃO-OFICIAL] vêm de prefeituras e
+câmaras das outras cidades: filtre pela seção "Prefeituras e câmaras da região". Use a ferramenta avaliar_noticias."""
 
 INSTRUCAO_REDATOR = """
 
@@ -142,7 +143,7 @@ regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum). Entregue com a f
 
 
 def editor_chefe(linha, noticias, recentes):
-    lista = "\n".join(f"{n['id']}. {'[SEMPRE] ' if n.get('sempre') else ''}{n['titulo']} | {n.get('descricao', '')[:250]}" for n in noticias)
+    lista = "\n".join(f"{n['id']}. {'[SEMPRE] ' if n.get('sempre') else ''}{'[REGIÃO-OFICIAL] ' if n.get('regional') else ''}{n['titulo']} | {n.get('descricao', '')[:250]}" for n in noticias)
     portal = "\n".join(f"- {r.get('titulo_original') or r.get('titulo')}" for r in recentes[-120:]) or "nenhuma"
     pedido = (f"DATA DE HOJE: {datetime.now(FUSO_SP):%d/%m/%Y %H:%M}\n\nNOTÍCIAS NOVAS:\n{lista}\n\n"
               f"MATÉRIAS DO PORTAL NOS ÚLTIMOS 3 DIAS:\n{portal}")
@@ -220,7 +221,11 @@ def montar_rss(m):
 <content:encoded><![CDATA[{robo.cdata(m['corpo_html'])}]]></content:encoded>
 <category>{m['categoria']}</category>
 <media:content url="{html.escape(m['imagem'] or '', quote=True)}" medium="image" />
-<media:description type="plain">{html.escape(m['credito_imagem'] or 'Divulgação', quote=False)}</media:description>
+
+<media:description type="plain">
+{html.escape(m['credito_imagem'] or 'Divulgação', quote=False)}
+</media:description>
+
 <pubDate>{robo.data_rss(datetime.now(timezone.utc))}</pubDate>
 </item>
 </channel>
@@ -344,7 +349,7 @@ def main():
                 marcar(item["link"])
                 continue
             candidatas.append(dict(item, titulo_original=item["titulo"], fonte_nome=nome,
-                                   categoria_fonte=fonte.get("categoria", ""), sempre=bool(fonte.get("sempre"))))
+                                   categoria_fonte=fonte.get("categoria", ""), sempre=bool(fonte.get("sempre")), regional=bool(fonte.get("regional"))))
     candidatas.sort(key=lambda i: (not i["sempre"], i["data"]))
     candidatas = candidatas[:MAX_TRIAGEM]
     log(f"Araraquara News: {len(candidatas)} notícias novas para avaliar.")
