@@ -600,16 +600,20 @@
    "email": "assessoriaparaisodotuiuti@gmail.com",
    "nome": "Paraíso do Tuiuti",
    "primeiro": "Paraíso do Tuiuti",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-10-convite-g2-assessoriaparaisodotuiuti-gmail-com.json",
+   "enviado_em": "2026-12-10T10:47:37-03:00"
   },
   {
    "grupo": 2,
    "email": "contato@academicosdogranderio.com.br",
    "nome": "Acadêmicos do Grande Rio",
    "primeiro": "Acadêmicos do Grande Rio",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-10-convite-g2-contato-academicosdogranderio-com-br.json",
+   "enviado_em": "2026-12-10T10:47:37-03:00"
   },
   {
    "grupo": 2,
