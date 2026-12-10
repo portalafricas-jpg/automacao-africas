@@ -4232,14 +4232,46 @@
    "categoria": "cotidiano",
    "destino": "recusada pelo redator",
    "detalhe": "Acidente em São Carlos, cidade fora da lista de cobertura regular (região de Araraquara). Pela régua, só entram tragédias, mortes, crimes, incêndios e casos de engajamento grave. O caso é um motorista"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Serviço Especial de Saúde de Araraquara: um novo capítulo para um patrimônio da saúde pública",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Serviço de saúde pública de Araraquara (Serviço Especial de Saúde), matéria de análise do Jornal da USP sobre o patrimônio; tem ligação com a cidade, mas é conteúdo de reflexão sem serviço úti"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Saúde mental: Prefeitura reforça importância da escuta e da busca por ajuda",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Campanha genérica de saúde mental da prefeitura sem local, horário ou serviço específico; informação de baixo valor prático."
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Jogo das Estrelas: Botafogo alega clima rubro-negro ao vetar Nilton Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Disputa de bastidor do Jogo das Estrelas entre Botafogo e Zico, sem ligação com Araraquara; não é próximo jogo nem resultado de quatro grandes."
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Serviço Especial de Saúde de Araraquara: um novo capítulo para um patrimônio da saúde pública",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Sesa de Araraquara passa a integrar a FMBRU da USP"
   }
  ],
  "resumo": {
   "repetida": 181,
-  "na fila": 96,
-  "nota baixa": 198,
+  "na fila": 97,
+  "nota baixa": 200,
   "sem foto": 6,
-  "publicada": 25,
+  "publicada": 26,
   "não abriu": 10,
   "esperando foto": 2,
   "recusada pelo redator": 11
