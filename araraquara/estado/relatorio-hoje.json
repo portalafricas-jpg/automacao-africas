@@ -1,0 +1,268 @@
+{
+ "dia": "2026-12-10",
+ "itens": [
+  {
+   "hora": "10:10",
+   "titulo": "Nova Funerária informa notas de falecimento",
+   "fonte": "São Carlos Agora",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Câmara elege composição da Mesa Diretora para o biênio 2027/2028",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 9: Câmara Municipal (notícia marcada SEMPRE): composição da Mesa Diretora 2027/2028. Fato da cidade, nota mínima 7 e alta relevância."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Dupla se destaca em decisões e números do Palmeiras na temporada",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Palmeiras, dia a dia e estatística de jogadores sem urgência nem resultado; fora da régua (nota 0 a 5)."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Santa de Casa poderá fazer cirurgias robóticas a partir de 2027",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santa Casa de São Carlos (cidade vizinha) com novidade útil: cirurgias robóticas a partir de 2027. Serviço de saúde na região, mas sem prazo imediato."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Edital de convocação Associação Esportiva Rugby São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de associação esportiva de São Carlos com texto de redirecionamento; sem informação útil legível e sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Voltou a sorrir! Neymar segue conselho paterno e tem melhor ano pós-lesão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Neymar e Santos, notícia de atleta sem relação com Araraquara e região; fofoca/esporte nacional sem utilidade local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Seedorf indica quatro nomes para permanecer no Corinthians em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Corinthians, bastidores de contratos e decisões do treinador; sem urgência nem resultado de jogo. Fora da régua."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Mulher é assaltada na praça do Mercadão em São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Roubo a mulher na praça do Mercado Municipal de São Carlos; ocorrência da região, sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "São Paulo: bastidores do acordo financeiro com quatro famílias",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidores de acordo financeiro do São Paulo; texto incompleto ('Auxílio emergencial') e sem utilidade local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Idoso perde mais de R$ 12 mil em golpe na compra de peça automotiva em São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Golpe contra idoso em São Carlos: alerta útil à população da região, mas é ocorrência policial de cidade vizinha. Categoria regiao, não policial."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Comissão debate preservação do Galo Mura como patrimônio cultural brasileiro",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comissão da Câmara dos Deputados sobre patrimônio cultural nacional; sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Comissão debate impactos de regras do Banco Central para operações com ativos virtuais",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comissão da Câmara dos Deputados sobre ativos virtuais; notícia nacional sem efeito direto local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Comissão debate direitos de bancários com transtorno do espectro autista",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comissão da Câmara dos Deputados sobre bancários com autismo; notícia nacional sem efeito direto local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e adolescentes",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Audiência em Brasília sobre IA e violência sexual infantil; notícia nacional sem efeito direto local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Cancelado debate sobre cumprimento das regras do ECA Digital pelas plataformas",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Debate cancelado no Congresso sobre ECA Digital; notícia nacional sem efeito direto local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Motociclista sofre fratura exposta após forte colisão com carro no Centro de São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente grave com motociclista (fratura exposta) no Centro de São Carlos, na manhã desta quinta-feira. Fato urgente e de cidade vizinha; categoria regiao."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Comissão cancela debate sobre regras para a produção e venda de suplementos alimentares",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comissão cancelada no Congresso sobre suplementos alimentares; notícia nacional sem efeito direto local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Ganso, Alan Patrick e Gabigol: quem o Santos quer para 2027? Veja",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos, especulação sobre contratações para 2027; sem urgência nem resultado de jogo."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Funerária Fernandes informa nota de falecimento",
+   "fonte": "São Carlos Agora",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento (publicidade/aviso fúnebre de funerária), sem informação útil ao leitor."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Cancelado debate sobre participação social no acompanhamento de recomendações da ONU ao Brasil",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Debate cancelado no Congresso sobre recomendações da ONU; notícia nacional sem efeito direto local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Botafogo pede R$ 154 milhões por Danilo, que prioriza volta ao Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Negociação do volante Danilo entre Botafogo e Palmeiras; transferência sem urgência nem resultado de jogo."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "GCM acha carro suspeito de ser dublê no Jardim Eliana, em Araraquara",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ação da GCM de Araraquara no Jardim Eliana, ocorrência policial local com apreensão de veículo suspeito. Utilidade e fato da cidade."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Imprensa africana revela ambição do Mamelodi contra Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Palmeiras na semifinal do Mundial de Clubes contra o Mamelodi; jogo do quatro grandes, mas sem resultado, e a régua só dá 6 para jogo urgente. Antecipação de análise sem fato novo."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Torcedores do Botafogo são presos por suspeita de morte de santista",
+   "fonte": "iG Esporte",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Prisão de torcedores do Botafogo por morte de santista; caso nacional sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Ajuste fiscal aprovado pela Câmara dos Deputados (Imposto Seletivo); tema nacional sem citação de Araraquara. Não mexe diretamente no bolso local."
+  },
+  {
+   "hora": "10:10",
+   "titulo": "Plenário pode votar novo Estatuto do Aprendiz",
+   "fonte": "Câmara dos Deputados",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Pauta do Plenário federal (Estatuto do Aprendiz); notícia nacional sem efeito direto local."
+  },
+  {
+   "hora": "10:11",
+   "titulo": "GCM acha carro suspeito de ser dublê no Jardim Eliana, em Araraquara",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "policial",
+   "destino": "sem foto",
+   "detalhe": "foto original proibida e banco de fotos do Drive indisponível"
+  },
+  {
+   "hora": "10:11",
+   "titulo": "Mulher é assaltada na praça do Mercadão em São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "policial",
+   "destino": "sem foto",
+   "detalhe": "foto original proibida e banco de fotos do Drive indisponível"
+  },
+  {
+   "hora": "10:11",
+   "titulo": "Câmara elege composição da Mesa Diretora para o biênio 2027/2028",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara de Araraquara elege Mesa Diretora para 2027/2028"
+  },
+  {
+   "hora": "10:11",
+   "titulo": "Motociclista sofre fratura exposta após forte colisão com carro no Centro de São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "foto original proibida e banco de fotos do Drive indisponível"
+  },
+  {
+   "hora": "10:11",
+   "titulo": "Santa de Casa poderá fazer cirurgias robóticas a partir de 2027",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "foto original proibida e banco de fotos do Drive indisponível"
+  },
+  {
+   "hora": "10:11",
+   "titulo": "Idoso perde mais de R$ 12 mil em golpe na compra de peça automotiva em São Carlos",
+   "fonte": "São Carlos Agora",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "foto original proibida e banco de fotos do Drive indisponível"
+  }
+ ],
+ "resumo": {
+  "repetida": 1,
+  "na fila": 6,
+  "nota baixa": 19,
+  "sem foto": 5,
+  "publicada": 1
+ }
+}
