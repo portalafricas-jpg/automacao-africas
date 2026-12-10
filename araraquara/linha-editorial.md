@@ -53,7 +53,8 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   Rincão, Santa Ernestina, Santa Lúcia, Tabatinga, Taquaritinga e Trabiju) e em Ibaté.
   Nessas cidades entra o que é útil (serviços, saúde, obras, emprego, agenda, decisões) e tudo o que dá engajamento.
 - São Carlos e outras cidades vizinhas fora da lista (ex.: Corumbataí, Rio Claro, Descalvado, Santa Cruz das Palmeiras):
-  só entram TRAGÉDIAS E CASOS DE ENGAJAMENTO: acidente grave, morte, crime, prisão, incêndio, golpe com vítima,
+  só entram TRAGÉDIAS, PROBLEMAS NAS ESTRADAS E CASOS DE ENGAJAMENTO: acidente grave, morte, crime, prisão, incêndio,
+  golpe com vítima, rodovia interditada ou com obra, congestionamento grande,
   desaparecimento, temporal com estragos (nota 7, categoria regiao), ou o que atinge diretamente o morador de Araraquara
   (rodovia, UFSCar com vagas para a região, hospital de referência). Notícia comum do dia a dia de São Carlos (obra de rua,
   linha de ônibus, evento local, Sesi de São Carlos, serviço da prefeitura de São Carlos) NÃO interessa: nota 0.

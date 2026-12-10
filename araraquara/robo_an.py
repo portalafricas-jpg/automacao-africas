@@ -21,7 +21,7 @@ import robo  # noqa: E402
 
 CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao"]
 PRIORIDADES = ["breaking", "alta", "media"]
-TEMAS_FOTO = ["policia", "educacao", "saude", "prefeitura", "regiao", "emprego", "cidade", "nenhum"]
+TEMAS_FOTO = ["policia", "transito", "educacao", "saude", "prefeitura", "regiao", "emprego", "cidade", "nenhum"]
 NOTA_MINIMA = 6
 JANELA_HORAS = 3            # notícia com mais de 3 horas não entra (sites locais publicam menos)
 VALIDADE_HORAS = 6          # na fila, vale até 6 horas
@@ -144,7 +144,8 @@ A decisão de publicar já foi tomada. Recuse somente se o texto original não t
 regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum).
 NUNCA troque a cidade do fato: se o original fala de São Carlos, a matéria é de São Carlos. Não escreva "Araraquara"
 se o fato não aconteceu em Araraquara. Informe a cidade em cidade_do_fato.
-tema_foto: policia só para crime, prisão ou ação policial; acidente de trânsito ou rodovia = nenhum; cidade, prefeitura,
+tema_foto: policia só para crime, prisão ou ação policial; acidente de trânsito, rodovia, estrada interditada = transito
+(serve para qualquer cidade); cidade, prefeitura,
 saude, educacao e emprego só para fatos em Araraquara; fato de outra cidade = nenhum.
 A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres) com a informação mais útil que não coube no título. Entregue com a ferramenta entregar_materia."""
 
@@ -182,7 +183,7 @@ def foto_proibida(credito, link, imagem, categoria=""):
     if dominio.endswith("gov.br") or dominio.endswith("leg.br"):
         return ""
     if not c.strip():
-        return "foto sem crédito (provavelmente do próprio jornal)"
+        return ""  # sem crédito: pode usar (decisão do Washington, 10/12/2026; regra em discussão)
     return robo.foto_nao_pode(c, "", link, False, imagem)
 
 
@@ -333,7 +334,7 @@ def publicar(mf, linha, agora, usadas):
             imagem, credito = do_corpo["url"], do_corpo["credito"]
         elif outra:
             imagem, credito = outra
-        elif "araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, ""):
+        elif r.get("tema_foto") == "transito" or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
             imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora), "Arquivo Araraquara News"
         else:
             registrar(mf, "sem foto", f"sem foto liberada e sem foto de banco adequada ({cidade or 'cidade?'}, tema {r.get('tema_foto')})")
