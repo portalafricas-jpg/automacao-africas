@@ -1,0 +1,507 @@
+{
+ "atualizado_em": "2026-12-09 23:54",
+ "perfis": {
+  "Áfricas Play": {
+   "seguidores": 3916,
+   "posts_total": 12709,
+   "posts_lidos": 50,
+   "periodo_dias": 3.3,
+   "posts_por_dia": 15.1,
+   "interacao_media": 5.4,
+   "engajamento_por_post_pct": 0.138,
+   "formatos": {
+    "Foto": {
+     "posts": 3,
+     "parte_pct": 6,
+     "interacao_media": 29.3,
+     "engajamento_pct": 0.748
+    },
+    "Carrossel": {
+     "posts": 45,
+     "parte_pct": 90,
+     "interacao_media": 4.0,
+     "engajamento_pct": 0.102
+    },
+    "Reels": {
+     "posts": 2,
+     "parte_pct": 4,
+     "interacao_media": 0.5,
+     "engajamento_pct": 0.013
+    }
+   },
+   "faixas_horario": {
+    "06h-09h": {
+     "posts": 7,
+     "interacao_media": 1.0
+    },
+    "09h-12h": {
+     "posts": 6,
+     "interacao_media": 1.0
+    },
+    "12h-15h": {
+     "posts": 13,
+     "interacao_media": 5.8
+    },
+    "15h-18h": {
+     "posts": 7,
+     "interacao_media": 9.0
+    },
+    "18h-21h": {
+     "posts": 16,
+     "interacao_media": 4.7
+    },
+    "21h-24h": {
+     "posts": 1,
+     "interacao_media": 42.0
+    }
+   },
+   "top5": [
+    {
+     "formato": "Carrossel",
+     "data": "07/12 18:22",
+     "curtidas": 47,
+     "comentarios": 2,
+     "legenda": "O Porto da Pedra revelou a fantasia da Ala 14, \"Festa da Raça\", do enredo \"Porto Kalunga\" para o Carnaval 2027. A criaçã",
+     "link": "https://www.instagram.com/p/DgqYjlREazN/"
+    },
+    {
+     "formato": "Foto",
+     "data": "06/12 12:22",
+     "curtidas": 42,
+     "comentarios": 1,
+     "legenda": "A espetacularização do Maracatu de Baque Solto: uma conversa de pai e filha é compartilhada com diálogo e escuta na Zona",
+     "link": "https://www.instagram.com/p/DgnKlf8n9SE/"
+    },
+    {
+     "formato": "Foto",
+     "data": "06/12 21:29",
+     "curtidas": 37,
+     "comentarios": 5,
+     "legenda": "Miss Frontin retorna após 23 anos e elege Andreza Feuchard como vencedora de 2026 Concurso não era realizado desde 2003 ",
+     "link": "https://www.instagram.com/p/DgoJO1KjEBC/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "07/12 15:41",
+     "curtidas": 30,
+     "comentarios": 6,
+     "legenda": "Edún Àrá Sangô, grupo musical pernambucano, lança \"Elo\", seu primeiro álbum, com oito canções autorais e lançamento no m",
+     "link": "https://www.instagram.com/p/DgqGINBF-yQ/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "09/12 15:53",
+     "curtidas": 23,
+     "comentarios": 0,
+     "legenda": "Mostra Cine Rua Infantil leva cinema ao ar livre para as periferias do Recife em dezembro. A programação gratuita tem se",
+     "link": "https://www.instagram.com/p/DgvRJItoHuO/"
+    }
+   ],
+   "instagram": "@africasplay"
+  },
+  "Africanize": {
+   "seguidores": 2527011,
+   "posts_total": 21149,
+   "posts_lidos": 50,
+   "periodo_dias": 6.1,
+   "posts_por_dia": 8.3,
+   "interacao_media": 4239.7,
+   "engajamento_por_post_pct": 0.168,
+   "formatos": {
+    "Carrossel": {
+     "posts": 29,
+     "parte_pct": 58,
+     "interacao_media": 4559.6,
+     "engajamento_pct": 0.18
+    },
+    "Reels": {
+     "posts": 19,
+     "parte_pct": 38,
+     "interacao_media": 4089.6,
+     "engajamento_pct": 0.162
+    },
+    "Foto": {
+     "posts": 2,
+     "parte_pct": 4,
+     "interacao_media": 1026.0,
+     "engajamento_pct": 0.041
+    }
+   },
+   "faixas_horario": {
+    "00h-03h": {
+     "posts": 1,
+     "interacao_media": 5480.0
+    },
+    "09h-12h": {
+     "posts": 12,
+     "interacao_media": 5607.9
+    },
+    "12h-15h": {
+     "posts": 5,
+     "interacao_media": 738.6
+    },
+    "15h-18h": {
+     "posts": 18,
+     "interacao_media": 2282.2
+    },
+    "18h-21h": {
+     "posts": 12,
+     "interacao_media": 7389.2
+    },
+    "21h-24h": {
+     "posts": 2,
+     "interacao_media": 2883.0
+    }
+   },
+   "top5": [
+    {
+     "formato": "Reels",
+     "data": "05/12 20:20",
+     "curtidas": 34219,
+     "comentarios": 752,
+     "legenda": "VIVA O SUS 🇧🇷 Depois de procurar atendimento em diferentes países, uma menina haitiana conseguiu realizar uma cirurgia r",
+     "link": "https://www.instagram.com/reel/DglcV4bhOfL/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "09/12 10:13",
+     "curtidas": 20026,
+     "comentarios": 396,
+     "legenda": "💔 FIM DE UMA ERA! A Vevo anunciou o encerramento de suas operações a partir de 30 de março de 2027, após mais de 17 anos",
+     "link": "https://www.instagram.com/p/DguqRJ_m2_L/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "04/12 11:22",
+     "curtidas": 16044,
+     "comentarios": 181,
+     "legenda": "🤰🏾 Maternidade após os 40 anos é tema de nova série especial do Fantástico! Apresentada por Maju Coutinho, de 48 anos, a",
+     "link": "https://www.instagram.com/p/Dgh6KhgEVNv/"
+    },
+    {
+     "formato": "Reels",
+     "data": "08/12 18:57",
+     "curtidas": 15841,
+     "comentarios": 177,
+     "legenda": "É MUITA EXCELÊNCIA NEGRA EM UM ÚNICO VÍDEO! 😱 O elenco de Filhos de S4ngu3 e Osso reunido em Lagos, na Nigéria, para a p",
+     "link": "https://www.instagram.com/reel/DgtBQAqhkdm/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "07/12 15:30",
+     "curtidas": 15437,
+     "comentarios": 157,
+     "legenda": "O monumento, localizado no calçadão da Rua XV de Novembro, foi pichado com tinta vermelha. A ação foi registrada pelas c",
+     "link": "https://www.instagram.com/p/DgqE-VJEWFE/"
+    }
+   ],
+   "instagram": "@africanizeoficial"
+  },
+  "Mundo Negro": {
+   "seguidores": 1123011,
+   "posts_total": 24103,
+   "posts_lidos": 50,
+   "periodo_dias": 6.4,
+   "posts_por_dia": 7.8,
+   "interacao_media": 4247.9,
+   "engajamento_por_post_pct": 0.378,
+   "formatos": {
+    "Foto": {
+     "posts": 6,
+     "parte_pct": 12,
+     "interacao_media": 6701.2,
+     "engajamento_pct": 0.597
+    },
+    "Reels": {
+     "posts": 12,
+     "parte_pct": 24,
+     "interacao_media": 5258.6,
+     "engajamento_pct": 0.468
+    },
+    "Carrossel": {
+     "posts": 32,
+     "parte_pct": 64,
+     "interacao_media": 3408.9,
+     "engajamento_pct": 0.304
+    }
+   },
+   "faixas_horario": {
+    "09h-12h": {
+     "posts": 10,
+     "interacao_media": 3912.2
+    },
+    "12h-15h": {
+     "posts": 9,
+     "interacao_media": 5317.2
+    },
+    "15h-18h": {
+     "posts": 12,
+     "interacao_media": 3462.6
+    },
+    "18h-21h": {
+     "posts": 9,
+     "interacao_media": 2915.4
+    },
+    "21h-24h": {
+     "posts": 10,
+     "interacao_media": 5762.8
+    }
+   },
+   "top5": [
+    {
+     "formato": "Foto",
+     "data": "03/12 23:00",
+     "curtidas": 27965,
+     "comentarios": 164,
+     "legenda": "Rihanna fez uma reflexão sobre a pressão estética enfrentada pelas mulheres após a gravidez e os desafios de conciliar a",
+     "link": "https://www.instagram.com/p/DgggDnhDUPT/"
+    },
+    {
+     "formato": "Reels",
+     "data": "07/12 16:30",
+     "curtidas": 24242,
+     "comentarios": 249,
+     "legenda": "Um jovem padre negro enviado a um vilarejo de imigrantes europeus no sul do Brasil, poucos anos após a abolição da escra",
+     "link": "https://www.instagram.com/reel/DgqJ13ohLQx/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "08/12 11:01",
+     "curtidas": 19136,
+     "comentarios": 85,
+     "legenda": "Neste 8 de dezembro, terreiros de candomblé e umbanda de todo o Brasil celebram Oxum, iabá das águas doces, da riqueza e",
+     "link": "https://www.instagram.com/p/DgsK8xpESty/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "04/12 13:26",
+     "curtidas": 16374,
+     "comentarios": 1145,
+     "legenda": "O deputado federal eleito Jones Manoel (jones.manoel), historiador formado pela Universidade Federal de Pernambuco, cito",
+     "link": "https://www.instagram.com/p/DgiIXsrEb9Z/"
+    },
+    {
+     "formato": "Carrossel",
+     "data": "07/12 12:38",
+     "curtidas": 14868,
+     "comentarios": 779,
+     "legenda": "⚠️ Alerta de conteúdo sensível: esta publicação traz imagens e relatos de violência contra mulheres. Um grupo com cerca ",
+     "link": "https://www.instagram.com/p/DgpxHNPE4sa/"
+    }
+   ],
+   "instagram": "@sitemundonegro"
+  },
+  "Alma Preta": {
+   "seguidores": 775047,
+   "posts_total": 18925,
+   "posts_lidos": 50,
+   "periodo_dias": 7.2,
+   "posts_por_dia": 6.9,
+   "interacao_media": 1211.8,
+   "engajamento_por_post_pct": 0.156,
+   "formatos": {
+    "Foto": {
+     "posts": 34,
+     "parte_pct": 68,
+     "interacao_media": 1590.7,
+     "engajamento_pct": 0.205
+    },
+    "Carrossel": {
+     "posts": 9,
+     "parte_pct": 18,
+     "interacao_media": 613.6,
+     "engajamento_pct": 0.079
+    },
+    "Reels": {
+     "posts": 7,
+     "parte_pct": 14,
+     "interacao_media": 140.6,
+     "engajamento_pct": 0.018
+    }
+   },
+   "faixas_horario": {
+    "09h-12h": {
+     "posts": 9,
+     "interacao_media": 1411.4
+    },
+    "12h-15h": {
+     "posts": 8,
+     "interacao_media": 531.4
+    },
+    "15h-18h": {
+     "posts": 14,
+     "interacao_media": 496.5
+    },
+    "18h-21h": {
+     "posts": 18,
+     "interacao_media": 2014.8
+    },
+    "21h-24h": {
+     "posts": 1,
+     "interacao_media": 419.0
+    }
+   },
+   "top5": [
+    {
+     "formato": "Foto",
+     "data": "05/12 20:00",
+     "curtidas": 18253,
+     "comentarios": 340,
+     "legenda": "O Comum Viver, desenvolvido pela Uniperiferias, deu início a um clube do livro voltado para pessoas em situação de rua a",
+     "link": "https://www.instagram.com/p/DglaL-xMcl_/"
+    },
+    {
+     "formato": "Foto",
+     "data": "06/12 09:00",
+     "curtidas": 9353,
+     "comentarios": 99,
+     "legenda": "O Ministério da Cultura (MinC) e a Universidade Federal de Minas Gerais (UFMG) farão um convênio para o restauro, a cons",
+     "link": "https://www.instagram.com/p/DgmzdBzRlh3/"
+    },
+    {
+     "formato": "Foto",
+     "data": "03/12 20:30",
+     "curtidas": 4341,
+     "comentarios": 827,
+     "legenda": "A Comissão de Direitos Humanos (CDH) do Senado aprovou, nesta quarta-feira (2), um projeto de lei que proíbe a reserva d",
+     "link": "https://www.instagram.com/p/DggUCSEIW4Z/"
+    },
+    {
+     "formato": "Foto",
+     "data": "05/12 18:00",
+     "curtidas": 3726,
+     "comentarios": 17,
+     "legenda": "A Comissão de Anistia analisa nesta sexta-feira (4) um pedido de anistia coletiva para travestis e mulheres lésbicas per",
+     "link": "https://www.instagram.com/p/DglMddgPjYl/"
+    },
+    {
+     "formato": "Foto",
+     "data": "04/12 09:00",
+     "curtidas": 2062,
+     "comentarios": 73,
+     "legenda": "A Justiça Federal de São Paulo autorizou, na quarta-feira (2), uma investigação pela Polícia Federal (PF) contra o verea",
+     "link": "https://www.instagram.com/p/Dghp4P6BOxS/"
+    }
+   ],
+   "instagram": "@almapretajornalismo"
+  },
+  "AFRO.TV": {
+   "seguidores": 276926,
+   "posts_total": 3975,
+   "posts_lidos": 50,
+   "periodo_dias": 67.3,
+   "posts_por_dia": 0.7,
+   "interacao_media": 208.0,
+   "engajamento_por_post_pct": 0.075,
+   "formatos": {
+    "Reels": {
+     "posts": 30,
+     "parte_pct": 60,
+     "interacao_media": 335.6,
+     "engajamento_pct": 0.121
+    },
+    "Foto": {
+     "posts": 11,
+     "parte_pct": 22,
+     "interacao_media": 23.5,
+     "engajamento_pct": 0.008
+    },
+    "Carrossel": {
+     "posts": 9,
+     "parte_pct": 18,
+     "interacao_media": 8.0,
+     "engajamento_pct": 0.003
+    }
+   },
+   "faixas_horario": {
+    "00h-03h": {
+     "posts": 1,
+     "interacao_media": 98.0
+    },
+    "06h-09h": {
+     "posts": 5,
+     "interacao_media": 385.8
+    },
+    "09h-12h": {
+     "posts": 5,
+     "interacao_media": 27.0
+    },
+    "12h-15h": {
+     "posts": 15,
+     "interacao_media": 89.9
+    },
+    "15h-18h": {
+     "posts": 6,
+     "interacao_media": 19.2
+    },
+    "18h-21h": {
+     "posts": 11,
+     "interacao_media": 44.3
+    },
+    "21h-24h": {
+     "posts": 7,
+     "interacao_media": 898.3
+    }
+   },
+   "top5": [
+    {
+     "formato": "Reels",
+     "data": "11/10 21:06",
+     "curtidas": 1931,
+     "comentarios": 478,
+     "legenda": "A deputada anaelisast faz reflexão sobre o momento atual do Brasil. Qual a sua opinião sobre a provocação dela?",
+     "link": "https://www.instagram.com/reel/DeX5s3yh9jO/"
+    },
+    {
+     "formato": "Reels",
+     "data": "24/10 21:42",
+     "curtidas": 1900,
+     "comentarios": 257,
+     "legenda": "Racismo recreativo? O cantor exudoblues denuncia cenas de protesto bolsonarista com homem negro acorrentado. O que você ",
+     "link": "https://www.instagram.com/reel/De5cbRLPt5n/"
+    },
+    {
+     "formato": "Reels",
+     "data": "21/10 08:08",
+     "curtidas": 1607,
+     "comentarios": 246,
+     "legenda": "Essa eleição está sendo dolorosa. Veja o vídeo triste do ocaioprado Qual a sua opinião? #eleições2026 #racismo #politica",
+     "link": "https://www.instagram.com/reel/DewQ1JBphtw/"
+    },
+    {
+     "formato": "Reels",
+     "data": "01/10 22:24",
+     "curtidas": 1401,
+     "comentarios": 62,
+     "legenda": "Criadora de conteúdo afro-amaericana heyyychlo faz relato preocupante sobre a eleição do Brasil. Confira!",
+     "link": "https://www.instagram.com/reel/Dd-S4ZjMqsw/"
+    },
+    {
+     "formato": "Reels",
+     "data": "22/10 12:07",
+     "curtidas": 845,
+     "comentarios": 121,
+     "legenda": "E essa diva que hablou com os comerciantes? 😅 edileafranca O que você achou?",
+     "link": "https://www.instagram.com/reel/DezQ0KohCta/"
+    }
+   ],
+   "instagram": "@afrotvbr"
+  }
+ },
+ "falhas": [
+  {
+   "nome": "Notícia Preta",
+   "tentados": [
+    "noticiapreta",
+    "portalnoticiapreta",
+    "noticiapretaoficial"
+   ],
+   "motivo": "Invalid user id"
+  }
+ ],
+ "geral_formatos": {
+  "Foto": 0.213,
+  "Reels": 0.192,
+  "Carrossel": 0.141
+ }
+}
