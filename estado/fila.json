@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0lobVB4Q215VDE3Mmo2VzV6NWxjQlNrejNaY0xXNWd3R2k2TkV5NU5oQkJtZnRJOVh2WWltX3l2QzlNNmN0SW1kLXBYVWM1a2w4Y3g2N0ZSclE1SWFHak0wOWlLbkY5d205eFA4Tmt0VXNUcXBGZ0dPWk1Ed3FZSlhaTE1XcEJhQTB0Q2kteXpFcllycVoydQ?oc=5",
-  "titulo_original": "Paraty: espetáculo infantil Raízes celebra a ancestralidade negra em 18 de dezembro, com Libras",
-  "descricao": "Paraty: espetáculo infantil Raízes celebra a ancestralidade negra em 18 de dezembro, com Libras    ABIH-RJ",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Quilombola",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Espetáculo infantil que celebra a ancestralidade negra, com Libras; evento cultural ligado à cultura negra, não repetido no portal. Nota 7 por ser evento de menor porte com foco em ancestralidade.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": false,
-  "artista": "",
-  "pilar": "agenda",
-  "data_original": "2026-12-10T04:31:23+00:00",
-  "criado_em": "2026-12-10T04:47:27.427848+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGlBYWcwNDB0TVJRZkN5VTNPaVJlOEZwZ3BJenIzRVhqSXVlZ3cxcm1QYkczeDRMNmktbERyYkpDQnJLbmRmTndCVmFSYjRJNlJjbVpMTXFJT0Y0Y200N25sTEVWWGhfQXpMWDdJMGMzZEppX3dtS1pBVjVmaG5Kd2E0RUZjN3R1bjhUM3Y1Yl9LS08zeElLNWgwWkQ4dVphYzk2N3VWTnYzTEpxeGRsWkxwWQ?oc=5",
   "titulo_original": "Marcos Lessa homenageia Emílio Santiago - fotos - Portal IN",
   "descricao": "Marcos Lessa homenageia Emílio Santiago - fotos    Portal IN - Pompeu Vasconcelos",
@@ -107,6 +85,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-10T07:56:40+00:00",
   "criado_em": "2026-12-10T08:02:24.617535+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMmtDbzl3aHRCc0V2YWVpUGpyd09XTVZjMTAxYTExOW15SUJZSW9HMk9nX0dkQW5WbzhmaDYzLU90bXNiVTFEMXkxQjBvUVZNb0JjN0pFcmRFanFTYk9fXzV3LTRsbzctRGh6ejg0QWxjRldua1k5MS1kUkdxSzVPS3lESTRNVG80UzdhRVZwM09LbGtfVzk5RDlNeGlJOEI4VmU3aVhnZG1jMXJCNW5DTG9xY2NCUDQ?oc=5",
+  "titulo_original": "Péricles recebe Negra Li e Delacruz em homenagem a Jovelina Pérola Negra",
+  "descricao": "Péricles recebe Negra Li e Delacruz em homenagem a Jovelina Pérola Negra    MT HOJE",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Cultura negra",
+  "fonte_africa": false,
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Homenagem a Jovelina Pérola Negra, sambista negra, com Negra Li e Delacruz; homenagem a artista negra ligada ao samba, com fato de agenda musical relevante, sem repetição no portal.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": true,
+  "artista": "Jovelina Pérola Negra",
+  "pilar": "fe_ancestralidade",
+  "data_original": "2026-12-10T08:21:48+00:00",
+  "criado_em": "2026-12-10T08:32:30.635464+00:00",
   "valido_ate": ""
  }
 ]
