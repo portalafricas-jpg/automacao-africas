@@ -27,6 +27,15 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
         run: python araraquara/robo_an.py
+      - name: Agenda do Sesc (segunda, sexta e shows 2 a 3 dias antes, pelo guia mensal)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python araraquara/agenda_sesc.py
       - name: Previsão do tempo (todo dia às 18h, para o dia seguinte)
         continue-on-error: true
         run: python araraquara/tempo.py automatico
@@ -34,7 +43,7 @@ jobs:
         run: |
           git config user.name "robo-araraquara"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add araraquara/feeds araraquara/estado araraquara/previas araraquara/biblioteca
+          git add araraquara/feeds araraquara/estado araraquara/previas araraquara/biblioteca araraquara/materias
           git diff --cached --quiet || git commit -m "Robô Araraquara News: atualização dos RSS"
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
           exit 1

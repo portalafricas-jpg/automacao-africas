@@ -8,9 +8,13 @@ Para cada e-mail novo (ainda não processado) da caixa:
     botão Pausar; texto 1 em emails/aguardando-site/ -> sai quando a matéria aparece no RSS geral do site);
   - assessoria nova sem foto real (ou com fotos que não passam): texto 5 com a página de pedido de fotos; a pauta fica em
     estado/triagem/espera-fotos/ e a matéria é montada sozinha quando as fotos chegarem pela página;
-  - já recebeu convite ou e-mail nosso: texto 2 (lembrete da plataforma); pauta forte vai também para o painel;
-  - convite de verdade (podcast, reunião, parceria): cartão no painel com resposta sugerida (Washington decide);
-  - spam, newsletter, Araraquara News, fora da linha, evento que já passou, pauta já publicada: ignora, sem responder.
+  - já recebeu convite ou e-mail nosso: TAMBÉM vira matéria (10/12/2026, Washington: "o robô tem de ver todos os e-mails e
+    criar as pautas"), com o texto 1 padrão depois que ela estiver no site (link + pedido de material pela página);
+  - convite de verdade (podcast, reunião, parceria): cartão no painel com resposta sugerida (Washington decide); se o
+    e-mail também traz release com protagonismo negro, a matéria sai do mesmo jeito;
+  - Araraquara News (10/12/2026): vai para araraquara/triagem_an.py, que só captura o que é relevante e publica no site
+    do Araraquara News, sem responder ninguém (Sesc, Sesi, Moviecom, Uniara, prefeituras, câmaras, encaminhados);
+  - spam, newsletter, fora da linha, evento que já passou, pauta já publicada: ignora, sem responder.
 Nada vai para o Washington além do que precisa de decisão. E-mail só pelo robô (emails/fila-envio -> enviar_email.py).
 """
 import base64
@@ -35,6 +39,8 @@ sys.path.insert(0, PASTA)
 sys.path.insert(0, os.path.join(PASTA, "ferramentas"))
 import triagem as T          # noqa: E402
 import textos_assessoria as TX   # noqa: E402
+sys.path.insert(0, os.path.join(PASTA, "araraquara"))
+import triagem_an as AN   # noqa: E402
 
 SP = timezone(timedelta(hours=-3))
 DIAS = int(os.environ.get("TRIAGEM_DIAS", "3"))
@@ -110,9 +116,14 @@ def candidatos(imap):
             cab = email.message_from_bytes(r[1])
             de = parseaddr(cab.get("From", ""))[1].lower()
             assunto = T.texto_cab(cab.get("Subject", ""))
-            if de in T.NOSSOS or T.AUTOMATICO.search(de) or assunto.startswith(("painel-", "aovivo-status", "AFRICAS-")):
-                continue
             destinos = " ".join(cab.get(h, "") for h in ("To", "Cc", "Bcc", "Delivered-To", "X-Forwarded-To", "X-Original-To")).lower()
+            # 10/12/2026: o que o Washington encaminha (WhatsApp -> e-mail) para o Araraquara News também é pauta
+            encaminhado_an = de in T.NOSSOS and "araraquaranews" in destinos and re.match(r"\s*(fwd?|enc|encaminhad)", assunto, re.I)
+            if (de in T.NOSSOS and not encaminhado_an) or T.AUTOMATICO.search(de) or assunto.startswith(("painel-", "aovivo-status", "AFRICAS-")):
+                continue
+            if encaminhado_an:
+                saida.append((m.group(1), m.group(2).decode(), de, True))
+                continue
             saida.append((m.group(1), m.group(2).decode(), de, "araraquaranews" in destinos and "africas" not in destinos))
     return list(reversed(saida))   # mais novos primeiro
 
@@ -374,32 +385,49 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     c, _ = T.classificar(f"{nome_rem} <{de}>", assunto, data, texto, mat)
     if para_arq and c.get("tipo") in ("pauta_assessoria", "nao_pauta"):
         c["araraquara"] = True
+    # 10/12/2026: conversa nova (nunca respondemos nela) não é resposta a e-mail nosso; com material, é pauta
+    if c.get("tipo") == "resposta_com_material":
+        c["tipo"] = "pauta_assessoria"
     quem, como = T.no_cadastro(de, cadastro)
     hoje = agora().strftime("%Y-%m-%d")
     acao, explica, _ = T.acao_proposta(c, quem, como, bool(rec), mat, hoje)
+    # Araraquara News: e-mail do Araraquara News, dos dois veículos, ou fora da linha do Áfricas mas da região
+    vai_an = acao == "araraquara" or c.get("veiculo") == "ambos" or \
+        (acao in ("fora_linha", "painel_resposta") and c.get("tipo") in ("pauta_assessoria", "nao_pauta") and AN.e_da_regiao(assunto + " " + texto))
+    if de in T.NOSSOS:          # encaminhado pelo Washington para o Araraquara News: só o Araraquara News
+        acao, vai_an = "araraquara", True
     assessoria = c.get("assessoria_nome") or (quem or {}).get("empresa") or nome_rem or dom
     saudacao = c.get("nome_contato") or (nome_rem.split()[0].capitalize() if nome_rem and "@" not in nome_rem and len(nome_rem.split()) <= 4 else f"equipe da {assessoria}")
     p = {"conversa": tid, "de": de, "assunto": assunto, "titulo_email": assunto, "saudacao": saudacao, "assessoria": assessoria,
          "classificacao": c, "assinatura": TX.assinatura(de), "message_id": msg.get("Message-ID", ""),
          "contexto": f"Assunto: {assunto}\nDe: {nome_rem} <{de}>\nData: {data}\n\n{texto}",
          "links_uteis": sorted({l.split('"')[0][:200] for l in links if LINK_UTIL.search(l)})[:6]}
-    print(f"- {data} | {de} | {c.get('tipo')} | {acao} | {assunto[:70]}")
+    print(f"- {data} | {de} | {c.get('tipo')} | {acao}{' + Araraquara News' if vai_an else ''} | {assunto[:70]}")
+    res_an = ""
+    if vai_an:
+        res_an = AN.tratar(msg, de, assunto, p["contexto"], links, preparar(imagens_do_email(msg, links)), conferir_fotos,
+                           f"e-mail de {de} ({data})")
+        if acao in ("araraquara", "fora_linha") or de in T.NOSSOS:
+            return res_an
 
     if acao == "painel_resposta":
         if c.get("convite_real") and not c.get("araraquara"):
             cartao_painel(tid, "Convite para responder", c.get("titulo_pauta") or assunto,
                           f"{c.get('resumo', '')} · De: {nome_rem} <{de}>, {data}. Resposta sugerida: {c.get('resposta_sugerida') or '—'}", "Para responder")
-            return "convite_painel"
-        return "ignorado"
+            # 10/12/2026 (caso Alice Buratto): convite que traz release com protagonismo negro também vira matéria
+            passou = bool(c.get("evento") and c.get("data_evento") and c["data_evento"] < hoje)
+            tem_release = mat["fotos_anexas"] > 0 or bool(mat["links_nuvem"]) or len(texto) > 1500
+            if not (c.get("protagonismo_negro") and tem_release and not passou):
+                return "convite_painel"
+            acao = "publicar"
+        else:
+            return res_an or "ignorado"
     if acao == "lembrete":
-        a, t, h = TX.texto2(saudacao, assunto, TX.assinatura(de))
-        na_fila(f"texto2-{slug(assunto, 40)}", de, a, t, h, TX.assinatura(de), p["message_id"])
-        if c.get("importancia") == "alta":
-            cartao_painel(tid, "Pauta forte de assessoria cadastrada", c.get("titulo_pauta") or assunto,
-                          f"{c.get('resumo', '')} · De: {nome_rem} <{de}>. O texto 2 já foi. Se quiser publicar mesmo assim, é só pedir.", "Pauta forte")
-        return "texto2"
+        # 10/12/2026 (Washington): quem já é cadastrado ou já recebeu e-mail nosso também tem a pauta publicada;
+        # depois vai o e-mail padrão (texto 1: link da matéria + pedido de material pela página). Substitui o texto 2.
+        acao = "publicar"
     if acao not in ("publicar", "pedir_fotos"):
-        return acao          # ignorar, araraquara, fora_linha, passou, nada, material
+        return res_an or acao          # ignorar, araraquara, fora_linha, passou, nada, material
     if ja_publicada(c.get("titulo_pauta", ""), c.get("resumo", "")):
         return "ja_publicada"
     fotos = preparar(imagens_do_email(msg, links))
@@ -407,7 +435,7 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
     if not aprovadas:
         pedir_fotos(p, "sem foto real" if not fotos else "fotos não passaram na conferência foto × nome")
         return "texto5"
-    s, motivo = montar_e_publicar(p, aprovadas, credito, f"triagem automática {agora():%d/%m/%Y} (assessoria nova, primeira pauta)")
+    s, motivo = montar_e_publicar(p, aprovadas, credito, f"triagem automática {agora():%d/%m/%Y} ({'assessoria nova, primeira pauta' if not rec and not quem else 'assessoria conhecida, pauta por e-mail'})")
     if not s:
         print("  Não montada:", motivo)
         return "recusada:" + motivo[:60]

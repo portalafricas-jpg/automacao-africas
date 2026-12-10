@@ -35,13 +35,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests pillow trafilatura googlenewsdecoder
+      - run: pip install -q requests pillow trafilatura googlenewsdecoder pypdf
       - name: Triagem
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           TRIAGEM_DIAS: ${{ inputs.dias || '3' }}
           MODO: ${{ inputs.modo || 'auto' }}
         run: |
@@ -58,7 +61,7 @@ jobs:
           rm -rf .tmp-triagem
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add -A estado emails materias assets/materias assessorias 2>/dev/null || exit 0
+          git add -A estado emails materias assets/materias assessorias araraquara/materias araraquara/guias araraquara/estado/fila-pronta-email.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git commit -m "Triagem automática: rodada"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done

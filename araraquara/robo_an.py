@@ -45,6 +45,10 @@ ARQ_PUBLICADAS = os.path.join(PASTA_ESTADO, "publicadas.json")
 ARQ_PRIMEIRA = os.path.join(PASTA_ESTADO, "primeira-vez.json")
 ARQ_BANCO_CACHE = os.path.join(PASTA_ESTADO, "banco-fotos-cache.json")
 ARQ_RELATORIO = os.path.join(PASTA_ESTADO, "relatorio-hoje.json")
+# matérias já prontas que chegam por e-mail (triagem_an.py) e do guia do Sesc (agenda_sesc.py), 10/12/2026
+ARQS_PRONTAS = [os.path.join(PASTA_ESTADO, "fila-pronta-email.json"), os.path.join(PASTA_ESTADO, "fila-pronta-sesc.json")]
+ARQ_PRONTAS_FEITAS = os.path.join(PASTA_ESTADO, "prontas-feitas.json")
+VALIDADE_PRONTA_DIAS = 3
 
 # Regra de fotos (Washington, 10/12/2026): pode usar foto de divulgação, rede social, colaboração ou de outra fonte.
 # Só não usa a foto que é do próprio jornal (crédito g1, São Carlos Agora, Portal Morada, Araraquara Agora,
@@ -368,6 +372,21 @@ def garantir_linha_fina(linha_fina, corpo):
 
 
 def publicar(mf, linha, agora, usadas):
+    if mf.get("pronta"):    # veio pronta do e-mail ou do guia do Sesc: só confere a foto
+        imagem, credito = mf.get("imagem") or "", mf.get("credito_imagem") or ""
+        if imagem and not imagem_abre(imagem):
+            return "esperar_foto"      # foto ainda subindo para o GitHub; tenta na próxima rodada
+        if not imagem:
+            cidade = (mf.get("cidade_do_fato") or "").strip().lower()
+            achada = foto_da_biblioteca(mf.get("tema_foto"), cidade, usadas)
+            if not achada and mf.get("tema_foto") not in ("nenhum", "", None) and ("araraquara" in cidade or mf.get("tema_foto") == "transito"):
+                url = foto_reserva(mf.get("tema_foto"), usadas, agora, cidade, mf["titulo"])
+                achada = (url, "Arquivo Araraquara News") if url else None
+            if not achada:
+                return "esperar_foto"
+            imagem, credito = achada
+        return dict(mf, imagem=imagem, credito_imagem=credito or "Divulgação",
+                    linha_fina=garantir_linha_fina(mf.get("linha_fina"), mf["corpo_html"]), publicado_em=agora.isoformat())
     if mf.get("rascunho"):  # já reescrita, esperando foto do banco: não gasta o Claude de novo
         rs = mf["rascunho"]
         imagem = foto_reserva(rs["tema_foto"], usadas, agora, rs.get("cidade", ""), rs["titulo"])
@@ -482,6 +501,18 @@ def main():
     limite_24 = (agora - timedelta(hours=24)).isoformat()
     fila = [m for m in fila if m.get("data_original", "") >= limite or (m.get("semente") and m.get("data_original", "") >= limite_24)]
     recentes = [m for m in fila + publicadas if m.get("data_original", "") >= (agora - timedelta(days=3)).isoformat()]
+
+    feitas_prontas = robo.ler_json(ARQ_PRONTAS_FEITAS, [])
+    ids_feitos = set(feitas_prontas)
+    lim_pronta = (agora - timedelta(days=VALIDADE_PRONTA_DIAS)).isoformat()
+    agora_txt = agora.astimezone(FUSO_SP).strftime("%Y-%m-%d %H:%M")
+    for arq in ARQS_PRONTAS:
+        for p in robo.ler_json(arq, []):
+            if not isinstance(p, dict) or p.get("id") in ids_feitos or (p.get("criado_em") or "") < lim_pronta:
+                continue
+            if p.get("publicar_em") and p["publicar_em"] > agora_txt:
+                continue        # matéria com dia certo (ex.: show 2 a 3 dias antes)
+            fila.append(dict(p, pronta=True, data_original=p.get("criado_em"), prioridade=p.get("prioridade") if p.get("prioridade") in PRIORIDADES else "alta"))
 
     vazias = set()
     for c in CATEGORIAS:
@@ -618,8 +649,12 @@ def main():
                 mf["tentativas"] = mf.get("tentativas", 0) + 1
                 if mf["tentativas"] >= 2:
                     fila.remove(mf)
+                    if mf.get("pronta"):
+                        feitas_prontas.append(mf["id"])
                 continue
             fila.remove(mf)
+            if mf.get("pronta"):
+                feitas_prontas.append(mf["id"])
             if not pronta:
                 continue
             open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
@@ -639,7 +674,8 @@ def main():
 
     vistos_fila = set()
     fila = [m for m in fila if not (m["link"] in vistos_fila or vistos_fila.add(m["link"]))]  # sem duplicadas
-    robo.salvar_json(ARQ_FILA, fila)
+    robo.salvar_json(ARQ_FILA, [m for m in fila if not m.get("pronta")])
+    robo.salvar_json(ARQ_PRONTAS_FEITAS, feitas_prontas[-1000:])
     robo.salvar_json(os.path.join(PASTA_ESTADO, "revistos.json"), list(revistos)[-3000:])
     robo.salvar_json(ARQ_VISTOS, vistos[-5000:])
     robo.salvar_json(ARQ_PUBLICADAS, publicadas[-500:])
