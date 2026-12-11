@@ -22,7 +22,10 @@ Toda aba nova lê este arquivo junto com estado/ESTADO.md e CONEXOES.md.
 3. Áudio tratado: corte de grave, redução de ruído, voz na frente, compressão, -14 LUFS.
 4. Legenda embaixo: frase curta branca, palavra falada em AMARELO; texto REVISADO (transcrição large-v3 só dá o tempo;
    trecho duvidoso vai ao Washington).
-5. 3 ou 4 palavras-chave grandes passando devagar POR TRÁS da pessoa (máscara).
+5. Palavras-chave grandes passando devagar POR TRÁS da pessoa (máscara): POUCAS, só as mais fortes (num vídeo de
+   ~30 s, no máximo 2; ex.: SIMBOLOGIA e MULHERES PRETAS), entrando junto com a fala, com RESPIRO de pelo menos 2 a 3 s
+   sem nada correndo entre uma e outra. Não é toda palavra que aparece escrita: palavra fraca (ex.: APLICATIVOS) fica
+   de fora, senão polui (Washington, 11/12/2026).
 6. Zoom suave nas falas fortes.
 7. Logo à esquerda em cima; "Siga @africasplay" embaixo.
 8. BAIXE O APP + selos das lojas nos últimos segundos.

@@ -5,7 +5,7 @@ Vale para fala de evento, vídeo bruto de assessoria e entrevista curta. Ler ant
   2. A fala, cortada num final de frase (nunca seco no meio), com:
      - áudio tratado (corte de grave, redução de ruído, compressão, voz na frente, -14 LUFS);
      - legenda embaixo, padrão de filme: frase curta em branco e a palavra falada em amarelo (texto REVISADO);
-     - 3 ou 4 palavras-chave grandes atravessando devagar por trás da pessoa (máscara);
+     - POUCAS palavras-chave (no máximo 2 em ~30 s, só as mais fortes), por trás da pessoa, com respiro de 2 a 3 s entre elas;
      - zoom suave nas falas fortes (entra e sai em 0,4 s);
      - logo do Áfricas à esquerda, em cima; "Siga @africasplay" embaixo;
      - caixa amarela BAIXE O APP + selos das lojas nos últimos segundos da fala.
