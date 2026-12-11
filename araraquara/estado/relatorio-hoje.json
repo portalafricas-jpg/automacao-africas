@@ -1992,12 +1992,52 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Saída de Ganso do Fluminense: clube de fora da lista de quatro grandes de SP, sem ligação direta com Araraquara. Notícia nacional sem efeito local; bastidor de contratação fora da régua."
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Diabetes tipo 1: desafios e importância da conscientização são discutidos em mesa-redonda",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Ferroviária x Bragantino pela semi do Paulista Feminino",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "O Ministério Público do Estado de São Paulo alerta para risco de choque no centro",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Alerta do MP sobre risco de choque no centro de Araraquara: risco à população na cidade, com possível utilidade para o morador. Pelo título, parece ser de Araraquara; confirmar o conteúdo ante"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Professora de Boa Esperança do Sul é reconhecida em programa nacional",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Reconhecimento de professora de Boa Esperança do Sul em programa nacional: notícia de cidade da região sem serviço ou efeito direto para o morador; pouco útil."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Notícias - Secretaria de Desenvolvimento Urbano e Habitação",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Página genérica de notícias da Secretaria de Desenvolvimento Urbano e Habitação, sem fato concreto informado. Release sem informação útil."
   }
  ],
  "resumo": {
-  "nota baixa": 100,
-  "na fila": 46,
-  "repetida": 57,
+  "nota baixa": 102,
+  "na fila": 47,
+  "repetida": 59,
   "sem foto": 2,
   "recusada pelo redator": 11,
   "publicada": 31,
