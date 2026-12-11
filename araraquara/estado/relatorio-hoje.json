@@ -1360,10 +1360,34 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Feira de Economia Criativa e Solidária neste sábado"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Onde assistir: Fluminense decide Copinha Feminina neste sábado",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Final da Copinha Feminina do Fluminense é torneio de outro estado, sem ligação direta com Araraquara ou com os quatro grandes de SP. Fora da régua; conteúdo de onde assistir, sem utilidade local."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Abel elogia o Mamelodi: \"Tem uma clara identidade de jogo\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Palmeiras na Copa Intercontinental: é jogo do Palmeiras (um dos quatro grandes), mas a matéria é entrevista do técnico sul-africano elogiando o adversário, sem data, horário ou escalação do jogo. P"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "DIG prende duas mulheres por furtos em série no interior de SP",
+   "fonte": "Busca Nova Europa",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Crime (furtos em série) em interior de SP, fora de Araraquara e região de governo. Não tem ligação com a região; fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 65,
+  "nota baixa": 68,
   "na fila": 32,
   "repetida": 39,
   "sem foto": 1,
