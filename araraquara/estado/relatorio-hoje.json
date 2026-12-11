@@ -2072,12 +2072,52 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 8: Ibitinga sanciona Tarifa Social de Água, serviço útil com efeito direto na vida das famílias de baixa renda; notícia de prefeitura da região com impacto no morador."
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Ferroviária x Bragantino na semi do Paulista Feminino: onde assistir ao vivo e horário",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Conselho Monetário Nacional eleva limite de crédito para estados em R$ 1 bilhão",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Decisão do Conselho Monetário Nacional sobre crédito para estados: notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Corinthians quita dívida com empresário de Carrillo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e negociação de contratação do Corinthians: dia a dia de clube sem informação de jogo, resultado ou contratação relevante para a régua."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Foto Action terá 12 fotógrafos na Corrida de Santo Onofre em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Foto Action na Corrida de Santo Onofre: evento de terceiros com pouca utilidade ao leitor; não há informação de serviço ou data clara."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Santos paga o preço de duas apostas frustradas no mercado",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise de mercado do Santos (reformulação e apostas frustradas): bastidor de clube paulista de nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 106,
+  "nota baixa": 110,
   "na fila": 48,
-  "repetida": 59,
+  "repetida": 60,
   "sem foto": 2,
   "recusada pelo redator": 11,
   "publicada": 31,
