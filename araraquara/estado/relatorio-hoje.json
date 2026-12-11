@@ -1576,15 +1576,103 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Prefeitura convoca 53 agentes de saúde em dois anos"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Prefeitura confirma convocação de 53 agentes comunitários de saúde aprovados em concurso",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Savegnago abre 10 vagas de emprego efetivas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Pedágio na SP-318 em São Carlos sobe 26% na segunda",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Assaí abre vagas de operador de loja e atendente em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Prefeitura convoca 53 agentes de saúde em dois anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Crise na Record: novas demissões geram tensão nos bastidores",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre a Record (bastidores de emissora), sem ligação com Araraquara e região. Fofoca de mídia."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "DO CARRINHO DE SUPERMERCADO AO PRATO",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Sesc São Paulo, outra unidade, sem relação com Araraquara. Não é a unidade local e não há informação útil para a cidade."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Contratação de inspetor para bem-estar animal segue travada",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Assunto já coberto no portal: medidas de ajuste fiscal travam contratação de inspetor animal (há várias matérias sobre isso nos últimos dias). Sem fato novo de verdade."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Prefeitura de Rio Claro abre concurso com 47 vagas na educação",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Abertura de concurso em Rio Claro, cidade fora da região de governo de Araraquara e sem efeito direto. Além disso, não é de Araraquara nem da lista de cidades que entram. Não entra."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Feirão de empregos em São Carlos oferece vagas de roçador e varredor",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Feirão de empregos em São Carlos, cidade fora da lista da região. Vagas de roçador e varredor são notícia comum de São Carlos, sem tragédia ou caso de engajamento. Não entra."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Prefeitura confirma convocacao de 53 agentes comunitarios de saude aprovados em concurso",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Prefeitura convoca 53 agentes de saúde em dois anos"
   }
  ],
  "resumo": {
-  "nota baixa": 79,
+  "nota baixa": 83,
   "na fila": 35,
-  "repetida": 43,
+  "repetida": 49,
   "sem foto": 2,
   "recusada pelo redator": 9,
-  "publicada": 27,
+  "publicada": 28,
   "não abriu": 2
  }
 }
