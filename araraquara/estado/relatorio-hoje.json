@@ -1216,15 +1216,63 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Vereador pede estudos para ciclovia em estrada de Bueno de Andrada"
+  },
+  {
+   "hora": "13:02",
+   "titulo": "Educação diz que não há falta de vagas no CER ‘Jacomina Filippi Sambiase’",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:02",
+   "titulo": "Prefeitura diz que não há falta de vagas no CER Jacomina",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:02",
+   "titulo": "Vereador pede estudos para ciclovia em estrada de Bueno de Andrada",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Abel Ferreira confirma retorno de Raphael Veiga ao Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Retorno de meia ao Palmeiras é contratação/notícia de bastidor de um dos quatro grandes, mas sem jogo, data ou escalação; não tem ligação direta com Araraquara. Régua: esporte dos grandes só entra "
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Há 10 minutos DEZ 11 Matérias Institucionais Câmara promove capacitação sobre a Lei Geral de Proteção de Dados Formação ",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Matéria institucional da Câmara de Região (não é Araraquara, não é [SEMPRE]) sobre capacitação interna em LGPD: formação institucional sem efeito direto na vida do morador, enquadra-se em nota inst"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Defesa Civil põe Araraquara em alerta para temporais até domingo",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Defesa Civil põe Araraquara em alerta para temporais"
   }
  ],
  "resumo": {
-  "nota baixa": 60,
+  "nota baixa": 62,
   "na fila": 28,
-  "repetida": 33,
+  "repetida": 36,
   "sem foto": 1,
   "recusada pelo redator": 8,
-  "publicada": 20,
+  "publicada": 21,
   "não abriu": 2
  }
 }
