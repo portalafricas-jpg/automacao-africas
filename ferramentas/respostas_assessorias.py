@@ -49,6 +49,11 @@ def agora():
 ler, gravar = TA.ler, TA.gravar
 
 
+def data_email(v):
+    d = parsedate_to_datetime(v)
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
 def sem_citacao(texto):
     linhas = []
     for l in (texto or "").splitlines():
@@ -243,7 +248,7 @@ def main():
         if not mid or mid in feitas or de in T.NOSSOS or T.AUTOMATICO.search(de):
             continue
         try:
-            quando = parsedate_to_datetime(h.get("Date"))
+            quando = data_email(h.get("Date"))
         except Exception:
             continue
         # só conversa em que nós escrevemos ANTES desta mensagem; se já respondemos depois, está tratada
@@ -253,7 +258,7 @@ def main():
             _, c2 = imap.fetch(n2, "(BODY.PEEK[HEADER.FIELDS (DATE MESSAGE-ID)])")
             h2 = email.message_from_bytes(c2[0][1])
             try:
-                datas.append((parsedate_to_datetime(h2.get("Date")), (h2.get("Message-ID") or "").strip()))
+                datas.append((data_email(h2.get("Date")), (h2.get("Message-ID") or "").strip()))
             except Exception:
                 pass
         if not any(d < quando for d, _ in datas):
