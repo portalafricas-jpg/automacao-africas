@@ -1323,10 +1323,11 @@
    "email": "imprensa@gruposummus.com.br",
    "nome": "Cristiane Del Gaudio",
    "primeiro": "Cristiane",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-11-convite-g3-imprensa-gruposummus-com-br.json",
-   "enviado_em": "2026-12-11T10:32:34-03:00"
+   "enviado_em": "2026-12-11T10:32:34-03:00",
+   "respondeu_em": "2026-12-11T16:02:37-03:00"
   },
   {
    "grupo": 3,
@@ -1795,16 +1796,20 @@
    "email": "profjurema@hotmail.com",
    "nome": "Jurema Gomes da Silva",
    "primeiro": "Jurema",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-11-convite-g3-profjurema-hotmail-com.json",
+   "enviado_em": "2026-12-11T16:02:37-03:00"
   },
   {
    "grupo": 3,
    "email": "kelly.santos@conteudoink.com.br",
    "nome": "Kelly Santos",
    "primeiro": "Kelly",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-11-convite-g3-kelly-santos-conteudoink-com-br.json",
+   "enviado_em": "2026-12-11T16:02:37-03:00"
   },
   {
    "grupo": 3,
