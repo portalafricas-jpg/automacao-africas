@@ -608,14 +608,46 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Câmara aprova semana de prevenção à gravidez na adolescência"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Medidas de ajuste fiscal impedem contratacao de inspetor para o bem estar animal diz prefeitura",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Notícia [SEMPRE] da Prefeitura de Araraquara sobre contratação de inspetor de bem-estar animal afetada por ajuste fiscal; entra sempre, serviço público com efeito direto no morador."
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Dito & Feito: O TEMPO PASSA, O TEMPO VOA – Mas o 10º mandato do Átila Lins continua numa boa",
+   "fonte": "Busca Itápolis",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Coluna de opinião/bastidor com tom de crônica, sem fato novo nem informação útil; fora da régua de notas, sem serviço ao leitor."
+  },
+  {
+   "hora": "10:03",
+   "titulo": "OneFan contesta Corinthians após aviso sobre rescisão do contrato da arena",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e disputa contratual do Corinthians com empresa da arena (relação com Ticketmaster), sem resultado, escalação ou fato de jogo; régua manda nota 0 para bastidor do clube."
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Medidas de ajuste fiscal impedem contratacao de inspetor para o bem estar animal diz prefeitura",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Ajuste fiscal trava contratação de inspetor de bem-estar animal"
   }
  ],
  "resumo": {
-  "nota baixa": 28,
-  "na fila": 16,
+  "nota baixa": 30,
+  "na fila": 17,
   "repetida": 16,
   "sem foto": 1,
   "recusada pelo redator": 4,
-  "publicada": 11
+  "publicada": 12
  }
 }
