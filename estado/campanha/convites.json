@@ -1695,16 +1695,20 @@
    "email": "ivone.costa@ufpr.br",
    "nome": "Ivone Da Costa Rosa",
    "primeiro": "Ivone",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-11-convite-g3-ivone-costa-ufpr-br.json",
+   "enviado_em": "2026-12-11T14:47:41-03:00"
   },
   {
    "grupo": 3,
    "email": "pierredecristo3@gmail.com",
    "nome": "Jean Pierre Jean Pierre",
    "primeiro": "Jean",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-11-convite-g3-pierredecristo3-gmail-com.json",
+   "enviado_em": "2026-12-11T14:47:41-03:00"
   },
   {
    "grupo": 3,
