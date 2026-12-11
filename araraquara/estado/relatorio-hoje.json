@@ -1096,12 +1096,36 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Governo de SP entrega 60 km de duplicação na SP-318 e SP-255"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "É falso que coleta de lixo pare aos fins de semana",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Falecimento de Marta Helena Nicola da Silva, aos 66 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Soluções diz que Prefeitura deve R$ 19 milhões e trava a operação",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Disputa comercial entre empresa e Prefeitura sobre dívida de R$ 19 milhões. Não há no texto informação de serviço ao morador nem fato de peso sobre a cidade; é briga contratual sem efeito direto cl"
   }
  ],
  "resumo": {
-  "nota baixa": 52,
+  "nota baixa": 54,
   "na fila": 25,
-  "repetida": 31,
+  "repetida": 32,
   "sem foto": 1,
   "recusada pelo redator": 8,
   "publicada": 18,
