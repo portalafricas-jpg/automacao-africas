@@ -232,14 +232,38 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Destaque de atleta de karatê de Araraquara, conquista de ranking estadual. Não é esporte dos grandes de SP nem Ferroviária; esporte amador da cidade tem pouco peso, mas trata de atleta local com tí"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Felipe, revelado pelo Santos, assume o gol da Portuguesa Santista",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Portuguesa Santista não é um dos quatro grandes de SP nem Ferroviária; esporte fora da régua. Contratação de goleiro de clube de outra cidade sem vínculo com Araraquara, nota baixa."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Mais de 37 vagas abrem no PAT de Araraquara nesta sexta-feira",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "PAT de Araraquara abre 37 vagas nesta sexta-feira"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Felipe, revelado pelo Santos, assume o gol da Portuguesa Santista",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria trata da Portuguesa Santista, clube de Santos (outra cidade fora da região de governo de Araraquara). Não há ligação com Araraquara e região, e dia a dia de elenco e contratações d"
   }
  ],
  "resumo": {
   "nota baixa": 9,
-  "na fila": 8,
+  "na fila": 9,
   "repetida": 5,
   "sem foto": 1,
-  "recusada pelo redator": 2,
-  "publicada": 4
+  "recusada pelo redator": 3,
+  "publicada": 5
  }
 }
