@@ -272,14 +272,70 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP: cidade não identificada no título e não é concurso grande da cidade de Araraquara; fora da régua de editais e de cidades da reg"
+  },
+  {
+   "hora": "08:02",
+   "titulo": "Previsão do Tempo: Tocantins/MG tem sexta nublada e máxima de 31°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Previsão do Tempo: Itápolis/SP tem sexta-feira com pancadas de chuva",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão genérica de Itápolis vinda de agregador nacional (Brasil 61); sem alerta de chuva forte nem estragos, não é útil ao morador. Fora da régua de previsão de chuva forte."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Palmeiras tem retrospecto positivo contra africanos em torneios da FIFA",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Palmeiras com retrospecto contra africanos em torneios da FIFA: não há próximo jogo, resultado ou contratação; é estatística de bastidor sem ligação com Araraquara."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "CRAS REALIZA 2º ENCONTRO DAS GESTANTES COM BAZAR GRATUITO EM TRABIJU",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Evento do CRAS de Trabiju (2º encontro de gestantes com bazar gratuito): serviço social e evento gratuito de cidade da região, útil para o morador, mas sem data/horário no resumo e sem informa"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Previsão do Tempo: Santa Maria do Suaçuí/MG, sexta com 34°C e muitas nuvens",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão do tempo de Santa Maria do Suaçuí/MG, cidade fora da região e de outro estado; sem interesse para o morador de Araraquara."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "ANP certifica três plantas de biometano de cana em SP para emitir CGOBs",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Certificação da ANP de plantas de biometano em SP: notícia setorial nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "CRAS REALIZA 2º ENCONTRO DAS GESTANTES COM BAZAR GRATUITO EM TRABIJU",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "CRAS de Trabiju promove 2º Encontro das Gestantes"
   }
  ],
  "resumo": {
-  "nota baixa": 11,
-  "na fila": 9,
-  "repetida": 5,
+  "nota baixa": 15,
+  "na fila": 10,
+  "repetida": 6,
   "sem foto": 1,
   "recusada pelo redator": 3,
-  "publicada": 5
+  "publicada": 6
  }
 }
