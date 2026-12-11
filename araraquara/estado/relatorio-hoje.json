@@ -416,12 +416,36 @@
    "categoria": "cultura",
    "destino": "na fila",
    "detalhe": "nota 7: Agenda de evento gratuito em Terra da Padroeira (Aparecida/região) com show de Kelvin Araujo no domingo; a notícia não traz horário nem local detalhado, e o município não é de Araraquara nem d"
+  },
+  {
+   "hora": "09:02",
+   "titulo": "Fim de ano: Araraquara orienta sobre saúde mental",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Governo de SP entrega 60 quilômetros de duplicações na região Central com R$ 343 milhões em investimentos",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Obra estadual de duplicações na região Central de SP; não é cidade da região de Araraquara e não há efeito direto e claro para o morador de Araraquara. Notícia de governo sem informação útil local."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Rumo ao Natal leva show grátis ao Museu Ferroviário neste sábado",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda gratuita em Araraquara (show grátis no Museu Ferroviário neste sábado), conteúdo útil de evento gratuito. Precisa de data, horário e local na matéria."
   }
  ],
  "resumo": {
-  "nota baixa": 18,
-  "na fila": 13,
-  "repetida": 9,
+  "nota baixa": 19,
+  "na fila": 14,
+  "repetida": 10,
   "sem foto": 1,
   "recusada pelo redator": 3,
   "publicada": 8
