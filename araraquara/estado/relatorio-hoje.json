@@ -4384,12 +4384,36 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Palmeiras no Intercontinental: bastidor do departamento médico, sem data, adversário ou resultado. Análise de DM é bastidor, não informação de jogo; fica abaixo de 7 e não é urgente."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Acidente no Santa Lúcia deixa homem gravemente ferido após ser prensado entre carros",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título não informa a cidade; 'Santa Lúcia' é cidade da região de governo (Santa Lúcia está na lista de 18 cidades), mas acidente com homem ferido de forma grave em via pública... Ainda assim, o res"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Marcelo Portugal Gouvêa é eleito o novo presidente do São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: São Paulo é um dos quatro grandes; eleição de presidente do clube é bastidor e política interna, nota 0 pela régua. Ajuste: nota 0."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Empresário de André abre bastidores de rescisão e ataca diretoria",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e briga de empresário com diretoria do Corinthians (rescisão, ataque à diretoria): fofoca e bastidor de clube, nota 0."
   }
  ],
  "resumo": {
   "repetida": 185,
-  "na fila": 102,
-  "nota baixa": 205,
+  "na fila": 103,
+  "nota baixa": 207,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
