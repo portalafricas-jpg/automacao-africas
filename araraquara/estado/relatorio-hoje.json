@@ -944,12 +944,60 @@
    "categoria": "cultura",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:32",
+   "titulo": "Pedágio da SP-318 em São Carlos sobe cerca de 26%",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Incêndio atinge casa na Santa Lúcia e suspeito de atear fogo é agredido por moradores",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato de Maceió (AL), fora da região de Araraquara; sem ligação com a cidade."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Homem é espancado após suspeita de atear fogo em casa na Santa Lúcia, em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato de Maceió (AL), fora da região de Araraquara; sem ligação com a cidade. Mesmo caso das notícias 1 e 4."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Governo de SP entrega 60 km de duplicações em rodovias",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Entrega de duplicações em rodovias do governo estadual; notícia genérica de SP sem recorte claro para Araraquara e região. Não é fato local útil."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "AL: homem confessa ter ateado fogo em casa e é agredido por moradores",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo caso de Maceió (AL) das notícias 1 e 2; fora da região e repetido."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Navegantes vai embarcar caça Gripen da Força Aérea para a Suécia; navio chega no domingo (13)",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Embarque de caça Gripen para a Suécia em Santa Catarina; notícia nacional sem efeito direto em Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 41,
+  "nota baixa": 45,
   "na fila": 22,
-  "repetida": 29,
+  "repetida": 31,
   "sem foto": 1,
   "recusada pelo redator": 7,
   "publicada": 16,
