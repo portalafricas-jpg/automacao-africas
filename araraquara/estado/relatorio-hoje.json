@@ -4552,12 +4552,28 @@
    "categoria": "cultura",
    "destino": "na fila",
    "detalhe": "nota 7: Espetáculo gratuito no Sesc Araraquara neste sábado, com data, local e atração. Agenda cultural útil."
+  },
+  {
+   "hora": "23:03",
+   "titulo": "FPF divulga tabela da final da Copinha Feminina 2026",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Tabela da final da Copinha Feminina com a Ferroviária enfrentando o Fluminense no Canindé. Esporte da Ferroviária, mas é informação de próximo jogo/decisão, sem resultado ainda; nota dentro da"
+  },
+  {
+   "hora": "23:03",
+   "titulo": "Pai do ex-jogador Zé Elias morre em acidente automobilístico em São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Morte do pai de ex-jogador (falecimento de São Paulo, sem ligação com Araraquara). Notas de falecimento não entram; a notícia também é nacional/sem efeito direto na região."
   }
  ],
  "resumo": {
   "repetida": 192,
-  "na fila": 108,
-  "nota baixa": 213,
+  "na fila": 109,
+  "nota baixa": 214,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
