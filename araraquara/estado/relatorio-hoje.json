@@ -48,11 +48,37 @@
    "categoria": "cotidiano",
    "destino": "na fila",
    "detalhe": "nota 7: Previsão de chuva forte em Araraquara e região, com sol de manhã e chuva à tarde. Serviço útil (previsão de chuva forte), categoria clima em cotidiano. Não é repetida: a previsão de tempestade"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Janikian terá trabalho para ser o pior presidente do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Opinião/sátira sobre eleição do Corinthians (presidência de clube paulista, sem ligação com Araraquara). Bastidor e política interna do clube: nota 0. Também não é notícia factual."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Araraquara e região: sol de manhã e chuva forte à tarde",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "CIDADE. Estação Natal 2026 segue neste fim de semana com o passeio de trenzinho, shows musicais…",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de Santa Maria (RS), fora da região de governo de Araraquara e sem relação com Araraquara. A linha editorial exige nota 0 a 5 para o que não tem ligação com a cidade e a região. Não há fato qu"
   }
  ],
  "resumo": {
-  "nota baixa": 3,
+  "nota baixa": 4,
   "na fila": 2,
-  "repetida": 1
+  "repetida": 1,
+  "sem foto": 1,
+  "recusada pelo redator": 1
  }
 }
