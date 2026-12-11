@@ -299,7 +299,7 @@ def por_na_fila(it, teste=False):
 
 def na_janela(grupo):
     agora = datetime.now(SP)
-    return grupo == 1 or (agora.weekday() < 5 and 9 <= agora.hour < 18)
+    return grupo == 1 or (9 <= agora.hour < 18)
 
 
 def rodar():
@@ -337,7 +337,7 @@ def rodar():
             continue
         if not it.get("enviado_em") or datetime.fromisoformat(it["enviado_em"]) > agora - timedelta(days=3):
             continue
-        if not (agora.weekday() < 5 and 9 <= agora.hour < 18) or not it.get("perguntas"):
+        if not (9 <= agora.hour < 18) or not it.get("perguntas"):
             continue
         try:
             seg = dict(it, pedido="entrevista", pagina_gravada=False)
@@ -378,7 +378,7 @@ def dias_uteis(desde, ate):
 
 def lembretes(est, vaga, agora):
     """Grupos 3 e 4: lembrete 2 (4 dias úteis depois) e lembrete 3 (5 dias úteis depois do 2), na mesma conversa."""
-    if vaga <= 0 or not (agora.weekday() < 5 and 9 <= agora.hour < 18):
+    if vaga <= 0 or not (9 <= agora.hour < 18):
         return 0
     feitos = 0
     for it in est["itens"]:

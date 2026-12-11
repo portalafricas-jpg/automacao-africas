@@ -689,6 +689,9 @@ def cuidar_forcados(imap, proc):
 
 
 def main():
+    if agora().hour < 6:          # 10/12/2026 (Washington): das 6h à meia-noite, todos os dias; madrugada não roda
+        print("Madrugada: a triagem volta às 6h.")
+        return
     proc = ler(ARQ_PROC, None)
     if proc is None:     # primeira rodada: o que a etapa 1 já leu foi tratado à mão em 09/12
         proc = {e["conversa"]: {"em": "2026-12-09", "acao": "etapa 1 (tratado à mão)"}
