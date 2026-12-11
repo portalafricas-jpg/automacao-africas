@@ -94,5 +94,11 @@
   "endereco": "gisaelenasoares@yahoo.com.br",
   "acao": "inválido: não recebe mais",
   "motivo": "5.0.0"
+ },
+ "<6b1c275d.320ba387.2f8666.4802.GMR@mx.google.com>": {
+  "em": "2026-12-11T13:48-03:00",
+  "endereco": "imprensa@gresportela.com.br",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 454 4.7.1 <imprensa@gresportela.com.br>: Relay access denied"
  }
 }
