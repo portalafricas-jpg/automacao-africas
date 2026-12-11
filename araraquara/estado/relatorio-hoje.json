@@ -1872,12 +1872,60 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Santos é um dos quatro grandes de São Paulo, mas a notícia é sobre saída de jogadores para a próxima temporada (contratações e bastidor de elenco), sem data de jogo, escalação ou resultado. Pe"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Agenda cultural de Araraquara: feiras, shows e teatro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Feira de Natal termina neste domingo em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sesc Araraquara dedica estante a edições de Macunaíma no centenário da obra",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Sesc Araraquara, centenário de Macunaíma; cultura com Sesc, mas é conteúdo sem data, horário nem evento claro. Nota moderada, cita @sescararaquara."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Quermesse de Natal é promovida neste sábado em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Quermesse de Natal em Matão: evento local de paróquia, sem fato relevante para a região; fica abaixo do corte, mas é útil só de forma marginal."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Flávio Dino envia ao STF pedido da PF para investigar o Instituto Iter",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Decisão do STF e PF sobre instituto Iter; notícia nacional sem efeito direto em Araraquara e região. Não é Câmara de Araraquara nem prefeitura."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Palmeiras pode ter desfalque de peso na defesa contra Mamelodi",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: dia a dia de lesionado e fisioterapia, sem informação de jogo confirmada; fora da régua de nota 6."
   }
  ],
  "resumo": {
-  "nota baixa": 94,
-  "na fila": 41,
-  "repetida": 54,
+  "nota baixa": 97,
+  "na fila": 42,
+  "repetida": 56,
   "sem foto": 2,
   "recusada pelo redator": 11,
   "publicada": 30,
