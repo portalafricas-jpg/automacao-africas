@@ -997,5 +997,30 @@
   "em": "2026-12-11T09:02:45-03:00",
   "acao": "ignorar",
   "de": "fatura@clientbase.com.br"
+ },
+ "1884284295070601175": {
+  "em": "2026-12-11T10:02:52-03:00",
+  "acao": "an:publicar politica: Ajuste fiscal trava contratação de inspetor animal",
+  "de": "imprensa@camara-arq.sp.gov.br"
+ },
+ "1884283494610533132": {
+  "em": "2026-12-11T10:03:02-03:00",
+  "acao": "an:publicar politica: Câmara aprova semana de prevenção à gravidez na adolescência",
+  "de": "imprensa@camara-arq.sp.gov.br"
+ },
+ "1884283282431399686": {
+  "em": "2026-12-11T10:03:07-03:00",
+  "acao": "an:nao_relevante",
+  "de": "assimprensa@uniara.com.br"
+ },
+ "1884282596995568587": {
+  "em": "2026-12-11T10:03:13-03:00",
+  "acao": "an:publicar regiao: Governo de SP entrega 60 km de duplicações na região",
+  "de": "imprensa@comunicacao.sp.gov.br"
+ },
+ "1884282518716190197": {
+  "em": "2026-12-11T10:03:17-03:00",
+  "acao": "fora_linha",
+  "de": "imprensaspi@correios.com.br"
  }
 }
