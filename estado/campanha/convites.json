@@ -1615,16 +1615,20 @@
    "email": "jornalista.graziela@gmail.com",
    "nome": "Graziela Delalibera",
    "primeiro": "Graziela",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-11-convite-g3-jornalista-graziela-gmail-com.json",
+   "enviado_em": "2026-12-11T13:47:33-03:00"
   },
   {
    "grupo": 3,
    "email": "contato@gpresscomunicacao.com.br",
    "nome": "Grazy Pisacane",
    "primeiro": "Grazy",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-11-convite-g3-contato-gpresscomunicacao-com-br.json",
+   "enviado_em": "2026-12-11T13:47:33-03:00"
   },
   {
    "grupo": 3,
