@@ -1552,15 +1552,39 @@
    "categoria": "esporte",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Novela Yuri Alberto x Corinthians: audiência termina sem acordo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Disputa judicial entre atacante e Corinthians: é dia a dia de bastidor e questão interna do clube, sem informação de jogo, contratação ou final. Régua manda nota 0 para bastidor; como é tema jurídi"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Corinthians obtém liminar para suspender liberação de André",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Liminar envolvendo liberação de volante do Corinthians: bastidor e questão interna do clube, sem jogo, contratação ou final. Não é informação útil para a cidade; nota baixa."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Prefeitura convoca 53 agentes de saúde em dois anos",
+   "fonte": "E-mail",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura convoca 53 agentes de saúde em dois anos"
   }
  ],
  "resumo": {
-  "nota baixa": 77,
+  "nota baixa": 79,
   "na fila": 35,
   "repetida": 43,
   "sem foto": 2,
   "recusada pelo redator": 9,
-  "publicada": 26,
+  "publicada": 27,
   "não abriu": 2
  }
 }
