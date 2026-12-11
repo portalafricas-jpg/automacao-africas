@@ -1936,15 +1936,63 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Liminar concedida a Yuri Alberto desvinculando-o do Corinthians é fato novo (decisão judicial após audiência sem acordo) e não aparece no portal nos últimos 3 dias. Esporte de grande clube pau"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Diabetes tipo 1 desafios e importancia da conscientizacao sao discutidos em mesa redonda",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Mesa redonda sobre diabetes tipo 1 com marcação [SEMPRE]; conteúdo de saúde e conscientização, útil ao morador. Nota mínima 7 por ser da Prefeitura/órgão municipal marcado como SEMPRE."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Duas mulheres são presas por furtos que causaram prejuízo de R$ 15 mil em Campinas",
+   "fonte": "Busca Nova Europa",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Crime (furtos com prisão) em Campinas, cidade fora da região e sem ligação com Araraquara. Fora da régua: notícia de outra cidade sem efeito direto, mesmo sendo crime; não é tragédia nem caso de en"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Ferroviária x Bragantino na semi do Paulista Feminino: onde assistir ao vivo e horário",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ferroviária x Bragantino na semifinal do Paulista Feminino: informação do próximo jogo (onde assistir, horário). Ferroviária feminina tem prioridade. Não é repetida: é o jogo seguinte, diferen"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "TV Brasil transmite final da Copinha Feminina Petrobras 2026",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Transmissão da TV Brasil da final da Copinha Feminina 2026 com a Ferroviária avançada; é informação útil de esporte, mas a Ferroviária não está na final pelo texto (Fluminense x outro time). N"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Educação Professora de Boa Esperança do Sul é reconhecida em programa nacional Projeto de Fabiana Cristina Braga está en",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Reconhecimento de professora de Boa Esperança do Sul em programa nacional. Cidade da região, mas é notícia de premiação sem serviço ou efeito prático para o morador; abaixo do corte útil."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Ferroviária x Bragantino na semi do Paulista Feminino: onde assistir ao vivo e horário",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária x Bragantino pela semi do Paulista Feminino"
   }
  ],
  "resumo": {
-  "nota baixa": 97,
-  "na fila": 43,
+  "nota baixa": 99,
+  "na fila": 46,
   "repetida": 57,
   "sem foto": 2,
   "recusada pelo redator": 11,
-  "publicada": 30,
+  "publicada": 31,
   "não abriu": 2
  }
 }
