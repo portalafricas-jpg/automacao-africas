@@ -1463,26 +1463,31 @@
    "email": "fabio.farias@danthi.com.br",
    "nome": "Fábio Farias",
    "primeiro": "Fábio",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Ricardo Martins",
    "arquivo": "2026-12-11-convite-g3-fabio-farias-danthi-com-br.json",
-   "enviado_em": "2026-12-11T12:02:43-03:00"
+   "enviado_em": "2026-12-11T12:02:43-03:00",
+   "respondeu_em": "2026-12-11T12:17:37-03:00"
   },
   {
    "grupo": 3,
    "email": "arma201526@gmail.com",
    "nome": "Fausto S. Machado",
    "primeiro": "Fausto",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-11-convite-g3-arma201526-gmail-com.json",
+   "enviado_em": "2026-12-11T12:17:37-03:00"
   },
   {
    "grupo": 3,
    "email": "felipe.ruffino6@gmail.com",
    "nome": "Felipe Ruffino",
    "primeiro": "Felipe",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-11-convite-g3-felipe-ruffino6-gmail-com.json",
+   "enviado_em": "2026-12-11T12:17:37-03:00"
   },
   {
    "grupo": 3,
