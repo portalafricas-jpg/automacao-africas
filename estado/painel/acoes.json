@@ -223,5 +223,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 18h47 (materias/2026-12-11-unidos-da-tijuca-tera-ala-exclusiva-de-mulheres-trans.json)",
   "em": "11/12/2026 18:17"
+ },
+ {
+  "id": "auto-corpo-territorio-reune-15-artistas-em-ribeirao-pires",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/corpo-territorio-reune-15-artistas-em-ribeirao-pires.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 19h07 (materias/2026-12-11-corpo-territorio-reune-15-artistas-em-ribeirao-pires.json)",
+  "em": "11/12/2026 18:37"
  }
 ]
