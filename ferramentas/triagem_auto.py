@@ -39,6 +39,8 @@ sys.path.insert(0, PASTA)
 sys.path.insert(0, os.path.join(PASTA, "ferramentas"))
 import triagem as T          # noqa: E402
 import textos_assessoria as TX   # noqa: E402
+import logging
+logging.getLogger("pypdf").setLevel(logging.ERROR)   # avisos de imagem interna do PDF não interessam
 sys.path.insert(0, os.path.join(PASTA, "araraquara"))
 import triagem_an as AN   # noqa: E402
 
@@ -180,7 +182,16 @@ def documentos(msg):
                         fotos.append((f"{nome} - {arq.rsplit('/', 1)[-1]}", z.read(arq)))
             else:
                 from pypdf import PdfReader
-                txt = "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(dados)).pages[:15])
+                leitor = PdfReader(io.BytesIO(dados))
+                txt = "\n".join((pg.extract_text() or "") for pg in leitor.pages[:15])
+                # 11/12/2026 (caso Arteris): a foto do release muitas vezes vem DENTRO do PDF
+                for n_pg, pg in enumerate(leitor.pages[:15], 1):
+                    try:
+                        for k, im in enumerate(pg.images):
+                            if len(im.data) > 30_000:
+                                fotos.append((f"{nome} - p{n_pg}-{k}.{(im.name or 'img.jpg').rsplit('.', 1)[-1]}", im.data))
+                    except Exception:
+                        pass
             import html as H
             txt = re.sub(r"\n{3,}", "\n\n", H.unescape(txt)).strip()
             if txt:

@@ -241,6 +241,23 @@ def guardar_fotos(pasta_rel, aprovadas):
     return urls
 
 
+def foto_da_pagina(url):
+    """Foto principal (og:image) da página oficial do release, quando o e-mail traz o link.
+    Ordem das fotos no Araraquara News (11/12/2026, caso Arteris): 1) foto real do e-mail ou de dentro do PDF/Word;
+    2) foto da página oficial do release; 3) só então a biblioteca do Araraquara News."""
+    if not url or not url.startswith("http"):
+        return ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            html = r.read(400_000).decode("utf-8", "ignore")
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html)
+        return urllib.parse.urljoin(url, m.group(1)) if m else ""
+    except Exception:
+        return ""
+
+
 def montar(m, fotos_url, credito, trailer, origem, link_padrao):
     corpo = m["corpo_html"]
     for url, leg in fotos_url[1:7]:
@@ -296,6 +313,10 @@ def tratar(msg, de, assunto, contexto, links, fotos_preparadas, conferir_fotos, 
                 print(f"  Conferência das fotos falhou ({type(e).__name__}); segue sem as fotos do e-mail.")
         pasta_rel = f"araraquara/materias/email-{agora():%Y-%m-%d}-{slug(m['titulo'], 50)}"
         fotos_url = guardar_fotos(pasta_rel, aprovadas) if aprovadas else []
+        if not fotos_url:          # 11/12/2026: sem foto no e-mail, usa a foto da página oficial do release (link do próprio e-mail)
+            og = foto_da_pagina(m.get("link_fonte") or link_padrao)
+            if og:
+                fotos_url, credito = [(og, "")], credito or "Divulgação"
         trailer = buscar_trailer(m.get("trailer"))
         pronta = montar(m, fotos_url, credito, trailer, origem, link_padrao)
         if any(x["id"] == pronta["id"] for x in fila):
