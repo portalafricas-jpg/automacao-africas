@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHN5bTZQX056QnlRQXNCczhqeWd0UjVXbHl1TWlBREZYbk1yQ0ZwOEV3WlJCeHIwcks2cDZOSHVtTWZTaVVURk55aU9QbHJLZzcwVFhNeXl2eHl3SDBVRzlzRWgtT05pNUstSHN5SnRoeXc1ZDFoT2tXOGtxaU9ST0FUQnB0dzI5?oc=5",
-  "titulo_original": "'Gonzaguinha – Da Maior Liberdade' resgata a poesia e a rebeldia do cantor em documentário no Curta!",
-  "descricao": "'Gonzaguinha – Da Maior Liberdade' resgata a poesia e a rebeldia do cantor em documentário no Curta!    O Universo da TV",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Péricles cantor",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Documentário sobre a trajetória de artista negro, lançamento de obra; nota mínima 7.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": true,
-  "artista": "Gonzaguinha",
-  "pilar": "gente_historia",
-  "data_original": "2026-12-11T01:25:00+00:00",
-  "criado_em": "2026-12-11T02:02:37.744386+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RVGg5LXRlR09IMGlsS0Y1TEk2Und6VEtpTk9nZzRIbWJUSkthTHBkbE13OVRpQV9EalNjQXVjWHEyVWszV2FJSWJvdDcybS1WVnI3amliamZLcWU1cGNlMnUyOXdjaWtFNUtXb0o5NHFCVWc?oc=5",
   "titulo_original": "Quilombo no Pará ameaça desaparecer com avanço da erosão",
   "descricao": "Quilombo no Pará ameaça desaparecer com avanço da erosão    NCNews",
@@ -217,6 +195,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-11T05:02:33.984516+00:00",
   "criado_em": "2026-12-11T05:02:33.984516+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://agenciagov.ebc.com.br/noticias/202608/programa-kala-tukula-divulga-40-selecionados-para-segunda-edicao",
+  "titulo_original": "Representação Programa Kala-Tukula de capacitação seleciona 40 lideranças negras",
+  "descricao": "",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Agência Gov - Igualdade racial",
+  "fonte_africa": false,
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Programa de capacitação que seleciona 40 lideranças negras, ação de política pública ligada à representação e ao protagonismo negro.",
+  "ministerio": true,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "justica",
+  "data_original": "2026-12-11T05:17:30.669947+00:00",
+  "criado_em": "2026-12-11T05:32:29.680811+00:00",
   "valido_ate": ""
  }
 ]
