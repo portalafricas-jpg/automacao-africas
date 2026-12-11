@@ -728,14 +728,94 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Samba dos Amigos faz show gratuito no Sesc neste domingo"
+  },
+  {
+   "hora": "10:32",
+   "titulo": "Câmara aprova semana de prevenção à gravidez na adolescência",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Incêndio destrói residência no bairro Santa Lúcia; homem suspeito de provocar fogo é agredido por moradores",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Incêndio em Maceió (AL), fora da região de Araraquara; sem ligação com a cidade."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Destaque europeu elogia jogador e diz que gigante brasileiro 'vendeu barato'",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de futebol europeu sem ligação com Araraquara; não é dos quatro grandes de SP em jogo ou contratação relevante para o portal."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Um homem de 54 anos, suspeito de atear fogo propositalmente em uma residência, foi agredido por moradores durante a madr",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1, em Maceió (AL), fora da região de Araraquara."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Incêndio criminoso mobiliza cinco viaturas dos Bombeiros na Santa Lúcia e suspeito é espancado por moradores",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato das notícias 1 e 3, em Maceió (AL), fora da região."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Cata-Tralha atende Jardim Leblon e mais 9 bairros de Guarulhos no final de semana",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Serviço de coleta em Guarulhos (SP), fora da região de Araraquara."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Na Madrugada: Incêndio atinge residência na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Incêndio em residência na Santa Lúcia, mesmo fato de Maceió (AL), fora da região."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Caça Gripen usado em testes no Brasil voltará pra Suécia via Navega",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre caça Gripen, sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Santos barra investida inglesa por Gabriel Bontempo e define estratégia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de negociação do Santos (investida inglesa por jogador); não é próximo jogo, resultado ou contratação concluída, conforme régua para os grandes de SP."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Ajuste fiscal trava contratação de inspetor animal",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Ajuste fiscal trava contratação de inspetor animal"
   }
  ],
  "resumo": {
-  "nota baixa": 32,
+  "nota baixa": 36,
   "na fila": 19,
-  "repetida": 21,
+  "repetida": 26,
   "sem foto": 1,
   "recusada pelo redator": 5,
-  "publicada": 13
+  "publicada": 14
  }
 }
