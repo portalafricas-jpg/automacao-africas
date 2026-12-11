@@ -2032,11 +2032,51 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Página genérica de notícias da Secretaria de Desenvolvimento Urbano e Habitação, sem fato concreto informado. Release sem informação útil."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Sem garantias de segurança, MPMG fiscaliza barragens de BH e cobra obras, treinamento e sistemas de alerta da PBH",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Barragens de Belo Horizonte, fora da região de Araraquara e sem efeito direto no morador local."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Pauta da Câmara de Ibaté de 14 de dezembro de 2026",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Aviso de pauta de sessão da Câmara de Ibaté sem pauta relevante informada; fica abaixo do corte para entrar."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Palmeiras intensifica conversas por Martinelli, do Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de mercado do Palmeiras (negociação em andamento), sem data de jogo, resultado ou contratação concluída."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Prefeitura renova concessão do CT da Barra Funda ao São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Renovação de concessão do CT do São Paulo na capital; sem efeito direto em Araraquara e não é informação de jogo."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Um sonho de muitas famílias se torna realidade: Ibitinga sanciona lei que institui a Tarifa Social de Água Outros Assunt",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Ibitinga sanciona Tarifa Social de Água, serviço útil com efeito direto na vida das famílias de baixa renda; notícia de prefeitura da região com impacto no morador."
   }
  ],
  "resumo": {
-  "nota baixa": 102,
-  "na fila": 47,
+  "nota baixa": 106,
+  "na fila": 48,
   "repetida": 59,
   "sem foto": 2,
   "recusada pelo redator": 11,
