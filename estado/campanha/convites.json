@@ -1675,16 +1675,20 @@
    "email": "ivanamaral@yahoo.com",
    "nome": "Ivana Aparecida Amaral dos Santos",
    "primeiro": "Ivana Aparecida Amaral dos Santos",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-11-convite-g3-ivanamaral-yahoo-com.json",
+   "enviado_em": "2026-12-11T14:32:36-03:00"
   },
   {
    "grupo": 3,
    "email": "271856@profe.sed.sc.gov.br",
    "nome": "Ivana Santos",
    "primeiro": "Ivana",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-11-convite-g3-271856-profe-sed-sc-gov-br.json",
+   "enviado_em": "2026-12-11T14:32:36-03:00"
   },
   {
    "grupo": 3,
