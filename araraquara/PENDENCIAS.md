@@ -7,7 +7,7 @@
       "Divulgação" (ele apagou à mão). Botão "Tirar do ar / corrigir" no painel do Áfricas aciona esse robô.
 - [ ] 11/12 (junto com o robô do painel): quando a assessoria manda material por e-mail ou pela página, o robô
       1) põe as fotos novas na matéria DO SITE (hoje só vão para o arquivo da matéria e o carrossel) e
-      2) monta sozinho o vídeo (Reels/Short e YouTube) com o vídeo bruto guardado no R2 e as fotos, manda a prévia ao
+      2) monta sozinho o vídeo NO PADRÃO (PADROES.md: preparar_bruto -> Ferramentas de vídeo -> Claude revisa a transcrição -> reels_fala_padrao.py), trocando o video_assessoria.py simples, manda a prévia ao
       painel e o alerta no celular "vídeo pronto". Hoje: fotos no carrossel + alerta; vídeo bruto guardado esperando
       (Rosenildo/Ruth Lopes e Marcele/Corre dos Crias).
 - [ ] São Carlos Agora (Região e Segurança) PAUSADO em 10/12/2026 até o Washington mandar voltar.
