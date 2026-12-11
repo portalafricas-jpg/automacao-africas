@@ -1848,11 +1848,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "4: Yuri Alberto rescinde com Corinthians: bastidor e vida interna do clube, sem jogo, escalação ou contratação; régua manda nota 0 a 5 para fofoca/bastidor, mantendo baixa."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Ferroviária anuncia meio-campista Bernardo, ex-Brusque",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação de reforço da Ferroviária (masculino). Notícia de contratação do clube local, dentro da régua de esporte; é fato novo mas não é jogo nem urgência."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Parte do teto da Neo Química Arena desaba; Corinthians aciona manutenção",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Desabamento parcial do teto da Neo Química Arena (Corinthians), que não é notícia de Araraquara; é tema de grande clube paulista com fato incomum, mas sem vínculo com a cidade. Mantida em 6 po"
   }
  ],
  "resumo": {
   "nota baixa": 94,
-  "na fila": 38,
+  "na fila": 40,
   "repetida": 54,
   "sem foto": 2,
   "recusada pelo redator": 11,
