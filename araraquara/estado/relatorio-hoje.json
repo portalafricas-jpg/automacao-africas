@@ -256,10 +256,26 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a matéria trata da Portuguesa Santista, clube de Santos (outra cidade fora da região de governo de Araraquara). Não há ligação com Araraquara e região, e dia a dia de elenco e contratações d"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Terra da Padroeira anima o domingo com Kelvin Araujo e outras atrações",
+   "fonte": "Busca Tabatinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "5: Show/festa 'Terra da Padroeira' com Kelvin Araujo: não há indicação de Araraquara nem de cidade da região no título; sem local, data e horário confirmados no resumo, e vem de site de entretenimento"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Prefeitura abre concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP: cidade não identificada no título e não é concurso grande da cidade de Araraquara; fora da régua de editais e de cidades da reg"
   }
  ],
  "resumo": {
-  "nota baixa": 9,
+  "nota baixa": 11,
   "na fila": 9,
   "repetida": 5,
   "sem foto": 1,
