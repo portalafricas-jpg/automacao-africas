@@ -1744,15 +1744,87 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "1: Opinião/análise sobre o Fluminense, clube sem ligação com Araraquara e sem notícia urgente. Não entra."
+  },
+  {
+   "hora": "16:17",
+   "titulo": "Agenda esportiva   11 a 1712",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:17",
+   "titulo": "Agenda Esportiva – 11 a 17/12",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:17",
+   "titulo": "Vereador pede estudos de ciclovia em estrada para Bueno de Andrada",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Agenda cultural   11 a 1712",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda cultural com eventos gratuitos em Araraquara (SEMPRE). Série fixa 'Agenda cultural de Araraquara'; título fica pelo assunto, citar e marcar Sesc/Uniara/Prefeitura conforme o conteúdo. C"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Red Bull Bragantino está em Araraquara para o jogo da volta das semifinais do Paulista F",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo assunto da matéria 'Bragantinas perdem no 1º jogo das semifinais do Paulista' e da cobertura do Bragantino no Paulistão. Texto genérico de chegada da equipe, sem fato novo; o jogo da volta já te"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Fluminense paga salário atrasado de novembro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor financeiro de clube de outro estado (Fluminense), sem ligação com Araraquara e região. Notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Câmara dos Deputados altera PEC do ajuste fiscal e retira três pontos do texto",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Câmara dos Deputados: a régua diz que notícias da Câmara dos Deputados não entram, nem PEC nacional sem efeito direto na cidade."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Vila Nova deseja a contratação de Pedro Raul, do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Transferência de jogador entre clubes de outros estados (Vila Nova e Corinthians), sem ligação com Araraquara. Notícia de bastidor de clube fora da régua de grandes de São Paulo; sem informação de "
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Agenda cultural   11 a 1712",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Agenda cultural de Araraquara: feiras, shows e teatro"
   }
  ],
  "resumo": {
-  "nota baixa": 87,
-  "na fila": 37,
-  "repetida": 50,
+  "nota baixa": 90,
+  "na fila": 38,
+  "repetida": 54,
   "sem foto": 2,
   "recusada pelo redator": 11,
-  "publicada": 29,
+  "publicada": 30,
   "não abriu": 2
  }
 }
