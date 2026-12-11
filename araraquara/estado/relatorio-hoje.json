@@ -1264,15 +1264,79 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Defesa Civil põe Araraquara em alerta para temporais"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Homem é morto a tiros em estrada de terra no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Rumo ao Natal leva programação cultural gratuita ao Museu Ferroviário de Araraquara neste sábado (12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Defesa Civil põe Araraquara em alerta para temporais",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Supremo Tribunal Federal retoma julgamento de ações sobre a nova escala 5x2",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional do STF sobre escala 5x2, sem efeito direto específico em Araraquara. Não é Câmara nem prefeitura local."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Araraquara recebe Feira Municipal de Economia Criativa e Solidária neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Feira Municipal de Economia Criativa e Solidária com data (sábado) e serviço útil, mas a fonte é Porto Ferreira Hoje e o título não indica que seja em Araraquara; a feira é municipal de Araraq"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Obras interditam trecho da Avenida Araraquara em Paraíso",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Obras interditam trecho de avenida em Paraíso (cidade fora da região de Araraquara, fora da lista de cidades permitidas). Só entraria se fosse interdição grande com impacto no morador de Araraquara"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Homem é morto a tiros em estrada de terra no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Homicídio a tiros em estrada de terra no interior de SP, sem cidade no título. Crime vai para policial, mas sem localização na região de Araraquara o impacto local é baixo; nota intermediária,"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Homem é morto a tiros em estrada de terra no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Homem é morto a tiros em Porto Ferreira"
   }
  ],
  "resumo": {
-  "nota baixa": 62,
-  "na fila": 28,
-  "repetida": 36,
+  "nota baixa": 64,
+  "na fila": 30,
+  "repetida": 39,
   "sem foto": 1,
   "recusada pelo redator": 8,
-  "publicada": 21,
+  "publicada": 22,
   "não abriu": 2
  }
 }
