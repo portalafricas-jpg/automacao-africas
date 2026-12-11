@@ -10,7 +10,7 @@ if not os.path.exists(MODELO):
     urllib.request.urlretrieve("https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/latest/selfie_segmenter.tflite", MODELO)
 from faster_whisper import WhisperModel
 import mediapipe as mp
-whisper = WhisperModel("small", device="cpu", compute_type="int8")
+whisper = WhisperModel(os.environ.get("WHISPER_MODELO", "large-v3"), device="cpu", compute_type="int8")   # 10/12: large-v3 erra bem menos em português
 
 def transcrever(v, base):
     segs, _ = whisper.transcribe(v, language="pt", word_timestamps=True, vad_filter=True)
@@ -45,6 +45,7 @@ def mascara(v, base):
 for v in sorted(glob.glob(f"{ENT}/*.mp4")):
     base = os.path.splitext(os.path.basename(v))[0]
     if os.path.exists(f"{SAI}/{base}_fala.json"): continue
+    if os.environ.get("SO_VIDEO") and base != os.environ["SO_VIDEO"]: continue
     print("processando", base)
     transcrever(v, base)
     mascara(v, base)

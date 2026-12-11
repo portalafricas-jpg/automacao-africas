@@ -5,6 +5,10 @@ name: Ferramentas de vídeo (transcrição e máscara)
 # video-ferramentas/saida/ no mesmo galho (apagados após 7 dias). Não publica nada.
 on:
   workflow_dispatch:
+    inputs:
+      so:
+        description: "processar só este vídeo (nome sem .mp4); vazio = todos"
+        default: ""
 
 permissions:
   contents: write
@@ -31,6 +35,8 @@ jobs:
           git fetch -q --depth 1 origin midia && git checkout FETCH_HEAD -- video-ferramentas/entrada || echo "Sem entrada no galho midia."
           git reset -q
       - name: Processar vídeos
+        env:
+          SO_VIDEO: ${{ inputs.so }}
         run: python video-ferramentas/processar.py
       - name: Salvar resultados
         if: always()
