@@ -576,14 +576,46 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Rumo ao Natal leva show grátis ao Museu Ferroviário"
+  },
+  {
+   "hora": "09:47",
+   "titulo": "Rumo ao Natal leva show grátis ao Museu Ferroviário",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Camara aprova criacao de semana de prevencao a gravidez na adolescencia",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 9: Câmara de Araraquara aprova semana de prevenção à gravidez na adolescência; decisão da Câmara com efeito direto na vida dos jovens da cidade. Marcada como [SEMPRE]."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Imprensa espanhola vê abismo de copas entre Brasil e Argentina",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Levantamento da imprensa espanhola sobre clubes de São Paulo e Buenos Aires, sem ligação com Araraquara e região e sem efeito direto na cidade; notícia sem utilidade local."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Camara aprova criacao de semana de prevencao a gravidez na adolescencia",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara aprova semana de prevenção à gravidez na adolescência"
   }
  ],
  "resumo": {
-  "nota baixa": 27,
-  "na fila": 15,
-  "repetida": 15,
+  "nota baixa": 28,
+  "na fila": 16,
+  "repetida": 16,
   "sem foto": 1,
   "recusada pelo redator": 4,
-  "publicada": 10
+  "publicada": 11
  }
 }
