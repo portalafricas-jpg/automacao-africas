@@ -1048,15 +1048,63 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia sobre finanças do Corinthians (atrasos salariais, dívidas com elenco, ações judiciais) sem ligação com Araraquara e região. Pela régua editorial, notícia nacional de clube paulistano sem efeit"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Governo de SP entrega 60 km de duplicações na região Central com R 343 milhões investidos",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Entrega de 60 km de duplicações na região Central (SP) com R$ 343 milhões. Obra estadual na região central do estado, sem indicação clara de efeito direto em Araraquara e região de governo; no"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Há 9 minutos DEZ 11 Matérias Institucionais Audiência pública vai discutir urbanização de área na Fazenda Santa Maria En",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Audiência pública sobre urbanização na Fazenda Santa Maria, dia 15/12 às 18h. Não há município identificado no resumo; é da seção de matérias institucionais de prefeitura/câmara regional. Sem efeit"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Há 12 minutos DEZ 11 Matérias Institucionais Câmara aprova orçamento municipal de R$ 516 milhões para 2027 e destina mai",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Câmara de Matão aprova LOA 2027 (R$ 516 milhões) com emendas. Orçamento municipal é decisão com efeito na vida das pessoas, mas é de Matão, cidade fora da régua de decisões de peso; aprovação proto"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Há 14 minutos DEZ 11 Matérias Institucionais Legislativo participa de cerimônia que reconhece o atendimento rápido e int",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Cerimônia da Câmara de Matão reconhecendo atendimento ao AVC (Iniciativa Angels, Hospital Malzoni e SAMU). Homenagem institucional, sem serviço novo; é tema de saúde com algum interesse, mas é ceri"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Há 16 minutos DEZ 11 Matérias Institucionais Câmara debate serviços da Águas de Matão e aprova Moção de Repúdio contra o",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Câmara de Matão debate serviços da Águas de Matão e aprova moção de repúdio contra fim da isenção para entidades e igrejas. Discussão de serviço de água e moção; interesse limitado ao município, se"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Governo de SP entrega 60 km de duplicações na região Central com R 343 milhões investidos",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Governo de SP entrega 60 km de duplicação na SP-318 e SP-255"
   }
  ],
  "resumo": {
-  "nota baixa": 48,
-  "na fila": 24,
+  "nota baixa": 52,
+  "na fila": 25,
   "repetida": 31,
   "sem foto": 1,
   "recusada pelo redator": 8,
-  "publicada": 17,
+  "publicada": 18,
   "não abriu": 2
  }
 }
