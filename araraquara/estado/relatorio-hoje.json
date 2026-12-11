@@ -808,14 +808,39 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Ajuste fiscal trava contratação de inspetor animal"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Terra da Padroeira anima o domingo com Kelvin Araujo e outras atrações",
+   "fonte": "Busca Tabatinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "3: Evento de show em cidade sem vínculo claro com Araraquara (Portal A12 é de outra região, provavelmente Aparecida/SP). Não é Araraquara nem região de governo; sem efeito direto para o morador. Nota "
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Novo dono do comando: BTG assume gestão do estádio do Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia de gestão do estádio do Palmeiras (BTG, litígio judicial, Cade). É assunto de bastidor/financeiro do clube, sem informação de jogo, escalação ou resultado. Fica fora da régua."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Araraquara promove encontro gratuito de yoga nesta sexta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 36,
+  "nota baixa": 38,
   "na fila": 19,
   "repetida": 26,
   "sem foto": 1,
   "recusada pelo redator": 5,
-  "publicada": 14
+  "publicada": 14,
+  "não abriu": 1
  }
 }
