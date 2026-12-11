@@ -88,14 +88,54 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Tenistas de Araraquara são vice na Copa das Federações"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "TJD recusa recurso do Impacto Futsal e mantém eliminação da Liga Paulista",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Impacto Futsal é de Araraquara? Notícia de esporte sobre recurso e eliminação em liga paulista; não é resultado de jogo nem pós-jogo de Ferroviária nem dos quatro grandes. Decisão administrati"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Ibaté celebra formatura de 410 alunos do 5º ano da rede municipal",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ibaté é cidade da região de Araraquara; formatura de 410 alunos do 5º ano da rede municipal é notícia de educação com alcance para os moradores da cidade."
+  },
+  {
+   "hora": "06:33",
+   "titulo": "4ª edição da campanha Natal Sem Fome acontece no sábado (12)",
+   "fonte": "Portal Morada",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Campanha Natal Sem Fome com doações em supermercados no sábado (12), das 9h às 17h30, com prazo e ação útil para o leitor. Local da campanha não identificado no resumo; avaliar se é de Araraqu"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "4ª edição da campanha Natal Sem Fome acontece no sábado (12)",
+   "fonte": "Portal Morada",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Natal Sem Fome: doe alimentos neste sábado (12)"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Ibaté celebra formatura de 410 alunos do 5º ano da rede municipal",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Ibaté forma 410 alunos do 5º ano da rede municipal"
   }
  ],
  "resumo": {
   "nota baixa": 4,
-  "na fila": 3,
+  "na fila": 6,
   "repetida": 1,
   "sem foto": 1,
   "recusada pelo redator": 1,
-  "publicada": 1
+  "publicada": 3
  }
 }
