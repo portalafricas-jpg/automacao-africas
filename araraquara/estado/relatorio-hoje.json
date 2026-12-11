@@ -832,15 +832,39 @@
    "categoria": "cultura",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "PAT de Itápolis divulga novas oportunidades de emprego em diferentes áreas profissionais 11 Dezembro 2026 Saiba mais",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Divulgação genérica de oportunidades do PAT de Itápolis, sem vagas, prazo ou informação concreta no resumo. Sem fato útil suficiente para o portal; o PAT de Araraquara já cobre vagas de emprego na "
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Câmara aprova semana de prevenção à gravidez na adolescência",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara aprova semana de prevenção à gravidez na adolescência"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Pedágio da SP-318 em São Carlos sobe cerca de 26%",
+   "fonte": "E-mail",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Pedágio da SP-318 em São Carlos sobe cerca de 26%"
   }
  ],
  "resumo": {
-  "nota baixa": 38,
+  "nota baixa": 39,
   "na fila": 19,
   "repetida": 26,
   "sem foto": 1,
   "recusada pelo redator": 5,
-  "publicada": 14,
+  "publicada": 16,
   "não abriu": 1
  }
 }

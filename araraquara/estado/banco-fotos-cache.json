@@ -24,16 +24,44 @@
   ]
  },
  "educacao": {
-  "dia": "2026-12-10",
+  "dia": "2026-12-11",
   "fotos": [
-   "https://lh3.googleusercontent.com/d/1ebfgCRZr8WBNHwXvpxQB8VhP0l9gzwqG",
-   "https://lh3.googleusercontent.com/d/1y77uIQDkE2wB_jMIJq59pfGmZb3SQtkW",
-   "https://lh3.googleusercontent.com/d/1KL5a8zEup3mlqyiPYOXlNW9xLNLYtv8b",
-   "https://lh3.googleusercontent.com/d/1NjhgQspnR9EFuQgLH7Ajkd3MTdkK-oZy",
-   "https://lh3.googleusercontent.com/d/1hbj_sY8aR3T9xo43OIkaFiWbuAHHexHw",
-   "https://lh3.googleusercontent.com/d/1r-oCPiUnnH6hnWzkKSFGb3lmoV-ZsSde",
-   "https://lh3.googleusercontent.com/d/1fiEM4M7w75r7T0XketpALEQUjvLWgiMO",
-   "https://lh3.googleusercontent.com/d/1K8veT1rNrayLy43kClXWc46DEhrcs1ZJ"
+   {
+    "url": "https://lh3.googleusercontent.com/d/1CLp1mMvcmj5TIEonNbRHJc7EHq9bN8hY",
+    "nome": "Economia"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1ebfgCRZr8WBNHwXvpxQB8VhP0l9gzwqG",
+    "nome": "Abertas as inscries para o vestibular online da Fatec .jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1y77uIQDkE2wB_jMIJq59pfGmZb3SQtkW",
+    "nome": "felecimento (1).png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1KL5a8zEup3mlqyiPYOXlNW9xLNLYtv8b",
+    "nome": "mca_abr_0311191645 (Copy).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1NjhgQspnR9EFuQgLH7Ajkd3MTdkK-oZy",
+    "nome": "record-concurso-publico-balanco-geral-manha-13032018134154782 (Copy).jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1hbj_sY8aR3T9xo43OIkaFiWbuAHHexHw",
+    "nome": "sala_de_aula (Copy).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1r-oCPiUnnH6hnWzkKSFGb3lmoV-ZsSde",
+    "nome": "sala_de_aula_ensino_medio (Copy).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1fiEM4M7w75r7T0XketpALEQUjvLWgiMO",
+    "nome": "transporte-escolar (Copy).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1K8veT1rNrayLy43kClXWc46DEhrcs1ZJ",
+    "nome": "volta-as-aulas (Copy).jpg"
+   }
   ]
  },
  "cidade": {
@@ -902,6 +930,83 @@
    {
     "url": "https://lh3.googleusercontent.com/d/1QDZihUy42mFg2vNHk5qyGO_OgdmXZjaH",
     "nome": "vagas-de-emprego-abertas.jpg"
+   }
+  ]
+ },
+ "transito": {
+  "dia": "2026-12-11",
+  "fotos": [
+   {
+    "url": "https://lh3.googleusercontent.com/d/138zDwBtfU1VgkrwuNF5xYs2rmjvRrhvG",
+    "nome": "acidente-moto-capacete.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1xbdz4AEj2d-JK9MeKFIUBneVoSx2Nx4b",
+    "nome": "bloqueio-policia-rodoviaria-rodovia.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Na39YlR7cR9RPl8RSdZWw4S0j6XZ7_k8",
+    "nome": "caminhao-rodovia-1.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1wUhcE1n5pRfkmlXwCC_deZIADkp0vFrT",
+    "nome": "caminhao-serra-1.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/14yvC9eXwGt1J_SLfdkQZ-e8Z3YZZAxZC",
+    "nome": "cone-pista-1.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/16kPDgQelx6EbhDYMRje0upS1sCgrKqYi",
+    "nome": "pedagio-bueno-de-andrada-araraquara.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1PI-XOPG6aP_bKXq0P96np5ARccjuAOsP",
+    "nome": "policia-rodoviaria-2.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/12hX12EIycnBxndqFhDW7OY2c-klhOeiu",
+    "nome": "policia-rodoviaria-3.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1UBJqJUdKLKtdzsHfuWulacFqCZszFa2Y",
+    "nome": "policia-rodoviaria-transito-4.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/16h_0c4BGWpeZUUYtRMJ8sy4M-88MWdLI",
+    "nome": "prf-policia-rodoviaria-federal.webp"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Voep1QUJ0JT9IUfffglGk6GZ4xZPNATS",
+    "nome": "rodovia-1.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1y4Azjxa2EWMo9ujuxVx8Lc8FoH9Xyl2C",
+    "nome": "rodovia-caminhoes-trafego.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1gbp-xQ0FD0tFrB5nkgSr3OBWfI3RVvWH",
+    "nome": "rodovia-entardecer-1.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1hAut4HHlCgtzYxBb_ZcYKnKqoqQ-aPn4",
+    "nome": "rodovia-motos-carros.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1eUQzLRBlLPyHllD46-AuF8Lf7V-e-cbL",
+    "nome": "rodovia-pista-dupla.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/10WS339MK84iDbQsslxLH5RCzyqMX0Aci",
+    "nome": "samu-192-ambulancia.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1at1UeQSWIb3Nk_0QX396CTdlOU-G2jFG",
+    "nome": "sirene-viatura-1.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1o22vfQO0D6uda5fHKnR4-bEuZSsehb0l",
+    "nome": "viatura-policia-rodoviaria-1.jpeg"
    }
   ]
  }
