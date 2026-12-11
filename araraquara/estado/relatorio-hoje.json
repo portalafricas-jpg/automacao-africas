@@ -1328,15 +1328,47 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem é morto a tiros em Porto Ferreira"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Camara aprova projetos com regras para comercio ambulante de alimentos",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 9: Câmara de Araraquara aprova projetos com regras para comércio ambulante de alimentos: decisão legislativa com efeito direto na vida do morador. Marcada [SEMPRE], nota mínima 7; é fato novo, nã"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Primeiro C-390 de programa conjunto de três países europeus realiza voo inaugural",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Primeiro voo do C-390 de programa europeu: notícia nacional/internacional sem efeito direto em Araraquara e região, fora da linha editorial."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Corinthians consegue suspender liminar e mantém André no clube",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians (um dos quatro grandes): decisão judicial sobre contrato de jogador é bastidor e assunto interno do clube, sem informação de jogo. Fica no limite; pela régua, bastidor/política int"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Araraquara recebe Feira Municipal de Economia Criativa e Solidária neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Feira de Economia Criativa e Solidária neste sábado"
   }
  ],
  "resumo": {
-  "nota baixa": 64,
-  "na fila": 30,
+  "nota baixa": 65,
+  "na fila": 32,
   "repetida": 39,
   "sem foto": 1,
   "recusada pelo redator": 8,
-  "publicada": 22,
+  "publicada": 23,
   "não abriu": 2
  }
 }

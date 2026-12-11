@@ -1,15 +1,28 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZmJZUmIyTTRIWW5FR3NRVmVNaHIzbE1ZUnNiam1GV05PMkFEeXpUUzF4TmV3dlZSWXpVOHRtZ1hfT2hsemp6bXp0N1Y4RDU4WWFUVWVNTEVPRXVpeXZUcFhKT3BoQmZqa2M2M0VRMEJBM0RkSUNtcDNFODNpYVNkM3NEMDNRLTVFUDBDQzJpaTJ0bmZUVUxDeDkyMkozeHR2ZV8tSWxISXNKSV9KRWpsa2htWHVpZVNRQjdyQVFXNVVHNWZEYXh6bF9YQ0ZmWlgydHc?oc=5",
-  "titulo_original": "Araraquara recebe Feira Municipal de Economia Criativa e Solidária neste sábado",
-  "descricao": "Araraquara recebe Feira Municipal de Economia Criativa e Solidária neste sábado    Porto Ferreira Hoje",
+  "link": "https://www.camara-arq.sp.gov.br/noticias/camara-aprova-projetos-com-regras-para-comercio-ambulante-de-alimentos",
+  "titulo_original": "Camara aprova projetos com regras para comercio ambulante de alimentos",
+  "descricao": "",
   "imagem_rss": "",
-  "fonte_nome": "Busca Araraquara",
-  "categoria": "cotidiano",
+  "fonte_nome": "Câmara Municipal de Araraquara",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "data_original": "2026-12-11T16:32:35.021438+00:00",
+  "criado_em": "2026-12-11T16:32:35.021438+00:00",
+  "semente": false
+ },
+ {
+  "link": "https://esporte.ig.com.br/futebol/2026-12-11/corinthians-consegue-suspender-liminar-e-mantem-andre-no-clube.html",
+  "titulo_original": "Corinthians consegue suspender liminar e mantém André no clube",
+  "descricao": "TRT-2 suspendeu os efeitos da decisão que liberava o volante para deixar o Timão; clube diz que segue aberto ao diálogo com o jogador",
+  "imagem_rss": "",
+  "fonte_nome": "iG Esporte",
+  "categoria": "esporte",
   "prioridade": "media",
-  "nota": 7,
-  "data_original": "2026-12-11T14:58:04+00:00",
-  "criado_em": "2026-12-11T16:17:43.269774+00:00",
+  "nota": 6,
+  "data_original": "2026-12-11T16:15:41+00:00",
+  "criado_em": "2026-12-11T16:32:35.021438+00:00",
   "semente": false
  }
 ]
