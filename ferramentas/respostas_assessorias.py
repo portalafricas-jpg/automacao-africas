@@ -201,10 +201,11 @@ def guardar_material(msg, de, reg, contexto):
                 CF.api("PUT", f"/accounts/{d['conta']}/r2/buckets/{CF.NOME_R2}/objects/{urllib.parse.quote(chave, safe='/')}", dados,
                        {"Content-Type": "video/mp4"}, cru=True)
             feito.append(f"{len(videos)} vídeo(s) bruto(s) guardado(s) no R2; o vídeo é montado sozinho")
-            if arq and not any(x.get("materia") == arq for x in ler(os.path.join(PASTA, "estado", "videos-assessorias.json"), [])):
+            arq_rel = os.path.relpath(arq, PASTA) if arq else ""
+            if arq and not any(x.get("materia") in (arq, arq_rel) for x in ler(os.path.join(PASTA, "estado", "videos-assessorias.json"), [])):
                 fila_v = ler(os.path.join(PASTA, "estado", "videos-assessorias.json"), [])
                 chaves = [f"brutos/email/{agora():%Y-%m-%d}/{TA.slug(titulo, 40)}/{nome}" for nome, _ in videos[:3]]
-                fila_v.append({"materia": arq, "brutos": chaves, "assessoria": (m.get("assessoria") or {}).get("nome") or de,
+                fila_v.append({"materia": arq_rel, "brutos": chaves, "assessoria": (m.get("assessoria") or {}).get("nome") or de,
                                "de": de, "em": agora().isoformat(timespec="minutes")})
                 gravar(os.path.join(PASTA, "estado", "videos-assessorias.json"), fila_v)
         except Exception as e:

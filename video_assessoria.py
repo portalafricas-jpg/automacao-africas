@@ -8,7 +8,7 @@ registra em estado/videos-assessorias.json. Este robô (video-assessoria.yml) mo
      desfocado do próprio vídeo), logo à esquerda;
   3. até 4 fotos da matéria, 2,5 s cada;
   4. tela final padrão do Radar (logo, "Comente APP" em amarelo, botões das lojas).
-O vídeo fica em videos-assessorias/<matéria>.mp4 e vai um alerta no celular com o link para ver.
+O vídeo fica no galho midia (videos-assessorias/<matéria>.mp4) e vai um alerta no celular com o link para ver.
 Publicar continua com o "sim" do Washington (regra da prévia); a legenda leva "vídeo autorizado por <assessoria>".
 """
 import glob, json, os, subprocess, sys, tempfile, urllib.parse
@@ -22,7 +22,7 @@ import video as V  # noqa: E402
 
 ARQ = os.path.join(PASTA, "estado", "videos-assessorias.json")
 SAIDA = os.path.join(PASTA, "videos-assessorias")
-RAW = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/"
+RAW = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/midia/"   # vídeos ficam no galho midia
 L, A, FPS = 1080, 1920, 30
 MAX_BRUTO = 45
 
@@ -139,6 +139,12 @@ def main():
             continue
         item["feito"] = datetime.now(timezone(timedelta(hours=-3))).isoformat(timespec="minutes")
         item["video"] = os.path.relpath(destino, PASTA)
+        r = subprocess.run(["bash", os.path.join(PASTA, "guardar_midia.sh"), f"Vídeo da assessoria: {m.get('titulo', '')[:60]}", item["video"]])
+        if r.returncode != 0:
+            item.pop("feito", None)
+            item["erro_guardar"] = "não guardou no galho midia; tenta de novo"
+            mudou = True
+            continue
         item["legenda_autorizacao"] = f"Vídeo autorizado por {item.get('assessoria') or 'assessoria'}."
         mudou = True
         print("Vídeo pronto:", destino)

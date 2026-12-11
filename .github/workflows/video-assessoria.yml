@@ -38,6 +38,7 @@ jobs:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python video_assessoria.py
       - name: Guardar
         if: always() && steps.fila.outputs.tem == 'sim'
