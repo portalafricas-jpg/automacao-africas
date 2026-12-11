@@ -72,13 +72,30 @@
    "categoria": "cultura",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de Santa Maria (RS), fora da região de governo de Araraquara e sem relação com Araraquara. A linha editorial exige nota 0 a 5 para o que não tem ligação com a cidade e a região. Não há fato qu"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Tenistas de Araraquara conquistam vice-campeonato na Copa das Federações de Masters",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Tênis de Araraquara (atletas da cidade) com vice-campeonato em competição estadual de masters; esporte amador da cidade com fato novo. Régua de esporte amador da cidade, nota intermediária. Nã"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Tenistas de Araraquara conquistam vice-campeonato na Copa das Federações de Masters",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Tenistas de Araraquara são vice na Copa das Federações"
   }
  ],
  "resumo": {
   "nota baixa": 4,
-  "na fila": 2,
+  "na fila": 3,
   "repetida": 1,
   "sem foto": 1,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "publicada": 1
  }
 }
