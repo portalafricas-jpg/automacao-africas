@@ -128,14 +128,46 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Ibaté forma 410 alunos do 5º ano da rede municipal"
+  },
+  {
+   "hora": "06:47",
+   "titulo": "Ibaté Ibaté tem sol com muitas nuvens a nublado com chuva de manhã e máxima de 30° Previsão para hoje: mínima de 21° e m",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:47",
+   "titulo": "Sol e chuva marcam o dia Américo Brasiliense terá sol entre nuvens e chuva à tarde Chuva forte deve se concentrar entre ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Américo Brasiliense (cidade da região). Não é alerta de chuva forte com estragos nem serviço relevante; é previsão do dia a dia, sem efeito direto significativo."
+  },
+  {
+   "hora": "06:47",
+   "titulo": "Matão Matão tem sol e muitas nuvens de manhã e chuva forte à tarde e máxima de 32° Previsão para hoje: mínima de 22° e m",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Matão, sem alerta de estragos. Conteúdo do dia a dia, pouco útil para o portal."
+  },
+  {
+   "hora": "06:48",
+   "titulo": "TJD recusa recurso do Impacto Futsal e mantém eliminação da Liga Paulista",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de futsal sobre a Liga Paulista de Futsal, envolvendo Impacto (Ferraz de Vasconcelos), Pinda, Dracena, Gavião Peixoto e Botucatu. Nenhum dos clubes é de Araraquara ou da região de governo de A"
   }
  ],
  "resumo": {
-  "nota baixa": 4,
+  "nota baixa": 6,
   "na fila": 6,
-  "repetida": 1,
+  "repetida": 2,
   "sem foto": 1,
-  "recusada pelo redator": 1,
+  "recusada pelo redator": 2,
   "publicada": 3
  }
 }
