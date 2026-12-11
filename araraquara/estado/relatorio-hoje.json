@@ -4376,11 +4376,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor financeiro e política interna do clube (acordo de patrocínio, receitas); sem informação útil ao leitor."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Entenda como o DM do Palmeiras virou protagonista no Intercontinental",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras no Intercontinental: bastidor do departamento médico, sem data, adversário ou resultado. Análise de DM é bastidor, não informação de jogo; fica abaixo de 7 e não é urgente."
   }
  ],
  "resumo": {
   "repetida": 185,
-  "na fila": 101,
+  "na fila": 102,
   "nota baixa": 205,
   "sem foto": 6,
   "publicada": 27,
