@@ -203,5 +203,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em politica: vai ao ar no site por volta das 19h17 (materias/2026-12-10-manifesto-mulheres-negras-no-centro-do-poder-em-sp.json)",
   "em": "10/12/2026 18:47"
+ },
+ {
+  "id": "auto-olodum-anuncia-tema-do-carnaval-2027-no-pelourinho",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 15h52 (materias/2026-12-11-olodum-anuncia-tema-do-carnaval-2027-no-pelourinho.json)",
+  "em": "11/12/2026 15:22"
  }
 ]

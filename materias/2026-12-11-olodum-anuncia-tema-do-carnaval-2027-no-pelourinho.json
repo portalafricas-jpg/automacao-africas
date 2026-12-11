@@ -5,7 +5,7 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho-1.jpg",
  "credito_imagem": "Nti Uira",
- "publicar_em": "",
+ "publicar_em": "2026-12-11T15:52:35-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Laboratório da Notícia",
   "empresa": "Laboratório da Notícia"
  },
- "pendente": [],
- "origem": "triagem automática 11/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 11/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "11/12/2026 15:22",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/olodum-anuncia-tema-do-carnaval-2027-no-pelourinho"
 }
