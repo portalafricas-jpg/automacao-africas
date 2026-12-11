@@ -186,7 +186,7 @@ def main(cfg):
     enc.wait()
     # tela final padrão (Radar) entrando do preto
     fim_png = cfg["saida"] + ".fim.png"
-    V.tela_final().save(fim_png)
+    V.tela_final(youtube=bool(cfg.get("youtube"))).save(fim_png)   # Short do YouTube: final próprio (link não é clicável)
     fim_mp4 = cfg["saida"] + ".fim.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", fim_png, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
                     "-vf", f"fade=t=in:st=0:d=0.4,scale={W}:{H},format=yuv420p", "-t", str(FINAL), "-r", str(FPS), "-c:v", "libx264",
