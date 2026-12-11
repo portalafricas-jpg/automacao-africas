@@ -8,9 +8,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "3: Loteria nacional (Super Sete) sem ligação direta com Araraquara e região; é apenas resultado de sorteio com valor acumulado, informação de baixa utilidade local. Não é notícia da cidade."
+  },
+  {
+   "hora": "00:33",
+   "titulo": "CIDADE. Estação Natal 2026 segue neste fim de semana com o passeio de trenzinho, shows musicais…",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de evento gratuito (Estação Natal 2026, trenzinho e shows) em fim de semana; útil ao leitor. Não há matéria anterior idêntica na lista. Nota 7 pela regra de Natal/agenda gratuita; sem l"
   }
  ],
  "resumo": {
-  "nota baixa": 1
+  "nota baixa": 1,
+  "na fila": 1
  }
 }
