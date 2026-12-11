@@ -2112,10 +2112,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Análise de mercado do Santos (reformulação e apostas frustradas): bastidor de clube paulista de nota 0 pela régua."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Ibaté registra 58 testes positivos de Covid-19 até 11 de dezembro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Ibaté é cidade da região de governo, mas o número de testes positivos de Covid-19 é informação de baixo impacto e sem serviço útil claro. Nota baixa, sem ação prática para o leitor."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Entrevias libera duplicação da maior ponte de SP e novos trechos da SP-333",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Liberação de duplicação de ponte e trechos da SP-333 em São Paulo capital e rodovias estaduais. Não há ligação direta com Araraquara e região; notícia de rodovia sem efeito direto aqui."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Técnico do Mamelodi pede camisa de titular do Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor do Palmeiras sobre pedido de camisa de jogador do Mamelodi. Não é informação de jogo, data, escalação ou resultado; não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 110,
+  "nota baixa": 113,
   "na fila": 48,
   "repetida": 60,
   "sem foto": 2,
