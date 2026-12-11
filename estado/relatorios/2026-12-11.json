@@ -4366,5 +4366,138 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Documento corporativo de compliance, sem relação com a temática racial nem fato de interesse público."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Irã proíbe navegação em Ormuz de navios com escala em Israel",
+  "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Djamila Ribeiro",
+  "titulo": "Mônica Bergamo: Conib pede à PGR revisão de convite a Roger Waters para posse de Lula",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFBlTlZCWFpqdG1RMU53TmR2YWVocVpMS3AxQVJsQ0RfREpwM2xzWmlnOTRFRlhZaVQ1ZllTbmNhMGoyRENxT0JmdUp5NkNCWmhrVDBCRVk5dzdYdEZSYzJBbXhMNVpPek05WVhTOUNZM096YUZRUFY1dU5xeE50SENkTjhVVHc4M19VNTRjbWVKM3ptaDB6LWFmWHNySmdPWTRTdXBFQ3FkeTlLdmZOa3RlX0dvbVdkdWxNZGNpempZYWFfdFlMWExYTExvV2tf?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Disputa sobre convite a Roger Waters para posse de Lula; sem relação com a temática racial."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Maverick",
+  "titulo": "Ford Maverick V8 302: história e preço do GT de 1973",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kUWFqd0o4WUtKc0E2Sko3b2h4X3ZRa2NTdklnMTlNZHppRmNlMlZ5dWE4Xy1XclVpSTRRbUZwMXFrZHYtMG5FZmpDazYxNDlsN0xaTkh3VkVJM3VrY0RqZ25IVmZpdw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre carro antigo Ford Maverick; sem relação com a população negra."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Aos 17 anos, Marcelo Sangalo investe na carreira de DJ e é anunciado em festival de música eletrônica em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNby1hNDRIdTVWR0VPZUZQbzhBZlBWUUFRdGpTMWxCRlR5d2U1c3JIbVlKTkwxUmc0dUxSV080dW5VX0xOUjgxVV9mdXhyRmJfYWNiWEVnM3pfQ3NSbzduVjFvUmRBeWJfeTdpc25RRk1rRmo0akNuX1BuMkN1U2M1bTBlVFUya0piWWh0SDg0aWg5REJmOVRhWTBDV3p0WURBRVdrNWlXLVZYTThtdXpyZlhEc0VsUVVza21rRDV3bkFfaWZ0NHB0eWtjR0dFc3pkZ3pYVWhvaHQ4Mm12azBYQ3otcUcxQ29jVW8zVzd3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Marcelo Sangalo não é identificado como negro no texto; sem fato racial central e sem conquista clara de pessoa negra."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Lauryn Hill",
+  "titulo": "Tânia quer fazer música à sua maneira e \"TÂNIA FROM ANGOLA\" é prova disso",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXRwVGVWODVTbTVfd1pzdXBZY0FGZnE2eWoydnAtX2Rpbi16SThtZWE1UkpPV0hRSW9kbDllYTEzeThCSnhrTHliU0tyc052Z0RKT3RJb0d4SDNaaHFxWEpWSkU5clhWeU4zRnJhcGtjZG1ZMjlMcW9rVlJQdFFyZU4zbjBFQjlGdHc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Lançamento musical de artista angolana, com ligação à diáspora africana; a raça não é informada no resumo, então o artista fica só como referência de música africana."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Maverick",
+  "titulo": "Clutch tenta desafiar Forza Horizon em março",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNb1hVeTAweGIyWkpXZXRwV1VDMVM4aTRhMmw4REZqWDlhTWhwMmpxalFsQmQ4YkJlWEczZWFnOUN2Qi03d3R4a2t3X0NNRFNfNENRcFVUNzNWQ2lrTDZXX1NXbGQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Jogo eletrônico sem relação com a temática racial."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Karinah",
+  "titulo": "Cena do Samba destaca Agepê, Xande de Pilares e relembra um desfile campeão da Portela",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaUp2ei1NelR2ZHRxWEMyaUcxSTdmd2RaTmkzbjlCcnoxSHMxTmdwZUlWNzdvRVJrdW1UcjNYY1ZsajAwYmRLVDR4WTA3VHhjdTB5aWRNdldCVGd0Rk10cG93WlJaay1TVDhCMUdUc0R3Z3hfZGsyUlJ2XzNleG5aRGF0RGxXcWhtZk10Y1RkOHJEaldiNjhrbUFtQ2lDN1hsQTJUOFVuN21SNTdqSnBkSzl3emRfTlRaMm5XYkJDcjhreEJoZ1dHN2wzQ0E0TGpHR05ibkZUazEtNmI3VG5xODdR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Programa do Senado sobre samba com dois artistas negros e desfile da Portela; conteúdo de divulgação de programa, sem fato novo relevante."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Mari Fernandez",
+  "titulo": "'Sertanejo Série A' reúne Maiara & Maraisa, Naiara Azevedo e Fred & Fabrício, em Goiânia, neste sábado (12/12)",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV2RNSmg0UDZpcHFHMGlCR3hOZ09nbGtVQjFVWGxBNldmQkxvRmZKRXpiaEZ4MGpPTElJUWpncktjSlpha09BbURySUdTd0ZNLWxGSllvTGNDZzlIZFdUV0s1ejBHcUNHUUdhQy00TnlqckNLRW1SVEVtTEtvNGVRRmpDWU05SDdrck96S3kwY0lmNmZnS1ZUT1piYktJZW9mY1laVGhJdmlKLVRBcENfZV91SFg5OGwtMjlTQTlfYldGNm53QjVpTGZfcnJtQXU2LWN6N3JR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Show sertanejo sem relação com a temática racial e sem artistas negros."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Fundação Cultural Palmares",
+  "titulo": "Pão com Ovo faz apresentação gratuita nessa sexta-feira (11) na Liberdade",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUlsNmE4V21kcXkzNE5EeDFnM1BDZ0V1S0NPQ3pfY0c1QkpIdU9CU21wM0MtOWVKaVBBM3F0RjI4VHBGek13dF9ra3AzRWVIb1NvZGVnREVVdzZPTVBCWjBWblRpRFFqQjkyekRaWDlpTlFhcjhCaDVnVzVnRTY5dUFWQlE3VVJiVzZIeDZfSmpQVUo4dXhxR1hrSHZ3MnhhM0HSAacBQVVfeXFMUG5Za05aUXVJdFJLWW1yZ3ctU19OZ0Jibm5TOTY3SkJ6OHRrTjJMaTZ0eFpHWkI0bEt2MkN0c2xtLUpETjR4Z3hVRXUxbjdhU2JJUDBkNy1pQ0l2WGRCU3JWUkxCZEo1akE3cTlqMmhvdEw3XzBtYjFZLXZWbzdvV0NhSlNyTkswUFVtbmtRN2lXSXJkdDVRRnlEa2JqN1k3VW5fMERXakU?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Apresentação gratuita de grupo de pagode local, sem informação de raça e sem fato relevante para a temática racial."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - racismo estrutural",
+  "titulo": "Processo por racismo envergonha a história do Flamengo",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORHAwV3hzWEZzZU1PV2V6eDNIeVBXWXp0TnV3dnFYelI1OVNNbnVEWVloR2FIbFBidmpTNnUyWU5vbkJRTk81dTB1SlBXdVRMS3NiR3JHb1dmeWtPZW9UYjlMeUVpc3FDeUFEVko5Q1BuSGtpc2V4bWRwNV9kbTY5LTJOU2t0eEZVVHVPY2pGSjl1dm0wM1lkV2N3T3Q?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Processo por racismo envolvendo clube, mas o resumo é opinativo e não traz fatos verificáveis suficientes; questão racial é o centro, porém sem fato apurado."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Quem é Kaline Rabelo? Cantora viraliza por semelhança com Ivete Sangalo - iBahia",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdFJRempDdVZhYWg1U29QVzhpaUxvNmdPR1pFUkZKM3pyM1pScXpYV2tpUl9FOG1VWDA2WUljVjk3VGVVcjlBUHIzNHNDQ0d2X1dldU1XMmYyUWJFQVZLcjNLRU1wZE1QWFM5NktLS2tJQlpEMURlUjRwakt1S2wzNFdTT2wxbGFZMDI1TjBhZzVhR0RETW5JU1FCQjB2YWxvcjBseHlQblB5dGI4TDhtSFM5OWtzSUJBWC1PQXptONIBxwFBVV95cUxOUEJWX0ZwN0VNRm1HTGFoQmxTcERueHhuS0w1MmY1aVdOQXM5WjZFcHRXMlNwUGo1aXNSUF9CYTl4SFlMZTNVRUxzSkhEQktDLXhaVVpyWV9pdk1VSk9kSEdRS2NIZkt6ZDhVcHhITF81Tk1oWEFGSWtJZEcySzVZOVA0NG50RU5rUU9QVUQ3RlNTbXBEZk9LOS0zcU1TbXdPYU1hMTB2SldFWHZqQUtfblpLbjhSMnBlUlZ6c0IxUG1uZ0RRR0xN?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Viralização por semelhança com Ivete Sangalo; assunto de redes sociais, sem fato relevante."
+ },
+ {
+  "hora": "09:33",
+  "fonte": "Busca - pagode",
+  "titulo": "Belo, O Rei Da Feira: cantor volta ao Pagode da Feira para celebrar os 10 anos do projeto",
+  "link": "https://cartaodevisita.r7.com/conteudo/63761/belo-o-rei-da-feira-cantor-volta-ao-pagode-da-feira-para-celebrar-os-10-anos-do-projeto",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "publicada",
+  "detalhe": "Belo volta ao Pagode da Feira em dezembro",
+  "foto": "Reprodução"
  }
 ]
