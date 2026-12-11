@@ -1384,15 +1384,39 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "1: Crime (furtos em série) em interior de SP, fora de Araraquara e região de governo. Não tem ligação com a região; fora da linha editorial."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Fluminense atrasa salários dos jogadores e gera incômodo no elenco",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Assunto interno de clube de fora da lista de quatro grandes de SP (Fluminense); não é Ferroviária nem Corinthians, Palmeiras, Santos ou São Paulo. Sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Corinthians consegue suspender liminar e mantém André no clube",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto trata de disputa trabalhista entre o Corinthians e o jogador André, um assunto de clube paulistano de futebol e de política interna/judicial do clube, sem ligação com Araraquara e re"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Camara aprova projetos com regras para comercio ambulante de alimentos",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara aprova regras para comércio de comida na rua"
   }
  ],
  "resumo": {
-  "nota baixa": 68,
+  "nota baixa": 69,
   "na fila": 32,
   "repetida": 39,
   "sem foto": 1,
-  "recusada pelo redator": 8,
-  "publicada": 23,
+  "recusada pelo redator": 9,
+  "publicada": 24,
   "não abriu": 2
  }
 }
