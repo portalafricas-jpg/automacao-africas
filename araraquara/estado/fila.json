@@ -1,18 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRGxlZUJsemVtVUVORjlVeTNwRkF1WXJYcEhCLTh0VHhlRGNic0dKRlhmNkp1TGFpTk1tUFhUZVoxVWFjNXdSTjNHcThYb2hod2cxMmEtUTdKRldyNFMtaFJ1WWZqY2pfLXc?oc=5",
-  "titulo_original": "Veículos iluminados do 21Jeep’s desfilam em evento natalino",
-  "descricao": "Veículos iluminados do 21Jeep’s desfilam em evento natalino    Jornal Momento Interior",
-  "imagem_rss": "",
-  "fonte_nome": "Busca Matão",
-  "categoria": "regiao",
-  "prioridade": "media",
-  "nota": 6,
-  "data_original": "2026-12-10T19:08:00+00:00",
-  "criado_em": "2026-12-10T19:17:50.262768+00:00",
-  "semente": false
- },
- {
   "link": "https://araraquaraagora.com/noticia/65318/regiao-registra-centenas-de-casos-de-sarna-humana-matao-teriam-8",
   "titulo_original": "SURTO NA REGIÃO Sarna humana avança em cidades do interior paulista Matão e Casa Branca somam dezenas de casos, e a automedicação virou o principal alerta das equipes de saúde. Geisa Ferreira da Silva",
   "descricao": "",
@@ -114,6 +101,19 @@
   "nota": 8,
   "data_original": "2026-12-11T00:31:01+00:00",
   "criado_em": "2026-12-11T00:47:36.347075+00:00",
+  "semente": false
+ },
+ {
+  "link": "https://portalmorada.com.br/gcm-identifica-veiculo-suspeito-de-clonagem-em-araraquara/",
+  "titulo_original": "GCM identifica veículo suspeito de clonagem em Araraquara",
+  "descricao": "Automóvel estava estacionado havia cerca de duas semanas e teria outro veículo com a mesma identificação circulando em Fortaleza (CE) \n O post GCM identifica veículo suspeito de clonagem em Araraquara apareceu primeiro em Portal Morada - Notícias de Araraquara e Região .",
+  "imagem_rss": "",
+  "fonte_nome": "Portal Morada",
+  "categoria": "policial",
+  "prioridade": "media",
+  "nota": 6,
+  "data_original": "2026-12-11T01:13:47+00:00",
+  "criado_em": "2026-12-11T01:17:36.163997+00:00",
   "semente": false
  }
 ]

@@ -4440,12 +4440,84 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Dia de Sorte acumula e vai a R$ 700 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Mega-Sena acumula e vai a R$ 12 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Quina acumula e vai a R$ 9,2 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Timemania acumula e vai a R$ 35,5 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Lotofácil acumula e vai a R$ 5 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria nacional, sem ligação direta com Araraquara e região; não é informação útil de cidade."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Operação “É Natal” termina com prisão por tráfico de drogas em São Carlos",
+   "fonte": "Portal Morada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Tráfico com prisão em São Carlos, cidade fora da lista da região. Entraria como caso de engajamento (crime), mas a notícia é de operação de rotina. Nota limítrofe; crime vai para policial, mas fora"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Técnico argentino pede Leila Pereira como presente de Natal no San Lorenzo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Declaração de técnico argentino de clube estrangeiro sobre dirigente do Palmeiras; sem informação de jogo, contratação ou fato urgente, e sem utilidade para o leitor de Araraquara."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Homem é preso com pistola 9 mm durante operação da Força Tática em São Carlos",
+   "fonte": "Portal Morada",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "5: Prisão com pistola em São Carlos. Crime vai para policial, mas São Carlos fora da lista só entra com tragédia/crime grave; apreensão de arma em operação de rotina fica abaixo do corte."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "GCM identifica veículo suspeito de clonagem em Araraquara",
+   "fonte": "Portal Morada",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Veículo suspeito de clonagem em Araraquara, investigação da GCM. Crime na cidade vai para policial, com a cidade no título. Fato local de interesse, mas sem prisão ou prazo; nota moderada."
   }
  ],
  "resumo": {
-  "repetida": 188,
-  "na fila": 104,
-  "nota baixa": 207,
+  "repetida": 192,
+  "na fila": 105,
+  "nota baixa": 211,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
