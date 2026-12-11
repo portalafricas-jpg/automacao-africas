@@ -272,7 +272,13 @@ def main():
                 datas.append((data_email(h2.get("Date")), (h2.get("Message-ID") or "").strip()))
             except Exception:
                 pass
-        if not any(d < quando for d, _ in datas):
+        responde_nosso = any(d < quando for d, _ in datas)
+        if not responde_nosso:
+            # conversa nova, mas é resposta a e-mail nosso (servidor pôs "***SPAM***" no assunto, ou a pessoa mudou o
+            # assunto): o In-Reply-To / References aponta para uma mensagem que nós enviamos (casos Rosenildo e Clóvis)
+            refs = (h.get("In-Reply-To") or "") + " " + (h.get("References") or "")
+            responde_nosso = "@africas.com.br>" in refs and bool(registro_enviado(refs) or re.search(r"\d+\.\d+\.\d+@africas\.com\.br", refs))
+        if not responde_nosso:
             continue                              # não é resposta a e-mail nosso (a triagem cuida)
         if any(d > quando for d, _ in datas):
             feitas[mid] = {"em": agora().isoformat(timespec="seconds"), "acao": "já respondida depois", "de": de}
