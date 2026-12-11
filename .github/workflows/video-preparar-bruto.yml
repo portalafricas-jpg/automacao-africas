@@ -26,4 +26,5 @@ jobs:
         run: python video-ferramentas/preparar_bruto.py "${{ inputs.chave }}" "${{ inputs.nome }}"
       - env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bash guardar_midia.sh "Bruto da assessoria: ${{ inputs.nome }}" video-ferramentas/entrada/${{ inputs.nome }}.mp4
+        run: |
+          bash guardar_midia.sh "Bruto da assessoria ${{ inputs.nome }}" video-ferramentas/entrada/${{ inputs.nome }}.mp4
