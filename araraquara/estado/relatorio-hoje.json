@@ -1688,15 +1688,39 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Texto original não tem informação suficiente: o conteúdo recebido é apenas aviso de cookies do site, sem o fato (caravana de Natal da Coca-Cola em Ibaté), a nova data, horário, local ou detalhes do ev"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Palmeiras pode alcançar prêmio milionário no Mundial",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de São Paulo; notícia sobre prêmio financeiro de resultado de jogo (vitória sobre o Toluca) no Mundial. Resultado de jogo com efeito financeiro, mas sem ligaç"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Palmeiras pode alcançar prêmio milionário no Mundial",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto trata do prêmio financeiro do Mundial de Clubes disputado pelo Palmeiras, sem ligação com Araraquara ou região. Pela régua editorial, notícia de esporte dos quatro grandes de São Pau"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Vereador pede estudos de ciclovia em estrada para Bueno de Andrada",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Vereador pede estudos de ciclovia em estrada para Bueno de Andrada"
   }
  ],
  "resumo": {
   "nota baixa": 84,
-  "na fila": 36,
+  "na fila": 37,
   "repetida": 49,
   "sem foto": 2,
-  "recusada pelo redator": 10,
-  "publicada": 28,
+  "recusada pelo redator": 11,
+  "publicada": 29,
   "não abriu": 2
  }
 }
