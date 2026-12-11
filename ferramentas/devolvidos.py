@@ -115,6 +115,22 @@ def main():
     if mudou:
         cad["pessoas"] = pessoas
         gravar(CAD, cad)
+    # escolas de samba: endereço inválido sai da lista da escola (fica guardado em "emails_invalidos")
+    invalidos = {v["endereco"] for v in feitos.values() if v.get("acao", "").startswith("inválido") and v.get("endereco")}
+    arq_esc = os.path.join(PASTA, "assessorias", "escolas-samba.json")
+    esc = ler(arq_esc, {})
+    mexeu = False
+    for e in esc.get("escolas", []):
+        ruins = [x for x in e.get("emails", []) if x.lower() in invalidos]
+        if ruins:
+            e["emails"] = [x for x in e["emails"] if x.lower() not in invalidos]
+            e["emails_invalidos"] = sorted(set(e.get("emails_invalidos", []) + ruins))
+            mexeu = True
+    if mexeu:
+        gravar(arq_esc, esc)
+        sem = [e.get("nome") for e in esc.get("escolas", []) if not e.get("emails")]
+        if sem:
+            print("Escolas sem nenhum e-mail válido:", ", ".join(sem))
     gravar(ARQ, feitos)
 
 
