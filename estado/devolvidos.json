@@ -112,5 +112,11 @@
   "endereco": "ivanamaral@yahoo.com",
   "acao": "inválido: não recebe mais",
   "motivo": "5.0.0"
+ },
+ "<6b1c41cd.bdf77809.17f559.a695.GMR@mx.google.com>": {
+  "em": "2026-12-11T15:33-03:00",
+  "endereco": "dlyraassesoria@gmail.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
  }
 }
