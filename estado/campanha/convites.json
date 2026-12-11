@@ -1514,16 +1514,20 @@
    "email": "flavia@f4marketing.com.br",
    "nome": "Flavia de Freitas",
    "primeiro": "Flavia",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-11-convite-g3-flavia-f4marketing-com-br.json",
+   "enviado_em": "2026-12-11T12:37:37-03:00"
   },
   {
    "grupo": 3,
    "email": "flavia@lupa.inf.br",
    "nome": "Flavia Motta",
    "primeiro": "Flavia",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-11-convite-g3-flavia-lupa-inf-br.json",
+   "enviado_em": "2026-12-11T12:37:37-03:00"
   },
   {
    "grupo": 3,
