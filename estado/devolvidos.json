@@ -82,5 +82,17 @@
   "endereco": "limaprojetoforadecampo@gmail.com",
   "acao": "inválido: não recebe mais",
   "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
+ },
+ "<6b1c205a.8191bf44.248aac.e902.GMR@mx.google.com>": {
+  "em": "2026-12-11T13:33-03:00",
+  "endereco": "comunicacao@escoladesambadragoes.com.br",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b1c25aa.e4247dd0.3f430.f322.GMR@mx.google.com>": {
+  "em": "2026-12-11T13:33-03:00",
+  "endereco": "gisaelenasoares@yahoo.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "5.0.0"
  }
 }
