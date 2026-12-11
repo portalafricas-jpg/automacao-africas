@@ -992,15 +992,71 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Embarque de caça Gripen para a Suécia em Santa Catarina; notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Duas mulheres são presas por esquema de furtos em cidades do interior de SP",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Furtos em cidades do interior de SP sem vínculo com Araraquara e região; sem informação útil para o morador. Fora da régua (nota 0 a 5)."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Corinthians acumula atrasos e dívida com elenco chega a R$ 90 milhões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians: dívida e atrasos com elenco são bastidor e política interna do clube, não pós-jogo nem próximo jogo. Pela régua, bastidor fica em nota 0."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "É falso que coleta de lixo pare aos fins de semana em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço útil: esclarece que a coleta de lixo em Araraquara não para aos fins de semana. Informação de interesse direto do morador."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Banco Master vai à Justiça contra encampação do antigo Tropical Shopping",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Disputa judicial de banco privado sobre antigo shopping; não é decisão da prefeitura nem tem efeito direto claro na vida do morador. Pode ser coberto se houver desdobramento de impacto urbano."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Há alguns minutos DEZ 11 Matérias Institucionais Rádio Educadora FM e servidores do trânsito recebem homenagem da Câmara",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem protocolar da Câmara de outra cidade, sem pauta relevante; enquadra-se em nota institucional/homenagem protocolar (0 a 4)."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "É falso que coleta de lixo pare aos fins de semana em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "É falso que coleta de lixo pare aos fins de semana"
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Corinthians acumula atrasos e dívida com elenco chega a R$ 90 milhões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre finanças do Corinthians (atrasos salariais, dívidas com elenco, ações judiciais) sem ligação com Araraquara e região. Pela régua editorial, notícia nacional de clube paulistano sem efeit"
   }
  ],
  "resumo": {
-  "nota baixa": 45,
-  "na fila": 22,
+  "nota baixa": 48,
+  "na fila": 24,
   "repetida": 31,
   "sem foto": 1,
-  "recusada pelo redator": 7,
-  "publicada": 16,
+  "recusada pelo redator": 8,
+  "publicada": 17,
   "não abriu": 2
  }
 }

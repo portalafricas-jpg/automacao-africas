@@ -65,17 +65,56 @@
   ]
  },
  "cidade": {
-  "dia": "2026-12-10",
+  "dia": "2026-12-11",
   "fotos": [
-   "https://lh3.googleusercontent.com/d/1GXLjPAJoXBIJTIdcHHOM5Dn-_rqGMbde",
-   "https://lh3.googleusercontent.com/d/1iiuEJvIvkbNDxN7hMcWAC4VKdv878V5D",
-   "https://lh3.googleusercontent.com/d/1wf1tzl9rlpjRdt-o89caZ_qyojCQHJLf",
-   "https://lh3.googleusercontent.com/d/1wKNy37d7UBPLKAi_nRb5mIbCvJOMS2Qz",
-   "https://lh3.googleusercontent.com/d/1w-QcU_duc76DZkqZP5CYSf3bDTPRQuoa",
-   "https://lh3.googleusercontent.com/d/1wFhNXeU9WyYkBFR3LYPvhv7MUxz0l8yE",
-   "https://lh3.googleusercontent.com/d/1wSmz1ito0Lukb-O8ke7sLCr9JamRs5Q6",
-   "https://lh3.googleusercontent.com/d/1wkeAeP9gBV-81z85odtEBMX1nb60QOZs",
-   "https://lh3.googleusercontent.com/d/1wXD2GSeD5HGgIUBBeNIkacbGPHTedamQ"
+   {
+    "url": "https://lh3.googleusercontent.com/d/1wf1tzl9rlpjRdt-o89caZ_qyojCQHJLf",
+    "nome": "camara-2.webp"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1wKNy37d7UBPLKAi_nRb5mIbCvJOMS2Qz",
+    "nome": "camara.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1w-QcU_duc76DZkqZP5CYSf3bDTPRQuoa",
+    "nome": "centro_de_araraquara_imagem_aerea.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1iiuEJvIvkbNDxN7hMcWAC4VKdv878V5D",
+    "nome": "centrodeararaquara.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1wFhNXeU9WyYkBFR3LYPvhv7MUxz0l8yE",
+    "nome": "Cidade Araraquara.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1wSmz1ito0Lukb-O8ke7sLCr9JamRs5Q6",
+    "nome": "CmaradeAraraquaraaprovarecursosparaconclusodaPontedosMachados_Tamanho_2_image.webp"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1wkeAeP9gBV-81z85odtEBMX1nb60QOZs",
+    "nome": "câmara municipal.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1GXLjPAJoXBIJTIdcHHOM5Dn-_rqGMbde",
+    "nome": "praça.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1wXD2GSeD5HGgIUBBeNIkacbGPHTedamQ",
+    "nome": "prefeitura-640x434.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Y0BpKx1YvWXTrQthzCv4XKpiw6sqpr_i",
+    "nome": "cidade-araraquara-caravana-de-natal-da-coca-cola-passa-por-araraquara.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1et6BP28JKf8tiUd1sfZEtxXNf2AN8bRg",
+    "nome": "cidade-araraquara-microexplosao-derruba-arvores-e-danos-em-araraquara.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Cl131zpgVg9USKHcuTyzIWJQUrA4UvBI",
+    "nome": "cidade-araraquara-natal-sem-fome-doe-alimentos-neste-sabado-12.jpg"
+   }
   ]
  },
  "saude": {
