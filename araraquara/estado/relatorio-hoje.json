@@ -4584,12 +4584,28 @@
    "categoria": "cultura",
    "destino": "na fila",
    "detalhe": "nota 7: Cinema em Araraquara: sessões antecipadas de Duna e Vingadores, informação útil para o leitor (agenda de cinema da semana). Não é repetida das matérias do portal."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Ex-presidente da CBF, Caboclo é eleito membro do Conselho do São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Esporte do São Paulo sobre bastidor e política interna do clube (eleição de conselho): régua manda nota 0 para política interna; sem jogo, contratação ou notícia urgente, fica abaixo da linha. Nota"
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Novo presidente do São Paulo confirma acertos com executivo e técnico",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Acertos de contratação do São Paulo com executivo e técnico, mas trata da política interna e da nova diretoria do clube (presidente, eleição), sem jogo, data ou contratação concluída. Régua: bastid"
   }
  ],
  "resumo": {
   "repetida": 192,
   "na fila": 111,
-  "nota baixa": 214,
+  "nota baixa": 216,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
