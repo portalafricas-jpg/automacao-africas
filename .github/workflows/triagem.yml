@@ -57,6 +57,12 @@ jobs:
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: python ferramentas/respostas_assessorias.py
+      - name: E-mails devolvidos (endereço errado sai do cadastro; erro de digitação é corrigido e reenviado)
+        if: always()
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+        run: python ferramentas/devolvidos.py && python ferramentas/enviar_email.py
       - name: Mandar para a fila do painel
         if: always()
         env:

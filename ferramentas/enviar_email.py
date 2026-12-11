@@ -14,10 +14,21 @@ arquivos = sorted(glob.glob(os.path.join(PASTA, "emails", "fila-envio", "*.json"
 if not arquivos:
     print("Nada na fila.")
     sys.exit(0)
+# 11/12/2026: endereço que já voltou como inexistente (ferramentas/devolvidos.py) não recebe mais nada
+try:
+    INVALIDOS = {(p.get("email") or "").lower() for p in json.load(open(os.path.join(PASTA, "assessorias", "cadastro.json"), encoding="utf-8")).get("pessoas", [])
+                 if p.get("situacao") == "email_invalido"}
+except Exception:
+    INVALIDOS = set()
 smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=60)
 smtp.login(os.environ["GMAIL_CONTA"], senha)  # Secret GMAIL_CONTA no GitHub
 for arq in arquivos:
     e = json.load(open(arq, encoding="utf-8"))
+    if (e.get("para") or "").lower() in INVALIDOS:
+        os.makedirs(os.path.join(PASTA, "emails", "bloqueados"), exist_ok=True)
+        shutil.move(arq, os.path.join(PASTA, "emails", "bloqueados", os.path.basename(arq)))
+        print("Não enviado (endereço inválido):", e.get("para"))
+        continue
     msg = EmailMessage()
     msg["From"] = f"{e.get('assinatura', 'Equipe Áfricas Play')} | Áfricas Play <redacao@africas.com.br>"
     msg["To"] = e["para"]

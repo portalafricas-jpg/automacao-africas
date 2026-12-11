@@ -30,7 +30,7 @@ EQUIPE = ["Thays Andrade", "Maria Andrade", "Washington Andrade", "Larissa Maria
 CADASTRO_URL = "https://africas.com.br/cadastrar"
 PASSO_URL = "https://canva.link/dhdb9w5np8okd5p"
 RODAPE = "redacao@africas.com.br · WhatsApp (11) 95606-0503"
-FORA = {"descadastrado", "sem_interesse", "recusou", "recusado", "descadastrar"}
+FORA = {"descadastrado", "sem_interesse", "recusou", "recusado", "descadastrar", "email_invalido"}
 GENERICOS = {"gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.br", "icloud.com", "live.com", "uol.com.br", "bol.com.br"}
 
 
