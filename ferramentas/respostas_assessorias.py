@@ -106,7 +106,7 @@ FERR = {
 
 INSTRUCAO = f"""Você é da equipe de redação do Áfricas Play (portal e app de cultura e protagonismo negro). Uma assessoria
 de imprensa respondeu a um e-mail nosso. Classifique e escreva a NOSSA resposta: curta (2 a 5 frases), educada, calorosa,
-em português do Brasil, sem saudação inicial ("Olá, fulano" é posto depois) e sem assinatura.
+em português do Brasil, sem saudação inicial ("Olá, fulano" é posto depois), sem repetir o nome da pessoa e sem assinatura.
 
 Tipos:
 - so_reacao: só um emoji, "reagiu pelo Gmail", curtida. resposta vazia.
@@ -135,15 +135,26 @@ def cobranca_texto(n):
     ][min(n, 2)]
 
 
-def responder(de, assunto, texto, saudacao, assin, responder_a, extra_link=""):
+def ja_respondida(responder_a):
+    """Trava contra resposta em dobro: já existe e-mail nosso (na fila ou enviado) respondendo a esta mensagem."""
+    for arq in glob.glob(os.path.join(PASTA, "emails", "fila-envio", "*.json")) + glob.glob(os.path.join(PASTA, "emails", "enviados", "*-resposta-*.json")):
+        if ler(arq, {}).get("responder_a") == responder_a:
+            return True
+    return False
+
+
+def responder(de, assunto, texto, saudacao, assin, responder_a, extra_link="", cobranca=False):
+    if not cobranca and ja_respondida(responder_a):
+        print(f"  Já respondida antes: {de}")
+        return
     corpo = f"Olá, {saudacao}!\n\n{texto.strip()}"
     if extra_link and extra_link not in corpo:
         corpo += f"\n\n👉 {extra_link}"
     corpo += f"\n\nUm abraço,\n{assin} | Equipe Áfricas Play\nredacao@africas.com.br · WhatsApp {WHATS}"
-    assunto = re.sub(r"\*+\s*SPAM\s*\*+\s*", "", assunto).strip()
+    assunto = re.sub(r"\s+", " ", re.sub(r"\*+\s*SPAM\s*\*+\s*", "", assunto)).strip()
     if not re.match(r"(?i)re:", assunto):
         assunto = "Re: " + assunto
-    TA.na_fila(f"resposta-{hashlib.sha1((responder_a or assunto).encode()).hexdigest()[:10]}", de, assunto, corpo,
+    TA.na_fila(f"resposta-{hashlib.sha1((responder_a or assunto).encode()).hexdigest()[:10]}{'-cobranca-' + agora().strftime('%H%M') if cobranca else ''}", de, assunto, corpo,
                TX.para_html(corpo), assin, responder_a)
 
 
@@ -214,7 +225,7 @@ def cuidar_acompanhamento():
     nova = []
     for a in lista:
         if a["proximo"] <= hoje.isoformat():
-            responder(a["de"], a["assunto"], cobranca_texto(a["n"]), a["saudacao"], a["assinatura"], a["responder_a"], a.get("link", ""))
+            responder(a["de"], a["assunto"], cobranca_texto(a["n"]), a["saudacao"], a["assinatura"], a["responder_a"], a.get("link", ""), cobranca=True)
             print(f"  Cobrança {a['n'] + 1}/3 para {a['de']}")
             a["n"] += 1
             if a["n"] >= len(INTERVALOS):
@@ -275,12 +286,17 @@ def main():
         reg = registro_enviado(nosso_id)
         nome_rem = T.texto_cab(parseaddr(msg.get("From", ""))[0])
         cob = reg.get("cobranca") if isinstance(reg.get("cobranca"), dict) else {}
-        saudacao = cob.get("saudacao") or (nome_rem.split()[0].capitalize() if nome_rem and "@" not in nome_rem else "") or "equipe"
+        primeiro = nome_rem.split()[0] if nome_rem and "@" not in nome_rem else ""
+        if re.match(r"(?i)(ascom|assessoria|imprensa|comunica|equipe|redação|redacao|contato)", primeiro):
+            primeiro = "equipe da " + " ".join(nome_rem.split()[1:]) if len(nome_rem.split()) > 1 else "equipe"
+        else:
+            primeiro = primeiro.capitalize()
+        saudacao = cob.get("saudacao") or primeiro or "equipe"
         assin = reg.get("assinatura") or TX.assinatura(de)
         link_pagina = f"{TA.FORM}/?t={reg['token']}" if reg.get("token") else ""
         tem_arquivo = bool(TA.imagens_do_email(msg, [])) or any((p.get_content_type() or "").startswith("video/") for p in msg.walk())
         pedido = (f"E-MAIL NOSSO (assunto): {assunto}\nLINK DA PÁGINA DA ASSESSORIA: {link_pagina or 'nenhum'}\n"
-                  f"ANEXOS NA RESPOSTA: {', '.join(anexos) or 'nenhum'}{' (tem fotos/vídeos)' if tem_arquivo else ''}\n\n"
+                  f"ANEXOS NA RESPOSTA: {', '.join(str(a.get('nome') if isinstance(a, dict) else a) for a in anexos) or 'nenhum'}{' (tem fotos/vídeos)' if tem_arquivo else ''}\n\n"
                   f"RESPOSTA DA ASSESSORIA ({nome_rem} <{de}>):\n{resposta[:4000]}")
         try:
             r = robo.enviar_claude(INSTRUCAO, pedido, FERR, max_tokens=1200)
@@ -304,6 +320,8 @@ def main():
                           "link": link_pagina, "n": 0, "proximo": (agora() + timedelta(days=INTERVALOS[0])).isoformat(timespec="minutes")})
         feitas[mid] = {"em": agora().isoformat(timespec="seconds"), "acao": acao, "de": de, "assunto": assunto[:120]}
         tratadas += 1
+        gravar(ARQ_FEITAS, feitas)          # grava a cada uma: se algo quebrar depois, não responde de novo
+        gravar(ARQ_ACOMP, acomp)
     gravar(ARQ_ACOMP, acomp)
     gravar(ARQ_FEITAS, dict(list(feitas.items())[-3000:]))
     imap.logout()
