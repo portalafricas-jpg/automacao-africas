@@ -1171,10 +1171,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "conteudoink.com.br",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; 550 5.4.1 Recipient address rejected: Access denied. For more information",
+   "situacao_antes": "parado"
   },
   {
    "email": "ketreycomunica@gmail.com",

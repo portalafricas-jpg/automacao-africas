@@ -124,5 +124,11 @@
   "endereco": "portalafricas@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b1c48d2.8800b29c.18c61e.500b.GMR@mx.google.com>": {
+  "em": "2026-12-11T16:04-03:00",
+  "endereco": "kelly.santos@conteudoink.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [BN3PEPF00022BCE.namprd03.prod.outlook.com 2026-12-11T19:02:42.954Z 08DF515FE62C106D]"
  }
 }
