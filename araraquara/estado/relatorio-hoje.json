@@ -1984,10 +1984,18 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária x Bragantino pela semi do Paulista Feminino"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Fluminense anuncia a saída de Paulo Henrique Ganso",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Saída de Ganso do Fluminense: clube de fora da lista de quatro grandes de SP, sem ligação direta com Araraquara. Notícia nacional sem efeito local; bastidor de contratação fora da régua."
   }
  ],
  "resumo": {
-  "nota baixa": 99,
+  "nota baixa": 100,
   "na fila": 46,
   "repetida": 57,
   "sem foto": 2,
