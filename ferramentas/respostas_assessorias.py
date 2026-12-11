@@ -114,16 +114,16 @@ Tipos:
 - vai_mandar: prometeu mandar ou vai falar com alguém ("em breve", "vou falar com a curadora"). Agradeça e diga que
   ficamos no aguardo.
 - material: mandou fotos, vídeos ou texto por e-mail. Agradeça, diga que o material já vai para a matéria e para as redes,
-  e peça com jeito que da próxima vez enviem pela página (link abaixo, quando houver), porque lá também escolhem as redes
-  e o collab. Nunca peça material por e-mail.
+  e peça com jeito que da próxima vez enviem pela página de material da pauta, porque lá também escolhem as redes e o
+  collab. Nunca peça material por e-mail. Não escreva o link: ele é posto depois, com a explicação de qual página é.
 - pergunta: dúvida simples. Responda com o protocolo: material para as redes (fotos, vídeos, collab): até 24 horas pela
   página; entrevista em vídeo para o canal do YouTube: prazo de 7 dias, gravada com o celular deitado, de 3 a 4 minutos
   ou mais, com as perguntas sugeridas na página (podem mudar e acrescentar); vídeo-convite: celular em pé, de 20 a 60
   segundos. Diga sempre que, se precisarem de mais prazo, é só avisar. Tudo é gratuito.
-- contato_pessoal: pediu WhatsApp, telefone, reunião, conversa ou fez proposta. Responda que vamos entrar em contato em
+- contato_pessoal: pediu WhatsApp, telefone, reunião, conversa, mais informações ou dados que só a direção pode dar, ou fez proposta. Responda que vamos entrar em contato em
   breve e que o nosso WhatsApp é {WHATS}, podem chamar também.
 - nao_interesse: não quer ou pediu para sair da lista. Agradeça e confirme que não vai mais receber.
-- outro: responda com bom senso, sem prometer nada que não está aqui.
+- outro: algo que depende de decisão da direção. Responda que recebemos e que vamos dar retorno em breve, sem prometer nada.
 Nunca invente prazos, valores ou promessas além destes. Entregue com a ferramenta resposta_assessoria."""
 
 
@@ -149,7 +149,8 @@ def responder(de, assunto, texto, saudacao, assin, responder_a, extra_link="", c
         return
     corpo = f"Olá, {saudacao}!\n\n{texto.strip()}"
     if extra_link and extra_link not in corpo:
-        corpo += f"\n\n👉 {extra_link}"
+        corpo += (f"\n\nA página para enviar as fotos, os vídeos e escolher o collab desta pauta é esta (não é a página de "
+                  f"cadastro, é a de material desta matéria):\n👉 {extra_link}")
     corpo += f"\n\nUm abraço,\n{assin} | Equipe Áfricas Play\nredacao@africas.com.br · WhatsApp {WHATS}"
     assunto = re.sub(r"\s+", " ", re.sub(r"\*+\s*SPAM\s*\*+\s*", "", assunto)).strip()
     if not re.match(r"(?i)re:", assunto):
@@ -299,7 +300,9 @@ def main():
             primeiro = primeiro.capitalize()
         saudacao = cob.get("saudacao") or primeiro or "equipe"
         assin = reg.get("assinatura") or TX.assinatura(de)
-        link_pagina = f"{TA.FORM}/?t={reg['token']}" if reg.get("token") else ""
+        token = reg.get("token") or next((ler(a, {}).get("token") for a in sorted(glob.glob(os.path.join(PASTA, "emails", "enviados", "*.json")), reverse=True)
+                                          if ler(a, {}).get("para") == de and ler(a, {}).get("token")), "")
+        link_pagina = f"{TA.FORM}/?t={token}" if token else ""
         tem_arquivo = bool(TA.imagens_do_email(msg, [])) or any((p.get_content_type() or "").startswith("video/") for p in msg.walk())
         pedido = (f"E-MAIL NOSSO (assunto): {assunto}\nLINK DA PÁGINA DA ASSESSORIA: {link_pagina or 'nenhum'}\n"
                   f"ANEXOS NA RESPOSTA: {', '.join(str(a.get('nome') if isinstance(a, dict) else a) for a in anexos) or 'nenhum'}{' (tem fotos/vídeos)' if tem_arquivo else ''}\n\n"
@@ -316,6 +319,8 @@ def main():
         acomp = [a for a in acomp if a.get("tid") != tid]
         if tipo == "material":
             acao += ": " + guardar_material(msg, de, reg, f"Resposta da assessoria:\n{resposta}")
+        if tipo in ("contato_pessoal", "outro"):
+            AL.agendar(f"agenda-{mid}", f"Retorno: {nome_rem or de}", f"{r.get('resumo', '')}\n\nAssunto: {assunto}\nDe: {nome_rem} <{de}>\n\n{resposta[:800]}\n\nJá respondemos dizendo que vamos entrar em contato em breve.")
         if tipo == "contato_pessoal":
             AL.alerta(f"contato-{mid}", f"{nome_rem or de} pediu contato", f"{r.get('resumo', '')}\n\nAssunto: {assunto}\nDe: {de}\n\n{resposta[:600]}")
             TA.cartao_painel(tid, "Pedido de contato de assessoria", assunto, f"{r.get('resumo', '')} · De: {nome_rem} <{de}>. Já respondemos que vamos entrar em contato e mandamos o nosso WhatsApp.", "Para responder")

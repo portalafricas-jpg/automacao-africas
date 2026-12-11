@@ -16,8 +16,8 @@ ARQ = os.path.join(PASTA, "estado", "alertas.json")
 DESTINO = "portalafricas@gmail.com"
 
 
-def _ics(titulo, texto, inicio):
-    fim = inicio + timedelta(minutes=15)
+def _ics(titulo, texto, inicio, minutos=15):
+    fim = inicio + timedelta(minutes=minutos)
     f = lambda d: d.strftime("%Y%m%dT%H%M%SZ")
     esc = lambda t: t.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
     return "\r\n".join([
@@ -27,6 +27,59 @@ def _ics(titulo, texto, inicio):
         f"ATTENDEE;CN=Washington;RSVP=FALSE;PARTSTAT=ACCEPTED:mailto:{DESTINO}",
         "BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{esc(titulo)}", "TRIGGER:-PT10M", "END:VALARM",
         "END:VEVENT", "END:VCALENDAR", ""])
+
+
+ARQ_AGENDA = os.path.join(PASTA, "estado", "agenda-washington.json")
+SP = timezone(timedelta(hours=-3))
+
+
+def proximo_horario():
+    """Dia útil seguinte (sábado e domingo vão para segunda), a partir das 9h, de 10 em 10 minutos (Washington, 10/12)."""
+    ag = {}
+    try:
+        ag = json.load(open(ARQ_AGENDA, encoding="utf-8"))
+    except Exception:
+        pass
+    dia = datetime.now(SP).date() + timedelta(days=1)
+    while dia.weekday() >= 5:
+        dia += timedelta(days=1)
+    usados = sum(1 for v in ag.values() if v.get("dia") == dia.isoformat())
+    inicio = datetime(dia.year, dia.month, dia.day, 9, 0, tzinfo=SP) + timedelta(minutes=10 * usados)
+    return inicio, ag
+
+
+def _convite(titulo, texto, inicio, minutos=10):
+    senha = (os.environ.get("GMAIL_SENHA_APP") or "").replace(" ", "").strip()
+    if not senha:
+        print("  Agenda/alerta não enviado: falta GMAIL_SENHA_APP.")
+        return False
+    msg = EmailMessage()
+    msg["From"] = "Agenda Áfricas <redacao@africas.com.br>"
+    msg["To"] = DESTINO
+    msg["Subject"] = f"🗓 {titulo}"
+    msg["Date"] = formatdate(localtime=False)
+    msg["Message-ID"] = make_msgid(domain="africas.com.br")
+    msg.set_content(texto)
+    msg.add_attachment(_ics(titulo, texto, inicio.astimezone(timezone.utc), minutos).encode("utf-8"), maintype="text",
+                       subtype="calendar", params={"method": "REQUEST"}, filename="agenda.ics")
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=60) as s:
+        s.login(os.environ["GMAIL_CONTA"], senha)
+        s.send_message(msg)
+    return True
+
+
+def agendar(chave, titulo, texto):
+    """Põe na agenda do Washington o retorno que depende dele (dia útil seguinte, 9h, 9h10, 9h20...). Uma vez por chave."""
+    inicio, ag = proximo_horario()
+    if chave in ag:
+        return False
+    if _convite(titulo, texto, inicio):
+        ag[chave] = {"dia": inicio.date().isoformat(), "hora": inicio.strftime("%H:%M"), "titulo": titulo}
+        os.makedirs(os.path.dirname(ARQ_AGENDA), exist_ok=True)
+        json.dump(dict(list(ag.items())[-500:]), open(ARQ_AGENDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"  Na agenda do Washington: {inicio:%d/%m %H:%M} · {titulo}")
+        return True
+    return False
 
 
 def alerta(chave, titulo, texto):

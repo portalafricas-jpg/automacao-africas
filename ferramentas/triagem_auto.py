@@ -526,6 +526,12 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
         # 10/12/2026: o Araraquara News não responde ninguém, mas proposta comercial, anúncio e convite de verdade vão
         # para o painel do Washington (caso DPZ / Governo de SP pedindo valores de anúncio)
         if c.get("convite_real") or (c.get("tipo") == "nao_pauta" and re.search(r"anúnci|anunci|m[ií]dia|cpm|or[cç]amento|valores|tabela|proposta|patroc|publicidade|campanha", assunto + " " + texto[:3000], re.I)):
+            try:
+                import alerta_celular as AL
+                AL.agendar(f"agenda-{tid}", f"Araraquara News: responder {nome_rem or de}", f"{c.get('resumo', '')}\n\nAssunto: {assunto}\nDe: {nome_rem} <{de}>")
+                AL.alerta(f"an-{tid}", f"Araraquara News: {assunto[:60]}", f"{c.get('resumo', '')} · De: {nome_rem} <{de}>")
+            except Exception as e:
+                print(f"  Agenda não marcada ({type(e).__name__})")
             cartao_painel(tid, "Araraquara News: para você responder", c.get("titulo_pauta") or assunto,
                           f"{c.get('resumo', '')} · De: {nome_rem} <{de}>, {data}. Resposta sugerida: {c.get('resposta_sugerida') or '—'}", "Para responder")
             return "an:painel"
@@ -536,6 +542,11 @@ def tratar(imap, num, tid, de, para_arq, cadastro, recebeu, proc):
 
     if acao == "painel_resposta":
         if c.get("convite_real") and not c.get("araraquara"):
+            try:
+                import alerta_celular as AL
+                AL.agendar(f"agenda-{tid}", f"Responder convite: {nome_rem or de}", f"{c.get('resumo', '')}\n\nAssunto: {assunto}\nDe: {nome_rem} <{de}>\nResposta sugerida: {c.get('resposta_sugerida') or '—'}")
+            except Exception as e:
+                print(f"  Agenda não marcada ({type(e).__name__})")
             cartao_painel(tid, "Convite para responder", c.get("titulo_pauta") or assunto,
                           f"{c.get('resumo', '')} · De: {nome_rem} <{de}>, {data}. Resposta sugerida: {c.get('resposta_sugerida') or '—'}", "Para responder")
             # 10/12/2026 (caso Alice Buratto): convite que traz release com protagonismo negro também vira matéria
