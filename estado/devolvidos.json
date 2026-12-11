@@ -130,5 +130,11 @@
   "endereco": "kelly.santos@conteudoink.com.br",
   "acao": "inválido: não recebe mais",
   "motivo": "smtp; 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [BN3PEPF00022BCE.namprd03.prod.outlook.com 2026-12-11T19:02:42.954Z 08DF515FE62C106D]"
+ },
+ "<6b1c54f1.5e4c064b.8c3d1.b032.GMR@mx.google.com>": {
+  "em": "2026-12-11T17:03-03:00",
+  "endereco": "andreavitoriaalesandronissel@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
