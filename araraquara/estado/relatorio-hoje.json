@@ -4512,12 +4512,52 @@
    "categoria": "policial",
    "destino": "na fila",
    "detalhe": "nota 6: Veículo suspeito de clonagem em Araraquara, investigação da GCM. Crime na cidade vai para policial, com a cidade no título. Fato local de interesse, mas sem prisão ou prazo; nota moderada."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Câmara de Ibaté homenageia quatro profissionais da segurança pública e da Defesa Civil",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Homenagem protocolar da Câmara de Ibaté, sem efeito direto na vida do morador; fica na faixa de 0 a 4 de homenagem protocolar, mas dá um pouco de contexto de segurança e Defesa Civil."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Operação Natal prende cinco pessoas e apreende drogas, armas e munições na região",
+   "fonte": "Portal Morada",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Operação policial com cinco presos e apreensão de drogas e armas na região (Matão e cidades vizinhas). Ocorrência policial em cidade da região vale nota 7."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Novela de renovação entre Fluminense e Ganso se aproxima de um desfecho",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Novela de renovação do Fluminense (Ganso) não tem ligação com Araraquara nem é do Ferroviária ou dos quatro grandes de SP; fora da régua."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "TOR apreende 540 quilos de cocaína escondidos em carga de carne na Washington Luís",
+   "fonte": "Portal Morada",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Crime de tráfico com grande apreensão (540 kg de cocaína) e prisão em flagrante na Washington Luís, rodovia que corta a região. Crime vai para policial; a cidade do fato é Itirapina, citada no"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Espetáculo gratuito de circo e palhaçaria será apresentado no Sesc Araraquara neste sábado",
+   "fonte": "Portal Morada",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Espetáculo gratuito no Sesc Araraquara neste sábado, com data, local e atração. Agenda cultural útil."
   }
  ],
  "resumo": {
   "repetida": 192,
-  "na fila": 105,
-  "nota baixa": 211,
+  "na fila": 108,
+  "nota baixa": 213,
   "sem foto": 6,
   "publicada": 27,
   "não abriu": 10,
