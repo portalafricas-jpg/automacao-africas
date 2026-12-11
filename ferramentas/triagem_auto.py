@@ -749,6 +749,10 @@ def main():
                 reproc.discard(tid)
                 gravar(ARQ_REPROCESSAR, sorted(reproc))
         cuidar_esperas(imap)
+        try:
+            AN.responder_publicadas()      # Araraquara News: agradecimento com link quando a matéria entra no site
+        except Exception as e:
+            print("Agradecimentos do Araraquara News: erro", e)
     finally:
         try:
             imap.logout()

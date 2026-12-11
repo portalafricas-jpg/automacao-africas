@@ -42,6 +42,8 @@ ARQ_FILA = os.path.join(AQUI, "estado", "fila-pronta-email.json")
 ARQ_PUBLICADAS = os.path.join(AQUI, "estado", "publicadas.json")
 PASTA_GUIAS = os.path.join(AQUI, "guias")
 PASTA_MATERIAS = os.path.join(AQUI, "materias")
+PASTA_RESP = os.path.join(AQUI, "estado", "respostas-esperando")   # agradecimentos com link, esperando a matéria entrar no site
+RSS_SITE = "https://www.araraquaranews.com.br/noticias.xml"
 CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao"]
 TEMAS_FOTO = ["policia", "transito", "educacao", "saude", "prefeitura", "regiao", "emprego", "cidade", "nenhum"]
 NOTA_MINIMA = 6
@@ -326,4 +328,59 @@ def tratar(msg, de, assunto, contexto, links, fotos_preparadas, conferir_fotos, 
         feitas.append(f"{pronta['categoria']}: {pronta['titulo']}")
         print(f"  Araraquara News: matéria pronta na fila ({pronta['categoria']}{', sai ' + pronta['publicar_em'] if pronta['publicar_em'] else ''}): {pronta['titulo']}")
     gravar(ARQ_FILA, fila[-300:])
+    if feitas and de and "araraquaranews" not in de and "africas" not in de:
+        # 11/12/2026 (Washington): o Araraquara News agradece com o link quando a matéria entra no ar
+        from email.utils import parseaddr
+        from email.header import decode_header, make_header
+        nome = str(make_header(decode_header(parseaddr(msg.get("From", ""))[0] or "")))
+        gravar(os.path.join(PASTA_RESP, f"{agora():%Y%m%d%H%M%S}-{slug(de, 30)}.json"),
+               {"de": de, "nome": nome, "assunto": assunto, "responder_a": (msg.get("Message-ID") or "").strip(),
+                "titulos": [f.split(": ", 1)[1] for f in feitas], "criado_em": agora().isoformat(timespec="minutes")})
     return "an:publicar " + " | ".join(feitas)[:150] if feitas else "an:sem_materia"
+
+
+# ---------------------------------------------------------------- agradecimento com o link (11/12/2026)
+def _norm(t):
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def responder_publicadas():
+    """Quando a matéria da pauta entra no site do Araraquara News, agradece ao remetente com o link (pelo contato@)."""
+    import glob, html as H, xml.etree.ElementTree as ET
+    esperando = sorted(glob.glob(os.path.join(PASTA_RESP, "*.json")))
+    if not esperando:
+        return 0
+    try:
+        req = urllib.request.Request(RSS_SITE, headers={"User-Agent": "Mozilla/5.0"})
+        raiz = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+        no_site = {_norm(i.findtext("title")): i.findtext("link") for i in raiz.iter("item")}
+    except Exception as e:
+        print("RSS do Araraquara News não abriu agora:", e)
+        return 0
+    sys.path.insert(0, os.path.join(PASTA, "ferramentas"))
+    import textos_assessoria as TX
+    n = 0
+    for arq in esperando:
+        e = ler(arq, {})
+        links = [(t, no_site.get(_norm(t))) for t in e.get("titulos", [])]
+        if not all(l for _, l in links):
+            if (datetime.now(timezone.utc) - datetime.fromisoformat(e["criado_em"])).days >= 3:
+                os.remove(arq)          # não entrou no site em 3 dias: desiste sem responder
+            continue
+        nome = (e.get("nome") or "").split()[0].capitalize() if e.get("nome") and "@" not in e.get("nome") else "equipe"
+        lista = "\n".join(f"👉 {t}\n{l}" for t, l in links)
+        corpo = (f"Olá, {nome}!\n\nObrigado pelo envio. "
+                 + ("A matéria já está publicada" if len(links) == 1 else "As matérias já estão publicadas")
+                 + f" no Araraquara News:\n\n{lista}\n\nFicamos no aguardo das próximas pautas.\n\n"
+                 f"Um abraço,\nRedação Araraquara News\ncontato@araraquaranews.com.br")
+        assunto = re.sub(r"\s+", " ", e.get("assunto") or "pauta").strip()
+        gravar(os.path.join(PASTA, "emails", "fila-envio", f"an-agradece-{os.path.basename(arq)}"),
+               {"para": e["de"], "assunto": assunto if assunto.lower().startswith("re:") else "Re: " + assunto,
+                "texto": corpo, "html": TX.para_html(corpo), "assinatura": "Redação Araraquara News",
+                "de_endereco": "contato@araraquaranews.com.br", "de_nome": "Araraquara News",
+                "responder_a": e.get("responder_a", "")})
+        os.remove(arq)
+        n += 1
+        print(f"  Araraquara News: agradecimento com link para {e['de']}")
+    return n
