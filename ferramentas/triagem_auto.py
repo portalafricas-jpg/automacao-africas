@@ -327,7 +327,9 @@ def conferir_fotos(fotos, contexto, nomes_informados=None):
         if isinstance(f.get("indice"), int) and 0 <= f["indice"] < len(fotos[:8]):
             print(f"    foto {fotos[f['indice']][0][:50]}: {'usar' if f.get('usar') else 'NÃO usar'} ({(f.get('motivo') or '')[:300]})")
     for f in r.get("fotos", []):     # 10/12/2026 (Washington): falta de nome não trava; entra com crédito Divulgação, sem nome
-        if not f.get("usar") and f.get("problema") == "sem_identificacao":
+        # foto real da assessoria só fica de fora se não for foto real, estiver ruim ou for de outro assunto (Washington, 10/12:
+        # "mesmo se recebeu foto sem identificar coloque com Divulgação, não perca"; foto de grupo sem nomes entra)
+        if not f.get("usar") and f.get("problema") not in ("nao_e_foto_real", "ruim", "fora_da_pauta"):
             f["usar"], f["legenda"] = True, "Divulgação"
     ok = {f["indice"]: f for f in r.get("fotos", []) if f.get("usar") and isinstance(f.get("indice"), int) and 0 <= f["indice"] < len(fotos[:8])}
     ordem = sorted(ok, key=lambda i: (i != r.get("capa"), i))

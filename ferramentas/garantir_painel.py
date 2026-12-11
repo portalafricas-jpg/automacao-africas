@@ -47,7 +47,8 @@ ROBOS = [(ROBO, 25, "Números do painel"),
          ("painel-acoes.yml", 5, "Botões do painel"),
          ("ao-vivo.yml", 10, "Postagem rápida"),
          ("campanha-convites.yml", 6, "Campanha de convites"),
-         ("triagem.yml", 13, "Triagem automática do redacao@")]   # 09/12/2026: a cada 15 minutos   # 09/12/2026: 15 por hora, 2 por rodada
+         ("triagem.yml", 13, "Triagem automática do redacao@"),
+         ("video-assessoria.yml", 13, "Vídeo automático da assessoria")]   # 09/12/2026: a cada 15 minutos   # 09/12/2026: 15 por hora, 2 por rodada
 
 if __name__ == "__main__":
     for robo, minutos, nome in ROBOS:

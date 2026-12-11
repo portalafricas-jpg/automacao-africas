@@ -1,0 +1,52 @@
+name: Vídeo automático com o material da assessoria
+
+# 10/12/2026: monta sozinho o vídeo em pé (Reels/Shorts) com o vídeo bruto que a assessoria mandou (guardado no R2),
+# as fotos da matéria e a tela final padrão; alerta no celular com o link. Acionado pelo robô do portal
+# (ferramentas/garantir_painel.py) a cada 15 minutos; só trabalha quando há vídeo novo na fila.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-assessoria
+  cancel-in-progress: false
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tem vídeo na fila?
+        id: fila
+        run: python3 -c "import json;f=json.load(open('estado/videos-assessorias.json')) if __import__('os').path.exists('estado/videos-assessorias.json') else [];print('tem=' + ('sim' if any(not i.get('feito') and not i.get('erro') for i in f) else 'nao'))" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.fila.outputs.tem == 'sim'
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        if: steps.fila.outputs.tem == 'sim'
+        run: |
+          pip install -q pillow requests numpy "opencv-contrib-python-headless<5" cryptography
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Montar
+        if: steps.fila.outputs.tem == 'sim'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python video_assessoria.py
+      - name: Guardar
+        if: always() && steps.fila.outputs.tem == 'sim'
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/videos-assessorias.json estado/alertas.json 2>/dev/null || true
+          [ -d videos-assessorias ] && git add videos-assessorias
+          git diff --cached --quiet && exit 0
+          git commit -m "Vídeo da assessoria montado"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
+          exit 1
