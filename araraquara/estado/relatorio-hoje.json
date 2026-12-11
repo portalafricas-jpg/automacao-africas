@@ -488,14 +488,102 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "CIEE tem 27 vagas de estágio na região"
+  },
+  {
+   "hora": "09:32",
+   "titulo": "Incêndio atinge residência na Santa Lúcia, em Maceió; suspeito de provocar fogo é agredido por moradores",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:32",
+   "titulo": "Incêndio atinge casa na Santa Lúcia e suspeito de atear fogo é agredido por moradores",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Hotéis para pets em BH esperam lotação máxima no Natal, Ano-Novo e férias; veja opções na capital",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Hotéis para pets em Belo Horizonte: notícia de outra capital, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Primeiro C-390 Millennium para Holanda, Áustria e Suécia faz voo inaugural",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Primeiro voo do C-390 para Holanda, Áustria e Suécia: notícia nacional/internacional de defesa, sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Linha Décima realiza festa em homenagem a Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Festa em homenagem a Santa Lúcia: não se sabe se é Santa Lúcia de Araraquara; o material indica Linha Décima (Eco Regional), sem informação útil para a região de Araraquara e sem dados de data, loc"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Avião militar brasileiro aposenta gigante americano de 48 anos: Holanda começa a retirar seus Hercules após encomendar c",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Aposentadoria dos Hercules pela Holanda: notícia militar nacional sem efeito direto na região."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Incêndio destrói residência no bairro Santa Lúcia; homem suspeito de provocar fogo é agredido por moradores",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio no bairro Santa Lúcia: a cidade não é informada no título e não há indicação de que seja Araraquara; sem confirmação de cidade da região, não entra."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Clube Fênix Alagoana vai ressurgir em 2027, em Marechal Deodoro",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube Fênix Alagoana em Marechal Deodoro (Alagoas): fora da região."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Um contrato, três forças aéreas: o primeiro Embraer C-390 do programa europeu já está no ar",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do C-390 para a Europa (item 2 e item 4): notícia de defesa nacional, sem efeito direto em Araraquara; repetida entre as notícias novas."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Terra da Padroeira anima o domingo com Kelvin Araujo e outras atrações",
+   "fonte": "Busca Tabatinga",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: trata-se de divulgação de programa de TV (atrações de um programa da TV Aparecida, de Aparecida-SP), sem fato noticioso relevante para Araraquara e região. Não há evento aberto ao público co"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Rumo ao Natal leva show grátis ao Museu Ferroviário neste sábado",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Rumo ao Natal leva show grátis ao Museu Ferroviário"
   }
  ],
  "resumo": {
-  "nota baixa": 21,
+  "nota baixa": 27,
   "na fila": 15,
-  "repetida": 12,
+  "repetida": 15,
   "sem foto": 1,
-  "recusada pelo redator": 3,
-  "publicada": 9
+  "recusada pelo redator": 4,
+  "publicada": 10
  }
 }
