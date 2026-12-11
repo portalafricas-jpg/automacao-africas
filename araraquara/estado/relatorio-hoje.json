@@ -1464,15 +1464,55 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária anuncia o meio-campista Bernardo para 2027"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Ibaté abre inscrições para estágio em Pedagogia em dezembro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Abertura de inscrições para estágio em Pedagogia em Ibaté. Não é edital burocrático com muitas vagas nem serviço de grande alcance; informação de pouca utilidade ampla."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Homem suspeito de atear fogo em residência é agredido por moradores no bairro Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia de Divinópolis (fora da região de governo de Araraquara), fato sem tragédia de alcance regional para o morador daqui; é caso de agressão pós-crime sem vínculo com Araraquara. Não entra."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Homem que vendia drogas por ‘delivery’ é preso no Santa Lúcia, em Divinópolis",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Ocorrência de Divinópolis (MG), fora da região de Araraquara, sem efeito direto aqui. Não entra."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Estação Natal 2026 segue neste fim de semana com passeio de trenzinho e variados shows musicais",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Estação Natal 2026 com trenzinho e shows. Evento aparentemente de outra cidade (realnews.com.br), sem local identificado em Araraquara ou região no resumo. Ausência de data, local e horário confirm"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Câmara aprova regras para carrinhos e food trucks",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara aprova regras para carrinhos e food trucks"
   }
  ],
  "resumo": {
-  "nota baixa": 71,
+  "nota baixa": 75,
   "na fila": 33,
   "repetida": 42,
   "sem foto": 1,
   "recusada pelo redator": 9,
-  "publicada": 25,
+  "publicada": 26,
   "não abriu": 2
  }
 }
