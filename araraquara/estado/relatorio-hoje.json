@@ -1816,10 +1816,42 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Agenda cultural de Araraquara: feiras, shows e teatro"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Prefeitura de Ibaté abre inscrições para estágio remunerado em Pedagogia na 2ª",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Ibaté: estágio remunerado em Pedagogia é oportunidade de emprego útil, mas o título trata de abertura de inscrições com poucas vagas e sem detalhe de número; nota baixa, sem efeito amplo."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Casa Afro promove oficina de contação de histórias em dezembro",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "4: Oficina de contação de histórias em Casa Afro: tema de cultura negra, mas a notícia é de Guarulhos (fora da região), sem ligação com Araraquara."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "STJD adia julgamento de Vitor Roque, do Palmeiras; entenda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Adiamento de julgamento do STJD envolvendo Vitor Roque (Palmeiras): notícia de bastidor/processo do clube, sem informação do próximo jogo; abaixo da régua."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Yuri Alberto consegue liminar e rescinde contrato com Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Yuri Alberto rescinde com Corinthians: bastidor e vida interna do clube, sem jogo, escalação ou contratação; régua manda nota 0 a 5 para fofoca/bastidor, mantendo baixa."
   }
  ],
  "resumo": {
-  "nota baixa": 90,
+  "nota baixa": 94,
   "na fila": 38,
   "repetida": 54,
   "sem foto": 2,
