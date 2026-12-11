@@ -1293,16 +1293,20 @@
    "email": "claudiaalexandre.jornalista@gmail.com",
    "nome": "Claudia Alexandre",
    "primeiro": "Claudia",
-   "status": "pendente",
-   "assinatura": "Ricardo Martins"
+   "status": "na fila de envio",
+   "assinatura": "Ricardo Martins",
+   "arquivo": "2026-12-11-convite-g3-claudiaalexandre-jornalista-gmail-com.json",
+   "enviado_em": "2026-12-11T10:17:37-03:00"
   },
   {
    "grupo": 3,
    "email": "cleia.pereira@udesc.br",
    "nome": "Cleia Pereira",
    "primeiro": "Cleia",
-   "status": "pendente",
-   "assinatura": "Ricardo Martins"
+   "status": "na fila de envio",
+   "assinatura": "Ricardo Martins",
+   "arquivo": "2026-12-11-convite-g3-cleia-pereira-udesc-br.json",
+   "enviado_em": "2026-12-11T10:17:37-03:00"
   },
   {
    "grupo": 3,
