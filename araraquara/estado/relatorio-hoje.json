@@ -1920,12 +1920,28 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras: dia a dia de lesionado e fisioterapia, sem informação de jogo confirmada; fora da régua de nota 6."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Paulistão: Ferroviária acerta chegada de Bernardo ex-Guarani",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Contratação da Ferroviária já coberta na matéria 'Ferroviária anuncia meio-campista Bernardo, ex-Brusque'. Nesta versão há apenas o mesmo fato (acerto de chegada e histórico no Brusque), sem informaçã"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Justiça concede liminar a Yuri Alberto e exige liberação pelo Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Liminar concedida a Yuri Alberto desvinculando-o do Corinthians é fato novo (decisão judicial após audiência sem acordo) e não aparece no portal nos últimos 3 dias. Esporte de grande clube pau"
   }
  ],
  "resumo": {
   "nota baixa": 97,
-  "na fila": 42,
-  "repetida": 56,
+  "na fila": 43,
+  "repetida": 57,
   "sem foto": 2,
   "recusada pelo redator": 11,
   "publicada": 30,
