@@ -106,5 +106,11 @@
   "endereco": "secretaria@camisaverdebranco.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b1c33bc.5c64fba5.18d7a2.f707.GMR@mx.google.com>": {
+  "em": "2026-12-11T14:33-03:00",
+  "endereco": "ivanamaral@yahoo.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "5.0.0"
  }
 }
