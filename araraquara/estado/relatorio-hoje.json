@@ -32,10 +32,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Alerta meteorológico nacional de tempestade para 11 estados e 2.936 cidades; sem ligação direta com Araraquara e região, sem informação local específica. Notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "05:17",
+   "titulo": "Previsão do tempo em Araraquara hoje: veja como fica o clima nesta sexta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:17",
+   "titulo": "Araraquara e região: sol de manhã e chuva forte à tarde",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão de chuva forte em Araraquara e região, com sol de manhã e chuva à tarde. Serviço útil (previsão de chuva forte), categoria clima em cotidiano. Não é repetida: a previsão de tempestade"
   }
  ],
  "resumo": {
   "nota baixa": 3,
-  "na fila": 1
+  "na fila": 2,
+  "repetida": 1
  }
 }
