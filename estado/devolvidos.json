@@ -1,0 +1,86 @@
+{
+ "<6b1a9869.680c09ba.28bbb0.019b.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "contato@unidosdoviradouro.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; DNS Error: DNS type 'mx' lookup of unidosdoviradouro.com.br responded with code NXDOMAIN"
+ },
+ "<6b1a986a.30a6c0f5.9dce8.8b91.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "presidencia@unidosdoviradouro.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; DNS Error: DNS type 'mx' lookup of unidosdoviradouro.com.br responded with code NXDOMAIN"
+ },
+ "<20261210120247.B7B2FAE0905@arnie0108.email.locaweb.com.br>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "riocarnaval@riocarnaval.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 552 5.2.2"
+ },
+ "<6b1a9f7a.87eccbcf.2a963a.5861.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "beija-flor@ibeija-flor.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; DNS Error: DNS type 'mx' lookup of ibeija-flor.com.br responded with code NXDOMAIN"
+ },
+ "<6b1a9f7b.4c91ae64.0853.0802.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "contato@unidosdatijuca.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; DNS Error: DNS type 'mx' lookup of unidosdatijuca.com.br responded with code NXDOMAIN"
+ },
+ "<6b1aa305.4a3fee26.252602.d3a6.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "secretaria@salgueiro.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550 5.1.1 <secretaria@salgueiro.com.br>: Recipient address rejected: User unknown in virtual mailbox table"
+ },
+ "<6b1aa675.6d0b7f16.1ed897.3e7e.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "canalmocidade@gmail.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
+ },
+ "<6b1ab109.62796483.14e94d.ea48.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "imprensa@uniaodemarica.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550 5.1.1 <imprensa@uniaodemarica.com.br>: Recipient address rejected: User unknown"
+ },
+ "<6b1ac298.c8ea71cf.11418.dfab.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "comunicacao@manchacarnaval.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; DNS Error: DNS type 'mx' lookup of manchacarnaval.com.br responded with code NXDOMAIN"
+ },
+ "<6b1ac5cc.ea6f221c.1a58dd.0213.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "contato@academicosdotucuruvi.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; DNS Error: DNS type 'mx' lookup of academicosdotucuruvi.com responded with code NXDOMAIN"
+ },
+ "<6b1afae4.d4d29a3d.1e965c.099c.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "anacmcalves02@gmail.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
+ },
+ "<6b1b0da7.fc3ef914.28e3c9.4e87.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "jaaimprensa@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b1be678.c917c4d8.34db6c.63be.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "xaracamisa@yahoo.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "5.0.0"
+ },
+ "<6b1c00c0.a5b30ad4.7772.271c.GMR@mx.google.com>": {
+  "em": "2026-12-11T10:58-03:00",
+  "endereco": "limaprojetoforadecampo@gmail.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
+ }
+}

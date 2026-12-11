@@ -186,13 +186,14 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": "",
+   "obs": "e-mail devolvido em 11/12: smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please",
    "mesma_pessoa": [
     "anacmcalves@gmail.com"
-   ]
+   ],
+   "situacao_antes": "parado"
   },
   {
    "email": "ana@comtato.co",
@@ -357,10 +358,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "yahoo.com.br",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: 5.0.0",
+   "situacao_antes": "parado"
   },
   {
    "email": "casadospneusararaquara@gmail.com",
@@ -580,10 +582,11 @@
    "tipo": "assessoria",
    "instagram": "@daniel_sal94",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please",
+   "situacao_antes": "parado"
   },
   {
    "email": "danivilasboas06@gmail.com",
@@ -4739,12 +4742,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "@uniaodemaricaoficial",
    "empresa": "uniaodemarica.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista de convidados do Drive (28/11/2026)",
-   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026)"
+   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026) · e-mail devolvido em 11/12: smtp; 550 5.1.1 <imprensa@uniaodemarica.com.br>: Recipient address rejected: Use",
+   "situacao_antes": "convidado"
   },
   {
    "email": "contato@unidosdatijuca.com.br",
@@ -4754,12 +4758,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "@gresutijuca",
    "empresa": "unidosdatijuca.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista de convidados do Drive (28/11/2026)",
-   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026)"
+   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026) · e-mail devolvido em 11/12: smtp; DNS Error: DNS type 'mx' lookup of unidosdatijuca.com.br responded with co",
+   "situacao_antes": "convidado"
   },
   {
    "email": "unidosdatijuca.web@gmail.com",
@@ -4799,12 +4804,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "@unidosdoviradouro",
    "empresa": "unidosdoviradouro.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista de convidados do Drive (28/11/2026)",
-   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026)"
+   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026) · e-mail devolvido em 11/12: smtp; DNS Error: DNS type 'mx' lookup of unidosdoviradouro.com.br responded with",
+   "situacao_antes": "convidado"
   },
   {
    "email": "secretaria@academicosdotatuape.com.br",
@@ -4829,12 +4835,13 @@
    "grupo": "escola_samba_sp",
    "instagram": "@academicosdotucuruvi",
    "empresa": "academicosdotucuruvi.com",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista de convidados do Drive (28/11/2026)",
-   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026)"
+   "obs": "e-mail da lista do Washington; o site oficial não mostra e-mail para conferir (28/11/2026) · e-mail devolvido em 11/12: smtp; DNS Error: DNS type 'mx' lookup of academicosdotucuruvi.com responded with",
+   "situacao_antes": "convidado"
   },
   {
    "email": "estreladoterceiromilenio@gmail.com",
@@ -4986,12 +4993,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "",
    "empresa": "riocarnaval.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista das escolas do Washington (07/12/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; 552 5.2.2",
+   "situacao_antes": "convidado"
   },
   {
    "email": "contato@portodapedra.com.br",
@@ -5033,12 +5041,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "@unidosdoviradouro",
    "empresa": "unidosdoviradouro.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista das escolas do Washington (07/12/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; DNS Error: DNS type 'mx' lookup of unidosdoviradouro.com.br responded with",
+   "situacao_antes": "convidado"
   },
   {
    "email": "beija-flor@ibeija-flor.com.br",
@@ -5048,12 +5057,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "@beijafloroficial",
    "empresa": "ibeija-flor.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista das escolas do Washington (07/12/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; DNS Error: DNS type 'mx' lookup of ibeija-flor.com.br responded with code",
+   "situacao_antes": "convidado"
   },
   {
    "email": "secretaria@salgueiro.com.br",
@@ -5063,12 +5073,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "@salgueirooriginal",
    "empresa": "salgueiro.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista das escolas do Washington (07/12/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; 550 5.1.1 <secretaria@salgueiro.com.br>: Recipient address rejected: User",
+   "situacao_antes": "convidado"
   },
   {
    "email": "canalmocidade@gmail.com",
@@ -5078,12 +5089,13 @@
    "grupo": "escola_samba_rj",
    "instagram": "@mocidadeoficial",
    "empresa": "gmail.com",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista das escolas do Washington (07/12/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please",
+   "situacao_antes": "convidado"
   },
   {
    "email": "marinodiretordecarnaval@gmail.com",
@@ -5198,12 +5210,13 @@
    "grupo": "escola_samba_sp",
    "instagram": "@manchacarnaval",
    "empresa": "manchacarnaval.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 1,
    "verificado": false,
    "origem": "lista das escolas do Washington (07/12/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 11/12: smtp; DNS Error: DNS type 'mx' lookup of manchacarnaval.com.br responded with co",
+   "situacao_antes": "convidado"
   },
   {
    "email": "secretaria@unidosdevilamaria.com.br",
