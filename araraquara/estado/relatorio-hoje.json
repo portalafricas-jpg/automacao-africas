@@ -2152,10 +2152,26 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "5: Crime com vítimas (3 mortes na Santa Casa de Araraquara) é policial, mas a notícia não tem ligação direta com a cidade no título e a régua de crime grave pede 9-10; aqui o fato é a decisão judicial"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Juventude encaminha contratação de meia ex-Santos e São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de clube do Rio Grande do Sul (Juventude) sobre contratação, sem ligação com Araraquara e região; não é um dos quatro grandes de SP nem Ferroviária."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Jogo das Estrelas de Zico será realizado no Pacaembu",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Jogo das Estrelas de Zico no Pacaembu é evento nacional/paulistano sem efeito direto em Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 115,
+  "nota baixa": 117,
   "na fila": 48,
   "repetida": 60,
   "sem foto": 2,
