@@ -4408,11 +4408,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor e briga de empresário com diretoria do Corinthians (rescisão, ataque à diretoria): fofoca e bastidor de clube, nota 0."
+  },
+  {
+   "hora": "21:47",
+   "titulo": "Marcelo Portugal Gouvêa é o novo Presidente do São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "São Paulo vence Palmeiras e fica a um empate da final do Paulistão Feminino",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 8: Jogo do São Paulo (um dos quatro grandes) com resultado e pós-jogo de semifinal do Paulistão Feminino, com informação do jogo da volta (data e local). Resultado de jogo com informação útil; no"
   }
  ],
  "resumo": {
-  "repetida": 185,
-  "na fila": 103,
+  "repetida": 186,
+  "na fila": 104,
   "nota baixa": 207,
   "sem foto": 6,
   "publicada": 27,
