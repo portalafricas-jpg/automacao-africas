@@ -1555,16 +1555,20 @@
    "email": "gabriel_pacheco_victal@hotmail.com",
    "nome": "Gabriel de Oliveira",
    "primeiro": "Gabriel",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-11-convite-g3-gabriel-pacheco-victal-hotmail-com.json",
+   "enviado_em": "2026-12-11T13:02:38-03:00"
   },
   {
    "grupo": 3,
    "email": "g4musicmgmt@outlook.com.br",
    "nome": "Gabriel Oliveira",
    "primeiro": "Gabriel",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-11-convite-g3-g4musicmgmt-outlook-com-br.json",
+   "enviado_em": "2026-12-11T13:02:38-03:00"
   },
   {
    "grupo": 3,
