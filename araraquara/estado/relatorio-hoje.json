@@ -1408,15 +1408,71 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Câmara aprova regras para comércio de comida na rua"
+  },
+  {
+   "hora": "14:17",
+   "titulo": "Documento solicita estudos para construção de acostamento e ciclovia na estrada de Bueno de Andrada",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:17",
+   "titulo": "Câmara aprova projetos com regras para comércio ambulante de alimentos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:17",
+   "titulo": "Homem é morto a tiros em Porto Ferreira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "LUZES DE NATAL COMPROMETEM VISÃO COM DESCONFORTO OCULAR ENTRE PESSOAS COM ASTIGMATISMO E FOTOSSENSIBILIDADE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Matéria de saúde genérica, sem ligação direta com Araraquara e sem serviço local; conteúdo de release/bem-estar sem informação útil para a cidade."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Palmeiras x Mamelodi Sundowns: onde assistir, escalações e arbitragem",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Palmeiras em jogo do Intercontinental com data e adversário, mas é notícia de pré-jogo de clube grande sem ligação direta com Araraquara; a régua dá nota 6 para próximo jogo com data, horário e esc"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Ferroviária apresenta quarto reforço para a temporada 2027",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Reforço da Ferroviária para a temporada 2027: notícia do clube da cidade, com efeito direto sobre o time local. Fato novo, não consta nos últimos 3 dias."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Ferroviária apresenta quarto reforço para a temporada 2027",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária anuncia o meio-campista Bernardo para 2027"
   }
  ],
  "resumo": {
-  "nota baixa": 69,
-  "na fila": 32,
-  "repetida": 39,
+  "nota baixa": 71,
+  "na fila": 33,
+  "repetida": 42,
   "sem foto": 1,
   "recusada pelo redator": 9,
-  "publicada": 24,
+  "publicada": 25,
   "não abriu": 2
  }
 }
