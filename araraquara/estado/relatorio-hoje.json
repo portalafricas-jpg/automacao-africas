@@ -4568,11 +4568,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Morte do pai de ex-jogador (falecimento de São Paulo, sem ligação com Araraquara). Notas de falecimento não entram; a notícia também é nacional/sem efeito direto na região."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Araraquara recebe 3ª edição do Festival Instrumental Música Livre nos dias 11 e 12",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Festival instrumental gratuito/evento aberto em Araraquara nos dias 11 e 12 (agenda útil, com data). Não há matéria igual no portal nos últimos 3 dias; a notícia 'Jazz, chorinho e rock: festiv"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "“Duna” e “Vingadores” ganham sessões antecipadas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Cinema em Araraquara: sessões antecipadas de Duna e Vingadores, informação útil para o leitor (agenda de cinema da semana). Não é repetida das matérias do portal."
   }
  ],
  "resumo": {
   "repetida": 192,
-  "na fila": 109,
+  "na fila": 111,
   "nota baixa": 214,
   "sem foto": 6,
   "publicada": 27,
