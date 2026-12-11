@@ -1120,15 +1120,71 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Disputa comercial entre empresa e Prefeitura sobre dívida de R$ 19 milhões. Não há no texto informação de serviço ao morador nem fato de peso sobre a cidade; é briga contratual sem efeito direto cl"
+  },
+  {
+   "hora": "12:32",
+   "titulo": "Governo de SP entrega 60 km de duplicação na SP-318 e SP-255",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Educacao diz que nao ha falta de vagas no cer jacomina filippi sambiase",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Marcada [SEMPRE], mas o conteúdo é uma resposta da Educação sobre falta de vagas em CER de São José dos Campos? Sem título completo e sem fato útil claro; a notícia é de outro município (Jacom"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "OVALE: Moradores denunciam esgoto a céu aberto no Santa Lúcia, em SJC",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Esgoto a céu aberto em São José dos Campos: cidade fora da região de Araraquara e sem tragédia, rodovia ou engajamento com ligação aqui."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Polícia Militar prende suspeito de tráfico delivery e apreende drogas em Divinópolis",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Tráfico em Divinópolis (MG): fora de Araraquara e região, sem ligação com a cidade."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Vasco blinda assédio, valoriza joias da base e planeja oportunidades",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Vasco da Gama não é um dos quatro grandes de São Paulo; assunto de mercado e base sem informação de jogo, fora da régua."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Rayssa Leal manda recado a Yuri Alberto após impasse no Timão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Fofoca e bastidor do Corinthians (recado de torcedora ao atacante, impasse contratual): nota 0 pela régua de bastidor, sem jogo ou fato oficial."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Educacao diz que nao ha falta de vagas no cer jacomina filippi sambiase",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura diz que não há falta de vagas no CER Jacomina"
   }
  ],
  "resumo": {
-  "nota baixa": 54,
-  "na fila": 25,
-  "repetida": 32,
+  "nota baixa": 58,
+  "na fila": 26,
+  "repetida": 33,
   "sem foto": 1,
   "recusada pelo redator": 8,
-  "publicada": 18,
+  "publicada": 19,
   "não abriu": 2
  }
 }
