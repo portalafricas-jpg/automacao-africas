@@ -4424,10 +4424,26 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 8: Jogo do São Paulo (um dos quatro grandes) com resultado e pós-jogo de semifinal do Paulistão Feminino, com informação do jogo da volta (data e local). Resultado de jogo com informação útil; no"
+  },
+  {
+   "hora": "22:02",
+   "titulo": "Engavetamento com cinco veículos deixa uma pessoa ferida na Washington Luís, em São Carlos",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Marcelo Portugal Gouvêa é eleito presidente do São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
-  "repetida": 186,
+  "repetida": 188,
   "na fila": 104,
   "nota baixa": 207,
   "sem foto": 6,
