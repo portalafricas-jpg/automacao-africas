@@ -2136,10 +2136,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor do Palmeiras sobre pedido de camisa de jogador do Mamelodi. Não é informação de jogo, data, escalação ou resultado; não entra."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Diplomação dos novos membros do CACS-Fundeb é realizada em Matão",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Diplomação de conselheiros do CACS-Fundeb em Matão: ato protocolar, sem efeito direto na vida do morador; não é utilidade pública relevante. Título e resumo confusos, sem fato útil."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Caso Santa Casa Técnico investigado por 3 mortes na Santa Casa é solto com tornozeleira Juiz troca prisão por medidas ca",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "5: Crime com vítimas (3 mortes na Santa Casa de Araraquara) é policial, mas a notícia não tem ligação direta com a cidade no título e a régua de crime grave pede 9-10; aqui o fato é a decisão judicial"
   }
  ],
  "resumo": {
-  "nota baixa": 113,
+  "nota baixa": 115,
   "na fila": 48,
   "repetida": 60,
   "sem foto": 2,
