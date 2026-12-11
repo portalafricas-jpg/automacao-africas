@@ -1176,15 +1176,55 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Prefeitura diz que não há falta de vagas no CER Jacomina"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Documento solicita estudos para construcao de acostamento e ciclovia na estrada de bueno de andrada",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: [SEMPRE] Câmara/Prefeitura de Araraquara: documento sobre estudos para acostamento e ciclovia na estrada de Bueno de Andrada (estrada/rodovia, obra e mobilidade). Entra sempre, nota mínima 7. "
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Defesa Civil põe Araraquara em alerta para temporais até domingo",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Alerta da Defesa Civil para temporais em Araraquara até domingo: previsão de chuva forte é serviço útil e de segurança para a cidade. Não repete a matéria 'Previsão: sexta-feira de tempestade'"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "São Paulo fatura R$ 1,2 milhão com bônus de três atletas emprestados",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Bônus financeiro de empréstimos de atletas do São Paulo: bastidor financeiro e negócio do clube, sem jogo, contratação ou pós-jogo. Fica abaixo da régua de 6 para esporte dos grandes de SP."
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Terra da Padroeira recebe Kelvin Araujo e Eliane Camargo neste domingo",
+   "fonte": "Busca Tabatinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "4: Show de Kelvin Araujo e Eliane Camargo em Terra da Padroeira (Região em Destaque/Destake, sem indicação de cidade): não há local, horário nem indicação de gratuidade no resumo, e a origem parece se"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Documento solicita estudos para construcao de acostamento e ciclovia na estrada de bueno de andrada",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Vereador pede estudos para ciclovia em estrada de Bueno de Andrada"
   }
  ],
  "resumo": {
-  "nota baixa": 58,
-  "na fila": 26,
+  "nota baixa": 60,
+  "na fila": 28,
   "repetida": 33,
   "sem foto": 1,
   "recusada pelo redator": 8,
-  "publicada": 19,
+  "publicada": 20,
   "não abriu": 2
  }
 }
