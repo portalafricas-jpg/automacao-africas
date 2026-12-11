@@ -328,14 +328,94 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "CRAS de Trabiju promove 2º Encontro das Gestantes"
+  },
+  {
+   "hora": "08:17",
+   "titulo": "PAT de Araraquara abre 37 vagas nesta sexta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:17",
+   "titulo": "Jaboticabal abre concurso na Educação; salário chega a R$ 8,5 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:17",
+   "titulo": "CRAS de Trabiju promove 2º Encontro das Gestantes",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "CIEE tem 27 vagas de estágio na região; bolsa chega a R$ 1,5 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vagas de estágio do CIEE na região (serviço útil de emprego), com 27 vagas e bolsa de até R$ 1,5 mil. Não há matéria igual nos últimos 3 dias. Fonte Araraquara Agora sem crédito no texto; entr"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Quem faz gol? Sem Yuri e dupla, Seedorf perde artilharia do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: bastidor e reposição de elenco, sem data, horário, adversário ou escalação. Dia a dia de clube fora da régua (nota 0)."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Festas de fim de ano: Araraquara orienta sobre saúde mental",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Orientação de saúde mental nas festas de fim de ano pela Prefeitura de Araraquara (serviço de saúde útil à população). Entra como orientação de saúde."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Câmara de Sertãozinho abre concurso; salário chega a R$ 15,6 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso da Câmara de Sertãozinho, cidade fora da região de governo de Araraquara e sem tragédia ou engajamento. Não entra pela régua de cidades vizinhas."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Estado abre 98 vagas de pesquisador com salário de R$ 9 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Concurso estadual de pesquisador (98 vagas, R$ 9 mil) sem vínculo direto com a região. Abertura com muitas vagas, mas notícia estadual sem efeito local direto; nota baixa."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Festas de fim de ano: Araraquara orienta sobre saúde mental",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Fim de ano: Araraquara orienta sobre saúde mental"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Agenda cultural: Memórias d'Omar no Sesc com audiodescrição",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Agenda cultural: Memórias d'Omar no Sesc com audiodescrição"
   }
  ],
  "resumo": {
-  "nota baixa": 15,
-  "na fila": 10,
-  "repetida": 6,
+  "nota baixa": 18,
+  "na fila": 12,
+  "repetida": 9,
   "sem foto": 1,
   "recusada pelo redator": 3,
-  "publicada": 6
+  "publicada": 8
  }
 }
