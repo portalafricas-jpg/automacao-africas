@@ -213,5 +213,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 15h52 (materias/2026-12-11-olodum-anuncia-tema-do-carnaval-2027-no-pelourinho.json)",
   "em": "11/12/2026 15:22"
+ },
+ {
+  "id": "auto-unidos-da-tijuca-tera-ala-exclusiva-de-mulheres-trans",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/unidos-da-tijuca-tera-ala-exclusiva-de-mulheres-trans.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 18h47 (materias/2026-12-11-unidos-da-tijuca-tera-ala-exclusiva-de-mulheres-trans.json)",
+  "em": "11/12/2026 18:17"
  }
 ]
