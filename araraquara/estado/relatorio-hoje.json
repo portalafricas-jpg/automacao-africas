@@ -2168,10 +2168,50 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Jogo das Estrelas de Zico no Pacaembu é evento nacional/paulistano sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Cinco municípios receberão R$ 14,98 milhões",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia genérica de repasse a cinco municípios sem indicação clara de cidade da região de Araraquara nem efeito direto para o morador; fonte sem relação local evidente."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Com 90 mil árvores nas ruas, a Morada do Sol supera 25 capitais em qualidade de vida, incluindo São Paulo, e fica a 270 ",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Matéria de ranking/marketing de qualidade de vida de Morada do Sol (cidade fora da região), sem utilidade informativa para o morador de Araraquara."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Técnico investigado por 3 mortes na Santa Casa é solto com tornozeleira",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Caso de Santa Casa de outra cidade (não Araraquara): é investigação de mortes em hospital; fora da lista de cidades da região e sem efeito direto. Avaliar como caso de interesse só se for em Araraq"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Abel Ferreira e técnico do Mamelodi têm trajetórias parecidas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise/perfil de treinadores sem informação de jogo do dia a dia; não é próximo jogo com dados objetivos (data, horário, escalação) no resumo. Palmeiras x Mamelodi é jogo pelo Mundial, mas o texto"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "SPFC: Fundo de Marcelo Portugal Gouvêa espera captar R$ 500 MI",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e negócio interno do São Paulo FC (fundo de investimento de conselheiro/ex-dirigente); não é jogo, contratação nem notícia urgente. Nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 117,
+  "nota baixa": 122,
   "na fila": 48,
   "repetida": 60,
   "sem foto": 2,
