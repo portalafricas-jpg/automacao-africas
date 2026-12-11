@@ -1664,14 +1664,38 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Prefeitura convoca 53 agentes de saúde em dois anos"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Caravana de Natal da Coca-Cola em Ibaté muda para 22 de dezembro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caravana de Natal da Coca-Cola em Ibaté: mudança de data de evento gratuito na região (agenda útil com nova data). Ibaté está na lista de cidades da região; a data muda para 22 de dezembro, in"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Lucia - A luz sueca ilumina a época natalícia em Hanói.",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia internacional sobre festa sueca em Hanói, Vietnã (Vietnam.vn). Sem ligação com Araraquara e região; fora da linha editorial."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Caravana de Natal da Coca-Cola em Ibaté muda para 22 de dezembro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original não tem informação suficiente: o conteúdo recebido é apenas aviso de cookies do site, sem o fato (caravana de Natal da Coca-Cola em Ibaté), a nova data, horário, local ou detalhes do ev"
   }
  ],
  "resumo": {
-  "nota baixa": 83,
-  "na fila": 35,
+  "nota baixa": 84,
+  "na fila": 36,
   "repetida": 49,
   "sem foto": 2,
-  "recusada pelo redator": 9,
+  "recusada pelo redator": 10,
   "publicada": 28,
   "não abriu": 2
  }
