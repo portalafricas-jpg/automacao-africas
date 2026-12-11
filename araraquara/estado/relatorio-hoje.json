@@ -208,12 +208,36 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Bolsa Família: NIS final 2 recebe nesta sexta"
+  },
+  {
+   "hora": "07:17",
+   "titulo": "Tenistas de Araraquara são vice na Copa das Federações",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:17",
+   "titulo": "Natal Sem Fome: doe alimentos neste sábado (12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Naomi Kawahara Fonseca é destaque do karatê de Araraquara e conquista o título de campeã do ranking 2026 da Fedeesp",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Destaque de atleta de karatê de Araraquara, conquista de ranking estadual. Não é esporte dos grandes de SP nem Ferroviária; esporte amador da cidade tem pouco peso, mas trata de atleta local com tí"
   }
  ],
  "resumo": {
-  "nota baixa": 8,
+  "nota baixa": 9,
   "na fila": 8,
-  "repetida": 3,
+  "repetida": 5,
   "sem foto": 1,
   "recusada pelo redator": 2,
   "publicada": 4
