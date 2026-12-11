@@ -6,12 +6,13 @@
   {
    "estado": "rj",
    "nome": "Rio Carnaval (LIESA)",
-   "emails": [
-    "riocarnaval@riocarnaval.com.br"
-   ],
+   "emails": [],
    "instagram": [],
    "facebook": "",
-   "instagram_conferido": {}
+   "instagram_conferido": {},
+   "emails_invalidos": [
+    "riocarnaval@riocarnaval.com.br"
+   ]
   },
   {
    "estado": "rj",
@@ -57,10 +58,7 @@
   {
    "estado": "rj",
    "nome": "Unidos do Viradouro",
-   "emails": [
-    "contato@unidosdoviradouro.com.br",
-    "presidencia@unidosdoviradouro.com.br"
-   ],
+   "emails": [],
    "instagram": [
     "@unidosdoviradouro"
    ],
@@ -73,7 +71,11 @@
      "posts": 6383,
      "bio": "Perfil Oficial da Unidos do Viradouro \n🏆 Tetracampeã do Rio Carnaval - 1997, 2020, 2024 e 2026"
     }
-   }
+   },
+   "emails_invalidos": [
+    "contato@unidosdoviradouro.com.br",
+    "presidencia@unidosdoviradouro.com.br"
+   ]
   },
   {
    "estado": "rj",
@@ -99,8 +101,7 @@
    "estado": "rj",
    "nome": "Unidos da Tijuca",
    "emails": [
-    "unidosdatijuca.web@gmail.com",
-    "contato@unidosdatijuca.com.br"
+    "unidosdatijuca.web@gmail.com"
    ],
    "instagram": [
     "@gresutijuca"
@@ -114,14 +115,15 @@
      "posts": 9012,
      "bio": "Perfil oficial do GRES Unidos da Tijuca.\nFundada em 31 de dezembro de 1931.\nCampeã do Carnaval Carioca:1936•2010•2012•2014 🏆"
     }
-   }
+   },
+   "emails_invalidos": [
+    "contato@unidosdatijuca.com.br"
+   ]
   },
   {
    "estado": "rj",
    "nome": "Beija-Flor de Nilópolis",
-   "emails": [
-    "beija-flor@ibeija-flor.com.br"
-   ],
+   "emails": [],
    "instagram": [
     "@beijafloroficial"
    ],
@@ -134,13 +136,15 @@
      "posts": 2621,
      "bio": "Perfil Oficial da Deusa da Passarela 💙\n15 vezes campeã do carnaval RJ 🏆\nMais que uma escola de samba, uma escola de vida✨"
     }
-   }
+   },
+   "emails_invalidos": [
+    "beija-flor@ibeija-flor.com.br"
+   ]
   },
   {
    "estado": "rj",
    "nome": "Acadêmicos do Salgueiro",
    "emails": [
-    "secretaria@salgueiro.com.br",
     "imprensa@salgueiro.com.br"
    ],
    "instagram": [
@@ -155,7 +159,10 @@
      "posts": 11069,
      "bio": "G.R.E.S. Acadêmicos do Salgueiro\n9x campeão do Carnaval Carioca 🏆\nApenas uma escola diferente. 🇦🇹\n@boutiquedosalgueirooriginal | @salgueirosocial"
     }
-   }
+   },
+   "emails_invalidos": [
+    "secretaria@salgueiro.com.br"
+   ]
   },
   {
    "estado": "rj",
@@ -181,7 +188,6 @@
    "estado": "rj",
    "nome": "Mocidade Independente de Padre Miguel",
    "emails": [
-    "canalmocidade@gmail.com",
     "marinodiretordecarnaval@gmail.com",
     "imprensamocidadeoficial@gmail.com"
    ],
@@ -197,7 +203,10 @@
      "posts": 5798,
      "bio": "Perfil Oficial da Estrela Guia ⭐️\n6🏆do Carnaval Carioca\nBateria Não Existe Mais Quente 🔥"
     }
-   }
+   },
+   "emails_invalidos": [
+    "canalmocidade@gmail.com"
+   ]
   },
   {
    "estado": "rj",
@@ -263,7 +272,6 @@
    "estado": "rj",
    "nome": "União de Maricá",
    "emails": [
-    "imprensa@uniaodemarica.com.br",
     "gresuniaodemarica@gmail.com"
    ],
    "instagram": [
@@ -278,7 +286,10 @@
      "posts": 3269,
      "bio": "🇲🇰 Muito além de uma escola. Uma cidade!\n🏆 Campeã da Série Ouro 2026\n🏆 Campeã da Série Prata 2023\n🏆 Campeã da Série Bronze 2018"
     }
-   }
+   },
+   "emails_invalidos": [
+    "imprensa@uniaodemarica.com.br"
+   ]
   },
   {
    "estado": "sp",
@@ -393,9 +404,7 @@
   {
    "estado": "sp",
    "nome": "Mancha Verde",
-   "emails": [
-    "comunicacao@manchacarnaval.com.br"
-   ],
+   "emails": [],
    "instagram": [
     "@manchacarnaval"
    ],
@@ -408,7 +417,10 @@
      "posts": 5684,
      "bio": "⭐️⭐️ Bicampeã do Carnaval | 2019 - 2022 \nVerdadeiro orgulho de um povo!"
     }
-   }
+   },
+   "emails_invalidos": [
+    "comunicacao@manchacarnaval.com.br"
+   ]
   },
   {
    "estado": "sp",
@@ -435,7 +447,6 @@
    "estado": "sp",
    "nome": "Acadêmicos do Tucuruvi",
    "emails": [
-    "contato@academicosdotucuruvi.com",
     "renato.cipriano@gmail.com"
    ],
    "instagram": [
@@ -458,7 +469,10 @@
      "posts": 1937,
      "bio": "🧾 Jornalista MTB 089283\n🎤 Radialista DRT 055753\n📺 Crítico de Tv\n📌 Colunista de Portal"
     }
-   }
+   },
+   "emails_invalidos": [
+    "contato@academicosdotucuruvi.com"
+   ]
   },
   {
    "estado": "sp",
