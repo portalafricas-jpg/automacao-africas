@@ -992,14 +992,55 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Duplicações somam 60 km entre São Carlos e Araraquara"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Duplicações somam 60 km entre São Carlos e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Natal em Matão terá apresentações nesta segunda-feira (14)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Matão é cidade da região. Porém 'Natal em Matão' com apresentações sem data, horário e local claros no título, e fonte de origem 'A Comarca' não identifica a prefeitura. Sem informação útil suficie"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Serasa Experian registra mais de 155 mil tentativas de golpe no Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Alerta útil ao consumidor sobre golpes de fim de ano (serviço útil para o leitor), porém é dado nacional da Serasa sem efeito local direto. Nota intermediária por utilidade de prevenção."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Em disputa dramática, Palmeiras cai nos pênaltis e segue sem Mundial",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras é um dos quatro grandes de SP, mas a eliminação no Mundial/Copa Challenger é resultado de jogo sem ligação com Araraquara e sem ser final de campeonato relevante para o público local; a r"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Serasa Experian registra mais de 155 mil tentativas de golpe no Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
   }
  ],
  "resumo": {
-  "nota baixa": 41,
-  "na fila": 26,
-  "repetida": 33,
+  "nota baixa": 43,
+  "na fila": 27,
+  "repetida": 34,
   "publicada": 11,
   "recusada pelo redator": 8,
-  "não abriu": 5
+  "não abriu": 5,
+  "recusada": 1
  }
 }
