@@ -384,10 +384,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "1: Palpite/opinião de colunistas sobre jogo do Palmeiras (time dos quatro grandes) contra o Mamelodi Sundowns; não é resultado, nem informação do próximo jogo com data e escalação. Bolão e palpite sem"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Barra Funda realiza asfaltamento na Estrada de acesso para Linha Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de asfaltamento de estrada de acesso a linha rural (Barra Funda, fonte de Rádio Sarandi) sem indicação de município da região de Araraquara nem de efeito direto no morador; não se enquadra "
+  },
+  {
+   "hora": "08:33",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DO SR. JOÃO ANTELLA.",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: notas de falecimento não entram pelo robô (nota 0)."
   }
  ],
  "resumo": {
-  "nota baixa": 16,
+  "nota baixa": 18,
   "na fila": 8,
   "repetida": 18,
   "publicada": 4,
