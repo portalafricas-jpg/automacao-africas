@@ -66,6 +66,22 @@ VERSAO_ENSAIO = 3              # mudou a versão: o ensaio refaz as matérias da
 API_META = "https://graph.facebook.com/v26.0/"
 FEED_MAXIMO_DIA = 14          # carrosséis no feed por dia
 FEED_MINIMO_DIA = 10          # abaixo disso, a nota 7 entra para completar o dia
+# Teste de 7 dias da foto única (aprovado pelo Washington em 12/12/2026): matéria sem fotos extras boas
+# sai como FOTO ÚNICA (no lugar do carrossel fraco); no mínimo 4 por dia; conteúdo forte (parceiro e
+# breaking) sobe mesmo com o limite do dia cheio. Liga/desliga e datas em formato-config.json.
+ARQ_FORMATO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "formato-config.json")
+
+
+def teste_foto_unica():
+    """Devolve a configuração do teste se estiver valendo hoje (horário de São Paulo); senão None."""
+    try:
+        c = json.load(open(ARQ_FORMATO, encoding="utf-8")).get("teste_foto_unica") or {}
+    except Exception:
+        return None
+    hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
+    if c.get("ligado") and c.get("inicio", "") <= hoje <= c.get("fim", "9999"):
+        return c
+    return None
 STORIES_MAXIMO_DIA = 30
 STORIES_POR_RODADA = 1        # 1 por rodada (15 min) e cota proporcional ao horário: não esgota cedo (24/11)
 STORIES_INICIO, STORIES_FIM = 7, 23  # os 30 stories se espalham das 7h às 23h
@@ -916,6 +932,30 @@ def publicar_carrossel(enderecos, alts, legenda, token, ig, colaboradores=()):
     return midia, link
 
 
+def publicar_foto_unica(endereco, alt, legenda, token, ig, colaboradores=()):
+    """Post de foto única no feed do Instagram (teste de 12/12/2026)."""
+    dados = {"image_url": endereco, "caption": legenda}
+    if alt:
+        dados["alt_text"] = alt[:1000]
+    if colaboradores:
+        dados["collaborators"] = json.dumps(list(colaboradores))
+    try:
+        c = meta("POST", f"{ig}/media", token, dados)["id"]
+    except ErroMeta as e:
+        if not colaboradores:
+            raise
+        log(f"  Instagram recusou os colaboradores ({e}); publicando sem collab.")
+        dados.pop("collaborators")
+        c = meta("POST", f"{ig}/media", token, dados)["id"]
+    esperar_container(c, token)
+    midia = meta("POST", f"{ig}/media_publish", token, {"creation_id": c})["id"]
+    try:
+        link = meta("GET", midia, token, {"fields": "permalink"}).get("permalink", "")
+    except ErroMeta:
+        link = ""
+    return midia, link
+
+
 def publicar_story(url_arte, token, ig):
     c = meta("POST", f"{ig}/media", token, {"image_url": url_arte, "media_type": "STORIES"})["id"]
     esperar_container(c, token)
@@ -1011,8 +1051,9 @@ class SemFotoBoa(Exception):
     """Matéria sem foto boa: não vai para as redes (02/12/2026)."""
 
 
-def publicar_materia(item, token, pagina, ig):
-    """Monta as telas, escreve os textos e publica no Facebook e no Instagram."""
+def publicar_materia(item, token, pagina, ig, forcar_unica=False):
+    """Monta as telas, escreve os textos e publica no Facebook e no Instagram.
+    No teste da foto única (12/12/2026), matéria sem fotos extras boas (ou forcar_unica) sai como foto única."""
     import fotos   # plano B (29/11/2026): cópia no GitHub; se o site bloquear, foto da fonte original
     capa = melhorar_foto(Image.open(io.BytesIO(fotos.obter(item["arte_post"]) or baixar(item["arte_post"]))), leve=True)
     try:
@@ -1037,14 +1078,30 @@ def publicar_materia(item, token, pagina, ig):
     foto = melhorar_foto(bruta)
     textos = gerar_textos(item)
     tamanho = capa.size
+    registro = {normalizar(m.get("titulo", "")): m for m in ler_json(ARQ_PUBLICADAS, [])}
+    extras_fotos = fotos_para_carrossel(item, registro)
+    if teste_foto_unica() and (len(extras_fotos) < 2 or forcar_unica):
+        legenda_ig, legenda_fb = montar_legendas(item, textos)
+        fb_post, enderecos = publicar_facebook([capa], legenda_fb, item["link"], token, pagina)
+        midia, permalink = publicar_foto_unica(enderecos[0], textos.get("alt_capa", ""), legenda_ig, token, ig,
+                                               EXPO_COLAB if eh_expo(item) else ())
+        try:
+            import threads
+            threads.publicar_materia(item, textos)
+        except Exception as e:
+            log(f"  Threads: {e}")
+        return {"titulo": item["titulo"], "link": item["link"], "ig_media": midia, "ig_link": permalink,
+                "fb_post": fb_post, "prioridade": item.get("prioridade"),
+                "foto": item.get("foto", ""), "categoria": item.get("categoria", ""),
+                "formato": "foto_unica", "teste": "foto_unica_7d",
+                "publicado_em": datetime.now(timezone.utc).isoformat()}
     telas = [selo_deslize(capa),
              tela_destaque(textos["frase_destaque"], textos.get("autor_frase", ""), foto, tamanho,
                            breaking=item.get("breaking", False))]
     alts_extras = []
     # fotos do corpo da matéria original (guardadas pelo robô do portal), até 3 telas a mais
-    registro = {normalizar(m.get("titulo", "")): m for m in ler_json(ARQ_PUBLICADAS, [])}
     frases = [x for x in (textos.get("frases_extras") or []) if x.get("frase")]
-    for n, f in enumerate(fotos_para_carrossel(item, registro)[:3]):
+    for n, f in enumerate(extras_fotos[:3]):
         fx = frases[n] if n < len(frases) else {}
         try:
             telas.append(tela_foto(melhorar_foto(Image.open(io.BytesIO(baixar(f["url"])))),
@@ -1072,6 +1129,7 @@ def publicar_materia(item, token, pagina, ig):
     return {"titulo": item["titulo"], "link": item["link"], "ig_media": midia, "ig_link": permalink,
             "fb_post": fb_post, "prioridade": item.get("prioridade"),
             "foto": item.get("foto", ""), "categoria": item.get("categoria", ""),
+            "formato": "carrossel", "teste": "foto_unica_7d" if teste_foto_unica() else "",
             "publicado_em": datetime.now(timezone.utc).isoformat()}
 
 
@@ -1109,7 +1167,7 @@ def main_publicar():
         estado = {"modo": "publicar", "vistos": [], "fila": [], "fila_stories": [],
                   "inicio": agora.isoformat()}
     if estado.get("dia") != hoje:
-        estado.update({"dia": hoje, "feed_hoje": 0, "stories_hoje": 0, "pilares_hoje": {}})
+        estado.update({"dia": hoje, "feed_hoje": 0, "stories_hoje": 0, "pilares_hoje": {}, "unicas_hoje": 0})
     regra = regra_conteudo_ligada()
     vistos = set(estado.get("vistos", []))
     fila = estado.get("fila", [])
@@ -1200,6 +1258,10 @@ def main_publicar():
         fila.sort(key=lambda f: (PRIORIDADE.get(f["prioridade"], 9), bool(f.get("ilustrativa")),
                                  not f.get("gente"), f.get("quando") or ""))
     a_publicar = [f for f in fila if f["prioridade"] == "breaking"]
+    teste = teste_foto_unica()
+    if teste and not a_publicar and horario and pode_feed and estado["feed_hoje"] >= FEED_MAXIMO_DIA:
+        # conteúdo forte sobe mesmo com o limite do dia cheio (Washington, 12/12/2026)
+        a_publicar = [f for f in fila if f["prioridade"] == "parceiro"][:1]
     if not a_publicar and horario and pode_feed and estado["feed_hoje"] < FEED_MAXIMO_DIA:
         for f in fila:
             if regra:
@@ -1212,7 +1274,11 @@ def main_publicar():
             break
     for f in a_publicar:
         try:
-            post = publicar_materia(da_fila(f), token, pagina, ig)
+            forcar = bool(teste) and t.hour >= 16 and \
+                estado.get("unicas_hoje", 0) < int(teste.get("minimo_dia", 4))
+            post = publicar_materia(da_fila(f), token, pagina, ig, forcar_unica=forcar)
+            if isinstance(post, dict) and post.get("formato") == "foto_unica":
+                estado["unicas_hoje"] = estado.get("unicas_hoje", 0) + 1
             if isinstance(post, dict):
                 post.setdefault("resumo", (f.get("resumo") or "")[:400])  # usado pela trava anti-repetição
             posts.append(post)

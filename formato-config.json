@@ -1,0 +1,9 @@
+{
+  "teste_foto_unica": {
+    "ligado": true,
+    "inicio": "2026-12-12",
+    "fim": "2026-12-18",
+    "minimo_dia": 4,
+    "regra": "Matéria sem fotos extras boas sai como foto única (no lugar do carrossel fraco); mínimo de 4 fotos únicas por dia (a partir das 16h, as próximas saem como foto única até completar); conteúdo de parceiro sobe mesmo com o limite do dia cheio. Aprovado por Washington em 12/12/2026. Para encerrar: ligado = false."
+  }
+}
