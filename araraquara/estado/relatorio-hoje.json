@@ -784,14 +784,46 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o texto original é uma cobertura ao vivo (pré-jogo e escalações) de semifinal do Mundial de Clubes disputada no Catar, sem relação direta com Araraquara e região. Pelas regras editoriais, es"
+  },
+  {
+   "hora": "13:47",
+   "titulo": "Ferroviária vence o Bragantino e vai à final do Paulista feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:47",
+   "titulo": "Ao vivo: Ferroviária x Bragantino | Semifinal | Campeonato Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:47",
+   "titulo": "Ferroviária vence o Bragantino e vai à final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Justiça solta técnico de enfermagem investigado por 3 mortes em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "nota baixa": 34,
   "na fila": 21,
-  "repetida": 25,
+  "repetida": 28,
   "publicada": 8,
   "recusada pelo redator": 8,
-  "não abriu": 2
+  "não abriu": 3
  }
 }
