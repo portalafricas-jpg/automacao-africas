@@ -2416,16 +2416,20 @@
    "email": "silviadevens@yahoo.com.br",
    "nome": "Silvia da Silva",
    "primeiro": "Silvia",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-12-convite-g3-silviadevens-yahoo-com-br.json",
+   "enviado_em": "2026-12-12T14:17:43-03:00"
   },
   {
    "grupo": 3,
    "email": "sonialageo@gmail.com",
    "nome": "Sonia da Silva",
    "primeiro": "Sonia",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-12-convite-g3-sonialageo-gmail-com.json",
+   "enviado_em": "2026-12-12T14:17:43-03:00"
   },
   {
    "grupo": 3,
