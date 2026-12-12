@@ -56,11 +56,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Alerta de granizo e ventos em 13 estados: notícia nacional sem efeito direto específico em Araraquara; a previsão local já está coberta por outras matérias do portal (Defesa Civil em alerta, previs"
+  },
+  {
+   "hora": "00:32",
+   "titulo": "Rumo ao Natal leva programação cultural gratuita ao Museu Ferroviário de Araraquara neste sábado (12)",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "00:33",
+   "titulo": "Ferroviária joga neste sábado pelo título da Copinha Feminina",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Jogo da Ferroviária (Guerreiras Grenás) na Copinha Feminina, com data, adversário e onde assistir. Não é resultado nem jogo masculino; é informação de próximo jogo da Ferroviária, que pela rég"
   }
  ],
  "resumo": {
   "nota baixa": 3,
-  "na fila": 2,
-  "repetida": 2
+  "na fila": 3,
+  "repetida": 3
  }
 }
