@@ -88,11 +88,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Tanabi é cidade fora da região de governo de Araraquara e não é tragédia que atinja o morador de Araraquara; a regra para cidades vizinhas fora da lista só aceita tragédias, e a ocorrência é a mort"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Matão tem sol com algumas nuvens e máxima de 31°",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo para Matão (cidade da região de governo). Clima tem utilidade, mas a notícia é idêntica à publicação do Araraquara Agora e repete a mesma previsão já coberta; sem fato novo, é repeti"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Matão Matão tem sol com algumas nuvens e máxima de 31° Previsão para hoje: mínima de 22° e máxima de 31°. Redação",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesma previsão de Matão (mín. 22°, máx. 31°) já coberta na notícia 1. Duplicata do mesmo fato, sem informação nova."
   }
  ],
  "resumo": {
   "nota baixa": 4,
   "na fila": 3,
-  "repetida": 4
+  "repetida": 6
  }
 }
