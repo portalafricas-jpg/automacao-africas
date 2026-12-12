@@ -400,13 +400,53 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "O falecimento, aos 42 anos, de José Rodrigo Sasso - São Carlos em Rede",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento de São Carlos: notas de falecimento não entram (nota 0)."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Limpeza de reservatório do Daae neste domingo pode baixar pressão em 13 bairros",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Serviço essencial (água) com redução de pressão em 13 bairros de Araraquara neste domingo; fato útil e com prazo, dentro da cidade."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Ferroviária e Fluminense disputam a taça da Copinha F Petrobras no Canindé",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ferroviária (masculino) disputa a Copinha, mas é competição de categoria de base/juniores, sem resultado nem jogo de grande porte; é esporte da Ferroviária com informação de próximo jogo (deci"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Limpeza de reservatório do Daae neste domingo pode baixar pressão em 13 bairros",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Limpeza do reservatório do Daae pode baixar pressão em 13 bairros"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Ferroviária e Fluminense disputam a taça da Copinha F Petrobras no Canindé",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária decide Copinha F contra o Fluminense"
   }
  ],
  "resumo": {
-  "nota baixa": 18,
-  "na fila": 8,
+  "nota baixa": 19,
+  "na fila": 10,
   "repetida": 18,
-  "publicada": 4,
+  "publicada": 6,
   "recusada pelo redator": 2
  }
 }
