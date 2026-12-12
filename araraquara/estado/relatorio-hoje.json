@@ -264,13 +264,53 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada pela régua editorial: o fato ocorreu em Corumbataí, cidade fora da lista da região de governo de Araraquara. Acidente em rodovia sem vítimas (motorista ileso, só danos materiais e placa danif"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Prefeitura de Taiaçu lança dois concursos com 26 vagas imediatas",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Concursos de Taiaçu: fora da região de Araraquara? Taiaçu não está na lista das 18 cidades; é edital/concurso de cidade vizinha sem entrar na régua de abertura com muitas vagas (26 vagas não é conc"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Guardas municipais de Ibaté participam de encontro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Encontro de guardas municipais de Ibaté: evento protocolar, sem informação útil ao morador."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Homem é preso com 176 porções de drogas em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Prisão por tráfico em Ibaté (região, ocorrência policial, nota 7 pela régua de ocorrências na região). Crime vai para policial. Nota 7 pela regra de ocorrência policial na região, ajustada par"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Fora de circulação Homem é preso com 176 porções de drogas em Ibaté Apreendido com 176 porções de cocaína, maconha, crac",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (prisão com 176 porções de drogas em Ibaté), repetida. Nota baixa para evitar duplicidade."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Homem é preso com 176 porções de drogas em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Homem é preso com 176 porções de drogas em Ibaté"
   }
  ],
  "resumo": {
-  "nota baixa": 9,
-  "na fila": 6,
-  "repetida": 14,
-  "publicada": 3,
+  "nota baixa": 11,
+  "na fila": 7,
+  "repetida": 15,
+  "publicada": 4,
   "recusada pelo redator": 1
  }
 }
