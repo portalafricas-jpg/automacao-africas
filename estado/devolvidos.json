@@ -160,5 +160,11 @@
   "endereco": "medusaclair198@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b1d81be.b7d6b897.fc389.7750.GMR@mx.google.com>": {
+  "em": "2026-12-12T14:18-03:00",
+  "endereco": "silviadevens@yahoo.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "5.0.0"
  }
 }
