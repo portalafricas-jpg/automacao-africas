@@ -233,5 +233,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 19h07 (materias/2026-12-11-corpo-territorio-reune-15-artistas-em-ribeirao-pires.json)",
   "em": "11/12/2026 18:37"
+ },
+ {
+  "id": "auto-panafro-femadum-2026-segue-no-pelourinho-com-edi-rock",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 11h17 (materias/2026-12-12-panafro-femadum-2026-segue-no-pelourinho-com-edi-rock.json)",
+  "em": "12/12/2026 10:47"
  }
 ]

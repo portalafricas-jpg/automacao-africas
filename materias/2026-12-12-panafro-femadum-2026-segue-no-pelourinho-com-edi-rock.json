@@ -5,7 +5,7 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock-1.jpg",
  "credito_imagem": "Antonio Carvalho",
- "publicar_em": "",
+ "publicar_em": "2026-12-12T11:17:43-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Laboratorio da Noticia",
   "empresa": "Laboratorio da Noticia"
  },
- "pendente": [],
- "origem": "triagem automática 12/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 12/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "12/12/2026 10:47",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/panafro-femadum-2026-segue-no-pelourinho-com-edi-rock"
 }
