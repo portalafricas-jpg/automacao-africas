@@ -472,10 +472,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Copinha Feminina é disputa de categoria de base de outro campeonato, e a Ferroviária aparece como participante da final. A notícia já foi coberta por outras matérias do portal nos últimos 3 dias: 'Fer"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Maricá recebe pedra fundamental da primeira fábrica de tratores da agricultura familiar",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Maricá fica no Rio de Janeiro, fora da região de Araraquara e sem efeito direto na cidade. Notícia nacional sem ligação com Araraquara: nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 21,
   "na fila": 10,
   "repetida": 21,
   "publicada": 6,
