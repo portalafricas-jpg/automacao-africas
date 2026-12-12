@@ -2476,16 +2476,20 @@
    "email": "thomasfono@hotmail.com",
    "nome": "Thomas Miranda",
    "primeiro": "Thomas",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-12-convite-g3-thomasfono-hotmail-com.json",
+   "enviado_em": "2026-12-12T15:02:35-03:00"
   },
   {
    "grupo": 3,
    "email": "tuccofreitas@gmail.com",
    "nome": "Tucco Pitanga",
    "primeiro": "Tucco",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-12-convite-g3-tuccofreitas-gmail-com.json",
+   "enviado_em": "2026-12-12T15:02:35-03:00"
   },
   {
    "grupo": 3,
