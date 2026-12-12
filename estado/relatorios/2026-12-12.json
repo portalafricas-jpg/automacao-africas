@@ -801,5 +801,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Título genérico de página de venda de ingresso (Ingresso.com), sem fato jornalístico nem conteúdo sobre a temática racial; é conteúdo publicitário."
+ },
+ {
+  "hora": "03:06",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Rio de Janeiro define finalistas da Corte Real do Carnaval 2027 nesta sexta",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFRWZFo3amxEb3k0eXhuaU9lTjVySXMxbGRFb3pKYzBBTE1Wa1Yta2E5R0hfaTBNQ09aWjdqRlFuMDFVRkE4TWVtUmYzSkdONTFkdGVRNmh2MEc2UFBtRF9EVW15WFpNQWRnRWk3NG5pdWlOY29CQnRyZFloZlhkSUw3WktlOVpzOTRXeVlQQnM1TGhNbGtSR0F3SWhzcEhGSXdwYnN2NDJoUjA0QWRWbEZB0gG6AUFVX3lxTE5CNDFBZ29yZjB3ekxWUVRLVnJDVlBrbWFjNjI5VXljOTA0aFEwOVVXNVplaUZGQkdyc3RVWlFlTGZ6Zm03RHRjVHd5X3M0anRSUFB3Q2NWRGV5TFpWOUlaNDk2QUFhSjdJcl9iRXhVMjA2S3lhN1NOZ09PREdMMEszZ3RibGF3RVRLaFFSTzFfcE9MZk1ISmItM0tlMFFzdnNicWhhOGZQeVFlSDZQeDFEU3EwTlRUYVVSdw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "03:06",
+  "fonte": "Busca - samba",
+  "titulo": "Marcinho e Cris dão show, e Unidos da Tijuca apresenta cabeça de escola potente",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdG9xVWN5Yk9oMXQ0YlE2dDhOZU9LUW9GRUt5UHhVcmtXNDZpdHFzNThVWXN6d0tpSkhaeDhSa1lsSTBMX2R1X1dKTXJicGRpN3dGdTFBT19YTldUMWhGX010OU5hTEJhS2FsVGJRX0F1Z0ktLWMyY3JVUm9maG9PSTFWa25adWdrUTRCcXlLMUtrbUZGOEZadnFFRUNCZW9oMlVoQUxid05jakE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Análise de desfile de escola de samba sem fato relevante para a população negra nem personagem; a nota de carnaval exige cobertura com lado humano e conexão racial, o que não aparece no resumo. Como o texto é um comentário sobre desfile, fica fora da régua."
+ },
+ {
+  "hora": "03:06",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Prefeitura prorroga até domingo inscrições de bandas e blocos do Carnaval 2027 em Manaus",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbG5ldnoyU3IzN0pGVzBXWjRvckc1MXgzUzdndm03cVhaOWI0MWY5QmdoR3JlbGxKWmkxWEhFZEhwd3BiLTFxOXJDMWQ1Y1BQQ3ItdmY2MWIwbHFQQ2VRQk92WkhkelMzU0tzZW9UdmZISTFDdEZBMW02YTRPY2NPMm9FRmpFc2JOQ01WakJsVTljV1lsZndIOW16LWFtQWpncFNRRGVDU1lBRjk1UEpYZURR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Prazo de inscrição de blocos e bandas do Carnaval 2027 em Manaus, sem relação com a temática racial nem com a Agenda Preta; é aviso burocrático da prefeitura."
  }
 ]
