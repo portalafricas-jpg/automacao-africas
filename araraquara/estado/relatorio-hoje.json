@@ -1088,12 +1088,36 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional/internacional sobre o Mundial de clubes e o Corinthians, sem efeito direto em Araraquara e região. É análise e curiosidade esportiva, não informação útil para o morador."
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Previsão: domingo de garoa em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Corinthians e Flamengo ironizam Palmeiras por fracasso no Mundial",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Brincadeira de torcidas rivais após eliminação do Palmeiras no Mundial. Dia a dia de torcida e fofoca de redes sociais, sem informação útil de jogo ou contratação. Fica abaixo da régua de 6 para qu"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Contrato de Felipe Anderson vira dor de cabeça no Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise de contrato e investimento de jogador do Palmeiras: bastidor e fofoca de clube grande, sem informação de jogo, contratação nova ou fato urgente. Nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 48,
+  "nota baixa": 50,
   "na fila": 28,
-  "repetida": 34,
+  "repetida": 35,
   "publicada": 11,
   "recusada pelo redator": 9,
   "não abriu": 5,
