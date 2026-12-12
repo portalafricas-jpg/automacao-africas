@@ -394,5 +394,104 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Agenda esportiva geral, sem relação com a população negra nem com a Agenda Preta."
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Kant MC une rap e rock em seu novo álbum “LIVRAI-ME DOS BONS”",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVaXdFR1M3dmR6R29nRG1hOVhidW9QU25pdWlNV05nYVJJMTFVNm01aVZXZnlmbjRpMm5KR2VJYVNkVU04N09fNWtiMlpWT0NLTkI1T3hPVGRIUlJha3JvUVFTbEhiUllnQUlIOUQ2Q01ld9IBckFVX3lxTFBVaXdFR1M3dmR6R29nRG1hOVhidW9QU25pdWlNV05nYVJJMTFVNm01aVZXZnlmbjRpMm5KR2VJYVNkVU04N09fNWtiMlpWT0NLTkI1T3hPVGRIUlJha3JvUVFTbEhiUllnQUlIOUQ2Q01ldw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Diogo Nogueira",
+  "titulo": "Brilha Natal tem programação aberta com show de Diogo Nogueira",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT2ZKVHBrNVh3ZEdNemtsMW4yU29jNTBLc3pUV3lNQXBMUEx1cXNwZXlhbXZhOHZ3TlZLUk53ZnpOSWxaUnZKTE8zZUs2Z3lmOVZYV1YyN0ZpU290YkxjMExkT3NrbURIblVyN3dOOTg2ZGdIeU5GeWtyX0xLeXkwalRqMmJOeUVJeTJrSXJlenROMnEwMFU0VVFUSV9ONWt0YVgxcmRyODhaVVJhcVRoNUhnMHBnQTU4YmR5NXhrcVpEZ19yTUxfU3JGaS00NEh1QjB2TFBRUDIzOUlsckNMMFFJWk1pbEJ3WGZpbXVjWE_SAfABQVVfeXFMTk9mSlRwazVYd2RHTXprbDFuMlNvYzUwS3N6VFd5TUFwTFBMdXFzcGV5YW12YTh2d05WS1JOd2Z6TklsWlJ2SkxPM2VLNmd5ZjlWWFdWMjdGaVNvdGJMYzBMZE9za21ESG5Vcjd3Tjk4NmRnSHlORnlrcl9MS3l5MGpUajJiTnlFSXkya0lyZXp0TjJxMDBVNFVRVElfTjVrdGFYMXJkcjg4WlVSYXFUaDVIZzBwZ0E1OGJkeTV4a3FaRGdfck1MX1NyRmktNDRIdUIwdkxQUVAyMzlJbHJDTDBRSVpNaWxCd1hmaW11Y1hP?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Programação de fim de ano com show; sem recorte racial ou fato relevante para a população negra."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Duquesa",
+  "titulo": "Pai de Meghan Markle nega acusações de pornografia infantil em tribunal nos EUA",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHlkWjhMSnpRc25GaVpSenNoMHUxU0w2NHRaeFVJbWVINlB6NU9OWlVUdXNRN2hESm1qR2RDWTkwRHJHVkw0Y1NVM3Z3ODUwQ0RiWnZ4Q3hybV9BLUF2b1JEdGVONUdhWGtNOWNvUUpCT25ZOXFhZWo5R3g2U2RDTVBtRDdfQTlpcG1Hb1RWb3VEaDJkS0JITGFuUE1CTi04OEYzMHJodWNQSmRLTTdXdlNmbm9QampQM19TUFBWTlZlU05tSXlIOG9B?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Caso familiar envolvendo a vida privada de figura famosa; sem relação com a temática racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Camilly Victória",
+  "titulo": "Camilly Victoria fala sobre experiência como produtora de Xanddy e \"entrega' o pai: \"Tenho que mandar ele descansar\"",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPV213eXQtTzdreTRVeWVJcXZHdGlDaWNtSm80dEw1Wk1NSDdEWWZfd3lsNWNWYjB0SGlqUDFMYzQ0a001WHRWWERaV25sU3hoc0lxY0F4aHRXbm5VU3JNQUpCamtpak9UT3ZRUXAzZFozRTNyd1EzVlRIYU1aV1JtRUhDMk9zRC1NYmtfbWprMVlSb2ViM2NDODBkdDNiclJ2TkVPWnU2SVZnWmlRRjFRc1NkOTJrWV96TkFnOGlPOXJ1Q1pkekE2OTM3c0VDWDF3ejFfVVB1cEdfTFd1WWgzdlUwTHc0ejc0Nk1lazc1aGRmbjZmSnVZYTFxSQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Declaração sobre o pai, o cantor Xanddy, com tom de assunto pessoal; não é trabalho público relevante."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Duquesa",
+  "titulo": "Homem é baleado na Praça do Duquesa 2 e colide veículo em Santa Luzia",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVlVEajF5ZUpobDBkLXotcHc5YURkbFlzRkE4NVBMLXlyeXpjV2liLUFpcHlpRVlIV2dMY2wxYmw5U3N1Sk5pZ204TlJhVlFKcEF0NXdfNEIycHBJT3dxMXZSZXlPRWFJZ09WWkh6eHNiYVdaUjhwSFNqWXN6VWVIUTlTR1pMM0hzLTdWUFBnUlJBYTh5MmtxUzR1SE5uNkNXRTI0cjZHMnRLakFIaG5hSW4xS3BydUlL?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Crime comum sem recorte racial nem fato relevante para a população negra."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Ludmilla: Brasil 40 Graus, Joga Água e o EP Fervo da Lud",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDlZOFYzWkFEODVCZGFmWlF6S1BVZFpvaFlaQ1dOTTNCMFljd285RDJBN0pLYXNQR1ZmRENBVmF6U1RyR0hzQ3dyY0EyR01Pdy1ZVi1FRzlETjlTSzh5S0tQUlRwQm9iQXltSjNZUHl5MTZObkJwb21Sb2NualZmUnpmU2FYY2lscFE2MGVMM3lGMTQtTUNyeHBUczJ2TWJ5djMxZDctNXFzT1pzdDFjLVdVSQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Lançamento de EP de artista negra com trabalho musical público; nota mínima de Gente e Música."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Bar Brahma lota com Fundo de Quintal e reafirma sua tradição no samba paulistano",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVnRBS0ZLYmZkMkVES3R2anVjVnVOanhBNzhTM0hSYjdWako5Uk00MkIzVjRsQnAxWlJSSEMyYTZYRWtLekRnV0ljQmhPd3BVMTNkZjVOQnp5bnllOEQ3T0hvTzI3ckNqV012ME1TNTNLYi00bE9IMXliYWJyYUJrMXk3bGlabkFLWUtxMC13ZkhaWGJLMWpycWtPTHk5b2JYaTlMdWQ2MXhrNTE2ZklRMDlyeE1vOWp2cXVMMjF3eV92MEs1TFhRVldEZFpUQS1oTzdjaW5hQUl6VDRa?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Show de grupo de samba, tradição do samba paulistano; trabalho musical público de artistas negros."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Cleitinho abrirá festival de samba em BH antes de assumir governo",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenRiMlRtYXZZTUxaU0ZZZVBwZ3IzY0pDemE3YVlscENrLV95V1QweXZrODVhUUgwa0ZwU2lJNl9FWU1vZVFIay1uaTRNZ0RoTDQ4WkdiLVVLSTFTZ0cxLTY4RkJXUXE5aUtKVzlVX2lWRFhtQlp2NUFPUVFiT2tYN3U3Y3BxX3dXTDE4b2JkTUxibko2WWRjeWxVcE9IX3B0Umc?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Assunto político sem relação com a temática racial."
  }
 ]
