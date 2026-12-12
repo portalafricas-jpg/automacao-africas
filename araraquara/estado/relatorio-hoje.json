@@ -304,12 +304,44 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem é preso com 176 porções de drogas em Ibaté"
+  },
+  {
+   "hora": "07:47",
+   "titulo": "Museu Ferroviário recebe Rumo ao Natal gratuito neste sábado",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:47",
+   "titulo": "Caravana de Natal da Coca-Cola chega a Araraquara no domingo; confira o trajeto",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Veja o Obituário do Grande ABC deste dia 12 de dezembro de 2026",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Obituário do Grande ABC: notas de falecimento não entram (e é de outra região, sem ligação com Araraquara)."
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Ferroviária e Fluminense decidem título da Copinha F Petrobras",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Copinha Feminina/Copa Petrobras: notícia nacional de disputa de categorias de base; a Ferroviária aparece, mas a régua cobre o masculino e as Guerreiras Grenás em jogos oficiais de campeonato relev"
   }
  ],
  "resumo": {
-  "nota baixa": 11,
+  "nota baixa": 13,
   "na fila": 7,
-  "repetida": 15,
+  "repetida": 17,
   "publicada": 4,
   "recusada pelo redator": 1
  }
