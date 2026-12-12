@@ -904,14 +904,54 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Avaliar o ritmo do ganho de peso na gravidez ajuda a identificar riscos para o bebê",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo de saúde genérico de outra cidade (Guarulhos), sem ligação com Araraquara e região; não é notícia local."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Samba, rock e sertanejo integram shows no Sesc Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de shows gratuitos/culturais do Sesc Araraquara, conteúdo útil com efeito para o leitor; fonte de Matão. Precisa de data, horário e menção a @sescararaquara na matéria."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Araraquarense de 16 anos é campeã sul-americana nos 400 metros",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Conquista esportiva de atleta de 16 anos de Araraquara (campeã sul-americana nos 400 m), esporte amador da cidade com destaque local; fato novo, não repetido no portal."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Araraquarense de 16 anos é campeã sul-americana nos 400 metros",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Araraquarense de 16 anos é campeã sul-americana"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Samba, rock e sertanejo integram shows no Sesc Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 39,
-  "na fila": 22,
+  "nota baixa": 40,
+  "na fila": 24,
   "repetida": 32,
-  "publicada": 9,
+  "publicada": 10,
   "recusada pelo redator": 8,
-  "não abriu": 3
+  "não abriu": 4
  }
 }
