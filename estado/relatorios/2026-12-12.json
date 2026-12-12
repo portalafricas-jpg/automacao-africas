@@ -13332,5 +13332,182 @@
   "nota": 3,
   "destino": "repetida",
   "detalhe": "Cancelamento de show de Leci Brandão por saúde; informação de agenda, sem fato de impacto racial. Mesmo fato já coberto por outra notícia da lista (item 1), que fica como primeira."
+ },
+ {
+  "hora": "20:47",
+  "fonte": "Busca - samba",
+  "titulo": "Vila Isabel promoveu encontro literário com Itamar Vieira Junior neste sábado (12)",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckNNcm9ObmtFU0VvSWs3RXYwTHQ1cWNlV1NDWHFDT1NPWThtNGZCN3J4Ull0R1lXUHByNDFueEtyeGNuMElUS2YzN284RS12bk4za1FNc280NWxiZ3QxeFhDakFSSVFDZG5hV1VZS180Vk11R2pFOFFoX2JXN2NxOEZ4VG1sWFFBR2F3Vm5RWXVYRW0wWERzUm1CclJ5Ykp1bWdxOXNkQzFSdw?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "20:47",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Jô Oliveira registra denúncia por injúria racial contra servidor de Campina Grande após comentário sobre cabelo",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUFzYzZhYThIVENpUld0RjZ5TFFJenA5Q3VwRkttTTBuYXp4Y21wLVBTVVBfXzBVTE9LQWd4SGF4d0E3RU85emFIaHhjM1JtNFJ6VGVPcGJENklvQ0tPYUFHWFd3TnZNa2VtbTZ1ZHBpWTdsbDlYa1hQQUVNWlJDLXlWRnRyc2h1NDk5RkU5X1hOZnJxWEoyOG9kRlhYTHFWckdqbFMyRzhyQl91N3BMVjVyTF9KMGNFNEstTkdjUmhfMXNSeDl1bkN4cVZ6bWVY?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição",
+  "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Simone Mendes",
+  "titulo": "Simone Mendes vence o Prêmio Multishow 2026 na categoria Sertanejo do Ano com “Direitos Iguais”",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVh2TzlEWTRHOUJnSjFpbFB0QXh5ZWNKNjhrZkxYMDF6T0pKRGhDaVJpcVhYZC1MRkFiSXdUWG5PN29DWldkcWZ3SVIwLU1kQ3lLWURneTh6dHNtX2prZU9zSTJTNGNNVllDdXU0di03ZlpzOTM2djFvU3hwWUNsdjZMUGFDLXNyVHczdEs5ZzBFWGRjMmZBMktsNHNaZ0hUa1ZZLTlUeE9RNkNtXzRUUENEakg4cXRwUUE?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Bezerra da Silva",
+  "titulo": "Bezerra da Silva: a voz que deu vez ao povo",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iTE83R2xuRmEwMnMxZ2xza1VfMndLZ2hwWEtndU5MZGJDTHZiMUdmV3dsb0FzcnFLbVM5UnU2cDhhbjZZZ0ZISkxKZHpGanZrZmFJb29kZGxKUXQ3bGc4UVNaMFJsbGRrMXJNbWF6WkN4TzZjZGtOdnZn?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre o sambista Bezerra da Silva e sua voz popular; sem fato novo recente, mas tema ligado a artista negro. Matéria genérica de homenagem, pouco conteúdo factual."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Bezerra da Silva",
+  "titulo": "UFF estuda críticas sociais nas músicas de Bezerra da Silva",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSWZZZTlnUnUxTUdCcjBtWVZqVG1LTjdiS3hvU050MUQ1dGQyTGtvLUxuRklWdUUzNXFnX1dWN1l3MXh3T1FtMFA1MFNBZ3paNVNkQXhwaENxVjZUMXU4SFJPU0dsQ05haXFWazZDU1VIdl9DQlJ2N1ZVWndBeF9FelBROVk0UkhZc1Vkb0VqbWNhZjM4dDUyOEk1Tk9TS2NhY2M3SHAteG5OVDQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Pesquisa acadêmica da UFF sobre críticas sociais nas músicas de Bezerra da Silva; estudo sobre artista negro e cultura popular."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Ryan Coogler",
+  "titulo": "The Cable Guy reboot cancelado pela Hulu",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00dFhsRXBZM3JrNWhSNmcxRWkxLUlzNDI1ZFJ0UzdNQnFFVFR6YmFfbEZuSVRhOWdGcXVwVmFSXzRCMUFmMWNOT0JTUTFGV2M4dmRHMjJqUlF3SGJIcloycWp3X04xbVBObEZWUldXS201b3ZK?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Série de TV sem relação com a temática racial."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "PM é acusada de agredir e plantar drogas em batalha de rimas em Uberlândia",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x2VUQwbUhWbmQycEhKbTZCck9OeGRQUVlaa2ZNWUV6cml5UGt1OTBZck9QaWxMaWF2aWpMTGk3dXZXa2FEZDBKS2JLUFVGSDhRWmowNDBLZjZLOXVjdWRuRFhha3NkV251WWtrcGY2WUJSUVB4ZG4yYzBmNDV4Sll0el9POEtzZTVuM2docTlUYXgydW0zXzZXQlFOSHRQY0F2YlYtRUpoakFRTmVnbURKTWpUZm1vQlhDWXNSZENhX2ZERXc?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "breaking",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Denúncia de agressão e plantio de drogas por policial militar contra participantes de batalha de rimas; violência de Estado contra jovens, fato urgente ligado à Agenda Preta."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Jorge Aragão",
+  "titulo": "Música, lazer e economia criativa marcam primeiro Santos Sunset da temporada",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2xlN2gzc1VIVF9HVUdlMXk4OEhfYldTU2pOaE5tckJVNHhHMEU5QlEwQTBDck9LX1c0bTNzN25fTWhEQ3ZTdEV1ZkJ2RExIam5GQ0t3UlNQR3JUS3NENVNrUFdUZlZGWlVnVHphWXJ1dkVqb0M5NTFwY2V3V1R4NUt0NzBkWW50MnJ4OHBRcnVPUWRmMHhiLXdtYllxLWVHSDRuVW5WZFZ2SzlwMkxROHpERlljdw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Evento de lazer em Santos sem relação com a temática racial; release de prefeitura sem fato relevante para a população negra."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Gardênia solta botões no calor forte e na rega irregular, e o jeito é proteger a planta da variação",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONlB6eUMyTDM1WFRWYlVtb2lrNm5ZX29haHV4SjY3ZXQ1MnBZME9YZXhGQ25jdXRWR3Rhd3hNa1czc18tbUtwcWJjYVhXLTlxZXEyZ0l4ZXV3T3hWejBWU094Z2VzZ25mNHV2clBfUWRtOVlRSDNxbmpoUVVzaTl3X0lmaEtOQ1JvN1RKNk5uZ3FXN1ZCZzRvUUsyZ1dNbUlIS3d4TDJ1Q0UyVG15aVBtc015V2JndVc3dHp0TTRuQnE1N2pkNlJtbDFxbV9Bem1EcW02Q3poQzBia2wxNW5peQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Dica de jardinagem sem relação com a temática racial."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Beyoncé",
+  "titulo": "Cine Beyhive II celebra Beyoncé e os 20 anos do álbum B'Day em Salvador",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlgzSW9ZbV84c2otYjI3UU0tTTFzTUJKUXlNQ2U4RW1kS19hNXNVTkxSS01FOGVkRFU5NlBsYjlhbm91bmc0UkhuVlluVFU1ZEw1QXlzWW8yXzhHWFdycW01M1hKOUZCbDA1bTVnaExacTNiTWZndUFaZXVHck1CdHR4VWVwb3FpSlYzdnBTSWp6czJuLWw2enFjaF9CYU1MUHl2TTVyR2ZoZXVZOW9N?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Sessão de cinema em Salvador celebrando Beyoncé e os 20 anos do álbum B'Day; evento ligado a artista negra e marco de carreira. Repetida não identificada na lista."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Ryan Coogler",
+  "titulo": "Hulu não avança com reboot de The Cable Guy após o piloto",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVlJ4NTBjVE5XbmZGQ1NaY2p3dUlldzZBRlBvWjVCcUtudExsSHNjVlNNS2wxMzlQQWlBeF9iZjJXU2lZOTg4NWFtYTRfWlJLUEZPNjlRbTE0eVZtMGlYVndRdXJGdS1ocWR6NTNqekV6b0ZOUk16dUsxeVB5QkcwOEk3S1ZGSzVzLW9mOTJQbVRFdXh2dllzYXR0OA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "repetida",
+  "detalhe": "Mesmo fato da notícia 3 (reboot de The Cable Guy), sem relação com a temática racial."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Jorge Aragão",
+  "titulo": "Zeca Pagodinho, Alcione, Jorge Aragão e Martinho da Vila se reúnem para o último show de O Maior Encontro do Samba",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcEVDMGlWWmMzTFE4ZWFJUXA5VjlDeUFQbWJEWEpLSGh0RDZnTURhVUxWc0V1MU1yRV9OM01FMFRFdzNiSnpzT0J5QVRVWnJCczFHQ2R3cElkRG01VlRGZkUzaHc3ckRFTnZ4UEVmRzllcXZILUlPcEdXQ2VqdjBzUlV3MVVPYUF4YUI4ZTZNWEVnS215QTg2bzlGRFd5VVZtVnFsWHhoMWdQc1QydjUwRmg5R3diWjZRdXBPYTd1ZkY4V2R5ZXZsYno0MWVneGg4NjRr?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Último show de O Maior Encontro do Samba com Zeca Pagodinho, Alcione, Jorge Aragão e Martinho da Vila, artistas negros do samba; marco de carreira e evento de grande porte."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Flor",
+  "titulo": "O portal de notícias que mais cresce em Alagoas",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTjFYNzBUNFJ4Z0ZtbEpvdjNNeVA4NnNUNG1YOWwtdmpyNWFySjZUSTc3Q3R0ZjdibHpOamp6cWtsNklYdHRQcXpVTXdPWlJaWUpzSHV2QWQyM3N4aTZDOUxublBJejJnNHEtdXhxY01OOHdET2Z4RzJsbHJfOUJ6Q2Z1bWhZeXpha2kyQUtNMXdsWUNZNTB1U3N3U1BubVhrX2NmN2Eydi1NZ0tYbXV2aXRWUWM3QWJzb00xWGN4M1VZN0NEU216RUFmVGdSSmpZZUFtN0xMdTFBWnBZM0s0?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Autopromoção de veículo de imprensa, sem relação com a temática racial."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "PM é acusada de agredir e plantar drogas em batalha de rimas em Uberlândia",
+  "link": "https://tvsimbrasil.com.br/mg/uberlandia/noticias/noticia/2026/12/12/pm-acusada-agredir-plantar-drogas-batalha-rimas-uberlandia",
+  "categoria": "cotidiano",
+  "prioridade": "breaking",
+  "nota": 9,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por exclusividade: o texto original traz trechos de reportagens de outros veículos (UOL, Estado de Minas) e menção a levantamento, mas a matéria de origem não deixa claro se é apuração própria exclusiva. Além disso, o original faz referência a \"páginas apuradas\" e a documento de 48 páginas acessado pelo Estado de Minas, o que indica material de terceiros. Como o texto é uma compilação de apuração alheia e o veículo de origem não é quem deu o fato como furo declarado, a recomendação seria checar a fonte primária antes de publicar. Nota: o fato é relevante (acusações de agressão e racismo por PM em Uberlândia, prisões revertidas pela Polícia Civil), mas a recusa é por falta de clareza sobre exclusividade e pela dependência de trechos de outros veículos sem atribuição segura."
+ },
+ {
+  "hora": "20:48",
+  "fonte": "Busca - Dona Onete",
+  "titulo": "Dira Paes divulga documentário sobre Dona Onete e convida público a conhecer trajetória da cantora",
+  "link": "https://estadodoparaonline.com/dira-paes-divulga-documentario-sobre-dona-onete-e-convida-publico-a-conhecer-trajetoria-da-cantora/",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Documentário sobre Dona Onete chega aos cinemas",
+  "foto": "Divulgação/Instagram"
  }
 ]
