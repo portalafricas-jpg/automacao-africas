@@ -112,11 +112,20 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Jogo da Ferroviária (feminino, semifinal do Paulista Feminino contra o Bragantino), com horário. Fato de peso, mas o portal já tem várias matérias sobre este mesmo jogo (agenda, onde assistir e 'receb"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Ferroviária joga neste sábado pelo título da Copinha Feminina",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Guerreiras Grenás decidem Copinha contra o Fluminense"
   }
  ],
  "resumo": {
   "nota baixa": 4,
   "na fila": 3,
-  "repetida": 7
+  "repetida": 7,
+  "publicada": 1
  }
 }
