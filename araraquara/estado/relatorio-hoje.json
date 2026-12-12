@@ -440,10 +440,18 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária decide Copinha F contra o Fluminense"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Falecimento de João Antella, aos 87 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0). Não é repetida, mas fica fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 19,
+  "nota baixa": 20,
   "na fila": 10,
   "repetida": 18,
   "publicada": 6,
