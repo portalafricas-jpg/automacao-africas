@@ -40,11 +40,27 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Onde assistir e prováveis escalações do Palmeiras x Mamelodi; informação de próximo jogo, mas repete o mesmo jogo da notícia 2."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Hospital de Araraquara reabre a Capela Santo Antônio",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Hospital de Araraquara reabre capela: fato local de interesse moderado, mas sem serviço essencial nem prazo. Fonte externa (guairanews) e sem ligação direta com utilidade ao morador; nota medi"
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Granizo e ventos de até 60 km/h ameaçam 13 estados; veja se sua cidade está em alerta amarelo",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta de granizo e ventos em 13 estados: notícia nacional sem efeito direto específico em Araraquara; a previsão local já está coberta por outras matérias do portal (Defesa Civil em alerta, previs"
   }
  ],
  "resumo": {
-  "nota baixa": 2,
-  "na fila": 1,
+  "nota baixa": 3,
+  "na fila": 2,
   "repetida": 2
  }
 }
