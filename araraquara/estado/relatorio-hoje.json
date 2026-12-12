@@ -80,10 +80,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Bebê de 1 ano morre após macarrão quente cair sobre ela",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Tanabi é cidade fora da região de governo de Araraquara e não é tragédia que atinja o morador de Araraquara; a regra para cidades vizinhas fora da lista só aceita tragédias, e a ocorrência é a mort"
   }
  ],
  "resumo": {
-  "nota baixa": 3,
+  "nota baixa": 4,
   "na fila": 3,
   "repetida": 4
  }
