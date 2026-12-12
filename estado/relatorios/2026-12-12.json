@@ -339,5 +339,60 @@
   "nota": 5,
   "destino": "nota baixa",
   "detalhe": "evento local pequeno: Homenagem em Neabi, espaço local de estudos afro-brasileiros; texto é de colunista (opinativo), sem fato novo claro, então fica abaixo do limiar de 7."
+ },
+ {
+  "hora": "00:47",
+  "fonte": "Busca - samba",
+  "titulo": "Nath Rodrigues e Marcelo Dai celebram 60 anos de Os Afro-Sambas",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lQ3ExTWh0V1VkQzExVmRMRkdpNzdvcWdhMFBKUlREVk1RN2RDa2tJSGhnSG9ZTDdORGpaa29zLWlfZk92ZTIxVERjOUlhaVBhc2xZWGtDU2t5eEt2cVVMXzBSbHRpOHlI?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Samba-enredo da Beija-Flor para 2027 supera 1 milhão de reproduções no Spotify",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMmFxd29mMTFhSGlHRFhoOUIzVVZsQ21ZMXg3X3BJbXFycUlXTGV1YzY1eVdzTnBnaWhuTXdQY1NLVWZ0dVNsR2hxX29FaU1kcExObFFaMFVUVVB3dVhJUElKRnd2cDZ4bjRfOU5RVjV5VHgxYW5VVkJ4NkZ0bnk2OHJJTkFPNlFOZ1I1ZTQ5aEtxTXNVbG15MndQR0tUeS1UVTZIajBZUHkySmZQN3R6MC00bmdkaWhRQkJLR3o0ank0WG5BUGc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Números de streaming de samba-enredo de escola de samba; fonte de menor porte e sem personagem ou fato relevante para a população negra. Nota baixa por ser release de números sem conexão clara com a agenda racial."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Flor",
+  "titulo": ".: Crítica: \"Enfeitiçadas: Bem-Vindos a Hexe\" é história de avó, mãe e filha",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0pYNG9vd0J0Zm56M0otSVhrS3I0MlpaRTIxUktJcEVQeW94RlRnWEhoWUhTTzhZTmtod2VjUldCbk1JaWItczhJaDdmNUx6NVpDclUtX1RFMy1qLXN1NnAxNjU0dkFKczJnRXplWHg3MUdhNGh0WE1NaFdfT0J2WDZnN08?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Crítica de filme de vertente infantojuvenil sem relação com a temática racial; é texto opinativo de outro veículo, não notícia."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Dani Morais",
+  "titulo": "Fernando Carvalho fica encantado com resposta da torcida do Inter e revela números da campanha",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVZ0dGtwUFkzcmsxdVpqV2ZUTmI4Zms5aEhIeUx3NnM3Sjd0U1dKYkRPQXJkSnhSSmtpN3hxTUdmT1BpT1Q2Q3ROODlBV0ZaSy1PMGg3U2VpSEVXSzZFNjVyWEpWZE5GRXFQejFlNEtxZDktdi04RDZ3QzlDQjhTNUpmSGxwNGI5WGdiQ2RuSTRGeHBfTjRPbUNnalpXUlRQeVJtODJ6Y3o0b2QxUHR2Ny1HZWg1WjBwZk9YbXV3?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Assunto de futebol sem relação com a temática racial; fora da linha editorial."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Lucas Pinheiro Braathen",
+  "titulo": "O dia do Brasil no esporte: confira a agenda deste sábado, 12 de dezembro",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2w4ZDBIUmktQ1l3RkFvNDNVblhPQjBzYWw0T2lkQkNPM3FmOS0xRFo3TzFESS1UZ0Y1ejhaRlBLeEk1cG1qdjdfZHVVR1JtOHhFdG13RVdHV19Rei1kZ0QzTDhoWUFRSTJyeHU4bmFLbHlwU1FLR2Q1VkY0ZEM1ZnVGU2JFcUhQREFDVmtqQzVaejNMUHZFczBvVWlIQQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Agenda esportiva geral, sem relação com a população negra nem com a Agenda Preta."
  }
 ]
