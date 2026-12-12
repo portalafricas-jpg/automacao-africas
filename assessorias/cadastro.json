@@ -2095,10 +2095,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 12/12: smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please",
+   "situacao_antes": "parado"
   },
   {
    "email": "teresinhamarciano01@gmail.com",
