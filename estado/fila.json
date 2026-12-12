@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWwyaGQycFpOSmNHRUhtQ2EzLWJGbFQ1RkVta0VRUDg0d3JJdmJqRFkxTjhmb3k4OG5mUzdOd3ZoS25neU44dWdCQ3FzMHVDUW5xZWNkMC1WN1k5NUNtYk9aaEdzdWFtYnhZZGFQUVF1S2luMm9VQWFTMU45bThCckVodms5NVE?oc=5",
-  "titulo_original": "🎶 Encontro histórico no palco: Vinocio estreia no Brasil ao lado de Hyldon, a lenda do soul",
-  "descricao": "🎶 Encontro histórico no palco: Vinocio estreia no Brasil ao lado de Hyldon, a lenda do soul    Taís Paranhos",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Hyldon",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Show de estreia no Brasil de Vinocio ao lado de Hyldon, lenda do soul; artista negro em show musical, linha Gente e Música.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Hyldon",
-  "pilar": "agenda",
-  "data_original": "2026-12-12T16:25:00+00:00",
-  "criado_em": "2026-12-12T16:32:28.505783+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aTTZnVzRzRWpmd2hXQmdVb250UU9CYTE4cEZwZXJBSkdkR3g3NEN1ekhEX25LNmVkdUVRRVZCX2xlN2dkYXg2WFVuZkdBTk5lWDdSeDNOamJvWVJjZ3pWZXVSVUh0bW9zZ2x0ekxXLUdMcUF4ZXdUMklLeHhPUjA?oc=5",
   "titulo_original": "Ludmilla, Psirico e HITMAKER lançam faixa o verão 2027",
   "descricao": "Ludmilla, Psirico e HITMAKER lançam faixa o verão 2027    Billboard Brasil",
@@ -305,6 +283,28 @@
   "pilar": "fe_ancestralidade",
   "data_original": "2026-12-12T20:00:00+00:00",
   "criado_em": "2026-12-12T20:02:33.629541+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUTR0N25mWWxWcEJ5MjMwLW5NckgwQlNiLW9BQ2RxUjlUaTZrU2RidlRFbUQ0ZkFzNUp4YXV6a0VGV29hOG1wc0tPRE5LMk00bXN2Vk1IR0hhT1FraVdNZEhpaXZMWkhIbDdHVG5kNm5IN1RPbWprUGdtZXV5R3pCUU5feGhWdkw1Nl9qMWp5NWFKS3JjV0poQW1KMnh1TjJnN1llQlBLbjRNcVQ1Mk5zSmdfcVZ3ZHpON2ZicWVxdnRwaldBMXpEZEhobXE1MmxFSWVvVGJ3?oc=5",
+  "titulo_original": "Melody assina contrato com a Universal Music e mira expansão internacional",
+  "descricao": "Melody assina contrato com a Universal Music e mira expansão internacional    Tribuna do Sertão",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Léo Santana",
+  "fonte_africa": false,
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Carreira de artista negra em expansão internacional com contrato de gravadora; é conquista e marco de carreira. Não é repetida porque a matéria do portal sobre o mesmo contrato é de 5 dias atrás? Verificar: o portal já publicou o contrato com a Universal Music, então o fato é repetido.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Melody",
+  "pilar": "agenda",
+  "data_original": "2026-12-12T19:59:00+00:00",
+  "criado_em": "2026-12-12T20:32:30.974811+00:00",
   "valido_ate": ""
  }
 ]
