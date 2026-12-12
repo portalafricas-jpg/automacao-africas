@@ -2276,16 +2276,20 @@
    "email": "jaiceamanda@gmail.com",
    "nome": "Repórter JB",
    "primeiro": "Repórter",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-12-convite-g3-jaiceamanda-gmail-com.json",
+   "enviado_em": "2026-12-12T12:37:44-03:00"
   },
   {
    "grupo": 3,
    "email": "mattoso.roberta@gmail.com",
    "nome": "Roberta Brito",
    "primeiro": "Roberta",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-12-convite-g3-mattoso-roberta-gmail-com.json",
+   "enviado_em": "2026-12-12T12:37:44-03:00"
   },
   {
    "grupo": 3,
