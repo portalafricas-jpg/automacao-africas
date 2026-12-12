@@ -136,5 +136,11 @@
   "endereco": "andreavitoriaalesandronissel@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b1d3b76.2bdfa712.3cc8d2.22d9.GMR@mx.google.com>": {
+  "em": "2026-12-12T09:18-03:00",
+  "endereco": "ramosmarcia@ymail.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "5.0.0"
  }
 }
