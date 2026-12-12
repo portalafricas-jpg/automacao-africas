@@ -480,10 +480,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Maricá fica no Rio de Janeiro, fora da região de Araraquara e sem efeito direto na cidade. Notícia nacional sem ligação com Araraquara: nota 0."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "1,5 mil policiais por dia nas ruas: operação gigante da PM mira guerra de facções em BH",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Operação da PM em Belo Horizonte, cidade fora da região de Araraquara e sem efeito direto no morador local. Notícia nacional sem ligação com Araraquara e região; crime vai para policial por regra, "
   }
  ],
  "resumo": {
-  "nota baixa": 21,
+  "nota baixa": 22,
   "na fila": 10,
   "repetida": 21,
   "publicada": 6,
