@@ -896,12 +896,20 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "4: Caso de investigação por mortes na Santa Casa de Matão, cidade da região; porém a fonte é de Matão e o fato é processual (soltura). Crime investigado vai para policial, mas o interesse para o morad"
+  },
+  {
+   "hora": "15:47",
+   "titulo": "Ferroviária vence Bragantino e vai à final do Paulista feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 39,
   "na fila": 22,
-  "repetida": 31,
+  "repetida": 32,
   "publicada": 9,
   "recusada pelo redator": 8,
   "não abriu": 3
