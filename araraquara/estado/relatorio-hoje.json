@@ -2304,12 +2304,68 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "1: Pré-eleição interna do Santos (sócio decide presidente): bastidor e política interna de clube de fora, nota 0 pela régua de quatro grandes."
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Dia de Sorte acumula e vai a R$ 900 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Lotomania acumula e vai a R$ 3,2 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Daae faz limpeza de reservatório e baixa pressão no domingo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Dupla Sena acumula e vai a R$ 21 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Quina acumula e vai a R$ 14 milhões; veja os números",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Araraquara (SP): Justiça solta técnico investigado por mortes; veja decisão",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Título diz 'Araraquara (SP)', mas é notícia sobre técnico investigado por mortes (caso criminal), sem fonte oficial da cidade. Trata-se de decisão judicial sobre investigado; crime vai para policia"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "+Milionária acumula e vai a R$ 125 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Sorteio da loteria federal (+Milionária). Notícia de utilidade geral e nacional, sem efeito direto na cidade; não é serviço local. Fica fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 127,
+  "nota baixa": 129,
   "na fila": 51,
-  "repetida": 63,
+  "repetida": 68,
   "sem foto": 2,
   "recusada pelo redator": 11,
   "publicada": 32,
