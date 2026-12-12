@@ -680,14 +680,94 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o fato é um jogo do Palmeiras na Copa Intercontinental no Catar, sem ligação com Araraquara e região. Pela régua editorial, notícia de esporte dos grandes de São Paulo só entra quando é resu"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Ferroviária vence o Bragantino e vai à final do Paulista feminino",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Taiaçu abre concurso com 25 vagas e salário de até R$ 7 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Sem água encanada há 16 anos, famílias de assentamento convivem com dificuldades no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de assentamento sem ligação direta com Araraquara e região; sem efeito direto no morador da região de governo."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Santo André recebe primeira loja da Royal Enfield no Grande ABC com uma das maiores unidades do mundo",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Loja de motos no Grande ABC, fora da região de Araraquara e sem utilidade para o leitor local."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Araraquara tem vacinação e exames em postos de saúde neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil com data (sábado): vacinação e exames em postos de Araraquara."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Justiça solta técnico de enfermagem investigado por 3 mortes em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Caso policial grave em Araraquara (3 mortes, investigado solto pela Justiça); crime vai para policial com a cidade no título. Tratar como suspeito, sem adjetivos."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "David Neres vira aposta de risco no Palmeiras em 2027; entenda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Especulação sobre jogador do Palmeiras em 2027; sem informação de jogo, contratação ou notícia urgente."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Mulher é morta a facadas pelo companheiro no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Feminicídio (violência contra a mulher) em interior de SP sem cidade no título; sem local definido para Araraquara e região, a notícia não traz cidade identificada. Fato grave, mas sem vínculo"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Araraquara tem vacinação e exames em postos de saúde neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Mulher é morta a facadas pelo companheiro no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Mulher é morta a facadas pelo companheiro em Rio Claro"
   }
  ],
  "resumo": {
-  "nota baixa": 31,
-  "na fila": 17,
-  "repetida": 22,
-  "publicada": 7,
+  "nota baixa": 34,
+  "na fila": 20,
+  "repetida": 24,
+  "publicada": 8,
   "recusada pelo redator": 7,
-  "não abriu": 1
+  "não abriu": 2
  }
 }
