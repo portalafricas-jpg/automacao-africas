@@ -178,5 +178,11 @@
   "endereco": "tendainaie@gmail.com",
   "acao": "inválido: não recebe mais",
   "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
+ },
+ "<6b1d8fc5.7ffc5e07.2ae182.3d3c.GMR@mx.google.com>": {
+  "em": "2026-12-12T15:18-03:00",
+  "endereco": "dvlg2009@yahoo.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "5.0.0"
  }
 }
