@@ -142,5 +142,11 @@
   "endereco": "ramosmarcia@ymail.com",
   "acao": "inválido: não recebe mais",
   "motivo": "5.0.0"
+ },
+ "<6b1d3ef3.65193bcb.1d6e3e.0d53.GMR@mx.google.com>": {
+  "em": "2026-12-12T09:33-03:00",
+  "endereco": "mariadaguias.64@hotmail.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550 5.5.0 Requested action not taken: mailbox unavailable (S2017062302). [AM2PEPF00070CF4.eurprd02.prod.outlook.com 2026-12-12T12:32:51.765Z 08DF57F9333FF62B]"
  }
 }

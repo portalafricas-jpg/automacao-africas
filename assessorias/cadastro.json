@@ -1507,10 +1507,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "hotmail.com",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 12/12: smtp; 550 5.5.0 Requested action not taken: mailbox unavailable (S2017062302). [",
+   "situacao_antes": "parado"
   },
   {
    "email": "maria@criativospr.com.br",
