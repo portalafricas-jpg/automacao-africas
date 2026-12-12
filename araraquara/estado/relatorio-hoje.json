@@ -448,12 +448,36 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0). Não é repetida, mas fica fora da linha editorial."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Ferroviária decide Copinha F contra o Fluminense",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Ferroviária x Red Bull Bragantino: onde assistir ao vivo, escalações e horário do jogo pelo Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Ferroviária e Fluminense decidem o título da Copinha F hoje",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Copinha Feminina é disputa de categoria de base de outro campeonato, e a Ferroviária aparece como participante da final. A notícia já foi coberta por outras matérias do portal nos últimos 3 dias: 'Fer"
   }
  ],
  "resumo": {
   "nota baixa": 20,
   "na fila": 10,
-  "repetida": 18,
+  "repetida": 21,
   "publicada": 6,
   "recusada pelo redator": 2
  }
