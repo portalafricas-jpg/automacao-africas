@@ -632,13 +632,38 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusa: o fato é um jogo de futebol feminino entre Palmeiras e São Paulo em Barueri (SP), cidade fora da região de Araraquara e sem ligação com Araraquara. A régua editorial dá nota 0 a esporte de clu"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Ferroviária vence Flamengo e avança para a final da Copinha Feminina",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ferroviária é clube local, mas a Copinha Feminina é competição nacional; a notícia traz resultado de jogo e avanço à final, que é informação de peso para o torcedor. Não há repetição no períod"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Palmeiras: patrocinador muda estratégia e valoriza personagem",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Estratégia de marketing do Palmeiras e patrocinador: bastidor e assunto sem informação útil para o morador de Araraquara; fora da régua de esporte dos grandes de SP (não é próximo jogo, resultado, "
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Ferroviária vence Flamengo e avança para a final da Copinha Feminina",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 29,
-  "na fila": 15,
+  "nota baixa": 30,
+  "na fila": 16,
   "repetida": 22,
   "publicada": 7,
-  "recusada pelo redator": 6
+  "recusada pelo redator": 6,
+  "não abriu": 1
  }
 }
