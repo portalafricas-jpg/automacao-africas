@@ -2208,12 +2208,36 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor e negócio interno do São Paulo FC (fundo de investimento de conselheiro/ex-dirigente); não é jogo, contratação nem notícia urgente. Nota 0 pela régua."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Relembre a derrota do PSG para o Botafogo no Mundial de Clubes",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras x PSG é informação de próximo jogo de grande de SP (data, local, adversário). Nota 6 pela régua; relembrar a derrota do PSG para o Botafogo é contexto, não fato novo local."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "PSG suou para vencer o Flamengo no Mundial de 2025; relembre",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Relembrar jogo de 2025 do PSG contra o Flamengo: conteúdo antigo e sem fato novo, cobre o mesmo assunto da notícia 1."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Caso em Santa Casa de SP, fora de Araraquara e região, sem ligação direta com a cidade. Crime vai para policial, mas a notícia não tem efeito direto aqui: nota baixa."
   }
  ],
  "resumo": {
-  "nota baixa": 122,
-  "na fila": 48,
-  "repetida": 60,
+  "nota baixa": 123,
+  "na fila": 49,
+  "repetida": 61,
   "sem foto": 2,
   "recusada pelo redator": 11,
   "publicada": 31,
