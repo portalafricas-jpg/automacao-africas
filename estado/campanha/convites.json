@@ -2116,16 +2116,20 @@
    "email": "micael.a.oliveira.a@gmail.com",
    "nome": "Micael Abner De Oliveira Antônio",
    "primeiro": "Micael Abner De Oliveira Antônio",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-12-convite-g3-micael-a-oliveira-a-gmail-com.json",
+   "enviado_em": "2026-12-12T10:47:46-03:00"
   },
   {
    "grupo": 3,
    "email": "mfsouza.souza@gmail.com",
    "nome": "Milena Fernandes",
    "primeiro": "Milena",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-12-convite-g3-mfsouza-souza-gmail-com.json",
+   "enviado_em": "2026-12-12T10:47:46-03:00"
   },
   {
    "grupo": 3,
