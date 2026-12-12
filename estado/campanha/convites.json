@@ -2656,16 +2656,20 @@
    "email": "eduardo@casadobomconteudo.com.br",
    "nome": "Casa do Bom Conteúdo",
    "primeiro": "Casa",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-12-convite-g3-eduardo-casadobomconteudo-com-br.json",
+   "enviado_em": "2026-12-12T17:17:39-03:00"
   },
   {
    "grupo": 3,
    "email": "cristianooliveiraprodutor@gmail.com",
    "nome": "Cristiano Produtor Produções e assessoria Artísticas",
    "primeiro": "Cristiano Produtor Produções e assessoria Artísticas",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-12-convite-g3-cristianooliveiraprodutor-gmail-com.json",
+   "enviado_em": "2026-12-12T17:17:39-03:00"
   },
   {
    "grupo": 3,
