@@ -1977,15 +1977,17 @@
    "email": "mar.imprensa@gmail.com",
    "nome": "Mar Comunicação",
    "primeiro": "Mar Comunicação",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-12-convite-g3-mar-imprensa-gmail-com.json",
+   "enviado_em": "2026-12-12T09:17:49-03:00"
   },
   {
    "grupo": 3,
    "email": "marcele@alterconteudo.com.br",
    "nome": "Marcele Ferraz",
    "primeiro": "Marcele",
-   "status": "pendente",
+   "status": "pulado: recebeu e-mail nosso nos últimos 15 dias",
    "assinatura": "Thays Andrade"
   },
   {
@@ -1993,8 +1995,10 @@
    "email": "ramosmarcia@ymail.com",
    "nome": "Marcia Ramos",
    "primeiro": "Marcia",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-12-convite-g3-ramosmarcia-ymail-com.json",
+   "enviado_em": "2026-12-12T09:17:49-03:00"
   },
   {
    "grupo": 3,
