@@ -864,12 +864,44 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Atropelamento com fuga em Taquaritinga (cidade da região de governo de Araraquara). Acidente em outra cidade vai para regiao. Fato de tragédia com pedido de ajuda para identificar motorista, mas o "
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Mulher é morta a facadas pelo companheiro em Rio Claro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Avaliar o ritmo do ganho de peso na gravidez ajuda a identificar riscos para o bebê",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo genérico de saúde na gravidez, sem ligação com Araraquara e região, de site nacional de Brasília."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Festival do Brasil terá 38 atrações na posse de Luiz Inácio Lula da Silva",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre posse do presidente da República (Lula), sem efeito direto em Araraquara; não é da Câmara ou Prefeitura local."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Justiça solta técnico de enfermagem investigado por mortes na Santa Casa",
+   "fonte": "Busca Matão",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Caso de investigação por mortes na Santa Casa de Matão, cidade da região; porém a fonte é de Matão e o fato é processual (soltura). Crime investigado vai para policial, mas o interesse para o morad"
   }
  ],
  "resumo": {
-  "nota baixa": 36,
+  "nota baixa": 39,
   "na fila": 22,
-  "repetida": 30,
+  "repetida": 31,
   "publicada": 9,
   "recusada pelo redator": 8,
   "não abriu": 3
