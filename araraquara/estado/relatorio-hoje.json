@@ -1112,13 +1112,61 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Análise de contrato e investimento de jogador do Palmeiras: bastidor e fofoca de clube grande, sem informação de jogo, contratação nova ou fato urgente. Nota 0 pela régua."
+  },
+  {
+   "hora": "19:17",
+   "titulo": "COPINHA FEMININA: Ferroviária goleia o Fluminense e é a primeira campeã paulista",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Ferroviária goleia o Fluminense e conquista a Copinha feminina",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Capela Santo Antônio é reinaugurada em cerimônia de fé e acolhimento no Hospital Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Reinauguração da capela do Hospital Araraquara: fato local com serviço/acolhimento, mas sem grande impacto. Categoria cotidiano seria mais adequada se não fosse evento de fé; mantido como coti"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Ferroviária goleia o Fluminense e é campeã da Copinha Feminina",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 10: Título da Guerreiras Grenás (Ferroviária feminina) na Copinha Feminina: resultado/final de campeonato da Ferroviária. Breaking. Duplicata de outras notícias do mesmo jogo na lista, mas é a ve"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Ferroviária goleia o Fluminense e é campeã da Copinha Feminina",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Guerreiras Grenás são campeãs da Copinha Feminina"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Capela Santo Antônio é reinaugurada em cerimônia de fé e acolhimento no Hospital Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Capela Santo Antônio é reinaugurada no Hospital Araraquara"
   }
  ],
  "resumo": {
   "nota baixa": 50,
-  "na fila": 28,
-  "repetida": 35,
-  "publicada": 11,
+  "na fila": 30,
+  "repetida": 37,
+  "publicada": 13,
   "recusada pelo redator": 9,
   "não abriu": 5,
   "recusada": 1
