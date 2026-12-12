@@ -2232,15 +2232,55 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "3: Caso em Santa Casa de SP, fora de Araraquara e região, sem ligação direta com a cidade. Crime vai para policial, mas a notícia não tem efeito direto aqui: nota baixa."
+  },
+  {
+   "hora": "21:17",
+   "titulo": "Relembre a derrota do PSG para o Botafogo no Mundial de Clubes",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "SERVIÇO PROGRAMADO NO RESERVATÓRIO R-16 DA ETA PAIOL (13/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Serviço essencial de água (Daae) programado no reservatório da ETA Paiol, com data (13/12); interrupção de serviço essencial na cidade."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Caso de São Paulo capital, fora da região; sem efeito direto em Araraquara. Mesmo que seja crime, a cidade não é Araraquara, então pouco interesse local."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "PSG suou para vencer o Flamengo no Mundial de 2025; relembre",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Relembrar jogo do Mundial de 2025 (PSG x Flamengo) é conteúdo antigo, sem ligação com Araraquara ou Ferroviária."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "SERVIÇO PROGRAMADO NO RESERVATÓRIO R-16 DA ETA PAIOL (13/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Daae faz limpeza de reservatório e baixa pressão no domingo"
   }
  ],
  "resumo": {
-  "nota baixa": 123,
-  "na fila": 49,
-  "repetida": 61,
+  "nota baixa": 124,
+  "na fila": 50,
+  "repetida": 63,
   "sem foto": 2,
   "recusada pelo redator": 11,
-  "publicada": 31,
+  "publicada": 32,
   "não abriu": 2
  }
 }
