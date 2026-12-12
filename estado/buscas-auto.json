@@ -1006,5 +1006,13 @@
   "busca": "\"Xand Avião\"",
   "grupo": 1,
   "auto": "2026-12-12"
+ },
+ {
+  "nome": "Busca - Zé Felipe",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Zé Felipe\"",
+  "grupo": 0,
+  "auto": "2026-12-12"
  }
 ]

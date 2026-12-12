@@ -44,28 +44,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3JUY0ZyRG42ak5JdjVDVHlJUHZkM21EWjQ3NG5GZFVOTEtldXlLdFM1bDk3NEVZNDBuaDRkZmN5U1BDaXhDY0h2SmtHdm5ZTE1RQl9MM2hXcDFiTVg4cUhkSU1vdUFzTVRLVE9PbFFkaGZIcTJJNjRXZEQxd3laWGNZVmJLZWgtcHVia3k3Vm85S1dvb20zWi1GNWRRSE11bkNDSw?oc=5",
-  "titulo_original": "São Paulo recebe primeira Virada Indígena com diversidade cultural |…",
-  "descricao": "São Paulo recebe primeira Virada Indígena com diversidade cultural |…    Gazeta News Guarulhos",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Brô MC's",
-  "fonte_africa": false,
-  "categoria": "ancestralidade",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Primeira Virada Indígena em São Paulo; cultura de povos originários, tema de diáspora e território com relevância à pauta de matrizes e ancestralidade. Pode ser ajustada conforme o texto completo.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "pilar": "fe_ancestralidade",
-  "data_original": "2026-12-12T15:35:56+00:00",
-  "criado_em": "2026-12-12T16:32:28.505783+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWwyaGQycFpOSmNHRUhtQ2EzLWJGbFQ1RkVta0VRUDg0d3JJdmJqRFkxTjhmb3k4OG5mUzdOd3ZoS25neU44dWdCQ3FzMHVDUW5xZWNkMC1WN1k5NUNtYk9aaEdzdWFtYnhZZGFQUVF1S2luMm9VQWFTMU45bThCckVodms5NVE?oc=5",
   "titulo_original": "🎶 Encontro histórico no palco: Vinocio estreia no Brasil ao lado de Hyldon, a lenda do soul",
   "descricao": "🎶 Encontro histórico no palco: Vinocio estreia no Brasil ao lado de Hyldon, a lenda do soul    Taís Paranhos",
@@ -371,6 +349,28 @@
   "pilar": "gente_historia",
   "data_original": "2026-12-12T19:20:00+00:00",
   "criado_em": "2026-12-12T19:32:31.458072+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVZuaXFpNDB2UW5PN3VHTDdOWl9LbWpFWXFCd1FrRUFtR3JHMUlWMUgwb2hUOW1aWjhQcFVzVE9UU1pnM18yM1FEQWJoRm5ZZ1JCZkllaXZkY2JydHphd1B1TmxRTV9qZVFVTzd5c1BjU1Q5WkdDeDFwRlg4MTA5LXZKN2dyN3BjMnUtT9IBmwFBVV95cUxPUUtSNER1NEFKQ1ZWdm5tbmx6LWRIYXBFdHBhWG96S25rczhxYmVhM3FGeDVoODllcEdMMy1xX0pTZHo2QjFvQy1IdE1RT0ZJOFllU1ZRXzVnTXdzRDZLYjJuNk1uWnhCWGhyd1UtalpPcXFsODV3c3pndmI0M1dZX0M5TFZ2U1RoZzBLeGJRVmZIZ2dXV3NjZ2M2TQ?oc=5",
+  "titulo_original": "Zé Felipe celebra gravação com Timbalada e garante: 'Tem tudo para ser a música do carnaval'",
+  "descricao": "Zé Felipe celebra gravação com Timbalada e garante: 'Tem tudo para ser a música do carnaval'    G1",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Timbalada",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Gravação com Timbalada e aposta para o carnaval; lançamento de música de artista negro. Não é fofoca. Só o trabalho do artista.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Zé Felipe",
+  "pilar": "agenda",
+  "data_original": "2026-12-12T19:27:36+00:00",
+  "criado_em": "2026-12-12T19:47:30.804212+00:00",
   "valido_ate": ""
  }
 ]
