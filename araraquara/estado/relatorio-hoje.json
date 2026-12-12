@@ -2272,11 +2272,19 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Daae faz limpeza de reservatório e baixa pressão no domingo"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Corinthians acusa Yuri Alberto de oportunismo e possível transferência para o Fla",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians (um dos quatro grandes de SP), mas é bastidor e disputa contratual com jogador, sem informação de jogo, contratação concluída ou fato urgente. Pela régua, bastidor de clube fica em"
   }
  ],
  "resumo": {
   "nota baixa": 124,
-  "na fila": 50,
+  "na fila": 51,
   "repetida": 63,
   "sem foto": 2,
   "recusada pelo redator": 11,
