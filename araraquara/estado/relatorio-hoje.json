@@ -1184,15 +1184,48 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:17",
+   "titulo": "Capela Santo Antônio é reinaugurada no Hospital Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Mulher é presa após esfaquear homem em Américo Brasiliense",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Crime (facada/tentativa de homicídio) em Américo Brasiliense, cidade da região. Ocorrência policial de outra cidade da região vale nota 7 pela régua; aqui a notícia é a mesma da linha 2, então"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Violência doméstica Mulher é presa após esfaquear homem em Américo Brasiliense Vítima foi socorrida com ferimento no tór",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (mulher presa após esfaquear homem em Américo Brasiliense). Repetida; manter apenas uma das duas. Crime vai para policial."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Mulher é presa após esfaquear homem em Américo Brasiliense",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (américo brasiliense, tema nenhum)"
   }
  ],
  "resumo": {
   "nota baixa": 50,
-  "na fila": 30,
-  "repetida": 40,
+  "na fila": 31,
+  "repetida": 42,
   "publicada": 13,
   "recusada pelo redator": 9,
   "não abriu": 5,
-  "recusada": 1
+  "recusada": 1,
+  "sem foto": 1
  }
 }
