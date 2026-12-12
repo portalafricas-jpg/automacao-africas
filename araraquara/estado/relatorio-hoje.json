@@ -568,13 +568,77 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o texto é uma coluna esportiva de análise sobre um jogador do Palmeiras (opinião e retrospecto), sem relação com Araraquara e região. Pela régua editorial, esporte de São Paulo só entra quan"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Congresso promulga Emenda Constitucional 143/2026 do pacote de ajuste fiscal",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Emenda Constitucional do Congresso Nacional: notícia nacional sem efeito direto e imediato em Araraquara; a régua não deixa entrar."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "IFSP abre 445 vagas gratuitas em cursos técnicos EJA 2027",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: IFSP é edital/processo seletivo institucional de alcance regional; abertura de vagas sem vínculo claro com Araraquara e sem informação de campus local fora da régua. Não entra."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Mega-Sena sorteia prêmio estimado em R$ 12 milhões neste domingo no concurso 3.098",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Loteria nacional (Mega-Sena) sem ligação direta com Araraquara; notícia de baixo valor editorial para o portal local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Taiaçu abre concurso com 25 vagas e salário de até R$ 7 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Concurso público em Taiaçu com 25 vagas e salário de até R$ 7 mil: serviço útil e emprego para a região (cidade da região de governo de Araraquara, fora da lista de 18 cidades? Taiaçu não cons"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras dobra a aposta e assusta ingleses por Arthur",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Assunto de mercado da transferência de jogador do Palmeiras, sem data de jogo, resultado ou informação útil; fofoca de transferência fora da régua."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras x São Paulo (feminino): onde assistir e escalações",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras x São Paulo (feminino): informação de próximo jogo com adversário e escalações, nota 6 pela régua de grandes de São Paulo. Ajustado para nota 6 e prioridade média."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Taiaçu abre concurso com 25 vagas e salário de até R$ 7 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Taiaçu abre concurso com 25 vagas e salário de até R$ 7 mil"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras x São Paulo (feminino): onde assistir e escalações",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusa: o fato é um jogo de futebol feminino entre Palmeiras e São Paulo em Barueri (SP), cidade fora da região de Araraquara e sem ligação com Araraquara. A régua editorial dá nota 0 a esporte de clu"
   }
  ],
  "resumo": {
-  "nota baixa": 25,
-  "na fila": 13,
+  "nota baixa": 29,
+  "na fila": 15,
   "repetida": 22,
-  "publicada": 6,
-  "recusada pelo redator": 5
+  "publicada": 7,
+  "recusada pelo redator": 6
  }
 }
