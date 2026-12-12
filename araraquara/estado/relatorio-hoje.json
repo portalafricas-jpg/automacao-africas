@@ -136,12 +136,60 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Notícia de Ibaté sobre encontro nacional da GCM e preparação de Guardiã Maria da Penha. Não é serviço útil com prazo nem decisão com efeito direto na vida do morador; é nota institucional/divulgaçã"
+  },
+  {
+   "hora": "06:47",
+   "titulo": "Guerreiras Grenás decidem Copinha contra o Fluminense",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "São Paulo: Rafael Guanaes pede contratação de zagueiro do Flu",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mercado da bola do São Paulo (contratação de zagueiro do Fluminense): dia a dia de clube e bastidor, sem ligação com Araraquara; fora da régua (nota 0 para bastidor e contratação sem jogo)."
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Américo Brasiliense tem sábado de sol e chuva rápida, 30°C",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de sábado com sol e chuva rápida em Américo Brasiliense: fato coberto pelo portal (previsão de tempo de sábado para Araraquara e região). Duplicata do item 3 e do item 4; mantém-se apenas uma"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Previsão para Araraquara e região: sábado de sol e chuva",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Previsão do tempo para Araraquara e região no sábado (sol e chuva). Útil como clima, mas é a mesma previsão dos itens 2 e 4 e há matéria de previsão de tempestade na sexta nos últimos 3 dias; "
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Chuva Rápida Américo Brasiliense tem sábado de sol e chuva rápida, 30°C Sábado segue com sol entre nuvens, mas a chuva r",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo texto da previsão de Américo Brasiliense já presente no item 2 (com lixo de formatação). Repetido; manter só uma versão. Cidade da região, clima útil, mas sem fato novo."
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Previsão para Araraquara e região: sábado de sol e chuva",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Araraquara tem aviso de tempestade neste sábado"
   }
  ],
  "resumo": {
-  "nota baixa": 6,
-  "na fila": 3,
-  "repetida": 7,
-  "publicada": 1
+  "nota baixa": 7,
+  "na fila": 4,
+  "repetida": 10,
+  "publicada": 2
  }
 }
