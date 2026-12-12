@@ -10697,5 +10697,105 @@
   "destino": "publicada",
   "detalhe": "Brô MC's se apresenta na Virada Indígena em SP",
   "foto": "Divulgação/Arquivo"
+ },
+ {
+  "hora": "17:24",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA",
+  "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "17:24",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
+  "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "17:27",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Líder do MPLA satisfeito com resposta positiva dos empresários no crescimento da economia",
+  "link": "https://www.giranoticias.com/politica/2026/12/33112-lider-do-mpla-satisfeito-com-resposta-positiva-dos-empresarios-no-crescimento-da-economia.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Fala de líder político angolano sobre a economia, sem relação com a população negra nem com o leitor brasileiro; declaração satisfeita sem fato relevante."
+ },
+ {
+  "hora": "17:27",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "República Democrática do Congo reforça controlo sanitário nos aeroportos",
+  "link": "https://www.giranoticias.com/africa/2026/12/33114-republica-democratica-do-congo-reforca-controlo-sanitario-nos-aeroportos.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Medida sanitária em aeroportos da RD Congo; tema internacional de interesse limitado ao leitor brasileiro, sem conexão com o Brasil nem relevância maior para a população negra."
+ },
+ {
+  "hora": "17:27",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Helicóptero militar despenha-se na Somália provoca 13 mortos",
+  "link": "https://www.giranoticias.com/africa/2026/12/33113-helicoptero-militar-despenha-se-na-somalia-provoca-13-mortos.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Acidente militar com 13 mortos na Somália; tragédia local sem ligação com o Brasil nem com a temática racial, e o material não traz dados suficientes para matéria honesta com recorte da diáspora."
+ },
+ {
+  "hora": "17:28",
+  "fonte": "Busca - samba",
+  "titulo": "Dudu Nobre e Arlindinho homenageiam Arlindo Cruz em Maricá",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0hqX3h4TW1pR1FaYTVZUEU0a1RjSVUwZ1JtbVRYeW9ySzJCbWdOSlg1UDc4YUJQWkdYLXlKRkxUMzdqYXpYMVY3ZEJlbE5PNnRWckxyOHJGOE1JMkhxaDRZQmQ1OFJIUURXSjZ0enJuYVQxVkdxMGRFbzduS0U3QXhaS0p6YlU5WVNGeDNwTTd2Z01HOVE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
+ },
+ {
+  "hora": "17:28",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "L7nnon e Camila Damião protagonizam nova comédia romântica da Netflix, embalada por sambas de Jorge Aragão →",
+  "link": "https://about.netflix.com/pt_br/news/l7nnon-e-camila-damiao-protagonizam-nova-comedia-romantica",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa: o texto é um comunicado oficial da Netflix sobre o início das gravações de um filme de comédia romântica. Não há ligação com a temática racial nem com a Agenda Preta, e a fonte é um release de empresa de entretenimento. Além disso, a data de publicação (30/11/2026) está fora da janela de 48 horas da notícia, e o conteúdo é promocional (release de estúdio), não notícia jornalística. Não há recorte racial que justifique a matéria, e o texto não traz dados sobre população negra."
+ },
+ {
+  "hora": "17:28",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix divulga trailer de Vicentina Pede Desculpas, com atuação emocionante de Rejane Faria →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-unveils-trailer-for-on-behalf-of-my-son-featuring-an-emotional-performance-by-rejane-faria",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "sem foto adequada",
+  "detalhe": "sem foto real da pessoa ou do fato: não publicada"
+ },
+ {
+  "hora": "17:28",
+  "fonte": "Africanize",
+  "titulo": "Música Grammy Latino 2026 premia nomes da música negra brasileira em diferentes categorias 13/11/2026",
+  "link": "https://africanizeoficial.com.br/grammy-latino-2026-premia-nomes-da-musica-negra-brasileira-em-diferentes-categorias",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "publicada",
+  "detalhe": "Grammy Latino 2026 premia nomes da música negra",
+  "foto": "@altafontebrasil"
  }
 ]
