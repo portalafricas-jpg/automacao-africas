@@ -2376,16 +2376,20 @@
    "email": "smartins3.jor@gmail.com",
    "nome": "Sandra Martins",
    "primeiro": "Sandra",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-12-convite-g3-smartins3-jor-gmail-com.json",
+   "enviado_em": "2026-12-12T13:47:38-03:00"
   },
   {
    "grupo": 3,
    "email": "sandrarocha964@gmail.com",
    "nome": "Sandra Rocha",
    "primeiro": "Sandra",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-12-convite-g3-sandrarocha964-gmail-com.json",
+   "enviado_em": "2026-12-12T13:47:38-03:00"
   },
   {
    "grupo": 3,
