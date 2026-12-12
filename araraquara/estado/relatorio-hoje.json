@@ -496,13 +496,53 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Jogador do Mamelodi desafia e diz que não acha Palmeiras favorito",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras (um dos quatro grandes de SP) em jogo pela Copa Intercontinental; é pré-jogo com declaração de jogador do Mamelodi. Entra só como informação do próximo jogo, mas o conteúdo é declara"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Palmeiras x Mamelodi Sundowns: onde assistir ao vivo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de SP; informação do próximo jogo (data, horário, adversário, onde assistir) é exatamente o que a régua aceita para nota 6. Não é repetida, mas tem sobreposiç"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Sem água encanada há 16 anos, famílias de assentamento convivem com dificuldades no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Reportagem sobre assentamento no interior de SP sem ligação identificada com Araraquara e região; sem efeito direto aqui e sem título ou resumo que indique a cidade. Fora da linha editorial."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Jogador do Mamelodi desafia e diz que não acha Palmeiras favorito",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto trata de jogo do Palmeiras contra o Mamelodi Sundowns no Catar, pela Copa Challenger (semifinal da Copa Intercontinental). Não tem ligação com Araraquara e região, é notícia esportiv"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Palmeiras x Mamelodi Sundowns: onde assistir ao vivo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada. O fato não aconteceu em Araraquara nem na região: é jogo do Palmeiras em Doha, no Catar, pela Copa Intercontinental da FIFA 2026. Pela régua do portal, esporte dos quatro grandes de São Paul"
   }
  ],
  "resumo": {
-  "nota baixa": 22,
-  "na fila": 10,
+  "nota baixa": 23,
+  "na fila": 12,
   "repetida": 22,
   "publicada": 6,
-  "recusada pelo redator": 2
+  "recusada pelo redator": 4
  }
 }
