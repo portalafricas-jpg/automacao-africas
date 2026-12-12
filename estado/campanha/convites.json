@@ -2056,16 +2056,20 @@
    "email": "helenaluz3@gmail.com",
    "nome": "Maria Helena dos Santos",
    "primeiro": "Maria",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-12-convite-g3-helenaluz3-gmail-com.json",
+   "enviado_em": "2026-12-12T10:02:34-03:00"
   },
   {
    "grupo": 3,
    "email": "maria.tomaz@udesc.br",
    "nome": "Maria Helena Tomaz",
    "primeiro": "Maria",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-12-convite-g3-maria-tomaz-udesc-br.json",
+   "enviado_em": "2026-12-12T10:02:34-03:00"
   },
   {
    "grupo": 3,
