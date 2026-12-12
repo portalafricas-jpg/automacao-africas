@@ -2993,5 +2993,193 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "Recusado: o texto é uma coluna de opinião pessoal do jornalista Carlos Alberto Grellmann (memória e reflexão em primeira pessoa, com convite para comentários e divulgação do próprio livro), o que cai no critério de artigo de opinião/coluna. Além disso, o fato da portaria é de 2006 e não há fato novo recente: a notícia tem mais de 48 horas e não traz atualização relevante."
+ },
+ {
+  "hora": "09:47",
+  "fonte": "Busca - Racismo",
+  "titulo": "Gilberto Gil recebe título de doutor honoris causa da USP e defende cultura popular, educação pública e combate ao racismo",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbDQwLUIzLW43al9mSUx2OWRKM3ZhY3BoYk5UN3ZzUWl5MlR3by1BUXVWRXNLYkFOS2pheUxkMmhEMklCUTFDWXFSLV81aG5kSnR4TUxoNnlnYkFVZHU1WE5PU1Q0V3hSUENiYnl6RUt3QUE4NUxDX0dEdW81eUtZcEFKcmVDX0d2ZjVDcUJVTTFjRDJXbTM5d0oyeW5pekRHYUJDYm1hYWNLOUpnOHR0TFVfUXBUek42LUhXcW43M1hkMXdfQ1ZEbE9ES1I0WlZ2NkVoQ0dlX2U2NlNOQjdrcGNFeHA2V3l3RWJ3YU1CNlpqRkpzX0E?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "09:47",
+  "fonte": "Warner/HBO Max - Imprensa",
+  "titulo": "SKY UK & IRELAND AND WARNER BROS. DISCOV ... SKY UK & IRELAND AND WARNER BR ...",
+  "link": "https://press.wbd.com/pt-br-br/media-release/sky-uk-ireland-and-warner-bros-discovery-announce-new-distribution-and-bundle",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "09:47",
+  "fonte": "Warner/HBO Max - Imprensa",
+  "titulo": "Warner Bros. Games Launches LEGO Harry P ... Warner Bros. Games Launches LE ...",
+  "link": "https://press.wbd.com/pt-br-br/media-release/warner-bros-games-launches-lego-harry-potter-collection-playstation-5-xbox-series-xs",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: lego sem personagem ou artista negro"
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Livro reúne histórias de mulheres do Daime no Acre",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHU1NDlZZlA5bUYwaU9BRDhyWHRQWVcwUXZlblJWUXpGMnNZekJmUWhOU0Z3WjI4Yzl6N2JKcWpQRlBEQy1RNDNWc2VrMG1DX0xVUFBuTVlxckVqcXVKVlBlWGozUXN2Zy1vMmIwNHJCUXJFOEpRckhnbHlDclEyUNIBiAFBVV95cUxONm43ZUlCa3pKRU9nWmU0bjZvTTQ5QzZrcUMxYndwQ3lCRDVQNklTVWZkM1gyYUtJVF9LVjlqenhaMlBVcWRoNXZNbDZoa2lJbFY0QkNUWVhSakJUbDVXSThlc2FwdDFSd3YtdzVmOTRjamlKQUxSdGROaFJYbEtOdDM4SzBCUkV4?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Livro sobre mulheres do Daime (religião de matriz indígena e afro-brasileira em parte). A questão racial não é o centro e não há relação clara com a temática negra no título."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Amanda Mendonça",
+  "titulo": "Natal em Macaé: Verônica Santos canta “Natal Brasileiro” na Vila do Noel no sábado, 12 de dezembro",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWR1bXF0dHJHcGhEd3VSdHNZdGdEeDc0LWJGZnNjS25FY0VnbHcwcEJ0Y2ZIcW42QmRxTy1QTXhoVEs0UlIxWmtqaEwtckFoX2JKTkZMUjBtdDhod1VBcExrYWdIRXJ6NnNxNmFMQlU2VnhYZ1R1MUpVSWVvYWJvanlzWnFVM0lmUHl5ejBidkxfdVVMdktUUmloc21YamZB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Show de Natal em Macaé, sem relação com a temática racial no resumo; anúncio de agenda."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Parque Harmonia receberá o Réveillon 2027 com oito horas de programação gratuita",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaExwSVFhc29lM0dFLXVzLUhvQ3VjS3E1UFhWRENyRGxGcWlDTHEzbDdobFMyaExYdEJDVWRUYkYxOTBvR3ZGcHkyU0VfVnlPWnBaQmRKRzVndlhGUW9oZVpJUGR1M1dwYnpIVDhyVTJ5a0ZVRlRXbjlPZ3ZmcC1SNXktY2EzQTI3VVRRSlA1R1lkdXh1bGxmcmFrckhCcHR4ajJfa0FhZkJTQTZraUHSAa4BQVVfeXFMTWhMcElRYXNvZTNHRS11cy1Ib0N1Y0txNVBYVkRDckRsRnFpQ0xxM2w3aGxTMmhMWHRCQ1VkVGJGMTkwb0d2RnB5MlNFX1Z5T1pwWkJkSkc1Z3ZYRlFvaGVaSVBkdTNXcGJ6SFQ4clUyeWtGVUZUV245T2d2ZnAtUjV5LWNhM0EyN1VUUUpQNUdZZHV4dWxsZnJha3JIQnB0eGoyX2tBYWZCU0E2a2lB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Programação de Réveillon sem relação com a temática racial."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "PT articula avanços no Congresso em medidas contra o feminicídio e o racismo de gênero",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWVU1cDN3Sk5McmtmTVFlOEZwV0ljT2xDZFl3SWZnZGFUS0NLMjFmLXZiYjU2bzRUWUx3MUFqWk8xVC1peXAxZlp2UXhtX2ZKVnh1RXN6R2NaU1ZNVy13bjhaUXpCRlFYSklIWGZfZ0RHZmg2NXVZdXplNTd0bFhBMFhsU2dJelF4NWxscGxhbUotVERCT2hCOWtFQUJ0aU5PVzhvQ0Mya1fSAbABQVVfeXFMUHFrNXJvZlNmTTdYU2dnZGJMbFZtcjVRV2hnaU11a0hvSXBoYnFNdzA5a2cwSTk3WktZQk9OdUdndjU2V0drRGxDeEE4YjFUMlhNdDRCQXlUTkRuVUh4eWE3ckFVOTlleFJzWUlnQVY0bTk5QXNPaUFCTlpLeXBFNmpXNkhJeVdGM3M4SFJZb29LV1ZzaGVpS2Y1d0VRZVU0cEVLbUZfWGNnNEtWak9RODg?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Medidas no Congresso contra feminicídio e racismo de gênero, mas é release de partido e o foco não é a população negra de forma explícita; ação parlamentar em andamento sem fato decisivo."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Beyoncé",
+  "titulo": "Rafael Pavarotti, o paraense que mudou o olhar da moda",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODdDRDk5U2pyS2NMcWM1U1FCb2ZfMUE3ZkhfRXpKb3o4MlhJa2c1VGZmaVQtcFkyVnYydDU3TVZ4OFZJTWFNLWF6ZnVsNmxpbk10TFRoemUtb2xvZkJLSUJFWVJmVFRQQ1o1TDNYRnByeWVwWHRzc3hfdVhfUF9yMmRBMXhVSS1fLV9V?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Trajetória de estilista paraense que muda a moda; conquista de pessoa negra no mercado da moda, vinculada a moda e beleza negra. Pessoa negra não confirmada pelo resumo, então a nota ficou no mínimo de conquista sem certeza racial."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Emicida",
+  "titulo": "De Emicida a Tove Lo: veja as atrações confirmadas até agora no Coolritiba 2027",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdGhnc190RHg1aXU1TzU1WVJOVDFTaS1rRlNZcjRSaTBhQ0taVFNVeGpNUXYyRVhPS3NNODF0c2JtNlRqbjM1RVF3OHhmX29lRVlWanFMT28wSGVoekdxdHVxMXFDQWc5Y3R2aWJMMGdUc2pQS1BoazM5RTB2ZThBVGhNZkpxMndiaEQySkRCYkNBOG9ENmdBY0Z2RjcteF9tQTdZSHNzcDRkRnVMSnBjQm1nM2NnS03SAbwBQVVfeXFMT1RHLWJ4Qk5Ca0NTMFhZM3Jad2dKUFozOGlYa1FwQnVYMDZ1TDA4UTRWZHlnZ0EtM3VvOTBUSDZsOXRmanhjeklSbE9NeGtrSXloWFdzaTNmRmM2MmZ1SllBTjg0ZlhJVzZ1aUo1Zm5IdElTcEpQd1Z1bjFvU2JFTXR3R1F1XzIySUhvS05SVXRmemp0aVpMWnptVHlwWXRrTzFzRGN1MjhvTFYyd0JIQXhablZqMy1YbHlfcUc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Lista de atrações de festival; anúncio de agenda sem foco racial, e já há cobertura de Emicida no portal ligada ao Coolritiba."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Governo entrega 18,5 km de estradas restauradas em Vila Flor e Barra de Cunhaú, no Litoral Sul",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WRDI5VUEyUEpZZnNScmpkdlJHb1ZlY2VjX3dNV25FM0Yzbk9FWDRHWDMtUm9lUjhBMmM2WXdKOTNaWXlqbHZoOWdoYVNER2ZaWU1LRENwQlJ5TTE5Q3RfdVBaR0JjWkZ6WVZqblF3?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Entrega de estradas sem relação com a temática racial."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - ator negro",
+  "titulo": "Dona da Casa de 12 dez 2026",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdFp4V2V3TDNhS0NBS0M4RzNYZ1NMeTVlMUdTTXZ2dVduT3dqcXBkTHJ4U0MwdXF6ZTExWFdKNE1ndTc5aWFjVDlXTGlEcnhhREl0Mll1V2gxa0Q3bngtQw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título de programação de TV sem conteúdo de notícia."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Desmoronamento derruba muro e atinge casas de condomínio na Grande Curitiba; imóveis já estavam interditados",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSlVxQjkzSGdHY0xqU18xcEV4d18xREc0U1BmeldaX3JfNENObU5sNkRtNkZEY3pBM3JZd0s4SDlGR0FqRmVtcnpkeEtaNzd4UVdmRkRKaDhYc000LTVjemhval80dy0yOU9tY0NDclpJMVl6TWF6WFJtTGgwVTBZLUU5Qk5tY0RaX1VOdFdTMWpSbWlWdWhna2VRQ1VwMVRJdzJucTVibTVIR25Ja1hqMW1ObUFLWUJmX1BBdDVqSUMyTFpZZEpXT29n0gHPAUFVX3lxTFBqWFZfN3RodVI5Wi16M2ZYTE9aSXUxNm9fVVBFbG1Xc3dPaGtCSi1INGxJWjV2UHVDS0xHTkVmbl95ZTRwUWhwS1VjVVpXcDFhRF9BN3NsZThzRUlmdEhxMEdlRXoxcUdjcHpJWWV3MlU2UTA0RDJGUC1UNU9OZ21sdG9HQ1pGSmg3RzNGeGF6UFprdUxnWE1fUTR5OEpFWDBFbjViOGwwTTVha0JyUVE4NTJNcmp1T3k0Nkp2R2RIZUNPcVdPTzJNODloSDZyVQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Desmoronamento sem relação com a temática racial."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Mulher indenizará trabalhador por ofensas raciais durante prestação de serviço",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9adF9lTFJUb3YyWWJ6Y0Zvbjh2LWhHQzBqTnRNSFpCZ0tORmFlRThJa1lrNDdXajBuU1ZUVzVSWEF0MExiM0F6cg?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Decisão judicial de indenização por ofensas raciais no trabalho, denúncia de racismo com a estrutura de Justiça em foco."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Alexandre Pires",
+  "titulo": "Governador eleito, Cleitinho abre show de Belo e Alexandre Pires em BH; conheça as músicas do disco 'Cleitinho Elétrico'",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWhfREFpWlkwaFk1MzlRY1JqeUllbkEyUXE1Qnl4Q0gweEh1TUJDMUtBcE5SR0dIVUhfQlQxci1TZnBMVmZ6dWtEYWdQVFJBM2N5OXY3SWtpd1RKX25QWmc1d2NfODlXTWc5bGtycHhkVFp2WGZwaU9xY0czUFFMRUVIZ2N5S3RXeGpHNy1WS2t6SXdYTWc1VG9iQk41SVJIcllDTXpBZUJ4ZGJTdFZxT2YtbjZzNV8xeEh1T1czcmJrdl9xRTRmMU0xbkVTTFAzYnE0d2tncS1yWEZsQjcw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Show e disco de figura política sem relação com a temática racial."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Quilombola",
+  "titulo": "História indígena e quilombola orienta projeto de turismo sustentável em Vila Flor",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc0dmdHdaUnVkOF9vTG9xcUwyeFhaRlFkRld4b2RjUll5ZndmS0xxaDZWeUhZS0x3RnpNeUJ1RmlWcmFMbXNVNjBVeFI3SnJvTlBhaFFzZTJLQndHOG1VSTVwcW9YN0lPdmR2RXpDZGpqMmJXd0V5OXJwWVFSVFFiUzJxbXd1ellJSllGaERVUmNmR3g5Sk5Kc2NucmNPTFJCaE5HYkF1TkpPd19YSzF4Zmo0aGhuZ0E?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Projeto de turismo sustentável orientado por história indígena e quilombola em Vila Flor; conexão com território quilombola."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Mulher é condenada por injúria racial contra servidora de unidade de saúde",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRi1aem9CZ0FxdW9ZUkhNdmV1T2NvVTRqdmRCUDNuTFFCSFRFTzQyQ2ZhV2txdnNodU1Xd2c3M1pDNUJHcmYyMGhXbGtzYjdJclFLSGFhT09idV9hdUpJem9zSkpPYjMtYnhWWHVhdHhXMEdTeXI3X0J5VFFHelZnUkd1blpwNWNndEZjRjgyTlpZeWhwVG1qdjZrLTl4a3NI?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Condenação por injúria racial contra servidora de saúde, decisão da Justiça sobre racismo."
+ },
+ {
+  "hora": "09:48",
+  "fonte": "Busca - Beyoncé",
+  "titulo": "Rafael Pavarotti, o paraense que mudou o olhar da moda",
+  "link": "https://neofeed.com.br/finde/rafael-pavarotti-o-paraense-que-mudou-o-olhar-da-moda/",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "publicada",
+  "detalhe": "Rafael Pavarotti expõe em Paris no MAD",
+  "foto": "Rafael Pavarotti"
  }
 ]
