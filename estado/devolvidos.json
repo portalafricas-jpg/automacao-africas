@@ -202,5 +202,11 @@
   "endereco": "apassos189@yahoo.com",
   "acao": "inválido: não recebe mais",
   "motivo": "5.0.0"
+ },
+ "<6b1da85c.0f74c9a0.2f218f.3ace.GMR@mx.google.com>": {
+  "em": "2026-12-12T17:03-03:00",
+  "endereco": "portalafricas@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
  }
 }
