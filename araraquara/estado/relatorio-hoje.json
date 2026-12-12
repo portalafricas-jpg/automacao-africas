@@ -1032,14 +1032,54 @@
    "categoria": "cotidiano",
    "destino": "recusada",
    "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Enquete: quem vai presidir a Câmara de Ibaté?",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Enquete sobre presidência da Câmara de Ibaté: sem fato concreto, é enquete de engajamento de portal regional. Ibaté está na lista de cidades da região, mas enquete não é informação útil; nota baixa"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Barragens de BH têm falhas de operação e segurança, aponta Ministério Público; PBH diz que correções já são providenciad",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Barragens de Belo Horizonte: fora da região de Araraquara, sem efeito direto no morador local."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Abel Ferreira aponta fator decisivo em eliminação do Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Declaração de Abel Ferreira sobre eliminação do Palmeiras: pós-jogo de clube grande, mas o resultado já foi coberto pelo item 4; a análise do técnico é conteúdo repetido e sem utilidade local adici"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Palmeiras é superado nos pênaltis e se despede da Copa Intercontinental",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras eliminado nos pênaltis na Copa Intercontinental: resultado de jogo de quatro grande de São Paulo, pós-jogo, nota 6 pela régua. Não é repetida."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Palmeiras é superado nos pênaltis e se despede da Copa Intercontinental",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: resultado de jogo do Palmeiras (Copa Intercontinental) é esporte de um dos quatro grandes de São Paulo, mas a régua editorial só admite nota 6 para pós-jogo/final de campeonato nesses clubes"
   }
  ],
  "resumo": {
-  "nota baixa": 43,
-  "na fila": 27,
+  "nota baixa": 46,
+  "na fila": 28,
   "repetida": 34,
   "publicada": 11,
-  "recusada pelo redator": 8,
+  "recusada pelo redator": 9,
   "não abriu": 5,
   "recusada": 1
  }
