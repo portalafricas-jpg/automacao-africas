@@ -2280,10 +2280,34 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Corinthians (um dos quatro grandes de SP), mas é bastidor e disputa contratual com jogador, sem informação de jogo, contratação concluída ou fato urgente. Pela régua, bastidor de clube fica em"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Terra da Padroeira anima o domingo com Kelvin Araujo e outras atrações",
+   "fonte": "Busca Tabatinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Atração de TV (Observatório da TV) sobre show de domingo; sem ligação clara com Araraquara e região, sem data/local útil no resumo. Não entra."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Lotofácil: 5 apostas acertam o prêmio principal; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria nacional (Lotofácil) sem vínculo local; não é informação útil para a cidade."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Três nomes, uma urna e a mesma conta de R$ 1,2 bilhão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Pré-eleição interna do Santos (sócio decide presidente): bastidor e política interna de clube de fora, nota 0 pela régua de quatro grandes."
   }
  ],
  "resumo": {
-  "nota baixa": 124,
+  "nota baixa": 127,
   "na fila": 51,
   "repetida": 63,
   "sem foto": 2,
