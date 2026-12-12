@@ -1072,10 +1072,26 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: resultado de jogo do Palmeiras (Copa Intercontinental) é esporte de um dos quatro grandes de São Paulo, mas a régua editorial só admite nota 6 para pós-jogo/final de campeonato nesses clubes"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras vira degrau para feito histórico do Mamelodi Sundowns",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Esporte internacional sobre Palmeiras e Mundial de clubes, sem ligação direta com Araraquara e região. Não é informação do próximo jogo nem resultado de jogo com efeito local."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Corinthians é o último sul-americano campeão mundial",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional sobre o Mundial de clubes e o Corinthians, sem efeito direto em Araraquara e região. É análise e curiosidade esportiva, não informação útil para o morador."
   }
  ],
  "resumo": {
-  "nota baixa": 46,
+  "nota baixa": 48,
   "na fila": 28,
   "repetida": 34,
   "publicada": 11,
