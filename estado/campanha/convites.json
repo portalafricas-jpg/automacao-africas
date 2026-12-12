@@ -2456,16 +2456,20 @@
    "email": "thiagoalmeidaj@outlook.com",
    "nome": "Thiago Almeida",
    "primeiro": "Thiago",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-12-convite-g3-thiagoalmeidaj-outlook-com.json",
+   "enviado_em": "2026-12-12T14:47:32-03:00"
   },
   {
    "grupo": 3,
    "email": "thiago.costa@unesp.br",
    "nome": "Thiago Rodrigues",
    "primeiro": "Thiago",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-12-convite-g3-thiago-costa-unesp-br.json",
+   "enviado_em": "2026-12-12T14:47:32-03:00"
   },
   {
    "grupo": 3,
