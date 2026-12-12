@@ -2368,15 +2368,31 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "2: Notícia nacional (Metrópoles) sobre técnico de enfermagem e Santa Casa; não há indicação de que seja de Araraquara. Sem ligação direta com a cidade, nota baixa. Se for da Santa Casa de Araraquara, "
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Ferroviária recebe o Bragantino por vaga na final do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Resultado/pauta de jogo da Ferroviária (Guerreiras Grenás) na semifinal do Paulistão Feminino, com data e local: jogo decisivo neste sábado (12) na Fonte Luminosa. Não é repetida pelo título e"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Ferroviária recebe o Bragantino por vaga na final do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária recebe o Bragantino por vaga na final"
   }
  ],
  "resumo": {
   "nota baixa": 130,
-  "na fila": 51,
+  "na fila": 52,
   "repetida": 68,
   "sem foto": 2,
   "recusada pelo redator": 11,
-  "publicada": 32,
+  "publicada": 33,
   "não abriu": 2
  }
 }
