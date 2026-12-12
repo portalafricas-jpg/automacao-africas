@@ -336,13 +336,37 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Copinha Feminina/Copa Petrobras: notícia nacional de disputa de categorias de base; a Ferroviária aparece, mas a régua cobre o masculino e as Guerreiras Grenás em jogos oficiais de campeonato relev"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Arias revive duelo com Mamelodi e busca nova final do Intercontinental",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de SP, mas a notícia é sobre pré-jogo/perfil de jogador (Arias revivendo duelo com Mamelodi) e não traz data, horário ou escalação do próximo jogo. Pelo regra"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Caso Santa Casa As 7 regras que o técnico do caso Santa Casa terá de cumprir fora da prisão Tornozeleira, raio de 7 km, ",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Caso Santa Casa é de outra cidade sem ligação direta com Araraquara e não há informação de que atinja o morador da região; envolve decisão judicial sobre técnico (não tem ligação com a região), for"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Arias revive duelo com Mamelodi e busca nova final do Intercontinental",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre o Palmeiras no Intercontinental contra o Mamelodi Sundowns, fora do escopo de Araraquara e região. Não é resultado da Ferroviária, nem informação de próximo jogo dos grandes d"
   }
  ],
  "resumo": {
-  "nota baixa": 13,
-  "na fila": 7,
+  "nota baixa": 14,
+  "na fila": 8,
   "repetida": 17,
   "publicada": 4,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 2
  }
 }
