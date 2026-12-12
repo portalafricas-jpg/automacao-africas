@@ -955,5 +955,38 @@
   "nota": 8,
   "destino": "venceu na fila",
   "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Antena 10 FM",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWpreG1MS3BRTklRRWJQSzcxdkxFNTF0S0ZJcVhmLTFEZmozcFp4cGZmTnN3UFUwZ1ZhbS04N3Z5bUNrT1pjdHhMS1h3X09ReTRVZmdBQjY5bXliWGNCd0FDaXV3elJYTDNtOUthWGlrSXdYUDFld20zS2U5VkF1emNIUTJ0R1Jpak81WngxVmRwQ01xeUg1Y0NDTFAwVWkxeTRRVGVWTkJYZlh1Y3hqek9VNFhhQkEzLVRrVDRaQS1DMUZPQ0UzYzdn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título genérico, sem conteúdo identificável; não há fato sobre temática racial."
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca - Simone Mendes",
+  "titulo": "Xand Avião e Simone Mendes gravam clipe no Mercado Municipal de São Paulo; veja como foi",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHZNQXBRXzlrV05HSVZ1dHhVWUZGU3hrYTNpQl9DMVlMcXRZTE1KRjc1TmQ1YU0zUnRaazdqTElSZEJCWGs4bTNkcjVoS0dUeXVjeDJ4YnhXTl81eUpFakM2YUxSMGRMbUFpZ2VUQ2pwUHl0OVRhT25nZDg2LW8zTDJmVnRIRFZzaS1JcDFXVFZHek94SDh0dV96T2E1VFpjTTBxTEZDZWNWWjBjM3VrdlZSb1NBU3l2dXkycDlZRXNSaEhKeVEzMHRBTVhFSTlKY1dtOUF3NnB4NzZUZDNqelVhUUNock0xR1E?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Gente e Música: gravação de clipe de Xand Avião e Simone Mendes, artistas negros; é agenda de trabalho, não fofoca. Nota mínima da linha."
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca - Flor",
+  "titulo": "A flor do Natal que esconde um segredo tóxico por trás das folhas vermelhas",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBmdl9VTEYwbUtqUGhadG90MllqeVYyb19WVmI1YkxlR2hrbVRhRnVwYy1NWEhmamduWnNRSUNnQU56aHFuUWc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre planta de Natal, sem relação com a temática racial."
  }
 ]
