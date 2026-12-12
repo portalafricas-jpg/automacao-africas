@@ -104,11 +104,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesma previsão de Matão (mín. 22°, máx. 31°) já coberta na notícia 1. Duplicata do mesmo fato, sem informação nova."
+  },
+  {
+   "hora": "05:48",
+   "titulo": "Ferroviária x Bragantino decidem vaga na final às 11h",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Jogo da Ferroviária (feminino, semifinal do Paulista Feminino contra o Bragantino), com horário. Fato de peso, mas o portal já tem várias matérias sobre este mesmo jogo (agenda, onde assistir e 'receb"
   }
  ],
  "resumo": {
   "nota baixa": 4,
   "na fila": 3,
-  "repetida": 6
+  "repetida": 7
  }
 }
