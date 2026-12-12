@@ -2505,10 +2505,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "yahoo.com",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive, bloco \"atualizados\" (27/11/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 12/12: 5.0.0",
+   "situacao_antes": "parado"
   },
   {
    "email": "dobbs.scarpa@gmail.com",
