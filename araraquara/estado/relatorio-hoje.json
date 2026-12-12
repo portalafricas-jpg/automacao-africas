@@ -816,12 +816,20 @@
    "categoria": "policial",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:32",
+   "titulo": "Ferroviária elimina o Bragantino e garante vaga na final do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 34,
   "na fila": 21,
-  "repetida": 28,
+  "repetida": 29,
   "publicada": 8,
   "recusada pelo redator": 8,
   "não abriu": 3
