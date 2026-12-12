@@ -184,11 +184,27 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Araraquara tem aviso de tempestade neste sábado"
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Diesel dispara 19% e puxa alta dos combustíveis em Araraquara",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alta do diesel que puxa combustíveis em Araraquara: impacto direto no bolso do morador. Não há matéria anterior sobre o mesmo fato na lista."
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Wallace Leal Valentin Rodrigues faria 102 anos em 2026",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de aniversário/homenagem a pessoa falecida, sem informação útil ao leitor; funciona como falecimento, nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 7,
-  "na fila": 4,
+  "nota baixa": 8,
+  "na fila": 5,
   "repetida": 10,
   "publicada": 2
  }
