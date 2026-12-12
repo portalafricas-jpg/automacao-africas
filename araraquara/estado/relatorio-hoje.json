@@ -200,12 +200,77 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de aniversário/homenagem a pessoa falecida, sem informação útil ao leitor; funciona como falecimento, nota 0."
+  },
+  {
+   "hora": "07:17",
+   "titulo": "Araraquara tem aviso de tempestade neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:17",
+   "titulo": "Ferroviária busca vaga na final do Paulistão Feminino",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:17",
+   "titulo": "Prefeitura convoca 53 agentes de saúde, mas 5 unidades seguem sem reforço",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Governo de SP repassa R$ 14,98 milhões à região de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Repasse estadual de R$ 14,98 milhões à região: sem ligação direta com a vida do morador de Araraquara e sem detalhe de uso útil. Notícia genérica de repasse, sem serviço ou obra específica."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Caminhão tomba na Washington Luís em Corumbataí e motorista sai ileso",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caminhão tombado em rodovia (Washington Luís, Corumbataí): acidente em rodovia vai para regiao. Cidade fora da lista, mas problema na estrada com interdição de acostamento até 0h52 entra como "
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Acidente Caminhão tomba na Washington Luís em Corumbataí e motorista sai ileso Ocorreu na noite de sexta (11), sob chuva",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (caminhão tombado na Washington Luís em Corumbataí, motorista ileso), repetido como texto de resumo. Nota e categoria mantidas; publicar só uma vez."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Diesel dispara 19% e puxa alta dos combustíveis em Araraquara",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Diesel dispara 19% e puxa alta dos combustíveis em Araraquara"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Caminhão tomba na Washington Luís em Corumbataí e motorista sai ileso",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada pela régua editorial: o fato ocorreu em Corumbataí, cidade fora da lista da região de governo de Araraquara. Acidente em rodovia sem vítimas (motorista ileso, só danos materiais e placa danif"
   }
  ],
  "resumo": {
-  "nota baixa": 8,
-  "na fila": 5,
-  "repetida": 10,
-  "publicada": 2
+  "nota baixa": 9,
+  "na fila": 6,
+  "repetida": 14,
+  "publicada": 3,
+  "recusada pelo redator": 1
  }
 }
