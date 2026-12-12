@@ -840,12 +840,36 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária vence Bragantino e vai à final do Paulista feminino"
+  },
+  {
+   "hora": "15:02",
+   "titulo": "Família pede ajuda para identificar motorista que matou jovem em Taquaritinga, SP",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Veja a previsão do tempo no JM1",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Título genérico de previsão do tempo sem informação útil (fonte G1 JM1, sem cidade no título). Não há conteúdo concreto para Araraquara; nota baixa."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Família pede ajuda para identificar motorista que atropelou jovem e fugiu em Taquaritinga, SP",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Atropelamento com fuga em Taquaritinga (cidade da região de governo de Araraquara). Acidente em outra cidade vai para regiao. Fato de tragédia com pedido de ajuda para identificar motorista, mas o "
   }
  ],
  "resumo": {
-  "nota baixa": 34,
+  "nota baixa": 36,
   "na fila": 22,
-  "repetida": 29,
+  "repetida": 30,
   "publicada": 9,
   "recusada pelo redator": 8,
   "não abriu": 3
