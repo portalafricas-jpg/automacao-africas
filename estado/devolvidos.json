@@ -238,5 +238,11 @@
   "endereco": "comunicacao@escoladesambadragoes.com.br",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b1ec7de.030c2778.394005.2a76.GMR@mx.google.com>": {
+  "em": "2026-12-13T13:32-03:00",
+  "endereco": "secretaria@camisaverdebranco.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
  }
 }
