@@ -424,10 +424,42 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Curiosidade sobre festa sueca, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Lotofácil: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria nacional sem ligação direta com Araraquara e região; resultado de sorteio não é notícia local útil."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Dia de Sorte acumula e vai a R$ 1,2 milhão; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de sorteio de loteria nacional sem efeito direto na região; não é notícia local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "De Mazembe a Mamelodi: os algozes de brasileiros em Mundiais",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise sobre Mundial de clubes entre Mamelodi e PSG; sem ligação com Araraquara nem com Ferroviária, e Palmeiras é só citado no contexto de fato internacional."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Corinthians tenta antecipar acordo com banco para quitar dívidas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor financeiro do Corinthians (dívidas e acordo com banco); não é próximo jogo, resultado ou contratação, e é política interna/bastidor do clube."
   }
  ],
  "resumo": {
-  "nota baixa": 24,
+  "nota baixa": 28,
   "repetida": 15,
   "na fila": 7,
   "sem foto": 1,
