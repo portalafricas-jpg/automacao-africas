@@ -176,28 +176,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcVVFX1FMWGNka0xzQWNPaW1BU2VwMzFXTjlMVDVsU2tSeW01alliRzBGODJfQ1FITWRsN1c2Nnk1b0dHQkh4SmZKU0Q5c18wUF8yRzd6aFZNVmtTdG1WNWRDY1hwdGdZcEFfd2JpUXgxdXJmU1lMNEQwMzNCdDlkR3BqazU0aGh2WFl2Q1U0Z1ZiSzRxa1lUS1FKTTdXdzJsT1hLY21JVQ?oc=5",
-  "titulo_original": "Pesquisa analisa canções gravadas por Bezerra da Silva",
-  "descricao": "Pesquisa analisa canções gravadas por Bezerra da Silva    Portal do Marcos Santos",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Bezerra da Silva",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Pesquisa sobre canções de Bezerra da Silva, sambista negro; trabalho artístico e reflexão cultural, nota mínima de Gente e Música.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Bezerra da Silva",
-  "pilar": "gente_historia",
-  "data_original": "2026-12-13T17:00:25+00:00",
-  "criado_em": "2026-12-13T19:47:30.179625+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPajE3QjdKUU0wMG9TMTlvcThjaWJ5M043Q1hVTHJuZTQ5T0J6a0NPRFZtbjFpdFdMaTJyVmNPQkpzYk90NEZjdldjM2N3clVNRnJSOHV1Ml9TWWRjN3BseW5WeTNzeFpiSUJSbnZTN3NMNVd6R3o5S1Z5N3ViYTNITkRDNEd0bmRPTXBTQWFNa2xZenFVY09UZUt1ZFNzcFZ1MFdkRm9PamJzajVORVNCY0ozcVFNYmhFQlo2VXJRODNyN2dRajJTX1IxcVlPUXh4a0JOY012bFI0dVFRdFJ4Y0JEajYtbENwcklITXYzQQ?oc=5",
   "titulo_original": "Grande sucesso da Broadway, 'Hadestown' anuncia elenco brasileiro com Rodrigo Lombardi, Gloria Groove e Amanda Vicente",
   "descricao": "Grande sucesso da Broadway, 'Hadestown' anuncia elenco brasileiro com Rodrigo Lombardi, Gloria Groove e Amanda Vicente    Gazeta de São Paulo",
@@ -371,6 +349,28 @@
   "pilar": "base",
   "data_original": "2026-12-13T20:19:00+00:00",
   "criado_em": "2026-12-13T20:47:28.033287+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjNveVd2VEZUbXBrb2prRmZuSjczYl8tcW1MMnV3d2ZOZjM1aUdmbHZIdnR0ZkV6U2ZzVTJHelZWcHFwTGstSjgyVUVpWTlhQUdidXpXRHBWbFJhUUdXaW5EZDdCM0lYWHoxZnZBa3p0UFVFU240Zmc2S19aMmV3dzhSZVpNdjYxZjBnWEFmclBHSmF6S0IyZDNQV3hWN0RKV0N3dXl4alhvVzFXVVZ0NkJVY3A4ODdJRE81Y3lXSW1tb3lpNW01cHFIanI?oc=5",
+  "titulo_original": "Ilú Obá de Min homenageia Vovó Cici no Carnaval 2027 e anuncia agenda de ensaios e cortejos em SP",
+  "descricao": "Ilú Obá de Min homenageia Vovó Cici no Carnaval 2027 e anuncia agenda de ensaios e cortejos em SP    Catraca Livre",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Carnaval 2027",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "motivo_nota": "Carnaval 2027 de bloco afro paulistano homenageando Vovó Cici, com agenda de ensaios e cortejos; carnaval e cultura negra em destaque.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": false,
+  "artista": "",
+  "pilar": "base",
+  "data_original": "2026-12-13T20:11:32+00:00",
+  "criado_em": "2026-12-13T21:02:29.885734+00:00",
   "valido_ate": ""
  }
 ]
