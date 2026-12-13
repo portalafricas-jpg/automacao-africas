@@ -286,5 +286,11 @@
   "endereco": "bogedj@gmail.com",
   "acao": "inválido: não recebe mais",
   "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
+ },
+ "<6b1f16d6.58196420.1a9054.897e.GMR@mx.google.com>": {
+  "em": "2026-12-13T19:18-03:00",
+  "endereco": "portalafricas@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
  }
 }
