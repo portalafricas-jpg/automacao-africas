@@ -680,11 +680,43 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Especulação de mercado sobre zagueiro do Palmeiras (proposta de clube europeu). Não é contratação concretizada nem informação de jogo; abaixo da régua de 6."
+  },
+  {
+   "hora": "17:17",
+   "titulo": "VÍDEO: sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "VÍDEO: sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Sucuri resgatada em mercearia no interior de SP sem ligação com Araraquara e região; notícia de outro estado de interesse geral sem efeito direto aqui."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Napoli não quer contratar André via rescisão na Justiça",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Litígio jurídico e negociação de André (Corinthians) com o Napoli é bastidor e disputa contratual, sem data, horário ou escalação de jogo; não atende à régua de esporte dos quatro grandes."
   }
  ],
  "resumo": {
-  "nota baixa": 48,
-  "repetida": 17,
+  "nota baixa": 50,
+  "repetida": 19,
   "na fila": 10,
   "sem foto": 1,
   "publicada": 6,
