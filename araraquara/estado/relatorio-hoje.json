@@ -456,14 +456,30 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor financeiro do Corinthians (dívidas e acordo com banco); não é próximo jogo, resultado ou contratação, e é política interna/bastidor do clube."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "De primeira viagem a terceira tentativa: jovens contam expectativas para a 2ª fase da Unesp",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Matéria sobre a 2ª fase da Unesp: edital/processo seletivo de universidade estadual. Régua de editais e processos seletivos (Unesp) é nota 0; aqui só há relato de expectativas dos jovens, sem "
+  },
+  {
+   "hora": "13:03",
+   "titulo": "De primeira viagem a terceira tentativa: jovens contam expectativas para a 2ª fase da Unesp",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Candidatos disputam 2ª fase da Unesp em Araraquara"
   }
  ],
  "resumo": {
   "nota baixa": 28,
   "repetida": 15,
-  "na fila": 7,
+  "na fila": 8,
   "sem foto": 1,
-  "publicada": 5,
+  "publicada": 6,
   "recusada pelo redator": 1
  }
 }
