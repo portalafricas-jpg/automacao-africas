@@ -256,5 +256,11 @@
   "endereco": "imprensa@gresportela.com.br",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 454 4.7.1 <imprensa@gresportela.com.br>: Relay access denied"
+ },
+ "<6b1ee011.6b61490a.a6861.ca88.GMR@mx.google.com>": {
+  "em": "2026-12-13T15:18-03:00",
+  "endereco": "flavia@f4marketing.com.br",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
  }
 }
