@@ -1,23 +1,5 @@
 [
  {
-  "titulo": "Jotapê vence Duelo de MCs Nacional 2026 em BH",
-  "link": "https://www.africas.com.br/noticia/jotape-vence-duelo-de-mcs-nacional-2026-em-bh",
-  "ig_media": "18141251104650761",
-  "ig_link": "https://www.instagram.com/p/DgEIwLcjW9a/",
-  "fb_post": "103917485738096_1139682615495068",
-  "prioridade": "alta",
-  "publicado_em": "2026-11-23T00:52:57.863646+00:00"
- },
- {
-  "titulo": "Brasil registra recorde de feminicídios e Grupo Mulheres do Brasil convoca sociedade para a 9ª Caminhada",
-  "link": "https://www.africas.com.br/noticia/brasil-registra-recorde-de-feminicidios-e-grupo-mulheres-do-brasil-convoca-sociedade-para-a-9-caminhada",
-  "ig_media": "18350766817251162",
-  "ig_link": "https://www.instagram.com/p/DgFIROwF1Bc/",
-  "fb_post": "103917485738096_1140071882122808",
-  "prioridade": "parceiro",
-  "publicado_em": "2026-11-23T10:07:57.575227+00:00"
- },
- {
   "titulo": "Com sangue de samba carioca, neto do “Síndico da Sapucaí” é eleito novo Rei Momo de Porto Alegre",
   "link": "https://www.africas.com.br/noticia/com-sangue-de-samba-carioca-neto-do-sindico-da-sapucai-e-eleito-novo-rei-momo-de-porto-alegre",
   "ig_media": "18117166631591027",
@@ -4068,5 +4050,41 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-13T13:38:39.968430+00:00",
   "resumo": "Dezoito composições disputam vagas no repertório do bloco na final do 52º Festival de Música Negra, neste domingo (13), na Senzala do Barro Preto, no Curuzu, em Salvador."
+ },
+ {
+  "titulo": "Violência política contra mulheres sobe 160% em 4 anos",
+  "link": "https://www.africas.com.br/noticia/violencia-politica-contra-mulheres-sobe-160-em-4-anos",
+  "ig_media": "18251237731315942",
+  "ig_link": "https://www.instagram.com/p/Dg5KqdJEo5F/",
+  "fb_post": "103917485738096_1162026149927381",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/violencia-politica-contra-mulheres-sobe-160-em-4-anos1797157208.jpg",
+  "categoria": "Radar",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-13T15:09:27.680293+00:00",
+  "resumo": "Relatório do Observatório de Violência Política contra a Mulher aponta 558 casos em 2024, um a cada 15 horas. Mulheres negras concentram 58,3% das agressões físicas registradas."
+ },
+ {
+  "tipo": "reels_youtube",
+  "titulo": "Radar do meio-dia 13/12 (só YouTube)",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Documentário sobre Dona Onete chega aos cinemas",
+    "link": "https://www.africas.com.br/noticia/documentario-sobre-dona-onete-chega-aos-cinemas"
+   },
+   {
+    "titulo": "Ilê Aiyê escolhe músicas para o Carnaval no Curuzu",
+    "link": "https://www.africas.com.br/noticia/ile-aiye-escolhe-musicas-para-o-carnaval-no-curuzu"
+   },
+   {
+    "titulo": "Violência política contra mulheres sobe 160% em 4 anos",
+    "link": "https://www.africas.com.br/noticia/violencia-politica-contra-mulheres-sobe-160-em-4-anos"
+   }
+  ],
+  "yt_video": "rbh8zim87o0",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-13T15:30:03.844594+00:00"
  }
 ]
