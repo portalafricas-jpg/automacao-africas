@@ -3016,16 +3016,20 @@
    "email": "ascom@funceb.ba.gov.br",
    "nome": "Funceb Fundação Cultural Do Estado Da Bahia",
    "primeiro": "Funceb Fundação Cultural Do Estado Da Bahia",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-13-convite-g3-ascom-funceb-ba-gov-br.json",
+   "enviado_em": "2026-12-13T12:37:35-03:00"
   },
   {
    "grupo": 3,
    "email": "imperiodatijuca.ascom@gmail.com",
    "nome": "Império da Tijuca",
    "primeiro": "Império",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-13-convite-g3-imperiodatijuca-ascom-gmail-com.json",
+   "enviado_em": "2026-12-13T12:37:35-03:00"
   },
   {
    "grupo": 3,
