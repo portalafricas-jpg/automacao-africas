@@ -168,11 +168,59 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato já coberto nas matérias dos últimos 3 dias (Bragantinas perdem no 1º jogo das semifinais e 'Bragantinas se despedem do Paulistão Feminino ao perder para a Ferroviária'). Não traz fato novo "
+  },
+  {
+   "hora": "09:02",
+   "titulo": "Ferroviária goleia Fluminense e conquista a Copinha Feminina",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Matão terá sol entre nuvens e chuva à noite neste domingo",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de Matão para o domingo. Não é prefeitura nem câmara; previsão genérica sem alerta. Repetida: já há previsão de chuva e sol na região na lista e no portal."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Previsão de domingo em Américo Brasiliense: sol entre nuvens e pancadas de chuva",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de domingo em Américo Brasiliense, mesmo conteúdo das notícias 4 e 5. Sem alerta, sem efeito relevante. Repetida."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Araraquara e região têm máxima de 32° hoje",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Calor de 32°C em Araraquara e região. Clima do dia a dia, sem alerta; a previsão de tempestade para sexta já está no portal. Nota baixa, mas é clima local útil."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Américo Brasiliense hoje Previsão de domingo em Américo Brasiliense: sol entre nuvens e pancadas de chuva Previsão de do",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesma previsão de Américo Brasiliense (repete a notícia 2). Texto com formatação ruim, sem fato novo."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Sol e chuva Matão terá sol entre nuvens e chuva à noite neste domingo Matão terá sol entre nuvens e chuva à noite neste ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesma previsão de Matão (repete a notícia 1). Sem fato novo."
   }
  ],
  "resumo": {
-  "nota baixa": 13,
-  "repetida": 4,
+  "nota baixa": 14,
+  "repetida": 9,
   "na fila": 2,
   "sem foto": 1,
   "publicada": 1
