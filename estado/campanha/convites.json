@@ -3236,16 +3236,20 @@
    "email": "henriquefquinze@hotmail.com",
    "nome": "Henrique Conceicao",
    "primeiro": "Henrique",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-13-convite-g3-henriquefquinze-hotmail-com.json",
+   "enviado_em": "2026-12-13T15:17:36-03:00"
   },
   {
    "grupo": 3,
    "email": "imprensa@nossasenhoradapauta.com.br",
    "nome": "Frederico Paula",
    "primeiro": "Frederico",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-13-convite-g3-imprensa-nossasenhoradapauta-com-br.json",
+   "enviado_em": "2026-12-13T15:17:36-03:00"
   },
   {
    "grupo": 3,
