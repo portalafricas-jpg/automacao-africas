@@ -1,14 +1,5 @@
 [
  {
-  "titulo": "Afrodite BXD lança primeiro álbum, O Começo de Algo Novo",
-  "link": "https://www.africas.com.br/noticia/afrodite-bxd-lanca-primeiro-album-o-comeco-de-algo-novo",
-  "ig_media": "17937605706146684",
-  "ig_link": "https://www.instagram.com/p/DgDtSlMjWYd/",
-  "fb_post": "103917485738096_1139544538842209",
-  "prioridade": "nota7",
-  "publicado_em": "2026-11-22T20:52:59.800508+00:00"
- },
- {
   "titulo": "Jotapê vence Duelo de MCs Nacional 2026 em BH",
   "link": "https://www.africas.com.br/noticia/jotape-vence-duelo-de-mcs-nacional-2026-em-bh",
   "ig_media": "18141251104650761",
@@ -4063,5 +4054,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-13T12:53:18.739287+00:00",
   "resumo": "Projeto lançado em 10 de dezembro selecionará sistemas digitais do SUS para identificar vieses raciais em inteligência artificial, telessaúde e prontuários eletrônicos. Coordenação é da USP e da UFRJ."
+ },
+ {
+  "titulo": "Ilê Aiyê escolhe músicas para o Carnaval no Curuzu",
+  "link": "https://www.africas.com.br/noticia/ile-aiye-escolhe-musicas-para-o-carnaval-no-curuzu",
+  "ig_media": "18131229893512854",
+  "ig_link": "https://www.instagram.com/p/Dg5AQrdDIcl/",
+  "fb_post": "103917485738096_1161937283269601",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/ile-aiye-escolhe-musicas-para-o-carnaval-no-curuzu1797158413.jpg",
+  "categoria": "Cultura",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-13T13:38:39.968430+00:00",
+  "resumo": "Dezoito composições disputam vagas no repertório do bloco na final do 52º Festival de Música Negra, neste domingo (13), na Senzala do Barro Preto, no Curuzu, em Salvador."
  }
 ]
