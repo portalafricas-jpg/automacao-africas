@@ -1288,14 +1288,30 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Título genérico sem informação útil (não diz quem joga, quando nem resultado). Não há fato identificável na pauta; a Copinha Feminina da Ferroviária já tem cobertura de resultado no portal. Nota ba"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Corinthians paga R$ 6 milhões ao Toluca para evitar novo transfer ban",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians, um dos quatro grandes de SP, mas a notícia é sobre dívida e transfer ban, sem data de jogo, escalação ou resultado; é bastidor/administração do clube, que pela régua vale nota 0. "
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Corinthians paga R$ 6 milhões ao Toluca para evitar novo transfer ban",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre o Corinthians (clube paulista de fora de Araraquara) tratando de finanças internas, dívida com o Toluca e transfer ban da Fifa. Pela régua editorial, o dia a dia e bastidores "
   }
  ],
  "resumo": {
   "nota baixa": 53,
-  "na fila": 33,
+  "na fila": 34,
   "repetida": 44,
   "publicada": 14,
-  "recusada pelo redator": 10,
+  "recusada pelo redator": 11,
   "não abriu": 5,
   "recusada": 1,
   "sem foto": 1
