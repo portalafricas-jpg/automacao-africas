@@ -16,9 +16,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Reeleição de presidente do Santos e promessas de gestão: política interna do clube (presidente, eleição, conselho), nota 0 pela régua."
+  },
+  {
+   "hora": "00:17",
+   "titulo": "Ibaté adia para 18h05 saída de ônibus da Rodoviária",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Tempestades com granizo e ventos de até 60 km/h põem quase 3 mil cidades em alerta amarelo até terça (15)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta amarelo de tempestades em quase 3 mil cidades, sem menção específica a Araraquara ou região; alcance nacional sem efeito direto comprovado aqui. Para o tempo regional, já há matérias de prev"
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Experiências de Lucas do Rio Verde na alfabetização despertam interesse de pesquisadores da USP",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Lucas do Rio Verde (MT), sem ligação com Araraquara e região; fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 2
+  "nota baixa": 4,
+  "repetida": 1
  }
 }
