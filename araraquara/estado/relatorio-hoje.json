@@ -552,10 +552,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Notícia nacional sobre o Mapa do Turismo Brasileiro sem efeito direto para Araraquara e região. Título duplicado com fonte externa e sem informação útil ao morador."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Entenda o peso de Neymar no interesse do Santos em Renato Gaúcho",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Santos é um dos quatro grandes de SP, mas a notícia é bastidor de troca de treinador (interesse em Renato Gaúcho, substituto de Cuca), que a régua classifica como bastidor/política interna do clube"
   }
  ],
  "resumo": {
-  "nota baixa": 34,
+  "nota baixa": 35,
   "repetida": 17,
   "na fila": 9,
   "sem foto": 1,
