@@ -712,10 +712,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Litígio jurídico e negociação de André (Corinthians) com o Napoli é bastidor e disputa contratual, sem data, horário ou escalação de jogo; não atende à régua de esporte dos quatro grandes."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Programação da Estação Natal deste domingo é adiada devido à chuva em Santa Maria",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Santa Maria (fora da região de governo de Araraquara e fora da lista de cidades vizinhas com engajamento). Programação da Estação Natal adiada por chuva não tem ligação com Araraquara e "
   }
  ],
  "resumo": {
-  "nota baixa": 50,
+  "nota baixa": 51,
   "repetida": 19,
   "na fila": 10,
   "sem foto": 1,
