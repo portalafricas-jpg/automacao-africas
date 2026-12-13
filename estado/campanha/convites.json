@@ -3176,16 +3176,20 @@
    "email": "rd.lemos@hotmail.com",
    "nome": "Rodrigo Lemos da Silva",
    "primeiro": "Rodrigo",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-13-convite-g3-rd-lemos-hotmail-com.json",
+   "enviado_em": "2026-12-13T14:32:54-03:00"
   },
   {
    "grupo": 3,
    "email": "caribordalo@gmail.com",
    "nome": "Carina Bordalo",
    "primeiro": "Carina",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-13-convite-g3-caribordalo-gmail-com.json",
+   "enviado_em": "2026-12-13T14:32:54-03:00"
   },
   {
    "grupo": 3,
