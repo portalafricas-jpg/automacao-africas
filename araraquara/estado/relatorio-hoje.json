@@ -328,14 +328,38 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Recurso de edital burocrático do IFSP (prazo de recurso) não interessa; mesmo fato já coberto em 'IFSP divulga resultados em São Carlos e Araraquara; recursos até sexta'."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Ibaté registra 58 casos positivos de Covid-19 nos primeiros 11 dias de dezembro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Ibaté é cidade da região. Casos de Covid-19 são informação de saúde, mas o número isolado tem pouca utilidade prática e é de fonte externa, sem serviço ao leitor."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Gilmar Santos anuncia R$ 150 mil para viatura em Ibaté",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Anúncio de recurso para viatura em Ibaté. Tema de segurança pública da região, mas é anúncio político de pouca informação útil ao morador, sem data ou serviço."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Gilmar Santos anuncia R$ 150 mil para viatura em Ibaté",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Ibaté recebe R$ 150 mil para viatura da GCM"
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 21,
   "repetida": 11,
-  "na fila": 5,
+  "na fila": 6,
   "sem foto": 1,
-  "publicada": 3,
+  "publicada": 4,
   "recusada pelo redator": 1
  }
 }
