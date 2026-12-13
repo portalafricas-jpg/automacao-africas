@@ -2856,16 +2856,20 @@
    "email": "ana.magal@gmail.com",
    "nome": "Ana Magal",
    "primeiro": "Ana",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-13-convite-g3-ana-magal-gmail-com.json",
+   "enviado_em": "2026-12-13T10:47:40-03:00"
   },
   {
    "grupo": 3,
    "email": "agenciazappnews@gmail.com",
    "nome": "Agência Zapp News",
    "primeiro": "Agência Zapp News",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-13-convite-g3-agenciazappnews-gmail-com.json",
+   "enviado_em": "2026-12-13T10:47:40-03:00"
   },
   {
    "grupo": 3,
