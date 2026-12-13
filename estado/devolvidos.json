@@ -268,5 +268,17 @@
   "endereco": "andreavitoriaalesandronissel@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b1ee8bf.5c5eba80.7b706.cf1b.GMR@mx.google.com>": {
+  "em": "2026-12-13T16:03-03:00",
+  "endereco": "sandrarocha964@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b1eea40.5dfc36bc.212326.29a8.GMR@mx.google.com>": {
+  "em": "2026-12-13T16:03-03:00",
+  "endereco": "medusaclair198@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
