@@ -3416,16 +3416,20 @@
    "email": "marquinhocavaco@hotmail.com",
    "nome": "Marco Antonio Pereira dos Santos",
    "primeiro": "Marco Antonio Pereira dos Santos",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-13-convite-g3-marquinhocavaco-hotmail-com.json",
+   "enviado_em": "2026-12-13T17:32:48-03:00"
   },
   {
    "grupo": 3,
    "email": "angelo@bacuricomunica.com",
    "nome": "Bacuri Comunicação",
    "primeiro": "Bacuri Comunicação",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-13-convite-g3-angelo-bacuricomunica-com.json",
+   "enviado_em": "2026-12-13T17:32:48-03:00"
   },
   {
    "grupo": 3,
