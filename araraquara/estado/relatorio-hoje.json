@@ -296,11 +296,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional/internacional sobre a Embraer na Europa, sem efeito direto em Araraquara e região. Fica abaixo do limite de publicação (0 a 5)."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "GCM apreende moto com suspeita de adulteração em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Funerária Almeida comunica o falecimento do jovem GABRIEL SALVADOR CALIJURI ALVES",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária não entra pelo robô (regra de falecimentos)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Funttel destina R$ 1,43 bi para inovação e telecomunicações no país",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional sobre repasse do Funttel sem efeito direto em Araraquara e região; a categoria política é apenas para política municipal, então nota baixa."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "IFSP recebe até 23h59 deste domingo recursos sobre inscrições em São Carlos e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Recurso de edital burocrático do IFSP (prazo de recurso) não interessa; mesmo fato já coberto em 'IFSP divulga resultados em São Carlos e Araraquara; recursos até sexta'."
   }
  ],
  "resumo": {
-  "nota baixa": 18,
-  "repetida": 9,
+  "nota baixa": 20,
+  "repetida": 11,
   "na fila": 5,
   "sem foto": 1,
   "publicada": 3,
