@@ -496,14 +496,38 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Reconhecimento internacional de Araraquara pelo atendimento ao AVC: tem ligação com a cidade, mas a informação é genérica, vinda de release e sem efeito direto e prático para o morador. Notícia de "
+  },
+  {
+   "hora": "13:33",
+   "titulo": "O falecimento, aos 57 anos, de Paulo Fernando de Almeida - São Carlos em Rede",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de cidade fora da lista (São Carlos). Notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "\"Orgulhosos?\": Campeão mundial pelo Corinthians cutuca Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians é um dos quatro grandes; trata-se de pós-jogo e polêmica entre torcidas (provocação), sem informação útil de próximo jogo. Pela régua, notícia de bastidor/provocação tem valor baix"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "\"Orgulhosos?\": Campeão mundial pelo Corinthians cutuca Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto original é sobre um ex-jogador do Corinthians provocando o Palmeiras após eliminação na Copa Intercontinental, em Doha (Catar). Não há fato de Araraquara ou da região, e a régua edit"
   }
  ],
  "resumo": {
-  "nota baixa": 29,
+  "nota baixa": 30,
   "repetida": 17,
-  "na fila": 8,
+  "na fila": 9,
   "sem foto": 1,
   "publicada": 6,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 2
  }
 }
