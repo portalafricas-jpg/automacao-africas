@@ -1336,12 +1336,20 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras é um dos quatro grandes, mas a notícia é pós-jogo/análise de derrota na semifinal do Mundial (já ocorrida, sem informação do próximo jogo); pela régua, pós-jogo de esporte grande vale no "
+  },
+  {
+   "hora": "23:17",
+   "titulo": "Prefeito de Gavião Peixoto é reeleito por unanimidade presidente do Concen para 2027-2028",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 55,
   "na fila": 35,
-  "repetida": 44,
+  "repetida": 45,
   "publicada": 14,
   "recusada pelo redator": 11,
   "não abriu": 6,
