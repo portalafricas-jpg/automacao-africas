@@ -1360,10 +1360,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Ibaté adia para 18h05 saída de ônibus da Rodoviária"
+  },
+  {
+   "hora": "23:47",
+   "titulo": "Kelvin Araujo, Dany & Diego e Eliane Camargo são atrações do 'Terra da Padroeira' deste domingo",
+   "fonte": "Busca Tabatinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Divulgação de atrações de programa de TV ('Terra da Padroeira', O Universo da TV) sem ligação direta com Araraquara e região, sem data, local ou informação útil ao morador. Notícia de entreteniment"
   }
  ],
  "resumo": {
-  "nota baixa": 55,
+  "nota baixa": 56,
   "na fila": 36,
   "repetida": 45,
   "publicada": 15,
