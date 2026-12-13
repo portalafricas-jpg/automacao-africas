@@ -288,10 +288,18 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Lilian Jardyn canta Cazuza e Renato Russo no Sesc"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Embraer avança na Europa com primeiro voo de C-390 destinado a programa multinacional",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional sobre a Embraer na Europa, sem efeito direto em Araraquara e região. Fica abaixo do limite de publicação (0 a 5)."
   }
  ],
  "resumo": {
-  "nota baixa": 17,
+  "nota baixa": 18,
   "repetida": 9,
   "na fila": 5,
   "sem foto": 1,
