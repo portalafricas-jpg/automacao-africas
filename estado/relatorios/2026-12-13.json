@@ -262,5 +262,38 @@
   "nota": 4,
   "destino": "nota baixa",
   "detalhe": "Show de BK' em lineup de festival no Rio em 2027 entre outros grandes nomes; é agenda de show de artista negro, mas o foco é a programação de festival de rock, sem fato racial ou protagonismo; fica abaixo da nota 7 por ser apenas listagem de atrações."
+ },
+ {
+  "hora": "01:17",
+  "fonte": "Busca - Melody",
+  "titulo": "JADE e Lara Raj lançam remix de Angel of My Dreams",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nMnU3UU0xNDFmdHBPN0tBczQ2WDVUOHBubVl6R1VsZ29NWnpoSlA4R3NfbkRoRGY4d2ZrbmxXbkw0a1hsTm5YMGgwV0RTLUNfOHJVV1doMy1BM3Z1dmRkbVhyaHVkVExubWp1UA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:17",
+  "fonte": "Busca - DENNIS",
+  "titulo": "Jão lança Língua Particular",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iYnJYNDliUEhXRXF4RU9OOWlidFNzOWRVQ01MMjdWcnJpVWRoYk1jQThXbXdIMnA5bk01VnRSMnptUHBQMFhnaFF4UmJGcXdfV0RyNWVyZ0c?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:21",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix estreia Tudum.com no Brasil e terá conteúdo inédito para fãs →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-launches-tudum-com-in-brazil",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
  }
 ]
