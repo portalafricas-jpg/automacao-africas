@@ -104,12 +104,37 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Título genérico sem conteúdo informativo (apenas o nome da emissora repetido); não há fato, data ou local que permita avaliar a notícia. Sem informação útil para publicar."
+  },
+  {
+   "hora": "07:47",
+   "titulo": "Bragantinas perdem jogo de volta e se despedem do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:47",
+   "titulo": "Bragantinas se despedem do Paulistão Feminino ao perder para a Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ferroviária Feminina eliminou o Bragantino na semifinal do Paulista Feminino. Notícia trata de Bragantino (fora da lista de interesse), mas o fato central envolve a Ferroviária e o resultado d"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Bragantinas se despedem do Paulistão Feminino ao perder para a Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária vence Bragantina e elimina no Paulistão Feminino"
   }
  ],
  "resumo": {
   "nota baixa": 10,
-  "repetida": 1,
-  "na fila": 1,
-  "sem foto": 1
+  "repetida": 2,
+  "na fila": 2,
+  "sem foto": 1,
+  "publicada": 1
  }
 }
