@@ -360,14 +360,46 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:17",
+   "titulo": "Ibaté recebe R$ 150 mil para viatura da GCM",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "GCM de Araraquara apreende Fiat Argo clonado e roubado",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Crime (veículo clonado e roubado) apreendido pela GCM em Araraquara; polícia na cidade. Dupla notícia (ids 1 e 2) do mesmo fato."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Apreensão clonado GCM de Araraquara apreende Fiat Argo clonado e roubado Dois ocupantes foram liberados após esclarecime",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (GCM apreende Fiat Argo clonado e roubado em Araraquara), sem fato novo."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "GCM de Araraquara apreende Fiat Argo clonado e roubado",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM de Araraquara apreende Fiat Argo clonado e roubado"
   }
  ],
  "resumo": {
   "nota baixa": 21,
-  "repetida": 12,
-  "na fila": 6,
+  "repetida": 14,
+  "na fila": 7,
   "sem foto": 1,
-  "publicada": 4,
+  "publicada": 5,
   "recusada pelo redator": 1
  }
 }
