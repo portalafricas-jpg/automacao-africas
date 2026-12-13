@@ -515,5 +515,27 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Fofoca e polêmica de rede social."
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Otto - Billboard Brasil",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5IQmJfRjF2VUNEUjZ3dmdZSVVfS2ZPNmR5MV8wMkttUWM0MlF1d2dSLU1RZFk3al9zWjgzUGpkei1wWXJhLWxV?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Arlindinho",
+  "titulo": "Arlindinho",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PZGQ4S3ZpaXhOTkZWcG56QU91SWJTaVBuMVB1a3ZMM2dJa2g5aHB4M0w1cExzeGMybmdSQzBRWWUwMjJaVEdwZW9Fb3Q2dGg1dERJ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título genérico 'Arlindinho | Arlindinho', sem resumo nem conteúdo suficiente para avaliar; é de Brasil 247 e não há fato identificável sobre a temática racial."
  }
 ]
