@@ -1304,15 +1304,31 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria de esporte sobre o Corinthians (clube paulista de fora de Araraquara) tratando de finanças internas, dívida com o Toluca e transfer ban da Fifa. Pela régua editorial, o dia a dia e bastidores "
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Árvore cai sobre veículos e motociclista passa por cirurgia em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: São Carlos é cidade vizinha fora da lista: acidente grave com vítima (motociclista em cirurgia) e árvore caindo sobre veículos entram como tragédia. Categoria regiao; acidente em cidade da reg"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Árvore cai sobre veículos e motociclista passa por cirurgia em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "nota baixa": 53,
-  "na fila": 34,
+  "na fila": 35,
   "repetida": 44,
   "publicada": 14,
   "recusada pelo redator": 11,
-  "não abriu": 5,
+  "não abriu": 6,
   "recusada": 1,
   "sem foto": 1
  }
