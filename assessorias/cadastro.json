@@ -3206,10 +3206,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "myn8.com.br",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive, bloco \"atualizados\" (27/11/2026)",
-   "obs": "domínio myn8 (a Laís usa mynd8): conferir"
+   "obs": "domínio myn8 (a Laís usa mynd8): conferir · e-mail devolvido em 13/12: smtp; DNS Error: DNS type 'mx' lookup of myn8.com.br responded with code NXDOMAI",
+   "situacao_antes": "parado"
   },
   {
    "email": "interludioag@gmail.com",

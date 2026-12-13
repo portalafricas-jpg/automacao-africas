@@ -244,5 +244,11 @@
   "endereco": "secretaria@camisaverdebranco.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b1ecfb9.293eaace.3420b0.59c3.GMR@mx.google.com>": {
+  "em": "2026-12-13T14:03-03:00",
+  "endereco": "patricia.rocha@myn8.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; DNS Error: DNS type 'mx' lookup of myn8.com.br responded with code NXDOMAIN"
  }
 }
