@@ -392,11 +392,43 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM de Araraquara apreende Fiat Argo clonado e roubado"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "GCM de Araraquara apreende Fiat Argo clonado e roubado",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "III Domingo do Advento – Santa Missa",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Missa do Vaticano, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Primeiro C-390 do programa conjunto de Holanda, Áustria e Suécia faz voo inaugural em Gavião Peixoto",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Voo inaugural de avião militar em Gavião Peixoto: fato da região, mas o título fala de programa internacional de Holanda, Áustria e Suécia, sem efeito direto no morador. Nota baixa, sem utilidade l"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Santa Lúcia: a festa sueca que não é feriado",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Curiosidade sobre festa sueca, sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 21,
-  "repetida": 14,
+  "nota baixa": 24,
+  "repetida": 15,
   "na fila": 7,
   "sem foto": 1,
   "publicada": 5,
