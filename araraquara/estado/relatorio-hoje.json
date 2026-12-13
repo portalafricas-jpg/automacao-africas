@@ -536,10 +536,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Pesquisa da Fapesp com gestantes de Jundiaí, cidade fora da região de governo de Araraquara e sem efeito direto para o morador daqui. Fonte sampi.net.br (Jundiaí), não entra."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Palmeiras encerra 2026 com mais de R$ 360 milhões em premiações",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Premiações do Palmeiras é assunto nacional de clube de São Paulo sem informação de próximo jogo, resultado ou contratação. Dia a dia e finanças internas do clube não entram. Sem ligação direta com "
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Mapa do Turismo Brasileiro alcança mais de 3 mil municípios",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre o Mapa do Turismo Brasileiro sem efeito direto para Araraquara e região. Título duplicado com fonte externa e sem informação útil ao morador."
   }
  ],
  "resumo": {
-  "nota baixa": 32,
+  "nota baixa": 34,
   "repetida": 17,
   "na fila": 9,
   "sem foto": 1,
