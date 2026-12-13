@@ -592,14 +592,38 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Flamengo x Palmeiras: provocação entre clubes de fora de Araraquara, sem ligação com a cidade nem informação de jogo, resultado ou contratação. Fica abaixo da régua para esporte dos quatro grandes "
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Seedorf compara Corinthians com Real Madrid e exalta Fiel",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians é um dos quatro grandes de SP, mas a notícia é declaração/bastidor de técnico sobre comparação com o Real Madrid, sem informação de jogo, resultado ou contratação. Pela régua, bast"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "VÍDEO: sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sucuri resgatada em mercearia no interior de SP: não tem ligação com Araraquara e região, é curiosidade nacional sem efeito direto local, e o título não traz texto útil."
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Seedorf compara Corinthians com Real Madrid e exalta Fiel",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria é sobre entrevistas do técnico do Corinthians (Clarence Seedorf) sobre a pressão no clube paulista e comparações com o Real Madrid. Não há fato de Araraquara ou da região, nem resu"
   }
  ],
  "resumo": {
-  "nota baixa": 39,
+  "nota baixa": 40,
   "repetida": 17,
-  "na fila": 9,
+  "na fila": 10,
   "sem foto": 1,
   "publicada": 6,
-  "recusada pelo redator": 2
+  "recusada pelo redator": 3
  }
 }
