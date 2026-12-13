@@ -128,10 +128,18 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária vence Bragantina e elimina no Paulistão Feminino"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Comunicado",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico 'Comunicado | Grupo Portal de Notícias' sem conteúdo informativo; não há fato para avaliar."
   }
  ],
  "resumo": {
-  "nota baixa": 10,
+  "nota baixa": 11,
   "repetida": 2,
   "na fila": 2,
   "sem foto": 1,
