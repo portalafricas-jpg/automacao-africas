@@ -616,10 +616,26 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a matéria é sobre entrevistas do técnico do Corinthians (Clarence Seedorf) sobre a pressão no clube paulista e comparações com o Real Madrid. Não há fato de Araraquara ou da região, nem resu"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "VÍDEO: sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sucuri resgatada em mercearia no interior de SP, sem ligação com Araraquara e região; notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Falecimento de Manoel Pereira Fray, aos 80 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site)."
   }
  ],
  "resumo": {
-  "nota baixa": 40,
+  "nota baixa": 42,
   "repetida": 17,
   "na fila": 10,
   "sem foto": 1,
