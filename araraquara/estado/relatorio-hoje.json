@@ -872,11 +872,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Lista de cidades sem fato específico; trata-se de texto de cadastro/tags sem informação útil e com cidades fora da régua. Sem notícia concreta."
+  },
+  {
+   "hora": "19:47",
+   "titulo": "Ferroviária goleia Fluminense e conquista título inédito da Copinha Feminina",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 58,
-  "repetida": 25,
+  "repetida": 26,
   "na fila": 13,
   "sem foto": 1,
   "publicada": 9,
