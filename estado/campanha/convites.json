@@ -3116,16 +3116,20 @@
    "email": "beatriz.nogueira@unesp.br",
    "nome": "BEATRIZ Nogueira",
    "primeiro": "BEATRIZ",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-13-convite-g3-beatriz-nogueira-unesp-br.json",
+   "enviado_em": "2026-12-13T13:47:35-03:00"
   },
   {
    "grupo": 3,
    "email": "decamposjor@hotmail.com",
    "nome": "Debora de Campos",
    "primeiro": "Debora",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-13-convite-g3-decamposjor-hotmail-com.json",
+   "enviado_em": "2026-12-13T13:47:35-03:00"
   },
   {
    "grupo": 3,
