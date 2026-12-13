@@ -520,10 +520,26 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o texto original é sobre um ex-jogador do Corinthians provocando o Palmeiras após eliminação na Copa Intercontinental, em Doha (Catar). Não há fato de Araraquara ou da região, e a régua edit"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Rio de Janeiro é eleito o melhor destino de praia sul-americano no Oscar do Turismo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/turismo sem ligação com Araraquara e região; não tem efeito direto na cidade. Nota 0 pela régua (notícia nacional sem efeito direto)."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "JJ: Gestantes jundiaisenses participam de pesquisa da Fapesp",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Pesquisa da Fapesp com gestantes de Jundiaí, cidade fora da região de governo de Araraquara e sem efeito direto para o morador daqui. Fonte sampi.net.br (Jundiaí), não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 30,
+  "nota baixa": 32,
   "repetida": 17,
   "na fila": 9,
   "sem foto": 1,
