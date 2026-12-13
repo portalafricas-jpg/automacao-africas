@@ -832,11 +832,51 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Caso de menina achada sozinha perto de condomínio às margens de rodovia em SP, sem indicação de cidade da região de Araraquara nem ligação direta com a cidade. Notícia nacional/estadual sem efeito "
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Grave acidente mata dois jovens e deixa outro ferido em rodovia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Palmeiras elimina São Paulo e enfrenta a Ferroviária",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Acidente na Estrada do Broa deixa dois jovens mortos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Unesp 2027: candidatos divergem sobre dificuldade da 2ª fase do vestibular; veja relatos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Vestibular da Unesp: edital/processo seletivo de universidade estadual sem efeito direto na cidade; não é abertura de inscrições nem concurso com muitas vagas. Fora da régua."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "São Caetano do Sul, Águas de São Pedro, Santos, Jundiaí, Valinhos, Vinhedo, Santo André, Araraquara, Santana de Parnaíba",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Lista de cidades sem fato específico; trata-se de texto de cadastro/tags sem informação útil e com cidades fora da régua. Sem notícia concreta."
   }
  ],
  "resumo": {
-  "nota baixa": 56,
-  "repetida": 22,
+  "nota baixa": 58,
+  "repetida": 25,
   "na fila": 13,
   "sem foto": 1,
   "publicada": 9,
