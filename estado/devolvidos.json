@@ -214,5 +214,11 @@
   "endereco": "imprensa@gresportela.com.br",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 454 4.7.1 <imprensa@gresportela.com.br>: Relay access denied"
+ },
+ "<6b1df4bf.7c433f7f.2c9778.7050.GMR@mx.google.com>": {
+  "em": "2026-12-12T22:33-03:00",
+  "endereco": "andreavitoriaalesandronissel@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
