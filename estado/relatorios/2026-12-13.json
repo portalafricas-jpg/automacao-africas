@@ -163,5 +163,104 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Sessões de filme sobre clube de futebol, sem relação com a temática racial; 'Camisas Negras' é nome de filme/clube, não debate racial."
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Zeca Pagodinho",
+  "titulo": "Posse de Lula terá Festival do Brasil com 38 atrações na Esplanada, de Zeca Pagodinho a Roger Waters",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVRJUVRRdGVWZTZTdGF6RHh4cXNTeU5zQUFsbU42QU1nWjE3WFEzM2pCQktjdnlISXExMTNvRGY1dFY3NUVnSHFOTnR5OXF5OVlXa2RVQUZ5VkhZbXA2OFlRbWtaS0hLcV9LT05zVW5hWlNNNjE3WnVtcXpVT25ubFQxVEUzcEpPWWlLeGotbzVwUjV4d2Yw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - samba",
+  "titulo": "OS NARIZINHOS VERDES ESTÃO COMO? 😂😂😂😂👃🏻🍀",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oVXNrRENxUEV2cjdDT01yWkM1dzZpOTYzbnZ1WGU0MWhFZXBncS1xYkIwMVFIbGc0Q0xTN2xMdGxrY2twQURDYnk5YkpFTldxVjBibmpR?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Zé Felipe",
+  "titulo": "Zé Felipe, Jon Vlogs, Gustavo Mioto... Veja os amores - e rumores de affair - de Ana Castela!",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2ExSEdReHM0TGFjVnBid3ZJZ29nQ01TX2FkWFFvYkhjekNJb25vU2xxRWdzSW52QlpPbjM2dEpORWRPSXZWUXpkTHNDalBGU0k0SzBzcTEtZGZ0a252bUlpTnV6ZGM1TmkxNnF2UWZEM09wVzhHQk9tWFAzc2wtZ2RJbHBnS01TRlRDcXZxemxtQ0pING1tOXBPU1Nkemw2VjZfSkpPUXkzZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre amores e rumores de affair de Ana Castela; sem relação com a temática racial e sem trabalho ou agenda."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Zeca Pagodinho",
+  "titulo": "Festival da Posse: Zeca Pagodinho, Fafá de Belém e outros 29 nomes são confirmados",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQVlWcl94WWFKa24zRmI3M2VsZ3BHZFdoczBubGotV3BQVW5Fa1pmX3F6WWVUaWY0YS1tR1V2ako4clBUbnpld19oaTB3VUtQNzV6UmIxdkdHZC16OEZqaHVaT2FKZXVsck5abHY4cFNsQ25zbmRqLWxRQ01QRUU3ejZkNEVZa25SaHk3akt0WF9fbVgzMnRseF9Vel9Fcl8zUTBJYkQ0YjlGTHpZRHFjbnVQT2FNbkM5bzZpcW0tS3I?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Anúncio de programação de festival com artistas negros (Zeca Pagodinho) ligado à posse presidencial; agenda musical, sem história humana. Porém é repetida: o mesmo anúncio já saiu no portal nos últimos 5 dias (Zeca Pagodinho e 29 artistas confirmados na posse de Lula)."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Brasilidade em Roda – Capoeira, Maculelê e Samba de Roda – Coletivo de Capoeira Jundiaí e Região",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFBuUkhCVHNQOHlleVc1TXVYNUN3V1dMWXJLNzVrMEZiUUZWc0x0ZlV2cjhiZl9MMTV5a0J2UUZVdE9fZTB4anZTbUpvdHZJZXhBYkUwWG9VWS0xdVRnLWVTWWN5cFpBaTdLb1RZVHRLR2ZNSnVTaURKSEJvUVVkRjJwMW9XRmFGSnZoYzM4MjA5NjgwNFo5Nk5sTUxvTjA5THpua1B6eDhHT0owUGZfWWpn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Roda de capoeira, maculelê e samba de roda de coletivo de Jundiaí; cultura popular negra local, mas sem fato relevante de conquista, nota na faixa de cultura de base."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Camilly Victória",
+  "titulo": "Filha de Carla Perez surge com a nova namorada e fala dela",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0Z2VvYU1uaE9iTHpJTTRvSzJBWVZBOWItazc5MHpJOFYtODRkNXVCaUpIUUJhSlU1OWlIVVpoeUQ0Q2hScEZfUmN2MDJkVHl5Yk5JNFVUbEs1SGNiZmthd1VoV2xIa1VRYlY3R1d0T2hFN1FjYlBsT1lBV2w?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre namorada da filha de Carla Perez; vida privada."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Leci Brandão",
+  "titulo": "Palácio Do Samba",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QUVpDMHQzMjh6aEdRa08ycERnWElBM3lueTA2VGN6M1BnWTdaaVdnZGVqaUZFNXhDb0swckJPeDNoZGx2c1Vpak5MR2tKM0Y4SWJGcTY5LUhSUlk?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Título sem conteúdo suficiente para matéria honesta; material insuficiente."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Intolerância religiosa",
+  "titulo": "Evento Geek termina em confusão, denúncias de agressão e troca de acusações entre organizadores e Prefeitura de Limeira",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRExoQy01VngxUlVNSWw2QVFUYjk2OGh5ZFJfTTZLS3puOXFwb1BhRWVYd0NlWE9kNjdHUExaaGFoSVAzVDhhYXNTLW83d2hIaEx3Slk1SWk1SFJFOTY0V290ajhZamIxOExPRTk5M09wVVI1STNJNW1pcEM2WEdEc1NiajR0ZnZHOERkby1qNk50X1gteUhRSEZrNzZnUzVhLUJZNzIxNXdpa3pxWTNPbkQyRndUaUZuRTFxR294Q0k4Qk1RSmVXODlGTTF0NGs2Tm1LNFZMelJJZHQ5RmfSAeMBQVVfeXFMT1NhX3cxbENfZmNxZldFdVhyUW9FclJVcG5RUE1tZ2V2cGlQR1BOSkNmWkpQQTZNOXBSS0s3X29Zd3dUUnN5QWlBWENuTjc3ejN4aV9Zb1RWUVhGd1lyanhHbGJxam5rUHVVLVhFS0J3Q1RTSGNPOU04OUM4aXhSeUQ4bXhJc0FoY0lVOXJqdjExVlc1NXVmWERNV0UzM1I4emViOG1oMmxpR1dxajk2MmJVZDhzTEpLd0hpcS1NSzdCVnBaMTZhNkxuSTlJQ2o3QmpSMFp4MWZYeWtwYkZHS1dvNmc?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Evento geek com confusão e troca de acusações entre organizadores e prefeitura; sem relação com a temática racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - BK'",
+  "titulo": "Shows de janeiro no Rio em 2027 reúnem System of a Down, Faith No More, BK’ e Rush",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54QnRqM2wzZGk1VFlQMEZtOU9pUkY5YWpRREpHbEdLTW1Mb2MyaWV5U0xiZmZSLWh1aEtGbjB3c1ZBRzRDNi15b1dtVlNJcS03Q2cteHowVVMwaVlr?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Show de BK' em lineup de festival no Rio em 2027 entre outros grandes nomes; é agenda de show de artista negro, mas o foco é a programação de festival de rock, sem fato racial ou protagonismo; fica abaixo da nota 7 por ser apenas listagem de atrações."
  }
 ]
