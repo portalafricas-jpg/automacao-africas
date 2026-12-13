@@ -3376,16 +3376,20 @@
    "email": "coelhoaaa@hotmail.com",
    "nome": "Aroldo Coelho",
    "primeiro": "Aroldo",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-13-convite-g3-coelhoaaa-hotmail-com.json",
+   "enviado_em": "2026-12-13T17:02:47-03:00"
   },
   {
    "grupo": 3,
    "email": "bogedj@gmail.com",
    "nome": "DjBoge Boge",
    "primeiro": "DjBoge",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-13-convite-g3-bogedj-gmail-com.json",
+   "enviado_em": "2026-12-13T17:02:47-03:00"
   },
   {
    "grupo": 3,
