@@ -1,14 +1,5 @@
 [
  {
-  "titulo": "Exposição no Rio resgata o lado humano de João Cândido",
-  "link": "https://www.africas.com.br/noticia/exposicao-no-rio-resgata-o-lado-humano-de-joao-candido",
-  "ig_media": "17981983236137477",
-  "ig_link": "https://www.instagram.com/p/DgDcObEmkXv/",
-  "fb_post": "103917485738096_1139445405518789",
-  "prioridade": "alta",
-  "publicado_em": "2026-11-22T18:23:51.700502+00:00"
- },
- {
   "titulo": "Afrodite BXD lança primeiro álbum, O Começo de Algo Novo",
   "link": "https://www.africas.com.br/noticia/afrodite-bxd-lanca-primeiro-album-o-comeco-de-algo-novo",
   "ig_media": "17937605706146684",
@@ -4058,5 +4049,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-13T12:08:12.017125+00:00",
   "resumo": "Produção dirigida por Mini Kerti retrata a trajetória da cantora paraense, criadora do carimbó chamegado, que lançou seu primeiro álbum aos 72 anos."
+ },
+ {
+  "titulo": "Saúde Digital sem Racismo vai mapear vieses no SUS",
+  "link": "https://www.africas.com.br/noticia/saude-digital-sem-racismo-vai-mapear-vieses-no-sus",
+  "ig_media": "18030622520930057",
+  "ig_link": "https://www.instagram.com/p/Dg47EtKDmVC/",
+  "fb_post": "103917485738096_1161895599940436",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/saude-digital-sem-racismo-vai-mapear-vieses-no-sus1797123706.jpg",
+  "categoria": "Radar",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-13T12:53:18.739287+00:00",
+  "resumo": "Projeto lançado em 10 de dezembro selecionará sistemas digitais do SUS para identificar vieses raciais em inteligência artificial, telessaúde e prontuários eletrônicos. Coordenação é da USP e da UFRJ."
  }
 ]
