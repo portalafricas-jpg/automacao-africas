@@ -736,14 +736,54 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Corinthians fora da régua: bastidor e política interna do clube (liminares, salários, posse suspensa) tem nota 0."
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Previsão: segunda-feira de tempestade em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Unesp 2027: candidatos divergem sobre dificuldade da 2ª fase do vestibular; veja relatos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Vestibular da Unesp: resultado/edital burocrático de processo seletivo de universidade pública; não é concurso grande da cidade nem fato de efeito direto. Relato de candidatos sem informação útil."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Título da Copinha da Ferroviária feminina: resultado de jogo e conquista de título da Ferroviária (Guerreiras Grenás), fato grande do esporte local. Trata da mesma final cobrida nas demais not"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Santos espera sinal verde de Cuca por renovação, mas monitora três técnicos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: bastidor e decisão sobre permanência de técnico, conteúdo de dia a dia/política interna de clube paulista sem informação de próximo jogo, resultado ou contratação confirmada. Nota 0 pela ré"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária conquista a Copinha F feminina sub-20"
   }
  ],
  "resumo": {
-  "nota baixa": 53,
-  "repetida": 19,
-  "na fila": 10,
+  "nota baixa": 55,
+  "repetida": 20,
+  "na fila": 11,
   "sem foto": 1,
-  "publicada": 6,
+  "publicada": 7,
   "recusada pelo redator": 3
  }
 }
