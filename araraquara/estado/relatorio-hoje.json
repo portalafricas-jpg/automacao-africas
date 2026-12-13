@@ -88,10 +88,18 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Falecimento de Maria Aparecida Avelino, aos 80 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (as funerárias cadastram direto no site): nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 8,
+  "nota baixa": 9,
   "repetida": 1,
   "na fila": 1,
   "sem foto": 1
