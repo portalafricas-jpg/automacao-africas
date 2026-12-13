@@ -2836,16 +2836,20 @@
    "email": "fernandacportella@gmail.com",
    "nome": "Alessandra Costa",
    "primeiro": "Alessandra",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-13-convite-g3-fernandacportella-gmail-com.json",
+   "enviado_em": "2026-12-13T10:32:37-03:00"
   },
   {
    "grupo": 3,
    "email": "patricia@marreseassessoria.com.br",
    "nome": "Marrese Assessoria",
    "primeiro": "Marrese Assessoria",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-13-convite-g3-patricia-marreseassessoria-com-br.json",
+   "enviado_em": "2026-12-13T10:32:37-03:00"
   },
   {
    "grupo": 3,
