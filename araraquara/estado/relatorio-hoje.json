@@ -40,10 +40,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Lucas do Rio Verde (MT), sem ligação com Araraquara e região; fora da linha editorial."
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Neste domingo, a visita do Papa à Paróquia de Santa Luzia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Visita do Papa à Paróquia de Santa Luzia, fonte Vatican News: não está claro que seja em Araraquara (Santa Luzia é nome comum); notícia nacional/internacional sem efeito direto comprovado na região"
   }
  ],
  "resumo": {
-  "nota baixa": 4,
+  "nota baixa": 5,
   "repetida": 1
  }
 }
