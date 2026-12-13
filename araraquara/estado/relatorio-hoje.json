@@ -648,10 +648,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Ferramenta de monitoramento de reservatórios e vazão de rios no interior de SP: notícia de âmbito estadual, sem efeito direto e identificável para Araraquara e região. Não atende à régua de entrada"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Campanha alerta para riscos de fogos com estampido a autistas, idosos e animais em Sorocaba; saiba denunciar",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Campanha sobre fogos em Sorocaba, cidade fora da região de governo de Araraquara e sem tragédia nem efeito direto aqui. Fora da linha editorial."
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Neymar Pai ou Marcelo Teixeira, quem foi eleito no Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Eleição interna do Santos (presidente, mandato, conselho): bastidor político do clube, nota 0 pela régua."
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Tricampeão Mundial mas pode me chamar de Pentacampeão também...",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Provocação e brincadeira entre torcidas sobre títulos mundiais; sem resultado de jogo, contratação ou notícia urgente. Fofoca/bastidor, nota 0."
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Sensação da Champions prepara proposta por zagueiro do Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Especulação de mercado sobre zagueiro do Palmeiras (proposta de clube europeu). Não é contratação concretizada nem informação de jogo; abaixo da régua de 6."
   }
  ],
  "resumo": {
-  "nota baixa": 44,
+  "nota baixa": 48,
   "repetida": 17,
   "na fila": 10,
   "sem foto": 1,
