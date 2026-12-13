@@ -1264,12 +1264,36 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária vence o Fluminense e conquista a Copinha Feminina"
+  },
+  {
+   "hora": "21:17",
+   "titulo": "Ferroviária vence Bragantino e vai à final do Paulista após 6 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:17",
+   "titulo": "Ferroviária vence o Fluminense e conquista a Copinha Feminina",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Copinha F Petrobras",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Título genérico sem informação útil (não diz quem joga, quando nem resultado). Não há fato identificável na pauta; a Copinha Feminina da Ferroviária já tem cobertura de resultado no portal. Nota ba"
   }
  ],
  "resumo": {
-  "nota baixa": 52,
+  "nota baixa": 53,
   "na fila": 33,
-  "repetida": 42,
+  "repetida": 44,
   "publicada": 14,
   "recusada pelo redator": 10,
   "não abriu": 5,
