@@ -128,7 +128,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - calendario-voz-teste.yml: Calendário Afro - teste da voz padrão (acionado sob demanda ou pelo cron-job.org)
 - calendario-voz.yml: Calendário Afro - gravar narração (acionado sob demanda ou pelo cron-job.org)
 - campanha-convites.yml: Campanha de convites das assessorias (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP
-- comentarios.yml: Comente APP (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN
+- comentarios.yml: Comente APP (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - concorrentes.yml: Concorrentes no Instagram (só leitura) (agendado (UTC): 47 6 * * *). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - conexoes.yml: Atualizar conexões (agendado (UTC): 17 11 * * 1)
 - conferir-arrobas.yml: Conferir @ das escolas de samba (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
@@ -207,7 +207,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - IG_USER_ID: an-arrobas-sesc.yml, an-arrobas-teste.yml, ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
 - META_PAGE_TOKEN: an-arrobas-sesc.yml, an-arrobas-teste.yml, ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
-- META_USER_TOKEN: an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, concorrentes.yml, conferir-arrobas.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, teste-contas-meta.yml, teste-meta.yml, ver-post-instagram.yml
+- META_USER_TOKEN: an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, teste-contas-meta.yml, teste-meta.yml, ver-post-instagram.yml
 - UNSPLASH_ACCESS_KEY: an-transito.yml, robo.yml
 - YT_CLIENT_ID: an-drive-codigo.yml, an-drive-link.yml, an-verificar.yml, araraquara.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, triagem.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 - YT_CLIENT_SECRET: an-drive-codigo.yml, an-verificar.yml, araraquara.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, teste-youtube.yml, triagem.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
