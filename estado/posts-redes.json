@@ -1,25 +1,5 @@
 [
  {
-  "titulo": "Childish Gambino chega a 1 bilhão de views",
-  "link": "https://www.africas.com.br/noticia/childish-gambino-chega-a-1-bilhao-de-views",
-  "ig_media": "18106696229375339",
-  "ig_link": "https://www.instagram.com/p/DgFel8KGdiK/",
-  "fb_post": "103917485738096_1140242632105733",
-  "prioridade": "alta",
-  "publicado_em": "2026-11-23T13:23:00.099735+00:00"
- },
- {
-  "titulo": "Gaby Amarantos vai interpretar Alcione em filme",
-  "link": "https://www.africas.com.br/noticia/gaby-amarantos-vai-interpretar-alcione-em-filme",
-  "ig_media": "17926208205223139",
-  "ig_link": "https://www.instagram.com/p/DgFj132jDPF/",
-  "fb_post": "103917485738096_1140282135435116",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/gaby-amarantos-vai-interpretar-alcione-em-filme1795442485.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-23T14:08:52.967182+00:00"
- },
- {
   "titulo": "Prêmio Mametu Ominlegi homenageia em Neves",
   "link": "https://www.africas.com.br/noticia/premio-mametu-ominlegi-homenageia-em-neves",
   "ig_media": "17927843328443427",
@@ -4096,5 +4076,56 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-13T16:38:11.605588+00:00",
   "resumo": "Primeira mulher negra a vencer a categoria Romance Literário do Prêmio Jabuti, Eliana Alves Cruz recebeu o troféu por Meridiana e questiona os 68 anos sem autoras negras no pódio."
+ },
+ {
+  "titulo": "Força Nacional do SUS amplia atendimento em Santarém",
+  "link": "https://www.africas.com.br/noticia/forca-nacional-do-sus-amplia-atendimento-em-santarem",
+  "ig_media": "18001480083020259",
+  "ig_link": "https://www.instagram.com/p/Dg53VDaDGmF/",
+  "fb_post": "103917485738096_1162390469890949",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/forca-nacional-do-sus-amplia-atendimento-em-santarem1797196807.jpg",
+  "categoria": "Radar",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-13T21:39:48.632150+00:00",
+  "resumo": "Reforço de 34 profissionais da Força Nacional do SUS chega a Santarém, no oeste do Pará, para atender comunidades atingidas pelas queimadas, com prioridade para quilombolas, indígenas e ribeirinhos."
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo da semana 13/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Ataques deixam quase 100 mortos na Nigéria e em Moçambique",
+    "link": "https://www.africas.com.br/noticia/ataques-deixam-quase-100-mortos-na-nigeria-e-em-mocambique"
+   },
+   {
+    "titulo": "Comissão aprova redução da maioridade penal",
+    "link": "https://www.africas.com.br/noticia/comissao-aprova-reducao-da-maioridade-penal"
+   },
+   {
+    "titulo": "Vandal denuncia abordagem com arma em Salvador",
+    "link": "https://www.africas.com.br/noticia/vandal-denuncia-abordagem-com-arma-em-salvador"
+   },
+   {
+    "titulo": "Morre Fuminho, referência do movimento negro em Bauru",
+    "link": "https://www.africas.com.br/noticia/morre-fuminho-referencia-do-movimento-negro-em-bauru"
+   },
+   {
+    "titulo": "Estudante denuncia injúria racial em escola da Serra",
+    "link": "https://www.africas.com.br/noticia/estudante-denuncia-injuria-racial-em-escola-da-serra"
+   },
+   {
+    "titulo": "Mãe denuncia fala racista de enfermeira no ES",
+    "link": "https://www.africas.com.br/noticia/mae-denuncia-fala-racista-de-enfermeira-no-es"
+   }
+  ],
+  "ig_media": "17875827141645787",
+  "ig_link": "https://www.instagram.com/reel/Dg55reuBLkx/",
+  "fb_post": "1208834872101598",
+  "yt_video": "Lf4M_VAh3FQ",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-13T22:00:48.080747+00:00"
  }
 ]
