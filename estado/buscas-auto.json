@@ -1014,5 +1014,13 @@
   "busca": "\"Zé Felipe\"",
   "grupo": 0,
   "auto": "2026-12-12"
+ },
+ {
+  "nome": "Busca - Rubel",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Rubel\"",
+  "grupo": 2,
+  "auto": "2026-12-12"
  }
 ]
