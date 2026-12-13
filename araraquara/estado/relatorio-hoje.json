@@ -80,11 +80,20 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Comércio exterior sobre o Quênia, notícia nacional/internacional sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Domingo de sol e nuvens em Ibaté, chuva à noite e máxima de 33°C",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
   }
  ],
  "resumo": {
   "nota baixa": 8,
   "repetida": 1,
-  "na fila": 1
+  "na fila": 1,
+  "sem foto": 1
  }
 }
