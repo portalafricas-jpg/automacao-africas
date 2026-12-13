@@ -352,11 +352,19 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Ibaté recebe R$ 150 mil para viatura da GCM"
+  },
+  {
+   "hora": "10:47",
+   "titulo": "Ferroviária goleia o Fluminense no Canindé e conquista a Copinha feminina",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 21,
-  "repetida": 11,
+  "repetida": 12,
   "na fila": 6,
   "sem foto": 1,
   "publicada": 4,
