@@ -96,10 +96,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento não entra pelo robô (as funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Antena 10 FM",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico sem conteúdo informativo (apenas o nome da emissora repetido); não há fato, data ou local que permita avaliar a notícia. Sem informação útil para publicar."
   }
  ],
  "resumo": {
-  "nota baixa": 9,
+  "nota baixa": 10,
   "repetida": 1,
   "na fila": 1,
   "sem foto": 1
