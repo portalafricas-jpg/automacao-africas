@@ -2876,16 +2876,20 @@
    "email": "neymotta@gmail.com",
    "nome": "Josenei Pinto Motta",
    "primeiro": "Josenei",
-   "status": "pendente",
-   "assinatura": "Ricardo Martins"
+   "status": "na fila de envio",
+   "assinatura": "Ricardo Martins",
+   "arquivo": "2026-12-13-convite-g3-neymotta-gmail-com.json",
+   "enviado_em": "2026-12-13T11:02:47-03:00"
   },
   {
    "grupo": 3,
    "email": "lais.araujo@mynd8.com.br",
    "nome": "Laís Araújo",
    "primeiro": "Laís",
-   "status": "pendente",
-   "assinatura": "Ricardo Martins"
+   "status": "na fila de envio",
+   "assinatura": "Ricardo Martins",
+   "arquivo": "2026-12-13-convite-g3-lais-araujo-mynd8-com-br.json",
+   "enviado_em": "2026-12-13T11:02:47-03:00"
   },
   {
    "grupo": 3,
