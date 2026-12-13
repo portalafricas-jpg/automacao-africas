@@ -584,10 +584,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional/internacional sobre visita do Papa Leão XIV a Santa Luzia, sem ligação com Araraquara e região. Não entra."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "No aniversário do seu título mundial, Flamengo faz provocação ao Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Flamengo x Palmeiras: provocação entre clubes de fora de Araraquara, sem ligação com a cidade nem informação de jogo, resultado ou contratação. Fica abaixo da régua para esporte dos quatro grandes "
   }
  ],
  "resumo": {
-  "nota baixa": 38,
+  "nota baixa": 39,
   "repetida": 17,
   "na fila": 9,
   "sem foto": 1,
