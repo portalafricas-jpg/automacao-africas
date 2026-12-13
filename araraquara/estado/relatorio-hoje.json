@@ -56,10 +56,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "4: Previsão do tempo para Ibaté (cidade da região) com chuva à noite no domingo. Previsão genérica de chuva leve (2,3 mm), sem alerta de estragos; utilidade baixa e já há previsões semelhantes no port"
+  },
+  {
+   "hora": "05:32",
+   "titulo": "Brasil e Japão avançam na cooperação aduaneira para reconhecimento mútuo dos programas Operador Econômico Autorizado (OE",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Comércio exterior nacional (Brasil e Japão, OEA) sem efeito direto em Araraquara e região. Notícia nacional sem efeito local."
+  },
+  {
+   "hora": "05:32",
+   "titulo": "Domingo de sol e nuvens em Ibaté, chuva à noite e máxima de 33°C",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão do tempo para Ibaté (cidade da região): chuva à noite e máxima de 33°C. Serviço útil de clima para o morador da região, com fato novo (previsão de domingo)."
+  },
+  {
+   "hora": "05:32",
+   "titulo": "Comércio Exterior: Quênia",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Comércio exterior sobre o Quênia, notícia nacional/internacional sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 6,
-  "repetida": 1
+  "nota baixa": 8,
+  "repetida": 1,
+  "na fila": 1
  }
 }
