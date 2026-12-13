@@ -568,10 +568,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Especulação de transferência de Luiz Araújo (Flamengo para o Bahia) sem ligação com os quatro grandes de São Paulo, Ferroviária ou Araraquara. Notícia nacional sem efeito direto na cidade; fofoca/e"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "O Grupo Sinsef se despede da Sra. Maria Aparecida Avelino",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (as funerárias cadastram direto no site). Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 36,
+  "nota baixa": 37,
   "repetida": 17,
   "na fila": 9,
   "sem foto": 1,
