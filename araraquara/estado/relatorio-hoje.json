@@ -136,10 +136,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Título genérico 'Comunicado | Grupo Portal de Notícias' sem conteúdo informativo; não há fato para avaliar."
+  },
+  {
+   "hora": "08:32",
+   "titulo": "Funerária Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária: não entra pelo robô (nota 0). São Carlos fora da lista, sem tragédia."
+  },
+  {
+   "hora": "08:32",
+   "titulo": "Super Sete acumula e vai a R$ 1,4 milhão; veja os números",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Resultado de sorteio da loteria acumulado: informação de interesse limitado, sem serviço ou fato local relevante; nota baixa."
   }
  ],
  "resumo": {
-  "nota baixa": 11,
+  "nota baixa": 13,
   "repetida": 2,
   "na fila": 2,
   "sem foto": 1,
