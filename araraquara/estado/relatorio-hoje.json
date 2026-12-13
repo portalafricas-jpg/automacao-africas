@@ -824,10 +824,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Acidente na Estrada do Broa deixa dois jovens mortos"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Menina é achada sozinha perto de condomínio às margens de rodovia em SP, e autoridades buscam pais",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Caso de menina achada sozinha perto de condomínio às margens de rodovia em SP, sem indicação de cidade da região de Araraquara nem ligação direta com a cidade. Notícia nacional/estadual sem efeito "
   }
  ],
  "resumo": {
-  "nota baixa": 55,
+  "nota baixa": 56,
   "repetida": 22,
   "na fila": 13,
   "sem foto": 1,
