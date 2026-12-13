@@ -880,11 +880,43 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:17",
+   "titulo": "Grave acidente mata dois jovens e deixa outro ferido em rodovia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Brasil terá CEP Digital para mapear endereços e integrar dados de localização",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional sobre CEP Digital, sem efeito direto e imediato em Araraquara e região; fica no limite da régua de notícia nacional sem efeito direto."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Fiscalização da prefeitura do Rio de Janeiro divide opiniões nas praias",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato da prefeitura do Rio de Janeiro, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Temas da Unesp 2027: 2ª fase aborda circuito elétrico de air fryer, malária e Estreito de Ormuz",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Temas de prova da Unesp (2ª fase do vestibular 2027) são conteúdo de processo seletivo; sem utilidade prática para o leitor e sem ligação local. Tema de edital/processo seletivo, sem interesse para"
   }
  ],
  "resumo": {
-  "nota baixa": 58,
-  "repetida": 26,
+  "nota baixa": 61,
+  "repetida": 27,
   "na fila": 13,
   "sem foto": 1,
   "publicada": 9,
