@@ -243,5 +243,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 11h17 (materias/2026-12-12-panafro-femadum-2026-segue-no-pelourinho-com-edi-rock.json)",
   "em": "12/12/2026 10:47"
+ },
+ {
+  "id": "auto-oba-willer-almeida-visita-mercado-de-akesan-na-nigeria",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/oba-willer-almeida-visita-mercado-de-akesan-na-nigeria.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em ancestralidade: vai ao ar no site por volta das 20h47 (materias/2026-12-13-oba-willer-almeida-visita-mercado-de-akesan-na-nigeria.json)",
+  "em": "13/12/2026 20:17"
  }
 ]
