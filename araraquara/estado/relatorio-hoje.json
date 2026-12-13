@@ -216,13 +216,86 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesma previsão de Matão (repete a notícia 1). Sem fato novo."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Unesp 2027: mais de 32 mil estudantes fazem 2ª fase neste domingo e segunda; saiba tudo sobre a prova",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Vestibular Unesp de outro estado (SP) sem efeito direto na região; resultados e fases de prova seguem a régua de edital burocrático. Fora do interesse local."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Comunicamos o Falecimento do Sr. LUIZ DE LAZARI NETO",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Com pesar, nos despedimos do Sr Alexandre Deixum Franzini.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "GCM recupera carro roubado com sinais de clonagem em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime em Araraquara (carro roubado recuperado pela GCM, com sinais de clonagem). Crime vai para policial, com cidade no título. Fato novo e útil."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Lilian Jardyn canta Cazuza e Renato Russo de graça no Sesc Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 8: Show gratuito no Sesc Araraquara: agenda cultural útil, com marcação obrigatória do @sescararaquara e do artista."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "GCM apreende moto com suspeita de adulteração no Vale Verde, em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime em Araraquara (apreensão de moto com suspeita de adulteração pela GCM). Vai para policial. Ocorrência policial na cidade, fato novo."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "GCM recupera carro roubado com sinais de clonagem em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "O texto original não traz informação jornalística suficiente sobre o fato: contém apenas um aviso de cookies do site de origem. Não há o quê, quem, onde e quando sobre a recuperação do carro roubado ("
+  },
+  {
+   "hora": "09:18",
+   "titulo": "GCM apreende moto com suspeita de adulteração no Vale Verde, em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM apreende moto com suspeita de adulteração em Araraquara"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Lilian Jardyn canta Cazuza e Renato Russo de graça no Sesc Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Lilian Jardyn canta Cazuza e Renato Russo no Sesc"
   }
  ],
  "resumo": {
-  "nota baixa": 14,
+  "nota baixa": 17,
   "repetida": 9,
-  "na fila": 2,
+  "na fila": 5,
   "sem foto": 1,
-  "publicada": 1
+  "publicada": 3,
+  "recusada pelo redator": 1
  }
 }
