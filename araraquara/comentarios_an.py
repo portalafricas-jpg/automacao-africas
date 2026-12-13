@@ -59,6 +59,20 @@ def achar_link(titulo, materias):
     melhor = max(materias, key=lambda m: len(palavras & set(m[0].split())), default=None)
     if melhor and len(palavras & set(melhor[0].split())) >= max(4, len(palavras) * 0.7):
         return melhor[1]
+    return pelo_endereco(titulo)
+
+
+def pelo_endereco(titulo):
+    """O site monta o endereço pelo título (/noticia/titulo-em-minusculas). Só usa se a página existir."""
+    slug = re.sub(r"\s+", "-", norm(titulo.replace("ª", "").replace("º", ""))).strip("-")
+    if not slug:
+        return ""
+    u = f"{SITE}/noticia/{slug}"
+    try:
+        if requests.get(u, timeout=20, headers={"User-Agent": "Mozilla/5.0 (robo-araraquara-news)"}).status_code == 200:
+            return u
+    except Exception:
+        pass
     return ""
 
 
