@@ -546,10 +546,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gruposummus.com.br",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/quando-o-corpo-que-pesquisa-tambem-sente-a-dor-uma-leitura-de-o-peso-da-cor",
+     "titulo": "Quando o corpo que pesquisa também sente a dor: uma leitura de O peso da cor",
+     "quando": "2026-12-13T10:25:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-13T10:25:00-03:00",
+   "ativo_desde": "2026-12-13T13:38:05+00:00"
   },
   {
    "email": "cristina.imprensa@gmail.com",
