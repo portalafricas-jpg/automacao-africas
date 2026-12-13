@@ -1320,10 +1320,26 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "APIMENTANDO: eleição da Câmara esquenta a segunda-feira em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Eleição da Câmara de Ibaté é fato político da região com efeito local, mas o texto é um release de chamada ('esquenta', 'Região em Destake') sem informação útil suficiente; nota baixa para não ench"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "A festa do Palmeiras continua, mesmo sem a cereja do bolo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras é um dos quatro grandes, mas a notícia é pós-jogo/análise de derrota na semifinal do Mundial (já ocorrida, sem informação do próximo jogo); pela régua, pós-jogo de esporte grande vale no "
   }
  ],
  "resumo": {
-  "nota baixa": 53,
+  "nota baixa": 55,
   "na fila": 35,
   "repetida": 44,
   "publicada": 14,
