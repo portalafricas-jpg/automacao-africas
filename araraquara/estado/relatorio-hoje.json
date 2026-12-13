@@ -152,11 +152,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "3: Resultado de sorteio da loteria acumulado: informação de interesse limitado, sem serviço ou fato local relevante; nota baixa."
+  },
+  {
+   "hora": "08:47",
+   "titulo": "Ferroviária vence Bragantina e elimina no Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Bragantinas se despedem do Paulista Feminino após derrota para a Ferroviária, acumulando três derrotas seguidas nas semi",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato já coberto nas matérias dos últimos 3 dias (Bragantinas perdem no 1º jogo das semifinais e 'Bragantinas se despedem do Paulistão Feminino ao perder para a Ferroviária'). Não traz fato novo "
   }
  ],
  "resumo": {
   "nota baixa": 13,
-  "repetida": 2,
+  "repetida": 4,
   "na fila": 2,
   "sem foto": 1,
   "publicada": 1
