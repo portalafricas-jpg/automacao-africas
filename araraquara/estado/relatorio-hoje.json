@@ -640,10 +640,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Pedido de vereador/parlamentar de outra cidade (Aldo Loureiro, pavimentação de bairro Santa Lúcia), sem decisão, obra ou serviço efetivo; não se enquadra na régua de notas úteis para a região. Títu"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Nova ferramenta permite monitorar reservatórios de hidrelétricas e vazão dos rios no interior de SP; confira",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Ferramenta de monitoramento de reservatórios e vazão de rios no interior de SP: notícia de âmbito estadual, sem efeito direto e identificável para Araraquara e região. Não atende à régua de entrada"
   }
  ],
  "resumo": {
-  "nota baixa": 43,
+  "nota baixa": 44,
   "repetida": 17,
   "na fila": 10,
   "sem foto": 1,
