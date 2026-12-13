@@ -295,5 +295,38 @@
   "nota": "",
   "destino": "descartada pelo filtro",
   "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:32",
+  "fonte": "Busca - Emicida",
+  "titulo": "Rubel lança quinto álbum da carreira, em projeto que une música, teatro e cinema",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHd5TEVpa0J0SzVWOXZnTy02Smd1cVcxLWpCaEZQUVVHc0dNbzE2a0JTMGZrTUE0azUydDh2aHB1UDBQdlFGZmJYRlJyOHhFNVNQTmlVQVN6NW5yaFA3ZnVadzRtcC1Ibktzb3YtdGxmQzZZSHRYMEJ6eHl4V2lZbjg0azZ0N3E0XzZ3eTZJOEx4Tm4wbDZyQ0ZuUWpZcjRLUFgxanBuRFR1T0x6ajFfVkN3ZHVRTnpBdm05cUNIRGI?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:33",
+  "fonte": "Busca - Djamila Ribeiro",
+  "titulo": "Painel: Lula pede empenho e mais apoio da bancada do PT em novo mandato",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR1Q2akxJYnU0Z1BCNm5jRTRoOEdyaXNiREFtdTk2R0llLTRYM18tNTlFcFAzc1JGc3lVMm9ONV9PV09kQWl2Y3QwVzZEbXd2b1lXUklVV2x0cWpmUWZKdUhyOHBibUR4LXFnV05EazNyazdmQ3RXN3FqWGcwejd3X2NzM3N3NFlVYlRSOE1xOVZsaElCdUVSdmNRVEVTZDRJbjhZRVpJUVhGVm1CV1BTcVhVMWRnWl93bVZaTFNVWQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de bastidor político partidário (pedido de Lula à bancada do PT), sem relação com a temática racial nem com a população negra."
+ },
+ {
+  "hora": "01:33",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Instalado Comitê Gestor da Política Nacional para as Culturas Tradicionais e Populares",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/instalado-comite-gestor-da-politica-nacional-para-as-culturas-tradicionais-e-populares",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Instalação de comitê gestor de política federal para culturas tradicionais e populares, ligada a matrizes e comunidades tradicionais; texto original sem detalhes suficientes, por isso nota modesta."
  }
 ]

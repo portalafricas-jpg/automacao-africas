@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHd5TEVpa0J0SzVWOXZnTy02Smd1cVcxLWpCaEZQUVVHc0dNbzE2a0JTMGZrTUE0azUydDh2aHB1UDBQdlFGZmJYRlJyOHhFNVNQTmlVQVN6NW5yaFA3ZnVadzRtcC1Ibktzb3YtdGxmQzZZSHRYMEJ6eHl4V2lZbjg0azZ0N3E0XzZ3eTZJOEx4Tm4wbDZyQ0ZuUWpZcjRLUFgxanBuRFR1T0x6ajFfVkN3ZHVRTnpBdm05cUNIRGI?oc=5",
-  "titulo_original": "Rubel lança quinto álbum da carreira, em projeto que une música, teatro e cinema",
-  "descricao": "Rubel lança quinto álbum da carreira, em projeto que une música, teatro e cinema    Cartão de Visita News",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Emicida",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Lançamento de álbum de artista; a pertinência racial não está explícita no resumo e o Rubel não é apontado como artista negro no material, então a nota depende da confirmação de raça, que não consta. Mantido em nota 0 por falta de informação sobre pessoa negra.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": true,
-  "artista": "Rubel",
-  "pilar": "agenda",
-  "data_original": "2026-12-13T00:29:40+00:00",
-  "criado_em": "2026-12-13T00:47:34.931832+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkVWNVdXNUlSUkt1NjhiaFgxZ0RNYVVoN19pLVdEN3djWmxDR041MmhZZWxhYWd0YjRYT1lkYUxWWHRBVWZ1dHZQWm1jVlJ4Nng0NnI4QXhTOGZCeENvZnNsNDdabVhxdERPcnlpc3BtTUNteEpRQkVVSF8tRlo1OTlPZWVPZ2NFNlJURFdhdkJ3RW1LYWdoX01WV2gxR0Z4dXdBdVlTRUM?oc=5",
   "titulo_original": "Estudo da UFF revela como Bezerra da Silva traduziu o Brasil popular no samba",
   "descricao": "Estudo da UFF revela como Bezerra da Silva traduziu o Brasil popular no samba    Agora Litoral",
@@ -151,6 +129,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-13T03:01:08+00:00",
   "criado_em": "2026-12-13T04:02:35.937063+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/instalado-comite-gestor-da-politica-nacional-para-as-culturas-tradicionais-e-populares",
+  "titulo_original": "Instalado Comitê Gestor da Política Nacional para as Culturas Tradicionais e Populares",
+  "descricao": "",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Ministério da Cultura",
+  "fonte_africa": false,
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Instalação de comitê gestor de política federal para culturas tradicionais e populares, ligada a matrizes e comunidades tradicionais; texto original sem detalhes suficientes, por isso nota modesta.",
+  "ministerio": true,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "base",
+  "data_original": "2026-12-13T04:32:29.052341+00:00",
+  "criado_em": "2026-12-13T04:32:29.052341+00:00",
   "valido_ate": ""
  }
 ]
