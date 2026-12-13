@@ -472,11 +472,35 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Candidatos disputam 2ª fase da Unesp em Araraquara"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "De primeira viagem a terceira tentativa: jovens contam expectativas para a 2ª fase da Unesp",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Candidatos disputam 2ª fase da Unesp em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Araraquara recebe reconhecimento internacional como Cidade Angels pelo atendimento ao AVC",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Reconhecimento internacional de Araraquara pelo atendimento ao AVC: tem ligação com a cidade, mas a informação é genérica, vinda de release e sem efeito direto e prático para o morador. Notícia de "
   }
  ],
  "resumo": {
-  "nota baixa": 28,
-  "repetida": 15,
+  "nota baixa": 29,
+  "repetida": 17,
   "na fila": 8,
   "sem foto": 1,
   "publicada": 6,
