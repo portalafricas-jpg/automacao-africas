@@ -48,10 +48,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Visita do Papa à Paróquia de Santa Luzia, fonte Vatican News: não está claro que seja em Araraquara (Santa Luzia é nome comum); notícia nacional/internacional sem efeito direto comprovado na região"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Sol e chuva à noite Domingo de sol e nuvens em Ibaté, chuva à noite e máxima de 33°C Chuva volta à noite e segue até a m",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Previsão do tempo para Ibaté (cidade da região) com chuva à noite no domingo. Previsão genérica de chuva leve (2,3 mm), sem alerta de estragos; utilidade baixa e já há previsões semelhantes no port"
   }
  ],
  "resumo": {
-  "nota baixa": 5,
+  "nota baixa": 6,
   "repetida": 1
  }
 }
