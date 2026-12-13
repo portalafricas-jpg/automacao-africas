@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkVWNVdXNUlSUkt1NjhiaFgxZ0RNYVVoN19pLVdEN3djWmxDR041MmhZZWxhYWd0YjRYT1lkYUxWWHRBVWZ1dHZQWm1jVlJ4Nng0NnI4QXhTOGZCeENvZnNsNDdabVhxdERPcnlpc3BtTUNteEpRQkVVSF8tRlo1OTlPZWVPZ2NFNlJURFdhdkJ3RW1LYWdoX01WV2gxR0Z4dXdBdVlTRUM?oc=5",
-  "titulo_original": "Estudo da UFF revela como Bezerra da Silva traduziu o Brasil popular no samba",
-  "descricao": "Estudo da UFF revela como Bezerra da Silva traduziu o Brasil popular no samba    Agora Litoral",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - samba",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Estudo da UFF sobre Bezerra da Silva, artista negro e samba; pesquisa de fonte acadêmica sobre cultura negra, mas o texto não confirma raça de forma explícita, então é tratado como samba e memória cultural.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Bezerra da Silva",
-  "pilar": "gente_historia",
-  "data_original": "2026-12-13T00:50:59+00:00",
-  "criado_em": "2026-12-13T01:02:34.161612+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWNQOHRndHFMcnk4LW9yeDFUQzBJTjdNYmZJYW9JeThocDBCd0xpQjZXRGs0d1I4SlVFNG1xZW1JYXBicUtjN09odXJvMzNnMUdxMHl2aEV5LVdYTTZpbDhFN25qdzdxZThnNE5jNnd1N0E2NlI5TzNVdURmcjdodXM4aWV6WTk0VG0ycjZTdUt5RlpES0JBd21EUXgtMTBjR3hGT1AtQ2Zac2tCWWs5MkFn?oc=5",
   "titulo_original": "Posse de Lula: 38 atrações no Festival do Brasil",
   "descricao": "Posse de Lula: 38 atrações no Festival do Brasil    Metrovale Notícias",
@@ -195,6 +173,28 @@
   "pilar": "justica",
   "data_original": "2026-12-13T04:21:00+00:00",
   "criado_em": "2026-12-13T04:47:28.274032+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pdDJJajd2QnY3QkRaNUNsYkJNcnk4RWxSWGVGMnlWWkl0QnhxV0lyZVRJdHRvanJRNzBtc3BES3ZzVEc0VUdjWklRRHo1eV9wdkFKU0ZyNWZmTV9SUDF0NFM4WS1icTRqUXFxT1ZKM05LVk5n?oc=5",
+  "titulo_original": "Beatriz Nascimento: historiadora, pesquisadora dos quilombos e símbolo da luta antirracista",
+  "descricao": "Beatriz Nascimento: historiadora, pesquisadora dos quilombos e símbolo da luta antirracista    Diário da Região",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Antirracista",
+  "fonte_africa": false,
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "motivo_nota": "Perfil de Beatriz Nascimento, historiadora e pesquisadora dos quilombos, símbolo da luta antirracista; data de memória (25 de julho é a data de Tereza de Benguela, mas 13/12 não é data da memória negra), pauta de forte relevância. Nota 8 pela trajetória e referência para a população negra.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "gente_historia",
+  "data_original": "2026-12-13T03:18:00+00:00",
+  "criado_em": "2026-12-13T05:02:30.749964+00:00",
   "valido_ate": ""
  }
 ]
