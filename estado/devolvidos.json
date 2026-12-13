@@ -250,5 +250,11 @@
   "endereco": "patricia.rocha@myn8.com.br",
   "acao": "inválido: não recebe mais",
   "motivo": "smtp; DNS Error: DNS type 'mx' lookup of myn8.com.br responded with code NXDOMAIN"
+ },
+ "<6b1ed3d9.8a12ebe6.255736.b676.GMR@mx.google.com>": {
+  "em": "2026-12-13T14:33-03:00",
+  "endereco": "imprensa@gresportela.com.br",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 454 4.7.1 <imprensa@gresportela.com.br>: Relay access denied"
  }
 }
