@@ -720,10 +720,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Santa Maria (fora da região de governo de Araraquara e fora da lista de cidades vizinhas com engajamento). Programação da Estação Natal adiada por chuva não tem ligação com Araraquara e "
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Campanha alerta para riscos de fogos com estampido a autistas, idosos e animais em Sorocaba; saiba denunciar",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Campanha sobre fogos em Sorocaba, cidade fora da região de governo de Araraquara e sem tragédia, crime ou problema de estrada. Sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Corinthians: até quando vamos sangrar por você?",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians fora da régua: bastidor e política interna do clube (liminares, salários, posse suspensa) tem nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 51,
+  "nota baixa": 53,
   "repetida": 19,
   "na fila": 10,
   "sem foto": 1,
