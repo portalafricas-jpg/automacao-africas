@@ -42,6 +42,16 @@ jobs:
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
         run: python comentarios.py
 
+      - name: Comente APP do Araraquara News
+        if: always()
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          SO_PREVIA: ${{ vars.AN_COMENTE_APP_LIGADO != 'sim' && '1' || '' }}
+        run: python araraquara/comentarios_an.py
+
       - name: Guardar os comentários já vistos
         if: always()
         uses: actions/cache/save@v4

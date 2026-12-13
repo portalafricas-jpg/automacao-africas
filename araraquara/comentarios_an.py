@@ -1,0 +1,106 @@
+"""Comente APP do Araraquara News (13/12/2026, pedido do Washington): igual ao Áfricas Play.
+APP -> link da matéria no direct + resposta no comentário; elogio/pergunta -> resposta; crítica -> aviso;
+ofensa/spam -> esconde. Os posts do Instagram @araraquara_news (hoje feitos pelo dlvr.it) são lidos direto da
+conta; o link da matéria vem do RSS do site, achado pelo título (1ª linha da legenda)."""
+import json, os, re, sys, tempfile, unicodedata
+from datetime import datetime, timedelta, timezone
+import requests
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import comentarios as c
+
+IG_USUARIO = "araraquara_news"
+SITE = "https://www.araraquaranews.com.br"
+FEEDS = [SITE + "/noticias.xml", "https://araraquaranews.com.br/noticias.xml", SITE + "/rss", SITE + "/feed"]
+PERFIL = "https://www.instagram.com/araraquara_news/"
+
+
+def chave_da_conta():
+    usuario = (os.environ.get("META_USER_TOKEN") or "").strip()
+    r = requests.get(c.API + "me/accounts", timeout=60, params={
+        "access_token": usuario, "limit": 100, "fields": "id,name,access_token,instagram_business_account{id,username}"}).json()
+    for p in r.get("data", []):
+        ig = p.get("instagram_business_account") or {}
+        if (ig.get("username") or "").lower() == IG_USUARIO:
+            return p["access_token"], p["id"], ig["id"]
+    raise SystemExit("A chave da Meta não alcança o Instagram @araraquara_news.")
+
+
+def norm(t):
+    t = unicodedata.normalize("NFKD", (t or "").lower())
+    return re.sub(r"[^a-z0-9 ]", "", "".join(ch for ch in t if not unicodedata.combining(ch))).strip()
+
+
+def materias_do_site():
+    for u in FEEDS:
+        try:
+            x = requests.get(u, timeout=30, headers={"User-Agent": "Mozilla/5.0 (robo-araraquara-news)"}).text
+        except Exception:
+            continue
+        itens = re.findall(r"<item>(.*?)</item>", x, re.S)
+        if itens:
+            out = []
+            for it in itens:
+                t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", it, re.S)
+                l = re.search(r"<link>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</link>", it, re.S)
+                if t and l:
+                    out.append((norm(t.group(1)), l.group(1).strip()))
+            c.log(f"RSS do site: {u} ({len(out)} matérias)")
+            return out
+    c.log("RSS do site do Araraquara News não encontrado: o direct leva para a página inicial.")
+    return []
+
+
+def achar_link(titulo, materias):
+    n = norm(titulo)
+    for t, l in materias:
+        if t and (t == n or t.startswith(n[:60]) or n.startswith(t[:60])):
+            return l
+    palavras = set(n.split())
+    melhor = max(materias, key=lambda m: len(palavras & set(m[0].split())), default=None)
+    if melhor and len(palavras & set(melhor[0].split())) >= max(4, len(palavras) * 0.7):
+        return melhor[1]
+    return ""
+
+
+def mensagem_direct(post):
+    tem_link = post["link"] != SITE
+    texto = (f"Oi! 👋 Aqui está a matéria completa:\n{post['titulo']}" if tem_link else
+             f"Oi! 👋 A matéria \"{post['titulo']}\" está no site do Araraquara News:")
+    texto += "\n\nSiga o Araraquara News para não perder as próximas! 👇"
+    botoes = [{"type": "web_url", "url": c.com_utm(post["link"], "materia"), "title": "Ler a matéria" if tem_link else "Abrir o site"},
+              {"type": "web_url", "url": PERFIL, "title": "Seguir o AN"}]
+    msg = {"attachment": {"type": "template", "payload": {"template_type": "button", "text": texto[:640], "buttons": botoes}}}
+    return msg, f"{texto}\n{post['link']}"
+
+
+def main():
+    c.TOKEN, c.PAGINA, c.IG = chave_da_conta()
+    c.ARQ_VISTOS = os.path.join(c.PASTA, "cache", "comentarios-vistos-an.json")
+    c.RESPOSTA_SEM_DIRECT = "Não conseguimos te mandar no direct 😕 Procure a matéria em araraquaranews.com.br"
+    c.INSTRUCAO = c.INSTRUCAO.replace("do Áfricas Play, portal de jornalismo negro", "do Araraquara News, portal de notícias de Araraquara e região")
+    c.mensagem_direct = mensagem_direct
+    limite = datetime.now(timezone.utc) - timedelta(hours=c.HORAS_OLHANDO)
+    midias = c.meta("GET", f"{c.IG}/media", {"fields": "id,caption,permalink,timestamp", "limit": "60"}).get("data", [])
+    materias = materias_do_site()
+    posts = []
+    for m in midias:
+        quando = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if quando < limite:
+            continue
+        titulo = (m.get("caption") or "").strip().split("\n")[0][:200] or "Araraquara News"
+        posts.append({"ig_media": m["id"], "publicado_em": quando.isoformat(), "titulo": titulo,
+                      "link": achar_link(titulo, materias) or SITE, "ig_link": m.get("permalink", "")})
+    achados = sum(p["link"] != SITE for p in posts)
+    c.log(f"{len(posts)} posts do @araraquara_news nas últimas {c.HORAS_OLHANDO} h; link da matéria achado em {achados}.")
+    arq = os.path.join(tempfile.gettempdir(), "posts-an.json")
+    json.dump(posts, open(arq, "w", encoding="utf-8"), ensure_ascii=False)
+    c.ARQ_POSTS = arq
+    if os.environ.get("SO_PREVIA"):
+        for p in posts[:8]:
+            c.log(f"  {p['titulo'][:70]} -> {p['link']}")
+        return
+    c.main()
+
+
+if __name__ == "__main__":
+    main()
