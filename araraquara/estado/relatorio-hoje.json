@@ -232,12 +232,68 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Motociclista morre em acidente em Gavião Peixoto"
+  },
+  {
+   "hora": "08:17",
+   "titulo": "Agenda cultural: shows, teatro e oficinas no Sesc nesta semana",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:17",
+   "titulo": "Motociclista morre em acidente em Gavião Peixoto",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Adolescente de 16 anos morre após bater a cabeça durante jogo de futebol em São Carlos",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: São Carlos é cidade vizinha fora da lista: morte entra como tragédia, nota 7, categoria regiao. Acidente/morte de adolescente em jogo de futebol, fato novo."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Jovem de 24 anos morre após ser encontrado na linha férrea em Santa Ernestina",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Morte de jovem em Santa Ernestina (cidade da região de governo). Tragédia com morte entra; categoria regiao, nota 7."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Ativista Alberto Andreone denuncia ter sido impedido de discursar no Dia Mundial de Luta contra a Aids em Araraquara e c",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Denúncia de ativista sobre impedimento de discurso e política municipal de HIV/aids em Araraquara. Tem interesse local e tema de saúde/direitos, mas é fonte de ativista com denúncia sem resposta da"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Ferroviária vence e faz ano histórico no futebol feminino de base",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Resultado de jogo da Ferroviária (futebol feminino de base) com fato histórico; nota 9. Porém o portal já publicou a vitória da Ferroviária na Copinha e no Paulistão; a notícia nova trata de a"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Ferroviária vence e faz ano histórico no futebol feminino de base",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária vence Copinha e faz ano histórico"
   }
  ],
  "resumo": {
-  "nota baixa": 14,
-  "na fila": 2,
-  "publicada": 3,
-  "repetida": 10
+  "nota baixa": 15,
+  "na fila": 5,
+  "publicada": 4,
+  "repetida": 12
  }
 }
