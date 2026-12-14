@@ -1160,13 +1160,21 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Motociclista e garupa morrem em acidente em Gavião Peixoto"
+  },
+  {
+   "hora": "13:47",
+   "titulo": "Motociclista e garupa morrem em acidente em Gavião Peixoto",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 51,
   "na fila": 24,
   "publicada": 19,
-  "repetida": 41,
+  "repetida": 42,
   "recusada pelo redator": 6,
   "recusada": 1,
   "não abriu": 2,
