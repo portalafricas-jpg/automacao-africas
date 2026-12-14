@@ -520,13 +520,93 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor e troca de treinador do Santos (Cuca, Marcelo Teixeira, reunião interna, alternativas) é fofoca de clube e bastidor, sem ligação com Araraquara. Nota 0 pela régua."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Assaí abre sete vagas em Araraquara; veja funções",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Pedágio da SP-318 fica mais caro a partir de segunda-feira no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Reajuste de pedágio da SP-318 em São Carlos já foi publicado no portal (matéria 'Pedágio da SP-318 em São Carlos sobe cerca de 26%'). Sem fato novo claro; São Carlos fora da lista, só interessa se for"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Incêndio atinge prédios comerciais na região central próxima à Rua 25 de Março",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Incêndio em prédios no centro da Rua 25 de Março é de São Paulo capital, sem ligação direta com Araraquara. Notícia duplicada (itens 2, 8) de fato nacional sem efeito local."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "GCM prende em flagrante homem que invadiu casa da própria mãe e ameaçou matá-la no Cidade Jardim",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime ocorrido em Matão/Cidade Jardim, notícia de outro portal. Já há matéria do portal sobre homem preso por ameaça à mãe ('Homem invade casa da mãe e é preso por ameaça de morte'), portanto repetida"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "SERVIÇO PROGRAMADO NA REGIÃO DA FONTE LUMINOSA (15/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço programado do Daae (interrupção de água na região da Fonte Luminosa em Araraquara, dia 15/12) é serviço essencial com prazo; entra com nota alta e prioridade alta."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Com pesar, nos despedimos do Sr Silvio Velloso de Castro.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (regra de falecimentos)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Jovem de 21 anos morre após carro capotar em trilha no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Acidente fatal em trilha de cidade não identificada no interior de SP; sem local ligado à região de Araraquara. Acidente em local não identificado, nota baixa."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Savegnago está com 15 vagas de emprego para a cidade de São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Vagas de emprego em São Carlos: cidade fora da lista, e vagas de São Carlos não interessam ao morador de Araraquara salvo casos específicos. Nota baixa."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Incêndio em prédio próximo à Rua 25 de Março gera risco de desabamento em São Paulo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 2 (incêndio na Rua 25 de Março, São Paulo capital). Repetida, sem efeito local."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "SERVIÇO PROGRAMADO NA REGIÃO DA FONTE LUMINOSA (15/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Daae terá baixa pressão de água na Fonte Luminosa"
   }
  ],
  "resumo": {
-  "nota baixa": 23,
-  "na fila": 11,
-  "publicada": 8,
-  "repetida": 21,
+  "nota baixa": 26,
+  "na fila": 12,
+  "publicada": 9,
+  "repetida": 26,
   "recusada pelo redator": 2
  }
 }
