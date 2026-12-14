@@ -1272,14 +1272,38 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras: sondagem de clube russo sobre jogador, sem informação de jogo, contratação concretizada ou urgência; é bastidor de mercado (nota 0)."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Avó de menina achada sozinha perto de rodovia em Franca, SP, diz que mãe da criança está internada",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Caso de Franca, SP, cidade fora da região de governo de Araraquara e fora da lista de cidades vizinhas. Não há ligação direta com Araraquara; não é tragédia com efeito local. Fica fora pela régua."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Paulistão: Juventus reforça elenco com campeão da Série C",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Paulistão é de Juventus (outro clube, sem relação com a Ferroviária). O único vínculo é a final disputada em Araraquara contra a Ferroviária, que é fato antigo e já coberto; contratação de clu"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Paulistão: Juventus reforça elenco com campeão da Série C",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a notícia é sobre a contratação do meio-campista Lucas Bonifácio pela Juventus da Mooca, clube da capital paulista sem ligação direta com Araraquara. A única menção a Araraquara é a final da"
   }
  ],
  "resumo": {
-  "nota baixa": 60,
-  "na fila": 25,
+  "nota baixa": 61,
+  "na fila": 26,
   "publicada": 20,
   "repetida": 44,
-  "recusada pelo redator": 6,
+  "recusada pelo redator": 7,
   "recusada": 1,
   "não abriu": 2,
   "sem foto": 1
