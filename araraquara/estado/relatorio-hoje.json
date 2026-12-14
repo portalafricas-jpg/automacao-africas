@@ -336,13 +336,53 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Previsão do Tempo: Itápolis/SP terá pancadas de chuva e máxima de 35°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão genérica de Itápolis, cidade da região, mas sem alerta de temporal; informação de clima de pouca utilidade e sem fato novo relevante. Previsão de Araraquara já cobre o clima local."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Obituário/Maringá",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de Maringá: não entra pelo robô e está fora da região."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Sucuri é resgatada perto de mercearia em Boa Esperança do Sul",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência de animal silvestre resgatado em Boa Esperança do Sul, cidade da região, com atendimento da Defesa Civil. Útil e com engajamento."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "SUSTO ENORME Sucuri é resgatada perto de mercearia em Boa Esperança do Sul Animal foi encontrado no Centro, e devolvido ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (sucuri em Boa Esperança do Sul), em versão chamada com linguagem sensacionalista; repetida."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Sucuri é resgatada perto de mercearia em Boa Esperança do Sul",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Sucuri é resgatada perto de mercearia em Boa Esperança do Sul"
   }
  ],
  "resumo": {
-  "nota baixa": 18,
-  "na fila": 5,
-  "publicada": 4,
-  "repetida": 13,
+  "nota baixa": 20,
+  "na fila": 6,
+  "publicada": 5,
+  "repetida": 14,
   "recusada pelo redator": 2
  }
 }
