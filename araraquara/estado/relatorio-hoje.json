@@ -72,10 +72,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Seletivo Prefeitura de Juruena-MT divulga resultado hoje",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Seletivo de prefeitura de Juruena-MT, cidade do Mato Grosso fora da região de governo de Araraquara, sem ligação com a cidade e sem efeito para o leitor local. Resultado preliminar de processo sele"
   }
  ],
  "resumo": {
-  "nota baixa": 6,
+  "nota baixa": 7,
   "na fila": 1,
   "publicada": 1,
   "repetida": 1
