@@ -608,11 +608,35 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM prende homem com mandado por pensão alimentícia"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Semae divulga programação de serviços – 14/12",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Piracicaba não está na região de governo de Araraquara nem é vizinha da lista; release genérico de serviços de autarquia de outra cidade sem efeito para o morador de Araraquara."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Santos escolhe estádio no ABC Paulista para abrir temporada longe da Vila",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos (um dos quatro grandes de SP), mas o fato é sobre escolha de estádio para jogos fora da Vila, sem data, horário, adversário ou escalação do próximo jogo; é bastidor/administrativo, não "
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Ataque a tiros em bar deixa um morto e três feridos no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Ataque a tiros em bar no interior de SP sem cidade no título: crime, deveria ir para policial com a cidade no título, mas sem localização identificada e sem ligação direta com Araraquara e região, "
   }
  ],
  "resumo": {
-  "nota baixa": 26,
-  "na fila": 12,
+  "nota baixa": 28,
+  "na fila": 13,
   "publicada": 10,
   "repetida": 26,
   "recusada pelo redator": 2
