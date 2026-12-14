@@ -1400,16 +1400,32 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Cuca renova contrato com o Santos até 2027"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Obra da Sabesp causa problemas para moradores da Estrada Santa Luzia",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Obra da Sabesp em via de Araraquara causando transtorno a moradores: serviço/obra urbana com efeito direto na cidade. Não há sinal de que já tenha sido publicada no portal nos últimos 3 dias. "
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Obra da Sabesp causa problemas para moradores da Estrada Santa Luzia",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "nota baixa": 65,
-  "na fila": 29,
+  "na fila": 30,
   "publicada": 21,
   "repetida": 47,
   "recusada pelo redator": 8,
   "recusada": 1,
-  "não abriu": 3,
+  "não abriu": 4,
   "sem foto": 1
  }
 }
