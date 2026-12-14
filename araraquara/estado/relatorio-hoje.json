@@ -1800,13 +1800,37 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Paralisação de ônibus em Belo Horizonte: cidade fora da região de Araraquara, notícia sem efeito direto no morador local. Nota 0 pela régua."
+  },
+  {
+   "hora": "19:47",
+   "titulo": "Palmeiras x Ferroviária na final do Paulistão Feminino 2026: datas, horários e onde assistir",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Título da Copinha coroa temporada histórica da Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Título da Copinha já coberto: a matéria 'Ferroviária goleia o Fluminense e é campeã da Copinha Feminina' e 'Título da Copinha coroa ano histórico da Ferroviária na base feminina' são do portal nos últ"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Grêmio avança na negociação para renovar contrato com Renato",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de contrato de treinador do Grêmio: clube fora da lista dos quatro grandes de SP e sem ligação com Araraquara. Não entra pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 84,
+  "nota baixa": 85,
   "na fila": 39,
   "publicada": 26,
-  "repetida": 58,
+  "repetida": 60,
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 6,
