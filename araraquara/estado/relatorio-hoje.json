@@ -1720,12 +1720,28 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Fim da escala 6x1 é tema de palestra na Câmara"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Corinthians: Matheus Bidu passa por cirurgia e fará tratamento nas férias",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians (grande de SP), mas é notícia de bastidor/recuperação de jogador nas férias, sem próximo jogo, resultado ou contratação. Pela régua, dia a dia de clube fica em nota 0; a cirurgia é"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Corinthians: Matheus Bidu passa por cirurgia e fará tratamento nas férias",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Corinthians: Matheus Bidu passa por cirurgia e fará tratamento nas férias"
   }
  ],
  "resumo": {
   "nota baixa": 80,
-  "na fila": 37,
-  "publicada": 25,
+  "na fila": 38,
+  "publicada": 26,
   "repetida": 56,
   "recusada pelo redator": 9,
   "recusada": 2,
