@@ -912,13 +912,77 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária fecha 2026 com seis títulos nas categorias de base"
+  },
+  {
+   "hora": "12:32",
+   "titulo": "Motociclista e garupa morrem em grave acidente no interior de SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:32",
+   "titulo": "Motociclista e garupa morrem em grave acidente no interior de SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Requerimento questiona falta de salva vidas e cobra medidas para proteger usuarios",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: [SEMPRE] Câmara de Araraquara: requerimento cobrando salva-vidas para proteger usuários. Entra pela regra da Câmara/Prefeitura de Araraquara, nota mínima 7. Não há matéria igual nos últimos 3 "
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Chuva de até 50 mm por dia e 30 mm por hora ameaça 14 estados; alerta amarelo vale até quinta (17)",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão nacional de chuva para 14 estados, sem recorte específico para Araraquara e região. Não tem efeito direto aqui."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Camisa 12, torcida do Corinthians, elege diretoria de ruptura",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Disputa interna de torcida organizada do Corinthians (eleição de diretoria). Política interna de torcida, sem ligação com Araraquara; fora da régua."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Motociclista e garupa morrem em grave acidente no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Acidente fatal com motociclista e garupa no interior de SP, sem cidade no título. Tragédia com morte fora de Araraquara: entra como regiao, mas sem localização fica abaixo do limite; nota mode"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Requerimento questiona falta de salva vidas e cobra medidas para proteger usuarios",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Requerimento cobra salva-vidas no Complexo Aquático"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Obras nas rodovias da região até 20 de dezembro",
+   "fonte": "E-mail",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Obras nas rodovias da região até 20 de dezembro"
   }
  ],
  "resumo": {
-  "nota baixa": 42,
-  "na fila": 18,
-  "publicada": 16,
-  "repetida": 33,
+  "nota baixa": 44,
+  "na fila": 20,
+  "publicada": 18,
+  "repetida": 35,
   "recusada pelo redator": 3,
   "recusada": 1,
   "não abriu": 1
