@@ -1094,5 +1094,13 @@
   "busca": "\"Simone Morena\"",
   "grupo": 1,
   "auto": "2026-12-14"
+ },
+ {
+  "nome": "Busca - Mestre Fafá",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Mestre Fafá\"",
+  "grupo": 2,
+  "auto": "2026-12-14"
  }
 ]
