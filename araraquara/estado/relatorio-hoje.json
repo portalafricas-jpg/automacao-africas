@@ -1072,15 +1072,104 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Corinthians: despedida de goleiro após 16 anos. Não é próximo jogo, resultado ou contratação; é fato de bastidor/homenagem sem ligação com a cidade. Enquadra-se como notícia urgente de clube g"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Família pede ajuda para trazer o corpo de Pedro de Pernambuco a Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Pedido de ajuda familiar para trazer corpo de Pernambuco a Ibaté. Caso pessoal sem efeito de serviço ou fato público relevante; trata de morte, com viés de notícia de falecimento/vaquinha. Ibaté es"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Acidente na AMG-0345 em Carmo do Cajuru deixa motociclista gravemente ferido",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acidente grave com motociclista em rodovia (AMG-0345, Carmo do Cajuru, MG) vai para regiao. Cidade fora da região de governo de Araraquara e de São Carlos, mas é acidente grave; o portal já publicou a"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "UPA Santa Lúcia recebe certificação de qualidade da ONA com pouco mais de dois anos de funcionamento",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Certificação ONA da UPA Santa Lúcia: notícia útil de serviço de saúde em cidade da região (Santa Lúcia). Não é crime nem acidente; fato novo."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Embraer oferece 35 oportunidades em São José dos Campos, com vagas técnicas, de engenharia e para PcD",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Vagas da Embraer em São José dos Campos: cidade fora da região e fora do alcance do morador de Araraquara. Vaga de emprego em outra cidade a mais de 200 km não é útil para o leitor local."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Ivani do Cruzado e Professor Hícaro disputam presidência da Câmara de Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Disputa pela presidência da Câmara de Ibaté: decisão política de cidade da região, com efeito na vida do morador. Fato político de peso da cidade."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Emprego: veja as vagas disponíveis no PAT de Matão",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Duelo entre namoradas decide Palmeiras x São Paulo nos pênaltis; entenda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato é o jogo do Palmeiras x São Paulo (semifinal do Paulistão feminino/masculino fora de Araraquara) e o assunto principal é a relação pessoal entre duas jogadoras, sem ligação com Araraq"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Goleiro do Corinthians se despede após 16 anos no clube",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada. Esporte de quatro grandes de São Paulo (Corinthians) fora da régua: notícia de despedida, contrato e bastidor de transferência, sem jogo, data ou escalação do próximo compromisso. Nota 0 pel"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "UPA Santa Lúcia recebe certificação de qualidade da ONA com pouco mais de dois anos de funcionamento",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de Maceió (Alagoas), fora da região de governo de Araraquara e sem nenhuma ligação com Araraquara ou com as cidades da região. Pela régua editorial, notícia nacional ou de outra cidade sem efe"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Ivani do Cruzado e Professor Hícaro disputam presidência da Câmara de Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Motociclista e garupa morrem em grave acidente no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Motociclista e garupa morrem em acidente em Gavião Peixoto"
   }
  ],
  "resumo": {
-  "nota baixa": 49,
-  "na fila": 22,
-  "publicada": 18,
-  "repetida": 40,
-  "recusada pelo redator": 3,
+  "nota baixa": 51,
+  "na fila": 24,
+  "publicada": 19,
+  "repetida": 41,
+  "recusada pelo redator": 6,
   "recusada": 1,
-  "não abriu": 1
+  "não abriu": 2,
+  "sem foto": 1
  }
 }
