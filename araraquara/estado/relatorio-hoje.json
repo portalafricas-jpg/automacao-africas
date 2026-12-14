@@ -1824,10 +1824,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Renovação de contrato de treinador do Grêmio: clube fora da lista dos quatro grandes de SP e sem ligação com Araraquara. Não entra pela régua."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Corinthians x Caixa: negociação pelo pagamento da dívida está paralisada",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Dívida do Corinthians pela arena e negociação com a Caixa: assunto financeiro/institucional do clube, sem jogo, escalação ou fato de próximo jogo. Política interna do clube (eleição presidencial) f"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Santos avança por lateral campeão da Liga dos Campeões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: notícia de lateral campeão da Liga dos Campeões sem ligação com jogo, escalação ou contratação; não atende a régua dos quatro grandes."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Nova gestão do São Paulo abre mão de cerimônia de posse para economizar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: fato de política interna do clube (posse da nova gestão e cerimônia), nota 0 pela régua de bastidor e política interna."
   }
  ],
  "resumo": {
-  "nota baixa": 85,
+  "nota baixa": 88,
   "na fila": 39,
   "publicada": 26,
   "repetida": 60,
