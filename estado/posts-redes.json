@@ -5,38 +5,6 @@
   "link": "https://www.africas.com.br",
   "links": [
    {
-    "titulo": "Morre Márcio Vieira, diretor cênico da Beija-Flor",
-    "link": "https://www.africas.com.br/noticia/morre-marcio-vieira-diretor-cenico-da-beija-flor"
-   },
-   {
-    "titulo": "Childish Gambino chega a 1 bilhão de views",
-    "link": "https://www.africas.com.br/noticia/childish-gambino-chega-a-1-bilhao-de-views"
-   },
-   {
-    "titulo": "Gaby Amarantos vai interpretar Alcione em filme",
-    "link": "https://www.africas.com.br/noticia/gaby-amarantos-vai-interpretar-alcione-em-filme"
-   },
-   {
-    "titulo": "Prêmio Mametu Ominlegi homenageia em Neves",
-    "link": "https://www.africas.com.br/noticia/premio-mametu-ominlegi-homenageia-em-neves"
-   },
-   {
-    "titulo": "Sebrae seleciona 100 empreendedores negros para África",
-    "link": "https://www.africas.com.br/noticia/sebrae-seleciona-100-empreendedores-negros-para-africa"
-   }
-  ],
-  "ig_media": "18193292620410212",
-  "ig_link": "https://www.instagram.com/reel/DgGca1KjRb-/",
-  "fb_post": "",
-  "prioridade": "reels",
-  "publicado_em": "2026-11-23T22:23:36.185694+00:00"
- },
- {
-  "tipo": "reels",
-  "titulo": "Resumo do dia 23/11",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
     "titulo": "Salvador recebe seminário sobre reparações históricas",
     "link": "https://www.africas.com.br/noticia/salvador-recebe-seminario-sobre-reparacoes-historicas"
    },
@@ -4162,5 +4130,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-14T18:08:21.295086+00:00",
   "resumo": "Campeã da Dança dos Famosos 2026, no Domingão com Huck, a atriz agradeceu aos orixás no discurso da vitória e criticou a intolerância religiosa no país."
+ },
+ {
+  "titulo": "Morre o cacique Raoni Metuktire, aos 94 anos",
+  "link": "https://www.africas.com.br/noticia/morre-o-cacique-raoni-metuktire-aos-94-anos",
+  "ig_media": "18406977535200430",
+  "ig_link": "https://www.instagram.com/p/Dg8MrsQF6Nq/",
+  "fb_post": "103917485738096_1163373596459303",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/morre-o-cacique-raoni-metuktire-aos-94-anos1797274890.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-14T19:24:56.025235+00:00",
+  "resumo": "O cacique Raoni Metuktire, liderança do povo Mẽbêngôkre/Kayapó e voz mundial na defesa da Amazônia, morreu nesta segunda-feira (14), em Mato Grosso, aos 94 anos. Ele estava em cuidados paliativos."
  }
 ]
