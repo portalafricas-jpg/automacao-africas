@@ -3456,16 +3456,20 @@
    "email": "fortalecencia@gmail.com",
    "nome": "Mariana Cordeiro",
    "primeiro": "Mariana",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-14-convite-g3-fortalecencia-gmail-com.json",
+   "enviado_em": "2026-12-14T09:02:51-03:00"
   },
   {
    "grupo": 3,
    "email": "porqueassessoria@gmail.com",
    "nome": "Porque Assessoria",
    "primeiro": "Porque Assessoria",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g3-porqueassessoria-gmail-com.json",
+   "enviado_em": "2026-12-14T09:02:51-03:00"
   },
   {
    "grupo": 3,
