@@ -1184,10 +1184,26 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Obras na SP-310 e outras rodovias causam interdições"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Em Santa Ernestina: Jovem morre após ocorrência envolvendo composição ferroviária",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Santa Ernestina é região, mas a morte de jovem em ocorrência ferroviária é tragédia e entra como regiao (nota 7). Avaliação ajustada abaixo."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Concerto de Natal da Orquestra Jovem e do Coro de Matão celebra a música e revela novos talentos",
+   "fonte": "Busca Matão",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "5: Concerto de Natal em Matão é agenda cultural gratuita? Não há data, horário nem local no título; evento com efeito direto limitado a Matão. Nota baixa por falta de informação útil de agenda."
   }
  ],
  "resumo": {
-  "nota baixa": 51,
+  "nota baixa": 53,
   "na fila": 25,
   "publicada": 20,
   "repetida": 42,
