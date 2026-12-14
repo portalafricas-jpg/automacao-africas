@@ -3928,16 +3928,20 @@
    "email": "mab@museus.gov.br",
    "nome": "Museu da Abolição",
    "primeiro": "Museu",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-14-convite-g4-mab-museus-gov-br.json",
+   "enviado_em": "2026-12-14T14:47:45-03:00"
   },
   {
    "grupo": 4,
    "email": "contato@laboratoriofantasma.com",
    "nome": "Laboratório Fantasma",
    "primeiro": "Laboratório",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g4-contato-laboratoriofantasma-com.json",
+   "enviado_em": "2026-12-14T14:47:45-03:00"
   },
   {
    "grupo": 4,
