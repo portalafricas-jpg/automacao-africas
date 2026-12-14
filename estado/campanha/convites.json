@@ -3677,16 +3677,20 @@
    "email": "alberto.montecastro@gmail.com",
    "nome": "Alberto Monteiro de Castro",
    "primeiro": "Alberto",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g3-alberto-montecastro-gmail-com.json",
+   "enviado_em": "2026-12-14T11:47:38-03:00"
   },
   {
    "grupo": 3,
    "email": "kelly.santos@midiapentefino.com.br",
    "nome": "Midia Pente Fino",
    "primeiro": "Midia",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-14-convite-g3-kelly-santos-midiapentefino-com-br.json",
+   "enviado_em": "2026-12-14T11:47:38-03:00"
   },
   {
    "grupo": 3,
