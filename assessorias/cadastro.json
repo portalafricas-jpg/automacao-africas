@@ -4483,12 +4483,13 @@
    "grupo": "editora",
    "instagram": "",
    "empresa": "planetadelivros.com.br",
-   "situacao": "convidado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "prioridade": 2,
    "verificado": false,
    "origem": "lista de convidados do Drive (28/11/2026)",
-   "obs": ""
+   "obs": "e-mail devolvido em 14/12: 5.0.0",
+   "situacao_antes": "convidado"
   },
   {
    "email": "imprensa@boitempoeditorial.com.br",
