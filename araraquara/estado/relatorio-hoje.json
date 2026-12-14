@@ -40,9 +40,17 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão genérica do tempo de Matão (cidade da região), sem alerta nem estrago; sem informação útil relevante. Previsão comum fica abaixo da régua de 7 e o texto é apenas um boletim automático com "
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Matão tem sol com muitas nuvens e períodos de céu nublado e máxima de 34°",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo para Matão (cidade da região). Não é alerta de temporal nem previsão de chuva forte; é previsão rotineira de sol e nuvens, sem utilidade relevante para o morador e sem fato novo. "
   }
  ],
  "resumo": {
-  "nota baixa": 5
+  "nota baixa": 6
  }
 }
