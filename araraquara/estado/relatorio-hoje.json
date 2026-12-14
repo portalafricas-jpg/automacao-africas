@@ -1216,13 +1216,69 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Ficha e estatísticas de jogador de clube de Malta (Tarxien Rainbows). Sem ligação com Araraquara e região, e não é notícia, é cadastro de estatística."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "O Grupo Sinsef se despede da jovem Stefany Karina Marques Garcia",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Comunicamos o falecimento do SR. WELLINGTON BATISTA GARCIA",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Escala 5x2: comerciantes de Campinas mudam rotina com folgas extras e fechamento aos sábados",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Escala 5x2 em comércio de Campinas: notícia de outra cidade sem ligação direta com Araraquara e região (nota 0 a 5)."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Comerciantes de Campinas adotam estratégias para implementar escala 5x2",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (comerciantes de Campinas e escala 5x2), sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Comunicamos à missa de 7º da SRA. JUSTINA EDUARDO OLIVEIRA",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comunicado de missa de 7º dia: notas de falecimento não entram (nota 0)."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Cláusula contratual sela destino de Lingard no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: bastidor e contratação de jogador sem urgência, fora da régua (abaixo de 6)."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Clube russo sonda Flaco López, do Palmeiras, mas valores não agradam",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: sondagem de clube russo sobre jogador, sem informação de jogo, contratação concretizada ou urgência; é bastidor de mercado (nota 0)."
   }
  ],
  "resumo": {
-  "nota baixa": 54,
+  "nota baixa": 60,
   "na fila": 25,
   "publicada": 20,
-  "repetida": 43,
+  "repetida": 44,
   "recusada pelo redator": 6,
   "recusada": 1,
   "não abriu": 2,
