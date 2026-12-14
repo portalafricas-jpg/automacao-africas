@@ -3516,16 +3516,20 @@
    "email": "comunicacao.samenina@agenciarace.com.br",
    "nome": "Sá Menina Plataforma de Artes",
    "primeiro": "Sá Menina Plataforma de Artes",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-14-convite-g3-comunicacao-samenina-agenciarace-com-br.json",
+   "enviado_em": "2026-12-14T09:47:47-03:00"
   },
   {
    "grupo": 3,
    "email": "imprensa@mam.org.br",
    "nome": "MAM - Museu de Arte Moderna de São Paulo",
    "primeiro": "MAM - Museu de Arte Moderna de São Paulo",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g3-imprensa-mam-org-br.json",
+   "enviado_em": "2026-12-14T09:47:47-03:00"
   },
   {
    "grupo": 3,
