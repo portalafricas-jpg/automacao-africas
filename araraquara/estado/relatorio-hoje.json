@@ -1680,13 +1680,53 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da notícia 1 (inauguração de loja da Royal Enfield em Santo André), sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "18:32",
+   "titulo": "Fim da escala 6x1 é abordado em palestra da Escola do Legislativo",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Fim da escala 6x1 e abordado em palestra da escola do legislativo",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 7: [SEMPRE] Câmara de Araraquara (escola do legislativo). Tema da escala 6x1 é de interesse do morador; entra pela regra de Câmara municipal."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Holanda comprou cinco C-390 Millennium da Embraer e contratou um “sexto avião” que nunca vai decolar: simuladores capaze",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional de defesa (Holanda e Embraer) sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Ex-chefe da Gaviões vai se retratar após ameaças a jogadores do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e polêmica de torcida organizada do Corinthians (Gaviões), sem ligação com Araraquara e sem informação de jogo; fora da régua de esporte."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Fim da escala 6x1 e abordado em palestra da escola do legislativo",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Fim da escala 6x1 é tema de palestra na Câmara"
   }
  ],
  "resumo": {
-  "nota baixa": 78,
-  "na fila": 36,
-  "publicada": 24,
-  "repetida": 55,
+  "nota baixa": 80,
+  "na fila": 37,
+  "publicada": 25,
+  "repetida": 56,
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 5,
