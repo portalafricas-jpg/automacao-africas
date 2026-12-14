@@ -976,13 +976,45 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Obras nas rodovias da região até 20 de dezembro"
+  },
+  {
+   "hora": "12:47",
+   "titulo": "Ferroviária fecha 2026 com seis títulos nas categorias de base",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:47",
+   "titulo": "Araraquara fecha outubro com 217 vagas a menos e jovens em alta",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Renovação de Renato com Grêmio congela e Santos vê oportunidade",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Renovação de treinador de clube grande (Grêmio) e bastidor de substituição de Cuca no Santos: bastidor e política interna do clube, nota 0 pela régua de esporte dos quatro grandes; a nota baixa ref"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Duelo entre namoradas decide Palmeiras x São Paulo nos pênaltis; entenda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Pós-jogo/resultado de semifinal do Paulistão Feminino entre Palmeiras e São Paulo (um dos quatro grandes), com a decisão nos pênaltis; a matéria é um resultado de jogo, porém o foco é curiosid"
   }
  ],
  "resumo": {
-  "nota baixa": 44,
-  "na fila": 20,
+  "nota baixa": 45,
+  "na fila": 21,
   "publicada": 18,
-  "repetida": 35,
+  "repetida": 37,
   "recusada pelo redator": 3,
   "recusada": 1,
   "não abriu": 1
