@@ -263,5 +263,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em protagonista: vai ao ar no site por volta das 13h52 (materias/2026-12-14-papai-noel-negro-do-madureira-shopping-no-rio.json)",
   "em": "14/12/2026 13:22"
+ },
+ {
+  "id": "auto-casa-dos-sambistinhas-abre-15-vagas-para-criancas-no-rio",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/casa-dos-sambistinhas-abre-15-vagas-para-criancas-no-rio.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 15h02 (materias/2026-12-14-casa-dos-sambistinhas-abre-15-vagas-para-criancas-no-rio.json)",
+  "em": "14/12/2026 14:32"
  }
 ]
