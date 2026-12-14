@@ -1608,13 +1608,29 @@
    "categoria": "cultura",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada. A notícia é sobre a programação do Natal no Centro de Sorocaba, cidade fora da região de governo de Araraquara e sem tragédia, crime ou problema de estrada. Pela régua editorial, notícia com"
+  },
+  {
+   "hora": "17:32",
+   "titulo": "Motociclista e garupa morrem em grave acidente no interior de SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Audiência Pública Virtual Utilidade A Prefeitura de Ibitinga lançou nesta segunda-feira (14), mais uma Audiência Pública",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Audiência pública virtual da Prefeitura de Ibitinga: é participação cidadã, mas o texto é genérico (sem tema, prazo claro ou pauta relevante) e está truncado. Abaixo do corte útil para a região."
   }
  ],
  "resumo": {
-  "nota baixa": 74,
+  "nota baixa": 75,
   "na fila": 36,
   "publicada": 24,
-  "repetida": 50,
+  "repetida": 51,
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 5,
