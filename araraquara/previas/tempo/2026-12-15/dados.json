@@ -1,0 +1,230 @@
+{
+ "araraquara": {
+  "cidade": "Araraquara",
+  "dia": "2026-12-15",
+  "max": 31,
+  "min": 22,
+  "chuva_prob": 88,
+  "chuva_mm": 13.8,
+  "vento": 18,
+  "umidade_min": 62,
+  "umidade_max": 99,
+  "codigo": 96,
+  "texto": "Tempestade com granizo",
+  "horas": {
+   "manha": {
+    "temp": 27,
+    "chuva": 12,
+    "codigo": 3
+   },
+   "tarde": {
+    "temp": 31,
+    "chuva": 76,
+    "codigo": 51
+   },
+   "noite": {
+    "temp": 22,
+    "chuva": 80,
+    "codigo": 51
+   }
+  },
+  "fonte": "Open-Meteo"
+ },
+ "climatempo": {
+  "ok": true,
+  "tamanho": 1113668,
+  "achou_data": false,
+  "trecho": "",
+  "temperaturas": []
+ },
+ "regiao": [
+  {
+   "cidade": "Matão",
+   "dia": "2026-12-15",
+   "max": 32,
+   "min": 23,
+   "chuva_prob": 88,
+   "chuva_mm": 11.7,
+   "vento": 14,
+   "umidade_min": 61,
+   "umidade_max": 99,
+   "codigo": 96,
+   "texto": "Tempestade com granizo",
+   "horas": {
+    "manha": {
+     "temp": 28,
+     "chuva": 10,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 31,
+     "chuva": 71,
+     "codigo": 2
+    },
+    "noite": {
+     "temp": 23,
+     "chuva": 75,
+     "codigo": 51
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Américo Brasiliense",
+   "dia": "2026-12-15",
+   "max": 31,
+   "min": 22,
+   "chuva_prob": 86,
+   "chuva_mm": 13.8,
+   "vento": 17,
+   "umidade_min": 61,
+   "umidade_max": 99,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 10,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 31,
+     "chuva": 63,
+     "codigo": 1
+    },
+    "noite": {
+     "temp": 23,
+     "chuva": 75,
+     "codigo": 51
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "São Carlos",
+   "dia": "2026-12-15",
+   "max": 30,
+   "min": 22,
+   "chuva_prob": 82,
+   "chuva_mm": 18.4,
+   "vento": 12,
+   "umidade_min": 63,
+   "umidade_max": 100,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 8,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 30,
+     "chuva": 75,
+     "codigo": 2
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 78,
+     "codigo": 53
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibaté",
+   "dia": "2026-12-15",
+   "max": 30,
+   "min": 22,
+   "chuva_prob": 82,
+   "chuva_mm": 17.0,
+   "vento": 14,
+   "umidade_min": 62,
+   "umidade_max": 98,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 8,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 30,
+     "chuva": 75,
+     "codigo": 1
+    },
+    "noite": {
+     "temp": 23,
+     "chuva": 78,
+     "codigo": 53
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Taquaritinga",
+   "dia": "2026-12-15",
+   "max": 32,
+   "min": 22,
+   "chuva_prob": 90,
+   "chuva_mm": 11.2,
+   "vento": 15,
+   "umidade_min": 61,
+   "umidade_max": 99,
+   "codigo": 96,
+   "texto": "Tempestade com granizo",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 12,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 31,
+     "chuva": 76,
+     "codigo": 2
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 82,
+     "codigo": 51
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibitinga",
+   "dia": "2026-12-15",
+   "max": 32,
+   "min": 23,
+   "chuva_prob": 99,
+   "chuva_mm": 17.4,
+   "vento": 16,
+   "umidade_min": 65,
+   "umidade_max": 98,
+   "codigo": 96,
+   "texto": "Tempestade com granizo",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 18,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 31,
+     "chuva": 96,
+     "codigo": 95
+    },
+    "noite": {
+     "temp": 24,
+     "chuva": 65,
+     "codigo": 80
+    }
+   },
+   "fonte": "Open-Meteo"
+  }
+ ],
+ "titulo": "Previsão: terça-feira de tempestade com granizo em Araraquar",
+ "linha_fina": "Máxima de 31 graus e mínima de 22 graus, com 88% de chance de chuva. Veja como fica o tempo nas cidades da região."
+}
