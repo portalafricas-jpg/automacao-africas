@@ -1736,13 +1736,21 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Corinthians: Matheus Bidu passa por cirurgia e fará tratamento nas férias"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Ferroviária fecha 2026 com seis títulos na base feminina",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ferroviária (base feminina) com seis títulos em 2026. Fato relevante do clube da cidade, mas é retrospectiva de final já coberta várias vezes (Copinha Feminina, Paulistão Feminino, 'ano histórico'). R"
   }
  ],
  "resumo": {
   "nota baixa": 80,
   "na fila": 38,
   "publicada": 26,
-  "repetida": 56,
+  "repetida": 57,
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 5,
