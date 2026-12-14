@@ -2954,10 +2954,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive, bloco \"atualizados\" (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/nath-rodrigues-e-marcelo-dai-interpretam-os-afro-sambas",
+     "titulo": "NATH RODRIGUES E MARCELO DAI INTERPRETAM OS AFRO-SAMBAS",
+     "quando": "2026-12-14T11:55:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-14T11:55:00-03:00",
+   "ativo_desde": "2026-12-14T15:02:53+00:00"
   },
   {
    "email": "fabiolalimpezas@gmail.com",
