@@ -24,9 +24,17 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "2: Notícia nacional sobre a Força Aérea Brasileira e o caça Gripen, sem efeito direto em Araraquara e região. Não é fato municipal nem regional. Categoria seria regiao, mas a nota baixa indica que não"
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Leão XIV, na paróquia romana de Santa Lúcia: «Examinai tudo e ficai com o que é bom»",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia do Vaticano (Leão XIV, paróquia em Roma), sem ligação com Araraquara e região. Notícia nacional/internacional sem efeito direto aqui."
   }
  ],
  "resumo": {
-  "nota baixa": 3
+  "nota baixa": 4
  }
 }
