@@ -1792,10 +1792,18 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "População deixada no meio do caminho reclama da paralisação de ônibus em Belo Horizonte",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Paralisação de ônibus em Belo Horizonte: cidade fora da região de Araraquara, notícia sem efeito direto no morador local. Nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 83,
+  "nota baixa": 84,
   "na fila": 39,
   "publicada": 26,
   "repetida": 58,
