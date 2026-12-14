@@ -1480,10 +1480,26 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Oliveiras centenárias trazidas da Argentina são apreendidas em caminhão no Oeste do Paraná",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Apreensão de oliveiras no Oeste do Paraná: fora da região de Araraquara e sem efeito direto no morador. Não é crime de Araraquara; notícia nacional/estadual sem ligação com a cidade."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Funerária Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária: não entra pelo robô (nota 0). Também é de São Carlos, sem ligação com a região de Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 66,
+  "nota baixa": 68,
   "na fila": 34,
   "publicada": 22,
   "repetida": 48,
