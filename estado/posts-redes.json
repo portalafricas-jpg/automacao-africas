@@ -1,16 +1,5 @@
 [
  {
-  "titulo": "Quilombo do Sopapo celebra Consciência Negra em POA",
-  "link": "https://www.africas.com.br/noticia/quilombo-do-sopapo-celebra-consciencia-negra-em-poa",
-  "ig_media": "18087585617710092",
-  "ig_link": "https://www.instagram.com/p/DgH61B6Dr66/",
-  "fb_post": "103917485738096_1141277258668937",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/quilombo-do-sopapo-celebra-consciencia-negra-em-poa1795478518.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-24T12:08:15.519143+00:00"
- },
- {
   "titulo": "Líder do PL tenta barrar projeto sobre saúde negra",
   "link": "https://www.africas.com.br/noticia/lider-do-pl-tenta-barrar-projeto-sobre-saude-negra",
   "ig_media": "17966445144218812",
@@ -4132,5 +4121,38 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-14T21:23:41.005439+00:00",
   "resumo": "Cadernos e manuscritos da escritora Carolina Maria de Jesus foram entregues à UFMG para restauro, conservação e digitalização, em parceria com o Ministério da Cultura."
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo do dia 14/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Chacina da Candelária: Estado reconhece responsabilidade",
+    "link": "https://www.africas.com.br/noticia/chacina-da-candelaria-estado-reconhece-responsabilidade"
+   },
+   {
+    "titulo": "Dr. Cria, doutor em física, quer ser professor",
+    "link": "https://www.africas.com.br/noticia/dr-cria-doutor-em-fisica-quer-ser-professor"
+   },
+   {
+    "titulo": "Pernambuco recebe selo do MEC por igualdade racial",
+    "link": "https://www.africas.com.br/noticia/pernambuco-recebe-selo-do-mec-por-igualdade-racial"
+   },
+   {
+    "titulo": "PE recebe Selo Petronilha por equidade racial",
+    "link": "https://www.africas.com.br/noticia/pe-recebe-selo-petronilha-por-equidade-racial"
+   },
+   {
+    "titulo": "Mell Muzzillo vence Dança dos Famosos e fala de fé",
+    "link": "https://www.africas.com.br/noticia/mell-muzzillo-vence-danca-dos-famosos-e-fala-de-fe"
+   }
+  ],
+  "ig_media": "18108562127371010",
+  "ig_link": "https://www.instagram.com/reel/Dg8gl9iyYG9/",
+  "fb_post": "1649638333064448",
+  "yt_video": "IUfs3JckJnU",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-14T22:19:24.147432+00:00"
  }
 ]
