@@ -1416,16 +1416,80 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "16:17",
+   "titulo": "Cuca renova contrato com o Santos até 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Araraquara registra saldo negativo de empregos em outubro e avanço nas contratações de jovens",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Dados de emprego de Araraquara (saldo negativo em outubro, mais contratações de jovens). Tema útil e local, mas é análise de dados do mês, sem prazo nem serviço direto. Veículo RCIA, fonte loc"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "UPA Central terá troca de gerador de energia nesta quarta-feira (16)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Serviço essencial de saúde interrompido na cidade: troca de gerador da UPA Central de Araraquara na quarta-feira (16). Afeta atendimento de urgência e tem data definida."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Confira a programação do ‘Natal no Centro’ de 15 a 21 de dezembro",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Programação do Natal no Centro da Prefeitura de Sorocaba. Cidade fora da região de governo de Araraquara e sem ligação com a região. Fora da linha editorial."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "PRAÇA FECHA PARA MANUTENÇÃO NESSA SEGUNDA (14/12), MAS ABRE TODO DIA A PARTIR DE TERÇA-FEIRA (15/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Serviço essencial de água: DAAE de Araraquara informa fechamento de praça para manutenção na segunda (14/12) e reabertura a partir de terça (15/12). Hoje é 14/12, serviço em andamento. Verific"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Caravana de Natal da Coca-Cola passa por Matão nesta terça (15)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Caravana de Natal da Coca-Cola passa por Matão na terça (15). Evento gratuito de fim de ano em cidade da região, com data, mas é ação de marca e não de serviço ou agenda cultural pública relev"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "UPA Central terá troca de gerador de energia nesta quarta-feira (16)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "UPA Central terá troca de gerador nesta quarta"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Caravana de Natal da Coca-Cola passa por Matão nesta terça (15)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 65,
-  "na fila": 30,
-  "publicada": 21,
-  "repetida": 47,
+  "nota baixa": 66,
+  "na fila": 34,
+  "publicada": 22,
+  "repetida": 48,
   "recusada pelo redator": 8,
   "recusada": 1,
-  "não abriu": 4,
+  "não abriu": 5,
   "sem foto": 1
  }
 }
