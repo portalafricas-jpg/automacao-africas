@@ -4004,10 +4004,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "avivcomunicacao.com.br",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "e-mail devolvido em 14/12: smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please",
+   "situacao_antes": "parado"
   },
   {
    "email": "laisnascimento.rp@gmail.com",
