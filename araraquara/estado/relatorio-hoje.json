@@ -1848,10 +1848,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: São Paulo: fato de política interna do clube (posse da nova gestão e cerimônia), nota 0 pela régua de bastidor e política interna."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Dupla é presa em operação de falsificação de perfumes árabes em São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Operação de falsificação de perfumes em São Paulo capital, sem ligação com Araraquara e região; notícia estadual sem efeito direto na cidade. Crime seria policial, mas fica fora da régua por não te"
   }
  ],
  "resumo": {
-  "nota baixa": 88,
+  "nota baixa": 89,
   "na fila": 39,
   "publicada": 26,
   "repetida": 60,
