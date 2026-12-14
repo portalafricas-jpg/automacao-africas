@@ -176,12 +176,68 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Duplicata da notícia 2 com texto mal formatado ('Frio não é o problema aqui'), contradiz o próprio conteúdo. Não publicar."
+  },
+  {
+   "hora": "08:02",
+   "titulo": "Previsão do Tempo: Itápolis/SP terá pancadas de chuva e máxima de 35°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Família busca motorista que atropelou jovem e fugiu em Taquaritinga",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Atropelamento com fuga em Taquaritinga (região). Fato grave, mas a fonte é de Matão e não há dados de cidade, horário ou vítima suficientes; é ocorrência de cidade da região sem informação útil ao "
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Previsão do Tempo: Cachoeirinha/RS tem segunda nublada com chuva",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Cachoeirinha/RS, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Previsão do Tempo: Tocantins/MG tem pancadas de chuva e máxima de 32°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Tocantins/MG, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Motociclista morre e jovem fica em estado grave após acidente em Gavião Peixoto",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente grave com morte de motociclista em Gavião Peixoto (cidade da região). Tragédia com morte e vítima grave: nota 7, categoria regiao (acidente fora de Araraquara)."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Tragédia na rodovia Motociclista morre e jovem fica em estado grave após acidente em Gavião Peixoto Acidente ocorreu na ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 4 (acidente com motociclista morto em Gavião Peixoto, vicinal José Cutrale). Repetida; mantém nota 7 apenas se o item 4 não for publicado. Categoria regiao por ser acidente fora de "
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Motociclista morre e jovem fica em estado grave após acidente em Gavião Peixoto",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Motociclista morre em acidente em Gavião Peixoto"
   }
  ],
  "resumo": {
-  "nota baixa": 11,
-  "na fila": 1,
-  "publicada": 2,
-  "repetida": 8
+  "nota baixa": 14,
+  "na fila": 2,
+  "publicada": 3,
+  "repetida": 10
  }
 }
