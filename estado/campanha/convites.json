@@ -3346,10 +3346,11 @@
    "email": "miriam@bemelmans.com.br",
    "nome": "Miriam Bemelmans",
    "primeiro": "Miriam",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-13-convite-g3-miriam-bemelmans-com-br.json",
-   "enviado_em": "2026-12-13T16:32:40-03:00"
+   "enviado_em": "2026-12-13T16:32:40-03:00",
+   "respondeu_em": "2026-12-14T11:02:49-03:00"
   },
   {
    "grupo": 3,
@@ -3616,16 +3617,20 @@
    "email": "contato@gicomunica.com",
    "nome": "Gi Santana",
    "primeiro": "Gi",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g3-contato-gicomunica-com.json",
+   "enviado_em": "2026-12-14T11:02:49-03:00"
   },
   {
    "grupo": 3,
    "email": "silvana@sicomunicacao.com.br",
    "nome": "Silvana Inácio",
    "primeiro": "Silvana",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-14-convite-g3-silvana-sicomunicacao-com-br.json",
+   "enviado_em": "2026-12-14T11:02:49-03:00"
   },
   {
    "grupo": 3,
