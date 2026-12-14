@@ -32,9 +32,17 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia do Vaticano (Leão XIV, paróquia em Roma), sem ligação com Araraquara e região. Notícia nacional/internacional sem efeito direto aqui."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Matão Matão tem sol com muitas nuvens e períodos de céu nublado e máxima de 34° Previsão para hoje: mínima de 23° e máxi",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão genérica do tempo de Matão (cidade da região), sem alerta nem estrago; sem informação útil relevante. Previsão comum fica abaixo da régua de 7 e o texto é apenas um boletim automático com "
   }
  ],
  "resumo": {
-  "nota baixa": 4
+  "nota baixa": 5
  }
 }
