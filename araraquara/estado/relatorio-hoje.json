@@ -16,9 +16,17 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão genérica de 10 estados (nacional), sem efeito direto identificado em Araraquara; alerta amarelo de temporal é nacional e não cita a região."
+  },
+  {
+   "hora": "00:33",
+   "titulo": "Após seis anos de testes no Brasil, primeiro caça Gripen recebido pela FAB será enviado de volta à Suécia e poderá ser d",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional sobre a Força Aérea Brasileira e o caça Gripen, sem efeito direto em Araraquara e região. Não é fato municipal nem regional. Categoria seria regiao, mas a nota baixa indica que não"
   }
  ],
  "resumo": {
-  "nota baixa": 2
+  "nota baixa": 3
  }
 }
