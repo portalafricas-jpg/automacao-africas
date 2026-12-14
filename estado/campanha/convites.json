@@ -3837,16 +3837,20 @@
    "email": "conteudoic@gmail.com",
    "nome": "Conteúdo Comunicação",
    "primeiro": "Conteúdo Comunicação",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-14-convite-g3-conteudoic-gmail-com.json",
+   "enviado_em": "2026-12-14T13:32:39-03:00"
   },
   {
    "grupo": 3,
    "email": "griot.assessoria@gmail.com",
    "nome": "Griot Assessoria",
    "primeiro": "Griot Assessoria",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-14-convite-g3-griot-assessoria-gmail-com.json",
+   "enviado_em": "2026-12-14T13:32:39-03:00"
   },
   {
    "grupo": 3,
