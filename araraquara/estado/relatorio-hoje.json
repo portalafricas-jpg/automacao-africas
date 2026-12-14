@@ -1296,16 +1296,72 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a notícia é sobre a contratação do meio-campista Lucas Bonifácio pela Juventus da Mooca, clube da capital paulista sem ligação direta com Araraquara. A única menção a Araraquara é a final da"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Obras na SP-310 e outras rodovias causam interdições",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Thiago Monteiro anuncia aposentadoria do tênis profissional",
+   "fonte": "Busca Matão",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Aposentadoria de tenista de Matão, sem ligação direta com Araraquara e sem efeito local. Notícia de interesse pessoal, abaixo do corte para o site."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Buracos e poças dificultam tráfego em estrada de Boa Esperança do Sul",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Estrada rural com buracos em Boa Esperança do Sul, cidade da região. Problema de estrada tem utilidade para o morador, mas a notícia é genérica e repete o mesmo tema da 3."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Moradores reclamam de estrada rural precária em Boa Esperança do Sul",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (estrada rural precária em Boa Esperança do Sul). Repetida, mantida apenas uma das duas."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Previsão do tempo em Matão: semana terá calor de 34°C e chuva forte",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão de calor de 34°C e chuva forte em Matão, com efeito direto no morador da região. Categoria cotidiano por ser clima de cidade da região; pela regra, cidades da região vão para regiao, "
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Dario Durigan descarta compra do Banco de Brasília pela Caixa Econômica Federal",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre a Caixa e o Banco de Brasília, sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Previsão do tempo em Matão: semana terá calor de 34°C e chuva forte",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 61,
-  "na fila": 26,
+  "nota baixa": 64,
+  "na fila": 27,
   "publicada": 20,
-  "repetida": 44,
+  "repetida": 46,
   "recusada pelo redator": 7,
   "recusada": 1,
-  "não abriu": 2,
+  "não abriu": 3,
   "sem foto": 1
  }
 }
