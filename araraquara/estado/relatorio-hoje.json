@@ -48,9 +48,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo para Matão (cidade da região). Não é alerta de temporal nem previsão de chuva forte; é previsão rotineira de sol e nuvens, sem utilidade relevante para o morador e sem fato novo. "
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Palmeiras será o adversário da Ferroviária na final do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é adversário da Ferroviária na final do Paulistão Feminino: fato de esporte, mas a régua dá nota 6 para o quatro grandes (Palmeiras) só como final de campeonato, e a notícia ainda en"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Palmeiras será o adversário da Ferroviária na final do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária enfrenta o Palmeiras na final do Paulistão"
   }
  ],
  "resumo": {
-  "nota baixa": 6
+  "nota baixa": 6,
+  "na fila": 1,
+  "publicada": 1
  }
 }
