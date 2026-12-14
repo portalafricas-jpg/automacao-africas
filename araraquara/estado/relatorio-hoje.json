@@ -600,12 +600,20 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Daae terá baixa pressão de água na Fonte Luminosa"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Fora de circulação GCM prende homem procurado pela Justiça em Araraquara Willian Oliveira",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM prende homem com mandado por pensão alimentícia"
   }
  ],
  "resumo": {
   "nota baixa": 26,
   "na fila": 12,
-  "publicada": 9,
+  "publicada": 10,
   "repetida": 26,
   "recusada pelo redator": 2
  }
