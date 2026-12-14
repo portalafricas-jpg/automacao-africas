@@ -672,13 +672,85 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM prende homem que invadiu casa da mãe no Cidade Jardim"
+  },
+  {
+   "hora": "11:17",
+   "titulo": "Unesp abre 39 vagas olímpicas em cursos de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:17",
+   "titulo": "GCM prende homem com mandado por pensão alimentícia",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:17",
+   "titulo": "Daae terá baixa pressão de água na Fonte Luminosa",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:17",
+   "titulo": "GCM prende homem que invadiu casa da mãe no Cidade Jardim",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Jovem de 21 anos morre após carro capotar em trilha no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Jovem morre em trilha no interior de SP, sem cidade identificada e sem ligação clara com Araraquara e região; não atende à régua de tragédias da região."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Flávio Dino vota pela manutenção do início da escala 5x2 nesta quarta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "4: Notícia da Câmara dos Deputados/STF (Flávio Dino) sobre escala 5x2 em nível nacional, sem efeito direto específico em Araraquara; não é política municipal."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Corinthians prevê queda nas receitas comerciais para a próxima temporada",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Corinthians: bastidor financeiro do clube sem informação de jogo, resultado ou contratação; fora da régua de esporte dos grandes de SP."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Primos morrem após grave acidente de moto",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente grave com duas mortes de primos em moto, em rodovia/estrada da região (São Carlos Agora); tragédia que vale nota 7 como fato da região."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Tragédia Morre a segunda vítima do acidente de moto na estrada Gavião - Matão Stefany Karina Marques Garcia, de 22 anos,",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Segunda vítima do mesmo acidente de moto na estrada Gavião Peixoto - Matão; é o mesmo fato da notícia 4 com fato novo (morte da segunda vítima), tratado como tragédia regional. Sem nome de vítima nece"
   }
  ],
  "resumo": {
-  "nota baixa": 28,
-  "na fila": 14,
+  "nota baixa": 31,
+  "na fila": 15,
   "publicada": 12,
-  "repetida": 26,
+  "repetida": 31,
   "recusada pelo redator": 3,
   "recusada": 1
  }
