@@ -1856,12 +1856,44 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Operação de falsificação de perfumes em São Paulo capital, sem ligação com Araraquara e região; notícia estadual sem efeito direto na cidade. Crime seria policial, mas fica fora da régua por não te"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Paulinho, do Palmeiras, assume namoro com rainha de bateria da Viradouro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fofoca e vida pessoal de jogador do Palmeiras, sem ligação com Araraquara e região. Dá nota 0 pela régua de fofoca."
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Jaque Mota anuncia R$ 100 mil para equipar UBSs de Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Anúncio de R$ 100 mil para equipar UBSs de Ibaté: saúde pública em cidade da região, com efeito direto no morador. Título duplicado e 'Região em Destake' a limpar na publicação."
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Eucalipto cai sobre carro, deixa duas mulheres feridas e interdita estrada no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente em estrada no interior de SP com duas mulheres feridas e estrada interditada. Local não identificado como Araraquara; acidente em rodovia ou estrada vai para regiao. Faltam cidade e r"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Jaque Mota anuncia R$ 100 mil para equipar UBSs de Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Emenda de R$ 100 mil vai equipar UBSs de Ibaté"
   }
  ],
  "resumo": {
-  "nota baixa": 89,
-  "na fila": 39,
-  "publicada": 26,
+  "nota baixa": 90,
+  "na fila": 41,
+  "publicada": 27,
   "repetida": 60,
   "recusada pelo redator": 9,
   "recusada": 2,
