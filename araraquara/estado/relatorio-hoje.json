@@ -64,11 +64,20 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária enfrenta o Palmeiras na final do Paulistão"
+  },
+  {
+   "hora": "06:47",
+   "titulo": "Ferroviária enfrenta o Palmeiras na final do Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 6,
   "na fila": 1,
-  "publicada": 1
+  "publicada": 1,
+  "repetida": 1
  }
 }
