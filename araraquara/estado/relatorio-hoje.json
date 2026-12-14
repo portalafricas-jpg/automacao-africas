@@ -1384,12 +1384,28 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorre em Palmitos (SC), a mais de 500 km de Araraquara, sem ligação com a cidade ou a região de governo. Não se enquadra na régua: não é tragédia, não envolve morador de Araraquara nem é caso de"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Cuca renova contrato com Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos é um dos quatro grandes de SP, mas a notícia é renovação de contrato do técnico, que é bastidor/política interna do clube e não informação de jogo. Pela régua, renovação de contrato de "
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Cuca renova contrato com Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Cuca renova contrato com o Santos até 2027"
   }
  ],
  "resumo": {
   "nota baixa": 65,
-  "na fila": 28,
-  "publicada": 20,
+  "na fila": 29,
+  "publicada": 21,
   "repetida": 47,
   "recusada pelo redator": 8,
   "recusada": 1,
