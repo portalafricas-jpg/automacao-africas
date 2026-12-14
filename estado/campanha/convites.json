@@ -4048,16 +4048,20 @@
    "email": "monica@belmira.com.br",
    "nome": "Pallas Editora (Belmira Comunicação)",
    "primeiro": "Pallas Editora (Belmira Comunicação)",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g4-monica-belmira-com-br.json",
+   "enviado_em": "2026-12-14T16:02:35-03:00"
   },
   {
    "grupo": 4,
    "email": "nandyala@nandyalalivros.com.br",
    "nome": "Nandyala Livros",
    "primeiro": "Nandyala",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g4-nandyala-nandyalalivros-com-br.json",
+   "enviado_em": "2026-12-14T16:02:35-03:00"
   },
   {
    "grupo": 4,
