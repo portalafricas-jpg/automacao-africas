@@ -3948,16 +3948,20 @@
    "email": "imprensa@laboratoriofantasma.com",
    "nome": "Laboratório Fantasma (imprensa)",
    "primeiro": "Laboratório Fantasma (imprensa)",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-14-convite-g4-imprensa-laboratoriofantasma-com.json",
+   "enviado_em": "2026-12-14T15:02:41-03:00"
   },
   {
    "grupo": 4,
    "email": "contato@boogienaipe.com.br",
    "nome": "Boogie Naipe",
    "primeiro": "Boogie",
-   "status": "pendente",
-   "assinatura": "Thays Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Thays Andrade",
+   "arquivo": "2026-12-14-convite-g4-contato-boogienaipe-com-br.json",
+   "enviado_em": "2026-12-14T15:02:41-03:00"
   },
   {
    "grupo": 4,
