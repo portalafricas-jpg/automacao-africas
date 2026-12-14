@@ -920,10 +920,26 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Antena 10 FM",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico do site da rádio (Antena 10 FM), sem informação de fato. Não é notícia; nada a publicar."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "'Prova clássica': professor avalia 2ª fase da Unesp como equilibrada e sem surpresas",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise de professor sobre a prova da 2ª fase da Unesp. Resultado/prova de vestibular sem efeito direto na cidade e sem serviço útil; não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 61,
+  "nota baixa": 63,
   "repetida": 28,
   "na fila": 13,
   "sem foto": 1,
