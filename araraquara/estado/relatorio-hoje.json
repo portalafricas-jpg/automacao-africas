@@ -944,10 +944,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Rumor de mercado sobre atacante do Santos (consultas de clubes e possível saída). Dia a dia de bastidor e negociação sem jogo, escalação ou contratação confirmada: fora da régua (nota 0 para bastid"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Roger Machado passa mal e precisa passar por cateterismo em Porto Alegre",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Técnico ex-São Paulo, notícia pessoal de saúde sem ligação direta com Araraquara e região; não é jogo, contratação ou fato esportivo da cidade. Fora da régua."
   }
  ],
  "resumo": {
-  "nota baixa": 64,
+  "nota baixa": 65,
   "repetida": 28,
   "na fila": 13,
   "sem foto": 1,
