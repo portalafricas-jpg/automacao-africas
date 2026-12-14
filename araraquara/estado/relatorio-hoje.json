@@ -128,12 +128,60 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Agenda cultural: shows, teatro e oficinas no Sesc nesta semana"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Sol entre nuvens e máxima de 33 graus em Araraquara e região",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão genérica do tempo sem alerta; repete o mesmo assunto da previsão de Américo Brasiliense e Ibaté. Título 'Sol entre nuvens e máxima de 33 graus' já coberto pelas outras previsões da semana."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Previsão em Ibaté: segunda tem sol, nuvens e chuva à noite",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de Ibaté para segunda-feira; mesmo conteúdo da notícia 6 (texto de Ibaté repetido). Previsão rotineira, sem alerta de chuva forte."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Segunda-feira em Américo Brasiliense: sol, 34°C e chuva à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de Américo Brasiliense para segunda-feira; mesmo conteúdo da notícia 5. Previsão rotineira, sem alerta de chuva forte."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Pedágio da SP-318 fica mais caro a partir de segunda-feira no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Aumento do pedágio da SP-318 no interior; já há matéria no portal 'Pedágio da SP-318 em São Carlos sobe cerca de 26%'. Mesmo assunto, fato novo apenas parcial (vigência a partir de segunda). Rodovia q"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Sol e Chuva Segunda-feira em Américo Brasiliense: sol, 34°C e chuva à noite Mais calor e pancadas à noite: o que esperar",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Duplicata da notícia 3 com texto mal formatado e trecho sem sentido ('isso não pode, pois o dia é segunda-feira'). Não publicar."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Dia de sol e nuvens Previsão em Ibaté: segunda tem sol, nuvens e chuva à noite Frio não é o problema aqui: o calor de 33",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Duplicata da notícia 2 com texto mal formatado ('Frio não é o problema aqui'), contradiz o próprio conteúdo. Não publicar."
   }
  ],
  "resumo": {
   "nota baixa": 11,
   "na fila": 1,
   "publicada": 2,
-  "repetida": 2
+  "repetida": 8
  }
 }
