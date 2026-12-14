@@ -273,5 +273,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 15h02 (materias/2026-12-14-casa-dos-sambistinhas-abre-15-vagas-para-criancas-no-rio.json)",
   "em": "14/12/2026 14:32"
+ },
+ {
+  "id": "auto-cinema-negro-em-acao-premia-filmes-e-homenageia-zeze-motta",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/cinema-negro-em-acao-premia-filmes-e-homenageia-zeze-motta.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 18h47 (materias/2026-12-14-cinema-negro-em-acao-premia-filmes-e-homenageia-zeze-motta.json)",
+  "em": "14/12/2026 18:17"
  }
 ]
