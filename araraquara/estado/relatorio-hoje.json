@@ -408,11 +408,19 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "PAT de Araraquara abre 20 vagas de emprego nesta segunda"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Assaí abre sete vagas em Araraquara nesse início de semana; veja as funções",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil: vagas de emprego em Araraquara (sete vagas do Assaí). Nota 7 pela régua de serviço útil, prioridade média por não ser Câmara/prefeitura nem prazo de vacina/matrícula."
   }
  ],
  "resumo": {
   "nota baixa": 21,
-  "na fila": 7,
+  "na fila": 8,
   "publicada": 6,
   "repetida": 15,
   "recusada pelo redator": 2
