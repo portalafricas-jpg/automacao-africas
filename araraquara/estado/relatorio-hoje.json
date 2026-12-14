@@ -936,10 +936,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Análise de professor sobre a prova da 2ª fase da Unesp. Resultado/prova de vestibular sem efeito direto na cidade e sem serviço útil; não entra."
+  },
+  {
+   "hora": "23:04",
+   "titulo": "Sem espaço, atacante do Santos recebe consulta de quatro clubes",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor de mercado sobre atacante do Santos (consultas de clubes e possível saída). Dia a dia de bastidor e negociação sem jogo, escalação ou contratação confirmada: fora da régua (nota 0 para bastid"
   }
  ],
  "resumo": {
-  "nota baixa": 63,
+  "nota baixa": 64,
   "repetida": 28,
   "na fila": 13,
   "sem foto": 1,
