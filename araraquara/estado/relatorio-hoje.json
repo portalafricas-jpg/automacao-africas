@@ -816,10 +816,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Balanço financeiro do São Paulo, clube de São Paulo capital, sem ligação direta com Araraquara e região. Bastidor e gestão interna do clube, fora da régua (nota 0). Também não é notícia de treino, "
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Ecovias: obras nas rodovias de 14 a 20 de dezembro",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Obras nas rodovias de 14 a 20 de dezembro (Ecovias). Fonte é um portal de Guarujá/Guarujá News, sem ligação clara com Araraquara e região; a notícia não traz indicação de rodovia da região de Arara"
   }
  ],
  "resumo": {
-  "nota baixa": 35,
+  "nota baixa": 36,
   "na fila": 16,
   "publicada": 14,
   "repetida": 32,
