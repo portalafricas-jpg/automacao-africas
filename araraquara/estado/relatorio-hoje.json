@@ -288,12 +288,53 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária vence Copinha e faz ano histórico"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Homem é baleado enquanto instalava câmera de segurança na porta de casa em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Maceió (Alagoas), fora da região de Araraquara e sem ligação com o morador daqui."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Mulher é agredida com socos e tapas após sair de bar com companheiro",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de outra localidade sem ligação com Araraquara e região; não há informação de cidade no título."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "O Grupo Sinsef se despede do Sr. Manoel Pereira Fray",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Adolescente de 16 anos morre após bater a cabeça durante jogo de futebol em São Carlos",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada pela linha editorial: a notícia é de São Carlos (cidade vizinha fora da região de governo de Araraquara). Só entram tragédias, e a morte de adolescente após queda em jogo de futebol é tragédi"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Jovem de 24 anos morre após ser encontrado na linha férrea em Santa Ernestina",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: notícia de falecimento (morte de jovem atropelado por trem) em Santa Ernestina. Pela linha editorial, notas de falecimento não entram (nota 0). O caso é um acidente ferroviário com morte, ma"
   }
  ],
  "resumo": {
-  "nota baixa": 15,
+  "nota baixa": 18,
   "na fila": 5,
   "publicada": 4,
-  "repetida": 12
+  "repetida": 12,
+  "recusada pelo redator": 2
  }
 }
