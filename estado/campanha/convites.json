@@ -4149,16 +4149,20 @@
    "email": "contato@mocidadeunidadamooca.com.br",
    "nome": "Mocidade Unida da Mooca",
    "primeiro": "Mocidade",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-14-convite-g4-contato-mocidadeunidadamooca-com-br.json",
+   "enviado_em": "2026-12-14T17:02:47-03:00"
   },
   {
    "grupo": 4,
    "email": "comunicacao@ligasp.com.br",
    "nome": "Liga-SP (comunicação, contato centralizado)",
    "primeiro": "Liga-SP (comunicação, contato centralizado)",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-14-convite-g4-comunicacao-ligasp-com-br.json",
+   "enviado_em": "2026-12-14T17:02:47-03:00"
   }
  ],
  "sequencia": [
