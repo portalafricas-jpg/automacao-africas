@@ -1544,14 +1544,78 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Taquaritinga do Norte, cidade fora da região de governo de Araraquara e sem ligação com Araraquara e região; decoração de Natal sem efeito direto aqui. Não entra."
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Araraquara fecha outubro com 217 vagas a menos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Prefeitura em Araraquara realiza campanha de microchipagem e castração gratuitas de cães e gatos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara com campanha gratuita de microchipagem e castração de cães e gatos: serviço útil com prazo, da prefeitura da cidade (entra sempre)."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Liderança indígena Raoni Metuktire morre aos 94 anos em Peixoto de Azevedo (MT)",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Morte de liderança indígena em Mato Grosso: notícia nacional sem efeito direto em Araraquara e região. Não é falecimento local; fica abaixo da régua."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Natal no Centro terá shows e atrações culturais nesta semana",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de Natal com shows e atrações no Centro. Mas a fonte é de Ribeirão? Não: é o Cruzeiro do Sul (Sorocaba). Se o evento for em Araraquara, é agenda cultural útil e gratuita, nota 7; sem co"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "STF forma maioria para vetar delegados e policiais nos gabinetes de ministros",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Decisão do STF sobre gabinetes de ministros: assunto nacional, sem efeito direto na cidade. Não é Câmara ou prefeitura da região."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Adolescente de 16 anos morre após bater a cabeça no chão em jogo de futebol no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Título sem conteúdo completo (texto vazio), sem local e sem ligação clara com Araraquara. Não há informação suficiente para publicar."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Prefeitura em Araraquara realiza campanha de microchipagem e castração gratuitas de cães e gatos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Araraquara oferece microchip e castração gratuitos para pets"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Natal no Centro terá shows e atrações culturais nesta semana",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada. A notícia é sobre a programação do Natal no Centro de Sorocaba, cidade fora da região de governo de Araraquara e sem tragédia, crime ou problema de estrada. Pela régua editorial, notícia com"
   }
  ],
  "resumo": {
-  "nota baixa": 71,
-  "na fila": 34,
-  "publicada": 23,
-  "repetida": 49,
-  "recusada pelo redator": 8,
+  "nota baixa": 74,
+  "na fila": 36,
+  "publicada": 24,
+  "repetida": 50,
+  "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 5,
   "sem foto": 1
