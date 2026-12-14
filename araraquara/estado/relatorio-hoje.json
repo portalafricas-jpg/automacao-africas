@@ -744,14 +744,71 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Segunda vítima do mesmo acidente de moto na estrada Gavião Peixoto - Matão; é o mesmo fato da notícia 4 com fato novo (morte da segunda vítima), tratado como tragédia regional. Sem nome de vítima nece"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Polícia apreende 6 oliveiras centenárias e prende pessoa no Paraná",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Apreensão de oliveiras no Paraná: fora da região de Araraquara, sem efeito direto no morador. Notícia nacional sem ligação com a cidade."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Em 2026, UPA Santa Lúcia conquista selo Nível 1 da Organização Nacional de Acreditação",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: UPA Santa Lúcia citada pela Prefeitura de Maceió: é uma UPA de outra capital (Maceió), não de Santa Lúcia (SP). Conteúdo fora da região, sem relação com a cidade."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Ibaté mantém adesão ao Refis aberta até 28 de dezembro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Ibaté (região): adesão ao Refis aberta até 28 de dezembro, prazo útil para o morador regularizar dívidas com a prefeitura. Serviço com prazo."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Santos avança por Claudinho e faz proposta a clube do Catar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: negociação de Claudinho com clube do Catar, sem jogo, data ou escalação. Bastidor de transferência fora da régua (nota 0 para fofoca/bastidor sem informação do próximo jogo)."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Museu Ferroviário inaugura exposição sobre a história da EFA",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Museu Ferroviário inaugura exposição sobre a história da EFA"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Ibaté mantém adesão ao Refis aberta até 28 de dezembro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Primos morrem após grave acidente de moto",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Primos morrem em acidente de moto em Gavião Peixoto"
   }
  ],
  "resumo": {
-  "nota baixa": 31,
-  "na fila": 15,
-  "publicada": 12,
+  "nota baixa": 34,
+  "na fila": 16,
+  "publicada": 14,
   "repetida": 31,
   "recusada pelo redator": 3,
-  "recusada": 1
+  "recusada": 1,
+  "não abriu": 1
  }
 }
