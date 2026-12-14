@@ -1200,13 +1200,29 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "5: Concerto de Natal em Matão é agenda cultural gratuita? Não há data, horário nem local no título; evento com efeito direto limitado a Matão. Nota baixa por falta de informação útil de agenda."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Ecovias Noroeste Paulista informa cronograma de obras de 14/12 a 20/12/2026 - Portal SCDN",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Obras em rodovias da região com interdições (Ecovias Noroeste Paulista) de 14 a 20/12. Já há matérias do portal sobre obras nas rodovias da região até 20 de dezembro e obras da Ecovias provocando inte"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Manuel Caruana :: 2026/2027 - Tarxien Rainbows - Ficha e Estatísticas do Jogador",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ficha e estatísticas de jogador de clube de Malta (Tarxien Rainbows). Sem ligação com Araraquara e região, e não é notícia, é cadastro de estatística."
   }
  ],
  "resumo": {
-  "nota baixa": 53,
+  "nota baixa": 54,
   "na fila": 25,
   "publicada": 20,
-  "repetida": 42,
+  "repetida": 43,
   "recusada pelo redator": 6,
   "recusada": 1,
   "não abriu": 2,
