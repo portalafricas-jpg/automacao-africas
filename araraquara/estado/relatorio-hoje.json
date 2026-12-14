@@ -1008,13 +1008,29 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Pós-jogo/resultado de semifinal do Paulistão Feminino entre Palmeiras e São Paulo (um dos quatro grandes), com a decisão nos pênaltis; a matéria é um resultado de jogo, porém o foco é curiosid"
+  },
+  {
+   "hora": "13:02",
+   "titulo": "Requerimento questiona falta de salva-vidas e cobra medidas para proteger usuários",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:02",
+   "titulo": "Obras nas rodovias da região até 20 de dezembro",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 45,
   "na fila": 21,
   "publicada": 18,
-  "repetida": 37,
+  "repetida": 39,
   "recusada pelo redator": 3,
   "recusada": 1,
   "não abriu": 1
