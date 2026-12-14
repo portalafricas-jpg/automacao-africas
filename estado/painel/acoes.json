@@ -253,5 +253,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em ancestralidade: vai ao ar no site por volta das 20h47 (materias/2026-12-13-oba-willer-almeida-visita-mercado-de-akesan-na-nigeria.json)",
   "em": "13/12/2026 20:17"
+ },
+ {
+  "id": "auto-papai-noel-negro-do-madureira-shopping-no-rio",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/papai-noel-negro-do-madureira-shopping-no-rio.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em protagonista: vai ao ar no site por volta das 13h52 (materias/2026-12-14-papai-noel-negro-do-madureira-shopping-no-rio.json)",
+  "em": "14/12/2026 13:22"
  }
 ]
