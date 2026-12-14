@@ -80,12 +80,60 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Seletivo de prefeitura de Juruena-MT, cidade do Mato Grosso fora da região de governo de Araraquara, sem ligação com a cidade e sem efeito para o leitor local. Resultado preliminar de processo sele"
+  },
+  {
+   "hora": "07:17",
+   "titulo": "Previsão do tempo em Araraquara hoje: veja como fica o clima nesta segunda-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Gregory Ferreira almeja virar docente e conquistar pós-doutorado na USP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Perfil de pesquisador da USP sem ligação direta com Araraquara e sem utilidade prática para o morador; não atende à régua editorial."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Falecimento de Stefany Karina Marques Garcia, aos 22 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (são cadastradas pelas funerárias); nota 0."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Gols perdidos eliminam Palmeiras, mas Libertadores precisa mudar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Palmeiras na Libertadores é pós-jogo e opinião sobre calendário; nota 6 só se aplica a pós-jogo de quatro grandes, mas aqui é análise genérica sem informação útil local. Nota baixa."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Inter de Limeira eterniza o legado de Pepe com busto no Limeirão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Homenagem a Pepe no Limeira, clube de outra cidade sem ligação com Araraquara; fora da régua de esporte."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Agenda cultural: shows, teatro e oficinas no Sesc nesta semana",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Agenda cultural: shows, teatro e oficinas no Sesc nesta semana"
   }
  ],
  "resumo": {
-  "nota baixa": 7,
+  "nota baixa": 11,
   "na fila": 1,
-  "publicada": 1,
-  "repetida": 1
+  "publicada": 2,
+  "repetida": 2
  }
 }
