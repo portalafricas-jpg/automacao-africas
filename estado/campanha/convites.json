@@ -3596,16 +3596,20 @@
    "email": "verbena@verbena.com.br",
    "nome": "Verbena Assessoria",
    "primeiro": "Verbena Assessoria",
-   "status": "pendente",
-   "assinatura": "Vitor Lúcio Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Vitor Lúcio Andrade",
+   "arquivo": "2026-12-14-convite-g3-verbena-verbena-com-br.json",
+   "enviado_em": "2026-12-14T10:47:33-03:00"
   },
   {
    "grupo": 3,
    "email": "thiago@amaisassessoria.com.br",
    "nome": "A+ assessoria Soluções Estratégicas",
    "primeiro": "A+ assessoria Soluções Estratégicas",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g3-thiago-amaisassessoria-com-br.json",
+   "enviado_em": "2026-12-14T10:47:33-03:00"
   },
   {
    "grupo": 3,
