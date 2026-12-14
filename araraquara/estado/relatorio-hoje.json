@@ -1744,16 +1744,64 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Ferroviária (base feminina) com seis títulos em 2026. Fato relevante do clube da cidade, mas é retrospectiva de final já coberta várias vezes (Copinha Feminina, Paulistão Feminino, 'ano histórico'). R"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Fim da escala 6x1 é abordado em palestra da Escola do Legislativo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Estudo da Unctad revela que trabalhadores ficam com 15% do valor dos superchips",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Estudo da Unctad sobre superchips é notícia nacional/internacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Natal de Matão tem apresentações musicais nesta terça-feira (15)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de evento gratuito de Natal em Matão (apresentações musicais, terça-feira, 15), útil ao morador da região com data e local."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Polícia Civil prende três em operação contra sequestro de CNPJs",
+   "fonte": "Busca Matão",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Operação da Polícia Civil em Matão contra sequestro de CNPJs; crime vai para policial, mas a cidade é da região e o fato tem interesse limitado ao morador de Araraquara."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Tema da redação da Unesp 2027 é 'Precisamos viver o extraordinário?'",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Tema de redação da Unesp é notícia de vestibular sem edital ou inscrição com efeito direto na cidade; pouco útil para o morador de Araraquara."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Natal de Matão tem apresentações musicais nesta terça-feira (15)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 80,
-  "na fila": 38,
+  "nota baixa": 83,
+  "na fila": 39,
   "publicada": 26,
-  "repetida": 57,
+  "repetida": 58,
   "recusada pelo redator": 9,
   "recusada": 2,
-  "não abriu": 5,
+  "não abriu": 6,
   "sem foto": 1
  }
 }
