@@ -800,13 +800,29 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Primos morrem em acidente de moto em Gavião Peixoto"
+  },
+  {
+   "hora": "11:47",
+   "titulo": "Museu Ferroviário inaugura exposição sobre a história da EFA",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:49",
+   "titulo": "São Paulo registra déficit de R$ 98,7 milhões no futebol em nove meses",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Balanço financeiro do São Paulo, clube de São Paulo capital, sem ligação direta com Araraquara e região. Bastidor e gestão interna do clube, fora da régua (nota 0). Também não é notícia de treino, "
   }
  ],
  "resumo": {
-  "nota baixa": 34,
+  "nota baixa": 35,
   "na fila": 16,
   "publicada": 14,
-  "repetida": 31,
+  "repetida": 32,
   "recusada pelo redator": 3,
   "recusada": 1,
   "não abriu": 1
