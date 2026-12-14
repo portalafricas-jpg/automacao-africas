@@ -1,48 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Resumo do dia 23/11",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Salvador recebe seminário sobre reparações históricas",
-    "link": "https://www.africas.com.br/noticia/salvador-recebe-seminario-sobre-reparacoes-historicas"
-   },
-   {
-    "titulo": "Caminhada reúne 3,5 mil contra racismo religioso",
-    "link": "https://www.africas.com.br/noticia/caminhada-reune-3-5-mil-contra-racismo-religioso"
-   },
-   {
-    "titulo": "Blackface em clínica de Leme vira caso de injúria racial",
-    "link": "https://www.africas.com.br/noticia/blackface-em-clinica-de-leme-vira-caso-de-injuria-racial"
-   },
-   {
-    "titulo": "Quilombolas e povos de terreiro têm oficinas em Maceió",
-    "link": "https://www.africas.com.br/noticia/quilombolas-e-povos-de-terreiro-tem-oficinas-em-maceio"
-   },
-   {
-    "titulo": "Biblioteca da UFLA lança projeto Consciência Negra",
-    "link": "https://www.africas.com.br/noticia/biblioteca-da-ufla-lanca-projeto-consciencia-negra"
-   }
-  ],
-  "ig_media": "18102551162431693",
-  "ig_link": "https://www.instagram.com/reel/DgGtOzbD9tR/",
-  "fb_post": "",
-  "prioridade": "reels",
-  "publicado_em": "2026-11-24T00:50:31.834251+00:00"
- },
- {
-  "titulo": "Quilombos do Pará avançam no CAR Coletivo PCT",
-  "link": "https://www.africas.com.br/noticia/quilombos-do-para-avancam-no-car-coletivo-pct",
-  "ig_media": "18190980730420096",
-  "ig_link": "https://www.instagram.com/p/DgHtGMFFtwn/",
-  "fb_post": "103917485738096_1141177835345546",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/quilombos-do-para-avancam-no-car-coletivo-pct1795471303.jpg",
-  "categoria": "Ancestralidade",
-  "publicado_em": "2026-11-24T10:08:14.642929+00:00"
- },
- {
   "titulo": "Mulheres encarceradas no RJ: estudo traça perfil",
   "link": "https://www.africas.com.br/noticia/mulheres-encarceradas-no-rj-estudo-traca-perfil",
   "ig_media": "17874713403647757",
@@ -4144,5 +4101,33 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-14T19:24:56.025235+00:00",
   "resumo": "O cacique Raoni Metuktire, liderança do povo Mẽbêngôkre/Kayapó e voz mundial na defesa da Amazônia, morreu nesta segunda-feira (14), em Mato Grosso, aos 94 anos. Ele estava em cuidados paliativos."
+ },
+ {
+  "titulo": "Justiça de MG nega nome de candomblé a criança",
+  "link": "https://www.africas.com.br/noticia/justica-de-mg-nega-nome-de-candomble-a-crianca",
+  "ig_media": "18098766359166496",
+  "ig_link": "https://www.instagram.com/p/Dg8VFcFDcEQ/",
+  "fb_post": "103917485738096_1163429999786996",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/justica-de-mg-nega-nome-de-candomble-a-crianca1797279615.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-14T20:38:22.353652+00:00",
+  "resumo": "A Justiça de Minas Gerais negou a alteração do registro civil de um menino de 5 anos para incluir o nome recebido em iniciação no candomblé. A defesa denuncia racismo religioso ao STF."
+ },
+ {
+  "titulo": "Chacina da Candelária: Estado reconhece responsabilidade",
+  "link": "https://www.africas.com.br/noticia/chacina-da-candelaria-estado-reconhece-responsabilidade",
+  "ig_media": "18136004530701651",
+  "ig_link": "https://www.instagram.com/p/Dg8VJ1MDTB1/",
+  "fb_post": "103917485738096_1163430469786949",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/chacina-da-candelaria-estado-reconhece-responsabilidade1797279612.jpg",
+  "categoria": "Radar",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-14T20:38:54.946610+00:00",
+  "resumo": "O Estado brasileiro reconheceu formalmente sua responsabilidade pela Chacina da Candelária, pediu desculpas às vítimas e assinou acordo de reparação com indenizações de R$ 50 mil a R$ 150 mil."
  }
 ]
