@@ -1624,13 +1624,21 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Audiência pública virtual da Prefeitura de Ibitinga: é participação cidadã, mas o texto é genérico (sem tema, prazo claro ou pauta relevante) e está truncado. Abaixo do corte útil para a região."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Título da Copinha coroa temporada histórica da Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado/pós-jogo da Ferroviária (título da Copinha feminina), mas já houve cobertura do mesmo fato no portal (\"Ferroviária goleia o Fluminense e é campeã da Copinha Feminina\", \"Ferroviária vence por"
   }
  ],
  "resumo": {
   "nota baixa": 75,
   "na fila": 36,
   "publicada": 24,
-  "repetida": 51,
+  "repetida": 52,
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 5,
