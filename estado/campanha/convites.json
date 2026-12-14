@@ -3797,16 +3797,20 @@
    "email": "hoximokumbepro@gmail.com",
    "nome": "Hoxi Mokumbe",
    "primeiro": "Hoxi",
-   "status": "pendente",
-   "assinatura": "Washington Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Washington Andrade",
+   "arquivo": "2026-12-14-convite-g3-hoximokumbepro-gmail-com.json",
+   "enviado_em": "2026-12-14T13:02:56-03:00"
   },
   {
    "grupo": 3,
    "email": "contato@rapnarua.com.br",
    "nome": "Rap Na Rua",
    "primeiro": "Rap",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-14-convite-g3-contato-rapnarua-com-br.json",
+   "enviado_em": "2026-12-14T13:02:56-03:00"
   },
   {
    "grupo": 3,
