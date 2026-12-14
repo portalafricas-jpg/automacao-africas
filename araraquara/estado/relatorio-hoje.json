@@ -1024,13 +1024,61 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Motociclista e garupa morrem em grave acidente no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Motociclista fica ferido após ser atingido por carro em avenida de Limeira",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Acidente em Limeira, cidade fora da região de governo de Araraquara e sem tragédia grave (motociclista ferido). Não entra pela régua da região."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Boletim Focus eleva estimativa da inflação do mercado para 5,2% este ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional de mercado (Boletim Focus) sem efeito direto específico em Araraquara. Fica abaixo da régua de entrada."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Prazo para coordenadores preencherem o questionário do Enade termina hoje",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Aviso burocrático do Enade (prazo de questionário para coordenadores), sem interesse para o morador e sem informação útil ao público."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Ecovias Noroeste Paulista informa cronograma de obras de 14/12 a 20/12/2026",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Cronograma de obras da concessionária em rodovias. Pode ter utilidade se afetar rodovias da região, mas o release não traz detalhes locais suficientes; nota baixa. Veja se há obra em trecho que pas"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Goleiro do Corinthians se despede após 16 anos no clube",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians: despedida de goleiro após 16 anos. Não é próximo jogo, resultado ou contratação; é fato de bastidor/homenagem sem ligação com a cidade. Enquadra-se como notícia urgente de clube g"
   }
  ],
  "resumo": {
-  "nota baixa": 45,
-  "na fila": 21,
+  "nota baixa": 49,
+  "na fila": 22,
   "publicada": 18,
-  "repetida": 39,
+  "repetida": 40,
   "recusada pelo redator": 3,
   "recusada": 1,
   "não abriu": 1
