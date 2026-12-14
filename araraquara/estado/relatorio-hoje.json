@@ -952,11 +952,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Técnico ex-São Paulo, notícia pessoal de saúde sem ligação direta com Araraquara e região; não é jogo, contratação ou fato esportivo da cidade. Fora da régua."
+  },
+  {
+   "hora": "23:47",
+   "titulo": "Conquista da Copinha coroa temporada histórica da base feminina da Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 65,
-  "repetida": 28,
+  "repetida": 29,
   "na fila": 13,
   "sem foto": 1,
   "publicada": 9,
