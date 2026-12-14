@@ -1,27 +1,5 @@
 [
  {
-  "titulo": "Caminhada reúne 3,5 mil contra racismo religioso",
-  "link": "https://www.africas.com.br/noticia/caminhada-reune-3-5-mil-contra-racismo-religioso",
-  "ig_media": "18359986360174539",
-  "ig_link": "https://www.instagram.com/p/DgF_PUcCW6V/",
-  "fb_post": "103917485738096_1140515705411759",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/caminhada-reune-3-5-mil-contra-racismo-religioso1795446094.jpg",
-  "categoria": "Ancestralidade",
-  "publicado_em": "2026-11-23T18:08:18.458979+00:00"
- },
- {
-  "titulo": "Blackface em clínica de Leme vira caso de injúria racial",
-  "link": "https://www.africas.com.br/noticia/blackface-em-clinica-de-leme-vira-caso-de-injuria-racial",
-  "ig_media": "17914269108310624",
-  "ig_link": "https://www.instagram.com/p/DgGEaRwEkXI/",
-  "fb_post": "103917485738096_1140551728741490",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/blackface-em-clinica-de-leme-vira-caso-de-injuria-racial1795446087.jpg",
-  "categoria": "Radar",
-  "publicado_em": "2026-11-23T18:53:26.648203+00:00"
- },
- {
   "titulo": "Quilombolas e povos de terreiro têm oficinas em Maceió",
   "link": "https://www.africas.com.br/noticia/quilombolas-e-povos-de-terreiro-tem-oficinas-em-maceio",
   "ig_media": "18124051441950147",
@@ -4139,5 +4117,41 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-14T13:38:15.292057+00:00",
   "resumo": "Pernambuco recebeu o Selo Petronilha Beatriz Gonçalves e Silva, do Ministério da Educação, por ações de combate às desigualdades raciais e de fortalecimento da educação escolar quilombola."
+ },
+ {
+  "titulo": "NATH RODRIGUES E MARCELO DAI INTERPRETAM OS AFRO-SAMBAS",
+  "link": "https://www.africas.com.br/noticia/nath-rodrigues-e-marcelo-dai-interpretam-os-afro-sambas",
+  "ig_media": "17946752721395761",
+  "ig_link": "https://www.instagram.com/p/Dg7u3QBIHaB/",
+  "fb_post": "103917485738096_1163131693150160",
+  "prioridade": "parceiro",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/nath-rodrigues-e-marcelo-dai-interpretam-os-afro-sambas-KsiyQX.png",
+  "categoria": "Cultura",
+  "formato": "carrossel",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-14T15:04:18.008455+00:00",
+  "resumo": "Espetáculo celebra os 60 anos do álbum que representa uma das parcerias mais importantes da música brasileira. Apresentação será no dia 17 de dezembro,  no Cine Theatro Brasil, às 19h30"
+ },
+ {
+  "tipo": "reels_youtube",
+  "titulo": "Radar do meio-dia 14/12 (só YouTube)",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Dr. Cria, doutor em física, quer ser professor",
+    "link": "https://www.africas.com.br/noticia/dr-cria-doutor-em-fisica-quer-ser-professor"
+   },
+   {
+    "titulo": "Pernambuco recebe selo do MEC por igualdade racial",
+    "link": "https://www.africas.com.br/noticia/pernambuco-recebe-selo-do-mec-por-igualdade-racial"
+   },
+   {
+    "titulo": "NATH RODRIGUES E MARCELO DAI INTERPRETAM OS AFRO-SAMBAS",
+    "link": "https://www.africas.com.br/noticia/nath-rodrigues-e-marcelo-dai-interpretam-os-afro-sambas"
+   }
+  ],
+  "yt_video": "tx_yLsoLZp4",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-14T15:30:05.298879+00:00"
  }
 ]
