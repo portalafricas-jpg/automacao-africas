@@ -4048,10 +4048,11 @@
    "email": "monica@belmira.com.br",
    "nome": "Pallas Editora (Belmira Comunicação)",
    "primeiro": "Pallas Editora (Belmira Comunicação)",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-14-convite-g4-monica-belmira-com-br.json",
-   "enviado_em": "2026-12-14T16:02:35-03:00"
+   "enviado_em": "2026-12-14T16:02:35-03:00",
+   "respondeu_em": "2026-12-14T16:47:45-03:00"
   },
   {
    "grupo": 4,
@@ -4128,16 +4129,20 @@
    "email": "info@kweli.tv",
    "nome": "KweliTV",
    "primeiro": "KweliTV",
-   "status": "pendente",
-   "assinatura": "Ricardo Martins"
+   "status": "na fila de envio",
+   "assinatura": "Ricardo Martins",
+   "arquivo": "2026-12-14-convite-g4-info-kweli-tv.json",
+   "enviado_em": "2026-12-14T16:47:45-03:00"
   },
   {
    "grupo": 4,
    "email": "imprensa@gavioes.com.br",
    "nome": "Gaviões da Fiel",
    "primeiro": "Gaviões",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-14-convite-g4-imprensa-gavioes-com-br.json",
+   "enviado_em": "2026-12-14T16:47:45-03:00"
   },
   {
    "grupo": 4,
