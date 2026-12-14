@@ -322,5 +322,11 @@
   "endereco": "sandra@lcagencia.com.br",
   "acao": "inválido: não recebe mais",
   "motivo": "smtp; 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [BN7PEPF000000A2.namprd04.prod.outlook.com 2026-12-14T15:47:48.644Z 08DF581D4A70AF94]"
+ },
+ "<6b20133a.f41aa215.69967.6836.GMR@mx.google.com>": {
+  "em": "2026-12-14T13:18-03:00",
+  "endereco": "hoximokumbepro@gmail.com",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try"
  }
 }
