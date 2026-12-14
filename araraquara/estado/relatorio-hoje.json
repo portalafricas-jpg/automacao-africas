@@ -632,13 +632,54 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Ataque a tiros em bar no interior de SP sem cidade no título: crime, deveria ir para policial com a cidade no título, mas sem localização identificada e sem ligação direta com Araraquara e região, "
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Vasco mantém otimismo por reforços e aguarda respostas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vasco é clube do Rio, fora dos quatro grandes de São Paulo e sem ligação direta com Araraquara ou região. Notícia de mercado de transferências de outro estado, sem efeito local. Nota baixa pel"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Unesp abre 39 vagas olímpicas em cursos de Araraquara",
+   "fonte": "E-mail",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Unesp abre 39 vagas olímpicas em cursos de Araraquara"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Santos escolhe estádio no ABC Paulista para abrir temporada longe da Vila",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato é sobre o Santos (esporte, nota 6 apenas para informação de próximo jogo). A matéria trata de escolha de estádio para a estreia no Paulistão de 2027 em São Bernardo do Campo, sem data"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Vasco mantém otimismo por reforços e aguarda respostas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Mãe agredida Homem invade casa da mãe e é preso por ameaça de morte Geisa Ferreira da Silva",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM prende homem que invadiu casa da mãe no Cidade Jardim"
   }
  ],
  "resumo": {
   "nota baixa": 28,
-  "na fila": 13,
-  "publicada": 10,
+  "na fila": 14,
+  "publicada": 12,
   "repetida": 26,
-  "recusada pelo redator": 2
+  "recusada pelo redator": 3,
+  "recusada": 1
  }
 }
