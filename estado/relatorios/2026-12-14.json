@@ -163,5 +163,60 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Notícia sobre continuação de filme sem relação com a temática racial."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Carlinhos Brown",
+  "titulo": "VOCÊ NO BBB: tudo sobre a promoção",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU01dTB3SzRNdVZZZTBCV3NLdkRBVnZkYlBwekNvYUYyUnlBNnFJUTRBV0V5T2JhYUpPT3pUQ0xyckZKd2ZiUTc1Z296RF9DWkNvcFVlR1pfalRYanh2UzQ5bnpHck9OWU5wOFlDV0hVYkRRT3pqMWYwZmdIM3YzcEVUUE9ZYWNjb0VJb3UzM2d1TFFVVEVxbURYNVdQX0hIQmxxVjhzc3hoX0U?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Promoção de programa de TV sem relação com a temática racial; conteúdo que não é notícia."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "'Racismo' contra brancos, Israel e sanções: por que Trump barrou a África do Sul do G20 deste ano",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFdqY1ktV1JLdGJ3MjVXZEtDRmpvd1NGSlF6cFdYbE1OUThKeVVYY1pkSHYwVXdDdkNfRFYza3BMeXNQbzFrVi1jamNIVnZRWFkxNFdrTHdMMEd0N1kyb2VLSHUyQUxlcE1KdHp1VGtiaUUxVXJ2NGZVY2JKc3E3YWlkdG8yMWhrbDFVNk9CaGQ2YlZWUUhMSFNlOFNYbXRKMG54OVBlMm0tQXlPSDZsWTB4R3BMc29LMjk0d19FNHA2SEdwOURYRkg4VVhPcHJZdl9oRTZuTjRZR1ltMHfSAewBQVVfeXFMTTVGUEI0MXVQYXZRRlBMNUcwd3U2WmxoMk80RV9WM3dnaXNsbi1GTTVUaTFuY1pEb2wtZXM4NnNxclRTaVlTaFk3RlBnbDdnOGM2ODJ5QzRYaWw5QUluSllPc3hOaTZpVEt3T0dieVJUOW5nUTBYOHk4RXAyQXdwbjczdHBzWVhLcTIxRmVSOG1sYkFjR3NTa3gxcjU2bUc5M1pyazUtVkxvUkhBaGNPcXhCZHNlSjNaYkFnX2lldjJ5cGwySkR3cS1SQjNFUDhkckFCd0V2b3g4dFcyRjYyNGRpNXZBR3AxNXZ6RHc?oc=5",
+  "categoria": "mundo",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Decisão de governo dos EUA de barrar a África do Sul do G20; tema África e diáspora com interesse para o leitor brasileiro, mas sem decisão direta sobre população negra no Brasil."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Andreia Gomes",
+  "titulo": "Andreia Gomes constrói legado de 27 anos na Tom Maior",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMXRfYWI0aDBuUkpnNFB4M0x0ZkNEOVAwNHZ4SU00WVZfeVRRbHpJUGFCandLbXlLZ2FBYVQ1MDJlN2diT0RVdUZsM2tZQVFjZXlYbUpqN19ZR2QxdHhtcng1Zm9FRlFIMU9XUmxMajdkY2lDRWhZMV9lRjFnMVJMdVNRYjJhaDN1LU0zTmgwZVpXcGJIZ3V0Snd1X1dUZGtmT1NzMkF5UDBxdGo0aDZ1X0pR0gG3AUFVX3lxTE44MTVjTFlQY0NCVFBfaE9VVHpVUDlqLTNILXhHOW5DeTZqR1c3Y2Z5NDJ0TldKZ19Da3c2NGozZHdjbDgzbDNoR1drZGRtNmxZYklLRWxOVk1iUVVRZXVzQ2p5QmdCazJzZ0tmVF9yWXhxV1NDTWpHeGk1QUNrcjloTUZraG5pTTBCaVBld0NYRWtWTHFLWXBId1dQVFU1TVgyZHVCRmQ4ZHgyRUtXQ0p4S3lmeEdTTQ?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Não há indicação de que Andreia Gomes seja pessoa negra no texto; sem raça informada, não entra."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Léo Foguete",
+  "titulo": "Mell Muzzillo conta papel de Marcello Melo Jr. na vitória da ‘Dança dos Famosos’",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORi12T3BoWEJJYXNYQlhUUHJ5Q290d0wxZ1ltVXg2Wk5oTFYzamtTc1puQ2owY2p5VmJZb041LTY1T3JkTWJCUXViVWFHN2dMOU5PT0RURVZMdzNiajdsUWEzUm5mN1hMbWZMX0JRRkswVU95QWV2QkcwdkYwcGtiaGZhVURTZVFZOHIwa1hUTm9va3VPMF9yc095eTM0a3BXcTI2Q0psMzloWm4xbU1xMg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Bastidor de reality show sem marcador racial no texto; entretenimento sem relação com a temática racial."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Alicia Keys",
+  "titulo": "Mariah Carey volta a cantar o hino no Super Bowl 25 anos depois",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWoyeUJHa1c3TGdpa2MxSjhiR1huZW1QaThtdzlnaWt0UF9SLWxwTHpsZ3NjYzJKX2JCTGRiWlppeDNWV29yMldCcTBKZDNnRVNNNG5MUGpnTmlmZ1NfVUl2LUdVLUZTN2JMLUZtOGNZTDBZMXRFODc0X2xxdmxWQUlzMDhDRGpCRC1DcnZXM1h0dw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Mariah Carey não é artista negra no contexto da regra de raça e cor do portal; notícia sem relação com a temática racial."
  }
 ]
