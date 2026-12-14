@@ -824,13 +824,101 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Obras nas rodovias de 14 a 20 de dezembro (Ecovias). Fonte é um portal de Guarujá/Guarujá News, sem ligação clara com Araraquara e região; a notícia não traz indicação de rodovia da região de Arara"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Primos morrem em acidente de moto em Gavião Peixoto",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Carro de motorista resgatado de enchente é retirado de mata em rodovia de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Carro de motorista resgatado de enchente retirado de mata em rodovia de SP: fato sem ligação direta com Araraquara e região, sem utilidade local clara."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Nova escala 5x2 reduz jornada e amplia folgas a partir de quarta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Escala 5x2 é notícia nacional/trabalhista sem efeito direto específico na região; não é fato local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Emprego: veja as vagas disponíveis no PAT de Matão",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vagas do PAT de Matão: serviço útil de emprego em cidade da região (Matão). Entra como serviço útil."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Defesa Civil de São Paulo avalia sete imóveis atingidos por incêndio",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Defesa Civil de São Paulo avalia imóveis atingidos por incêndio: local não identificado como Araraquara ou região; pouco útil ao leitor."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "IPVA 2027: mapa mostra prazos e descontos em cada estado",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Mapa do IPVA 2027 por estado: informação nacional, não específica de Araraquara/SP com efeito local direto."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Ferroviária fecha temporada com seis taças e consolida Araraquara como a capital do futebol feminino",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Ferroviária conquista seis taças na temporada e vira capital do futebol feminino; resultado/fato grande de esporte da cidade. Verificar se não é repetida das matérias de títulos da Copinha e P"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras define data de reapresentação dos atletas em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Palmeiras: data de reapresentação em 2027 é dia a dia de clube, sem informação de próximo jogo com efeito local; fora da régua (bastidor)."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Abel prolonga férias e desfalcará o Palmeiras no início do Paulistão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Abel Ferreira prolonga férias: bastidor e dia a dia de clube, fora da régua editorial."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Araraquara fecha outubro com 217 vagas a menos e jovens em alta",
+   "fonte": "E-mail",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Araraquara fecha outubro com 217 vagas a menos e jovens em alta"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Ferroviária fecha temporada com seis taças e consolida Araraquara como a capital do futebol feminino",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária fecha 2026 com seis títulos nas categorias de base"
   }
  ],
  "resumo": {
-  "nota baixa": 36,
-  "na fila": 16,
-  "publicada": 14,
-  "repetida": 32,
+  "nota baixa": 42,
+  "na fila": 18,
+  "publicada": 16,
+  "repetida": 33,
   "recusada pelo redator": 3,
   "recusada": 1,
   "não abriu": 1
