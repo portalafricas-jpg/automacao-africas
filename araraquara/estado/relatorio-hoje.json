@@ -8,9 +8,17 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Seletivo de Rio dos Índios (RS): fora da região de Araraquara, sem ligação com a cidade, e é processo seletivo/edital, que não interessa. Título duplicado no próprio release."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Granizo e chuva de até 30 mm por hora podem castigar 10 estados; veja se a sua cidade está em alerta amarelo",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão genérica de 10 estados (nacional), sem efeito direto identificado em Araraquara; alerta amarelo de temporal é nacional e não cita a região."
   }
  ],
  "resumo": {
-  "nota baixa": 1
+  "nota baixa": 2
  }
 }
