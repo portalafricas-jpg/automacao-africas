@@ -214,10 +214,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/compassos-cia-de-danca-promove-oficina-gratuita-em-olinda",
+     "titulo": "COMPASSOS CIA DE DANÇA PROMOVE OFICINA GRATUITA EM OLINDA",
+     "quando": "2026-12-14T18:26:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-14T18:26:00-03:00",
+   "ativo_desde": "2026-12-14T22:07:59+00:00"
   },
   {
    "email": "apmbsantos@gmail.com",
@@ -3372,9 +3381,14 @@
      "link": "https://www.africas.com.br/noticia/ze-carlos-medeiros-lanca-primeiro-album-autoral-aos-86-anos-com-constelacao-de-artistas",
      "titulo": "Zé Carlos Medeiros lança primeiro álbum autoral aos 86 anos com constelação de artistas",
      "quando": "2026-12-10T11:26:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/canal-futura-exibira-serie-pretitudes-em-cena-em-2027",
+     "titulo": "Canal Futura exibirá série “Pretitudes em Cena” em 2027",
+     "quando": "2026-12-14T18:26:00-03:00"
     }
    ],
-   "ultima_materia": "2026-12-10T11:26:00-03:00",
+   "ultima_materia": "2026-12-14T18:26:00-03:00",
    "ativo_desde": "2026-12-03T15:23:44+00:00"
   },
   {
