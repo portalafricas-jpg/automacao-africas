@@ -1352,14 +1352,46 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "15:32",
+   "titulo": "Motociclista e garupa morrem após acidente em Gavião Peixoto",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Deslizamento de pedras e terra bloqueia BR-386 entre Iraí e Palmitos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Rodovia BR-386 interditada por deslizamento entre Iraí e Palmitos. Estrada fora de Araraquara, mas bloqueio de rodovia com efeito para quem trafega na região; entra como nota 7 em regiao. Não "
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Dupla do Palmeiras abre mão de descanso e foca na recuperação física",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: recuperação física de lesionados em treino e na Academia de Futebol é dia a dia de treino, sem próximo jogo, resultado ou contratação. Pela régua, nota 0."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Deslizamento de pedras e terra bloqueia BR-386 entre Iraí e Palmitos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorre em Palmitos (SC), a mais de 500 km de Araraquara, sem ligação com a cidade ou a região de governo. Não se enquadra na régua: não é tragédia, não envolve morador de Araraquara nem é caso de"
   }
  ],
  "resumo": {
-  "nota baixa": 64,
-  "na fila": 27,
+  "nota baixa": 65,
+  "na fila": 28,
   "publicada": 20,
-  "repetida": 46,
-  "recusada pelo redator": 7,
+  "repetida": 47,
+  "recusada pelo redator": 8,
   "recusada": 1,
   "não abriu": 3,
   "sem foto": 1
