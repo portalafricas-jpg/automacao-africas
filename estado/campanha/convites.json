@@ -4108,16 +4108,20 @@
    "email": "contato@apan.com.br",
    "nome": "TodesPlay / APAN",
    "primeiro": "TodesPlay",
-   "status": "pendente",
-   "assinatura": "Larissa Mariano"
+   "status": "na fila de envio",
+   "assinatura": "Larissa Mariano",
+   "arquivo": "2026-12-14-convite-g4-contato-apan-com-br.json",
+   "enviado_em": "2026-12-14T16:32:44-03:00"
   },
   {
    "grupo": 4,
    "email": "afroflix@gmail.com",
    "nome": "Afroflix",
    "primeiro": "Afroflix",
-   "status": "pendente",
-   "assinatura": "Maria Andrade"
+   "status": "na fila de envio",
+   "assinatura": "Maria Andrade",
+   "arquivo": "2026-12-14-convite-g4-afroflix-gmail-com.json",
+   "enviado_em": "2026-12-14T16:32:44-03:00"
   },
   {
    "grupo": 4,
