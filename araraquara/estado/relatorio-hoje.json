@@ -472,13 +472,61 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "PM desativa casa bomba com drogas no Parque dos Sabiás"
+  },
+  {
+   "hora": "10:02",
+   "titulo": "GCM prende homem procurado pela Justiça em Araraquara",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:02",
+   "titulo": "Polícia desativa casa bomba com drogas no Parque dos Sabiás",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:02",
+   "titulo": "Homem invade casa da mãe e é preso por ameaça de morte",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:02",
+   "titulo": "Pedágio da SP-318 em São Carlos sobe 26%; carro passa a pagar R$ 10,30",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Mais uma no bolso do paulista, pedágio da SP-318 terá aumento de aproximadamente 26% a partir de hoje",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Pedágio da SP-318 em Porto Ferreira, cidade fora da região de governo de Araraquara. Não é tragédia nem problema que atinja diretamente o morador de Araraquara. Já há matéria do portal sobre o aumento"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Santos terá reunião nesta segunda e prepara alternativas para substituir Cuca",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e troca de treinador do Santos (Cuca, Marcelo Teixeira, reunião interna, alternativas) é fofoca de clube e bastidor, sem ligação com Araraquara. Nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 22,
+  "nota baixa": 23,
   "na fila": 11,
   "publicada": 8,
-  "repetida": 16,
+  "repetida": 21,
   "recusada pelo redator": 2
  }
 }
