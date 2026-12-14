@@ -3967,10 +3967,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "target.inf.br",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "e-mail devolvido em 14/12: smtp; 550 5.1.1 <andressa@target.inf.br>: Recipient address rejected: User unkno",
+   "situacao_antes": "parado"
   },
   {
    "email": "alberto.montecastro@gmail.com",
