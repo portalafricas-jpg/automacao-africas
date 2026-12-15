@@ -1672,14 +1672,54 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: notícia de transferência de jogadores do Fluminense (Rio de Janeiro), sem relação com Araraquara e região. Não é tragédia, crime ou caso de engajamento local que justifique entrada na região"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Ibaté inaugura novo Fórum e amplia estrutura de atendimento à população - Portal SCDN",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Inauguração de Fórum em Ibaté (cidade da região): serviço e estrutura de atendimento à população. Notícia útil. Não repetida no histórico."
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Alemão é suspeito de tentar traficar ninho de formiga avaliado em R$ 900 mil",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Caso de suspeito de tráfico de ninho de formiga em São Paulo/Band, sem ligação direta com Araraquara e região; notícia nacional sem efeito local. Crime vai para policial por regra, mas o fato não t"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Concurso Prefeitura de Borborema-SP abre vagas em 50 cargos",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Concurso da Prefeitura de Borborema (região) com 50 cargos: abertura de inscrições com muitas vagas, útil para a região. Categoria regiao pela regra de cidades da região."
+  },
+  {
+   "hora": "20:33",
+   "titulo": "PF prende homem com mais de 900 ninhos de formigas nativas no Aeroporto de Guarulhos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Prisão no Aeroporto de Guarulhos (outro estado da lógica local), sem ligação com Araraquara e região. Notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Concurso Prefeitura de Borborema-SP abre vagas em 50 cargos",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Prefeitura de Borborema abre concurso com 50 cargos"
   }
  ],
  "resumo": {
-  "nota baixa": 121,
+  "nota baixa": 123,
   "repetida": 33,
-  "na fila": 27,
+  "na fila": 29,
   "não abriu": 4,
-  "publicada": 14,
+  "publicada": 15,
   "recusada pelo redator": 6,
   "recusada": 1,
   "sem foto": 3
