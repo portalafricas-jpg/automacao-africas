@@ -1416,14 +1416,46 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (cândido rodrigues, tema nenhum)"
+  },
+  {
+   "hora": "18:47",
+   "titulo": "Mapa entrega 24 máquinas a municípios paulistas por meio do Promaq",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Mapa entrega 24 máquinas a municípios paulistas por meio do Promaq",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Entrega de máquinas do Mapa a municípios paulistas, sem ligação direta com Araraquara e região nem efeito direto para o morador."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Guerreiras Grenás iniciam disputa da final do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Jogo da final do Paulistão Feminino da Ferroviária (Guerreiras Grenás) contra o Palmeiras; é início de disputa de final, com data e local. Resultado de jogo da Ferroviária, prioridade breaking"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Guerreiras Grenás iniciam disputa da final do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Guerreiras Grenás decidem Paulistão Feminino contra o Palmeiras"
   }
  ],
  "resumo": {
-  "nota baixa": 106,
-  "repetida": 26,
-  "na fila": 22,
+  "nota baixa": 107,
+  "repetida": 27,
+  "na fila": 23,
   "não abriu": 4,
-  "publicada": 10,
+  "publicada": 11,
   "recusada pelo redator": 5,
   "recusada": 1,
   "sem foto": 3
