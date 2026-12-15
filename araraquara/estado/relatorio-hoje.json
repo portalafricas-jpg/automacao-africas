@@ -1,5 +1,32 @@
 {
  "dia": "2026-12-15",
- "itens": [],
- "resumo": {}
+ "itens": [
+  {
+   "hora": "00:18",
+   "titulo": "São Paulo negocia renovação de Lucas Moura com corte salarial de 50%",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Negociação interna de contrato e salário do São Paulo: bastidor de clube sem informação de jogo, contratação concluída ou urgência. Régua: nota 0 a 5 para bastidor. Sem ligação com Araraquara."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Chuva de até 50 mm por dia põe 2.112 cidades em alerta amarelo até quinta (17); veja se a sua está na lista",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Alerta de chuva nacional (2.112 cidades) de portal de previsão, sem efeito direto específico em Araraquara; notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Tempestade com granizo pode castigar 16 estados até quarta (16); veja se a sua cidade está no alerta amarelo",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Alerta de granizo em 16 estados, notícia nacional sem efeito direto específico em Araraquara; a previsão local já é coberta pelas matérias do portal."
+  }
+ ],
+ "resumo": {
+  "nota baixa": 3
+ }
 }
