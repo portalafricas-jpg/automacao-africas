@@ -32,10 +32,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Programação do natal no centro de sorocaba com shows e apresentações culturais",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Programação de Natal em Sorocaba: cidade fora da região de governo de Araraquara e sem efeito direto no morador de Araraquara; não se enquadra nos critérios de entrada."
   }
  ],
  "resumo": {
-  "nota baixa": 3,
+  "nota baixa": 4,
   "repetida": 1
  }
 }
