@@ -350,5 +350,104 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Título cita David Bowie, artista branco, sobre prêmio criado com a ONU; sem relação com a população negra e sem fato sobre pessoa negra."
+ },
+ {
+  "hora": "00:47",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Lívia Andrade vai desfilar no Rio e em São Paulo no Carnaval de 2027",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanozamY5U3BDVzdpZFVtVkgwRkgzbnJXbmRYdFVzSlB2ODZpT29ZU1FsNGhIQXlPMzZIU0hJckxQcmFMOTRfMlR3ekViVFlRQkhjTFFYVW8tTVdrODdSeXMwZUtGZHU1Mk5zOWNQLVF0OVV2RExzZ3E3QWJwQjlmLXFLSndjdVVaaEhJRmtBWHUwZUJsUy1qag?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca semanal - Nigéria",
+  "titulo": "Maritimo - Elenco 2026-27",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW94bk9KSFREUWdBMW0xNTMxOWVpeG85SXhHbmVrNG95VnAzaUpaZUlTQS1PY2J2OTF3T2JrUVIxSWhOVDBhemRXVGctUUo5TV90SW8wNDRUSk0tVkVlVWZ2S1VoNFpOZlpVVEZiLU1YX29ZdlVCUG5xRy1tV0VLM1k5WQ?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Elenco de clube de futebol português; esporte africano de seleções fica fora e clube sem ligação com a temática racial."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca semanal - Nigéria",
+  "titulo": "O Estúdio de Cinema do Exército está oficialmente realizando o casting para o filme \"Terra de Fogo\".",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkdFY1hFVFVXN1BFZ1NTQjBPNnhGWktLbGdLRDctVHI1U1J1NlY0a1Foem5Vajl5TG9ldmNDOS15WkpRZUpSTWRoLUV2YmltdzVaaVRENG5kRkFieF9wbXA5Z1A5V1dKZ2hKU1Q1QjV6TUR5NVZYTlUtMEY2M0RGM1YxenR5UjhTb2VN?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Casting de filme sem relação com a temática racial no resumo; sem recorte negro."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Alexandre Pires",
+  "titulo": "Réveillon 2027 terá Simone Mendes e Alexandre Pires em Macaé",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONi0yQVVXM3ZSTnp2TUc4NHdVblhoRVo1R19sVE1JckltV1RCTWx3cEc3X0VlLVM4dTFRMU4xVXRyRnpwMTFmcktrMFVscEktX2J5MEVXQS1JVkczZXlkM2UtdFQ1RDVPZjFsUGl3dFVEdXhGNnVsUW02WHJwaVNoQW5GV2NlUW1SSEZiYjNoVmlGVkd6eU5USzhqRWhlQXktU2U5MkJVT0xfQ2FpMHNj?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de show de réveillon sem relação com a temática racial; é agenda comercial."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Homem é condenado no Distrito Federal por ridicularizar cabelo crespo na internet",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlVIU1Mxa3dDZnNpbkNoQ2xqcDdPY2ctdmZReTZYZ25NQ2psdGUyU2t0VkVWWVExTkstRnBCYzR1aERHQ0ZNb0JPcEQtcGJnUWRKRjV1eHR6cTg4Q29rVTJGOWdxWW1aTFdtdFhnY0g5Y1FYNXhuV3QyM3dlM3lkODE3RVoyRExpcE5vWHl3Z2FKUmxMUjN0ZEdMLTlrTmpvWF9sbEM2c2UzME01RDM3NmRtd1FUQWs1RGgwR3IwZ0MxNnM?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Condenação judicial por racismo contra cabelo crespo; decisão da Justiça sobre racismo com fato concreto."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - MaLu",
+  "titulo": "Fux indica apoio à abertura de investigação contra Alexandre de Moraes",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOREliTDhfenlZUjRHRHFqQk5nQUp3eUxuc3BSYVdZT1puTHM3ckgzbkc4NFd0N1ZfTk4wOFlwcE9ZM295STNEYUZOSlZmcklLMTVWd1ppVElmczBJU01iR25LYjFoQUZQZnBKVWt6TkxRcU5OOS1GUGRsSWFvS00wYkd6SmlSM2lobXZ0R1BEXzNITHA2bkd4TVc4azRsOUxneGhKRGllLWlCdWhZTXRqdUpuUEozeWtZUGtpMDJlMUhoSE1oZEVnd3VVcG7SAdsBQVVfeXFMTXBLSERsdHZqMkxDTnk3NnRuajF6eHJPYWtoS1lOdS1BYWtybTAtVXRGQ1lyRU85cnhVcDJLU0hkVHhjNmk5M0V4YzlLbGMxb1JQTmhmNkFYc2ppZzdZSG8yU1pQQnplbk8zNUR2Zy1CNXNjY0tueXptbkhrQ0xFSlZaeFdPUDJCWGVQZTAycjNfUFFyZ1BWQUFzYnl5eTU0bGQ5d19LQnRvWjJ4UHgwbGE1dTVrcW9uX3o4NVdOZTJmZERUY0g0RU5BaFJYTnF0NUZjRk83ckJYRTEw?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Disputa no STF sem relação direta com a população negra."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Andreia Gomes",
+  "titulo": "Grazi Massafera cansou dos homens",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQakQtalhpQnptVERMU1gzRkZPRHNWWmVlSjBCQVNpVlZDdGRHdFpjZ20zbHEzSWlNVkRWazdUQTNrQ1B0ZVhuWHhMOHRaY0ppdUgweXJQUFZLYmxkTzBkMWlMbnRHUFVoTHJENGQ3RkZ4cEdFcFdBUjRFV3h6SnprbVBWRVpESy1udEFDVHFmY2lOZXAtYUdV0gGcAUFVX3lxTE96eGhGbFVHZ3dWdG13bEZjNnpwWUFWcV9ITWNjamRSMzlvanZZZ0hucGV5SW9MYUdWVzVubW9sUllPZnc0eUQ5d01ZaWE3ZFNmSU1ZcjBxeGNRNU1EdmZBUGtnSkpEckczb1haREdnVENweFVEcDliUFEyTnhSZ2ZmMVNqbkpHX3FhMlVNVlBRdWJURktSTndLSmJXUQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre vida pessoal de famosa; fora da linha."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca semanal - Zendaya",
+  "titulo": "Zendaya Says She’s ‘Earned’ a Bit More Openness While Navigating Fame: ‘Spent So Much of My Life Guarded’",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Q2lHcFhLNWxTUlIwckNhclFrVlViNmk0cTJUcDZyRDBOTjdBQ0JDTXJEcWRzWUxWNHUxclNveEZnVVA4VTZxV3E2N3E2X190NjF2NXQxWG8yR0lzOEdEWjU3bzZfT1BZVUE?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Entrevista de declarações gerais sobre fama, sem fato novo nem recorte racial; conteúdo de outro veículo sem fato relevante."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Horóscopo de Peixes hoje (15/12): emoções à flor da pele, com Júpiter retrógrado",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkxURVBPM0p3SktRb3RTWXJEMFJKbk5tQVRvLVBERFVLMVA3aHZXeHFHZWE2YVktZ0ttekpJYUdmbDhvYnhCcHQ1NjYzVE5XcW16ejY0YXJpMk1ia0hoNkhmU3U4bk1SWUo2LVN5ZkY3Rnd3X1lkNURvRk9kZWFUZFVOMXVFeEJpQnc2WkhwYThBT3hXUUNtSFoxMEpZMFBibzB6aWNnZm5CTnNRZzU5bXVoR1BkdU9SWGs4SmRDY0VxQzkxcFA0Tkcxbw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Horóscopo não é notícia."
  }
 ]

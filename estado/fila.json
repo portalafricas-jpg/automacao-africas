@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanozamY5U3BDVzdpZFVtVkgwRkgzbnJXbmRYdFVzSlB2ODZpT29ZU1FsNGhIQXlPMzZIU0hJckxQcmFMOTRfMlR3ekViVFlRQkhjTFFYVW8tTVdrODdSeXMwZUtGZHU1Mk5zOWNQLVF0OVV2RExzZ3E3QWJwQjlmLXFLSndjdVVaaEhJRmtBWHUwZUJsUy1qag?oc=5",
-  "titulo_original": "Lívia Andrade vai desfilar no Rio e em São Paulo no Carnaval de 2027",
-  "descricao": "Lívia Andrade vai desfilar no Rio e em São Paulo no Carnaval de 2027    Site GLP4",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Carnaval 2027",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Carnaval: desfiles de Lívia Andrade no Rio e em SP; mesma pessoa da notícia 4, mas é fato diferente (desfiles de 2027). Nota 7 pela regra de carnaval.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": true,
-  "artista": "Lívia Andrade",
-  "pilar": "agenda",
-  "data_original": "2026-12-14T23:37:44+00:00",
-  "criado_em": "2026-12-15T00:02:31.650208+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZEFua2V0RkxlRl9RbmFYRmFzajgyZ0Njcm5UZXdZNk9TLXA1ZVZvWU5qYlFFTGFBTTRva1ZaM3VWc3FObHMwRUplVVdvRUNQbksxaWY4OE4tOUJVNjNCUURaZXQ4QWNPbkhmOTlZTmNJQ25aNlhQLXo4YzVQM0dVaHNfNVR2dlBKMS1RLWtuVU9rejNoc0VaeTh1T3hJQW9veW9iQk44RXF0YW5yN2tiX01xTkEyUWoyelhMMkxYUQ?oc=5",
   "titulo_original": "Em ato histórico no Espírito Santo, TRF2 homologa acordo para doação de 6,1 mil hectares de terras a 29 comunidades quilombolas",
   "descricao": "Em ato histórico no Espírito Santo, TRF2 homologa acordo para doação de 6,1 mil hectares de terras a 29 comunidades quilombolas    TRF2",
@@ -261,6 +239,28 @@
   "pilar": "justica",
   "data_original": "2026-12-15T03:17:32.891595+00:00",
   "criado_em": "2026-12-15T03:17:32.891595+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlVIU1Mxa3dDZnNpbkNoQ2xqcDdPY2ctdmZReTZYZ25NQ2psdGUyU2t0VkVWWVExTkstRnBCYzR1aERHQ0ZNb0JPcEQtcGJnUWRKRjV1eHR6cTg4Q29rVTJGOWdxWW1aTFdtdFhnY0g5Y1FYNXhuV3QyM3dlM3lkODE3RVoyRExpcE5vWHl3Z2FKUmxMUjN0ZEdMLTlrTmpvWF9sbEM2c2UzME01RDM3NmRtd1FUQWs1RGgwR3IwZ0MxNnM?oc=5",
+  "titulo_original": "Homem é condenado no Distrito Federal por ridicularizar cabelo crespo na internet",
+  "descricao": "Homem é condenado no Distrito Federal por ridicularizar cabelo crespo na internet    Diário Goianiense",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - injúria racial",
+  "fonte_africa": false,
+  "categoria": "cotidiano",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Condenação judicial por racismo contra cabelo crespo; decisão da Justiça sobre racismo com fato concreto.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "justica",
+  "data_original": "2026-12-15T02:33:00+00:00",
+  "criado_em": "2026-12-15T03:47:33.908815+00:00",
   "valido_ate": ""
  }
 ]
