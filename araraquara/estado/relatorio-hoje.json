@@ -1984,12 +1984,28 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Bastidor de planejamento do São Paulo (saídas, renovações e reforços): dia a dia e política interna do clube, sem jogo, data ou escalação. Pela régua, nota 0 a 2."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Palmeiras e Ferroviária têm datas e horários definidos para final do Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Datas e horários da final do Paulistão. Ferroviária (feminino) na final, informação do próximo jogo. Mas o título traz Palmeiras e Ferroviária, e já há matérias sobre o adversário (Palmeiras e"
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Palmeiras e Ferroviária têm datas e horários definidos para final do Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Final do Paulistão Feminino: jogo de volta é em Araraquara"
   }
  ],
  "resumo": {
   "nota baixa": 98,
-  "na fila": 41,
-  "publicada": 27,
+  "na fila": 42,
+  "publicada": 28,
   "repetida": 63,
   "recusada pelo redator": 9,
   "recusada": 2,
