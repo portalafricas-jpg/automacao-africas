@@ -40,10 +40,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Programação de Natal em Sorocaba: cidade fora da região de governo de Araraquara e sem efeito direto no morador de Araraquara; não se enquadra nos critérios de entrada."
+  },
+  {
+   "hora": "03:17",
+   "titulo": "Pref. Fernando Prestes abre seleção para cadastro reserva",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Monster Concursos é divulgação de edital de seleção para cadastro reserva de prefeitura da região, sem detalhes úteis (vagas, prazo, salário) no resumo. Concurso pequeno/cadastro reserva e release "
   }
  ],
  "resumo": {
-  "nota baixa": 4,
+  "nota baixa": 5,
   "repetida": 1
  }
 }
