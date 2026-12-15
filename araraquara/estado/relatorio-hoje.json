@@ -1040,14 +1040,78 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Entrevista de zagueiro do Cruzeiro (clube de Minas Gerais) sobre o time e a Seleção: não é um dos quatro grandes de São Paulo, não tem ligação com Araraquara e é fofoca/bastidor sem informação útil"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "SERVIDORES REALIZAM CAPACITAÇÃO PARA GARANTIR HETEROIDENTIFICAÇÃO EM CONCURSOS",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Capacitação de servidores do Daae para heteroidentificação em concursos: tema de igualdade racial (política de cotas raciais), com interesse para a cidade. Fonte: release institucional do Daae"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Sesc Araraquara recebe poesia e teatro de bonecos grátis para crianças",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda cultural gratuita no Sesc Araraquara (poesia e teatro de bonecos para crianças): evento gratuito com utilidade para o leitor. Matéria deve citar e marcar @sescararaquara."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "RESTABELECIDA PARCERIA ENTRE OAB E BIBLIOTECA DO DAAE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Parceria entre OAB e biblioteca do Daae: institucional, pouco útil ao leitor, sem serviço direto."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Governo federal planeja industrializar obras do programa Minha Casa, Minha Vida",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "4: Notícia nacional sobre o programa Minha Casa, Minha Vida sem efeito direto e imediato em Araraquara; planejamento federal, não decisão local. Política nacional não entra na régua de cidade."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Professora da Unesp Araraquara recebe grau máximo do Mérito Científico",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Homenagem individual a professora da Unesp: participação acadêmica institucional, sem fato relevante para a cidade."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Fluminense alcança posição recorde no ranking da Conmebol",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ranking da Conmebol sobre o Fluminense: clube fora da régua de Araraquara (não é Ferroviária nem os quatro grandes de SP) e sem efeito local."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "SERVIDORES REALIZAM CAPACITAÇÃO PARA GARANTIR HETEROIDENTIFICAÇÃO EM CONCURSOS",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Servidores do Daae se capacitam em heteroidentificação"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Professora da Unesp de Araraquara recebe alta honraria científica",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Professora da Unesp de Araraquara recebe alta honraria científica"
   }
  ],
  "resumo": {
-  "nota baixa": 81,
+  "nota baixa": 85,
   "repetida": 21,
-  "na fila": 14,
+  "na fila": 16,
   "não abriu": 4,
-  "publicada": 5,
+  "publicada": 7,
   "recusada pelo redator": 2,
   "recusada": 1,
   "sem foto": 2
