@@ -920,11 +920,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Edital burocrático de processo seletivo com cadastro reserva da Prefeitura de Fernando Prestes: seis funções, poucas vagas, não é concurso grande. Fora da régua de editais."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "PF prende homem com mais de 900 ninhos de formigas nativas no Aeroporto de Guarulhos/SP",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Apreensão federal no Aeroporto de Guarulhos, fora da região de Araraquara, sem efeito direto aqui. Notícia nacional sem ligação com a cidade."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Concurso Prefeitura de Borborema (SP): 30 vagas em edital",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Borborema é edital de concurso com 30 vagas, que não atinge o limiar de concurso grande (centenas de vagas). Portal de concursos genérico, sem informação de valor para o morador."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Alemão é preso com 949 ninhos de formigas avaliados em quase R$ 900 mil",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (apreensão de ninhos de formigas em Guarulhos), notícia nacional sem efeito direto em Araraquara e repetida na lista."
   }
  ],
  "resumo": {
-  "nota baixa": 67,
-  "repetida": 20,
+  "nota baixa": 69,
+  "repetida": 21,
   "na fila": 14,
   "não abriu": 4,
   "publicada": 5,
