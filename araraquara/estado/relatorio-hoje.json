@@ -984,10 +984,26 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento não entra pelo robô."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Governo lança consulta pública sobre política nacional para táxis voadores",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional sobre consulta pública federal de táxis voadores, sem efeito direto em Araraquara e região. Fora da régua (nacional sem efeito direto)."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Homem é preso pela PF ao tentar deixar o Brasil com 949 ninhos de formigas nativas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Prisão pela PF de homem com ninhos de formigas nativas, caso nacional/de fora da região, sem ligação com Araraquara. Não é crime de Araraquara, sem efeito direto local; nota baixa. Categoria regiao"
   }
  ],
  "resumo": {
-  "nota baixa": 74,
+  "nota baixa": 76,
   "repetida": 21,
   "na fila": 14,
   "não abriu": 4,
