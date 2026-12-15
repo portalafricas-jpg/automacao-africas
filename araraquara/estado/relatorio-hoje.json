@@ -1104,10 +1104,42 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Professora da Unesp de Araraquara recebe alta honraria científica"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Pipe Masters em Pipeline: que horas é a chamada da WSL hoje e onde assistir",
+   "fonte": "Busca Borborema",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Surfe, Pipe Masters em Pipeline: não é um dos quatro grandes de São Paulo nem tem ligação com Araraquara; notícia nacional/internacional sem efeito direto na cidade."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Alemão com mais de 900 ninhos de formigas é preso no Aeroporto de Guarulhos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Prisão em Guarulhos (fora da região). Não tem ligação com Araraquara e região; a régua manda crime de outra cidade para regiao, mas é notícia nacional sem efeito local, sem interesse para o morador"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Primeiro Gripen E a chegar ao Brasil encerra campanha de ensaios em voo",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Caça Gripen da FAB, notícia nacional de defesa sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Governo lança consulta pública sobre política nacional para táxis voadores",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Consulta pública federal sobre táxis voadores: notícia nacional sem efeito direto na região."
   }
  ],
  "resumo": {
-  "nota baixa": 85,
+  "nota baixa": 89,
   "repetida": 21,
   "na fila": 16,
   "não abriu": 4,
