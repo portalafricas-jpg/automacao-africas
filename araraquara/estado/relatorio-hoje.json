@@ -1456,14 +1456,62 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Cândido Rodrigues marcada como [REGIÃO-OFICIAL] sem informação útil: é um release de clima natalino ('a magia do Natal chega sobre trilhos') sem serviço, data, horário ou efeito prático "
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Banheiros públicos de Sorocaba passam a funcionar todos os dias com novos horários",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sorocaba não está na região de governo de Araraquara nem é cidade vizinha de interesse; notícia comum de outra cidade sem efeito para o morador de Araraquara."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Ministro Edson Fachin passa mal após sessão e é levado a hospital em Brasília",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional sobre ministro do STF (Câmara dos Deputados/Judiciário federal) sem efeito direto em Araraquara; fora da linha editorial. Categoria seria regiao por ser fato fora da cidade, mas a "
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Prefeitura de Araraquara reafirma que não haverá recesso de final de ano em 2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: Decisão da Prefeitura de Araraquara sobre recesso de fim de ano dos servidores; fato com efeito direto na cidade. Prefeitura de Araraquara entra sempre."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Justiça do Rio mantém prisão de acusados de invadir mosteiro na Gávea",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Invasão de mosteiro no Rio de Janeiro, caso fora de Araraquara e sem ligação com a região; notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Cantata de Natal com as participantes do Coral das Rosas foi atração no Centro da cidade, nesse sábado (12)",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Evento de Sorocaba, cidade fora da região de governo de Araraquara; já passado (sábado, dia 12) e sem utilidade para o morador de Araraquara."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Prefeitura de Araraquara reafirma que não haverá recesso de final de ano em 2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Prefeitura de Araraquara não terá recesso no fim do ano"
   }
  ],
  "resumo": {
-  "nota baixa": 108,
+  "nota baixa": 112,
   "repetida": 27,
-  "na fila": 23,
+  "na fila": 24,
   "não abriu": 4,
-  "publicada": 11,
+  "publicada": 12,
   "recusada pelo redator": 5,
   "recusada": 1,
   "sem foto": 3
