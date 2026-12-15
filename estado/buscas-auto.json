@@ -1134,5 +1134,13 @@
   "busca": "\"Wu-Tang Clan\"",
   "grupo": 1,
   "auto": "2026-12-14"
+ },
+ {
+  "nome": "Busca - Grupo Chocolate",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Grupo Chocolate\"",
+  "grupo": 3,
+  "auto": "2026-12-15"
  }
 ]
