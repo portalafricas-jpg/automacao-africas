@@ -352,10 +352,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Rompimento de adutora em Palmitos, cidade de Santa Catarina, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Semae divulga programação de serviços – 15/12",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Piracicaba não está na região de governo de Araraquara; programação de serviços de autarquia de água/esgoto de outra cidade, sem efeito para o morador de Araraquara."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Imprensa espanhola vê Abel Ferreira como o Mourinho do Brasil",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de imprensa espanhola sobre Abel Ferreira, bastidor e engajamento de redes sociais do Palmeiras; sem informação útil para o leitor de Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 22,
   "repetida": 12,
   "na fila": 6,
   "não abriu": 3,
