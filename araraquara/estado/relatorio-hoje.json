@@ -1920,10 +1920,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Corinthians é um dos quatro grandes de SP, mas a notícia é sobre negociação de bastidor (valores exigidos por contratação de Raniele pelo Athletico), sem próximo jogo, resultado, pós-jogo ou contra"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Moto roubada na zona sul de SP é recuperada após colisão com viatura da GCM em Taboão da Serra",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Taboão da Serra (zona sul de SP), fora da região de Araraquara e sem tragédia nem engajamento relevante para o morador daqui. Recuperação de moto roubada é ocorrência de outra cidade; nã"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Lotofácil: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Lotofácil) é informação sem efeito direto na linha editorial; não entra. Sem valor de cobertura local."
   }
  ],
  "resumo": {
-  "nota baixa": 92,
+  "nota baixa": 94,
   "na fila": 41,
   "publicada": 27,
   "repetida": 61,
