@@ -72,10 +72,50 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Release da previsão de Américo Brasiliense, mesmo fato da notícia 2. Duplicada, sem informação nova."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Araraquara e região terá chuva à tarde e à noite nesta terça",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de chuva para Araraquara e região. Serviço útil (previsão de chuva), mas já há matéria de previsão no portal nos últimos 3 dias (sábado e domingo e segunda-feira de tempestade); este é o mesm"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Ibaté terá sol entre nuvens e chuva forte à tarde nesta terça",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de Ibaté, cidade da região. Serviço útil (chuva forte à tarde). Repetida com a notícia 5, que trata do mesmo fato (sol entre nuvens e chuva forte em Ibaté na terça)."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Chuva forte à tarde em Matão nesta terça, com máxima de 34°C",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de chuva forte em Matão com máxima de 34°C. Serviço útil para a região. Repetida com a notícia 4, mesmo fato."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Chuva Forte Chuva forte à tarde em Matão nesta terça, com máxima de 34°C Chuva forte chega à tarde em Matão, mas a manhã",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (chuva forte em Matão na terça, máxima de 34°C). Duplicata."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Tempo Ibaté Ibaté terá sol entre nuvens e chuva forte à tarde nesta terça Com pancadas fortes à tarde e volume de chuva ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (chuva forte em Ibaté na terça). Duplicata."
   }
  ],
  "resumo": {
   "nota baixa": 5,
-  "repetida": 4
+  "repetida": 9
  }
 }
