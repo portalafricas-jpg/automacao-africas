@@ -872,10 +872,58 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Homenagem protocolar aos 50 anos da Unesp, sem utilidade direta para o morador; notícia institucional de baixo impacto. Prefeito é de Ibaté? Não identificado como Araraquara; sem fato útil."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Comunicamos o falecimento do SR. ANTONIO GONÇALVES DE LIMA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (regra de falecimentos: nota 0)."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Estudante de Rio Preto tem infecção gravíssima em cirurgia em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Estudante de Rio Preto com infecção em cirurgia em Araraquara: caso de saúde individual de outra cidade, sem efeito direto na região; não é tragédia pública nem serviço útil. Fora da régua."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Latam registra instabilidade em site e aplicativo e pede antecedência",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Instabilidade da Latam em site e aplicativo: notícia nacional sem efeito direto em Araraquara, sem informação local útil."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Kaio Jorge é premiado como Personalidade do Ano em São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Kaio Jorge é do Cruzeiro, fora dos quatro grandes e da Ferroviária; premiação e fofoca de bastidor sem ligação com Araraquara."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "'Não sabemos para onde ir': 30 famílias deixam casas após ordem judicial no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Famílias despejadas em cidade não identificada do interior de SP, sem título nem local claro; sem ligação comprovada com a região e sem informação útil para o morador."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Prefeitura de Fernando Prestes abre Processo Seletivo para seis funções públicas 15/12/2026 Comunicação +1 A Prefeitura ",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Edital burocrático de processo seletivo com cadastro reserva da Prefeitura de Fernando Prestes: seis funções, poucas vagas, não é concurso grande. Fora da régua de editais."
   }
  ],
  "resumo": {
-  "nota baixa": 61,
+  "nota baixa": 67,
   "repetida": 20,
   "na fila": 14,
   "não abriu": 4,
