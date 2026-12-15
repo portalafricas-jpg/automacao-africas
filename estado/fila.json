@@ -22,28 +22,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzRibDVWc1djaW9iMU1WamFzTm5jcG5KMm5mVEZ5eTNwQ2FZb3Z1d0ozV2pGRTlCVGI2WFFDNUExaEdsVkpuU2U4dlJfMTNvZ2hoWWVRRC1fQlYyWUxUMnBLeHl3amdMQmttQ0xpME5uUXNqRC1aTlZzNU1hLXVpcXIyVklNd21FaXR6VkFnWFktaVA1djZac3I3TDZGLWpfM0VpbFJuUW9MZkxxR2pJQ1A1YkNZWUFyWEdhQy0ydjh2dGtmbmdNcTRpb2RyQXgxbExDTGtB?oc=5",
-  "titulo_original": "Teresa Cristina se une à Velha Guarda da Mangueira em \"Memória do Samba: Terreiros\"",
-  "descricao": "Teresa Cristina se une à Velha Guarda da Mangueira em \"Memória do Samba: Terreiros\"    Novabrasil",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - samba",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Samba e Velha Guarda da Mangueira em projeto de memória do samba; carnaval e samba com artista negra.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Teresa Cristina",
-  "pilar": "base",
-  "data_original": "2026-12-15T18:43:00+00:00",
-  "criado_em": "2026-12-15T19:02:32.638747+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEFpYXZSNkppaDc4Si1xeTlUM2xPUEVGM2hBUnM1MFJpUW1KNGZZcHlJV29ONFhNb2U4d19YbGJGQW0ydDVhV3BBLVFIRTJMRmd6SmoyREdzZWFwVjFYTkh2VDlKZkFZMnJEVGtDa0xVeG5oYTFneHVXY3BwRi1rS0NScjVTMXcxOW1vdXRwa0p5V0RnNE54TUkwdzluSDhTaWp4Z3F0QXBHWjdyZUthTE1R?oc=5",
   "titulo_original": "Usher quebra jejum de dois anos e lança o single “On Me”",
   "descricao": "Usher quebra jejum de dois anos e lança o single “On Me”    novaparadiso.com",
@@ -613,6 +591,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-15T19:57:03+00:00",
   "criado_em": "2026-12-15T22:32:47.660204+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOE5QUmpTbDI3RE05SllaRHN0Y2FCMXIzakRaV1Vsa1ZGT0xfYjIzc1FkWWpOQ3lBRjMxdzZteTlEd3VsSUR0SlRnT2I2TllZcThKdWdNWjh0MVpDWHpnT2RTOGlObTZ5OXc5UHEwaUZHZEo0SVd3MG9rM19oTnhIOVBSbnphdmlidGtUQU1Ga2JsMWZXaTYydGwwX2U3WUhXTDFkMmRLWkt5YldsaGlYQ1dEN0l1THp6cU5pVUN4blJLeldvTXVvLWNuclFXS29LZTZiVVRoaFhrbGFxZkI0UFVCYmV4cXIyMWMyM0NNQ2dMWWJQeGxmN2QzWDdxSHFmYUE?oc=5",
+  "titulo_original": "MDA lança segunda edição do Projeto GeoQuilombola e amplia apoio à regularização fundiária de comunidades quilombolas no Amapá",
+  "descricao": "MDA lança segunda edição do Projeto GeoQuilombola e amplia apoio à regularização fundiária de comunidades quilombolas no Amapá    www.gov.br",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Quilombola",
+  "fonte_africa": false,
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "MDA lança segunda edição de projeto de regularização fundiária de comunidades quilombolas, ligado à Agenda Preta (direito à terra e ao território).",
+  "ministerio": true,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "justica",
+  "data_original": "2026-12-15T21:25:00+00:00",
+  "criado_em": "2026-12-15T22:47:35.364310+00:00",
   "valido_ate": ""
  }
 ]
