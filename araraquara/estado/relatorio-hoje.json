@@ -1448,10 +1448,18 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Guerreiras Grenás decidem Paulistão Feminino contra o Palmeiras"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "15/12/2026 - A magia do Natal chega a Cândido Rodrigues sobre trilhos.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Cândido Rodrigues marcada como [REGIÃO-OFICIAL] sem informação útil: é um release de clima natalino ('a magia do Natal chega sobre trilhos') sem serviço, data, horário ou efeito prático "
   }
  ],
  "resumo": {
-  "nota baixa": 107,
+  "nota baixa": 108,
   "repetida": 27,
   "na fila": 23,
   "não abriu": 4,
