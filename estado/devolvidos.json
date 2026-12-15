@@ -376,5 +376,11 @@
   "endereco": "aliceburatto@hotmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b219896.49b2840c.2f6bbf.48bf.GMR@mx.google.com>": {
+  "em": "2026-12-15T16:53-03:00",
+  "endereco": "contato@araraquaranews.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 535 Incorrect authentication data"
  }
 }
