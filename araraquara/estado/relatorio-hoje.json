@@ -1248,14 +1248,46 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Novo Fórum de Ibaté é inaugurado pelo TJSP"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Artesanato e oportunidade: Venda de produtos da Feira do CRAS segue até sexta-feira em Cândido Rodrigues",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Venda de artesanato da Feira do CRAS em Cândido Rodrigues: sem interesse editorial relevante, é notícia de baixo impacto para o morador. Fonte externa (odefensor.com.br) sem marcação de prefeitura "
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Matão instala novo semáforo na Avenida Baldan",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Novo semáforo na Avenida Baldan em Matão: obra de trânsito em cidade da região. Pode ser útil, mas é informação local de baixo alcance e não é marcada como REGIÃO-OFICIAL; sem urgência."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Atleta de Araraquara brilha no Sul-Americano de Atletismo Sub-18 no Equador",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: Atleta de Araraquara com destaque no Sul-Americano de Atletismo Sub-18 e título geral do Brasil com participação dela. Esporte amador da cidade, com orgulho local e engajamento. Fato novo, não"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Atleta de Araraquara brilha no Sul-Americano de Atletismo Sub-18 no Equador",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Atleta de Araraquara é campeã sul-americana sub-18"
   }
  ],
  "resumo": {
-  "nota baixa": 96,
+  "nota baixa": 98,
   "repetida": 23,
-  "na fila": 18,
+  "na fila": 19,
   "não abriu": 4,
-  "publicada": 9,
+  "publicada": 10,
   "recusada pelo redator": 3,
   "recusada": 1,
   "sem foto": 2
