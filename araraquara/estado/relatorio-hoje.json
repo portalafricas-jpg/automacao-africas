@@ -1936,13 +1936,61 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Resultado de loteria (Lotofácil) é informação sem efeito direto na linha editorial; não entra. Sem valor de cobertura local."
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Quina acumula e vai a R$ 16,3 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Super Sete acumula e vai a R$ 1,5 milhão; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Centro recebe shows de Natal a partir de hoje",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Shows de Natal no Centro, sem indicação de cidade, data, horário e local. Origem é Jornal Cruzeiro (fora do foco de Araraquara); sem informação útil suficiente para o morador de Araraquara."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Lotomania acumula e vai a R$ 4 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Loteria nacional (Lotomania) sem ligação direta com Araraquara e região; notícia de resultado de sorteio, sem efeito local."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Dupla Sena: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Resultado de loteria (Dupla Sena) sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "São Paulo define futuro de 8 jogadores e ainda analisa mais 11",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Bastidor de planejamento do São Paulo (saídas, renovações e reforços): dia a dia e política interna do clube, sem jogo, data ou escalação. Pela régua, nota 0 a 2."
   }
  ],
  "resumo": {
-  "nota baixa": 94,
+  "nota baixa": 98,
   "na fila": 41,
   "publicada": 27,
-  "repetida": 61,
+  "repetida": 63,
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 6,
