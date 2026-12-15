@@ -496,10 +496,42 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras prepara oferta por Danilo: contratação/bastidor de um dos quatro grandes sem data de jogo; a régua só aceita contratação para nota 6 e a notícia trata de negociação para 2027, o que é bas"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Goleiro Vozinha de Cabo Verde recusa propostas após Copa do Mundo de 2026",
+   "fonte": "Busca Matão",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Goleiro de Cabo Verde recusando propostas após Copa: sem ligação com Araraquara e região, notícia nacional/internacional sem efeito direto aqui."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Corpo de Bombeiros combate incêndio em prédio no centro de SP há 30 horas",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio em prédio no centro de São Paulo capital: fora da região, sem ligação com Araraquara."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Em meio a entraves, Corinthians define prioridades para a próxima temporada",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e planejamento interno do Corinthians (prioridades, transfer bans, indefinição política do clube): regra diz nota 0 para bastidor e política interna do clube."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Globo retoma transmissão da Recopa após nove anos com Palmeiras x Boca",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retorno da Globo à transmissão da Recopa Palmeiras x Boca em fevereiro de 2027: notícia nacional de TV aberta, sem efeito direto em Araraquara e sem jogo da Ferroviária."
   }
  ],
  "resumo": {
-  "nota baixa": 33,
+  "nota baixa": 37,
   "repetida": 13,
   "na fila": 8,
   "não abriu": 3,
