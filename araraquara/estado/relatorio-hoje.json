@@ -328,10 +328,34 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem reage a tentativa de roubo no Monte Carlo, em Araraquara"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Homem é baleado nas pernas ao chegar para visitar o pai em Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Homem baleado em Santa Lúcia (região de governo de Araraquara) é crime, então vai para policial, mas a régua de cidade da região só aceita ocorrência policial com nota 7; porém a notícia é de 7Segu"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "VÍDEO: Criminosos invadem condomínio e atiram contra homem durante perseguição em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em Maceió, fora da região de Araraquara e sem ligação com a cidade; nota nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Rompimento de adutora compromete abastecimento de água em Palmitos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Rompimento de adutora em Palmitos, cidade de Santa Catarina, sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 17,
+  "nota baixa": 20,
   "repetida": 12,
   "na fila": 6,
   "não abriu": 3,
