@@ -536,16 +536,72 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "2: Tiro e perseguição por grupo armado, mas em Santa Lúcia (cidade da região de governo, não Araraquara): regra de região exige nota 7 para ocorrência policial, porém o fato é de cidade fora da lista "
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Ferroviária tenta encerrar jejum de 13 anos contra Palmeiras na final",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Final do Paulista feminino da Ferroviária contra o Palmeiras; jogo da Ferroviária (Guerreiras Grenás) com peso alto. Não é repetição: a lista do portal traz a confirmação da final, mas esta no"
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Matão realiza 1º Circuito Cultural PAC nesta quarta (16)",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Circuito cultural em Matão tem alguma utilidade (agenda gratuita), mas é evento de cidade da região sem alcance grande; fica no limite. Nota baixa por ser evento pontual de outra cidade, sem dado d"
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Pitty reúne 10 mil pessoas em show histórico da nova turnê em Ribeirão Preto",
+   "fonte": "Portal Morada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Show em Ribeirão Preto, fora da região de governo de Araraquara e sem ligação direta com a cidade. Fato de cultura de outra cidade, sem efeito para o morador de Araraquara."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Inep divulga resultado final da Prova Nacional Docente nesta terça-feira",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Resultado final de prova nacional do Inep, sem vínculo direto com a cidade. Resultado de prova/edital burocrático: não interessa pela régua."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Palmeiras prioriza dupla e projeta saída de Vitor Roque",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Bastidor e negociação de jogador do Palmeiras, sem jogo, escalação ou data. Fofoca de mercado/bastidor de clube grande: abaixo da régua."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Cédric reclama por falta de espaço, mas deseja seguir no São Paulo em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Reclamação de lateral do São Paulo sobre falta de espaço e rotina de treino. Bastidor e dia a dia de treino de clube grande: nota 0 pela régua."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Ferroviária tenta encerrar jejum de 13 anos contra Palmeiras na final",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
   }
  ],
  "resumo": {
-  "nota baixa": 38,
+  "nota baixa": 43,
   "repetida": 13,
-  "na fila": 8,
+  "na fila": 9,
   "não abriu": 3,
   "publicada": 2,
   "recusada pelo redator": 1,
   "recusada": 1,
-  "sem foto": 1
+  "sem foto": 2
  }
 }
