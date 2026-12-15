@@ -1520,14 +1520,70 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da notícia 1 (prisão no aeroporto de Guarulhos com ninhos de formigas), de outra fonte. Sem fato novo e sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Guerreiras Grenás decidem Paulistão Feminino contra o Palmeiras",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Prefeitura de Araraquara não terá recesso no fim do ano",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "PREFEITURA CANCELA PROGRAMAÇÃO DE NATAL EM ÁREAS ABERTAS",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão (região oficial): cancelamento da programação de Natal em áreas abertas de 16 a 23/12, informação útil para o morador. Serviço/agenda cultural cancelada com efeito direto."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Matão conquista Selo Petronilha por ações de promoção da equidade racial nas escolas municipais",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Matão: Selo Petronilha por equidade racial nas escolas. Tema antirracista tem espaço, mas é reconhecimento institucional protocolar, sem serviço nem efeito direto imediato para o morador; nota abai"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Tabatinga (AM): cidade fora da região de governo de Araraquara e sem ligação com o morador. Não entra."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Promaq entrega 24 pás carregadeiras a municípios de São Paulo",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Promaq entrega de pás carregadeiras a municípios de SP: release de fabricante sem ligação com Araraquara e região. Não entra."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "PREFEITURA CANCELA PROGRAMAÇÃO DE NATAL EM ÁREAS ABERTAS",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão cancela programação de Natal em áreas abertas"
   }
  ],
  "resumo": {
-  "nota baixa": 113,
-  "repetida": 28,
-  "na fila": 24,
+  "nota baixa": 116,
+  "repetida": 30,
+  "na fila": 25,
   "não abriu": 4,
-  "publicada": 12,
+  "publicada": 13,
   "recusada pelo redator": 5,
   "recusada": 1,
   "sem foto": 3
