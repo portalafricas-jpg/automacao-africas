@@ -744,11 +744,27 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Araraquara terá castração e microchip grátis para pets"
+  },
+  {
+   "hora": "12:47",
+   "titulo": "Araraquara terá castração e microchip grátis para pets",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Casa Civil avalia criação de auxílio para agricultura familiar após desastres",
+   "fonte": "Busca Ferroviária",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional sobre avaliação da Casa Civil federal de auxílio para agricultura familiar; sem efeito direto e comprovado em Araraquara e região, nota 0 a 5. Não é política municipal, por isso nã"
   }
  ],
  "resumo": {
-  "nota baixa": 54,
-  "repetida": 14,
+  "nota baixa": 55,
+  "repetida": 15,
   "na fila": 13,
   "não abriu": 4,
   "publicada": 4,
