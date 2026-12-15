@@ -592,14 +592,38 @@
    "categoria": "esporte",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Daae fará limpeza em reservatório e abastecimento em 20 bairros pode ser afetado",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Serviço essencial de abastecimento de água interrompido/afetado em 20 bairros de Araraquara (Daae). Fato útil e urgente para o morador; não há matéria anterior sobre o mesmo fato."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Araraquara terá castração e microchip grátis para pets; veja como agendar",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço da Prefeitura de Araraquara com prazo e inscrição (castração e microchip gratuitos para pets). Serviço útil e com agendamento; tema distinto das matérias anteriores, que citam apenas c"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Daae fará limpeza em reservatório e abastecimento em 20 bairros pode ser afetado",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Daae faz limpeza em reservatório e 20 bairros podem ter baixa pressão"
   }
  ],
  "resumo": {
   "nota baixa": 43,
   "repetida": 13,
-  "na fila": 9,
+  "na fila": 11,
   "não abriu": 3,
-  "publicada": 2,
+  "publicada": 3,
   "recusada pelo redator": 1,
   "recusada": 1,
   "sem foto": 2
