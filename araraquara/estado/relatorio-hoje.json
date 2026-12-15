@@ -232,13 +232,110 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "link do Google Notícias"
+  },
+  {
+   "hora": "09:17",
+   "titulo": "São Carlos: PM prende homem por furto de drones",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Homem reage a tentativa de assalto e escapa de cinco suspeitos em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime (tentativa de assalto) em Araraquara; vai para policial com a cidade no título. Fato não aparece nas matérias dos últimos 3 dias."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Prefeitura de Fernando Prestes (SP) lança processo seletivo",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de Fernando Prestes: edital burocrático/processo seletivo sem indicação de muitas vagas nem de serviço relevante. Fica fora da régua."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Comunicamos o Falecimento do SR. ALTAIR CEREDA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (cadastro direto pelas funerárias)."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Incêndio no Centro de São Paulo continua ativo após mais de 30 horas",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio no Centro de São Paulo capital: notícia de outra cidade sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Campanha incentiva doação de sangue em Araraquara; veja como participar",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Campanha de doação de sangue em Araraquara: serviço de saúde útil com data e local a informar. Entra como serviço útil."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "VILA RICA É CAMPEÃ!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sem texto e sem conteúdo suficiente para avaliação; título genérico de campeonato de outra cidade (Vila Rica) sem ligação com a régua."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "FORMANDOS 2026!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Sem conteúdo suficiente (título genérico 'Formandos 2026!' sem texto); não há informação útil ao leitor."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Adolescente de 17 anos é apreendido suspeito de matar jovem a facada no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime grave (homicídio a facada) no interior de SP; o título não indica Araraquara, então não é caso local confirmado. Ato infracional envolvendo adolescente: sem identificação. Relevância dep"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Campanha incentiva doação de sangue em Araraquara; veja como participar",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Adolescente de 17 anos é apreendido suspeito de matar jovem a facada no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em Leme (SP), cidade fora da região de governo de Araraquara e fora da lista de cidades com cobertura. O caso não envolve tragédia de rodovia, nem atinge diretamente o morador de Araraqua"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Homem reage a tentativa de assalto e escapa de cinco suspeitos em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Homem reage a tentativa de roubo no Monte Carlo, em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 12,
-  "repetida": 11,
-  "na fila": 3,
-  "não abriu": 2,
-  "publicada": 1
+  "nota baixa": 17,
+  "repetida": 12,
+  "na fila": 6,
+  "não abriu": 3,
+  "publicada": 2,
+  "recusada pelo redator": 1
  }
 }
