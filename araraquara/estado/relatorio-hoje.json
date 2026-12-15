@@ -192,12 +192,29 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Alagoas (Alagoas 24 Horas), sem ligação com Araraquara e região. Fora da linha editorial; crime, mas não é na região do portal."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Flagrante PM prende homem por furto de baterias de drone avaliadas em R$ 900 mil Suspeito escondia metade das 30 unidade",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Crime (furto de baterias de drone de alto valor) em Araraquara, com prisão em flagrante pela PM. Fato útil e de interesse da cidade. Não é repetida: nenhuma matéria dos últimos 3 dias trata de"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Flagrante PM prende homem por furto de baterias de drone avaliadas em R$ 900 mil Suspeito escondia metade das 30 unidade",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "São Carlos: PM prende homem por furto de drones"
   }
  ],
  "resumo": {
   "nota baixa": 12,
   "repetida": 10,
-  "na fila": 1,
-  "não abriu": 1
+  "na fila": 2,
+  "não abriu": 1,
+  "publicada": 1
  }
 }
