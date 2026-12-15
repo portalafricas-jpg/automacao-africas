@@ -78,5 +78,12 @@ Regra: o robô só usa o que está nesta base. Nunca inventa data.
 - Fotos: Maria Firmina (não existe foto conhecida), Carlos Alberto Caó, Nelson Mandela e Antonieta de Barros (nenhuma foto dela em domínio público conferida) entram em arte da casa, só com o nome.
 - Montagem: robô novo calendario-montar.yml (sábado 2h verticais; domingo 2h deitados), só para roteiro com "aprovado": true.
 
+## SUSPENSÃO (Washington, 15/12/2026) — vale até segunda ordem
+- Calendário Afro parado: sem rodada de terça, sem montagem de fim de semana, sem agendamento. Os créditos vão para outras prioridades (aplicativo e outras frentes).
+- Lançamento provável: segunda quinzena de janeiro ou fevereiro de 2027 (decisão do Washington).
+- Nada se perde: fichas, roteiros, pesquisas e fotos ficam no main para sempre. O calendário é permanente: no ano seguinte, na mesma data, é só finalizar ou replicar os vídeos.
+- Os 7 episódios já montados (15 a 21/12, no galho midia, aprovados/calendario-afro/) ficam guardados do jeito que estão e não saem na limpeza (lista GUARDAR em limpar_midia.py). O resto segue a regra normal de limpeza.
+- Semana de 22 a 28/12: roteiros prontos (não aprovados) e pesquisa em pesquisa-22-a-28.md; faltam fichas, conferência foto × nome e decupagens.
+
 ## Pendências
 - Calendário da OAB-AC (PDF) e do Senado 2026 (PDF): não abriram; aguardando o texto colado.

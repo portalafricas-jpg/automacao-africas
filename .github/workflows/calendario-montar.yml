@@ -5,9 +5,10 @@ name: Calendário Afro - montar episódios aprovados (só gera vídeo, não publ
 # reaproveitando as vozes do vertical. Só entram episódios com "aprovado": true no roteiro.json e decupagem conferida.
 # Nada é publicado nem agendado aqui: Washington aprova as prévias e o yt-agendar-aprovado.yml agenda.
 on:
-  schedule:
-    - cron: "0 5 * * 6"   # sábado, 2h de Brasília: verticais
-    - cron: "0 5 * * 0"   # domingo, 2h de Brasília: deitados
+  # SUSPENSO por Washington em 15/12/2026 (Calendário Afro parado até segunda ordem). Para religar, voltar estas linhas:
+  # schedule:
+  #   - cron: "0 5 * * 6"   # sábado, 2h de Brasília: verticais
+  #   - cron: "0 5 * * 0"   # domingo, 2h de Brasília: deitados
   workflow_dispatch:
     inputs:
       formato:

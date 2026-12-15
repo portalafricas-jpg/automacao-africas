@@ -11,6 +11,11 @@ from datetime import date, datetime, timedelta
 
 DIAS = 10
 PERMANENTE = ("banco-fotos/", "ensaio/piloto/voz/")  # banco de fotos e vozes gravadas ficam
+# Calendário Afro SUSPENSO (Washington, 15/12/2026): os 7 episódios já montados (15 a 21/12) não saem nunca,
+# nem depois de subir para o YouTube, até Washington liberar. Só estes; o resto segue a regra normal.
+GUARDAR = tuple(f"aprovados/calendario-afro/2026-12-{e}/" for e in (
+    "15-andre-reboucas", "16-dia-da-reconciliacao", "17-maria-firmina-dos-reis", "18-decima-terceira-emenda",
+    "19-antonieta-de-barros", "20-carlos-alberto-cao", "21-thomas-sankara"))
 DIAS_TESTE = 2
 TESTES = ("ensaio/", "video-ferramentas/")
 PILOTOS = ("ensaio/piloto",)
@@ -36,7 +41,7 @@ arquivos = [f for f in git("ls-files").splitlines() if f]
 no_youtube = {os.path.dirname(f) for f in arquivos if f.startswith("aprovados/") and os.path.basename(f) == "youtube.txt"}
 apagar = []
 for f in arquivos:
-    if f.startswith(PERMANENTE):
+    if f.startswith(PERMANENTE) or f.startswith(GUARDAR):
         continue
     fim_evento = next((datetime.strptime(d, "%Y-%m-%d").date() for pasta, d in EVENTOS_FIM.items() if f.startswith(pasta)), None)
     if fim_evento and hoje > fim_evento:
