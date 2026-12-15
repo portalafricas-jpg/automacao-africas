@@ -1,0 +1,291 @@
+{
+ "episodio": "Kwanzaa, a celebração de sete dias criada em 1966",
+ "dia": "2026-12-26",
+ "personagem": "Kwanzaa (Maulana Karenga)",
+ "fato_principal": "Celebração afro-americana e pan-africana criada em 1966 por Maulana Karenga; sete dias, sete princípios, sete velas",
+ "status": "aguardando validação do Washington (rodada de terça, 15/12/2026)",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 144,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Sete dias, sete velas e sete princípios para celebrar a herança africana.",
+      "legenda": "Sete dias, sete velas e sete princípios para celebrar a herança africana."
+     },
+     {
+      "fala": "Esse é o Kwanzaa.",
+      "legenda": "Esse é o Kwanzaa."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Foi criado em mil, novecentos e sessenta e seis, nos Estados Unidos, por Maulana Karenga, um ano depois da revolta de Watts, em Los Angeles.",
+      "legenda": "Foi criado em 1966, nos Estados Unidos, por Maulana Karenga, um ano depois da revolta de Watts, em Los Angeles."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "O nome vem do suaíli: matunda ya kwanza, os primeiros frutos.",
+      "legenda": "O nome vem do suaíli: matunda ya kwanza, os primeiros frutos."
+     },
+     {
+      "fala": "A inspiração são as festas de colheita da África.",
+      "legenda": "A inspiração são as festas de colheita da África."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "A festa dura sete dias, do fim de dezembro ao primeiro dia do ano.",
+      "legenda": "A festa dura 7 dias, do fim de dezembro ao primeiro dia do ano."
+     },
+     {
+      "fala": "Cada dia celebra um princípio: unidade, autodeterminação, trabalho coletivo, economia cooperativa, propósito, criatividade e fé.",
+      "legenda": "Cada dia celebra um princípio: unidade, autodeterminação, trabalho coletivo, economia cooperativa, propósito, criatividade e fé."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "No candelabro, a vela preta fica no centro e representa o povo de origem africana.",
+      "legenda": "No candelabro, a vela preta fica no centro e representa o povo de origem africana."
+     },
+     {
+      "fala": "As três vermelhas lembram o sangue dos ancestrais. As três verdes, a terra e o futuro.",
+      "legenda": "As 3 vermelhas lembram o sangue dos ancestrais. As 3 verdes, a terra e o futuro."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Em dois mil e vinte e seis, o Kwanzaa completa sessenta anos.",
+      "legenda": "Em 2026, o Kwanzaa completa 60 anos."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Histórias como a do Kwanzaa você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a do Kwanzaa você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 342,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Uma celebração com sete dias, sete velas e sete princípios, criada para lembrar ao povo negro de onde ele veio e para onde quer ir.",
+      "legenda": "Uma celebração com sete dias, sete velas e sete princípios, criada para lembrar ao povo negro de onde ele veio e para onde quer ir."
+     },
+     {
+      "fala": "O nome dela é Kwanzaa.",
+      "legenda": "O nome dela é Kwanzaa."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "O Kwanzaa nasceu em mil, novecentos e sessenta e seis, nos Estados Unidos.",
+      "legenda": "O Kwanzaa nasceu em 1966, nos Estados Unidos."
+     },
+     {
+      "fala": "Foi criado por Maulana Karenga como uma celebração afro-americana e pan-africana.",
+      "legenda": "Foi criado por Maulana Karenga como uma celebração afro-americana e pan-africana."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "O momento era de dor.",
+      "legenda": "O momento era de dor."
+     },
+     {
+      "fala": "Um ano antes, a revolta de Watts, em Los Angeles, durou uma semana e deixou trinta e quatro mortos.",
+      "legenda": "Um ano antes, a revolta de Watts, em Los Angeles, durou uma semana e deixou 34 mortos."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "O nome vem do suaíli, língua africana.",
+      "legenda": "O nome vem do suaíli, língua africana."
+     },
+     {
+      "fala": "Matunda ya kwanza quer dizer primeiros frutos.",
+      "legenda": "Matunda ya kwanza quer dizer primeiros frutos."
+     },
+     {
+      "fala": "A inspiração são as festas de colheita africanas, quando se recolhem as primeiras safras.",
+      "legenda": "A inspiração são as festas de colheita africanas, quando se recolhem as primeiras safras."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "A celebração dura sete dias, do fim de dezembro ao primeiro dia do ano.",
+      "legenda": "A celebração dura 7 dias, do fim de dezembro ao primeiro dia do ano."
+     },
+     {
+      "fala": "É uma festa cultural, não religiosa.",
+      "legenda": "É uma festa cultural, não religiosa."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Cada dia é dedicado a um princípio, em suaíli.",
+      "legenda": "Cada dia é dedicado a um princípio, em suaíli."
+     },
+     {
+      "fala": "Umoja, a unidade.",
+      "legenda": "Umoja, a unidade."
+     },
+     {
+      "fala": "Kujichagulia, a autodeterminação: definir, nomear e falar por nós mesmos.",
+      "legenda": "Kujichagulia, a autodeterminação: definir, nomear e falar por nós mesmos."
+     },
+     {
+      "fala": "Ujima, o trabalho e a responsabilidade coletivos.",
+      "legenda": "Ujima, o trabalho e a responsabilidade coletivos."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Ujamaa, a economia cooperativa: construir e manter os próprios negócios e crescer juntos.",
+      "legenda": "Ujamaa, a economia cooperativa: construir e manter os próprios negócios e crescer juntos."
+     },
+     {
+      "fala": "Nia, o propósito.",
+      "legenda": "Nia, o propósito."
+     },
+     {
+      "fala": "Kuumba, a criatividade: deixar a comunidade mais bonita do que a recebemos.",
+      "legenda": "Kuumba, a criatividade: deixar a comunidade mais bonita do que a recebemos."
+     },
+     {
+      "fala": "E Imani, a fé no nosso povo e na vitória da nossa luta.",
+      "legenda": "E Imani, a fé no nosso povo e na vitória da nossa luta."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Os sete princípios se chamam Nguzo Saba.",
+      "legenda": "Os sete princípios se chamam Nguzo Saba."
+     },
+     {
+      "fala": "E cada um tem uma vela.",
+      "legenda": "E cada um tem uma vela."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "As velas ficam na kinara, o candelabro.",
+      "legenda": "As velas ficam na kinara, o candelabro."
+     },
+     {
+      "fala": "A preta, no centro, é acesa no primeiro dia e representa todas as pessoas de origem africana.",
+      "legenda": "A preta, no centro, é acesa no primeiro dia e representa todas as pessoas de origem africana."
+     },
+     {
+      "fala": "As três vermelhas, de um lado, lembram o sangue dos ancestrais.",
+      "legenda": "As 3 vermelhas, de um lado, lembram o sangue dos ancestrais."
+     },
+     {
+      "fala": "As três verdes, do outro, simbolizam a terra, a vida e o futuro.",
+      "legenda": "As 3 verdes, do outro, simbolizam a terra, a vida e o futuro."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Vermelho, preto e verde são as cores pan-africanas e aparecem nas roupas e na decoração.",
+      "legenda": "Vermelho, preto e verde são as cores pan-africanas e aparecem nas roupas e na decoração."
+     }
+    ]
+   },
+   {
+    "id": "d11",
+    "frases": [
+     {
+      "fala": "A mesa leva uma esteira de palha, frutas, legumes e espigas de milho, que representam as crianças.",
+      "legenda": "A mesa leva uma esteira de palha, frutas, legumes e espigas de milho, que representam as crianças."
+     },
+     {
+      "fala": "No sexto dia, acontece o karamu, um grande banquete com música, dança, poesia e contação de histórias.",
+      "legenda": "No sexto dia, acontece o karamu, um grande banquete com música, dança, poesia e contação de histórias."
+     }
+    ]
+   },
+   {
+    "id": "d12",
+    "frases": [
+     {
+      "fala": "Em dois mil e vinte e seis, o Kwanzaa completa sessenta anos.",
+      "legenda": "Em 2026, o Kwanzaa completa 60 anos."
+     },
+     {
+      "fala": "Uma festa criada para lembrar que a herança africana se celebra em comunidade.",
+      "legenda": "Uma festa criada para lembrar que a herança africana se celebra em comunidade."
+     }
+    ]
+   },
+   {
+    "id": "d13",
+    "frases": [
+     {
+      "fala": "Histórias como a do Kwanzaa você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a do Kwanzaa você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

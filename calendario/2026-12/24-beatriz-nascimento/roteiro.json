@@ -1,0 +1,275 @@
+{
+ "episodio": "Beatriz Nascimento, a historiadora que mudou o jeito de ver o quilombo",
+ "dia": "2026-12-24",
+ "personagem": "Beatriz Nascimento",
+ "fato_principal": "Historiadora que pesquisou o quilombo por cerca de duas décadas e escreveu e narrou o filme Ôrí (1989)",
+ "status": "aguardando validação do Washington (rodada de terça, 15/12/2026)",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 133,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Ela dedicou cerca de vinte anos ao estudo dos quilombos.",
+      "legenda": "Ela dedicou cerca de 20 anos ao estudo dos quilombos."
+     },
+     {
+      "fala": "Beatriz Nascimento.",
+      "legenda": "Beatriz Nascimento."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Nasceu em mil, novecentos e quarenta e dois, em Aracaju, Sergipe.",
+      "legenda": "Nasceu em 1942, em Aracaju, Sergipe."
+     },
+     {
+      "fala": "Aos sete anos, se mudou com a família para o subúrbio do Rio de Janeiro.",
+      "legenda": "Aos 7 anos, se mudou com a família para o subúrbio do Rio de Janeiro."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Formou-se em História em mil, novecentos e setenta e um e virou professora da rede pública.",
+      "legenda": "Formou-se em História em 1971 e virou professora da rede pública."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Defendeu o reconhecimento e a titulação das terras quilombolas.",
+      "legenda": "Defendeu o reconhecimento e a titulação das terras quilombolas."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e oitenta e nove, os textos e a voz dela conduziram o documentário Ôrí, sobre o movimento negro no Brasil.",
+      "legenda": "Em 1989, os textos e a voz dela conduziram o documentário Ôrí, sobre o movimento negro no Brasil."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Beatriz morreu em mil, novecentos e noventa e cinco, aos cinquenta e dois anos.",
+      "legenda": "Beatriz morreu em 1995, aos 52 anos."
+     },
+     {
+      "fala": "Em dois mil e vinte e um, recebeu o título de doutora honoris causa da Universidade Federal do Rio de Janeiro.",
+      "legenda": "Em 2021, recebeu o título de doutora honoris causa da Universidade Federal do Rio de Janeiro."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Histórias como a de Beatriz Nascimento você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Beatriz Nascimento você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 405,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Quilombo não é só um lugar do passado.",
+      "legenda": "Quilombo não é só um lugar do passado."
+     },
+     {
+      "fala": "É um jeito de viver, de se organizar e de resistir.",
+      "legenda": "É um jeito de viver, de se organizar e de resistir."
+     },
+     {
+      "fala": "Essa ideia tem uma autora: a historiadora Beatriz Nascimento.",
+      "legenda": "Essa ideia tem uma autora: a historiadora Beatriz Nascimento."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Maria Beatriz Nascimento nasceu em mil, novecentos e quarenta e dois, em Aracaju, Sergipe.",
+      "legenda": "Maria Beatriz Nascimento nasceu em 1942, em Aracaju, Sergipe."
+     },
+     {
+      "fala": "Era a oitava filha de Rubina e Francisco.",
+      "legenda": "Era a oitava filha de Rubina e Francisco."
+     },
+     {
+      "fala": "No fim de mil, novecentos e quarenta e nove, a família se mudou para Cordovil, no subúrbio do Rio de Janeiro.",
+      "legenda": "No fim de 1949, a família se mudou para Cordovil, no subúrbio do Rio de Janeiro."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Beatriz estudou História na Universidade Federal do Rio de Janeiro e se formou em mil, novecentos e setenta e um.",
+      "legenda": "Beatriz estudou História na Universidade Federal do Rio de Janeiro e se formou em 1971."
+     },
+     {
+      "fala": "Fez estágio de pesquisa no Arquivo Nacional e se especializou em História do Brasil.",
+      "legenda": "Fez estágio de pesquisa no Arquivo Nacional e se especializou em História do Brasil."
+     },
+     {
+      "fala": "Deu aula de História na rede estadual do Rio.",
+      "legenda": "Deu aula de História na rede estadual do Rio."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Nos anos mil, novecentos e setenta, ajudou a construir o movimento negro na universidade.",
+      "legenda": "Nos anos 1970, ajudou a construir o movimento negro na universidade."
+     },
+     {
+      "fala": "Em mil, novecentos e setenta e quatro, participou da criação do Grupo de Trabalho André Rebouças, na Universidade Federal Fluminense.",
+      "legenda": "Em 1974, participou da criação do Grupo de Trabalho André Rebouças, na Universidade Federal Fluminense."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e setenta e sete, na Universidade de São Paulo, apresentou a conferência Historiografia do quilombo.",
+      "legenda": "Em 1977, na Universidade de São Paulo, apresentou a conferência Historiografia do quilombo."
+     },
+     {
+      "fala": "Dois anos depois, foi a Angola conhecer territórios de antigos quilombos.",
+      "legenda": "Dois anos depois, foi a Angola conhecer territórios de antigos quilombos."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Foram cerca de vinte anos de pesquisa sobre o tema.",
+      "legenda": "Foram cerca de 20 anos de pesquisa sobre o tema."
+     },
+     {
+      "fala": "Para ela, o quilombo era também forma de organização e de resistência, e não só um fato do passado.",
+      "legenda": "Para ela, o quilombo era também forma de organização e de resistência, e não só um fato do passado."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Ela defendeu o reconhecimento e a titulação das terras quilombolas.",
+      "legenda": "Ela defendeu o reconhecimento e a titulação das terras quilombolas."
+     },
+     {
+      "fala": "E escreveu textos como O conceito de quilombo e a resistência cultural negra, de mil, novecentos e oitenta e cinco.",
+      "legenda": "E escreveu textos como O conceito de quilombo e a resistência cultural negra, de 1985."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e oitenta e nove, foi lançado o documentário Ôrí, dirigido por Raquel Gerber.",
+      "legenda": "Em 1989, foi lançado o documentário Ôrí, dirigido por Raquel Gerber."
+     },
+     {
+      "fala": "O filme acompanha os movimentos negros no Brasil entre mil, novecentos e setenta e sete e mil, novecentos e oitenta e oito.",
+      "legenda": "O filme acompanha os movimentos negros no Brasil entre 1977 e 1988."
+     },
+     {
+      "fala": "Os textos e a narração são de Beatriz, e o quilombo é o fio da história.",
+      "legenda": "Os textos e a narração são de Beatriz, e o quilombo é o fio da história."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "Beatriz também escreveu poemas, roteiros e ensaios.",
+      "legenda": "Beatriz também escreveu poemas, roteiros e ensaios."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Ela morreu em mil, novecentos e noventa e cinco, no Rio de Janeiro, aos cinquenta e dois anos.",
+      "legenda": "Ela morreu em 1995, no Rio de Janeiro, aos 52 anos."
+     }
+    ]
+   },
+   {
+    "id": "d11",
+    "frases": [
+     {
+      "fala": "O reconhecimento veio depois.",
+      "legenda": "O reconhecimento veio depois."
+     },
+     {
+      "fala": "Em dois mil e vinte e um, a Universidade Federal do Rio de Janeiro concedeu a ela o título de doutora honoris causa.",
+      "legenda": "Em 2021, a Universidade Federal do Rio de Janeiro concedeu a ela o título de doutora honoris causa."
+     },
+     {
+      "fala": "Em dois mil e vinte e três, um programa do governo federal de bolsas no exterior para cientistas negras, indígenas, quilombolas e ciganas passou a levar o nome dela.",
+      "legenda": "Em 2023, um programa do governo federal de bolsas no exterior para cientistas negras, indígenas, quilombolas e ciganas passou a levar o nome dela."
+     }
+    ]
+   },
+   {
+    "id": "d12",
+    "frases": [
+     {
+      "fala": "Beatriz Nascimento ensinou o Brasil a olhar para o quilombo com outros olhos.",
+      "legenda": "Beatriz Nascimento ensinou o Brasil a olhar para o quilombo com outros olhos."
+     },
+     {
+      "fala": "Como lugar de vida, de memória e de futuro.",
+      "legenda": "Como lugar de vida, de memória e de futuro."
+     }
+    ]
+   },
+   {
+    "id": "d13",
+    "frases": [
+     {
+      "fala": "Histórias como a de Beatriz Nascimento você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Beatriz Nascimento você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

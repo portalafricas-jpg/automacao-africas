@@ -1,0 +1,293 @@
+{
+ "episodio": "Milton Santos, o geógrafo negro que pensou o mundo a partir do Brasil",
+ "dia": "2026-12-28",
+ "personagem": "Milton Santos",
+ "fato_principal": "Geógrafo baiano (1926–2001), Prêmio Internacional de Geografia Vautrin Lud (1994), autor de Por uma outra globalização",
+ "status": "aguardando validação do Washington (rodada de terça, 15/12/2026)",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 145,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Ele ganhou o prêmio considerado o Nobel da geografia.",
+      "legenda": "Ele ganhou o prêmio considerado o Nobel da geografia."
+     },
+     {
+      "fala": "Milton Santos.",
+      "legenda": "Milton Santos."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Nasceu em mil, novecentos e vinte e seis, em Brotas de Macaúbas, na Bahia.",
+      "legenda": "Nasceu em 1926, em Brotas de Macaúbas, na Bahia."
+     },
+     {
+      "fala": "O avô dele tinha sido escravizado.",
+      "legenda": "O avô dele tinha sido escravizado."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Formou-se em Direito, mas escolheu a geografia.",
+      "legenda": "Formou-se em Direito, mas escolheu a geografia."
+     },
+     {
+      "fala": "Aos vinte e dois anos, já escrevia para o jornal A Tarde, de Salvador.",
+      "legenda": "Aos 22 anos, já escrevia para o jornal A Tarde, de Salvador."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Depois do golpe de mil, novecentos e sessenta e quatro, foi preso e partiu para o exílio.",
+      "legenda": "Depois do golpe de 1964, foi preso e partiu para o exílio."
+     },
+     {
+      "fala": "Foram treze anos ensinando na França, no Canadá, nos Estados Unidos, na Venezuela e na Tanzânia.",
+      "legenda": "Foram 13 anos ensinando na França, no Canadá, nos Estados Unidos, na Venezuela e na Tanzânia."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e noventa e quatro, recebeu o Prêmio Internacional de Geografia Vautrin Lud.",
+      "legenda": "Em 1994, recebeu o Prêmio Internacional de Geografia Vautrin Lud."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Escreveu mais de quarenta livros, como Por uma outra globalização.",
+      "legenda": "Escreveu mais de 40 livros, como Por uma outra globalização."
+     },
+     {
+      "fala": "Para ele, cada lugar é, à sua maneira, o mundo.",
+      "legenda": "Para ele, cada lugar é, à sua maneira, o mundo."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Milton Santos morreu em dois mil e um, aos setenta e cinco anos.",
+      "legenda": "Milton Santos morreu em 2001, aos 75 anos."
+     }
+    ]
+   },
+   {
+    "id": "b8",
+    "frases": [
+     {
+      "fala": "Histórias como a de Milton Santos você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Milton Santos você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 350,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Cada lugar é, à sua maneira, o mundo.",
+      "legenda": "Cada lugar é, à sua maneira, o mundo."
+     },
+     {
+      "fala": "A frase é de um geógrafo negro nascido no interior da Bahia, que ganhou o prêmio considerado o Nobel da geografia.",
+      "legenda": "A frase é de um geógrafo negro nascido no interior da Bahia, que ganhou o prêmio considerado o Nobel da geografia."
+     },
+     {
+      "fala": "Milton Santos.",
+      "legenda": "Milton Santos."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Milton Santos nasceu em mil, novecentos e vinte e seis, em Brotas de Macaúbas, na Chapada Diamantina.",
+      "legenda": "Milton Santos nasceu em 1926, em Brotas de Macaúbas, na Chapada Diamantina."
+     },
+     {
+      "fala": "O avô dele, por parte de pai, tinha sido escravizado.",
+      "legenda": "O avô dele, por parte de pai, tinha sido escravizado."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e quarenta e oito, formou-se em Direito na Universidade da Bahia, mas nunca exerceu a profissão.",
+      "legenda": "Em 1948, formou-se em Direito na Universidade da Bahia, mas nunca exerceu a profissão."
+     },
+     {
+      "fala": "O caminho dele era a geografia.",
+      "legenda": "O caminho dele era a geografia."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Aos vinte e dois anos, entrou para o jornal A Tarde, de Salvador, como correspondente na região do cacau.",
+      "legenda": "Aos 22 anos, entrou para o jornal A Tarde, de Salvador, como correspondente na região do cacau."
+     },
+     {
+      "fala": "Chegou a redator principal.",
+      "legenda": "Chegou a redator principal."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Fez doutorado em Geografia na Universidade de Estrasburgo, na França.",
+      "legenda": "Fez doutorado em Geografia na Universidade de Estrasburgo, na França."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e sessenta e quatro, veio o golpe militar.",
+      "legenda": "Em 1964, veio o golpe militar."
+     },
+     {
+      "fala": "Milton Santos foi preso em Salvador.",
+      "legenda": "Milton Santos foi preso em Salvador."
+     },
+     {
+      "fala": "No fim daquele ano, deixou o Brasil.",
+      "legenda": "No fim daquele ano, deixou o Brasil."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Foram treze anos de exílio.",
+      "legenda": "Foram 13 anos de exílio."
+     },
+     {
+      "fala": "Ele deu aula na França, no Canadá, nos Estados Unidos, na Venezuela e na Tanzânia, entre outros países.",
+      "legenda": "Ele deu aula na França, no Canadá, nos Estados Unidos, na Venezuela e na Tanzânia, entre outros países."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Voltou em mil, novecentos e setenta e sete.",
+      "legenda": "Voltou em 1977."
+     },
+     {
+      "fala": "Foi professor visitante no Rio de Janeiro e, a partir de mil, novecentos e oitenta e quatro, professor titular de Geografia da Universidade de São Paulo.",
+      "legenda": "Foi professor visitante no Rio de Janeiro e, a partir de 1984, professor titular de Geografia da Universidade de São Paulo."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e noventa e quatro, recebeu o Prêmio Internacional de Geografia Vautrin Lud.",
+      "legenda": "Em 1994, recebeu o Prêmio Internacional de Geografia Vautrin Lud."
+     },
+     {
+      "fala": "Foi a primeira vez que o prêmio foi para alguém cuja língua materna não era o inglês.",
+      "legenda": "Foi a primeira vez que o prêmio foi para alguém cuja língua materna não era o inglês."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Milton Santos escreveu mais de quarenta livros.",
+      "legenda": "Milton Santos escreveu mais de 40 livros."
+     },
+     {
+      "fala": "A natureza do espaço, de mil, novecentos e noventa e seis, ganhou o Prêmio Jabuti.",
+      "legenda": "A natureza do espaço, de 1996, ganhou o Prêmio Jabuti."
+     },
+     {
+      "fala": "Em Por uma outra globalização, de dois mil, ele mostrou que a globalização prometia integração, mas aprofundava as desigualdades.",
+      "legenda": "Em Por uma outra globalização, de 2000, ele mostrou que a globalização prometia integração, mas aprofundava as desigualdades."
+     }
+    ]
+   },
+   {
+    "id": "d11",
+    "frases": [
+     {
+      "fala": "Recebeu mais de uma dezena de títulos de doutor honoris causa, no Brasil e no exterior.",
+      "legenda": "Recebeu mais de uma dezena de títulos de doutor honoris causa, no Brasil e no exterior."
+     }
+    ]
+   },
+   {
+    "id": "d12",
+    "frases": [
+     {
+      "fala": "Milton Santos morreu em dois mil e um, em São Paulo, aos setenta e cinco anos.",
+      "legenda": "Milton Santos morreu em 2001, em São Paulo, aos 75 anos."
+     }
+    ]
+   },
+   {
+    "id": "d13",
+    "frases": [
+     {
+      "fala": "Em dois mil e vinte e seis, o centenário do nascimento dele foi lembrado em homenagens e seminários pelo país.",
+      "legenda": "Em 2026, o centenário do nascimento dele foi lembrado em homenagens e seminários pelo país."
+     },
+     {
+      "fala": "O pensamento dele continua ajudando a entender o Brasil a partir de quem vive nos lugares.",
+      "legenda": "O pensamento dele continua ajudando a entender o Brasil a partir de quem vive nos lugares."
+     }
+    ]
+   },
+   {
+    "id": "d14",
+    "frases": [
+     {
+      "fala": "Histórias como a de Milton Santos você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Milton Santos você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

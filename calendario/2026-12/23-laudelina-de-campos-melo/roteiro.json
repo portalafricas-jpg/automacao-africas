@@ -1,0 +1,280 @@
+{
+ "episodio": "Laudelina de Campos Melo, a pioneira dos direitos das trabalhadoras domésticas",
+ "dia": "2026-12-23",
+ "personagem": "Laudelina de Campos Melo",
+ "fato_principal": "Fundou em Santos, em 1936, a primeira associação de trabalhadoras domésticas do Brasil",
+ "status": "aguardando validação do Washington (rodada de terça, 15/12/2026)",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 169,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Ela começou a trabalhar aos sete anos.",
+      "legenda": "Ela começou a trabalhar aos 7 anos."
+     },
+     {
+      "fala": "E fundou a primeira associação de trabalhadoras domésticas do Brasil.",
+      "legenda": "E fundou a primeira associação de trabalhadoras domésticas do Brasil."
+     },
+     {
+      "fala": "Laudelina de Campos Melo.",
+      "legenda": "Laudelina de Campos Melo."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "Nasceu em mil, novecentos e quatro, em Poços de Caldas, Minas Gerais.",
+      "legenda": "Nasceu em 1904, em Poços de Caldas, Minas Gerais."
+     },
+     {
+      "fala": "Aos dezesseis anos, já presidia um clube que reunia a população negra da cidade.",
+      "legenda": "Aos 16 anos, já presidia um clube que reunia a população negra da cidade."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e trinta e seis, em Santos, criou a associação das trabalhadoras domésticas, a primeira do país.",
+      "legenda": "Em 1936, em Santos, criou a associação das trabalhadoras domésticas, a primeira do país."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Militou na Frente Negra Brasileira.",
+      "legenda": "Militou na Frente Negra Brasileira."
+     },
+     {
+      "fala": "A associação foi fechada no Estado Novo e voltou a funcionar em mil, novecentos e quarenta e seis.",
+      "legenda": "A associação foi fechada no Estado Novo e voltou a funcionar em 1946."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Em Campinas, Laudelina organizou as domésticas de novo.",
+      "legenda": "Em Campinas, Laudelina organizou as domésticas de novo."
+     },
+     {
+      "fala": "Em mil, novecentos e oitenta e oito, a associação virou sindicato.",
+      "legenda": "Em 1988, a associação virou sindicato."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Ela deixou a própria casa para o sindicato, até enquanto existisse a última doméstica empregada no Brasil.",
+      "legenda": "Ela deixou a própria casa para o sindicato, até enquanto existisse a última doméstica empregada no Brasil."
+     },
+     {
+      "fala": "Morreu em mil, novecentos e noventa e um, aos oitenta e seis anos.",
+      "legenda": "Morreu em 1991, aos 86 anos."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Em dois mil e vinte e três, entrou para o Livro dos Heróis e Heroínas da Pátria.",
+      "legenda": "Em 2023, entrou para o Livro dos Heróis e Heroínas da Pátria."
+     }
+    ]
+   },
+   {
+    "id": "b8",
+    "frases": [
+     {
+      "fala": "Histórias como a de Laudelina de Campos Melo você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Laudelina de Campos Melo você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 341,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Muito antes de as trabalhadoras domésticas terem direitos garantidos em lei, uma mulher negra decidiu organizá-las.",
+      "legenda": "Muito antes de as trabalhadoras domésticas terem direitos garantidos em lei, uma mulher negra decidiu organizá-las."
+     },
+     {
+      "fala": "O nome dela: Laudelina de Campos Melo.",
+      "legenda": "O nome dela: Laudelina de Campos Melo."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Laudelina nasceu em mil, novecentos e quatro, em Poços de Caldas, no sul de Minas Gerais.",
+      "legenda": "Laudelina nasceu em 1904, em Poços de Caldas, no sul de Minas Gerais."
+     },
+     {
+      "fala": "Começou a trabalhar aos sete anos e deixou a escola para cuidar dos irmãos enquanto a mãe trabalhava.",
+      "legenda": "Começou a trabalhar aos 7 anos e deixou a escola para cuidar dos irmãos enquanto a mãe trabalhava."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Muito jovem, já era liderança.",
+      "legenda": "Muito jovem, já era liderança."
+     },
+     {
+      "fala": "Aos dezesseis anos, foi eleita presidente do Clube treze de Maio, que promovia lazer e cultura para a população negra da cidade.",
+      "legenda": "Aos 16 anos, foi eleita presidente do Clube 13 de Maio, que promovia lazer e cultura para a população negra da cidade."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e trinta e seis, em Santos, no litoral de São Paulo, Laudelina fundou a primeira associação de trabalhadoras domésticas do país.",
+      "legenda": "Em 1936, em Santos, no litoral de São Paulo, Laudelina fundou a primeira associação de trabalhadoras domésticas do país."
+     },
+     {
+      "fala": "Nos anos mil, novecentos e trinta, também militou na Frente Negra Brasileira e entrou para o Partido Comunista Brasileiro.",
+      "legenda": "Nos anos 1930, também militou na Frente Negra Brasileira e entrou para o Partido Comunista Brasileiro."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "A associação foi fechada durante o Estado Novo, o governo de Getúlio Vargas.",
+      "legenda": "A associação foi fechada durante o Estado Novo, o governo de Getúlio Vargas."
+     },
+     {
+      "fala": "Voltou a funcionar em mil, novecentos e quarenta e seis.",
+      "legenda": "Voltou a funcionar em 1946."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e cinquenta e cinco, Laudelina se mudou para Campinas.",
+      "legenda": "Em 1955, Laudelina se mudou para Campinas."
+     },
+     {
+      "fala": "Ali, participou do movimento negro e do Teatro Experimental do Negro.",
+      "legenda": "Ali, participou do movimento negro e do Teatro Experimental do Negro."
+     },
+     {
+      "fala": "Criou uma escola de dança, a Escola de Bailados Santa Efigênia, e organizou o Baile Pérola Negra.",
+      "legenda": "Criou uma escola de dança, a Escola de Bailados Santa Efigênia, e organizou o Baile Pérola Negra."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e sessenta e um, nasceu em Campinas a associação beneficente das empregadas domésticas.",
+      "legenda": "Em 1961, nasceu em Campinas a associação beneficente das empregadas domésticas."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Em mil, novecentos e oitenta e oito, a associação virou o Sindicato das Empregadas Domésticas.",
+      "legenda": "Em 1988, a associação virou o Sindicato das Empregadas Domésticas."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "Laudelina deixou a casa onde morava, em Campinas, para o sindicato.",
+      "legenda": "Laudelina deixou a casa onde morava, em Campinas, para o sindicato."
+     },
+     {
+      "fala": "Até enquanto existir a última doméstica empregada do Brasil, como ela quis.",
+      "legenda": "Até enquanto existir a última doméstica empregada do Brasil, como ela quis."
+     },
+     {
+      "fala": "A casa é a sede do sindicato.",
+      "legenda": "A casa é a sede do sindicato."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Laudelina de Campos Melo morreu em mil, novecentos e noventa e um, em Campinas, aos oitenta e seis anos.",
+      "legenda": "Laudelina de Campos Melo morreu em 1991, em Campinas, aos 86 anos."
+     },
+     {
+      "fala": "Em dois mil e cinco, recebeu depois da morte a Ordem do Mérito do Trabalho.",
+      "legenda": "Em 2005, recebeu depois da morte a Ordem do Mérito do Trabalho."
+     }
+    ]
+   },
+   {
+    "id": "d11",
+    "frases": [
+     {
+      "fala": "Em dois mil e vinte e três, uma lei federal inscreveu o nome dela no Livro dos Heróis e Heroínas da Pátria, em Brasília.",
+      "legenda": "Em 2023, uma lei federal inscreveu o nome dela no Livro dos Heróis e Heroínas da Pátria, em Brasília."
+     }
+    ]
+   },
+   {
+    "id": "d12",
+    "frases": [
+     {
+      "fala": "Cada direito das trabalhadoras domésticas tem um começo.",
+      "legenda": "Cada direito das trabalhadoras domésticas tem um começo."
+     },
+     {
+      "fala": "E esse começo tem o nome de uma mulher negra.",
+      "legenda": "E esse começo tem o nome de uma mulher negra."
+     }
+    ]
+   },
+   {
+    "id": "d13",
+    "frases": [
+     {
+      "fala": "Histórias como a de Laudelina de Campos Melo você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Laudelina de Campos Melo você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

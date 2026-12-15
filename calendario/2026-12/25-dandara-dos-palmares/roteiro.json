@@ -1,0 +1,255 @@
+{
+ "episodio": "Dandara dos Palmares, símbolo da resistência negra",
+ "dia": "2026-12-25",
+ "personagem": "Dandara dos Palmares",
+ "fato_principal": "Símbolo da resistência de Palmares; nome inscrito no Livro dos Heróis e Heroínas da Pátria em 2019",
+ "status": "aguardando validação do Washington (rodada de terça, 15/12/2026)",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 131,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "Ela é um dos maiores símbolos da resistência negra no Brasil.",
+      "legenda": "Ela é um dos maiores símbolos da resistência negra no Brasil."
+     },
+     {
+      "fala": "Dandara dos Palmares.",
+      "legenda": "Dandara dos Palmares."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "A tradição conta que viveu no Quilombo dos Palmares, ao lado de Zumbi.",
+      "legenda": "A tradição conta que viveu no Quilombo dos Palmares, ao lado de Zumbi."
+     },
+     {
+      "fala": "Guerreira e estrategista, ajudava a planejar a defesa do quilombo.",
+      "legenda": "Guerreira e estrategista, ajudava a planejar a defesa do quilombo."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Em mil, seiscentos e setenta e oito, segundo os relatos, Dandara e Zumbi recusaram o acordo de paz que Ganga-Zumba fez com a Coroa portuguesa.",
+      "legenda": "Em 1678, segundo os relatos, Dandara e Zumbi recusaram o acordo de paz que Ganga-Zumba fez com a Coroa portuguesa."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Na queda de Palmares, em mil, seiscentos e noventa e quatro, a tradição diz que ela preferiu morrer a voltar à escravidão.",
+      "legenda": "Na queda de Palmares, em 1694, a tradição diz que ela preferiu morrer a voltar à escravidão."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Historiadores debatem se existem documentos sobre Dandara.",
+      "legenda": "Historiadores debatem se existem documentos sobre Dandara."
+     },
+     {
+      "fala": "Mas a memória negra nunca deixou o nome dela sumir.",
+      "legenda": "Mas a memória negra nunca deixou o nome dela sumir."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Em dois mil e dezenove, uma lei inscreveu Dandara no Livro dos Heróis e Heroínas da Pátria.",
+      "legenda": "Em 2019, uma lei inscreveu Dandara no Livro dos Heróis e Heroínas da Pátria."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Histórias como a de Dandara dos Palmares você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Dandara dos Palmares você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 320,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Ninguém sabe como era o rosto dela.",
+      "legenda": "Ninguém sabe como era o rosto dela."
+     },
+     {
+      "fala": "Não há data de nascimento, nem retrato, nem certidão.",
+      "legenda": "Não há data de nascimento, nem retrato, nem certidão."
+     },
+     {
+      "fala": "Mesmo assim, o nome dela atravessou mais de trezentos anos: Dandara dos Palmares.",
+      "legenda": "Mesmo assim, o nome dela atravessou mais de 300 anos: Dandara dos Palmares."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "A tradição conta que Dandara viveu no Quilombo dos Palmares, como companheira de Zumbi dos Palmares.",
+      "legenda": "A tradição conta que Dandara viveu no Quilombo dos Palmares, como companheira de Zumbi dos Palmares."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "A Fundação Palmares a descreve como guerreira do período colonial, que resistiu no quilombo.",
+      "legenda": "A Fundação Palmares a descreve como guerreira do período colonial, que resistiu no quilombo."
+     },
+     {
+      "fala": "Ela e Zumbi teriam tido três filhos.",
+      "legenda": "Ela e Zumbi teriam tido três filhos."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Os relatos dizem que Dandara empunhava armas e era estrategista.",
+      "legenda": "Os relatos dizem que Dandara empunhava armas e era estrategista."
+     },
+     {
+      "fala": "Ajudava Zumbi nos planos de defesa contra as tropas que tentavam destruir Palmares.",
+      "legenda": "Ajudava Zumbi nos planos de defesa contra as tropas que tentavam destruir Palmares."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Em mil, seiscentos e setenta e oito, o líder Ganga-Zumba fez um acordo de paz com a Coroa portuguesa.",
+      "legenda": "Em 1678, o líder Ganga-Zumba fez um acordo de paz com a Coroa portuguesa."
+     },
+     {
+      "fala": "Segundo os relatos, Dandara e Zumbi recusaram o acordo e assumiram a liderança da resistência.",
+      "legenda": "Segundo os relatos, Dandara e Zumbi recusaram o acordo e assumiram a liderança da resistência."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "Em mil, seiscentos e noventa e quatro, a tropa de Domingos Jorge Velho atacou e destruiu Palmares.",
+      "legenda": "Em 1694, a tropa de Domingos Jorge Velho atacou e destruiu Palmares."
+     },
+     {
+      "fala": "A tradição conta que Dandara foi cercada e preferiu morrer a voltar à escravidão.",
+      "legenda": "A tradição conta que Dandara foi cercada e preferiu morrer a voltar à escravidão."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Aqui entra uma pergunta que a história ainda discute.",
+      "legenda": "Aqui entra uma pergunta que a história ainda discute."
+     },
+     {
+      "fala": "Muitos historiadores dizem que não há documentos da época que citem Dandara.",
+      "legenda": "Muitos historiadores dizem que não há documentos da época que citem Dandara."
+     },
+     {
+      "fala": "Uma das hipóteses é que o nome tenha ganhado força a partir de um romance de mil, novecentos e sessenta e dois.",
+      "legenda": "Uma das hipóteses é que o nome tenha ganhado força a partir de um romance de 1962."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "Outros pesquisadores lembram que a falta de registro não prova que ela não existiu.",
+      "legenda": "Outros pesquisadores lembram que a falta de registro não prova que ela não existiu."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "O que ninguém discute é o lugar que Dandara ocupa na memória negra.",
+      "legenda": "O que ninguém discute é o lugar que Dandara ocupa na memória negra."
+     },
+     {
+      "fala": "Ela virou símbolo da força das mulheres que lutaram pela liberdade.",
+      "legenda": "Ela virou símbolo da força das mulheres que lutaram pela liberdade."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Em dois mil e dezenove, uma lei federal inscreveu o nome de Dandara no Livro dos Heróis e Heroínas da Pátria, em Brasília.",
+      "legenda": "Em 2019, uma lei federal inscreveu o nome de Dandara no Livro dos Heróis e Heroínas da Pátria, em Brasília."
+     },
+     {
+      "fala": "Na mesma lei, entrou também Luiza Mahin.",
+      "legenda": "Na mesma lei, entrou também Luiza Mahin."
+     }
+    ]
+   },
+   {
+    "id": "d11",
+    "frases": [
+     {
+      "fala": "Em dois mil e vinte e seis, Dandara ganhou um busto em Padre Miguel, no Rio de Janeiro, a poucos metros do busto de Zumbi.",
+      "legenda": "Em 2026, Dandara ganhou um busto em Padre Miguel, no Rio de Janeiro, a poucos metros do busto de Zumbi."
+     }
+    ]
+   },
+   {
+    "id": "d12",
+    "frases": [
+     {
+      "fala": "Lenda ou história, Dandara é a lembrança de que a liberdade também foi conquistada por mulheres negras.",
+      "legenda": "Lenda ou história, Dandara é a lembrança de que a liberdade também foi conquistada por mulheres negras."
+     }
+    ]
+   },
+   {
+    "id": "d13",
+    "frases": [
+     {
+      "fala": "Histórias como a de Dandara dos Palmares você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Dandara dos Palmares você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}

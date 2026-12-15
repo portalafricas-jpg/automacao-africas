@@ -1,0 +1,295 @@
+{
+ "episodio": "Tereza de Benguela, a rainha do Quilombo do Quariterê",
+ "dia": "2026-12-22",
+ "personagem": "Tereza de Benguela",
+ "fato_principal": "Liderou o Quilombo do Quariterê (Mato Grosso) por cerca de duas décadas, até 1770, com um parlamento de conselheiros",
+ "status": "aguardando validação do Washington (rodada de terça, 15/12/2026)",
+ "aprovado": false,
+ "aprovado_em": null,
+ "voz": "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme e pausado, tom de documentário",
+ "regras": "Sem siglas nem abreviações; todo número diz o que conta; nada de 'hoje' nem data do dia; anos históricos podem.",
+ "curto": {
+  "formato": "vertical 9:16, cerca de 1 minuto",
+  "palavras": 153,
+  "blocos": [
+   {
+    "id": "b1",
+    "frases": [
+     {
+      "fala": "No século dezoito, uma mulher africana escravizada se tornou rainha de um quilombo no coração do Brasil.",
+      "legenda": "No século 18, uma mulher africana escravizada se tornou rainha de um quilombo no coração do Brasil."
+     },
+     {
+      "fala": "Tereza de Benguela.",
+      "legenda": "Tereza de Benguela."
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "frases": [
+     {
+      "fala": "O nome vem de Benguela, porto de Angola por onde ela provavelmente foi trazida.",
+      "legenda": "O nome vem de Benguela, porto de Angola por onde ela provavelmente foi trazida."
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "frases": [
+     {
+      "fala": "Tereza era companheira de José Piolho, líder do Quilombo do Quariterê, no Vale do Guaporé, em Mato Grosso.",
+      "legenda": "Tereza era companheira de José Piolho, líder do Quilombo do Quariterê, no Vale do Guaporé, em Mato Grosso."
+     },
+     {
+      "fala": "Quando ele morreu, ela assumiu o comando.",
+      "legenda": "Quando ele morreu, ela assumiu o comando."
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "frases": [
+     {
+      "fala": "Por cerca de vinte anos, governou com um parlamento: conselheiros se reuniam em dias marcados, sob a presidência da rainha.",
+      "legenda": "Por cerca de 20 anos, governou com um parlamento: conselheiros se reuniam em dias marcados, sob a presidência da rainha."
+     }
+    ]
+   },
+   {
+    "id": "b5",
+    "frases": [
+     {
+      "fala": "Negros e indígenas plantavam milho, feijão, mandioca e algodão, e teciam o próprio pano.",
+      "legenda": "Negros e indígenas plantavam milho, feijão, mandioca e algodão, e teciam o próprio pano."
+     }
+    ]
+   },
+   {
+    "id": "b6",
+    "frases": [
+     {
+      "fala": "Em mil, setecentos e setenta, uma expedição colonial destruiu o quilombo.",
+      "legenda": "Em 1770, uma expedição colonial destruiu o quilombo."
+     },
+     {
+      "fala": "Tereza foi capturada. Como ela morreu, a história não esclareceu.",
+      "legenda": "Tereza foi capturada. Como ela morreu, a história não esclareceu."
+     }
+    ]
+   },
+   {
+    "id": "b7",
+    "frases": [
+     {
+      "fala": "Desde dois mil e catorze, uma lei federal faz do vinte e cinco de julho o Dia Nacional de Tereza de Benguela e da Mulher Negra.",
+      "legenda": "Desde 2014, uma lei federal faz do 25 de julho o Dia Nacional de Tereza de Benguela e da Mulher Negra."
+     }
+    ]
+   },
+   {
+    "id": "b8",
+    "frases": [
+     {
+      "fala": "Histórias como a de Tereza de Benguela você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Tereza de Benguela você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ },
+ "completo": {
+  "formato": "deitado 16:9, de 3 a 4 minutos",
+  "palavras": 398,
+  "blocos": [
+   {
+    "id": "d1",
+    "frases": [
+     {
+      "fala": "Na fronteira do Brasil com a Bolívia, no século dezoito, um quilombo era governado por uma rainha.",
+      "legenda": "Na fronteira do Brasil com a Bolívia, no século 18, um quilombo era governado por uma rainha."
+     },
+     {
+      "fala": "E as decisões eram tomadas em parlamento.",
+      "legenda": "E as decisões eram tomadas em parlamento."
+     },
+     {
+      "fala": "O nome dela: Tereza de Benguela.",
+      "legenda": "O nome dela: Tereza de Benguela."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "frases": [
+     {
+      "fala": "Tereza era africana e foi escravizada.",
+      "legenda": "Tereza era africana e foi escravizada."
+     },
+     {
+      "fala": "O nome vem de Benguela, porto de Angola por onde ela provavelmente foi trazida ao Brasil.",
+      "legenda": "O nome vem de Benguela, porto de Angola por onde ela provavelmente foi trazida ao Brasil."
+     },
+     {
+      "fala": "Não se sabe a data do nascimento dela.",
+      "legenda": "Não se sabe a data do nascimento dela."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "frases": [
+     {
+      "fala": "Os primeiros registros do Quilombo do Quariterê são de mil, setecentos e quarenta e oito.",
+      "legenda": "Os primeiros registros do Quilombo do Quariterê são de 1748."
+     },
+     {
+      "fala": "Ele ficava no Vale do Guaporé, perto de Vila Bela da Santíssima Trindade, em Mato Grosso.",
+      "legenda": "Ele ficava no Vale do Guaporé, perto de Vila Bela da Santíssima Trindade, em Mato Grosso."
+     },
+     {
+      "fala": "Também era chamado de Quilombo do Piolho, por causa de José Piolho, o líder e companheiro de Tereza.",
+      "legenda": "Também era chamado de Quilombo do Piolho, por causa de José Piolho, o líder e companheiro de Tereza."
+     }
+    ]
+   },
+   {
+    "id": "d4",
+    "frases": [
+     {
+      "fala": "Quando José Piolho morreu, Tereza assumiu a liderança.",
+      "legenda": "Quando José Piolho morreu, Tereza assumiu a liderança."
+     },
+     {
+      "fala": "E ficou à frente do quilombo por cerca de duas décadas.",
+      "legenda": "E ficou à frente do quilombo por cerca de duas décadas."
+     }
+    ]
+   },
+   {
+    "id": "d5",
+    "frases": [
+     {
+      "fala": "Os Anais de Vila Bela, de mil, setecentos e setenta, contam como era o governo.",
+      "legenda": "Os Anais de Vila Bela, de 1770, contam como era o governo."
+     },
+     {
+      "fala": "O quilombo era dirigido a modo de parlamento.",
+      "legenda": "O quilombo era dirigido a modo de parlamento."
+     },
+     {
+      "fala": "Os conselheiros se reuniam em dias marcados, e quem presidia as reuniões era a rainha.",
+      "legenda": "Os conselheiros se reuniam em dias marcados, e quem presidia as reuniões era a rainha."
+     }
+    ]
+   },
+   {
+    "id": "d6",
+    "frases": [
+     {
+      "fala": "No Quariterê viviam negros e indígenas.",
+      "legenda": "No Quariterê viviam negros e indígenas."
+     },
+     {
+      "fala": "Eles plantavam algodão, milho, feijão, mandioca e banana, e vendiam o que sobrava.",
+      "legenda": "Eles plantavam algodão, milho, feijão, mandioca e banana, e vendiam o que sobrava."
+     },
+     {
+      "fala": "Com o algodão, faziam os próprios tecidos.",
+      "legenda": "Com o algodão, faziam os próprios tecidos."
+     },
+     {
+      "fala": "Para se defender, usavam armas trocadas ou tomadas das vilas próximas.",
+      "legenda": "Para se defender, usavam armas trocadas ou tomadas das vilas próximas."
+     }
+    ]
+   },
+   {
+    "id": "d7",
+    "frases": [
+     {
+      "fala": "Em mil, setecentos e setenta, uma expedição colonial atacou o quilombo.",
+      "legenda": "Em 1770, uma expedição colonial atacou o quilombo."
+     },
+     {
+      "fala": "Cerca de cem pessoas, negras e indígenas, foram presas.",
+      "legenda": "Cerca de 100 pessoas, negras e indígenas, foram presas."
+     },
+     {
+      "fala": "Tereza foi capturada.",
+      "legenda": "Tereza foi capturada."
+     },
+     {
+      "fala": "Como ela morreu, ninguém sabe ao certo: as versões dos historiadores não batem.",
+      "legenda": "Como ela morreu, ninguém sabe ao certo: as versões dos historiadores não batem."
+     }
+    ]
+   },
+   {
+    "id": "d8",
+    "frases": [
+     {
+      "fala": "O quilombo resistiu.",
+      "legenda": "O quilombo resistiu."
+     },
+     {
+      "fala": "Cerca de vinte e cinco anos depois, uma nova expedição ainda encontrou moradores e prendeu cinquenta e quatro pessoas.",
+      "legenda": "Cerca de 25 anos depois, uma nova expedição ainda encontrou moradores e prendeu 54 pessoas."
+     }
+    ]
+   },
+   {
+    "id": "d9",
+    "frases": [
+     {
+      "fala": "A memória de Tereza atravessou os séculos.",
+      "legenda": "A memória de Tereza atravessou os séculos."
+     },
+     {
+      "fala": "Em mil, novecentos e noventa e quatro, ela foi enredo da escola de samba Unidos do Viradouro, no Carnaval do Rio de Janeiro.",
+      "legenda": "Em 1994, ela foi enredo da escola de samba Unidos do Viradouro, no Carnaval do Rio de Janeiro."
+     },
+     {
+      "fala": "Na Câmara dos Deputados, em Brasília, um corredor de acesso ao plenário leva o nome dela.",
+      "legenda": "Na Câmara dos Deputados, em Brasília, um corredor de acesso ao plenário leva o nome dela."
+     }
+    ]
+   },
+   {
+    "id": "d10",
+    "frases": [
+     {
+      "fala": "Em dois mil e catorze, uma lei federal criou o Dia Nacional de Tereza de Benguela e da Mulher Negra, comemorado em vinte e cinco de julho.",
+      "legenda": "Em 2014, uma lei federal criou o Dia Nacional de Tereza de Benguela e da Mulher Negra, comemorado em 25 de julho."
+     },
+     {
+      "fala": "A data é a mesma do Dia da Mulher Afro-Latino-Americana e Caribenha, criado em mil, novecentos e noventa e dois por mulheres negras de toda a região.",
+      "legenda": "A data é a mesma do Dia da Mulher Afro-Latino-Americana e Caribenha, criado em 1992 por mulheres negras de toda a região."
+     }
+    ]
+   },
+   {
+    "id": "d11",
+    "frases": [
+     {
+      "fala": "Tereza de Benguela governou com conselho, plantou, teceu e defendeu a liberdade de quem chegava ao quilombo.",
+      "legenda": "Tereza de Benguela governou com conselho, plantou, teceu e defendeu a liberdade de quem chegava ao quilombo."
+     },
+     {
+      "fala": "Uma rainha negra no coração do Brasil.",
+      "legenda": "Uma rainha negra no coração do Brasil."
+     }
+    ]
+   },
+   {
+    "id": "d12",
+    "frases": [
+     {
+      "fala": "Histórias como a de Tereza de Benguela você encontra no aplicativo Áfricas Play.",
+      "legenda": "Histórias como a de Tereza de Benguela você encontra no aplicativo Áfricas Play."
+     }
+    ]
+   }
+  ]
+ }
+}
