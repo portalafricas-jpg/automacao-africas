@@ -1693,5 +1693,25 @@
   "em": "2026-12-15T06:07:47-03:00",
   "acao": "ignorar",
   "de": "em@em1.cloudflare.com"
+ },
+ "1884639834687644331": {
+  "em": "2026-12-15T08:07:52-03:00",
+  "acao": "ignorar",
+  "de": "email@mail.nbcnews.com"
+ },
+ "1884637958479363826": {
+  "em": "2026-12-15T08:07:56-03:00",
+  "acao": "an:nao_relevante",
+  "de": "imprensa@comunicacao.sp.gov.br"
+ },
+ "1884638250180249274": {
+  "em": "2026-12-15T08:07:58-03:00",
+  "acao": "ignorado",
+  "de": "imprensa@comunicacao.sp.gov.br"
+ },
+ "1884639278577937192": {
+  "em": "2026-12-15T08:08:01-03:00",
+  "acao": "ignorar",
+  "de": "brasis@substack.com"
  }
 }
