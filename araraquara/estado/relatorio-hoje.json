@@ -2032,14 +2032,30 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusa: a matéria é sobre decisão interna do Conselho Deliberativo do Corinthians (orçamento e metas de vendas de jogadores), que é política interna do clube, classificada como nota 0 pela linha edito"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Gelson Pereira Ramos, de 45 anos, morre em atropelamento na Souza Naves",
+   "fonte": "Busca Ibitinga",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Morte em atropelamento dentro de Araraquara (Souza Naves). Acidente dentro da cidade vai para cotidiano, mas como o título traz atropelamento com morte, o fato é de grave acidente urbano; fica"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Gelson Pereira Ramos, de 45 anos, morre em atropelamento na Souza Naves",
+   "fonte": "Busca Ibitinga",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada. O fato aconteceu em Ponta Grossa (PR), fora da região de governo de Araraquara e sem ligação direta com a cidade. Pela régua, notícia de outra cidade só entra se for tragédia, mas a regra pa"
   }
  ],
  "resumo": {
   "nota baixa": 99,
-  "na fila": 43,
+  "na fila": 44,
   "publicada": 28,
   "repetida": 64,
-  "recusada pelo redator": 10,
+  "recusada pelo redator": 11,
   "recusada": 2,
   "não abriu": 6,
   "sem foto": 2
