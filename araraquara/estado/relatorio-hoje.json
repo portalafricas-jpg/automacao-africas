@@ -384,14 +384,96 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "1: Apresentação de ballet de escola de dança de Araraquara sem data, horário, local ou entrada gratuita informados; sem informação útil suficiente para o leitor."
+  },
+  {
+   "hora": "10:17",
+   "titulo": "Homem reage a tentativa de roubo no Monte Carlo, em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Sorocaba divulga atrações do Natal no Centro até o dia 21",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sorocaba não está na região de governo de Araraquara nem é cidade vizinha de interesse; notícia comum de outra cidade sem efeito para o morador de Araraquara."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DA SRA. ANDRÉIA CRISTINA MARTINS DE GODOY.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Ferroviária valoriza decisão na Fonte e mira vantagem fora para decidir título em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Resultado/pós-jogo da Ferroviária, com a decisão do título em Araraquara; esporte local de grande relevância."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Santos recebe investida de quatro clubes e prepara saída de Moisés",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: bastidor de contratação e saída de jogador fora da régua (sem próximo jogo, resultado ou contratação concretizada)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Fluminense recebe sondagens por Martinelli, mas não facilitará saída",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense não é um dos quatro grandes de São Paulo; sondagem por volante sem relação com Araraquara."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Falecimento de Shoiti Watanabe, aos 90 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "SERVIÇO PROGRAMADO NO RESERVATÓRIO R-01 DA ETA FONTE (16/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço programado do DAAE Araraquara no reservatório da ETA Fonte no dia 16/12: serviço útil e com prazo, da autarquia municipal de Araraquara, que entra sempre."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "SERVIÇO PROGRAMADO NO RESERVATÓRIO R-01 DA ETA FONTE (16/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Ferroviária valoriza decisão na Fonte e mira vantagem fora para decidir título em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
   }
  ],
  "resumo": {
-  "nota baixa": 24,
-  "repetida": 12,
-  "na fila": 6,
+  "nota baixa": 29,
+  "repetida": 13,
+  "na fila": 8,
   "não abriu": 3,
   "publicada": 2,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "recusada": 1,
+  "sem foto": 1
  }
 }
