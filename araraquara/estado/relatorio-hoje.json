@@ -1280,15 +1280,63 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Atleta de Araraquara é campeã sul-americana sub-18"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Na zona rural: Caminhão roubado por criminosos armados em Jaboticabal é localizado em canavial próximo a Taquaritinga",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Crime (roubo armado de caminhão) em Jaboticabal, cidade fora da região de governo de Araraquara e fora da lista de tragédias; localização em canavial perto de Taquaritinga é o único vínculo, sem ef"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Corinthians solicita na Justiça a queda da liminar dada a Yuri Alberto",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians, um dos quatro grandes: notícia de liminar e situação de jogador (agente livre) é bastidor e disputa jurídica interna do clube, sem data, escalação ou resultado de jogo; pela régua"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Avião militar C-390 Millennium faz primeiro voo no interior de SP e marca avanço de programa europeu",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional/internacional sobre avião militar C-390 e programa europeu, sem vínculo direto com Araraquara e região; a menção ao interior de SP não traz efeito para o morador."
+  },
+  {
+   "hora": "18:03",
+   "titulo": "15/12/2026 - Confraternização reúne grupos da Saúde em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Câmara/prefeitura de Cândido Rodrigues: confraternização de grupos da Saúde é protocolar e institucional, sem serviço ou informação útil ao morador; homenagem/evento interno fica entre 0 e 4 p"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "15/12/2026 - Curso de Gestantes é concluído com entrega de kits para futuras mães em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Prefeitura de Cândido Rodrigues: curso de gestantes concluído com entrega de kits. É saúde e tem alguma utilidade, mas é matéria de encerramento de atividade já concluída, sem prazo nem serviço abe"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "15/12/2026 - Confraternização reúne grupos da Saúde em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Confraternização de grupos de saúde em Cândido Rodrigues (cidade da região de Araraquara). Trata-se de evento interno de convivência sem informação útil ao leitor (sem data do evento, horário, local o"
   }
  ],
  "resumo": {
-  "nota baixa": 98,
+  "nota baixa": 101,
   "repetida": 23,
-  "na fila": 19,
+  "na fila": 21,
   "não abriu": 4,
   "publicada": 10,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 4,
   "recusada": 1,
   "sem foto": 2
  }
