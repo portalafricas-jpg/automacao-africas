@@ -1150,5 +1150,21 @@
   "busca": "\"Manu Bahtidão\"",
   "grupo": 3,
   "auto": "2026-12-15"
+ },
+ {
+  "nome": "Busca - TOKIODK",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"TOKIODK\"",
+  "grupo": 1,
+  "auto": "2026-12-15"
+ },
+ {
+  "nome": "Busca - Pabllo Vittar",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Pabllo Vittar\"",
+  "grupo": 0,
+  "auto": "2026-12-15"
  }
 ]
