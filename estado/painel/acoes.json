@@ -293,5 +293,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 23h52 (materias/2026-12-14-grupo-revelacao-canta-na-feijoada-dos-brahmeiros-em.json)",
   "em": "14/12/2026 23:22"
+ },
+ {
+  "id": "auto-quando-danca-um-baoba-homenageia-mercedes-baptista",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/quando-danca-um-baoba-homenageia-mercedes-baptista.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 15h17 (materias/2026-12-15-quando-danca-um-baoba-homenageia-mercedes-baptista.json)",
+  "em": "15/12/2026 14:47"
  }
 ]
