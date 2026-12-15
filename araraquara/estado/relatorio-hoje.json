@@ -616,13 +616,85 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Daae faz limpeza em reservatório e 20 bairros podem ter baixa pressão"
+  },
+  {
+   "hora": "12:17",
+   "titulo": "Daae faz limpeza em reservatório e 20 bairros podem ter baixa pressão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Rio Piracicaba ultrapassa 5 metros, transborda e provoca interdições no trânsito",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Rio Piracicaba transborda e causa interdições no trânsito; não é de Araraquara nem das cidades da região listadas diretamente, mas afeta a região com interdições. Fato de alcance regional com "
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Natal Solidário arrecada brinquedos em São Carlos, Araraquara e Rio Claro",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Campanha de arrecadação de brinquedos em São Carlos, Araraquara e Rio Claro. Tem pouca utilidade direta e a cidade é citada apenas de passagem; engajamento modesto."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Mesmo à espera de decisão do STF, empresas de Araraquara se preparam para o fim da escala 6×1",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Impacto do fim da escala 6x1 nas empresas de Araraquara, com ligação local, mas o fato principal ainda depende de decisão do STF; interesse de trabalhadores da cidade."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Prefeitura paulista abre vagas para seis cargos via processo seletivo",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Processo seletivo de prefeitura paulista sem indicação de cidade da região e com poucas vagas; não é concurso grande."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Falecimento de Patrick Aparecido Da Cunha, aos 32 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Paulistão A2: Atacante campeão da Série B reforça a Portuguesa Santista",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Contratação de atacante pela Portuguesa Santista (Paulistão A2), clube fora dos quatro grandes e sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Corinthians e Athletico Paranaense decidem a Supercopa Sub-17",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Supercopa Sub-17 entre Corinthians e Athletico Paranaense; categoria de base, sem ligação com Ferroviária e fora da régua dos quatro grandes para esse tipo de jogo."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Rio Piracicaba ultrapassa 5 metros, transborda e provoca interdições no trânsito",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 43,
-  "repetida": 13,
-  "na fila": 11,
-  "não abriu": 3,
+  "nota baixa": 48,
+  "repetida": 14,
+  "na fila": 13,
+  "não abriu": 4,
   "publicada": 3,
   "recusada pelo redator": 1,
   "recusada": 1,
