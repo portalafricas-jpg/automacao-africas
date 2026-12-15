@@ -112,10 +112,28 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da notícia 2 (chuva forte em Ibaté na terça). Duplicata."
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Vagas no PAT de Araraquara: 20 oportunidades abertas em 8 funções",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil com prazo: 20 vagas de emprego abertas no PAT de Araraquara, em 8 funções. Notícia não repetida, com foco em emprego na cidade. Não é da Prefeitura por marcação [SEMPRE], mas é se"
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Vagas no PAT de Araraquara: 20 oportunidades abertas em 8 funções",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "link do Google Notícias"
   }
  ],
  "resumo": {
   "nota baixa": 5,
-  "repetida": 9
+  "repetida": 9,
+  "na fila": 1,
+  "não abriu": 1
  }
 }
