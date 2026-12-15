@@ -1168,15 +1168,39 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Sesc Araraquara tem teatro e poesia grátis para crianças"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Napoli ganha concorrente para contratar André, do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Mercado de transferências de André, volante do Corinthians, com interesse do Napoli e do Deportivo. É notícia de contratação de clube dos quatro grandes, mas sem próximo jogo, resultado ou fat"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Palmeiras prepara retorno antecipado de jovens para o início do Paulistão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retorno antecipado de jovens do Palmeiras para treinos é dia a dia de treino e bastidor do clube, sem jogo, resultado ou contratação. Fora da régua: nota 0."
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Napoli ganha concorrente para contratar André, do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre negociação de transferência (Napoli e Deportivo A Coruña interessados no volante André, do Corinthians). Não tem ligação direta com Araraquara e região; é notícia de mercado d"
   }
  ],
  "resumo": {
-  "nota baixa": 91,
+  "nota baixa": 92,
   "repetida": 22,
-  "na fila": 16,
+  "na fila": 17,
   "não abriu": 4,
   "publicada": 8,
-  "recusada pelo redator": 2,
+  "recusada pelo redator": 3,
   "recusada": 1,
   "sem foto": 2
  }
