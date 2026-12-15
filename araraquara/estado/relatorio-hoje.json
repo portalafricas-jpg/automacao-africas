@@ -784,11 +784,67 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Empresas de Araraquara se preparam para fim da escala 6x1"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Sorteio do IFSP hoje: São Carlos e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Empresas de Araraquara se preparam para fim da escala 6x1",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Escala 6x1 acaba quarta: duas folgas pagas; veja o que muda",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Tema da escala 6x1 já coberto pelo portal (matéria 'Mesmo à espera de decisão do STF, empresas de Araraquara se preparam para o fim da escala 6×1') e pela notícia 3. Sem fato novo de verdade; assunto "
+  },
+  {
+   "hora": "13:18",
+   "titulo": "O Grupo Sinsef se despede de Patrick Aparecido da Cunha e Silva",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Empresas correm para se adaptar ao fim da escala 6x1 em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo assunto da notícia 1 e da matéria de empresas de Araraquara dos últimos 3 dias; sem fato novo. Impacto local real, mas repetido, por isso nota baixa."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "IFSP sorteia 160 vagas em São Carlos e Araraquara nesta terça",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Sorteio de vagas do IFSP é processo seletivo de instituição federal; edital/resultado burocrático não interessa. Não se trata de abertura de inscrições com muitas vagas. Fonte de Jornal Primeira Pá"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Flamenguista leva mordida de macaco e faz piada com o Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Piada/provocação entre torcedores de Flamengo e Palmeiras sem ligação com Araraquara; bastidor, fora da régua de esporte, e notícia de fora de interesse local."
   }
  ],
  "resumo": {
-  "nota baixa": 56,
-  "repetida": 16,
+  "nota baixa": 59,
+  "repetida": 20,
   "na fila": 13,
   "não abriu": 4,
   "publicada": 5,
