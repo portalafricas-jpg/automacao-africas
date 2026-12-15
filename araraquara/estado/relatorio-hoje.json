@@ -864,10 +864,18 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia sobre renovação de Renato Gaúcho com o Grêmio (Porto Alegre), sem qualquer ligação com Araraquara e região. Pelas regras do portal, notícia de clube de outra cidade fora da região não tem efei"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Prefeito Dr. Lapena participa de homenagem aos 50 anos da Unesp",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Homenagem protocolar aos 50 anos da Unesp, sem utilidade direta para o morador; notícia institucional de baixo impacto. Prefeito é de Ibaté? Não identificado como Araraquara; sem fato útil."
   }
  ],
  "resumo": {
-  "nota baixa": 60,
+  "nota baixa": 61,
   "repetida": 20,
   "na fila": 14,
   "não abriu": 4,
