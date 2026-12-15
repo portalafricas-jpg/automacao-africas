@@ -1192,11 +1192,43 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria de esporte sobre negociação de transferência (Napoli e Deportivo A Coruña interessados no volante André, do Corinthians). Não tem ligação direta com Araraquara e região; é notícia de mercado d"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sesc Araraquara tem teatro e poesia grátis para crianças",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Investimento em saúde: Santa Ernestina adquire analisador hematológico para agilizar exames na rede municipal",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Santa Ernestina é cidade da região, e a compra de analisador hematológico para a rede municipal é útil em saúde. Porém a fonte é um portal externo (odefensor.com.br) e a notícia é uma aquisição de "
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Fundo Amazônia destina R$ 96,6 milhões para 40 projetos na Amazônia Legal",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Repasse do Fundo Amazônia para projetos na Amazônia Legal é notícia nacional/regional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Banheiros públicos de Sorocaba têm novos dias e horários de funcionamento",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Horário de banheiros públicos de Sorocaba não tem ligação com Araraquara e região; Sorocaba está fora da região de governo e não é cidade vizinha de interesse com tragédia ou problema de estrada."
   }
  ],
  "resumo": {
-  "nota baixa": 92,
-  "repetida": 22,
+  "nota baixa": 95,
+  "repetida": 23,
   "na fila": 17,
   "não abriu": 4,
   "publicada": 8,
