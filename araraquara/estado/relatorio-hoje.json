@@ -1328,15 +1328,55 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Confraternização de grupos de saúde em Cândido Rodrigues (cidade da região de Araraquara). Trata-se de evento interno de convivência sem informação útil ao leitor (sem data do evento, horário, local o"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Atleta de Araraquara é campeã sul-americana sub-18",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Novo Fórum de Ibaté é inaugurado pelo TJSP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Maioria do STF forma placar para manter a entrada em vigor da escala 5x2",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "5: Decisão do STF sobre escala 5x2 é nacional, sem efeito direto e imediato específico em Araraquara; não é Câmara nem prefeitura local. Fica abaixo da linha de entrada, sem vínculo local direto."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Corinthians reverte rescisão do contrato de Yuri Alberto",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Corinthians é um dos quatro grandes de SP, mas a notícia é sobre disputa jurídica de contrato (rescisão e liminar), não jogo, contratação ou notícia urgente. Além disso, já há matéria do portal sobre "
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Corinthians solicita na Justiça a queda da liminar dada a Yuri Alberto",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de esporte dos quatro grandes de São Paulo (Corinthians) sobre disputa judicial e trabalhista com o jogador Yuri Alberto. Pela régua editorial, é bastidor e assunto interno do clube, sem jogo,"
   }
  ],
  "resumo": {
-  "nota baixa": 101,
-  "repetida": 23,
+  "nota baixa": 102,
+  "repetida": 26,
   "na fila": 21,
   "não abriu": 4,
   "publicada": 10,
-  "recusada pelo redator": 4,
+  "recusada pelo redator": 5,
   "recusada": 1,
   "sem foto": 2
  }
