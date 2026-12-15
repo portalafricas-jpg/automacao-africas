@@ -1912,10 +1912,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional/internacional sobre o Cacique Raoni, sem efeito direto em Araraquara e região. Fora da régua de entrada (nota 0 a 5). Não é notícia local nem útil ao morador."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Corinthians exige valores altos e esfria interesse do Athletico em Raniele",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians é um dos quatro grandes de SP, mas a notícia é sobre negociação de bastidor (valores exigidos por contratação de Raniele pelo Athletico), sem próximo jogo, resultado, pós-jogo ou contra"
   }
  ],
  "resumo": {
-  "nota baixa": 91,
+  "nota baixa": 92,
   "na fila": 41,
   "publicada": 27,
   "repetida": 61,
