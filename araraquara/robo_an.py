@@ -93,8 +93,74 @@ def ler_pagina(fonte):
     return itens[:25]
 
 
+RAW = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/"
+PASTA_FOTOS_IG = os.path.join(AQUI, "materias", "instagram")
+
+
+def ler_instagram(fonte):
+    """Perfil comercial do Instagram (15/12/2026, pedido do Washington): lê os últimos posts pela consulta oficial
+    business_discovery da Meta. Resolve os sites que bloqueiam o robô fora do Brasil (Prefeitura de Araraquara)."""
+    import urllib.parse
+    import urllib.request
+    token, ig = os.environ.get("META_USER_TOKEN", ""), os.environ.get("IG_USER_ID", "")
+    if not token or not ig:
+        log(f"  Instagram {fonte.get('usuario')}: sem a chave da Meta neste robô.")
+        return []
+    campos = (f"business_discovery.username({fonte['usuario']}){{media.limit(8){{caption,media_type,media_url,thumbnail_url,"
+              f"permalink,timestamp,children{{media_type,media_url,thumbnail_url}}}}}}")
+    url = f"https://graph.facebook.com/v21.0/{ig}?fields={urllib.parse.quote(campos)}&access_token={urllib.parse.quote(token)}"
+    try:
+        dados = json.loads(urllib.request.urlopen(url, timeout=60).read())
+    except Exception as e:
+        log(f"  Erro ao ler o Instagram @{fonte['usuario']}: {str(e)[:150]}")
+        return []
+    itens = []
+    for m in ((dados.get("business_discovery") or {}).get("media") or {}).get("data", []):
+        legenda = (m.get("caption") or "").strip()
+        if not legenda or not m.get("permalink"):
+            continue
+        linha1 = re.sub(r"[^\w\s.,;:!?()'\"%/\-–—ºª°$]", "", legenda.split("\n")[0]).strip()
+        titulo = re.sub(r"\s+", " ", linha1)[:160] or legenda[:120]
+        fotos = []
+        for it in ((m.get("children") or {}).get("data") or [m]):
+            u = it.get("thumbnail_url") if it.get("media_type") == "VIDEO" else it.get("media_url")
+            if u:
+                fotos.append(u)
+        try:
+            data = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        except Exception:
+            data = None
+        itens.append({"titulo": titulo, "link": m["permalink"], "data": data, "imagem": fotos[0] if fotos else "",
+                      "descricao": legenda, "ig": {"legenda": legenda, "fotos": fotos[:7], "video": m.get("media_type") == "VIDEO",
+                                                   "credito": fonte.get("credito") or "Divulgação"}})
+    return itens
+
+
+def fotos_instagram(link, fotos):
+    """Copia as fotos do post para o repositório (o endereço do Instagram expira em poucos dias). Devolve os endereços."""
+    import urllib.request
+    codigo = re.sub(r"[^A-Za-z0-9_-]", "", link.rstrip("/").split("/")[-1]) or "post"
+    pasta_rel = f"araraquara/materias/instagram/{datetime.now(FUSO_SP):%Y-%m-%d}-{codigo}"
+    os.makedirs(os.path.join(os.path.dirname(AQUI), pasta_rel), exist_ok=True)
+    urls = []
+    for i, u in enumerate(fotos, 1):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+            dados = urllib.request.urlopen(req, timeout=60).read()
+            if len(dados) < 5000:
+                continue
+            with open(os.path.join(os.path.dirname(AQUI), pasta_rel, f"foto-{i}.jpg"), "wb") as f:
+                f.write(dados)
+            urls.append(RAW + pasta_rel + f"/foto-{i}.jpg")
+        except Exception as e:
+            log(f"  Foto {i} do Instagram não baixou: {str(e)[:100]}")
+    return urls
+
+
 def ler_fonte(fonte, rodada):
-    if fonte.get("tipo") == "pagina":
+    if fonte.get("tipo") == "instagram":
+        itens = ler_instagram(fonte)
+    elif fonte.get("tipo") == "pagina":
         itens = ler_pagina(fonte)
     else:
         itens = robo.ler_fonte(fonte, rodada)
@@ -405,8 +471,15 @@ def publicar(mf, linha, agora, usadas):
             registrar(mf, "não abriu", "link do Google Notícias")
             return None
         mf["link"] = real
-    original = robo.extrair_materia(mf["link"], mf["titulo_original"], mf.get("descricao", ""))
-    if len(original["texto"]) < 400:
+    ig = mf.get("ig")
+    if ig:   # post do Instagram: o texto é a legenda e as fotos são as do próprio post
+        original = {"texto": ig["legenda"], "veiculo": mf.get("fonte_nome", ""), "links_uteis": [], "imagem": "", "credito_foto": ig["credito"], "fotos_corpo": []}
+        if len(original["texto"]) < 150:
+            registrar(mf, "não abriu", "legenda do Instagram curta demais para matéria")
+            return None
+    else:
+        original = robo.extrair_materia(mf["link"], mf["titulo_original"], mf.get("descricao", ""))
+    if not ig and len(original["texto"]) < 400:
         registrar(mf, "não abriu", "texto original curto ou bloqueado")
         return None
     data = datetime.fromisoformat(mf["data_original"])
@@ -433,6 +506,22 @@ def publicar(mf, linha, agora, usadas):
         return "tentar_de_novo"
     imagem = original["imagem"] or mf.get("imagem_rss", "")
     credito = original["credito_foto"]
+    if ig:
+        urls = fotos_instagram(mf["link"], ig.get("fotos") or [])
+        if urls:
+            extras = [{"url": u, "credito": ig["credito"], "legenda": ""} for u in urls[1:]]
+            corpo = robo.inserir_fotos(corpo, extras[:3])
+            for f in extras[3:]:
+                corpo += (f'<figure><img src="{html.escape(f["url"], quote=True)}" alt="Foto da matéria" style="max-width:100%;height:auto;" />'
+                          f'<figcaption>Foto: {html.escape(f["credito"], quote=False)}</figcaption></figure>')
+            categoria = mf["categoria"]
+            cidade_fato = (r.get("cidade_do_fato") or "").strip()
+            if cidade_fato and "araraquara" not in cidade_fato.lower() and categoria in ("cotidiano", "politica", "cultura"):
+                categoria = "regiao"
+            return dict(mf, categoria=categoria, cidade_do_fato=cidade_fato, tema_foto=r.get("tema_foto", ""), titulo=titulo,
+                        linha_fina=garantir_linha_fina(robo.decodificar(r.get("linha_fina")), corpo), corpo_html=corpo, imagem=urls[0],
+                        credito_imagem=ig["credito"], veiculo=original["veiculo"], publicado_em=agora.isoformat(), ig=None)
+        imagem = ""   # sem foto baixada: segue a regra normal (biblioteca do Araraquara News)
     # Câmara de Araraquara: o site publica a foto como "http://www.camara-arq.sp.gov.br83/...", que não abre;
     # o endereço certo é sem o 83 e com https. A foto padrão do site (imagem-facebook) não é foto da matéria.
     imagem = re.sub(r"^https?://(www\.)?camara-arq\.sp\.gov\.br(:?\d{2,5})?/", "https://www.camara-arq.sp.gov.br/", imagem or "")
@@ -599,7 +688,7 @@ def main():
             if categoria not in CATEGORIAS:
                 continue
             fila.append({"link": c["link"], "titulo_original": c["titulo"], "descricao": c.get("descricao", ""),
-                         "imagem_rss": c.get("imagem", ""), "fonte_nome": c["fonte_nome"], "categoria": categoria,
+                         "imagem_rss": c.get("imagem", ""), "fonte_nome": c["fonte_nome"], "categoria": categoria, "ig": c.get("ig"),
                          "prioridade": a.get("prioridade") if a.get("prioridade") in PRIORIDADES else "media",
                          "nota": nota, "data_original": c["data"].astimezone(timezone.utc).isoformat(), "criado_em": agora.isoformat(),
                          "semente": categoria in vazias})

@@ -18,8 +18,4 @@ jobs:
         env:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python3 araraquara/teste_redes_prefeituras.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: teste-redes-prefeituras
-          path: saida_teste/
+        run: pip install -q trafilatura googlenewsdecoder pillow && python3 araraquara/teste_redes_prefeituras.py

@@ -1,5 +1,28 @@
 [
  {
+  "nome": "Instagram Prefeitura de Araraquara",
+  "categoria": "cotidiano",
+  "tipo": "instagram",
+  "usuario": "prefeituradeararaquara",
+  "sempre": true,
+  "credito": "Divulgação / Prefeitura de Araraquara"
+ },
+ {
+  "nome": "Instagram Prefeitura de Matão",
+  "categoria": "regiao",
+  "tipo": "instagram",
+  "usuario": "prefeituradematao",
+  "regional": true,
+  "credito": "Divulgação / Prefeitura de Matão"
+ },
+ {
+  "nome": "Instagram Ferroviária",
+  "categoria": "esporte",
+  "tipo": "instagram",
+  "usuario": "ferroviariasaf",
+  "credito": "Divulgação / Ferroviária"
+ },
+ {
   "nome": "Câmara Municipal de Araraquara",
   "categoria": "politica",
   "tipo": "pagina",
