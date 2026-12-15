@@ -1712,10 +1712,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Prefeitura de Borborema abre concurso com 50 cargos"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras oferece quase R$ 100 milhões e mais um jogador para ter Danilo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Esporte de quatro grandes (Palmeiras) fora da régua: é negociação de transferência, não próximo jogo, resultado, pós-jogo, final ou contratação confirmada. Especulação de mercado, nota baixa."
   }
  ],
  "resumo": {
-  "nota baixa": 123,
+  "nota baixa": 124,
   "repetida": 33,
   "na fila": 29,
   "não abriu": 4,
