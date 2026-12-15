@@ -688,14 +688,70 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Mega-Sena sorteia prêmio de R$ 16 milhões nesta terça-feira",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Mega-Sena de outra origem (Santa Maria) sem ligação com Araraquara e região; fora da régua."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "MPMG aponta falhas em sistemas de alerta de quatro barragens de Belo Horizonte",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Barragens de Belo Horizonte, fato de outra região do estado sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "⚠️Homem é atingido por três tiros enquanto seguia para visitar o pai na Santa Lúcia #FiqueAlerta",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Tiros na Santa Lúcia sem indicação de cidade no título; a Santa Lúcia do título parece ser de outra cidade, não Santa Lúcia do município da região (ou sem confirmação de local), e o fato não é de A"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Arboleda volta a pedir saída, e São Paulo enfrenta impasse por rescisão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: bastidor de contrato e rescisão de jogador, sem jogo, resultado ou contratação; fica fora da régua."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Fábio, do Fluminense, entra para o Livro dos Recordes",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense, clube fora dos grandes de SP e sem ligação com Araraquara; recorde não entra."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Fred Bruno reage à onda de críticas após vídeo na eliminação do Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: repercussão de desabafo e polêmica de apresentador, sem jogo, escalação ou fato esportivo útil; fofoca/bastidor."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Araraquara terá castração e microchip grátis para pets; veja como agendar",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Araraquara terá castração e microchip grátis para pets"
   }
  ],
  "resumo": {
-  "nota baixa": 48,
+  "nota baixa": 54,
   "repetida": 14,
   "na fila": 13,
   "não abriu": 4,
-  "publicada": 3,
+  "publicada": 4,
   "recusada pelo redator": 1,
   "recusada": 1,
   "sem foto": 2
