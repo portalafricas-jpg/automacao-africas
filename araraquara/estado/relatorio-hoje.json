@@ -1624,15 +1624,63 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Plano Diretor: pesquisadores propõem mudar mapas ambientais"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Plano Diretor: pesquisadores propõem mudar mapas ambientais",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "São Caetano do Sul, Águas de São Pedro, Vitória, Santos, Niterói, Jundiaí, Valinhos, Vinhedo, Santo André, Araraquara, S",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Lista de muitas cidades sem fato identificado; sem conteúdo editorial claro. Cidades como São Carlos e Santos/Vitória etc. fora da régua sem tragédia ou efeito direto. Título incompleto e genérico,"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Fluminense recebe pacote do Palmeiras por Martinelli",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras (grande de SP): negociação de jogador do clube, notícia de mercado sobre contratação/pacote envolvendo Martinelli. Não é próximo jogo, resultado nem contratação concluída; pela régua"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras acerta bases para renovar contrato de Lucas Evangelista até 2028",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: renovação de contrato e bastidor da diretoria, sem jogo, resultado ou contratação concluída. Bastidor interno do clube, nota 0 pela régua."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "STF suspende demolição de casas após 30 famílias começarem a deixar imóveis no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Demolição de casas no interior de SP por decisão do STF, sem ligação direta com Araraquara e região. Notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Fluminense recebe pacote do Palmeiras por Martinelli",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: notícia de transferência de jogadores do Fluminense (Rio de Janeiro), sem relação com Araraquara e região. Não é tragédia, crime ou caso de engajamento local que justifique entrada na região"
   }
  ],
  "resumo": {
-  "nota baixa": 118,
-  "repetida": 32,
-  "na fila": 26,
+  "nota baixa": 121,
+  "repetida": 33,
+  "na fila": 27,
   "não abriu": 4,
   "publicada": 14,
-  "recusada pelo redator": 5,
+  "recusada pelo redator": 6,
   "recusada": 1,
   "sem foto": 3
  }
