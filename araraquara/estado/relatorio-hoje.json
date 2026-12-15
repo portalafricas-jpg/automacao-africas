@@ -48,10 +48,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Monster Concursos é divulgação de edital de seleção para cadastro reserva de prefeitura da região, sem detalhes úteis (vagas, prazo, salário) no resumo. Concurso pequeno/cadastro reserva e release "
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Previsão do tempo em Araraquara (SP) hoje: veja como fica o clima nesta terça-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo para Araraquara nesta terça. Serviço útil, mas já há matéria de previsão no portal (sábado, domingo, segunda-feira de tempestade) e a notícia Terra repete a mesma previsão do dia; é "
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Américo Brasiliense terá sol entre nuvens e chuva à tarde nesta terça",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão para Américo Brasiliense, mesmo fato das notícias 1 e 3. Já cobre o clima de Araraquara; sem fato novo, fica como repetida com nota baixa."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Sol e chuva à tarde Américo Brasiliense terá sol entre nuvens e chuva à tarde nesta terça Chuva de 6,7 mm e probabilidad",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Release da previsão de Américo Brasiliense, mesmo fato da notícia 2. Duplicada, sem informação nova."
   }
  ],
  "resumo": {
   "nota baixa": 5,
-  "repetida": 1
+  "repetida": 4
  }
 }
