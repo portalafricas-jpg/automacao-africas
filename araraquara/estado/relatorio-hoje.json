@@ -128,10 +128,18 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "link do Google Notícias"
+  },
+  {
+   "hora": "07:47",
+   "titulo": "Pesquisa da UFSCar que identificou obstáculos à arborização urbana inspira projeto de política nacional",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Pesquisa da UFSCar sobre arborização urbana com efeito nacional, sem ligação direta com Araraquara e região. Notícia de pesquisa acadêmica institucional, sem efeito direto no morador."
   }
  ],
  "resumo": {
-  "nota baixa": 5,
+  "nota baixa": 6,
   "repetida": 9,
   "na fila": 1,
   "não abriu": 1
