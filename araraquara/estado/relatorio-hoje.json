@@ -1896,13 +1896,29 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (mococa, tema nenhum)"
+  },
+  {
+   "hora": "21:17",
+   "titulo": "Emenda de R$ 100 mil vai equipar UBSs de Ibaté",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Jornais internacionais destacam legado do Cacique Raoni na defesa da Amazônia",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional sobre o Cacique Raoni, sem efeito direto em Araraquara e região. Fora da régua de entrada (nota 0 a 5). Não é notícia local nem útil ao morador."
   }
  ],
  "resumo": {
-  "nota baixa": 90,
+  "nota baixa": 91,
   "na fila": 41,
   "publicada": 27,
-  "repetida": 60,
+  "repetida": 61,
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 6,
