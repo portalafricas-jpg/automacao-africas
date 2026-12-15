@@ -176,10 +176,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Análise de mercado do Palmeiras sem informação de jogo, resultado ou contratação; não é notícia útil para o portal."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Mega-Sena pode pagar prêmio estimado em R$ 16 milhões nesta terça-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de loteria nacional (Mega-Sena) sem ligação direta com Araraquara e região; sem efeito local, não entra na linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 10,
+  "nota baixa": 11,
   "repetida": 10,
   "na fila": 1,
   "não abriu": 1
