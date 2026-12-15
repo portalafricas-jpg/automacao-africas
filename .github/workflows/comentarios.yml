@@ -49,7 +49,6 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
-          SO_PREVIA: ${{ vars.AN_COMENTE_APP_LIGADO != 'sim' && '1' || '' }}
         run: python araraquara/comentarios_an.py
 
       - name: Guardar os comentários já vistos

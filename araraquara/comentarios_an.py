@@ -109,7 +109,11 @@ def main():
     arq = os.path.join(tempfile.gettempdir(), "posts-an.json")
     json.dump(posts, open(arq, "w", encoding="utf-8"), ensure_ascii=False)
     c.ARQ_POSTS = arq
-    if os.environ.get("SO_PREVIA"):
+    try:
+        ligado = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "comente-app-an.json"))).get("ligado")
+    except Exception:
+        ligado = False
+    if not ligado:
         for p in posts[:8]:
             c.log(f"  {p['titulo'][:70]} -> {p['link']}")
         return
