@@ -184,10 +184,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de loteria nacional (Mega-Sena) sem ligação direta com Araraquara e região; sem efeito local, não entra na linha editorial."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Vítima de atentado é baleada e perseguida por criminosos em condomínio residencial; assista",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Alagoas (Alagoas 24 Horas), sem ligação com Araraquara e região. Fora da linha editorial; crime, mas não é na região do portal."
   }
  ],
  "resumo": {
-  "nota baixa": 11,
+  "nota baixa": 12,
   "repetida": 10,
   "na fila": 1,
   "não abriu": 1
