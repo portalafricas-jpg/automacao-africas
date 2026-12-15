@@ -960,10 +960,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "1: Queda de público no Brasileirão, nacional sem efeito direto em Araraquara; envolve Palmeiras e Cruzeiro. Não atende à régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Setur abre inscrições para últimas edições do City Tour em 2026 (19 e 20)",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Prefeitura de Sorocaba (City Tour), fora da região de Araraquara e sem efeito direto no morador local."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Familiares convidam a todos para a Missa de 7º Dia do Sr. Ferry de Azeredo Filho",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento (missa de 7º dia) não entra pelo robô; funerárias e famílias cadastram direto no site."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Falecimento de Maisa Alves Pereira, aos 36 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô."
   }
  ],
  "resumo": {
-  "nota baixa": 71,
+  "nota baixa": 74,
   "repetida": 21,
   "na fila": 14,
   "não abriu": 4,
