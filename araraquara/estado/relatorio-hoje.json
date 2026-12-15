@@ -1136,14 +1136,46 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Consulta pública federal sobre táxis voadores: notícia nacional sem efeito direto na região."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Professora da Unesp de Araraquara recebe alta honraria científica",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Prefeitura de Hortolândia realiza manutenção em equipamentos do Parque Lago da Fé",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Manutenção de parque em Hortolândia, cidade fora da região de governo de Araraquara e sem efeito direto para o morador de Araraquara. Não se encaixa nos critérios de entrada."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Parceria é firmada para manter atividades da Casa Pipa",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Parceria para atividades da Casa Pipa em Matão. Matão está na região, mas a notícia é institucional, sem serviço, obra, emprego ou agenda útil ao morador; não atende à régua de prefeituras da regiã"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Sesc Araraquara recebe poesia e teatro de bonecos grátis para crianças",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Sesc Araraquara tem teatro e poesia grátis para crianças"
   }
  ],
  "resumo": {
-  "nota baixa": 89,
-  "repetida": 21,
+  "nota baixa": 91,
+  "repetida": 22,
   "na fila": 16,
   "não abriu": 4,
-  "publicada": 7,
+  "publicada": 8,
   "recusada pelo redator": 2,
   "recusada": 1,
   "sem foto": 2
