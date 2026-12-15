@@ -346,5 +346,11 @@
   "endereco": "flavia@f4marketing.com.br",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b20cd20.085bb81b.1a9f91.2572.GMR@mx.google.com>": {
+  "em": "2026-12-15T02:17-03:00",
+  "endereco": "sandrarocha964@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
