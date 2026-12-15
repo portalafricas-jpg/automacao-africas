@@ -528,10 +528,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Retorno da Globo à transmissão da Recopa Palmeiras x Boca em fevereiro de 2027: notícia nacional de TV aberta, sem efeito direto em Araraquara e sem jogo da Ferroviária."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Homem é baleado nas pernas após ser perseguido por grupo armado na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Tiro e perseguição por grupo armado, mas em Santa Lúcia (cidade da região de governo, não Araraquara): regra de região exige nota 7 para ocorrência policial, porém o fato é de cidade fora da lista "
   }
  ],
  "resumo": {
-  "nota baixa": 37,
+  "nota baixa": 38,
   "repetida": 13,
   "na fila": 8,
   "não abriu": 3,
