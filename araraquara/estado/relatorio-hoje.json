@@ -368,10 +368,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de imprensa espanhola sobre Abel Ferreira, bastidor e engajamento de redes sociais do Palmeiras; sem informação útil para o leitor de Araraquara."
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Força da chuva arranca calçada em Américo Brasiliense; veja estragos",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Estrago de chuva em Américo Brasiliense (região), mas é notícia pontual sem serviço ou efeito amplo; a régua da região exige utilidade ou engajamento, e a chuva sozinha não atinge o morador de form"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Alunos da Cia de Artes e Esportes Canção Nova apresentam espetáculo de ballet \"Gala de Primavera\"",
+   "fonte": "Busca Rincão",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "1: Apresentação de ballet de escola de dança de Araraquara sem data, horário, local ou entrada gratuita informados; sem informação útil suficiente para o leitor."
   }
  ],
  "resumo": {
-  "nota baixa": 22,
+  "nota baixa": 24,
   "repetida": 12,
   "na fila": 6,
   "não abriu": 3,
