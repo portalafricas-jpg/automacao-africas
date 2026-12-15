@@ -136,11 +136,51 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Pesquisa da UFSCar sobre arborização urbana com efeito nacional, sem ligação direta com Araraquara e região. Notícia de pesquisa acadêmica institucional, sem efeito direto no morador."
+  },
+  {
+   "hora": "08:02",
+   "titulo": "Previsão do Tempo: Itápolis/SP tem terça com chuva isolada e máxima de 35°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Yasmmin Andrades conquista ouro e bronze no Sul-Americano Sub-18 e ajuda o Brasil a conquistar o título geral da competi",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Atletismo de base de outro país/competição sul-americana sem ligação direta com Araraquara; o caso de Araraquarense campeã sul-americana nos 400m já foi publicado, esta matéria trata de outra atlet"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Previsão do Tempo: Itajaí/SC terça com muitas nuvens e chuva",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão do tempo para Itajaí/SC, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Previsão do Tempo: Tocantins/MG tem nuvens, chuva isolada e máxima de 35°C",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo para Tocantins/MG, fora da região de Araraquara; sem efeito direto para o morador."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Trio se destaca e reforça assertividade do Palmeiras no mercado em 2026",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Análise de mercado do Palmeiras sem informação de jogo, resultado ou contratação; não é notícia útil para o portal."
   }
  ],
  "resumo": {
-  "nota baixa": 6,
-  "repetida": 9,
+  "nota baixa": 10,
+  "repetida": 10,
   "na fila": 1,
   "não abriu": 1
  }
