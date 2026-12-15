@@ -2000,11 +2000,27 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Final do Paulistão Feminino: jogo de volta é em Araraquara"
+  },
+  {
+   "hora": "23:03",
+   "titulo": "Conselho reprova orçamento do Corinthians com meta de R$ 325 mi em vendas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians é um dos quatro grandes de SP, mas a notícia é de bastidor e política interna do clube (conselho reprova orçamento). Régua diz bastidor/política interna do clube = nota 0."
+  },
+  {
+   "hora": "23:03",
+   "titulo": "Corinthians e Internacional lideram ranking de desconfiança de empresários",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ranking de desconfiança de empresários sobre clubes das Séries A e B: sem ligação com Araraquara e região, sem informação útil ao morador."
   }
  ],
  "resumo": {
-  "nota baixa": 98,
-  "na fila": 42,
+  "nota baixa": 99,
+  "na fila": 43,
   "publicada": 28,
   "repetida": 63,
   "recusada pelo redator": 9,
