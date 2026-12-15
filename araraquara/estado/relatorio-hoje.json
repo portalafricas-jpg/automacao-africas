@@ -1224,14 +1224,38 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Horário de banheiros públicos de Sorocaba não tem ligação com Araraquara e região; Sorocaba está fora da região de governo e não é cidade vizinha de interesse com tragédia ou problema de estrada."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Novo Fórum de Ibaté é inaugurado pelo TJSP",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Inauguração de Fórum em Ibaté (cidade da região de governo). Serviço judicial com efeito direto para moradores de Ibaté; fato local relevante, mas sem dados de prazo ou serviço ao público no r"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Caça Gripen encerra campanha de testes no Brasil após 6 anos - 15/12/2026 - Política",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre caça Gripen (Folha). Não tem ligação direta com Araraquara e região; a régua não aceita notícia nacional sem efeito direto aqui. Não é política municipal."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Novo Fórum de Ibaté é inaugurado pelo TJSP",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Novo Fórum de Ibaté é inaugurado pelo TJSP"
   }
  ],
  "resumo": {
-  "nota baixa": 95,
+  "nota baixa": 96,
   "repetida": 23,
-  "na fila": 17,
+  "na fila": 18,
   "não abriu": 4,
-  "publicada": 8,
+  "publicada": 9,
   "recusada pelo redator": 3,
   "recusada": 1,
   "sem foto": 2
