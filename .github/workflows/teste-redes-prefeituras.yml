@@ -1,0 +1,25 @@
+name: Teste redes das Prefeituras (só leitura)
+
+# Pedido do Washington em 15/12/2026: ver se o robô lê e baixa posts do Facebook e do Instagram
+# das Prefeituras de Araraquara e de Matão. Não publica nada; o resultado fica como artefato.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler e baixar
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 araraquara/teste_redes_prefeituras.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: teste-redes-prefeituras
+          path: saida_teste/
