@@ -1888,6 +1888,14 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Emenda de R$ 100 mil vai equipar UBSs de Ibaté"
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Eucalipto cai sobre carro, deixa duas mulheres feridas e interdita estrada no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (mococa, tema nenhum)"
   }
  ],
  "resumo": {
@@ -1898,6 +1906,6 @@
   "recusada pelo redator": 9,
   "recusada": 2,
   "não abriu": 6,
-  "sem foto": 1
+  "sem foto": 2
  }
 }
