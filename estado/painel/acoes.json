@@ -283,5 +283,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 18h47 (materias/2026-12-14-cinema-negro-em-acao-premia-filmes-e-homenageia-zeze-motta.json)",
   "em": "14/12/2026 18:17"
+ },
+ {
+  "id": "auto-grupo-revelacao-canta-na-feijoada-dos-brahmeiros-em",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/grupo-revelacao-canta-na-feijoada-dos-brahmeiros-em.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 23h52 (materias/2026-12-14-grupo-revelacao-canta-na-feijoada-dos-brahmeiros-em.json)",
+  "em": "14/12/2026 23:22"
  }
 ]
