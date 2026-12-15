@@ -24,9 +24,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Alerta de granizo em 16 estados, notícia nacional sem efeito direto específico em Araraquara; a previsão local já é coberta pelas matérias do portal."
+  },
+  {
+   "hora": "02:02",
+   "titulo": "Prefeitura realiza campanha de microchipagem e castração gratuitas de cães e gatos",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
-  "nota baixa": 3
+  "nota baixa": 3,
+  "repetida": 1
  }
 }
