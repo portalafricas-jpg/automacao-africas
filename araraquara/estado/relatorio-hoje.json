@@ -464,10 +464,42 @@
    "categoria": "esporte",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Homem é baleado nas pernas após ser surpreendido por grupo armado na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Crime em Santa Lúcia (região de governo de Araraquara), mas a regra manda crime para policial com a cidade no título; como vai para regiao, fica a nota baixa: ocorrência policial em cidade da regiã"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Homem invade casa de idosa de 72 anos e é preso em Duque de Caxias",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em Duque de Caxias (RJ), fora da região de Araraquara e sem ligação com a cidade: notícia nacional sem efeito direto, nota 0."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Mãe de radialista tem casa invadida e suspeito acaba preso no RJ",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Invasão e prisão no RJ, sem ligação com Araraquara e região: notícia nacional sem efeito direto, nota 0."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Palmeiras prepara oferta de 20 milhões de euros por Danilo, do Botafogo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras prepara oferta por Danilo: contratação/bastidor de um dos quatro grandes sem data de jogo; a régua só aceita contratação para nota 6 e a notícia trata de negociação para 2027, o que é bas"
   }
  ],
  "resumo": {
-  "nota baixa": 29,
+  "nota baixa": 33,
   "repetida": 13,
   "na fila": 8,
   "não abriu": 3,
