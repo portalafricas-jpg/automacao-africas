@@ -1000,10 +1000,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Prisão pela PF de homem com ninhos de formigas nativas, caso nacional/de fora da região, sem ligação com Araraquara. Não é crime de Araraquara, sem efeito direto local; nota baixa. Categoria regiao"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Técnico do PSG comenta queda do Palmeiras: \"Foi uma surpresa\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Esporte de fora: PSG e Palmeiras (queda no Mundial/competição internacional), comentário de técnico estrangeiro, sem informação de jogo do próximo confronto. Dia a dia/análise sem utilidade para o "
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Giay é recebido com festa por crianças em sua cidade natal na Argentina",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Bastidor/fato pessoal de jogador do Palmeiras (recepção em cidade natal na Argentina). Sem informação de jogo, contratação ou resultado; não é notícia útil para Araraquara."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Cruzeiro alinha renovação com o São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Renovação de jogador do São Paulo com o Cruzeiro: notícia de mercado de clube grande sem informação de jogo ou contratação relevante para Araraquara; régua de quatro grandes não cobre renovação de "
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Sebrae promove palestra gratuita sobre o perdão de dívidas do MEI 15/12/2026 Comunicação +3 A Prefeitura de Fernando Pre",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Palestra gratuita do Sebrae sobre perdão de dívidas do MEI promovida pela Prefeitura de Fernando Prestes. Tem utilidade para o morador (dívidas de MEI), mas é palestra local pequena e o aviso é de "
   }
  ],
  "resumo": {
-  "nota baixa": 76,
+  "nota baixa": 80,
   "repetida": 21,
   "na fila": 14,
   "não abriu": 4,
