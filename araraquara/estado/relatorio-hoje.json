@@ -1504,11 +1504,27 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Prefeitura de Araraquara não terá recesso no fim do ano"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Alemão é preso no Aeroporto de Guarulhos com 949 ninhos de formigas avaliados em quase R$ 900 mil",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Prisão de homem no Aeroporto de Guarulhos (fora de Araraquara e região), tráfico de ninhos de formigas. Sem ligação direta com a cidade. Crime vai para policial, mas sem efeito local, nota baixa."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Alemão é preso no aeroporto ao tentar embarcar para a Europa com quase mil ninhos de formigas brasileiras",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (prisão no aeroporto de Guarulhos com ninhos de formigas), de outra fonte. Sem fato novo e sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 112,
-  "repetida": 27,
+  "nota baixa": 113,
+  "repetida": 28,
   "na fila": 24,
   "não abriu": 4,
   "publicada": 12,
