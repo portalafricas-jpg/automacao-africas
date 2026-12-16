@@ -2136,13 +2136,37 @@
    "categoria": "cotidiano",
    "destino": "na fila",
    "detalhe": "nota 8: Medicina da Uniara com nota 2 no Enamed e cobrança dos alunos: assunto local de interesse da comunidade acadêmica e da cidade. Fato novo, não consta na lista dos últimos 3 dias. Assessoria de "
+  },
+  {
+   "hora": "18:33",
+   "titulo": "São Paulo pode começar 2027 com apenas um zagueiro apto a jogar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: São Paulo (quatro grandes) com notícia de elenco e crise financeira; não é próximo jogo, resultado ou contratação confirmada. Bastidor de clube e situação interna: régua dá nota baixa, mas há "
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Vereadores de São Carlos aprovam salário de R$ 15,5 mil em menos de 1 minuto",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: São Carlos é cidade vizinha fora da lista da região; notícia comum de Câmara sem tragédia, crime ou efeito direto em Araraquara. Não interessa."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Medicina da Uniara cai para nota 2 no Enamed e alunos cobram mudanças",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Medicina da Uniara cai para nota 2 no Enamed"
   }
  ],
  "resumo": {
-  "nota baixa": 116,
-  "na fila": 36,
+  "nota baixa": 117,
+  "na fila": 37,
   "repetida": 80,
-  "publicada": 22,
+  "publicada": 23,
   "sem foto": 3,
   "recusada pelo redator": 8,
   "recusada": 1,
