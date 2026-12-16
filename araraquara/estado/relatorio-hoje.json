@@ -232,11 +232,51 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Explica quanto fica a hora extra com a escala 5x2, mesmo assunto das notícias 2 e 3; é repetida do mesmo fato, com ângulo de conta. Mantida só uma matéria principal, as demais servem de apoio."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Previsão do tempo em Araraquara (SP) hoje: veja como fica o clima nesta quarta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Sol e chuva à tarde Chuva à tarde em Matão nesta quarta-feira com máxima de 34°C Hoje chove à tarde, com máxima de 34°C ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Chuva forte e vento em Ibaté nesta quarta, com máxima de 33°C",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão de chuva forte com vento em Ibaté, cidade da região. Previsão de chuva forte entra como serviço útil; é de cidade da região de governo, mas o conteúdo é o mesmo do item 3 e do 2, entã"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Região de Araraquara tem sol entre nuvens e chuva à tarde",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão genérica de sol entre nuvens e chuva à tarde para a região, sem fato novo além da previsão do item 1 e do item 3. Sem informação útil suficiente; repetida das previsões já publicadas."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Chuva à tarde Chuva forte e vento em Ibaté nesta quarta, com máxima de 33°C Chuva volta a se concentrar no fim da tarde ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Texto duplicado da previsão de chuva em Ibaté (item 1), com o mesmo título e a mesma máxima de 33°C. Não traz fato novo."
   }
  ],
  "resumo": {
   "nota baixa": 7,
-  "na fila": 2,
-  "repetida": 20
+  "na fila": 3,
+  "repetida": 24
  }
 }
