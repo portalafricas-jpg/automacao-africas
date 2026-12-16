@@ -1072,13 +1072,77 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Opinião/editorial do Corinthians, sem fato útil; bastidor de clube. Nota 0."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Jorge Macedo deixa a diretoria executiva da Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Com pesar, nos despedimos do Sr José Orazil Paoli",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Palmeiras e Ferroviária abrem final do Paulista Feminino nesta quarta-feira (16) em Barueri",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Informação de jogo (data/horário) da final do Paulistão Feminino, mas já coberta por matérias do portal sobre a final Palmeiras x Ferroviária (datas e horários definidos e início da final). Repetida."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Incêndio em marina de Caraguatatuba atinge 10 barcos",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio em marina de Caraguatatuba, cidade fora da região e fora da lista de exceções (não é vizinha de Araraquara com efeito direto)."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Santos planeja excursão aos EUA e negocia torneio com gigantes ingleses",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos, excursão aos EUA para amistosos: dia a dia de clube e planejamento, sem jogo, data ou resultado; fora da régua."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Paulistão: Atacante que jogou Brasileiro Série C, retorna ao Primavera",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Movimentação de atacante de clube sem relação com os quatro grandes de SP nem com a Ferroviária; sem efeito para Araraquara."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Prefeitura de Itápolis divulga funcionamento dos serviços essenciais durante o recesso de final de ano 16 Dezembro 2026 ",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Prefeitura de Itápolis: funcionamento de serviços no recesso de fim de ano. É informação útil, mas o portal já tem matéria de que Araraquara não terá recesso; para Itápolis, o conteúdo é aviso inst"
+  },
+  {
+   "hora": "11:48",
+   "titulo": "STF conclui julgamento e mantém entrada em vigor da nova escala 5x2 no país",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "STF mantém em vigor a escala 5x2 a partir de hoje"
   }
  ],
  "resumo": {
-  "nota baixa": 53,
+  "nota baixa": 58,
   "na fila": 14,
-  "repetida": 54,
-  "publicada": 9,
+  "repetida": 56,
+  "publicada": 10,
   "sem foto": 1,
   "recusada pelo redator": 2,
   "recusada": 1
