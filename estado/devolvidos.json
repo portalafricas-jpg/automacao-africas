@@ -424,5 +424,11 @@
   "endereco": "andreavitoriaalesandronissel@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b22db4d.b148f490.51213.d08a.GMR@mx.google.com>": {
+  "em": "2026-12-16T15:48-03:00",
+  "endereco": "marlenefranciscoredacao@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
