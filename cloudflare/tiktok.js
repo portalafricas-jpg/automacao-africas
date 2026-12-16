@@ -2,12 +2,14 @@
 // A tela fica em https://aplicativo.africas.com.br/tiktok/ e conversa com este Worker.
 // Segredos (postos pelo robô tiktok.py ao publicar): CLIENT_KEY, CLIENT_SECRET, CHAVE.
 // KV: chaves "tiktok:token" e "tiktok:fila:<id>". R2: vídeos em "tiktok/<id>.mp4" e fotos em "tiktok/fotos/<id>/<n>.jpg".
-// As fotos são servidas em https://tiktok.africas.com.br/foto/<id>/<n>.jpg (domínio verificado no TikTok).
+// As fotos são servidas em https://tiktok-africas.africasplay.workers.dev/foto/<id>/<n>.jpg (endereço verificado no TikTok).
 
 const ORIGENS = ["https://aplicativo.africas.com.br", "https://www.africas.com.br", "https://africas.com.br"];
 const REDIRECT = "https://aplicativo.africas.com.br/tiktok-retorno/";
 const ESCOPOS = "user.info.basic,video.publish,video.upload";
 const API = "https://open.tiktokapis.com";
+const ASSINATURA_ARQ = "tiktokDLBbE3irXdN7WOpETwdlRS3l5J0hXAYg.txt";
+const ASSINATURA_TXT = "tiktok-developers-site-verification=DLBbE3irXdN7WOpETwdlRS3l5J0hXAYg";
 
 function cors(req) {
   const o = req.headers.get("Origin") || "";
@@ -188,7 +190,7 @@ async function publicar(req, env) {
 
 async function publicarFotos(env, tok, item, p) {
   // O TikTok só aceita fotos por endereço (PULL_FROM_URL) de domínio verificado: africas.com.br.
-  const base = (env.FOTO_BASE || "https://tiktok.africas.com.br/foto/") + item.id + "/";
+  const base = (env.FOTO_BASE || "https://tiktok-africas.africasplay.workers.dev/foto/") + item.id + "/";
   const fotos = [];
   for (let n = 0; n < item.fotos; n++) fotos.push(base + n + ".jpg");
   const ini = await tiktok("/v2/post/publish/content/init/", tok.access_token, {
@@ -242,6 +244,8 @@ export default {
     if (req.method === "OPTIONS") return new Response(null, { headers: cors(req) });
     try {
       if (c === "/" ) return Response.redirect("https://aplicativo.africas.com.br/tiktok/", 302);
+      // Assinatura do TikTok (URL prefix verificado em 16/12/2026): prova que /foto/ é nosso.
+      if (c === "/foto/" + ASSINATURA_ARQ) return new Response(ASSINATURA_TXT, { headers: { "Content-Type": "text/plain" } });
       if (c.startsWith("/foto/") && req.method === "GET") {
         const partes = c.split("/");   // /foto/<id>/<n>.jpg
         const obj = await env.R2.get("tiktok/fotos/" + partes[2] + "/" + (partes[3] || "").replace(/[^0-9]/g, "") + ".jpg");

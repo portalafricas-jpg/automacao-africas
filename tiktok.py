@@ -46,7 +46,7 @@ ARQ_CODIGO = os.path.join(PASTA, "cloudflare", "tiktok.js")
 ARQ_CONFIG = os.path.join(PASTA, "tiktok-config.json")
 NOME_WORKER = "tiktok-africas"
 MESA = "https://aplicativo.africas.com.br/tiktok/"
-DOMINIO_FOTOS = "tiktok.africas.com.br"   # o TikTok só busca fotos em domínio verificado (africas.com.br)
+DOMINIO_FOTOS = "tiktok-africas.africasplay.workers.dev"   # endereço /foto/ verificado no TikTok (URL prefix, 16/12/2026)
 
 
 def log(msg):
