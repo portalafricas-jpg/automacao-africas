@@ -21,3 +21,4 @@
 - [ ] QUARTA 23/12/2026 (depois que o crédito renovar, pedido do Washington): protocolo de tempo das ações. Nenhuma ação deve passar de 2 minutos; conferir por que algumas demoram (rodadas do GitHub, esperas, registro não gravado) e criar um alarme quando passar disso.
 - [ ] Facebook AraraquaraNews: a Meta limitou o acesso da conta por alguns dias (16/12). Conferir se voltou a publicar.
 - [ ] Respostas nos comentários do Facebook do AN e do Portal Cidade; Threads do AN.
+- [ ] Quando o app do Araraquara News sair nas lojas: pôr os botões da App Store e do Google Play na tela final do carrossel (araraquara/assets/tela-app-an.jpg, gerar_tela_app em redes_an.py), automático, sem pedir.
