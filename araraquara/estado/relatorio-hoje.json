@@ -1216,13 +1216,85 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Mourinho e Endrick: fofoca internacional sobre possível saída do Real Madrid, sem ligação com Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "12:32",
+   "titulo": "Piscinas do Pinheirinho fecham em dias de Natal e Ano Novo",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:32",
+   "titulo": "STF mantém em vigor a escala 5x2 a partir de hoje",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Prefeitura de PG suspende obras de pavimentação de R$ 9,7 milhões no Núcleo Santa Lúcia - aRede",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Obra de pavimentação em Pontal/PG (cidade fora da região de Araraquara); notícia de obra local sem efeito direto para o morador de Araraquara. Repete o assunto da notícia 3."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Dias Toffoli nega pedido de confederações para adiar reforma tributária",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Decisão do STF sobre reforma tributária, nacional, sem efeito direto específico em Araraquara; fica fora da régua local."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Prefeitura explica suspensão de obras no Santa Lúcia e afirma que outros contratos podem ser afetados - BNT",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (suspensão de obras no Santa Lúcia em PG), sem fato novo para a cidade."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Sesi-SP abre vaga de treinador de basquete feminino em Araraquara",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vaga de emprego (treinador de basquete feminino do Sesi-SP em Araraquara). Serviço/emprego local útil, mas vaga única de nicho e não é uma abertura com muitas vagas."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Botafogo define preço e monitora interessados em Vitinho",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de mercado de transferências de clube de fora (Botafogo) sem ligação com Araraquara; não é próximo jogo, resultado ou contratação dos quatro grandes de SP."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Sesi-SP abre vaga de treinador de basquete feminino em Araraquara",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Sesi-SP abre vaga de treinador de basquete feminino"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Atleta de Araraquara conquista três medalhas no Sul-Americano Sub-18",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Atleta de Araraquara leva três medalhas no Sul-Americano"
   }
  ],
  "resumo": {
-  "nota baixa": 62,
-  "na fila": 19,
-  "repetida": 56,
-  "publicada": 11,
+  "nota baixa": 64,
+  "na fila": 20,
+  "repetida": 60,
+  "publicada": 13,
   "sem foto": 1,
   "recusada pelo redator": 2,
   "recusada": 1
