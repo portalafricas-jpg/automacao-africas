@@ -38,7 +38,6 @@ SP = timezone(timedelta(hours=-3))
 UA = {"User-Agent": "Mozilla/5.0 (robo-araraquara-news)"}
 POR_RODADA = 3            # no máximo 3 matérias novas por rodada (a cada 15 min), para não despejar tudo de uma vez
 INTERVALO_MIN = 12        # minutos mínimos entre dois posts no feed do Instagram (breaking pula)
-CHAMADA_APP = "Escreva APP e receba o link desta matéria."
 FALECIMENTO = re.compile(r"falec|vel[oó]rio|sepultament|nota de pesar|enterro|luto oficial|óbito|obito", re.I)
 BREAKING = re.compile(r"urgente|agora:|ao vivo|interditad|incêndio|incendio|acidente grave|morre|morte", re.I)
 
@@ -90,6 +89,8 @@ def ler_rss():
             "categoria": campo(it, "category"), "data": campo(it, "pubDate"),
             "foto": atributo(it, "media:content") or atributo(it, "enclosure") or (imgs[0] if imgs else ""),
             "arte_post": campo(it, "social:image"), "arte_story": campo(it, "social:storyImage"),
+            "autor": campo(it, "dc:creator"), "publicou": campo(it, "dc:publisher"),
+            "credito": campo(it, "media:description"),
         })
     return itens, x
 
@@ -137,21 +138,38 @@ def escolher_imagem(m):
 
 
 # ---------------------------------------------------------------- textos (Claude)
-INSTRUCAO = (
-    "Você é o editor de redes sociais do Araraquara News, jornal regional de Araraquara e região (SP). "
-    "Escreva as chamadas desta matéria. Linha: chamar a atenção sem mentir, provocar curiosidade sem enganar, "
-    "ter impacto sem perder a educação. Pode: pergunta provocativa, expressão popular, destacar o surpreendente e "
-    "o que muda para o morador. Não pode: inventar fato, número, nome, horário ou lugar; exagerar; acusar sem "
-    "condenação (use suspeito/investigado); citar cor da pele; usar tragédia, vítima ou luto como isca. "
-    "Falecimento: tom sóbrio e respeitoso, NUNCA mencionar a causa da morte, nem horário/endereço de velório. "
-    "Português do Brasil, sem hashtag no meio do texto, no máximo 2 emojis. Não ponha link.\n"
-    "instagram: 1ª linha = chamada forte (até 90 caracteres); depois 1 a 3 frases curtas com o essencial; "
-    "termine exatamente com: '" + CHAMADA_APP + "'.\n"
-    "facebook: chamada de 1 a 2 frases para o público adulto da cidade (até 220 caracteres).\n"
-    "portal_cidade: chamada DIFERENTE da do facebook, mais curiosa, que dê vontade de clicar (até 200 caracteres).")
-FERRAMENTA = {"name": "chamadas", "description": "Chamadas por rede.", "input_schema": {"type": "object", "properties": {
-    "instagram": {"type": "string"}, "facebook": {"type": "string"}, "portal_cidade": {"type": "string"}},
-    "required": ["instagram", "facebook", "portal_cidade"]}}
+# Mesma fórmula do Áfricas (redes.py: INSTRUCAO + montar_legendas): gancho, 1 ou 2 parágrafos que criam
+# expectativa sem entregar tudo, pergunta ao público, chamada APP, crédito de quem escreveu e da foto, hashtags.
+CHAMADA_INSTAGRAM = "👉 Quer ler a matéria completa? Escreva APP que a gente te manda o link no direct."
+CHAMADA_FACEBOOK = "👉 Leia a matéria completa: {link}"
+HASHTAG_FIXA = "#AraraquaraNews"
+LIMITE_LEGENDA = 700
+FERRAMENTA = {"name": "textos_redes", "description": "Textos das redes para uma matéria do Araraquara News.",
+    "input_schema": {"type": "object", "properties": {
+        "legenda": {"type": "string", "description": "Gancho + 1 ou 2 parágrafos curtos + pergunta, de 350 a 650 caracteres, sem chamada, créditos ou hashtags."},
+        "gancho_portal_cidade": {"type": "string", "description": "Outra 1ª linha, diferente do gancho da legenda, mais curiosa, até 125 caracteres."},
+        "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."}},
+        "required": ["legenda", "gancho_portal_cidade", "hashtags"]}}
+INSTRUCAO = """Você escreve os textos das redes sociais do Araraquara News (araraquaranews.com.br), jornal regional
+de Araraquara e região (SP), próximo das pessoas e atento ao que acontece na cidade. Linha: chamar a atenção sem
+mentir, provocar curiosidade sem enganar, ter impacto sem perder a educação. Pode: pergunta provocativa,
+expressão popular, destacar o surpreendente e o que muda para o morador. Não pode: inventar fato, número, nome,
+horário ou lugar; exagerar; acusar sem condenação (use suspeito ou investigado); citar cor da pele; usar
+tragédia, vítima ou luto como isca. Narrador em 3ª pessoa. Nunca invente: use só o que está no texto.
+Falecimento: tom sóbrio e respeitoso, NUNCA a causa da morte, nem horário ou endereço de velório e sepultamento.
+
+legenda (Instagram): siga a fórmula.
+- 1ª linha (gancho): o fato mais forte, com a palavra-chave principal (nome, bairro, cidade, tema) nas primeiras
+  palavras. Até 125 caracteres, porque só isso aparece antes do "mais".
+- Depois, 1 ou 2 parágrafos curtos (1 a 2 frases cada): o quê e por que importa para o morador.
+- O objetivo é despertar a vontade de ler a matéria completa. Entregue o fato, NÃO entregue o ouro.
+  É PROIBIDO colocar na legenda: endereço, horário, preço, datas, programação detalhada, falas completas,
+  números detalhados, nomes de todos os envolvidos e o desfecho. Isso fica para a matéria.
+- Termine com UMA pergunta curta e aberta ao público, ligada ao fato, que convide a comentar. Nada genérico.
+- Sem emojis, sem hashtags, sem @, sem link, sem créditos e sem chamada final (são colocados depois).
+- ENTRE 350 E 650 CARACTERES no total. Separe os parágrafos com uma linha em branco.
+gancho_portal_cidade: outra 1ª linha para a página Portal Cidade, diferente da do gancho, mais curiosa.
+hashtags: de 3 a 4, específicas (tema, bairro, cidade), sem a do jornal."""
 
 
 def numeros_inventados(saida, fonte):
@@ -159,30 +177,59 @@ def numeros_inventados(saida, fonte):
     return [n for n in re.findall(r"\d+", saida) if n not in f]
 
 
+def cortar_legenda(corpo):
+    if len(corpo) <= LIMITE_LEGENDA:
+        return corpo
+    partes, total = [], 0
+    for p in corpo.split("\n\n"):
+        if partes and total + len(p) > LIMITE_LEGENDA:
+            break
+        partes.append(p)
+        total += len(p) + 2
+    return "\n\n".join(partes)
+
+
+def credito_texto(m):
+    autor = (m.get("autor") or "").strip()
+    if not autor or autor.lower() == "assessoria":
+        autor = (m.get("publicou") or "").strip()
+    return f"Texto: {autor} | Araraquara News" if autor else ""
+
+
 def chamadas(m):
-    padrao = {"instagram": f"{m['titulo']}\n\n{m['resumo'][:300]}\n\n{CHAMADA_APP}",
-              "facebook": m["titulo"], "portal_cidade": m["titulo"]}
+    fonte = f"{m['titulo']}\n{m['resumo']}\n{m['texto'][:7000]}"
+    gerado, origem = None, "Claude"
     chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
-    if not chave:
-        return padrao, "sem chave do Claude: título da matéria"
-    fonte = f"{m['titulo']}\n{m['resumo']}\n{m['texto'][:3000]}"
-    corpo = {"model": MODELO, "max_tokens": 700, "system": INSTRUCAO,
-             "messages": [{"role": "user", "content": f"Categoria: {m['categoria']}\n\nMatéria:\n{fonte}"}],
-             "tools": [FERRAMENTA], "tool_choice": {"type": "tool", "name": "chamadas"}}
-    try:
-        r = requests.post("https://api.anthropic.com/v1/messages", json=corpo, timeout=60,
-                          headers={"x-api-key": chave, "anthropic-version": "2023-06-01"}).json()
-        out = next(b["input"] for b in r.get("content", []) if b.get("type") == "tool_use")
-    except Exception as e:
-        return padrao, f"Claude falhou ({type(e).__name__}): título da matéria"
-    # trava: número que não está na matéria = chamada recusada (usa o título)
-    for k in list(out):
-        if numeros_inventados(out[k], fonte):
-            log(f"  chamada de {k} recusada (número que não está na matéria): {out[k][:80]}")
-            out[k] = padrao[k]
-    if CHAMADA_APP not in out["instagram"]:
-        out["instagram"] = out["instagram"].rstrip() + "\n\n" + CHAMADA_APP
-    return out, "Claude"
+    if chave:
+        corpo = {"model": MODELO, "max_tokens": 1500, "system": INSTRUCAO,
+                 "messages": [{"role": "user", "content": f"Título: {m['titulo']}\nLinha fina: {m['resumo']}\nCategoria: {m['categoria']}\n"
+                                                         f"Crédito da foto: {m.get('credito','')}\n\nTexto da matéria:\n{m['texto'][:7000]}"}],
+                 "tools": [FERRAMENTA], "tool_choice": {"type": "tool", "name": "textos_redes"}}
+        try:
+            r = requests.post("https://api.anthropic.com/v1/messages", json=corpo, timeout=90,
+                              headers={"x-api-key": chave, "anthropic-version": "2023-06-01"}).json()
+            gerado = next(b["input"] for b in r.get("content", []) if b.get("type") == "tool_use")
+            for k in ("legenda", "gancho_portal_cidade"):
+                if numeros_inventados(gerado.get(k, ""), fonte):
+                    log(f"  {k} recusado (número que não está na matéria)")
+                    gerado[k] = ""
+        except Exception as e:
+            origem = f"Claude falhou ({type(e).__name__})"
+    gerado = gerado or {}
+    corpo = cortar_legenda((gerado.get("legenda") or f"{m['titulo']}\n\n{m['resumo']}").strip())
+    tags = []
+    for h in [HASHTAG_FIXA] + list(gerado.get("hashtags") or []):
+        h = "#" + re.sub(r"[^\wÀ-ÿ]", "", h.lstrip("#"))
+        if len(h) > 1 and h.lower() not in [t.lower() for t in tags]:
+            tags.append(h)
+    tags = tags[:5]
+    creditos = "\n".join(c for c in [credito_texto(m), f"📸 Foto: {m['credito']}" if m.get("credito") else ""] if c)
+    instagram = "\n\n".join(p for p in [corpo, CHAMADA_INSTAGRAM, creditos, " ".join(tags)] if p)
+    facebook = "\n\n".join(p for p in [corpo, CHAMADA_FACEBOOK.format(link=m["link"]), creditos, " ".join(tags[:3])] if p)
+    gancho = (gerado.get("gancho_portal_cidade") or "").strip()
+    corpo_pc = (gancho + "\n\n" + corpo.split("\n\n", 1)[1]) if gancho and "\n\n" in corpo else corpo
+    portal = "\n\n".join(p for p in [corpo_pc, CHAMADA_FACEBOOK.format(link=m["link"]), creditos, " ".join(tags[:3])] if p)
+    return {"instagram": instagram, "facebook": facebook, "portal_cidade": portal}, origem
 
 
 # ---------------------------------------------------------------- Meta
@@ -238,7 +285,7 @@ def ig_story(ig, token, url):
 
 
 def fb_foto(pagina, token, url, texto, link):
-    return meta("POST", f"{pagina}/photos", token, {"url": url, "message": f"{texto}\n\n👉 Leia: {link}"})["id"]
+    return meta("POST", f"{pagina}/photos", token, {"url": url, "message": texto})["id"]
 
 
 # ---------------------------------------------------------------- principal
