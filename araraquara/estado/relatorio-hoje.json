@@ -448,10 +448,18 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o texto é sobre a renovação do técnico Cuca com o Santos, assunto de bastidor e política interna de clube de fora da região de Araraquara. A régua editorial dá nota 0 para bastidor de quatro"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Alemão é preso ao tentar embarcar com quase R$ 900 mil em formigas brasileiras",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional/sem ligação direta com Araraquara e região (apreensão de formigas em aeroporto de outro estado, sem vínculo com a cidade). Não é crime na cidade, então não vai para policial; sem e"
   }
  ],
  "resumo": {
-  "nota baixa": 19,
+  "nota baixa": 20,
   "na fila": 4,
   "repetida": 29,
   "publicada": 2,
