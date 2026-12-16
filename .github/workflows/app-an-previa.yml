@@ -1,0 +1,28 @@
+name: App Araraquara News - prévia web
+# Monta a versão web do app e publica em https://app-araraquara.africasplay.workers.dev (Cloudflare, grátis).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['app-an/**', '.github/workflows/app-an-previa.yml']
+concurrency: { group: app-an-previa, cancel-in-progress: true }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: app-an } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: app-an/package-lock.json }
+      - run: npm ci
+      - run: npx expo export -p web --output-dir dist
+        env: { EXPO_NO_TELEMETRY: 1 }
+      - name: Publicar no Cloudflare
+        working-directory: app-an/servidor
+        run: npx -y wrangler@4 deploy
+        env: { CLOUDFLARE_API_TOKEN: '${{ secrets.CLOUDFLARE_API_TOKEN }}', WRANGLER_SEND_METRICS: 'false' }
+      - name: Conferir
+        run: |
+          sleep 5
+          curl -s -o /dev/null -w "página: %{http_code}\n" https://app-araraquara.africasplay.workers.dev/
+          curl -s https://app-araraquara.africasplay.workers.dev/api/home | python3 -c "import json,sys; d=json.load(sys.stdin); print('notícias:', len(d['noticias']), 'erro:', d.get('erro')); print([ (n['categoria'], n['urgente'], bool(n['foto'])) for n in d['noticias'][:8]])"
