@@ -708,5 +708,33 @@
     "Qual é a trajetória de Rochelle Jordan, de Londres a Toronto?"
    ]
   }
+ },
+ {
+  "token": "lcHgY7hNekoScg",
+  "dados": {
+   "nome": "Rozangela",
+   "assessoria": "Rozangela Silva",
+   "email": "rozangelasilva@btcom.com.br",
+   "materia": "Mostra Cultural Ubuntu Carioca leva Olodum à Pequena África",
+   "artista": "o Olodum",
+   "link": "https://www.africas.com.br/noticia/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ],
+   "pedido": "convite",
+   "evento": "a Mostra Cultural Ubuntu Carioca",
+   "fala": "Nos dias 18 e 19 de dezembro, a Pequena África recebe a Mostra Cultural Ubuntu Carioca, no CEAP, na Rua Souza e Silva, 112. A entrada é gratuita, com retirada de ingresso no site do CEAP. Na sexta-feira, dia 18, Serjão Loroza estreia a Zona do Loroza. No sábado, dia 19, o Olodum encerra a programação, às 20h. Mais informações no Áfricas Play.",
+   "perguntas": [
+    "O que é a Mostra Cultural Ubuntu Carioca e onde acontece?",
+    "Quais atrações se apresentam na sexta-feira, dia 18 de dezembro?",
+    "O que é a Zona do Loroza e como ela estreia na Pequena África?",
+    "Quando o Olodum se apresenta e por que o grupo é tão importante?",
+    "Como o público pode retirar o ingresso e o evento tem custo?",
+    "Qual é a programação infantil e a feira afro do evento?"
+   ]
+  }
  }
 ]
