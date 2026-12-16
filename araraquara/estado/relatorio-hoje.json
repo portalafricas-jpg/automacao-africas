@@ -616,13 +616,101 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Palmeiras e Ferroviária decidem título paulista em Barueri e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 8: Final do Paulistão Feminino/masculino envolvendo a Ferroviária; é informação do próximo jogo (local e data). Mas o portal já publicou 'Palmeiras e Ferroviária têm datas e horários definidos pa"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Brasil atinge quase 3 mil casos de mpox em 2026",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Dado nacional de mpox sem efeito direto na região; não é fato local."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Ecovias realizará “Dia D pela Vida nas Rodovias”",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Campanha genérica de concessionária de rodovia; sem efeito direto e sem data/local útil identificado."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Araraquara oferece microchipagem gratuita para cães e gatos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Notícia de Porto Ferreira Hoje sobre microchipagem em Araraquara; já publicada como 'Prefeitura em Araraquara realiza campanha de microchipagem e castração gratuitas' e 'Araraquara terá castração e mi"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Motoristas terão simulador de impacto no km 295 da SP-310, em Matão (SP), nesta quinta (17)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Simulador de impacto no km 295 da SP-310 em Matão, nesta quinta (17): serviço de segurança viária com data e local, útil para moradores da região."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Justiça impõe prazo à Feng e abre novo capítulo na disputa com o São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Disputa judicial entre São Paulo e a antiga gestora da Feng (Ticketmaster); assunto interno do clube, sem ligação direta com a Ferroviária ou com a cidade."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Falecimento de Geni Aparecida Bonjorno, aos 74 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Obras na BR-135/MG terão operação ‘Pare-e-Siga’, nesta quarta-feira (16)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Obra em rodovia de Minas Gerais (BR-135/MG), fora da região de Araraquara e sem efeito direto no morador."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Pix vai mudar em 2027: veja as novidades previstas pelo Banco Central",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Mudanças do Pix previstas pelo Banco Central: nacional, sem recorte local e sem prazo útil imediato."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Palmeiras e Ferroviária decidem título paulista em Barueri e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária x Palmeiras: final do Paulistão em Araraquara"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Motoristas terão simulador de impacto no km 295 da SP-310, em Matão (SP), nesta quinta (17)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Simulador de impacto na SP-310 em Matão nesta quinta"
   }
  ],
  "resumo": {
-  "nota baixa": 28,
-  "na fila": 6,
-  "repetida": 37,
-  "publicada": 3,
+  "nota baixa": 34,
+  "na fila": 8,
+  "repetida": 38,
+  "publicada": 5,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
