@@ -280,11 +280,29 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão de chuva em Matão para quarta-feira. Já há matéria similar no portal nos últimos 3 dias (previsão de chuva/tempestade em Ibaté e Araraquara), e a notícia é de cidade da região sem efeito dire"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Escala 5x2: o que é verdade e o que é boato sobre a nova jornada",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Escala 5x2 começa a valer: o que muda para o trabalhador"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Chuva forte e vento em Ibaté nesta quarta, com máxima de 33°C",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
   }
  ],
  "resumo": {
   "nota baixa": 7,
   "na fila": 3,
-  "repetida": 25
+  "repetida": 25,
+  "publicada": 1,
+  "sem foto": 1
  }
 }
