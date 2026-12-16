@@ -511,7 +511,7 @@ function Secao({ ctx, c, itens, formato, icone, titulo, verTodos }) {
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
           {itens.slice(0, mini ? 6 : 8).map((n) => (
             <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: cw }}>
-              {n.foto ? <Image source={{ uri: n.foto }} style={{ width: cw, height: ch, borderRadius: 16 }} /> : <View style={{ width: cw, height: ch, borderRadius: 16, overflow: 'hidden' }}><CapaSemFoto /></View>}
+              {n.foto ? <Image source={{ uri: n.foto }} style={{ width: cw, height: ch, borderRadius: 16, backgroundColor: t.linha }} /> : <View style={{ width: cw, height: ch, borderRadius: 16, overflow: 'hidden' }}><CapaSemFoto /></View>}
               <Text style={{ color: t.texto, fontWeight: '700', fontSize: mini ? 13 : 15, lineHeight: mini ? 17 : 20, marginTop: 7 }} numberOfLines={3}>{n.titulo}</Text>
               <Text style={{ color: t.fraco, fontSize: 12, marginTop: 3 }}>{haQuanto(n.data)}</Text>
             </Pressable>
@@ -550,7 +550,7 @@ function CartaoGrande({ ctx, n }) {
   const { t, ir } = ctx;
   return (
     <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 20, overflow: 'hidden' }}>
-      {n.foto ? <Image source={{ uri: n.foto }} style={{ width: '100%', height: 200 }} /> : <View style={{ height: 120 }}><CapaSemFoto /></View>}
+      {n.foto ? <Image source={{ uri: n.foto }} style={{ width: '100%', height: 200, backgroundColor: t.linha }} /> : <View style={{ height: 120 }}><CapaSemFoto /></View>}
       <View style={{ padding: 14 }}>
         <Text style={{ color: t.texto, fontWeight: '800', fontSize: 19, lineHeight: 24 }} numberOfLines={3}>{n.titulo}</Text>
         {!!n.resumo && <Text style={{ color: t.fraco, marginTop: 6, lineHeight: 20 }} numberOfLines={2}>{n.resumo}</Text>}
