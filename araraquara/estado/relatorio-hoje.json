@@ -2008,10 +2008,50 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor e saída de funcionário do departamento de scout do Palmeiras é política interna do clube, nota 0 pela régua."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Câmara dos Deputados aprova o Estatuto do Aprendiz e texto segue para sanção",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Câmara dos Deputados é nacional, sem efeito direto em Araraquara. Notícias da Câmara dos Deputados não entram."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Luiz Fux determina que TRE-PR faça diplomação de Deltan Dallagnol como senador",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre diplomação de senador no Paraná, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Com pesar, nos despedimos do Sr José Alves Filho.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "SOS Serviços aproxima profissionais e clientes em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Release de divulgação de empresa de serviços sem informação útil para o leitor."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Estudantes dos 9º anos celebram finalização de ciclo!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Cerimônia de encerramento de 9º anos em São Lourenço, cidade fora da lista da região e sem tragédia, problema ou engajamento; notícia comum de outra cidade. Marcada como REGIÃO-OFICIAL mas não aten"
   }
  ],
  "resumo": {
-  "nota baixa": 107,
+  "nota baixa": 112,
   "na fila": 33,
   "repetida": 78,
   "publicada": 21,
