@@ -520,7 +520,16 @@ def itens_do_rss(dados):
 
 
 def ler_rss_site():
-    dados = baixar(RSS_SITE)
+    # O site às vezes recusa (403) ou demora por alguns segundos; tenta de novo antes de desistir.
+    for tentativa in range(3):
+        try:
+            dados = baixar(RSS_SITE)
+            break
+        except Exception as e:
+            if tentativa == 2:
+                raise
+            log(f"Aviso: o RSS do site não respondeu ({e}); nova tentativa em 20 s.")
+            time.sleep(20)
     nos, quebrados = itens_do_rss(dados)
     if quebrados:
         log(f"Aviso: o RSS do site veio com defeito; {quebrados} matéria(s) puladas nesta rodada.")
