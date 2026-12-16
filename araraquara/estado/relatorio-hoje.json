@@ -1960,15 +1960,47 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Entrevista com conselheiro do São Paulo; bastidor e política interna do clube, nota 0."
+  },
+  {
+   "hora": "16:49",
+   "titulo": "1º Circuito Cultural PAC em Matão tem entrada gratuita",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Ferroviária x Palmeiras: veja como comprar ingressos para jogo de volta da final do Paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ferroviária na final do Paulistão Feminino; informação de ingressos para o jogo de volta é útil, mas o fato (final contra o Palmeiras, datas e horários) já foi coberto pelo portal nos últimos 3 dias. "
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Em menos de 1 minuto, vereadores aprovam aumento de R$ 6,1 mil nos próprios salários no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: Aumento de salários de vereadores é fato político de peso e afeta o morador. Obs.: a notícia é de cidade do interior de SP, não de Araraquara nem da região de governo; o título não identifica "
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Em menos de 1 minuto, vereadores aprovam aumento de R$ 6,1 mil nos próprios salários no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "politica",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria trata de São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias, problemas nas estradas, crimes, acidentes graves e casos de engajamento; aumento salarial "
   }
  ],
  "resumo": {
   "nota baixa": 105,
-  "na fila": 32,
-  "repetida": 76,
+  "na fila": 33,
+  "repetida": 78,
   "publicada": 21,
   "sem foto": 2,
-  "recusada pelo redator": 7,
+  "recusada pelo redator": 8,
   "recusada": 1,
   "não abriu": 1
  }
