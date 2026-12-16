@@ -104,11 +104,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Notícia nacional/aeronáutica sobre o caça Gripen em Navegantes (SC), sem efeito direto em Araraquara e região. Não há ligação com a cidade."
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chu",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Tabatinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 5,
   "na fila": 1,
-  "repetida": 7
+  "repetida": 9
  }
 }
