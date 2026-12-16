@@ -1520,14 +1520,110 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Raízen abre 13 vagas de emprego em Araraquara e Ibaté"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Raízen abre 13 vagas de emprego em Araraquara e Ibaté",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Rumo abre vagas de eletromecânico e maquinista em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Exposição de presépios no interior de SP completa 30 anos e resgata história da tradição",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Exposição de presépios no interior de SP, sem ligação direta com Araraquara e região; sem efeito direto para o morador."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Escala 5x2: encontro em Araraquara orienta empresas sobre novas regras",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Escala 5x2 com encontro em Araraquara orientando empresas sobre novas regras; tema de emprego com efeito direto na cidade."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Araraquara é novamente destaque nacional com a Educação",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Destaque nacional em Educação; sem informação útil e sem fato concreto para o morador, é mais release institucional."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Futebol da advocacia de São Paulo reúne dois mil atletas e define campeões estaduais em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Campeonato de futebol da advocacia em Matão; esporte amador de outra cidade sem efeito direto para o morador de Araraquara."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Fórum Municipal Janeiro Branco - Saúde Mental",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Fórum de saúde mental da Câmara de Araraquara; entra pela regra da Câmara, mas é evento institucional de baixo apelo, sem data, horário ou local confirmados no resumo."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Assaí Atacadista abre vagas de operador de caixa em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Vagas de operador de caixa no Assaí em Araraquara; serviço útil, mas já há matérias do portal sobre as vagas do Assaí nos últimos 3 dias (Assaí abre sete vagas)."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Savegnago abre 14 vagas de emprego em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vagas de emprego em São Carlos; São Carlos fora da lista, emprego comum da cidade vizinha, sem tragédia ou problema de estrada."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Jorge Macedo deixa a Ferroviária após três acessos como diretor",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Saída de Jorge Macedo da Ferroviária; fato do clube local, mas a notícia já foi tratada na lista (comunicado da SAF) e pode repetir fato de outra matéria; mantém interesse pela Ferroviária."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Athletico-PR quer contratar Raniele, mas encontra resistência",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação do Corinthians/Athletico-PR com Raniele: bastidor de jogador de time de SP fora da régua, sem jogo, resultado ou contratação confirmada."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Savegnago abre 14 vagas de emprego em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema nenhum)"
   }
  ],
  "resumo": {
-  "nota baixa": 74,
-  "na fila": 25,
-  "repetida": 67,
+  "nota baixa": 79,
+  "na fila": 27,
+  "repetida": 71,
   "publicada": 17,
-  "sem foto": 1,
+  "sem foto": 2,
   "recusada pelo redator": 4,
   "recusada": 1,
   "não abriu": 1
