@@ -2421,5 +2421,203 @@
   "nota": 8,
   "destino": "sem foto adequada",
   "detalhe": "sem foto real da pessoa ou do fato: não publicada"
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Incêndio em prédios no centro de São Paulo durou cerca de 44 horas",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Anitta",
+  "titulo": "DJ oficial de Anitta regressa às Vespas para noite de Baile Funk",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUHRaUThfcGRlbDhYYmdobkxUSnppeld2OXJnSThVUFFFXzZsZ3dPbEpWSWpHZ0J1OU5vc2ZUaWgyMkFSSm85MGVGN1loMUJZQ3p5azB1YVBGU1lRdnN2bGlURXBVWjlFb0hGTHh3UGVCbDFOSncyMGhOdFVYTW1lQVMzdS0wSFNSWGNjQXdlTjQ1cjBOMVdzVFFFRGlYN0ZGNnQ0dndnZGNOSHc?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - pagode",
+  "titulo": "Date com Vitinho libera vendas para a edição de BH",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWW9sWHRzR3NlbEJiR3RqNTlVaGEwYmk3RGgtZkF3T25xMmJONTc1bVYyWmh0V05FZ2VPV0s2M3pTZW1fQjM5NHR3eTlCWVZyUk83dkRrV3FyY1Vid3VOY1AzUzhuQlEzZ1RyRXdBS25vNWRNbHB3SncybEs0cWp5X3Atam5veDllQmhhZ3psZzNPSDFtckI4cW5qTQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Venda de ingressos de show de artista sem relação com temática racial; conteúdo sem relevância para a população negra."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Anitta",
+  "titulo": "Rainha de bateria da Grande Rio, Anitta faz pedido crucial para escapar de imprevisto igual ao de Virginia com fantasia do carnaval 2027. Descubra qual!",
+  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOaW1EMTZ4aHgtU3hYZnZNWTl1Nnhqby1NQllfQk1fbnozb2cyZ2Y0QmswZ19mXzJqYXJoX3p0WTJKbTRJR3RTdGs3ZkFhZktDS194Y0xJMXJUOTJKWXRQcW5KUmx5alY2RlBxc1piOVEtX2VZSzVDWF81UmlqNmI0RmlvVHd6ZlY1d0lsNVlMd2VnSUlYQ1dCVGMtT2NRd0NubEFWMm9iNnFQRGw3ZmRRM25BNXp1MU9LOHZScFJjeGZaaEtTOFhYZzk4OUswVUxHMTRmN3NnSEhyU3lyOWZldWpBZ1BoVWw1UUY0VElDdUhNeTZaR2pxUURTeGQzNV8xcE9kX2NmeTJuY1JBSlZjU9IBlgJBVV95cUxOdU4wX2hqWGxNU2xPLW92aDhWNnZkQWxCWjdVUUhMWkZNbzhGam1KOFFlbHlFMWpkSVJrVkhtVmZEOENnS0VZRC1wcG9XYnBMV0tjeWUtY2E1aDFuWTRkNmw1bU1QYTEwbU9QS3FrN3RhT2p3V00yTHM5dUllYWR2T3JfLXRmOW1BNHNiR3p4WnVOR0pwdEh5LXU3NWcxR2xmRjJZOFpBd2M1RUZaMFlHQzUyZ0hSRkZqN2pNVFd1ZkZ1S29kREhqRGdCWVM5SmlQOEE5MVFkRDNSMzMyczF4ZWZJRlFlNmd0WUhRUG5CSHRwcmVGUkZ6T1RZeGhHdHJab3BMcjV3WXFfRV9qUmpVdHZPWE92QQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre fantasia e vida pessoal de artista; não é notícia."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Anitta",
+  "titulo": "DJ oficial de Anitta regressa às Vespas para noite de Baile Funk",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFFsUHpUQkczQ2ZXRy1aU2ZMcHZOXzU4TEY2S0FZclh1WS1oMG5FWTNBTFl1Q0Z1M3RkdnQ5Rk1namtkdWEwNUdBcHBlZTE1aFVXR1d2SmxHNlRYeXVwcU94WnZCSEdQWThfbnU5NUlCdzc2S2FPVE9RWENweHBSWTRJMmdCZkwwWU44Ry1BajluQmhOU0MtbXhyVThTbE5aN191NnNKbmswQjNrTk9EVC1n?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de noite de baile funk sem personagem negro identificado no texto e sem fato relevante."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Virginia",
+  "titulo": "Aos 27 anos, Virginia passa por técnica com microincisões no couro cabeludo para 'levantar o rosto' e divide opiniões",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTTZndE4zTHZxMVcxMjMyNjBVZklDNUY2SlhZRDhwLXZGdy1TeFg0OExfWS1MM1diM0kwakc4dV9ZMGRvekkzYVR1NTgzY1J3Q1cyTkJCcVNaNTZUTWczY01VR080ay1TUTlGOUxBbFk2bzQyVUZiZjZQOU92VVludXlKVW5STWY3dVlVRmh5WTB0OU5fR0tkNHFiY0NvTU04d25qZHpsTmlVN0tEVU9iRmI3SHJRemhmY1RvXzlVQUlTWHFjdy1DT1AyNUNZOHc2WUtUd1pERTV1dEc3ODZKWEV0TE9SMTV3NkMzRUx4Wk5hZWtydnJXcVhTb9IBigJBVV95cUxORFZ0NWM0VUE0bmFtRThzRFB3Q1FlaUNvSWZoQ2o3bGF6VkE3VjRQdXg5ZGtKQlFmcUhCZ3N1YWo4enEwRGZTcHB4SUFDZGd3cUo5MTFsY2hhc0dzcnlYVlVZQ2xUQlZhQlY0NHpCQ25PYkVha1VpLXI1czBSNWMyeEZhZjU3Vldmc1JseE1vUlNKYTBfQnM4NksyVFc0OHlOUVgwSDZySndmTkVDQXpYVTF2eEJoX2JNWXV3WjYzOEtMemFWbV8tSDhMaGQ1SVQ1RVZPSWQ0RjQzcVlRNjlMX1NxMEJ2QnBnRHBMYlJJOVpFTzg4RG5mYXQ5cE5Ra2VLY1YySUNEaElwQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Procedimento estético e vida privada de pessoa; fofoca."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - pagode",
+  "titulo": "Yan no Caza de Verão: pagode com open chopp comanda a Lagoa nesta quarta",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zUWRsQ1dTb1lFQXo4Wk9rOF9XQzlocEgxWE9PRjF2eXFMWVFLVTZqbzh2RUxsNm1HRXNiaWN6RTV2X1ZfVTBUd2pBZG9DcncwWXRfMV9GMUFHUWdoSkkxaA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de show de pagode em evento comercial com open chopp; sem artista negro identificado no resumo e sem fato relevante."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - DENNIS",
+  "titulo": "Chamado de Pinóquio e 'Pênis DJ', Dennis DJ processa MC K9",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXJJNi1tMVFmN3MwamFESnE5NXFmUlM2WF95Slpod3FXTEE1QUJfZVh0Q1VsM2NTWHRVdVYxNTNlR2cyaGFLaWdRaG54ajlwbVd3S19US2xPeTNvTVlic0h5MEU5eDlrMkNjWG9xT2d0eldkM1Q0THhHeGRhd0J4ZmwxN3duMzQ1akd2dlBRNkIwaTN5dVRXeXhPOTJLNVNuZ2E1Rk5NZWtSbkRzTllNUG5kTnh6ZFlrMnfSAcgBQVVfeXFMTTlwdk56MWpQRDVUTURwMmJLTS1kbkVLX1FzNmg0ZFF0YVBwQ2lrRkNnUTRZeXJsbGR0c1N2eGZvaFpDSmVSVXpfbnBnM2FfY3NqQ180aVBOcmNhUTZIZmxheVNVems1NVY5R2NTd2RoSVdQRnJWYVN6SlM2WGNOWHozaW53TDEtZEk0cVNwbWlWLVB1NEJPVWZ3NVJJSEVFZF83UExBSzIxdjhSNmFrTlR2TWlsbkp5S1JnMnhfNThReXV0S1BzNHo?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Briga pública entre famosos; fofoca."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Anitta",
+  "titulo": "Anitta e Pedro Scooby teriam voltado a ficar após sete anos",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBsZ3ZZQzVDTjFkTUJ2MEVBODUwbnd1bkkwZU55dHNBYk5DT0F0M25RRmhpLUlmZ2dGU1lXMUxtR0R0dWp2SlFXSWgxUFNUMmMyZmtWeHhvTzdLMHVORlQ1dlVib1d6YzNtekNfRzlZTHZoNWF2dnp2R0NFMXNQTS1zUWllcUhCNkRPYllha214Zm5GUUcweTNiSEpuTGtjMDJVbVVkeWxjMV92aXhsNERLZXAtdzhFR1dRMkZwUTQ3N21BYmp2U9IBzgFBVV95cUxNUmF0VnFBU0tLeXFDN0ZwMVdzTUJMamxYcjQtcGItbUJ5NmhuM1NfUXZnUVlremJtVXAtQ1d5TGdORGZTOXBXa2NRQzlFZXl5UGl0Y0hwMUpSYTlFNmlPY3dDcUcwTWU4YnB5MzgybFZNY0c5dnpicjVIWHFSRDAwVUx1T0kyTFZHSUxmSVgwdzN5WnUzd1RkLW8yTm9fMHI4dU82Y2ZUUEsyaWxxeW5ZM25Rc2pVbGs1azlrY0NZcE84T0NWRVA2bU1XTWZxQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Vida amorosa de famosos; fofoca."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Virginia",
+  "titulo": "Influenciadores de bets penam para fechar trabalhos publicitários: novos tempos",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlY1S1I4cC02M1QwZ0xQRjlQTVNHN2poUVJCSzYtanNNQndLLXlJZGdvSXA1ZkxwSzJlMFBiVDRkZEg3d0lFRHZDaVd4M1ZTV1lfLWpJNktEQjVSSm9LbXI3VGlYWnJjMU5IbXBjUTRhdXlBLU43TW9WQmJnUlhMLVZMWUVmaUh2LUY5cDEwNl9mUXpCd0NIeVRERTFDdXBpTlhQWmV2RkUweE9VanJoYW02dw?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Mercado de influenciadores de bets; sem relação com a temática racial."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Virginia",
+  "titulo": "Virginia recebe mensagem misteriosa em telão de balada em Dubai: 'Eu quero você'",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzN1ckdnc2J0bWdXX2ZESGJhSWszdmFSWC0xbGJSM281ZFFPRHhHZTBjNldtaVY0dllVUnlERVlqdHBXYVc5SzJiaDQ0VmtnRTVOQy0yWlFZRGh2WDE0U0RvbFcwN2ZfQVlKSWw1UmlvNnoyc0hVeVA1eEJOWk85LUZmak9aVFNDaFgzR3M0a3d1bmhON2l6dkY0NU9ONkpUd1YtbXFMMEt6MnNOQWVoZFhPNEMwR1JSb3doU1ZaQXZ3UdIB0AFBVV95cUxNTWR4MFIxb3hEU3NPZmxJa19rX0dobDZhZngzMFJncnNqbXhvczNQSlBfMXRBbFV3bl9IQjM1VXZYWGhwdl8yS1Q2dzRpUDZhYUFnenNyOUFwMDJIZU9WRVpKNm1od1NOMFh2ZnB0UG1FNjRLMHNXZko1Zl90a2NTbGl3bEdOUzAtRVM3NlF1RzQ2VjFJTkV4SC1jOU9wQnpCQVZ0QkZkRHA4VVVab0NfQjR2QWVkZXpoM0l5R1JodzJJVFFwdndFN3hwSTg5NFFP?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre vida pessoal de influenciadora."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Virginia",
+  "titulo": "Virginia Fonseca vira assunto nas redes após declaração em telão de balada em Dubai",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFFWS2p2OEVZZm5yT3dMc0dwRTI5ZllVVXZXbnlpdWE0VGh4VjhCcDlpLU9zMFhmZHZQTjBMY2pEdVNfemNwN3lXcU5RSENVeW95bUJPU3Bhemk3SVJfWmpsZWdod1dxeGd6OUtwa0ttMXl4MUoyQWV4dFQ0dUt3cGxjMFE5aUNway1NQlNCVVpPZEhUUUpTbU1OMGZ1UEhvME5rSEtxR052bU1EeEFVMEFzRENTMmk3dVZOcVE0X0hGcmR4d01OdU9XRUkzRGd2NVZN?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Polêmica de rede social sobre vida pessoal; fofoca."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - pagode",
+  "titulo": "Neymar curte resenha com pagode e cerveja na companhia de Thiaguinho e Rodriguinho",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzFVZVFFM2V0NDdxZXdvLWNoMVc1VnhwVG1SVXVMX1VFYmVLT2p4SDBfSkI3aWJ1MXp4OXpvbXVuTXZ4R1BZZ2pMNklvSTVzWGVibXJrNWFJY0VDWlRtaTlUTXVaR0ZmamdORFVacXpra3NxeldlSGN2MFlBYmFqZ0hmS3QzWGFYSkFlUHNjTFpidVBmdVEzU0lOQ3BMSXdTeHlaYjUzNHotWDY1dDd4Z0NXOGFDaUJvVFBTbmItVXlNTnNtUFpZQkhoUWE3QnFsYzlUd2YzZ9IB5gFBVV95cUxPNE1YR0lBTEQ1dTJIa1gyMmVjT1FPU1g3UGgzdGRaOTdZbXFzZEt4d0JJMGlKWHFNRFNNcHNpd19BUGZ0TkJ4dkdNOHNwQ1Y4ajhPVmtZS1ZfM2R5amNsYnlmZVBpb2tORDh4UTlXdmhiMHZDdm1DcGhzTTd5ZkxRcGIxbTVGTTRiWGlJSEVnZk05dHZZTmFRb2JFZEVKVlNxMEs0bzJGNjF3dVYxSW9VUkJyUHRtS1BZb3V1ZXo5b19ESDFQVmVSalU3enRWYXFhVDlZOFpxaUNaQ1BDT0xhZG5GMVp4dw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Momento de lazer de famosos sem trabalho ou evento; não entra em Gente e Música."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - pagode",
+  "titulo": "OBA Festival 2027 em Votuporanga: Thiaguinho, Matuê e Mais",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DaWxNcV93cUh4OTFBTmtKVEQxUE9zM2xIWkdUT3BVWE9FN0Q1VzFvSzVyVjZ2NWFjWkVlNWp1emc4djF1M0Fxb3dWbFR3SjlXNFFFY09zQ2JBZkNhNmxOTkJEU1FKNlhKeVlfMS1maU8?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de line-up de festival comercial de 2027; é divulgação de ingressos, sem fato relevante para a população negra."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "TAAG E SINDICATO DOS PILOTOS CHEGAM A ENTENDIMENTO E SUSPENDEM GREVE",
+  "link": "https://press.digi.ao/artigo/taag-e-sindicato-dos-pilotos-chegam-a-entendimento-e-suspendem-greve/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Greve de pilotos de companhia aérea angolana; trabalhista, sem relação com a temática racial nem com o Brasil, e o limite diário de fontes África já está ocupado pelos itens de maior relevância."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Busca - Anitta",
+  "titulo": "#Salvador está confirmada na rota do Carnaval de Anitta (@anitta) em 2027. A cantora anunciou em suas redes sociais, nesta terça-feira (15), o desfile do Bloco da Anitta (@blocodaanitta) na capital baiana, marcado para o dia 5 de fevereiro, no Circuito Dod",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxS2tSekxMNmZtVG41WDRZMVZiZngybm5KN2tmdnBYRHhLMnVENXp5UGRPd2NFajJTOGc0dnkyVFJicWVlbXJfR2dqV0lUZGJLTGc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de desfile de bloco de cantora em Salvador; agenda comercial sem fato de relevância racial."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Gestores garantem maior investimento tecnológico",
+  "link": "https://www.giranoticias.com/economia/2026/12/33192-gestores-garantem-maior-investimento-tecnologico.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sem conteúdo suficiente para matéria honesta; tecnologia sem conexão com a população negra no material recebido."
+ },
+ {
+  "hora": "08:21",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Plataforma Mobile money concede pequenos créditos",
+  "link": "https://www.giranoticias.com/economia/2026/12/33191-plataforma-mobile-money-concede-pequenos-creditos.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Material sem informação suficiente para matéria honesta; descartada."
  }
 ]
