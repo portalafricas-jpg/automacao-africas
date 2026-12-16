@@ -1784,15 +1784,47 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Cuca abre 250 vagas em cursinho gratuito da Unesp"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "É NESTE SÁBADO (19/12)!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda/evento gratuito em Araraquara (Feira Municipal de Economia Criativa e Solidária), com data, sábado 19/12. Conteúdo útil da prefeitura, marcado como [SEMPRE]; nota mínima 7. Categoria: e"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Botafogo recusa proposta do Palmeiras e faz exigência por Danilo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Negociação de transferência do Palmeiras (Danilo, Botafogo). Não é o próximo jogo, resultado, final ou contratação concluída; é bastidor de mercado de um grande de SP fora da régua. Nota 0 pel"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Botafogo recusa proposta do Palmeiras e faz exigência por Danilo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusa: notícia de transferência entre clubes de outra região (Botafogo e Palmeiras, Rio e São Paulo), sem ligação com Araraquara e região. Pelo critério da régua editorial, é notícia nacional sem efe"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "É NESTE SÁBADO (19/12)!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Feira de Economia Criativa acontece neste sábado"
   }
  ],
  "resumo": {
   "nota baixa": 94,
-  "na fila": 28,
+  "na fila": 30,
   "repetida": 73,
-  "publicada": 19,
+  "publicada": 20,
   "sem foto": 2,
-  "recusada pelo redator": 5,
+  "recusada pelo redator": 6,
   "recusada": 1,
   "não abriu": 1
  }
