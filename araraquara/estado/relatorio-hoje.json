@@ -1680,12 +1680,52 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Contratação de atacante pelo Ferroviário (CE), clube cearense sem ligação com Araraquara. Não é um dos quatro grandes de SP nem a Ferroviária de Araraquara; fora da régua de esporte, sem efeito dir"
+  },
+  {
+   "hora": "15:17",
+   "titulo": "Palmeiras x Ferroviária na final do Paulistão Feminino 2026",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Natal sem Fome arrecada mais de 9 toneladas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Bolsistas do Prouni e cotistas superam a média nacional no Enamed 2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Resultado nacional do Enamed (desempenho de cotistas e bolsistas do Prouni), sem ligação direta com Araraquara; notícia nacional sem efeito direto na cidade."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Grêmio negocia com Palmeiras para manter Caio Paulista em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio e Palmeiras com Caio Paulista: negociação de contrato de clube de fora, sem informação de jogo, resultado ou contratação relevante para o portal; fica abaixo da régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "A Prefeitura informa que já está publicada a Classificação Final Provisória do Concurso Público nº 002/2026, e a Classif",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Classificação final provisória de concurso e processo seletivo de Ibitinga: lista de classificação e edital burocrático, nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 85,
+  "nota baixa": 88,
   "na fila": 27,
-  "repetida": 71,
+  "repetida": 73,
   "publicada": 18,
   "sem foto": 2,
   "recusada pelo redator": 5,
