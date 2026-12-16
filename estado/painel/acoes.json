@@ -303,5 +303,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 15h17 (materias/2026-12-15-quando-danca-um-baoba-homenageia-mercedes-baptista.json)",
   "em": "15/12/2026 14:47"
+ },
+ {
+  "id": "auto-do-reggae-ao-rap-11-artistas-maranhenses-para-ouvir",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/do-reggae-ao-rap-11-artistas-maranhenses-para-ouvir.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 07h52 (materias/2026-12-16-do-reggae-ao-rap-11-artistas-maranhenses-para-ouvir.json)",
+  "em": "16/12/2026 07:22"
  }
 ]
