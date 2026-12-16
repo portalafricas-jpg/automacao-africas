@@ -2264,10 +2264,26 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Feira Parque em Cena tem edição de Natal na sexta"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Primeiro caça Gripen do Brasil volta à Suécia após seis anos de testes",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional sobre aeronave militar sem ligação direta com Araraquara e região; não atende à régua de notas."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Embraer arma a retaguarda dinamarquesa antes mesmo da escolha do sucessor do Hercules",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Negócio da Embraer com a Dinamarca sem efeito direto na região; notícia de defesa nacional sem utilidade local."
   }
  ],
  "resumo": {
-  "nota baixa": 121,
+  "nota baixa": 123,
   "na fila": 39,
   "repetida": 84,
   "publicada": 25,
