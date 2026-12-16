@@ -183,7 +183,7 @@ function Abertura({ ctx }) {
   const w = Math.min(width, 520);
   const ref = useRef(null);
   const [pag, setPag] = useState(0);
-  const total = 5;
+  const total = 4;
   const ir = (p) => setPag(p);
   const fim = () => ctx.concluirAbertura();
   const pagina = (filho) => <View style={{ flex: 1, paddingHorizontal: 26 }}>{filho}</View>;
@@ -195,6 +195,34 @@ function Abertura({ ctx }) {
     </View>
   );
   const F = MARCA.fotosAbertura;
+  const Celular = () => (
+    <View style={{ alignSelf: 'center', width: 196, height: 300, borderRadius: 30, borderWidth: 7, borderColor: '#151515', backgroundColor: '#F5F4F2', overflow: 'hidden' }}>
+      <View style={{ backgroundColor: COR, paddingVertical: 8, alignItems: 'center' }}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>Ônibus</Text></View>
+      <View style={{ margin: 8, backgroundColor: '#fff', borderRadius: 14, padding: 10 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+          <View style={{ backgroundColor: COR, borderRadius: 6, paddingHorizontal: 5 }}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 11 }}>1</Text></View>
+          <Text style={{ fontSize: 11, fontWeight: '700', color: '#1A1A1A', flex: 1 }} numberOfLines={1}>Centro × Terminal</Text>
+          <Ico n="star" s={12} c="#E8A317" />
+        </View>
+        <Text style={{ fontSize: 20, fontWeight: '800', color: '#1A1A1A', marginTop: 6 }}>em 8 min</Text>
+        <Text style={{ fontSize: 10, color: '#767676' }}>Previsão no seu ponto · 14h10</Text>
+        <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10 }}>
+          <View style={{ width: 9, height: 9, borderRadius: 5, backgroundColor: COR }} />
+          <View style={{ flex: 1, height: 3, backgroundColor: COR }} />
+          <Ico n="bus" s={14} c={COR} />
+          <View style={{ flex: 1, height: 3, backgroundColor: '#DDD' }} />
+          <View style={{ width: 9, height: 9, borderRadius: 5, borderWidth: 2, borderColor: '#BBB', backgroundColor: '#fff' }} />
+        </View>
+        <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 3 }}><Text style={{ fontSize: 9, color: '#767676' }}>Centro</Text><Text style={{ fontSize: 9, color: '#767676' }}>Seu ponto</Text></View>
+      </View>
+      <View style={{ marginHorizontal: 8, backgroundColor: '#FFF4E0', borderRadius: 10, padding: 7, flexDirection: 'row', gap: 5, alignItems: 'center' }}>
+        <Ico n="notifications" s={11} c="#7A4A00" /><Text style={{ fontSize: 9.5, color: '#7A4A00', flex: 1 }}>Linha 215 muda de horário na segunda</Text>
+      </View>
+      <View style={{ flexDirection: 'row', gap: 5, margin: 8 }}>
+        {['14h40', '15h10', '15h40'].map((h) => <View key={h} style={{ borderWidth: 1, borderColor: '#E0E0E0', borderRadius: 9, paddingHorizontal: 6, paddingVertical: 2, backgroundColor: '#fff' }}><Text style={{ fontSize: 10, color: '#1A1A1A' }}>{h}</Text></View>)}
+      </View>
+    </View>
+  );
   const Titulo = ({ children }) => <Text style={{ color: t.texto, fontSize: 26, fontWeight: '800', textAlign: 'center', lineHeight: 32 }}>{children}</Text>;
   const Texto = ({ children }) => <Text style={{ color: t.fraco, fontSize: 16, textAlign: 'center', lineHeight: 24, marginTop: 12 }}>{children}</Text>;
   const Mini = ({ ic, a, b }) => (
@@ -220,33 +248,28 @@ function Abertura({ ctx }) {
             </View>
           </Foto>
           <Titulo>Boas-vindas ao novo {MARCA.nome}</Titulo>
-          <Texto>{MARCA.slogan}. Notícias da cidade e da região, horários de ônibus e avisos do que importa, tudo num só lugar.</Texto>
+          <Texto>Notícias da cidade e da região, horários de ônibus e o que importa em Araraquara, tudo num só lugar.</Texto>
         </>),
         pagina(<>
-          <Foto src={F.onibus}><Mini ic="bus-outline" a="Linha 1 em 8 min" b="Próximas saídas: 14h40 · 15h10" /></Foto>
-          <Titulo>Seu ônibus na mão</Titulo>
-          <Texto>Marque suas linhas favoritas e saiba quando passa o próximo, sem sair do app. Se o horário mudar, a gente avisa.</Texto>
+          <View style={{ marginHorizontal: -26, height: 420, marginBottom: 14 }}>
+            <Image source={F.onibus} style={{ position: 'absolute', width: '100%', height: 300 }} resizeMode="cover" />
+            <LinearGradient colors={['rgba(0,0,0,0.05)', 'rgba(0,0,0,0.35)', t.fundo]} locations={[0, 0.45, 0.72]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
+            <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0 }}><Celular /></View>
+          </View>
+          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>EXCLUSIVO</Text>
+          <Titulo>Horário na palma da mão</Titulo>
+          <Texto>Não perca mais seu ônibus. Veja quanto falta para passar no seu ponto, salve suas linhas e receba aviso quando o horário mudar.</Texto>
         </>),
         pagina(<>
           <Foto src={F.urgente}><Mini ic="flash-outline" a="Urgente" b="Você é o primeiro a saber" /></Foto>
           <Titulo>O que importa, primeiro</Titulo>
           <Texto>Quando algo importante acontece em Araraquara, aparece no alto da tela. E todo dia tem o vídeo do dia para você ficar por dentro.</Texto>
         </>),
-        pagina(<View style={{ flex: 1, marginHorizontal: -14, paddingTop: 50 }}><MonteHome ctx={ctx} embutido aoSalvar={() => ir(4)} /></View>),
-        pagina(<>
-          <Foto src={F.avisos}><Mini ic="notifications-outline" a="Urgente: rua interditada no centro" b={`${MARCA.nome} · agora`} /></Foto>
-          <Titulo>Quer receber avisos?</Titulo>
-          <Texto>Só mandamos o urgente e os assuntos que você escolheu. Dá para mudar quando quiser em Avisos.</Texto>
-        </>),
+        pagina(<View style={{ flex: 1, marginHorizontal: -14, paddingTop: 50 }}><MonteHome ctx={ctx} embutido aoSalvar={fim} /></View>),
       ][pag]}</View>
       {pag !== 3 && (
         <View style={{ padding: 20, gap: 10 }}>
           {pag < 3 && <BotaoPrincipal txt={pag === 0 ? 'Começar' : 'Continuar'} onPress={() => ir(pag + 1)} />}
-          {pag === 4 && <>
-            {/* No app instalado, "Quero receber" abre o pedido oficial do celular */}
-            <BotaoPrincipal txt="Quero receber" onPress={fim} />
-            <Pressable onPress={fim} style={{ alignItems: 'center', padding: 8 }}><Text style={{ color: t.fraco, fontSize: 15 }}>Agora não</Text></Pressable>
-          </>}
         </View>
       )}
     </View>
@@ -513,7 +536,7 @@ function MonteHome({ ctx, embutido, aoSalvar }) {
         })}
         <Text style={{ color: aviso ? COR : t.fraco, textAlign: 'center', marginTop: 4 }}>{aviso || `${sel.length} de ${MAX_BLOCOS} escolhidos`}</Text>
       </ScrollView>
-      <BotaoPrincipal txt={embutido ? 'Continuar' : 'Salvar minha Home'} onPress={salvar} estilo={{ position: 'absolute', left: 16, right: 16, bottom: 16 }} />
+      <BotaoPrincipal txt={embutido ? 'Entrar no app' : 'Salvar minha Home'} onPress={salvar} estilo={{ position: 'absolute', left: 16, right: 16, bottom: 16 }} />
     </View>
   );
 }
