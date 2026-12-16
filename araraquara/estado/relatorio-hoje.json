@@ -1368,12 +1368,76 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Araraquara aprova semana contra depressão em idosos"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Araraquara aprova semana contra depressão em idosos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Circuito Cultural PAC em Matão tem entrada gratuita",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Campanha Natal sem Fome arrecada mais de 9 toneladas de alimentos em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Campanha solidária de alimentos em Araraquara; informação útil e de interesse local, mas sem serviço com prazo. Nota de engajamento moderada."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Araraquara recebe treinamento gratuito de limpeza com aprendizado e humor em janeiro",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Treinamento gratuito de limpeza com data em janeiro; fonte é Porto Ferreira, sem ligação clara com Araraquara. Não se enquadra na régua, mas há serviço gratuito. Baixa relevância para a cidade."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Rumo abre vagas de eletromecânico e maquinista em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas de emprego (eletromecânico e maquinista) em Araraquara: serviço útil com prazo."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Raízen abre 13 vagas de emprego em Araraquara e Ibaté",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas de emprego em Araraquara e Ibaté (13 vagas): serviço útil, notícia de emprego."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "São Paulo dispensa Rafael Toloi e Cauly e confirma novas baixas para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia do São Paulo sobre dispensa de jogadores e baixas para 2027: bastidor de mercado, fora da régua (não é próximo jogo, resultado, pós-jogo nem contratação relevante para a cidade)."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Falecimento de Joao Henrique Rosa, aos 51 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô."
   }
  ],
  "resumo": {
-  "nota baixa": 67,
-  "na fila": 21,
-  "repetida": 62,
+  "nota baixa": 70,
+  "na fila": 24,
+  "repetida": 64,
   "publicada": 15,
   "sem foto": 1,
   "recusada pelo redator": 3,
