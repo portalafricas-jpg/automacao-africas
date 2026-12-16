@@ -408,13 +408,37 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "4: Operação tapa-buracos em Matão: obra de manutenção de vias de cidade da região; é útil, mas o texto é release institucional da prefeitura de outra cidade, sem prazo ou serviço claro ao morador de A"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "MetrôRio inicia venda de passaportes para o réveillon em Copacabana",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: MetrôRio e réveillon em Copacabana (Rio de Janeiro): sem ligação com Araraquara e região, notícia nacional sem efeito direto aqui. Fora da linha editorial."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Lesões e ascensão de Sosa mudam cenário de Vitor Roque no Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras (um dos quatro grandes), mas é análise de situação de jogador (lesões, negociação, desempenho), sem informação de próximo jogo, resultado, contratação ou notícia urgente. Bastidor e análi"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Fim de semana no Sesc tem Ananda e Lilian Jardyn",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Fim de semana no Sesc tem Ananda e Lilian Jardyn"
   }
  ],
  "resumo": {
-  "nota baixa": 17,
+  "nota baixa": 19,
   "na fila": 3,
   "repetida": 29,
-  "publicada": 1,
+  "publicada": 2,
   "sem foto": 1
  }
 }
