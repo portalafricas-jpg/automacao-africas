@@ -32,6 +32,22 @@ async function noticias() {
   });
 }
 
+const TEMPO = 'https://api.open-meteo.com/v1/forecast?latitude=-21.79&longitude=-48.18&current=temperature_2m,weather_code,is_day&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FSao_Paulo&forecast_days=1';
+function ceu(c) {
+  if (c === 0) return ['Céu limpo', 'sunny-outline'];
+  if (c <= 3) return ['Parcialmente nublado', 'partly-sunny-outline'];
+  if (c <= 48) return ['Neblina', 'cloud-outline'];
+  if (c <= 67 || (c >= 80 && c <= 82)) return ['Chuva', 'rainy-outline'];
+  if (c >= 95) return ['Tempestade', 'thunderstorm-outline'];
+  return ['Nublado', 'cloudy-outline'];
+}
+async function tempo() {
+  const d = await (await fetch(TEMPO, { cf: { cacheTtl: 900 } })).json();
+  const [texto, icone] = ceu(d.current.weather_code);
+  return { agora: Math.round(d.current.temperature_2m), max: Math.round(d.daily.temperature_2m_max[0]), min: Math.round(d.daily.temperature_2m_min[0]),
+    chuva: d.daily.precipitation_probability_max[0], texto, icone: d.current.is_day || !icone.includes('sunny') ? icone : 'moon-outline' };
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
@@ -43,9 +59,10 @@ export default {
       if (res) return res;
       let extra = {};
       try { extra = await (await env.ASSETS.fetch(new Request(url.origin + '/conteudo.json'))).json(); } catch (e) {}
+      let clima = null; try { clima = await tempo(); } catch (e) {}
       let lista = [], erro = null;
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }
-      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, onibus: extra.onibus || { linhas: [], avisos: [] }, erro }), {
+      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, tempo: clima, onibus: extra.onibus || { linhas: [], avisos: [] }, erro }), {
         headers: { ...cors, 'Cache-Control': 'public, max-age=120' } });
       if (!erro) ctx.waitUntil(cache.put(chave, res.clone()));
       return res;
