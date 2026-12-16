@@ -2296,13 +2296,45 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "1: Lista de jovens laterais promissores de clubes de fora de Araraquara (Palmeiras, Atlético Mineiro, Bahia). Sem ligação com a cidade e sem informação útil; não é jogo nem contratação dos quatro gran"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Concurso Balneário Rincão SC: processo seletivo de 2025",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de Balneário Rincão (SC), outro estado, sem ligação com Araraquara; edital burocrático."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Corinthians notifica ex-presidentes por prejuízo financeiro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Corinthians: assunto de bastidor e cobrança interna do clube (ex-presidentes), sem informação de jogo; abaixo da régua de 6."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Atenção, moradores do Jardim São José!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Matão: mutirão contra a dengue com data, horário e local, serviço útil à população da região."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Atenção, moradores do Jardim São José!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão faz mutirão contra dengue no Jardim São José"
   }
  ],
  "resumo": {
-  "nota baixa": 124,
-  "na fila": 39,
+  "nota baixa": 126,
+  "na fila": 40,
   "repetida": 85,
-  "publicada": 25,
+  "publicada": 26,
   "sem foto": 3,
   "recusada pelo redator": 9,
   "recusada": 1,
