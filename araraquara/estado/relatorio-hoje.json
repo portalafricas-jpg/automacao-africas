@@ -2344,10 +2344,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Grêmio não é um dos quatro grandes de São Paulo; bastidor de contratação de clube gaúcho sem ligação com Araraquara."
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Alemão é preso ao tentar levar quase R$ 900 mil em ninhos de formigas para o exterior",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Natal (RN), sem ligação com Araraquara e região; fato nacional sem efeito direto aqui."
   }
  ],
  "resumo": {
-  "nota baixa": 128,
+  "nota baixa": 129,
   "na fila": 40,
   "repetida": 85,
   "publicada": 26,
