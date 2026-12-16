@@ -200,11 +200,43 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancad",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo genérica de Boa Esperança do Sul, sem estragos nem alerta; cidade da região com pouca utilidade para o morador de Araraquara. Não é clima de Araraquara."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Escala 5x2: o que é verdade e o que é boato sobre a nova jornada",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Escala 5x2 com esclarecimento do que é verdade e boato sobre a nova jornada; tema de impacto direto no trabalhador de Araraquara e região."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Calculadora 5x2: veja quanto vai valer a sua hora extra",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Calculadora da escala 5x2 é utilidade prática, mas repete o tema da mesma série de Escala 5x2 (id 2) e da matéria de hora extra (id 4); é a mesma pauta com ferramenta. Marcada como repetida em relação"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Hora extra fica mais cara com a escala 5x2; entenda a conta",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Explica quanto fica a hora extra com a escala 5x2, mesmo assunto das notícias 2 e 3; é repetida do mesmo fato, com ângulo de conta. Mantida só uma matéria principal, as demais servem de apoio."
   }
  ],
  "resumo": {
-  "nota baixa": 6,
-  "na fila": 1,
-  "repetida": 18
+  "nota baixa": 7,
+  "na fila": 2,
+  "repetida": 20
  }
 }
