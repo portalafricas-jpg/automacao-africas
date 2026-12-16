@@ -432,13 +432,30 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Fim de semana no Sesc tem Ananda e Lilian Jardyn"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Renovação de Cuca coroa melhor trabalho no Santos e traz missão continental",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos é um dos quatro grandes de SP, mas a notícia é de renovação de contrato de treinador (bastidor/política interna do clube, contrato), sem jogo, escalação ou data do próximo jogo. Pela ré"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Renovação de Cuca coroa melhor trabalho no Santos e traz missão continental",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto é sobre a renovação do técnico Cuca com o Santos, assunto de bastidor e política interna de clube de fora da região de Araraquara. A régua editorial dá nota 0 para bastidor de quatro"
   }
  ],
  "resumo": {
   "nota baixa": 19,
-  "na fila": 3,
+  "na fila": 4,
   "repetida": 29,
   "publicada": 2,
-  "sem foto": 1
+  "sem foto": 1,
+  "recusada pelo redator": 1
  }
 }
