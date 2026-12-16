@@ -1864,15 +1864,55 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Jogo do PSG no Catar (Copa Intercontinental) é notícia internacional sem ligação direta com Araraquara; não é Ferroviária nem um dos quatro grandes de São Paulo."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Invasão em Santa Teresa leva PF a prender alemão com 949 ninhos de formigas nativas em SP",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Prisão de homem com ninhos de formigas nativas em Santa Teresa (ES), fora da região de Araraquara; sem ligação direta com a cidade. Também é a mesma notícia que o item 2, então só uma das duas fari"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Alemão é preso com quase mil ninhos de formigas avaliados em R$ 900 mil; Veja vídeo",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 1 (prisão com ninhos de formigas), de fonte diferente; sem relação com Araraquara e região."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chu",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão do tempo para Santa Lúcia, cidade da região de governo de Araraquara; serviço útil (clima com pancadas de chuva à noite)."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Chile levou caças F-16 Block 50 ao Brasil enquanto FAB usou F-5M de projeto mais antigo e, em plano aprovado em março de",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Assunto de aviação militar nacional (caças F-16 do Chile e FAB), sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chu",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Previsão do tempo automática de Santa Lúcia (SP), município da região de governo de Araraquara. A regra de cidades da região aceita apenas notícias úteis com efeito direto (serviços, saúde, obras, emp"
   }
  ],
  "resumo": {
-  "nota baixa": 130,
-  "repetida": 36,
-  "na fila": 33,
+  "nota baixa": 132,
+  "repetida": 37,
+  "na fila": 34,
   "não abriu": 5,
   "publicada": 16,
-  "recusada pelo redator": 9,
+  "recusada pelo redator": 10,
   "recusada": 1,
   "sem foto": 3
  }
