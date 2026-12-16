@@ -1,16 +1,5 @@
 [
  {
-  "titulo": "Busto de Dandara dos Palmares é inaugurado no Rio",
-  "link": "https://www.africas.com.br/noticia/busto-de-dandara-dos-palmares-e-inaugurado-no-rio",
-  "ig_media": "17917824153511845",
-  "ig_link": "https://www.instagram.com/p/DgKXCS1jbap/",
-  "fb_post": "103917485738096_1142307548565908",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/busto-de-dandara-dos-palmares-e-inaugurado-no-rio1795562405.jpg",
-  "categoria": "Ancestralidade",
-  "publicado_em": "2026-11-25T10:53:06.990447+00:00"
- },
- {
   "titulo": "Escola quilombola é reparação histórica, dizem debatedores",
   "link": "https://www.africas.com.br/noticia/escola-quilombola-e-reparacao-historica-dizem-debatedores",
   "ig_media": "18390441772300672",
@@ -4160,5 +4149,27 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-16T13:38:22.027536+00:00",
   "resumo": "A Emenda Constitucional 141/2026 passa a valer nesta quarta-feira (16) e limita a jornada semanal a 42 horas, com dois dias de repouso remunerado e sem redução de salário."
+ },
+ {
+  "tipo": "reels_youtube",
+  "titulo": "Radar do meio-dia 16/12 (só YouTube)",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "GeoQuilombola amplia regularização no Amapá",
+    "link": "https://www.africas.com.br/noticia/geoquilombola-amplia-regularizacao-no-amapa"
+   },
+   {
+    "titulo": "Evelyn Bastos recebe Medalha Chiquinha Gonzaga",
+    "link": "https://www.africas.com.br/noticia/evelyn-bastos-recebe-medalha-chiquinha-gonzaga"
+   },
+   {
+    "titulo": "Fim da 6x1: teto de 42h vale a partir de hoje",
+    "link": "https://www.africas.com.br/noticia/fim-da-6x1-teto-de-42h-vale-a-partir-de-hoje"
+   }
+  ],
+  "yt_video": "JRZoxgL8LzU",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-16T15:30:08.447595+00:00"
  }
 ]
