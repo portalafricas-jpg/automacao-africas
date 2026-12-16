@@ -1,10 +1,13 @@
-"""Teste só de leitura: o que o robô do Araraquara News pega do Instagram das fontes. Não publica nada."""
-import json, os, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import robo_an
-for f in json.load(open(os.path.join(robo_an.AQUI, "fontes.json"), encoding="utf-8")):
-    if f.get("tipo") == "instagram":
-        itens = robo_an.ler_instagram(f)
-        print(f"\n[{f['nome']}] {len(itens)} posts de foto (vídeos pulados)")
-        for i in itens[:3]:
-            print("  ", i["data"], i["link"], "|", i["titulo"][:90], "|", len(i["ig"]["fotos"]), "foto(s)")
+"""Teste só de leitura: confere um perfil do Instagram antes de virar fonte. Não publica nada."""
+import json, os, urllib.parse, urllib.request
+TOKEN, IG = os.environ["META_USER_TOKEN"], os.environ["IG_USER_ID"]
+u = "abaararaquara"
+campos = f"business_discovery.username({u}){{username,name,biography,followers_count,media.limit(8){{media_type,timestamp,caption}}}}"
+url = f"https://graph.facebook.com/v21.0/{IG}?fields={urllib.parse.quote(campos)}&access_token={urllib.parse.quote(TOKEN)}"
+try:
+    b = json.loads(urllib.request.urlopen(url, timeout=60).read())["business_discovery"]
+    print(f"[@{u}] {b.get('name')} | {b.get('followers_count')} seguidores | bio: {(b.get('biography') or '')[:200]}")
+    for m in b["media"]["data"]:
+        print("  ", m["timestamp"], m["media_type"], "|", (m.get("caption") or "")[:90].replace("\n", " "))
+except urllib.error.HTTPError as e:
+    print(f"[@{u}] não deu:", e.read()[:300])
