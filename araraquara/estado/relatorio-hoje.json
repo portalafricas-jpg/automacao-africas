@@ -1848,10 +1848,26 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a matéria é sobre negociação de um clube de Porto Alegre (Internacional) com um atacante do Corinthians, sem nenhuma ligação com Araraquara e região. Pela régua editorial, esporte dos quatro"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Mega-Sena: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria nacional (Mega-Sena) sem ligação com Araraquara e região; notícia nacional sem efeito direto na cidade."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "PSG enfrenta o Mamelodi Sundowns pelo título da Copa Intercontinental",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Jogo do PSG no Catar (Copa Intercontinental) é notícia internacional sem ligação direta com Araraquara; não é Ferroviária nem um dos quatro grandes de São Paulo."
   }
  ],
  "resumo": {
-  "nota baixa": 128,
+  "nota baixa": 130,
   "repetida": 36,
   "na fila": 33,
   "não abriu": 5,
