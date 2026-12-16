@@ -1616,15 +1616,47 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema nenhum)"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Prefeitura de Arapeí - SP abre seleção com 5 vagas imediatas para motorista",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Arapeí não está na região de governo de Araraquara nem é vizinha da lista; seleção de motorista via PCI Concursos é divulgação de processo seletivo, sem interesse para o morador de Araraquara."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Ponta Grossa suspende por 120 dias obras de pavimentação de R$ 9,7 milhões no Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Obra de pavimentação em Ponta Grossa (PR) não tem ligação com Araraquara e região; notícia de outro estado, sem efeito direto aqui."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Escala 5x2: encontro em Araraquara orienta empresas sobre novas regras",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original é um especial publicitário (conteúdo patrocinado da Hora Sol em parceria com escritórios de advocacia), com divulgação de evento de empresa e dos palestrantes. Não há fato jornalístico "
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Campanha Natal sem Fome arrecada mais de 9 toneladas de alimentos em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Natal sem Fome arrecada mais de 9 toneladas em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 79,
+  "nota baixa": 81,
   "na fila": 27,
   "repetida": 71,
-  "publicada": 17,
+  "publicada": 18,
   "sem foto": 2,
-  "recusada pelo redator": 4,
+  "recusada pelo redator": 5,
   "recusada": 1,
   "não abriu": 1
  }
