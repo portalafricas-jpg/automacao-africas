@@ -1944,10 +1944,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Corinthians na Supercopa Sub-17 é categoria de base de time de fora da lista de interesse editorial; não é Ferroviária nem resultado de grande; fora da régua dos quatro grandes (não é o time princi"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, ma",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo para Trabiju (região de governo de Araraquara) sem alerta, tempo sem chuva e sem efeito relevante; previsão comum, sem informação útil para o morador."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Com pesar, nos despedimos do Sr Benicio Fernandes Machado.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (regra de falecimentos): nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 136,
+  "nota baixa": 138,
   "repetida": 38,
   "na fila": 34,
   "não abriu": 5,
