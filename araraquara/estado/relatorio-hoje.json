@@ -2352,12 +2352,28 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Natal (RN), sem ligação com Araraquara e região; fato nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Matão faz mutirão contra dengue no Jardim São José",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Ao vivo: Palmeiras x Ferroviária | Final | Campeonato Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulistão Feminino com a Ferroviária (Guerreiras Grenás) ao vivo: resultado de jogo da Ferroviária, nota máxima. Porém é transmissão ao vivo e o portal já publicou várias matérias sobre a fin"
   }
  ],
  "resumo": {
   "nota baixa": 129,
   "na fila": 40,
-  "repetida": 85,
+  "repetida": 87,
   "publicada": 26,
   "sem foto": 3,
   "recusada pelo redator": 9,
