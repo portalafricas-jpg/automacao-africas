@@ -208,8 +208,8 @@ CHAMATIVA = re.compile(r"urgente|assassin|homic[ií]dio|morto|morta|mata |matou|
 
 
 def chamativa(m):
-    if FALECIMENTO.search(m["titulo"] + " " + m["categoria"]):
-        return False
+    if FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]):
+        return True   # falecimento também ganha a tela do APP (Washington, 16/12/2026)
     return bool(CHAMATIVA.search(m["titulo"] + " " + m["resumo"]) or norm(m["categoria"]) == "policial")
 
 
@@ -219,7 +219,7 @@ def telas_carrossel(m, capa):
     fotos = [f for f in m.get("fotos", []) if f != capa and proporcao_ok(f)]
     if len(m.get("fotos", [])) < 2 or not fotos:
         # matéria muito chamativa com uma foto só (urgente, crime, prisão, acidente, tragédia):
-        # capa + tela do APP, para puxar o pedido do link (Washington, 16/12/2026). Falecimento não entra.
+        # capa + tela do APP, para puxar o pedido do link (Washington, 16/12/2026). Falecimento também.
         if chamativa(m):
             tela = url_tela_app()
             return [capa, tela] if tela else None
