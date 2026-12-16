@@ -74,12 +74,17 @@ def _achar_versao(tok):
 def _paginas(tok):
     if not VERSAO:
         _achar_versao(tok)
-    st, r, _ = _req("https://api.linkedin.com/rest/organizationAcls?q=roleAssignee"
-                    "&role=ADMINISTRATOR&state=APPROVED", cab=_cab(tok))
+    st, r, _ = _req("https://api.linkedin.com/rest/organizationAcls?q=roleAssignee&state=APPROVED",
+                    cab=_cab(tok))
     if st != 200:
         raise SystemExit(f"Não consegui ler as páginas que você administra ({st}): {r}")
+    log(f"Papéis nas páginas: {[(e.get('organization'), e.get('role')) for e in r.get('elements', [])]}")
     lista = []
+    vistos = set()
     for el in r.get("elements", []):
+        if el.get("organization") in vistos:
+            continue
+        vistos.add(el.get("organization"))
         org = el.get("organization") or el.get("organizationTarget") or ""
         oid = org.rsplit(":", 1)[-1]
         st2, o, _ = _req(f"https://api.linkedin.com/rest/organizations/{oid}", cab=_cab(tok))

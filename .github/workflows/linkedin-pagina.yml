@@ -55,4 +55,7 @@ jobs:
           git config user.name "robo-africas"
           git config user.email "robo@africas.com.br"
           if [ -f estado/linkedin-pagina-chave.json ]; then git add estado/linkedin-pagina-chave.json; fi
-          git diff --cached --quiet || (git commit -m "LinkedIn da página autorizado" && git pull --rebase -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "LinkedIn da página autorizado"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 7; done
+          exit 1
