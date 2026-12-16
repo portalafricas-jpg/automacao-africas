@@ -1832,15 +1832,31 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Incêndio em marina na Tabatinga (cidade de outro estado/litoral norte de SP, não é a Tabatinga de Araraquara) e em Caraguatatuba, fora da região de governo de Araraquara; sem ligação com a cidade. "
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Internacional negocia a contratação de atacante do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Negociação de atacante do Corinthians pelo Internacional: clube de fora de São Paulo e de um dos quatro grandes sem informação de jogo, resultado ou contratação concretizada. Não é Ferroviária"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Internacional negocia a contratação de atacante do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria é sobre negociação de um clube de Porto Alegre (Internacional) com um atacante do Corinthians, sem nenhuma ligação com Araraquara e região. Pela régua editorial, esporte dos quatro"
   }
  ],
  "resumo": {
   "nota baixa": 128,
   "repetida": 36,
-  "na fila": 32,
+  "na fila": 33,
   "não abriu": 5,
   "publicada": 16,
-  "recusada pelo redator": 8,
+  "recusada pelo redator": 9,
   "recusada": 1,
   "sem foto": 3
  }
