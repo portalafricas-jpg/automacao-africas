@@ -32,10 +32,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo alerta meteorológico nacional (granizo e rajadas em 17 estados), sem efeito direto específico na região. Repete o tema do item 1 e a cobertura local de previsão já existente."
+  },
+  {
+   "hora": "00:48",
+   "titulo": "Polícia Federal combate fraudes contra clientes da Caixa em São Paulo e no Rio",
+   "fonte": "Busca Ferroviária",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Operação da Polícia Federal sobre fraudes contra clientes da Caixa em São Paulo e Rio: não é de Araraquara nem da região, sem efeito direto na cidade. Crime vai para policial, mas a notícia fica fo"
   }
  ],
  "resumo": {
-  "nota baixa": 2,
+  "nota baixa": 3,
   "na fila": 1,
   "repetida": 1
  }
