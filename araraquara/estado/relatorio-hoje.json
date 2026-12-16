@@ -1816,11 +1816,27 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia sobre a pré-lista do São Paulo para a Copa São Paulo de Juniores, de interesse apenas do clube paulistano, sem ligação com Araraquara e região. Pelas regras de esporte dos quatro grandes, a pa"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Comércio de Araraquara espera vendas menores no Natal",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Incêndio atinge marina na Tabatinga e provoca retirada às pressas de embarcações em Caraguatatuba",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Incêndio em marina na Tabatinga (cidade de outro estado/litoral norte de SP, não é a Tabatinga de Araraquara) e em Caraguatatuba, fora da região de governo de Araraquara; sem ligação com a cidade. "
   }
  ],
  "resumo": {
-  "nota baixa": 127,
-  "repetida": 35,
+  "nota baixa": 128,
+  "repetida": 36,
   "na fila": 32,
   "não abriu": 5,
   "publicada": 16,
