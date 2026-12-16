@@ -1000,12 +1000,84 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Câmara de Araraquara entra em recesso de fim de ano"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Câmara de Araraquara entra em recesso de fim de ano",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Vingadores e Duna estreiam no Moviecom Jaraguá",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Prefeitura de Severínia - SP abre processo seletivo para cadastro reserva de professores temporários",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Prefeitura de Severínia - SP abre processo seletivo para professores temporários em diversas áreas",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de Severínia, cidade fora da região de governo de Araraquara; edital burocrático sem efeito direto. Nota 0."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Por que o contrabando de formigas nativas do Brasil está em alta",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sem ligação com Araraquara e região. Nota 0."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Ex-vereador e ex-secretário de Vila Maria morre após capotar veículo na ERS-324, em Casca",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento de Casca (RS), fora da região. Notas de falecimento não entram. Nota 0."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Obras de R$ 9,7 milhões no Santa Lúcia são suspensas até fevereiro em PG",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Obras no Santa Lúcia em PG (Paraná), fora da região de Araraquara; Santa Lúcia citada aqui é cidade paranaense. Nota 0."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Natal Iluminado leva atrações gratuitas ao Complexo Kim Nozaki neste final de semana",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Natal Iluminado em Várzea Paulista, cidade fora da região de governo de Araraquara e sem efeito direto aqui. Nota 0."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Corinthians: o alívio ainda não é a nossa cura!",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Opinião/editorial do Corinthians, sem fato útil; bastidor de clube. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 47,
+  "nota baixa": 53,
   "na fila": 14,
-  "repetida": 51,
+  "repetida": 54,
   "publicada": 9,
   "sem foto": 1,
   "recusada pelo redator": 2,
