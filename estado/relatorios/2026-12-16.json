@@ -1870,5 +1870,116 @@
   "nota": 7,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Márcio Victor",
+  "titulo": "Artistas locais podem ter espaço garantido em eventos da prefeitura - Massa",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWtjeXJiUlZVRFZPSnpDQVZ3LTRRQkFDN1RKMzZpV2JpYVh6bUlZSlNZamhVek9jc1l6VmlLdTVOWDcyTURFUF9zMjBMNF9FdmF5anVPSWFnRHZGcDI1QnluTTVNRkRZR0g3VDk4ZlhrUk5sRGdPWDZVbFZvdjNLcURhYXFjREkwMDZHUHozeFVyQUctNW1ZOWhnM2xmeldWaHlNTzRwS3MtV1M4QWNFTllNbDlwc21LYnhqbUdfd9IBxwFBVV95cUxOLUZHb0FZRWw4N0JSdHF5d0lXaUw0VUNqUldKVmw3Mk9ZSDFlSmd2SVdXNTZWbEpKalhVZzJxWXJ3Z0ttY0VwZkJYcGhsdlMzUlpUNGdLX1RUa0I5OE1IUS0xTk1JM3VBSzZ4Qi1LNzh2UnppdkV1a1RwekVGYW90M2V2N28yTHVVdWNCUzlyb3d3VVlFVmQ3NlBLUWRRdzlQNHBMb1h0WVZsU1dmSUo3WWd4S1VUZkRkQWpJcFZGY3l3alVsN1dn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Política local de espaço para artistas locais em eventos da prefeitura; a questão racial não aparece no resumo."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Simaria",
+  "titulo": "Após estreia em Feira, \"Silvanno Das Antigas\" começa a rodar o país - Massa",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlJIUEU4UElmOGVHbzJfWF9MMzJUdVRPaFN5NTRsTTN2RHN4aHVCTGktMTRKNGxRRUpLVF9BQU0zMkFSYlZyN3hTOWtaUEhPN1JLVnRSak41NlhVOGtsNDZIdHA1ank5eHMtbjNkdUxPOXgyOUl5aXRrTUpCblhvcG9qOXN5SWxKQWJMcEJNVHRsWE1oN2stSm80ZW00QXRuSG5hUmtuMU5IMHJqRkk3N2lKa2ZpNG5GZWJn0gHDAUFVX3lxTE56bkstWUphVVdST1VBa2dXdFpWNlFUMndfZWJrRlBnTzhBSFI5ZmpxLUJWT2FYZjE4MW5kOUJyMnMxbGdEZnhoREVGRmRZa3JsNkI2cTBqZXdSeHJ5MGl1anBaTW5SUmxYazVad0VkQUhBZTZJbndoS1pBeHVyN25aa19zbWhEWnRZMXh2aTI5SnBMVDZwQ085RVB5TTRkY3c0MWZfSXJXOU5JNDhXRlp6SXIzLWRxUEdXRmluVWk2ZnY4Zw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de trabalho musical de artista (estreia e circulação nacional); o resumo não confirma que o artista é negro, então a nota fica em 5 se não for confirmado."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Saúde da população negra",
+  "titulo": "CIS Alto Sertão reúne vaga para enfermeiro em Guanambi",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2FSMWVyOHRCMU1GeXB0LXp2SXp5NDZ5QTk4OFZLbUNRS1NhS1FCSW1jSzRsYm5DTWRHcDdlbms2YnhCUWJ4OEprVTJrVkRaZjRfbHQ2YS1nNVNyR1NtazY3LWlvZEl0cGpSSjFWSWJfS0FZcDNVVXRVWGlscEZzSlV3ZWx1Y05feUs2cGE2VnJFc2VsQzY3VHlQei15YWFiLURueHBLR28?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Vaga de emprego para enfermeiro sem relação com a temática racial."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Ilê Aiyê anuncia vencedores do 52º Festival de Música Negra",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGpIbGdDS09kVURsRThxOWR0bjNqdWtyMEhxWWFvWHJCMlN2MWp4UEN6TG5GRHBTZ3lnVl81NHZuRU9PYl9BdmFncHd4RHFmRzJIZDlRMUhaMkE5N29YQndKcnY0aWlRMjZQajJDaHI4TUxMLWMxTjFkWnJiSVU0N1BXNlR3dkhkckpJdzFn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Resultado do 52º Festival de Música Negra do Ilê Aiyê, expressão cultural negra e carnaval."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "REINO DO KONGO: SIMONE CELANI DESTACA VALOR DA ORALIDADE NA RECONSTRUÇÃO DA MEMÓRIA HISTÓRICA AFRICANA",
+  "link": "https://press.digi.ao/artigo/reino-do-kongo-simone-celani-destaca-valor-da-oralidade-na-reconstrucao-da-memoria-historica-africana/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Análise acadêmica sobre oralidade e memória africana; é um texto de análise e não traz fato noticioso claro para o leitor brasileiro."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "BAÍA FARTA CELEBRA 61 ANOS COM FESTIVAL DE MÚSICA E VALORIZAÇÃO DOS TALENTOS LOCAIS",
+  "link": "https://press.digi.ao/artigo/baia-farta-celebra-61-anos-com-festival-de-musica-e-valorizacao-dos-talentos-locais/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Festa municipal de 61 anos em Angola com artistas locais; fato interno de país africano sem ligação direta com o Brasil, mas com cultura comunitária."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Inaugurada nova fábrica de lapidação de diamantes em Saurimo",
+  "link": "https://www.giranoticias.com/economia/2026/12/33183-inaugurada-nova-fabrica-de-lapidacao-de-diamantes-em-saurimo.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Inauguração de fábrica de diamantes sem ligação com a temática racial; economia interna sem conexão com o leitor brasileiro."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Simaria",
+  "titulo": "Após estreia em Feira, \"Silvanno Das Antigas\" começa a rodar o país - Massa",
+  "link": "https://jornalmassa.com.br/colunas/quebradeira/apos-estreia-em-feira-silvanno-das-antigas-comeca-a-rodar-o-pais-1350751",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por exclusividade e falta de conexão com a temática racial. O texto original é um release de divulgação de turnê de um cantor de arrocha, com datas de shows e venda de ingressos, sem fato ligado à população negra, à Agenda Preta ou a pilares do portal. A matéria é conteúdo promocional/publicitário de shows (venda de ingressos e plataformas de venda), o que cai no critério de conteúdo publicitário. Além disso, não há recorte racial informado no texto original e a fonte de origem traz a informação em formato de coluna de notícias de entretenimento, sem fato relevante para a linha editorial."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Ilê Aiyê anuncia vencedores do 52º Festival de Música Negra",
+  "link": "https://niddedigital.com/ile-aiye-anuncia-vencedores-do-52o-festival-de-musica-negra/",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Ilê Aiyê anuncia vencedores do Festival de Música Negra",
+  "foto": "1º lugar categoria Tema e 1º lugar categoria Poesia"
  }
 ]
