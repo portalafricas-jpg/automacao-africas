@@ -1,5 +1,7 @@
 {
-  "ligado": false,
-  "paginas": ["Pensar Africanamente"],
-  "obs": "16/12/2026, decisão do Washington: a página Pensar Africanamente recebe cópia idêntica de tudo o que sai no Facebook do Áfricas (álbuns, textos com link, Reels). Liga só depois do teste aprovado."
+  "ligado": true,
+  "paginas": [
+    "Pensar Africanamente"
+  ],
+  "obs": "LIGADO em 16/12/2026 com o sim do Washington (teste OK: post da 6x1 copiado na Pensar Africanamente). 16/12/2026, decisão do Washington: a página Pensar Africanamente recebe cópia idêntica de tudo o que sai no Facebook do Áfricas (álbuns, textos com link, Reels). Liga só depois do teste aprovado."
 }
