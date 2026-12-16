@@ -15,6 +15,10 @@ on:
         description: "LinkedIn: só mostrar o que faria (nao publica)"
         required: false
         default: ""
+      teste_threads:
+        description: "Threads: só mostrar o que faria (nao publica)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -81,6 +85,15 @@ jobs:
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           RESPONDER: ${{ inputs.teste_linkedin == 'sim' && 'nao' || 'sim' }}
         run: python linkedin_comentarios.py
+
+      - name: Comentários do Threads (@africasplay)
+        if: always()
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          RESPONDER: ${{ inputs.teste_threads == 'sim' && 'nao' || 'sim' }}
+        run: python threads_comentarios.py
 
       - name: Guardar os comentários já vistos
         if: always()
