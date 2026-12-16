@@ -1904,11 +1904,35 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Previsão do tempo automática de Santa Lúcia (SP), município da região de governo de Araraquara. A regra de cidades da região aceita apenas notícias úteis com efeito direto (serviços, saúde, obras, emp"
+  },
+  {
+   "hora": "22:47",
+   "titulo": "Incêndio atinge lancha em marina no bairro Tabatinga, em Caraguatatuba",
+   "fonte": "Busca Tabatinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Incêndio em marina na Tabatinga atinge barcos, entre Caraguatatuba e Ubatuba",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Incêndio em marina em Tabatinga (SP, litoral norte, entre Caraguatatuba e Ubatuba) não é Tabatinga da região de Araraquara. Cidade fora da região e sem ligação direta com Araraquara; não atende à r"
+  },
+  {
+   "hora": "22:48",
+   "titulo": "MP-SP aponta problemas e reforça pedido de intervenção no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Corinthians fora da régua: a notícia trata de questões financeiras e de intervenção do MP no clube (bastidor e política interna), sem resultado, jogo ou informação do próximo jogo. Nota baixa."
   }
  ],
  "resumo": {
-  "nota baixa": 132,
-  "repetida": 37,
+  "nota baixa": 134,
+  "repetida": 38,
   "na fila": 34,
   "não abriu": 5,
   "publicada": 16,
