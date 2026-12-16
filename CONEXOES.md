@@ -48,6 +48,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - X (Twitter): não será pago.
 
 ## Histórico de mudanças (a mais nova em cima)
+- 16/12/2026 20h40: APP ARARAQUARA NEWS: prévia web no Cloudflare (Worker app-araraquara, https://app-araraquara.africasplay.workers.dev, robô app-an-previa.yml a cada envio em app-an/). Fases e decisões em app-an/PLANO.md. Tempo pelo Open-Meteo (grátis, sem chave).
 - 16/12/2026 18h25: LOJAS DE APP CONECTADAS (App Store Connect API e Google Play Developer API), ver 'Já conectado'. Início da atualização do app Araraquara News (Expo, mesma ficha nas lojas).
 - 16/12/2026 16h20: ROBÔ DAS REDES (redes.py, ler_rss_site): quando o site recusa a leitura do RSS (erro 403, 4 vezes em 16/12 e 2 em 15/12), o robô agora tenta mais 2 vezes, com 20 s de intervalo, antes de desistir da rodada. Não muda o que nem quando publica.
 - 16/12/2026 14h55: ARARAQUARA NEWS: legendas no padrão do Áfricas (gancho, expectativa, pergunta, chamada APP, 'Texto: autor | Araraquara News', foto, hashtags); carrossel com todas as fotos da matéria + tela final do APP (araraquara/assets/tela-app-an.jpg, sem lojas até o app sair); foto única urgente/policial/falecimento vira capa + tela do APP. Respostas nos comentários do Facebook do AN e do Portal Cidade LIGADAS (araraquara/comentarios_fb_an.py, passo no comentarios.yml, liga/desliga em araraquara/comentarios-fb-an.json), com a regra de falecimento; leitura conferida: 50 posts em cada página.
