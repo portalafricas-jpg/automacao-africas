@@ -48,7 +48,7 @@ jobs:
           LINK: ${{ inputs.link }}
         run: python linkedin_pagina.py "${{ inputs.acao }}"
       - name: Guardar a chave
-        if: ${{ inputs.acao == 'trocar-codigo' }}
+        if: ${{ always() && inputs.acao == 'trocar-codigo' }}
         run: |
           git config user.name "robo-africas"
           git config user.email "robo@africas.com.br"

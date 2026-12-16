@@ -30,7 +30,17 @@ ARQ_CHAVE = os.path.join(PASTA, "estado", "linkedin-pagina-chave.json")
 CLIENT_ID = "773lsmq7k5kktk"
 REDIRECT = "https://aplicativo.africas.com.br/linkedin-retorno/"
 ESCOPOS = "w_organization_social r_organization_social rw_organization_admin"
-VERSAO = "202511"
+VERSAO = None  # descoberta na hora: a LinkedIn só aceita versões recentes (formato AAAAMM)
+
+
+def _versoes():
+    hoje = datetime.now(timezone.utc)
+    a, m = hoje.year, hoje.month
+    for _ in range(14):
+        yield f"{a}{m:02d}"
+        m -= 1
+        if m == 0:
+            a, m = a - 1, 12
 
 
 def link_autorizacao():
@@ -42,14 +52,28 @@ def link_autorizacao():
 
 
 def _cab(tok, json_=False):
-    c = {"Authorization": f"Bearer {tok}", "LinkedIn-Version": VERSAO,
+    c = {"Authorization": f"Bearer {tok}", "LinkedIn-Version": VERSAO or "202601",
          "X-Restli-Protocol-Version": "2.0.0"}
     if json_:
         c["Content-Type"] = "application/json"
     return c
 
 
+def _achar_versao(tok):
+    global VERSAO
+    for v in _versoes():
+        VERSAO = v
+        st, r, _ = _req("https://api.linkedin.com/rest/organizationAcls?q=roleAssignee"
+                        "&role=ADMINISTRATOR&state=APPROVED", cab=_cab(tok))
+        if not (st == 426 or "NONEXISTENT_VERSION" in str(r)):
+            log(f"Versão da API: {v}")
+            return v
+    raise SystemExit("Nenhuma versão da API da LinkedIn aceita.")
+
+
 def _paginas(tok):
+    if not VERSAO:
+        _achar_versao(tok)
     st, r, _ = _req("https://api.linkedin.com/rest/organizationAcls?q=roleAssignee"
                     "&role=ADMINISTRATOR&state=APPROVED", cab=_cab(tok))
     if st != 200:
@@ -75,6 +99,9 @@ def trocar_codigo(codigo):
     if st != 200 or "access_token" not in r:
         raise SystemExit(f"Troca falhou ({st}): {r}")
     tok = r["access_token"]
+    expira0 = datetime.now(timezone.utc) + timedelta(seconds=int(r.get("expires_in", 5184000)))
+    threads.gravar_json(ARQ_CHAVE, {"client_id": CLIENT_ID, "token": threads.trancar(tok, threads.chave_publica_b64()),
+                                    "escopos": r.get("scope", ""), "expira": expira0.strftime("%Y-%m-%d")})
     paginas = _paginas(tok)
     escolhida = next((p for p in paginas if "frica" in p["nome"].lower()), paginas[0] if paginas else {})
     expira = datetime.now(timezone.utc) + timedelta(seconds=int(r.get("expires_in", 5184000)))
@@ -86,15 +113,18 @@ def trocar_codigo(codigo):
         "paginas_administradas": paginas,
         "escopos": r.get("scope", ""),
         "expira": expira.strftime("%Y-%m-%d"),
+        "versao_api": VERSAO,
     })
     log(f"Página autorizada: {escolhida.get('nome') or '(sem nome)'} {escolhida.get('urn', '')} · vale até {expira:%d/%m/%Y}")
     log(f"Páginas que você administra: {[p['nome'] for p in paginas]}")
 
 
 def _token():
+    global VERSAO
     d = threads.ler_json(ARQ_CHAVE, {})
     if not d.get("token"):
         raise SystemExit("Página do LinkedIn ainda não autorizada.")
+    VERSAO = d.get("versao_api") or VERSAO
     return threads.abrir(d["token"]), d
 
 
