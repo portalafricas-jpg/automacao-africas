@@ -81,7 +81,8 @@ export default function App() {
 
   useEffect(() => {
     (async () => {
-      setVisto(await ler('visto', false));
+      const forcar = Platform.OS === 'web' && typeof location !== 'undefined' && location.search.includes('abertura');
+      setVisto(forcar ? false : await ler('visto', false));
       setBlocos(await ler('blocos', MARCA.blocosPadrao));
       setModo(await ler('modo', 'auto'));
       setFonte(await ler('fonte', 17));
@@ -270,10 +271,6 @@ function Inicio({ ctx }) {
         </View>} />
       <VideoDoDia ctx={ctx} />
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
-        <View style={{ paddingHorizontal: 14, paddingTop: 14 }}>
-          <Text style={{ color: t.texto, fontSize: 24, fontWeight: '800' }}>{saudacao()}, Araraquara</Text>
-          <Text style={{ color: t.fraco, marginTop: 2 }}>{new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' })}</Text>
-        </View>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ padding: 10, gap: 8 }}>
           {[{ id: 'ultimas', nome: 'Últimas' }, ...MARCA.categorias.filter((c) => cats.includes(c.id))].map((c) => (
             <Pressable key={c.id} onPress={() => setFiltro(c.id)} style={{ backgroundColor: filtro === c.id ? COR : t.cartao, borderRadius: 18, paddingHorizontal: 15, paddingVertical: 7 }}>
