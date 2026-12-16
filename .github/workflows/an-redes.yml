@@ -8,6 +8,10 @@ on:
         description: "sim = só mostra a estrutura do RSS"
         required: false
         default: "nao"
+      ultima:
+        description: "sim = publica já a matéria mais recente do RSS (teste)"
+        required: false
+        default: "nao"
 
 permissions:
   contents: write
@@ -29,7 +33,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
-        run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || '' }}
+        run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || '' }} ${{ github.event.inputs.ultima == 'sim' && '--ultima' || '' }}
       - name: Guardar o registro
         run: |
           git config user.name "robo-africas"
