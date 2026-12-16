@@ -704,12 +704,100 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Simulador de impacto na SP-310 em Matão nesta quinta"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Motociclista morre em grave acidente com caminhão em rodovia do interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "PF prende alemão em Guarulhos com mais de 900 ninhos de formigas nativas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Alemão é preso ao tentar embarcar com quase R$ 900 mil em formigas brasileiras",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime de tráfico/contrabando de formigas nativas, mas sem ligação com Araraquara e região; notícia nacional sem efeito direto aqui. Mesmo fato das demais notícias 1 a 4."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Polícia Federal prende homem com mais de 900 ninhos de formigas nativas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da prisão de homem com ninhos de formigas em Guarulhos, sem ligação com Araraquara. Repetida."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Alemão é preso pela PF com 949 ninhos de formigas nativas brasileiras avaliados em R$ 890 mil",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da prisão em Guarulhos com formigas nativas, sem efeito direto na região. Repetida."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "PF prende alemão que tentava embarcar em Guarulhos com ninhos de formigas nativas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato das notícias 1 a 3 (prisão em Guarulhos com ninhos de formigas). Sem ligação com Araraquara. Repetida."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Com pesar, nos despedimos do Sr Aparecido Dall´Piaggi.",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Palmeiras recebe investida do exterior e amplia opções para negociar Luighi",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Negociação de transferência do Palmeiras (mercado de jogador): bastidor de clube sem informação de jogo, resultado ou contratação concluída. Fora da régua."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Ex-líder da Gaviões recua após ameaças mas mantém críticas a Yuri Alberto",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Briga interna de torcida organizada e ameaças a jogador do Corinthians; bastidor e fofoca de clube grande, sem jogo, resultado ou contratação. Fora da régua."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "A Ferroviária SAF informa que Jorge Macedo encerrou sua passagem pelo clube, onde ocupava o cargo de diretor executivo d",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 8: Saída do diretor executivo da Ferroviária SAF, clube local com decisão de peso na gestão. Fato relevante para a cidade e para o futebol local."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Gigante da Itália retoma negociação por joia do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Negociação de jovem meio-campista do Corinthians com clube italiano: transferência em andamento, sem jogo, resultado ou contratação concluída. Fora da régua de 6 para quatro grandes."
   }
  ],
  "resumo": {
-  "nota baixa": 34,
-  "na fila": 8,
-  "repetida": 38,
+  "nota baixa": 38,
+  "na fila": 9,
+  "repetida": 44,
   "publicada": 5,
   "sem foto": 1,
   "recusada pelo redator": 2
