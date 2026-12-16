@@ -368,7 +368,7 @@ function Inicio({ ctx }) {
         </ScrollView>
         {!!erro && <Pressable onPress={ctx.carregar}><Text style={{ color: t.fraco, textAlign: 'center', margin: 10 }}>{erro}</Text></Pressable>}
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
-        {filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
+        {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!manchetes.length && blocos.includes('manchetes') && <Manchetes ctx={ctx} itens={manchetes} />}
           <Atualizado ctx={ctx} />
           {pecas}
