@@ -7,7 +7,12 @@ export const MARCA = {
   api: 'https://app-araraquara.africasplay.workers.dev/api',
   cor: '#FF0000',
   corEscura: '#B00000',
-  fotosAbertura: { boasVindas: require('./assets/abertura/boas-vindas.jpg'), onibus: require('./assets/abertura/onibus.jpg'), urgente: require('./assets/abertura/urgente.jpg'), avisos: require('./assets/abertura/avisos.jpg') },
+  fotosAbertura: { boasVindas: require('./assets/abertura/boas-vindas.jpg'), onibus: require('./assets/abertura/onibus.jpg'), urgente: require('./assets/abertura/urgente.jpg'), avisos: require('./assets/abertura/avisos.jpg'), aoVivo: require('./assets/abertura/ferroviaria.jpg'), agenda: require('./assets/abertura/agenda.jpg') },
+  // Passos extras da abertura (só nesta roupa), antes do "Monte sua Home".
+  passosExtras: [
+    { cartao: 'aoVivo', foto: 'aoVivo', selo: 'EXCLUSIVO', time: 'Ferroviária', narrador: 'Diego Souza', titulo: 'Jogos da Ferroviária ao vivo', texto: 'Transmissão ao vivo dos jogos da Ferroviária, com a narração de Diego Souza. Assista aqui mesmo, no app.' },
+    { cartao: 'agenda', foto: 'agenda', selo: 'AGENDA CULTURAL', titulo: 'O que fazer em Araraquara', texto: 'Shows, cinema, teatro, feiras e eventos da cidade e da região, atualizados o tempo todo. É só escolher o dia.' },
+  ],
   slogan: 'Araraquara na palma da mão',
   cidade: { lat: -21.79, lon: -48.18 },
   categorias: [

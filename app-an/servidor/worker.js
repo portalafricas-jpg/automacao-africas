@@ -41,6 +41,29 @@ function ceu(c) {
   if (c >= 95) return ['Tempestade', 'thunderstorm-outline'];
   return ['Nublado', 'cloudy-outline'];
 }
+// Instagram do Araraquara News (API oficial da Meta; a chave fica no cofre do Cloudflare, vinda do cofre do GitHub).
+async function instagram(env) {
+  if (!env.META_TOKEN || !env.IG_AN) return [];
+  const campos = 'id,caption,media_type,media_url,thumbnail_url,permalink,timestamp';
+  const r = await fetch(`https://graph.facebook.com/v26.0/${env.IG_AN}/media?fields=${campos}&limit=12&access_token=${env.META_TOKEN}`, { cf: { cacheTtl: 900 } });
+  if (!r.ok) return [];
+  const d = await r.json();
+  return (d.data || []).map((m) => ({ id: m.id, foto: m.media_type === 'VIDEO' ? m.thumbnail_url : m.media_url, video: m.media_type === 'VIDEO',
+    texto: (m.caption || '').split('\n')[0].slice(0, 90), link: m.permalink, data: m.timestamp })).filter((m) => m.foto);
+}
+// Vídeos do YouTube que estão dentro das matérias do site.
+function videosDasMaterias(lista) {
+  const vistos = new Set(); const out = [];
+  for (const n of lista) {
+    for (const m of (n.html || '').matchAll(/youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?v=)([\w-]{11})|youtu\.be\/([\w-]{11})/g)) {
+      const id = m[1] || m[2];
+      if (vistos.has(id)) continue;
+      vistos.add(id); out.push({ id, titulo: n.titulo, materia: n.id, cat: n.categoria, data: n.data });
+    }
+  }
+  return out.slice(0, 12);
+}
+
 async function tempo() {
   const d = await (await fetch(TEMPO, { cf: { cacheTtl: 900 } })).json();
   const [texto, icone] = ceu(d.current.weather_code);
@@ -62,7 +85,11 @@ export default {
       let clima = null; try { clima = await tempo(); } catch (e) {}
       let lista = [], erro = null;
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }
-      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, tempo: clima, onibus: extra.onibus || { linhas: [], avisos: [] }, erro }), {
+      let insta = []; try { insta = await instagram(env); } catch (e) {}
+      const videos = videosDasMaterias(lista);
+      if (extra.video && extra.video.id && !videos.some((v) => v.id === extra.video.id)) videos.unshift({ id: extra.video.id, titulo: extra.video.titulo });
+      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, videos, instagram: insta, podcast: extra.podcast || [], tempo: clima,
+        onibus: extra.onibus || { linhas: [], avisos: [] }, atualizado: new Date().toISOString(), erro }), {
         headers: { ...cors, 'Cache-Control': 'public, max-age=120' } });
       if (!erro) ctx.waitUntil(cache.put(chave, res.clone()));
       return res;

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { View, Text, ScrollView, Image, Pressable, TextInput, Share, Linking, Platform, SafeAreaView, StatusBar, useWindowDimensions, useColorScheme, Animated } from 'react-native';
+import { View, Text, ScrollView, Image, Pressable, TextInput, Share, Linking, Platform, SafeAreaView, RefreshControl, StatusBar, useWindowDimensions, useColorScheme, Animated } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -74,7 +74,7 @@ export default function App() {
   const [avisos, setAvisos] = useState({ cidade: true, esporte: true, onibus: true });
   const [menu, setMenu] = useState(false);
   const [compacto, setCompacto] = useState(false);
-  const [dados, setDados] = useState({ noticias: [], video: null, tempo: null, onibus: { linhas: [], avisos: [] } });
+  const [dados, setDados] = useState({ noticias: [], video: null, videos: [], instagram: [], podcast: [], atualizado: null, tempo: null, onibus: { linhas: [], avisos: [] } });
   const [erro, setErro] = useState('');
   const escuro = modo === 'auto' ? sistema === 'dark' : modo === 'escuro';
   const t = escuro ? TEMAS.escuro : TEMAS.claro;
@@ -97,7 +97,7 @@ export default function App() {
   async function carregar() {
     try {
       const d = await (await fetch(`${Platform.OS === 'web' ? '/api' : MARCA.api}/home`)).json();
-      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria) })), onibus: d.onibus || { linhas: [], avisos: [] } });
+      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [] });
       setErro('');
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }
@@ -132,7 +132,7 @@ export default function App() {
   else if (tela.nome === 'onibus') conteudo = <Onibus ctx={ctx} />;
   else if (tela.nome === 'avisos') conteudo = <Avisos ctx={ctx} />;
   else if (tela.nome === 'categoria') conteudo = <Categoria ctx={ctx} id={tela.id} />;
-  else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} />;
+  else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'favoritos') conteudo = <Favoritos ctx={ctx} />;
   else conteudo = <Inicio ctx={ctx} />;
 
@@ -183,7 +183,8 @@ function Abertura({ ctx }) {
   const w = Math.min(width, 520);
   const ref = useRef(null);
   const [pag, setPag] = useState(0);
-  const total = 4;
+  const EX = MARCA.passosExtras || [];
+  const total = 4 + EX.length; const ULT = total - 1;
   const ir = (p) => setPag(p);
   const fim = () => ctx.concluirAbertura();
   const pagina = (filho) => <View style={{ flex: 1, paddingHorizontal: 26 }}>{filho}</View>;
@@ -238,7 +239,7 @@ function Abertura({ ctx }) {
         <View style={{ flexDirection: 'row', gap: 6 }}>
           {Array.from({ length: total }).map((_, i) => <View key={i} style={{ width: i === pag ? 22 : 7, height: 7, borderRadius: 4, backgroundColor: i <= pag ? COR : 'rgba(255,255,255,0.7)' }} />)}
         </View>
-        {pag < 3 && <Pressable onPress={() => ir(3)} hitSlop={10} style={{ backgroundColor: 'rgba(0,0,0,0.35)', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 6 }}><Text style={{ color: '#fff', fontSize: 14, fontWeight: '600' }}>Pular</Text></Pressable>}
+        {pag < ULT && <Pressable onPress={() => ir(ULT)} hitSlop={10} style={{ backgroundColor: 'rgba(0,0,0,0.35)', borderRadius: 16, paddingHorizontal: 14, paddingVertical: 6 }}><Text style={{ color: '#fff', fontSize: 14, fontWeight: '600' }}>Pular</Text></Pressable>}
       </View>
       <View style={{ flex: 1 }}>{[
         pagina(<>
@@ -265,26 +266,87 @@ function Abertura({ ctx }) {
           <Titulo>O que importa, primeiro</Titulo>
           <Texto>Quando algo importante acontece em Araraquara, aparece no alto da tela. E todo dia tem o vídeo do dia para você ficar por dentro.</Texto>
         </>),
+        ...EX.map((p) => pagina(<>
+          <Foto src={F[p.foto]}>{p.cartao === 'aoVivo' ? <CartaoAoVivo p={p} /> : <CartaoAgenda t={t} />}</Foto>
+          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>{p.selo}</Text>
+          <Titulo>{p.titulo}</Titulo>
+          <Texto>{p.texto}</Texto>
+        </>)),
         pagina(<View style={{ flex: 1, marginHorizontal: -14, paddingTop: 50 }}><MonteHome ctx={ctx} embutido aoSalvar={fim} /></View>),
       ][pag]}</View>
-      {pag !== 3 && (
+      {pag !== ULT && (
         <View style={{ padding: 20, gap: 10 }}>
-          {pag < 3 && <BotaoPrincipal txt={pag === 0 ? 'Começar' : 'Continuar'} onPress={() => ir(pag + 1)} />}
+          {pag < ULT && <BotaoPrincipal txt={pag === 0 ? 'Começar' : 'Continuar'} onPress={() => ir(pag + 1)} />}
         </View>
       )}
     </View>
   );
 }
 
+const CartaoAoVivo = ({ p }) => (
+  <View style={{ alignSelf: 'center', backgroundColor: 'rgba(0,0,0,0.72)', borderRadius: 20, paddingVertical: 14, paddingHorizontal: 18, minWidth: 250 }}>
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 7 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: COR, borderRadius: 6, paddingHorizontal: 7, paddingVertical: 2 }}>
+        <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: '#fff' }} /><Text style={{ color: '#fff', fontWeight: '800', fontSize: 11 }}>AO VIVO</Text>
+      </View>
+      <Text style={{ color: '#fff', fontWeight: '700', fontSize: 15 }}>{p.time}</Text>
+    </View>
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 10 }}>
+      <Ico n="mic-outline" s={16} c="#fff" /><Text style={{ color: '#fff', opacity: 0.9 }}>Narração de {p.narrador}</Text>
+    </View>
+    <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 3, marginTop: 10, height: 16 }}>
+      {[6, 12, 9, 15, 7, 13, 10, 16, 8, 12, 6, 14, 9, 11, 7].map((h, i) => <View key={i} style={{ width: 4, height: h, borderRadius: 2, backgroundColor: i < 9 ? COR : 'rgba(255,255,255,0.35)' }} />)}
+    </View>
+  </View>
+);
+const CartaoAgenda = ({ t }) => (
+  <View style={{ alignSelf: 'center', backgroundColor: t.cartao, borderRadius: 20, padding: 12, width: 270 }}>
+    <View style={{ flexDirection: 'row', gap: 6, marginBottom: 8 }}>
+      {['Hoje', 'Amanhã', 'Fim de semana'].map((d, i) => <View key={d} style={{ backgroundColor: i === 0 ? COR : t.fundo, borderRadius: 12, paddingHorizontal: 9, paddingVertical: 3 }}><Text style={{ color: i === 0 ? '#fff' : t.texto, fontSize: 11, fontWeight: '700' }}>{d}</Text></View>)}
+    </View>
+    {[['musical-notes-outline', 'Show', 'À noite'], ['film-outline', 'Cinema', 'Várias sessões'], ['ticket-outline', 'Teatro', 'Entrada gratuita']].map(([ic, a, b]) => (
+      <View key={a} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 6, borderTopWidth: 1, borderTopColor: t.linha }}>
+        <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Ico n={ic} s={16} c={COR} /></View>
+        <Text style={{ color: t.texto, fontWeight: '700', flex: 1 }}>{a}</Text><Text style={{ color: t.fraco, fontSize: 12 }}>{b}</Text>
+      </View>
+    ))}
+  </View>
+);
+
 // ---------- Início ----------
+const FORMATOS = ['destaque', 'carrossel', 'grade'];
 function Inicio({ ctx }) {
   const { t, noticias, blocos, ir, erro } = ctx;
   const [filtro, setFiltro] = useState('ultimas');
+  const [puxando, setPuxando] = useState(false);
   const cats = blocos.filter((b) => MARCA.categorias.some((c) => c.id === b));
-  const lista = filtro === 'ultimas' ? noticias : noticias.filter((n) => n.cat === filtro);
-  const manchetes = [...noticias.filter((n) => n.urgente), ...lista.filter((n) => !n.urgente)].slice(0, 5);
+  // Manchetes: urgentes primeiro, depois as que têm foto, por último as sem foto.
+  const manchetes = [...noticias.filter((n) => n.urgente), ...noticias.filter((n) => !n.urgente && n.foto), ...noticias.filter((n) => !n.urgente && !n.foto)].slice(0, 5);
   const usados = new Set(manchetes.map((n) => n.id));
   const outras = MARCA.categorias.filter((c) => !cats.includes(c.id));
+  const atualizar = async () => { setPuxando(true); await ctx.carregar(); setPuxando(false); };
+
+  // Blocos da Home, na ordem que a pessoa escolheu; vídeos e Instagram entram entre as seções para quebrar o ritmo.
+  const pecas = [];
+  let nCat = 0; let temVideos = false;
+  const extrasDepois = (k) => {
+    if (k === 1 && !blocos.includes('videos')) { pecas.push(<FaixaVideos key="videos" ctx={ctx} />); temVideos = true; }
+    if (k === 2) pecas.push(<CarrosselInstagram key="insta" ctx={ctx} />);
+  };
+  blocos.forEach((b) => {
+    if (b === 'onibus') { pecas.push(<Bento key="onibus" ctx={ctx} />); return; }
+    if (b === 'videos') { pecas.push(<FaixaVideos key="videos" ctx={ctx} />); temVideos = true; return; }
+    const c = MARCA.categorias.find((x) => x.id === b);
+    if (!c) return;
+    const itens = noticias.filter((n) => n.cat === b && !usados.has(n.id));
+    if (!itens.length) return;
+    const formato = FORMATOS[nCat % FORMATOS.length];
+    pecas.push(<Secao key={b} ctx={ctx} c={c} itens={itens} formato={formato} />);
+    nCat += 1; extrasDepois(nCat);
+  });
+  if (nCat < 1) extrasDepois(1);
+  if (nCat < 2) extrasDepois(2);
+
   return (
     <View style={{ flex: 1 }}>
       <Topo logo titulo={MARCA.nome} esquerda={<BotaoIcone n="menu-outline" rotulo="Menu" onPress={ctx.abrirMenu} />}
@@ -293,9 +355,10 @@ function Inicio({ ctx }) {
           <BotaoIcone n="notifications-outline" rotulo="Avisos" onPress={() => ir({ nome: 'avisos' })} />
         </View>} />
       <VideoDoDia ctx={ctx} />
-      <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
+      <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}
+        refreshControl={<RefreshControl refreshing={puxando} onRefresh={atualizar} tintColor={COR} colors={[COR]} />}>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ padding: 10, gap: 8 }}>
-          {[{ id: 'ultimas', nome: 'Últimas' }, ...MARCA.categorias.filter((c) => cats.includes(c.id))].map((c) => (
+          {[{ id: 'ultimas', nome: 'Últimas' }, ...MARCA.categorias.filter((c) => cats.includes(c.id)), ...outras].map((c) => (
             <Pressable key={c.id} onPress={() => setFiltro(c.id)} style={{ backgroundColor: filtro === c.id ? COR : t.cartao, borderRadius: 18, paddingHorizontal: 15, paddingVertical: 7 }}>
               <Text style={{ color: filtro === c.id ? '#fff' : t.texto, fontWeight: '600' }}>{c.nome}</Text>
             </Pressable>
@@ -303,31 +366,51 @@ function Inicio({ ctx }) {
         </ScrollView>
         {!!erro && <Pressable onPress={ctx.carregar}><Text style={{ color: t.fraco, textAlign: 'center', margin: 10 }}>{erro}</Text></Pressable>}
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
-        {!!manchetes.length && blocos.includes('manchetes') && <Manchetes ctx={ctx} itens={manchetes} />}
-        <Bento ctx={ctx} />
-        {blocos.map((b) => {
-          const c = MARCA.categorias.find((x) => x.id === b);
-          if (!c) return null;
-          const itens = noticias.filter((n) => n.cat === b && !usados.has(n.id)).slice(0, 3);
-          return itens.length ? <Secao key={b} ctx={ctx} icone={c.icone} titulo={c.nome} itens={itens} verTodos={() => ir({ nome: 'categoria', id: b })} /> : null;
-        })}
-        <Patrocinio ctx={ctx} />
-        {outras.map((c) => {
-          const itens = noticias.filter((n) => n.cat === c.id && !usados.has(n.id)).slice(0, 2);
-          return itens.length ? <Secao key={c.id} ctx={ctx} icone={c.icone} titulo={c.nome} itens={itens} verTodos={() => ir({ nome: 'categoria', id: c.id })} /> : null;
-        })}
+        {filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
+          {!!manchetes.length && blocos.includes('manchetes') && <Manchetes ctx={ctx} itens={manchetes} />}
+          <Atualizado ctx={ctx} />
+          {pecas}
+          <PodcastFaixa ctx={ctx} />
+          <Patrocinio ctx={ctx} />
+          {outras.map((c) => {
+            const itens = noticias.filter((n) => n.cat === c.id && !usados.has(n.id));
+            return itens.length ? <Secao key={c.id} ctx={ctx} c={c} itens={itens} formato="mini" /> : null;
+          })}
+        </>}
       </ScrollView>
     </View>
   );
 }
 
+function Atualizado({ ctx }) {
+  const { t, atualizado } = ctx;
+  if (!atualizado) return null;
+  const min = Math.max(0, Math.round((Date.now() - new Date(atualizado).getTime()) / 60000));
+  return <Text style={{ color: t.fraco, fontSize: 12, textAlign: 'center', marginTop: 2, marginBottom: 2 }}>{min < 1 ? 'Atualizado agora' : `Atualizado há ${min} min`} · puxe para baixo para atualizar</Text>;
+}
+
+function FeedAssunto({ ctx, id }) {
+  const { t, noticias, ir } = ctx;
+  const c = MARCA.categorias.find((x) => x.id === id) || {};
+  const itens = noticias.filter((n) => n.cat === id);
+  if (!itens.length) return <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Ainda não há notícias de {c.nome?.toLowerCase()}.</Text>;
+  return (
+    <View>
+      <CartaoGrande ctx={ctx} n={itens[0]} />
+      {itens.slice(1).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
+      <Pressable onPress={() => ir({ nome: 'categoria', id })} style={{ alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 4, padding: 12 }}>
+        <Text style={{ color: COR, fontWeight: '700' }}>Abrir {c.atalho?.nome === 'Agenda' ? 'a agenda' : c.nome} com filtros</Text><Ico n="chevron-forward" s={16} c={COR} />
+      </Pressable>
+    </View>
+  );
+}
+
 function Bento({ ctx }) {
-  const { t, blocos, onibus, favoritas, ir } = ctx;
-  if (!blocos.includes('onibus')) return null;
+  const { t, onibus, favoritas, ir } = ctx;
   const linha = onibus.linhas.find((l) => favoritas.includes(l.id));
   const p = linha ? proximos(linha, 1)[0] : null;
   return (
-    <Entrar><Pressable onPress={() => ir({ nome: 'onibus' })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: t.cartao, borderRadius: 20, padding: 14, marginHorizontal: 10, marginTop: 8 }}>
+    <Entrar><Pressable onPress={() => ir({ nome: 'onibus' })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: t.cartao, borderRadius: 20, padding: 14, marginHorizontal: 10, marginTop: 10 }}>
       <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Ico n="bus-outline" s={22} c={COR} /></View>
       <View style={{ flex: 1 }}>
         {linha ? <>
@@ -367,19 +450,25 @@ function Player({ id }) {
   return <View style={{ width: w, height: h }}><WebView source={{ uri: url }} allowsFullscreenVideo allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} /></View>;
 }
 
+// Capa da manchete sem foto: cartão da marca, nunca cinza vazio.
+const CapaSemFoto = () => (
+  <LinearGradient colors={[COR, MARCA.corEscura]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }}>
+    <Image source={MARCA.logo} style={{ position: 'absolute', left: 16, top: 16, height: 22, width: 22 * MARCA.logoProporcao, opacity: 0.9 }} resizeMode="contain" />
+  </LinearGradient>
+);
 function Manchetes({ ctx, itens }) {
   const { t, ir } = ctx;
   const { width } = useWindowDimensions();
-  const w = Math.min(width, 520) - 20;
+  const w = Math.min(width, 520) - 44; // sobra uma ponta do próximo cartão, para mostrar que desliza
   const [pag, setPag] = useState(0);
   return (
-    <View style={{ marginBottom: 6 }}>
+    <View style={{ marginBottom: 4 }}>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} snapToInterval={w + 10} snapToAlignment="start" decelerationRate="fast"
-        contentContainerStyle={{ paddingLeft: 10, paddingRight: 10 }} onScroll={(e) => setPag(Math.round(e.nativeEvent.contentOffset.x / (w + 10)))} scrollEventThrottle={32}>
+        contentContainerStyle={{ paddingLeft: 10, paddingRight: 24 }} onScroll={(e) => setPag(Math.round(e.nativeEvent.contentOffset.x / (w + 10)))} scrollEventThrottle={32}>
         {itens.map((n) => (
           <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: w, height: 330, marginRight: 10, backgroundColor: '#333', borderRadius: 24, overflow: 'hidden' }}>
-            {!!n.foto && <Image source={{ uri: n.foto }} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" />}
-            <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.25)', 'rgba(0,0,0,0.85)']} locations={[0.3, 0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
+            {n.foto ? <Image source={{ uri: n.foto }} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
+            {!!n.foto && <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.25)', 'rgba(0,0,0,0.85)']} locations={[0.3, 0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />}
             {n.urgente && (
               <View style={{ position: 'absolute', left: 12, top: 12, backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 4, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
                 <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: COR }} /><Text style={{ color: MARCA.corEscura, fontWeight: '700', fontSize: 12 }}>Urgente</Text>
@@ -387,7 +476,7 @@ function Manchetes({ ctx, itens }) {
             )}
             <View style={{ position: 'absolute', left: 16, right: 16, bottom: 16 }}>
               <Text style={{ color: '#fff', opacity: 0.85, fontWeight: '700', marginBottom: 4 }}>{nomeCat(n.cat)}</Text>
-              <Text style={{ color: '#fff', fontSize: 22, fontWeight: '800', lineHeight: 27 }} numberOfLines={4}>{n.titulo}</Text>
+              <Text style={{ color: '#fff', fontSize: n.foto ? 22 : 26, fontWeight: '800', lineHeight: n.foto ? 27 : 31 }} numberOfLines={n.foto ? 4 : 6}>{n.titulo}</Text>
               <Text style={{ color: '#fff', opacity: 0.8, marginTop: 6 }}>{haQuanto(n.data)}</Text>
             </View>
           </Pressable>
@@ -399,24 +488,80 @@ function Manchetes({ ctx, itens }) {
     </View>
   );
 }
-function Secao({ ctx, icone, titulo, itens, verTodos }) {
-  const { t } = ctx;
-  return (
-    <View style={{ marginTop: 14 }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, marginBottom: 8 }}>
-        {icone && <Ico n={icone} s={19} c={t.texto} />}
-        <Text style={{ flex: 1, color: t.texto, fontSize: 18, fontWeight: '800' }}>{titulo}</Text>
-        {verTodos && <Pressable onPress={verTodos} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: COR, fontWeight: '600' }}>Ver todos</Text><Ico n="chevron-forward" s={16} c={COR} /></Pressable>}
+
+const Cabecalho = ({ ctx, icone, titulo, verTodos, acao = 'Ver todos' }) => (
+  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, marginBottom: 10 }}>
+    {icone && <Ico n={icone} s={19} c={ctx.t.texto} />}
+    <Text style={{ flex: 1, color: ctx.t.texto, fontSize: 19, fontWeight: '800' }}>{titulo}</Text>
+    {verTodos && <Pressable onPress={verTodos} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: COR, fontWeight: '600' }}>{acao}</Text><Ico n="chevron-forward" s={16} c={COR} /></Pressable>}
+  </View>
+);
+
+// Seção de assunto em formatos que se alternam: destaque, carrossel, grade; e "mini" para os assuntos não escolhidos.
+function Secao({ ctx, c, itens, formato, icone, titulo, verTodos }) {
+  const { t, ir } = ctx;
+  const ver = verTodos || (c ? () => ir({ nome: 'categoria', id: c.id }) : null);
+  const cab = <Cabecalho ctx={ctx} icone={icone || c?.icone} titulo={titulo || c?.nome} verTodos={ver} />;
+  if (formato === 'carrossel' || formato === 'mini') {
+    const mini = formato === 'mini'; const cw = mini ? 150 : 200; const ch = mini ? 96 : 130;
+    return (
+      <View style={{ marginTop: mini ? 16 : 22 }}>{cab}
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
+          {itens.slice(0, mini ? 6 : 8).map((n) => (
+            <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: cw }}>
+              {n.foto ? <Image source={{ uri: n.foto }} style={{ width: cw, height: ch, borderRadius: 16 }} /> : <View style={{ width: cw, height: ch, borderRadius: 16, overflow: 'hidden' }}><CapaSemFoto /></View>}
+              <Text style={{ color: t.texto, fontWeight: '700', fontSize: mini ? 13 : 15, lineHeight: mini ? 17 : 20, marginTop: 7 }} numberOfLines={3}>{n.titulo}</Text>
+              <Text style={{ color: t.fraco, fontSize: 12, marginTop: 3 }}>{haQuanto(n.data)}</Text>
+            </Pressable>
+          ))}
+        </ScrollView>
       </View>
-      {itens.map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
+    );
+  }
+  if (formato === 'grade') {
+    const g = itens.slice(0, 4);
+    return (
+      <View style={{ marginTop: 22 }}>{cab}
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 10, gap: 10 }}>
+          {g.map((n) => (
+            <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: '48%', flexGrow: 1, backgroundColor: t.cartao, borderRadius: 18, overflow: 'hidden' }}>
+              {n.foto ? <Image source={{ uri: n.foto }} style={{ width: '100%', height: 110 }} /> : <View style={{ height: 110 }}><CapaSemFoto /></View>}
+              <View style={{ padding: 10 }}>
+                <Text style={{ color: t.texto, fontWeight: '700', fontSize: 14, lineHeight: 18 }} numberOfLines={4}>{n.titulo}</Text>
+                <Text style={{ color: t.fraco, fontSize: 12, marginTop: 4 }}>{haQuanto(n.data)}</Text>
+              </View>
+            </Pressable>
+          ))}
+        </View>
+      </View>
+    );
+  }
+  // destaque: a primeira grande, as outras em linha
+  return (
+    <View style={{ marginTop: 22 }}>{cab}
+      <CartaoGrande ctx={ctx} n={itens[0]} />
+      {itens.slice(1, 3).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
     </View>
+  );
+}
+function CartaoGrande({ ctx, n }) {
+  const { t, ir } = ctx;
+  return (
+    <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 20, overflow: 'hidden' }}>
+      {n.foto ? <Image source={{ uri: n.foto }} style={{ width: '100%', height: 200 }} /> : <View style={{ height: 120 }}><CapaSemFoto /></View>}
+      <View style={{ padding: 14 }}>
+        <Text style={{ color: t.texto, fontWeight: '800', fontSize: 19, lineHeight: 24 }} numberOfLines={3}>{n.titulo}</Text>
+        {!!n.resumo && <Text style={{ color: t.fraco, marginTop: 6, lineHeight: 20 }} numberOfLines={2}>{n.resumo}</Text>}
+        <Text style={{ color: t.fraco, marginTop: 6, fontSize: 12 }}>{haQuanto(n.data)}</Text>
+      </View>
+    </Pressable></Entrar>
   );
 }
 function Linha({ ctx, n }) {
   const { t, ir } = ctx;
   return (
     <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', gap: 12, backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 18, padding: 10 }}>
-      {n.foto ? <Image source={{ uri: n.foto }} style={{ width: 96, height: 74, borderRadius: 12 }} /> : <View style={{ width: 96, height: 74, borderRadius: 12, backgroundColor: t.linha }} />}
+      {n.foto ? <Image source={{ uri: n.foto }} style={{ width: 96, height: 74, borderRadius: 12 }} /> : <View style={{ width: 96, height: 74, borderRadius: 12, overflow: 'hidden' }}><CapaSemFoto /></View>}
       <View style={{ flex: 1 }}>
         <Text style={{ color: t.texto, fontWeight: '600', fontSize: 15, lineHeight: 20 }} numberOfLines={3}>{n.titulo}</Text>
         <Text style={{ color: t.fraco, marginTop: 4, fontSize: 12 }}>{haQuanto(n.data)}</Text>
@@ -424,9 +569,89 @@ function Linha({ ctx, n }) {
     </Pressable></Entrar>
   );
 }
+
+// Vídeos: os do YouTube que estão dentro das matérias + o vídeo do dia.
+function FaixaVideos({ ctx }) {
+  const { t, videos, ir } = ctx;
+  if (!videos || !videos.length) return null;
+  return (
+    <View style={{ marginTop: 22, backgroundColor: '#161616', paddingVertical: 16 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, marginBottom: 10 }}>
+        <Ico n="play-circle-outline" s={19} c="#fff" /><Text style={{ flex: 1, color: '#fff', fontSize: 19, fontWeight: '800' }}>Vídeos</Text>
+        <Pressable onPress={() => ir({ nome: 'videos' })} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: '#fff', fontWeight: '600' }}>Ver todos</Text><Ico n="chevron-forward" s={16} c="#fff" /></Pressable>
+      </View>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
+        {videos.map((v) => (
+          <Pressable key={v.id} onPress={() => ir({ nome: 'videos', id: v.id })} style={{ width: 230 }}>
+            <View style={{ width: 230, height: 130, borderRadius: 16, overflow: 'hidden', backgroundColor: '#000' }}>
+              <Image source={{ uri: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` }} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
+              <View style={{ position: 'absolute', left: 10, bottom: 10, width: 34, height: 34, borderRadius: 17, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }}><Ico n="play" s={16} c="#fff" /></View>
+            </View>
+            <Text style={{ color: '#fff', fontWeight: '600', fontSize: 14, lineHeight: 18, marginTop: 7 }} numberOfLines={2}>{v.titulo}</Text>
+          </Pressable>
+        ))}
+      </ScrollView>
+    </View>
+  );
+}
+
+// Instagram do Araraquara News: carrossel que roda sozinho e para quando a pessoa mexe.
+function CarrosselInstagram({ ctx }) {
+  const { t, instagram } = ctx;
+  const ref = useRef(null); const pos = useRef(0); const pausa = useRef(0);
+  const L = 150; const G = 10;
+  useEffect(() => {
+    if (!instagram || instagram.length < 3) return;
+    const id = setInterval(() => {
+      if (Date.now() < pausa.current) return;
+      pos.current = (pos.current + 1) % (instagram.length - 1);
+      ref.current?.scrollTo({ x: pos.current * (L + G), animated: true });
+    }, 3200);
+    return () => clearInterval(id);
+  }, [instagram]);
+  if (!instagram || !instagram.length) return null;
+  const perfil = 'https://www.instagram.com/araraquara_news/';
+  return (
+    <View style={{ marginTop: 22 }}>
+      <Cabecalho ctx={ctx} icone="logo-instagram" titulo="@araraquara_news" verTodos={() => Linking.openURL(perfil)} acao="Seguir" />
+      <ScrollView ref={ref} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: G }}
+        onScrollBeginDrag={() => { pausa.current = Date.now() + 8000; }} onScroll={(e) => { pos.current = Math.round(e.nativeEvent.contentOffset.x / (L + G)); }} scrollEventThrottle={64}>
+        {instagram.map((m) => (
+          <Pressable key={m.id} onPress={() => Linking.openURL(m.link)} style={{ width: L, height: L * 1.25, borderRadius: 16, overflow: 'hidden', backgroundColor: t.linha }}>
+            <Image source={{ uri: m.foto }} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
+            {m.video && <View style={{ position: 'absolute', right: 8, top: 8 }}><Ico n="play" s={18} c="#fff" /></View>}
+          </Pressable>
+        ))}
+      </ScrollView>
+    </View>
+  );
+}
+
+function PodcastFaixa({ ctx }) {
+  const { t, podcast } = ctx;
+  if (!podcast || !podcast.length) return null;
+  return (
+    <View style={{ marginTop: 22 }}>
+      <Cabecalho ctx={ctx} icone="headset-outline" titulo="Podcast" />
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
+        {podcast.map((p) => (
+          <Pressable key={p.link} onPress={() => Linking.openURL(p.link)} style={{ width: 140 }}>
+            {p.capa ? <Image source={{ uri: p.capa }} style={{ width: 140, height: 140, borderRadius: 16 }} /> : <View style={{ width: 140, height: 140, borderRadius: 16, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Ico n="headset-outline" s={40} c={COR} /></View>}
+            <Text style={{ color: t.texto, fontWeight: '700', fontSize: 14, marginTop: 7 }} numberOfLines={2}>{p.titulo}</Text>
+          </Pressable>
+        ))}
+      </ScrollView>
+    </View>
+  );
+}
+
+// Espaço de publicidade: faixa no tamanho padrão de banner (320 x 100).
 const Patrocinio = ({ ctx }) => (
-  <View style={{ marginHorizontal: 10, marginVertical: 12, borderRadius: 16, borderWidth: 1, borderStyle: 'dashed', borderColor: ctx.t.fraco, padding: 14, alignItems: 'center', backgroundColor: ctx.t.patro }}>
-    <Text style={{ color: ctx.t.fraco }}>Espaço do patrocinador</Text>
+  <View style={{ alignItems: 'center', marginVertical: 18 }}>
+    <Text style={{ color: ctx.t.fraco, fontSize: 10, letterSpacing: 1, marginBottom: 4 }}>PUBLICIDADE</Text>
+    <View style={{ width: 320, height: 100, borderRadius: 12, backgroundColor: ctx.t.patro, alignItems: 'center', justifyContent: 'center' }}>
+      <Text style={{ color: ctx.t.fraco }}>Anuncie aqui</Text>
+    </View>
   </View>
 );
 
@@ -701,13 +926,24 @@ function Favoritos({ ctx }) {
   );
 }
 
-function Videos({ ctx }) {
-  const { video, t } = ctx;
+function Videos({ ctx, id }) {
+  const { videos, t } = ctx;
+  const [atual, setAtual] = useState(id || videos[0]?.id);
+  const v = videos.find((x) => x.id === atual);
   return (
     <View style={{ flex: 1 }}>
       <Topo titulo="Vídeos" esquerda={<Voltar ctx={ctx} />} />
-      {video && video.id ? <><Player id={video.id} /><Text style={{ color: t.texto, fontWeight: '700', fontSize: 17, margin: 14 }}>{video.titulo}</Text></>
-        : <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Os vídeos aparecem aqui quando o canal estiver ligado.</Text>}
+      {atual ? <Player key={atual} id={atual} /> : null}
+      <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
+        {v && <Text style={{ color: t.texto, fontWeight: '700', fontSize: 17, margin: 14 }}>{v.titulo}</Text>}
+        {videos.filter((x) => x.id !== atual).map((x) => (
+          <Pressable key={x.id} onPress={() => setAtual(x.id)} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 10, marginBottom: 10 }}>
+            <Image source={{ uri: `https://i.ytimg.com/vi/${x.id}/hqdefault.jpg` }} style={{ width: 140, height: 79, borderRadius: 12 }} />
+            <Text style={{ flex: 1, color: t.texto, fontWeight: '600', lineHeight: 20 }} numberOfLines={3}>{x.titulo}</Text>
+          </Pressable>
+        ))}
+        {!videos.length && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Os vídeos aparecem aqui assim que entrarem nas matérias.</Text>}
+      </ScrollView>
     </View>
   );
 }
