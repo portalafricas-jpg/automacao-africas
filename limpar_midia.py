@@ -3,6 +3,7 @@ para que o que foi apagado deixe de ocupar espaço no GitHub.
 Idade: pela data AAAA-MM-DD no caminho (ex.: dia da campanha); se não houver, pela data em que entrou.
 Nunca apaga o banco de fotos de pessoas (banco-fotos/): fotos já conferidas (foto × nome) ficam guardadas para usar de novo.
 Nunca apaga ensaio/piloto/voz/ (vozes do Calendário Afro).
+Nunca apaga auditorias/ (vídeos de demonstração e provas das plataformas): só com o sim do Washington.
 Testes (ensaio/ e video-ferramentas/) saem com 2 dias (regra do Washington, 02/12/2026), menos os pilotos (ensaio/piloto*), que ficam 10 dias.
 aprovados/: a pasta do vídeo aprovado sai 10 dias depois de entrar, MAS só se já foi para o YouTube
 (arquivo youtube.txt na pasta, com o id do vídeo, gravado por quem enviou). Sem youtube.txt, fica guardada."""
@@ -10,7 +11,9 @@ import os, re, subprocess, sys
 from datetime import date, datetime, timedelta
 
 DIAS = 10
-PERMANENTE = ("banco-fotos/", "ensaio/piloto/voz/")  # banco de fotos e vozes gravadas ficam
+PERMANENTE = ("banco-fotos/", "ensaio/piloto/voz/", "auditorias/")  # banco de fotos e vozes gravadas ficam
+# auditorias/ (16/12/2026, regra do Washington): vídeos de demonstração e provas enviadas às plataformas
+# (TikTok, Meta, LinkedIn...) NUNCA saem sozinhos; só depois de tudo resolvido e com o sim dele.
 # Calendário Afro SUSPENSO (Washington, 15/12/2026): os 7 episódios já montados (15 a 21/12) não saem nunca,
 # nem depois de subir para o YouTube, até Washington liberar. Só estes; o resto segue a regra normal.
 GUARDAR = tuple(f"aprovados/calendario-afro/2026-12-{e}/" for e in (
