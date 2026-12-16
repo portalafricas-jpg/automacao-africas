@@ -2280,12 +2280,28 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Negócio da Embraer com a Dinamarca sem efeito direto na região; notícia de defesa nacional sem utilidade local."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Ferroviária anuncia saída de Jorge Macedo",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Giay e joia do Galo: veja os laterais mais promissores da América",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Lista de jovens laterais promissores de clubes de fora de Araraquara (Palmeiras, Atlético Mineiro, Bahia). Sem ligação com a cidade e sem informação útil; não é jogo nem contratação dos quatro gran"
   }
  ],
  "resumo": {
-  "nota baixa": 123,
+  "nota baixa": 124,
   "na fila": 39,
-  "repetida": 84,
+  "repetida": 85,
   "publicada": 25,
   "sem foto": 3,
   "recusada pelo redator": 9,
