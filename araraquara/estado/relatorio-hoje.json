@@ -144,11 +144,51 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuv",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuv",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Vargem Grande do Sul, cidade fora da região de governo de Araraquara e sem alerta relevante. Já há previsão do tempo de Rincão publicada nos últimos 3 dias, mesmo forma"
   }
  ],
  "resumo": {
   "nota baixa": 5,
   "na fila": 1,
-  "repetida": 12
+  "repetida": 17
  }
 }
