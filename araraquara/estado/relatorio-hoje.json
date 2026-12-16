@@ -1960,10 +1960,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento não entra pelo robô (regra de falecimentos): nota 0."
+  },
+  {
+   "hora": "23:30",
+   "titulo": "CONISCA - SP abre seleção pública com 25 vagas para níveis fundamental, médio, técnico e superior",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Seleção pública de CONISCA (Conisca-SP é consórcio de cidades fora da lista da região de governo de Araraquara, no caso a sede não aparece). Trata-se de edital/seleção sem efeito direto claro e sem"
   }
  ],
  "resumo": {
-  "nota baixa": 138,
+  "nota baixa": 139,
   "repetida": 38,
   "na fila": 34,
   "não abriu": 5,
