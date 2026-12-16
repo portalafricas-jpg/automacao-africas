@@ -1992,10 +1992,26 @@
    "categoria": "politica",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria trata de São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias, problemas nas estradas, crimes, acidentes graves e casos de engajamento; aumento salarial "
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Técnico do Mamelodi faz comparações entre PSG e Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Palmeiras é um dos quatro grandes de SP, mas a notícia é comentário de técnico do Mamelodi sobre torneio já encerrado, sem informação de próximo jogo, resultado ou contratação. Não atende à régua d"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Líder do departamento de scout deixa o Palmeiras após quase 13 anos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e saída de funcionário do departamento de scout do Palmeiras é política interna do clube, nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 105,
+  "nota baixa": 107,
   "na fila": 33,
   "repetida": 78,
   "publicada": 21,
