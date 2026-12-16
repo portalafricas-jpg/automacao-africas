@@ -1010,5 +1010,38 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Música do Racionais MC's, mas é análise de texto de rádio sobre o EP, sem fato novo; o lançamento do EP já aparece no portal. Conteúdo opinativo/análise, nota baixa e repetida do tema do EP."
+ },
+ {
+  "hora": "04:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Barja",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZcVpkTzJqZVpTRFZDYXd6VDBOcjgwVGtlZG5yZm5FdlMzMnQ2WkFjWEJxb0dxWUt0aUxFYkc1aC1ZM1lHbHk1aTNycw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "04:33",
+  "fonte": "Busca - Dona Onete",
+  "titulo": "Dona Onete: Meu Coração Neste Pedacinho Aqui em Distrito Federal",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2N3UHRKZGlwT2Foa09LRG9TcGNtM1Z2YjltcndtamwzWm1sb3k2OVhxenR4M3hkd3pGTkNoT2JqYjVkLWVEanNCRkdqNEFPNF9XX2pJV2V5V1dIbWFPWnZpcUtkUmhLMWZIVGV6TmFMVjB0d0JrWnVidmJhTlYycmhwR3BKaGc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Título trata de declaração de Dona Onete sobre o lugar onde mora; sem fato novo relevante. Documentário sobre ela já divulgado na lista do portal (Dira Paes), então é repetição temática e pouco conteúdo de notícia."
+ },
+ {
+  "hora": "04:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Ivete Sangalo e Tiago Maia são vistos juntos em bastidores de show após rumores de término",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVTh2YmpjbnRiWWxQakVfYnJkMWxKSzgtcTdyZnZMVGttNzgwcVNMWF95LUNiNUx3eTF0R1I1ZVhWbjdnS2NUXzhiUUN3QURHV0lCUEplYmc1SURob2Q0Z29PeGdBREQtN24zTUdCSThVekQzM0hnMWlBLXNyVmU1bjZtTEllam1zeWoydmxvbDJMRWoyWlllbjhkaXg3dXlTZzI1REgyQ1FjTTd3Z1ZPUERYdks1UUpqcWcxMVNPMzBqSGJneVlzWG53Q1hWLTdMRFNtaFI5WWNqSWlfeXFZZDYyQmxXN3ZzbGlLU2xR0gH8AUFVX3lxTE9Zd2prbTZQcXpnLU8zMEcxZDF4aTZmRXRiVXE0cGFYOHhRRFd2WExUN2E1MzBrQ2Y0ZXFNV3ZoSkRsZjdlSU1MWW13aURZclFIVFlXYlphQTM4YWtBeHlWcnlwNGJqaDZ1bHVDZVRET1VyZG9FMUh0STluUklLbzhHNW5kRFhnX3Nqclh4b2lVeTlwZk5aenJHLWhBc3Fyd2FaVWs2c1hOSUUxQV9md2o0Y0dVa1hQQUxDek9jS3A3eWFIV1hIZjRXVnRYUnQybjFDLUlGSXFlVGdWZTBHbF91ZkV0bkRNSWw1aXJfNHJfd0dtZmJHVG5GR1AyQg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre rumores de término e vida pessoal de Ivete Sangalo e Tiago Maia. Não é notícia."
  }
 ]
