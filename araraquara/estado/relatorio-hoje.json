@@ -56,11 +56,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: City tour gratuito em Sorocaba: cidade fora da região de governo de Araraquara e sem tragédia, problema de estrada ou engajamento relevante. Não entra."
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 4,
   "na fila": 1,
-  "repetida": 2
+  "repetida": 3
  }
 }
