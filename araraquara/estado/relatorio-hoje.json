@@ -360,12 +360,60 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Evento de rafting, tirolesa e rapel no interior de SP, local não informado e sem ligação com Araraquara e região; não atende à agenda útil local."
+  },
+  {
+   "hora": "07:47",
+   "titulo": "Palmeiras x Ferroviária fazem ida da final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:47",
+   "titulo": "Palmeiras x Ferroviária: onde assistir à final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Ministério da Agricultura entrega 24 pás carregadeiras a municípios de SP",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Entrega de pás carregadeiras pelo Ministério da Agricultura a municípios de SP; sem ligação direta com Araraquara e região, notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Incêndio atinge marina, destrói embarcações e deixa um ferido em Caraguatatuba, no litoral de SP",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Incêndio em marina no litoral de SP (Caraguatatuba), sem ligação com Araraquara e região; não é tragédia de cidade da região nem vizinha que atinja o morador daqui."
+  },
+  {
+   "hora": "07:48",
+   "titulo": "De Tupãzinho a Guerrero: 16 de dezembro virou data sagrada no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e efeméride histórica do Corinthians, sem informação de jogo, resultado ou contratação; fora da régua de esporte."
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Prefeitura de Matão reforça operação tapa-buracos com três equipes de trabalho",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Operação tapa-buracos em Matão: obra de manutenção de vias de cidade da região; é útil, mas o texto é release institucional da prefeitura de outra cidade, sem prazo ou serviço claro ao morador de A"
   }
  ],
  "resumo": {
-  "nota baixa": 13,
+  "nota baixa": 17,
   "na fila": 3,
-  "repetida": 27,
+  "repetida": 29,
   "publicada": 1,
   "sem foto": 1
  }
