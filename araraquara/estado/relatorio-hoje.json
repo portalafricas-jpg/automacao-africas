@@ -2200,10 +2200,26 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia sobre o São Paulo Futebol Clube (time da capital paulista), sem ligação com Araraquara e região. Pelas regras da linha editorial, esporte dos quatro grandes de São Paulo só entra quando é próx"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Notícias",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico do site da Secretaria da Educação do Estado de SP, sem fato concreto nem informação útil identificável; sem ligação clara com Araraquara e região."
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Atlético de Cajazeiras anuncia pacote com três reforços para a temporada 2027 -",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Reforços do Atlético de Cajazeiras (PB), clube de outro estado sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 118,
+  "nota baixa": 120,
   "na fila": 37,
   "repetida": 83,
   "publicada": 23,
