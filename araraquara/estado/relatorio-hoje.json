@@ -1288,15 +1288,56 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Atleta de Araraquara leva três medalhas no Sul-Americano"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "HBO Max transmite as finais do Paulistão Feminino entre Palmeiras e Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Transmissão de final do Paulistão Feminino por streaming; é informação de transmissão, não de jogo, e já há matérias sobre a final Palmeiras x Ferroviária no portal."
+  },
+  {
+   "hora": "12:48",
+   "titulo": "STJD suspende Vitor Roque, e atacante desfalcará o Palmeiras na Supercopa",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Suspensão de Vitor Roque é fato do Palmeiras, um dos quatro grandes de SP, mas não é jogo, resultado, contratação nem notícia urgente; é bastidor/disciplina do clube, fica fora da régua (nota 0)."
+  },
+  {
+   "hora": "12:48",
+   "titulo": "São Paulo confia na permanência de Pedro Lima",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: especulação sobre permanência de jogador e mercado, sem jogo, resultado ou contratação; fora da régua (nota 0)."
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Programação de Natal em espaços abertos é cancelada devido à previsão de temporais",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Natal de Matão: música, fé e tradição em uma noite de muita emoção!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Circuito Cultural PAC em Matão tem entrada gratuita"
   }
  ],
  "resumo": {
-  "nota baixa": 64,
+  "nota baixa": 66,
   "na fila": 20,
-  "repetida": 60,
-  "publicada": 13,
+  "repetida": 61,
+  "publicada": 14,
   "sem foto": 1,
   "recusada pelo redator": 2,
-  "recusada": 1
+  "recusada": 1,
+  "não abriu": 1
  }
 }
