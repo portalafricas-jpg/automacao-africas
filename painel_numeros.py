@@ -7,7 +7,7 @@ colocada direto na etiqueta, não chega na caixa de entrada nem notifica). O ass
 (formato antigo, que o painel ainda entende); o corpo leva o pacote completo em JSON (formato 2), que o painel lê
 pelo conector do Gmail. Ficam só as 3 últimas mensagens.
 Só leitura nas redes: não publica nem apaga nada. Nenhum número é inventado: o que não foi lido fica de fora."""
-import json, os
+import json, os, urllib.parse
 from collections import Counter, defaultdict
 from datetime import datetime, timezone, timedelta
 
@@ -109,6 +109,67 @@ def threads():
     return {}
 
 
+def facebook_detalhe():
+    """Alcance e engajamento por dia da página do Facebook (16/12/2026, permissão read_insights da META_USER_TOKEN).
+    Cada métrica é pedida sozinha: se a Meta recusar uma, as outras seguem e o motivo fica no registro."""
+    usuario = (os.environ.get("META_USER_TOKEN") or "").strip()
+    pag = os.environ.get("FB_PAGE_ID", "")
+    if not usuario or not pag:
+        print("Facebook (alcance): falta META_USER_TOKEN ou FB_PAGE_ID")
+        return {}
+    try:
+        tok = requests.get(f"https://graph.facebook.com/v26.0/{pag}",
+                           params={"fields": "access_token", "access_token": usuario}, timeout=30).json().get("access_token")
+    except Exception as e:
+        print("Facebook (alcance): chave da página", type(e).__name__)
+        return {}
+    if not tok:
+        print("Facebook (alcance): a Meta não devolveu a chave da página")
+        return {}
+    ate = datetime.now(SP).date() + timedelta(days=1)
+    de = ate - timedelta(days=15)
+    out = {}
+    METRICAS = {"fb_alcance_dia": ("page_impressions_unique", "page_total_media_view_unique"),
+                "fb_engaj_dia": ("page_post_engagements",),
+                "fb_novos_dia": ("page_daily_follows_unique", "page_follows")}
+    for campo, opcoes in METRICAS.items():
+        for m in opcoes:
+            try:
+                r = requests.get(f"https://graph.facebook.com/v26.0/{pag}/insights",
+                                 params={"metric": m, "period": "day", "since": de.isoformat(),
+                                         "until": ate.isoformat(), "access_token": tok}, timeout=30).json()
+            except Exception as e:
+                print(f"Facebook ({m}):", type(e).__name__)
+                continue
+            dados = (r.get("data") or [{}])[0].get("values") if r.get("data") else None
+            if not dados:
+                print(f"Facebook ({m}): sem dados:", json.dumps(r.get("error", r), ensure_ascii=False)[:200])
+                continue
+            out[campo] = [[(v.get("end_time") or "")[:10], v.get("value")] for v in dados
+                          if isinstance(v.get("value"), (int, float))]
+            out[campo + "_metrica"] = m
+            break
+    if out:
+        print("Facebook (alcance):", {k: (v[-1] if isinstance(v, list) and v else v) for k, v in out.items()})
+    return out
+
+
+def linkedin_pagina():
+    """Seguidores da página do Áfricas no LinkedIn (16/12/2026, escopo r_organization_followers)."""
+    try:
+        import linkedin_pagina as L
+        tok, d = L._token()
+        urn = urllib.parse.quote(d.get("pagina", ""), safe="")
+        st, r, _ = L._req(f"https://api.linkedin.com/rest/networkSizes/{urn}?edgeType=COMPANY_FOLLOWED_BY_COMPANY",
+                          cab=L._cab(tok))
+        if st == 200 and r.get("firstDegreeSize") is not None:
+            return {"linkedin": int(r["firstDegreeSize"])}
+        print("LinkedIn (página): sem número:", st, json.dumps(r, ensure_ascii=False)[:200])
+    except BaseException as e:
+        print("LinkedIn (página):", type(e).__name__, str(e)[:120])
+    return {}
+
+
 def por_dia(arq, campo):
     """Quantas peças saíram por dia (horário de São Paulo), a partir do registro dos robôs."""
     return Counter(dia_sp(x.get(campo)) for x in ler(os.path.join("estado", arq), []) if x.get(campo))
@@ -124,11 +185,11 @@ def historico(n, site, redes):
             if h.get(k) is not None:
                 linhas[h["dia"]][k] = h[k]
     for h in ler("estado/relatorios/numeros-historico.json", []):
-        for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads"):
+        for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads", "linkedin"):
             if h.get(k) is not None:
                 linhas[h["dia"]][k] = h[k]
     hoje = datetime.now(SP).strftime("%Y-%m-%d")
-    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads"):
+    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads", "linkedin"):
         if n.get(k) is not None:
             linhas[hoje][k] = n[k]
     for dia, q in site.items():
@@ -139,7 +200,7 @@ def historico(n, site, redes):
             linhas[dia]["redes"] = q
     corte = (datetime.now(SP) - timedelta(days=DIAS_GRAFICO - 1)).strftime("%Y-%m-%d")
     CURTO = {"instagram": "ig", "facebook": "fb", "youtube": "yt", "youtube_views": "ytv",
-             "youtube_videos": "ytn", "threads": "th", "site": "site", "redes": "redes"}
+             "youtube_videos": "ytn", "threads": "th", "linkedin": "li", "site": "site", "redes": "redes"}
     return [{"dia": d, **{CURTO[k]: v for k, v in linhas[d].items()}} for d in sorted(linhas) if d >= corte]
 
 
@@ -228,7 +289,7 @@ def guardar_dia(n):
     if any(h.get("dia") == hoje for h in hist):
         return False
     linha = {"dia": hoje}
-    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads"):
+    for k in ("instagram", "facebook", "youtube", "youtube_views", "youtube_videos", "threads", "linkedin"):
         if n.get(k) is not None:
             linha[k] = n[k]
     hist.append(linha)
@@ -238,7 +299,7 @@ def guardar_dia(n):
 
 
 def montar():
-    n = {**meta(), **youtube(), **threads()}
+    n = {**meta(), **youtube(), **threads(), **linkedin_pagina()}
     site, redes = por_dia("publicadas.json", "publicado_em"), por_dia("posts-redes.json", "publicado_em")
     hoje = datetime.now(SP).strftime("%Y-%m-%d")
     n["site_hoje"], n["redes_hoje"] = site.get(hoje, 0), redes.get(hoje, 0)
@@ -248,11 +309,12 @@ def montar():
         n["instagram_ontem"] = ontem[-1]["ig"]
     n["hist"] = hist
     n.update(instagram_detalhe())
+    n.update(facebook_detalhe())
     # estado dos botões do painel (Parte B): chaves do Automático e eventos realizados
     n["painel_config"] = ler("estado/painel/config.json", {})
     n["painel_eventos"] = ler("estado/painel/eventos.json", {})
     # canais sem ligação: o painel mostra "não ligado" em vez de número
-    n["nao_ligados"] = ["LinkedIn", "TikTok", "Site (visitas)", "App (downloads)"]
+    n["nao_ligados"] = ([] if n.get("linkedin") is not None else ["LinkedIn"]) + ["TikTok", "Site (visitas)", "App (downloads)"]
     if n.get("threads") is None:
         n["conectados_sem_numero"] = ["Threads"]
     return n
