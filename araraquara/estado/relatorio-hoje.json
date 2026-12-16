@@ -1720,10 +1720,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Classificação final provisória de concurso e processo seletivo de Ibitinga: lista de classificação e edital burocrático, nota 0 pela régua."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Yuri Alberto no Santos? Dirigente comenta possível retorno",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Esporte de quatro grandes (Santos) sem próximo jogo, resultado ou contratação; é especulação de negociação sem negociação iniciada. Bastidor de clube, abaixo da régua."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Ídolo do Grêmio, Kannemann se tornará cidadão de Porto Alegre",
+   "fonte": "iG Esporte",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Porto Alegre, sem ligação com Araraquara e região; fora da linha editorial."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Fãs da NFL terão eventos especiais em três capitais neste sábado",
+   "fonte": "iG Esporte",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sem efeito direto em Araraquara e região (eventos em São Paulo, Rio e Florianópolis)."
   }
  ],
  "resumo": {
-  "nota baixa": 88,
+  "nota baixa": 91,
   "na fila": 27,
   "repetida": 73,
   "publicada": 18,
