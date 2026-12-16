@@ -64,11 +64,51 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:32",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de ",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:32",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chu",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com muitas nuvens passando a nublado, com possibilidade de garoa, à noite; à",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Prestes a ser embarcado em um navio, o primeiro caça Gripen da FAB voltou hoje a Navegantes após seis anos de testes",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional/aeronáutica sobre o caça Gripen em Navegantes (SC), sem efeito direto em Araraquara e região. Não há ligação com a cidade."
   }
  ],
  "resumo": {
-  "nota baixa": 4,
+  "nota baixa": 5,
   "na fila": 1,
-  "repetida": 3
+  "repetida": 7
  }
 }
