@@ -91,6 +91,7 @@ def ler_rss():
             "arte_post": campo(it, "social:image"), "arte_story": campo(it, "social:storyImage"),
             "autor": campo(it, "dc:creator"), "publicou": campo(it, "dc:publisher"),
             "credito": campo(it, "media:description"),
+            "fotos": list(dict.fromkeys([u for u in [atributo(it, "media:content")] + imgs if u])),
         })
     return itens, x
 
@@ -135,6 +136,83 @@ def escolher_imagem(m):
     feed = m["arte_post"] or (m["foto"] if m["foto"] and proporcao_ok(m["foto"]) else None)
     story = m["arte_story"] or m["foto"] or None
     return feed, story, "arte do site" if m["arte_post"] else "foto original (sem arte do site)"
+
+
+# ---------------------------------------------------------------- tela final (APP), igual à do Áfricas
+# Sem os botões das lojas até o app do Araraquara News sair (pedido do Washington, 16/12/2026).
+ARQ_TELA = os.path.join(PASTA, "assets", "tela-app-an.jpg")
+URL_TELA = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/assets/tela-app-an.jpg"
+
+
+def gerar_tela_app():
+    sys.path.insert(0, os.path.dirname(PASTA))
+    import io
+    import redes as R
+    from PIL import Image, ImageDraw
+    larg, alt = 1080, 1350
+    img = Image.new("RGB", (larg, alt), R.COR_FUNDO)
+    d = ImageDraw.Draw(img)
+    vermelho = R.COR_VERMELHO
+    d.rectangle((0, 0, larg, 16), fill=vermelho)
+    m = 140
+    try:  # logo: a foto do perfil do @araraquara_news
+        ig, tok = contas()["instagram"]
+        u = meta("GET", ig, tok, {"fields": "profile_picture_url"}).get("profile_picture_url")
+        logo = Image.open(io.BytesIO(requests.get(u, timeout=30).content)).convert("RGB").resize((220, 220))
+        mask = Image.new("L", (220, 220), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, 220, 220), fill=255)
+        img.paste(logo, (m, 90), mask)
+    except Exception as e:
+        log(f"  tela do app sem logo ({type(e).__name__})")
+        d.text((m, 110), "Araraquara News", font=R.fonte("extra", 70), fill=R.COR_TEXTO)
+    y = alt * 0.30
+    fm = R.fonte("forte", 68)
+    for linha in ("Quer ler a matéria", "completa?"):
+        d.text((m, y), linha, font=fm, fill=R.COR_TEXTO)
+        y += fm.size * 1.2
+    y += fm.size * 0.4
+    fg = R.fonte("extra", 140)
+    d.text((m, y), "Escreva", font=fg, fill=R.COR_TEXTO)
+    y += fg.size * 1.05
+    d.text((m, y), "APP", font=R.fonte("extra", 230), fill=vermelho)
+    y += 230 * 1.2
+    d.text((m, y), "Receba o link no direct.", font=R.fonte("forte", 52), fill=R.COR_TEXTO)
+    os.makedirs(os.path.dirname(ARQ_TELA), exist_ok=True)
+    img.save(ARQ_TELA, "JPEG", quality=90)
+    log("Tela final do APP criada (entra no carrossel a partir da próxima rodada).")
+
+
+def url_tela_app():
+    """Só usa a tela depois de guardada no repositório (o endereço público precisa existir)."""
+    if os.path.exists(ARQ_TELA):
+        return URL_TELA
+    try:
+        gerar_tela_app()
+    except Exception as e:
+        log(f"  tela do app não criada ({type(e).__name__}: {e})")
+    return None
+
+
+def ig_carrossel(ig, token, urls, legenda):
+    filhos = [meta("POST", f"{ig}/media", token, {"image_url": u, "is_carousel_item": "true"})["id"] for u in urls]
+    for f in filhos:
+        esperar(f, token)
+    pai = meta("POST", f"{ig}/media", token, {"media_type": "CAROUSEL", "children": ",".join(filhos), "caption": legenda[:2200]})["id"]
+    esperar(pai, token)
+    return meta("POST", f"{ig}/media_publish", token, {"creation_id": pai})["id"]
+
+
+def telas_carrossel(m, capa):
+    """Capa (a mesma imagem do post) + TODAS as outras fotos da matéria (ex.: post da Prefeitura com várias
+    imagens) + tela final do APP. Só monta carrossel se a matéria tiver 2 ou mais fotos."""
+    fotos = [f for f in m.get("fotos", []) if f != capa and proporcao_ok(f)]
+    if len(m.get("fotos", [])) < 2 or not fotos:
+        return None
+    telas = [capa] + fotos[:8]
+    tela = url_tela_app()
+    if tela:
+        telas.append(tela)
+    return telas[:10]
 
 
 # ---------------------------------------------------------------- textos (Claude)
@@ -356,7 +434,10 @@ def main():
             try:
                 if rede == "instagram":
                     ig, tok = acesso["instagram"]
-                    pid = ig_feed(ig, tok, img, textos["instagram"])
+                    telas = telas_carrossel(m, img)
+                    pid = ig_carrossel(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, img, textos["instagram"])
+                    if telas:
+                        log(f"   carrossel com {len(telas)} telas")
                     estado.setdefault("posts_ig", {})[pid] = m["link"]
                     estado["ultimo_feed"] = ultimo_feed = datetime.now(SP).isoformat()
                 elif rede == "stories":
