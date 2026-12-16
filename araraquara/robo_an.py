@@ -106,8 +106,8 @@ def ler_instagram(fonte):
     if not token or not ig:
         log(f"  Instagram {fonte.get('usuario')}: sem a chave da Meta neste robô.")
         return []
-    campos = (f"business_discovery.username({fonte['usuario']}){{media.limit(8){{caption,media_type,media_url,thumbnail_url,"
-              f"permalink,timestamp,children{{media_type,media_url,thumbnail_url}}}}}}")
+    campos = (f"business_discovery.username({fonte['usuario']}){{media.limit(8){{caption,media_type,media_url,"
+              f"permalink,timestamp,children{{media_type,media_url}}}}}}")
     url = f"https://graph.facebook.com/v21.0/{ig}?fields={urllib.parse.quote(campos)}&access_token={urllib.parse.quote(token)}"
     try:
         dados = json.loads(urllib.request.urlopen(url, timeout=60).read())
@@ -119,19 +119,22 @@ def ler_instagram(fonte):
         legenda = (m.get("caption") or "").strip()
         if not legenda or not m.get("permalink"):
             continue
+        if m.get("media_type") == "VIDEO":   # regra do Washington (15/12/2026): vídeo não entra, nem a capa; só post de foto
+            continue
         linha1 = re.sub(r"[^\w\s.,;:!?()'\"%/\-–—ºª°$]", "", legenda.split("\n")[0]).strip()
         titulo = re.sub(r"\s+", " ", linha1)[:160] or legenda[:120]
         fotos = []
         for it in ((m.get("children") or {}).get("data") or [m]):
-            u = it.get("thumbnail_url") if it.get("media_type") == "VIDEO" else it.get("media_url")
-            if u:
-                fotos.append(u)
+            if it.get("media_type") == "IMAGE" and it.get("media_url"):   # vídeo dentro de carrossel também fica de fora
+                fotos.append(it["media_url"])
+        if not fotos:
+            continue
         try:
             data = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
         except Exception:
             data = None
         itens.append({"titulo": titulo, "link": m["permalink"], "data": data, "imagem": fotos[0] if fotos else "",
-                      "descricao": legenda, "ig": {"legenda": legenda, "fotos": fotos[:7], "video": m.get("media_type") == "VIDEO",
+                      "descricao": legenda, "ig": {"legenda": legenda, "fotos": fotos[:7],
                                                    "credito": fonte.get("credito") or "Divulgação"}})
     return itens
 
