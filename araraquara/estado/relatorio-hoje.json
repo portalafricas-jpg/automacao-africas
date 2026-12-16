@@ -1672,10 +1672,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Resgate de cadela e prisão de homem no interior de SP, cidade não identificada e sem ligação clara com a região de Araraquara; caso de maus-tratos sem efeito direto aqui."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Atacante ex-Ponte Preta é apresentado pelo Ferroviário",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Contratação de atacante pelo Ferroviário (CE), clube cearense sem ligação com Araraquara. Não é um dos quatro grandes de SP nem a Ferroviária de Araraquara; fora da régua de esporte, sem efeito dir"
   }
  ],
  "resumo": {
-  "nota baixa": 84,
+  "nota baixa": 85,
   "na fila": 27,
   "repetida": 71,
   "publicada": 18,
