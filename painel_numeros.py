@@ -109,6 +109,40 @@ def threads():
     return {}
 
 
+def _dia_antes(end_time):
+    d = datetime.strptime(end_time[:10], "%Y-%m-%d").date() - timedelta(days=1)
+    return d.isoformat()
+
+
+def threads_detalhe():
+    """Visualizações e engajamento (curtidas, respostas, repostagens, citações) por dia no Threads
+    (16/12/2026, permissão threads_manage_insights)."""
+    out = {}
+    try:
+        import threads as T
+        tok, uid = T._token()
+        hoje = datetime.now(SP).date()
+        d = T._get(f"{uid}/threads_insights", {"metric": "views", "since": int(datetime.combine(hoje - timedelta(days=14), datetime.min.time(), SP).timestamp()),
+                                                "until": int(datetime.now(SP).timestamp()), "access_token": tok})
+        for m in d.get("data", []):
+            if m.get("name") == "views" and m.get("values"):
+                out["th_views_dia"] = [[_dia_antes(v["end_time"]), v.get("value")] for v in m["values"] if v.get("end_time")]
+        engaj = []
+        for i in range(7, -1, -1):
+            dia = hoje - timedelta(days=i)
+            ini = datetime.combine(dia, datetime.min.time(), SP)
+            fim = min(ini + timedelta(days=1), datetime.now(SP))
+            r = T._get(f"{uid}/threads_insights", {"metric": "likes,replies,reposts,quotes", "since": int(ini.timestamp()),
+                                                    "until": int(fim.timestamp()), "access_token": tok})
+            tot = sum(((m.get("total_value") or {}).get("value") or 0) for m in r.get("data", []))
+            engaj.append([dia.isoformat(), tot])
+        out["th_engaj_dia"] = engaj
+        print("Threads (alcance):", {k: v[-1] for k, v in out.items() if v})
+    except Exception as e:
+        print("Threads (alcance):", type(e).__name__, str(e)[:200])
+    return out
+
+
 def facebook_detalhe():
     """Alcance e engajamento por dia da página do Facebook (16/12/2026, permissão read_insights da META_USER_TOKEN).
     Cada métrica é pedida sozinha: se a Meta recusar uma, as outras seguem e o motivo fica no registro."""
@@ -145,8 +179,8 @@ def facebook_detalhe():
             if not dados:
                 print(f"Facebook ({m}): sem dados:", json.dumps(r.get("error", r), ensure_ascii=False)[:200])
                 continue
-            out[campo] = [[(v.get("end_time") or "")[:10], v.get("value")] for v in dados
-                          if isinstance(v.get("value"), (int, float))]
+            out[campo] = [[_dia_antes(v.get("end_time")), v.get("value")] for v in dados
+                          if isinstance(v.get("value"), (int, float)) and v.get("end_time")]
             out[campo + "_metrica"] = m
             break
     if out:
@@ -160,11 +194,20 @@ def linkedin_pagina():
         import linkedin_pagina as L
         tok, d = L._token()
         urn = urllib.parse.quote(d.get("pagina", ""), safe="")
-        st, r, _ = L._req(f"https://api.linkedin.com/rest/networkSizes/{urn}?edgeType=COMPANY_FOLLOWED_BY_COMPANY",
-                          cab=L._cab(tok))
-        if st == 200 and r.get("firstDegreeSize") is not None:
-            return {"linkedin": int(r["firstDegreeSize"])}
-        print("LinkedIn (página): sem número:", st, json.dumps(r, ensure_ascii=False)[:200])
+        for url in (f"https://api.linkedin.com/rest/networkSizes/{urn}?edgeType=COMPANY_FOLLOWED_BY_MEMBER",
+                    f"https://api.linkedin.com/rest/networkSizes/{urn}?edgeType=CompanyFollowedByMember",
+                    f"https://api.linkedin.com/rest/organizationalEntityFollowerStatistics?q=organizationalEntity&organizationalEntity={urn}"):
+            st, r, _ = L._req(url, cab=L._cab(tok))
+            if st == 200 and r.get("firstDegreeSize") is not None:
+                return {"linkedin": int(r["firstDegreeSize"])}
+            if st == 200 and r.get("elements"):
+                e = r["elements"][0]
+                tot = sum((x.get("followerCounts") or {}).get("organicFollowerCount", 0) +
+                          (x.get("followerCounts") or {}).get("paidFollowerCount", 0)
+                          for x in e.get("followerCountsByAssociationType", []))
+                if tot:
+                    return {"linkedin": int(tot)}
+            print("LinkedIn (página): sem número:", url.split("/rest/")[1][:60], st, json.dumps(r, ensure_ascii=False)[:700])
     except BaseException as e:
         print("LinkedIn (página):", type(e).__name__, str(e)[:120])
     return {}
@@ -310,6 +353,7 @@ def montar():
     n["hist"] = hist
     n.update(instagram_detalhe())
     n.update(facebook_detalhe())
+    n.update(threads_detalhe())
     # estado dos botões do painel (Parte B): chaves do Automático e eventos realizados
     n["painel_config"] = ler("estado/painel/config.json", {})
     n["painel_eventos"] = ler("estado/painel/eventos.json", {})
