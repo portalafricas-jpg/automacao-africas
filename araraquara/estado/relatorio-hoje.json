@@ -16,10 +16,27 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 6: Previsão do tempo de Rincão, cidade da região de governo de Araraquara. Previsão comum, sem alerta de estrago; entra apenas como conteúdo de serviço de baixa prioridade."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Tempestade com granizo atinge 1.354 cidades sob alerta laranja, e nem todas ficam com o mesmo risco",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta de tempestade com granizo em 1.354 cidades de vários estados; alcance nacional, sem recorte específico para Araraquara e região. Fica abaixo do limiar útil; a previsão local já é coberta pel"
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Granizo e rajadas de 60 km/h atingem 17 estados e 3.511 cidades em alerta amarelo até sábado (19)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo alerta meteorológico nacional (granizo e rajadas em 17 estados), sem efeito direto específico na região. Repete o tema do item 1 e a cobertura local de previsão já existente."
   }
  ],
  "resumo": {
-  "nota baixa": 1,
-  "na fila": 1
+  "nota baixa": 2,
+  "na fila": 1,
+  "repetida": 1
  }
 }
