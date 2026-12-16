@@ -1744,15 +1744,55 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Caso Boroto: Justiça converte em preventiva a prisão dos acusados do crime",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime grave com prisão preventiva decretada; caso Boroto. Não há matéria igual nos últimos 3 dias. Vai para policial com a cidade no título, se for de Araraquara; a cidade não está explícita n"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Comércio enfrenta expectativas de vendas mais baixas neste Natal em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Comércio de Araraquara no Natal: informação de interesse local e econômico, sem prazo de serviço. Matéria útil para o morador."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Falecimento de Benicio Fernandes Machado, aos 60 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô, conforme regra da linha editorial."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Comércio enfrenta expectativas de vendas mais baixas neste Natal em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Comércio de Araraquara espera vendas menores no Natal"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Caso Boroto: Justiça converte em preventiva a prisão dos acusados do crime",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorrido em Farroupilha (RS), fora da região de governo de Araraquara e sem ligação com Araraquara ou com a região. Não há efeito direto para o morador de Araraquara; a regra de cidades fora da l"
   }
  ],
  "resumo": {
-  "nota baixa": 125,
+  "nota baixa": 126,
   "repetida": 34,
-  "na fila": 29,
+  "na fila": 31,
   "não abriu": 5,
-  "publicada": 15,
-  "recusada pelo redator": 6,
+  "publicada": 16,
+  "recusada pelo redator": 7,
   "recusada": 1,
   "sem foto": 3
  }
