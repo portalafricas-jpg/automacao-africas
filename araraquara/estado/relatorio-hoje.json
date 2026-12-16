@@ -328,10 +328,42 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Esporte de time de outra cidade (Taubaté) sem relação com os quatro grandes de SP, Ferroviária ou esporte amador de Araraquara; é apenas apresentação de jogador, sem informação útil para o morador "
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Alemão é detido levando quase mil ninhos de formigas no Aeroporto de Guarulhos, em SP",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional/Guarulhos sem ligação direta com Araraquara e região; sem efeito para o morador."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Seedorf quer Angileri, mas Corinthians não resolve renovação",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Mercado da bola e renovação de jogador do Corinthians: bastidor/contratação sem informação útil ao próximo jogo; fora da régua (nota 0 a 5, sem resultado nem contratação confirmada)."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "CONFRONTOS DA PRIMEIRA FASE DE copinha SIL 2027 DEFINIDOS!",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Confrontos da fase de grupos da Copinha de base; não é Ferroviária masculina/Grenás nem fato de grande peso para a cidade. Título genérico, sem informação útil local."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Evento gratuito oferece rafting, tirolesa e rapel para crianças no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Evento de rafting, tirolesa e rapel no interior de SP, local não informado e sem ligação com Araraquara e região; não atende à agenda útil local."
   }
  ],
  "resumo": {
-  "nota baixa": 9,
+  "nota baixa": 13,
   "na fila": 3,
   "repetida": 27,
   "publicada": 1,
