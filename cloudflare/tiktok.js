@@ -146,19 +146,22 @@ async function publicar(req, env) {
   const bruto = await env.KV.get("tiktok:fila:" + p.id);
   if (!bruto) throw new Error("vídeo não está na fila");
   const item = JSON.parse(bruto);
-  if (!p.privacy_level) throw new Error("escolha quem pode ver");
+  if (!p.privacy_level && p.modo !== "rascunho") throw new Error("escolha quem pode ver");
   if (p.brand_content_toggle && p.privacy_level === "SELF_ONLY") throw new Error("conteúdo de marca não pode ser privado");
   const tok = await token(env);
   if (!tok) throw new Error("TikTok não conectado");
   if (item.tipo === "fotos") return await publicarFotos(env, tok, item, p);
   const obj = await env.R2.get("tiktok/" + item.id + ".mp4");
   if (!obj) throw new Error("arquivo do vídeo não encontrado");
+  const rascunho = p.modo === "rascunho";   // 16/12/2026: sem a auditoria do Direct Post, vai para a caixa do app
   const video = await obj.arrayBuffer();
   const tamanho = video.byteLength;
   const LIMITE = 64 * 1024 * 1024;
   const pedaco = tamanho <= LIMITE ? tamanho : 10 * 1024 * 1024;
   const total = tamanho <= LIMITE ? 1 : Math.floor(tamanho / pedaco);
-  const ini = await tiktok("/v2/post/publish/video/init/", tok.access_token, {
+  const ini = rascunho ? await tiktok("/v2/post/publish/inbox/video/init/", tok.access_token, {
+    source_info: { source: "FILE_UPLOAD", video_size: tamanho, chunk_size: pedaco, total_chunk_count: total },
+  }) : await tiktok("/v2/post/publish/video/init/", tok.access_token, {
     post_info: {
       title: (p.titulo || item.titulo || "").slice(0, 2200),
       privacy_level: p.privacy_level,
@@ -179,6 +182,7 @@ async function publicar(req, env) {
     if (r.status >= 300) throw new Error("falha ao subir o vídeo (parte " + (i + 1) + "): " + r.status);
   }
   item.estado = "enviado";
+  item.modo = rascunho ? "rascunho" : "direto";
   item.publish_id = ini.data.publish_id;
   item.enviado = new Date().toISOString();
   item.escolhas = { privacy_level: p.privacy_level, disable_comment: !!p.disable_comment, disable_duet: !!p.disable_duet,
@@ -193,18 +197,20 @@ async function publicarFotos(env, tok, item, p) {
   const base = (env.FOTO_BASE || "https://tiktok-africas.africasplay.workers.dev/foto/") + item.id + "/";
   const fotos = [];
   for (let n = 0; n < item.fotos; n++) fotos.push(base + n + ".jpg");
-  const ini = await tiktok("/v2/post/publish/content/init/", tok.access_token, {
-    post_info: {
-      title: (p.titulo || item.titulo || "").slice(0, 90),
-      description: (p.descricao || item.descricao || "").slice(0, 4000),
+  const rascunho = p.modo === "rascunho";
+  const info = { title: (p.titulo || item.titulo || "").slice(0, 90),
+                 description: (p.descricao || item.descricao || "").slice(0, 4000) };
+  if (!rascunho) Object.assign(info, {
       privacy_level: p.privacy_level, disable_comment: !!p.disable_comment, auto_add_music: true,
-      brand_content_toggle: !!p.brand_content_toggle, brand_organic_toggle: !!p.brand_organic_toggle,
-    },
+      brand_content_toggle: !!p.brand_content_toggle, brand_organic_toggle: !!p.brand_organic_toggle });
+  const ini = await tiktok("/v2/post/publish/content/init/", tok.access_token, {
+    post_info: info,
     source_info: { source: "PULL_FROM_URL", photo_cover_index: 0, photo_images: fotos },
-    post_mode: "DIRECT_POST", media_type: "PHOTO",
+    post_mode: rascunho ? "MEDIA_UPLOAD" : "DIRECT_POST", media_type: "PHOTO",
   });
   if (!ini.data || !ini.data.publish_id) throw new Error("TikTok recusou as fotos: " + JSON.stringify(ini.error || ini).slice(0, 300));
   item.estado = "enviado";
+  item.modo = rascunho ? "rascunho" : "direto";
   item.publish_id = ini.data.publish_id;
   item.enviado = new Date().toISOString();
   item.escolhas = { privacy_level: p.privacy_level, disable_comment: !!p.disable_comment };
@@ -232,6 +238,9 @@ async function situacao(env, id) {
   if (item.status_tiktok === "PUBLISH_COMPLETE") {
     item.estado = "publicado";
     await apagarArquivos(env, item);  // não guardar vídeo nem foto já publicados
+  } else if (item.status_tiktok === "SEND_TO_USER_INBOX") {
+    item.estado = "rascunho_no_app";   // está na caixa de entrada do TikTok; Washington toca em Publicar
+    await apagarArquivos(env, item);
   } else if (item.status_tiktok === "FAILED") item.estado = "falhou";
   await env.KV.put("tiktok:fila:" + item.id, JSON.stringify(item));
   return item;

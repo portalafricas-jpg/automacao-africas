@@ -1,4 +1,6 @@
 {
   "worker": "https://tiktok-africas.africasplay.workers.dev",
-  "ambiente": "producao"
+  "ambiente": "producao",
+  "modo": "rascunho",
+  "obs_modo": "16/12/2026: 'rascunho' = vai para a caixa de entrada do app do TikTok (Washington toca em Publicar), porque o Direct Post ainda não passou na auditoria. Quando a auditoria for aprovada, trocar para 'direto'."
 }

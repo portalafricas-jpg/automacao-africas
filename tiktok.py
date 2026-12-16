@@ -205,8 +205,24 @@ def na_fila(caminho, titulo, origem, ident):
         return None
 
 
+def modo():
+    """'rascunho' (padrão desde 16/12/2026: sem a auditoria do Direct Post, vai para a caixa do app do TikTok)
+    ou 'direto' (depois da auditoria aprovada: publica sozinho como Público). Troca em tiktok-config.json."""
+    return (threads.ler_json(ARQ_CONFIG, {}).get("modo") or "rascunho").strip()
+
+
 def publicar_auto(item):
-    """Publica como Público, conferindo antes as opções da conta (creator_info), como pede o TikTok."""
+    """Publica como Público, conferindo antes as opções da conta (creator_info), como pede o TikTok.
+    No modo rascunho, manda para a caixa de entrada do app do TikTok (Washington toca em Publicar)."""
+    if modo() == "rascunho":
+        try:
+            r = _api("/api/publicar", "POST", {"id": item["id"], "titulo": item.get("titulo", ""),
+                                               "descricao": item.get("descricao", ""), "modo": "rascunho"})
+            log(f"TikTok: RASCUNHO enviado para o app {item['id']} · {(item.get('titulo') or '')[:60]}")
+            return r
+        except BaseException as erro:
+            log(f"TikTok: {item.get('id')} não foi como rascunho agora ({erro}); fica na fila.")
+            return item
     try:
         c = _api("/api/conta")
         cr = c.get("criador") or {}
