@@ -17,3 +17,7 @@
 - [x] Autorização do Google Drive (10/12): fotos novas vão para "Biblioteca Araraquara News".
 - [x] Prefeitura de Araraquara bloqueando o robô: resolvido em 15/12 lendo o Instagram oficial (@prefeituradeararaquara), junto com Matão e Ferroviária. Oracle descartada.
 - [ ] Redes sociais: carrossel, troca do dlvr.it, "comente para receber o link", previsão do tempo nas redes, código do post do Instagram dentro da matéria.
+
+- [ ] QUARTA 23/12/2026 (depois que o crédito renovar, pedido do Washington): protocolo de tempo das ações. Nenhuma ação deve passar de 2 minutos; conferir por que algumas demoram (rodadas do GitHub, esperas, registro não gravado) e criar um alarme quando passar disso.
+- [ ] Facebook AraraquaraNews: a Meta limitou o acesso da conta por alguns dias (16/12). Conferir se voltou a publicar.
+- [ ] Respostas nos comentários do Facebook do AN e do Portal Cidade; Threads do AN.
