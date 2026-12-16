@@ -143,7 +143,7 @@ def publicar(texto, link=""):
     tok, d = _token()
     if not d.get("pagina"):
         raise SystemExit("Falta a página (autorizar de novo).")
-    post = {"author": d["pagina"], "commentary": texto, "visibility": "PUBLIC",
+    post = {"author": d["pagina"], "commentary": escapar(texto), "visibility": "PUBLIC",
             "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [],
                              "thirdPartyDistributionChannels": []},
             "lifecycleState": "PUBLISHED", "isReshareDisabledByAuthor": False}
@@ -203,12 +203,20 @@ def _subir(tok, org, tipo, conteudo):
     return r["video"]
 
 
+def escapar(texto):
+    """A LinkedIn lê o texto do post em "little text": ( ) [ ] { } < > @ # * _ ~ | \\ precisam de barra,
+    senão ela corta o texto no primeiro desses sinais (foi o que cortou o post de teste em 16/12)."""
+    import re
+    partes = re.split(r"(https?://\S+)", texto or "")  # links ficam como estão
+    return "".join(p if p.startswith("http") else re.sub(r"([\\|{}@\[\]()<>#*_~])", r"\\\1", p) for p in partes)
+
+
 def publicar_midia(texto, tipo, conteudo, titulo=""):
     tok, d = _token()
     if not VERSAO:
         _achar_versao(tok)
     urn = _subir(tok, d["pagina"], tipo, conteudo)
-    post = {"author": d["pagina"], "commentary": texto, "visibility": "PUBLIC",
+    post = {"author": d["pagina"], "commentary": escapar(texto), "visibility": "PUBLIC",
             "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [],
                              "thirdPartyDistributionChannels": []},
             "content": {"media": {"id": urn, **({"title": titulo[:200]} if titulo else {})}},
