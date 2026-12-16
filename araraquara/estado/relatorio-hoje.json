@@ -120,11 +120,35 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancada",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de ch",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 5,
   "na fila": 1,
-  "repetida": 9
+  "repetida": 12
  }
 }
