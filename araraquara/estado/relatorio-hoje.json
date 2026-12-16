@@ -792,13 +792,85 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Negociação de jovem meio-campista do Corinthians com clube italiano: transferência em andamento, sem jogo, resultado ou contratação concluída. Fora da régua de 6 para quatro grandes."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Ferroviária x Palmeiras: final do Paulistão em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Simulador de impacto na SP-310 em Matão nesta quinta",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Camara entra em recesso parlamentar de fim de ano",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: Câmara Municipal de Araraquara (marcada SEMPRE): recesso parlamentar de fim de ano afeta a rotina da cidade. Não é repetida, mas há a Câmara na pauta do portal."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Prefeitura nao tem previsao para implantacao da hora aula de 50 minutos na educacao infantil",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara (SEMPRE): define se a hora aula de 50 minutos será implantada na educação infantil. Assunto de interesse direto das famílias."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Incêndio atinge dez barcos e deixa proprietário ferido em SP - aRede",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio em barcos em SP, fora da região de Araraquara: sem ligação direta com a cidade e região."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Palmeiras encara na final uma Ferroviária que acabou de ganhar título",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulistão Feminino entre Ferroviária e Palmeiras. Fato coberto pelo portal (matérias sobre a final e a escolha do adversário). Mantido como repetida, pois o fato novo já foi noticiado antes."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "SP: Incêndio de grandes proporções atinge dez embarcações e deixa uma pessoa gravemente ferida",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio em embarcações em SP, sem relação com Araraquara e região. Mesmo fato da notícia 3."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Ferroviária leva vantagem, mas Palmeiras busca o tri paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado/andamento da final do Paulistão Feminino com a Ferroviária. Jogo da Ferroviária: nota alta. É repetida em relação às matérias sobre a final do portal, mas traz o andamento do jogo (vantagem "
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Prefeitura nao tem previsao para implantacao da hora aula de 50 minutos na educacao infantil",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura não tem previsão para hora-aula de 50 min"
   }
  ],
  "resumo": {
-  "nota baixa": 38,
-  "na fila": 9,
-  "repetida": 44,
-  "publicada": 5,
+  "nota baixa": 40,
+  "na fila": 11,
+  "repetida": 48,
+  "publicada": 6,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
