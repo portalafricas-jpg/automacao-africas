@@ -1928,10 +1928,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Corinthians fora da régua: a notícia trata de questões financeiras e de intervenção do MP no clube (bastidor e política interna), sem resultado, jogo ou informação do próximo jogo. Nota baixa."
+  },
+  {
+   "hora": "23:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão genérica do G1 para Taquaritinga, sem efeito direto em Araraquara e sem alerta de estragos; notícia de cidade da região sem utilidade relevante."
+  },
+  {
+   "hora": "23:03",
+   "titulo": "Corinthians derrota Athletico e conquista Supercopa Sub-17",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians na Supercopa Sub-17 é categoria de base de time de fora da lista de interesse editorial; não é Ferroviária nem resultado de grande; fora da régua dos quatro grandes (não é o time princi"
   }
  ],
  "resumo": {
-  "nota baixa": 134,
+  "nota baixa": 136,
   "repetida": 38,
   "na fila": 34,
   "não abriu": 5,
