@@ -1174,5 +1174,21 @@
   "busca": "\"Cassiana Pérola Negra\"",
   "grupo": 3,
   "auto": "2026-12-15"
+ },
+ {
+  "nome": "Busca - Jesus Luz",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Jesus Luz\"",
+  "grupo": 1,
+  "auto": "2026-12-15"
+ },
+ {
+  "nome": "Busca - Teto",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Teto\"",
+  "grupo": 0,
+  "auto": "2026-12-15"
  }
 ]
