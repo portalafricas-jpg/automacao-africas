@@ -69,16 +69,19 @@ def posts_recentes(tok, org):
 
 
 def contagens(tok, urns):
+    """Quantos comentários cada post tem, numa chamada só (socialActions em lote).
+    Se a LinkedIn recusar o lote, devolve None e o robô lê post a post."""
     if not urns:
         return {}
     lista = ",".join(q(u) for u in urns)
-    st, r, _ = _req(f"https://api.linkedin.com/rest/socialMetadata?ids=List({lista})", cab=L._cab(tok))
+    st, r, _ = _req(f"https://api.linkedin.com/rest/socialActions?ids=List({lista})", cab=L._cab(tok))
     if st != 200:
-        raise RuntimeError(f"não leu a contagem de comentários ({st}): {str(r)[:200]}")
+        log(f"  contagem em lote recusada ({st}); lendo post a post")
+        return None
     saida = {}
     for urn, m in (r.get("results") or {}).items():
-        saida[urllib.parse.unquote(urn)] = ((m.get("commentSummary") or {}).get("count")
-                                            or (m.get("commentSummary") or {}).get("topLevelCount") or 0)
+        s = m.get("commentsSummary") or {}
+        saida[urllib.parse.unquote(urn)] = s.get("aggregatedTotalComments") or s.get("totalFirstLevelComments") or 0
     return saida
 
 
@@ -162,18 +165,25 @@ def main():
         L._achar_versao(tok)
     posts = posts_recentes(tok, org)
     cont = contagens(tok, [p["id"] for p in posts])
-    total = sum(cont.values())
-    log(f"LinkedIn (página): {len(posts)} posts nos últimos {DIAS_OLHANDO} dias, {total} comentários no total")
+    if cont is not None:
+        log(f"LinkedIn (página): {len(posts)} posts nos últimos {DIAS_OLHANDO} dias, "
+            f"{sum(cont.values())} comentários no total")
+    else:
+        log(f"LinkedIn (página): {len(posts)} posts nos últimos {DIAS_OLHANDO} dias")
     tratados = 0
     for p in posts:
-        n = cont.get(p["id"], 0)
-        if not n or (n == estado["contagem"].get(p["id"]) and not SECO):
-            continue
+        if cont is not None:
+            n = cont.get(p["id"], 0)
+            if not n or (n == estado["contagem"].get(p["id"]) and not SECO):
+                continue
         try:
             coms = comentarios_do_post(tok, p["id"])
         except RuntimeError as e:
             log(f"  {e}")
             continue
+        if cont is None:
+            n = len(coms)
+            log(f"  {post_como_materia(p)['titulo'][:60]}: {n} comentários")
         post = post_como_materia(p)
         completo = True
         for c in coms:
@@ -198,4 +208,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:  # erro aqui nunca derruba o Instagram e o Facebook
+        log(f"LinkedIn: rodada falhou ({e})")
