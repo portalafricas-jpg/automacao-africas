@@ -1,0 +1,10 @@
+name = "app-araraquara"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+account_id = "3fa5d8ee8420e117840e7d10e32f734e"
+
+[assets]
+directory = "../dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
