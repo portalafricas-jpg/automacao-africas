@@ -312,12 +312,28 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notas de falecimento não entram pelo robô (as funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Escala 5x2 começa a valer: o que muda para o trabalhador",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Veterano Silvinho, 36 anos, é a aposta do Taubaté no Paulistão A2",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Esporte de time de outra cidade (Taubaté) sem relação com os quatro grandes de SP, Ferroviária ou esporte amador de Araraquara; é apenas apresentação de jogador, sem informação útil para o morador "
   }
  ],
  "resumo": {
-  "nota baixa": 8,
+  "nota baixa": 9,
   "na fila": 3,
-  "repetida": 26,
+  "repetida": 27,
   "publicada": 1,
   "sem foto": 1
  }
