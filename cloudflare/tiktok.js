@@ -63,7 +63,13 @@ async function token(env) {
   if (!bruto) return null;
   let tok = JSON.parse(bruto);
   if (Date.now() > tok.expira - 10 * 60 * 1000) {
-    tok = await trocarToken(env, { grant_type: "refresh_token", refresh_token: tok.refresh_token });
+    try {
+      tok = await trocarToken(env, { grant_type: "refresh_token", refresh_token: tok.refresh_token });
+    } catch (e) {
+      // Ligação antiga (ex.: do Sandbox) que o TikTok não aceita mais: apaga para a mesa mostrar "Conectar" de novo.
+      if (String(e.message).includes("invalid_grant")) { await env.KV.delete("tiktok:token"); return null; }
+      throw e;
+    }
   }
   return tok;
 }
