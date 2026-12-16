@@ -1,0 +1,41 @@
+name: Araraquara News - redes sociais
+
+# Acionado pelo robo.yml (a cada 15 min, cron-job.org). Só publica o que já está no RSS geral do site.
+on:
+  workflow_dispatch:
+    inputs:
+      amostra:
+        description: "sim = só mostra a estrutura do RSS"
+        required: false
+        default: "nao"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: an-redes
+  cancel-in-progress: false
+
+jobs:
+  redes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por >/dev/null
+          pip install -q requests pillow
+      - name: Redes do Araraquara News
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+        run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || '' }}
+      - name: Guardar o registro
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add araraquara/estado/redes-an.json araraquara/previas/redes-an-ensaio.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -qm "Araraquara News: registro das redes"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

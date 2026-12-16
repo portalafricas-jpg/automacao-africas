@@ -92,18 +92,34 @@ def main():
     c.ARQ_VISTOS = os.path.join(c.PASTA, "cache", "comentarios-vistos-an.json")
     c.RESPOSTA_SEM_DIRECT = "Não conseguimos te mandar no direct 😕 Procure a matéria em araraquaranews.com.br"
     c.INSTRUCAO = c.INSTRUCAO.replace("do Áfricas Play, portal de jornalismo negro", "do Araraquara News, portal de notícias de Araraquara e região")
+    # Regra fixa de falecimento (carta do Washington, 16/12/2026)
+    c.INSTRUCAO += (
+        "\nREGRA DE FALECIMENTO (post sobre morte, velório, sepultamento ou nota de pesar): NUNCA responda sobre a causa "
+        "da morte (não confirme, não negue, não especule, mesmo que esteja na matéria). Se perguntarem a causa, responda: "
+        "'Entendemos sua pergunta, mas a causa do falecimento é uma informação de responsabilidade da família. Para "
+        "consultar as informações divulgadas sobre a despedida, escreva APP e enviaremos o link da matéria.' Se "
+        "perguntarem velório, sepultamento, enterro ou horário, NÃO dê horário nem endereço: responda 'Para receber as "
+        "informações sobre o velório e o sepultamento, escreva APP e enviaremos o link da matéria.' Condolências: "
+        "classifique como elogio e responda curto e respeitoso, sem emoji alegre (ex.: 'Sentimos muito pela perda.'). "
+        "Nada de promessa de novas informações nem de boato.")
     c.mensagem_direct = mensagem_direct
     limite = datetime.now(timezone.utc) - timedelta(hours=c.HORAS_OLHANDO)
     midias = c.meta("GET", f"{c.IG}/media", {"fields": "id,caption,permalink,timestamp", "limit": "60"}).get("data", [])
     materias = materias_do_site()
+    try:
+        POSTS_ROBO = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado", "redes-an.json"), encoding="utf-8")).get("posts_ig", {})
+    except Exception:
+        POSTS_ROBO = {}
     posts = []
     for m in midias:
         quando = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
         if quando < limite:
             continue
         titulo = (m.get("caption") or "").strip().split("\n")[0][:200] or "Araraquara News"
+        # posts feitos pelo robô das redes (redes_an.py): o link vem da ficha do post, nunca de palpite
+        link = POSTS_ROBO.get(m["id"]) or achar_link(titulo, materias) or SITE
         posts.append({"ig_media": m["id"], "publicado_em": quando.isoformat(), "titulo": titulo,
-                      "link": achar_link(titulo, materias) or SITE, "ig_link": m.get("permalink", "")})
+                      "link": link, "ig_link": m.get("permalink", "")})
     achados = sum(p["link"] != SITE for p in posts)
     c.log(f"{len(posts)} posts do @araraquara_news nas últimas {c.HORAS_OLHANDO} h; link da matéria achado em {achados}.")
     arq = os.path.join(tempfile.gettempdir(), "posts-an.json")

@@ -25,6 +25,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh api -X POST repos/${{ github.repository }}/actions/workflows/araraquara.yml/dispatches -f ref=main || true
 
+      - name: Acionar as redes do Araraquara News (só o que já está no RSS do site)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/an-redes.yml/dispatches -f ref=main || true
+
       - name: Garantir os botões do painel (o agendador do GitHub atrasa)
         continue-on-error: true
         env:
