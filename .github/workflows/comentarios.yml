@@ -11,6 +11,10 @@ on:
         description: "Facebook: só mostrar o que faria (nao publica)"
         required: false
         default: ""
+      teste_linkedin:
+        description: "LinkedIn: só mostrar o que faria (nao publica)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -35,7 +39,7 @@ jobs:
           restore-keys: comentarios-vistos-
 
       - name: Instalar o conector
-        run: pip install requests
+        run: pip install requests cryptography
 
       - name: Responder os comentários
         env:
@@ -68,6 +72,15 @@ jobs:
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
           RESPONDER: ${{ inputs.teste_facebook == 'sim' && 'nao' || 'sim' }}
         run: python comentarios_fb.py
+
+      - name: Comentários do LinkedIn (página do Áfricas)
+        if: always()
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          RESPONDER: ${{ inputs.teste_linkedin == 'sim' && 'nao' || 'sim' }}
+        run: python linkedin_comentarios.py
 
       - name: Guardar os comentários já vistos
         if: always()
