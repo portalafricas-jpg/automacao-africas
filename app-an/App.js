@@ -338,7 +338,9 @@ function Inicio({ ctx }) {
     if (b === 'videos') { pecas.push(<FaixaVideos key="videos" ctx={ctx} />); temVideos = true; return; }
     const c = MARCA.categorias.find((x) => x.id === b);
     if (!c) return;
-    const itens = noticias.filter((n) => n.cat === b && !usados.has(n.id));
+    // Se o assunto só tem matérias que já estão nas manchetes, repete-as para a seção não sumir.
+    let itens = noticias.filter((n) => n.cat === b && !usados.has(n.id));
+    if (!itens.length) itens = noticias.filter((n) => n.cat === b);
     if (!itens.length) return;
     const formato = FORMATOS[nCat % FORMATOS.length];
     pecas.push(<Secao key={b} ctx={ctx} c={c} itens={itens} formato={formato} />);
