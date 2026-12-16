@@ -1043,5 +1043,82 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Fofoca sobre rumores de término e vida pessoal de Ivete Sangalo e Tiago Maia. Não é notícia."
+ },
+ {
+  "hora": "04:47",
+  "fonte": "Busca - Marvvila",
+  "titulo": "Corte do Carnaval 2027: Marvvila e Dilsinho comandam shows gratuitos na Cidade do Samba",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVXZqMHdpTkk3cVltT3dxUkpzb0lscXpDempIbktzZG1zdEhjWnBqVTVnVng0UW05VWNKeVh0VHZzODVJeWVUS2E4SFJXLXE4cFZoR3BHX1RFUFBSd2t1bzk2S2hHbm5RRno1aEZvVG8tUjhLbVVubm1aUXFqSU45TVNLckpXZzBoTEUxUHlyZkpLeDVtX0FZbDJVaUY5NjZMRy1PTEdXVEREa2JYbXg5cjN2OElFNms?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca semanal - Zendaya",
+  "titulo": "'E se o herói também for o vilão?': Timothée Chalamet e Zendaya revelam detalhes de 'Duna: Parte 3' em entrevista ao Fantástico",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMUR3Y3hBV1puRnRKY2xCZ1lkQVRDalUydllWNEhYcnJ5U1FQUEhwYlJpOWFyMmNldWdNS3NaOGZCMk55a21tcHFnZnJramRJTzJZNm5QbG1rcTlrY0gyckFZOTdyZDcwdjlCeVBrSTlsNU9VVHVubVplUUo2ZS1rOWRZbWt1b3N6RVVtOVE5ODBmVWRJREthYWd0VEEyd2Jsd2s2Nm5IbmZ5VTg1WHItazZPSmR4d0NTZndybXJ5UnlfX3JkNkQ2UHR0N25WeXAzVkFLaFlzdVpmUzVvbk9mQi12WnNBRXRqRExZbGxaUTV2ZXJUdXVxWjFTRjhxTGNpVHpVbXREeUzSAZcCQVVfeXFMTXhaOE16OEg5cXlCZ2xqZ3VPeEdIRDJJUTRWa0tiLW1BbFBnWjlOTzdHSkdlSHRrQllrajczUUQ4LW1MVVlTT0ZtcU5KOVJhRWlsNlJla2ZFZVRlaFBvdTlFOG5CV0Q5WFVDTHlkOWdPU3NFd3UwWEFHRkJ1ME1keE93LWV0Q0FzSVpZajU0T0RvZy1mcmt6LWFsSm96LVlXR3dnMlVVbUlLa2gzTmROcmNkNGFWMWxMQ2p1Mkh3Q2IzYVJBQVphNTctR2V2Tm5VcnUyQmpCMXgzS0VKRE1BRElwTUtRNGdSTU1kUzdCVFR3OExqRDZSLWRDU0Yyd2VYeUswM2NKTzczTm9ra2l5US04QmlrSnlJ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Entrevista sobre filme 'Duna' com atores brancos e sem recorte racial; sem relação com a temática racial."
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca semanal - Zendaya",
+  "titulo": "'Duna' chega ao fim com Imax e crença na sala de cinema - 16/12/2026 - Ilustrada",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXE3Q3VhX3VsdE9KZkszeXROVzBNOGhETXFQMXQ4a1BBRGdKZ3ZQSG9tYk9vOGVxVHRwRktqR0RmM0xQdGdVWXVSenRDQVJ5dDZpcGxDeFBITXUzUTVMTk9TS2ZNQXJxQmYwT1NOaFM5ZWhQel9PU2JhNkx4UXNVVDMwcDdQN3dvbmZiN2dIeWs1UmlUVWVCZHM5c1FadXYxRGIxZ01VU1I4TUY2NTBycHFKOHNvSmJKUTlrekY5NU80dU0?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Crítica/análise de cinema sem relação com a população negra."
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca - MaLu",
+  "titulo": "Pena de ‘Débora do Batom’ pode cair pela metade após STF confirmar dosimetria",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYld2NDhNV3JrYmJnYzJVaFNkc2QzTHF2Nzd1NVNvbVJNRDZCM2I1cVNNVk9KTHJCNHJaR1BhVTEwcDc4TlRfTzlNT3dYSnp2NDVZSV83clUxVFcyekRaU3NwUHdYcDN2ZVlBLTlsM1NLUUJfaG5uZDNmV0JpRXA0Y2FzUi1BQWpOdmhsZE9SNFQyaWZsX19TdHZTemFqc1hiSDF4YzVoTTRBTnJEaUo3RzBBVkhzZWdwQjUxRFhvakVUU3doWkdVWVNiZDJ4b25DTkdr0gHiAUFVX3lxTE43SVp4RF9kNkhOdkppZTVYb3RGd0EzeHJxQ0czblU4d2w4R1BYOUpwZEhKblFualcwcGkyT01TOTdIQ2RGZkRiWGJJMzhzMk1URjlESVoyM3BvckFKTnc3M2dPYnVXbUFncGpvT0dOS09kUHhUUzhEdmd4MDl1YTNLUjFTMlFmcjdMNU1LODRkNU9XRVRPNXdoYWR1TEZaM3IyaEp2S0JSZUxJRW5XRkJLN3BZaGw2QVBPdktYTE4xeVFiZ0RmUmltNlRZeWdvdFZKNjBlcjllRGFfQWFXWjg3NEE?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Dosimetria de condenada em processo político, sem relação com a temática racial."
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca - MaLu",
+  "titulo": "Funcionários chineses da BYD relatam ameaças, acidentes de trabalho e mais: 'O chefe nos coage frequentemente'",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQckplNlRjYUlNMGk1VVBZS21NQzA0cmJDbWNWQUJZSGJIRHhxZkljU2JWaV9UbVBSRU1MTTVlSXRNWDNjTUtvamxNeXBuME1IUlFWd0dQNHNNejJsMXEycjVtbVJMM1dWUnBwYTZtZVRSWnZ1TFpaTlZXSU5xallscS04QWY4VEJvZE1JSWNxenFzQmd5TUNEX183TzhGZlJSTXhFN0pSYnNUUzl6VGktNjkyME9RNlRIOGhiVE9GZ0dscW5NSk5NUFJPRkV3b296eFNaQnFxUnh0TmJ1clllc2pJazk1RG9ZM1RuTDA0WWZBckXSAYICQVVfeXFMTW1yOFlhUjZjaW9uZGQtWURVeEh1Y1NjaURVM0hLYXlzUlV0dkdZWWpEZTdpZS01UGxzWFh6V0dMRjRWQVhwSHpHUkpyazhRcHlHN0p0elJVRDJqejlYMG51MlVnam9weWM3NjBGa2cxR1hnNHk2LURFUUpGaExuZGxwZVQ5c2dVYnVtMFVUNm9PSC1wR2xUelRhWVFXdGc5dlNSWTdRRVRJRkVaWGdGVl94LVdsOHpwRGNHaEpjZm5pcW4wVVpoaV9YYjFyRHV6bVJfZGQwYl9TbVVrWkZiSk5BSy15LWFNWUg0R3lTZWhhb3NOdlpVUlZwUlQ3ZlhTRUlB?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Condições de trabalho em fábrica da BYD sem recorte racial; fora da temática do portal."
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca semanal - Zendaya",
+  "titulo": "Timothee Chalamet compartilha vídeo da primeira leitura de dunas com Zendaya",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUdnY0hqNFJmeFlhc1NiMUozOGVjREVfNy1hS3daN2VTZTUxUHkzZnJ5Ump3U1M1UFV4VTlWczZRS3ludFFlazIwV2RYeDZ1bVNHQUVZZWVPYy1nNWJrYS1rQmtVd0lNSzVkTDQ4WElYdmlEV1pIaWllLVhoaXEwQ2VtMnFEZm5LQlc1RENlQ0tPcTJlaDJ1ME1xcmRHN3F0dUFtWnV6dlZhd0NlckV5RndFX1RUMW0tTjlSekRNQmwwVTRzSmlj?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Compartilhamento de vídeo de bastidores de 'Duna', sem relação com a temática racial; é conteúdo de divulgação."
+ },
+ {
+  "hora": "04:48",
+  "fonte": "Busca - Cristiano Oliveira",
+  "titulo": "IFBA abre seleção para 200 vagas em cursos gratuitos na área da saúde",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0xUa2EzR3B6b3dlM05wbkVEX01xRUxFZWgwZU12bEZ4Z3lpVVpvVnB3T19EVV92bjREMnAyNWtxVWV1dF9iTDJqOERaM01hSXVlSU5aWndiZ0Uzd2RuWDZNeVdfQ3hCYTBGNzlqX3lXT2RVbWtVM3lKd21hc1hDVkNPdWc4eklhNlB0aWc1VUN3T0o2aERvbUlCTE1XdFg3SzJVQy1aT1ZIRlV4MTJJ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Seleção de cursos do IFBA sem recorte racial no texto; não há ligação com a Agenda Preta."
  }
 ]
