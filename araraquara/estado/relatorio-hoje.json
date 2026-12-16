@@ -296,12 +296,28 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Falecimento de José Orazil Paoli, aos 75 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Falecimento de Mateus Jorge de Oliveira, aos 46 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (as funerárias cadastram direto no site): nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 7,
+  "nota baixa": 8,
   "na fila": 3,
-  "repetida": 25,
+  "repetida": 26,
   "publicada": 1,
   "sem foto": 1
  }
