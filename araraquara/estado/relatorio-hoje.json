@@ -1816,15 +1816,79 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Feira de Economia Criativa acontece neste sábado"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Feira de Economia Criativa acontece neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Ministério do Trabalho e Emprego aponta criação de 5,6 milhões de vagas",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional sobre geração de vagas, sem efeito direto específico em Araraquara; release genérico. Fica abaixo da régua de entrada."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "O Grupo Sinsef se despede do Sr. João Henrique Rosa",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Edson Fachin recebe alta de hospital em Brasília e comanda sessão do STF",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional do STF sobre saúde de ministro, sem ligação direta com Araraquara. Não é da Câmara ou Prefeitura local."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Santos conhece possíveis adversários na pré-Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos (quatro grandes) com informação sobre adversários da pré-Libertadores; é preview de competição, nota 6 pela régua de esporte dos grandes, sem data/horário de jogo definida."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Hoje a noite promete! Você e sua família podem aproveitar mais um evento da Prefeitura!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Evento gratuito de prefeitura da região (Circuito Cultural PAC – Terra da Saudade), com data, horário e atrações. Agenda útil; entra como regiao, nota 7-8. Verificar cidade de origem (Terra da"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Santos conhece possíveis adversários na pré-Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o Santos não tem ligação direta com Araraquara e região, e a notícia é nacional sem efeito direto no morador local (sorteio da pré-Libertadores de clube de outra cidade). Pela régua editoria"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Hoje a noite promete! Você e sua família podem aproveitar mais um evento da Prefeitura!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "1º Circuito Cultural PAC em Matão tem entrada gratuita"
   }
  ],
  "resumo": {
-  "nota baixa": 94,
-  "na fila": 30,
-  "repetida": 73,
-  "publicada": 20,
+  "nota baixa": 97,
+  "na fila": 32,
+  "repetida": 74,
+  "publicada": 21,
   "sem foto": 2,
-  "recusada pelo redator": 6,
+  "recusada pelo redator": 7,
   "recusada": 1,
   "não abriu": 1
  }
