@@ -1744,13 +1744,53 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional sem efeito direto em Araraquara e região (eventos em São Paulo, Rio e Florianópolis)."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Semae divulga programação de serviços – 16/12",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Piracicaba fica fora da região de governo de Araraquara e a notícia é programação comum de serviços de outra cidade, sem tragédia, crime ou problema de estrada."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Mapa entrega 24 máquinas a municípios paulistas por meio do Promaq",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Entrega de máquinas do Mapa a municípios paulistas não tem ligação direta com Araraquara e região e é notícia nacional/institucional sem efeito direto aqui."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Cuca tem 250 vagas em cursinho gratuito da Unesp em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço útil com prazo: 250 vagas em cursinho gratuito da Unesp no Cuca de Araraquara. Vale citar o Cuca e a Unesp com a data e o local da inscrição."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Secretaria Municipal de Saúde reforça prevenção contra a dengue durante as festas de fim de ano 16 Dezembro 2026 Saiba m",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Marcada como REGIÃO-OFICIAL, mas o título não indica a cidade e o conteúdo é de campanha de prevenção à dengue sem local definido; nota genérica sem informação útil para o morador da região."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Cuca tem 250 vagas em cursinho gratuito da Unesp em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Cuca abre 250 vagas em cursinho gratuito da Unesp"
   }
  ],
  "resumo": {
-  "nota baixa": 91,
-  "na fila": 27,
+  "nota baixa": 94,
+  "na fila": 28,
   "repetida": 73,
-  "publicada": 18,
+  "publicada": 19,
   "sem foto": 2,
   "recusada pelo redator": 5,
   "recusada": 1,
