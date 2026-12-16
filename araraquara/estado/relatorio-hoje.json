@@ -592,12 +592,36 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Vila Xavier: cruzamento pede sinalização no chão"
+  },
+  {
+   "hora": "10:02",
+   "titulo": "CAMPANHA DE MICROCHIPAGEM EM ARARAQUARA",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Cruzamento na Vila Xavier precisa de sinalização horizontal",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Vila Xavier: cruzamento pede sinalização no chão",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 28,
   "na fila": 6,
-  "repetida": 34,
+  "repetida": 37,
   "publicada": 3,
   "sem foto": 1,
   "recusada pelo redator": 2
