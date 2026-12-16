@@ -1432,13 +1432,45 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento: não entra pelo robô."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Sesi-SP abre vaga de treinador de basquete feminino",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Municipal government explains suspension of works at Santa Lúcia and states other contracts may be affected",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Título em inglês de notícia de Santa Lúcia (região) sobre suspensão de obras e contratos municipais. Fonte de origem externa (bntonline); é notícia de prefeitura de outra cidade sem fato claro de u"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Flávio Dino suspende diplomação de Deltan Dallagnol como senador pelo Paraná",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Decisão do STF sobre diplomação de senador pelo Paraná (Deltan Dallagnol). É notícia nacional sem efeito direto em Araraquara e região; não é Câmara Municipal nem prefeitura. Fora da linha editoria"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Rumo abre vagas de eletromecânico e maquinista em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Rumo abre vagas de eletromecânico e maquinista em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 70,
+  "nota baixa": 72,
   "na fila": 24,
-  "repetida": 64,
-  "publicada": 15,
+  "repetida": 65,
+  "publicada": 16,
   "sem foto": 1,
   "recusada pelo redator": 3,
   "recusada": 1,
