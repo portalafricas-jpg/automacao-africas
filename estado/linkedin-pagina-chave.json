@@ -1,10 +1,15 @@
 {
   "client_id": "773lsmq7k5kktk",
-  "token": "dkWXrYMefbSfxGhW8HDs6mRYeciA0+uZGtO6AFBF6h/qQ8PMYMFkfYVyx2+Q2pcVHD/f+pgaJReSJ/1cVQFAOvUo15Gbgw4O/QVsCP9sKK8HYuIMCr/042yXcTr9f8YdHYp3XBMUSry5cj8X3dDMqZ00mnQyBui8n5zB8dfTyKz1naYmhbUDsWcqCmOyYMxLNLTsAYe+CKRrPPvqJGGw838DUi9x1BSiI7JjYIYxjaXs+qVLXTPgE//SdJaQT340dhbCezo7A16E4aP29QhKrJ+eZbcVCz35SUAzChf02qyq0iwxpSCF6u1IXmOmY+y9XXoeSbifmEUxeXmSD7NzsS29u5+UcL1alIDqKI0npn0R1Ju+oyJ4ttpL1AmWOiioNXE/1y4Q1wDnb6+rVVPFJW4o3eskG6tANxF9qnmA0FrFaXE5VpN1HOOe4KaH9PV5yIlr+PmvPElJq1b6yy1OJc4Ar2M3RFkjWtPpD+CgpfvOMy30OsILbeuz+3AcnTARrhtctC7T7w7XVaWru3EC80lDyinx5bpQpO4=",
-  "pagina": "",
-  "nome_pagina": "",
-  "paginas_administradas": [],
-  "escopos": "r_1st_connections_size,r_basicprofile,r_member_postAnalytics,r_member_profileAnalytics,r_organization_followers,r_organization_social,r_organization_social_feed,rw_organization_admin,w_member_social,w_member_social_feed,w_organization_social,w_organization_social_feed",
+  "token": "xARVxJgTCXRynvEohMjaFgmKo7ErdWnAk9mYCiczsGxnFkkpr+Ghz+H0eMwg7PgzgRrGDyf6z5z6m7IDph+9o91qt6K3ZnZpFDWApkBGW319zmUYbzXW3TEVHW6belrfR1DgNXpI+pNwmk9Us6DZ70m3G0mNG/ItAOhOnmyDiMqsiPvdf6I22uA5aZj3RNB0+s0+qgbzS9JBG98qQTgKZiuCRFzdZFm+b6d+QwjjT15vqFZAYl7Y24kefGWUVeC1S8drtNxzVUqUmKWFZD5PtbsjEMqENjRkAvPdEGNL4lh6cFWTU1X4YOGSuZ3XVbczQyX12Ym1pgMt7Ect0/ho2ocsxFQCH/kD2wTgM5jCoPIjfz0LjFntyFK8SukZqlwgNBT2pTyw8DHu8p16qG5G6fFirH5LzesIRt9+IksNQBuE1zfHwknf7SbFvgmGRzYDzWzvvydN1d2yrv1ObHtjACeG12i5OwzShlOd9zcXVVqMNsp/seKlwVvznUTe0RvA9gF9zP7W55GACaJsb7BZolDVSBSOK9tlo24=",
+  "pagina": "urn:li:organization:145372925",
+  "nome_pagina": "Áfricas Play",
+  "paginas_administradas": [
+    {
+      "urn": "urn:li:organization:145372925",
+      "nome": "Áfricas Play"
+    }
+  ],
+  "escopos": "r_organization_social,rw_organization_admin,w_organization_social",
   "expira": "2027-02-14",
   "versao_api": "202611"
 }
