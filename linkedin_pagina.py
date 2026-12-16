@@ -29,7 +29,12 @@ PASTA = os.path.dirname(os.path.abspath(__file__))
 ARQ_CHAVE = os.path.join(PASTA, "estado", "linkedin-pagina-chave.json")
 CLIENT_ID = "773lsmq7k5kktk"
 REDIRECT = "https://aplicativo.africas.com.br/linkedin-retorno/"
-ESCOPOS = "w_organization_social r_organization_social rw_organization_admin"
+# 16/12/2026 (Washington: "tudo de uma vez e não voltar mais"): todos os escopos que o app oferece,
+# inclusive os de comentários da página (*_feed), seguidores e os do perfil pessoal.
+ESCOPOS = ("w_organization_social r_organization_social rw_organization_admin "
+           "r_organization_social_feed w_organization_social_feed r_organization_followers "
+           "r_member_postAnalytics r_member_profileAnalytics w_member_social w_member_social_feed "
+           "r_basicprofile r_1st_connections_size")
 VERSAO = None  # descoberta na hora: a LinkedIn só aceita versões recentes (formato AAAAMM)
 
 
