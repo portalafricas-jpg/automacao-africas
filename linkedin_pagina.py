@@ -237,19 +237,70 @@ def texto_materia(item, textos=None):
     return "\n\n".join(p for p in partes if p)
 
 
+# Regra do LinkedIn (16/12/2026, aprovada pelo Washington, padrão de veículos de mídia):
+# - até 3 matérias por dia útil e 1 por dia no fim de semana, as primeiras do dia que tenham perfil de LinkedIn
+#   (Radar/política, Protagonistas, ou assunto de trabalho, economia, empreendedorismo, educação, tecnologia);
+#   Cultura e Ancestralidade só entram se o assunto tiver esse perfil;
+# - 1 Reels por dia: o Resumo da noite (o primeiro Reels depois das 18h).
+ARQ_REGISTRO = os.path.join(PASTA, "estado", "linkedin-pagina-registro.json")
+LIMITE_UTIL, LIMITE_FDS = 3, 1
+CATEGORIAS_LINKEDIN = {"radar", "protagonistas", "politica", "política"}
+PALAVRAS_LINKEDIN = ("trabalh", "empreg", "salári", "renda", "econom", "empreend", "negócio", "empresa", "mercado",
+                     "educa", "universidad", "escola", "cota", "carreira", "polític", "lei ", "governo", "stf",
+                     "startup", "tecnolog", "inova", "jornada", "6x1", "investiment", "crédito", "diversidade")
+
+
+def _hoje_sp():
+    return datetime.now(timezone(timedelta(hours=-3)))
+
+
+def _registro():
+    r = threads.ler_json(ARQ_REGISTRO, {})
+    dia = _hoje_sp().strftime("%Y-%m-%d")
+    if r.get("dia") != dia:
+        r = {"dia": dia, "materias": [], "reels": []}
+    return r
+
+
+def tem_perfil(item):
+    if item.get("prioridade") == "breaking":
+        return True
+    if (item.get("categoria") or "").strip().lower() in CATEGORIAS_LINKEDIN:
+        return True
+    texto = f" {item.get('titulo', '')} {item.get('resumo', '')} ".lower()
+    return any(p in texto for p in PALAVRAS_LINKEDIN)
+
+
 def publicar_materia(item, textos, capa_jpeg):
-    """Chamado pelo robô das redes depois do carrossel. Só age se estiver ligado."""
+    """Chamado pelo robô das redes depois do carrossel. Só age se estiver ligado e dentro da regra."""
     if not ligado():
         return None
-    return publicar_midia(texto_materia(item, textos), "imagem", capa_jpeg, item.get("titulo", ""))
+    reg = _registro()
+    limite = LIMITE_FDS if _hoje_sp().weekday() >= 5 else LIMITE_UTIL
+    if len(reg["materias"]) >= limite:
+        log(f"  LinkedIn (página): limite do dia atingido ({limite}); matéria fica de fora.")
+        return None
+    if not tem_perfil(item):
+        log("  LinkedIn (página): matéria sem perfil de LinkedIn; fica de fora.")
+        return None
+    pid = publicar_midia(texto_materia(item, textos), "imagem", capa_jpeg, item.get("titulo", ""))
+    reg["materias"].append({"titulo": item.get("titulo", ""), "post": pid})
+    threads.gravar_json(ARQ_REGISTRO, reg)
+    return pid
 
 
 def publicar_reels(caminho, texto):
-    """Chamado pelo robô de vídeo depois do Reels no Facebook. Só age se estiver ligado."""
+    """Chamado pelo robô de vídeo depois do Reels no Facebook. Só o Resumo da noite (1 por dia)."""
     if not ligado():
         return None
+    reg = _registro()
+    if _hoje_sp().hour < 18 or reg["reels"]:
+        return None
     with open(caminho, "rb") as f:
-        return publicar_midia(texto, "video", f.read())
+        pid = publicar_midia(texto, "video", f.read())
+    reg["reels"].append(pid)
+    threads.gravar_json(ARQ_REGISTRO, reg)
+    return pid
 
 
 if __name__ == "__main__":

@@ -33,6 +33,6 @@ jobs:
         run: |
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add estado/redes.json estado/posts-redes.json feeds/instagram.json; git add estado/fotos-fracas.json 2>/dev/null || true
+          git add estado/redes.json estado/posts-redes.json feeds/instagram.json; git add estado/linkedin-pagina-registro.json 2>/dev/null || true; git add estado/fotos-fracas.json 2>/dev/null || true
           git commit -m "Reels de teste publicado" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
