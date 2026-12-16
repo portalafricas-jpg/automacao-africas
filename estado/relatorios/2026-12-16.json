@@ -768,5 +768,60 @@
   "nota": 5,
   "destino": "nota baixa",
   "detalhe": "Anúncio de álbum de artista (Face da Morte), mas o artista não é identificado como negro no material recebido; pela regra de raça, não há como confirmar. Não há fato de notícia sobre a população negra; abaixo do mínimo para Gente e Música."
+ },
+ {
+  "hora": "02:47",
+  "fonte": "Ministério da Cultura",
+  "titulo": "MinC lança Coleção Brasil Criativo e Guia Conceitual da Política Nacional de Economia Criativa",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-lanca-colecao-brasil-criativo-e-guia-conceitual-da-politica-nacional-de-economia-criativa",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 0,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:47",
+  "fonte": "Busca - Aryelle",
+  "titulo": "Agricultores denunciam intimidações de grileiros e expansão da soja em território tradicional baiano",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVlaRldxTkFDYkd3THBoRzE4RktxYkNsTUZ1dFZudjh4X0FSV3RmdVRwYmVvMDRIbURLQTBLSVczTldEQnBndEdCUXpKVW5feXM0ZGRXWEJqTTRQdVlFLV8ybFkwNTRoVThIYjhjTG5SRXNpMDFfeGRaS19mUWQyWmJFYlpTN2ZRT0Ywdm91RXhUTC1zNjNzZ3o3bzZPSnZTRDBMdEx1OVgxc3RqR1M3MnBUWF9BQXpmcHp4VllxYUhIUG5ORkN6SnI2eW1mblpRSTFLZWFYbjNaTjdnSEE?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:48",
+  "fonte": "Busca - Beyoncé",
+  "titulo": "Dia de ensaio na quadra da Grande Rio",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGFPc2JrTUpUbld2aE03RGpQOWluNVNZeGFsM2hyM1BwMEpBc051aVFjQURIS0gwY1E0UkdtaVhmRVpLOWoxSXBqaXVkWWwtdEZHYWd0SjRGblU0dzA4OExZd0ppc0ZlNFpsVzBuaEFiMEprN2JCWUtsbGZ1YURYTEVUZFNwOEFZaUVIMHh1dnA0UdIBoAFBVV95cUxNaXhuYVJnTzFteVd0TThSbmY5THpBaTQ5UGpMNlNDdlp0dFl4YS1YYVdlMFRIOVV1SzNDNkliSHlKMmtZYkhHQlBrcTVrRVZ4eWRiYmU4Y2ZDNHdZV2E4ZDdoS2puRktRcFpzNUJuaUMxS2dYZHA1aGd0NnFROVlWazFrMFV2b2o2ZFlHVUU2Qm5TUE9PZkF4UExSb1hFWk55?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 8,
+  "destino": "repetida",
+  "detalhe": "Carnaval e ensaio de escola de samba, cultura negra; o título é genérico e a notícia se repete com o ensaio da Grande Rio já publicado no portal (Mangueira recebe Grande Rio e Anitta em ensaios de rua), sem fato novo."
+ },
+ {
+  "hora": "02:48",
+  "fonte": "Busca semanal - Nigéria",
+  "titulo": "Esforços para se adaptar à mudança",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PSDhhZm0xbllCU1plU2dORUJOYUVXa0dxSHFicFRqTEtHLWpZWUJzWGtkaHRXaWZNWk45dFVRUU5MSERzN1FBOHQ5c3F5M0djb1Y1dTByMWp4MjBVUm50a3RyN005VkttRWc?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre adaptação à mudança climática no Vietnã, sem relação com a temática racial nem com a África ou a diáspora; fora do critério do portal."
+ },
+ {
+  "hora": "02:48",
+  "fonte": "Busca semanal - Zendaya",
+  "titulo": "'Duna: Parte 3' expõe o perigo do poder legitimado pela fé",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEI1eGhybGw4OUpKWWxEbGVQRjRXM3BlMERhUVRfakRjNElIcDhZa0l0c0lpck9jMnpoRFFPSHQyenoxS0FlcTJERFRfai1GUnFFZWRTRDd5ZXhOSnpadDl2VTQ2T0tySHlSRUM1WWZXVnhmWWF3WEdzajFzMEx0a01tN0tVdlFJN0FOXzBPZWp0SEdyY3JLeDJzajJZV1lZbVZ4UXN3YUpXZ9IBrwFBVV95cUxOZWRxZ2ZCbVJfdHk2Nk8tR3dHSzhvWXdBRmtUR0pnQzlGems5alJDZ2RFa0FoSkZjUHQyYlJROFpIWEswUjBaTTNlWmlKTl96Y1RUWm8tN3J0azNwYm9CNmphVDhQWlRsbFI4VjN6cTdDQWM3czBDU1p4TE1MeHRrbmxaRkJZY1pVZ21NVWx4YUdvUkhlOEhNVktrb09CV2tGQmFuMGk1Um1CNDBtQ3ln?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Crítica de cinema sobre filme de ficção científica sem recorte racial nem personagem negro ou conquista; é opinião sobre filme, sem relação com a Agenda Preta."
  }
 ]
