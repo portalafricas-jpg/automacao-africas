@@ -1,0 +1,56 @@
+name: LinkedIn da página do Áfricas
+
+# Página do Áfricas Play no LinkedIn pela API oficial (app "Áfricas Play – Página Oficial",
+# Community Management API).
+# - trocar-codigo: troca o código da autorização pela chave de 60 dias (guardada trancada)
+# - conferir: confere se a chave funciona e qual página está ligada
+# - publicar: publica o texto informado na página (só depois do "sim" do Washington)
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [conferir, trocar-codigo, publicar]
+        default: conferir
+      codigo:
+        description: "Código da autorização (só para trocar-codigo)"
+        required: false
+      texto:
+        description: "Texto do post (só para publicar)"
+        required: false
+      link:
+        description: "Link da matéria (opcional, só para publicar)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linkedin-pagina
+  cancel-in-progress: false
+
+jobs:
+  linkedin-pagina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q cryptography
+      - name: Rodar
+        env:
+          LINKEDIN_PAGINA_CLIENT_SECRET: ${{ secrets.LINKEDIN_PAGINA_CLIENT_SECRET }}
+          CODIGO: ${{ inputs.codigo }}
+          TEXTO: ${{ inputs.texto }}
+          LINK: ${{ inputs.link }}
+        run: python linkedin_pagina.py "${{ inputs.acao }}"
+      - name: Guardar a chave
+        if: ${{ inputs.acao == 'trocar-codigo' }}
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo@africas.com.br"
+          if [ -f estado/linkedin-pagina-chave.json ]; then git add estado/linkedin-pagina-chave.json; fi
+          git diff --cached --quiet || (git commit -m "LinkedIn da página autorizado" && git pull --rebase -q && git push)
