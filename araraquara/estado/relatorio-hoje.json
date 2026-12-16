@@ -912,14 +912,103 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Jorge Macedo deixa a diretoria executiva da Ferroviária"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Câmara entra em recesso parlamentar de fim de ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "ATENÇÃO, SERVIDORES MUNICIPAIS!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Marcada como [SEMPRE] mas é aviso de banco sobre abertura de conta para servidores municipais (publicidade/serviço de instituição financeira). Não há fato novo de interesse editorial; é public"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "O Grupo Sinsef se despede do Sr. Daniel Aparecido Soares da Graça",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento (funerária): nota 0 pela regra."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "“Vingadores” e “Duna” são os destaques do cinema na semana que antecede o Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Cinema da semana do Natal (Moviecom/lançamentos). Entra como cobertura de cinema, com lançamento da semana; sugerir matéria própria do lançamento com trailer e sessões em Araraquara."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "STF conclui julgamento e mantém entrada em vigor da nova escala 5x2 no país",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: Decisão do STF sobre a escala 5x2 com efeito direto no trabalho de moradores de Araraquara. Tema de grande impacto na vida das pessoas; é decisão nacional, mas com efeito direto na cidade, ent"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Corinthians quita dívida, mas ainda tem dois transfer bans ativos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Corinthians: quitação de dívida e transfer bans. Não é próximo jogo, resultado, final ou contratação; é bastidor/administrativo do clube. Abaixo da régua."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Santos apresenta evolução da base, e Elano destaca números de 2026",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Santos: balanço da base com fala de ex-jogador. Bastidor/institucional do clube, sem próximo jogo, resultado ou contratação. Fora da régua."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Campanha reforça a importância da segurança no trânsito e alerta motociclistas sobre os riscos de acidentes 16 Dezembro ",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Campanha genérica de segurança no trânsito (release/institucional sem cidade específica, sem informação útil local). Fora da régua."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "ATENÇÃO, SERVIDORES MUNICIPAIS!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "“Vingadores” e “Duna” são os destaques do cinema na semana que antecede o Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Vingadores e Duna estreiam no Moviecom Jaraguá"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Camara entra em recesso parlamentar de fim de ano",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara de Araraquara entra em recesso de fim de ano"
   }
  ],
  "resumo": {
-  "nota baixa": 43,
-  "na fila": 11,
-  "repetida": 50,
-  "publicada": 7,
+  "nota baixa": 47,
+  "na fila": 14,
+  "repetida": 51,
+  "publicada": 9,
   "sem foto": 1,
-  "recusada pelo redator": 2
+  "recusada pelo redator": 2,
+  "recusada": 1
  }
 }
