@@ -130,6 +130,9 @@ def rodar(token, pagina, ig, estado, posts=None):
                             R.log(f"CAMPANHA {nome}: playlist {y['playlist']}: {e}")
                     feitos.add(chave)
                     R.log(f"CAMPANHA {nome}: Short no YouTube https://youtu.be/{vid} ({priv})")
+                    import tiktok   # o mesmo Short vai para a mesa do TikTok (16/12/2026)
+                    tiktok.na_fila(deposito.arquivo(f"campanhas/{nome}/{hoje}/{y['arquivo']}"), tiktok.legenda(y["titulo"]),
+                                   f"Campanha {nome}", f"camp-{nome}-{hoje}")
             except Exception as e:
                 R.log(f"CAMPANHA {nome}: erro no YouTube: {e}")
     estado["campanha_feitos"] = sorted(feitos)[-300:]

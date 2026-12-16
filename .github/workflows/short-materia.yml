@@ -45,6 +45,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python short_materia.py publicar
       - name: Salvar o registro dos Shorts

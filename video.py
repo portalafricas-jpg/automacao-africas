@@ -787,6 +787,9 @@ def publicar_no_youtube(saida, escolhidas, semana, agora_sp, turno, estado, hoje
                 log("Vídeo colocado na playlist Radar do YouTube.")
         except Exception as e:
             log(f"Playlist Radar falhou: {e}")
+        if priv != "ja_enviado":   # mesmo vídeo do Shorts vai para a mesa do TikTok (16/12/2026)
+            import tiktok
+            tiktok.na_fila(saida, tiktok.legenda(titulo), "Radar", f"radar-{vid}")
         return vid
     except Exception as e:
         log(f"Envio ao YouTube falhou: {e}")

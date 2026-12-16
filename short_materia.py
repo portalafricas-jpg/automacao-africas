@@ -489,6 +489,10 @@ def rodar():
     estado["feitos"] = estado["feitos"][-300:]
     estado["horarios_feitos"] = (estado.get("horarios_feitos", []) + [chave])[-30:]
     R.salvar_json(ARQ_ESTADO, estado)
+    if privacidade != "ja_enviado":   # o mesmo Short vai para a mesa do TikTok (16/12/2026)
+        import tiktok
+        tiktok.na_fila(caminho, tiktok.legenda(titulo_youtube(post), post.get("resumo", "")),
+                       "Short de matéria", f"short-{video_id}")
 
 
 def _fim():

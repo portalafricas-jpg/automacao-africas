@@ -19,6 +19,15 @@ Ações (python tiktok.py <acao>):
 - link            : mostra o endereço da mesa de postagem (sem a chave)
 - enviar-link     : manda ao Washington, por e-mail, o link da mesa já com a chave de acesso
                     (a chave não passa pela conversa com o Claude)
+- rodada          : (redes.yml, a cada 15 min) põe o Calendário Afro do dia, tenta de novo o que ficou na
+                    fila e, a partir das 18h, manda UM e-mail se algum vídeo não conseguiu sair.
+
+POSTAGEM AUTOMÁTICA (decisão do Washington, 16/12/2026: "se entra automático no YouTube e no Instagram,
+entra também no TikTok"): todo vídeo da redação que sai no YouTube Shorts (Short de matéria, Radar,
+campanhas, Calendário Afro) entra na fila e é publicado na hora como Público (comentários, dueto e
+costura liberados, sem divulgação comercial), sem crédito do Claude. Vídeos antigos não entram.
+Ciente do risco: o app foi auditado com a escolha feita pelo dono na mesa; o TikTok pode rever o acesso.
+A mesa continua para conferir e para publicar à mão o que falhar ("Publicar todos").
 """
 import json
 import os
@@ -178,6 +187,144 @@ def enviar_link():
     log("Link enviado por e-mail.")
 
 
+def na_fila(caminho, titulo, origem, ident):
+    """Usado pelos outros robôs logo depois de publicar no YouTube/Instagram. Nunca derruba quem chamou."""
+    try:
+        if not caminho or not os.path.exists(caminho):
+            log(f"TikTok: vídeo não encontrado para a fila ({ident}).")
+            return None
+        item = enfileirar(caminho, titulo, origem, ident)
+        if item.get("repetido"):
+            log(f"TikTok: {ident} já tinha entrado na fila antes.")
+            return item
+        return publicar_auto(item)
+    except BaseException as erro:   # SystemExit do _api também
+        log(f"TikTok: não entrou na fila ({ident}): {erro}")
+        return None
+
+
+def publicar_auto(item):
+    """Publica como Público, conferindo antes as opções da conta (creator_info), como pede o TikTok."""
+    try:
+        c = _api("/api/conta")
+        cr = c.get("criador") or {}
+        if not c.get("conectado") or c.get("erro_criador"):
+            log(f"TikTok: conta indisponível agora ({c.get('erro_criador') or 'não conectada'}); {item['id']} fica na fila.")
+            return item
+        if "PUBLIC_TO_EVERYONE" not in (cr.get("privacy_level_options") or []):
+            log(f"TikTok: a conta não oferece Público agora; {item['id']} fica na fila.")
+            return item
+        maximo = cr.get("max_video_post_duration_sec") or 0
+        if maximo and item.get("duracao", 0) > maximo:
+            log(f"TikTok: {item['id']} tem {item.get('duracao')} s (máximo {maximo} s); fica na fila.")
+            return item
+        r = _api("/api/publicar", "POST", {
+            "id": item["id"], "titulo": item.get("titulo", ""), "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_comment": bool(cr.get("comment_disabled")), "disable_duet": bool(cr.get("duet_disabled")),
+            "disable_stitch": bool(cr.get("stitch_disabled")),
+            "brand_organic_toggle": False, "brand_content_toggle": False})
+        log(f"TikTok: PUBLICADO (enviado) {item['id']} · {(item.get('titulo') or '')[:60]}")
+        return r
+    except BaseException as erro:
+        log(f"TikTok: {item.get('id')} não saiu agora ({erro}); fica na fila para a próxima rodada.")
+        return item
+
+
+def legenda(titulo, extra=""):
+    tags = "#ÁfricasPlay #NotíciasPretas"
+    return "\n\n".join(x for x in [titulo.strip(), extra.strip(), tags] if x)[:2200]
+
+
+def _agora_sp():
+    from datetime import datetime, timedelta, timezone
+    return datetime.now(timezone.utc) - timedelta(hours=3)
+
+
+def colher_calendario():
+    """Põe na fila o episódio do Calendário Afro do dia (só aprovados; a fila ignora repetidos)."""
+    import glob
+    import midia
+    hoje = _agora_sp()
+    for rot in glob.glob(os.path.join(PASTA, "calendario", hoje.strftime("%Y-%m"), hoje.strftime("%d") + "-*", "roteiro.json")):
+        r = threads.ler_json(rot, {})
+        if str(r.get("aprovado")).lower() != "true" or r.get("dia") != hoje.strftime("%Y-%m-%d"):
+            continue
+        slug = os.path.basename(os.path.dirname(rot)).split("-", 1)[1]
+        base = f"aprovados/calendario-afro/{r['dia']}-{slug}"
+        try:   # só vai ao TikTok o episódio que já saiu no YouTube (tem youtube.txt)
+            midia.arquivo(base + "/youtube.txt")
+        except Exception:
+            log(f"TikTok: Calendário Afro {slug} ainda não está no YouTube; não vai ao TikTok.")
+            continue
+        rel = f"{base}/{slug}-vertical-shorts.mp4"
+        try:
+            caminho = midia.arquivo(rel)
+        except Exception as erro:
+            log(f"TikTok: Calendário Afro {slug} sem vídeo no depósito ({erro}).")
+            continue
+        na_fila(caminho, legenda(r.get("episodio", ""), (r.get("fato_principal") or "") + ".\n#CalendárioAfro #HistóriaNegra"),
+                "Calendário Afro", f"cal-{r['dia']}-{slug}")
+
+
+ARQ_AVISO = os.path.join(PASTA, "estado", "tiktok-aviso.json")
+INICIO_AUTO = "2026-12-16T13:00"
+PREFIXOS_AUTO = ("short-", "radar-", "camp-", "cal-")
+
+
+def avisar():
+    """A partir das 18h, UM e-mail por dia só se algum vídeo não conseguiu sair (ficou na fila)."""
+    agora = _agora_sp()
+    hoje = agora.strftime("%Y-%m-%d")
+    estado = threads.ler_json(ARQ_AVISO, {})
+    if agora.hour < 18 or estado.get("dia") == hoje:
+        return
+    parados = [i for i in _api("/api/fila").get("itens", []) if i.get("estado") in ("na_fila", "falhou")
+               and (i.get("criado") or "")[:10] == hoje and i["id"].startswith(PREFIXOS_AUTO)]
+    if not parados:
+        return
+    import envio_assessorias as ea
+    lista = "\n".join("- " + (i.get("titulo") or "").split("\n")[0][:90] + (f" ({i.get('motivo')})" if i.get("motivo") else "")
+                      for i in parados[:20])
+    texto = (f"Washington, {len(parados)} vídeo(s) de hoje não conseguiram sair sozinhos no TikTok:\n\n{lista}\n\n"
+             "O robô vai tentar de novo. Se quiser, eles também estão na mesa: " + MESA + "\n")
+    smtp = ea.conectar()
+    ea.enviar(smtp, ea.CONTA, f"TikTok: {len(parados)} vídeo(s) não saíram", texto)
+    smtp.quit()
+    with open(ARQ_AVISO, "w", encoding="utf-8") as f:
+        json.dump({"dia": hoje, "parados": len(parados)}, f)
+    log(f"TikTok: aviso enviado ({len(parados)} parados).")
+
+
+def tentar_de_novo(limite=3):
+    """Vídeos que ficaram na fila (conta fora do ar, erro passageiro): tenta publicar de novo."""
+    itens = _api("/api/fila").get("itens", [])
+    for item in [i for i in itens if i.get("estado") == "enviado"][:10]:   # atualiza a situação no TikTok
+        try:
+            _api("/api/status/" + item["id"])
+        except BaseException:
+            pass
+    # Só os vídeos novos da fila automática (nada antigo nem de teste volta a sair).
+    novos = [i for i in itens if i.get("estado") == "na_fila" and (i.get("criado") or "") >= INICIO_AUTO
+             and i["id"].startswith(PREFIXOS_AUTO)]
+    for item in novos[:limite]:
+        publicar_auto(item)
+
+
+def rodada():
+    try:
+        colher_calendario()
+    except Exception as erro:
+        log(f"TikTok: Calendário Afro falhou: {erro}")
+    try:
+        tentar_de_novo()
+    except BaseException as erro:
+        log(f"TikTok: nova tentativa falhou: {erro}")
+    try:
+        avisar()
+    except BaseException as erro:
+        log(f"TikTok: aviso falhou: {erro}")
+
+
 if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "conferir"
     if acao == "publicar-worker":
@@ -188,6 +335,8 @@ if __name__ == "__main__":
         listar()
     elif acao == "enviar-link":
         enviar_link()
+    elif acao == "rodada":
+        rodada()
     elif acao == "link":
         log(MESA)
     else:

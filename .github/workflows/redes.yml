@@ -103,6 +103,24 @@ jobs:
           done
           exit 1
 
+      - name: TikTok - Calendário Afro do dia, novas tentativas e aviso (16/12/2026)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+        run: |
+          python tiktok.py rodada
+          git add estado/tiktok-aviso.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "TikTok: aviso do dia"
+          for i in 1 2 3; do
+            git pull --rebase --autostash -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+
       - name: Trava da Expo - conferir o dia e avisar por e-mail (28/11/2026)
         if: always()
         continue-on-error: true

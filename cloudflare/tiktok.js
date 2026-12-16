@@ -107,7 +107,9 @@ async function enfileirar(req, env) {
   const form = await req.formData();
   const arq = form.get("video");
   if (!arq || typeof arq === "string") throw new Error("faltou o vídeo");
-  const id = (form.get("id") || crypto.randomUUID().slice(0, 8)).toString().replace(/[^a-zA-Z0-9_-]/g, "");
+  const id = (form.get("id") || crypto.randomUUID().slice(0, 8)).toString().replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 80);
+  // O mesmo vídeo nunca entra duas vezes (nem depois de publicado ou tirado da fila).
+  if (form.get("id") && await env.KV.get("tiktok:visto:" + id)) return { id, repetido: true };
   const dados = await arq.arrayBuffer();
   await env.R2.put("tiktok/" + id + ".mp4", dados, { httpMetadata: { contentType: "video/mp4" } });
   const item = {
@@ -116,6 +118,7 @@ async function enfileirar(req, env) {
     duracao: Number(form.get("duracao") || 0), criado: new Date().toISOString(), estado: "na_fila",
   };
   await env.KV.put("tiktok:fila:" + id, JSON.stringify(item));
+  await env.KV.put("tiktok:visto:" + id, item.criado);
   return item;
 }
 
