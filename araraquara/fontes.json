@@ -30,6 +30,35 @@
   "credito": "Divulgação / ABA Araraquara"
  },
  {
+  "nome": "Instagram Moviecom Cinemas",
+  "categoria": "cultura",
+  "tipo": "instagram",
+  "usuario": "moviecomcinemas",
+  "credito": "Divulgação / Moviecom",
+  "exigir": "araraquara"
+ },
+ {
+  "nome": "Instagram Sesc Araraquara",
+  "categoria": "cultura",
+  "tipo": "instagram",
+  "usuario": "sescararaquara",
+  "credito": "Divulgação / Sesc Araraquara"
+ },
+ {
+  "nome": "Instagram Sesi Araraquara",
+  "categoria": "cultura",
+  "tipo": "instagram",
+  "usuario": "sesisp.araraquara",
+  "credito": "Divulgação / Sesi Araraquara"
+ },
+ {
+  "nome": "Instagram Sesi Basquete Feminino",
+  "categoria": "esporte",
+  "tipo": "instagram",
+  "usuario": "sesisp.araraquarabasquete",
+  "credito": "Divulgação / Sesi Araraquara"
+ },
+ {
   "nome": "Câmara Municipal de Araraquara",
   "categoria": "politica",
   "tipo": "pagina",
