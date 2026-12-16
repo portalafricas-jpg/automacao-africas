@@ -401,6 +401,8 @@ def main():
     log(f"Novas no RSS: {len(novas)}.")
     ensaio = ler(ARQ_ENSAIO, [])
     acesso = contas() if any(v == "publicar" for v in modos.values()) else {}
+    if modos["instagram"] == "publicar" and not os.path.exists(ARQ_TELA):
+        url_tela_app()
     ultimo_feed = estado.get("ultimo_feed")
     feitos = 0
     for m in novas:
