@@ -11,7 +11,7 @@ on:
       acao:
         description: "O que fazer"
         type: choice
-        options: [conferir, trocar-codigo, publicar, teste-materia]
+        options: [conferir, trocar-codigo, publicar, teste-materia, apagar]
         default: conferir
       codigo:
         description: "Código da autorização (só para trocar-codigo)"
@@ -21,6 +21,9 @@ on:
         required: false
       link:
         description: "Link da matéria (opcional, só para publicar)"
+        required: false
+      post:
+        description: "Identificador do post (só para apagar)"
         required: false
       publicar:
         description: "No teste-materia: publicar de verdade? (sim/não)"
@@ -53,6 +56,7 @@ jobs:
           TEXTO: ${{ inputs.texto }}
           LINK: ${{ inputs.link }}
           PUBLICAR: ${{ inputs.publicar }}
+          POST_URN: ${{ inputs.post }}
         run: python linkedin_pagina.py "${{ inputs.acao }}"
       - name: Guardar a chave
         if: ${{ always() && inputs.acao == 'trocar-codigo' }}

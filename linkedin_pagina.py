@@ -260,6 +260,18 @@ if __name__ == "__main__":
         publicar(os.environ.get("TEXTO", ""), os.environ.get("LINK", ""))
     elif acao == "link":
         log(link_autorizacao())
+    elif acao == "apagar":
+        tok, d = _token()
+        if not VERSAO:
+            _achar_versao(tok)
+        urn = os.environ.get("POST_URN", "").strip()
+        if not urn.startswith("urn:li:"):
+            raise SystemExit("Falta o identificador do post (POST_URN).")
+        st, r, _ = _req("https://api.linkedin.com/rest/posts/" + urllib.parse.quote(urn, safe=""),
+                        cab=_cab(tok), metodo="DELETE")
+        if st not in (200, 204):
+            raise SystemExit(f"Não apagou ({st}): {r}")
+        log(f"Post apagado: {urn}")
     elif acao == "teste-materia":
         import json as _j
         posts = threads.ler_json(os.path.join(PASTA, "estado", "posts-redes.json"), [])
