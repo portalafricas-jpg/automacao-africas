@@ -77,6 +77,15 @@ jobs:
           RESPONDER: ${{ inputs.teste_facebook == 'sim' && 'nao' || 'sim' }}
         run: python comentarios_fb.py
 
+      - name: Respostas no Facebook do Araraquara News e do Portal Cidade
+        if: always()
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+        run: python araraquara/comentarios_fb_an.py
+
       - name: Comentários do LinkedIn (página do Áfricas)
         if: always()
         env:
