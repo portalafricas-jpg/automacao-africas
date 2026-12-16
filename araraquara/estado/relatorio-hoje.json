@@ -40,11 +40,27 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "2: Operação da Polícia Federal sobre fraudes contra clientes da Caixa em São Paulo e Rio: não é de Araraquara nem da região, sem efeito direto na cidade. Crime vai para policial, mas a notícia fica fo"
+  },
+  {
+   "hora": "01:17",
+   "titulo": "Mesmo à espera de decisão do STF, empresas de Araraquara se preparam para o fim da escala 6x1",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Últimas edições do city tour gratuito em sorocaba neste fim de semana",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: City tour gratuito em Sorocaba: cidade fora da região de governo de Araraquara e sem tragédia, problema de estrada ou engajamento relevante. Não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 3,
+  "nota baixa": 4,
   "na fila": 1,
-  "repetida": 1
+  "repetida": 2
  }
 }
