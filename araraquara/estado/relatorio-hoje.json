@@ -1720,13 +1720,37 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "1: Esporte de quatro grandes (Palmeiras) fora da régua: é negociação de transferência, não próximo jogo, resultado, pós-jogo, final ou contratação confirmada. Especulação de mercado, nota baixa."
+  },
+  {
+   "hora": "21:02",
+   "titulo": "Prefeitura de Borborema abre concurso com 50 cargos",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga do Norte (PE): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com po",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Taquaritinga do Norte (PE), cidade de outro estado sem ligação com Araraquara e região. Notícia fora do escopo."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Ibaté inaugura novo Fórum e amplia estrutura de atendimento à população - Portal SCDN",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 124,
-  "repetida": 33,
+  "nota baixa": 125,
+  "repetida": 34,
   "na fila": 29,
-  "não abriu": 4,
+  "não abriu": 5,
   "publicada": 15,
   "recusada pelo redator": 6,
   "recusada": 1,
