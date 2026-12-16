@@ -184,10 +184,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica para Vargem Grande do Sul, cidade fora da região de governo de Araraquara e sem alerta relevante. Já há previsão do tempo de Rincão publicada nos últimos 3 dias, mesmo forma"
+  },
+  {
+   "hora": "03:34",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Santa Lúcia (PR), cidade do Paraná, fora da região de governo de Araraquara e sem ligação com a região. Fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 5,
+  "nota baixa": 6,
   "na fila": 1,
   "repetida": 17
  }
