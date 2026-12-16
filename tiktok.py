@@ -20,7 +20,7 @@ Ações (python tiktok.py <acao>):
 - enviar-link     : manda ao Washington, por e-mail, o link da mesa já com a chave de acesso
                     (a chave não passa pela conversa com o Claude)
 - rodada          : (redes.yml, a cada 15 min) põe o Calendário Afro do dia, tenta de novo o que ficou na
-                    fila e, a partir das 18h, manda UM e-mail se algum vídeo não conseguiu sair.
+                    fila e, a partir das 18h, manda UM alerta no celular se algum vídeo não conseguiu sair.
 
 POSTAGEM AUTOMÁTICA (decisão do Washington, 16/12/2026: "se entra automático no YouTube e no Instagram,
 entra também no TikTok"): todo vídeo da redação que sai no YouTube Shorts (Short de matéria, Radar,
@@ -272,7 +272,7 @@ PREFIXOS_AUTO = ("short-", "radar-", "camp-", "cal-")
 
 
 def avisar():
-    """A partir das 18h, UM e-mail por dia só se algum vídeo não conseguiu sair (ficou na fila)."""
+    """A partir das 18h, UM alerta no celular por dia só se algum vídeo não conseguiu sair (ficou na fila)."""
     agora = _agora_sp()
     hoje = agora.strftime("%Y-%m-%d")
     estado = threads.ler_json(ARQ_AVISO, {})
@@ -282,14 +282,13 @@ def avisar():
                and (i.get("criado") or "")[:10] == hoje and i["id"].startswith(PREFIXOS_AUTO)]
     if not parados:
         return
-    import envio_assessorias as ea
+    sys.path.insert(0, os.path.join(PASTA, "ferramentas"))
+    import alerta_celular as AL   # alerta no celular (Google Agenda), sem crédito; só o urgente
     lista = "\n".join("- " + (i.get("titulo") or "").split("\n")[0][:90] + (f" ({i.get('motivo')})" if i.get("motivo") else "")
                       for i in parados[:20])
-    texto = (f"Washington, {len(parados)} vídeo(s) de hoje não conseguiram sair sozinhos no TikTok:\n\n{lista}\n\n"
-             "O robô vai tentar de novo. Se quiser, eles também estão na mesa: " + MESA + "\n")
-    smtp = ea.conectar()
-    ea.enviar(smtp, ea.CONTA, f"TikTok: {len(parados)} vídeo(s) não saíram", texto)
-    smtp.quit()
+    AL.alerta(f"tiktok-{hoje}", f"TikTok: {len(parados)} vídeo(s) não saíram",
+              f"{len(parados)} vídeo(s) de hoje não conseguiram sair sozinhos no TikTok:\n{lista}\n"
+              "O robô continua tentando. Eles também estão na mesa: " + MESA)
     with open(ARQ_AVISO, "w", encoding="utf-8") as f:
         json.dump({"dia": hoje, "parados": len(parados)}, f)
     log(f"TikTok: aviso enviado ({len(parados)} parados).")

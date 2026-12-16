@@ -112,7 +112,7 @@ jobs:
           GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
         run: |
           python tiktok.py rodada
-          git add estado/tiktok-aviso.json 2>/dev/null || true
+          git add estado/tiktok-aviso.json estado/alertas.json estado/agenda-washington.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "TikTok: aviso do dia"
           for i in 1 2 3; do
