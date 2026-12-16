@@ -313,5 +313,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 07h52 (materias/2026-12-16-do-reggae-ao-rap-11-artistas-maranhenses-para-ouvir.json)",
   "em": "16/12/2026 07:22"
+ },
+ {
+  "id": "auto-cortejo-em-itapua-celebra-sao-tome-e-resistencia",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/cortejo-em-itapua-celebra-sao-tome-e-resistencia.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em ancestralidade: vai ao ar no site por volta das 09h47 (materias/2026-12-16-cortejo-em-itapua-celebra-sao-tome-e-resistencia.json)",
+  "em": "16/12/2026 09:17"
  }
 ]

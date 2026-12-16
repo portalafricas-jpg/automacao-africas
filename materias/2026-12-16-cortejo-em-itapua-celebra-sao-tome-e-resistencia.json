@@ -5,7 +5,7 @@
  "categoria": "ancestralidade",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/cortejo-em-itapua-celebra-sao-tome-e-resistencia/cortejo-em-itapua-celebra-sao-tome-e-resistencia-1.jpg",
  "credito_imagem": "Fabíola Campos",
- "publicar_em": "",
+ "publicar_em": "2026-12-16T09:47:41-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/cortejo-em-itapua-celebra-sao-tome-e-resistencia/cortejo-em-itapua-celebra-sao-tome-e-resistencia-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/cortejo-em-itapua-celebra-sao-tome-e-resistencia/cortejo-em-itapua-celebra-sao-tome-e-resistencia-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Soteropreta Comunicações",
   "empresa": "Soteropreta Comunicações"
  },
- "pendente": [],
- "origem": "triagem automática 16/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 16/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "16/12/2026 09:17",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/cortejo-em-itapua-celebra-sao-tome-e-resistencia"
 }
