@@ -92,7 +92,7 @@ jobs:
         run: |
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add estado/redes.json estado/posts-redes.json feeds/instagram.json; git add estado/linkedin-pagina-registro.json 2>/dev/null || true
+          git add estado/redes.json estado/posts-redes.json feeds/instagram.json; git add estado/linkedin-pagina-registro.json 2>/dev/null || true; git add estado/tiktok-materias.json 2>/dev/null || true
           git add estado/fotos-fracas.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Robô das redes: rodada"

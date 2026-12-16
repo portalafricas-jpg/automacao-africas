@@ -46,6 +46,7 @@ ARQ_CODIGO = os.path.join(PASTA, "cloudflare", "tiktok.js")
 ARQ_CONFIG = os.path.join(PASTA, "tiktok-config.json")
 NOME_WORKER = "tiktok-africas"
 MESA = "https://aplicativo.africas.com.br/tiktok/"
+DOMINIO_FOTOS = "tiktok.africas.com.br"   # o TikTok só busca fotos em domínio verificado (africas.com.br)
 
 
 def log(msg):
@@ -90,6 +91,7 @@ def publicar_worker():
                 {"type": "plain_text", "name": "CLIENT_KEY", "text": cred["client_key"]},
                 {"type": "secret_text", "name": "CLIENT_SECRET", "text": segredo},
                 {"type": "secret_text", "name": "CHAVE", "text": _chave_painel()},
+                {"type": "plain_text", "name": "FOTO_BASE", "text": f"https://{DOMINIO_FOTOS}/foto/"},
             ]}
     fronteira = "----africas" + uuid.uuid4().hex
     with open(ARQ_CODIGO, "rb") as f:
@@ -266,9 +268,82 @@ def colher_calendario():
                 "Calendário Afro", f"cal-{r['dia']}-{slug}")
 
 
+def dominio():
+    """Liga o Worker no endereço tiktok.africas.com.br (domínio próprio na Cloudflare), para o TikTok buscar as fotos."""
+    cid = cf.conta()
+    zonas = cf.api("GET", "/zones?name=africas.com.br").get("result") or []
+    if not zonas:
+        raise SystemExit("O token da Cloudflare não enxerga a zona africas.com.br.")
+    r = cf.api("PUT", f"/accounts/{cid}/workers/domains", {
+        "environment": "production", "hostname": DOMINIO_FOTOS, "service": NOME_WORKER, "zone_id": zonas[0]["id"]})
+    log(f"Domínio ligado ao Worker: {(r.get('result') or {}).get('hostname')} -> {NOME_WORKER}")
+
+
+# ------------------------------------------------ matérias como post de fotos (16/12/2026, opção A do Washington)
+# Automático como os vídeos: até 5 matérias por dia, com pelo menos 90 min entre uma e outra
+# (breaking passa na frente do intervalo, mas não do limite do dia). Cota do TikTok por conta.
+ARQ_MATERIAS = os.path.join(PASTA, "estado", "tiktok-materias.json")
+MATERIAS_DIA = 5
+INTERVALO_MIN = 90
+
+
+def _registro_materias():
+    hoje = _agora_sp().strftime("%Y-%m-%d")
+    r = threads.ler_json(ARQ_MATERIAS, {})
+    if r.get("dia") != hoje:
+        r = {"dia": hoje, "materias": []}
+    return r
+
+
+def enfileirar_fotos(fotos, titulo, descricao, origem, ident):
+    fronteira = "----africas" + uuid.uuid4().hex
+    partes = []
+    for k, v in {"id": ident, "titulo": titulo, "descricao": descricao, "origem": origem}.items():
+        partes += [f"--{fronteira}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n".encode(),
+                   v.encode("utf-8"), b"\r\n"]
+    for n, foto in enumerate(fotos[:35]):
+        partes += [f"--{fronteira}\r\nContent-Disposition: form-data; name=\"foto{n}\"; filename=\"{n}.jpg\"\r\n"
+                   "Content-Type: image/jpeg\r\n\r\n".encode(), foto, b"\r\n"]
+    partes.append(f"--{fronteira}--\r\n".encode())
+    return _api("/api/fila", "POST", b"".join(partes), {"Content-Type": f"multipart/form-data; boundary={fronteira}"})
+
+
+def publicar_materia(item, fotos):
+    """Chamado pelo robô das redes depois do carrossel/foto única. fotos = lista de bytes JPEG. Nunca derruba quem chamou."""
+    try:
+        from datetime import datetime
+        reg = _registro_materias()
+        if len(reg["materias"]) >= MATERIAS_DIA:
+            log(f"  TikTok (matéria): limite do dia atingido ({MATERIAS_DIA}); fica de fora.")
+            return None
+        breaking = item.get("prioridade") == "breaking" or item.get("breaking")
+        if reg["materias"] and not breaking:
+            ultima = datetime.fromisoformat(reg["materias"][-1]["em"])
+            if (_agora_sp().replace(tzinfo=None) - ultima).total_seconds() < INTERVALO_MIN * 60:
+                log("  TikTok (matéria): menos de 90 min desde a última; fica de fora.")
+                return None
+        titulo = (item.get("titulo") or "").strip()
+        resumo = (item.get("resumo") or "").strip()
+        descricao = "\n\n".join(x for x in [titulo, resumo[:600],
+                                             "Matéria completa no app Áfricas Play e no site africas.com.br (link na bio).",
+                                             "#ÁfricasPlay #NotíciasPretas"] if x)
+        import hashlib
+        ident = "mat-" + hashlib.sha1((item.get("link") or titulo).encode()).hexdigest()[:12]
+        fila_item = enfileirar_fotos(fotos, titulo[:90], descricao, "Matéria (carrossel)", ident)
+        if fila_item.get("repetido"):
+            log("  TikTok (matéria): já tinha entrado antes.")
+            return None
+        reg["materias"].append({"titulo": titulo, "id": ident, "em": _agora_sp().replace(tzinfo=None).isoformat()})
+        threads.gravar_json(ARQ_MATERIAS, reg)
+        return publicar_auto(fila_item)
+    except BaseException as erro:
+        log(f"  TikTok (matéria): não entrou ({erro})")
+        return None
+
+
 ARQ_AVISO = os.path.join(PASTA, "estado", "tiktok-aviso.json")
 INICIO_AUTO = "2026-12-16T13:00"
-PREFIXOS_AUTO = ("short-", "radar-", "camp-", "cal-")
+PREFIXOS_AUTO = ("short-", "radar-", "camp-", "cal-", "mat-")
 
 
 def avisar():
@@ -336,6 +411,8 @@ if __name__ == "__main__":
         enviar_link()
     elif acao == "rodada":
         rodada()
+    elif acao == "dominio":
+        dominio()
     elif acao == "link":
         log(MESA)
     else:

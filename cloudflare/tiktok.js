@@ -1,7 +1,8 @@
 // Mesa de postagem do TikTok do Áfricas Play (Cloudflare Worker, grátis).
 // A tela fica em https://aplicativo.africas.com.br/tiktok/ e conversa com este Worker.
 // Segredos (postos pelo robô tiktok.py ao publicar): CLIENT_KEY, CLIENT_SECRET, CHAVE.
-// KV: chaves "tiktok:token" e "tiktok:fila:<id>". R2: vídeos em "tiktok/<id>.mp4".
+// KV: chaves "tiktok:token" e "tiktok:fila:<id>". R2: vídeos em "tiktok/<id>.mp4" e fotos em "tiktok/fotos/<id>/<n>.jpg".
+// As fotos são servidas em https://tiktok.africas.com.br/foto/<id>/<n>.jpg (domínio verificado no TikTok).
 
 const ORIGENS = ["https://aplicativo.africas.com.br", "https://www.africas.com.br", "https://africas.com.br"];
 const REDIRECT = "https://aplicativo.africas.com.br/tiktok-retorno/";
@@ -105,11 +106,27 @@ async function fila(env) {
 async function enfileirar(req, env) {
   // Vem do robô (GitHub): multipart com "video" (mp4), "titulo" e "origem".
   const form = await req.formData();
-  const arq = form.get("video");
-  if (!arq || typeof arq === "string") throw new Error("faltou o vídeo");
   const id = (form.get("id") || crypto.randomUUID().slice(0, 8)).toString().replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 80);
   // O mesmo vídeo nunca entra duas vezes (nem depois de publicado ou tirado da fila).
   if (form.get("id") && await env.KV.get("tiktok:visto:" + id)) return { id, repetido: true };
+  // 16/12/2026: post de FOTOS (matérias do carrossel). Campos "foto0", "foto1"... (jpg).
+  if (form.get("foto0")) {
+    let n = 0;
+    for (; n < 35 && form.get("foto" + n); n++) {
+      const f = form.get("foto" + n);
+      await env.R2.put("tiktok/fotos/" + id + "/" + n + ".jpg", await f.arrayBuffer(), { httpMetadata: { contentType: "image/jpeg" } });
+    }
+    const item = {
+      id, tipo: "fotos", fotos: n, titulo: (form.get("titulo") || "").toString().slice(0, 90),
+      descricao: (form.get("descricao") || "").toString().slice(0, 4000),
+      origem: (form.get("origem") || "").toString(), criado: new Date().toISOString(), estado: "na_fila",
+    };
+    await env.KV.put("tiktok:fila:" + id, JSON.stringify(item));
+    await env.KV.put("tiktok:visto:" + id, item.criado);
+    return item;
+  }
+  const arq = form.get("video");
+  if (!arq || typeof arq === "string") throw new Error("faltou o vídeo");
   const dados = await arq.arrayBuffer();
   await env.R2.put("tiktok/" + id + ".mp4", dados, { httpMetadata: { contentType: "video/mp4" } });
   const item = {
@@ -131,6 +148,7 @@ async function publicar(req, env) {
   if (p.brand_content_toggle && p.privacy_level === "SELF_ONLY") throw new Error("conteúdo de marca não pode ser privado");
   const tok = await token(env);
   if (!tok) throw new Error("TikTok não conectado");
+  if (item.tipo === "fotos") return await publicarFotos(env, tok, item, p);
   const obj = await env.R2.get("tiktok/" + item.id + ".mp4");
   if (!obj) throw new Error("arquivo do vídeo não encontrado");
   const video = await obj.arrayBuffer();
@@ -168,6 +186,38 @@ async function publicar(req, env) {
   return item;
 }
 
+async function publicarFotos(env, tok, item, p) {
+  // O TikTok só aceita fotos por endereço (PULL_FROM_URL) de domínio verificado: africas.com.br.
+  const base = (env.FOTO_BASE || "https://tiktok.africas.com.br/foto/") + item.id + "/";
+  const fotos = [];
+  for (let n = 0; n < item.fotos; n++) fotos.push(base + n + ".jpg");
+  const ini = await tiktok("/v2/post/publish/content/init/", tok.access_token, {
+    post_info: {
+      title: (p.titulo || item.titulo || "").slice(0, 90),
+      description: (p.descricao || item.descricao || "").slice(0, 4000),
+      privacy_level: p.privacy_level, disable_comment: !!p.disable_comment, auto_add_music: true,
+      brand_content_toggle: !!p.brand_content_toggle, brand_organic_toggle: !!p.brand_organic_toggle,
+    },
+    source_info: { source: "PULL_FROM_URL", photo_cover_index: 0, photo_images: fotos },
+    post_mode: "DIRECT_POST", media_type: "PHOTO",
+  });
+  if (!ini.data || !ini.data.publish_id) throw new Error("TikTok recusou as fotos: " + JSON.stringify(ini.error || ini).slice(0, 300));
+  item.estado = "enviado";
+  item.publish_id = ini.data.publish_id;
+  item.enviado = new Date().toISOString();
+  item.escolhas = { privacy_level: p.privacy_level, disable_comment: !!p.disable_comment };
+  await env.KV.put("tiktok:fila:" + item.id, JSON.stringify(item));
+  return item;
+}
+
+async function apagarArquivos(env, item) {
+  if (item.tipo === "fotos") {
+    for (let n = 0; n < (item.fotos || 0); n++) await env.R2.delete("tiktok/fotos/" + item.id + "/" + n + ".jpg");
+  } else {
+    await env.R2.delete("tiktok/" + item.id + ".mp4");
+  }
+}
+
 async function situacao(env, id) {
   const bruto = await env.KV.get("tiktok:fila:" + id);
   if (!bruto) throw new Error("não encontrado");
@@ -179,7 +229,7 @@ async function situacao(env, id) {
   if (s.data && s.data.fail_reason) item.motivo = s.data.fail_reason;
   if (item.status_tiktok === "PUBLISH_COMPLETE") {
     item.estado = "publicado";
-    await env.R2.delete("tiktok/" + item.id + ".mp4");  // não guardar vídeo já publicado
+    await apagarArquivos(env, item);  // não guardar vídeo nem foto já publicados
   } else if (item.status_tiktok === "FAILED") item.estado = "falhou";
   await env.KV.put("tiktok:fila:" + item.id, JSON.stringify(item));
   return item;
@@ -192,6 +242,12 @@ export default {
     if (req.method === "OPTIONS") return new Response(null, { headers: cors(req) });
     try {
       if (c === "/" ) return Response.redirect("https://aplicativo.africas.com.br/tiktok/", 302);
+      if (c.startsWith("/foto/") && req.method === "GET") {
+        const partes = c.split("/");   // /foto/<id>/<n>.jpg
+        const obj = await env.R2.get("tiktok/fotos/" + partes[2] + "/" + (partes[3] || "").replace(/[^0-9]/g, "") + ".jpg");
+        if (!obj) return new Response("sem foto", { status: 404 });
+        return new Response(obj.body, { headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=86400" } });
+      }
       if (c === "/api/config") {
         return json(req, { client_key: env.CLIENT_KEY, redirect_uri: REDIRECT, escopos: ESCOPOS });
       }
@@ -216,8 +272,9 @@ export default {
       if (c === "/api/fila" && req.method === "POST") return json(req, await enfileirar(req, env));
       if (c.startsWith("/api/fila/") && req.method === "DELETE") {
         const id = c.split("/").pop();
+        const bruto = await env.KV.get("tiktok:fila:" + id);
         await env.KV.delete("tiktok:fila:" + id);
-        await env.R2.delete("tiktok/" + id + ".mp4");
+        await apagarArquivos(env, bruto ? JSON.parse(bruto) : { id });
         return json(req, { ok: true });
       }
       if (c.startsWith("/api/video/")) {

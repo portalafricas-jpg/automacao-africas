@@ -1109,6 +1109,11 @@ def publicar_materia(item, token, pagina, ig, forcar_unica=False):
             linkedin_pagina.publicar_materia(item, textos, jpeg(capa).getvalue())
         except BaseException as e:
             log(f"  LinkedIn (página): {e}")
+        try:  # TikTok (16/12/2026, opção A): post de fotos, até 5 matérias por dia
+            import tiktok
+            tiktok.publicar_materia(item, [jpeg(capa).getvalue(), jpeg(tela_app(capa.size)).getvalue()])
+        except BaseException as e:
+            log(f"  TikTok (matéria): {e}")
         return {"titulo": item["titulo"], "link": item["link"], "ig_media": midia, "ig_link": permalink,
                 "fb_post": fb_post, "prioridade": item.get("prioridade"),
                 "foto": item.get("foto", ""), "categoria": item.get("categoria", ""),
@@ -1150,6 +1155,11 @@ def publicar_materia(item, token, pagina, ig, forcar_unica=False):
         linkedin_pagina.publicar_materia(item, textos, jpeg(telas[0]).getvalue())
     except BaseException as e:
         log(f"  LinkedIn (página): {e}")
+    try:  # TikTok (16/12/2026, opção A): as mesmas telas do carrossel como post de fotos, até 5 matérias por dia
+        import tiktok
+        tiktok.publicar_materia(item, [jpeg(x).getvalue() for x in telas])
+    except BaseException as e:
+        log(f"  TikTok (matéria): {e}")
     return {"titulo": item["titulo"], "link": item["link"], "ig_media": midia, "ig_link": permalink,
             "fb_post": fb_post, "prioridade": item.get("prioridade"),
             "foto": item.get("foto", ""), "categoria": item.get("categoria", ""),
