@@ -1,0 +1,40 @@
+name: Espelho do Facebook (Pensar Africanamente)
+
+# Confere e testa a cópia idêntica do Facebook do Áfricas nas páginas-espelho (espelho-config.json).
+# - conferir: mostra se a chave da Meta encontra as páginas-espelho
+# - teste: mostra o último post do Áfricas; com publicar=sim, copia esse post nas páginas-espelho
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [conferir, teste]
+        default: conferir
+      publicar:
+        description: "Publicar o teste? (sim/não)"
+        required: false
+        default: "não"
+
+permissions:
+  contents: read
+
+jobs:
+  espelho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow cryptography
+      - name: Rodar
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          PUBLICAR: ${{ inputs.publicar }}
+        run: python espelho.py "${{ inputs.acao }}"

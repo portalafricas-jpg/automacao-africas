@@ -111,3 +111,40 @@ def replicar(caminho, dados, arquivos, resposta, chamar):
                 log(f"{nome}: publicado ({destino}) {r.get('id') or r.get('post_id')}")
         except Exception as e:
             log(f"{nome}: não copiou ({destino}): {e}")
+
+
+# ------------------------------------------------ conferência e teste (python espelho.py conferir|teste)
+def _ultimo_post_africas():
+    import redes as R
+    pag = pagina_africas()
+    tok = os.environ["META_PAGE_TOKEN"].strip()
+    r = R._meta("GET", f"{pag}/posts", tok, {"limit": 5, "fields":
+               "id,message,permalink_url,attachments{type,media{image{src}},subattachments{media{image{src}}}}"})
+    for p in r.get("data", []):
+        fotos = []
+        for a in (p.get("attachments") or {}).get("data", []):
+            subs = (a.get("subattachments") or {}).get("data") or [a]
+            fotos += [s["media"]["image"]["src"] for s in subs if s.get("media", {}).get("image")]
+        if p.get("message") and fotos:
+            return p, fotos
+    raise SystemExit("Nenhum post recente com fotos no Facebook do Áfricas.")
+
+
+if __name__ == "__main__":
+    import sys
+    acao = sys.argv[1] if len(sys.argv) > 1 else "conferir"
+    achadas = paginas()
+    log(f"páginas-espelho encontradas: {[(n, i) for n, i, _ in achadas]} · ligado: {ligado()}")
+    if acao == "teste":
+        post, fotos = _ultimo_post_africas()
+        log(f"post do Áfricas usado no teste: {post.get('permalink_url')} ({len(fotos)} foto(s))")
+        log("texto: " + post["message"][:300].replace("\n", " "))
+        if os.environ.get("PUBLICAR") == "sim":
+            import redes as R
+            for nome, pid, token in achadas:
+                ids = [R._meta("POST", f"{pid}/photos", token, {"published": "false", "url": u})["id"] for u in fotos]
+                dados = {"message": post["message"]}
+                for i, f in enumerate(ids):
+                    dados[f"attached_media[{i}]"] = json.dumps({"media_fbid": f})
+                r = R._meta("POST", f"{pid}/feed", token, dados)
+                log(f"{nome}: TESTE publicado {r.get('id')}")

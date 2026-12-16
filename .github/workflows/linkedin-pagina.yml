@@ -11,7 +11,7 @@ on:
       acao:
         description: "O que fazer"
         type: choice
-        options: [conferir, trocar-codigo, publicar]
+        options: [conferir, trocar-codigo, publicar, teste-materia]
         default: conferir
       codigo:
         description: "Código da autorização (só para trocar-codigo)"
@@ -22,6 +22,10 @@ on:
       link:
         description: "Link da matéria (opcional, só para publicar)"
         required: false
+      publicar:
+        description: "No teste-materia: publicar de verdade? (sim/não)"
+        required: false
+        default: "não"
 
 permissions:
   contents: write
@@ -39,7 +43,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q cryptography
+      - run: pip install -q cryptography requests
       - name: Rodar
         env:
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
@@ -48,6 +52,7 @@ jobs:
           CODIGO: ${{ inputs.codigo }}
           TEXTO: ${{ inputs.texto }}
           LINK: ${{ inputs.link }}
+          PUBLICAR: ${{ inputs.publicar }}
         run: python linkedin_pagina.py "${{ inputs.acao }}"
       - name: Guardar a chave
         if: ${{ always() && inputs.acao == 'trocar-codigo' }}
