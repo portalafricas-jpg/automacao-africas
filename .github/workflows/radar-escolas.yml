@@ -24,6 +24,7 @@ jobs:
       - name: Ler os posts das escolas
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python3 ferramentas/radar_escolas.py

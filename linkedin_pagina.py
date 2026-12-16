@@ -155,6 +155,95 @@ def publicar(texto, link=""):
     log(f"Publicado na página: {cab.get('x-restli-id') or cab.get('X-RestLi-Id') or r}")
 
 
+# ------------------------------------------------ fluxo automático (16/12/2026)
+# Decisão do Washington: a página do LinkedIn recebe as matérias (imagem + texto + link) e os Reels.
+ARQ_CONFIG = os.path.join(PASTA, "linkedin-pagina-config.json")
+
+
+def ligado():
+    return bool(threads.ler_json(ARQ_CONFIG, {}).get("ligado"))
+
+
+def _subir(tok, org, tipo, conteudo):
+    """Sobe imagem ou vídeo para a LinkedIn e devolve o urn (urn:li:image:... ou urn:li:video:...)."""
+    import time
+    import requests
+    cab = {**_cab(tok, True)}
+    if tipo == "imagem":
+        r = requests.post("https://api.linkedin.com/rest/images?action=initializeUpload", headers=cab,
+                          json={"initializeUploadRequest": {"owner": org}}, timeout=60).json()["value"]
+        p = requests.put(r["uploadUrl"], data=conteudo, headers={"Authorization": f"Bearer {tok}"}, timeout=120)
+        if p.status_code >= 300:
+            raise RuntimeError(f"imagem não subiu ({p.status_code})")
+        return r["image"]
+    r = requests.post("https://api.linkedin.com/rest/videos?action=initializeUpload", headers=cab,
+                      json={"initializeUploadRequest": {"owner": org, "fileSizeBytes": len(conteudo),
+                                                        "uploadCaptions": False, "uploadThumbnail": False}},
+                      timeout=60).json()["value"]
+    partes = []
+    for ins in r["uploadInstructions"]:
+        p = requests.put(ins["uploadUrl"], data=conteudo[ins["firstByte"]:ins["lastByte"] + 1],
+                         headers={"Content-Type": "application/octet-stream"}, timeout=300)
+        if p.status_code >= 300:
+            raise RuntimeError(f"vídeo não subiu ({p.status_code})")
+        partes.append(p.headers.get("etag") or p.headers.get("ETag"))
+    f = requests.post("https://api.linkedin.com/rest/videos?action=finalizeUpload", headers=cab,
+                      json={"finalizeUploadRequest": {"video": r["video"], "uploadToken": r.get("uploadToken", ""),
+                                                      "uploadedPartIds": partes}}, timeout=60)
+    if f.status_code >= 300:
+        raise RuntimeError(f"vídeo não fechou ({f.status_code}): {f.text[:200]}")
+    for _ in range(36):  # espera a LinkedIn processar (até 3 min)
+        st = requests.get("https://api.linkedin.com/rest/videos/" + urllib.parse.quote(r["video"]),
+                          headers=_cab(tok), timeout=60).json().get("status")
+        if st == "AVAILABLE":
+            break
+        if st == "PROCESSING_FAILED":
+            raise RuntimeError("a LinkedIn não conseguiu processar o vídeo")
+        time.sleep(5)
+    return r["video"]
+
+
+def publicar_midia(texto, tipo, conteudo, titulo=""):
+    tok, d = _token()
+    if not VERSAO:
+        _achar_versao(tok)
+    urn = _subir(tok, d["pagina"], tipo, conteudo)
+    post = {"author": d["pagina"], "commentary": texto, "visibility": "PUBLIC",
+            "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [],
+                             "thirdPartyDistributionChannels": []},
+            "content": {"media": {"id": urn, **({"title": titulo[:200]} if titulo else {})}},
+            "lifecycleState": "PUBLISHED", "isReshareDisabledByAuthor": False}
+    st, r, cab = _req("https://api.linkedin.com/rest/posts", post, cab=_cab(tok, True))
+    if st not in (200, 201):
+        raise SystemExit(f"Publicação falhou ({st}): {r}")
+    pid = cab.get("x-restli-id") or cab.get("X-RestLi-Id") or ""
+    log(f"  LinkedIn (página): publicado {pid}")
+    return pid
+
+
+def texto_materia(item, textos=None):
+    resumo = (item.get("resumo") or (textos or {}).get("frase_destaque") or "").strip()
+    if len(resumo) > 500:
+        resumo = resumo[:500].rsplit(" ", 1)[0] + "…"
+    partes = [item.get("titulo", "").strip(), resumo, f"Leia a matéria completa no Áfricas Play: {item.get('link', '')}"]
+    return "\n\n".join(p for p in partes if p)
+
+
+def publicar_materia(item, textos, capa_jpeg):
+    """Chamado pelo robô das redes depois do carrossel. Só age se estiver ligado."""
+    if not ligado():
+        return None
+    return publicar_midia(texto_materia(item, textos), "imagem", capa_jpeg, item.get("titulo", ""))
+
+
+def publicar_reels(caminho, texto):
+    """Chamado pelo robô de vídeo depois do Reels no Facebook. Só age se estiver ligado."""
+    if not ligado():
+        return None
+    with open(caminho, "rb") as f:
+        return publicar_midia(texto, "video", f.read())
+
+
 if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "conferir"
     if acao == "trocar-codigo":
@@ -163,5 +252,15 @@ if __name__ == "__main__":
         publicar(os.environ.get("TEXTO", ""), os.environ.get("LINK", ""))
     elif acao == "link":
         log(link_autorizacao())
+    elif acao == "teste-materia":
+        import json as _j
+        posts = threads.ler_json(os.path.join(PASTA, "estado", "posts-redes.json"), [])
+        p = next(x for x in reversed(posts) if x.get("titulo") and x.get("link") and x.get("tipo") != "reels")
+        import requests as _r
+        capa = _r.get(p["foto"], timeout=60).content if p.get("foto") else None
+        txt = texto_materia(p)
+        log("TEXTO:\n" + txt)
+        if os.environ.get("PUBLICAR") == "sim":
+            publicar_midia(txt, "imagem", capa, p["titulo"]) if capa else publicar(txt, p["link"])
     else:
         conferir()

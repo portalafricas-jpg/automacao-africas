@@ -693,6 +693,11 @@ def publicar_facebook(caminho, texto, token, pagina):
     with open(caminho, "rb") as f:
         r = R.meta("POST", f"{pagina}/videos", token, {"description": texto, "published": "true"},
                    {"source": ("reels.mp4", f, "video/mp4")}, tentativas=1)
+    try:  # LinkedIn da página do Áfricas (16/12/2026): o mesmo Reels; só age se estiver ligado
+        import linkedin_pagina
+        linkedin_pagina.publicar_reels(caminho, texto)
+    except BaseException as e:
+        R.log(f"  LinkedIn (página): {e}")
     return r["id"]
 
 

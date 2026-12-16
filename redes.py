@@ -841,7 +841,21 @@ class ErroMeta(Exception):
 
 
 def meta(metodo, caminho, token, dados=None, arquivos=None, tentativas=2):
-    """Chamada à ferramenta oficial da Meta. Nunca mostra a chave no registro."""
+    """Chamada à ferramenta oficial da Meta. Nunca mostra a chave no registro.
+    Publicação na página do Facebook do Áfricas é copiada igual nas páginas-espelho (espelho.py)."""
+    try:
+        import espelho
+        if espelho.deve_espelhar(metodo, caminho):
+            arquivos = espelho.preparar_arquivos(arquivos)
+            resposta = _meta(metodo, caminho, token, dados, arquivos, tentativas)
+            espelho.replicar(caminho, dados, arquivos, resposta, _meta)
+            return resposta
+    except ImportError:
+        pass
+    return _meta(metodo, caminho, token, dados, arquivos, tentativas)
+
+
+def _meta(metodo, caminho, token, dados=None, arquivos=None, tentativas=2):
     url = API_META + caminho
     for tentativa in range(tentativas):
         try:
@@ -1090,6 +1104,11 @@ def publicar_materia(item, token, pagina, ig, forcar_unica=False):
             threads.publicar_materia(item, textos)
         except Exception as e:
             log(f"  Threads: {e}")
+        try:  # LinkedIn da página do Áfricas (16/12/2026)
+            import linkedin_pagina
+            linkedin_pagina.publicar_materia(item, textos, jpeg(capa).getvalue())
+        except BaseException as e:
+            log(f"  LinkedIn (página): {e}")
         return {"titulo": item["titulo"], "link": item["link"], "ig_media": midia, "ig_link": permalink,
                 "fb_post": fb_post, "prioridade": item.get("prioridade"),
                 "foto": item.get("foto", ""), "categoria": item.get("categoria", ""),
@@ -1126,6 +1145,11 @@ def publicar_materia(item, token, pagina, ig, forcar_unica=False):
         threads.publicar_materia(item, textos)
     except Exception as e:
         log(f"  Threads: {e}")
+    try:  # LinkedIn da página do Áfricas (16/12/2026): capa + texto + link; só age se linkedin-pagina-config.json estiver ligado
+        import linkedin_pagina
+        linkedin_pagina.publicar_materia(item, textos, jpeg(telas[0]).getvalue())
+    except BaseException as e:
+        log(f"  LinkedIn (página): {e}")
     return {"titulo": item["titulo"], "link": item["link"], "ig_media": midia, "ig_link": permalink,
             "fb_post": fb_post, "prioridade": item.get("prioridade"),
             "foto": item.get("foto", ""), "categoria": item.get("categoria", ""),
