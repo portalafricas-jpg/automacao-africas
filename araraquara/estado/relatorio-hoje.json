@@ -1648,10 +1648,34 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Natal sem Fome arrecada mais de 9 toneladas em Araraquara"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Incêndio atinge dez barcos em marina de SP e deixa homem gravemente ferido",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Incêndio em marina de São Paulo capital, sem ligação com Araraquara e região; notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "John Kennedy antecipa férias para voltar ao Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Fluminense não é clube dos quatro grandes de SP nem da região; férias e retorno de atleta sem relação com Araraquara."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Cadela é resgatada sem água e comida em casa com lixo; homem é preso no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Resgate de cadela e prisão de homem no interior de SP, cidade não identificada e sem ligação clara com a região de Araraquara; caso de maus-tratos sem efeito direto aqui."
   }
  ],
  "resumo": {
-  "nota baixa": 81,
+  "nota baixa": 84,
   "na fila": 27,
   "repetida": 71,
   "publicada": 18,
