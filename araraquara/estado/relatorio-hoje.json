@@ -864,13 +864,61 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Prefeitura não tem previsão para hora-aula de 50 min"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Prefeitura não tem previsão para implantação da hora-aula de 50 minutos na Educação Infantil",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Prefeitura não tem previsão para hora-aula de 50 min",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Dobrada abre portas no Estado e na União | Diário do Grande ABC - Notícias e informações",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Título genérico e sem informação útil identificável sobre Dobrada; o resumo não traz o fato. Não há serviço ou decisão com efeito claro para o morador. Sem conteúdo suficiente para publicar."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Uma das revelações da Série A, Wallace tem preparação detalhada",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio é clube fora dos quatro grandes de São Paulo e a notícia é de preparação de jovem defensor, sem relação com Araraquara ou Ferroviária. Fora da régua."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Corinthians paga comissão de ex-treinador e evita risco de rebaixamento",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Corinthians (um dos quatro grandes) mas o assunto é comissão de ex-treinador e transfer bans, pendências administrativas do clube, sem data de jogo, resultado ou contratação. Bastidor sem utilidade"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "A Ferroviária SAF informa que Jorge Macedo encerrou sua passagem pelo clube, onde ocupava o cargo de diretor executivo d",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Jorge Macedo deixa a diretoria executiva da Ferroviária"
   }
  ],
  "resumo": {
-  "nota baixa": 40,
+  "nota baixa": 43,
   "na fila": 11,
-  "repetida": 48,
-  "publicada": 6,
+  "repetida": 50,
+  "publicada": 7,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
