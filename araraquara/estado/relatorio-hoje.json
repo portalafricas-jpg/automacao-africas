@@ -2216,13 +2216,61 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Reforços do Atlético de Cajazeiras (PB), clube de outro estado sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Medicina da Uniara cai para nota 2 no Enamed",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Sexta-feira (18) é dia da Feira Parque em Cena especial de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Feira Parque em Cena especial de Natal na sexta (18): agenda com data, local e evento gratuito/aberto ao público; útil ao leitor de Araraquara. Fonte de Jornal Imparcial, mas o fato é local e "
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Núcleo da Mulher Empresária da ACIT realiza visita técnica à fábrica da Lupo em Araraquara (SP)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Visita técnica de núcleo da ACIT à fábrica da Lupo: evento institucional/corporativo sem informação útil ao morador. Abaixo da régua de entrada."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Paulistão: Ferroviária anuncia saída de diretor executivo",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Saída de diretor executivo da Ferroviária: bastidor e política interna do clube (régua manda nota 0 para política interna de clube). Não é resultado nem jogo; a régua tira esse tipo de notícia"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Paulistão: Ferroviária anuncia saída de diretor executivo",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária anuncia saída de Jorge Macedo"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Sexta-feira (18) é dia da Feira Parque em Cena especial de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Feira Parque em Cena tem edição de Natal na sexta"
   }
  ],
  "resumo": {
-  "nota baixa": 120,
-  "na fila": 37,
-  "repetida": 83,
-  "publicada": 23,
+  "nota baixa": 121,
+  "na fila": 39,
+  "repetida": 84,
+  "publicada": 25,
   "sem foto": 3,
   "recusada pelo redator": 9,
   "recusada": 1,
