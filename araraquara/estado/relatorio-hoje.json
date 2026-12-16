@@ -272,11 +272,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Texto duplicado da previsão de chuva em Ibaté (item 1), com o mesmo título e a mesma máxima de 33°C. Não traz fato novo."
+  },
+  {
+   "hora": "05:33",
+   "titulo": "Chuva à tarde em Matão nesta quarta-feira com máxima de 34°C",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de chuva em Matão para quarta-feira. Já há matéria similar no portal nos últimos 3 dias (previsão de chuva/tempestade em Ibaté e Araraquara), e a notícia é de cidade da região sem efeito dire"
   }
  ],
  "resumo": {
   "nota baixa": 7,
   "na fila": 3,
-  "repetida": 24
+  "repetida": 25
  }
 }
