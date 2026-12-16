@@ -5,7 +5,7 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa-1.jpg",
  "credito_imagem": "Foto de Vitor Vieira",
- "publicar_em": "",
+ "publicar_em": "2026-12-16T20:07:56-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Rozangela Silva",
   "empresa": "Rozangela Silva"
  },
- "pendente": [],
- "origem": "triagem automática 16/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 16/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "16/12/2026 19:37",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa"
 }

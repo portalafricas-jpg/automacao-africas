@@ -333,5 +333,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 12h32 (materias/2026-12-16-rochelle-jordan-lanca-antologia-de-remixes-de-through-the.json)",
   "em": "16/12/2026 12:02"
+ },
+ {
+  "id": "auto-mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 20h07 (materias/2026-12-16-mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa.json)",
+  "em": "16/12/2026 19:37"
  }
 ]
