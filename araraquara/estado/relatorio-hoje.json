@@ -2080,14 +2080,30 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Encantos de Natal em Ibaté tem shows até domingo"
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Araraquarense de 16 anos ganha ouro, prata e bronze no Sul-Americano",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Atleta araraquarense de 16 anos conquista três medalhas no Sul-Americano. Notícia de esporte amador da cidade, com fato novo (ouro, prata e bronze). Porém é a terceira matéria sobre o mesmo Su"
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Araraquarense de 16 anos ganha ouro, prata e bronze no Sul-Americano",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (cuenca, tema None)"
   }
  ],
  "resumo": {
   "nota baixa": 114,
-  "na fila": 34,
+  "na fila": 35,
   "repetida": 78,
   "publicada": 22,
-  "sem foto": 2,
+  "sem foto": 3,
   "recusada pelo redator": 8,
   "recusada": 1,
   "não abriu": 1
