@@ -1464,15 +1464,47 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Rumo abre vagas de eletromecânico e maquinista em Araraquara"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Ferroviária comunica saída do diretor executivo Jorge Macedo",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Palmeiras x Ferroviária na ida da final do Paulistão Feminino: onde assistir ao vivo e horário",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "O que Neymar tem a ver com o futuro de dupla no Santos? Veja",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos é um dos quatro grandes de SP, mas a notícia trata de renovação de contrato do camisa 10 (Neymar), que é bastidor/assunto de contrato sem informação de jogo, resultado ou contratação. P"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "O que Neymar tem a ver com o futuro de dupla no Santos? Veja",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: trata-se de especulação de bastidores sobre renovações do Santos (Everton Cebolinha, Arthur, Neymar e Coutinho), sem fato concreto e sem informação útil ao leitor de Araraquara e região. A r"
   }
  ],
  "resumo": {
   "nota baixa": 72,
-  "na fila": 24,
-  "repetida": 65,
+  "na fila": 25,
+  "repetida": 67,
   "publicada": 16,
   "sem foto": 1,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 4,
   "recusada": 1,
   "não abriu": 1
  }
