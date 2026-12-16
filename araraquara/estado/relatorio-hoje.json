@@ -1880,12 +1880,92 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "1º Circuito Cultural PAC em Matão tem entrada gratuita"
+  },
+  {
+   "hora": "16:32",
+   "titulo": "USP São Carlos - SP abre concurso público para professor doutor na área de química ambiental",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "USP - SP abre concurso público para professor titular no Instituto de Matemática e Estatística",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso da USP (São Paulo capital) sem relação com Araraquara; edital burocrático de vaga única de professor titular, fora da régua."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Cesama realiza manutenção em rede de água no bairro Santa Lúcia nesta quinta-feira, 17",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Manutenção de rede de água em Juiz de Fora (MG), fora da região de governo de Araraquara."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Quase R$ 900 mil: alemão é preso ao tentar levar 949 ninhos de formigas do ES para a Europa",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Prisão de alemão com ninhos de formigas no Espírito Santo; notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Caça da FAB que quebra a barreira do som pousa em SC após testes na Amazônia e pistas alagadas no Brasil",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Caça da FAB pousa em Santa Catarina; notícia nacional sem efeito direto na região."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "PF prende alemão que tentava levar formigas brasileiras avaliadas em R$ 900 mil",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (prisão do alemão com formigas), sem ligação com Araraquara."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Diretor conta qual será a nova capacidade da Vila Belmiro e detalha obra",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Reforma da Vila Belmiro (Santos) sem informação de próximo jogo; bastidor de clube fora da régua."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Corinthians renova patrocínio com o banco BMG; saiba valores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Patrocínio do Corinthians com banco; bastidor financeiro do clube, sem jogo, final ou contratação."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Tradicional Encenação Natalina de Santa Lúcia do Piaí ocorre neste fim de semana",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Encenação natalina em Santa Lúcia do Piaí (RS), fora da região de Araraquara."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Entrevista Exclusiva: Daurio Speranzini, Conselheiro do São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Entrevista com conselheiro do São Paulo; bastidor e política interna do clube, nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 97,
+  "nota baixa": 105,
   "na fila": 32,
-  "repetida": 74,
+  "repetida": 76,
   "publicada": 21,
   "sem foto": 2,
   "recusada pelo redator": 7,
