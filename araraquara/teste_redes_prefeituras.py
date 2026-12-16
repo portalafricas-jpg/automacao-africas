@@ -7,4 +7,4 @@ for f in json.load(open(os.path.join(robo_an.AQUI, "fontes.json"), encoding="utf
         itens = robo_an.ler_instagram(f)
         print(f"\n[{f['nome']}] {len(itens)} posts de foto (vídeos pulados)")
         for i in itens[:3]:
-            print("  ", i["link"], "|", i["titulo"][:90], "|", len(i["ig"]["fotos"]), "foto(s)")
+            print("  ", i["data"], i["link"], "|", i["titulo"][:90], "|", len(i["ig"]["fotos"]), "foto(s)")
