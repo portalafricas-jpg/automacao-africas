@@ -202,11 +202,27 @@ def ig_carrossel(ig, token, urls, legenda):
     return meta("POST", f"{ig}/media_publish", token, {"creation_id": pai})["id"]
 
 
+CHAMATIVA = re.compile(r"urgente|assassin|homic[ií]dio|morto|morta|mata |matou|baleado|esfaque|preso|presa|pris[aã]o|"
+                       r"prende|trag[eé]dia|acidente|capot|colis[aã]o|atropel|inc[eê]ndio|explos|desabamento|"
+                       r"tiroteio|roubo|assalto|sequestr|estupro|feminic", re.I)
+
+
+def chamativa(m):
+    if FALECIMENTO.search(m["titulo"] + " " + m["categoria"]):
+        return False
+    return bool(CHAMATIVA.search(m["titulo"] + " " + m["resumo"]) or norm(m["categoria"]) == "policial")
+
+
 def telas_carrossel(m, capa):
     """Capa (a mesma imagem do post) + TODAS as outras fotos da matéria (ex.: post da Prefeitura com várias
     imagens) + tela final do APP. Só monta carrossel se a matéria tiver 2 ou mais fotos."""
     fotos = [f for f in m.get("fotos", []) if f != capa and proporcao_ok(f)]
     if len(m.get("fotos", [])) < 2 or not fotos:
+        # matéria muito chamativa com uma foto só (urgente, crime, prisão, acidente, tragédia):
+        # capa + tela do APP, para puxar o pedido do link (Washington, 16/12/2026). Falecimento não entra.
+        if chamativa(m):
+            tela = url_tela_app()
+            return [capa, tela] if tela else None
         return None
     telas = [capa] + fotos[:8]
     tela = url_tela_app()
