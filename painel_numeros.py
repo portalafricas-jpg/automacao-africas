@@ -103,6 +103,7 @@ def threads():
                     v = m["values"][-1].get("value")
                 if v is not None:
                     return {"threads": int(v)}
+        print("Threads: sem número na resposta:", json.dumps(d, ensure_ascii=False)[:300])
     except Exception as e:
         print("Threads:", type(e).__name__, str(e)[:120])
     return {}
