@@ -1,7 +1,7 @@
 {
-  "instagram": "ensaio",
-  "stories": "ensaio",
-  "facebook": "ensaio",
-  "portal_cidade": "ensaio",
-  "obs": "16/12/2026: redes do Araraquara News pelo robô (redes_an.py). Modos: desligado, ensaio (monta e mostra, não publica) ou publicar. Passar para publicar só com o sim do Washington, e no mesmo dia desligar o dlvr.it naquela rede."
+  "instagram": "publicar",
+  "stories": "publicar",
+  "facebook": "publicar",
+  "portal_cidade": "publicar",
+  "obs": "16/12/2026 13h55: LIGADO em publicar com o sim do Washington (dlvr.it desligado por ele). Modos: desligado, ensaio ou publicar. A partir da primeira matéria nova no RSS do site depois da ligação."
 }
