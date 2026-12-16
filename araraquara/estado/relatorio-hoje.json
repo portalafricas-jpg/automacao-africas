@@ -2328,10 +2328,26 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Matão faz mutirão contra dengue no Jardim São José"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Câmara dos Deputados aprova novas regras para a produção de suplementos",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia da Câmara dos Deputados (Brasília), sem efeito direto em Araraquara. Fora da linha editorial."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Grêmio tenta atravessar o Santos, e busca acerto com Cebolinha para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio não é um dos quatro grandes de São Paulo; bastidor de contratação de clube gaúcho sem ligação com Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 126,
+  "nota baixa": 128,
   "na fila": 40,
   "repetida": 85,
   "publicada": 26,
