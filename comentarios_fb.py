@@ -52,10 +52,24 @@ def fb(metodo, caminho, token, dados=None):
     return corpo
 
 
+def chave_da_pagina(pid):
+    """Tira a chave da página na hora, pela META_USER_TOKEN (16/12/2026: só ela tem
+    pages_read_user_content e pages_manage_engagement). Sem ela, usa a META_PAGE_TOKEN."""
+    usuario = (os.environ.get("META_USER_TOKEN") or "").strip()
+    if usuario and pid:
+        try:
+            r = fb("GET", pid, usuario, {"fields": "access_token"})
+            if r.get("access_token"):
+                return r["access_token"]
+        except RuntimeError as e:
+            log(f"chave da página {pid} pela META_USER_TOKEN falhou ({e}); usando META_PAGE_TOKEN")
+    return (os.environ.get("META_PAGE_TOKEN") or "").strip()
+
+
 def paginas():
     lista = []
-    tok = (os.environ.get("META_PAGE_TOKEN") or "").strip()
     pid = (os.environ.get("FB_PAGE_ID") or "").strip()
+    tok = chave_da_pagina(pid)
     if tok and pid:
         lista.append(("Áfricas Play", pid, tok))
     try:
