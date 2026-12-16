@@ -1184,11 +1184,43 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Piscinas do Pinheirinho fecham em dias de Natal e Ano Novo"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Chuva intensa deixa creche sem aula e mantém alerta no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Chuva intensa com creche sem aula no interior de SP; sem cidade identificada na região de Araraquara e sem efeito direto claro. Notícia genérica, de baixa utilidade local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Programação de Natal em espaços abertos é cancelada devido à previsão de temporais",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão: cancelamento de programação de Natal em espaços abertos por temporais. Serviço/agenda útil de cidade da região, com informação de impacto ao morador. Possível repetição do comunicado de"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "São Paulo contrata Guanaes para implantar novo modelo e reformular elenco",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: São Paulo (um dos quatro grandes): contratação de técnico é notícia de contratação, nota 6. Não é próximo jogo nem resultado."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Mourinho rebate agente de Endrick e define futuro do ex-Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mourinho e Endrick: fofoca internacional sobre possível saída do Real Madrid, sem ligação com Araraquara e região. Fora da régua."
   }
  ],
  "resumo": {
-  "nota baixa": 60,
-  "na fila": 17,
+  "nota baixa": 62,
+  "na fila": 19,
   "repetida": 56,
   "publicada": 11,
   "sem foto": 1,
