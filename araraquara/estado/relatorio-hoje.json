@@ -2048,13 +2048,45 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Cerimônia de encerramento de 9º anos em São Lourenço, cidade fora da lista da região e sem tragédia, problema ou engajamento; notícia comum de outra cidade. Marcada como REGIÃO-OFICIAL mas não aten"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Confira a programação do Encantos de Natal em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda cultural gratuita de fim de ano em Ibaté (Encantos de Natal). Ibaté está na lista de cidades da região; evento útil com programação para o morador. Entra como agenda, nota 7."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Zeladoria é reforçada em Suzano com ações em 40 pontos na semana",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Zeladoria de Suzano, cidade fora da região de governo de Araraquara e sem efeito direto para o morador. Fora da linha editorial."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "GTA 6 | Como pegar a rara Faca Amaldiçoada",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Dica de jogo (GTA 6, item do jogo). Sem ligação com Araraquara e região; entretenimento fora da linha do portal."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Confira a programação do Encantos de Natal em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Encantos de Natal em Ibaté tem shows até domingo"
   }
  ],
  "resumo": {
-  "nota baixa": 112,
-  "na fila": 33,
+  "nota baixa": 114,
+  "na fila": 34,
   "repetida": 78,
-  "publicada": 21,
+  "publicada": 22,
   "sem foto": 2,
   "recusada pelo redator": 8,
   "recusada": 1,
