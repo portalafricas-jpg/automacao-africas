@@ -456,10 +456,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Notícia nacional/sem ligação direta com Araraquara e região (apreensão de formigas em aeroporto de outro estado, sem vínculo com a cidade). Não é crime na cidade, então não vai para policial; sem e"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Paulistão F Petrobras",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico sem conteúdo (apenas 'Paulistão F Petrobras' e nome da Federação), sem fato ou informação útil. Não há como identificar o jogo, data ou adversário. Além disso, não se trata de Ferro"
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 21,
   "na fila": 4,
   "repetida": 29,
   "publicada": 2,
