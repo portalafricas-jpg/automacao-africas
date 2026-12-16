@@ -544,10 +544,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento não entra pelo robô (regra de falecimentos): nota 0."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Jovem de 16 anos morre após ser esfaqueado por adolescente no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Crime (esfaqueamento com morte) deveria ir para policial, mas o fato ocorreu no 'interior de SP' sem cidade identificada, sem ligação com Araraquara ou região; notícia sem efeito direto aqui. Nota "
   }
  ],
  "resumo": {
-  "nota baixa": 25,
+  "nota baixa": 26,
   "na fila": 5,
   "repetida": 33,
   "publicada": 2,
