@@ -57,6 +57,7 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
 
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 16/12/2026 · TikTok · Conta @africasplay CONECTADA na Produção (conferido pelo robô; vale até 16/12/2027). Mesa pronta para publicar com o sim do Washington. · Washington
 - 16/12/2026 · TikTok/tarefas · Conferência diária da auditoria do TikTok DESLIGADA (aprovado em 11/12). Mesa do TikTok: a ligação antiga do Sandbox era recusada e escondia o botão Conectar; agora o Worker apaga a ligação recusada e a mesa volta a mostrar Conectar (falta ligar a conta na Produção, feito pelo Claude no Chrome do Washington quando conectado). Tarefas agendadas ligadas (painel da manhã, revisão mensal) passam a começar pelas regras fixas ("você faz, Washington autoriza"); a do teste da foto única só pode ser mudada na conversa dela. · Washington
 - 15/12/2026 · Calendário Afro · SUSPENSO por Washington: tarefa de terça desligada, calendario-montar.yml sem agenda, os 7 episódios montados (15 a 21/12) protegidos da limpeza (GUARDAR em limpar_midia.py) · todas as abas.
 - 15/12/2026 · Calendário Afro (tarefa de terça) · Semana 22–28/12 INTERROMPIDA a pedido do Washington (economia): roteiros prontos (aprovado: false), fotos baixadas pelo robô, pesquisa com fontes em calendario/2026-12/pesquisa-22-a-28.md. Faltam fichas, conferência foto × nome, decupagens, PDF, e-mail e painel · Washington.
