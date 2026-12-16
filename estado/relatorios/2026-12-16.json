@@ -1120,5 +1120,71 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Seleção de cursos do IFBA sem recorte racial no texto; não há ligação com a Agenda Preta."
+ },
+ {
+  "hora": "05:03",
+  "fonte": "Busca - samba",
+  "titulo": "Banda Bola de Meia",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiT2NNYlN3UklvM09ndU1Xc2dVN1lxb1Y5YmRQT01LaHZHSEh1TndiZUoyc2pVM18yUFVoWVJzbXMxbTdYY29MbWpBNHR0MzE2TGdhUFhOVVhnSnd3bkU3dlR0R2h0aURBbjB3?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "05:03",
+  "fonte": "Busca - Olodum",
+  "titulo": "Férias escolares abrem oportunidade para crianças e jovens ingressarem na Escola Olodum Campinas",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV2VfdS1OUC1TVXFXRjhoQjk5ZG92Z0ZnNXBaZncxRmpsM3U2V25nbTNLX2xiVWRnbXctbWRFaGhxdmxwa0FKVm9faGFncjRVZG5qNFU2ZEhMNVpHSHVOX1dTclluUlp2Q3FKV0RPaV93NGR4WUNROENvRzZOOXM3QnhXRFAzZXVrcU1pcldwSnpLcDdtWVU1bmw4eE5sMFNvQWt5SHp6NEt1c0RBQ08yd0xzeTNlb2JEcDJENmU3MzI5eGl3SUxYR0laLURzT2Z0U2luakxIVGthMjZqRElZ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Escola Olodum com inscrições na férias: educação e cultura negra ligada ao território, com oportunidade concreta para crianças e jovens."
+ },
+ {
+  "hora": "05:03",
+  "fonte": "Busca - BK'",
+  "titulo": "Sérgio Duarte - CD Portugal - Informações e Estatísticas do Jogador",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90LUxmdk9GUnpycVk4a1BNakc3a0NaTnBtbDhEM2sxYUpESjdBbFVTV0pzMWlEZi16SzdfM0NxRlBnTmVrakRPQ1ROV0hibWZRRkhzQjN3SEwzS0lCUV9HZXBB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Página de estatísticas de jogador de futebol português, sem conteúdo de notícia nem recorte racial."
+ },
+ {
+  "hora": "05:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Fim da 6×1: teto de 42h vale hoje e atinge quem trabalha de segunda a sexta",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEVQdlV0OTMwc25kc3ZwdE92MDRrVHBkSEUtUUtjdWF3N29DanhCSnlHb1J4eE11ZTVSa2ZvdW1ERzN6MC1TQ2g1blhtaV9SbHFoSW92cFNYTDRJNGNLM3ZwWm4yaFdoTGNyOS11d2FRcnRINGNRaVpKeXdFakh4VUd1MDJVN1lRcnBLU1VuR05DeEoyRW9XbHVn?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Política de trabalho que atinge diretamente a população negra, maioria entre os trabalhadores de menor renda; teto de 42h passa a valer hoje."
+ },
+ {
+  "hora": "05:03",
+  "fonte": "Busca - samba",
+  "titulo": "SAMBA IN RIO: Sons & Vozes das Damas do Samba Uma homenagem a todos os sambistas",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0Rwb0haaXZWLVVRb0dQazcxY0RVS3hCWXYxSktwbHBHcXhVZUxENWs1b2p4LUg2RFBwUXIwT0JoaFZuNGFsSVkxbFpxWXVCWi1qUlRDaC1pOEp0aFRJVm1hNy1ITVRZbXB3LVpNOEJvNS1VWUZqSkU2YW1TY3RvdWRscmhRckdLTXMxX2UxYTh4Ni1KRi1hbGZvdW81OUZBODRDeE5UQ3NxcVlJRkJYOHRQck55d0p2MkNrN0YzVQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Homenagem às damas do samba no Rio, com evento de samba e cultura negra; é evento de agenda, sem história individual clara."
+ },
+ {
+  "hora": "05:03",
+  "fonte": "Busca - Literatura negra",
+  "titulo": "Neandertais, ilustradores desempregados pela IA e maquiadora de defunto: confira os destaques da ficção brasileira em 2026",
+  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPU0xES3gyN1lyS0k0dEZtYk9oQzJGd2dXTTZjXzhoT2xMQ2lVZDVRVWh0dEF5UklTdE5JQjIyc20yNzgycW4yVzdNWUZDb2VDRGlFZGl5NzhPX3Z1ZjhzT2J3c0RwSzJPVHVHV1hOX3BlSExYY2pSNXQtMUhBUGZ5aUtPaXdBTlUyUWxjbkdFN3ZFczRlbzl4OUZrNDRHSnFGMWticjdGWHZCeHJ0di1RQmc4R1FZa3dXbTZCWXYxcFJEMGwycEhsN0h1ZTRxX0dsdUFxWHlwRjFPYkZpMmJyMU5mUjJBemFtanBvcEo2WnN4d2dCc1FDaFlvU1hmSmM2bzh3SVNQN1lyNFpvQ1lUMWJlMNIBogJBVV95cUxNdHR6MDFRU3VGN2gtaDRqcTludXlmV2wtdDRiR3YteGRzdGhmcXVSbVkzTlFpODA1UFJBazRGZUpXNVB4T2lINjcxTTFPX3BKQWstVW5xNmlBV0RnbFRvRklxMDh1WkpvUXNYLVJ2Vk82VmdoSWhNa2gwV3dlcmJOVzNlMU5fZjdxZ3Eyc3ZoaFZSSVp5X0dGMnA1VnFSN0tSdW1zNEtWT2RySFQwODdiSUUzY3YzM2dGdW85MTczbmpZU1VWckFyOF9fdGdaT2FaSzJ3VHYwYnlRTkN6czRoWmFHNjJVVDY4Z3VXa1lLQ09pZlh6Y2pkWW8wLXcyellaN1RVQUV0Y2JpNFZmX09tQ0NrNFNnRGJGbThGTmFPZEp5UQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Lista de destaques de ficção brasileira de 2026 sem recorte racial; não é pauta da temática negra."
  }
 ]
