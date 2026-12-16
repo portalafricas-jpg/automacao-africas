@@ -1,10 +1,12 @@
 // "Roupa" do app. Para o Áfricas Play, troca-se só este arquivo.
 export const MARCA = {
   nome: 'Araraquara News',
+  logo: require('./assets/logo-branco.png'),
+  logoProporcao: 943 / 302,
   site: 'https://www.araraquaranews.com.br',
   api: 'https://app-araraquara.africasplay.workers.dev/api',
-  cor: '#D7192A',
-  corEscura: '#A3101E',
+  cor: '#FF0000',
+  corEscura: '#B00000',
   categorias: [
     { id: 'cidade', nome: 'Cidade', icone: '🏙️', chaves: ['cidade', 'cotidiano', 'saude', 'saúde', 'educacao', 'educação', 'emprego', 'tempo', 'brasil', 'mundo', 'geral'] },
     { id: 'politica', nome: 'Política', icone: '🏛️', chaves: ['politica', 'política'] },

@@ -12,8 +12,8 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#FF0000",
+        "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
@@ -22,7 +22,10 @@
     "web": {
       "favicon": "./assets/favicon.png",
       "name": "Araraquara News",
-      "themeColor": "#D7192A"
+      "themeColor": "#FF0000"
+    },
+    "splash": {
+      "backgroundColor": "#FF0000"
     }
   }
 }

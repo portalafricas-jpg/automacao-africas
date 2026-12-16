@@ -129,11 +129,12 @@ function Moldura({ t, escuro, children }) {
   );
 }
 
-function Topo({ ctx, titulo, esquerda, direita }) {
+function Topo({ ctx, titulo, esquerda, direita, logo }) {
   return (
     <View style={{ backgroundColor: COR, paddingHorizontal: 14, paddingVertical: 12, flexDirection: 'row', alignItems: 'center' }}>
       <View style={{ width: 40 }}>{esquerda}</View>
-      <Text style={{ flex: 1, textAlign: 'center', color: '#fff', fontSize: 18, fontWeight: '700' }} numberOfLines={1}>{titulo}</Text>
+      {logo ? <View style={{ flex: 1, alignItems: 'center' }}><Image source={MARCA.logo} accessibilityLabel={titulo} style={{ height: 30, width: 30 * MARCA.logoProporcao }} resizeMode="contain" /></View>
+        : <Text style={{ flex: 1, textAlign: 'center', color: '#fff', fontSize: 18, fontWeight: '700' }} numberOfLines={1}>{titulo}</Text>}
       <View style={{ width: 40, alignItems: 'flex-end' }}>{direita}</View>
     </View>
   );
@@ -156,7 +157,7 @@ function Inicio({ ctx }) {
 
   return (
     <View style={{ flex: 1 }}>
-      <Topo ctx={ctx} titulo={MARCA.nome} esquerda={<BotaoIcone txt="☰" onPress={ctx.abrirMenu} />} direita={<BotaoIcone txt="🔔" onPress={() => ir({ nome: 'avisos' })} />} />
+      <Topo ctx={ctx} logo titulo={MARCA.nome} esquerda={<BotaoIcone txt="☰" onPress={ctx.abrirMenu} />} direita={<BotaoIcone txt="🔔" onPress={() => ir({ nome: 'avisos' })} />} />
       <VideoDoDia ctx={ctx} />
       <ScrollView>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ padding: 10, gap: 8 }}>
