@@ -2096,10 +2096,18 @@
    "categoria": "esporte",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (cuenca, tema None)"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Lembra dele? Andarilho, Thiago Ribeiro assina com clube do Amazonas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de atacante em clube do Amazonas: nenhum vínculo com Araraquara ou região e não é dos quatro grandes de São Paulo. Notícia nacional sem efeito direto aqui, abaixo da régua."
   }
  ],
  "resumo": {
-  "nota baixa": 114,
+  "nota baixa": 115,
   "na fila": 35,
   "repetida": 78,
   "publicada": 22,
