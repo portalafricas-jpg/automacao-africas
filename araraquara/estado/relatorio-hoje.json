@@ -2160,15 +2160,55 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Medicina da Uniara cai para nota 2 no Enamed"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Palmeiras x Ferroviária hoje às 20h30: horário e onde assistir à final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Palmeiras x Ferroviária: final do Paulistão Feminino começa nesta quarta; veja onde assistir ao vivo",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Palmeiras x Ferroviária: onde assistir ao vivo, escalações e horário da final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Dono de marina que pegou fogo em Caraguatatuba sofre queimaduras em 80% do corpo; nove barcos foram destruídos",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Incêndio em marina em Caraguatatuba: cidade fora da região de governo de Araraquara e sem ligação com Araraquara. Não é tragédia de cidade vizinha de Araraquara nem efeito direto para o morador daq"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "São Paulo pode começar 2027 com apenas um zagueiro apto a jogar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre o São Paulo Futebol Clube (time da capital paulista), sem ligação com Araraquara e região. Pelas regras da linha editorial, esporte dos quatro grandes de São Paulo só entra quando é próx"
   }
  ],
  "resumo": {
-  "nota baixa": 117,
+  "nota baixa": 118,
   "na fila": 37,
-  "repetida": 80,
+  "repetida": 83,
   "publicada": 23,
   "sem foto": 3,
-  "recusada pelo redator": 8,
+  "recusada pelo redator": 9,
   "recusada": 1,
   "não abriu": 1
  }
