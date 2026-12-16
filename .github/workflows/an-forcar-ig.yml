@@ -1,0 +1,40 @@
+name: Araraquara News - pôr posts do Instagram na fila (aprovados pelo Washington)
+
+on:
+  workflow_dispatch:
+    inputs:
+      posts:
+        description: "LINK=categoria separados por espaço"
+        required: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: robo-araraquara
+  cancel-in-progress: false
+
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q trafilatura googlenewsdecoder pillow
+      - name: Pôr na fila
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          POSTS: ${{ inputs.posts }}
+        run: python araraquara/forcar_ig.py $POSTS
+      - name: Salvar e acionar o robô
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "robo-araraquara"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add araraquara/estado/fila.json
+          git diff --cached --quiet || git commit -m "Araraquara News: posts do Instagram na fila"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 5; done
+          gh workflow run araraquara.yml --ref main
