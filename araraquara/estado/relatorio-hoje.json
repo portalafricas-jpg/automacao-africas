@@ -1136,13 +1136,61 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "STF mantém em vigor a escala 5x2 a partir de hoje"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "COMUNICADO Funcionamento das piscinas do Parque do Pinheirinho",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Comunicado da Prefeitura de Araraquara [SEMPRE] sobre funcionamento das piscinas do Parque do Pinheirinho durante festas de fim de ano: serviço útil com efeito direto para o morador."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Atleta de Araraquara conquista três medalhas no Sul-Americano Sub-18",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Atleta de Araraquara com três medalhas no Sul-Americano Sub-18: esporte amador da cidade, com conquista relevante. Pode ser repetida de 'Atleta de Araraquara brilha no Sul-Americano de Atletis"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Chuva intensa deixa creche sem aula e mantém alerta no interior de SP",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Chuva intensa deixa creche sem aula no interior de SP: fato genérico, sem cidade definida na região de Araraquara e sem efeito direto claro. Abaixo da régua."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Conselho do Fluminense aprova novos uniformes para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense não é dos quatro grandes de São Paulo e uniforme de 2027 não tem ligação com Araraquara."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Natal de Matão: música, fé e tradição em uma noite de muita emoção!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Natal de Matão com programação na Casa da Cultura: material é mais release/cobertura de evento já ocorrido (terça, 15/12) sem informação útil de serviço. Pelo perfil de release sem utilidade, "
+  },
+  {
+   "hora": "12:03",
+   "titulo": "COMUNICADO Funcionamento das piscinas do Parque do Pinheirinho",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Piscinas do Pinheirinho fecham em dias de Natal e Ano Novo"
   }
  ],
  "resumo": {
-  "nota baixa": 58,
-  "na fila": 14,
+  "nota baixa": 60,
+  "na fila": 17,
   "repetida": 56,
-  "publicada": 10,
+  "publicada": 11,
   "sem foto": 1,
   "recusada pelo redator": 2,
   "recusada": 1
