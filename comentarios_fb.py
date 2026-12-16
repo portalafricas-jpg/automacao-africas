@@ -139,12 +139,15 @@ def main():
     for nome, pid, token in paginas():
         try:
             posts = fb("GET", f"{pid}/posts", token, {"since": desde, "limit": 50,
-                                                      "fields": "id,message,permalink_url"}).get("data", [])
+                                                      "fields": "id,message,permalink_url,comments.summary(true).limit(0)"}).get("data", [])
         except RuntimeError as e:
             log(f"{nome}: não leu os posts ({e})")
             continue
-        log(f"{nome}: {len(posts)} posts nos últimos 3 dias")
+        total = sum(((p.get("comments") or {}).get("summary") or {}).get("total_count", 0) for p in posts)
+        log(f"{nome}: {len(posts)} posts nos últimos 3 dias, {total} comentários no total")
         for p in posts:
+            if not ((p.get("comments") or {}).get("summary") or {}).get("total_count"):
+                continue
             try:
                 coms = fb("GET", f"{p['id']}/comments", token, {
                     "filter": "toplevel", "limit": 50,
