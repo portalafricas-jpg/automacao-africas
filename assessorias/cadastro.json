@@ -551,8 +551,10 @@
   },
   {
    "email": "imprensa@gruposummus.com.br",
-   "nome": "Cristiane Del Gaudio",
-   "apelidos": [],
+   "nome": "Grupo Editorial Summus",
+   "apelidos": [
+    "Cristiane Del Gaudio"
+   ],
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gruposummus.com.br",
@@ -570,9 +572,14 @@
      "link": "https://www.africas.com.br/coluna/livro-feminismos-negros-e-mulherismo-africana-e-o-titulo-do-5-volume",
      "titulo": "Livro: Feminismos negros e mulherismo africana é o título do 5º volume",
      "quando": "2026-07-29T17:34:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/coluna/livro-feminismos-negros-e-mulherismo-africana-e-o-titulo-do-5-volume",
+     "titulo": "Livro: Feminismos negros e mulherismo africana é o título do 5º volume",
+     "quando": "2026-12-17T12:22:21+00:00"
     }
    ],
-   "ultima_materia": "2026-07-29T17:34:00-03:00",
+   "ultima_materia": "2026-12-17T12:22:21+00:00",
    "ativo_desde": "2026-12-13T13:38:05+00:00"
   },
   {
