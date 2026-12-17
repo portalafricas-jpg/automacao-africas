@@ -180,6 +180,28 @@ const Vidro = ({ t, style, children }) => (Platform.OS === 'web'
   : <BlurView intensity={60} tint={t.escuro ? 'dark' : 'light'} style={[style, { overflow: 'hidden' }]}>{children}</BlurView>);
 
 // ---------- Abertura (onboarding) ----------
+// Texto com palavras-chave em destaque: o que vem entre ** ** sai em negrito na cor da marca.
+const Destaque = ({ txt, t, centro = true }) => (
+  <Text style={{ color: t.fraco, fontSize: centro ? 16 : 15, lineHeight: centro ? 23 : 20, textAlign: centro ? 'center' : 'left', marginTop: centro ? 10 : 0 }}>
+    {txt.split('**').map((p, i) => (i % 2 ? <Text key={i} style={{ color: COR, fontWeight: '800' }}>{p}</Text> : p))}
+  </Text>
+);
+// Vantagens com o "V" marcando uma a uma (entram em sequência).
+function Vantagens({ itens, t }) {
+  return (
+    <View style={{ marginTop: 16, gap: 10, alignSelf: 'center', maxWidth: 380, width: '100%' }}>
+      {itens.map((x, i) => (
+        <Entrar key={x} atraso={250 + i * 280}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: t.cartao, borderRadius: 14, paddingVertical: 10, paddingHorizontal: 12 }}>
+            <View style={{ width: 26, height: 26, borderRadius: 8, backgroundColor: COR, alignItems: 'center', justifyContent: 'center' }}><Ico n="checkmark" s={18} c="#fff" /></View>
+            <View style={{ flex: 1 }}><Destaque txt={x} t={t} centro={false} /></View>
+          </View>
+        </Entrar>
+      ))}
+    </View>
+  );
+}
+
 function Abertura({ ctx }) {
   const { t } = ctx;
   const { width } = useWindowDimensions();
@@ -192,7 +214,7 @@ function Abertura({ ctx }) {
   const fim = () => ctx.concluirAbertura();
   const pagina = (filho) => <View style={{ flex: 1, paddingHorizontal: 26 }}>{filho}</View>;
   const Foto = ({ src, children, topo }) => (
-    <View style={{ marginHorizontal: -26, height: 360, marginBottom: 18 }}>
+    <View style={{ marginHorizontal: -26, height: 330, marginBottom: 14 }}>
       <Image source={src} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" />
       <LinearGradient colors={['rgba(0,0,0,0)', t.fundo]} locations={[0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
       {topo && <View style={{ position: 'absolute', right: 18, top: 62 }}>{topo}</View>}
@@ -256,25 +278,29 @@ function Abertura({ ctx }) {
           <Texto>Notícias da cidade e da região, horários de ônibus e o que importa em Araraquara, tudo num só lugar.</Texto>
         </>),
         pagina(<>
-          <View style={{ marginHorizontal: -26, height: 420, marginBottom: 14 }}>
-            <Image source={F.onibus} style={{ position: 'absolute', width: '100%', height: 300 }} resizeMode="cover" />
+          <View style={{ marginHorizontal: -26, height: 390, marginBottom: 10 }}>
+            <Image source={F.onibus} style={{ position: 'absolute', width: '100%', height: 280 }} resizeMode="cover" />
             <LinearGradient colors={['rgba(0,0,0,0.05)', 'rgba(0,0,0,0.35)', t.fundo]} locations={[0, 0.45, 0.72]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
             <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0 }}><Celular /></View>
           </View>
-          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>EXCLUSIVO</Text>
-          <Titulo>Horário na palma da mão</Titulo>
-          <Texto>Não perca mais seu ônibus. Veja quanto falta para passar no seu ponto, salve suas linhas e receba aviso quando o horário mudar.</Texto>
+          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>NOVIDADE</Text>
+          <Titulo>Nunca mais perca o ônibus</Titulo>
+          <Destaque t={t} txt="O horário da sua linha em **um toque**. **Sem cadastro**, sem senha, sem complicação." />
+          <Vantagens t={t} itens={['Veja **quanto falta** para passar no seu ponto', 'Suas linhas salvas: **abriu, já aparece**', '**Aviso** quando o horário mudar']} />
         </>),
         pagina(<>
           <Foto src={F.urgente}><Mini ic="flash-outline" a="Urgente" b="Você é o primeiro a saber" /></Foto>
-          <Titulo>O que importa, primeiro</Titulo>
-          <Texto>Quando algo importante acontece em Araraquara, aparece no alto da tela. E todo dia tem o vídeo do dia para você ficar por dentro.</Texto>
+          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>URGENTE</Text>
+          <Titulo>Aconteceu? Você sabe na hora</Titulo>
+          <Destaque t={t} txt="**Acidente**, **ocorrência policial**, **falta de água**: o alerta aparece no alto da tela." />
+          <Vantagens t={t} itens={['**Alerta de urgência** de Araraquara e região', 'Notícias da cidade **o dia todo**', '**Vídeo do dia** para ficar por dentro']} />
         </>),
         ...EX.map((p) => pagina(<>
-          {p.cartao === 'aoVivo' ? <Foto src={F[p.foto]} topo={<CartaoAoVivo p={p} />} /> : <Foto src={F[p.foto]}><CartaoAgenda t={t} /></Foto>}
+          {p.cartao === 'aoVivo' ? <Foto src={F[p.foto]}><View style={{ alignSelf: 'center', marginBottom: 6 }}><CartaoAoVivo p={p} /></View></Foto> : <Foto src={F[p.foto]}><CartaoAgenda t={t} /></Foto>}
           <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>{p.selo}</Text>
           <Titulo>{p.titulo}</Titulo>
-          <Texto>{p.texto}</Texto>
+          <Destaque t={t} txt={p.texto} />
+          {!!p.vantagens && <Vantagens t={t} itens={p.vantagens} />}
         </>)),
         pagina(<View style={{ flex: 1, marginHorizontal: -14, paddingTop: 50 }}><MonteHome ctx={ctx} embutido aoSalvar={fim} /></View>),
       ][pag]}</View>
