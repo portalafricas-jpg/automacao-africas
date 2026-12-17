@@ -1680,13 +1680,141 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Matão faz Dia D da Saúde com testes, vacinas e Papanicolau"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Matão faz Dia D da Saúde com testes, vacinas e Papanicolau",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sesc Araraquara antecipa renovação da credencial para o verão",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Renovação de credencial do Sesc: informação de uso restrito a quem tem a credencial, pouco útil para o geral; nota baixa. Sesc exige citar @sescararaquara se publicado."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Ministério da Fazenda defende limitar verbas indenizatórias a 20% do teto",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Decisão do Ministério da Fazenda em Brasília, nacional sem efeito direto em Araraquara; Câmara dos Deputados/governo federal fora da régua."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Um ano de gratidão e novas histórias por vir",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Texto de reflexão/opinião sem informação útil; release genérico."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Fé e tradição marcam festa de São Sebastião",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Festa religiosa sem data, local ou informação útil clara; baixo valor jornalístico para o morador."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Prefeitura lança programa Saúde nos Bairros para ampliar o acesso aos serviços e incentivar a prevenção",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Programa da Prefeitura (saúde, acesso a serviços e prevenção) com efeito direto no morador; serviço útil. Verificar se é de Araraquara ou de outra cidade antes de publicar."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Execuções em praça pública",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Título ambíguo e sem contexto claro; não é fato local identificável. Pouca informação útil; manter baixa nota pelo risco de sensacionalismo."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Dojo Sensei Marcelo Sobrinho celebra premiação ‘Melhores do Ano 2026’",
+   "fonte": "Busca Matão",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Premiação de academia de artes marciais sem ligação com a linha editorial; release sem interesse geral."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Palmeiras ganha concorrentes europeus na disputa por Danilo, do Botafogo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mercado de transferências do Palmeiras/Botafogo: bastidor de contratação ainda sem negócio fechado; não é próximo jogo, resultado ou contratação concluída."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "O valor humano em tempos de inteligência artificial",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Texto de opinião/reflexão genérica sem fato local."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "IFSP conquista 1º lugar em projeto com parceria com o Hospital de Amor",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Premiação de projeto do IFSP em parceria com hospital; é institucional, sem efeito direto para o morador da região; não entra como edital ou divulgação acadêmica."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sábado é dia de plantio do ‘Grupo Matão + Verde’",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Ação de plantio comunitária em Matão, com data e evento aberto; útil como agenda, mas de cidade da região sem serviço essencial; nota moderada."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Falecimento de Manasses Luiz da Silva, aos 51 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: não entra pelo robô (funerárias cadastram direto)."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Volei Adaptado: Matão tem três equipes campeãs",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Conquista esportiva adaptada em Matão; interesse local pontual, sem data ou serviço para o leitor; nota baixa."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Relembre a última vez que Neymar jogou a Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Conteúdo de arquivo sobre Neymar e Libertadores; notícia velha, sem fato novo relevante; a menção ao Peixe no torneio é contexto fraco. Nota baixa."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Prefeitura lança programa Saúde nos Bairros para ampliar o acesso aos serviços e incentivar a prevenção",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão lança programa Saúde nos Bairros com atendimento"
   }
  ],
  "resumo": {
-  "na fila": 41,
-  "nota baixa": 81,
-  "repetida": 47,
-  "publicada": 18,
+  "na fila": 42,
+  "nota baixa": 94,
+  "repetida": 48,
+  "publicada": 19,
   "recusada pelo redator": 14,
   "sem foto": 4,
   "não abriu": 5
