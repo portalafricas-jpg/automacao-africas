@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81MFRZUVkwYWxMcHlOSC0xVlZweUFKaFFWQjhFZDFHUzNJYW5TdGVBbjBtRmF5Q1BlZG9EUHVPb3MtbzdWd3FSeVZNLXNJUHVoelpJVzdPR19Ua3ZlUEttQjhJdURGbEZyX01uYmljVGM0a3B1?oc=5",
-  "titulo_original": "Mostra Pitanga reúne 37 filmes gratuitos no CCBB São Paulo",
-  "descricao": "Mostra Pitanga reúne 37 filmes gratuitos no CCBB São Paulo    Culturadoria",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - ator negro",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Mostra de cinema Pitanga com 37 filmes gratuitos no CCBB SP; mostra de cinema negro com acesso gratuito, lançamento de obras de cultura negra.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": false,
-  "artista": "",
-  "pilar": "base",
-  "data_original": "2026-12-16T22:28:08+00:00",
-  "criado_em": "2026-12-16T22:48:03.689263+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSGd6UDlDNUwtZFB0aHR3Vk16eHY4dFdYc2xFbEo3SDMzTkJ0MHJIaGY0blhxeDF2S1g3UmpWZ3pTMlV6QklvLWQtVF9ZMExhQVM4Q1hJTzdUZmpxRmkwam9zRWtCc1ZEUGpWMC04a2Y0SjhMVWR2SnZyd3dnUXBmdmRMTnNqaG01czQzVlBsWmFfT1l0c1p4SG5nX3g2OTZJRmpVd1cyUU9QdlpwQUVobTVET01NdVVfTWtpSUtpRUZ5TUpFWktpVG1MYXZjTEhESzRmcEdYaThwOFBhNDN1aEc5Q040cXJOaGRacHFhdmJCdlgydTZVek9QZmFVR2JCSGllVTJIbjRBVDQ?oc=5",
   "titulo_original": "DJ diz ter sofrido racismo durante inspeção no aeroporto de Porto Alegre; polícia investiga",
   "descricao": "DJ diz ter sofrido racismo durante inspeção no aeroporto de Porto Alegre; polícia investiga    GZH",
@@ -173,6 +151,28 @@
   "pilar": "justica",
   "data_original": "2026-12-17T01:07:00+00:00",
   "criado_em": "2026-12-17T02:02:36.851581+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUtDM251ZTBxeW5wdTRTTFJEZDY4T2h1REZKa1Z0elJfaENya0pWUno0QzY0UlBNOU5iTEE4RXNDRnlLTnR0dnAxY2hzUlk1WGZJdjJqcXpFWFpsNS1kN3ctM2ZJLUF6anNCU2JZU0MtRXNhX3hCbURVTDBkOEtrbFhQaVhWajg?oc=5",
+  "titulo_original": "Dona Onete: Meu Coração Neste Pedacinho Aqui em Maranhão",
+  "descricao": "Dona Onete: Meu Coração Neste Pedacinho Aqui em Maranhão    AdoroCinema",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Dona Onete",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Documentário sobre a trajetória de Dona Onete, cantora negra paraense, lançado por Dira Paes; lançamento de obra de artista negra e trajetória de pessoa negra.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Dona Onete",
+  "pilar": "gente_historia",
+  "data_original": "2026-12-17T00:46:36+00:00",
+  "criado_em": "2026-12-17T02:32:37.897630+00:00",
   "valido_ate": ""
  }
 ]
