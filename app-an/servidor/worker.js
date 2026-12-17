@@ -283,6 +283,8 @@ export default {
       if (res) return res;
       let extra = {};
       try { extra = await (await env.ASSETS.fetch(new Request(url.origin + '/conteudo.json'))).json(); } catch (e) {}
+      // ônibus: tabela oficial da NovoCard (public/onibus.json, montada pelo robô app-an-onibus-ler.yml)
+      try { const o = await (await env.ASSETS.fetch(new Request(url.origin + '/onibus.json'))).json(); if (o && o.linhas && o.linhas.length) extra.onibus = { avisos: [...(o.avisos || []), ...((extra.onibus || {}).avisos || []).filter(() => !(extra.onibus || {}).exemplo)], linhas: o.linhas, fonte: o.fonte }; } catch (e) {}
       let clima = null; try { clima = await tempo(); } catch (e) {}
       let lista = [], erro = null;
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }

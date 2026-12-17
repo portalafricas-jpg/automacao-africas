@@ -1,12 +1,14 @@
 name: App AN - ler horários da NovoCard
 # Fase 4 (Ônibus): baixa as páginas públicas de linhas e horários da NovoCard (novocardararaquara.com.br)
-# e grava o HTML em app-an/estado/novocard/ para montar a tabela real das linhas. Só leitura, com pausa entre páginas.
+# grava o HTML em app-an/estado/novocard/ e monta a tabela do app (app-an/public/onibus.json, servidor/montar_onibus.py).
+# Só leitura, com pausa entre páginas. Roda toda segunda às 6h de Brasília para pegar mudança de horário.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 9 * * 1'
   push:
     branches: [main]
-    paths: ['.github/workflows/app-an-onibus-ler.yml']
-# v2: baixa cada linha pelo formulário
+    paths: ['.github/workflows/app-an-onibus-ler.yml', 'app-an/servidor/montar_onibus.py']
 permissions:
   contents: write
 jobs:
@@ -38,8 +40,10 @@ jobs:
               baixar(base + 'linhas_horarios.php', f'linha-{v}.html', urllib.parse.urlencode({'linha': v}).encode()); time.sleep(1.5)
           json.dump([{'id': v, 'nome': n.strip()} for v, n in ops], open(f'{dst}/linhas.json', 'w'), ensure_ascii=False, indent=1)
           PY
+      - name: Montar a tabela do app
+        run: python3 app-an/servidor/montar_onibus.py
       - name: Gravar
         run: |
           git config user.name "robo-africas"; git config user.email "robo@africas.com.br"
-          git add app-an/estado/novocard && git commit -qm "App AN: páginas da NovoCard" || exit 0
+          git add app-an/estado/novocard app-an/public/onibus.json && git commit -qm "App AN: horários da NovoCard" || exit 0
           for i in 1 2 3 4 5; do git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break; sleep 5; done

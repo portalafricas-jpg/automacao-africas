@@ -95,10 +95,38 @@ function blocosTexto(html) {
 }
 const minutosLeitura = (ps) => Math.max(1, Math.round(ps.join(' ').split(/\s+/).length / 200));
 const mins = (h) => { const [a, b] = h.split(':').map(Number); return a * 60 + b; };
-function tabelaDoDia(l) { const d = new Date().getDay(); return d === 0 ? l.domingo || [] : d === 6 ? l.sabado || [] : l.util || []; }
+// Ônibus (tabela oficial da NovoCard). A madrugada (00h a 03h59) conta como fim do dia de serviço anterior.
+const NOMES_DIA = { util: 'Dias úteis', sabado: 'Sábado', domingo: 'Domingo e feriado' };
+const diaServico = () => { const d = new Date(Date.now() - 4 * 3600000).getDay(); return d === 0 ? 'domingo' : d === 6 ? 'sabado' : 'util'; };
+const minS = (h) => { const m = mins(h); return m < 240 ? m + 1440 : m; };
+const agoraS = () => { const a = new Date(); const m = a.getHours() * 60 + a.getMinutes(); return m < 240 ? m + 1440 : m; };
+const destino = (sentido) => { const p = sentido.split(' / '); return p.length > 1 ? p.slice(1).join(' / ') : sentido; };
+const origem = (sentido) => sentido.split(' / ')[0];
+function proximasDe(s, n = 3) { const m = agoraS(); return (s.horas || []).filter((x) => minS(x.h) >= m).slice(0, n).map((x) => ({ ...x, falta: minS(x.h) - m })); }
+// próxima saída de cada sentido de hoje, a mais próxima primeiro
 function proximos(l, n = 4) {
-  const a = new Date(); const m = a.getHours() * 60 + a.getMinutes();
-  return tabelaDoDia(l).filter((h) => mins(h) >= m).slice(0, n).map((h) => ({ h, falta: mins(h) - m }));
+  return (l[diaServico()] || []).map((s) => ({ sentido: s.sentido, p: proximasDe(s, 1)[0] })).filter((x) => x.p).sort((a, b) => a.p.falta - b.p.falta).slice(0, n);
+}
+const PALAVRAS_FRACAS = new Set(['via', 'terminal', 'centro', 'av', 'avenida', 'tci', 'de', 'da', 'do', 'das', 'dos', 'jd', 'jardim', 'sao', 'paulo', 'portugal', 'atende']);
+const palavras = (t) => new Set(semAcento(t).split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !PALAVRAS_FRACAS.has(w)));
+const parecido = (a, b) => { const A = palavras(a); const B = palavras(b); if (!A.size || !B.size) return 0; let c = 0; A.forEach((w) => { if (B.has(w)) c++; }); return c / Math.max(A.size, B.size); };
+// itinerário do sentido: compara a origem e o destino dos nomes
+function itinerarioDe(l, sentido) {
+  let melhor = null; let nota = 0.34;
+  (l.itinerario || []).forEach((it) => {
+    const v = parecido(origem(sentido), origem(it.sentido)) * 2 + parecido(destino(sentido), destino(it.sentido));
+    if (v > nota) { nota = v; melhor = it; }
+  });
+  if (!melhor && (l.itinerario || []).length === 1 && (l[diaServico()] || []).length <= 1) melhor = l.itinerario[0];
+  return melhor;
+}
+// duração da viagem pela tabela: saída de volta mais próxima depois de cada ida (mediana, entre 8 e 80 min); sem volta, 30 min
+function duracaoDe(l, dia, s) {
+  const volta = (l[dia] || []).filter((x) => x !== s).map((x) => ({ x, v: parecido(origem(x.sentido), destino(s.sentido)) })).sort((a, b) => b.v - a.v)[0];
+  if (!volta || volta.v < 0.34) return 30;
+  const vs = volta.x.horas.map((h) => minS(h.h));
+  const d = s.horas.map((h) => { const t = minS(h.h); const r = vs.find((v) => v > t); return r ? r - t : 0; }).filter((x) => x >= 8 && x <= 80).sort((a, b) => a - b);
+  return d.length ? d[Math.floor(d.length / 2)] : 30;
 }
 const fmtFalta = (f) => (f < 60 ? `em ${f} min` : `em ${Math.floor(f / 60)} h ${String(f % 60).padStart(2, '0')}`);
 async function guardar(k, v) { try { await AsyncStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
@@ -178,6 +206,7 @@ export default function App() {
   if (tela.nome === 'materia') conteudo = <Materia key={tela.n.id} ctx={ctx} n={tela.n} />;
   else if (tela.nome === 'monte') conteudo = <MonteHome ctx={ctx} />;
   else if (tela.nome === 'onibus') conteudo = <Onibus ctx={ctx} />;
+  else if (tela.nome === 'linha') conteudo = <PaginaLinha key={tela.id} ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'avisos') conteudo = <Avisos ctx={ctx} />;
   else if (tela.nome === 'categoria') conteudo = <Categoria ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} id={tela.id} />;
@@ -509,12 +538,13 @@ function Bento({ ctx }) {
   const linha = onibus.linhas.find((l) => favoritas.includes(l.id));
   const p = linha ? proximos(linha, 1)[0] : null;
   return (
-    <Entrar><Pressable onPress={() => ir({ nome: 'onibus' })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: t.cartao, borderRadius: 18, padding: 10, marginHorizontal: 10, marginTop: 14 }}>
+    <Entrar><Pressable onPress={() => ir(linha ? { nome: 'linha', id: linha.id } : { nome: 'onibus' })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: t.cartao, borderRadius: 18, padding: 10, marginHorizontal: 10, marginTop: 14 }}>
       <LinearGradient colors={[COR, MARCA.corEscura]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ width: 96, height: 74, borderRadius: 12, alignItems: 'center', justifyContent: 'center' }}><Ico n="bus-outline" s={34} c="#fff" /></LinearGradient>
       <View style={{ flex: 1 }}>
         {linha ? <>
-          <Text style={{ color: t.texto, fontSize: 18, fontWeight: '800' }}>{p ? `Linha ${linha.numero} ${fmtFalta(p.falta)}` : `Linha ${linha.numero}: sem saídas hoje`}</Text>
-          <Text style={{ color: t.fraco }} numberOfLines={1}>{linha.nome}{p ? ` · ${p.h}` : ''}</Text>
+          <Text style={{ color: t.fraco, fontSize: 12 }} numberOfLines={1}>{linha.nome}</Text>
+          <Text style={{ color: t.texto, fontSize: 18, fontWeight: '800' }}>{p ? `${p.p.h} · ${fmtFalta(p.p.falta)}` : 'Sem mais saídas hoje'}</Text>
+          {p && <Text style={{ color: t.fraco }} numberOfLines={1}>Saída para {destino(p.sentido)}</Text>}
         </> : <>
           <Text style={{ color: t.texto, fontSize: 16, fontWeight: '700' }}>Meu ônibus</Text>
           <Text style={{ color: t.fraco }}>Toque para escolher sua linha</Text>
@@ -1304,12 +1334,28 @@ const Chave = ({ on, onPress }) => (
 );
 
 // ---------- Ônibus ----------
+// Abas com risquinho vermelho embaixo (padrão do Áfricas), sem pílula.
+function AbasRisco({ ctx, itens, atual, escolher }) {
+  const { t } = ctx;
+  return (
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 18 }} style={{ borderBottomWidth: 1, borderBottomColor: t.linha }}>
+      {itens.map(([id, nome]) => (
+        <Pressable key={id} onPress={() => escolher(id)} accessibilityRole="tab" accessibilityState={{ selected: id === atual }} style={{ paddingTop: 10, paddingBottom: 8, maxWidth: 230 }}>
+          <Text style={{ color: id === atual ? t.texto : t.fraco, fontWeight: id === atual ? '800' : '600' }} numberOfLines={1}>{nome}</Text>
+          <View style={{ height: 3, borderRadius: 2, marginTop: 7, backgroundColor: id === atual ? COR : 'transparent' }} />
+        </Pressable>
+      ))}
+    </ScrollView>
+  );
+}
+
 function Onibus({ ctx }) {
   const { t, onibus, favoritas, noticias } = ctx;
   const [busca, setBusca] = useState('');
-  const [aberta, setAberta] = useState(null);
-  const b = semAcento(busca);
-  const linhas = onibus.linhas.filter((l) => !b || semAcento(`${l.numero} ${l.nome} ${(l.bairros || []).join(' ')}`).includes(b));
+  const b = semAcento(busca).trim();
+  // busca por nome da linha, sentido ou rua do itinerário
+  const acha = (l) => !b || semAcento(`${l.nome} ${[...l.util, ...l.sabado, ...l.domingo].map((s) => s.sentido).join(' ')} ${(l.itinerario || []).map((i) => i.ruas.join(' ')).join(' ')}`).includes(b);
+  const linhas = onibus.linhas.filter(acha);
   const favs = linhas.filter((l) => favoritas.includes(l.id));
   const resto = linhas.filter((l) => !favoritas.includes(l.id));
   const transito = noticias.filter((n) => /[ôo]nibus|tr[âa]nsito|interdi|obra/i.test(n.titulo)).slice(0, 3);
@@ -1320,57 +1366,160 @@ function Onibus({ ctx }) {
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: t.cartao, margin: 10, borderRadius: 24, paddingHorizontal: 14 }}>
           <Ico n="search-outline" s={18} c={t.fraco} />
-          <TextInput value={busca} onChangeText={setBusca} placeholder="Buscar linha ou bairro" placeholderTextColor={t.fraco} style={{ flex: 1, color: t.texto, paddingVertical: 11, fontSize: 15 }} />
+          <TextInput value={busca} onChangeText={setBusca} placeholder="Buscar linha, bairro ou rua" placeholderTextColor={t.fraco} style={{ flex: 1, color: t.texto, paddingVertical: 11, fontSize: 15 }} />
         </View>
-        {onibus.exemplo && <Text style={{ color: t.fraco, marginHorizontal: 14, marginBottom: 6 }}>Horários de exemplo. Os dados da NovoCard entram na próxima etapa.</Text>}
         {(onibus.avisos || []).map((a, i) => (
           <View key={i} style={{ flexDirection: 'row', gap: 8, backgroundColor: '#FFF4E0', marginHorizontal: 10, marginBottom: 8, borderRadius: 16, padding: 12 }}>
             <Ico n="information-circle-outline" s={18} c="#7A4A00" /><Text style={{ color: '#7A4A00', flex: 1 }}>{a}</Text>
           </View>
         ))}
         {!!favs.length && <Cab txt="Favoritas" />}
-        {favs.map((l) => <CartaoLinha key={l.id} ctx={ctx} l={l} fav aberta={aberta === l.id} abrir={() => setAberta(aberta === l.id ? null : l.id)} />)}
-        <Cab txt="Todas as linhas" />
-        {resto.map((l) => <CartaoLinha key={l.id} ctx={ctx} l={l} aberta={aberta === l.id} abrir={() => setAberta(aberta === l.id ? null : l.id)} />)}
-        {!linhas.length && <Text style={{ color: t.fraco, textAlign: 'center', margin: 20 }}>Nenhuma linha encontrada.</Text>}
+        {favs.map((l) => <CartaoLinha key={l.id} ctx={ctx} l={l} fav />)}
+        <Cab txt={b ? `${linhas.length} ${linhas.length === 1 ? 'linha' : 'linhas'}` : 'Todas as linhas'} />
+        {resto.map((l) => <CartaoLinha key={l.id} ctx={ctx} l={l} />)}
+        {!linhas.length && <Text style={{ color: t.fraco, textAlign: 'center', margin: 20 }}>Nenhuma linha passa por aí.</Text>}
+        <Text style={{ color: t.fraco, fontSize: 12, marginHorizontal: 14, marginTop: 6 }}>Horários da tabela oficial da NovoCard. Previsão: pode variar com o trânsito.</Text>
         {!!transito.length && <Secao ctx={ctx} icone="car-outline" titulo="Trânsito" itens={transito} />}
         <Patrocinio ctx={ctx} />
       </ScrollView>
     </View>
   );
 }
-function CartaoLinha({ ctx, l, fav, aberta, abrir }) {
-  const { t, trocaFavorita } = ctx;
-  const ps = proximos(l, 4);
+
+function CartaoLinha({ ctx, l, fav }) {
+  const { t, trocaFavorita, ir } = ctx;
+  const ps = proximos(l, 2);
   return (
-    <Pressable onPress={abrir} style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 18, padding: 14 }}>
+    <Pressable onPress={() => ir({ nome: 'linha', id: l.id })} style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 18, padding: 14 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-        <View style={{ backgroundColor: COR, borderRadius: 10, paddingHorizontal: 9, paddingVertical: 3 }}><Text style={{ color: '#fff', fontWeight: '800' }}>{l.numero}</Text></View>
-        <Text style={{ flex: 1, color: t.texto, fontWeight: '600' }} numberOfLines={2}>{l.nome}</Text>
+        <View style={{ width: 34, height: 34, borderRadius: 10, borderWidth: 1.5, borderColor: COR, alignItems: 'center', justifyContent: 'center' }}><Ico n="bus-outline" s={18} c={COR} /></View>
+        <Text style={{ flex: 1, color: t.texto, fontWeight: '700', fontSize: 15 }} numberOfLines={2}>{l.nome}</Text>
         <Pressable onPress={() => trocaFavorita(l.id)} hitSlop={10} accessibilityLabel={fav ? 'Tirar dos favoritos' : 'Favoritar'}><Ico n={fav ? 'star' : 'star-outline'} s={22} c={fav ? '#E8A317' : t.fraco} /></Pressable>
       </View>
-      {ps.length ? (
-        <View style={{ marginTop: 10 }}>
-          <View style={{ alignSelf: 'flex-start', backgroundColor: t.suave, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 }}>
-            <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontWeight: '700' }}>Próximo {ps[0].h} · {fmtFalta(ps[0].falta)}</Text>
-          </View>
-          <View style={{ flexDirection: 'row', gap: 6, marginTop: 8 }}>
-            {ps.slice(1).map((p) => <View key={p.h} style={{ borderWidth: 1, borderColor: t.linha, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 3 }}><Text style={{ color: t.texto }}>{p.h}</Text></View>)}
-          </View>
+      {ps.length ? ps.map(({ sentido, p }) => (
+        <View key={sentido} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 9 }}>
+          <Ico n="arrow-forward" s={14} c={t.fraco} />
+          <Text style={{ flex: 1, color: t.fraco }} numberOfLines={1}>{destino(sentido)}</Text>
+          <Text style={{ color: t.texto, fontWeight: '800' }}>{p.h}</Text>
+          <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontWeight: '700', minWidth: 74, textAlign: 'right' }}>{fmtFalta(p.falta)}</Text>
         </View>
-      ) : <Text style={{ color: t.fraco, marginTop: 6 }}>Sem mais saídas hoje</Text>}
-      {aberta && (
-        <View style={{ marginTop: 12, borderTopWidth: 1, borderTopColor: t.linha, paddingTop: 10 }}>
-          {[['Dias úteis', l.util], ['Sábado', l.sabado], ['Domingo e feriado', l.domingo]].map(([nome, hs]) => (
-            <View key={nome} style={{ marginBottom: 8 }}>
-              <Text style={{ color: t.texto, fontWeight: '700', marginBottom: 4 }}>{nome}</Text>
-              <Text style={{ color: t.fraco, lineHeight: 20 }}>{(hs || []).join('  ·  ') || 'Não circula'}</Text>
-            </View>
-          ))}
-          <Text style={{ color: t.fraco, fontSize: 12 }}>Horário de saída programado. Pode variar com o trânsito.</Text>
-        </View>
-      )}
+      )) : <Text style={{ color: t.fraco, marginTop: 8 }}>Sem mais saídas hoje</Text>}
     </Pressable>
+  );
+}
+
+function PaginaLinha({ ctx, id }) {
+  const { t, onibus, favoritas, trocaFavorita } = ctx;
+  const l = onibus.linhas.find((x) => x.id === id);
+  const hoje = diaServico();
+  const dias = ['util', 'sabado', 'domingo'].filter((d) => (l && l[d] || []).length);
+  const [dia, setDia] = useState(dias.includes(hoje) ? hoje : dias[0]);
+  const sentidos = (l && l[dia]) || [];
+  const [sel, setSel] = useState(0);
+  const [, setTique] = useState(0);
+  useEffect(() => { const i = setInterval(() => setTique((x) => x + 1), 30000); return () => clearInterval(i); }, []);
+  if (!l) return <View style={{ flex: 1 }}><Topo titulo="Ônibus" esquerda={<Voltar ctx={ctx} />} /><Text style={{ color: t.fraco, margin: 20 }}>Linha não encontrada.</Text></View>;
+  const s = sentidos[Math.min(sel, sentidos.length - 1)];
+  const ehHoje = dia === hoje;
+  const prox = s && ehHoje ? proximasDe(s, 3) : [];
+  const it = s ? itinerarioDe(l, s.sentido) : null;
+  const siglas = Object.entries(l.siglas || {}).filter(([k]) => s && s.horas.some((h) => h.s === k));
+  const fav = favoritas.includes(l.id);
+  const Titulo = ({ txt }) => <Text style={{ color: t.texto, fontWeight: '800', fontSize: 17, marginHorizontal: 14, marginTop: 18, marginBottom: 8 }}>{txt}</Text>;
+  return (
+    <View style={{ flex: 1 }}>
+      <Topo titulo="Ônibus" esquerda={<Voltar ctx={ctx} />} direita={<BotaoIcone n={fav ? 'star' : 'star-outline'} rotulo={fav ? 'Tirar dos favoritos' : 'Favoritar'} onPress={() => trocaFavorita(l.id)} cor={fav ? '#FFD36B' : '#fff'} />} />
+      <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
+        <View style={{ paddingHorizontal: 14, paddingTop: 14 }}>
+          <Text style={{ color: t.texto, fontSize: 22, fontWeight: '800' }}>{l.nome}</Text>
+          {!!l.operadora && <Text style={{ color: t.fraco, marginTop: 4 }}>Operada por {l.operadora}</Text>}
+        </View>
+        <AbasRisco ctx={ctx} itens={dias.map((d) => [d, d === hoje ? `Hoje · ${NOMES_DIA[d]}` : NOMES_DIA[d]])} atual={dia} escolher={(d) => { setDia(d); setSel(0); }} />
+        {sentidos.length > 1 && <AbasRisco ctx={ctx} itens={sentidos.map((x, i) => [i, `Para ${destino(x.sentido)}`])} atual={Math.min(sel, sentidos.length - 1)} escolher={setSel} />}
+        {s && <>
+          <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 12 }}>Saída: {origem(s.sentido)}</Text>
+          {ehHoje && (prox.length ? (
+            <View style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginTop: 10, borderRadius: 18, padding: 14 }}>
+              <Text style={{ color: t.fraco, fontSize: 12, fontWeight: '700' }}>PRÓXIMA SAÍDA</Text>
+              <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10, marginTop: 4 }}>
+                <Text style={{ color: t.texto, fontSize: 34, fontWeight: '800' }}>{prox[0].h}</Text>
+                <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontSize: 17, fontWeight: '700' }}>{fmtFalta(prox[0].falta)}</Text>
+              </View>
+              {!!prox[0].s && <Text style={{ color: t.fraco }}>{l.siglas[prox[0].s] || prox[0].s}</Text>}
+              {prox.length > 1 && <Text style={{ color: t.fraco, marginTop: 6 }}>Depois: {prox.slice(1).map((x) => x.h).join('  ·  ')}</Text>}
+            </View>
+          ) : <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 10 }}>Sem mais saídas hoje neste sentido.</Text>)}
+          {ehHoje && it && <Trajeto ctx={ctx} l={l} s={s} it={it} />}
+          <Titulo txt={`Horários · ${NOMES_DIA[dia]}`} />
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginHorizontal: 12 }}>
+            {s.horas.map((h, i) => {
+              const passou = ehHoje && minS(h.h) < agoraS();
+              const proxima = ehHoje && prox[0] && prox[0].h === h.h && prox[0].s === h.s;
+              return (
+                <View key={i} style={{ flexDirection: 'row', alignItems: 'baseline', gap: 2, borderWidth: 1, borderColor: proxima ? COR : t.linha, backgroundColor: proxima ? t.suave : 'transparent', borderRadius: 10, paddingHorizontal: 9, paddingVertical: 5, opacity: passou ? 0.4 : 1 }}>
+                  <Text style={{ color: t.texto, fontWeight: '700' }}>{h.h}</Text>
+                  {!!h.s && <Text style={{ color: COR, fontSize: 10, fontWeight: '800' }}>{h.s}</Text>}
+                </View>
+              );
+            })}
+          </View>
+          {siglas.map(([k, v]) => <Text key={k} style={{ color: t.fraco, marginHorizontal: 14, marginTop: 8 }}><Text style={{ color: COR, fontWeight: '800' }}>{k}</Text>  {v}</Text>)}
+          {!ehHoje && it && <ListaRuas ctx={ctx} it={it} />}
+        </>}
+        {(l.notas || []).map((n, i) => <Text key={i} style={{ color: t.fraco, marginHorizontal: 14, marginTop: 10 }}>{n}</Text>)}
+        <Text style={{ color: t.fraco, fontSize: 12, marginHorizontal: 14, marginTop: 16 }}>Tabela oficial da NovoCard. A previsão usa os horários da tabela e pode variar com o trânsito.</Text>
+        <Patrocinio ctx={ctx} />
+      </ScrollView>
+    </View>
+  );
+}
+
+// Itinerário com bolinhas por rua. Previsão pela tabela: o ônibus que saiu mais recentemente avança
+// rua a rua no tempo de viagem estimado. Sempre "previsão", nunca posição exata.
+function Trajeto({ ctx, l, s, it }) {
+  const { t } = ctx;
+  const [aberto, setAberto] = useState(false);
+  const dur = duracaoDe(l, diaServico(), s);
+  const m = agoraS();
+  const saiu = [...s.horas].reverse().find((h) => minS(h.h) <= m && m < minS(h.h) + dur);
+  const n = it.ruas.length;
+  const pos = saiu ? Math.min(n - 1, Math.floor(((m - minS(saiu.h)) / dur) * n)) : -1;
+  const ini = aberto ? 0 : Math.max(0, pos - 2);
+  const fim = aberto ? n : Math.min(n, (pos < 0 ? 0 : pos) + 4);
+  return (
+    <View style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginTop: 10, borderRadius: 18, padding: 14 }}>
+      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 16 }}>Por onde passa</Text>
+      <Text style={{ color: t.fraco, marginTop: 3 }}>{saiu ? `Previsão: o ônibus das ${saiu.h} deve estar perto de ${it.ruas[pos]}` : 'Nenhum ônibus na rua agora neste sentido, pela tabela.'}</Text>
+      <View style={{ marginTop: 12 }}>
+        {ini > 0 && <Text style={{ color: t.fraco, marginLeft: 26, marginBottom: 6 }}>{ini} {ini === 1 ? 'rua' : 'ruas'} antes</Text>}
+        {it.ruas.slice(ini, fim).map((r, k) => {
+          const i = ini + k; const feito = i < pos; const aqui = i === pos; const ultimo = i === n - 1;
+          return (
+            <View key={i} style={{ flexDirection: 'row', gap: 12 }}>
+              <View style={{ width: 14, alignItems: 'center' }}>
+                <View style={{ width: aqui ? 14 : 10, height: aqui ? 14 : 10, borderRadius: 7, marginTop: aqui ? 2 : 4, borderWidth: 2, borderColor: feito || aqui ? COR : t.linha, backgroundColor: feito ? COR : aqui ? t.cartao : t.cartao }} />
+                {!ultimo && <View style={{ width: 2, flex: 1, minHeight: 14, backgroundColor: feito ? COR : t.linha }} />}
+              </View>
+              <View style={{ flex: 1, paddingBottom: 10, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                <Text style={{ flex: 1, color: aqui ? t.texto : feito ? t.fraco : t.texto, fontWeight: aqui ? '800' : '400' }}>{r}</Text>
+                {aqui && <Ico n="bus-outline" s={16} c={COR} />}
+              </View>
+            </View>
+          );
+        })}
+      </View>
+      {(aberto || n > fim - ini) && <Pressable onPress={() => setAberto(!aberto)} hitSlop={8}><Text style={{ color: COR, fontWeight: '700', marginTop: 2 }}>{aberto ? 'Mostrar menos' : `Ver as ${n} ruas`}</Text></Pressable>}
+      {it.obs && <Text style={{ color: t.fraco, fontSize: 12, marginTop: 6 }}>{it.obs}</Text>}
+    </View>
+  );
+}
+function ListaRuas({ ctx, it }) {
+  const { t } = ctx;
+  return (
+    <View style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginTop: 14, borderRadius: 18, padding: 14 }}>
+      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 16, marginBottom: 8 }}>Por onde passa</Text>
+      <Text style={{ color: t.fraco, lineHeight: 21 }}>{it.ruas.join(' · ')}</Text>
+    </View>
   );
 }
 
@@ -1444,7 +1593,7 @@ function Favoritos({ ctx }) {
       <Topo titulo="Favoritos" esquerda={<Voltar ctx={ctx} />} />
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
         <Cab ic="bus-outline" txt="Minhas linhas" acao="Adicionar" onPress={() => ir({ nome: 'onibus' })} />
-        {linhas.map((l) => <CartaoLinha key={l.id} ctx={ctx} l={l} fav aberta={false} abrir={() => ir({ nome: 'onibus' })} />)}
+        {linhas.map((l) => <CartaoLinha key={l.id} ctx={ctx} l={l} fav />)}
         {!linhas.length && <Text style={{ color: t.fraco, marginHorizontal: 14 }}>Toque na estrela de uma linha para ela aparecer aqui.</Text>}
         <Cab ic="bookmark-outline" txt="Matérias salvas" />
         {salvas.map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
