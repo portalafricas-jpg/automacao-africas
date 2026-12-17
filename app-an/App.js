@@ -226,7 +226,7 @@ export default function App() {
     else if (tl.nome === 'categoria') return <Categoria ctx={ctx} id={tl.id} />;
     else if (tl.nome === 'videos') return <Videos ctx={ctx} id={tl.id} />;
     else if (tl.nome === 'filme') return <PaginaVideo ctx={ctx} titulo="Filme" id={tl.f.trailer} nome={tl.f.nome} texto={tl.f.texto} filme={tl.f} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
-    else if (tl.nome === 'trailer') return <PaginaVideo ctx={ctx} titulo="Trailers e estreias" id={tl.v.id} nome={tl.v.titulo} texto={`Trailer oficial do canal ${tl.v.marca} no YouTube.`} lista={(ctx.trailers || []).map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'trailer', v } }))} />;
+    else if (tl.nome === 'trailer') return <PaginaVideo ctx={ctx} titulo="Lançamentos dos Streamings" id={tl.v.id} nome={tl.v.nome || tl.v.titulo} texto={`Trailer oficial do canal ${tl.v.marca} no YouTube.`} lista={(ctx.trailers || []).map((v) => ({ id: v.id, nome: v.nome || v.titulo, dest: { nome: 'trailer', v } }))} />;
     else if (tl.nome === 'jogo') return <PaginaVideo ctx={ctx} titulo="Jogo" id={tl.j.id} nome={tl.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, dest: { nome: 'jogo', j } }))} />;
     else if (tl.nome === 'camara') return <PaginaVideo ctx={ctx} titulo="TV Câmara" id={tl.v.id} nome={tl.v.titulo} texto="Sessões e vídeos da TV Câmara de Araraquara." lista={ctx.camara.map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'camara', v } }))} />;
     else if (tl.nome === 'politico') return <PaginaPolitico ctx={ctx} p={tl.p} />;
@@ -649,8 +649,29 @@ function Player({ id, parado }) {
   const { width } = useWindowDimensions();
   const w = Math.min(width, 520) - (parado ? 36 : 0); const h = Math.round((w * 9) / 16);
   const url = `https://www.youtube-nocookie.com/embed/${id}?autoplay=${parado ? 0 : 1}&playsinline=1&rel=0`;
-  if (Platform.OS === 'web') return <iframe src={url} style={{ width: w, height: h, border: 0 }} allow="autoplay; encrypted-media; fullscreen" allowFullScreen />;
-  return <View style={{ width: w, height: h }}><WebView source={{ uri: url }} allowsFullscreenVideo allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} /></View>;
+  const video = Platform.OS === 'web' ? <iframe src={url} style={{ width: w, height: h, border: 0 }} allow="autoplay; encrypted-media; fullscreen" allowFullScreen />
+    : <View style={{ width: w, height: h }}><WebView source={{ uri: url }} allowsFullscreenVideo allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} /></View>;
+  return <View>{video}<VerNaTV id={id} /></View>;
+}
+// Ver na Smart TV (pedido do Washington, 17/12/2026): abre o vídeo no app do YouTube, que tem o botão de transmitir para a TV
+// e o "Vincular com código da TV". Vale para todo vídeo do app.
+function VerNaTV({ id }) {
+  const [ajuda, setAjuda] = useState(false);
+  return (
+    <View style={{ backgroundColor: '#111', paddingHorizontal: 12, paddingVertical: 9 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Pressable onPress={() => Linking.openURL(`https://www.youtube.com/watch?v=${id}`)} accessibilityRole="button" accessibilityLabel="Assistir na Smart TV"
+          style={{ flexDirection: 'row', alignItems: 'center', gap: 7, backgroundColor: COR, borderRadius: 20, paddingHorizontal: 14, paddingVertical: 8 }}>
+          <Ico n="tv-outline" s={17} c="#fff" /><Text style={{ color: '#fff', fontWeight: '800', fontSize: 14 }}>Assistir na TV</Text>
+        </Pressable>
+        <Pressable onPress={() => setAjuda(!ajuda)} hitSlop={8}><Text style={{ color: '#bbb', fontSize: 13, textDecorationLine: 'underline' }}>Como funciona?</Text></Pressable>
+      </View>
+      {ajuda && <Text style={{ color: '#ddd', fontSize: 13, lineHeight: 19, marginTop: 8 }}>
+        O vídeo abre no YouTube do celular. Toque no ícone de transmitir (a telinha com ondas) e escolha a sua Smart TV, ligada na mesma internet.
+        Se a TV não aparecer: abra o YouTube na TV, vá em Configurações, "Vincular com código", e digite o código no YouTube do celular.
+      </Text>}
+    </View>
+  );
 }
 
 // Capa da manchete sem foto: cartão da marca, nunca cinza vazio.
@@ -824,18 +845,14 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
   const { ir, t, noticias } = ctx;
   const ver = () => ir({ nome: 'categoria', id: c.id });
   const luto = c.id === 'cidade' ? noticias.filter(ehLuto).slice(0, 3) : [];
-  // Cultura: até quarta, matérias primeiro. Quinta, os filmes da semana sobem; de sexta a domingo, sobem a agenda e os filmes. Segunda volta tudo.
+  // Cultura (ordem do Washington, 17/12/2026), para o box parecer sempre atualizado:
+  // segunda a quarta: notícias, agenda, filmes, streamings · quinta: filmes, notícias, agenda, streamings
+  // sexta: Sextou (agenda), filmes, streamings, notícias · sábado e domingo: streamings, Tá Rolando (agenda), filmes, notícias
   const dia = new Date().getDay();
-  const sobeFilmes = dia === 4 || dia === 5 || dia === 6 || dia === 0;
-  const sobeAgenda = dia === 5 || dia === 6 || dia === 0;
-  return (
-    <View style={{ marginTop: 24 }}>
-      <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} mais={() => ctx.ocultar(c.id)} />
-      {c.id === 'politica' && <FileiraPoliticos ctx={ctx} />}
-      {c.id === 'cultura' && sobeAgenda && <AgendaCultural ctx={ctx} topo />}
-      {c.id === 'cultura' && trailerNoTopo(ctx) && <TrailersStreaming ctx={ctx} />}
-      {c.id === 'cultura' && sobeFilmes && <FilmesDaSemana ctx={ctx} topo />}
-      {c.id === 'cultura' && (sobeAgenda || sobeFilmes) && <View style={{ height: 14 }} />}
+  const ordemCultura = dia === 4 ? ['filmes', 'noticias', 'agenda', 'streaming'] : dia === 5 ? ['agenda', 'filmes', 'streaming', 'noticias']
+    : dia === 6 || dia === 0 ? ['streaming', 'agenda', 'filmes', 'noticias'] : ['noticias', 'agenda', 'filmes', 'streaming'];
+  const pecaNoticias = (
+    <View key="noticias" style={{ marginTop: 8 }}>
       <CartaoGrande ctx={ctx} n={itens[0]} />
       {itens.slice(1, 1 + extra).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
       {!!luto.length && (
@@ -853,9 +870,13 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
           ))}
         </View>
       )}
-      {c.id === 'cultura' && !sobeAgenda && <AgendaCultural ctx={ctx} />}
-      {c.id === 'cultura' && !sobeFilmes && <FilmesDaSemana ctx={ctx} />}
-      {c.id === 'cultura' && !trailerNoTopo(ctx) && <TrailersStreaming ctx={ctx} />}
+    </View>
+  );
+  return (
+    <View style={{ marginTop: 24 }}>
+      <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} mais={() => ctx.ocultar(c.id)} />
+      {c.id === 'politica' && <FileiraPoliticos ctx={ctx} />}
+      {c.id === 'cultura' ? ordemCultura.map((p) => p === 'noticias' ? pecaNoticias : p === 'agenda' ? <AgendaCultural key="agenda" ctx={ctx} /> : p === 'filmes' ? <FilmesDaSemana key="filmes" ctx={ctx} /> : <TrailersStreaming key="streaming" ctx={ctx} />) : pecaNoticias}
       {c.id === 'esporte' && <JogosAoVivo ctx={ctx} />}
       {c.id === 'politica' && <CarrosselCapas ctx={ctx} escuro icone="tv-outline" titulo="TV Câmara" itens={(ctx.camara || []).map((v) => ({ id: v.id, nome: v.titulo, abrir: () => ctx.ir({ nome: 'camara', v }) }))} />}
     </View>
@@ -882,7 +903,7 @@ function AgendaCultural({ ctx }) {
   const { t, noticias, ir } = ctx;
   const agora = new Date(); const hoje = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
   const dia = hoje.getDay();
-  const nome = dia === 5 ? 'Sextou' : dia === 6 || dia === 0 ? 'Fim de semana' : 'Agenda';
+  const nome = dia === 5 ? 'Sextou' : dia === 6 || dia === 0 ? 'Tá Rolando' : 'Agenda';
   // de sexta a domingo, só a programação até domingo; nos outros dias, tudo o que vem pela frente
   const limite = dia === 5 || dia === 6 || dia === 0 ? new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + ((7 - dia) % 7), 23, 59) : null;
   const itens = noticias.filter((n) => n.cat === 'cultura' || (n.cat === 'regiao' && EVENTO.test(n.titulo)))
@@ -930,7 +951,7 @@ function CarrosselCapas({ ctx, icone, titulo, itens, escuro }) {
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
         {itens.map((x, i) => (
           <Pressable key={x.id + i} onPress={x.abrir} style={{ width: W }}>
-            <View style={{ width: W, height: H, borderRadius: 16, overflow: 'hidden', backgroundColor: '#000' }}>
+            <View style={{ width: W, height: H, borderRadius: 16, overflow: 'hidden', backgroundColor: escuro ? '#2a2a2a' : t.linha }}>
               <Image source={{ uri: `https://i.ytimg.com/vi/${x.id}/hqdefault.jpg` }} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
               {!!x.selo && <View style={{ position: 'absolute', left: 10, top: 10, backgroundColor: COR, borderRadius: 6, paddingHorizontal: 7, paddingVertical: 2 }}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 11 }}>{x.selo}</Text></View>}
               <View style={{ position: 'absolute', left: 10, bottom: 10, width: 34, height: 34, borderRadius: 17, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }}><Ico n="play" s={16} c="#fff" /></View>
@@ -945,10 +966,10 @@ function CarrosselCapas({ ctx, icone, titulo, itens, escuro }) {
 const FilmesDaSemana = ({ ctx }) => (
   <CarrosselCapas ctx={ctx} icone="film-outline" titulo="Filmes da semana" itens={ctx.filmes.map((f, i) => ({ id: f.trailer, nome: f.nome, selo: i === 0 ? 'ESTREIA' : '', abrir: () => ctx.ir({ nome: 'filme', f }) }))} />
 );
-// Trailers e estreias dos streamings (canais oficiais do Brasil). Trailer novo sobe para o topo de Cultura por 3 dias; depois desce.
-const trailerNoTopo = (ctx) => (ctx.trailers || []).some((v) => v.topo_ate && new Date(v.topo_ate) > new Date());
+// Lançamentos dos Streamings (canais oficiais do Brasil). Só o nome da obra; selo NOVO nos 3 primeiros dias.
+const marcaCurta = (m) => (m || '').replace(' Brasil', '').replace(' Pictures', '').toUpperCase();
 const TrailersStreaming = ({ ctx }) => (
-  <CarrosselCapas ctx={ctx} icone="tv-outline" titulo="Trailers e estreias" itens={(ctx.trailers || []).slice(0, 12).map((v) => ({ id: v.id, nome: v.titulo, selo: v.topo_ate && new Date(v.topo_ate) > new Date() ? 'NOVO · ' + v.marca.replace(' Brasil', '').replace(' Pictures', '').toUpperCase() : v.marca.replace(' Brasil', '').replace(' Pictures', '').toUpperCase(), abrir: () => ctx.ir({ nome: 'trailer', v }) }))} />
+  <CarrosselCapas ctx={ctx} icone="tv-outline" titulo="Lançamentos dos Streamings" itens={(ctx.trailers || []).slice(0, 12).map((v) => ({ id: v.id, nome: v.nome || v.titulo, selo: (v.topo_ate && new Date(v.topo_ate) > new Date() ? 'NOVO · ' : '') + marcaCurta(v.marca), abrir: () => ctx.ir({ nome: 'trailer', v }) }))} />
 );
 const JogosAoVivo = ({ ctx }) => (
   <CarrosselCapas ctx={ctx} escuro icone="radio-outline" titulo={MARCA.canalJogos} itens={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, abrir: () => ctx.ir({ nome: 'jogo', j }) }))} />

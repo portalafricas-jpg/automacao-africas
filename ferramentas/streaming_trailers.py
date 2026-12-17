@@ -36,6 +36,13 @@ def chave(titulo):
     return re.sub(r"[^a-z0-9]+", " ", t).strip()[:40]
 
 
+def nome_obra(titulo):
+    """Só o nome do filme ou da série (pedido do Washington em 17/12/2026): sem "Trailer oficial", "Dublado", nome do canal."""
+    t = re.split(r"\s[|l]\s|\b(?:trailer|teaser)\b", titulo, flags=re.I)[0]
+    t = re.sub(r"\s*(\(|\[)?(dublado|legendado|oficial)(\)|\])?\s*$", "", t.strip(), flags=re.I)
+    return t.strip(" -–|:") or titulo
+
+
 def segundos(d):
     m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
     return sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
@@ -75,11 +82,12 @@ def main():
             continue
         vistos.add(k)
         pub = datetime.fromisoformat(x["publicado"].replace("Z", "+00:00"))
+        x["nome"] = nome_obra(x["titulo"])
         x["topo_ate"] = antigos.get(x["id"], {}).get("topo_ate") or (pub + timedelta(days=DIAS_NO_TOPO)).isoformat()
         lista.append(x)
     lista = lista[:30]
     novo = {"atualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"), "dias_no_topo": DIAS_NO_TOPO, "trailers": lista}
-    if [x["id"] for x in lista] == list(antigos)[:len(lista)] and len(lista) == len(antigos):
+    if [x["id"] for x in lista] == list(antigos)[:len(lista)] and len(lista) == len(antigos) and all(a.get("nome") for a in antigos.values()):
         print("Trailers: nada novo.")
         return
     json.dump(novo, open(SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
