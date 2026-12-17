@@ -784,13 +784,45 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Matão pede à ARES-PCJ mais fiscalização da Águas de Matão"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Barracão de recicláveis pega fogo com cachorros presos em Matão",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Incêndio com vítimas animais em Matão (região de governo). Tragédia/incêndio em cidade da região, nota 7 pela régua de ocorrências na região."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Chuva pode voltar com força a Rio Claro e região; veja a previsão",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de chuva em Rio Claro, cidade fora da lista; não é tragédia nem estrago. Além disso há várias previsões de tempestade já publicadas nos últimos dias em Araraquara."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Órgão da OMC aceita pedido do Brasil e cria painel para avaliar tarifas de Trump",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia internacional (OMC e tarifas de Trump) sem efeito direto e imediato em Araraquara e região; fica abaixo do corte."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Edinho Silva recebe diploma de deputado federal",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Edinho Silva recebe diploma de deputado federal"
   }
  ],
  "resumo": {
-  "na fila": 20,
-  "nota baixa": 32,
-  "repetida": 28,
-  "publicada": 7,
+  "na fila": 21,
+  "nota baixa": 33,
+  "repetida": 29,
+  "publicada": 8,
   "recusada pelo redator": 7,
   "sem foto": 3,
   "não abriu": 1
