@@ -264,6 +264,14 @@ export default {
       if (req.method === 'POST') { n = Math.max(0, n + (url.searchParams.get('v') === '-1' ? -1 : 1)); await env.ARQ.put('c:' + id, String(n)); }
       return new Response(JSON.stringify({ id, curtidas: n }), { headers: cors });
     }
+    // conferência (17/12): o Sesc Araraquara pode ser lido daqui?
+    if (url.pathname === '/api/sesc-teste') {
+      const alvo = url.searchParams.get('u') || 'https://www.sescsp.org.br/unidades/araraquara/';
+      const r = await fetch(alvo, { headers: UA, redirect: 'manual' });
+      const tx = await r.text();
+      const apis = [...new Set([...tx.matchAll(/https?:[^"' ]*(?:wp-json|api)[^"' ]*/g)].map((m) => m[0]))].slice(0, 30);
+      return new Response(JSON.stringify({ status: r.status, loc: r.headers.get('location'), tam: tx.length, apis, titulo: (tx.match(/<title>([^<]+)/) || [])[1], trecho: tx.slice(0, 800) }, null, 1), { headers: cors });
+    }
     if (url.pathname === '/api/filmes') {
       let base = {}; try { base = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       if (url.searchParams.get('novo') && env.ARQ) await env.ARQ.delete('moviecom');
