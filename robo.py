@@ -1150,6 +1150,9 @@ def foto_biblioteca(pessoa):
             continue
         for foto in v.get("fotos", []):
             url = foto.get("url") or ""
+            cred = (foto.get("credito") or "").strip()
+            if not cred or "confirmar" in cred.lower():
+                continue  # crédito em aberto: não vai para o site
             if foto.get("status") == "conferida" and url and url not in FOTOS_USADAS:
                 log(f"  Foto conferida da biblioteca: {v.get('nome')} ({foto.get('credito') or 'Divulgação'})")
                 return url, foto.get("credito") or "Divulgação"
