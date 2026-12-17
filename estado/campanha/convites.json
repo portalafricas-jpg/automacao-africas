@@ -915,13 +915,14 @@
    "email": "marpin.abia@gmail.com",
    "nome": "Ábia Marpin",
    "primeiro": "Ábia",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-10-convite-g3-marpin-abia-gmail-com.json",
    "enviado_em": "2026-12-10T14:32:43-03:00",
    "lembretes": [
     "2026-12-16T09:02:49-03:00"
-   ]
+   ],
+   "respondeu_em": "2026-12-17T14:48:00-03:00"
   },
   {
    "grupo": 3,
@@ -1914,7 +1915,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-11-convite-g3-271856-profe-sed-sc-gov-br.json",
-   "enviado_em": "2026-12-11T14:32:36-03:00"
+   "enviado_em": "2026-12-11T14:32:36-03:00",
+   "lembretes": [
+    "2026-12-17T14:48:00-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -1924,7 +1928,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-11-convite-g3-ivone-costa-ufpr-br.json",
-   "enviado_em": "2026-12-11T14:47:41-03:00"
+   "enviado_em": "2026-12-11T14:47:41-03:00",
+   "lembretes": [
+    "2026-12-17T14:48:00-03:00"
+   ]
   },
   {
    "grupo": 3,
