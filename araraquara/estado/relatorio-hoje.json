@@ -392,12 +392,68 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorreu em Matão (o original cita o portal Matão Urgente e a base de Bauru; o bairro Quarto Centenário é de Matão), cidade fora da região de governo de Araraquara e fora da lista de cidades vizin"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Ferroviária e Palmeiras empatam e decidem Paulistão feminino em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Araraquara tem menos acidentes, mas mortes sobem em 2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "PAT de Araraquara abre 24 vagas de emprego",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Estudantes apontam falhas estruturais no curso de Medicina da Uniara em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Matéria sobre falhas estruturais no curso de Medicina da Uniara. Tema local e de interesse dos estudantes, mas é assunto institucional com pouca utilidade direta ao morador; há matéria recente sobr"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Matão tem sol com algumas nuvens e máxima de 29°",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo de Matão com máxima de 29°. Pouco útil e sem efeito relevante; a previsão geral de Araraquara já cobre o clima da região."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Ferroviária conhece datas e horários dos jogos da primeira fase da Copinha 2027",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Datas e horários dos jogos da Ferroviária na Copinha 2027, com estreia diante do América-MG em 4 de janeiro. Informação de próximo jogo de clube da cidade, com data e horário."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Com promoção, ingressos para final entre Guerreiras Grenás e Palmeiras estão à venda",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Venda de ingressos para a final do Paulistão Feminino entre Guerreiras Grenás e Palmeiras, neste domingo, com promoção. Informação útil de jogo decisivo da Guerreiras Grenás, com data e local "
   }
  ],
  "resumo": {
-  "na fila": 6,
-  "nota baixa": 20,
-  "repetida": 19,
+  "na fila": 8,
+  "nota baixa": 22,
+  "repetida": 22,
   "publicada": 3,
   "recusada pelo redator": 1
  }
