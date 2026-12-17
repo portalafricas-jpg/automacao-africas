@@ -97,9 +97,11 @@ const minutosLeitura = (ps) => Math.max(1, Math.round(ps.join(' ').split(/\s+/).
 const mins = (h) => { const [a, b] = h.split(':').map(Number); return a * 60 + b; };
 // Ônibus (tabela oficial da NovoCard). A madrugada (00h a 03h59) conta como fim do dia de serviço anterior.
 const NOMES_DIA = { util: 'Dias úteis', sabado: 'Sábado', domingo: 'Domingo e feriado' };
-const diaServico = () => { const d = new Date(Date.now() - 4 * 3600000).getDay(); return d === 0 ? 'domingo' : d === 6 ? 'sabado' : 'util'; };
+// hora de Brasília (UTC-3, sem horário de verão), qualquer que seja o fuso do aparelho
+const agoraBR = () => new Date(Date.now() - 3 * 3600000);
+const diaServico = () => { const d = new Date(agoraBR().getTime() - 4 * 3600000).getUTCDay(); return d === 0 ? 'domingo' : d === 6 ? 'sabado' : 'util'; };
 const minS = (h) => { const m = mins(h); return m < 240 ? m + 1440 : m; };
-const agoraS = () => { const a = new Date(); const m = a.getHours() * 60 + a.getMinutes(); return m < 240 ? m + 1440 : m; };
+const agoraS = () => { const a = agoraBR(); const m = a.getUTCHours() * 60 + a.getUTCMinutes(); return m < 240 ? m + 1440 : m; };
 const destino = (sentido) => { const p = sentido.split(' / '); return p.length > 1 ? p.slice(1).join(' / ') : sentido; };
 const origem = (sentido) => sentido.split(' / ')[0];
 function proximasDe(s, n = 3) { const m = agoraS(); return (s.horas || []).filter((x) => minS(x.h) >= m).slice(0, n).map((x) => ({ ...x, falta: minS(x.h) - m })); }
@@ -1435,7 +1437,7 @@ function PaginaLinha({ ctx, id }) {
           {!!l.operadora && <Text style={{ color: t.fraco, marginTop: 4 }}>Operada por {l.operadora}</Text>}
         </View>
         <AbasRisco ctx={ctx} itens={dias.map((d) => [d, d === hoje ? `Hoje · ${NOMES_DIA[d]}` : NOMES_DIA[d]])} atual={dia} escolher={(d) => { setDia(d); setSel(0); }} />
-        {sentidos.length > 1 && <AbasRisco ctx={ctx} itens={sentidos.map((x, i) => [i, `Para ${destino(x.sentido)}`])} atual={Math.min(sel, sentidos.length - 1)} escolher={setSel} />}
+        {sentidos.length > 1 && <AbasRisco ctx={ctx} itens={sentidos.map((x, i) => [i, sentidos.filter((y) => destino(y.sentido) === destino(x.sentido)).length > 1 ? `${origem(x.sentido)} → ${destino(x.sentido)}` : `Para ${destino(x.sentido)}`])} atual={Math.min(sel, sentidos.length - 1)} escolher={setSel} />}
         {s && <>
           <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 12 }}>Saída: {origem(s.sentido)}</Text>
           {ehHoje && (prox.length ? (
