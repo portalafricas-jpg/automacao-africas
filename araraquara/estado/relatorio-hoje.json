@@ -88,11 +88,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo genérica para Dobrada (SP), sem alerta de temporal nem estragos; não atende à régua de notícias úteis da região (serviço ou alerta relevante). Notícia de baixo valor editorial."
+  },
+  {
+   "hora": "03:17",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão do tempo genérica de Boa Esperança do Sul, sem alerta de chuva forte, estrago ou serviço; é previsão rotineira de cidade da região sem efeito relevante para o morador, abaixo da régua de u"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 7,
-  "repetida": 3
+  "nota baixa": 8,
+  "repetida": 4
  }
 }
