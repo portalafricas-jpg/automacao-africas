@@ -1192,13 +1192,69 @@
    "categoria": "cultura",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Crianças autistas terão horário especial para visitar o Papai Noel em Araraquara"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Por trás de cada medalha, existe uma história de dedicação, superação e sonhos que se tornam realidade.",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: Homenagem da Fundesport aos atletas de Araraquara, incluindo Biribol; é esporte amador da cidade e tem informação concreta (evento de quinta-feira 17). Texto da fonte é mais institucional, mas"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Atrações da Estação Natal 2026 seguem nos próximos dias em diversas regiões de Santa Maria",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Santa Maria (RS) não pertence à região de Araraquara nem é cidade vizinha relevante; notícia sem ligação com a região."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "El Niño no Equador: voluntários levam ajuda a mais de 7 mil pessoas afetadas pelas enchentes",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Enchentes no Equador, sem efeito direto em Araraquara; notícia internacional."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas; Governo de SP mobiliza ajuda",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Chuvas e desalojados em São Paulo estado, sem recorte local; fato estadual sem efeito direto na região de Araraquara. Só entraria se houvesse impacto regional."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Fernando Prestes conclui capacitação de profissionais para implantação da Escuta Especializada 17/12/2026 Assistência So",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Fernando Prestes (região de Araraquara) concluindo capacitação da Escuta Especializada, assistência social; informação de serviço e política pública da região. Marcada REGIÃO-OFI"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Fernando Prestes conclui capacitação de profissionais para implantação da Escuta Especializada 17/12/2026 Assistência So",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Fernando Prestes capacita equipe da Escuta Especializada"
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Por trás de cada medalha, existe uma história de dedicação, superação e sonhos que se tornam realidade.",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Fundesport homenageia atletas com conquistas de 2026"
   }
  ],
  "resumo": {
-  "na fila": 30,
-  "nota baixa": 51,
+  "na fila": 32,
+  "nota baixa": 54,
   "repetida": 39,
-  "publicada": 12,
+  "publicada": 14,
   "recusada pelo redator": 10,
   "sem foto": 3,
   "não abriu": 4
