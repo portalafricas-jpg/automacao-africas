@@ -1488,11 +1488,19 @@
    "categoria": "cotidiano",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia sobre manutenção de rede de água em Juiz de Fora (MG), cidade fora da região de governo de Araraquara e sem ligação com Araraquara. Pela régua editorial, não tem efeito direto no morador de Ar"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Governo avalia devolver valor de outorgas para facilitar o fim das bets no Brasil",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre outorgas e bets sem efeito direto em Araraquara e região; fica abaixo do corte (0 a 5)."
   }
  ],
  "resumo": {
   "na fila": 37,
-  "nota baixa": 69,
+  "nota baixa": 70,
   "repetida": 44,
   "publicada": 15,
   "recusada pelo redator": 12,
