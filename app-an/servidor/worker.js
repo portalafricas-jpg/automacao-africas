@@ -82,13 +82,17 @@ async function semana() {
 
 // Jogos da Ferroviária com narração de Diego Souza: canal De Bate e Pronto no YouTube (lista pública, sem chave).
 const CANAL_JOGOS = 'UCpuzaGV69cUAJlZkodxiRcA';
-async function jogos() {
-  const r = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${CANAL_JOGOS}`, { cf: { cacheTtl: 1800 } });
+// Vídeos de um canal do YouTube pela lista pública (sem chave).
+async function canal(id, filtro) {
+  const r = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${id}`, { cf: { cacheTtl: 1800 } });
   if (!r.ok) return [];
   const x = await r.text();
   return x.split('<entry>').slice(1).map((e) => ({ id: (e.match(/<yt:videoId>([^<]+)/) || [])[1], titulo: limpa((e.match(/<title>([^<]+)/) || [])[1] || ''),
-    data: (e.match(/<published>([^<]+)/) || [])[1] })).filter((j) => j.id && /ferrovi/i.test(j.titulo)).slice(0, 12);
+    data: (e.match(/<published>([^<]+)/) || [])[1] })).filter((j) => j.id && (!filtro || filtro.test(j.titulo))).slice(0, 12);
 }
+const jogos = () => canal(CANAL_JOGOS, /ferrovi/i);
+// Sessões e vídeos da TV Câmara de Araraquara (canal oficial @TVCMA-Araraquara).
+const CANAL_CAMARA = 'UCOm4dGplm5whUcUQXhrtreQ';
 
 // Vídeos do YouTube que estão dentro das matérias do site.
 function videosDasMaterias(lista) {
@@ -139,10 +143,11 @@ export default {
       try { lista = await arquivo(env, lista); } catch (e) {}
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       let partidas = []; try { partidas = await jogos(); } catch (e) {}
+      let camara = []; try { camara = await canal(CANAL_CAMARA); } catch (e) {}
       let insta = []; try { insta = await instagram(env); } catch (e) {}
       const videos = videosDasMaterias(lista.slice(0, 40));
       if (extra.video && extra.video.id && !videos.some((v) => v.id === extra.video.id)) videos.unshift({ id: extra.video.id, titulo: extra.video.titulo });
-      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, videos, instagram: insta, podcast: extra.podcast || [], filmes, jogos: partidas, tempo: clima,
+      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, videos, instagram: insta, podcast: extra.podcast || [], filmes, jogos: partidas, camara, tempo: clima,
         onibus: extra.onibus || { linhas: [], avisos: [] }, atualizado: new Date().toISOString(), erro }), {
         headers: { ...cors, 'Cache-Control': 'public, max-age=120' } });
       if (!erro) ctx.waitUntil(cache.put(chave, res.clone()));

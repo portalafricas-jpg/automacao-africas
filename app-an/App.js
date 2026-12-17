@@ -102,7 +102,7 @@ export default function App() {
   async function carregar() {
     try {
       const d = await (await fetch(`${Platform.OS === 'web' ? '/api' : MARCA.api}/home`)).json();
-      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria, n.titulo) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], jogos: d.jogos || [] });
+      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria, n.titulo) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], jogos: d.jogos || [], camara: d.camara || [] });
       setErro('');
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }
@@ -139,8 +139,9 @@ export default function App() {
   else if (tela.nome === 'avisos') conteudo = <Avisos ctx={ctx} />;
   else if (tela.nome === 'categoria') conteudo = <Categoria ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} id={tela.id} />;
-  else if (tela.nome === 'filme') conteudo = <PaginaVideo ctx={ctx} titulo="Filme" id={tela.f.trailer} nome={tela.f.nome} texto={tela.f.texto} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, f }))} rota="filme" />;
-  else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, j }))} rota="jogo" />;
+  else if (tela.nome === 'filme') conteudo = <PaginaVideo ctx={ctx} titulo="Filme" id={tela.f.trailer} nome={tela.f.nome} texto={tela.f.texto} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
+  else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, dest: { nome: 'jogo', j } }))} />;
+  else if (tela.nome === 'camara') conteudo = <PaginaVideo ctx={ctx} titulo="TV Câmara" id={tela.v.id} nome={tela.v.titulo} texto="Sessões e vídeos da TV Câmara de Araraquara." lista={ctx.camara.map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'camara', v } }))} />;
   else if (tela.nome === 'politico') conteudo = <PaginaPolitico ctx={ctx} p={tela.p} />;
   else if (tela.nome === 'favoritos') conteudo = <Favoritos ctx={ctx} />;
   else conteudo = <Inicio ctx={ctx} />;
@@ -650,8 +651,10 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
         <View style={{ marginHorizontal: 10, marginTop: 6, backgroundColor: t.cartao, borderRadius: 16, padding: 12 }}>
           <Text style={{ color: t.fraco, fontWeight: '700', fontSize: 13, marginBottom: 4 }}>Falecimentos</Text>
           {luto.map((n) => (
-            <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ paddingVertical: 6 }}>
-              <Text style={{ color: t.texto, fontSize: 14 }} numberOfLines={1}>{n.titulo}</Text>
+            <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 6 }}>
+              {n.foto ? <Image source={{ uri: leve(n.foto, 160) }} style={{ width: 54, height: 54, borderRadius: 12, backgroundColor: t.linha }} />
+                : <View style={{ width: 54, height: 54, borderRadius: 12, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Ico n="flower-outline" s={22} c={t.fraco} /></View>}
+              <Text style={{ color: t.texto, fontSize: 14, flex: 1, lineHeight: 19 }} numberOfLines={2}>{n.titulo}</Text>
             </Pressable>
           ))}
         </View>
@@ -659,6 +662,7 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
       {c.id === 'cultura' && <AgendaCultural ctx={ctx} />}
       {c.id === 'cultura' && <FilmesDaSemana ctx={ctx} />}
       {c.id === 'esporte' && <JogosAoVivo ctx={ctx} />}
+      {c.id === 'politica' && <CarrosselCapas ctx={ctx} escuro icone="tv-outline" titulo="TV Câmara · Sessões" itens={(ctx.camara || []).map((v) => ({ id: v.id, nome: v.titulo, abrir: () => ctx.ir({ nome: 'camara', v }) }))} />}
     </View>
   );
 }
@@ -690,23 +694,29 @@ function AgendaCultural({ ctx }) {
     .map((n) => ({ n, d: dataEvento(n, hoje) })).filter((x) => x.d && (!limite || x.d <= limite))
     .sort((a, b) => a.d - b.d).slice(0, 8);
   if (!itens.length) return null;
-  const quando = (d) => { const dd = Math.round((d - hoje) / 86400000); return dd === 0 ? 'Hoje' : dd === 1 ? 'Amanhã' : DIAS[d.getDay()]; };
+  const quando = (d) => { const dd = Math.round((d - hoje) / 86400000); return dd === 0 ? 'HOJE' : dd === 1 ? 'AMANHÃ' : DIAS[d.getDay()].toUpperCase(); };
+  const W = 168; const H = 210;
   return (
-    <View style={{ marginTop: 14, marginHorizontal: 10, backgroundColor: t.cartao, borderRadius: 20, padding: 14 }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 8 }}>
+    <View style={{ marginTop: 16 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, marginBottom: 10 }}>
         <Ico n="ticket-outline" s={19} c={COR} />
         <Text style={{ flex: 1, color: t.texto, fontSize: 18, fontWeight: '800' }}>{nome}</Text>
       </View>
-      {itens.map(({ n, d }, i) => (
-        <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, borderTopWidth: i ? 1 : 0, borderTopColor: t.linha }}>
-          <View style={{ width: 62, alignItems: 'center', backgroundColor: t.suave, borderRadius: 12, paddingVertical: 5 }}>
-            <Text style={{ color: COR, fontWeight: '800', fontSize: 11 }}>{quando(d).toUpperCase()}</Text>
-            <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18 }}>{d.getDate()}</Text>
-          </View>
-          <Text style={{ flex: 1, color: t.texto, fontWeight: '600', fontSize: 15, lineHeight: 20 }} numberOfLines={2}>{n.titulo}</Text>
-          <Ico n="chevron-forward" s={16} c={t.fraco} />
-        </Pressable>
-      ))}
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
+        {itens.map(({ n, d }) => (
+          <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: W }}>
+            <View style={{ width: W, height: H, borderRadius: 18, overflow: 'hidden', backgroundColor: t.linha }}>
+              {n.foto ? <Image source={{ uri: leve(n.foto, 420) }} style={{ width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
+              <View style={{ position: 'absolute', left: 10, top: 10, backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5, alignItems: 'center', minWidth: 58 }}>
+                <Text style={{ color: COR, fontWeight: '800', fontSize: 11 }}>{quando(d)}</Text>
+                <Text style={{ color: '#111', fontWeight: '900', fontSize: 26, lineHeight: 28 }}>{d.getDate()}</Text>
+                <Text style={{ color: '#666', fontWeight: '700', fontSize: 10 }}>{MESES[d.getMonth()].slice(0, 3).toUpperCase()}</Text>
+              </View>
+            </View>
+            <Text style={{ color: t.texto, fontWeight: '700', fontSize: 14, lineHeight: 18, marginTop: 7 }} numberOfLines={2}>{n.titulo}</Text>
+          </Pressable>
+        ))}
+      </ScrollView>
     </View>
   );
 }
@@ -745,7 +755,7 @@ const JogosAoVivo = ({ ctx }) => (
 );
 
 // Página de vídeo dentro do app (filme ou jogo): player, título, texto e os outros da lista.
-function PaginaVideo({ ctx, titulo, id, nome, texto, lista, rota }) {
+function PaginaVideo({ ctx, titulo, id, nome, texto, lista }) {
   const { t, ir } = ctx;
   return (
     <View style={{ flex: 1 }}>
@@ -756,7 +766,7 @@ function PaginaVideo({ ctx, titulo, id, nome, texto, lista, rota }) {
         {!!texto && <Text style={{ color: t.texto, fontSize: 16, lineHeight: 24, marginHorizontal: 14 }}>{texto}</Text>}
         {lista.filter((x) => x.id !== id).length > 0 && <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18, margin: 14, marginTop: 22 }}>Mais</Text>}
         {lista.filter((x) => x.id !== id).map((x) => (
-          <Pressable key={x.id} onPress={() => { ctx.voltar(); ir(rota === 'filme' ? { nome: 'filme', f: x.f } : { nome: 'jogo', j: x.j }); }} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 10, marginBottom: 10 }}>
+          <Pressable key={x.id} onPress={() => { ctx.voltar(); ir(x.dest); }} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 10, marginBottom: 10 }}>
             <Image source={{ uri: `https://i.ytimg.com/vi/${x.id}/hqdefault.jpg` }} style={{ width: 140, height: 79, borderRadius: 12 }} />
             <Text style={{ flex: 1, color: t.texto, fontWeight: '600', lineHeight: 20 }} numberOfLines={3}>{x.nome}</Text>
           </Pressable>
