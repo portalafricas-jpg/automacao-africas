@@ -1408,14 +1408,54 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Litoral Norte tem 16 praias impróprias de acordo com boletim da CETESB",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Praias impróprias no Litoral Norte de SP: sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "O lado fazendeiro de Gustavo Gómez que ainda esconde um desafio",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Perfil pessoal de jogador (bastidor e vida fora do clube); não é informação útil para a régua."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Litoral de SP tem 56 praias impróprias para banho neste fim de semana; veja a lista",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Balneabilidade do litoral paulista: sem efeito direto para Araraquara e região."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Palmeiras mira a contratação de Lucas Barbosa, do Bragantino",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras: negociação de contratação de jogador do Bragantino. Notícia de mercado da Série do Palmeiras, sem jogo ou fato de peso; nota 6 pela régua de contratação. Não há ligação local, mas c"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Palmeiras mira a contratação de Lucas Barbosa, do Bragantino",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de mercado da bola sobre o Palmeiras e o Red Bull Bragantino, sem relação com Araraquara e região, sem efeito direto na cidade. Pela régua editorial, esporte dos grandes de São Paulo só entra "
   }
  ],
  "resumo": {
-  "na fila": 36,
-  "nota baixa": 63,
+  "na fila": 37,
+  "nota baixa": 66,
   "repetida": 43,
   "publicada": 15,
-  "recusada pelo redator": 10,
+  "recusada pelo redator": 11,
   "sem foto": 4,
   "não abriu": 5
  }
