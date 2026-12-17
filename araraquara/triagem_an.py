@@ -286,8 +286,18 @@ def montar(m, fotos_url, credito, trailer, origem, link_padrao):
             "criado_em": datetime.now(timezone.utc).isoformat(), "fonte_nome": "E-mail"}
 
 
+# 17/12/2026 (Washington): remetentes que o Araraquara News cobre sempre. A orientação vai junto para o Claude.
+REMETENTES_COBRIR = {
+    "imprensaedinhosilva@gmail.com": "Imprensa de Edinho Silva, político de Araraquara (ex-prefeito). Ordem do editor-chefe: "
+    "temos de cobrir o trabalho dele. É exceção à regra da Câmara dos Deputados: o mandato e as ações dele entram, com nota "
+    "mínima 7, na categoria politica. Só não entra o que for evento já passado ou notícia velha.",
+}
+
+
 def tratar(msg, de, assunto, contexto, links, fotos_preparadas, conferir_fotos, origem):
     """Chamado pela triagem. Devolve um texto curto com o que aconteceu (vai para o registro da triagem)."""
+    if (de or "").lower() in REMETENTES_COBRIR:
+        contexto = f"ORIENTAÇÃO DO EDITOR-CHEFE SOBRE ESTE REMETENTE: {REMETENTES_COBRIR[de.lower()]}\n\n{contexto}"
     if guia_do_sesc(msg, de, assunto):
         return "an:guia_sesc"
     try:

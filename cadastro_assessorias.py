@@ -146,6 +146,8 @@ def _registrar(itens, log):
         # 1) Quem publicou / assinou a matéria
         nomes = []
         for n in (publicou, autor):
+            # 17/12/2026: "Salete Maso / Especial para o Portal Áfricas" -> "Salete Maso"
+            n = re.split(r"\s+[/|]\s+|\s+[-–]\s+(?=especial|colunista|para o)", n, flags=re.I)[0].strip()
             if n and not n.startswith("@") and chave(n) not in NOMES_GENERICOS and chave(n) not in [chave(x) for x in nomes]:
                 nomes.append(n)
         registro = {"link": link, "titulo": titulo, "categoria": item.get("categoria", ""),

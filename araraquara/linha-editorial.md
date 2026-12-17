@@ -25,7 +25,8 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - 0 a 5: o que não tem ligação com Araraquara e região, notícia nacional sem efeito direto aqui, fofoca, horóscopo,
   publicidade, notícia velha, release sem informação útil.
 - Política: praticamente 100% da cidade (Câmara Municipal, prefeitura, vereadores, orçamento, leis municipais).
-  Notícias da Câmara dos Deputados não entram.
+  Notícias da Câmara dos Deputados não entram. Exceção (17/12/2026): Edinho Silva, político de Araraquara;
+  o trabalho dele é sempre coberto.
 
 ## Falecimentos
 - Notas de falecimento não entram pelo robô (as funerárias cadastram direto no site): nota 0.

@@ -2373,7 +2373,9 @@
   {
    "email": "saletemasocreative@gmail.com",
    "nome": "Salete Madalena Souza",
-   "apelidos": [],
+   "apelidos": [
+    "Salete Maso"
+   ],
    "tipo": "colunista",
    "instagram": "",
    "empresa": "gmail.com",
@@ -2393,7 +2395,10 @@
      "quando": "2026-11-12T18:29:00-03:00"
     }
    ],
-   "ultima_materia": "2026-11-12T18:29:00-03:00"
+   "ultima_materia": "2026-11-12T18:29:00-03:00",
+   "mesma_pessoa": [
+    "saletemasoacademico@gmail.com"
+   ]
   },
   {
    "email": null,
@@ -5630,6 +5635,35 @@
    "convite": "pendente",
    "origem": "achado na matéria: MinC retifica resultado da eleição do CNPC",
    "obs": "https://www.africas.com.br/noticia/minc-retifica-resultado-da-eleicao-do-cnpc"
+  },
+  {
+   "email": "saletemasoacademico@gmail.com",
+   "nome": "Salete Madalena Souza",
+   "apelidos": [
+    "Salete Maso"
+   ],
+   "tipo": "colunista",
+   "instagram": "",
+   "empresa": "gmail.com",
+   "situacao": "colunista",
+   "convite": "nao_se_aplica",
+   "origem": "Washington na conversa (17/12/2026)",
+   "obs": "segundo e-mail da colunista",
+   "mesma_pessoa": [
+    "saletemasocreative@gmail.com"
+   ]
+  },
+  {
+   "email": "velupta@gmail.com",
+   "nome": "Velupta Produções",
+   "apelidos": [],
+   "tipo": "assessoria",
+   "instagram": "",
+   "empresa": "gmail.com",
+   "situacao": "ativo",
+   "convite": "pendente",
+   "origem": "Washington na conversa (17/12/2026)",
+   "obs": ""
   }
  ],
  "sem_email": [
