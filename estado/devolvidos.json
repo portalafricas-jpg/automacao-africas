@@ -454,5 +454,11 @@
   "endereco": "aliceburatto@hotmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b239b68.56a7c959.374623.222e.GMR@mx.google.com>": {
+  "em": "2026-12-17T05:33-03:00",
+  "endereco": "monica@belmira.com.br",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
  }
 }
