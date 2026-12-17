@@ -1960,12 +1960,68 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Ferroviária e Palmeiras empatam e decidem Paulistão feminino em Araraquara"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Caminhoneiro é preso com 540 quilos de cocaína na Washington Luís",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Super Férias do Sesi promete diversão, esporte e novas amizades para a criançada",
+   "fonte": "Busca Matão",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia genérica de férias do Sesi sem data, local ou horário na pauta; não é Sesc Araraquara e não traz informação útil suficiente."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "“Vingadores: Doutor Destino” estreia mundialmente nos cinemas",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Estreia de filme de cinema; já há matéria na lista sobre 'Vingadores' e 'Duna' no cinema da semana, e o conteúdo é nacional/mundial sem informação local direta."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Comunidade Adventista do Sétimo Dia realiza ação social em parceria com o Savegnago",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Ação social de comunidade religiosa em parceria com supermercado, sem cidade identificada e sem utilidade direta para o morador da região."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Conselho Curador do FGTS eleva teto de imóvel e corta juros do Minha Casa, Minha Vida",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Decisão nacional do Conselho Curador do FGTS sobre Minha Casa, Minha Vida; tem efeito para quem compra imóvel, mas não é notícia local de Araraquara e não há ligação direta com a cidade."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Falecimento de Wiera Paulicz de Freitas, aos 95 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô, as funerárias cadastram direto no site."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Benedetto abre o jogo sobre pênalti isolado contra o Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Entrevista de jogador argentino sobre pênalti na Libertadores de 2022 contra o Corinthians; é bastidor/relembrança sem jogo próximo, sem relação direta com Araraquara."
   }
  ],
  "resumo": {
   "na fila": 48,
-  "nota baixa": 98,
-  "repetida": 53,
+  "nota baixa": 103,
+  "repetida": 55,
   "publicada": 19,
   "recusada pelo redator": 18,
   "sem foto": 4,
