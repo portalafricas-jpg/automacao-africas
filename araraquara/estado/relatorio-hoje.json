@@ -448,13 +448,54 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 9: Venda de ingressos para a final do Paulistão Feminino entre Guerreiras Grenás e Palmeiras, neste domingo, com promoção. Informação útil de jogo decisivo da Guerreiras Grenás, com data e local "
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de São Carlos: nota 0 pela régua."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "SAÚDE NOS BAIRROS: ATENDIMENTO E PREVENÇÃO MAIS PERTO DE VOCÊ!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Programa de saúde da Prefeitura de Matão: é útil, mas o texto é release institucional sem data, local ou serviço concreto visível no resumo; nota baixa na faixa de prefeitura da região."
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Araraquara e região: sol entre nuvens e chuva rápida nesta quinta",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Ferroviária conhece datas e horários dos jogos da primeira fase da Copinha 2027",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (itaquaquecetuba, tema nenhum)"
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Com promoção, ingressos para final entre Guerreiras Grenás e Palmeiras estão à venda",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
   }
  ],
  "resumo": {
   "na fila": 8,
-  "nota baixa": 22,
+  "nota baixa": 24,
   "repetida": 22,
   "publicada": 3,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "sem foto": 3
  }
 }
