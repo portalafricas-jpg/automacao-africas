@@ -28,7 +28,10 @@ function saudacao() {
 
 // ---------- utilidades ----------
 const semAcento = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-function categoriaDe(nome) {
+// Vagas, concursos e processos seletivos vão para Emprego, mesmo publicados como Cotidiano no site.
+const EMPREGO = /\bvagas?\b|concurso|processo seletivo|est[áa]gio|jovem aprendiz/i;
+function categoriaDe(nome, titulo) {
+  if (titulo && EMPREGO.test(titulo) && !/policial|esporte/i.test(semAcento(nome))) return 'emprego';
   const n = semAcento(nome);
   const c = MARCA.categorias.find((c) => c.chaves.some((k) => n.includes(semAcento(k))));
   return c ? c.id : 'cidade';
@@ -99,7 +102,7 @@ export default function App() {
   async function carregar() {
     try {
       const d = await (await fetch(`${Platform.OS === 'web' ? '/api' : MARCA.api}/home`)).json();
-      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], jogos: d.jogos || [] });
+      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria, n.titulo) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], jogos: d.jogos || [] });
       setErro('');
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }
