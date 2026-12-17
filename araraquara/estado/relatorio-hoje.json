@@ -2056,13 +2056,37 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Crime em Ribeirão Preto, fora da região de Araraquara e sem ligação direta com a cidade; crime fora da região não entra pela régua (só tragédia/crime grave de cidade vizinha fora da lista, e não é "
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Botucatu, São Caetano do Sul, Ipeúna, Barretos, Pontes Gestal, Águas de São Pedro, Santos, Dumont, Campinas, Ribeirão Pr",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Lista de cidades de outras regiões do estado (Botucatu, Campinas, Ribeirão Preto etc.), fora da região de governo de Araraquara e sem efeito direto na cidade; sem informação útil."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "IPVA 2027 em SP: pagamento começa em 11 de janeiro",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Serviço útil com prazo para o morador de Araraquara (pagamento do IPVA 2027 em SP começa em 11 de janeiro), mas é tema estadual e o título vem de portal de Araraquara sem fato local; nota mode"
+  },
+  {
+   "hora": "20:04",
+   "titulo": "IPVA 2027 em SP: pagamento começa em 11 de janeiro",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "IPVA 2027 em SP: pagamento começa em 11 de janeiro"
   }
  ],
  "resumo": {
-  "na fila": 49,
-  "nota baixa": 106,
+  "na fila": 50,
+  "nota baixa": 107,
   "repetida": 55,
-  "publicada": 19,
+  "publicada": 20,
   "recusada pelo redator": 19,
   "sem foto": 4,
   "não abriu": 5
