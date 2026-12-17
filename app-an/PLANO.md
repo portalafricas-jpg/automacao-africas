@@ -1,5 +1,7 @@
 # App Araraquara News — plano por fases
 
+> Antes de começar qualquer aba de app, leia também app-an/RECEITA-DOS-APPS.md (a receita reaproveitável para o Áfricas Play e outros apps).
+
 Regra do Washington: uma fase por vez; validar, fechar e não voltar para ajustar.
 Prévia: https://app-araraquara.africasplay.workers.dev (com ?abertura mostra a abertura de novo).
 Código: app-an/ (Expo). Servidor de dados: app-an/servidor/worker.js. Publicação da prévia: .github/workflows/app-an-previa.yml.
