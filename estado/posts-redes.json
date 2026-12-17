@@ -1,38 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Resumo do dia 25/11",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Morre Juninho Baú, fundador do Nossa Roda",
-    "link": "https://www.africas.com.br/noticia/morre-juninho-bau-fundador-do-nossa-roda"
-   },
-   {
-    "titulo": "Câmara aprova registro de raça e cor no SUS",
-    "link": "https://www.africas.com.br/noticia/camara-aprova-registro-de-raca-e-cor-no-sus"
-   },
-   {
-    "titulo": "Morre Juninho Baú, nome do samba de BH",
-    "link": "https://www.africas.com.br/noticia/morre-juninho-bau-nome-do-samba-de-bh"
-   },
-   {
-    "titulo": "Formiga: futebol, racismo e mulheres negras no poder",
-    "link": "https://www.africas.com.br/noticia/formiga-futebol-racismo-e-mulheres-negras-no-poder"
-   },
-   {
-    "titulo": "Lauryn Hill e Wyclef Jean em SP em janeiro de 2027",
-    "link": "https://www.africas.com.br/noticia/lauryn-hill-e-wyclef-jean-em-sp-em-janeiro-de-2027"
-   }
-  ],
-  "ig_media": "18213366505371147",
-  "ig_link": "https://www.instagram.com/reel/DgLkaH_uS1I/",
-  "fb_post": "2632326887265859",
-  "yt_video": "f1FodC67i10",
-  "prioridade": "reels",
-  "publicado_em": "2026-11-25T22:09:43.505662+00:00"
- },
- {
   "titulo": "Festival cores da saúde promove prevenção e cultura gratuita no rio",
   "link": "https://www.africas.com.br/noticia/festival-cores-da-saude-promove-prevencao-e-cultura-gratuita-no-rio",
   "ig_media": "18001006143043368",
@@ -4188,5 +4155,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-17T21:09:08.168310+00:00",
   "resumo": "Apresentação acontece em 26 de dezembro e marca o primeiro espetáculo da nova fase do rapper após audição do álbum reunir milhares de pessoas no Rio de Janeiro"
+ },
+ {
+  "titulo": "Revolta de Zeferina desafiou Salvador há 200 anos",
+  "link": "https://www.africas.com.br/noticia/revolta-de-zeferina-desafiou-salvador-ha-200-anos",
+  "ig_media": "18120566498031422",
+  "ig_link": "https://www.instagram.com/p/DhEMSg5hKya/",
+  "fb_post": "103917485738096_1166902662773063",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/revolta-de-zeferina-desafiou-salvador-ha-200-anos1797529221.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-17T21:55:22.747964+00:00",
+  "resumo": "A rebelião liderada pela guerreira quilombola Zeferina, no Quilombo do Urubu, planejava atacar Salvador no período de Natal de 1826. Cerca de 50 homens e mulheres participaram do levante."
  }
 ]
