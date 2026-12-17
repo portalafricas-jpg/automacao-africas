@@ -304,12 +304,20 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Araraquara tem menos acidentes, mas mortes sobem em 2026"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Paulistão F: Ferroviária empata com o Palmeiras no jogo de ida e deixa decisão para o domingo na Fonte",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado de jogo da Ferroviária (final do Paulistão Feminino), empate no jogo de ida. Já há a matéria 'PAULISTÃO F: Palmeiras e Ferroviária empatam na primeira partida da final' nos últimos 3 dias, e"
   }
  ],
  "resumo": {
   "na fila": 2,
   "nota baixa": 19,
-  "repetida": 16,
+  "repetida": 17,
   "publicada": 1
  }
 }
