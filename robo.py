@@ -420,7 +420,7 @@ def decodificar(texto):
     return texto.strip()
 
 
-PADRAO_CREDITO = re.compile(r"(?i:Foto|Fotos|Imagem|Crédito|Credito)\s*:\s*([^\n|]{3,90}?)(?=\s*(?:\n|\||$|\.\s))")
+PADRAO_CREDITO = re.compile(r"(?i:Foto e Fonte|Fonte e Foto|Foto|Fotos|Imagem|Crédito|Credito)\s*:\s*([^\n|]{3,90}?)(?=\s*(?:\n|\||$|\.\s))")
 # Crédito sem "Foto:" na legenda, como "(Reprodução/Instagram)" ou "Divulgação/Netflix" (28/11/2026: foto de Instagram pode ser usada)
 PADRAO_CREDITO_LIVRE = re.compile(r"(?i)((?:reprodu[cç][aã]o|divulga[cç][aã]o)(?:\s*[/|:-]\s*[^\n()\[\]|]{2,60})?)")
 

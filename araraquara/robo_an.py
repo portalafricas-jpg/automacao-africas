@@ -58,7 +58,10 @@ VALIDADE_PRONTA_DIAS = 3
 # "Arquivo Araraquara Agora" ou Willian Oliveira) nem foto ilustrativa de banco: nesses casos, foto do nosso Drive.
 CREDITO_PROPRIO_JORNAL = re.compile(r"\bg1\b|globo|s[aã]o carlos agora|portal morada|araraquara agora|willian oliveira|tv tem|eptv", re.I)
 CREDITO_ILUSTRATIVA = re.compile(r"ilustrativ|freepik|pixabay|shutterstock|adobe ?stock|istock|depositphotos|unsplash|pexels|canva|banco de imagens", re.I)
-CREDITO_LIBERADO = re.compile(r"divulga[cç][aã]o|reprodu[cç][aã]o|redes? socia|instagram|facebook|colabora|arquivo pessoal|prefeitura|c[aâ]mara|governo|pol[ií]cia|assessoria|leitor|whatsapp", re.I)
+CREDITO_LIBERADO = re.compile(r"divulga[cç][aã]o|reprodu[cç][aã]o|redes? socia|instagram|facebook|colabora|arquivo pessoal|prefeitura|c[aâ]mara|governo|pol[ií]cia|assessoria|leitor|whatsapp|fala mat[aã]o|comando ?vp|jornal imparcial", re.I)
+# Parceiros liberados (Washington, 17/12/2026): Fala Matão, Comando VP e Jornal Imparcial podem ter as fotos usadas,
+# sempre com o crédito. Foto deles sem crédito escrito recebe o nome do site como crédito.
+CREDITO_PARCEIROS = {"falamatao.com.br": "Fala Matão", "comandovp190.com.br": "Comando VP", "jornalimparcial.com.br": "Jornal Imparcial"}
 # Na primeira leitura de uma página sem data, o que casar com isto entra mesmo assim (fatos de ontem que são prioridade).
 FORCAR_PRIMEIRA_VEZ = re.compile(r"mesa diretora|comando da c[aâ]mara|presid[eê]ncia da c[aâ]mara", re.I)
 
@@ -559,7 +562,27 @@ def publicar(mf, linha, agora, usadas):
         imagem = ""
     if "camara-arq.sp.gov.br" in imagem and not credito:
         credito = "Câmara Municipal de Araraquara"
+    if not (credito or "").strip():
+        for host, nome in CREDITO_PARCEIROS.items():
+            if host in urlparse(imagem or "").netloc.lower() or host in urlparse(mf["link"]).netloc.lower():
+                credito = nome
     motivo = foto_proibida(credito, mf["link"], imagem, mf["categoria"]) or ("" if imagem_abre(imagem) else "a foto não abre")
+    # Emprego (Washington, 17/12/2026): matéria de emprego vinda do Araraquara Agora nunca usa a foto dele;
+    # vai direto para o nosso banco de imagens (biblioteca do Araraquara News ou banco do Drive).
+    emprego_agora = r.get("tema_foto") == "emprego" and ("araraquaraagora" in urlparse(mf["link"]).netloc.lower()
+                                                           or "araraquaraagora" in urlparse(imagem or "").netloc.lower())
+    if emprego_agora:
+        cidade = (r.get("cidade_do_fato") or "").strip().lower()
+        achada = foto_da_biblioteca("emprego", cidade, usadas)
+        if achada:
+            imagem, credito = achada
+        else:
+            imagem, credito = foto_reserva("emprego", usadas, agora, cidade or "araraquara", titulo), "Arquivo Araraquara News"
+        log("  Emprego do Araraquara Agora: foto do nosso banco de imagens.")
+        motivo = "" if imagem else "sem foto de emprego no banco"
+        if not imagem:
+            registrar(mf, "sem foto", "emprego: banco de imagens sem foto adequada")
+            return None
     if motivo:
         log(f"  Foto trocada: {motivo}.")
         do_corpo = next((f for f in original.get("fotos_corpo", []) if not foto_proibida(f["credito"], mf["link"], f["url"]) and imagem_abre(f["url"])), None)

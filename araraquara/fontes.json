@@ -429,5 +429,9 @@
   "url": "https://araraquaraagora.com/editoria/9/regiao",
   "padrao_link": "/noticia/",
   "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
- }
+ },
+  {"nome": "Fala Matão - Polícia", "categoria": "policial", "tipo": "rss", "url": "https://falamatao.com.br/category/policia/feed/", "credito": "Fala Matão", "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"},
+  {"nome": "Comando VP", "categoria": "policial", "tipo": "rss", "url": "https://comandovp190.com.br/feed/", "credito": "Comando VP", "incluida": "17/12/2026 (Washington): o feed da seção Região parou em 2025; usa o feed geral. Fotos liberadas com crédito"},
+  {"nome": "Jornal Imparcial - Polícia", "categoria": "policial", "tipo": "rss", "url": "https://jornalimparcial.com.br/category/policia/feed/", "credito": "Jornal Imparcial", "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"},
+  {"nome": "Portal Morada - Polícia", "categoria": "policial", "tipo": "rss", "url": "https://portalmorada.com.br/noticias/policia/feed/", "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida"}
 ]
