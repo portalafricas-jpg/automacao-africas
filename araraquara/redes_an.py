@@ -580,6 +580,45 @@ def fb_foto(pagina, token, url, texto, link):
 
 
 # ---------------------------------------------------------------- principal
+def imagens_post(m):
+    feed, story, motivo = escolher_imagem(m)
+    if feed and "usa a foto original" in motivo:
+        # trava (17/12/2026): foto original nunca vai crua para o feed; sem capa com título, não publica no feed
+        capa = capa_titulo(m)
+        if capa:
+            feed = capa
+            motivo += " + capa própria com título"
+        else:
+            feed = None
+            motivo += " (capa com título falhou: feed fica em pendência)"
+    return feed, story, motivo
+
+
+def refazer_instagram(link, itens, estado):
+    """Republica só no feed do Instagram uma matéria (o post anterior foi apagado pelo Washington).
+    Não mexe em story, Facebook nem Portal Cidade."""
+    m = next((x for x in itens if x["link"] == link), None)
+    if not m:
+        log("Matéria não está mais no RSS geral do site; nada feito.")
+        return
+    log(f"== Refazer no Instagram: {m['titulo']}")
+    feed, _, motivo = imagens_post(m)
+    log(f"   imagem: {motivo}")
+    if not feed:
+        log("   sem capa: não publica")
+        return
+    textos, _ = chamadas(m)
+    ig, tok = contas()["instagram"]
+    telas = telas_carrossel(m, feed)
+    pid = ig_carrossel(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, feed, textos["instagram"])
+    log(f"   {'carrossel com ' + str(len(telas)) + ' telas' if telas else 'foto única'}: publicado ({pid})")
+    estado.setdefault("posts_ig", {})[pid] = m["link"]
+    ficha = estado.setdefault("materias", {}).setdefault(m["link"], {"titulo": m["titulo"]})
+    ficha.setdefault("redes", {})["instagram"] = pid
+    ficha["refeito_ig"] = datetime.now(SP).isoformat()
+    gravar(ARQ_ESTADO, estado)
+
+
 def main():
     cfg = ler(ARQ_CONFIG, {})
     modos = {r: cfg.get(r, "desligado") for r in ("instagram", "stories", "facebook", "portal_cidade")}
