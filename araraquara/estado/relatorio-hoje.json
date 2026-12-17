@@ -488,14 +488,38 @@
    "categoria": "esporte",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "3X PÓDIUM DE YASMMIN: ATLETA DE ARARAQUARA CONQUISTA OURO, PRATA E BRONZE NO SUL-AMERICANO SUB-18!",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:04",
+   "titulo": "Entre lesões e expectativa, Paulinho mira retomada no Palmeiras em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras (quatro grandes de SP), mas é bastidor e expectativa sobre recuperação de lesões de jogador, sem data de jogo, resultado ou contratação. Pela régua, dia a dia e bastidor de clube não"
+  },
+  {
+   "hora": "08:04",
+   "titulo": "Entre lesões e expectativa, Paulinho mira retomada no Palmeiras em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria trata do atacante Paulinho e do Palmeiras, clube da capital paulista, sem nenhuma ligação com Araraquara ou região de governo. Não há fato da cidade, serviço útil ou tragédia regio"
   }
  ],
  "resumo": {
-  "na fila": 8,
+  "na fila": 9,
   "nota baixa": 24,
-  "repetida": 22,
+  "repetida": 23,
   "publicada": 3,
-  "recusada pelo redator": 1,
+  "recusada pelo redator": 2,
   "sem foto": 3
  }
 }
