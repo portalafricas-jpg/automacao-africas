@@ -1051,6 +1051,9 @@ def foto_nao_pode(credito, veiculo, link, exigir_credito, imagem):
     """Diz se a foto original não pode ser usada (e por quê). Vazio = pode usar."""
     if not imagem:
         return "a matéria original não tem foto"
+    # 17/12/2026 (caso IZA, capa com o logo da EBC): logo, ícone ou avatar nunca vira capa.
+    if re.search(r"logo|icon|avatar|favicon|placeholder|@@site", imagem, re.I):
+        return "a imagem é logo ou ícone de site, não foto"
     dominio = urlparse(link).netloc.lower()
     if dominio.endswith("gov.br") or dominio.endswith("ebc.com.br"):
         return ""  # fotos de governo e da Agência Brasil são de uso livre com crédito
@@ -1132,6 +1135,27 @@ def foto_outra_cobertura(consulta, link_original, pessoa=""):
     return None
 
 
+def foto_biblioteca(pessoa):
+    """Foto conferida (foto x nome) da pessoa na biblioteca/indice.json, ainda não usada. (17/12/2026)"""
+    nome = normalizar(pessoa)
+    if len(nome) < 3:
+        return None
+    try:
+        with open(os.path.join(PASTA, "biblioteca", "indice.json"), encoding="utf-8") as f:
+            itens = json.load(f).get("itens", {})
+    except Exception:
+        return None
+    for v in itens.values():
+        if normalizar(v.get("nome", "")) != nome:
+            continue
+        for foto in v.get("fotos", []):
+            url = foto.get("url") or ""
+            if foto.get("status") == "conferida" and url and url not in FOTOS_USADAS:
+                log(f"  Foto conferida da biblioteca: {v.get('nome')} ({foto.get('credito') or 'Divulgação'})")
+                return url, foto.get("credito") or "Divulgação"
+    return None
+
+
 BANCO_GENERICO_LIGADO = False   # 02/12/2026: Unsplash suspenso (ver foto_substituta)
 
 
@@ -1145,7 +1169,10 @@ def foto_substituta(resultado, generica=True):
     # foto livre da pessoa, foto livre do lugar e, só por último, foto ilustrativa de banco.
     # 09/12/2026 (Washington): Wikipédia e Wikimedia Commons SUSPENSOS (fotos fora de contexto, caso Oswaldo de Camargo).
     # Sem foto real do fato, a matéria não sai.
-    achou = foto_outra_cobertura(pessoa or resultado.get("titulo", ""), resultado.get("link_original", ""), pessoa)
+    # 17/12/2026 (caso IZA): primeiro a foto CONFERIDA (foto x nome) da pessoa na biblioteca, como nas redes.
+    achou = foto_biblioteca(pessoa)
+    if not achou:
+        achou = foto_outra_cobertura(pessoa or resultado.get("titulo", ""), resultado.get("link_original", ""), pessoa)
     # Banco de fotos genérico (Unsplash) SUSPENSO em 02/12/2026 por decisão do Washington:
     # sem foto real da pessoa ou do fato, a matéria NÃO sai (melhor não publicar do que publicar errado).
     # Para reativar depois de revisar a busca, trocar BANCO_GENERICO_LIGADO para True.
