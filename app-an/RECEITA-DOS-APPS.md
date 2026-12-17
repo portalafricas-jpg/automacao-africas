@@ -36,6 +36,9 @@ fica em app-an/PLANO.md. Toda aba nova de app deve ler este arquivo antes de com
 - Teste local antes de cada envio: exportar a versão web e abrir num navegador de teste procurando erro de página.
   (Em 17/12 a Home ficou em branco por uma função apagada sem querer; desde então nada vai ao ar sem esse teste.)
 
+- Navegação: pilha de telas montadas (as anteriores ficam escondidas por baixo); voltar do app, do celular (BackHandler) e do
+  navegador (history) fazem o mesmo e devolvem a pessoa ao ponto onde estava. Nunca voltar para a Home no topo.
+
 ## 3. Telas e padrões aprovados
 Abertura (onboarding)
 - Fotos reais da cidade; selo em pílula vermelha (NOVIDADE, URGENTE, EXCLUSIVO, AGENDA CULTURAL); palavras-chave do

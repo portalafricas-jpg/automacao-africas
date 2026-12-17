@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { View, Text, ScrollView, Image, Pressable, TextInput, Share, Linking, Platform, SafeAreaView, RefreshControl, StatusBar, useWindowDimensions, useColorScheme, Animated } from 'react-native';
+import { View, Text, ScrollView, Image, Pressable, TextInput, Share, Linking, Platform, SafeAreaView, RefreshControl, StatusBar, useWindowDimensions, useColorScheme, Animated, BackHandler } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -130,6 +130,7 @@ function duracaoDe(l, dia, s) {
   const d = s.horas.map((h) => { const t = minS(h.h); const r = vs.find((v) => v > t); return r ? r - t : 0; }).filter((x) => x >= 8 && x <= 80).sort((a, b) => a - b);
   return d.length ? d[Math.floor(d.length / 2)] : 30;
 }
+const fmtTempo = (f) => (f < 60 ? `${f} min` : `${Math.floor(f / 60)} h ${String(f % 60).padStart(2, '0')}`);
 const fmtFalta = (f) => (f < 60 ? `em ${f} min` : `em ${Math.floor(f / 60)} h ${String(f % 60).padStart(2, '0')}`);
 async function guardar(k, v) { try { await AsyncStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 async function ler(k, p) { try { const v = await AsyncStorage.getItem(k); return v ? JSON.parse(v) : p; } catch (e) { return p; } }
@@ -138,8 +139,9 @@ async function ler(k, p) { try { const v = await AsyncStorage.getItem(k); return
 export default function App() {
   const sistema = useColorScheme();
   const [pronto, setPronto] = useState(false);
-  const [tela, setTela] = useState({ nome: 'inicio' });
-  const [historico, setHistorico] = useState([]);
+  // Pilha de telas: as anteriores continuam montadas (escondidas), então ao voltar a pessoa cai no mesmo lugar onde estava.
+  const [pilha, setPilha] = useState([{ nome: 'inicio' }]);
+  const tela = pilha[pilha.length - 1];
   const [visto, setVisto] = useState(false);
   const [blocos, setBlocos] = useState(MARCA.blocosPadrao);
   const [ocultos, setOcultos] = useState([]);
@@ -179,9 +181,20 @@ export default function App() {
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }
 
-  const ir = (nova) => { setHistorico((h) => [...h, tela]); setTela(nova); setMenu(false); setCompacto(false); };
-  const voltar = () => { const c = [...historico]; setTela(c.pop() || { nome: 'inicio' }); setHistorico(c); setCompacto(false); };
-  const inicio = () => { setHistorico([]); setTela({ nome: 'inicio' }); setMenu(false); setCompacto(false); };
+  const web = Platform.OS === 'web' && typeof window !== 'undefined';
+  const ir = (nova) => {
+    setPilha((p) => [...p, nova].slice(-12)); setMenu(false); setCompacto(false);
+    if (web) try { window.history.pushState({ app: true }, ''); } catch (e) {}
+  };
+  const voltarAgora = () => { setPilha((p) => (p.length > 1 ? p.slice(0, -1) : p)); setMenu(false); setCompacto(false); };
+  // o voltar do app e o voltar do celular/navegador fazem a mesma coisa
+  const voltar = () => { if (web && window.history.state && window.history.state.app) window.history.back(); else voltarAgora(); };
+  const inicio = () => { setPilha([{ nome: 'inicio' }]); setMenu(false); setCompacto(false); };
+  useEffect(() => {
+    if (web) { const f = () => voltarAgora(); window.addEventListener('popstate', f); return () => window.removeEventListener('popstate', f); }
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => { let usou = false; setPilha((p) => { if (p.length > 1) { usou = true; return p.slice(0, -1); } return p; }); return usou; });
+    return () => sub.remove();
+  }, []);
   const ultimoY = useRef(0);
   const rolou = (e) => {
     const y = e.nativeEvent.contentOffset.y; const d = y - ultimoY.current;
@@ -204,25 +217,37 @@ export default function App() {
   if (!pronto) return <View style={{ flex: 1, backgroundColor: COR }} />;
   if (!visto) return <Moldura t={t}><Abertura ctx={ctx} /></Moldura>;
 
-  let conteudo;
-  if (tela.nome === 'materia') conteudo = <Materia key={tela.n.id} ctx={ctx} n={tela.n} />;
-  else if (tela.nome === 'monte') conteudo = <MonteHome ctx={ctx} />;
-  else if (tela.nome === 'onibus') conteudo = <Onibus ctx={ctx} />;
-  else if (tela.nome === 'linha') conteudo = <PaginaLinha key={tela.id} ctx={ctx} id={tela.id} />;
-  else if (tela.nome === 'avisos') conteudo = <Avisos ctx={ctx} />;
-  else if (tela.nome === 'categoria') conteudo = <Categoria ctx={ctx} id={tela.id} />;
-  else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} id={tela.id} />;
-  else if (tela.nome === 'filme') conteudo = <PaginaVideo ctx={ctx} titulo="Filme" id={tela.f.trailer} nome={tela.f.nome} texto={tela.f.texto} filme={tela.f} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
-  else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, dest: { nome: 'jogo', j } }))} />;
-  else if (tela.nome === 'camara') conteudo = <PaginaVideo ctx={ctx} titulo="TV Câmara" id={tela.v.id} nome={tela.v.titulo} texto="Sessões e vídeos da TV Câmara de Araraquara." lista={ctx.camara.map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'camara', v } }))} />;
-  else if (tela.nome === 'politico') conteudo = <PaginaPolitico ctx={ctx} p={tela.p} />;
-  else if (tela.nome === 'falecimentos') conteudo = <PaginaFalecimentos ctx={ctx} />;
-  else if (tela.nome === 'favoritos') conteudo = <Favoritos ctx={ctx} />;
-  else conteudo = <Inicio ctx={ctx} />;
+  const telaDe = (tl) => {
+    if (tl.nome === 'materia') return <Materia key={tl.n.id} ctx={ctx} n={tl.n} />;
+    else if (tl.nome === 'monte') return <MonteHome ctx={ctx} />;
+    else if (tl.nome === 'onibus') return <Onibus ctx={ctx} />;
+    else if (tl.nome === 'linha') return <PaginaLinha key={tl.id} ctx={ctx} id={tl.id} />;
+    else if (tl.nome === 'avisos') return <Avisos ctx={ctx} />;
+    else if (tl.nome === 'categoria') return <Categoria ctx={ctx} id={tl.id} />;
+    else if (tl.nome === 'videos') return <Videos ctx={ctx} id={tl.id} />;
+    else if (tl.nome === 'filme') return <PaginaVideo ctx={ctx} titulo="Filme" id={tl.f.trailer} nome={tl.f.nome} texto={tl.f.texto} filme={tl.f} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
+    else if (tl.nome === 'jogo') return <PaginaVideo ctx={ctx} titulo="Jogo" id={tl.j.id} nome={tl.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, dest: { nome: 'jogo', j } }))} />;
+    else if (tl.nome === 'camara') return <PaginaVideo ctx={ctx} titulo="TV Câmara" id={tl.v.id} nome={tl.v.titulo} texto="Sessões e vídeos da TV Câmara de Araraquara." lista={ctx.camara.map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'camara', v } }))} />;
+    else if (tl.nome === 'politico') return <PaginaPolitico ctx={ctx} p={tl.p} />;
+    else if (tl.nome === 'falecimentos') return <PaginaFalecimentos ctx={ctx} />;
+    else if (tl.nome === 'favoritos') return <Favoritos ctx={ctx} />;
+    return <Inicio ctx={ctx} />;
+  };
+  // vídeo escondido não fica tocando: páginas de vídeo só existem quando estão na frente
+  const VIDEO = ['filme', 'jogo', 'camara'];
 
   return (
     <Moldura t={t}>
-      {conteudo}
+      {pilha.map((tl, i) => {
+        const frente = i === pilha.length - 1;
+        if (!frente && VIDEO.includes(tl.nome)) return null;
+        return (
+          <View key={i + tl.nome} pointerEvents={frente ? 'auto' : 'none'} importantForAccessibility={frente ? 'auto' : 'no-hide-descendants'} accessibilityElementsHidden={!frente}
+            style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, opacity: frente ? 1 : 0 }}>
+            {telaDe(tl)}
+          </View>
+        );
+      })}
       {tela.nome !== 'materia' && tela.nome !== 'monte' && <Rodape ctx={ctx} atual={tela} compacto={compacto} />}
       {menu && <Menu ctx={ctx} fechar={() => setMenu(false)} />}
     </Moldura>
@@ -545,8 +570,8 @@ function Bento({ ctx }) {
       <View style={{ flex: 1 }}>
         {linha ? <>
           <Text style={{ color: t.fraco, fontSize: 12 }} numberOfLines={1}>{linha.nome}</Text>
-          <Text style={{ color: t.texto, fontSize: 18, fontWeight: '800' }}>{p ? `${p.p.h} · ${fmtFalta(p.p.falta)}` : 'Sem mais saídas hoje'}</Text>
-          {p && <Text style={{ color: t.fraco }} numberOfLines={1}>Saída para {destino(p.sentido)}</Text>}
+          <Text style={{ color: t.texto, fontSize: 18, fontWeight: '800' }}>{p ? `Próxima partida ${p.p.h}` : 'Sem mais partidas hoje'}</Text>
+          {p && <Text style={{ color: t.fraco }} numberOfLines={1}>faltam {fmtTempo(p.p.falta)} · para {destino(p.sentido)}</Text>}
         </> : <>
           <Text style={{ color: t.texto, fontSize: 16, fontWeight: '700' }}>Meu ônibus</Text>
           <Text style={{ color: t.fraco }}>Toque para escolher sua linha</Text>
@@ -1388,24 +1413,40 @@ function Onibus({ ctx }) {
   );
 }
 
+// Cartão da linha: próxima partida em destaque (de onde para onde, horário e quanto falta) e um botão claro para abrir.
 function CartaoLinha({ ctx, l, fav }) {
   const { t, trocaFavorita, ir } = ctx;
-  const ps = proximos(l, 2);
+  const p = proximos(l, 1)[0];
+  const seguintes = p ? proximasDe((l[diaServico()] || []).find((x) => x.sentido === p.sentido), 3).slice(1) : [];
+  const verm = t.escuro ? '#FF8A8A' : MARCA.corEscura;
   return (
-    <Pressable onPress={() => ir({ nome: 'linha', id: l.id })} style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 18, padding: 14 }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-        <View style={{ width: 34, height: 34, borderRadius: 10, borderWidth: 1.5, borderColor: COR, alignItems: 'center', justifyContent: 'center' }}><Ico n="bus-outline" s={18} c={COR} /></View>
-        <Text style={{ flex: 1, color: t.texto, fontWeight: '700', fontSize: 15 }} numberOfLines={2}>{l.nome}</Text>
-        <Pressable onPress={() => trocaFavorita(l.id)} hitSlop={10} accessibilityLabel={fav ? 'Tirar dos favoritos' : 'Favoritar'}><Ico n={fav ? 'star' : 'star-outline'} s={22} c={fav ? '#E8A317' : t.fraco} /></Pressable>
-      </View>
-      {ps.length ? ps.map(({ sentido, p }) => (
-        <View key={sentido} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 9 }}>
-          <Ico n="arrow-forward" s={14} c={t.fraco} />
-          <Text style={{ flex: 1, color: t.fraco }} numberOfLines={1}>{destino(sentido)}</Text>
-          <Text style={{ color: t.texto, fontWeight: '800' }}>{p.h}</Text>
-          <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontWeight: '700', minWidth: 74, textAlign: 'right' }}>{fmtFalta(p.falta)}</Text>
+    <Pressable onPress={() => ir({ nome: 'linha', id: l.id })} accessibilityRole="button" accessibilityLabel={`${l.nome}: ver horários, ruas e trajeto`} style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 10, borderRadius: 18, overflow: 'hidden' }}>
+      <View style={{ padding: 14, paddingBottom: 10 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+          <Ico n="bus-outline" s={20} c={COR} />
+          <Text style={{ flex: 1, color: t.texto, fontWeight: '800', fontSize: 16 }} numberOfLines={2}>{l.nome}</Text>
+          <Pressable onPress={() => trocaFavorita(l.id)} hitSlop={10} accessibilityLabel={fav ? 'Tirar dos favoritos' : 'Favoritar'}><Ico n={fav ? 'star' : 'star-outline'} s={22} c={fav ? '#E8A317' : t.fraco} /></Pressable>
         </View>
-      )) : <Text style={{ color: t.fraco, marginTop: 8 }}>Sem mais saídas hoje</Text>}
+        {p ? (
+          <View style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 10, gap: 10 }}>
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: t.fraco, fontSize: 12, fontWeight: '700' }}>PRÓXIMA PARTIDA</Text>
+              <Text style={{ color: t.texto, fontSize: 24, fontWeight: '800' }}>{p.p.h}</Text>
+              <Text style={{ color: t.fraco }} numberOfLines={2}>De <Text style={{ color: t.texto, fontWeight: '600' }}>{origem(p.sentido)}</Text> para <Text style={{ color: t.texto, fontWeight: '600' }}>{destino(p.sentido)}</Text></Text>
+              {!!seguintes.length && <Text style={{ color: t.fraco, marginTop: 3 }}>Depois: {seguintes.map((x) => x.h).join('  ·  ')}</Text>}
+            </View>
+            <View style={{ alignItems: 'flex-end' }}>
+              <Text style={{ color: t.fraco, fontSize: 12 }}>faltam</Text>
+              <Text style={{ color: verm, fontSize: 22, fontWeight: '800' }}>{fmtTempo(p.p.falta)}</Text>
+            </View>
+          </View>
+        ) : <Text style={{ color: t.fraco, marginTop: 8 }}>Sem mais partidas hoje. Veja os horários de amanhã.</Text>}
+      </View>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, borderTopWidth: 1, borderTopColor: t.linha, paddingHorizontal: 14, paddingVertical: 11 }}>
+        <Ico n="time-outline" s={17} c={COR} /><Ico n="map-outline" s={17} c={COR} />
+        <Text style={{ flex: 1, color: COR, fontWeight: '700' }}>Horários, ruas e trajeto</Text>
+        <Ico n="chevron-forward" s={18} c={COR} />
+      </View>
     </Pressable>
   );
 }
@@ -1439,18 +1480,18 @@ function PaginaLinha({ ctx, id }) {
         <AbasRisco ctx={ctx} itens={dias.map((d) => [d, d === hoje ? `Hoje · ${NOMES_DIA[d]}` : NOMES_DIA[d]])} atual={dia} escolher={(d) => { setDia(d); setSel(0); }} />
         {sentidos.length > 1 && <AbasRisco ctx={ctx} itens={sentidos.map((x, i) => [i, sentidos.filter((y) => destino(y.sentido) === destino(x.sentido)).length > 1 ? `${origem(x.sentido)} → ${destino(x.sentido)}` : `Para ${destino(x.sentido)}`])} atual={Math.min(sel, sentidos.length - 1)} escolher={setSel} />}
         {s && <>
-          <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 12 }}>Saída: {origem(s.sentido)}</Text>
+          <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 12 }}>De <Text style={{ color: t.texto, fontWeight: '700' }}>{origem(s.sentido)}</Text> para <Text style={{ color: t.texto, fontWeight: '700' }}>{destino(s.sentido)}</Text></Text>
           {ehHoje && (prox.length ? (
             <View style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginTop: 10, borderRadius: 18, padding: 14 }}>
-              <Text style={{ color: t.fraco, fontSize: 12, fontWeight: '700' }}>PRÓXIMA SAÍDA</Text>
+              <Text style={{ color: t.fraco, fontSize: 12, fontWeight: '700' }}>PRÓXIMA PARTIDA</Text>
               <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10, marginTop: 4 }}>
                 <Text style={{ color: t.texto, fontSize: 34, fontWeight: '800' }}>{prox[0].h}</Text>
-                <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontSize: 17, fontWeight: '700' }}>{fmtFalta(prox[0].falta)}</Text>
+                <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontSize: 17, fontWeight: '700' }}>faltam {fmtTempo(prox[0].falta)}</Text>
               </View>
               {!!prox[0].s && <Text style={{ color: t.fraco }}>{l.siglas[prox[0].s] || prox[0].s}</Text>}
               {prox.length > 1 && <Text style={{ color: t.fraco, marginTop: 6 }}>Depois: {prox.slice(1).map((x) => x.h).join('  ·  ')}</Text>}
             </View>
-          ) : <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 10 }}>Sem mais saídas hoje neste sentido.</Text>)}
+          ) : <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 10 }}>Sem mais partidas hoje neste sentido.</Text>)}
           {ehHoje && it && <Trajeto ctx={ctx} l={l} s={s} it={it} />}
           <Titulo txt={`Horários · ${NOMES_DIA[dia]}`} />
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginHorizontal: 12 }}>
