@@ -77,6 +77,16 @@ def espera(op, servico):
         op = g("GET", raiz + op["name"])
     sys.exit("Operação demorou demais: " + str(op.get("name")))
 
+# 1a) projeto do cliente de autorização (onde a cota é contada): liga o Resource Manager lá
+QUOTA = "437675562748"
+r0 = g("POST", f"https://serviceusage.googleapis.com/v1/projects/{QUOTA}/services:batchEnable",
+       {"serviceIds": ["cloudresourcemanager.googleapis.com"]}, tolera=(403, 400))
+print("Liga Resource Manager no projeto", QUOTA, ":", "ok" if "_erro" not in r0 else r0["_corpo"][:300])
+if "_erro" not in r0:
+    espera(r0, "serviceusage.googleapis.com"); time.sleep(20)
+info = g("GET", f"https://cloudresourcemanager.googleapis.com/v1/projects/{QUOTA}", tolera=(403, 404))
+print("Projeto do cliente:", info.get("projectId"), info.get("name"), info.get("_corpo", "")[:200])
+
 # 1b) descobre o identificador real do projeto (o nome pode ser diferente do ID)
 lista = g("GET", "https://cloudresourcemanager.googleapis.com/v1/projects?pageSize=200", tolera=(403,))
 projs = lista.get("projects", [])
