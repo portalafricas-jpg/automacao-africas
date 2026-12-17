@@ -159,6 +159,29 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const cors = { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json; charset=utf-8' };
+    // Áudio da matéria (R2), com avanço/retrocesso (pedaços por Range)
+    if (url.pathname.startsWith('/api/audio/') && env.AUDIO) {
+      const chave = 'm/' + url.pathname.slice(11).replace(/[^a-z0-9-]/g, '') + '.mp3';
+      const faixa = req.headers.get('range');
+      const obj = await env.AUDIO.get(chave, faixa ? { range: req.headers } : {});
+      if (!obj) return new Response('sem áudio', { status: 404 });
+      const h = new Headers({ 'Content-Type': 'audio/mpeg', 'Accept-Ranges': 'bytes', 'Cache-Control': 'public, max-age=86400', 'Access-Control-Allow-Origin': '*' });
+      if (faixa && obj.range) {
+        const ini = obj.range.offset || 0; const tam = obj.range.length ?? obj.size - ini;
+        h.set('Content-Range', `bytes ${ini}-${ini + tam - 1}/${obj.size}`); h.set('Content-Length', String(tam));
+        return new Response(obj.body, { status: 206, headers: h });
+      }
+      h.set('Content-Length', String(obj.size));
+      return new Response(obj.body, { headers: h });
+    }
+    // Joinha das matérias (contador no KV)
+    if (url.pathname === '/api/curtir' && env.ARQ) {
+      const id = (url.searchParams.get('id') || '').replace(/[^a-z0-9-]/g, '').slice(0, 120);
+      if (!id) return new Response('{}', { headers: cors });
+      let n = parseInt((await env.ARQ.get('c:' + id)) || '0', 10);
+      if (req.method === 'POST') { n = Math.max(0, n + (url.searchParams.get('v') === '-1' ? -1 : 1)); await env.ARQ.put('c:' + id, String(n)); }
+      return new Response(JSON.stringify({ id, curtidas: n }), { headers: cors });
+    }
     if (url.pathname === '/api/home') {
       const cache = caches.default;
       const chave = new Request(url.origin + '/api/home');
@@ -183,7 +206,9 @@ export default {
       } catch (e) {}
       try { lista = await arquivo(env, lista); } catch (e) {}
       lista = semRepetidas(lista);
-      lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', peso: peso(n) }));
+      let audios = new Set();
+      try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
+      lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', peso: peso(n), chave: slug(n.titulo), audio: audios.has(slug(n.titulo)) ? '/api/audio/' + slug(n.titulo) : '' }));
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       let partidas = []; try { partidas = await jogos(); } catch (e) {}
       let camara = []; try { camara = await canal(CANAL_CAMARA); } catch (e) {}

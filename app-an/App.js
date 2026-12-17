@@ -16,6 +16,7 @@ const TEMAS = {
 const MIN_BLOCOS = 4;
 const Ico = ({ n, s = 20, c }) => <Ionicons name={n} size={s} color={c} />;
 const vibrar = () => { if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {}); };
+const API = Platform.OS === 'web' ? '' : MARCA.api.replace(/\/api$/, '');
 function Entrar({ children, atraso = 0 }) {
   const v = useRef(new Animated.Value(0)).current;
   useEffect(() => { Animated.timing(v, { toValue: 1, duration: 320, delay: atraso, useNativeDriver: Platform.OS !== 'web' }).start(); }, []);
@@ -527,9 +528,9 @@ function escolherVideo(ctx) {
   const agora = new Date(); const dia = agora.getDay();
   const horas = (d) => (agora - new Date(d)) / 3600000;
   const cam = camara.find((v) => horas(v.data) < 20);
-  if (dia === 2 && cam) return { id: cam.id, titulo: cam.titulo, rotulo: 'TV Câmara', dest: { nome: 'camara', v: cam } };
+  if (dia === 2 && cam) return { id: cam.id, titulo: cam.titulo, rotulo: 'Sessão da Câmara', dest: { nome: 'camara', v: cam } };
   const jogo = jogos.find((j) => horas(j.data) < 24);
-  if (jogo) return { id: jogo.id, titulo: jogo.titulo, rotulo: 'Jogo do dia · ' + MARCA.canalJogos, dest: { nome: 'jogo', j: jogo } };
+  if (jogo) return { id: jogo.id, titulo: jogo.titulo, rotulo: 'Jogo do dia', dest: { nome: 'jogo', j: jogo } };
   if ((dia >= 4 || dia === 0) && filmes[0]?.trailer) return { id: filmes[0].trailer, titulo: filmes[0].nome, rotulo: 'Estreia da semana', dest: { nome: 'filme', f: filmes[0] } };
   if (video && video.id) return { id: video.id, titulo: video.titulo && video.titulo !== 'Vídeo do dia' ? video.titulo : '', rotulo: 'Vídeo do dia' };
   return null;
@@ -556,31 +557,30 @@ function VideoDestaque({ ctx }) {
     </View></Entrar>
   );
 }
-// Faixa do vídeo no topo da Home (escolha automática em escolherVideo), com miniatura grande; abre o player ali mesmo.
+// Faixa do vídeo no topo da Home (escolha automática em escolherVideo): miniatura maior, título curto, Expandir.
 function VideoDoDia({ ctx }) {
   const v = escolherVideo(ctx);
   const [aberto, setAberto] = useState(false);
   if (!v) return null;
   return (
     <View style={{ backgroundColor: '#1C1C1C' }}>
-      <Pressable onPress={() => setAberto(!aberto)} style={{ flexDirection: 'row', alignItems: 'center', padding: 10, gap: 12 }}>
-        {!aberto && <View style={{ width: 128, height: 72, borderRadius: 10, overflow: 'hidden', backgroundColor: '#000' }}>
-          <Image source={{ uri: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` }} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
-          <View style={{ position: 'absolute', left: 46, top: 18, width: 36, height: 36, borderRadius: 18, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }}><Ico n="play" s={18} c="#fff" /></View>
-        </View>}
+      <Pressable onPress={() => setAberto(!aberto)} style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 10, paddingVertical: 8, gap: 10 }}>
+        {!aberto && <Image source={{ uri: `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg` }} style={{ width: 96, height: 54, borderRadius: 8, backgroundColor: '#000' }} />}
         <View style={{ flex: 1 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
             <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: '#FF4D5A' }} />
-            <Text style={{ color: '#FF8A93', fontWeight: '800', fontSize: 12 }} numberOfLines={1}>{v.rotulo}</Text>
+            <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{v.rotulo}</Text>
           </View>
-          {!!v.titulo && <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14, lineHeight: 18, marginTop: 3 }} numberOfLines={2}>{v.titulo}</Text>}
+          {!!v.titulo && <Text style={{ color: '#B5B5B5', fontSize: 12, marginTop: 2 }} numberOfLines={1}>{capitular(v.titulo)}</Text>}
         </View>
-        <Ico n={aberto ? 'chevron-up' : 'chevron-down'} s={20} c="#fff" />
+        <Text style={{ color: '#fff', fontSize: 13 }}>{aberto ? 'Reduzir' : 'Expandir'}</Text><Ico n={aberto ? 'chevron-up' : 'chevron-down'} s={18} c="#fff" />
       </Pressable>
       {aberto && <View style={{ alignItems: 'center' }}><Player id={v.id} /></View>}
     </View>
   );
 }
+// Título de vídeo todo em maiúsculas vira frase normal (lê melhor).
+const capitular = (x) => (x && x === x.toUpperCase() ? x.charAt(0) + x.slice(1).toLowerCase() : x || '');
 function Player({ id, parado }) {
   const { width } = useWindowDimensions();
   const w = Math.min(width, 520) - (parado ? 36 : 0); const h = Math.round((w * 9) / 16);
@@ -706,27 +706,49 @@ function Secao({ ctx, c, itens, formato, icone, titulo, verTodos }) {
     </View>
   );
 }
+function Salvar({ ctx, n, cor, s = 20 }) {
+  const ja = ctx.salvas.some((x) => x.id === n.id);
+  return <Pressable onPress={() => ctx.trocaSalva(n)} hitSlop={10} accessibilityLabel={ja ? 'Tirar dos salvos' : 'Salvar para ler depois'}>
+    <Ico n={ja ? 'bookmark' : 'bookmark-outline'} s={s} c={ja ? COR : cor || ctx.t.fraco} />
+  </Pressable>;
+}
+const SeloFoto = ({ txt }) => <View style={{ position: 'absolute', left: 12, top: 12, backgroundColor: 'rgba(255,255,255,0.94)', borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}><Text style={{ color: '#111', fontWeight: '700', fontSize: 11 }}>{txt}</Text></View>;
+function Assinatura({ ctx, n }) {
+  const { t } = ctx;
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 8 }}>
+      <View style={{ width: 18, height: 18, borderRadius: 9, backgroundColor: COR, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}><Image source={MARCA.logo} style={{ width: 14, height: 14 / MARCA.logoProporcao }} resizeMode="contain" /></View>
+      <Text style={{ color: t.fraco, fontSize: 12, flex: 1 }} numberOfLines={1}>{MARCA.nome} · {haQuanto(n.data)}{n.audio ? ' · tem áudio' : ''}</Text>
+      <Salvar ctx={ctx} n={n} s={18} />
+    </View>
+  );
+}
 function CartaoGrande({ ctx, n }) {
   const { t, ir } = ctx;
   return (
-    <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 20, overflow: 'hidden' }}>
-      {n.foto ? <Image source={{ uri: leve(n.foto, 900) }} style={{ width: '100%', height: 200, backgroundColor: t.linha }} /> : <View style={{ height: 120 }}><CapaSemFoto /></View>}
-      <View style={{ padding: 14 }}>
-        <Text style={{ color: t.texto, fontWeight: '800', fontSize: 19, lineHeight: 24 }} numberOfLines={3}>{n.titulo}</Text>
-        {!!n.resumo && <Text style={{ color: t.fraco, marginTop: 6, lineHeight: 20 }} numberOfLines={2}>{n.resumo}</Text>}
-        <Text style={{ color: t.fraco, marginTop: 6, fontSize: 12 }}>{haQuanto(n.data)}</Text>
+    <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ marginHorizontal: 12, marginBottom: 14 }}>
+      <View style={{ borderRadius: 16, overflow: 'hidden' }}>
+        {n.foto ? <Image source={{ uri: leve(n.foto, 900) }} style={{ width: '100%', height: 210, backgroundColor: t.linha }} /> : <View style={{ height: 150 }}><CapaSemFoto /></View>}
+        <SeloFoto txt={nomeCat(n.cat)} />
       </View>
+      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 10 }} numberOfLines={3}>{n.titulo}</Text>
+      {!!n.resumo && <Text style={{ color: t.fraco, marginTop: 5, lineHeight: 20 }} numberOfLines={2}>{n.resumo}</Text>}
+      <Assinatura ctx={ctx} n={n} />
     </Pressable></Entrar>
   );
 }
 function Linha({ ctx, n }) {
   const { t, ir } = ctx;
   return (
-    <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', gap: 12, backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 18, padding: 10 }}>
-      {n.foto ? <Image source={{ uri: leve(n.foto, 240) }} style={{ width: 96, height: 74, borderRadius: 12, backgroundColor: t.linha }} /> : <View style={{ width: 96, height: 74, borderRadius: 12, overflow: 'hidden' }}><CapaSemFoto /></View>}
+    <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 12, paddingVertical: 10, borderTopWidth: 1, borderTopColor: t.linha }}>
+      {n.foto ? <Image source={{ uri: leve(n.foto, 240) }} style={{ width: 92, height: 92, borderRadius: 12, backgroundColor: t.linha }} /> : <View style={{ width: 92, height: 92, borderRadius: 12, overflow: 'hidden' }}><CapaSemFoto /></View>}
       <View style={{ flex: 1 }}>
-        <Text style={{ color: t.texto, fontWeight: '600', fontSize: 15, lineHeight: 20 }} numberOfLines={3}>{n.titulo}</Text>
-        <Text style={{ color: t.fraco, marginTop: 4, fontSize: 12 }}>{haQuanto(n.data)}</Text>
+        <Text style={{ color: COR, fontWeight: '700', fontSize: 11, letterSpacing: 0.3, textTransform: 'uppercase' }}>{nomeCat(n.cat)}</Text>
+        <Text style={{ color: t.texto, fontWeight: '700', fontSize: 15, lineHeight: 20, marginTop: 2 }} numberOfLines={3}>{n.titulo}</Text>
+        <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 4 }}>
+          <Text style={{ color: t.fraco, fontSize: 12, flex: 1 }}>{haQuanto(n.data)}</Text>
+          <Salvar ctx={ctx} n={n} s={17} />
+        </View>
       </View>
     </Pressable></Entrar>
   );
@@ -1075,6 +1097,7 @@ function Materia({ ctx, n }) {
             </View>
           </View>
         </View>
+        {!!n.audio && <OuvirMateria ctx={ctx} n={n} />}
         <View style={{ paddingHorizontal: 18, paddingTop: 14 }}>
           {bl.map((x, i) => {
             if (x.tipo === 'video') return <View key={i} style={{ marginBottom: 18, borderRadius: 14, overflow: 'hidden', alignItems: 'center', backgroundColor: '#000' }}><Player id={x.id} parado /></View>;
@@ -1091,10 +1114,8 @@ function Materia({ ctx, n }) {
               </View>
             );
           })}
+          <Reacoes ctx={ctx} n={n} compartilhar={compartilhar} />
           <Patrocinio ctx={ctx} />
-          <Pressable onPress={compartilhar} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, borderWidth: 1, borderColor: t.linha, borderRadius: 22, paddingVertical: 11, marginTop: 4, marginBottom: 12 }}>
-            <Ico n="share-social-outline" s={18} c={t.texto} /><Text style={{ color: t.texto, fontWeight: '600' }}>Compartilhar</Text>
-          </Pressable>
         </View>
         {(() => {
           const mais = ctx.noticias.filter((x) => x.cat === n.cat && x.id !== n.id && !ehLuto(x)).slice(0, 5);
@@ -1122,6 +1143,75 @@ function Materia({ ctx, n }) {
           </Pressable>
         </Pressable>
       )}
+    </View>
+  );
+}
+
+// Joinha, salvar para ler depois e compartilhar, no fim da matéria. O joinha conta no servidor do app.
+function Reacoes({ ctx, n, compartilhar }) {
+  const { t } = ctx;
+  const id = n.chave || '';
+  const [qtd, setQtd] = useState(null);
+  const [curti, setCurti] = useState(false);
+  useEffect(() => {
+    if (!id) return;
+    ler('curtidas', []).then((l) => setCurti(l.includes(id)));
+    fetch(`${API}/api/curtir?id=${id}`).then((r) => r.json()).then((d) => setQtd(d.curtidas)).catch(() => {});
+  }, [id]);
+  const curtir = async () => {
+    vibrar(); const v = !curti; setCurti(v); setQtd((q) => Math.max(0, (q || 0) + (v ? 1 : -1)));
+    const l = await ler('curtidas', []); guardar('curtidas', v ? [...l, id].slice(-500) : l.filter((x) => x !== id));
+    fetch(`${API}/api/curtir?id=${id}&v=${v ? 1 : -1}`, { method: 'POST' }).catch(() => {});
+  };
+  const salva = ctx.salvas.some((x) => x.id === n.id);
+  const Bot = ({ ic, txt, ativo, onPress }) => (
+    <Pressable onPress={onPress} style={{ flex: 1, alignItems: 'center', gap: 4, paddingVertical: 10 }}>
+      <Ico n={ic} s={24} c={ativo ? COR : t.texto} /><Text style={{ color: ativo ? COR : t.fraco, fontSize: 12, fontWeight: '600' }}>{txt}</Text>
+    </Pressable>
+  );
+  return (
+    <View style={{ borderTopWidth: 1, borderBottomWidth: 1, borderColor: t.linha, marginTop: 6, marginBottom: 6 }}>
+      <Text style={{ color: t.texto, fontWeight: '700', textAlign: 'center', marginTop: 12 }}>Gostou da matéria?</Text>
+      <View style={{ flexDirection: 'row' }}>
+        {!!id && <Bot ic={curti ? 'thumbs-up' : 'thumbs-up-outline'} txt={qtd ? `${qtd} ${qtd === 1 ? 'joinha' : 'joinhas'}` : 'Joinha'} ativo={curti} onPress={curtir} />}
+        <Bot ic={salva ? 'bookmark' : 'bookmark-outline'} txt={salva ? 'Salva' : 'Ler depois'} ativo={salva} onPress={() => ctx.trocaSalva(n)} />
+        <Bot ic="share-social-outline" txt="Compartilhar" onPress={compartilhar} />
+      </View>
+    </View>
+  );
+}
+
+// Ouvir a matéria: áudio gravado pelo robô com a voz do Radar. Na prévia web toca pelo navegador;
+// no app instalado entra o tocador nativo na fase de publicação.
+function OuvirMateria({ ctx, n }) {
+  const { t } = ctx;
+  const ref = useRef(null);
+  const [tocando, setTocando] = useState(false);
+  const [pos, setPos] = useState(0); const [dur, setDur] = useState(0);
+  useEffect(() => () => { try { ref.current?.pause(); } catch (e) {} }, []);
+  const mmss = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, '0')}`;
+  const alternar = () => {
+    if (Platform.OS !== 'web') { Linking.openURL(API + n.audio); return; }
+    if (!ref.current) {
+      const a = new window.Audio(API + n.audio);
+      a.ontimeupdate = () => setPos(a.currentTime); a.onloadedmetadata = () => setDur(a.duration); a.onended = () => setTocando(false);
+      ref.current = a;
+    }
+    if (tocando) { ref.current.pause(); setTocando(false); } else { ref.current.play(); setTocando(true); }
+  };
+  const pular = (s) => { if (ref.current) ref.current.currentTime = Math.max(0, ref.current.currentTime + s); };
+  return (
+    <View style={{ marginHorizontal: 18, marginTop: 4, flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: t.cartao, borderRadius: 16, padding: 10, borderWidth: 1, borderColor: t.linha }}>
+      <Pressable onPress={alternar} accessibilityLabel={tocando ? 'Pausar' : 'Ouvir a matéria'} style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: COR, alignItems: 'center', justifyContent: 'center' }}>
+        <Ico n={tocando ? 'pause' : 'play'} s={20} c="#fff" />
+      </Pressable>
+      <View style={{ flex: 1 }}>
+        <Text style={{ color: t.texto, fontWeight: '700' }}>Ouvir a matéria</Text>
+        <View style={{ height: 3, borderRadius: 2, backgroundColor: t.linha, marginTop: 7 }}><View style={{ height: 3, borderRadius: 2, backgroundColor: COR, width: dur ? `${(pos / dur) * 100}%` : '0%' }} /></View>
+        <Text style={{ color: t.fraco, fontSize: 11, marginTop: 4 }}>{dur ? `${mmss(pos)} / ${mmss(dur)}` : 'Narração em áudio'}</Text>
+      </View>
+      {tocando && <Pressable onPress={() => pular(-15)} hitSlop={8}><Ico n="play-back-outline" s={20} c={t.texto} /></Pressable>}
+      {tocando && <Pressable onPress={() => pular(15)} hitSlop={8}><Ico n="play-forward-outline" s={20} c={t.texto} /></Pressable>}
     </View>
   );
 }

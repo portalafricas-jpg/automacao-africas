@@ -39,8 +39,8 @@ export const MARCA = {
   // Fileira de políticos no bloco de Política. MODELO: as fotos reais entram quando estiverem na pasta do Drive.
   // "busca" é como o nome aparece nas matérias; sem foto, a bolinha mostra as iniciais.
   politicos: [
-    { nome: 'Edinho Silva', curto: 'Edinho', cargo: 'Deputado', busca: 'edinho' },
-    { nome: 'Tainara', curto: 'Tainara', cargo: 'Deputada', busca: 'tainara' },
+    { nome: 'Edinho Silva', curto: 'Edinho', cargo: 'Deputado', busca: 'edinho', foto: require('./assets/politicos/edinho-silva.jpg') },
+    { nome: 'Tainara', curto: 'Tainara', cargo: 'Deputada', busca: 'tainara', foto: require('./assets/politicos/tainara.jpg') },
     // Vereadores de Araraquara: fotos da pasta do Drive do Washington (nome do arquivo = nome do vereador).
     { nome: 'Alcindo Sabino', curto: 'Alcindo', cargo: 'Vereador', busca: 'alcindo', foto: require('./assets/politicos/alcindo-sabino.jpg') },
     { nome: 'Aluisio Boi', curto: 'Aluisio', cargo: 'Vereador', busca: 'aluisio boi', foto: require('./assets/politicos/aluisio-boi.jpg') },

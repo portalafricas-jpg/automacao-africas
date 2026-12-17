@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['app-an/**', '.github/workflows/app-an-previa.yml', 'araraquara/materias/*moviecom*/**']
+    paths: ['app-an/**', '!app-an/estado/**', '.github/workflows/app-an-previa.yml', 'araraquara/materias/*moviecom*/**']
 concurrency: { group: app-an-previa, cancel-in-progress: true }
 jobs:
   publicar:
@@ -21,6 +21,7 @@ jobs:
       - name: Publicar no Cloudflare
         working-directory: app-an/servidor
         run: |
+          npx -y wrangler@4 r2 bucket create app-an-audios 2>/dev/null || true
           npx -y wrangler@4 deploy
           # chave da Meta para o carrossel do Instagram (sai do cofre do GitHub direto para o cofre do Cloudflare)
           printf '%s' "$META" | npx -y wrangler@4 secret put META_TOKEN

@@ -40,3 +40,7 @@ Código: app-an/ (Expo). Servidor de dados: app-an/servidor/worker.js. Publicaç
 - Matéria: foto de ponta a ponta no topo, depois título, linha fina, autor e data (modelo enviado por ele); no fim, "Mais de {assunto}" com 5 matérias.
 - Vereadores: 18 fotos da pasta do Drive (1T3jZJiqSLl-BdNHTQIQFHM7s_XL9k2YW) baixadas pelo robô app-an-politicos.yml para app-an/assets/politicos (nome do arquivo = nome do vereador). Edinho e Tainara seguem com iniciais até ter foto.
 - Matérias repetidas (mesma pauta com títulos diferentes) saem no servidor do app: mesmo assunto, até 2 dias, metade ou mais das palavras fortes iguais.
+- (17/12, tarde) Faixa do vídeo: miniatura 96 x 54, "Jogo do dia" / "Sessão da Câmara" / "Estreia da semana" / "Vídeo do dia", título pequeno numa linha e "Expandir" de volta.
+- Cartões no estilo de app de notícia (referências do Washington): selo do assunto na foto, "Araraquara News · hora", salvar (marcador) em cada cartão; nas linhas, assunto em vermelho pequeno acima do título.
+- Matéria: "Ouvir a matéria" (áudio gravado pelo robô app-an-audios.yml com a voz do Radar, VoxCPM2 grátis; R2 app-an-audios/m/<slug>.mp3; lista em app-an/estado/audios.json) e, no fim, "Gostou da matéria?" com Joinha (contador no KV do app), Ler depois e Compartilhar. No app instalado, o tocador nativo entra na fase de publicação (na prévia toca pelo navegador).
+- Edinho e Tainara com foto (enviadas pelo Washington em 17/12).
