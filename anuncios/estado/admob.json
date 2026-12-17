@@ -1,0 +1,154 @@
+{
+ "pub-2229583566247590": {
+  "moeda": "USD",
+  "fuso": "America/Sao_Paulo",
+  "apps": [
+   {
+    "id": "ca-app-pub-2229583566247590~4795697866",
+    "plataforma": "ANDROID",
+    "nome": "Rádio Áfricas"
+   },
+   {
+    "id": "ca-app-pub-2229583566247590~6718387957",
+    "plataforma": "ANDROID",
+    "nome": "Acontece Araraquara e Região"
+   },
+   {
+    "id": "ca-app-pub-2229583566247590~7171536290",
+    "plataforma": "ANDROID",
+    "nome": "HoraBus"
+   },
+   {
+    "id": "ca-app-pub-2229583566247590~7482527481",
+    "plataforma": "ANDROID",
+    "nome": "Araraquara News"
+   },
+   {
+    "id": "ca-app-pub-2229583566247590~8575821330",
+    "plataforma": "ANDROID",
+    "nome": "Áfricas"
+   },
+   {
+    "id": "ca-app-pub-2229583566247590~9702855692",
+    "plataforma": "IOS",
+    "nome": "Áfricas"
+   }
+  ],
+  "blocos": [
+   {
+    "nome": "ANews",
+    "id": "ca-app-pub-2229583566247590/1041667248",
+    "formato": "INTERSTITIAL",
+    "app": "ca-app-pub-2229583566247590~7482527481"
+   },
+   {
+    "nome": "Premiado_Africas_Play",
+    "id": "ca-app-pub-2229583566247590/1051819910",
+    "formato": "REWARDED_INTERSTITIAL",
+    "app": "ca-app-pub-2229583566247590~8575821330"
+   },
+   {
+    "nome": "Banner",
+    "id": "ca-app-pub-2229583566247590/1113903325",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~9702855692"
+   },
+   {
+    "nome": "Acontece",
+    "id": "ca-app-pub-2229583566247590/2604279906",
+    "formato": "INTERSTITIAL",
+    "app": "ca-app-pub-2229583566247590~6718387957"
+   },
+   {
+    "nome": "Áfricas 2",
+    "id": "ca-app-pub-2229583566247590/2953875288",
+    "formato": "INTERSTITIAL",
+    "app": "ca-app-pub-2229583566247590~8575821330"
+   },
+   {
+    "nome": "native-app",
+    "id": "ca-app-pub-2229583566247590/3674375521",
+    "formato": "NATIVE",
+    "app": "ca-app-pub-2229583566247590~9702855692"
+   },
+   {
+    "nome": "Áfricas",
+    "id": "ca-app-pub-2229583566247590/4266956957",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~8575821330"
+   },
+   {
+    "nome": "Africas Play 2026",
+    "id": "ca-app-pub-2229583566247590/5531967197",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~8575821330"
+   },
+   {
+    "nome": "Premiado  Africas play",
+    "id": "ca-app-pub-2229583566247590/5924872649",
+    "formato": "REWARDED",
+    "app": "ca-app-pub-2229583566247590~8575821330"
+   },
+   {
+    "nome": "radio africas",
+    "id": "ca-app-pub-2229583566247590/6272431061",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~4795697866"
+   },
+   {
+    "nome": "HoraBus",
+    "id": "ca-app-pub-2229583566247590/6708835007",
+    "formato": "INTERSTITIAL",
+    "app": "ca-app-pub-2229583566247590~7171536290"
+   },
+   {
+    "nome": "Notivo Avançado Africas Play",
+    "id": "ca-app-pub-2229583566247590/7355306135",
+    "formato": "NATIVE",
+    "app": "ca-app-pub-2229583566247590~8575821330"
+   },
+   {
+    "nome": "Abertura",
+    "id": "ca-app-pub-2229583566247590/7971368483",
+    "formato": "APP_OPEN",
+    "app": "ca-app-pub-2229583566247590~7171536290"
+   },
+   {
+    "nome": "Banner  2019",
+    "id": "ca-app-pub-2229583566247590/8452892597",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~6718387957"
+   },
+   {
+    "nome": "Tela toda",
+    "id": "ca-app-pub-2229583566247590/8880712704",
+    "formato": "INTERSTITIAL",
+    "app": "ca-app-pub-2229583566247590~9702855692"
+   },
+   {
+    "nome": "Bamdeira",
+    "id": "ca-app-pub-2229583566247590/8913306455",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~7482527481"
+   },
+   {
+    "nome": "Abertura Africas Play",
+    "id": "ca-app-pub-2229583566247590/9083320770",
+    "formato": "APP_OPEN",
+    "app": "ca-app-pub-2229583566247590~8575821330"
+   },
+   {
+    "nome": "Rodapé",
+    "id": "ca-app-pub-2229583566247590/9225943861",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~7171536290"
+   },
+   {
+    "nome": "banner-app",
+    "id": "ca-app-pub-2229583566247590/9351771286",
+    "formato": "BANNER",
+    "app": "ca-app-pub-2229583566247590~9702855692"
+   }
+  ]
+ }
+}
