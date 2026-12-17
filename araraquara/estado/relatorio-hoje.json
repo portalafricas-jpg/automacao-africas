@@ -544,11 +544,27 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Caminhão arranca fios e deixa ruas bloqueadas em Matão"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Prefeitura de Mesópolis (SP) abre concurso com 52 vagas e salários de até R$ 5.167,48",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Mesópolis (cidade fora da região de governo de Araraquara, fora da lista) é divulgação de edital/abertura de concurso de outra cidade sem efeito direto para o morador de Araraquara; não"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Manutenção da Cesama pode afetar abastecimento de água em três bairros de Juiz de Fora nesta quinta-feira",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Manutenção da Cesama em Juiz de Fora (MG) não tem relação com Araraquara e região; notícia de outro estado, sem efeito direto aqui."
   }
  ],
  "resumo": {
   "na fila": 10,
-  "nota baixa": 24,
+  "nota baixa": 26,
   "repetida": 25,
   "publicada": 4,
   "recusada pelo redator": 2,
