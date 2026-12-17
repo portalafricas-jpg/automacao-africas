@@ -1592,14 +1592,70 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Cachorra Nina está desaparecida no Santa Angelina"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Hortolândia lança novo Canal de Serviços ao Servidor",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Canal de Serviços ao Servidor de Hortolândia: cidade fora da região de governo de Araraquara e sem utilidade direta para o morador de Araraquara."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Hortolândia inaugura creche pública na região do Nova Europa",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Creche em Hortolândia, fora da região de governo de Araraquara; sem efeito direto na região."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "G7News. Giulio Cercato · Invincible. 🚨 A abertura das comportas da Usina Hidrelétrica de Ibitinga, no Rio Tietê, no inte",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Abertura das comportas da Usina de Ibitinga (cidade da região) com chuvas intensas; é notícia de interesse regional, mas o texto é um post de imagens sem dado de risco ou orientação ao morador e mi"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Deputado Itamar Borges destina verba para Pavilhão da Feira do Produtor Rural",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Verba de deputado estadual para pavilhão da Feira do Produtor Rural; sem data, valor ou benefício claro ao morador da região."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Prefeitura firma parceria com a ONG OCARA para continuidade da Casa Pipa",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Parceria da prefeitura de cidade não identificada com ONG para a Casa Pipa; sem utilidade clara ao morador e cidade não consta na lista de cidades da região."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Santos busca recursos para quitar dívidas com os jogadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos, dos quatro grandes de SP, mas a notícia trata de dívidas com jogadores e planejamento, sem resultado, contratação ou próximo jogo: fica no limite da régua, bastidor de clube."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Santos busca recursos para quitar dívidas com os jogadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de futebol do Santos (clube da capital paulista) sobre dívidas com jogadores e renovações. Pela régua editorial, esporte de quatro grandes de São Paulo só entra quando é próximo jogo, resultad"
   }
  ],
  "resumo": {
-  "na fila": 39,
-  "nota baixa": 76,
+  "na fila": 40,
+  "nota baixa": 81,
   "repetida": 45,
   "publicada": 17,
-  "recusada pelo redator": 13,
+  "recusada pelo redator": 14,
   "sem foto": 4,
   "não abriu": 5
  }
