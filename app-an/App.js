@@ -202,6 +202,13 @@ function Vantagens({ itens, t }) {
   );
 }
 
+// Selo do passo da abertura: pílula vermelha, bem visível.
+const Selo = ({ children }) => (
+  <View style={{ alignSelf: 'center', backgroundColor: COR, borderRadius: 14, paddingHorizontal: 14, paddingVertical: 5, marginBottom: 8 }}>
+    <Text style={{ color: '#fff', fontWeight: '800', letterSpacing: 1.2, fontSize: 14 }}>{children}</Text>
+  </View>
+);
+
 function Abertura({ ctx }) {
   const { t } = ctx;
   const { width } = useWindowDimensions();
@@ -283,21 +290,21 @@ function Abertura({ ctx }) {
             <LinearGradient colors={['rgba(0,0,0,0.05)', 'rgba(0,0,0,0.35)', t.fundo]} locations={[0, 0.45, 0.72]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
             <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0 }}><Celular /></View>
           </View>
-          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>NOVIDADE</Text>
-          <Titulo>Nunca mais perca o ônibus</Titulo>
+          <Selo>NOVIDADE</Selo>
+          <Titulo>Ônibus com atualização em tempo real</Titulo>
           <Destaque t={t} txt="O horário da sua linha em **um toque**. **Sem cadastro**, sem senha, sem complicação." />
           <Vantagens t={t} itens={['Veja **quanto falta** para passar no seu ponto', 'Suas linhas salvas: **abriu, já aparece**', '**Aviso** quando o horário mudar']} />
         </>),
         pagina(<>
           <Foto src={F.urgente}><Mini ic="flash-outline" a="Urgente" b="Você é o primeiro a saber" /></Foto>
-          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>URGENTE</Text>
+          <Selo>URGENTE</Selo>
           <Titulo>Aconteceu? Você sabe na hora</Titulo>
           <Destaque t={t} txt="**Acidente**, **ocorrência policial**, **falta de água**: o alerta aparece no alto da tela." />
           <Vantagens t={t} itens={['**Alerta de urgência** de Araraquara e região', 'Notícias da cidade **o dia todo**', '**Vídeo do dia** para ficar por dentro']} />
         </>),
         ...EX.map((p) => pagina(<>
           {p.cartao === 'aoVivo' ? <Foto src={F[p.foto]}><View style={{ alignSelf: 'center', marginBottom: 6 }}><CartaoAoVivo p={p} /></View></Foto> : <Foto src={F[p.foto]}><CartaoAgenda t={t} /></Foto>}
-          <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>{p.selo}</Text>
+          <Selo>{p.selo}</Selo>
           <Titulo>{p.titulo}</Titulo>
           <Destaque t={t} txt={p.texto} />
           {!!p.vantagens && <Vantagens t={t} itens={p.vantagens} />}

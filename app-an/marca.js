@@ -11,8 +11,8 @@ export const MARCA = {
   // Passos extras da abertura (só nesta roupa), antes do "Monte sua Home".
   passosExtras: [
     { cartao: 'aoVivo', foto: 'aoVivo', selo: 'EXCLUSIVO', time: 'Ferroviária', narrador: 'Equipe De Bate e Pronto', titulo: 'Jogos da Ferroviária ao vivo',
-      texto: 'Com a **equipe De Bate e Pronto**, de dentro do estádio.',
-      vantagens: ['Transmissão **ao vivo** dentro do app', 'Jogos completos para **rever quando quiser**', 'Todas as notícias da **Locomotiva**'] },
+      texto: 'Com a **equipe De Bate e Pronto**.',
+      vantagens: ['Transmissão **ao vivo** dentro do app', 'Jogos completos para **rever quando quiser**', 'Todas as notícias da **Ferroviária**', '**Cobertura completa** do esporte local'] },
     { cartao: 'agenda', foto: 'agenda', selo: 'AGENDA CULTURAL', titulo: 'O que fazer em Araraquara',
       texto: '**Shows**, **teatro**, **cinema** e **feiras**. Muita coisa **de graça**.',
       vantagens: ['Programação de **hoje**, da **semana** e do **fim de semana**', '**Filmes em cartaz** com trailer e horários', 'Tudo num só lugar, **atualizado o tempo todo**'] },
