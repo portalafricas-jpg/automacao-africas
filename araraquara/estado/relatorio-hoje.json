@@ -8,9 +8,18 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Santos (quatro grandes de SP) com sorteio da pré-Libertadores; é informação de data e horário de evento do clube, mas sem jogo próprio na cidade. Régua permite nota 6 para esporte dos grandes "
+  },
+  {
+   "hora": "00:33",
+   "titulo": "Hugo Motta espera superar 400 votos na reeleição à Presidência da Câmara",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia da Câmara dos Deputados (reeleição de Hugo Motta à Presidência da Câmara federal), sem efeito direto em Araraquara. Fora da linha editorial: notícia nacional sem efeito direto na cidade. Nã"
   }
  ],
  "resumo": {
-  "na fila": 1
+  "na fila": 1,
+  "nota baixa": 1
  }
 }
