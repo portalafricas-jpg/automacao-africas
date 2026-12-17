@@ -1,0 +1,576 @@
+
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+    <meta charset="UTF-8">
+    <title>NovoCard</title>
+    <meta name="description" content="NovoCard">
+    <link rel="shortcut icon" href="images/favicon.jpg" /> 
+	<meta name="keywords" content="transporte urbano da cidade de Araraquara">
+    <meta name="viewport" content="width=device-width, initial-scale=1">    
+    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css'> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+    <link rel="stylesheet" href="css/fontawesome/css/all.min.css">
+
+    <link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro:300' rel='stylesheet' type='text/css'>
+	<link href='https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css' rel='stylesheet' type='text/css'>
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+
+<link rel="stylesheet" href="css/style.css">     
+<link rel="stylesheet" href="css/menu.css">   
+<link rel="stylesheet" href="css/mobile.css"> 
+<link rel="stylesheet" href="css/cookie.css">
+<script src='https://code.jquery.com/jquery-2.2.2.min.js'></script>      
+<script src='js/funcao.js'></script>  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery.maskedinput/1.4.1/jquery.maskedinput.min.js"></script>
+
+
+<!-- Google tag (gtag.js) --> <script async
+src="https://www.googletagmanager.com/gtag/js?id=AW-10951342896"></script>
+<script> window.dataLayer = window.dataLayer || []; function
+gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW10951342896'); </script>
+</head>
+<body style="overflow-x:hidden;y:scroll;">
+<!-- partial:index.partial.html -->
+
+<div class="menu-container">
+        <div class="centro">
+            <div class="menu" >
+                <a href="index.php" class="logo"><img src="images/logo-200.png" alt=""></a>
+                <ul class="clearfix">
+                    <li><a href="#">Quem Somos</a>
+                        <ul>
+                            <li><a href="cat.php">CAT</a> </li>
+                            <li><a href="institucional.php">Institucional</a> </li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Seu NovoCard </a>
+                        <ul>
+                            <li><a href="cartoes-novocard.php">Cartões NovoCard</a> </li>
+                            <li><a href="dicas-de-uso.php">Dicas de Uso</a> </li>
+                            <li><a href="2a-via.php">2ª Via do Cartão</a> </li>
+                            <li><a href="linhas_horarios.php">Linhas e Horários </a></li>    
+                        </ul>
+                    </li>  
+                            
+                    <li><a href="https://atendimento.paratymobilidade.com.br/hc/pt-br/requests/new">Fale Conosco</a></li>            
+                </ul>
+            </div>
+
+            <div class="nacionalidade">
+                <a href="cadastro-estudante.php"><div class="cadastro">Cadastro/Recadastro <br>de Estudante <br><span>(clique aqui)</span></div></a>
+                <a href="compra-vale-transporte.php"><div class="recadastro">Recarga Vale <br>Transporte <br><span>(clique aqui)</span></div></a>
+                <a href="compra-escolar.php"><div class="escolar">Recarga  <br>Escolar <br><span>(clique aqui)</span></div></a>
+                <a href="compra-comum.php"><div class="comum">Recarga  <br>Comum <span><br>(clique aqui)</span></div></a>
+            </div>
+        </div>       
+    </div>
+
+    
+
+
+
+
+
+
+
+
+
+
+<style>
+    
+.modalDialog {
+  position: fixed;
+  font-family: Arial, Helvetica, sans-serif;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(0,0,0,0.7);
+  z-index: 99999;
+  opacity:0;
+  -webkit-transition: opacity 400ms ease-in;
+  -moz-transition: opacity 400ms ease-in;
+  transition: opacity 400ms ease-in;
+  pointer-events: none;
+}
+
+.modalDialog:target {
+  opacity:1;
+  pointer-events: auto;
+}
+
+.modalDialog > .minterno {
+  width: 560px;
+  height: auto;
+  display: table;
+  position: relative;
+  margin: 3% auto;
+  padding: 10px;
+  border-radius: 10px;
+  background: #fff url('../images/pop-up.jpg');
+  background: -moz-linear-gradient(#fff, #ccc);
+  background: -webkit-linear-gradient(#fff, #ccc);
+  background: -o-linear-gradient(#fff, #ccc);
+  text-align: center;
+}
+
+.close {
+  background: #000;
+  color: #fff;
+  line-height: 25px;
+  position: absolute;
+  right: 0px;
+  text-align: center;
+  top: 0px;
+  width: 24px;
+  text-decoration: none;
+  font-weight: bold;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  border-radius: 12px;
+}
+.close:hover { background: #7fc241; }
+
+.minterno h1{
+    color: #7fc241;
+    font-weight: bold;
+    font-size: 2.4em;
+}
+
+.minterno p{
+    font-size: 1.3em;
+}
+
+.minterno img{
+    width: 100%;
+    border-radius: 10px
+}
+
+a .aqui20, a .aqui21, a .aquicentro{
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.aqui20{
+  background: #06631c;
+  width: 45%;
+  margin: 20px 2.5%;
+  float: left;
+  border-radius: 8px;
+  padding: 8px 0;
+  color: #fff;
+}
+
+.aqui21{
+  background: #06631c;
+  width: 45%;
+  margin: 20px 2.5%;
+  float: left;
+  border-radius: 8px;
+  padding: 8px 0;
+  color: #fff;
+}
+
+.aquicentro{
+  background: #6297cfff;
+  width: 90%;
+  margin: 20px 5%;
+  float: left;
+  border-radius: 8px;
+  padding: 8px 0;
+  color: #fff;
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+.minterno h2{
+    color: #6297cfff;
+    font-weight: 800;
+    font-size: 2.4em;
+}
+
+@media(max-width:1250px){
+
+    .modalDialog > .minterno {
+        width: 90%;
+        position: relative;
+        margin: 20% auto;
+        padding: 5px 20px 13px 20px;
+        border-radius: 10px;
+        background: #fff url('../images/pop-up.jpg');
+        background: -moz-linear-gradient(#fff, #999);
+        background: -webkit-linear-gradient(#fff, #999);
+        background: -o-linear-gradient(#fff, #999);
+        text-align: center;
+    }
+}
+</style>
+
+
+
+       <!--
+        
+		<a href="fale_conosco.php"><div class="aquicentro">Central de Atendimento</div></a>
+
+
+       
+        
+        <a href="linha_extra_horario.php?extra=3"><div class="aquicentro">CLIQUE AQUI <BR>PARA ACESSAR OS HORÁRIOS</div></a>
+
+
+-->
+
+<div class="banner">
+    <script>
+        if (screen.width > 800) {
+            document.write('<a href="https://paratysocial.com.br/cittamobi/"><img src="images/bannernovocard.jpg" alt=""></a> ');
+        } else {
+            document.write('<a href="https://paratysocial.com.br/cittamobi/"><img src="images/bannernovocardmobile.jpg" alt=""></a> ');
+        }
+    </script>
+
+</div>
+
+<div class="meio">
+    <div class="linhas">
+        <div class="submenu">
+            <div><i class="fas fa-bus"></i> Linhas e Horários &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="compra-vale-transporte.php"><i class="fas fa-id-card"></i> Vale Transporte</a> </div>
+            <div class="ln"></div>
+        </div>
+
+        <form action="linhas_horarios.php" method="post">
+            <div class="opcao_submenu">
+                <div>
+                    <p>Escolha a linha que deseja consultar </p>
+                    <select name="linha"  class="cidade">
+                        <option value=""> --- </option>
+                                                    <option value="123">ASSENTAMENTO BELA VISTA</option>
+                                                    <option value="124">ATACADÃO</option>
+                                                    <option value="125">BIAGIONI (Via UPA Central)</option>
+                                                    <option value="126">BUENO (Via Chácara Flora)</option>
+                                                    <option value="136">CAMPUS VIA CAMPUS VILLE</option>
+                                                    <option value="130">CORUJÃO LESTE</option>
+                                                    <option value="131">CORUJÃO NORTE</option>
+                                                    <option value="132">CORUJÃO OESTE</option>
+                                                    <option value="133">CORUJÃO SUL</option>
+                                                    <option value="134">DISTRITO INDUSTRIAL III</option>
+                                                    <option value="135">DUMONT </option>
+                                                    <option value="137">FONTE / ALTOS DA VILA XAVIER</option>
+                                                    <option value="138">FONTE / JD DAS ESTAÇÕES (Via SESI)</option>
+                                                    <option value="139">FUNDAÇÃO CASA / CR</option>
+                                                    <option value="171">HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento)</option>
+                                                    <option value="202">IEDDA</option>
+                                                    <option value="122">IGUATEMI / CECAP</option>
+                                                    <option value="142">IMPERADOR</option>
+                                                    <option value="145">Jardim Indaiá VIA MONTE CARLO</option>
+                                                    <option value="144">Jardim Indaiá via Serra Azul</option>
+                                                    <option value="147">MARIA LUIZA / VICTORIO DE SANTI</option>
+                                                    <option value="148">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
+                                                    <option value="140">MORUMBI (Via Áster)/ GRAMADO</option>
+                                                    <option value="150">PARQUE SÃO PAULO (Via Jatobás)</option>
+                                                    <option value="165">PINHEIRINHO / SHOPPING</option>
+                                                    <option value="151">RAFAELA (Via Oitis)</option>
+                                                    <option value="152">RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)</option>
+                                                    <option value="154">SACHS/ CERVEJARIA/ATACADÃO</option>
+                                                    <option value="156">SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)</option>
+                                                    <option value="157">SELMIDEI</option>
+                                                    <option value="159">UNIVERSAL / AMÉRICA</option>
+                                                    <option value="160">VALE DO SOL (Via Damha)</option>
+                                                    <option value="161">VALLE VERDE (Via Roxo)</option>
+                                                    <option value="158">VILA DOS IBIRÁS/ SELMIDEI</option>
+                                                    <option value="166">VILA XAVIER SALTO GRANDE via santana</option>
+                                                    <option value="162">YOLANDA</option>
+                                            </select>
+                    <input type="submit" class="procurar" name="procurar" value="Procurar">
+                </div>
+            </div>
+        </form>
+
+        <form action="integracao.php" method="post">
+            
+            <div class="opcao_submenu">
+                
+                <div>
+                    <p>Busca das Integrações </p>
+                    <select name="integracao"  class="cidade">
+                        <option value=""> --- </option>
+                                                    <option value="123">ASSENTAMENTO BELA VISTA</option>
+                                                    <option value="124">ATACADÃO</option>
+                                                    <option value="125">BIAGIONI (Via UPA Central)</option>
+                                                    <option value="126">BUENO (Via Chácara Flora)</option>
+                                                    <option value="136">CAMPUS VIA CAMPUS VILLE</option>
+                                                    <option value="130">CORUJÃO LESTE</option>
+                                                    <option value="131">CORUJÃO NORTE</option>
+                                                    <option value="132">CORUJÃO OESTE</option>
+                                                    <option value="133">CORUJÃO SUL</option>
+                                                    <option value="134">DISTRITO INDUSTRIAL III</option>
+                                                    <option value="135">DUMONT </option>
+                                                    <option value="137">FONTE / ALTOS DA VILA XAVIER</option>
+                                                    <option value="138">FONTE / JD DAS ESTAÇÕES (Via SESI)</option>
+                                                    <option value="139">FUNDAÇÃO CASA / CR</option>
+                                                    <option value="171">HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento)</option>
+                                                    <option value="202">IEDDA</option>
+                                                    <option value="122">IGUATEMI / CECAP</option>
+                                                    <option value="142">IMPERADOR</option>
+                                                    <option value="145">Jardim Indaiá VIA MONTE CARLO</option>
+                                                    <option value="144">Jardim Indaiá via Serra Azul</option>
+                                                    <option value="147">MARIA LUIZA / VICTORIO DE SANTI</option>
+                                                    <option value="148">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
+                                                    <option value="140">MORUMBI (Via Áster)/ GRAMADO</option>
+                                                    <option value="150">PARQUE SÃO PAULO (Via Jatobás)</option>
+                                                    <option value="165">PINHEIRINHO / SHOPPING</option>
+                                                    <option value="151">RAFAELA (Via Oitis)</option>
+                                                    <option value="152">RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)</option>
+                                                    <option value="154">SACHS/ CERVEJARIA/ATACADÃO</option>
+                                                    <option value="156">SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)</option>
+                                                    <option value="157">SELMIDEI</option>
+                                                    <option value="159">UNIVERSAL / AMÉRICA</option>
+                                                    <option value="160">VALE DO SOL (Via Damha)</option>
+                                                    <option value="161">VALLE VERDE (Via Roxo)</option>
+                                                    <option value="158">VILA DOS IBIRÁS/ SELMIDEI</option>
+                                                    <option value="166">VILA XAVIER SALTO GRANDE via santana</option>
+                                                    <option value="162">YOLANDA</option>
+                                            </select>
+                    <input type="submit" class="procurar" name="procurar" value="Procurar">
+                </div>
+               
+            </div>
+             
+        </form>
+    </div>
+
+   
+
+    <div class="area_box">
+        <div class="box" data-scrollreveal="enter bottom after 0.45s over 2s">
+            <img src="images/c1.jpg" alt="">
+            <h2><i class="fas fa-map-signs"></i> Cartão Comum</h2>
+            <div class="descricao">
+                <p>O Cartão Comum é aceito no transporte coletivo urbano de Araraquara – CAT (Empresa Cruz e Viação Paraty). Vale ressaltar que as pessoas que utilizam o Cartão Comum aos Domingos e Feriados pagam 50%.</p>
+                <a href="cartao-novocard-comum.php">
+                    <div class="saiba">Saiba Mais</div>
+                </a>
+            </div>
+
+
+        </div>
+        <div class="borda"></div>
+        <div class="box" data-scrollreveal="enter bottom after 0.45s over 2s">
+            <img src="images/c2.jpg" alt="">
+            <h2><i class="fas fa-id-card"></i> Vale Transporte</h2>
+            <div class="descricao">
+                <p>O Cartão Novocard Vale Transporte é concedido pelo empregador aos seus colaboradores para utilização nas linhas municipais do transporte coletivo urbano de Araraquara.</p>
+                <a href="cartao-novocard-vale-transporte.php">
+                    <div class="saiba">Saiba Mais</div>
+                </a>
+            </div>
+        </div>
+        <div class="borda"></div>
+        <div class="box" data-scrollreveal="enter bottom after 0.45s over 2s">
+            <img src="images/c3.jpg" alt="">
+            <h2><i class="fas fa-bus"></i> Cartão Escolar</h2>
+            <div class="descricao">
+                <p>o estudante matriculado em Instituições de Ensino situadas no município de Araraquara e sua microrregião obtém o beneficio de andar de ônibus com a redução de tarifa de 50%.</p>
+                <a href="cartao-novocard-escolar.php">
+                    <div class="saiba">Saiba Mais </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="seu_onibus">            
+            <div class="bloco_branco">
+                <h3>Recarga: </h3>
+                <p><b>Terminal de Integração:</b> Avenida Portugal, 35 - Centro. Horário de Atendimento:</p>
+                <p><b>Cabines Plataforma:</b> Segunda-feira à Sexta-feira 05:00 às 22:30 e aos Sábados 05:00 às 20:00</p>
+                <p><b>Loja Novocard: </b> Segunda-feira à Sexta-feira 08:00 às 18:00 e aos Sábados 08:00 às 12:00</p>        
+					
+            </div>
+        </div>        
+    </div>
+
+    <div class="rodape">
+        <a href="perguntas.php"><img src="images/r1.jpg" alt=""></a>
+        <img src="images/r2.jpg" alt="">
+    </div>
+
+</div>
+
+
+
+
+
+
+<script>
+    $(document).ready(function() {
+        $('#ddlPessoa').on('change', function() {
+            //Verifica se o valor é igual a 1 e mostra a divCnpj
+            if (this.value == '1') {
+                $("#suburbana").hide();
+                $("#rodoviaria").hide();
+                $("#enfeite").hide();
+                $("#urbana").show();
+            }
+
+
+            //Se o tempo for mé igual a 2 mostra a divCpf
+            else if (this.value == '2') {
+                $("#urbana").hide();
+                $("#rodoviaria").hide();
+                $("#enfeite").hide();
+                $("#suburbana").show();
+            }
+
+
+            //Se o tempo for mé igual a 2 mostra a divCpf
+            else if (this.value == '3') {
+                $("#urbana").hide();
+                $("#suburbana").hide();
+                $("#enfeite").hide();
+                $("#rodoviaria").show();
+            }
+
+            //Se não for nem 1 nem 2 esconde as duas
+            else {
+                $("#suburbana").hide();
+                $("#urbana").hide();
+                $("#rodoviaria").hide();
+                $("#enfeite").show();
+            }
+        });
+
+
+
+    });
+</script>
+
+
+
+<script>
+    $(function() {
+
+        $('.hidden').hide();
+
+        $('select[name=linha_urbana]').html($('div.linha_urbana-f0').html());
+
+
+        $('select[name=cidade_urbana]').change(function() {
+            var id = $('select[name=cidade_urbana]').val();
+
+            $('select[name=linha_urbana]').empty();
+
+            $('select[name=linha_urbana]').html($('div.linha_urbana-f' + id).html());
+
+        });
+
+    });
+</script>
+
+
+
+
+
+    <div class="fim">
+        <div class="centro">
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>NovoCard</h3>
+                <p><a href="cat.php">CAT</a> </p>
+                <p><a href="institucional.php">Institucional</a></p>
+                <p><a href="politica_privacidade.php">Política de Privacidade</a></p>
+                <p><a href="noticia.php">Notícias</a></p>
+                
+            </div>
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>Informações Gerais</h3>
+                <p><a href="cartoes-novocard.php">Cartões NovoCard</a></p>
+                <p><a href="dicas-de-uso.php">Dicas de Uso</a> </p>
+                <p><a href="2a-via.php">2ª Via do Cartão</a> </p>
+            </div>
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>Ouvidoria <br> (reclamação, sugestão, elogio ou denúncia)</h3>
+                <p><a href="https://atendimento.paratymobilidade.com.br/hc/pt-br/requests/new">Fale Conosco</a></p>
+                <p>(16) 3334-7815 e (16) 98172-2222</p>
+                <p>ouvidoria@vparaty.com.br</p>
+                
+                <h3>Trablhe Conosco</h3>
+                <p>(16) 3334-7800</p>
+            </div>
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>App Novocard Pay / CittaMobi:</h3>
+                <div class="app2">
+                    <a href="https://app.piu.com.br/novocardpay" target="_blank"><img src="images/novocard-pay-piu.png" alt=""></a>
+                     <a href="https://paratysocial.com.br/cittamobi/" target="_blank"><img src="images/cittamobi.png" alt=""></a>
+                </div>
+
+                <h3>Redes Sociais</h3>
+                <div class="app2x">
+                    <a href="https://www.instagram.com/novocard_araraquara/" target="_blank"><img src="images/instagram.jpg" alt=""></a>
+                     <a href="https://www.youtube.com/shorts/bB4QJBTn1Vc" target="_blank"><img src="images/youtube.png" alt=""></a>
+                </div>
+            </div>
+
+            <div class="separa"></div>
+            <br><br>
+            
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="centro">
+            <div class="logo_footer" data-scrollreveal="enter left after 0.45s over 2s">
+                <img src="images/logo-200.png" alt="">
+            </div>
+            <p data-scrollreveal="enter left after 0.45s over 2s">NovoCard Araraquara - © 2026 - Todos os direitos reservados
+                <br> <b>Terminal de Integração Araraquara - Avenida Portugal, S/N - Centro</b></p>        
+            <div class="iso_footer" data-scrollreveal="enter right after 0.45s over 2s">
+                <a href="https://renders.com.br/" title="Desenvolvido por Renders" target="_blank"><img src="images/renders.png" alt=""></a>
+            </div> 
+        </div>
+    </div>
+
+    <!-- Start of viacaoparaty Zendesk Widget script -->
+<script id="ze-snippet" src=https://static.zdassets.com/ekr/snippet.js?key=0c593773-3557-47c9-ad54-9a81123bd9f5> </script>
+<!-- End of viacaoparaty Zendesk Widget script -->
+
+
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js'></script>
+    <script  src="js/script.js"></script>
+
+        <script src='https://code.jquery.com/jquery-2.2.2.min.js'></script>   
+      <script  src="js/accordion.js"></script>
+      <script  src="js/scroll.js"></script>
+      <script  src="js/rolagem.js"></script> 
+<script  src="js/cookie.js"></script>
+      <script src='http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js'></script>
+
+
+
+
+      
+<div class="cookie-popup active">
+  <div class="cookie-popup_container">
+    <div class="cookie-popup_container_text">
+      Nós usamos cookies e outras tecnologias semelhantes para melhorar a sua experiência em nossos serviços, personalizar publicidade e recomendar conteúdo de seu interesse. Ao utilizar nossos serviços, você está ciente dessa funcionalidade. Consulte nossa <a href="politica_privacidade.php"> Política de Privacidade</a>.
+    </div>
+	<form action="#" method="post">
+		<input type="submit" name="cookie" class="cookie-popup_container_btn accept-cookies" value="Aceito">
+	</form>
+  </div>
+</div>
+
+
+</body>
+</html>
