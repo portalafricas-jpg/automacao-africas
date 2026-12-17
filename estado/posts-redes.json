@@ -1,16 +1,5 @@
 [
  {
-  "titulo": "Coruja lança álbum que vai além do rap",
-  "link": "https://www.africas.com.br/noticia/coruja-lanca-album-que-vai-alem-do-rap",
-  "ig_media": "18020884685986462",
-  "ig_link": "https://www.instagram.com/p/DgLFZx1F3rl/",
-  "fb_post": "103917485738096_1142663055197024",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/coruja-lanca-album-que-vai-alem-do-rap1795621205.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-25T17:38:21.317360+00:00"
- },
- {
   "titulo": "Morre Juninho Baú, fundador do Nossa Roda",
   "link": "https://www.africas.com.br/noticia/morre-juninho-bau-fundador-do-nossa-roda",
   "ig_media": "18115791602229315",
@@ -4170,5 +4159,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-17T13:38:37.559249+00:00",
   "resumo": "Geralda Francisca Gomes, de 91 anos, e Aparecida Maria de Jesus, de 66, trabalharam sem salário por décadas para uma mesma família em Belo Horizonte. Resgatadas em setembro, vivem em acolhimento."
+ },
+ {
+  "titulo": "Entre folhas e afetos, o Beiru ensina a cuidar",
+  "link": "https://www.africas.com.br/coluna/entre-folhas-e-afetos-o-beiru-ensina-a-cuidar",
+  "ig_media": "18475609405188883",
+  "ig_link": "https://www.instagram.com/p/DhDd6-6BBvZ/",
+  "fb_post": "103917485738096_1166561499473846",
+  "prioridade": "coluna",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/entre-folhas-e-afetos-o-beiru-ensina-a-cuidar.png",
+  "categoria": "Geral",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-17T15:10:19.231125+00:00",
+  "resumo": "Na Pinacoteca do Beiru, em Salvador, um encontro de mulheres juntou escalda-pés, um fichário de plantas e lembranças de avós benzedeiras. O que se apr"
  }
 ]
