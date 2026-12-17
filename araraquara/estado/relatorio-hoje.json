@@ -2384,15 +2384,31 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Fofoca de jogador do Fluminense (Nonato) postando foto no metrô de São Paulo durante férias. Não tem ligação com Araraquara e região, não é informação do próximo jogo nem resultado de time dos quat"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "O Mundial que o Palmeiras poderia ter levado: entre razões e frustrações",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de SP, mas é análise/opinião sobre o Mundial, sem informação de próximo jogo, resultado ou fato novo. Régua pede nota 0 para bastidor e análise sem utilidade "
+  },
+  {
+   "hora": "21:48",
+   "titulo": "O Mundial que o Palmeiras poderia ter levado: entre razões e frustrações",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto é artigo de opinião (coluna do Jogada10 assinada pelo colunista), além de ser análise sobre o Palmeiras e a Copa Intercontinental, sem ligação direta com Araraquara e região. Pela linha editoria"
   }
  ],
  "resumo": {
   "nota baixa": 130,
-  "na fila": 40,
+  "na fila": 41,
   "repetida": 88,
   "publicada": 26,
   "sem foto": 3,
-  "recusada pelo redator": 9,
+  "recusada pelo redator": 10,
   "recusada": 1,
   "não abriu": 1
  }
