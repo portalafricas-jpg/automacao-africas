@@ -1104,11 +1104,19 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Polícia prende dois por tráfico no Jardim Santa Marta, em Matão"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Sem jogar desde outubro, Paulinho tem futuro indefinido em Portugal",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Atacante do São Paulo emprestado a Portugal, sem jogar desde outubro. Não é jogo, nem próximo jogo, nem contratação; é bastidor de jogador de clube grande fora de São Paulo. Fora da régua de esport"
   }
  ],
  "resumo": {
   "na fila": 27,
-  "nota baixa": 48,
+  "nota baixa": 49,
   "repetida": 36,
   "publicada": 12,
   "recusada pelo redator": 8,
