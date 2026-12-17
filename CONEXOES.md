@@ -46,6 +46,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - Flickr do Ministério da Igualdade Racial: falta a chave gratuita.
 - ElevenLabs: substituída pelo VoxCPM2 gratuito (voz clonada do Washington ainda não testada). OneSignal (push do app), Google Analytics e AdSense: não ligados aos robôs.
 - X (Twitter): não será pago.
+- AdMob (app) e Ad Manager (site): não ligados. Plano registrado em app-an/PLANO.md, fase 7 (depois da publicação da versão 1 do app). Washington já tem conta no AdMob e usa o Ad Manager no site.
 
 ## Histórico de mudanças (a mais nova em cima)
 - 16/12/2026 20h40: APP ARARAQUARA NEWS: prévia web no Cloudflare (Worker app-araraquara, https://app-araraquara.africasplay.workers.dev, robô app-an-previa.yml a cada envio em app-an/). Fases e decisões em app-an/PLANO.md. Tempo pelo Open-Meteo (grátis, sem chave).
