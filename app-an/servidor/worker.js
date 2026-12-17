@@ -160,6 +160,29 @@ async function moviecomAoVivo() {
   filmes.sort((a, b) => b.sessoes.reduce((s, x) => s + x.horas.length, 0) - a.sessoes.reduce((s, x) => s + x.horas.length, 0));
   return filmes;
 }
+// Novidades do Moviecom (moviecom.com.br/novidades): a matéria de destaque do lançamento costuma sair na segunda ou terça.
+async function novidadesMoviecom() {
+  const r = await fetch(MOVIECOM + '/novidades/', { headers: UA, redirect: 'manual' });
+  const pag = await r.text();
+  const lista = [];
+  for (const m of pag.matchAll(/href="(https:\/\/moviecom\.com\.br\/(\d{4})\/(\d{2})\/(\d{2})\/[\w-]+\/?)"/g)) {
+    if (lista.some((x) => x.link === m[1])) continue;
+    lista.push({ link: m[1], data: `${m[2]}-${m[3]}-${m[4]}` });
+  }
+  const recentes = lista.filter((x) => Date.now() - new Date(x.data).getTime() < 10 * 86400000).slice(0, 6);
+  for (const n of recentes) {
+    try {
+      const p = await (await fetch(n.link, { headers: UA, redirect: 'manual' })).text();
+      n.titulo = textoLimpo((p.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || p.match(/<title>([^<]+)/) || [])[1] || '').replace(/\s*[-–|»].*Moviecom.*$/i, '');
+      n.imagem = (p.match(/property="og:image"\s+content="([^"]+)"/) || [])[1] || '';
+      const y = p.match(/youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?v=)([\w-]{11})|youtu\.be\/([\w-]{11})/);
+      n.trailer = y ? (y[1] || y[2]) : '';
+      const corpo = (p.match(/<div[^>]+class="[^"]*(?:entry-content|post-content|conteudo|noticia)[^"]*"[^>]*>([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || p;
+      n.texto = [...corpo.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map((x) => textoLimpo(x[1])).filter((x) => x.length > 60).slice(0, 8).join('\n\n');
+    } catch (e) {}
+  }
+  return recentes.filter((n) => n.titulo);
+}
 async function filmesDoDia(env, conferidos) {
   const hoje = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
   if (env.ARQ) { try { const g = JSON.parse((await env.ARQ.get('moviecom')) || 'null'); if (g && g.dia === hoje && g.filmes.length) return g; } catch (e) {} }
@@ -168,7 +191,8 @@ async function filmesDoDia(env, conferidos) {
   const base = (conferidos && conferidos.filmes) || [];
   if (!filmes.length) return { fonte: 'lista conferida', filmes: base, dia: hoje, erro };
   filmes.forEach((f) => { const b = base.find((x) => x.id === f.id) || {}; f.trailer = f.trailer || b.trailer || ''; f.texto = f.texto || b.texto || ''; f.classificacao = f.classificacao || b.classificacao || ''; });
-  const g = { fonte: 'Moviecom Shopping Jaraguá (site do cinema)', filmes, dia: hoje, quando: Date.now() };
+  let novidades = []; try { novidades = await novidadesMoviecom(); } catch (e) {}
+  const g = { fonte: 'Moviecom Shopping Jaraguá (site do cinema)', filmes, novidades, dia: hoje, quando: Date.now() };
   if (env.ARQ) await env.ARQ.put('moviecom', JSON.stringify(g));
   return g;
 }
