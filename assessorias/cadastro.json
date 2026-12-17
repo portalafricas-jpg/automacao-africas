@@ -3872,10 +3872,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/tz-da-coronel-leva-nova-ordem-musical-para-o-primeiro-show-de-lado-mau-no-circo-voador",
+     "titulo": "TZ da Coronel leva Nova Ordem Musical para o primeiro show de “LADO MAU” no Circo Voador",
+     "quando": "2026-12-17T17:04:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-17T17:04:00-03:00",
+   "ativo_desde": "2026-12-17T20:07:54+00:00"
   },
   {
    "email": "salatielcicerooficial@gmail.com",
