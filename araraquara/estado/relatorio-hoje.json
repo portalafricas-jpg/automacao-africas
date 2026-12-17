@@ -2152,13 +2152,53 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Câmara de Araraquara vota dez projetos na segunda"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Câmara de Araraquara vota dez projetos na segunda",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Ansal realiza mutirão para contratar motoristas de ônibus em Juiz",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Mutirão da Ansal em Juiz de Fora/Juiz (fora da região de governo de Araraquara, não é cidade da lista nem Ibaté). Não tem ligação com Araraquara e região: nota 0."
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Natal em Trabiju Trabiju tem Parada Natalina e chegada do Papai Noel nesta sexta (18) Programação começa às 19h na Estaç",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Programação de Natal em Trabiju (município da região) nesta sexta-feira (18), com Parada Natalina, chegada do Papai Noel, Banda Marcial, Carreta da Alegria e infláveis. Agenda gratuita com dat"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Esporte em Trabiju Trabiju tem atletas de vôlei em destaque no Quadrangular de Nova Europa Os times Sub-12 e Sub-15, fem",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Esporte amador de Trabiju (vôlei em quadrangular em Nova Europa). Não é esporte da cidade de Araraquara e não é resultado relevante; sem serviço útil. Nota abaixo do corte."
+  },
+  {
+   "hora": "20:34",
+   "titulo": "Natal em Trabiju Trabiju tem Parada Natalina e chegada do Papai Noel nesta sexta (18) Programação começa às 19h na Estaç",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Trabiju tem Parada Natalina e chegada do Papai Noel"
   }
  ],
  "resumo": {
-  "na fila": 51,
-  "nota baixa": 113,
-  "repetida": 56,
-  "publicada": 21,
+  "na fila": 52,
+  "nota baixa": 115,
+  "repetida": 57,
+  "publicada": 22,
   "recusada pelo redator": 19,
   "sem foto": 4,
   "não abriu": 5
