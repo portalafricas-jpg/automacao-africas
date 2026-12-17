@@ -33,6 +33,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || '' }} ${{ github.event.inputs.ultima == 'sim' && '--ultima' || '' }}
       - name: Guardar o registro
         run: |

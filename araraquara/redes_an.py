@@ -141,6 +141,200 @@ def escolher_imagem(m):
     return feed, story, "arte do site" if m["arte_post"] else "foto original (sem arte do site)"
 
 
+# ---------------------------------------------------------------- capa com título (17/12/2026)
+# Defeito de 17/12 (post do Edinho): foto com texto ia crua como 1ª tela, sem título nem abertura.
+# Regra: quando a arte do site não pode ser usada (foto com texto ou falecimento), o robô monta a CAPA
+# PRÓPRIA: foto original em cima (sem nada por cima dela), faixa preta embaixo com o título em branco
+# e o vermelho da marca. Trava: post de feed com foto original nunca sai sem essa capa.
+RAW_MIDIA = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/midia"
+
+
+def desenhar_capa(foto_url, titulo):
+    sys.path.insert(0, os.path.dirname(PASTA))
+    import io
+    import redes as R
+    from PIL import Image, ImageDraw
+    larg, alt = 1080, 1350
+    alt_foto = 800
+    bruta = Image.open(io.BytesIO(requests.get(foto_url, timeout=40, headers=UA).content))
+    foto = R.cobrir(R.melhorar_foto(bruta), larg, alt_foto)
+    img = Image.new("RGB", (larg, alt), R.COR_FUNDO)
+    img.paste(foto, (0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, alt_foto, larg, alt_foto + 14), fill=R.COR_VERMELHO)
+    m = 80
+    fr = R.fonte("forte", 34)
+    d.text((m, alt_foto + 50), "ARARAQUARA NEWS", font=fr, fill=R.COR_VERMELHO)
+    topo = alt_foto + 110
+    f, linhas = R.caber(d, titulo, "extra", 76, larg - 2 * m, alt - topo - 70)
+    y = topo
+    for linha in linhas:
+        d.text((m, y), linha, font=f, fill=R.COR_TEXTO)
+        y += f.size * 1.18
+    return img
+
+
+def hospedar(pecas, msg="Araraquara News: telas"):
+    """pecas = [(nome, imagem)]. Guarda no galho 'midia' (apagado em 7 dias) e devolve os endereços públicos
+    na mesma ordem (None no lugar da que falhar)."""
+    raiz = os.path.dirname(PASTA)
+    rels = []
+    for nome, img in pecas:
+        rel = f"araraquara/capas/{nome}.jpg"
+        os.makedirs(os.path.join(raiz, os.path.dirname(rel)), exist_ok=True)
+        img.save(os.path.join(raiz, rel), "JPEG", quality=90)
+        rels.append(rel)
+    subprocess.run(["bash", os.path.join(raiz, "guardar_midia.sh"), msg, *rels], check=True, timeout=240)
+    urls = []
+    for rel in rels:
+        url = f"{RAW_MIDIA}/{rel}"
+        ok = False
+        for _ in range(12):   # espera o endereço público responder antes de entregar à Meta
+            try:
+                if requests.head(url, timeout=20).status_code == 200:
+                    ok = True
+                    break
+            except Exception:
+                pass
+            time.sleep(5)
+        urls.append(url if ok else None)
+    return urls
+
+
+def capa_titulo(m):
+    """Capa com título; devolve o endereço público ou None se falhar."""
+    if not m.get("foto"):
+        return None
+    try:
+        img = desenhar_capa(m["foto"], m["titulo"])
+        return hospedar([(norm(m["titulo"]).replace(" ", "-")[:60] + "-capa", img)], "Araraquara News: capa")[0]
+    except Exception as e:
+        log(f"  capa com título não montada ({type(e).__name__}: {e})")
+    return None
+
+
+# ---------------------------------------------------------------- telas com texto nas outras fotos (17/12/2026)
+# Pedido do Washington: no carrossel, as fotos depois da capa não ficam "foto por foto" quando a matéria tem
+# conteúdo. Cada uma ganha fundo levemente escurecido e texto no rodapé: uma FALA de quem aparece na matéria
+# (entre aspas, com o nome) ou um NÚMERO grande com o que ele conta. Sem conteúdo bom, a foto vai limpa.
+# Nada inventado: fala tem de estar no texto da matéria e número tem de aparecer na matéria.
+FERRAMENTA_TELAS = {
+    "name": "telas_fotos",
+    "description": "Textos para as telas de foto do carrossel.",
+    "input_schema": {"type": "object", "properties": {"telas": {"type": "array", "maxItems": 8, "items": {
+        "type": "object", "properties": {
+            "tipo": {"type": "string", "enum": ["fala", "numero"]},
+            "texto": {"type": "string", "description": "fala: trecho copiado da matéria, até 110 caracteres, sem aspas. numero: só o número como aparece (ex.: 12 milhões, R$ 3,5 milhões, 40%)."},
+            "apoio": {"type": "string", "description": "fala: nome de quem disse (e cargo curto). numero: o que o número conta, até 60 caracteres."}},
+        "required": ["tipo", "texto", "apoio"]}}}, "required": ["telas"]}}
+INSTRUCAO_TELAS = """Você prepara textos curtos para as telas de foto de um carrossel do Instagram do Araraquara News.
+Para cada tela, escolha o que a matéria tem de mais forte:
+- "fala": uma frase dita por alguém na matéria (copie as palavras exatas do texto, até 110 caracteres) e o nome de quem disse;
+- "numero": um número marcante da matéria (dinheiro, quantidade, porcentagem, vagas, obras) e, em "apoio", o que ele conta.
+Alterne fala e número quando der. Cada tela com conteúdo diferente. NUNCA invente fala, nome ou número:
+só o que está escrito na matéria. Se a matéria não tiver material, devolva menos telas ou a lista vazia."""
+
+
+def textos_telas(m, quantas):
+    chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
+    if not chave or quantas < 1:
+        return []
+    fonte = f"{m['titulo']}\n{m['resumo']}\n{m['texto'][:7000]}"
+    corpo = {"model": MODELO, "max_tokens": 900, "system": INSTRUCAO_TELAS,
+             "messages": [{"role": "user", "content": f"Quero até {quantas} telas.\nTítulo: {m['titulo']}\n"
+                                                     f"Linha fina: {m['resumo']}\n\nTexto da matéria:\n{m['texto'][:7000]}"}],
+             "tools": [FERRAMENTA_TELAS], "tool_choice": {"type": "tool", "name": "telas_fotos"}}
+    try:
+        r = requests.post("https://api.anthropic.com/v1/messages", json=corpo, timeout=90,
+                          headers={"x-api-key": chave, "anthropic-version": "2023-06-01"}).json()
+        telas = next(b["input"] for b in r.get("content", []) if b.get("type") == "tool_use").get("telas") or []
+    except Exception as e:
+        log(f"  textos das telas: Claude falhou ({type(e).__name__}); fotos vão limpas")
+        return []
+    base = norm(fonte)
+    boas = []
+    for t in telas:
+        texto, apoio = (t.get("texto") or "").strip().strip('"“”'), (t.get("apoio") or "").strip()
+        if not texto or not apoio:
+            continue
+        if numeros_inventados(texto + " " + apoio, fonte):
+            log(f"  tela recusada (número que não está na matéria): {texto[:50]}")
+            continue
+        if t.get("tipo") == "fala" and norm(texto) not in base:
+            log(f"  tela recusada (fala que não está escrita na matéria): {texto[:50]}")
+            continue
+        boas.append({"tipo": t.get("tipo"), "texto": texto, "apoio": apoio})
+    return boas[:quantas]
+
+
+def desenhar_tela_texto(foto_url, item, credito):
+    sys.path.insert(0, os.path.dirname(PASTA))
+    import io
+    import redes as R
+    from PIL import Image, ImageDraw, ImageEnhance
+    larg, alt = 1080, 1350
+    bruta = Image.open(io.BytesIO(requests.get(foto_url, timeout=40, headers=UA).content))
+    img = R.cobrir(R.melhorar_foto(bruta), larg, alt)
+    img = ImageEnhance.Brightness(img).enhance(0.82)
+    img = R.degrade_escuro(img, inicio=0.35)
+    d = ImageDraw.Draw(img)
+    m = 80
+    if item["tipo"] == "numero":
+        f, linhas = R.caber(d, item["texto"], "extra", 190, larg - 2 * m, 420, entrelinha=1.02)
+        fa, la = R.caber(d, item["apoio"], "forte", 54, larg - 2 * m, 140)
+        y = alt - 130 - len(la) * fa.size * 1.18 - 20 - len(linhas) * f.size * 1.02
+        for linha in linhas:
+            d.text((m, y), linha, font=f, fill=R.COR_VERMELHO, stroke_width=3, stroke_fill=(0, 0, 0))
+            y += f.size * 1.02
+        y += 20
+        for linha in la:
+            d.text((m, y), linha, font=fa, fill=R.COR_TEXTO)
+            y += fa.size * 1.18
+    else:
+        f, linhas = R.caber(d, f"“{item['texto']}”", "forte", 64, larg - 2 * m - 36, 420)
+        passo = f.size * 1.18
+        fa = R.fonte("media", 36)
+        y0 = alt - 130 - len(linhas) * passo - 60
+        d.rectangle((m, y0 + 6, m + 10, y0 + len(linhas) * passo), fill=R.COR_VERMELHO)
+        y = y0
+        for linha in linhas:
+            d.text((m + 36, y), linha, font=f, fill=R.COR_TEXTO, stroke_width=2, stroke_fill=(0, 0, 0))
+            y += passo
+        d.text((m + 36, y + 14), item["apoio"][:60], font=fa, fill=R.COR_VERMELHO)
+    if credito:
+        fc = R.fonte("media", 26)
+        txt = f"Foto: {credito}"
+        d.text((larg - m - d.textlength(txt, font=fc), alt - 60), txt, font=fc, fill=R.COR_CINZA)
+    return img
+
+
+def telas_com_texto(m, fotos):
+    """Devolve os endereços das fotos extras: com texto onde a matéria tem conteúdo, limpas no resto."""
+    itens = textos_telas(m, len(fotos))
+    if not itens:
+        return fotos
+    pecas = []
+    base = norm(m["titulo"]).replace(" ", "-")[:50]
+    for i, (foto, item) in enumerate(zip(fotos, itens)):
+        try:
+            pecas.append((i, f"{base}-tela{i + 2}", desenhar_tela_texto(foto, item, m.get("credito", ""))))
+        except Exception as e:
+            log(f"  tela {i + 2} sem texto ({type(e).__name__})")
+    if not pecas:
+        return fotos
+    try:
+        urls = hospedar([(n, img) for _, n, img in pecas])
+    except Exception as e:
+        log(f"  telas com texto não guardadas ({type(e).__name__}); fotos vão limpas")
+        return fotos
+    saida = list(fotos)
+    for (i, _, _), u in zip(pecas, urls):
+        if u:
+            saida[i] = u
+    log(f"  telas com texto: {sum(1 for u in urls if u)} de {len(fotos)} fotos")
+    return saida
+
+
 # ---------------------------------------------------------------- tela final (APP), igual à do Áfricas
 # Sem os botões das lojas até o app do Araraquara News sair (pedido do Washington, 16/12/2026).
 ARQ_TELA = os.path.join(PASTA, "assets", "tela-app-an.jpg")
@@ -227,7 +421,7 @@ def telas_carrossel(m, capa):
             tela = url_tela_app()
             return [capa, tela] if tela else None
         return None
-    telas = [capa] + fotos[:8]
+    telas = [capa] + telas_com_texto(m, fotos[:8])
     tela = url_tela_app()
     if tela:
         telas.append(tela)
@@ -400,6 +594,15 @@ def main():
         log(f"RSS do site não respondeu ({type(e).__name__}); tenta na próxima rodada.")
         return
     log(f"RSS do site: {len(itens)} matérias.")
+    if "--previa-capa" in sys.argv:
+        alvo = sys.argv[sys.argv.index("--previa-capa") + 1]
+        m = next((x for x in itens if x["link"] == alvo), None) or \
+            {**estado.get("materias", {}).get(alvo, {}), "link": alvo}
+        img = desenhar_capa(m["foto"], m["titulo"])
+        os.makedirs(os.path.join(PASTA, "previas"), exist_ok=True)
+        img.save(os.path.join(PASTA, "previas", "capa-previa.jpg"), "JPEG", quality=88)
+        log(f"Prévia da capa gravada: {m['titulo']}")
+        return
     if "--amostra" in sys.argv:
         log(bruto[:3000])
         for m in itens[:3]:
@@ -450,6 +653,15 @@ def main():
         feitos += 1
         log(f"\n== {m['titulo']}\n   {m['link']}")
         feed, story, motivo = escolher_imagem(m)
+        if feed and "usa a foto original" in motivo:
+            # trava (17/12/2026): foto original nunca vai crua para o feed; sem capa com título, não publica no feed
+            capa = capa_titulo(m)
+            if capa:
+                feed = capa
+                motivo += " + capa própria com título"
+            else:
+                feed = None
+                motivo += " (capa com título falhou: feed fica em pendência)"
         textos, origem = chamadas(m)
         ficha = {"titulo": m["titulo"], "resumo": m["resumo"][:400], "foto": m["foto"],
                  "visto_em": datetime.now(SP).isoformat(), "imagem": motivo,
