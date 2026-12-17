@@ -24,7 +24,7 @@ if os.path.exists(cartaz):
     c = json.load(open(cartaz, encoding='utf-8'))
     textos = {f['nome'].lower().replace('–', ':').replace(' - ', ': '): f.get('texto', '') for f in saida['filmes']}
     for f in c['filmes']:
-        f['texto'] = f.get('texto') or textos.get(f['nome'].lower(), '') or f"{f['duracao']} minutos · {f['genero']} · {'Livre' if f['classificacao'] == 'L' else 'a partir de ' + f['classificacao'] + ' anos'}."
+        f['texto'] = f.get('texto') or f"{f['duracao']} minutos · {f['genero']} · {'Livre' if f['classificacao'] == 'L' else 'a partir de ' + f['classificacao'] + ' anos'}."
     saida = {'semana': c['fonte'], 'filmes': c['filmes']}
 destino = os.path.join(AQUI, '..', 'public', 'filmes.json')
 json.dump(saida, open(destino, 'w', encoding='utf-8'), ensure_ascii=False)

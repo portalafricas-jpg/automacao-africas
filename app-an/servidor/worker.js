@@ -128,35 +128,29 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 C
 const textoLimpo = (x) => limpa(x || '').replace(/&#8211;|&ndash;/g, '–').replace(/\s+/g, ' ').trim();
 async function moviecomAoVivo() {
   const r1 = await fetch(MOVIECOM + '/cinema/araraquara-jaragua/', { headers: UA, redirect: 'manual' });
-  const biscoito = (r1.headers.getSetCookie ? r1.headers.getSetCookie() : [r1.headers.get('set-cookie') || ''])
-    .map((c) => c.split(';')[0]).filter(Boolean).join('; ');
-  const r2 = await fetch(MOVIECOM + '/cinema/araraquara-jaragua/em-cartaz/', { headers: { ...UA, Cookie: biscoito } });
+  const biscoito = (r1.headers.getSetCookie ? r1.headers.getSetCookie() : []).map((c) => c.split(';')[0]).join('; ');
+  // o site responde com redirecionamento para a escolha da praça, mas a programação já vem no corpo da resposta
+  const r2 = await fetch(MOVIECOM + '/cinema/araraquara-jaragua/em-cartaz/', { headers: { ...UA, Cookie: biscoito }, redirect: 'manual' });
   const pag = await r2.text();
-  const marcas = [...pag.matchAll(/vendafilme\?idfilme=\d+&(?:amp;)?filme=([\w-]+)/g)];
   const filmes = [];
-  for (let i = 0; i < marcas.length; i++) {
-    const id = marcas[i][1];
-    if (filmes.some((f) => f.id === id)) continue;
-    const ini = pag.lastIndexOf('?filmes=' + id, marcas[i].index);
-    const fim = i + 1 < marcas.length ? pag.lastIndexOf('?filmes=' + marcas[i + 1][1], marcas[i + 1].index) : pag.length;
-    const antes = pag.slice(Math.max(0, pag.lastIndexOf('<table', ini) - 50), marcas[i].index);
-    const depois = pag.slice(marcas[i].index, fim > marcas[i].index ? fim : marcas[i].index + 6000);
-    const nome = (antes.match(new RegExp('\\?filmes=' + id + '"[^>]*>([^<]{2,})<\\/a>')) || [])[1];
-    const cartaz = (antes.match(/<img[^>]+src="([^"]+)"/) || [])[1] || '';
-    const info = antes.match(/(\d+)\s*minutos\s*·\s*([^<]+)/);
-    const idade = (antes.match(/<\/a>\s*(?:<[^>]+>\s*)*(L|\d{1,2})\s*</g) || []).map((x) => x.replace(/<[^>]+>|\s/g, '')).pop() || '';
+  for (const b of pag.split(/class="coluna-filme"/).slice(1)) {
+    const id = (b.match(/\?filmes=([\w-]+)/) || [])[1];
+    if (!id || filmes.some((f) => f.id === id)) continue;
+    const info = b.match(/class="duracao[^"]*">\s*(\d+)\s*minutos\s*·\s*([^<]+)/);
     const sessoes = [];
-    for (const lin of depois.split(/<tr[\s>]/).slice(1)) {
+    for (const lin of b.split(/<tr>/).slice(1)) {
       const sala = (lin.match(/Sala\s*\d+/) || [])[0];
-      const horas = [...lin.matchAll(/vendasessao[^"]*"[^>]*>\s*(\d{1,2}:\d{2})/g)].map((m) => m[1]);
-      if (sala && horas.length) sessoes.push({ tipo: (lin.match(/>(DUB|LEG|NAC)</) || [])[1] || '', sala, horas });
+      const horas = [...lin.matchAll(/vendasessao[^"]*">\s*(\d{1,2}:\d{2})/g)].map((m) => m[1]);
+      if (sala && horas.length) sessoes.push({ tipo: (lin.match(/class="icon-tipo[^"]*">\s*([A-Z]+)/) || [])[1] || '', sala, horas });
     }
-    filmes.push({ id, nome: textoLimpo(nome || id.replace(/-/g, ' ')).replace(' – ', ': '), cartaz, duracao: info ? +info[1] : 0, genero: info ? textoLimpo(info[2]) : '',
-      classificacao: idade, comprar: `${MOVIECOM}/vendafilme?idfilme=${(marcas[i][0].match(/idfilme=(\d+)/) || [])[1]}&filme=${id}`, sessoes, trailer: '' });
+    filmes.push({ id, nome: textoLimpo((b.match(/class="tit">([^<]+)/) || [])[1] || id).replace(' – ', ': '),
+      cartaz: (b.match(/<img\s+src="([^"]+)"/) || [])[1] || '', duracao: info ? +info[1] : 0, genero: info ? textoLimpo(info[2]) : '',
+      classificacao: textoLimpo((b.match(/class="classificacao[^"]*">([^<]+)/) || [])[1] || ''),
+      comprar: ((b.match(/href="([^"]*vendafilme[^"]+)"/) || [])[1] || '').replace(/&amp;/g, '&'), sessoes, trailer: '' });
   }
   for (const f of filmes) {
     try {
-      const pf = await (await fetch(`${MOVIECOM}/?filmes=${f.id}`, { headers: { ...UA, Cookie: biscoito } })).text();
+      const pf = await (await fetch(`${MOVIECOM}/?filmes=${f.id}`, { headers: { ...UA, Cookie: biscoito }, redirect: 'manual' })).text();
       const y = pf.match(/youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?v=)([\w-]{11})|youtu\.be\/([\w-]{11})/);
       if (y) f.trailer = y[1] || y[2];
       const sin = pf.match(/SINOPSE[\s\S]{0,300}?<p[^>]*>([\s\S]*?)<\/p>/i);
