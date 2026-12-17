@@ -1238,10 +1238,11 @@ function MonteHome({ ctx, embutido, aoSalvar }) {
   const salvar = () => { if (sel.length < MIN_BLOCOS) { setAviso(`Escolha pelo menos ${MIN_BLOCOS} assuntos para o topo.`); return; } ctx.salvarBlocos(sel, oc); if (aoSalvar) aoSalvar(); else ctx.voltar(); };
   return (
     <View style={{ flex: 1 }}>
-      {embutido ? <Text style={{ color: t.texto, fontSize: 26, fontWeight: '800', textAlign: 'center', marginTop: 4 }}>Monte sua Home</Text>
-        : <Topo titulo="Monte sua Home" esquerda={<Voltar ctx={ctx} />} />}
+      {embutido ? <Text style={{ color: t.texto, fontSize: 26, fontWeight: '800', textAlign: 'center', marginTop: 4 }}>Monte seu app</Text>
+        : <Topo titulo="Monte seu app" esquerda={<Voltar ctx={ctx} />} />}
       <ScrollView contentContainerStyle={{ padding: 12, paddingBottom: 100 }}>
-        <Text style={{ color: t.fraco, fontSize: 15, marginBottom: 4, textAlign: 'center', lineHeight: 21 }}>Ligue pelo menos {MIN_BLOCOS} assuntos para o topo, na ordem que quiser. Os outros vêm depois.</Text>
+        <Text style={{ color: COR, fontSize: 17, fontWeight: '700', marginBottom: 8, textAlign: 'center' }}>Ele vai ficar com a sua cara</Text>
+        <Text style={{ color: t.fraco, fontSize: 15, marginBottom: 4, textAlign: 'center', lineHeight: 21 }}>Escolha pelo menos {MIN_BLOCOS} assuntos para o topo, na ordem que quiser. Os outros vêm depois.</Text>
         <Text style={{ color: t.fraco, fontSize: 14, marginBottom: 12, textAlign: 'center', lineHeight: 20 }}>Não quer ver um assunto? Toque no <Text style={{ fontWeight: '800', color: t.texto }}>olho</Text>. Alertas urgentes aparecem sempre.</Text>
         {ordem.map((id) => {
           const b = todos.find((x) => x.id === id); if (!b) return null;
@@ -1251,7 +1252,7 @@ function MonteHome({ ctx, embutido, aoSalvar }) {
               <Ico n={b.icone} s={22} c={on ? COR : t.fraco} />
               <View style={{ flex: 1 }}>
                 <Text style={{ color: t.texto, fontSize: 16, fontWeight: '600', textDecorationLine: esc ? 'line-through' : 'none' }}>{b.nome}</Text>
-                {!!b.inclui && <Text style={{ color: t.fraco, fontSize: 12, marginTop: 1 }} numberOfLines={1}>{esc ? 'Não aparece na sua Home' : b.inclui}</Text>}
+                {!!b.inclui && <Text style={{ color: t.fraco, fontSize: 12, marginTop: 1 }} numberOfLines={1}>{esc ? 'Não aparece no seu app' : b.inclui}</Text>}
               </View>
               {on && <>
                 <Pressable onPress={() => mover(id, -1)} hitSlop={8} accessibilityLabel="Subir"><Ico n="chevron-up" s={20} c={pos > 0 ? t.texto : t.linha} /></Pressable>
@@ -1490,7 +1491,7 @@ function Rodape({ ctx, atual, compacto }) {
 function Menu({ ctx, fechar }) {
   const { t, ir, trocaModo, modo } = ctx;
   const opcoes = [
-    ['grid-outline', 'Monte sua Home', () => ir({ nome: 'monte' })],
+    ['grid-outline', 'Monte seu app', () => ir({ nome: 'monte' })],
     ['star-outline', 'Favoritos', () => ir({ nome: 'favoritos' })],
     ['bus-outline', 'Ônibus', () => ir({ nome: 'onibus' })],
     ['play-circle-outline', 'Vídeos', () => ir({ nome: 'videos' })],
