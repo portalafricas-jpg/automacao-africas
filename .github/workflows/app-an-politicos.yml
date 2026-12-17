@@ -1,0 +1,40 @@
+name: App AN - fotos dos políticos (Drive)
+# Baixa a pasta de fotos dos políticos (link aberto) e grava miniaturas leves em app-an/assets/politicos.
+on:
+  workflow_dispatch:
+    inputs:
+      pasta:
+        description: "ID da pasta do Google Drive"
+        default: "1T3jZJiqSLl-BdNHTQIQFHM7s_XL9k2YW"
+permissions:
+  contents: write
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q gdown pillow
+      - name: Baixar e reduzir
+        run: |
+          gdown --folder "https://drive.google.com/drive/folders/${{ github.event.inputs.pasta }}" -O /tmp/pol --quiet
+          python3 - <<'PY'
+          import os, re, unicodedata, json
+          from PIL import Image
+          src='/tmp/pol'; dst='app-an/assets/politicos'; os.makedirs(dst, exist_ok=True)
+          def slug(t):
+              t=unicodedata.normalize('NFD',t); t=''.join(c for c in t if unicodedata.category(c)!='Mn').lower()
+              return re.sub(r'[^a-z0-9]+','-',t).strip('-')
+          lista=[]
+          for raiz,_,arqs in os.walk(src):
+              for a in sorted(arqs):
+                  nome=os.path.splitext(a)[0]
+                  im=Image.open(os.path.join(raiz,a)).convert('RGB'); w,h=im.size; m=min(w,h)
+                  im=im.crop(((w-m)//2,0,(w-m)//2+m,m)).resize((240,240), Image.LANCZOS)
+                  s=slug(nome); im.save(f'{dst}/{s}.jpg', quality=85); lista.append({'nome':nome,'arquivo':s+'.jpg','tamanho':[w,h]})
+          json.dump(lista, open(f'{dst}/lista.json','w'), ensure_ascii=False, indent=1)
+          print(len(lista), 'fotos')
+          PY
+      - name: Gravar
+        run: |
+          git config user.name "robo-africas"; git config user.email "robo@africas.com.br"
+          git add app-an/assets/politicos && git commit -qm "App AN: fotos dos políticos" && git pull -q --rebase origin main && git push -q origin HEAD:main || echo "nada novo"
