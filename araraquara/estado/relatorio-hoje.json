@@ -880,11 +880,51 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: Notícia institucional de Trabiju (região), sem fato concreto nem serviço útil; texto de orgulho/divulgação genérica. Avaliado como conteúdo de engajamento de baixo peso; sugerido revisar com o"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Setur promove edições noturnas especiais do City Tour com a Rota das Luzes (21, 22 e 23/12)",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Passeio turístico noturno de Setur de outra cidade (não identificada como da região de Araraquara); sem efeito direto claro para o morador. Fora da régua de cidades da região, nota baixa."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Trabiju registra 17 nascimentos em 2026 e nenhum nome se repete",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Estatística de nascimentos em Trabiju; curiosidade sem utilidade prática para o morador, não é serviço nem decisão."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Vinícola Rio Manso sugere três vinhos para a ceia de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "1: Sugestão de vinhos para ceia: publicidade/conteúdo de dica de consumo de vinícola, sem informação útil de serviço ou fato."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Retrospectiva 2026: com \"condão\" de Neymar, Santos tem melhor ano da década",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retrospectiva do Santos: time paulista fora dos temas da régua (só entra como próximo jogo, resultado, pós-jogo ou notícia urgente). Retrospectiva é conteúdo de análise, nota 0."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Falecimento de Miralva Alves de Brito Fabri, aos 66 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto no site)."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 35,
+  "nota baixa": 40,
   "repetida": 34,
   "publicada": 8,
   "recusada pelo redator": 7,
