@@ -18,6 +18,9 @@ from urllib.parse import urljoin, urlparse
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 import robo  # noqa: E402
+import mesmo_fato as anti_repeticao  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
+
+RSS_GERAL_AN = "https://www.araraquaranews.com.br/noticias.xml"
 
 CATEGORIAS = ["cotidiano", "esporte", "policial", "cultura", "politica", "regiao"]
 PRIORIDADES = ["breaking", "alta", "media"]
@@ -734,6 +737,20 @@ def main():
             fora_teto = breaking or categoria in vazias  # RSS vazio ganha a primeira matéria logo
             if not fora_teto and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
                 break
+            # Protocolo anti-repetição v2 (17/12/2026), trava 1: mesma pessoa, mesmo fato ou mesma foto nos últimos
+            # 3 dias, contando também o que entrou direto no site (assessorias, funerárias). Antes de gastar com o redator.
+            ultimas = anti_repeticao.com_site([m for m in publicadas if m.get("publicado_em", "") >= (agora - timedelta(days=3)).isoformat()], RSS_GERAL_AN)
+            rep, antiga = anti_repeticao.repetida(mf, ultimas)
+            if rep:
+                log(f"  Repetida (mesmo fato de \"{antiga.get('titulo', '')[:60]}\"): {mf['titulo_original'][:70]}")
+                registrar(mf, "repetida", f"mesmo fato já publicado: {antiga.get('titulo', '')}")
+                fila.remove(mf)
+                if mf.get("pronta"):
+                    feitas_prontas.append(mf["id"])
+                continue
+            if rep is None:
+                log("  Suspeita de repetida e não deu para conferir agora: fica na fila para a próxima rodada.")
+                continue
             try:
                 pronta = publicar(mf, linha, agora, usadas)
             except robo.ErroAPI as e:
@@ -754,6 +771,32 @@ def main():
                 feitas_prontas.append(mf["id"])
             if not pronta:
                 continue
+            # trava 1b: confere de novo com o título e a linha fina já escritos
+            rep, antiga = anti_repeticao.repetida(pronta, ultimas)
+            if rep is not False:
+                motivo = (f"mesmo fato já publicado: {antiga.get('titulo', '')}" if rep
+                          else "suspeita de repetida sem conferência possível: não publicada por segurança")
+                log(f"  Não publicada ({motivo[:90]}): {pronta.get('titulo', '')[:70]}")
+                registrar(mf, "repetida", motivo)
+                continue
+            virada = anti_repeticao.ULTIMO_VEREDITO[0] == "DESDOBRAMENTO"
+            # trava da foto: a mesma foto não é capa de duas matérias em 24 horas (troca pela biblioteca)
+            um_dia = (agora - timedelta(hours=24)).isoformat()
+            do_dia_fotos = [m for m in ultimas if (m.get("publicado_em") or "") >= um_dia]
+            dona = anti_repeticao.foto_repetida(pronta.get("imagem"), do_dia_fotos)
+            if dona:
+                usadas_mais = set(usadas) | {m.get("imagem") for m in do_dia_fotos}
+                outra = foto_da_biblioteca(pronta.get("tema_foto"), pronta.get("cidade_do_fato") or "Araraquara", usadas_mais)
+                if not outra:
+                    reserva = foto_reserva(pronta.get("tema_foto"), usadas_mais, agora, pronta.get("cidade_do_fato") or "", pronta["titulo"])
+                    outra = (reserva, "Arquivo Araraquara News") if reserva else None
+                if outra and not anti_repeticao.foto_repetida(outra[0], do_dia_fotos):
+                    log(f"  Foto já usada em \"{dona.get('titulo', '')[:50]}\": trocada por foto da biblioteca.")
+                    pronta["imagem"], pronta["credito_imagem"] = outra
+                elif not virada:
+                    log(f"  Não publicada: foto já usada hoje em \"{dona.get('titulo', '')[:60]}\" e sem outra foto.")
+                    registrar(mf, "repetida", f"mesma foto de: {dona.get('titulo', '')}")
+                    continue
             open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
             publicadas.append(pronta)
             try:

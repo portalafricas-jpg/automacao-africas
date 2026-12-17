@@ -903,6 +903,7 @@ def inserir_fotos(corpo, fotos):
 
 
 URL_BUSCA = "https://www.africas.com.br/noticias/buscar/"
+RSS_GERAL_SITE = "https://www.africas.com.br/noticias.xml"  # protocolo anti-repetição v2
 COR_LINK = "#FF0000"
 MAX_LINKS = 5
 
@@ -1605,6 +1606,8 @@ def main():
             # Protocolo anti-repetição, trava 1 (27/11/2026): antes de gastar com o redator
             tres_dias = (agora - timedelta(days=3)).isoformat()
             ultimas = [m for m in publicadas if m.get("criado_em", "") >= tres_dias]
+            # v2 (17/12/2026): compara também com o RSS geral do site (assessorias e matérias digitadas no painel)
+            ultimas = anti_repeticao.com_site(ultimas, RSS_GERAL_SITE)
             rep, antiga = anti_repeticao.repetida(materia_fila, ultimas)
             if rep:
                 log(f"  Repetida (mesmo fato de \"{antiga.get('titulo', '')[:60]}\"): {materia_fila['titulo_original'][:70]}")
@@ -1643,6 +1646,24 @@ def main():
                 log(f"  Não publicada ({motivo[:90]}): {pronta.get('titulo', '')[:70]}")
                 registrar(materia_fila, "repetida", motivo)
                 continue
+            virada = anti_repeticao.ULTIMO_VEREDITO[0] == "DESDOBRAMENTO"
+            # trava da foto (17/12/2026): a mesma foto não é capa de duas matérias em 24 horas
+            um_dia = (agora - timedelta(hours=24)).isoformat()
+            do_dia_fotos = [m for m in ultimas if (m.get("criado_em") or m.get("publicado_em") or "") >= um_dia]
+            dona = anti_repeticao.foto_repetida(pronta.get("imagem"), do_dia_fotos)
+            if dona:
+                troca = next((f for f in pronta.get("fotos_extras") or []
+                              if isinstance(f, dict) and f.get("url") and not anti_repeticao.foto_repetida(f["url"], do_dia_fotos)), None)
+                if troca:
+                    log(f"  Foto já usada em \"{dona.get('titulo', '')[:50]}\": capa trocada por outra foto da matéria.")
+                    pronta["fotos_extras"] = [f for f in pronta["fotos_extras"] if f is not troca]
+                    pronta["imagem"], pronta["credito_imagem"] = troca["url"], troca.get("credito") or pronta.get("credito_imagem")
+                elif virada:
+                    log(f"  Foto já usada em \"{dona.get('titulo', '')[:50]}\", sem outra foto: publica mesmo assim (fato novo).")
+                else:
+                    log(f"  Não publicada: foto já usada hoje em \"{dona.get('titulo', '')[:60]}\" e sem outra foto.")
+                    registrar(materia_fila, "repetida", f"mesma foto de: {dona.get('titulo', '')}")
+                    continue
             with open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8") as f:
                 f.write(montar_rss(pronta, pronta["categoria"]))
             publicadas.append(pronta)

@@ -32,3 +32,13 @@ Toda aba nova lê este arquivo junto com estado/ESTADO.md e CONEXOES.md.
 9. Saída escurecendo com fade de áudio, entrando na tela final padrão (3 s). Nada de foto parada sem relação no fim.
 10. Sem data nem "hoje" dentro do vídeo. Legenda das redes: "Vídeo autorizado por <assessoria>".
 Publicar: prévia → "sim" do Washington → publica → confere.
+
+## Protocolo anti-repetição v2 (aprovado por Washington em 17/12/2026) — Áfricas e Araraquara News
+Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Instagram das fontes, matérias digitadas no painel). Código: mesmo_fato.py.
+1. Ficha do fato: nomes de pessoas/entidades, tipo de fato e foto de cada matéria.
+2. Compara com os últimos 3 dias do robô E do RSS geral do site (africas.com.br/noticias.xml e araraquaranews.com.br/noticias.xml).
+3. Suspeita = mesma pessoa/nome forte (1 basta), 2 nomes em comum, ou mesma foto. O Claude confere cada suspeita.
+4. Teste da virada: só entra de novo se o fato MUDOU DE ESTADO (internado → morreu/teve alta; preso → solto/condenado; concorria → venceu/perdeu; marcado → cancelado). Horário, nome do hospital, "segundo o hospital", outra fonte ou nova declaração dizendo o mesmo = MESMO fato: não publica.
+5. Foto: a mesma foto não é capa de duas matérias em 24 horas. Troca por outra foto da própria matéria (Áfricas) ou da biblioteca (Araraquara News); sem outra, só publica se for virada.
+6. Redes: o mesmo fato não vai duas vezes para as redes, mesmo que o site tenha duas matérias.
+7. Bloqueadas ficam registradas com o motivo (sem e-mail).

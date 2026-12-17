@@ -1,7 +1,16 @@
-# Protocolo anti-repetição (aprovado por Washington em 27/11/2026).
-# Duas notícias com 2 ou mais nomes próprios em comum nos últimos 3 dias são "suspeitas".
-# O Claude confere cada par suspeito e responde: MESMO (não publica), DESDOBRAMENTO (fato novo,
-# publica) ou DIFERENTE (publica). Usado pelo robô do portal, pelo robô das redes e pelo alarme diário.
+# Protocolo anti-repetição.
+# Versão 1 (27/11/2026): 2 ou mais nomes próprios em comum nos últimos 3 dias = suspeita; o Claude confere.
+# Versão 2 (17/12/2026, aprovada por Washington): erro diário de pauta, pessoa e foto repetidas no Áfricas e no
+# Araraquara News. Mudanças:
+#   - a MESMA PESSOA (ou nome próprio forte) citada uma vez já basta para conferir;
+#   - a MESMA FOTO já basta para conferir;
+#   - nomes no começo do título contam (antes "Jorge Macedo deixa..." x "...saída de Jorge Macedo" escapava);
+#   - "Macedo" bate com "Jorge Macedo";
+#   - teste da virada: só é fato novo se o estado mudou (internado -> morreu, preso -> solto, concorria -> venceu,
+#     marcado -> cancelado). Horário, nome do hospital, "segundo o hospital", outra fonte ou nova declaração
+#     dizendo a mesma coisa = MESMO fato (não publica);
+#   - compara também com o RSS geral do site (pega o que assessorias e funerárias digitam direto no site).
+# Usado pelo robô do portal, pelo robô das redes, pelo robô do Araraquara News, pelas redes do AN e pelo alarme.
 import json
 import os
 import re
@@ -9,18 +18,37 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from urllib.parse import urlparse
 
 ULTIMO_ERRO = [""]
 
 MODELO = "claude-haiku-5-5"
+MAX_CONFERENCIAS = 6  # no máximo 6 perguntas ao Claude por matéria (as suspeitas mais recentes)
 LIGACOES = {"de", "da", "do", "das", "dos", "e"}
-# nomes comuns demais para indicar o mesmo fato sozinhos
+# nomes comuns demais para indicar o mesmo fato (não contam nunca)
 GENERICOS = {
     "rio", "brasil", "sao paulo", "rio de janeiro", "salvador", "bahia", "recife", "belo horizonte", "bh",
     "brasilia", "pt", "stf", "governo", "governo federal", "senado", "camara", "a camara", "a camara dos deputados",
     "camara dos deputados", "sus", "negro", "negra", "mulheres", "sexta", "sabado", "domingo", "segunda", "terca",
     "quarta", "quinta", "novembro negro", "consciencia negra", "dia da consciencia negra", "igualdade racial",
     "semana da consciencia negra", "o", "a", "os", "as", "em", "no", "na", "para", "com", "o iphan", "levantamento",
+    "natal", "ano novo", "janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto", "setembro",
+    "outubro", "novembro", "dezembro", "instagram", "youtube", "spotify", "tiktok", "facebook", "whatsapp",
+    "policia", "policia militar", "policia civil", "prefeitura", "camara municipal", "justica", "ministerio",
+}
+# nomes que aparecem em muitas matérias diferentes: sozinhos não bastam (só contam junto com outro nome)
+FRACOS = {
+    "araraquara", "matao", "ibate", "sao carlos", "americo brasiliense", "santa lucia", "rincao", "motuca",
+    "gaviao peixoto", "nova europa", "boa esperanca do sul", "trabiju", "tabatinga", "dobrada", "bueno de andrada",
+    "ferroviaria", "palmeiras", "corinthians", "santos", "flamengo", "vasco", "botafogo", "fluminense",
+    "prefeitura de araraquara", "camara de araraquara", "sesc", "sesc araraquara", "sesi", "uniara", "unesp",
+    "moviecom", "sp", "ce", "ba", "rj", "mg", "pe", "ma", "pa", "es", "go", "df", "to", "ma", "rs", "sc", "pr",
+    "africa", "angola", "nigeria", "africa do sul", "estados unidos", "eua", "portugal", "carnaval",
+    "carnaval 2027", "beija flor", "mangueira", "portela", "salgueiro", "olodum", "ile aiye", "governo lula", "lula",
+    "ministerio da igualdade racial", "mir", "anielle franco", "fortaleza", "manaus", "belem", "porto alegre",
+    "curitiba", "goiania", "vitoria", "sao luis", "natal rn", "lauro de freitas",
 }
 
 
@@ -31,28 +59,82 @@ def normalizar(t):
 
 
 def entidades(texto):
-    """Nomes próprios do texto (sequências de palavras com maiúscula, sem contar a 1ª palavra)."""
-    palavras = re.findall(r"[\wÀ-ÿ]+", texto or "")
-    grupos, atual = [], []
-    for i, p in enumerate(palavras):
-        if i > 0 and p[0].isupper():
-            atual.append(p)
-        elif atual and p.lower() in LIGACOES:
-            atual.append(p)
-        else:
-            if atual:
-                grupos.append(atual)
-            atual = []
-    if atual:
-        grupos.append(atual)
+    """Nomes próprios do texto (sequências de palavras com maiúscula).
+    A 1ª palavra de cada frase só conta se vier seguida de outra com maiúscula (ex.: "Jorge Macedo deixa...")."""
     saida = set()
-    for g in grupos:
-        while g and g[-1].lower() in LIGACOES:
-            g = g[:-1]
-        n = re.sub(r"\s+", " ", normalizar(" ".join(g)))
-        if n and n not in GENERICOS and len(n) > 2:
-            saida.add(n)
+    for frase in re.split(r"(?<=[.!?:;])\s+|\s+[—–-]\s+", texto or ""):
+        palavras = re.findall(r"[\wÀ-ÿ]+", frase)
+        grupos, atual = [], []
+        for i, p in enumerate(palavras):
+            maiuscula = p[0].isupper() or (p[0].isdigit() and atual)
+            if i == 0 and maiuscula and not (len(palavras) > 1 and palavras[1][0].isupper()):
+                continue  # 1ª palavra sozinha com maiúscula é só começo de frase
+            if maiuscula:
+                atual.append(p)
+            elif atual and p.lower() in LIGACOES:
+                atual.append(p)
+            else:
+                if atual:
+                    grupos.append(atual)
+                atual = []
+        if atual:
+            grupos.append(atual)
+        for g in grupos:
+            while g and g[-1].lower() in LIGACOES:
+                g = g[:-1]
+            n = re.sub(r"\s+", " ", normalizar(" ".join(g)))
+            if n and n not in GENERICOS and len(n) > 2:
+                saida.add(n)
     return saida
+
+
+def _bate(a, b):
+    """Mesmo nome, ou um contido no outro por palavra inteira (Macedo x Jorge Macedo)."""
+    if a == b:
+        return True
+    pa, pb = a.split(), b.split()
+    curto, longo = (pa, pb) if len(pa) <= len(pb) else (pb, pa)
+    if not curto or sum(len(x) for x in curto) < 5:
+        return False
+    return all(x in longo for x in curto) and " ".join(curto) not in GENERICOS | FRACOS
+
+
+def nomes_em_comum(e1, e2):
+    """Devolve (fortes, total): quantos nomes batem e quantos deles são fortes (não estão em FRACOS)."""
+    fortes = total = 0
+    usados = set()
+    for a in e1:
+        for b in e2:
+            if b in usados or not _bate(a, b):
+                continue
+            usados.add(b)
+            total += 1
+            if a not in FRACOS and b not in FRACOS:
+                fortes += 1
+            break
+    return fortes, total
+
+
+def chave_foto(url):
+    """Impressão digital simples da foto pelo nome do arquivo, sem tamanho, corte nem parâmetros
+    (pega a mesma foto em tamanhos diferentes: foto-1024x768.jpg = foto.jpg = foto-scaled.webp)."""
+    if not url:
+        return ""
+    caminho = urlparse(url).path
+    nome = os.path.basename(caminho.rstrip("/")).lower()
+    nome = re.sub(r"\.(jpe?g|png|webp|gif|avif)$", "", nome)
+    nome = re.sub(r"(-\d{2,4}x\d{2,4}|-scaled|-e\d{9,}|_\d{2,4}x\d{2,4}|-\d{2,4}x0)$", "", nome)
+    nome = re.sub(r"\.(\d{2,4}x\d+.*)$", "", nome)
+    if len(nome) < 6 or nome in {"foto-1", "image", "imagem", "capa", "foto", "default", "logo"}:
+        # nomes genéricos (ex.: foto-1.jpg das pastas do Instagram): usa o caminho inteiro
+        nome = caminho.lower()
+    return nome
+
+
+def fotos_de(m):
+    lista = [m.get("imagem"), m.get("foto"), m.get("imagem_rss")]
+    lista += [f.get("url") if isinstance(f, dict) else f for f in (m.get("fotos_extras") or [])]
+    return {chave_foto(u) for u in lista if u} - {""}
 
 
 def texto_de(m):
@@ -60,12 +142,28 @@ def texto_de(m):
                                  m.get("titulo_original")) if x)
 
 
+def _quando(m):
+    for c in ("publicado_em", "criado_em", "visto_em", "data_original"):
+        if m.get(c):
+            return str(m[c])
+    q = m.get("quando")
+    return q.isoformat() if hasattr(q, "isoformat") else ""
+
+
 def suspeitas(nova, lista):
-    """Devolve as matérias da lista com 2 ou mais nomes próprios em comum com a nova."""
+    """Matérias da lista que podem ser o mesmo fato: mesma foto, mesma pessoa/nome forte, ou 2 nomes em comum.
+    Devolve as mais recentes primeiro, no máximo MAX_CONFERENCIAS."""
     e_nova = entidades(texto_de(nova))
-    if len(e_nova) < 2:
-        return []
-    return [m for m in lista if len(e_nova & entidades(texto_de(m))) >= 2]
+    f_nova = fotos_de(nova)
+    achadas = []
+    for m in lista:
+        if m is nova or (nova.get("link") and m.get("link") == nova.get("link")):
+            continue
+        fortes, total = nomes_em_comum(e_nova, entidades(texto_de(m)))
+        if fortes >= 1 or total >= 2 or (f_nova and f_nova & fotos_de(m)):
+            achadas.append(m)
+    achadas.sort(key=_quando, reverse=True)
+    return achadas[:MAX_CONFERENCIAS]
 
 
 def conferir(nova, antiga):
@@ -74,11 +172,17 @@ def conferir(nova, antiga):
     if not chave:
         return None
     pedido = (
-        "Você é editor de um portal de notícias. Compare as duas notícias e responda com UMA palavra:\n"
-        "MESMO = contam o mesmo fato (mesmo evento, mesma morte, mesmo lançamento, mesma decisão), mesmo com "
-        "palavras, fontes ou detalhes diferentes;\n"
-        "DESDOBRAMENTO = a nova traz um fato novo sobre o mesmo assunto (ex.: antes 'vai a júri', agora 'foi condenado');\n"
-        "DIFERENTE = são fatos diferentes (ex.: o mesmo tipo de evento em cidades diferentes).\n\n"
+        "Você é editor de um portal de notícias e não pode deixar sair a mesma notícia duas vezes. "
+        "Compare as duas notícias e responda com UMA palavra:\n"
+        "MESMO = contam o mesmo fato, mesmo com palavras, fontes, horários ou detalhes diferentes. Também é MESMO "
+        "quando a nova só acrescenta detalhe (horário, nome do hospital ou do lugar, 'segundo o hospital', "
+        "'a família confirmou', nova declaração dizendo a mesma coisa, outra fonte, placar repetido, mais fotos).\n"
+        "DESDOBRAMENTO = o fato MUDOU DE ESTADO e isso é notícia nova sobre a mesma pessoa ou assunto. Exemplos: "
+        "estava internado e agora morreu ou teve alta; foi preso e agora foi solto ou condenado; concorria e agora "
+        "venceu ou perdeu; evento marcado e agora foi cancelado ou adiado; jogo de ida e agora jogo de volta; "
+        "anúncio e agora estreia ou lançamento de fato.\n"
+        "DIFERENTE = são fatos diferentes, mesmo envolvendo a mesma pessoa, time ou cidade (ex.: um show e, em "
+        "outro assunto, um prêmio; o mesmo tipo de evento em cidades diferentes).\n\n"
         f"JÁ PUBLICADA: {texto_de(antiga)[:700]}\n\nNOVA: {texto_de(nova)[:700]}"
     )
     corpo = json.dumps({"model": MODELO, "max_tokens": 1000,
@@ -113,13 +217,72 @@ def conferir(nova, antiga):
     return None
 
 
+ULTIMO_VEREDITO = [""]  # "DESDOBRAMENTO" quando a nova é a virada de uma já publicada
+
+
 def repetida(nova, lista):
     """True = mesmo fato já publicado; None = não deu para conferir (segurar); False = pode publicar.
-    Devolve (resultado, matéria antiga ou None)."""
+    Devolve (resultado, matéria antiga ou None). Depois de False, ULTIMO_VEREDITO diz se foi virada."""
+    ULTIMO_VEREDITO[0] = ""
     for antiga in suspeitas(nova, lista):
         veredito = conferir(nova, antiga)
         if veredito is None:
             return None, antiga
         if veredito == "MESMO":
             return True, antiga
+        if veredito == "DESDOBRAMENTO":
+            ULTIMO_VEREDITO[0] = "DESDOBRAMENTO"
     return False, None
+
+
+def foto_repetida(url, lista):
+    """Matéria da lista que já usou esta foto (ou None). Regra: a mesma foto não é capa de duas matérias."""
+    k = chave_foto(url)
+    if not k:
+        return None
+    for m in lista:
+        if k in fotos_de(m):
+            return m
+    return None
+
+
+_CACHE_SITE = {}
+
+
+def do_site(url_rss):
+    """Matérias do RSS geral do site (inclui as que assessorias e funerárias digitam direto no painel).
+    Lê uma vez por rodada; se o site não responder, devolve lista vazia (o robô segue com o próprio registro)."""
+    if url_rss in _CACHE_SITE:
+        return _CACHE_SITE[url_rss]
+    itens = []
+    try:
+        req = urllib.request.Request(url_rss, headers={"User-Agent": "Mozilla/5.0 (robo anti-repeticao)"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            x = r.read().decode("utf-8", "replace")
+        import html as _html
+        for it in re.findall(r"<item>(.*?)</item>", x, re.S):
+            def campo(nome):
+                m = re.search(rf"<{nome}[^>]*>(.*?)</{nome}>", it, re.S)
+                v = m.group(1) if m else ""
+                v = re.sub(r"^<!\[CDATA\[|\]\]>$", "", v.strip())
+                return _html.unescape(re.sub(r"<[^>]+>", " ", v)).strip()
+            foto = re.search(r"<media:content[^>]+url=\"([^\"]+)\"", it) or re.search(r"<enclosure[^>]+url=\"([^\"]+)\"", it)
+            try:
+                quando = parsedate_to_datetime(campo("pubDate"))
+            except Exception:
+                quando = None
+            if quando and datetime.now(timezone.utc) - quando > timedelta(days=3):
+                continue  # só os últimos 3 dias
+            itens.append({"titulo": campo("title"), "linha_fina": campo("description")[:400], "link": campo("link"),
+                          "imagem": _html.unescape(foto.group(1)) if foto else "",
+                          "publicado_em": quando.isoformat() if quando else "", "do_site": True})
+    except Exception as e:
+        ULTIMO_ERRO[0] = f"RSS do site: {str(e)[:80]}"
+    _CACHE_SITE[url_rss] = itens
+    return itens
+
+
+def com_site(lista, url_rss, links_ja=None):
+    """Junta a lista do robô com as matérias do site que o robô não tem (sem repetir pelo link)."""
+    links = set(links_ja or ()) | {m.get("link") for m in lista}
+    return list(lista) + [m for m in do_site(url_rss) if m.get("link") not in links]

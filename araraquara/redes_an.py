@@ -27,6 +27,9 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import mesmo_fato  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
+
 PASTA = os.path.dirname(os.path.abspath(__file__))
 RSS = "https://www.araraquaranews.com.br/noticias.xml"
 ARQ_CONFIG = os.path.join(PASTA, "redes-an-config.json")
@@ -429,11 +432,27 @@ def main():
             if datetime.now(SP) - datetime.fromisoformat(ultimo_feed) < timedelta(minutes=INTERVALO_MIN):
                 log("Intervalo mínimo do feed: o resto fica para a próxima rodada.")
                 break
+        # Protocolo anti-repetição v2 (17/12/2026): o mesmo fato, a mesma pessoa sem virada ou a mesma foto
+        # não vão duas vezes para as redes, mesmo que o site tenha duas matérias.
+        tres_dias = (datetime.now(SP) - timedelta(days=3)).isoformat()
+        ja_nas_redes = [{"titulo": f.get("titulo", ""), "linha_fina": f.get("resumo", ""), "imagem": f.get("foto", ""),
+                         "link": l, "publicado_em": f.get("visto_em", "")}
+                        for l, f in mats.items() if f.get("redes") and not f.get("antiga") and f.get("visto_em", "") >= tres_dias]
+        rep, antiga = mesmo_fato.repetida({"titulo": m["titulo"], "linha_fina": m["resumo"], "imagem": m["foto"],
+                                           "link": m["link"]}, ja_nas_redes)
+        if rep:
+            log(f"\n== Repetida (mesmo fato de \"{antiga.get('titulo', '')[:60]}\"), fora das redes: {m['titulo'][:70]}")
+            mats[m["link"]] = {"titulo": m["titulo"], "visto_em": datetime.now(SP).isoformat(), "repetida_de": antiga.get("link", "")}
+            continue
+        if rep is None:
+            log(f"\n== Suspeita de repetida sem conferência agora; tenta na próxima rodada: {m['titulo'][:70]}")
+            continue
         feitos += 1
         log(f"\n== {m['titulo']}\n   {m['link']}")
         feed, story, motivo = escolher_imagem(m)
         textos, origem = chamadas(m)
-        ficha = {"titulo": m["titulo"], "visto_em": datetime.now(SP).isoformat(), "imagem": motivo,
+        ficha = {"titulo": m["titulo"], "resumo": m["resumo"][:400], "foto": m["foto"],
+                 "visto_em": datetime.now(SP).isoformat(), "imagem": motivo,
                  "feed": feed, "story": story, "redes": {}}
         log(f"   imagem: {motivo}\n   chamadas ({origem}): IG «{textos['instagram'][:90]}» | FB «{textos['facebook'][:90]}» | Portal Cidade «{textos['portal_cidade'][:90]}»")
         if not feed and not story:
