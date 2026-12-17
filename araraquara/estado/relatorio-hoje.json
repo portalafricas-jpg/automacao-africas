@@ -1872,14 +1872,62 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "4: Pintura sacra em igrejinha do Balneário Rincão: fato local de pouca utilidade para o morador da região; é notícia de cultura/patrimônio sem prazo, serviço ou impacto amplo. Fica abaixo da linha de "
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Previsão: sexta-feira de tempestade com granizo em Araraquar",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Cantata \"Os Mistérios do Natal” desperta a magia do Natal na Casa da Cultura",
+   "fonte": "Busca Matão",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Cantata de Natal na Casa da Cultura. Não há local/horário/cidade claros no título; cidade provavelmente Araraquara, mas evento não é claramente da régua de agenda gratuita. Fica como cultura d"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Nova Funerária divulga notas de falecimento e missa de sétimo dia",
+   "fonte": "Comando VP",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento (funerária). Falecimentos não entram pelo robô: nota 0."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Conmebol define datas da Recopa-2027 entre Palmeiras e Boca Juniors",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de SP, mas é notícia de competição continental com datas do confronto (Recopa). Informação de datas de jogo do próximo confronto, então entra na nota 6. Não é"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Conmebol define datas da Recopa-2027 entre Palmeiras e Boca Juniors",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a notícia é sobre a Recopa Sul-Americana 2027 entre Palmeiras e Boca Juniors, disputada fora de Araraquara e região, sem efeito direto na cidade. Esporte de grande clube paulista fora da rég"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Cantata \"Os Mistérios do Natal” desperta a magia do Natal na Casa da Cultura",
+   "fonte": "Busca Matão",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original não traz cidade do fato (não identifica o município da Casa da Cultura), nem local, horário ou data do espetáculo além da noite genérica. Sem a cidade não é possível reescrever com segu"
   }
  ],
  "resumo": {
-  "na fila": 44,
-  "nota baixa": 97,
-  "repetida": 49,
+  "na fila": 46,
+  "nota baixa": 98,
+  "repetida": 50,
   "publicada": 19,
-  "recusada pelo redator": 16,
+  "recusada pelo redator": 18,
   "sem foto": 4,
   "não abriu": 5
  }
