@@ -1,0 +1,20 @@
+name: Araraquara News - sondar fontes (diagnóstico)
+
+on:
+  workflow_dispatch:
+    inputs:
+      enderecos:
+        description: "Endereços separados por espaço"
+        required: true
+
+jobs:
+  sondar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python araraquara/sondar.py ${{ inputs.enderecos }}
