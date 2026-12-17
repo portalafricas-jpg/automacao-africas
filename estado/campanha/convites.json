@@ -2202,7 +2202,10 @@
    "status": "na fila de envio",
    "assinatura": "Thays Andrade",
    "arquivo": "2026-12-11-convite-g3-kicasinfaes-hotmail-com.json",
-   "enviado_em": "2026-12-11T17:17:33-03:00"
+   "enviado_em": "2026-12-11T17:17:33-03:00",
+   "lembretes": [
+    "2026-12-17T17:33:02-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -2212,7 +2215,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-11-convite-g3-luciaoneves-gmail-com.json",
-   "enviado_em": "2026-12-11T17:32:34-03:00"
+   "enviado_em": "2026-12-11T17:32:34-03:00",
+   "lembretes": [
+    "2026-12-17T17:33:02-03:00"
+   ]
   },
   {
    "grupo": 3,
