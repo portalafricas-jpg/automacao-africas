@@ -31,9 +31,10 @@ export const MARCA = {
   ],
   blocosExtras: [
     { id: 'onibus', nome: 'Meu ônibus', inclui: 'Horários da sua linha', icone: 'bus-outline' },
-    { id: 'videos', nome: 'Vídeos', inclui: 'Vídeos e Instagram', icone: 'play-circle-outline' },
     { id: 'ultimas', nome: 'Últimas postagens', inclui: 'As 10 mais recentes, no fim da Home', icone: 'time-outline' },
   ],
+  // AdMob (conta pub-2229583566247590): app Android do Araraquara News e seus blocos. O iOS ainda falta cadastrar.
+  admob: { appAndroid: 'ca-app-pub-2229583566247590~7482527481', banner: 'ca-app-pub-2229583566247590/8913306455', telaCheia: 'ca-app-pub-2229583566247590/1041667248' },
   blocosPadrao: ['onibus', 'cidade', 'esporte', 'cultura'],
   // Fileira de políticos no bloco de Política. MODELO: as fotos reais entram quando estiverem na pasta do Drive.
   // "busca" é como o nome aparece nas matérias; sem foto, a bolinha mostra as iniciais.

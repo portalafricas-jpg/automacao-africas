@@ -61,9 +61,14 @@ async function arquivo(env, novas) {
   const vistos = new Set();
   const lista = [...mapa.values()].sort((a, b) => new Date(b.data) - new Date(a.data)).filter((n) => {
     const r = slug(n.resumo || '').slice(0, 60); if (r && vistos.has(r)) return false; if (r) vistos.add(r); return true;
-  }).slice(0, 150);
-  if (temNova) await env.ARQ.put('materias', JSON.stringify(lista));
-  return lista;
+  });
+  // falecimentos ficam 30 dias (para o "Ver todos" das funerárias), fora do limite das 150
+  const luto = (n) => /falecimento/i.test(n.categoria || '');
+  const mes = Date.now() - 30 * 86400000;
+  const final = [...lista.filter((n) => !luto(n)).slice(0, 150), ...lista.filter((n) => luto(n) && new Date(n.data).getTime() > mes)]
+    .sort((a, b) => new Date(b.data) - new Date(a.data));
+  if (temNova) await env.ARQ.put('materias', JSON.stringify(final));
+  return final;
 }
 // Semana inteira: as matérias que o nosso robô publicou (repositório público), para os blocos não ficarem vazios.
 const PUBLICADAS = 'https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/estado/publicadas.json';
@@ -72,12 +77,29 @@ async function semana() {
   const r = await fetch(PUBLICADAS, { cf: { cacheTtl: 1800 } });
   if (!r.ok) return [];
   const lista = await r.json();
+  NOTAS.clear();
+  lista.forEach((m) => m.titulo && NOTAS.set(slug(m.titulo), { nota: m.nota, prioridade: m.prioridade, credito: m.credito_imagem || '' }));
   const limite = Date.now() - 7 * 86400000;
   return lista.filter((m) => m.titulo && m.publicado_em && new Date(m.publicado_em).getTime() > limite).map((m) => {
     const url = 'https://www.araraquaranews.com.br/noticia/' + slug(m.titulo);
     return { id: url, titulo: m.titulo, link: url, resumo: m.linha_fina || '', html: m.corpo_html || '', categoria: m.categoria || '',
-      data: new Date(m.publicado_em).toUTCString(), autor: '', foto: m.imagem || '', urgente: false };
+      data: new Date(m.publicado_em).toUTCString(), autor: '', foto: m.imagem || '', credito: m.credito_imagem || '', urgente: false };
   });
+}
+
+const NOTAS = new Map();
+// Peso de manchete: a nota que a inteligência do robô deu à pauta, mais urgência e assunto local,
+// menos idade e menos rotina (boletim, previsão, vagas, agenda), para o destaque ser o assunto do dia e não o último do RSS.
+const ROTINA = /boletim|previs[ãa]o|vagas?|concurso|inscri[çc]|agenda|programa[çc][ãa]o|cursinho|campanha de vacina|hor[áa]rio especial|fecham em|funcionamento/i;
+function peso(n) {
+  const m = NOTAS.get(slug(n.titulo)) || {};
+  const horas = Math.max(0, (Date.now() - new Date(n.data).getTime()) / 3600000);
+  let p = (m.nota || 6) + (m.prioridade === 'breaking' ? 2 : m.prioridade === 'alta' ? 1 : 0) - horas / 8;
+  if (/araraquara|ferrovi[áa]ria/i.test(n.titulo)) p += 1;
+  if (ROTINA.test(n.titulo)) p -= 3;
+  if (!n.foto) p -= 2;
+  if (n.urgente) p += 5;
+  return Math.round(p * 10) / 10;
 }
 
 // Jogos da Ferroviária com narração de Diego Souza: canal De Bate e Pronto no YouTube (lista pública, sem chave).
@@ -141,6 +163,7 @@ export default {
         lista = [...lista, ...extras];
       } catch (e) {}
       try { lista = await arquivo(env, lista); } catch (e) {}
+      lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', peso: peso(n) }));
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       let partidas = []; try { partidas = await jogos(); } catch (e) {}
       let camara = []; try { camara = await canal(CANAL_CAMARA); } catch (e) {}

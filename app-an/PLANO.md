@@ -25,3 +25,13 @@ Código: app-an/ (Expo). Servidor de dados: app-an/servidor/worker.js. Publicaç
    - Ad Manager (site): ligar a API no projeto Google robo-africas, ativar "Acesso à API" nas configurações da rede e cadastrar o robô (conta de serviço) como usuário. Faz relatórios e cria espaços de anúncio.
    - AdMob (app): não aceita conta de serviço; ligação igual à do YouTube (Washington entra uma vez com a conta dona do AdMob e clica em Permitir; chave fica nos Secrets). Lê relatórios e blocos de anúncio (códigos dos banners). Criar bloco pela API é recurso em teste: os primeiros talvez sejam criados uma vez no painel.
    - Perguntas a fazer nesta fase: qual conta do Google é dona do AdMob e do Ad Manager; quais sites o Ad Manager atende (africas.com.br, Araraquara News ou os dois).
+
+## Ajustes finais da Home (17/12/2026, pedido do Washington)
+- Vídeo em destaque logo abaixo das manchetes, no tamanho do cartão grande. Escolha automática: terça com vídeo novo da TV Câmara -> sessão; jogo da Ferroviária (De Bate e Pronto) nas últimas 24 h -> jogo do dia; de quinta a domingo -> trailer da estreia da semana; senão o vídeo do dia. No admin (depois) vai dar para fixar um à mão (campo "fixo" no vídeo do conteudo.json).
+- Manchetes: urgente e destaque da redação primeiro; depois o maior peso editorial (nota que o robô dá à pauta, assunto de Araraquara, menos rotina como boletim, previsão e vagas), das últimas 36 h. Setinha e ponta do próximo cartão.
+- Abas com risquinho vermelho embaixo (padrão do Áfricas). Modo escuro com cartões e contornos mais claros. Tirado o "Atualizado · puxe para baixo".
+- Ônibus no tamanho dos cartões pequenos (o conteúdo do cartão se decide na fase do ônibus).
+- Bloco Vídeos tirado da Home. "De Bate e Pronto" e "TV Câmara" (todos os vídeos do canal) como títulos.
+- Cultura: até quarta, matérias primeiro; quinta sobem os filmes da semana; de sexta a domingo sobem agenda e filmes; segunda volta.
+- Falecimentos guardados 30 dias no arquivo do app (o "Ver todos" vai crescendo; o arquivo começou em 16/12).
+- Matéria: categoria no topo, compartilhar e "Aa" discretos no topo, intertítulos (H2/H3), negrito, links, listas e vídeos; autor (ou Redação), data e hora, crédito da foto; dois espaços do banner do AdMob (bloco "Bamdeira", no marca.js).
