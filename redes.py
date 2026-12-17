@@ -34,6 +34,9 @@ except ImportError:  # só o modo publicar precisa
 
 # ---------------- Configuração ----------------
 RSS_SITE = "https://www.africas.com.br/noticias.xml"
+# 17/12/2026: as colunas têm RSS próprio e não aparecem no geral; colunista é prioridade ("postou, entra no dia")
+RSS_COLUNAS = "https://www.africas.com.br/colunas.xml"
+COLUNA_DIAS = 7  # coluna publicada há mais de 7 dias não vai mais para as redes
 MODO = os.environ.get("MODO_REDES", "ensaio")
 MODELO = "claude-haiku-5-5"
 NOTA_MINIMA_REDES = 8          # matérias do robô: só nota 8, 9 ou 10 (breaking entra sempre)
@@ -92,7 +95,7 @@ HORA_INICIO = (7, 0)          # publica das 7h...
 HORA_FIM = (0, 30)            # ...até 0h30; de madrugada, só breaking
 VALIDADE_FILA_HORAS = 12      # matéria que espera mais que isso na fila sai dela (notícia velha)
 ARQ_POSTS = os.path.join(PASTA_ESTADO, "posts-redes.json")   # o que foi publicado (usado pelo comente APP)
-PRIORIDADE = {"breaking": 0, "parceiro": 1, "alta": 2, "nota7": 3}  # colunistas e assessorias à frente da nota 8 (23/11)
+PRIORIDADE = {"breaking": 0, "coluna": 0.5, "parceiro": 1, "alta": 2, "nota7": 3}  # colunistas e assessorias à frente da nota 8 (23/11)
 HORA_REELS = 19               # Resumo do dia (domingo: Resumo da semana), a partir das 19h
 REELS_MEIO_DIA = 12 * 60 + 30   # Radar do meio-dia, a partir das 12h30 (aprovado em 23/11)
 ANTECEDENCIA_NARRACAO = 30      # com narração, começa 30 min antes e publica no horário (29/11/2026)
@@ -120,6 +123,8 @@ def pilar_de(f):
     """Pilar da matéria na linha equilibrada. Matéria antiga, sem pilar marcado pelo editor, usa a categoria."""
     if f.get("breaking") or f.get("prioridade") == "breaking":
         return "breaking"
+    if f.get("prioridade") == "coluna":
+        return "coluna"
     if f.get("origem") != "robô":
         return "parceiro"
     if f.get("prioridade") not in ("alta",):
@@ -134,7 +139,7 @@ def pilar_de(f):
 def ordem_regra(f, feitos):
     """Breaking, depois parceiro, depois o pilar mais atrasado na cota do dia; foto real antes de ilustrativa."""
     p = pilar_de(f)
-    if p == "breaking":
+    if p in ("breaking", "coluna"):
         grupo, atraso = 0, 0
     elif p == "fe_ancestralidade" and feitos.get(p, 0) < FE_VAGAS_FIXAS:
         grupo, atraso = 1, -1  # vaga fixa: passa até na frente da assessoria
@@ -520,13 +525,26 @@ def itens_do_rss(dados):
 
 
 def ler_rss_site():
+    itens = ler_um_rss(RSS_SITE)
+    try:
+        colunas = ler_um_rss(RSS_COLUNAS, tentativas=1)
+    except Exception as e:
+        log(f"Aviso: o RSS das colunas não respondeu ({e}); tenta na próxima rodada.")
+        colunas = []
+    for c in colunas:
+        c["coluna"] = True
+        c["arte_post"] = c["arte_post"] or c["foto"]  # coluna não tem arte do site: a capa é a foto da coluna
+    return itens + colunas
+
+
+def ler_um_rss(RSS_SITE, tentativas=3):
     # O site às vezes recusa (403) ou demora por alguns segundos; tenta de novo antes de desistir.
-    for tentativa in range(3):
+    for tentativa in range(tentativas):
         try:
             dados = baixar(RSS_SITE)
             break
         except Exception as e:
-            if tentativa == 2:
+            if tentativa == tentativas - 1:
                 raise
             log(f"Aviso: o RSS do site não respondeu ({e}); nova tentativa em 20 s.")
             time.sleep(20)
@@ -595,6 +613,9 @@ def classificar(item, registro):
                 "ilustrativa": ilustrativa,
                 "nota7": (not entra) and nota >= 7,
                 "palavras_chave": m.get("palavras_chave") or [], "hashtags": m.get("hashtags") or []}
+    if item.get("coluna"):
+        return {"origem": "coluna", "nota": None, "breaking": False, "entra": True, "nota7": False,
+                "palavras_chave": [], "hashtags": []}
     autor = (item["autor"] or "").lower()
     tipo = "assessoria" if (autor == "assessoria" or not autor) else "equipe/coluna"
     return {"origem": tipo, "nota": None, "breaking": False, "entra": True, "nota7": False,
@@ -1005,6 +1026,8 @@ def dia_de_trabalho(t):
 def para_fila(item, info):
     if info["breaking"]:
         prioridade = "breaking"
+    elif info["origem"] == "coluna":
+        prioridade = "coluna"  # 17/12/2026: colunista na frente de tudo (menos breaking), entra no dia
     elif info["origem"] == "robô" and info["entra"]:
         prioridade = "alta"
     elif info["entra"]:
@@ -1237,12 +1260,19 @@ def main_publicar():
         vistos.add(item["link"])
         if not item["quando"] or item["quando"] < limite_inicio:
             continue
+        if item.get("coluna") and agora - item["quando"] > timedelta(days=COLUNA_DIAS):
+            continue
         info = classificar(item, registro)
         if not info["entra"] and not info["nota7"]:
             log(f"Fora (nota {info['nota']}): {item['titulo'][:70]}")
             continue
+        if not item.get("arte_post") and item.get("foto"):
+            # 17/12/2026: assessoria digitada no painel às vezes sai sem a arte do site; usa a foto da matéria
+            item["arte_post"] = item["foto"]
         if not item.get("arte_post"):
-            log(f"Sem arte de post, fora: {item['titulo'][:70]}")
+            log(f"Sem arte nem foto ainda, tenta na próxima rodada: {item['titulo'][:70]}")
+            if item["quando"] and agora - item["quando"] < timedelta(hours=12):
+                vistos.discard(item["link"])
             continue
         limite_rep = agora - timedelta(hours=24)
         ja_saiu = [p.get("titulo", "") for p in posts if not str(p.get("tipo") or "").startswith("reels") and p.get("publicado_em")
@@ -1270,7 +1300,8 @@ def main_publicar():
 
     # 2) Tira da fila o que ficou velho
     validade = agora - timedelta(hours=VALIDADE_FILA_HORAS)
-    fila = [f for f in fila if datetime.fromisoformat(f["entrou_na_fila"]) >= validade or f["prioridade"] == "breaking"]
+    fila = [f for f in fila if datetime.fromisoformat(f["entrou_na_fila"]) >= validade or f["prioridade"] == "breaking"
+            or (f["prioridade"] == "coluna" and datetime.fromisoformat(f["entrou_na_fila"]) >= agora - timedelta(days=2))]
 
     horario = dentro_do_horario(t)
     ultimo = datetime.fromisoformat(estado["ultimo_feed"]) if estado.get("ultimo_feed") else None
@@ -1301,6 +1332,9 @@ def main_publicar():
         fila.sort(key=lambda f: (PRIORIDADE.get(f["prioridade"], 9), bool(f.get("ilustrativa")),
                                  not f.get("gente"), f.get("quando") or ""))
     a_publicar = [f for f in fila if f["prioridade"] == "breaking"]
+    if not a_publicar and horario and pode_feed:
+        # coluna (17/12/2026): entra no dia, mesmo com o limite do feed cheio; respeita horário e intervalo
+        a_publicar = [f for f in fila if f["prioridade"] == "coluna"][:1]
     teste = teste_foto_unica()
     if teste and not a_publicar and horario and pode_feed and estado["feed_hoje"] >= FEED_MAXIMO_DIA:
         # conteúdo forte sobe mesmo com o limite do dia cheio (Washington, 12/12/2026)
