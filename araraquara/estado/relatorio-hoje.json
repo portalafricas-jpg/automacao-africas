@@ -216,11 +216,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Página genérica de site de provas para download (PCI Concursos), sem fato jornalístico, sem ligação com Araraquara e região. Release sem informação útil."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Campeão da Série B e destaques da A3 chegam à Portuguesa Santista",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Chegada de jogadores à Portuguesa Santista, clube de Santos fora da régua; não tem ligação com Araraquara e região e não é contratação de quatro grandes nem Ferroviária. Sem efeito direto na cidade"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 15,
+  "nota baixa": 16,
   "repetida": 11
  }
 }
