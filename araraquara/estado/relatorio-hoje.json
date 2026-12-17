@@ -640,14 +640,54 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria de Ibitinga (região) sobre confraternização de alunos de aulas de Pilates. Não há fato útil com prazo, serviço novo, decisão ou efeito direto na vida do morador; é nota institucional e de enga"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Ferroviária aposta no fator casa para superar Palmeiras: 'Fará diferença'",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Pré-jogo do Palmeiras (final do Paulistão): informação do próximo jogo, mas o mesmo confronto já tem cobertura de final no portal (datas, empate na primeira partida). Não traz fato novo relevante; sem"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Real Madrid bate o martelo sobre futuro de Endrick, alvo do Milan",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e mercado do Real Madrid/Endrick: não tem ligação com Araraquara e região; notícia de clube europeu sem efeito local."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "São Paulo receberá etapas da VNL em 27 e sonha com a final de 28",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vôlei: VNL com etapas em São Paulo (Ibirapuera), não é Ferroviária nem dos quatro grandes de SP; sem relação direta com Araraquara e região. Nota baixa por falta de vínculo local."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Corinthians ainda enfrenta bloqueios de R$ 34 milhões para contratar em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Corinthians: bloqueios de registro de jogadores por dívidas são bastidor e política interna do clube, fora da régua (nota 0 a 2 por ser assunto de clube grande sem efeito local)."
+  },
+  {
+   "hora": "09:48",
+   "titulo": "São Paulo receberá etapas da VNL em 27 e sonha com a final de 28",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de São Paulo (capital), sobre sediar etapas da Liga das Nações de vôlei em 2027. Fora da cidade e da região de Araraquara, sem efeito direto no morador de Araraquara e sem tragédia, crime ou p"
   }
  ],
  "resumo": {
-  "na fila": 13,
-  "nota baixa": 29,
-  "repetida": 27,
+  "na fila": 14,
+  "nota baixa": 31,
+  "repetida": 28,
   "publicada": 4,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 4,
   "sem foto": 3,
   "não abriu": 1
  }
