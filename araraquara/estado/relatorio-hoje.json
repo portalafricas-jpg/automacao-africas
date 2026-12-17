@@ -1352,15 +1352,71 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento: não entra pelo robô."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Prefeitura de Alumínio (SP) abre seleção para cadastro reserva",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "PREFEITURA AMPLIA TESTAGEM PARA COVID-19 EM TODAS AS UNIDADES BÁSICAS DE SAÚDE",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara [SEMPRE]: ampliação da testagem para Covid-19 em todas as UBSs, serviço de saúde útil para o morador."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "São Carlos e região seguem com previsão de chuva nesta quinta-feira",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: São Carlos fora da lista: só previsão de chuva comum, sem estragos. Régua pede tragédia ou temporal com estragos; previsão de chuva de rotina não entra. Nota ajustada abaixo."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Alemão é preso em Guarulhos com 949 ninhos de formigas nativas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sem ligação com Araraquara e região (prisão em Guarulhos)."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Cesama realiza manutenção em rede de água no bairro Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço da Cesama (água) em manutenção de rede no bairro Santa Lúcia, em Araraquara; interrupção de serviço essencial com efeito direto no morador."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "PREFEITURA AMPLIA TESTAGEM PARA COVID-19 EM TODAS AS UNIDADES BÁSICAS DE SAÚDE",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Todas as UBSs de Araraquara fazem testagem para Covid"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "São Carlos e região seguem com previsão de chuva nesta quinta-feira",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "na fila": 33,
-  "nota baixa": 62,
-  "repetida": 42,
-  "publicada": 14,
+  "na fila": 36,
+  "nota baixa": 63,
+  "repetida": 43,
+  "publicada": 15,
   "recusada pelo redator": 10,
   "sem foto": 4,
-  "não abriu": 4
+  "não abriu": 5
  }
 }
