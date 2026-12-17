@@ -1,17 +1,263 @@
 {
   "_sobre": "Canais oficiais do Brasil de streamings e distribuidoras (aprovado por Washington em 17/12/2026). Para cada marca, os @ candidatos; a conferência (ferramentas/streaming_canais.py) acha o canal oficial e grava o id. Só entra canal confirmado.",
   "canais": [
-    {"marca": "Netflix Brasil", "tipo": "streaming", "candidatos": ["@NetflixBrasil", "@netflixbr"]},
-    {"marca": "Disney+ Brasil", "tipo": "streaming", "candidatos": ["@DisneyPlusBR", "@disneyplusbrasil", "@DisneyPlusBrasil"]},
-    {"marca": "Prime Video Brasil", "tipo": "streaming", "candidatos": ["@PrimeVideoBR", "@primevideobrasil", "@PrimeVideoBrasil"]},
-    {"marca": "Max Brasil", "tipo": "streaming", "candidatos": ["@HBOMaxBrasil", "@MaxBrasil", "@HBOBrasil", "@hbomaxbr"]},
-    {"marca": "Globoplay", "tipo": "streaming", "candidatos": ["@globoplay", "@Globoplay"]},
-    {"marca": "Paramount+ Brasil", "tipo": "streaming", "candidatos": ["@ParamountPlusBrasil", "@paramountplusbr", "@ParamountPlusBR"]},
-    {"marca": "Apple TV Brasil", "tipo": "streaming", "candidatos": ["@AppleTVBrasil", "@appletvbr", "@AppleTV"]},
-    {"marca": "Warner Bros. Pictures Brasil", "tipo": "distribuidora", "candidatos": ["@WarnerBrosPicturesBrasil", "@WarnerBrosBR", "@warnerbrospicturesbr"]},
-    {"marca": "Universal Pictures Brasil", "tipo": "distribuidora", "candidatos": ["@UniversalPicturesBrasil", "@UniversalPicturesBR", "@universalbr"]},
-    {"marca": "Sony Pictures Brasil", "tipo": "distribuidora", "candidatos": ["@SonyPicturesBrasil", "@SonyPicturesBR", "@sonypicturesbr"]},
-    {"marca": "Paris Filmes", "tipo": "distribuidora", "candidatos": ["@ParisFilmes", "@parisfilmesbr"]},
-    {"marca": "Diamond Films Brasil", "tipo": "distribuidora", "candidatos": ["@DiamondFilmsBrasil", "@DiamondFilmsBR", "@diamondfilmsbr"]}
+    {
+      "marca": "Netflix Brasil",
+      "tipo": "streaming",
+      "candidatos": [
+        "@NetflixBrasil",
+        "@netflixbr"
+      ],
+      "achados": [
+        {
+          "arroba": "@netflixbrasil",
+          "id": "UCc1l5mTmAv2GC_PXrBpqyKQ",
+          "nome": "Netflix Brasil",
+          "pais": "BR",
+          "inscritos": 15500000,
+          "videos": 8602
+        },
+        {
+          "arroba": "@netflixbr",
+          "id": "UCAYdV8RiOOGtviTbuaPnQpA",
+          "nome": "Wallace",
+          "pais": "?",
+          "inscritos": 1,
+          "videos": 0
+        }
+      ]
+    },
+    {
+      "marca": "Disney+ Brasil",
+      "tipo": "streaming",
+      "candidatos": [
+        "@DisneyPlusBR",
+        "@disneyplusbrasil",
+        "@DisneyPlusBrasil"
+      ],
+      "achados": [
+        {
+          "arroba": "@disneyplusbr",
+          "id": "UCApaSzvP6jM9rfs8UbcqD1g",
+          "nome": "Disney+ Brasil",
+          "pais": "BR",
+          "inscritos": 870000,
+          "videos": 438
+        }
+      ]
+    },
+    {
+      "marca": "Prime Video Brasil",
+      "tipo": "streaming",
+      "candidatos": [
+        "@PrimeVideoBR",
+        "@primevideobrasil",
+        "@PrimeVideoBrasil"
+      ],
+      "achados": [
+        {
+          "arroba": "@primevideobr",
+          "id": "UCuNjvqjTzw9LcD9PVpTVWRA",
+          "nome": "Prime Video Brasil",
+          "pais": "BR",
+          "inscritos": 7410000,
+          "videos": 5214
+        }
+      ]
+    },
+    {
+      "marca": "Max Brasil",
+      "tipo": "streaming",
+      "candidatos": [
+        "@HBOMaxBrasil",
+        "@MaxBrasil",
+        "@HBOBrasil",
+        "@hbomaxbr"
+      ],
+      "achados": [
+        {
+          "arroba": "@maxbrasil",
+          "id": "UCZ-dZaFxJm2H1JUEIy1SFEQ",
+          "nome": "Max Vieira",
+          "pais": "?",
+          "inscritos": 74,
+          "videos": 11
+        },
+        {
+          "arroba": "@hbobrasil",
+          "id": "UCX2M7xn-jMmq4KfX25TCTCA",
+          "nome": "HBO Brasil",
+          "pais": "BR",
+          "inscritos": 1150000,
+          "videos": 3465
+        },
+        {
+          "arroba": "@hbomaxbr",
+          "id": "UCR7ZwQz60rW9dK59Dirdc8w",
+          "nome": "HBO Max Brasil",
+          "pais": "BR",
+          "inscritos": 565000,
+          "videos": 2435
+        }
+      ]
+    },
+    {
+      "marca": "Globoplay",
+      "tipo": "streaming",
+      "candidatos": [
+        "@globoplay",
+        "@Globoplay"
+      ],
+      "achados": [
+        {
+          "arroba": "@globoplay",
+          "id": "UCDiJeuOsv766JDMAlpbSMHg",
+          "nome": "Globoplay",
+          "pais": "BR",
+          "inscritos": 2240000,
+          "videos": 4412
+        }
+      ]
+    },
+    {
+      "marca": "Paramount+ Brasil",
+      "tipo": "streaming",
+      "candidatos": [
+        "@ParamountPlusBrasil",
+        "@paramountplusbr",
+        "@ParamountPlusBR"
+      ],
+      "achados": [
+        {
+          "arroba": "@paramountplusbr",
+          "id": "UCAnCxJ1Weh2pUAKJW0bro0Q",
+          "nome": "Paramount+ Brasil",
+          "pais": "BR",
+          "inscritos": 796000,
+          "videos": 3356
+        }
+      ]
+    },
+    {
+      "marca": "Apple TV Brasil",
+      "tipo": "streaming",
+      "candidatos": [
+        "@AppleTVBrasil",
+        "@appletvbr",
+        "@AppleTV"
+      ],
+      "achados": [
+        {
+          "arroba": "@appletv",
+          "id": "UC1Myj674wRVXB9I4c6Hm5zA",
+          "nome": "Apple TV",
+          "pais": "US",
+          "inscritos": 2530000,
+          "videos": 4483
+        }
+      ]
+    },
+    {
+      "marca": "Warner Bros. Pictures Brasil",
+      "tipo": "distribuidora",
+      "candidatos": [
+        "@WarnerBrosPicturesBrasil",
+        "@WarnerBrosBR",
+        "@warnerbrospicturesbr"
+      ],
+      "achados": [
+        {
+          "arroba": "@warnerbrospicturesbr",
+          "id": "UCEOVI4AmQE01FDKNFunkV2w",
+          "nome": "Warner Bros. Pictures Brasil",
+          "pais": "BR",
+          "inscritos": 2400000,
+          "videos": 3353
+        }
+      ]
+    },
+    {
+      "marca": "Universal Pictures Brasil",
+      "tipo": "distribuidora",
+      "candidatos": [
+        "@UniversalPicturesBrasil",
+        "@UniversalPicturesBR",
+        "@universalbr"
+      ],
+      "achados": [
+        {
+          "arroba": "@universalpicturesbr",
+          "id": "UCyPMDE1Y-8wLYOf7qvlXMmA",
+          "nome": "UniversalPicturesBr",
+          "pais": "?",
+          "inscritos": 2090,
+          "videos": 63
+        }
+      ]
+    },
+    {
+      "marca": "Sony Pictures Brasil",
+      "tipo": "distribuidora",
+      "candidatos": [
+        "@SonyPicturesBrasil",
+        "@SonyPicturesBR",
+        "@sonypicturesbr"
+      ],
+      "achados": [
+        {
+          "arroba": "@sonypicturesbrasil",
+          "id": "UC9NXpIA01HVRhYgcEbs80Nw",
+          "nome": "Sony Pictures Brasil",
+          "pais": "BR",
+          "inscritos": 1080000,
+          "videos": 2158
+        }
+      ]
+    },
+    {
+      "marca": "Paris Filmes",
+      "tipo": "distribuidora",
+      "candidatos": [
+        "@ParisFilmes",
+        "@parisfilmesbr"
+      ],
+      "achados": [
+        {
+          "arroba": "@parisfilmes",
+          "id": "UCJmCTfaqgP5AWqfQCF21fPg",
+          "nome": "ParisFilmes",
+          "pais": "BR",
+          "inscritos": 926000,
+          "videos": 5526
+        },
+        {
+          "arroba": "@parisfilmesbr",
+          "id": "UCl_BgKU3vIBjJ-HbEG6deGA",
+          "nome": "parisfilmesBR",
+          "pais": "?",
+          "inscritos": 2990,
+          "videos": 57
+        }
+      ]
+    },
+    {
+      "marca": "Diamond Films Brasil",
+      "tipo": "distribuidora",
+      "candidatos": [
+        "@DiamondFilmsBrasil",
+        "@DiamondFilmsBR",
+        "@diamondfilmsbr"
+      ],
+      "achados": [
+        {
+          "arroba": "@diamondfilmsbrasil",
+          "id": "UCSTx0Mxios9SL45btnJhSsQ",
+          "nome": "Diamond Films Brasil",
+          "pais": "BR",
+          "inscritos": 67500,
+          "videos": 1086
+        }
+      ]
+    }
   ]
 }
