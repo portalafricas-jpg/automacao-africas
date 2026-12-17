@@ -143,6 +143,7 @@ export default function App() {
   else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, dest: { nome: 'jogo', j } }))} />;
   else if (tela.nome === 'camara') conteudo = <PaginaVideo ctx={ctx} titulo="TV Câmara" id={tela.v.id} nome={tela.v.titulo} texto="Sessões e vídeos da TV Câmara de Araraquara." lista={ctx.camara.map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'camara', v } }))} />;
   else if (tela.nome === 'politico') conteudo = <PaginaPolitico ctx={ctx} p={tela.p} />;
+  else if (tela.nome === 'falecimentos') conteudo = <PaginaFalecimentos ctx={ctx} />;
   else if (tela.nome === 'favoritos') conteudo = <Favoritos ctx={ctx} />;
   else conteudo = <Inicio ctx={ctx} />;
 
@@ -649,7 +650,10 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
       {itens.slice(1, 1 + extra).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
       {!!luto.length && (
         <View style={{ marginHorizontal: 10, marginTop: 6, backgroundColor: t.cartao, borderRadius: 16, padding: 12 }}>
-          <Text style={{ color: t.fraco, fontWeight: '700', fontSize: 13, marginBottom: 4 }}>Falecimentos</Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 4 }}>
+            <Text style={{ color: t.fraco, fontWeight: '700', fontSize: 13, flex: 1 }}>Falecimentos</Text>
+            <Pressable onPress={() => ir({ nome: 'falecimentos' })} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: COR, fontWeight: '600', fontSize: 13 }}>Ver todos</Text><Ico n="chevron-forward" s={14} c={COR} /></Pressable>
+          </View>
           {luto.map((n) => (
             <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 6 }}>
               {n.foto ? <Image source={{ uri: leve(n.foto, 160) }} style={{ width: 54, height: 54, borderRadius: 12, backgroundColor: t.linha }} />
@@ -798,6 +802,21 @@ function FileiraPoliticos({ ctx }) {
     </ScrollView>
   );
 }
+// Todos os avisos de falecimento das funerárias, com a foto (as pessoas se reconhecem pela foto).
+function PaginaFalecimentos({ ctx }) {
+  const { t, noticias } = ctx;
+  const lista = noticias.filter(ehLuto);
+  return (
+    <View style={{ flex: 1 }}>
+      <Topo titulo="Falecimentos" esquerda={<Voltar ctx={ctx} />} />
+      <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingTop: 10, paddingBottom: 110 }}>
+        {lista.length ? lista.map((n) => <Linha key={n.id} ctx={ctx} n={n} />)
+          : <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Nenhum aviso de falecimento nos últimos dias.</Text>}
+      </ScrollView>
+    </View>
+  );
+}
+
 function PaginaPolitico({ ctx, p }) {
   const { t, noticias } = ctx;
   const m = materiasDe(noticias, p);
