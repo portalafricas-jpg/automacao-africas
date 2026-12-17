@@ -2,7 +2,7 @@
 (status, título, data, foto e crédito; nos feeds, os últimos itens). Não publica nada."""
 import re, sys, requests, html
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-for url in sys.argv[1:]:
+for url in [a for a in sys.argv[1:] if not a.startswith("--")]:
     print("\n=====", url)
     try:
         r = requests.get(url, headers=UA, timeout=40)
@@ -19,6 +19,11 @@ for url in sys.argv[1:]:
             print(" ", nome, ":", html.unescape(m.group(1))[:160] if m else "-")
         for m in re.findall(r"(?:Foto|Fotos|Cr[eé]dito)[^<]{0,80}", t)[:5]:
             print("  crédito? :", html.unescape(m)[:100])
+        if "--texto" in sys.argv:
+            import trafilatura
+            print("  TEXTO:\n" + (trafilatura.extract(t, include_comments=False) or "-"))
+            for m in re.findall(r'<img[^>]+src="([^"]+wp-content/uploads[^"]+)"', t)[:8]:
+                print("  IMG:", m)
         links = sorted(set(re.findall(r'href="(https?://[^"]+)"', t)))
         host = re.search(r"https?://([^/]+)", url).group(1)
         print("  links do mesmo site:", len([l for l in links if host in l]))
