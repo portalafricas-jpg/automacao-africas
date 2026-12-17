@@ -191,10 +191,11 @@ function Abertura({ ctx }) {
   const ir = (p) => setPag(p);
   const fim = () => ctx.concluirAbertura();
   const pagina = (filho) => <View style={{ flex: 1, paddingHorizontal: 26 }}>{filho}</View>;
-  const Foto = ({ src, children }) => (
+  const Foto = ({ src, children, topo }) => (
     <View style={{ marginHorizontal: -26, height: 360, marginBottom: 18 }}>
       <Image source={src} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" />
       <LinearGradient colors={['rgba(0,0,0,0)', t.fundo]} locations={[0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
+      {topo && <View style={{ position: 'absolute', right: 18, top: 62 }}>{topo}</View>}
       <View style={{ position: 'absolute', left: 26, right: 26, bottom: 0 }}>{children}</View>
     </View>
   );
@@ -270,7 +271,7 @@ function Abertura({ ctx }) {
           <Texto>Quando algo importante acontece em Araraquara, aparece no alto da tela. E todo dia tem o vídeo do dia para você ficar por dentro.</Texto>
         </>),
         ...EX.map((p) => pagina(<>
-          <Foto src={F[p.foto]}>{p.cartao === 'aoVivo' ? <CartaoAoVivo p={p} /> : <CartaoAgenda t={t} />}</Foto>
+          {p.cartao === 'aoVivo' ? <Foto src={F[p.foto]} topo={<CartaoAoVivo p={p} />} /> : <Foto src={F[p.foto]}><CartaoAgenda t={t} /></Foto>}
           <Text style={{ color: COR, fontWeight: '800', textAlign: 'center', letterSpacing: 1, fontSize: 12, marginBottom: 4 }}>{p.selo}</Text>
           <Titulo>{p.titulo}</Titulo>
           <Texto>{p.texto}</Texto>
@@ -286,19 +287,20 @@ function Abertura({ ctx }) {
   );
 }
 
+// Selo de transmissão sobre a foto do Diego narrando: pequeno, no canto de cima, sem cobrir o rosto nem o microfone.
 const CartaoAoVivo = ({ p }) => (
-  <View style={{ alignSelf: 'center', backgroundColor: 'rgba(0,0,0,0.72)', borderRadius: 20, paddingVertical: 14, paddingHorizontal: 18, minWidth: 250 }}>
+  <View style={{ backgroundColor: 'rgba(0,0,0,0.62)', borderRadius: 16, paddingVertical: 9, paddingHorizontal: 12, borderWidth: 1, borderColor: 'rgba(255,255,255,0.18)' }}>
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 7 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: COR, borderRadius: 6, paddingHorizontal: 7, paddingVertical: 2 }}>
         <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: '#fff' }} /><Text style={{ color: '#fff', fontWeight: '800', fontSize: 11 }}>AO VIVO</Text>
       </View>
-      <Text style={{ color: '#fff', fontWeight: '700', fontSize: 15 }}>{p.time}</Text>
+      <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{p.time}</Text>
     </View>
-    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 10 }}>
-      <Ico n="mic-outline" s={16} c="#fff" /><Text style={{ color: '#fff', opacity: 0.9 }}>Narração de {p.narrador}</Text>
-    </View>
-    <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 3, marginTop: 10, height: 16 }}>
-      {[6, 12, 9, 15, 7, 13, 10, 16, 8, 12, 6, 14, 9, 11, 7].map((h, i) => <View key={i} style={{ width: 4, height: h, borderRadius: 2, backgroundColor: i < 9 ? COR : 'rgba(255,255,255,0.35)' }} />)}
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5, marginTop: 6 }}>
+      <Ico n="mic-outline" s={14} c="#fff" /><Text style={{ color: '#fff', fontSize: 12, opacity: 0.92 }}>{p.narrador}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 2, marginLeft: 6, height: 12 }}>
+        {[5, 10, 7, 12, 6, 9].map((h, i) => <View key={i} style={{ width: 3, height: h, borderRadius: 2, backgroundColor: i < 4 ? COR : 'rgba(255,255,255,0.4)' }} />)}
+      </View>
     </View>
   </View>
 );
