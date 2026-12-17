@@ -104,11 +104,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo genérica de Boa Esperança do Sul, sem alerta de chuva forte, estrago ou serviço; é previsão rotineira de cidade da região sem efeito relevante para o morador, abaixo da régua de u"
+  },
+  {
+   "hora": "03:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica de Tabatinga (cidade da região), sem alerta de chuva forte, estragos ou serviço; é informação de rotina e sem efeito relevante para o morador. Não é previsão de temporal,"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 8,
+  "nota baixa": 9,
   "repetida": 4
  }
 }
