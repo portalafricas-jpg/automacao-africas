@@ -64,11 +64,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Santa Lúcia (PR), que não é cidade da região de Araraquara (Santa Lúcia do roteiro é do interior paulista, mas esta é do Paraná). Sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "02:47",
+   "titulo": "Palmeiras e Ferroviária empatam e deixam final do Paulistão Feminino aberta",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "na fila": 1,
   "nota baixa": 6,
-  "repetida": 1
+  "repetida": 2
  }
 }
