@@ -2512,12 +2512,52 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Palmeiras e Ferroviária empatam na final do Paulistão"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Palmeiras e Ferroviária empatam na final do Paulistão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Super Sete acumula e vai a R$ 1,6 milhão; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Câmara dos Deputados aprova projeto sobre recusa de contas para políticos",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia da Câmara dos Deputados (nacional), sem efeito direto em Araraquara. Não entra."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Dia de Sorte acumula e vai a R$ 300 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Dia de Sorte) sem utilidade local; release de resultado sem informação útil para a cidade."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Com pesar, nos despedimos do Sr. Gilberto Aparecido Goulart",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto)."
   }
  ],
  "resumo": {
-  "nota baixa": 134,
+  "nota baixa": 137,
   "na fila": 44,
-  "repetida": 92,
+  "repetida": 94,
   "publicada": 27,
   "sem foto": 3,
   "recusada pelo redator": 10,
