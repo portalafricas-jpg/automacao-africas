@@ -1536,12 +1536,44 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Natal Encantado 2026 ilumina Itápolis; veja a programação"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Natal Encantado 2026 ilumina Itápolis; veja a programação",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Sebrae-SP mobiliza mais de 900 universitários da Uniara em programa de empreendedorismo e inovação",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Programa do Sebrae-SP com universitários da Uniara é divulgação institucional de programa, sem evento aberto ao público nem fato relevante para a cidade. Não entra."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "OMC abre painel sobre tarifas dos EUA e Dario Durigan elogia decisão em Brasília",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Painel da OMC sobre tarifas dos EUA e fala de Dario Durigan em Brasília: notícia nacional/internacional sem efeito direto em Araraquara. Não entra."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Palmeiras encaminha a contratação de meia-atacante, ex-Cruzeiro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de meia-atacante pelo Palmeiras (negociação de promessa). Não é próximo jogo, resultado, final nem contratação urgente de interesse local; é bastidor de clube de fora. Não entra."
   }
  ],
  "resumo": {
   "na fila": 39,
-  "nota baixa": 71,
-  "repetida": 44,
+  "nota baixa": 74,
+  "repetida": 45,
   "publicada": 16,
   "recusada pelo redator": 13,
   "sem foto": 4,
