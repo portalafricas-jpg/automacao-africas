@@ -2448,10 +2448,26 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Aumento de salário de vereadores em São Carlos: Câmara aprova reajuste de 65,81% em menos de 1 minuto",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: São Carlos: notícia de política local sem tragédia, sem efeito direto no morador de Araraquara. Régua: fica fora (nota 0)."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Palmeiras estima receita de R$ 1,31 bilhão e R$ 442,6 milhões em vendas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Finanças internas do Palmeiras (receita, plano financeiro, diretoria): bastidor institucional do clube sem jogo, resultado ou contratação. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 132,
+  "nota baixa": 134,
   "na fila": 42,
   "repetida": 90,
   "publicada": 26,
