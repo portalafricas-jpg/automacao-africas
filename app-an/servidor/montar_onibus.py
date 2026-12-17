@@ -137,20 +137,65 @@ def ler_linha(caminho, nome_lista):
     return linha
 
 
+def simplificar(pts, tol=0.00012):
+    """Douglas-Peucker em graus (~13 m): deixa o traçado leve sem mudar o desenho."""
+    if len(pts) < 3:
+        return pts
+    import math
+    (y1, x1), (y2, x2) = pts[0], pts[-1]
+    dx, dy = x2 - x1, y2 - y1
+    n = math.hypot(dx, dy) or 1e-12
+    pior, k = 0, 0
+    for i in range(1, len(pts) - 1):
+        y, x = pts[i]
+        d = abs(dy * x - dx * y + x2 * y1 - y2 * x1) / n if n > 1e-12 else math.hypot(x - x1, y - y1)
+        if d > pior:
+            pior, k = d, i
+    if pior <= tol:
+        return [pts[0], pts[-1]]
+    return simplificar(pts[:k + 1], tol)[:-1] + simplificar(pts[k:], tol)
+
+
+def ler_kml(caminho):
+    """Traçados (LineString) e pontos com nome (Point) do mapa da linha. Coordenadas do KML vêm como lon,lat."""
+    if not os.path.exists(caminho):
+        return [], []
+    k = open(caminho, encoding='utf-8', errors='replace').read()
+    tracados, pontos = [], []
+    for pm in re.findall(r'<Placemark>(.*?)</Placemark>', k, re.S):
+        nome = html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', (re.findall(r'<name>(.*?)</name>', pm, re.S) or [''])[0])).strip()
+        for c in re.findall(r'<LineString>.*?<coordinates>(.*?)</coordinates>', pm, re.S):
+            pts = []
+            for par in c.split():
+                v = par.split(',')
+                if len(v) >= 2:
+                    pts.append((round(float(v[1]), 5), round(float(v[0]), 5)))
+            if len(pts) >= 2:
+                tracados.append({'nome': nome, 'pts': [list(x) for x in simplificar(pts)]})
+        if '<LineString>' not in pm:
+            for c in re.findall(r'<Point>.*?<coordinates>(.*?)</coordinates>', pm, re.S):
+                v = c.strip().split(',')
+                if len(v) >= 2:
+                    pontos.append({'nome': nome, 'lat': round(float(v[1]), 5), 'lon': round(float(v[0]), 5)})
+    return tracados, pontos
+
+
 def main():
     nomes = {x['id']: x['nome'] for x in json.load(open(os.path.join(PASTA, 'linhas.json'), encoding='utf-8'))}
     linhas = []
     for c in sorted(glob.glob(os.path.join(PASTA, 'linha-*.html'))):
         i = os.path.basename(c)[6:-5]
         if i in nomes:
-            linhas.append(ler_linha(c, nomes[i]))
+            l = ler_linha(c, nomes[i])
+            l['tracado'], l['pontos'] = ler_kml(os.path.join(PASTA, 'kml', f'linha-{i}.kml'))
+            linhas.append(l)
     linhas.sort(key=lambda l: sem_acento(l['nome']))
     saida = {'fonte': 'NovoCard Araraquara (novocardararaquara.com.br/linhas_horarios.php)',
              'lido': max((os.path.getmtime(c) for c in glob.glob(os.path.join(PASTA, 'linha-*.html'))), default=0),
              'avisos': [], 'linhas': linhas}
     json.dump(saida, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     vazias = [l['nome'] for l in linhas if not (l['util'] or l['sabado'] or l['domingo'])]
-    print(len(linhas), 'linhas;', 'sem horário:', vazias)
+    print(len(linhas), 'linhas;', 'sem horário:', vazias, '; com traçado:', sum(1 for l in linhas if l['tracado']), '; pontos:', sum(len(l['pontos']) for l in linhas))
 
 
 if __name__ == '__main__':
