@@ -32,3 +32,11 @@ for url in ["https://www.africas.com.br/colunas.xml", "https://www.africas.com.b
     st, y = baixar(url)
     print("\n==", url, st, len(y))
     print("\n".join(sorted(set(re.findall(r"https://www\.africas\.com\.br/(?:coluna|colunas|artigo)[^\s\"<]*", y)))[:40]))
+
+st, y = baixar("https://www.africas.com.br/colunas.xml")
+itens = re.findall(r"<item>(.*?)</item>", y, re.S)
+print("\n\nCOLUNAS.XML", len(itens))
+print(itens[0][:2500] if itens else y[:1500])
+for it in itens:
+    print(" |", campo(it, "pubDate")[5:22], "|", campo(it, "dc:creator")[:25], "|", campo(it, "category")[:20], "|",
+          "arte" if campo(it, "social:image") else "SEM ARTE", "|", campo(it, "title")[:70])
