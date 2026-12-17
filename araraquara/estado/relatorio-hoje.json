@@ -2552,12 +2552,28 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto)."
+  },
+  {
+   "hora": "23:48",
+   "titulo": "HBO Max exibe os dois jogos da final do Paulistão Feminino 2026 entre Palmeiras e Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Palmeiras arranca empate com a Ferroviária e decide o Paulistão Feminino fora",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Empate da Ferroviária com o Palmeiras na primeira partida da final do Paulistão Feminino. Já há no portal matérias sobre a final, o adversário e as datas, e o fato do empate aparece como 'PAULISTÃO F:"
   }
  ],
  "resumo": {
   "nota baixa": 137,
   "na fila": 44,
-  "repetida": 94,
+  "repetida": 96,
   "publicada": 27,
   "sem foto": 3,
   "recusada pelo redator": 10,
