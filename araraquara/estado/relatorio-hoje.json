@@ -2464,16 +2464,48 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Finanças internas do Palmeiras (receita, plano financeiro, diretoria): bastidor institucional do clube sem jogo, resultado ou contratação. Nota 0."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Palmeiras e Ferroviária empatam na ida da final do Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Palmeiras e Ferroviária empatam na ida da final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Palmeiras e Ferroviária deixam decisão do Paulistão Feminino para a volta",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 10: Resultado de jogo da Ferroviária (1 a 1 na final do Paulistão Feminino, Arena Barueri). Fato novo: placar do jogo de hoje e necessidade de vitória na volta."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Palmeiras e Ferroviária deixam decisão do Paulistão Feminino para a volta",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
   }
  ],
  "resumo": {
   "nota baixa": 134,
-  "na fila": 42,
-  "repetida": 90,
+  "na fila": 43,
+  "repetida": 92,
   "publicada": 26,
   "sem foto": 3,
   "recusada pelo redator": 10,
-  "recusada": 1,
+  "recusada": 2,
   "não abriu": 2
  }
 }
