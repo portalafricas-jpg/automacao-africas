@@ -302,6 +302,17 @@ def tratar(msg, de, assunto, contexto, links, fotos_preparadas, conferir_fotos, 
         contexto = f"ORIENTAÇÃO DO EDITOR-CHEFE SOBRE ESTE REMETENTE: {REMETENTES_COBRIR[de.lower()]}\n\n{contexto}"
     if guia_do_sesc(msg, de, assunto):
         return "an:guia_sesc"
+    # 17/12/2026 (Washington): e-mail do Moviecom é comparado com a programação lida no site do cinema
+    if re.search(r"moviecom", f"{de} {assunto}", re.I):
+        try:
+            with urllib.request.urlopen("https://app-araraquara.africasplay.workers.dev/api/filmes", timeout=40) as rq:
+                prog = json.load(rq)
+            resumo = "\n".join(f"- {f['nome']} ({f.get('classificacao') or '?'} anos, {f.get('duracao')} min): sessões de hoje "
+                                + "; ".join(f"{s['sala']} {', '.join(s['horas'])}" for s in f.get("sessoes") or []) for f in prog.get("filmes") or [])
+            contexto = ("PROGRAMAÇÃO DO SITE DO MOVIECOM JARAGUÁ (lida hoje pelo robô). Compare com o e-mail: o que já saiu nas matérias "
+                        "recentes pelo site é repetida=true; use o e-mail só para o que for novo ou para corrigir horário.\n" + resumo + "\n\n" + contexto)
+        except Exception as e:
+            print(f"  Moviecom: programação do site não lida ({type(e).__name__}).")
     try:
         r = pedir_ao_claude(contexto, links)
     except Exception as e:
