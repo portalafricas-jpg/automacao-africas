@@ -1,0 +1,230 @@
+{
+ "araraquara": {
+  "cidade": "Araraquara",
+  "dia": "2026-12-18",
+  "max": 28,
+  "min": 21,
+  "chuva_prob": 99,
+  "chuva_mm": 17.5,
+  "vento": 12,
+  "umidade_min": 71,
+  "umidade_max": 100,
+  "codigo": 96,
+  "texto": "Tempestade com granizo",
+  "horas": {
+   "manha": {
+    "temp": 25,
+    "chuva": 0,
+    "codigo": 51
+   },
+   "tarde": {
+    "temp": 26,
+    "chuva": 98,
+    "codigo": 53
+   },
+   "noite": {
+    "temp": 21,
+    "chuva": 35,
+    "codigo": 95
+   }
+  },
+  "fonte": "Open-Meteo"
+ },
+ "climatempo": {
+  "ok": true,
+  "tamanho": 1115399,
+  "achou_data": true,
+  "trecho": "18/12): Chuva retorna ao Sul do país e temperaturas sobem no Sudeste Temporal São Paulo registra terceiro maior acumulado de chuva em 24h em dezembro desde 1961 Ver mais notícias Consulte a previsão do tempo e clima para a agricultura e boletins especiais para Araraquara. Acesse Recomendados para você Índices Churrasco Tá valendo Mesmo que as condições de tempo não sejam ideais, dá pra aproveitar o churrasco. Mosquitos <img src=\"/dist/images/v2/svg/healthIcons/mosquito.svg",
+  "temperaturas": []
+ },
+ "regiao": [
+  {
+   "cidade": "Matão",
+   "dia": "2026-12-18",
+   "max": 29,
+   "min": 21,
+   "chuva_prob": 99,
+   "chuva_mm": 15.3,
+   "vento": 12,
+   "umidade_min": 70,
+   "umidade_max": 99,
+   "codigo": 96,
+   "texto": "Tempestade com granizo",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 0,
+     "codigo": 2
+    },
+    "tarde": {
+     "temp": 27,
+     "chuva": 98,
+     "codigo": 95
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 39,
+     "codigo": 95
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Américo Brasiliense",
+   "dia": "2026-12-18",
+   "max": 28,
+   "min": 20,
+   "chuva_prob": 96,
+   "chuva_mm": 17.1,
+   "vento": 11,
+   "umidade_min": 72,
+   "umidade_max": 99,
+   "codigo": 96,
+   "texto": "Tempestade com granizo",
+   "horas": {
+    "manha": {
+     "temp": 25,
+     "chuva": 0,
+     "codigo": 51
+    },
+    "tarde": {
+     "temp": 25,
+     "chuva": 96,
+     "codigo": 95
+    },
+    "noite": {
+     "temp": 20,
+     "chuva": 41,
+     "codigo": 95
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "São Carlos",
+   "dia": "2026-12-18",
+   "max": 27,
+   "min": 19,
+   "chuva_prob": 100,
+   "chuva_mm": 12.5,
+   "vento": 13,
+   "umidade_min": 69,
+   "umidade_max": 99,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 24,
+     "chuva": 4,
+     "codigo": 51
+    },
+    "tarde": {
+     "temp": 25,
+     "chuva": 100,
+     "codigo": 51
+    },
+    "noite": {
+     "temp": 19,
+     "chuva": 25,
+     "codigo": 95
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibaté",
+   "dia": "2026-12-18",
+   "max": 27,
+   "min": 19,
+   "chuva_prob": 100,
+   "chuva_mm": 10.8,
+   "vento": 12,
+   "umidade_min": 70,
+   "umidade_max": 100,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 24,
+     "chuva": 4,
+     "codigo": 51
+    },
+    "tarde": {
+     "temp": 24,
+     "chuva": 100,
+     "codigo": 51
+    },
+    "noite": {
+     "temp": 19,
+     "chuva": 25,
+     "codigo": 95
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Taquaritinga",
+   "dia": "2026-12-18",
+   "max": 29,
+   "min": 21,
+   "chuva_prob": 98,
+   "chuva_mm": 12.2,
+   "vento": 13,
+   "umidade_min": 69,
+   "umidade_max": 100,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 24,
+     "chuva": 98,
+     "codigo": 95
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 43,
+     "codigo": 95
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibitinga",
+   "dia": "2026-12-18",
+   "max": 29,
+   "min": 21,
+   "chuva_prob": 100,
+   "chuva_mm": 9.8,
+   "vento": 10,
+   "umidade_min": 70,
+   "umidade_max": 98,
+   "codigo": 96,
+   "texto": "Tempestade com granizo",
+   "horas": {
+    "manha": {
+     "temp": 26,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 24,
+     "chuva": 100,
+     "codigo": 96
+    },
+    "noite": {
+     "temp": 23,
+     "chuva": 43,
+     "codigo": 51
+    }
+   },
+   "fonte": "Open-Meteo"
+  }
+ ],
+ "titulo": "Previsão: sexta-feira de tempestade com granizo em Araraquar",
+ "linha_fina": "Máxima de 28 graus e mínima de 21 graus, com 99% de chance de chuva. Veja como fica o tempo nas cidades da região."
+}
