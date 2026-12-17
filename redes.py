@@ -481,6 +481,29 @@ def seta_mais(img, lados=("direita",)):
     return img
 
 
+ESPERA_ARTE_HORAS = 3
+
+
+def capa_com_titulo(foto, titulo, categoria=""):
+    """Capa do Áfricas quando o site não gera a arte (17/12/2026): foto inteira ao fundo, escurecida embaixo,
+    categoria em amarelo, título em branco e o logo. 1080 x 1350."""
+    largura, altura = 1080, 1350
+    img = degrade_escuro(cobrir(foto.convert("RGB"), largura, altura), inicio=0.42)
+    d = ImageDraw.Draw(img)
+    margem = 70
+    f, linhas = caber(d, titulo, "extra", 74, largura - 2 * margem, altura * 0.3)
+    passo = f.size * 1.16
+    y = altura - 150 - len(linhas) * passo
+    if categoria:
+        fc = fonte("forte", 34)
+        d.text((margem, y - 62), categoria.upper(), font=fc, fill=COR_AMARELO)
+    for linha in linhas:
+        d.text((margem, y), linha, font=f, fill=COR_TEXTO)
+        y += passo
+    colar_logo(img, margem, altura - 105, 230)
+    return img
+
+
 def selo_deslize(capa):
     """Capa: arte do site com a seta amarela de 'tem mais telas' na lateral direita."""
     return seta_mais(capa.convert("RGB"))
@@ -1102,6 +1125,8 @@ def publicar_materia(item, token, pagina, ig, forcar_unica=False):
     No teste da foto única (12/12/2026), matéria sem fotos extras boas (ou forcar_unica) sai como foto única."""
     import fotos   # plano B (29/11/2026): cópia no GitHub; se o site bloquear, foto da fonte original
     capa = melhorar_foto(Image.open(io.BytesIO(fotos.obter(item["arte_post"]) or baixar(item["arte_post"]))), leve=True)
+    if item.get("capa_titulo"):
+        capa = capa_com_titulo(capa, item.get("titulo", ""), item.get("categoria", ""))
     try:
         bruta = Image.open(io.BytesIO(fotos.obter(item["foto"], item.get("titulo")) or baixar(item["foto"]))) \
             if item.get("foto") else None
@@ -1262,12 +1287,20 @@ def main_publicar():
             continue
         if item.get("coluna") and agora - item["quando"] > timedelta(days=COLUNA_DIAS):
             continue
+        # 17/12/2026 (Washington): matéria postada à mão no painel do site às vezes chega sem a arte do site.
+        # O robô espera a arte aparecer no RSS geral por ESPERA_ARTE_HORAS; depois disso, monta a capa com o título.
+        if not item.get("arte_post") and item.get("foto") and not item.get("coluna"):
+            if item["quando"] and agora - item["quando"] < timedelta(hours=ESPERA_ARTE_HORAS):
+                log(f"Sem a arte do site ainda; espera até {ESPERA_ARTE_HORAS} h no RSS geral: {item['titulo'][:70]}")
+                vistos.discard(item["link"])
+                continue
+            item["capa_titulo"] = True
         info = classificar(item, registro)
         if not info["entra"] and not info["nota7"]:
             log(f"Fora (nota {info['nota']}): {item['titulo'][:70]}")
             continue
         if not item.get("arte_post") and item.get("foto"):
-            # 17/12/2026: assessoria digitada no painel às vezes sai sem a arte do site; usa a foto da matéria
+            # 17/12/2026: sem a arte do site depois da espera, a capa é montada com o título (capa_com_titulo)
             item["arte_post"] = item["foto"]
         if not item.get("arte_post"):
             log(f"Sem arte nem foto ainda, tenta na próxima rodada: {item['titulo'][:70]}")
