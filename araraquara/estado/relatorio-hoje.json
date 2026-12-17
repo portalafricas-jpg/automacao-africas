@@ -176,11 +176,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Borborema, cidade da região; sem alerta de estragos nem informação de serviço. Previsão comum do dia a dia, abaixo da régua de interesse. Não é tempestade com estrag"
+  },
+  {
+   "hora": "04:47",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Previsão do tempo hoje para Ibitinga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão do tempo diária de Ibitinga, cidade da região, mas é previsão genérica do G1 sem alerta de chuva forte ou estragos; não é serviço útil relevante nem fato da cidade. Abaixo do corte."
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 12,
-  "repetida": 9
+  "nota baixa": 13,
+  "repetida": 10
  }
 }
