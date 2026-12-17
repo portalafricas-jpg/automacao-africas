@@ -16,10 +16,18 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Notícia da Câmara dos Deputados (reeleição de Hugo Motta à Presidência da Câmara federal), sem efeito direto em Araraquara. Fora da linha editorial: notícia nacional sem efeito direto na cidade. Nã"
+  },
+  {
+   "hora": "00:48",
+   "titulo": "PSG vence Mamelodi Sundowns e conquista o bicampeonato da Copa Intercontinental",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Final da Copa Intercontinental entre PSG e Mamelodi Sundowns, sem ligação direta com Araraquara. Esporte de clube grande de fora do foco; fica abaixo da régua de 6 (não é próximo jogo nem notícia u"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 1
+  "nota baixa": 2
  }
 }
