@@ -1312,12 +1312,52 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema None)"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Taiaçu abre concurso com 25 vagas e cadastro reserva",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Dino libera pauta sobre mensagens entre Moraes e Vorcaro no STF",
+   "fonte": "Busca Matão",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre STF e Câmara/STF sem efeito direto em Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Cine Teatro Matão: confira a programação",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Agenda do Cine Teatro de Matão (cidade da região). Pode ser útil como agenda, mas o título é genérico e não traz data/horário; nota baixa, só se houver programação concreta com data e local."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Prefeitura de Aparecida - SP abre concurso público com 15 vagas e salários de até R$ 7.607,00",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Abertura de concurso de Aparecida-SP com 15 vagas, fora da região de governo de Araraquara e abaixo do limite de concurso grande; fonte de release de concursos."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento da Sra. LEONOR FURNARI FORMENTON",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô."
   }
  ],
  "resumo": {
   "na fila": 33,
-  "nota baixa": 58,
-  "repetida": 41,
+  "nota baixa": 62,
+  "repetida": 42,
   "publicada": 14,
   "recusada pelo redator": 10,
   "sem foto": 4,
