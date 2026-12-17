@@ -225,7 +225,7 @@ FERRAMENTA_TELAS = {
         "type": "object", "properties": {
             "tipo": {"type": "string", "enum": ["fala", "numero"]},
             "texto": {"type": "string", "description": "fala: trecho copiado da matéria, até 110 caracteres, sem aspas. numero: só o número como aparece (ex.: 12 milhões, R$ 3,5 milhões, 40%)."},
-            "apoio": {"type": "string", "description": "fala: nome de quem disse (e cargo curto). numero: o que o número conta, até 60 caracteres."}},
+            "apoio": {"type": "string", "description": "fala: SÓ o nome de quem disse e, se couber, o cargo curto (até 40 caracteres; nunca 'Segundo a assessoria...'). numero: o que o número conta, até 90 caracteres."}},
         "required": ["tipo", "texto", "apoio"]}}}, "required": ["telas"]}}
 INSTRUCAO_TELAS = """Você prepara textos curtos para as telas de foto de um carrossel do Instagram do Araraquara News.
 Para cada tela, escolha o que a matéria tem de mais forte:
@@ -263,6 +263,10 @@ def textos_telas(m, quantas):
         if t.get("tipo") == "fala" and norm(texto) not in base:
             log(f"  tela recusada (fala que não está escrita na matéria): {texto[:50]}")
             continue
+        if t.get("tipo") == "fala":
+            apoio = re.sub(r"^(segundo|de acordo com|conforme)\s+(a\s+)?", "", apoio, flags=re.I).strip()
+            if len(apoio) > 45:   # nome cortado no meio não sai: corta na última palavra inteira
+                apoio = apoio[:45].rsplit(" ", 1)[0].rstrip(",;- ")
         boas.append({"tipo": t.get("tipo"), "texto": texto, "apoio": apoio})
     return boas[:quantas]
 
@@ -300,7 +304,7 @@ def desenhar_tela_texto(foto_url, item, credito):
         for linha in linhas:
             d.text((m + 36, y), linha, font=f, fill=R.COR_TEXTO, stroke_width=2, stroke_fill=(0, 0, 0))
             y += passo
-        d.text((m + 36, y + 14), item["apoio"][:60], font=fa, fill=R.COR_VERMELHO)
+        d.text((m + 36, y + 14), item["apoio"], font=fa, fill=R.COR_VERMELHO)
     if credito:
         fc = R.fonte("media", 26)
         txt = f"Foto: {credito}"
