@@ -1168,12 +1168,36 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: notícia de esporte sobre transferência de jogador do Corinthians ao Napoli, sem ligação com Araraquara e região. Pela régua editorial, esporte dos quatro grandes de São Paulo só entra quando"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Prefeitura de Itapira - SP abre concurso público para cadastro reserva de nível médio",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Itapira (SP): Itapira não está na região de governo de Araraquara e concurso de nível médio para cadastro reserva não é abertura com muitas vagas. Fora da linha editorial."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Crianças autistas terão horário especial para visitar o Papai Noel em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil e agenda de fim de ano em Araraquara: horário especial para crianças autistas visitarem o Papai Noel. Evento gratuito/útil para famílias da cidade; categoria cultura por ser progr"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Crianças autistas terão horário especial para visitar o Papai Noel em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Crianças autistas terão horário especial para visitar o Papai Noel em Araraquara"
   }
  ],
  "resumo": {
-  "na fila": 29,
-  "nota baixa": 50,
-  "repetida": 38,
+  "na fila": 30,
+  "nota baixa": 51,
+  "repetida": 39,
   "publicada": 12,
   "recusada pelo redator": 10,
   "sem foto": 3,
