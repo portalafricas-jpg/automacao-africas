@@ -23,11 +23,12 @@ jobs:
         with: { node-version: 22, cache: npm, cache-dependency-path: app-an/package-lock.json }
       - run: python lojas/chaveiro_an.py
         env: { CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}" }
-      - working-directory: app-an
-        run: npm ci
-      - working-directory: app-an
-        env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1 }
+      - env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1 }
         run: |
+          # monta numa cópia fora do repositório: assim sobem só os arquivos do app (sem o repositório inteiro)
+          # e o google-services.json, que não fica no repositório público
+          rsync -a --exclude node_modules --exclude servidor --exclude estado --exclude public --exclude .claude app-an/ /tmp/app/
+          cd /tmp/app && npm ci --silent
           npx --yes eas-cli@latest build -p ${{ github.event.inputs.plataforma }} --profile ${{ github.event.inputs.perfil }} --non-interactive --json > /tmp/build.json
           python3 -c "import json;b=json.load(open('/tmp/build.json'))[0];print('Montagem', b['status'], b.get('artifacts',{}).get('buildUrl') or b.get('artifacts',{}).get('applicationArchiveUrl'))"
       - if: always()
