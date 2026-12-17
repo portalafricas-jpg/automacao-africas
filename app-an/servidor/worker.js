@@ -243,6 +243,13 @@ export default {
     if (url.pathname === '/api/filmes') {
       let base = {}; try { base = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       if (url.searchParams.get('novo') && env.ARQ) await env.ARQ.delete('moviecom');
+      if (url.searchParams.get('diag')) {
+        const r1 = await fetch(MOVIECOM + '/cinema/araraquara-jaragua/', { headers: UA, redirect: 'manual' });
+        const ck = (r1.headers.getSetCookie ? r1.headers.getSetCookie() : []).map((c) => c.split(';')[0]);
+        const r2 = await fetch(MOVIECOM + '/cinema/araraquara-jaragua/em-cartaz/', { headers: { ...UA, Cookie: ck.join('; ') }, redirect: 'manual' });
+        const tx = await r2.text(); const i = tx.indexOf('vendafilme');
+        return new Response(JSON.stringify({ s1: r1.status, loc1: r1.headers.get('location'), ck, s2: r2.status, loc2: r2.headers.get('location'), tam: tx.length, achou: i, trecho: tx.slice(Math.max(0, i - 1500), i + 1500) || tx.slice(0, 1500) }, null, 1), { headers: cors });
+      }
       return new Response(JSON.stringify(await filmesDoDia(env, base), null, 1), { headers: cors });
     }
     if (url.pathname === '/api/home') {
