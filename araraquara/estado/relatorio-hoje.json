@@ -816,12 +816,60 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Edinho Silva recebe diploma de deputado federal"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Palmeiras e Ferroviária empatam na ida da final do Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Matão pede à ARES-PCJ mais fiscalização da Águas de Matão",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "GCM de Matão prende homem por descumprir medida protetiva",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Natal Iluminado tem Coral da Uniara na sexta (18/12)",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Edinho Silva recebe diploma de deputado federal",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:49",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DA SRA. MIRALVA ALVES DE BRITO FABRI.",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento enviada por funerária/grupo fúnebre: não entra pelo robô (nota 0)."
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 33,
-  "repetida": 29,
+  "nota baixa": 34,
+  "repetida": 34,
   "publicada": 8,
   "recusada pelo redator": 7,
   "sem foto": 3,
