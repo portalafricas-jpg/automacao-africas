@@ -112,11 +112,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica de Tabatinga (cidade da região), sem alerta de chuva forte, estragos ou serviço; é informação de rotina e sem efeito relevante para o morador. Não é previsão de temporal,"
+  },
+  {
+   "hora": "04:17",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo genérica para Matão, sem alerta de chuva forte nem estragos; não é serviço útil relevante para Araraquara."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "O Nascimento de Cristo: ZERO D.C.: Programação e Sessões Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Programação de sessões de filme de outra cidade/cinema sem ligação direta com a régua; conteúdo de divulgação de sessões, sem evento gratuito ou informação útil clara para Araraquara. Já há matéria"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 9,
-  "repetida": 4
+  "nota baixa": 11,
+  "repetida": 5
  }
 }
