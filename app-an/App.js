@@ -67,6 +67,7 @@ export default function App() {
   const [historico, setHistorico] = useState([]);
   const [visto, setVisto] = useState(false);
   const [blocos, setBlocos] = useState(MARCA.blocosPadrao);
+  const [ocultos, setOcultos] = useState([]);
   const [modo, setModo] = useState('auto');
   const [fonte, setFonte] = useState(17);
   const [favoritas, setFavoritas] = useState([]);
@@ -83,7 +84,8 @@ export default function App() {
     (async () => {
       const forcar = Platform.OS === 'web' && typeof location !== 'undefined' && location.search.includes('abertura');
       setVisto(forcar ? false : await ler('visto', false));
-      setBlocos(await ler('blocos', MARCA.blocosPadrao));
+      setBlocos((await ler('blocos', MARCA.blocosPadrao)).filter((b) => b !== 'manchetes'));
+      setOcultos(await ler('ocultos', []));
       setModo(await ler('modo', 'auto'));
       setFonte(await ler('fonte', 17));
       setFavoritas(await ler('favoritas', []));
@@ -112,9 +114,10 @@ export default function App() {
   };
 
   const ctx = {
-    t, escuro, modo, fonte, ...dados, favoritas, salvas, avisos, blocos, erro, ir, voltar, inicio, rolou, carregar,
+    t, escuro, modo, fonte, ...dados, favoritas, salvas, avisos, blocos, ocultos, erro, ir, voltar, inicio, rolou, carregar,
     abrirMenu: () => setMenu(true),
-    salvarBlocos: (b) => { setBlocos(b); guardar('blocos', b); },
+    salvarBlocos: (b, o) => { setBlocos(b); guardar('blocos', b); if (o) { setOcultos(o); guardar('ocultos', o); } },
+    ocultar: (id) => { const o = [...new Set([...ocultos, id])]; const b = blocos.filter((x) => x !== id); setOcultos(o); guardar('ocultos', o); setBlocos(b); guardar('blocos', b); },
     trocaModo: (m) => { setModo(m); guardar('modo', m); },
     trocaFonte: (d) => { const n = Math.min(26, Math.max(14, fonte + d)); setFonte(n); guardar('fonte', n); },
     trocaFavorita: (id) => { vibrar(); const n = favoritas.includes(id) ? favoritas.filter((x) => x !== id) : [...favoritas, id]; setFavoritas(n); guardar('favoritas', n); },
@@ -350,36 +353,43 @@ const CartaoAgenda = ({ t }) => (
 
 // ---------- Início ----------
 const FORMATOS = ['destaque', 'carrossel', 'grade'];
+const ehLuto = (n) => /falecimento/i.test(n.categoria || '');
 function Inicio({ ctx }) {
-  const { t, noticias, blocos, ir, erro } = ctx;
+  const { t, noticias, blocos, ocultos, ir, erro } = ctx;
   const [filtro, setFiltro] = useState('ultimas');
   const [puxando, setPuxando] = useState(false);
-  const cats = blocos.filter((b) => MARCA.categorias.some((c) => c.id === b));
-  // (cats: assuntos escolhidos, na ordem da pessoa)
-  // Manchetes: urgentes primeiro, depois as que têm foto, por último as sem foto.
-  const manchetes = [...noticias.filter((n) => n.urgente), ...noticias.filter((n) => !n.urgente && n.foto), ...noticias.filter((n) => !n.urgente && !n.foto)].slice(0, 5);
+  const visiveis = MARCA.categorias.filter((c) => !ocultos.includes(c.id));
+  const cats = blocos.filter((b) => visiveis.some((c) => c.id === b));
+  const outras = visiveis.filter((c) => !cats.includes(c.id));
+  // Manchetes fixas no topo, para todos: urgentes primeiro, depois com foto. Assunto oculto só entra se for urgente ou destaque da redação.
+  const podeTopo = (n) => !ehLuto(n) && (n.urgente || n.destaque || !ocultos.includes(n.cat));
+  const base = noticias.filter(podeTopo);
+  const manchetes = [...base.filter((n) => n.urgente || n.destaque), ...base.filter((n) => !n.urgente && !n.destaque && n.foto), ...base.filter((n) => !n.urgente && !n.destaque && !n.foto)].slice(0, 5);
   const usados = new Set(manchetes.map((n) => n.id));
-  const outras = MARCA.categorias.filter((c) => !cats.includes(c.id));
   const atualizar = async () => { setPuxando(true); await ctx.carregar(); setPuxando(false); };
 
-  // Blocos da Home: primeiro os escolhidos, na ordem da pessoa; depois todos os outros assuntos, na ordem padrão.
-  // Cada assunto é um bloco inteiro que sobe e desce junto. Ônibus e manchetes só aparecem se escolhidos.
-  const ordem = [...blocos.filter((b) => b !== 'manchetes'), ...outras.map((c) => c.id), ...(blocos.includes('videos') ? [] : ['videos'])];
+  // Blocos: escolhidos na ordem da pessoa, depois os outros assuntos visíveis; ocultos não aparecem.
+  // Com poucos assuntos visíveis, cada bloco mostra mais matérias para a Home não ficar curta.
+  const extra = visiveis.length <= 4 ? 5 : 3;
+  const ordem = [...blocos, ...outras.map((c) => c.id), ...(blocos.includes('videos') ? [] : ['videos'])].filter((b) => !ocultos.includes(b) && b !== 'ultimas');
   const pecas = [];
   let nAssunto = 0;
   ordem.forEach((b) => {
     if (b === 'onibus') { pecas.push(<Bento key="onibus" ctx={ctx} />); return; }
     if (b === 'videos') { pecas.push(<FaixaVideos key="videos" ctx={ctx} />); return; }
-    const c = MARCA.categorias.find((x) => x.id === b);
+    const c = visiveis.find((x) => x.id === b);
     if (!c) return;
-    let itens = noticias.filter((n) => n.cat === b && !usados.has(n.id));
-    if (itens.length < 4) itens = noticias.filter((n) => n.cat === b);
+    const doAssunto = noticias.filter((n) => n.cat === b && !ehLuto(n));
+    let itens = doAssunto.filter((n) => !usados.has(n.id));
+    if (itens.length < 4) itens = doAssunto;
     if (!itens.length) return;
-    pecas.push(<BlocoAssunto key={b} ctx={ctx} c={c} itens={itens} />);
+    itens.slice(0, 1 + extra).forEach((n) => usados.add(n.id));
+    pecas.push(<BlocoAssunto key={b} ctx={ctx} c={c} itens={itens} extra={extra} />);
     nAssunto += 1;
-    if (nAssunto === 2) pecas.push(<CarrosselInstagram key="insta" ctx={ctx} />);
+    if (nAssunto === 2 && !ocultos.includes('videos')) pecas.push(<CarrosselInstagram key="insta" ctx={ctx} />);
     if (nAssunto === 3) pecas.push(<Patrocinio key="patro" ctx={ctx} />);
   });
+  const ultimas = ocultos.includes('ultimas') ? [] : noticias.filter((n) => !usados.has(n.id) && !ehLuto(n) && !ocultos.includes(n.cat)).slice(0, 10);
 
   return (
     <View style={{ flex: 1 }}>
@@ -392,7 +402,7 @@ function Inicio({ ctx }) {
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}
         refreshControl={<RefreshControl refreshing={puxando} onRefresh={atualizar} tintColor={COR} colors={[COR]} />}>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ padding: 10, gap: 8 }}>
-          {[{ id: 'ultimas', nome: 'Últimas' }, ...MARCA.categorias.filter((c) => cats.includes(c.id)), ...outras].map((c) => (
+          {[{ id: 'ultimas', nome: 'Últimas' }, ...cats.map((id) => visiveis.find((c) => c.id === id)), ...outras].map((c) => (
             <Pressable key={c.id} onPress={() => setFiltro(c.id)} style={{ backgroundColor: filtro === c.id ? COR : t.cartao, borderRadius: 18, paddingHorizontal: 15, paddingVertical: 7 }}>
               <Text style={{ color: filtro === c.id ? '#fff' : t.texto, fontWeight: '600' }}>{c.nome}</Text>
             </Pressable>
@@ -401,10 +411,14 @@ function Inicio({ ctx }) {
         {!!erro && <Pressable onPress={ctx.carregar}><Text style={{ color: t.fraco, textAlign: 'center', margin: 10 }}>{erro}</Text></Pressable>}
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
-          {!!manchetes.length && blocos.includes('manchetes') && <Manchetes ctx={ctx} itens={manchetes} />}
+          {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
           <Atualizado ctx={ctx} />
           {pecas}
           <PodcastFaixa ctx={ctx} />
+          {!!ultimas.length && <View style={{ marginTop: 24 }}>
+            <Cabecalho ctx={ctx} icone="time-outline" titulo="Últimas postagens" mais={() => ctx.ocultar('ultimas')} />
+            {ultimas.map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
+          </View>}
         </>}
       </ScrollView>
     </View>
@@ -518,13 +532,28 @@ function Manchetes({ ctx, itens }) {
   );
 }
 
-const Cabecalho = ({ ctx, icone, titulo, verTodos, acao = 'Ver todos' }) => (
-  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, marginBottom: 10 }}>
-    {icone && <Ico n={icone} s={19} c={ctx.t.texto} />}
-    <Text style={{ flex: 1, color: ctx.t.texto, fontSize: 19, fontWeight: '800' }}>{titulo}</Text>
-    {verTodos && <Pressable onPress={verTodos} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: COR, fontWeight: '600' }}>{acao}</Text><Ico n="chevron-forward" s={16} c={COR} /></Pressable>}
-  </View>
-);
+function Cabecalho({ ctx, icone, titulo, verTodos, acao = 'Ver todos', mais }) {
+  const { t } = ctx;
+  const [menu, setMenu] = useState(false);
+  return (
+    <View style={{ marginBottom: 10 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 }}>
+        {icone && <Ico n={icone} s={19} c={t.texto} />}
+        <Text style={{ flex: 1, color: t.texto, fontSize: 19, fontWeight: '800' }}>{titulo}</Text>
+        {verTodos && <Pressable onPress={verTodos} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: COR, fontWeight: '600' }}>{acao}</Text><Ico n="chevron-forward" s={16} c={COR} /></Pressable>}
+        {mais && <Pressable onPress={() => setMenu(!menu)} hitSlop={10} accessibilityLabel="Mais opções" style={{ paddingLeft: 6 }}><Ico n="ellipsis-horizontal" s={20} c={t.fraco} /></Pressable>}
+      </View>
+      {menu && (
+        <View style={{ flexDirection: 'row', gap: 8, marginHorizontal: 14, marginTop: 8 }}>
+          <Pressable onPress={() => { setMenu(false); mais(); }} style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: t.cartao, borderRadius: 14, padding: 11 }}>
+            <Ico n="eye-off-outline" s={18} c={COR} /><Text style={{ color: t.texto, fontWeight: '600', flex: 1 }}>Não mostrar mais {titulo}</Text>
+          </Pressable>
+          <Pressable onPress={() => setMenu(false)} style={{ backgroundColor: t.cartao, borderRadius: 14, padding: 11, justifyContent: 'center' }}><Text style={{ color: t.fraco }}>Cancelar</Text></Pressable>
+        </View>
+      )}
+    </View>
+  );
+}
 
 // Seção de assunto em formatos que se alternam: destaque, carrossel, grade; e "mini" para os assuntos não escolhidos.
 function Secao({ ctx, c, itens, formato, icone, titulo, verTodos }) {
@@ -601,15 +630,26 @@ function Linha({ ctx, n }) {
 
 
 // ---------- Bloco de assunto: cabeçalho, 1 foto grande + 3 menores, e o que é próprio do assunto ----------
-function BlocoAssunto({ ctx, c, itens }) {
-  const { ir } = ctx;
+function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
+  const { ir, t, noticias } = ctx;
   const ver = () => ir({ nome: 'categoria', id: c.id });
+  const luto = c.id === 'cidade' ? noticias.filter(ehLuto).slice(0, 3) : [];
   return (
     <View style={{ marginTop: 24 }}>
-      <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} />
+      <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} mais={() => ctx.ocultar(c.id)} />
       {c.id === 'politica' && <FileiraPoliticos ctx={ctx} />}
       <CartaoGrande ctx={ctx} n={itens[0]} />
-      {itens.slice(1, 4).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
+      {itens.slice(1, 1 + extra).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
+      {!!luto.length && (
+        <View style={{ marginHorizontal: 10, marginTop: 6, backgroundColor: t.cartao, borderRadius: 16, padding: 12 }}>
+          <Text style={{ color: t.fraco, fontWeight: '700', fontSize: 13, marginBottom: 4 }}>Falecimentos</Text>
+          {luto.map((n) => (
+            <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ paddingVertical: 6 }}>
+              <Text style={{ color: t.texto, fontSize: 14 }} numberOfLines={1}>{n.titulo}</Text>
+            </Pressable>
+          ))}
+        </View>
+      )}
       {c.id === 'cultura' && <AgendaCultural ctx={ctx} />}
       {c.id === 'cultura' && <FilmesDaSemana ctx={ctx} />}
       {c.id === 'esporte' && <JogosAoVivo ctx={ctx} />}
@@ -637,7 +677,7 @@ function AgendaCultural({ ctx }) {
   const { t, noticias, ir } = ctx;
   const agora = new Date(); const hoje = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
   const dia = hoje.getDay();
-  const nome = dia === 5 ? 'Sextou' : dia === 6 || dia === 0 ? 'Agenda cultural: fim de semana' : 'Agenda cultural';
+  const nome = dia === 5 ? 'Sextou' : dia === 6 || dia === 0 ? 'Fim de semana' : 'Agenda';
   // de sexta a domingo, só a programação até domingo; nos outros dias, tudo o que vem pela frente
   const limite = dia === 5 || dia === 6 || dia === 0 ? new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + ((7 - dia) % 7), 23, 59) : null;
   const itens = noticias.filter((n) => n.cat === 'cultura' || (n.cat === 'regiao' && EVENTO.test(n.titulo)))
@@ -922,36 +962,48 @@ function Materia({ ctx, n }) {
 function MonteHome({ ctx, embutido, aoSalvar }) {
   const { t } = ctx;
   const todos = [...MARCA.blocosExtras, ...MARCA.categorias];
-  const [sel, setSel] = useState(ctx.blocos);
+  const [sel, setSel] = useState(ctx.blocos.filter((b) => b !== 'manchetes'));
+  const [oc, setOc] = useState(ctx.ocultos || []);
   const [aviso, setAviso] = useState('');
-  const ordem = [...sel, ...todos.map((b) => b.id).filter((id) => !sel.includes(id))];
+  const ordem = [...sel, ...todos.map((b) => b.id).filter((id) => !sel.includes(id) && !oc.includes(id)), ...todos.map((b) => b.id).filter((id) => oc.includes(id))];
   const alterna = (id) => {
+    if (oc.includes(id)) return;
     if (sel.includes(id)) { setSel(sel.filter((x) => x !== id)); setAviso(''); return; }
     setSel([...sel, id]); setAviso('');
   };
+  const esconde = (id) => {
+    if (oc.includes(id)) { setOc(oc.filter((x) => x !== id)); return; }
+    setOc([...oc, id]); setSel(sel.filter((x) => x !== id));
+  };
   const mover = (id, d) => { const i = sel.indexOf(id); const j = i + d; if (i < 0 || j < 0 || j >= sel.length) return; const c = [...sel]; [c[i], c[j]] = [c[j], c[i]]; setSel(c); };
-  const salvar = () => { if (sel.length < MIN_BLOCOS) { setAviso(`Escolha pelo menos ${MIN_BLOCOS} assuntos.`); return; } ctx.salvarBlocos(sel); if (aoSalvar) aoSalvar(); else ctx.voltar(); };
+  const salvar = () => { if (sel.length < MIN_BLOCOS) { setAviso(`Escolha pelo menos ${MIN_BLOCOS} assuntos para o topo.`); return; } ctx.salvarBlocos(sel, oc); if (aoSalvar) aoSalvar(); else ctx.voltar(); };
   return (
     <View style={{ flex: 1 }}>
       {embutido ? <Text style={{ color: t.texto, fontSize: 26, fontWeight: '800', textAlign: 'center', marginTop: 4 }}>Monte sua Home</Text>
         : <Topo titulo="Monte sua Home" esquerda={<Voltar ctx={ctx} />} />}
       <ScrollView contentContainerStyle={{ padding: 12, paddingBottom: 100 }}>
-        <Text style={{ color: t.fraco, fontSize: 15, marginBottom: 12, textAlign: 'center', lineHeight: 21 }}>Escolha pelo menos {MIN_BLOCOS} assuntos, quantos quiser, e coloque na ordem que preferir. Os outros aparecem depois. Sem cadastro.</Text>
+        <Text style={{ color: t.fraco, fontSize: 15, marginBottom: 4, textAlign: 'center', lineHeight: 21 }}>Ligue pelo menos {MIN_BLOCOS} assuntos para o topo, na ordem que quiser. Os outros vêm depois.</Text>
+        <Text style={{ color: t.fraco, fontSize: 14, marginBottom: 12, textAlign: 'center', lineHeight: 20 }}>Não quer ver um assunto? Toque no <Text style={{ fontWeight: '800', color: t.texto }}>olho</Text>. Alertas urgentes aparecem sempre.</Text>
         {ordem.map((id) => {
-          const b = todos.find((x) => x.id === id); const on = sel.includes(id); const pos = sel.indexOf(id);
+          const b = todos.find((x) => x.id === id); if (!b) return null;
+          const on = sel.includes(id); const pos = sel.indexOf(id); const esc = oc.includes(id);
           return (
-            <View key={id} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: t.cartao, borderRadius: 18, padding: 13, marginBottom: 8, gap: 12 }}>
+            <View key={id} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: t.cartao, borderRadius: 18, paddingVertical: 11, paddingHorizontal: 13, marginBottom: 8, gap: 10, opacity: esc ? 0.5 : 1 }}>
               <Ico n={b.icone} s={22} c={on ? COR : t.fraco} />
-              <Text style={{ flex: 1, color: t.texto, fontSize: 16, fontWeight: '600' }}>{b.nome}</Text>
+              <View style={{ flex: 1 }}>
+                <Text style={{ color: t.texto, fontSize: 16, fontWeight: '600', textDecorationLine: esc ? 'line-through' : 'none' }}>{b.nome}</Text>
+                {!!b.inclui && <Text style={{ color: t.fraco, fontSize: 12, marginTop: 1 }} numberOfLines={1}>{esc ? 'Não aparece na sua Home' : b.inclui}</Text>}
+              </View>
               {on && <>
                 <Pressable onPress={() => mover(id, -1)} hitSlop={8} accessibilityLabel="Subir"><Ico n="chevron-up" s={20} c={pos > 0 ? t.texto : t.linha} /></Pressable>
                 <Pressable onPress={() => mover(id, 1)} hitSlop={8} accessibilityLabel="Descer"><Ico n="chevron-down" s={20} c={pos < sel.length - 1 ? t.texto : t.linha} /></Pressable>
               </>}
-              <Chave on={on} onPress={() => alterna(id)} />
+              <Pressable onPress={() => esconde(id)} hitSlop={8} accessibilityLabel={esc ? 'Mostrar' : 'Esconder'}><Ico n={esc ? 'eye-off-outline' : 'eye-outline'} s={21} c={esc ? COR : t.fraco} /></Pressable>
+              {!esc && <Chave on={on} onPress={() => alterna(id)} />}
             </View>
           );
         })}
-        <Text style={{ color: aviso ? COR : t.fraco, textAlign: 'center', marginTop: 4 }}>{aviso || `${sel.length} escolhidos · mínimo de ${MIN_BLOCOS}`}</Text>
+        <Text style={{ color: aviso ? COR : t.fraco, textAlign: 'center', marginTop: 4 }}>{aviso || `${sel.length} no topo · mínimo de ${MIN_BLOCOS}${oc.length ? ` · ${oc.length} escondido${oc.length > 1 ? 's' : ''}` : ''}`}</Text>
       </ScrollView>
       <BotaoPrincipal txt={embutido ? 'Entrar no app' : 'Salvar minha Home'} onPress={salvar} estilo={{ position: 'absolute', left: 16, right: 16, bottom: 16 }} />
     </View>
@@ -1144,7 +1196,7 @@ function Videos({ ctx, id }) {
 function Rodape({ ctx, atual, compacto }) {
   const { t, blocos, ir, noticias } = ctx;
   // Ônibus vem primeiro (utilidade do dia a dia); depois os assuntos na ordem da Home. No máximo 2 atalhos.
-  const ordem = [...blocos.filter((b) => b === 'onibus'), ...blocos.filter((b) => b !== 'onibus' && b !== 'manchetes')];
+  const ordem = [...blocos.filter((b) => b === 'onibus'), ...blocos.filter((b) => b !== 'onibus' && b !== 'manchetes' && b !== 'ultimas')];
   const atalhos = ordem.slice(0, 2).map((b) => {
     if (b === 'onibus') return { id: b, icone: 'bus-outline', nome: 'Ônibus', ir: { nome: 'onibus' } };
     if (b === 'videos') return { id: b, icone: 'play-circle-outline', nome: 'Vídeos', ir: { nome: 'videos' } };
