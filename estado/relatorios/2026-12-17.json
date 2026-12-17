@@ -361,5 +361,104 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Horóscopo, conteúdo que não é notícia."
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - movimento negro",
+  "titulo": "Fórum Federal Pedro Lessa recebe exposição em homenagem a Lélia Gonzalez",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOEJNVTFwSVBNNnZwRkVDcng5X1lpNzh2eHdjN2dVWHhpREZtWk5rdFNxbFRxT0FlTFBFQnRGRG01SHV1RWJjanB4Y2RjN1FzamVkUHRHNU8xeXpjOHZjcW82UGppU092SFNpT3BvbUttQWZTTGtaUDkyemo2TG5uZVl5RGtFLUtsTDRQTWEwMWdIMW5hQ2tYYVV2NmVreGF6RlNsODFfRFFXTkNxV2xXbVdsUTdvWXJyTWlUVlh3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Exalta lança primeira edição de audiovisual gravado em Caraguatatuba e marca novo capítulo de sua trajetória!",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMkpabVE0MUNZTDlNSGZEX2UyUHBmOTZKLUJ1SWdsTTBlMVpTaTVwcncwUkkzNFNxNE1wQkNRc2F2RjB0bUViWEZhVGFpbmdNQ2FRZHhRZ0IyQVhib3JBWE9mdG1aRVk3RGNzMEpaczlZZkJzbTJFZjZHYXdoR3Y5MFlicElWYmoybExwSXNkWGV2LWdiT2ZUSVRMaXAzR2FxbjFVeTd2bS1SRGRwSkcwaXpxbTZURm5ZaldwWGN1S1hxZGZwNDdXR0Vnb0dOeGhlMzVsSklRQkgwb2p0SFp2ZThB?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Simples: governo ameaça vetar aumento do teto para R$ 7 mi sem compensação fiscal",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcl8zSUF2Q0FjeDRTUzJNMkh0UVRucXNqUHVwdXo3U3NlMG5yWFNPWWFlaE1WMHh6SmRKUElGTWxSamFIX09oeVVxcl80SExqWHdQdVQ2ODJHZDNEUjNMRjhlazItdUIxUU95V3ZOdHM1ZGhzRXdPeGE2OU04U0NudVZseFo0dVdCNEM2RGd5S29XMnJubENqYXlNV2dLVWF4bUFDME9FUDVrOWZxUE84VS1jam9abDYyUmfSAb8BQVVfeXFMTVQ1bWRYcng1UWRPZG5aTGlfdEhqYUh4ZExDZkNvczBja05CRHo2T19nYlh0TXJhUWJ2YW9LbllMV0lkd2EtdXRnNEpJX2R1czNSRlpEVUpXX0UyR0pLdGNEeUdMWE42aldROUNneW1BdnUxd1hBS0MzSWFOaldzVXRvQXAzWmNKbEZzN3o2aEVoTThuUnZkSkVHTnVSQnV5M1FVeE81VlFmOVJUcWNjRUZWY0hZYkpiXzlXRFA2RFU?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Tributação do Simples Nacional, sem recorte racial nem conexão direta com a Agenda Preta."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Corregedoria manda TJAM cobrar devolução de pagamentos acima do teto constitucional a magistrados",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVnphU0xrSzhtczNRcHBtb1JBRmJBOVk4aF94VXMwV2U3YVBVOVJlTkVwQzhQWm45WlNCOThJb1U5WVdjRnJtM0hBMEliTXNVRjlaZXUxdGs2ME5fWTNzYXJrWnUzU3ZiOVpVMjlzZ09MZzVxczVuaFloeDdvNklfdGlFQXBHUFRMY01nVUE0TGhCeVJWNlBVc3gwV2FVYXpQeHViU1NmZkMwMDlmcEw5UmlhVzJTSGhYaGthYURsVDdTendSdm40SV80bVRoOUpRdS1HU0pWckJKNHNKcG1UQ25GYjg4QnJDampj0gH6AUFVX3lxTE1mQWZuMjNVTGZ2NDlMRXZUR0FZYW80cldmOEVyZlRnODFxN1RKcmFldTJ1Nzk0SmJkOGh0QXdkWGNXQUNNNlJNMGJzV2dIcHN5RWstVWdlVVV0MzFQWnZXYUlwem5mTGpUTW9fdDRjY3liSjg4U0hETXBPandkejZDR2Qyak53dlBUZl9vMW0xMUg5Vkk4Q3VwNUc2TVF2LTVYVDV5MjR5NDZYd3ZOZHF2andGcV9JMXlLQ3JXSmo2NTRiVDZORlFJZ01aMnJpaDRxZXlMdUJpSkkzcXV3TU45SUFfaGpFTk8tbHozVHQtSlZIdWF3TVBNc3c?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Decisão administrativa sobre teto salarial de magistrados, sem relação com a temática racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Samba do Chester: samba natalino é tradição na Estação Guará",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUdqQWNGcWZFYTVlbXE0ZHcxVHF0T2JyU2FkYThDc1dRaGRNNnZMejh2dDJSWmRSclpxclVweEZtVjdoQ25KS09Wd3RodnNaMFlzUTVtRE9WRnRWWHo5dno0SFVUYW1ta0paWGJjWXJ4ZE5YdmVkMmxuZDdlM2piUXAtSks0NjdaSUo1a2ZiUVN2WktlTll5a2dyZEp5dw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Samba natalino de escola de samba, cultura negra, mas é blog local com pouco material e sem fato relevante; nota abaixo do mínimo de carnaval por ser tema local sem personagem."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Teto",
+  "titulo": "MEI terá aumento do teto de faturamento em 2027",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcy1fSlpZNktRdHp1M013SjdnSjBWaFhwUFNtOXlyNXNyMk5OcGNNMFJKdThuOTU4cEJ3MkRHdVJPaHJKbXJmMXRHYWwyNDFXUUNKZU9QMUg1VW5hcThxaXVqNTl1TVBhUEw2emVVbjJETVlwd3NIM1lZNWdrTDU4UUk2RlBJa1dqNVVHQnpZdDFxdFQ4aUJwZW40eTRQaTcxUG1hVVF6WFJ3dWFZQzJxb1AtMzJNV0VORGpZeEhLS1VlMHBEMUJZQzlCd01Hc21PTzhDUw?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Mudança no teto do MEI, sem recorte racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Viviane Batidão",
+  "titulo": "Noite de celebração! O WME Awards by Billboard 2026 reuniu grandes nomes da música e do entretenimento nesta quarta-feira (16), em São Paulo, para sua 10ª edição, dedicada às mulheres da indústria musical. Pitty marcou presença e teve papel fundam",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmQ2hHVnZIR3ZFNnhrRnhDcU9zd1hVbjhPdGQzRXJHOXU0X0RqQmxhcWVXYzFyQ0ozR19ROXE1M2k2Y3o3aTNkM1pnM19wWURaTkE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Cobertura de premiação do setor musical com foco em mulheres da indústria, sem recorte racial e sem fato de pessoa negra; conteúdo de Instagram."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Ilê Aiyê",
+  "titulo": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjhtakh4M0ZaT1NEMF9xdkJ0UXRTXzM5VGdvZWdyVlhVRUNkbnc1U2k2dG9Lb2hzR0ZzNXpiOWxUUktYdUppbUlvQkplU2tsb01pQjJmWVBqYTA5Q09rVW9kTTI1NkhBRWJybmVmLVp5LW91ZkVqejk0T2lRc0ctVVNXVU9QeDF1TlB2MExBSEJVSk1mNnZJWVVrVQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Caso de agressão no Rio, mas o texto não informa a raça da vítima; a questão racial não aparece no resumo e não há dado suficiente para tratar como racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Brasil: Rio define cortes do Carnaval 2027 em duas noites de shows gratuitos",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGp1SnVlRkFrcFVCYWVrcWN0LXB2VUptMWpmZUJyNk9wOUV5dDMwRFZCNmRtdWlpWl9WTHR0b081cjhBQVBwNHNXaU53RVo1dnFUT1pKUWFoNzljR1dvMC1KbjVkUnpKVG96QXN1Q3R5NnBOV2JkTkxWbTlJSU9DWnQ3c05vZFZMWVhfS2FnZEtnazlRdTZqbG1neXBhU2RDUExWNlhKa05Xc0s1RllKeGdkbzU?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "repetida",
+  "detalhe": "Definição dos cortes do Carnaval 2027 no Rio, carnaval e samba. Porém o Áfricas já publicou matérias sobre cortes e ensaios do Carnaval 2027; fica como notícia de cobertura de carnaval, mas sem fato novo, o trecho é divulgação de programação de shows gratuitos."
  }
 ]
