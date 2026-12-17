@@ -1809,7 +1809,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-11-convite-g3-imprensa-vilamariana-sescsp-org-br.json",
-   "enviado_em": "2026-12-11T13:32:37-03:00"
+   "enviado_em": "2026-12-11T13:32:37-03:00",
+   "lembretes": [
+    "2026-12-17T13:47:48-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -1819,7 +1822,10 @@
    "status": "na fila de envio",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-11-convite-g3-jornalista-graziela-gmail-com.json",
-   "enviado_em": "2026-12-11T13:47:33-03:00"
+   "enviado_em": "2026-12-11T13:47:33-03:00",
+   "lembretes": [
+    "2026-12-17T13:47:48-03:00"
+   ]
   },
   {
    "grupo": 3,
