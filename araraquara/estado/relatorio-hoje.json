@@ -1496,14 +1496,38 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "1: Notícia nacional sobre outorgas e bets sem efeito direto em Araraquara e região; fica abaixo do corte (0 a 5)."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Conheça o Everton, adversário do Santos na pré-Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos (um dos quatro grandes) com informação de adversário e datas do próximo jogo na pré-Libertadores; faz parte da régua de nota 6 para informação do próximo jogo."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Abel retorna ao Brasil e participa de reunião do Palmeiras para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e planejamento interno do Palmeiras (reunião, reforços, calendário de reapresentação): dia a dia de clube, nota 0."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Conheça o Everton, adversário do Santos na pré-Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria trata do adversário do Santos na pré-Libertadores, time chileno de Viña del Mar, sem ligação com Araraquara e região. Pela régua editorial é notícia de esporte de outro estado/país"
   }
  ],
  "resumo": {
-  "na fila": 37,
-  "nota baixa": 70,
+  "na fila": 38,
+  "nota baixa": 71,
   "repetida": 44,
   "publicada": 15,
-  "recusada pelo redator": 12,
+  "recusada pelo redator": 13,
   "sem foto": 4,
   "não abriu": 5
  }
