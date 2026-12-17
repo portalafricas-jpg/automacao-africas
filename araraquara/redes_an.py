@@ -7,8 +7,7 @@ Vale também para o que entra direto no site (funerárias, assessorias que digit
 Imagem (araraquara/REGRAS-REDES.md):
   - normal: arte de post do site no feed e arte de story no story;
   - falecimento OU foto original com texto escrito: NUNCA as artes do site (tarja e título por cima);
-    usa a foto ORIGINAL da matéria (feed e story), inteira e sem nada por cima em foto única;
-    só o carrossel abre com a capa própria (faixa preta e título);
+    usa a foto ORIGINAL da matéria (feed e story), inteira e sem nada por cima, em foto única e em carrossel;
   - sem foto utilizável: não publica, fica como pendência.
 
 Redes: Instagram @araraquara_news (feed + story), Facebook AraraquaraNews e Facebook "Portal Cidade, Araraquara"
@@ -146,7 +145,7 @@ def escolher_imagem(m):
 # Defeito de 17/12 (post do Edinho): foto com texto ia crua como 1ª tela, sem título nem abertura.
 # Regra: quando a arte do site não pode ser usada (foto com texto ou falecimento), o robô monta a CAPA
 # PRÓPRIA: foto original em cima (sem nada por cima dela), faixa preta embaixo com o título em branco
-# e o vermelho da marca. Só na 1ª tela de CARROSSEL; foto única vai com a foto original inteira (correção 17/12/2026).
+# e o vermelho da marca. DESLIGADA em 17/12/2026 (18h): imagem com texto e falecimento vão sempre inteiras.
 RAW_MIDIA = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/midia"
 
 
@@ -588,24 +587,24 @@ def fb_foto(pagina, token, url, texto, link):
 def imagens_post(m):
     # Correção (17/12/2026, pedido do Washington): foto com texto escrito ou falecimento em FOTO ÚNICA vai
     # inteira, sem nada por cima (sem faixa preta, sem título, sem a arte do site), no Instagram, no Facebook e
-    # no Portal Cidade. A capa com a faixa preta é só para abrir CARROSSEL (ver telas_instagram).
+    # no Portal Cidade. Também no carrossel: a 1ª tela é a imagem original inteira (ver telas_instagram).
     return escolher_imagem(m)
 
 
 def telas_instagram(m, feed, motivo):
-    """Telas do carrossel do Instagram, ou None para foto única. Se a imagem é a foto original (foto com
-    texto ou falecimento), só a 1ª tela do carrossel ganha a capa própria com a faixa preta e o título.
-    Se a capa falhar, sai foto única com a foto original inteira."""
+    """Telas do carrossel do Instagram, ou None para foto única.
+    Correção (17/12/2026, 18h, Washington): foto com texto escrito e falecimento NUNCA ganham a faixa preta,
+    nem em foto única nem em carrossel. A 1ª tela é a imagem original inteira, sem nada por cima (a própria
+    imagem já traz as informações). A capa própria com faixa preta fica desligada (CAPA_PROPRIA_LIGADA)."""
     telas = telas_carrossel(m, feed)
-    if telas and "usa a foto original" in motivo:
+    if telas and CAPA_PROPRIA_LIGADA and "usa a foto original" in motivo:
         capa = capa_titulo(m)
         if capa:
             telas[0] = capa
-            log("   carrossel: 1ª tela com a capa própria (faixa preta e título)")
-        else:
-            log("   capa com título falhou: sai foto única com a foto original inteira")
-            telas = None
     return telas
+
+
+CAPA_PROPRIA_LIGADA = False
 
 
 def refazer_instagram(link, itens, estado):

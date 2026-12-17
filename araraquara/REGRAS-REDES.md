@@ -18,7 +18,7 @@ Mesmo funcionamento do Áfricas Play. Nada diferente.
 - Sempre que a imagem tiver texto escrito (ex.: posts da Prefeitura), NÃO usar as imagens que o próprio site oferece para as redes (arte de post e arte de Shorts), porque o site põe tarja e título por cima e repete o texto.
 - Nesses casos, usar a imagem original (foto-base limpa); sem foto limpa, vai para revisão humana no painel.
 - Foto única (17/12/2026): a imagem original vai inteira, sem nada por cima (sem faixa preta, sem título, sem a arte do site), no Instagram, no Facebook e no Portal Cidade.
-- Carrossel: só a 1ª tela ganha a capa própria (foto em cima, faixa preta com o título embaixo). A faixa preta é exclusiva do carrossel.
+- Carrossel (17/12/2026, 18h): a 1ª tela também é a imagem original inteira. Nunca faixa preta com título em imagem com texto nem em falecimento.
 - Não confundir a arte de post com a arte de Shorts.
 
 ## 4. Convite do app (fase 2, só quando o app estiver no ar)
