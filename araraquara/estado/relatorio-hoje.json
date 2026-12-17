@@ -2016,14 +2016,38 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "4: Entrevista de jogador argentino sobre pênalti na Libertadores de 2022 contra o Corinthians; é bastidor/relembrança sem jogo próximo, sem relação direta com Araraquara."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Arthur Lewis: vida e obra de um pioneiro do desenvolvimento econômico",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo sobre economista sem ligação com Araraquara e região; fora da linha editorial."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Palmeiras é alvo de cobrança na Justiça em caso envolvendo Piquerez",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de SP, mas a notícia é disputa judicial de clube (bastidor/financeiro), sem jogo, contratação ou resultado; régua indica nota baixa para bastidor. Mantida not"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Palmeiras é alvo de cobrança na Justiça em caso envolvendo Piquerez",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre disputa judicial entre empresário e o Palmeiras, de São Paulo capital, sem ligação com Araraquara e região. Pelas regras do portal, esporte dos grandes de São Paulo só entra quando é pró"
   }
  ],
  "resumo": {
-  "na fila": 48,
-  "nota baixa": 103,
+  "na fila": 49,
+  "nota baixa": 104,
   "repetida": 55,
   "publicada": 19,
-  "recusada pelo redator": 18,
+  "recusada pelo redator": 19,
   "sem foto": 4,
   "não abriu": 5
  }
