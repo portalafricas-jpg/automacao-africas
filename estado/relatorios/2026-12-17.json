@@ -823,5 +823,27 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Previsão do tempo, sem relação com a temática racial e sem conteúdo de notícia."
+ },
+ {
+  "hora": "03:03",
+  "fonte": "Busca - Ilê Aiyê",
+  "titulo": "Câmara aprova aumento de pena para quem praticar roubo usando capacete ou máscara",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0hMaWFwM3E2VURhamhHWFl1LTRxNEZOZENwYkdBWHdBX0xwbEEyNlJDT3F3V2g1SHBua2VsWVdlekJ2Tjk1WHo5UEU5Q3U2dDdSRG05d0t0Um4xRGpKM2NBbFl0MkZRMEtUYzFRQlhScG9LaXdReGdfbDhjSVFFLTJPbTJ3VXJjZHgtQVhVZGNta3kyUUxLbTAyY1VoSk9pc1R2NzBRYWhrbl9oV2hWbXl6bEV0QQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Mudança penal geral sobre roubo com capacete ou máscara, sem recorte racial no texto nem conexão clara com a Agenda Preta."
+ },
+ {
+  "hora": "03:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Beat Fest estreia em Goiânia com shows de Matuê, Teto, Brandão e WIU",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVYzUTZ6bHNLbzVvSjF1M1hlSWxWUEQteGI3NHdQZDBydzBBa3RzTjh2bG8zRFRDN1F2ZFFpTVJteGdBakRzSHFhREt4MnZ4ZUFLV1FzTjdQT0FQUHRHdEVGUjNKVUUtTFhGZHRUM1E5aXFWUWVab3hxNzNYZ2xqYmpMVkV1OGkyTDZhc1V1aW51VjRzZFNWd0dWNkRjelRKU3pUSWNn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de festival com shows de Matuê, Teto, Brandão e WIU sem recorte racial declarado no texto; não é Gente e Música por não haver artista negro identificado de forma confiável no material recebido."
  }
 ]
