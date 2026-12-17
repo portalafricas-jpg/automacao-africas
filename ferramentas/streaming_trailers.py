@@ -22,17 +22,18 @@ import youtube  # noqa: E402
 CANAIS = os.path.join(RAIZ, "araraquara", "streaming-canais.json")
 SAIDA = os.path.join(RAIZ, "app-an", "public", "trailers.json")
 API = "https://www.googleapis.com/youtube/v3/"
-ENTRA = re.compile(r"trailer|teaser|estreia|estreias|temporada|chega (em|ao|na|no)|lançamento|anúncio|anuncio|em breve", re.I)
+ENTRA = re.compile(r"trailer|teaser", re.I)  # só vídeo que se apresenta como trailer ou teaser
 SAI = re.compile(r"bastidor|making.?of|entrevista|cena |cena:|clipe|clip |#shorts|react|podcast|resumo|recap|ao vivo|live|"
-                 r"trilha|karaok|lyric|letra|reação|reacao|elenco fala|comercial|assine|planos|preço|preco", re.I)
+                 r"trilha|karaok|lyric|letra|reação|reacao|elenco fala|comercial|assine|planos|preço|preco|assista|\?|nfl|nba|futebol", re.I)
 DIAS_NO_TOPO = 3
 
 
 def chave(titulo):
     t = unicodedata.normalize("NFD", titulo.lower())
     t = "".join(ch for ch in t if not unicodedata.combining(ch))
-    t = re.sub(r"\b(dublado|legendado|oficial|official|trailer|teaser|final|novo|\d+)\b", " ", t)
-    return re.sub(r"[^a-z]+", " ", t).strip()[:60]
+    t = re.split(r"\s[|l]\s|\btrailer\b|\bteaser\b", t)[0]  # só o nome da obra, antes de "| Trailer..."
+    t = re.sub(r"\b(dublado|legendado|oficial|official|final|novo)\b", " ", t)
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()[:40]
 
 
 def segundos(d):
