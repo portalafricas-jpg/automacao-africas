@@ -122,7 +122,7 @@ function peso(n) {
 }
 
 // Filmes em cartaz no Moviecom Jaraguá, lidos da programação pública do cinema pelo próprio servidor do app
-// (autorizado pelo Washington em 17/12/2026). Guarda 6 h no KV; se o site não responder, fica a lista conferida (filmes.json).
+// (autorizado pelo Washington em 17/12/2026). Lê uma vez por dia, às 6h (horário de Brasília), e não troca antes; se o site não responder, fica a lista conferida (filmes.json).
 const MOVIECOM = 'https://moviecom.com.br';
 const UA = { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36', 'Accept-Language': 'pt-BR' };
 const textoLimpo = (x) => limpa(x || '').replace(/&#8211;|&ndash;/g, '–').replace(/\s+/g, ' ').trim();
@@ -162,7 +162,7 @@ async function moviecomAoVivo() {
 }
 async function filmesDoDia(env, conferidos) {
   const hoje = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
-  if (env.ARQ) { try { const g = JSON.parse((await env.ARQ.get('moviecom')) || 'null'); if (g && g.dia === hoje && Date.now() - g.quando < 6 * 3600000 && g.filmes.length) return g; } catch (e) {} }
+  if (env.ARQ) { try { const g = JSON.parse((await env.ARQ.get('moviecom')) || 'null'); if (g && g.dia === hoje && g.filmes.length) return g; } catch (e) {} }
   let filmes = []; let erro = '';
   try { filmes = await moviecomAoVivo(); } catch (e) { erro = String(e && e.message || e); }
   const base = (conferidos && conferidos.filmes) || [];
@@ -208,6 +208,12 @@ async function tempo() {
 }
 
 export default {
+  // 6h de Brasília: relê a programação do Moviecom para o dia (o app e o robô das matérias usam esta leitura)
+  async scheduled(evento, env, ctx) {
+    if (env.ARQ) await env.ARQ.delete('moviecom');
+    let base = {}; try { base = await (await env.ASSETS.fetch(new Request('https://app-araraquara.africasplay.workers.dev/filmes.json'))).json(); } catch (e) {}
+    ctx.waitUntil(filmesDoDia(env, base));
+  },
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const cors = { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json; charset=utf-8' };

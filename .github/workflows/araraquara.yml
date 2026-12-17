@@ -38,6 +38,11 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python araraquara/agenda_sesc.py
+      - name: Cinema em Araraquara (programação do site do Moviecom; quinta e filme novo)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python araraquara/cinema_semana.py
       - name: Previsão do tempo (todo dia às 18h, para o dia seguinte)
         continue-on-error: true
         run: python araraquara/tempo.py automatico

@@ -21,3 +21,7 @@ id = "ee1d1aec13994bcdb9a7064608bb12b7"
 [[r2_buckets]]
 binding = "AUDIO"
 bucket_name = "app-an-audios"
+
+# 6h de Brasília (9h UTC): leitura diária da programação do Moviecom
+[triggers]
+crons = ["0 9 * * *"]
