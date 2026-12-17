@@ -12,6 +12,10 @@ on:
         description: "sim = publica já a matéria mais recente do RSS (teste)"
         required: false
         default: "nao"
+      refazer_ig:
+        description: "link da matéria = republica só no feed do Instagram (post anterior apagado)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -34,7 +38,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || '' }} ${{ github.event.inputs.ultima == 'sim' && '--ultima' || '' }}
+          REFAZER_IG: ${{ github.event.inputs.refazer_ig }}
+        run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || '' }} ${{ github.event.inputs.ultima == 'sim' && '--ultima' || '' }} ${REFAZER_IG:+--refazer-ig "$REFAZER_IG"}
       - name: Guardar o registro
         run: |
           git config user.name "robo-africas"

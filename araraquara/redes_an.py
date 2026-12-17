@@ -594,6 +594,9 @@ def main():
         log(f"RSS do site não respondeu ({type(e).__name__}); tenta na próxima rodada.")
         return
     log(f"RSS do site: {len(itens)} matérias.")
+    if "--refazer-ig" in sys.argv:
+        refazer_instagram(sys.argv[sys.argv.index("--refazer-ig") + 1], itens, estado)
+        return
     if "--previa-capa" in sys.argv:
         alvo = sys.argv[sys.argv.index("--previa-capa") + 1]
         m = next((x for x in itens if x["link"] == alvo), None) or \
@@ -652,16 +655,7 @@ def main():
             continue
         feitos += 1
         log(f"\n== {m['titulo']}\n   {m['link']}")
-        feed, story, motivo = escolher_imagem(m)
-        if feed and "usa a foto original" in motivo:
-            # trava (17/12/2026): foto original nunca vai crua para o feed; sem capa com título, não publica no feed
-            capa = capa_titulo(m)
-            if capa:
-                feed = capa
-                motivo += " + capa própria com título"
-            else:
-                feed = None
-                motivo += " (capa com título falhou: feed fica em pendência)"
+        feed, story, motivo = imagens_post(m)
         textos, origem = chamadas(m)
         ficha = {"titulo": m["titulo"], "resumo": m["resumo"][:400], "foto": m["foto"],
                  "visto_em": datetime.now(SP).isoformat(), "imagem": motivo,
