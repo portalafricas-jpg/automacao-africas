@@ -111,7 +111,60 @@
    "quando": "2026-12-14T22:07:59+00:00",
    "aviso_enviado": true,
    "aviso_id": "<179728678873.5024.17561807830903451843@africas.com.br>",
-   "aviso_em": "2026-12-14T22:19:49+00:00"
+   "aviso_em": "2026-12-14T22:19:49+00:00",
+   "outras_materias": [
+    "https://www.africas.com.br/coluna/velupta-encerra-as-gravacoes-de-a-trama-noturna-seu-novo-thriller"
+   ]
+  },
+  {
+   "nome": "Salete Maso",
+   "motivo": "desconhecido",
+   "materia": "Entre folhas e afetos, o Beiru ensina a cuidar",
+   "link": "https://www.africas.com.br/coluna/entre-folhas-e-afetos-o-beiru-ensina-a-cuidar",
+   "quando": "2026-12-17T12:22:21+00:00",
+   "aviso_enviado": true,
+   "aviso_id": "<179751016932.3429.17422208133704448776@africas.com.br>",
+   "aviso_em": "2026-12-17T12:22:50+00:00"
+  },
+  {
+   "nome": "Velupta Produções",
+   "motivo": "desconhecido",
+   "materia": "Velupta encerra as gravações de ‘A Trama Noturna’, seu novo thriller",
+   "link": "https://www.africas.com.br/coluna/velupta-encerra-as-gravacoes-de-a-trama-noturna-seu-novo-thriller",
+   "quando": "2026-12-17T12:22:21+00:00",
+   "aviso_enviado": true,
+   "aviso_id": "<179751017016.3429.185438733883129902@africas.com.br>",
+   "aviso_em": "2026-12-17T12:22:50+00:00"
+  },
+  {
+   "nome": "Salete Maso / Especial para o Portal Áfricas",
+   "motivo": "desconhecido",
+   "materia": "A roupa que a gente escolhe vestir",
+   "link": "https://www.africas.com.br/coluna/a-roupa-que-a-gente-escolhe-vestir",
+   "quando": "2026-12-17T12:22:21+00:00",
+   "aviso_enviado": true,
+   "aviso_id": "<179751017098.3429.13907248908437427719@africas.com.br>",
+   "aviso_em": "2026-12-17T12:22:51+00:00"
+  },
+  {
+   "nome": "Grupo Editorial Summus",
+   "motivo": "desconhecido",
+   "materia": "Livro: Feminismos negros e mulherismo africana é o título do 5º volume",
+   "link": "https://www.africas.com.br/coluna/livro-feminismos-negros-e-mulherismo-africana-e-o-titulo-do-5-volume",
+   "quando": "2026-12-17T12:22:21+00:00",
+   "aviso_enviado": true,
+   "aviso_id": "<179751017198.3429.10525145122655579249@africas.com.br>",
+   "aviso_em": "2026-12-17T12:22:52+00:00"
+  },
+  {
+   "nome": "Conasamba",
+   "motivo": "desconhecido",
+   "materia": "São Paulo sedia Conasamba, maior congresso de carnaval do país",
+   "link": "https://www.africas.com.br/coluna/sao-paulo-sedia-conasamba-maior-congresso-de-carnaval-do-pais",
+   "quando": "2026-12-17T12:22:21+00:00",
+   "aviso_enviado": true,
+   "aviso_id": "<179751017282.3429.6201165421475686634@africas.com.br>",
+   "aviso_em": "2026-12-17T12:22:53+00:00"
   }
  ],
  "nomes_atualizados": []
