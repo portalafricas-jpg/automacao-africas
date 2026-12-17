@@ -1264,15 +1264,63 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: São Carlos fora da lista de cidades da região: entra só por temporal com estragos (alagamento no Centro). Nota 7, categoria regiao, prioridade média. Não há matéria idêntica no portal nos últi"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Fernando Prestes capacita equipe da Escuta Especializada",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Fundesport homenageia atletas com conquistas de 2026",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Comunicamos o falecimento do SR. THIERES ALCALDE",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (as funerárias cadastram direto no site). Regra: nota 0."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Plano para o Banco de Brasília repassa dívida de R$ 24 bi ao Distrito Federal",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Fato de Brasília (Distrito Federal), sem ligação com Araraquara e região. Notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Anvisa aponta que presença insatisfatória de agrotóxico é a menor desde 2013",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Dado nacional da Anvisa sobre agrotóxicos, sem efeito direto e específico em Araraquara e região. Abaixo do corte."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Chuva forte transborda córrego e alaga o Centro de São Carlos",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema None)"
   }
  ],
  "resumo": {
   "na fila": 33,
-  "nota baixa": 55,
-  "repetida": 39,
+  "nota baixa": 58,
+  "repetida": 41,
   "publicada": 14,
   "recusada pelo redator": 10,
-  "sem foto": 3,
+  "sem foto": 4,
   "não abriu": 4
  }
 }
