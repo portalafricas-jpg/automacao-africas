@@ -1,0 +1,49 @@
+name: App AN - ler horários da NovoCard
+# Fase 4 (Ônibus): baixa as páginas públicas de linhas e horários da NovoCard (novocardararaquara.com.br)
+# e grava o HTML em app-an/estado/novocard/ para montar a tabela real das linhas. Só leitura, com pausa entre páginas.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/app-an-onibus-ler.yml']
+permissions:
+  contents: write
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar páginas
+        run: |
+          python3 - <<'PY'
+          import os, re, time, urllib.request, urllib.parse, json
+          base = 'https://www.novocardararaquara.com.br/'
+          dst = 'app-an/estado/novocard'; os.makedirs(dst, exist_ok=True)
+          ua = {'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36'}
+          def baixar(u, nome, dados=None):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, data=dados, headers=ua), timeout=30)
+                  h = r.read().decode('utf-8', 'replace')
+                  open(f'{dst}/{nome}', 'w').write(h); print('ok', len(h), u); return h
+              except Exception as e:
+                  print('erro', u, e); return ''
+          pag = baixar(base + 'linhas_horarios.php', 'linhas_horarios.html')
+          baixar(base, 'inicio.html')
+          # links do mesmo site que parecem de linha/horário/itinerário (um nível só)
+          links = set()
+          for m in re.findall(r'(?:href|src|action)=["\']([^"\'#]+)', pag):
+              u = urllib.parse.urljoin(base, m)
+              if 'novocardararaquara' in u and re.search(r'linha|horari|itiner|ponto|integra|\.json|ajax', u, re.I):
+                  links.add(u)
+          for m in re.findall(r'["\']([\w/]+\.php\?[^"\']+)', pag):
+              links.add(urllib.parse.urljoin(base, m))
+          print(len(links), 'links')
+          for i, u in enumerate(sorted(links)[:80]):
+              baixar(u, f'p{i:02d}.html'); time.sleep(1.5)
+          json.dump(sorted(links), open(f'{dst}/links.json', 'w'), indent=1)
+          PY
+      - name: Gravar
+        run: |
+          git config user.name "robo-africas"; git config user.email "robo@africas.com.br"
+          git add app-an/estado/novocard && git commit -qm "App AN: páginas da NovoCard" || exit 0
+          for i in 1 2 3 4 5; do git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break; sleep 5; done
