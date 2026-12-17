@@ -192,11 +192,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo diária de Ibitinga, cidade da região, mas é previsão genérica do G1 sem alerta de chuva forte ou estragos; não é serviço útil relevante nem fato da cidade. Abaixo do corte."
+  },
+  {
+   "hora": "05:03",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Rincão (sol com nuvens e chuva rápida), sem alerta de temporal nem estragos; não é informação útil de alto valor para o morador, fica como release de previsão de bai"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 13,
+  "nota baixa": 14,
   "repetida": 10
  }
 }
