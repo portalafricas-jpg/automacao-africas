@@ -290,7 +290,9 @@ def montar(m, fotos_url, credito, trailer, origem, link_padrao):
 REMETENTES_COBRIR = {
     "imprensaedinhosilva@gmail.com": "Imprensa de Edinho Silva, político de Araraquara (ex-prefeito). Ordem do editor-chefe: "
     "temos de cobrir o trabalho dele. É exceção à regra da Câmara dos Deputados: o mandato e as ações dele entram, com nota "
-    "mínima 7, na categoria politica. Só não entra o que for evento já passado ou notícia velha.",
+    "mínima 7, na categoria politica, com publicar_em vazio (sai já). Balanço, retrospectiva e prestação de contas do trabalho "
+    "dele também entram (nota 7). Só não entra evento que já passou ou notícia velha. As fotos que vêm no e-mail são da "
+    "assessoria dele e estão liberadas (crédito Divulgação).",
 }
 
 
@@ -323,6 +325,9 @@ def tratar(msg, de, assunto, contexto, links, fotos_preparadas, conferir_fotos, 
                                                     f"{m.get('quem_aparece') or m['titulo']}\n\n{contexto}")
             except Exception as e:
                 print(f"  Conferência das fotos falhou ({type(e).__name__}); segue sem as fotos do e-mail.")
+        # 17/12/2026: remetente de cobertura fixa (ex.: Edinho Silva): foto mandada pela assessoria está liberada
+        if not aprovadas and fotos_preparadas and (de or "").lower() in REMETENTES_COBRIR:
+            aprovadas, credito = [(cam, "") for _, cam in fotos_preparadas], "Divulgação"
         pasta_rel = f"araraquara/materias/email-{agora():%Y-%m-%d}-{slug(m['titulo'], 50)}"
         fotos_url = guardar_fotos(pasta_rel, aprovadas) if aprovadas else []
         if not fotos_url:          # 11/12/2026: sem foto no e-mail, usa a foto da página oficial do release (link do próprio e-mail)
