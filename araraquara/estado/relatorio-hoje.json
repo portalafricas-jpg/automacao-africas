@@ -2192,12 +2192,60 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Trabiju tem Parada Natalina e chegada do Papai Noel"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Trabiju tem Parada Natalina e chegada do Papai Noel nesta sexta (18)",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Léo Mendes exalta empate contra Palmeiras e vê Ferroviária \"viva\" para decisão na Fonte",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ferroviária masculina? Trata-se de análise pós-jogo do empate com o Palmeiras na final do Paulistão; o resultado já foi coberto na lista (Ferroviária e Palmeiras empatam), então é pós-jogo com fala de"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Prefeitura cobra fiscalização da Águas de Matão",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Matão: cobrança da prefeitura à Águas de Matão. Mesmo fato coberto pela matéria 'Prefeitura solicita à ARES-PCJ intensificação do acompanhamento dos serviços da Águas de Matão'. Repetida."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Trabiju tem atletas de vôlei em destaque no Quadrangular de Nova Europa",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Trabiju/Nova Europa: torneio de vôlei escolar/amador sem utilidade ampla ao morador. Esporte amador de cidade da região com baixo impacto; fora da régua de engajamento."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Governo Federal entrega 2.254 moradias em dez municípios brasileiros nesta sexta-feira (18)",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Entrega federal de moradias em dez municípios de outros estados (fonte MT). Nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Corinthians e Internacional conversam pelo empréstimo de Pedro Raul",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Corinthians: bastidor de negociação de empréstimo, sem data de jogo, escalação ou fato urgente. Nota 0 pela régua de dia a dia e bastidor de clube."
   }
  ],
  "resumo": {
   "na fila": 52,
-  "nota baixa": 115,
-  "repetida": 57,
+  "nota baixa": 118,
+  "repetida": 60,
   "publicada": 22,
   "recusada pelo redator": 19,
   "sem foto": 4,
