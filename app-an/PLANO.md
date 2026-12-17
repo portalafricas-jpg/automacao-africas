@@ -35,3 +35,8 @@ Código: app-an/ (Expo). Servidor de dados: app-an/servidor/worker.js. Publicaç
 - Cultura: até quarta, matérias primeiro; quinta sobem os filmes da semana; de sexta a domingo sobem agenda e filmes; segunda volta.
 - Falecimentos guardados 30 dias no arquivo do app (o "Ver todos" vai crescendo; o arquivo começou em 16/12).
 - Matéria: categoria no topo, compartilhar e "Aa" discretos no topo, intertítulos (H2/H3), negrito, links, listas e vídeos; autor (ou Redação), data e hora, crédito da foto; dois espaços do banner do AdMob (bloco "Bamdeira", no marca.js).
+- (17/12, correção do Washington) O vídeo fica na FAIXA DE CIMA, como antes, só com a miniatura maior (128 x 72), rótulo automático e título; abre ali mesmo. Nada de cartão de vídeo no meio da Home. Manchetes sem seta branca (a ponta do próximo cartão basta).
+- Instagram: altura fixa, sem cortar a arte (post 4:5 inteiro; reels 9:16).
+- Matéria: foto de ponta a ponta no topo, depois título, linha fina, autor e data (modelo enviado por ele); no fim, "Mais de {assunto}" com 5 matérias.
+- Vereadores: 18 fotos da pasta do Drive (1T3jZJiqSLl-BdNHTQIQFHM7s_XL9k2YW) baixadas pelo robô app-an-politicos.yml para app-an/assets/politicos (nome do arquivo = nome do vereador). Edinho e Tainara seguem com iniciais até ter foto.
+- Matérias repetidas (mesma pauta com títulos diferentes) saem no servidor do app: mesmo assunto, até 2 dias, metade ou mais das palavras fortes iguais.

@@ -88,6 +88,25 @@ async function semana() {
 }
 
 const NOTAS = new Map();
+// Mesma pauta publicada duas vezes com títulos diferentes (o robô às vezes repete): fica a primeira da lista
+// (a do site vem antes) quando o assunto é o mesmo e os títulos dividem metade ou mais das palavras fortes, em até 2 dias.
+const PALAVRAS_FRACAS = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'no', 'na', 'nos', 'nas', 'a', 'o', 'as', 'os', 'para', 'com', 'por', 'um', 'uma', 'ao', 'que', 'se', 'sua', 'seu',
+  'abre', 'abrem', 'vaga', 'vagas', 'emprego', 'araraquara', 'ferroviaria', 'regiao', 'cidade', 'matao', 'sao', 'carlos', 'prefeitura', 'tem', 'sera', 'nesta', 'neste', 'apos', 'mais']);
+const fortes = (t) => new Set(slug(t).split('-').filter((w) => w.length > 2 && !PALAVRAS_FRACAS.has(w)));
+function semRepetidas(lista) {
+  const ficam = [];
+  for (const n of lista) {
+    const a = fortes(n.titulo); const tn = new Date(n.data).getTime();
+    const igual = ficam.some((m) => {
+      if ((m.categoria || '').toLowerCase() !== (n.categoria || '').toLowerCase() || /falecimento/i.test(n.categoria || '')) return false;
+      if (Math.abs(new Date(m.data).getTime() - tn) > 2 * 86400000) return false;
+      const b = fortes(m.titulo); let c = 0; a.forEach((w) => b.has(w) && c++);
+      return c / Math.min(a.size, b.size) >= 0.5;
+    });
+    if (!igual) ficam.push(n);
+  }
+  return ficam;
+}
 // Peso de manchete: a nota que a inteligência do robô deu à pauta, mais urgência e assunto local,
 // menos idade e menos rotina (boletim, previsão, vagas, agenda), para o destaque ser o assunto do dia e não o último do RSS.
 const ROTINA = /boletim|previs[ãa]o|vagas?|concurso|inscri[çc]|agenda|programa[çc][ãa]o|cursinho|campanha de vacina|hor[áa]rio especial|fecham em|funcionamento/i;
@@ -163,6 +182,7 @@ export default {
         lista = [...lista, ...extras];
       } catch (e) {}
       try { lista = await arquivo(env, lista); } catch (e) {}
+      lista = semRepetidas(lista);
       lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', peso: peso(n) }));
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       let partidas = []; try { partidas = await jogos(); } catch (e) {}

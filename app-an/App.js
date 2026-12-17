@@ -170,7 +170,7 @@ export default function App() {
   if (!visto) return <Moldura t={t}><Abertura ctx={ctx} /></Moldura>;
 
   let conteudo;
-  if (tela.nome === 'materia') conteudo = <Materia ctx={ctx} n={tela.n} />;
+  if (tela.nome === 'materia') conteudo = <Materia key={tela.n.id} ctx={ctx} n={tela.n} />;
   else if (tela.nome === 'monte') conteudo = <MonteHome ctx={ctx} />;
   else if (tela.nome === 'onibus') conteudo = <Onibus ctx={ctx} />;
   else if (tela.nome === 'avisos') conteudo = <Avisos ctx={ctx} />;
@@ -447,6 +447,7 @@ function Inicio({ ctx }) {
           {ctx.tempo && <View accessibilityLabel={`${ctx.tempo.agora} graus, ${ctx.tempo.texto}`} style={{ flexDirection: 'row', alignItems: 'center', gap: 3, opacity: 0.95 }}><Ico n={ctx.tempo.icone} s={16} c="#fff" /><Text style={{ color: '#fff', fontSize: 14, fontWeight: '600' }}>{ctx.tempo.agora}°</Text></View>}
           <BotaoIcone n="notifications-outline" rotulo="Avisos" onPress={() => ir({ nome: 'avisos' })} />
         </View>} />
+      <VideoDoDia ctx={ctx} />
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}
         refreshControl={<RefreshControl refreshing={puxando} onRefresh={atualizar} tintColor={COR} colors={[COR]} />}>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 8, paddingTop: 6, marginBottom: 10 }}>
@@ -461,7 +462,6 @@ function Inicio({ ctx }) {
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
-          <VideoDestaque ctx={ctx} />
           {pecas}
           <PodcastFaixa ctx={ctx} />
           {!!ultimas.length && <View style={{ marginTop: 24 }}>
@@ -556,19 +556,28 @@ function VideoDestaque({ ctx }) {
     </View></Entrar>
   );
 }
+// Faixa do vídeo no topo da Home (escolha automática em escolherVideo), com miniatura grande; abre o player ali mesmo.
 function VideoDoDia({ ctx }) {
-  const { video } = ctx;
+  const v = escolherVideo(ctx);
   const [aberto, setAberto] = useState(false);
-  if (!video || !video.id) return null;
+  if (!v) return null;
   return (
     <View style={{ backgroundColor: '#1C1C1C' }}>
-      <Pressable onPress={() => setAberto(!aberto)} style={{ flexDirection: 'row', alignItems: 'center', padding: 8, gap: 10 }}>
-        {!aberto && <Image source={{ uri: `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg` }} style={{ width: 64, height: 36, borderRadius: 6 }} />}
-        <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: '#FF4D5A' }} />
-        <Text style={{ color: '#fff', fontWeight: '600', flex: 1 }} numberOfLines={1}>{aberto ? video.titulo || 'Vídeo do dia' : 'Vídeo do dia'}</Text>
-        <Text style={{ color: '#fff' }}>{aberto ? 'Reduzir' : 'Expandir'}</Text><Ico n={aberto ? 'chevron-up' : 'chevron-down'} s={18} c="#fff" />
+      <Pressable onPress={() => setAberto(!aberto)} style={{ flexDirection: 'row', alignItems: 'center', padding: 10, gap: 12 }}>
+        {!aberto && <View style={{ width: 128, height: 72, borderRadius: 10, overflow: 'hidden', backgroundColor: '#000' }}>
+          <Image source={{ uri: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` }} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
+          <View style={{ position: 'absolute', left: 46, top: 18, width: 36, height: 36, borderRadius: 18, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }}><Ico n="play" s={18} c="#fff" /></View>
+        </View>}
+        <View style={{ flex: 1 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+            <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: '#FF4D5A' }} />
+            <Text style={{ color: '#FF8A93', fontWeight: '800', fontSize: 12 }} numberOfLines={1}>{v.rotulo}</Text>
+          </View>
+          {!!v.titulo && <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14, lineHeight: 18, marginTop: 3 }} numberOfLines={2}>{v.titulo}</Text>}
+        </View>
+        <Ico n={aberto ? 'chevron-up' : 'chevron-down'} s={20} c="#fff" />
       </Pressable>
-      {aberto && <Player id={video.id} />}
+      {aberto && <View style={{ alignItems: 'center' }}><Player id={v.id} /></View>}
     </View>
   );
 }
@@ -620,8 +629,6 @@ function Manchetes({ ctx, itens }) {
           </Pressable>
         ))}
       </ScrollView>
-      {pag > 0 && seta('left', pag - 1)}
-      {pag < itens.length - 1 && seta('right', pag + 1)}
       <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 6, marginTop: 8 }}>
         {itens.map((n, i) => <View key={n.id} style={{ width: i === pag ? 16 : 6, height: 6, borderRadius: 3, backgroundColor: i === pag ? COR : t.linha }} />)}
       </View>
@@ -963,7 +970,7 @@ function FaixaVideos({ ctx }) {
 function CarrosselInstagram({ ctx }) {
   const { t, instagram } = ctx;
   const ref = useRef(null); const pos = useRef(0); const pausa = useRef(0);
-  const L = Math.round(Math.min(useWindowDimensions().width, 520) * 0.5); const G = 10;
+  const H = 320; const L = Math.round(H * 0.8); const G = 10;
   useEffect(() => {
     if (!instagram || instagram.length < 3) return;
     const id = setInterval(() => {
@@ -981,8 +988,8 @@ function CarrosselInstagram({ ctx }) {
       <ScrollView ref={ref} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: G }}
         onScrollBeginDrag={() => { pausa.current = Date.now() + 8000; }} onScroll={(e) => { pos.current = Math.round(e.nativeEvent.contentOffset.x / (L + G)); }} scrollEventThrottle={64}>
         {instagram.map((m) => (
-          <Pressable key={m.id} onPress={() => Linking.openURL(m.link)} style={{ width: L, height: L * 1.7, borderRadius: 16, overflow: 'hidden', backgroundColor: t.linha }}>
-            <Image source={{ uri: m.foto }} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
+          <Pressable key={m.id} onPress={() => Linking.openURL(m.link)} style={{ width: m.video ? Math.round(H * 0.5625) : L, height: H, borderRadius: 16, overflow: 'hidden', backgroundColor: '#000' }}>
+            <Image source={{ uri: m.foto }} style={{ width: '100%', height: '100%' }} resizeMode={m.video ? 'cover' : 'contain'} />
             {m.video && <View style={{ position: 'absolute', right: 8, top: 8 }}><Ico n="play" s={18} c="#fff" /></View>}
           </Pressable>
         ))}
@@ -1055,6 +1062,8 @@ function Materia({ ctx, n }) {
       </View>
       <View style={{ height: 3, backgroundColor: t.linha }}><View style={{ height: 3, width: `${prog * 100}%`, backgroundColor: COR }} /></View>
       <ScrollView onScroll={rolar} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
+        {!!n.foto && <Image source={{ uri: leve(n.foto, 1000) }} style={{ width: '100%', height: 260, backgroundColor: t.linha }} resizeMode="cover" />}
+        {!!n.foto && <Text style={{ color: t.fraco, fontSize: 11, marginHorizontal: 18, marginTop: 5 }}>Foto: {credito || 'Divulgação'}</Text>}
         <View style={{ paddingHorizontal: 18, paddingTop: 12 }}>
           <Text style={{ color: t.texto, fontSize: fonte + 8, fontWeight: '800', lineHeight: (fonte + 8) * 1.22, marginVertical: 6 }}>{n.titulo}</Text>
           {!!n.resumo && <Text style={{ color: t.destaque, fontSize: fonte, lineHeight: fonte * 1.4 }}>{n.resumo}</Text>}
@@ -1066,8 +1075,6 @@ function Materia({ ctx, n }) {
             </View>
           </View>
         </View>
-        {!!n.foto && <Image source={{ uri: leve(n.foto, 900) }} style={{ marginHorizontal: 12, height: 230, borderRadius: 18 }} />}
-        {!!n.foto && <Text style={{ color: t.fraco, fontSize: 12, marginHorizontal: 18, marginTop: 6 }}>Foto: {credito || 'Divulgação'}</Text>}
         <View style={{ paddingHorizontal: 18, paddingTop: 14 }}>
           {bl.map((x, i) => {
             if (x.tipo === 'video') return <View key={i} style={{ marginBottom: 18, borderRadius: 14, overflow: 'hidden', alignItems: 'center', backgroundColor: '#000' }}><Player id={x.id} parado /></View>;
@@ -1089,6 +1096,14 @@ function Materia({ ctx, n }) {
             <Ico n="share-social-outline" s={18} c={t.texto} /><Text style={{ color: t.texto, fontWeight: '600' }}>Compartilhar</Text>
           </Pressable>
         </View>
+        {(() => {
+          const mais = ctx.noticias.filter((x) => x.cat === n.cat && x.id !== n.id && !ehLuto(x)).slice(0, 5);
+          if (!mais.length) return null;
+          return <View style={{ marginTop: 14 }}>
+            <Cabecalho ctx={ctx} icone={(MARCA.categorias.find((c) => c.id === n.cat) || {}).icone} titulo={`Mais de ${nomeCat(n.cat)}`} verTodos={() => ctx.ir({ nome: 'categoria', id: n.cat })} />
+            {mais.map((x) => <Linha key={x.id} ctx={ctx} n={x} />)}
+          </View>;
+        })()}
       </ScrollView>
       {gaveta && (
         <Pressable onPress={() => setGaveta(false)} style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(0,0,0,0.35)', justifyContent: 'flex-end' }}>
