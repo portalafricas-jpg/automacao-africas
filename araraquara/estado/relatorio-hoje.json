@@ -984,13 +984,53 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Palmeiras e Ferroviária ficam no empate na primeira partida da final do Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:48",
+   "titulo": "O olhar da JADERALMEIDA KIDS para a infância chega a Campinas",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de loja/marca infantil em Campinas, fora da região de Araraquara; publicidade sem utilidade para o morador."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Tendências e estética sensorial guiam o novo showroom da Criare Collection em Campinas",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Showroom de marca de moda em Campinas, fora da região e sem informação útil; publicidade."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Santos cobra dívida, recusa Zanocelo de volta e Ceará sofre transfer ban",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Assunto do Santos (dívida e transferência de jogadores) é bastidor/negociação de clube sem jogo nem contratação direta; não entra pela régua. Não é tema de Araraquara."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Prefeitura de Taiaçu (SP) abre concurso com 25 vagas e cadastro reserva",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Taiaçu abre concurso com 25 vagas e cadastro reserva"
   }
  ],
  "resumo": {
   "na fila": 25,
-  "nota baixa": 40,
-  "repetida": 34,
-  "publicada": 9,
+  "nota baixa": 43,
+  "repetida": 35,
+  "publicada": 10,
   "recusada pelo redator": 8,
   "sem foto": 3,
   "não abriu": 4
