@@ -1032,13 +1032,85 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Fluminense e Carioca (Rio de Janeiro, Volta Redonda em Cariacica-ES) não têm ligação com Araraquara e região; clube de fora do escopo (não é Ferroviária nem dos quatro grandes de SP)."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Edinho Silva: investimentos e obras marcam 2026 em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "CONFIRA O BOLETIM SEMANAL DA DENGUE!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Boletim semanal da dengue da Prefeitura de Araraquara, [SEMPRE]: saúde pública com efeito direto na cidade."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Governo de SP homologa licitação de R$ 21,6 milhões para construção da nova sede da Fatec em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Licitação homologada para nova sede da Fatec em Matão. Obra de faculdade em outra cidade, sem efeito direto imediato sobre o morador de Araraquara; fica na faixa de utilidade limitada."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Márcio Fernando Elias Rosa é anunciado pelo governo como ministro da Defesa",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Nomeação de ministro da Defesa em Brasília. Notícia nacional sem efeito direto em Araraquara; fora da régua de política municipal."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Polícia Militar prende dois homens por tráfico de drogas no Jardim Santa Marta, em Matão",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência policial com prisões por tráfico em Matão, cidade da região. Crime vai para policial, mas a regra fixa de categoria manda para regiao quando não é Araraquara; mantida como regiao, n"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "TSE autoriza por unanimidade registro de federação partidária entre PSB e PDT",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Registro de federação partidária pelo TSE é decisão nacional, sem efeito direto na cidade."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Corinthians vende André para o Napoli; veja valores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Venda de jogador do Corinthians para o Napoli: bastidor de clube grande de São Paulo sem informação de jogo; fora da régua (nota 0 para negociação sem jogo, treino ou bastidor de clube)."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "CONFIRA O BOLETIM SEMANAL DA DENGUE!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura de Araraquara divulga boletim da dengue"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Polícia Militar prende dois homens por tráfico de drogas no Jardim Santa Marta, em Matão",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Polícia prende dois por tráfico no Jardim Santa Marta, em Matão"
   }
  ],
  "resumo": {
-  "na fila": 25,
-  "nota baixa": 44,
-  "repetida": 35,
-  "publicada": 10,
+  "na fila": 27,
+  "nota baixa": 48,
+  "repetida": 36,
+  "publicada": 12,
   "recusada pelo redator": 8,
   "sem foto": 3,
   "não abriu": 4
