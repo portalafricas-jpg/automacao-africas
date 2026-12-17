@@ -1568,13 +1568,37 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Contratação de meia-atacante pelo Palmeiras (negociação de promessa). Não é próximo jogo, resultado, final nem contratação urgente de interesse local; é bastidor de clube de fora. Não entra."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Governo de SP mobiliza ajuda para municípios do Alto Tietê afetados pelas chuvas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ajuda do governo estadual a municípios do Alto Tietê, região fora da área de Araraquara e sem efeito direto para o morador daqui; notícia nacional/estadual sem ligação com a região."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Após aumento de 65,81%, veja quanto salários dos vereadores vão custar aos cofres públicos no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Salários de vereadores de cidades do interior de SP, sem Araraquara nem região de governo; sem efeito direto. Fora da linha editorial."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Cachorra Nina está desaparecida no Santa Angelina",
+   "fonte": "E-mail",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Cachorra Nina está desaparecida no Santa Angelina"
   }
  ],
  "resumo": {
   "na fila": 39,
-  "nota baixa": 74,
+  "nota baixa": 76,
   "repetida": 45,
-  "publicada": 16,
+  "publicada": 17,
   "recusada pelo redator": 13,
   "sem foto": 4,
   "não abriu": 5
