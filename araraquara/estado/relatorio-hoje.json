@@ -2400,16 +2400,64 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Texto é artigo de opinião (coluna do Jogada10 assinada pelo colunista), além de ser análise sobre o Palmeiras e a Copa Intercontinental, sem ligação direta com Araraquara e região. Pela linha editoria"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Lotomania acumula e vai a R$ 4,7 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Dupla Sena acumula e vai a R$ 500 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Resolução da ARES-PCJ estabelece prazo para a realização de reparos pela Águas de Matão",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão: resolução da ARES-PCJ com prazo para reparos da Águas de Matão, serviço de água com efeito direto no morador da cidade da região. Entra como notícia útil."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Senado aprova o PL dos Mercados Digitais e envia texto para sanção",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Projeto de lei federal (Senado), sem efeito direto específico em Araraquara. Notícia nacional, fora da régua."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "+Milionária acumula e vai a R$ 127 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Resultado de loteria nacional (+Milionária), sem ligação com Araraquara e região. Fica fora."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Resolução da ARES-PCJ estabelece prazo para a realização de reparos pela Águas de Matão",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 130,
-  "na fila": 41,
-  "repetida": 88,
+  "nota baixa": 132,
+  "na fila": 42,
+  "repetida": 90,
   "publicada": 26,
   "sem foto": 3,
   "recusada pelo redator": 10,
   "recusada": 1,
-  "não abriu": 1
+  "não abriu": 2
  }
 }
