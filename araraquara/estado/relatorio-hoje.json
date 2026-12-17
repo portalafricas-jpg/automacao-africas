@@ -56,11 +56,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Fernando Prestes (SP), sem efeito direto relevante para Araraquara; não é notícia útil nem alerta de chuva forte. Nota baixa e sem prioridade."
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Dia de sol, com nevoeiro ao amanhecer e algumas nuvens à tarde; noite de c",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Santa Lúcia (PR), que não é cidade da região de Araraquara (Santa Lúcia do roteiro é do interior paulista, mas esta é do Paraná). Sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 5,
+  "nota baixa": 6,
   "repetida": 1
  }
 }
