@@ -21,8 +21,12 @@ def slug(t):
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
 
 
+RODAPE = re.compile(r'privacidade|cookies|site de origem|termos de uso|leia (mais|tamb[ée]m) (em|no)|publicado originalmente', re.I)
+
+
 def texto_plano(h):
     h = re.sub(r'<(figure|iframe|script|style)[\s\S]*?</\1>', ' ', h or '', flags=re.I)
+    h = re.sub(r'<p\b[^>]*>[\s\S]*?</p>', lambda m: '' if RODAPE.search(m.group(0)) else m.group(0), h, flags=re.I)
     h = re.sub(r'</(p|h\d|li|blockquote)>', '\n', h, flags=re.I)
     return html.unescape(re.sub(r'<[^>]+>', ' ', h))
 
