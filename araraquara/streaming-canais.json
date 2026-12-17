@@ -1,5 +1,5 @@
 {
-  "_sobre": "Canais oficiais do Brasil de streamings e distribuidoras (aprovado por Washington em 17/12/2026). Para cada marca, os @ candidatos; a conferência (ferramentas/streaming_canais.py) acha o canal oficial e grava o id. Só entra canal confirmado.",
+  "_sobre": "Canais oficiais do Brasil de streamings e distribuidoras (aprovado por Washington em 17/12/2026). Para cada marca, os @ candidatos; a conferência (ferramentas/streaming_canais.py) acha o canal oficial e grava o id. Só entra canal confirmado. Conferência feita em 17/12/2026: campo 'oficial' = canais confirmados (país BR, perfil da marca).",
   "canais": [
     {
       "marca": "Netflix Brasil",
@@ -25,6 +25,9 @@
           "inscritos": 1,
           "videos": 0
         }
+      ],
+      "oficial": [
+        "UCc1l5mTmAv2GC_PXrBpqyKQ"
       ]
     },
     {
@@ -44,6 +47,9 @@
           "inscritos": 870000,
           "videos": 438
         }
+      ],
+      "oficial": [
+        "UCApaSzvP6jM9rfs8UbcqD1g"
       ]
     },
     {
@@ -63,6 +69,9 @@
           "inscritos": 7410000,
           "videos": 5214
         }
+      ],
+      "oficial": [
+        "UCuNjvqjTzw9LcD9PVpTVWRA"
       ]
     },
     {
@@ -99,6 +108,10 @@
           "inscritos": 565000,
           "videos": 2435
         }
+      ],
+      "oficial": [
+        "UCR7ZwQz60rW9dK59Dirdc8w",
+        "UCX2M7xn-jMmq4KfX25TCTCA"
       ]
     },
     {
@@ -117,6 +130,9 @@
           "inscritos": 2240000,
           "videos": 4412
         }
+      ],
+      "oficial": [
+        "UCDiJeuOsv766JDMAlpbSMHg"
       ]
     },
     {
@@ -136,6 +152,9 @@
           "inscritos": 796000,
           "videos": 3356
         }
+      ],
+      "oficial": [
+        "UCAnCxJ1Weh2pUAKJW0bro0Q"
       ]
     },
     {
@@ -155,7 +174,9 @@
           "inscritos": 2530000,
           "videos": 4483
         }
-      ]
+      ],
+      "oficial": [],
+      "pendente": "canal oficial do Brasil não encontrado na conferência de 17/12/2026"
     },
     {
       "marca": "Warner Bros. Pictures Brasil",
@@ -174,6 +195,9 @@
           "inscritos": 2400000,
           "videos": 3353
         }
+      ],
+      "oficial": [
+        "UCEOVI4AmQE01FDKNFunkV2w"
       ]
     },
     {
@@ -193,7 +217,9 @@
           "inscritos": 2090,
           "videos": 63
         }
-      ]
+      ],
+      "oficial": [],
+      "pendente": "canal oficial do Brasil não encontrado na conferência de 17/12/2026"
     },
     {
       "marca": "Sony Pictures Brasil",
@@ -212,6 +238,9 @@
           "inscritos": 1080000,
           "videos": 2158
         }
+      ],
+      "oficial": [
+        "UC9NXpIA01HVRhYgcEbs80Nw"
       ]
     },
     {
@@ -238,6 +267,9 @@
           "inscritos": 2990,
           "videos": 57
         }
+      ],
+      "oficial": [
+        "UCJmCTfaqgP5AWqfQCF21fPg"
       ]
     },
     {
@@ -257,6 +289,9 @@
           "inscritos": 67500,
           "videos": 1086
         }
+      ],
+      "oficial": [
+        "UCSTx0Mxios9SL45btnJhSsQ"
       ]
     }
   ]
