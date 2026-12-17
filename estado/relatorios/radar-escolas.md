@@ -1,31 +1,33 @@
-# Radar das escolas de samba — 16/12/2026 14:26
+# Radar das escolas de samba — 17/12/2026 10:33
 
 Só leitura (consulta gratuita da Meta). Nada foi baixado, publicado ou enviado.
 
 - Escolas lidas: 31 de 31
-- Posts novos: 32
-- Bons para pauta: 21
+- Posts novos: 48
+- Bons para pauta: 23
 
 ## Bons para pauta
 
-- **Acadêmicos do Grande Rio** (foto, 6314 curtidas, rainha): Vendas abertas! O Baile da Rainha vai agitar a quadra da Grande Rio. A coirmã beijafloroficial é uma das convidadas dessa noite histórica! N — https://www.instagram.com/p/DhAktC8xDmP/
-- **Acadêmicos do Grande Rio** (foto, 4739 curtidas, rainha): Vendas abertas! O Baile da Rainha vai agitar a quadra da Grande Rio. A coirmã unidosdoviradouro é uma das convidadas dessa noite histórica!  — https://www.instagram.com/p/DhAn0N3RO5r/
-- **Acadêmicos do Grande Rio** (vídeo, 4089 curtidas, ensaio, barracão, comunidade): A passista sambou, a baiana girou, a porta-bandeira bailou e a comunidade deu um show! Só nota 🔟! E vocês sabem, o adm quer geral de kenner  — https://www.instagram.com/reel/DhAr_FZRUcK/
-- **Estação Primeira de Mangueira** (carrossel, 2090 curtidas, ensaio): Meu povo é trovoada! ⚡️🌪️ Na Visconde de Niterói, o samba passa de ala em ala, ganha o corpo de quem dança e cresce na voz de quem canta. É  — https://www.instagram.com/p/DhAzCeRkQuY/
-- **Unidos de Vila Isabel** (foto, 1594 curtidas, ensaio): Hoje é o nosso último ensaio e vamos fechar 2026 com um verdadeiro show de canto e evolução! ⚠️ Atenção ao horário: Concentra 20h! A rua fec — https://www.instagram.com/p/DhAolYtRoc0/
-- **Estação Primeira de Mangueira** (foto, 1001 curtidas, ensaio, comunidade): Atenção, comunidade! 💚💖 Nesta quinta-feira (17/12), tem ensaio de canto das Alas do 2º Setor, a partir das 20h, na nossa quadra. É dia de fo — https://www.instagram.com/p/DhA2Zy8x0LZ/
-- **Unidos do Viradouro** (vídeo, 767 curtidas, comunidade): Para fechar o nosso Natal Encantado em grande estilo, renanoliveira fez um supershow para a nossa comunidade. Que noite especial! 🎥 mariia_m — https://www.instagram.com/reel/Dg_6FMeRg6V/
-- **Portela** (foto, 692 curtidas, ensaio, comunidade): É HOJEEEE, MINHA COMUNIDADE!!! 🦅 Hoje é dia de renovar as energias e cantar ainda mais forte pelo nosso Mestre Monarco! Nosso ensaio de cant — https://www.instagram.com/p/DhAmpQxx2mY/
-- **Acadêmicos do Grande Rio** (carrossel, 647 curtidas, ensaio): O penúltimo ensaio de quadra de 2026! Já tem gente ansiosa pro Carnaval por aí?! 😍 📸 ep_ewerton — https://www.instagram.com/p/DhAqpZmGHuQ/
-- **Acadêmicos do Grande Rio** (vídeo, 614 curtidas, bateria, rainha): A bateria já está no ritmo! E você?! Já garantiu seu ingresso? O Baile da Rainha vai agitar a quadra da Grande Rio. As coirmãs beijaflorofic — https://www.instagram.com/reel/DhBCIHzxpBC/
-- **Mancha Verde** (foto, 418 curtidas, ensaio): DOMINGO É DIA DE ENSAIO DE RUA! 💚 E após o ensaio, teremos nossa Confraternização de Fim de Ano! Traga um prato doce ou salgado e venha cele — https://www.instagram.com/p/Dg-JDn9zUVJ/
-- **Imperatriz Leopoldinense** (vídeo, 289 curtidas, rainha): Quem tá com saudade do que vivemos no último domingo na Euclides?! Foi lindo né, Rainha iza ?! Nos vemos dia 20 ;) 📸 wagnerrodriguesrj — https://www.instagram.com/reel/DhBHtTXv-6L/
-- **Acadêmicos do Tatuapé** (foto, 214 curtidas, ensaio): Quinta é dia de Ensaio Geral!💙 📅 17/12, às 20h 🎟️ Entrada: R$ 10,00 💳 Sócios com a Carteirinha 2027 têm entrada gratuita. Congo Kinshasa: o  — https://www.instagram.com/p/DhAbs0xnP9y/
-- **Unidos de Vila Maria** (carrossel, 211 curtidas, ensaio, comunidade): É na rua que nossa escola também mostra sua alegria!💚💙🤍 Confira algumas fotos do no Ensaio de Rua, na Praça da Alegria, realizado no último  — https://www.instagram.com/p/DhAjlYcFc6C/
-- **União de Maricá** (vídeo, 103 curtidas, comunidade): ❤️💛 Nossa cultura, nossa identidade! A União de Maricá apresenta seu Departamento Cultural, responsável por pesquisar, preservar e valorizar — https://www.instagram.com/reel/DhAv_Dwtfoy/
-- **Colorado do Brás** (foto, 59 curtidas, ensaio): NOSSO ÚLTIMO ENSAIO DO ANO CHEGOU! Depois de tantos momentos compartilhados, é hora de celebrar nossa caminhada! Afinal, uma Escola de Samba — https://www.instagram.com/p/DhA5t91toOg/
-- **X-9 Paulistana** (vídeo, 57 curtidas, ensaio, bateria): 🥁 BATERIA FAZ OS ÚLTIMOS AJUSTES PARA O ENSAIO TÉCNICO! Nossos ritmistas, sob o comando do Mestre Keel, anteciparam o ensaio de bateria e re — https://www.instagram.com/reel/DhAjd1DT1um/
-- **Estrela do Terceiro Milênio** (foto, 42 curtidas, ensaio, comunidade): ⭐🦉 DOMINGO O PARQUE DAS ÁRVORES VAI TREMER! ❤️🤍💚💙 É o nosso último ensaio do ano, e queremos ver o Grajaú inteiro cantando com a nossa Escol — https://www.instagram.com/p/DhBF1ZYTXKk/
-- **X-9 Paulistana** (carrossel, 31 curtidas, fantasia, desfile): ✨ BRILHE NAS NOSSAS ALEGORIAS EM 2027! 💚❤️🤍 O catálogo de composições dos nossos carros alegóricos já está disponível! Você ainda pode garan — https://www.instagram.com/p/DhA-8n9HRel/
-- **Unidos do Viradouro** (vídeo, 0 curtidas, comunidade): Uma noite repleta de magia, encanto e muito amor! ❤️🎅🏼 O espírito natalino tomou conta da nossa quadra, em mais uma edição do tradicional Na — https://www.instagram.com/reel/Dg_xTCYRv_y/
-- **Mocidade Alegre** (foto, 0 curtidas, ensaio): Sexta-feira tem o *último* ensaio de rua de 2026, Morada! Vamos juntos com muita energia e determinação 👊🏻👊🏽👊🏾 Concentração as 20h na Rua Ma — https://www.instagram.com/p/DhAvU-ZBh5J/
+- **Unidos do Viradouro** (carrossel, 4333 curtidas, ensaio, comunidade): Time Viradouro e nossa comunidade na mesma sintonia, vibrando em alegria e motivação rumo ao Carnaval 2027! Um grande ensaio, fechando um gr — https://www.instagram.com/p/DhB6g_QmDhi/
+- **Portela** (carrossel, 2305 curtidas, bateria): TABAJARA DO SAMBA 2027! Bateria nota 10!🦅 Fotos: yrgusmao — https://www.instagram.com/p/DhBylSCkT5N/
+- **Paraíso do Tuiuti** (foto, 1923 curtidas, barracão, desfile): 💙💛 Quer desfilar nos carros alegóricos do Tuiuti no Carnaval 2027? Nesta quinta-feira (17), teremos uma audição para formar nossa composição — https://www.instagram.com/p/DhBsUzwhmvj/
+- **Unidos de Vila Isabel** (vídeo, 1730 curtidas, ensaio, comunidade): Vem dar um voo pela 28 e conferir um pouquinho de como foi nosso último ensaio do ano! Que show, minha comunidade! 🤍🩵⭐️ Equipe de Comunicaçã — https://www.instagram.com/reel/DhDDQSfsJ5b/
+- **Imperatriz Leopoldinense** (foto, 1556 curtidas, ensaio): Domingo é nosso ÚLTIMO ENSAIO DO ANO e a gente quer ver RAMOS TREMER daquele jeito que só vocês sabem fazer! Bora com tudo meu povo?! Bota n — https://www.instagram.com/p/DhBkwkpv2f0/
+- **Mocidade Independente de Padre Miguel** (foto, 1396 curtidas, ensaio): Independentes, em virtude da forte chuva e por recomendação dos órgãos da cidade, o ensaio de canto de hoje está cancelado. A segurança dos  — https://www.instagram.com/p/DhBYbwzuDw_/
+- **Unidos da Tijuca** (vídeo, 1332 curtidas, ensaio, carnavalesco): Santo Antônio, o santo sem cabeça, o santo descabeçado, o santo inacabado! Nas veredas do sertão, uma história inusitada que ganhou as págin — https://www.instagram.com/reel/DhBIm2ZBs_Q/
+- **Acadêmicos do Grande Rio** (foto, 1226 curtidas, rainha): O Baile da Rainha vai agitar a quadra da Grande Rio. Um super evento com as convidadas Beija-Flor e Viradouro, e o paredão da Furacão 2000.  — https://www.instagram.com/p/DhDFK-VxwaI/
+- **Portela** (vídeo, 1058 curtidas, ensaio, comunidade): E, para fechar nosso ensaio com ainda mais alegria, teve presente de Natal da Majestade para toda a Comunidade! 🦅🎁🎄🤩 Esperamos que tenham go — https://www.instagram.com/reel/DhCIYh9x-Wq/
+- **Unidos da Tijuca** (carrossel, 704 curtidas, desfile): Estou presente no sorriso de quem me veste, no samba que embala as manhãs de quem vai trabalhar, nas mãos de quem ganha o pão me dando forma — https://www.instagram.com/p/DhB2quWm4zT/
+- **Acadêmicos do Tatuapé** (vídeo, 582 curtidas, bateria): POV: você dentro da Bateria Qualidade Especial! 💙🤍🥁 É assim que a introdução e as bossas da Acadêmicos do Tatuapé soam por aqui… Surdo no pe — https://www.instagram.com/reel/DhBoLNRlImZ/
+- **Unidos de Vila Isabel** (carrossel, 252 curtidas, comunidade): Reconhecendo o protagonismo do movimento quilombola na defesa do direito à terra — eixo central do romance “Torto Arado” —, a Unidos de Vila — https://www.instagram.com/p/DhBO-18ETNj/
+- **Dragões da Real** (foto, 190 curtidas, ensaio, comunidade): Comunidade de gente feliz: juntos por quem mais precisa! As fortes chuvas deixaram famílias atingidas pelos alagamentos na cidade, e nós vam — https://www.instagram.com/p/DhBIxeOIyZI/
+- **Pérola Negra** (carrossel, 145 curtidas, ensaio): ATENÇÃO PÉROLA NEGRA! ❤️💙 Nosso ensaio de rua está chegando! Para que todos possam aproveitar esse momento da melhor forma, preparamos algum — https://www.instagram.com/p/DhBcmDPHnN9/
+- **Unidos do Porto da Pedra** (foto, 121 curtidas, comunidade): ATENÇÃO, COMUNIDADE DO TIGRE! 🚨 O nosso Grupo Cênico está com inscrições abertas e gratuitas! Os interessados devem realizar a inscrição pre — https://www.instagram.com/p/DhBWP4iRCgM/
+- **X-9 Paulistana** (carrossel, 82 curtidas, ensaio, desfile): ENSAIO TÉCNICO NO ANHEMBI 💚❤️🤍 Sábado é dia de Xisnovear! Então, fiquem atentos às informações e orientações para garantirmos uma concentraç — https://www.instagram.com/p/DhBkoqYHY3r/
+- **Estrela do Terceiro Milênio** (carrossel, 54 curtidas, comunidade): 🎤🦉 Vozes que carregam nossa história, levantam a comunidade e fazem o samba ecoar pelo Grajaú! ❤️🤍💚💙 MILÊNIO É PRA QUEM ACREDITA! ⭐️🦉 — https://www.instagram.com/p/DhBiv4Bmq-S/
+- **Unidos da Tijuca** (foto, 45 curtidas, desfile): VEM FAZER PARTE DA NOSSA ROMARIA! Hoje, ÚLTIMA CHAMADA para inscrições da ala coreografada da Unidos da Tijuca! Uma oportunidade de expressa — https://www.instagram.com/p/DhDPHSLmxuF/
+- **Unidos de Vila Maria** (foto, 44 curtidas, ensaio): A Liga-SP (ligacarnavalsp) está de portas abertas para receber a doação de alimentos, roupas, água e materiais de limpeza para ajudarmos as  — https://www.instagram.com/p/DhB9jtCt2DE/
+- **Unidos de Vila Maria** (foto, 36 curtidas, comunidade): Acreditamos que a educação é uma das ferramentas mais poderosas de transformação social. É por meio dela que ampliamos horizontes, criamos o — https://www.instagram.com/p/DhBa_gCBRhO/
+- **Unidos de Vila Maria** (foto, 33 curtidas, comunidade): O samba e a gastronomia têm algo muito especial em comum: ambos carregam histórias, preservam tradições, despertam memórias e aproximam pess — https://www.instagram.com/p/DhBbRgThARu/
+- **Unidos do Viradouro** (carrossel, 0 curtidas, comunidade): Registros do nosso Natal Encantado que, mais uma vez, nos proporcionou muitas alegrias, sorrisos e memórias que ficarão guardadas em nossos  — https://www.instagram.com/p/DhBsYKYGBXl/
+- **Tom Maior** (carrossel, 0 curtidas, samba-enredo): 🎶 Nosso samba já tá na ponta da língua? Arraste para o lado, complete o verso e teste seus conhecimentos sobre o nosso samba-enredo para o # — https://www.instagram.com/p/DhBLmBEIDmr/
