@@ -1520,13 +1520,29 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a matéria trata do adversário do Santos na pré-Libertadores, time chileno de Viña del Mar, sem ligação com Araraquara e região. Pela régua editorial é notícia de esporte de outro estado/país"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Natal Encantado 2026 ilumina Itápolis e celebra a chegada do Papai Noel 17 Dezembro 2026 Saiba mais",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Notícia da Prefeitura de Itápolis (região) sobre o Natal Encantado 2026, que é agenda de evento de fim de ano. A régua de agenda cultural dá nota 7 para eventos gratuitos com data, horário e l"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Natal Encantado 2026 ilumina Itápolis e celebra a chegada do Papai Noel 17 Dezembro 2026 Saiba mais",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Natal Encantado 2026 ilumina Itápolis; veja a programação"
   }
  ],
  "resumo": {
-  "na fila": 38,
+  "na fila": 39,
   "nota baixa": 71,
   "repetida": 44,
-  "publicada": 15,
+  "publicada": 16,
   "recusada pelo redator": 13,
   "sem foto": 4,
   "não abriu": 5
