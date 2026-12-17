@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T18:29+00:00",
+ "atualizado": "2026-12-17T21:10+00:00",
  "dias_no_topo": 3,
  "trailers": [
   {
@@ -9,6 +9,7 @@
    "tipo": "distribuidora",
    "publicado": "2026-12-17T17:00:38Z",
    "canal": "UC9NXpIA01HVRhYgcEbs80Nw",
+   "nome": "Jumanji: Mundo Real",
    "topo_ate": "2026-12-20T17:00:38+00:00"
   },
   {
@@ -18,6 +19,7 @@
    "tipo": "distribuidora",
    "publicado": "2026-12-17T14:30:59Z",
    "canal": "UCJmCTfaqgP5AWqfQCF21fPg",
+   "nome": "Amigos em Fuga",
    "topo_ate": "2026-12-20T14:30:59+00:00"
   },
   {
@@ -27,6 +29,7 @@
    "tipo": "distribuidora",
    "publicado": "2026-12-16T18:22:12Z",
    "canal": "UCSTx0Mxios9SL45btnJhSsQ",
+   "nome": "RIVER - MORTE SEM ROSTO",
    "topo_ate": "2026-12-19T18:22:12+00:00"
   },
   {
@@ -36,6 +39,7 @@
    "tipo": "streaming",
    "publicado": "2026-12-16T16:01:12Z",
    "canal": "UCAnCxJ1Weh2pUAKJW0bro0Q",
+   "nome": "Thiago aventura-se em Frisco",
    "topo_ate": "2026-12-19T16:01:12+00:00"
   },
   {
@@ -45,6 +49,7 @@
    "tipo": "distribuidora",
    "publicado": "2026-12-16T14:50:47Z",
    "canal": "UCJmCTfaqgP5AWqfQCF21fPg",
+   "nome": "Karōshi: Código de Honra",
    "topo_ate": "2026-12-19T14:50:47+00:00"
   },
   {
@@ -54,6 +59,7 @@
    "tipo": "streaming",
    "publicado": "2026-12-16T13:30:00Z",
    "canal": "UCc1l5mTmAv2GC_PXrBpqyKQ",
+   "nome": "Enfim Sós",
    "topo_ate": "2026-12-19T13:30:00+00:00"
   },
   {
@@ -63,6 +69,7 @@
    "tipo": "streaming",
    "publicado": "2026-12-16T13:00:29Z",
    "canal": "UCAnCxJ1Weh2pUAKJW0bro0Q",
+   "nome": "Yellowjackets",
    "topo_ate": "2026-12-19T13:00:29+00:00"
   },
   {
@@ -72,16 +79,8 @@
    "tipo": "streaming",
    "publicado": "2026-12-15T16:04:06Z",
    "canal": "UCAnCxJ1Weh2pUAKJW0bro0Q",
+   "nome": "Mayor Of Kingstown",
    "topo_ate": "2026-12-18T16:04:06+00:00"
-  },
-  {
-   "id": "qJPC58lWNSE",
-   "titulo": "O Espírito do Hóquei | Trailer oficial | Netflix",
-   "marca": "Netflix Brasil",
-   "tipo": "streaming",
-   "publicado": "2026-12-15T16:00:00Z",
-   "canal": "UCc1l5mTmAv2GC_PXrBpqyKQ",
-   "topo_ate": "2026-12-18T16:00:00+00:00"
   },
   {
    "id": "XxcFJpoO8ao",
@@ -90,6 +89,7 @@
    "tipo": "distribuidora",
    "publicado": "2026-12-15T14:39:47Z",
    "canal": "UC9NXpIA01HVRhYgcEbs80Nw",
+   "nome": "Nárnia: O Sobrinho do Mago",
    "topo_ate": "2026-12-18T14:39:47+00:00"
   },
   {
@@ -99,6 +99,7 @@
    "tipo": "distribuidora",
    "publicado": "2026-12-15T13:02:00Z",
    "canal": "UCEOVI4AmQE01FDKNFunkV2w",
+   "nome": "Duna: Parte Três",
    "topo_ate": "2026-12-18T13:02:00+00:00"
   },
   {
@@ -108,6 +109,7 @@
    "tipo": "distribuidora",
    "publicado": "2026-12-14T17:00:33Z",
    "canal": "UCEOVI4AmQE01FDKNFunkV2w",
+   "nome": "O Senhor dos Anéis: A Caçada por Gollum",
    "topo_ate": "2026-12-17T17:00:33+00:00"
   },
   {
@@ -117,6 +119,7 @@
    "tipo": "streaming",
    "publicado": "2026-12-10T16:01:42Z",
    "canal": "UCR7ZwQz60rW9dK59Dirdc8w",
+   "nome": "O Cavaleiro dos Sete Reinos - Temporada 2",
    "topo_ate": "2026-12-13T16:01:42+00:00"
   },
   {
@@ -126,6 +129,7 @@
    "tipo": "streaming",
    "publicado": "2026-12-08T16:02:20Z",
    "canal": "UCR7ZwQz60rW9dK59Dirdc8w",
+   "nome": "Harry Potter e a Pedra Filosofal",
    "topo_ate": "2026-12-11T16:02:20+00:00"
   },
   {
@@ -135,6 +139,7 @@
    "tipo": "streaming",
    "publicado": "2026-12-04T18:00:11Z",
    "canal": "UCR7ZwQz60rW9dK59Dirdc8w",
+   "nome": "Da Magia à Sedução: Feitiço de Amor",
    "topo_ate": "2026-12-07T18:00:11+00:00"
   },
   {
@@ -144,6 +149,7 @@
    "tipo": "streaming",
    "publicado": "2026-11-02T17:13:22Z",
    "canal": "UCApaSzvP6jM9rfs8UbcqD1g",
+   "nome": "Percy Jackson e os Olimpianos",
    "topo_ate": "2026-11-05T17:13:22+00:00"
   }
  ]
