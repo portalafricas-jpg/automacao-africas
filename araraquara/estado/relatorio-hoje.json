@@ -920,15 +920,79 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Brotas promove Natal Radical com atividades de aventura gratuitas",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda gratuita em Brotas (cidade da região de Araraquara? Brotas não está na lista de 18 cidades; é cidade vizinha fora da lista) - Natal Radical com atividades gratuitas é programação útil, "
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Prefeitura de Taiaçu (SP) abre concurso com 25 vagas e cadastro reserva",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Abertura de concurso da Prefeitura de Taiaçu com 25 vagas e cadastro reserva: abertura de inscrições com vagas úteis para o morador da região; Taiaçu fica fora da região de governo de Araraqua"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Sem chances no Real Madrid, Endrick é cogitado no Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras (um dos quatro grandes): notícia de contratação/cogitação de jogador, sem data de jogo; pela régua, contratação entra com nota 6, mas aqui é especulação de mercado sem confirmação, e"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Sem chances no Real Madrid, Endrick é cogitado no Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto é sobre especulação de mercado do Palmeiras (clube de São Paulo, fora do foco local) e a notícia não tem ligação com Araraquara e região. Pela régua editorial, esporte dos quatro gra"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Edinho Silva: investimentos e obras marcam 2026 em Araraquara",
+   "fonte": "E-mail",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Edinho Silva: investimentos e obras marcam 2026 em Araraquara"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Barracão de recicláveis pega fogo com cachorros presos em Matão",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Brotas promove Natal Radical com atividades de aventura gratuitas",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:35",
+   "titulo": "O vôlei de Trabiju segue conquistando espaço e enchendo nossa cidade de orgulho",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "na fila": 22,
+  "na fila": 25,
   "nota baixa": 40,
   "repetida": 34,
-  "publicada": 8,
-  "recusada pelo redator": 7,
+  "publicada": 9,
+  "recusada pelo redator": 8,
   "sem foto": 3,
-  "não abriu": 1
+  "não abriu": 4
  }
 }
