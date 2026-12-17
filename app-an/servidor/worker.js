@@ -163,10 +163,10 @@ async function moviecomAoVivo() {
 async function filmesDoDia(env, conferidos) {
   const hoje = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
   if (env.ARQ) { try { const g = JSON.parse((await env.ARQ.get('moviecom')) || 'null'); if (g && g.dia === hoje && Date.now() - g.quando < 6 * 3600000 && g.filmes.length) return g; } catch (e) {} }
-  let filmes = [];
-  try { filmes = await moviecomAoVivo(); } catch (e) {}
+  let filmes = []; let erro = '';
+  try { filmes = await moviecomAoVivo(); } catch (e) { erro = String(e && e.message || e); }
   const base = (conferidos && conferidos.filmes) || [];
-  if (!filmes.length) return { fonte: 'lista conferida', filmes: base, dia: hoje };
+  if (!filmes.length) return { fonte: 'lista conferida', filmes: base, dia: hoje, erro };
   filmes.forEach((f) => { const b = base.find((x) => x.id === f.id) || {}; f.trailer = f.trailer || b.trailer || ''; f.texto = f.texto || b.texto || ''; f.classificacao = f.classificacao || b.classificacao || ''; });
   const g = { fonte: 'Moviecom Shopping Jaraguá (site do cinema)', filmes, dia: hoje, quando: Date.now() };
   if (env.ARQ) await env.ARQ.put('moviecom', JSON.stringify(g));
