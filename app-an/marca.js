@@ -10,8 +10,8 @@ export const MARCA = {
   fotosAbertura: { boasVindas: require('./assets/abertura/boas-vindas.jpg'), onibus: require('./assets/abertura/onibus.jpg'), urgente: require('./assets/abertura/urgente.jpg'), avisos: require('./assets/abertura/avisos.jpg'), aoVivo: require('./assets/abertura/ferroviaria.jpg'), agenda: require('./assets/abertura/agenda.jpg') },
   // Passos extras da abertura (só nesta roupa), antes do "Monte sua Home".
   passosExtras: [
-    { cartao: 'aoVivo', foto: 'aoVivo', selo: 'EXCLUSIVO', time: 'Ferroviária', narrador: 'Diego Souza', titulo: 'Jogos da Ferroviária ao vivo',
-      texto: 'Com a **narração de Diego Souza**, de dentro do estádio.',
+    { cartao: 'aoVivo', foto: 'aoVivo', selo: 'EXCLUSIVO', time: 'Ferroviária', narrador: 'Equipe De Bate e Pronto', titulo: 'Jogos da Ferroviária ao vivo',
+      texto: 'Com a **equipe De Bate e Pronto**, de dentro do estádio.',
       vantagens: ['Transmissão **ao vivo** dentro do app', 'Jogos completos para **rever quando quiser**', 'Todas as notícias da **Locomotiva**'] },
     { cartao: 'agenda', foto: 'agenda', selo: 'AGENDA CULTURAL', titulo: 'O que fazer em Araraquara',
       texto: '**Shows**, **teatro**, **cinema** e **feiras**. Muita coisa **de graça**.',

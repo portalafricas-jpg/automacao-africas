@@ -134,7 +134,7 @@ export default function App() {
   else if (tela.nome === 'categoria') conteudo = <Categoria ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'filme') conteudo = <PaginaVideo ctx={ctx} titulo="Filme" id={tela.f.trailer} nome={tela.f.nome} texto={tela.f.texto} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, f }))} rota="filme" />;
-  else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão com narração de ${MARCA.passosExtras?.[0]?.narrador || ''}, no canal ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, j }))} rota="jogo" />;
+  else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, j }))} rota="jogo" />;
   else if (tela.nome === 'politico') conteudo = <PaginaPolitico ctx={ctx} p={tela.p} />;
   else if (tela.nome === 'favoritos') conteudo = <Favoritos ctx={ctx} />;
   else conteudo = <Inicio ctx={ctx} />;
@@ -688,7 +688,7 @@ const FilmesDaSemana = ({ ctx }) => (
   <CarrosselCapas ctx={ctx} icone="film-outline" titulo="Filmes da semana" itens={ctx.filmes.map((f, i) => ({ id: f.trailer, nome: f.nome, selo: i === 0 ? 'ESTREIA' : '', abrir: () => ctx.ir({ nome: 'filme', f }) }))} />
 );
 const JogosAoVivo = ({ ctx }) => (
-  <CarrosselCapas ctx={ctx} escuro icone="radio-outline" titulo={`Jogos com ${MARCA.passosExtras?.[0]?.narrador || 'narração'}`} itens={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, abrir: () => ctx.ir({ nome: 'jogo', j }) }))} />
+  <CarrosselCapas ctx={ctx} escuro icone="radio-outline" titulo={`Jogos ao vivo · ${MARCA.canalJogos}`} itens={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, abrir: () => ctx.ir({ nome: 'jogo', j }) }))} />
 );
 
 // Página de vídeo dentro do app (filme ou jogo): player, título, texto e os outros da lista.
