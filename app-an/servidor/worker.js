@@ -307,12 +307,13 @@ export default {
       lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', peso: peso(n), chave: slug(n.titulo), audio: audios.has(slug(n.titulo)) ? '/api/audio/' + slug(n.titulo) : '' }));
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       try { filmes = await filmesDoDia(env, filmes); } catch (e) {}
+      let trailers = []; try { trailers = ((await (await env.ASSETS.fetch(new Request(url.origin + '/trailers.json'))).json()).trailers) || []; } catch (e) {}
       let partidas = []; try { partidas = await jogos(); } catch (e) {}
       let camara = []; try { camara = await canal(CANAL_CAMARA); } catch (e) {}
       let insta = []; try { insta = await instagram(env); } catch (e) {}
       const videos = videosDasMaterias(lista.slice(0, 40));
       if (extra.video && extra.video.id && !videos.some((v) => v.id === extra.video.id)) videos.unshift({ id: extra.video.id, titulo: extra.video.titulo });
-      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, videos, instagram: insta, podcast: extra.podcast || [], filmes, jogos: partidas, camara, tempo: clima,
+      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, videos, instagram: insta, podcast: extra.podcast || [], filmes, trailers, jogos: partidas, camara, tempo: clima,
         onibus: extra.onibus || { linhas: [], avisos: [] }, atualizado: new Date().toISOString(), erro }), {
         headers: { ...cors, 'Cache-Control': 'public, max-age=120' } });
       if (!erro) ctx.waitUntil(cache.put(chave, res.clone()));

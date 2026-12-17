@@ -176,7 +176,7 @@ export default function App() {
   async function carregar() {
     try {
       const d = await (await fetch(`${Platform.OS === 'web' ? '/api' : MARCA.api}/home`)).json();
-      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria, n.titulo) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], jogos: d.jogos || [], camara: d.camara || [] });
+      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria, n.titulo) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], trailers: d.trailers || [], jogos: d.jogos || [], camara: d.camara || [] });
       setErro('');
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }
@@ -226,6 +226,7 @@ export default function App() {
     else if (tl.nome === 'categoria') return <Categoria ctx={ctx} id={tl.id} />;
     else if (tl.nome === 'videos') return <Videos ctx={ctx} id={tl.id} />;
     else if (tl.nome === 'filme') return <PaginaVideo ctx={ctx} titulo="Filme" id={tl.f.trailer} nome={tl.f.nome} texto={tl.f.texto} filme={tl.f} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
+    else if (tl.nome === 'trailer') return <PaginaVideo ctx={ctx} titulo="Trailers e estreias" id={tl.v.id} nome={tl.v.titulo} texto={`Trailer oficial do canal ${tl.v.marca} no YouTube.`} lista={(ctx.trailers || []).map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'trailer', v } }))} />;
     else if (tl.nome === 'jogo') return <PaginaVideo ctx={ctx} titulo="Jogo" id={tl.j.id} nome={tl.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, dest: { nome: 'jogo', j } }))} />;
     else if (tl.nome === 'camara') return <PaginaVideo ctx={ctx} titulo="TV Câmara" id={tl.v.id} nome={tl.v.titulo} texto="Sessões e vídeos da TV Câmara de Araraquara." lista={ctx.camara.map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'camara', v } }))} />;
     else if (tl.nome === 'politico') return <PaginaPolitico ctx={ctx} p={tl.p} />;
@@ -832,6 +833,7 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
       <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} mais={() => ctx.ocultar(c.id)} />
       {c.id === 'politica' && <FileiraPoliticos ctx={ctx} />}
       {c.id === 'cultura' && sobeAgenda && <AgendaCultural ctx={ctx} topo />}
+      {c.id === 'cultura' && trailerNoTopo(ctx) && <TrailersStreaming ctx={ctx} />}
       {c.id === 'cultura' && sobeFilmes && <FilmesDaSemana ctx={ctx} topo />}
       {c.id === 'cultura' && (sobeAgenda || sobeFilmes) && <View style={{ height: 14 }} />}
       <CartaoGrande ctx={ctx} n={itens[0]} />
@@ -853,6 +855,7 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
       )}
       {c.id === 'cultura' && !sobeAgenda && <AgendaCultural ctx={ctx} />}
       {c.id === 'cultura' && !sobeFilmes && <FilmesDaSemana ctx={ctx} />}
+      {c.id === 'cultura' && !trailerNoTopo(ctx) && <TrailersStreaming ctx={ctx} />}
       {c.id === 'esporte' && <JogosAoVivo ctx={ctx} />}
       {c.id === 'politica' && <CarrosselCapas ctx={ctx} escuro icone="tv-outline" titulo="TV Câmara" itens={(ctx.camara || []).map((v) => ({ id: v.id, nome: v.titulo, abrir: () => ctx.ir({ nome: 'camara', v }) }))} />}
     </View>
@@ -941,6 +944,11 @@ function CarrosselCapas({ ctx, icone, titulo, itens, escuro }) {
 }
 const FilmesDaSemana = ({ ctx }) => (
   <CarrosselCapas ctx={ctx} icone="film-outline" titulo="Filmes da semana" itens={ctx.filmes.map((f, i) => ({ id: f.trailer, nome: f.nome, selo: i === 0 ? 'ESTREIA' : '', abrir: () => ctx.ir({ nome: 'filme', f }) }))} />
+);
+// Trailers e estreias dos streamings (canais oficiais do Brasil). Trailer novo sobe para o topo de Cultura por 3 dias; depois desce.
+const trailerNoTopo = (ctx) => (ctx.trailers || []).some((v) => v.topo_ate && new Date(v.topo_ate) > new Date());
+const TrailersStreaming = ({ ctx }) => (
+  <CarrosselCapas ctx={ctx} icone="tv-outline" titulo="Trailers e estreias" itens={(ctx.trailers || []).slice(0, 12).map((v) => ({ id: v.id, nome: v.titulo, selo: v.topo_ate && new Date(v.topo_ate) > new Date() ? 'NOVO · ' + v.marca.replace(' Brasil', '').replace(' Pictures', '').toUpperCase() : v.marca.replace(' Brasil', '').replace(' Pictures', '').toUpperCase(), abrir: () => ctx.ir({ nome: 'trailer', v }) }))} />
 );
 const JogosAoVivo = ({ ctx }) => (
   <CarrosselCapas ctx={ctx} escuro icone="radio-outline" titulo={MARCA.canalJogos} itens={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, abrir: () => ctx.ir({ nome: 'jogo', j }) }))} />
