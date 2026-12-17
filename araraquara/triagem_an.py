@@ -308,6 +308,15 @@ def tratar(msg, de, assunto, contexto, links, fotos_preparadas, conferir_fotos, 
         raise RuntimeError(f"Claude não respondeu ({e})")
     if r.get("repetida"):
         return "an:repetida"
+    # 17/12/2026: remetente de cobertura fixa recusado por régua geral -> pede de novo, sem a opção de recusar
+    if (de or "").lower() in REMETENTES_COBRIR and (not r.get("relevante") or not r.get("materias")) \
+            and not re.search(r"j[aá] passou|antig|velh", r.get("motivo") or "", re.I):
+        try:
+            r = pedir_ao_claude("OBRIGATÓRIO: o editor-chefe mandou cobrir este remetente. Responda relevante=true, nota 7, "
+                                "e escreva a matéria (a regra da Câmara dos Deputados NÃO vale para ele).\n\n" + contexto, links)
+            r["nota"] = max(r.get("nota") or 0, NOTA_MINIMA)
+        except Exception as e:
+            raise RuntimeError(f"Claude não respondeu ({e})")
     if not r.get("relevante") or (r.get("nota") or 0) < NOTA_MINIMA or not r.get("materias"):
         print(f"  Araraquara News: não entra ({r.get('nota')}: {r.get('motivo', '')[:100]})")
         return "an:nao_relevante"
