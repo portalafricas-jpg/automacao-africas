@@ -18,6 +18,14 @@ if pastas:
         texto = '\n\n'.join(p for p in paras if p)
         if trailer:
             saida['filmes'].append({'nome': nome, 'trailer': trailer.group(1), 'texto': texto})
+# Lista conferida no site do Moviecom (filmes-em-cartaz.json) manda; a matéria semanal só completa o texto do filme.
+cartaz = os.path.join(AQUI, 'filmes-em-cartaz.json')
+if os.path.exists(cartaz):
+    c = json.load(open(cartaz, encoding='utf-8'))
+    textos = {f['nome'].lower().replace('–', ':').replace(' - ', ': '): f.get('texto', '') for f in saida['filmes']}
+    for f in c['filmes']:
+        f['texto'] = f.get('texto') or textos.get(f['nome'].lower(), '') or f"{f['duracao']} minutos · {f['genero']} · {'Livre' if f['classificacao'] == 'L' else 'a partir de ' + f['classificacao'] + ' anos'}."
+    saida = {'semana': c['fonte'], 'filmes': c['filmes']}
 destino = os.path.join(AQUI, '..', 'public', 'filmes.json')
 json.dump(saida, open(destino, 'w', encoding='utf-8'), ensure_ascii=False)
 print('filmes:', len(saida['filmes']), '|', saida['semana'][:80])

@@ -177,7 +177,7 @@ export default function App() {
   else if (tela.nome === 'avisos') conteudo = <Avisos ctx={ctx} />;
   else if (tela.nome === 'categoria') conteudo = <Categoria ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} id={tela.id} />;
-  else if (tela.nome === 'filme') conteudo = <PaginaVideo ctx={ctx} titulo="Filme" id={tela.f.trailer} nome={tela.f.nome} texto={tela.f.texto} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
+  else if (tela.nome === 'filme') conteudo = <PaginaVideo ctx={ctx} titulo="Filme" id={tela.f.trailer} nome={tela.f.nome} texto={tela.f.texto} filme={tela.f} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
   else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão da equipe ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, dest: { nome: 'jogo', j } }))} />;
   else if (tela.nome === 'camara') conteudo = <PaginaVideo ctx={ctx} titulo="TV Câmara" id={tela.v.id} nome={tela.v.titulo} texto="Sessões e vídeos da TV Câmara de Araraquara." lista={ctx.camara.map((v) => ({ id: v.id, nome: v.titulo, dest: { nome: 'camara', v } }))} />;
   else if (tela.nome === 'politico') conteudo = <PaginaPolitico ctx={ctx} p={tela.p} />;
@@ -884,7 +884,7 @@ const JogosAoVivo = ({ ctx }) => (
 );
 
 // Página de vídeo dentro do app (filme ou jogo): player, título, texto e os outros da lista.
-function PaginaVideo({ ctx, titulo, id, nome, texto, lista }) {
+function PaginaVideo({ ctx, titulo, id, nome, texto, lista, filme }) {
   const { t, ir } = ctx;
   return (
     <View style={{ flex: 1 }}>
@@ -892,7 +892,21 @@ function PaginaVideo({ ctx, titulo, id, nome, texto, lista }) {
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
         <Player key={id} id={id} />
         <Text style={{ color: t.texto, fontWeight: '800', fontSize: 22, lineHeight: 27, margin: 14, marginBottom: 6 }}>{nome}</Text>
+        {!!filme && <Text style={{ color: t.fraco, marginHorizontal: 14, marginBottom: 8 }}>{[filme.duracao ? `${filme.duracao} min` : '', filme.genero, filme.classificacao ? (filme.classificacao === 'L' ? 'Livre' : `${filme.classificacao} anos`) : ''].filter(Boolean).join(' · ')}</Text>}
         {!!texto && <Text style={{ color: t.texto, fontSize: 16, lineHeight: 24, marginHorizontal: 14 }}>{texto}</Text>}
+        {!!filme && !!(filme.sessoes || []).length && <View style={{ marginHorizontal: 14, marginTop: 16 }}>
+          <Text style={{ color: t.texto, fontWeight: '800', fontSize: 17, marginBottom: 8 }}>Sessões no Moviecom Jaraguá</Text>
+          {filme.sessoes.map((s, i) => (
+            <View key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 7, borderTopWidth: i ? 1 : 0, borderTopColor: t.linha, flexWrap: 'wrap' }}>
+              {!!s.tipo && <Text style={{ color: '#fff', backgroundColor: '#1F4FA3', fontWeight: '700', fontSize: 11, paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4 }}>{s.tipo}</Text>}
+              <Text style={{ color: t.fraco, width: 52 }}>{s.sala}</Text>
+              {s.horas.map((h) => <Text key={h} style={{ color: t.texto, fontWeight: '700', borderWidth: 1, borderColor: t.linha, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>{h}</Text>)}
+            </View>
+          ))}
+          {!!filme.comprar && <Pressable onPress={() => Linking.openURL(filme.comprar)} style={{ backgroundColor: COR, borderRadius: 24, paddingVertical: 13, alignItems: 'center', marginTop: 12 }}>
+            <Text style={{ color: '#fff', fontWeight: '800', fontSize: 15 }}>Comprar ingresso</Text>
+          </Pressable>}
+        </View>}
         {lista.filter((x) => x.id !== id).length > 0 && <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18, margin: 14, marginTop: 22 }}>Mais</Text>}
         {lista.filter((x) => x.id !== id).map((x) => (
           <Pressable key={x.id} onPress={() => { ctx.voltar(); ir(x.dest); }} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 10, marginBottom: 10 }}>
