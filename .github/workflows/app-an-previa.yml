@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['app-an/**', '.github/workflows/app-an-previa.yml']
+    paths: ['app-an/**', '.github/workflows/app-an-previa.yml', 'araraquara/materias/*moviecom*/**']
 concurrency: { group: app-an-previa, cancel-in-progress: true }
 jobs:
   publicar:
@@ -15,6 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm, cache-dependency-path: app-an/package-lock.json }
       - run: npm ci
+      - run: python3 servidor/montar_filmes.py
       - run: npx expo export -p web --output-dir dist
         env: { EXPO_NO_TELEMETRY: 1 }
       - name: Publicar no Cloudflare
@@ -28,4 +29,4 @@ jobs:
         run: |
           sleep 5
           curl -s -o /dev/null -w "página: %{http_code}\n" https://app-araraquara.africasplay.workers.dev/
-          curl -s https://app-araraquara.africasplay.workers.dev/api/home | python3 -c "import json,sys; d=json.load(sys.stdin); print('notícias:', len(d['noticias']), 'erro:', d.get('erro'), 'instagram:', len(d.get('instagram') or []), 'vídeos:', len(d.get('videos') or [])); print([ (n['categoria'], n['urgente'], bool(n['foto'])) for n in d['noticias'][:8]])"
+          curl -s https://app-araraquara.africasplay.workers.dev/api/home | python3 -c "import json,sys; d=json.load(sys.stdin); print('notícias:', len(d['noticias']), 'erro:', d.get('erro'), 'instagram:', len(d.get('instagram') or []), 'vídeos:', len(d.get('videos') or []), 'jogos:', len(d.get('jogos') or []), 'filmes:', len((d.get('filmes') or {}).get('filmes') or [])); print([ (n['categoria'], n['urgente'], bool(n['foto'])) for n in d['noticias'][:8]])"

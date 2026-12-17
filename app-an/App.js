@@ -13,7 +13,7 @@ const TEMAS = {
   claro: { fundo: '#F5F4F2', cartao: '#FFFFFF', texto: '#1A1A1A', fraco: '#767676', linha: '#E9E7E4', destaque: '#8A5A00', patro: '#EFEDEA', vidro: 'rgba(255,255,255,0.82)', suave: '#FDECEC', escuro: false },
   escuro: { fundo: '#121212', cartao: '#1E1E1E', texto: '#F0F0F0', fraco: '#A0A0A0', linha: '#2B2B2B', destaque: '#E8A317', patro: '#242424', vidro: 'rgba(30,30,30,0.82)', suave: '#3A1515', escuro: true },
 };
-const MAX_BLOCOS = 5;
+const MIN_BLOCOS = 4;
 const Ico = ({ n, s = 20, c }) => <Ionicons name={n} size={s} color={c} />;
 const vibrar = () => { if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {}); };
 function Entrar({ children, atraso = 0 }) {
@@ -97,7 +97,7 @@ export default function App() {
   async function carregar() {
     try {
       const d = await (await fetch(`${Platform.OS === 'web' ? '/api' : MARCA.api}/home`)).json();
-      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [] });
+      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], jogos: d.jogos || [] });
       setErro('');
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }
@@ -133,6 +133,9 @@ export default function App() {
   else if (tela.nome === 'avisos') conteudo = <Avisos ctx={ctx} />;
   else if (tela.nome === 'categoria') conteudo = <Categoria ctx={ctx} id={tela.id} />;
   else if (tela.nome === 'videos') conteudo = <Videos ctx={ctx} id={tela.id} />;
+  else if (tela.nome === 'filme') conteudo = <PaginaVideo ctx={ctx} titulo="Filme" id={tela.f.trailer} nome={tela.f.nome} texto={tela.f.texto} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, f }))} rota="filme" />;
+  else if (tela.nome === 'jogo') conteudo = <PaginaVideo ctx={ctx} titulo="Jogo" id={tela.j.id} nome={tela.j.titulo} texto={`Transmissão com narração de ${MARCA.passosExtras?.[0]?.narrador || ''}, no canal ${MARCA.canalJogos}.`} lista={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, j }))} rota="jogo" />;
+  else if (tela.nome === 'politico') conteudo = <PaginaPolitico ctx={ctx} p={tela.p} />;
   else if (tela.nome === 'favoritos') conteudo = <Favoritos ctx={ctx} />;
   else conteudo = <Inicio ctx={ctx} />;
 
@@ -320,34 +323,31 @@ function Inicio({ ctx }) {
   const [filtro, setFiltro] = useState('ultimas');
   const [puxando, setPuxando] = useState(false);
   const cats = blocos.filter((b) => MARCA.categorias.some((c) => c.id === b));
+  // (cats: assuntos escolhidos, na ordem da pessoa)
   // Manchetes: urgentes primeiro, depois as que têm foto, por último as sem foto.
   const manchetes = [...noticias.filter((n) => n.urgente), ...noticias.filter((n) => !n.urgente && n.foto), ...noticias.filter((n) => !n.urgente && !n.foto)].slice(0, 5);
   const usados = new Set(manchetes.map((n) => n.id));
   const outras = MARCA.categorias.filter((c) => !cats.includes(c.id));
   const atualizar = async () => { setPuxando(true); await ctx.carregar(); setPuxando(false); };
 
-  // Blocos da Home, na ordem que a pessoa escolheu; vídeos e Instagram entram entre as seções para quebrar o ritmo.
+  // Blocos da Home: primeiro os escolhidos, na ordem da pessoa; depois todos os outros assuntos, na ordem padrão.
+  // Cada assunto é um bloco inteiro que sobe e desce junto. Ônibus e manchetes só aparecem se escolhidos.
+  const ordem = [...blocos.filter((b) => b !== 'manchetes'), ...outras.map((c) => c.id), ...(blocos.includes('videos') ? [] : ['videos'])];
   const pecas = [];
-  let nCat = 0; let temVideos = false;
-  const extrasDepois = (k) => {
-    if (k === 1 && !blocos.includes('videos')) { pecas.push(<FaixaVideos key="videos" ctx={ctx} />); temVideos = true; }
-    if (k === 2) pecas.push(<CarrosselInstagram key="insta" ctx={ctx} />);
-  };
-  blocos.forEach((b) => {
+  let nAssunto = 0;
+  ordem.forEach((b) => {
     if (b === 'onibus') { pecas.push(<Bento key="onibus" ctx={ctx} />); return; }
-    if (b === 'videos') { pecas.push(<FaixaVideos key="videos" ctx={ctx} />); temVideos = true; return; }
+    if (b === 'videos') { pecas.push(<FaixaVideos key="videos" ctx={ctx} />); return; }
     const c = MARCA.categorias.find((x) => x.id === b);
     if (!c) return;
-    // Se o assunto só tem matérias que já estão nas manchetes, repete-as para a seção não sumir.
     let itens = noticias.filter((n) => n.cat === b && !usados.has(n.id));
-    if (!itens.length) itens = noticias.filter((n) => n.cat === b);
+    if (itens.length < 4) itens = noticias.filter((n) => n.cat === b);
     if (!itens.length) return;
-    const formato = FORMATOS[nCat % FORMATOS.length];
-    pecas.push(<Secao key={b} ctx={ctx} c={c} itens={itens} formato={formato} />);
-    nCat += 1; extrasDepois(nCat);
+    pecas.push(<BlocoAssunto key={b} ctx={ctx} c={c} itens={itens} />);
+    nAssunto += 1;
+    if (nAssunto === 2) pecas.push(<CarrosselInstagram key="insta" ctx={ctx} />);
+    if (nAssunto === 3) pecas.push(<Patrocinio key="patro" ctx={ctx} />);
   });
-  if (nCat < 1) extrasDepois(1);
-  if (nCat < 2) extrasDepois(2);
 
   return (
     <View style={{ flex: 1 }}>
@@ -373,11 +373,6 @@ function Inicio({ ctx }) {
           <Atualizado ctx={ctx} />
           {pecas}
           <PodcastFaixa ctx={ctx} />
-          <Patrocinio ctx={ctx} />
-          {outras.map((c) => {
-            const itens = noticias.filter((n) => n.cat === c.id && !usados.has(n.id));
-            return itens.length ? <Secao key={c.id} ctx={ctx} c={c} itens={itens} formato="mini" /> : null;
-          })}
         </>}
       </ScrollView>
     </View>
@@ -572,6 +567,170 @@ function Linha({ ctx, n }) {
   );
 }
 
+
+// ---------- Bloco de assunto: cabeçalho, 1 foto grande + 3 menores, e o que é próprio do assunto ----------
+function BlocoAssunto({ ctx, c, itens }) {
+  const { ir } = ctx;
+  const ver = () => ir({ nome: 'categoria', id: c.id });
+  return (
+    <View style={{ marginTop: 24 }}>
+      <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} />
+      {c.id === 'politica' && <FileiraPoliticos ctx={ctx} />}
+      <CartaoGrande ctx={ctx} n={itens[0]} />
+      {itens.slice(1, 4).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
+      {c.id === 'cultura' && <AgendaCultural ctx={ctx} />}
+      {c.id === 'cultura' && <FilmesDaSemana ctx={ctx} />}
+      {c.id === 'esporte' && <JogosAoVivo ctx={ctx} />}
+    </View>
+  );
+}
+
+const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+const DIAS = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+// Data do evento tirada do texto da matéria ("sábado, 19 de dezembro"); a primeira data de hoje em diante.
+function dataEvento(n, hoje) {
+  const txt = `${n.resumo || ''} ${(n.html || '').replace(/<[^>]+>/g, ' ')}`.toLowerCase();
+  const re = /(\d{1,2})(?:º)? de (janeiro|fevereiro|março|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)/g;
+  let m; let melhor = null;
+  while ((m = re.exec(txt))) {
+    const mes = MESES.indexOf(m[2] === 'marco' ? 'março' : m[2]);
+    let d = new Date(hoje.getFullYear(), mes, +m[1]);
+    if (d < new Date(hoje.getFullYear(), hoje.getMonth() - 2, 1)) d = new Date(hoje.getFullYear() + 1, mes, +m[1]);
+    if (d >= hoje && (!melhor || d < melhor)) melhor = d;
+  }
+  return melhor;
+}
+const EVENTO = /show|feira|festival|teatro|espet[áa]culo|exposi|apresenta|oficina|cinema|sess[ãa]o|m[úu]sica|samba|natal|bloco|concerto|dan[çc]a|circuito|mostra/i;
+function AgendaCultural({ ctx }) {
+  const { t, noticias, ir } = ctx;
+  const agora = new Date(); const hoje = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
+  const dia = hoje.getDay();
+  const nome = dia === 5 ? 'Sextou' : dia === 6 || dia === 0 ? 'Agenda cultural: fim de semana' : 'Agenda cultural';
+  // de sexta a domingo, só a programação até domingo; nos outros dias, tudo o que vem pela frente
+  const limite = dia === 5 || dia === 6 || dia === 0 ? new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + ((7 - dia) % 7), 23, 59) : null;
+  const itens = noticias.filter((n) => n.cat === 'cultura' || (n.cat === 'regiao' && EVENTO.test(n.titulo)))
+    .map((n) => ({ n, d: dataEvento(n, hoje) })).filter((x) => x.d && (!limite || x.d <= limite))
+    .sort((a, b) => a.d - b.d).slice(0, 8);
+  if (!itens.length) return null;
+  const quando = (d) => { const dd = Math.round((d - hoje) / 86400000); return dd === 0 ? 'Hoje' : dd === 1 ? 'Amanhã' : DIAS[d.getDay()]; };
+  return (
+    <View style={{ marginTop: 14, marginHorizontal: 10, backgroundColor: t.cartao, borderRadius: 20, padding: 14 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 8 }}>
+        <Ico n="ticket-outline" s={19} c={COR} />
+        <Text style={{ flex: 1, color: t.texto, fontSize: 18, fontWeight: '800' }}>{nome}</Text>
+      </View>
+      {itens.map(({ n, d }, i) => (
+        <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, borderTopWidth: i ? 1 : 0, borderTopColor: t.linha }}>
+          <View style={{ width: 50, alignItems: 'center', backgroundColor: t.suave, borderRadius: 12, paddingVertical: 5 }}>
+            <Text style={{ color: COR, fontWeight: '800', fontSize: 11 }}>{quando(d).toUpperCase()}</Text>
+            <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18 }}>{d.getDate()}</Text>
+          </View>
+          <Text style={{ flex: 1, color: t.texto, fontWeight: '600', fontSize: 15, lineHeight: 20 }} numberOfLines={2}>{n.titulo}</Text>
+          <Ico n="chevron-forward" s={16} c={t.fraco} />
+        </Pressable>
+      ))}
+    </View>
+  );
+}
+
+// Carrossel de capas de vídeo (filmes da semana, jogos ao vivo)
+function CarrosselCapas({ ctx, icone, titulo, itens, escuro }) {
+  const { t } = ctx;
+  if (!itens.length) return null;
+  const W = 250; const H = 141;
+  const cor = escuro ? '#fff' : t.texto;
+  return (
+    <View style={{ marginTop: 16, backgroundColor: escuro ? '#161616' : 'transparent', paddingVertical: escuro ? 16 : 0 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, marginBottom: 10 }}>
+        <Ico n={icone} s={19} c={escuro ? '#fff' : COR} /><Text style={{ flex: 1, color: cor, fontSize: 18, fontWeight: '800' }}>{titulo}</Text>
+      </View>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
+        {itens.map((x, i) => (
+          <Pressable key={x.id + i} onPress={x.abrir} style={{ width: W }}>
+            <View style={{ width: W, height: H, borderRadius: 16, overflow: 'hidden', backgroundColor: '#000' }}>
+              <Image source={{ uri: `https://i.ytimg.com/vi/${x.id}/hqdefault.jpg` }} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
+              {!!x.selo && <View style={{ position: 'absolute', left: 10, top: 10, backgroundColor: COR, borderRadius: 6, paddingHorizontal: 7, paddingVertical: 2 }}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 11 }}>{x.selo}</Text></View>}
+              <View style={{ position: 'absolute', left: 10, bottom: 10, width: 34, height: 34, borderRadius: 17, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }}><Ico n="play" s={16} c="#fff" /></View>
+            </View>
+            <Text style={{ color: cor, fontWeight: '700', fontSize: 15, lineHeight: 19, marginTop: 7 }} numberOfLines={2}>{x.nome}</Text>
+          </Pressable>
+        ))}
+      </ScrollView>
+    </View>
+  );
+}
+const FilmesDaSemana = ({ ctx }) => (
+  <CarrosselCapas ctx={ctx} icone="film-outline" titulo="Filmes da semana" itens={ctx.filmes.map((f, i) => ({ id: f.trailer, nome: f.nome, selo: i === 0 ? 'ESTREIA' : '', abrir: () => ctx.ir({ nome: 'filme', f }) }))} />
+);
+const JogosAoVivo = ({ ctx }) => (
+  <CarrosselCapas ctx={ctx} escuro icone="radio-outline" titulo={`Jogos com ${MARCA.passosExtras?.[0]?.narrador || 'narração'}`} itens={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, abrir: () => ctx.ir({ nome: 'jogo', j }) }))} />
+);
+
+// Página de vídeo dentro do app (filme ou jogo): player, título, texto e os outros da lista.
+function PaginaVideo({ ctx, titulo, id, nome, texto, lista, rota }) {
+  const { t, ir } = ctx;
+  return (
+    <View style={{ flex: 1 }}>
+      <Topo titulo={titulo} esquerda={<Voltar ctx={ctx} />} />
+      <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
+        <Player key={id} id={id} />
+        <Text style={{ color: t.texto, fontWeight: '800', fontSize: 22, lineHeight: 27, margin: 14, marginBottom: 6 }}>{nome}</Text>
+        {!!texto && <Text style={{ color: t.texto, fontSize: 16, lineHeight: 24, marginHorizontal: 14 }}>{texto}</Text>}
+        {lista.filter((x) => x.id !== id).length > 0 && <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18, margin: 14, marginTop: 22 }}>Mais</Text>}
+        {lista.filter((x) => x.id !== id).map((x) => (
+          <Pressable key={x.id} onPress={() => { ctx.voltar(); ir(rota === 'filme' ? { nome: 'filme', f: x.f } : { nome: 'jogo', j: x.j }); }} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 10, marginBottom: 10 }}>
+            <Image source={{ uri: `https://i.ytimg.com/vi/${x.id}/hqdefault.jpg` }} style={{ width: 140, height: 79, borderRadius: 12 }} />
+            <Text style={{ flex: 1, color: t.texto, fontWeight: '600', lineHeight: 20 }} numberOfLines={3}>{x.nome}</Text>
+          </Pressable>
+        ))}
+      </ScrollView>
+    </View>
+  );
+}
+
+// Políticos: bolinhas com foto (ou iniciais no modelo); quem teve matéria mais recente vem primeiro.
+const materiasDe = (noticias, p) => (p.busca ? noticias.filter((n) => new RegExp(`\\b${p.busca}`, 'i').test(`${n.titulo} ${n.resumo} ${(n.html || '').replace(/<[^>]+>/g, ' ')}`)) : []);
+function FileiraPoliticos({ ctx }) {
+  const { t, noticias, ir } = ctx;
+  const lista = (MARCA.politicos || []).map((p) => { const m = materiasDe(noticias, p); return { p, m, ult: m[0] ? new Date(m[0].data).getTime() : 0 }; })
+    .sort((a, b) => b.ult - a.ult);
+  const iniciais = (s) => s.split(' ').map((x) => x[0]).slice(0, 2).join('').toUpperCase();
+  return (
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 14, paddingBottom: 12 }}>
+      {lista.map(({ p, m }, i) => (
+        <Pressable key={p.nome + i} onPress={() => !p.modelo && ir({ nome: 'politico', p })} style={{ width: 68, alignItems: 'center', opacity: p.modelo ? 0.5 : 1 }}>
+          <View style={{ width: 64, height: 64, borderRadius: 32, borderWidth: 2.5, borderColor: m.length ? COR : t.linha, padding: 3 }}>
+            {p.foto ? <Image source={p.foto} style={{ width: '100%', height: '100%', borderRadius: 30 }} />
+              : <View style={{ flex: 1, borderRadius: 30, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Text style={{ color: COR, fontWeight: '800', fontSize: 18 }}>{p.modelo ? '' : iniciais(p.nome)}</Text>{p.modelo && <Ico n="person-outline" s={24} c={COR} />}</View>}
+          </View>
+          <Text style={{ color: t.texto, fontSize: 12, fontWeight: '600', marginTop: 4 }} numberOfLines={1}>{p.curto}</Text>
+          <Text style={{ color: t.fraco, fontSize: 10 }} numberOfLines={1}>{p.cargo}</Text>
+        </Pressable>
+      ))}
+    </ScrollView>
+  );
+}
+function PaginaPolitico({ ctx, p }) {
+  const { t, noticias } = ctx;
+  const m = materiasDe(noticias, p);
+  return (
+    <View style={{ flex: 1 }}>
+      <Topo titulo={p.curto} esquerda={<Voltar ctx={ctx} />} />
+      <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
+        <View style={{ alignItems: 'center', padding: 18 }}>
+          <View style={{ width: 96, height: 96, borderRadius: 48, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
+            {p.foto ? <Image source={p.foto} style={{ width: 96, height: 96 }} /> : <Text style={{ color: COR, fontWeight: '800', fontSize: 30 }}>{p.nome.split(' ').map((x) => x[0]).slice(0, 2).join('')}</Text>}
+          </View>
+          <Text style={{ color: t.texto, fontWeight: '800', fontSize: 22, marginTop: 10 }}>{p.nome}</Text>
+          <Text style={{ color: t.fraco }}>{p.cargo} · {m.length} {m.length === 1 ? 'matéria' : 'matérias'}</Text>
+        </View>
+        {m.length ? <><CartaoGrande ctx={ctx} n={m[0]} />{m.slice(1).map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}</>
+          : <Text style={{ color: t.fraco, textAlign: 'center', margin: 20 }}>Ainda não há matérias recentes com {p.curto}.</Text>}
+      </ScrollView>
+    </View>
+  );
+}
+
 // Vídeos: os do YouTube que estão dentro das matérias + o vídeo do dia.
 function FaixaVideos({ ctx }) {
   const { t, videos, ir } = ctx;
@@ -601,7 +760,7 @@ function FaixaVideos({ ctx }) {
 function CarrosselInstagram({ ctx }) {
   const { t, instagram } = ctx;
   const ref = useRef(null); const pos = useRef(0); const pausa = useRef(0);
-  const L = 150; const G = 10;
+  const L = Math.round(Math.min(useWindowDimensions().width, 520) * 0.62); const G = 10;
   useEffect(() => {
     if (!instagram || instagram.length < 3) return;
     const id = setInterval(() => {
@@ -736,17 +895,16 @@ function MonteHome({ ctx, embutido, aoSalvar }) {
   const ordem = [...sel, ...todos.map((b) => b.id).filter((id) => !sel.includes(id))];
   const alterna = (id) => {
     if (sel.includes(id)) { setSel(sel.filter((x) => x !== id)); setAviso(''); return; }
-    if (sel.length >= MAX_BLOCOS) { setAviso(`Você já escolheu ${MAX_BLOCOS}. Desligue um para trocar.`); return; }
     setSel([...sel, id]); setAviso('');
   };
   const mover = (id, d) => { const i = sel.indexOf(id); const j = i + d; if (i < 0 || j < 0 || j >= sel.length) return; const c = [...sel]; [c[i], c[j]] = [c[j], c[i]]; setSel(c); };
-  const salvar = () => { if (!sel.length) { setAviso('Escolha pelo menos um bloco.'); return; } ctx.salvarBlocos(sel); if (aoSalvar) aoSalvar(); else ctx.voltar(); };
+  const salvar = () => { if (sel.length < MIN_BLOCOS) { setAviso(`Escolha pelo menos ${MIN_BLOCOS} assuntos.`); return; } ctx.salvarBlocos(sel); if (aoSalvar) aoSalvar(); else ctx.voltar(); };
   return (
     <View style={{ flex: 1 }}>
       {embutido ? <Text style={{ color: t.texto, fontSize: 26, fontWeight: '800', textAlign: 'center', marginTop: 4 }}>Monte sua Home</Text>
         : <Topo titulo="Monte sua Home" esquerda={<Voltar ctx={ctx} />} />}
       <ScrollView contentContainerStyle={{ padding: 12, paddingBottom: 100 }}>
-        <Text style={{ color: t.fraco, fontSize: 15, marginBottom: 12, textAlign: 'center', lineHeight: 21 }}>Escolha até {MAX_BLOCOS} assuntos para o topo da sua tela e coloque na ordem que quiser. Sem cadastro.</Text>
+        <Text style={{ color: t.fraco, fontSize: 15, marginBottom: 12, textAlign: 'center', lineHeight: 21 }}>Escolha pelo menos {MIN_BLOCOS} assuntos, quantos quiser, e coloque na ordem que preferir. Os outros aparecem depois. Sem cadastro.</Text>
         {ordem.map((id) => {
           const b = todos.find((x) => x.id === id); const on = sel.includes(id); const pos = sel.indexOf(id);
           return (
@@ -761,7 +919,7 @@ function MonteHome({ ctx, embutido, aoSalvar }) {
             </View>
           );
         })}
-        <Text style={{ color: aviso ? COR : t.fraco, textAlign: 'center', marginTop: 4 }}>{aviso || `${sel.length} de ${MAX_BLOCOS} escolhidos`}</Text>
+        <Text style={{ color: aviso ? COR : t.fraco, textAlign: 'center', marginTop: 4 }}>{aviso || `${sel.length} escolhidos · mínimo de ${MIN_BLOCOS}`}</Text>
       </ScrollView>
       <BotaoPrincipal txt={embutido ? 'Entrar no app' : 'Salvar minha Home'} onPress={salvar} estilo={{ position: 'absolute', left: 16, right: 16, bottom: 16 }} />
     </View>

@@ -51,6 +51,27 @@ async function instagram(env) {
   return (d.data || []).map((m) => ({ id: m.id, foto: m.media_type === 'VIDEO' ? m.thumbnail_url : m.media_url, video: m.media_type === 'VIDEO',
     texto: (m.caption || '').split('\n')[0].slice(0, 90), link: m.permalink, data: m.timestamp })).filter((m) => m.foto);
 }
+// Arquivo próprio do app (Cloudflare KV, grátis): o site só manda as 15 últimas; aqui guardamos as 150 mais recentes.
+async function arquivo(env, novas) {
+  if (!env.ARQ || !novas.length) return novas;
+  let arq = []; try { arq = JSON.parse((await env.ARQ.get('materias')) || '[]'); } catch (e) {}
+  const mapa = new Map(arq.map((n) => [n.id, { ...n, urgente: false }]));
+  const temNova = novas.some((n) => !mapa.has(n.id));
+  novas.forEach((n) => mapa.set(n.id, n));
+  const lista = [...mapa.values()].sort((a, b) => new Date(b.data) - new Date(a.data)).slice(0, 150);
+  if (temNova) await env.ARQ.put('materias', JSON.stringify(lista));
+  return lista;
+}
+// Jogos da Ferroviária com narração de Diego Souza: canal De Bate e Pronto no YouTube (lista pública, sem chave).
+const CANAL_JOGOS = 'UCpuzaGV69cUAJlZkodxiRcA';
+async function jogos() {
+  const r = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${CANAL_JOGOS}`, { cf: { cacheTtl: 1800 } });
+  if (!r.ok) return [];
+  const x = await r.text();
+  return x.split('<entry>').slice(1).map((e) => ({ id: (e.match(/<yt:videoId>([^<]+)/) || [])[1], titulo: limpa((e.match(/<title>([^<]+)/) || [])[1] || ''),
+    data: (e.match(/<published>([^<]+)/) || [])[1] })).filter((j) => j.id && /ferrovi/i.test(j.titulo)).slice(0, 12);
+}
+
 // Vídeos do YouTube que estão dentro das matérias do site.
 function videosDasMaterias(lista) {
   const vistos = new Set(); const out = [];
@@ -85,10 +106,13 @@ export default {
       let clima = null; try { clima = await tempo(); } catch (e) {}
       let lista = [], erro = null;
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }
+      try { lista = await arquivo(env, lista); } catch (e) {}
+      let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
+      let partidas = []; try { partidas = await jogos(); } catch (e) {}
       let insta = []; try { insta = await instagram(env); } catch (e) {}
-      const videos = videosDasMaterias(lista);
+      const videos = videosDasMaterias(lista.slice(0, 40));
       if (extra.video && extra.video.id && !videos.some((v) => v.id === extra.video.id)) videos.unshift({ id: extra.video.id, titulo: extra.video.titulo });
-      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, videos, instagram: insta, podcast: extra.podcast || [], tempo: clima,
+      res = new Response(JSON.stringify({ noticias: lista, video: extra.video || null, videos, instagram: insta, podcast: extra.podcast || [], filmes, jogos: partidas, tempo: clima,
         onibus: extra.onibus || { linhas: [], avisos: [] }, atualizado: new Date().toISOString(), erro }), {
         headers: { ...cors, 'Cache-Control': 'public, max-age=120' } });
       if (!erro) ctx.waitUntil(cache.put(chave, res.clone()));

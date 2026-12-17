@@ -11,3 +11,7 @@ not_found_handling = "single-page-application"
 
 [vars]
 IG_AN = "17841404289414613"
+
+[[kv_namespaces]]
+binding = "ARQ"
+id = "ee1d1aec13994bcdb9a7064608bb12b7"

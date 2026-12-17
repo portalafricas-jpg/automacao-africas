@@ -29,4 +29,14 @@ export const MARCA = {
     { id: 'videos', nome: 'Vídeos', icone: 'play-circle-outline' },
   ],
   blocosPadrao: ['manchetes', 'onibus', 'cidade', 'esporte'],
+  // Fileira de políticos no bloco de Política. MODELO: as fotos reais entram quando estiverem na pasta do Drive.
+  // "busca" é como o nome aparece nas matérias; sem foto, a bolinha mostra as iniciais.
+  politicos: [
+    { nome: 'Edinho Silva', curto: 'Edinho', cargo: 'Deputado', busca: 'edinho' },
+    { nome: 'Tainara', curto: 'Tainara', cargo: 'Deputada', busca: 'tainara' },
+    { nome: 'Vereador', curto: 'Vereador', cargo: 'Vereador', busca: '', modelo: true },
+    { nome: 'Vereadora', curto: 'Vereadora', cargo: 'Vereadora', busca: '', modelo: true },
+    { nome: 'Vereador', curto: 'Vereador', cargo: 'Vereador', busca: '', modelo: true },
+  ],
+  canalJogos: 'De Bate e Pronto',
 };
