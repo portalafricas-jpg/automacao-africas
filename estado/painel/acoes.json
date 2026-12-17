@@ -343,5 +343,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 20h07 (materias/2026-12-16-mostra-cultural-ubuntu-carioca-leva-olodum-a-pequena-africa.json)",
   "em": "16/12/2026 19:37"
+ },
+ {
+  "id": "auto-mc-marks-ganha-sessao-inedita-no-we4sessions",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/mc-marks-ganha-sessao-inedita-no-we4sessions.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 19h17 (materias/2026-12-17-mc-marks-ganha-sessao-inedita-no-we4sessions.json)",
+  "em": "17/12/2026 18:47"
  }
 ]
