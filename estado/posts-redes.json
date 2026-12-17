@@ -1,16 +1,5 @@
 [
  {
-  "titulo": "Coruja lança álbum \"O Que Não Digo Também É Meu\"",
-  "link": "https://www.africas.com.br/noticia/coruja-lanca-album-o-que-nao-digo-tambem-e-meu",
-  "ig_media": "18120803635805280",
-  "ig_link": "https://www.instagram.com/p/DgLiltljQhq/",
-  "fb_post": "103917485738096_1142843118512351",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/coruja-lanca-album-o-que-nao-digo-tambem-e-meu1795630813.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-25T21:53:23.571722+00:00"
- },
- {
   "titulo": "Morre Juninho Baú, nome do samba de BH",
   "link": "https://www.africas.com.br/noticia/morre-juninho-bau-nome-do-samba-de-bh",
   "ig_media": "18111234641344515",
@@ -4182,5 +4171,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-17T18:38:27.348088+00:00",
   "resumo": "Defesa destaca a imparcialidade na condução do inquérito e reforça a necessidade da entrega integral das imagens das câmeras de segurança"
+ },
+ {
+  "titulo": "Quilombos podem pedir regularização pela internet",
+  "link": "https://www.africas.com.br/noticia/quilombos-podem-pedir-regularizacao-pela-internet",
+  "ig_media": "17933316234186107",
+  "ig_link": "https://www.instagram.com/p/DhD67ONhgdf/",
+  "fb_post": "103917485738096_1166800749449921",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/quilombos-podem-pedir-regularizacao-pela-internet1797519703.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-17T19:23:47.790952+00:00",
+  "resumo": "Desde 30 de novembro, representantes de comunidades quilombolas podem abrir pela internet o processo de regularização fundiária de seus territórios, pela Plataforma de Governança Territorial do Incra."
  }
 ]
