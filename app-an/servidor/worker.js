@@ -121,6 +121,64 @@ function peso(n) {
   return Math.round(p * 10) / 10;
 }
 
+// Filmes em cartaz no Moviecom Jaraguá, lidos da programação pública do cinema pelo próprio servidor do app
+// (autorizado pelo Washington em 17/12/2026). Guarda 6 h no KV; se o site não responder, fica a lista conferida (filmes.json).
+const MOVIECOM = 'https://moviecom.com.br';
+const UA = { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36', 'Accept-Language': 'pt-BR' };
+const textoLimpo = (x) => limpa(x || '').replace(/&#8211;|&ndash;/g, '–').replace(/\s+/g, ' ').trim();
+async function moviecomAoVivo() {
+  const r1 = await fetch(MOVIECOM + '/cinema/araraquara-jaragua/', { headers: UA, redirect: 'manual' });
+  const biscoito = (r1.headers.getSetCookie ? r1.headers.getSetCookie() : [r1.headers.get('set-cookie') || ''])
+    .map((c) => c.split(';')[0]).filter(Boolean).join('; ');
+  const r2 = await fetch(MOVIECOM + '/cinema/araraquara-jaragua/em-cartaz/', { headers: { ...UA, Cookie: biscoito } });
+  const pag = await r2.text();
+  const marcas = [...pag.matchAll(/vendafilme\?idfilme=\d+&(?:amp;)?filme=([\w-]+)/g)];
+  const filmes = [];
+  for (let i = 0; i < marcas.length; i++) {
+    const id = marcas[i][1];
+    if (filmes.some((f) => f.id === id)) continue;
+    const ini = pag.lastIndexOf('?filmes=' + id, marcas[i].index);
+    const fim = i + 1 < marcas.length ? pag.lastIndexOf('?filmes=' + marcas[i + 1][1], marcas[i + 1].index) : pag.length;
+    const antes = pag.slice(Math.max(0, pag.lastIndexOf('<table', ini) - 50), marcas[i].index);
+    const depois = pag.slice(marcas[i].index, fim > marcas[i].index ? fim : marcas[i].index + 6000);
+    const nome = (antes.match(new RegExp('\\?filmes=' + id + '"[^>]*>([^<]{2,})<\\/a>')) || [])[1];
+    const cartaz = (antes.match(/<img[^>]+src="([^"]+)"/) || [])[1] || '';
+    const info = antes.match(/(\d+)\s*minutos\s*·\s*([^<]+)/);
+    const idade = (antes.match(/<\/a>\s*(?:<[^>]+>\s*)*(L|\d{1,2})\s*</g) || []).map((x) => x.replace(/<[^>]+>|\s/g, '')).pop() || '';
+    const sessoes = [];
+    for (const lin of depois.split(/<tr[\s>]/).slice(1)) {
+      const sala = (lin.match(/Sala\s*\d+/) || [])[0];
+      const horas = [...lin.matchAll(/vendasessao[^"]*"[^>]*>\s*(\d{1,2}:\d{2})/g)].map((m) => m[1]);
+      if (sala && horas.length) sessoes.push({ tipo: (lin.match(/>(DUB|LEG|NAC)</) || [])[1] || '', sala, horas });
+    }
+    filmes.push({ id, nome: textoLimpo(nome || id.replace(/-/g, ' ')).replace(' – ', ': '), cartaz, duracao: info ? +info[1] : 0, genero: info ? textoLimpo(info[2]) : '',
+      classificacao: idade, comprar: `${MOVIECOM}/vendafilme?idfilme=${(marcas[i][0].match(/idfilme=(\d+)/) || [])[1]}&filme=${id}`, sessoes, trailer: '' });
+  }
+  for (const f of filmes) {
+    try {
+      const pf = await (await fetch(`${MOVIECOM}/?filmes=${f.id}`, { headers: { ...UA, Cookie: biscoito } })).text();
+      const y = pf.match(/youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?v=)([\w-]{11})|youtu\.be\/([\w-]{11})/);
+      if (y) f.trailer = y[1] || y[2];
+      const sin = pf.match(/SINOPSE[\s\S]{0,300}?<p[^>]*>([\s\S]*?)<\/p>/i);
+      if (sin) f.texto = textoLimpo(sin[1]);
+    } catch (e) {}
+  }
+  filmes.sort((a, b) => b.sessoes.reduce((s, x) => s + x.horas.length, 0) - a.sessoes.reduce((s, x) => s + x.horas.length, 0));
+  return filmes;
+}
+async function filmesDoDia(env, conferidos) {
+  const hoje = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
+  if (env.ARQ) { try { const g = JSON.parse((await env.ARQ.get('moviecom')) || 'null'); if (g && g.dia === hoje && Date.now() - g.quando < 6 * 3600000 && g.filmes.length) return g; } catch (e) {} }
+  let filmes = [];
+  try { filmes = await moviecomAoVivo(); } catch (e) {}
+  const base = (conferidos && conferidos.filmes) || [];
+  if (!filmes.length) return { fonte: 'lista conferida', filmes: base, dia: hoje };
+  filmes.forEach((f) => { const b = base.find((x) => x.id === f.id) || {}; f.trailer = f.trailer || b.trailer || ''; f.texto = f.texto || b.texto || ''; f.classificacao = f.classificacao || b.classificacao || ''; });
+  const g = { fonte: 'Moviecom Shopping Jaraguá (site do cinema)', filmes, dia: hoje, quando: Date.now() };
+  if (env.ARQ) await env.ARQ.put('moviecom', JSON.stringify(g));
+  return g;
+}
+
 // Jogos da Ferroviária com narração de Diego Souza: canal De Bate e Pronto no YouTube (lista pública, sem chave).
 const CANAL_JOGOS = 'UCpuzaGV69cUAJlZkodxiRcA';
 // Vídeos de um canal do YouTube pela lista pública (sem chave).
@@ -182,6 +240,11 @@ export default {
       if (req.method === 'POST') { n = Math.max(0, n + (url.searchParams.get('v') === '-1' ? -1 : 1)); await env.ARQ.put('c:' + id, String(n)); }
       return new Response(JSON.stringify({ id, curtidas: n }), { headers: cors });
     }
+    if (url.pathname === '/api/filmes') {
+      let base = {}; try { base = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
+      if (url.searchParams.get('novo') && env.ARQ) await env.ARQ.delete('moviecom');
+      return new Response(JSON.stringify(await filmesDoDia(env, base), null, 1), { headers: cors });
+    }
     if (url.pathname === '/api/home') {
       const cache = caches.default;
       const chave = new Request(url.origin + '/api/home');
@@ -210,6 +273,7 @@ export default {
       try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
       lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', peso: peso(n), chave: slug(n.titulo), audio: audios.has(slug(n.titulo)) ? '/api/audio/' + slug(n.titulo) : '' }));
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
+      try { filmes = await filmesDoDia(env, filmes); } catch (e) {}
       let partidas = []; try { partidas = await jogos(); } catch (e) {}
       let camara = []; try { camara = await canal(CANAL_CAMARA); } catch (e) {}
       let insta = []; try { insta = await instagram(env); } catch (e) {}

@@ -8,6 +8,7 @@ account_id = "3fa5d8ee8420e117840e7d10e32f734e"
 directory = "../dist"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
 
 [vars]
 IG_AN = "17841404289414613"
