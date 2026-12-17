@@ -29,6 +29,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - Conectores do Claude na conta: Gmail, Google Agenda, Google Drive, Docs, Planilhas, Slides, Canva, Cloudflare, Claude Docs, memória. Claude in Chrome só com o computador do Washington ligado.
 
 - LOJAS DE APP (16/12/2026): App Store Connect API: chave de equipe "Robo GitHub Claude", ID TLWVT7GWDT, Issuer ID a7095f27-98a1-4d57-9d36-74e4e3d958ba, acesso Administrador; arquivo .p8 no Secret ASC_API_KEY_P8. Google Play Developer API: ativada no projeto Google Cloud robo-africas; conta de serviço robo-lojas@robo-africas.iam.gserviceaccount.com (admin da conta no Play Console WL Andrade ME, id 9057758388223315712); chave JSON no Secret PLAY_SERVICE_ACCOUNT_JSON. Contrato atualizado do Apple Developer Program aceito por Washington em 16/12/2026. Apps: Araraquara News (Android br.com.app.gpu1790768.gpua94bcb5dbc4a88328419089403ed4821, assinatura pelo Google/Play App Signing, chave de envio pode ser redefinida; iOS br.com.araraquaranews.app, id 6476938050, versão 70.0.0); Áfricas Play (Android br.com.app.gpu2633271.gpuc8cfd42c63ec76c640904e227254c57c; iOS 17.0.0). Já existem na Apple as chaves "expo.dev" e "[Expo] EAS Submit" (do Badu, que publica pelo Expo); não mexer. Pendente na conta Google: declarar status de comerciante até fevereiro de 2027 (Washington preenche).
+- ADMOB (17/12/2026): CONECTADO, só leitura (escopos admob.readonly e admob.report). Autorização do Washington pelo mesmo caminho do Drive (robôs admob-link.yml e admob-codigo.yml, cliente OAuth do YouTube, API do AdMob ativada no projeto robo-africas); chave permanente no cofre da Cloudflare (KV 'segredos-robo', chave 'admob'). Conta pub-2229583566247590 (USD, fuso de São Paulo), 6 apps e 19 blocos de anúncio listados em anuncios/estado/admob.json. Araraquara News: só Android no AdMob (app ~7482527481, blocos 'Bamdeira' banner e 'ANews' tela cheia); falta o iOS. Uso dos números e escolha dos banners: fase 7 do app-an/PLANO.md.
 
 ## Mutirão de chaves e páginas: segunda, 30/11/2026 (pedido do Washington)
 1. Cloudflare: guardar CLOUDFLARE_API_TOKEN em Settings > Secrets and variables > Actions > aba Secrets (o robô conferiu em 29/11 e a chave chegou vazia). Destrava o formulário e as páginas das assessorias.
@@ -47,9 +48,10 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - Flickr do Ministério da Igualdade Racial: falta a chave gratuita.
 - ElevenLabs: substituída pelo VoxCPM2 gratuito (voz clonada do Washington ainda não testada). OneSignal (push do app), Google Analytics e AdSense: não ligados aos robôs.
 - X (Twitter): não será pago.
-- AdMob (app) e Ad Manager (site): não ligados. Plano registrado em app-an/PLANO.md, fase 7 (depois da publicação da versão 1 do app). Washington já tem conta no AdMob e usa o Ad Manager no site.
+- Ad Manager (site): não ligado. Plano em app-an/PLANO.md, fase 7 (depois da publicação da versão 1 do app).
 
 ## Histórico de mudanças (a mais nova em cima)
+- 17/12/2026 10h56: ADMOB CONECTADO (só leitura), ver 'Já conectado'. Ad Manager fica para a fase 7 do app.
 - 16/12/2026 20h40: APP ARARAQUARA NEWS: prévia web no Cloudflare (Worker app-araraquara, https://app-araraquara.africasplay.workers.dev, robô app-an-previa.yml a cada envio em app-an/). Fases e decisões em app-an/PLANO.md. Tempo pelo Open-Meteo (grátis, sem chave).
 - 16/12/2026 18h25: LOJAS DE APP CONECTADAS (App Store Connect API e Google Play Developer API), ver 'Já conectado'. Início da atualização do app Araraquara News (Expo, mesma ficha nas lojas).
 - 16/12/2026 16h20: ROBÔ DAS REDES (redes.py, ler_rss_site): quando o site recusa a leitura do RSS (erro 403, 4 vezes em 16/12 e 2 em 15/12), o robô agora tenta mais 2 vezes, com 20 s de intervalo, antes de desistir da rodada. Não muda o que nem quando publica.
