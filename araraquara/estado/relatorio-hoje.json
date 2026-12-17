@@ -1648,13 +1648,45 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de futebol do Santos (clube da capital paulista) sobre dívidas com jogadores e renovações. Pela régua editorial, esporte de quatro grandes de São Paulo só entra quando é próximo jogo, resultad"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Cachorra Nina está desaparecida no Santa Angelina",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Edinho recebe diploma para mandato de deputado federal nesta sexta (18)",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Dezembro Vermelho em Matão tem Dia D marcado pelo acolhimento da população em todas as Unidades de Saúde",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Região-oficial de Matão: Dia D de testagem de HIV, sífilis e hepatite em todas as UBSs. Serviço de saúde útil para o morador."
+  },
+  {
+   "hora": "17:04",
+   "titulo": "Dezembro Vermelho em Matão tem Dia D marcado pelo acolhimento da população em todas as Unidades de Saúde",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão faz Dia D da Saúde com testes, vacinas e Papanicolau"
   }
  ],
  "resumo": {
-  "na fila": 40,
+  "na fila": 41,
   "nota baixa": 81,
-  "repetida": 45,
-  "publicada": 17,
+  "repetida": 47,
+  "publicada": 18,
   "recusada pelo redator": 14,
   "sem foto": 4,
   "não abriu": 5
