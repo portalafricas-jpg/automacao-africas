@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
     paths: ['.github/workflows/app-an-onibus-ler.yml']
+# v2: baixa cada linha pelo formulário
 permissions:
   contents: write
 jobs:
@@ -29,18 +30,13 @@ jobs:
                   print('erro', u, e); return ''
           pag = baixar(base + 'linhas_horarios.php', 'linhas_horarios.html')
           baixar(base, 'inicio.html')
-          # links do mesmo site que parecem de linha/horário/itinerário (um nível só)
-          links = set()
-          for m in re.findall(r'(?:href|src|action)=["\']([^"\'#]+)', pag):
-              u = urllib.parse.urljoin(base, m)
-              if 'novocardararaquara' in u and re.search(r'linha|horari|itiner|ponto|integra|\.json|ajax', u, re.I):
-                  links.add(u)
-          for m in re.findall(r'["\']([\w/]+\.php\?[^"\']+)', pag):
-              links.add(urllib.parse.urljoin(base, m))
-          print(len(links), 'links')
-          for i, u in enumerate(sorted(links)[:80]):
-              baixar(u, f'p{i:02d}.html'); time.sleep(1.5)
-          json.dump(sorted(links), open(f'{dst}/links.json', 'w'), indent=1)
+          # cada linha: o formulário envia linha=<número> por POST
+          ops = re.findall(r'<option value="(\d+)">([^<]+)</option>', pag)
+          ops = list(dict.fromkeys(ops))
+          print(len(ops), 'linhas')
+          for v, nome in ops:
+              baixar(base + 'linhas_horarios.php', f'linha-{v}.html', urllib.parse.urlencode({'linha': v}).encode()); time.sleep(1.5)
+          json.dump([{'id': v, 'nome': n.strip()} for v, n in ops], open(f'{dst}/linhas.json', 'w'), ensure_ascii=False, indent=1)
           PY
       - name: Gravar
         run: |
