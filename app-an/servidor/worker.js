@@ -62,6 +62,21 @@ async function arquivo(env, novas) {
   if (temNova) await env.ARQ.put('materias', JSON.stringify(lista));
   return lista;
 }
+// Semana inteira: as matérias que o nosso robô publicou (repositório público), para os blocos não ficarem vazios.
+const PUBLICADAS = 'https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/estado/publicadas.json';
+const slug = (t) => t.replace(/[ºª]/g, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+async function semana() {
+  const r = await fetch(PUBLICADAS, { cf: { cacheTtl: 1800 } });
+  if (!r.ok) return [];
+  const lista = await r.json();
+  const limite = Date.now() - 7 * 86400000;
+  return lista.filter((m) => m.titulo && m.publicado_em && new Date(m.publicado_em).getTime() > limite).map((m) => {
+    const url = 'https://www.araraquaranews.com.br/noticia/' + slug(m.titulo);
+    return { id: url, titulo: m.titulo, link: url, resumo: m.linha_fina || '', html: m.corpo_html || '', categoria: m.categoria || '',
+      data: new Date(m.publicado_em).toUTCString(), autor: '', foto: m.imagem || '', urgente: false };
+  });
+}
+
 // Jogos da Ferroviária com narração de Diego Souza: canal De Bate e Pronto no YouTube (lista pública, sem chave).
 const CANAL_JOGOS = 'UCpuzaGV69cUAJlZkodxiRcA';
 async function jogos() {
@@ -106,6 +121,12 @@ export default {
       let clima = null; try { clima = await tempo(); } catch (e) {}
       let lista = [], erro = null;
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }
+      try {
+        // o que veio do site tem prioridade; da semana do robô entra só o que o site já não trouxe (mesmo endereço ou mesmo título)
+        const doSite = new Set(lista.flatMap((n) => [n.id, slug(n.titulo)]));
+        const extras = (await semana()).filter((n) => !doSite.has(n.id) && !doSite.has(slug(n.titulo)));
+        lista = [...lista, ...extras];
+      } catch (e) {}
       try { lista = await arquivo(env, lista); } catch (e) {}
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       let partidas = []; try { partidas = await jogos(); } catch (e) {}
