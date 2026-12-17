@@ -330,22 +330,16 @@ const CartaoAoVivo = ({ p }) => (
     </View>
   </View>
 );
+// Na abertura da agenda, só a fileira dos dias, no pé da foto: a cena do espetáculo é o que vende.
 const CartaoAgenda = ({ t }) => (
-  <View style={{ alignSelf: 'center', backgroundColor: t.cartao, borderRadius: 20, padding: 12, width: 270 }}>
-    <View style={{ flexDirection: 'row', gap: 6, marginBottom: 8 }}>
-      {['Hoje', 'Amanhã', 'Fim de semana'].map((d, i) => <View key={d} style={{ backgroundColor: i === 0 ? COR : t.fundo, borderRadius: 12, paddingHorizontal: 9, paddingVertical: 3 }}><Text style={{ color: i === 0 ? '#fff' : t.texto, fontSize: 11, fontWeight: '700' }}>{d}</Text></View>)}
-    </View>
-    {[['musical-notes-outline', 'Show', 'À noite'], ['film-outline', 'Cinema', 'Várias sessões'], ['ticket-outline', 'Teatro', 'Entrada gratuita']].map(([ic, a, b]) => (
-      <View key={a} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 6, borderTopWidth: 1, borderTopColor: t.linha }}>
-        <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Ico n={ic} s={16} c={COR} /></View>
-        <Text style={{ color: t.texto, fontWeight: '700', flex: 1 }}>{a}</Text><Text style={{ color: t.fraco, fontSize: 12 }}>{b}</Text>
+  <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 8, marginBottom: 6 }}>
+    {['Hoje', 'Amanhã', 'Fim de semana'].map((d, i) => (
+      <View key={d} style={{ backgroundColor: i === 0 ? COR : 'rgba(0,0,0,0.6)', borderRadius: 16, paddingHorizontal: 13, paddingVertical: 6, borderWidth: i ? 1 : 0, borderColor: 'rgba(255,255,255,0.25)' }}>
+        <Text style={{ color: '#fff', fontSize: 13, fontWeight: '700' }}>{d}</Text>
       </View>
     ))}
   </View>
 );
-
-// Foto leve: versão reduzida da foto da matéria (serviço gratuito wsrv.nl), para carregar rápido no celular.
-const leve = (url, w = 800) => (url && /^https?:/.test(url) ? `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=${w}&q=72&output=webp` : url);
 
 // ---------- Início ----------
 const FORMATOS = ['destaque', 'carrossel', 'grade'];
