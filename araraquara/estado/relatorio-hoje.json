@@ -24,10 +24,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "5: Final da Copa Intercontinental entre PSG e Mamelodi Sundowns, sem ligação direta com Araraquara. Esporte de clube grande de fora do foco; fica abaixo da régua de 6 (não é próximo jogo nem notícia u"
+  },
+  {
+   "hora": "01:03",
+   "titulo": "Tempestade mantém 3.578 cidades de 17 estados em alerta amarelo até domingo (20), com granizo no caminho",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Alerta de tempestade em 17 estados, notícia nacional sem efeito direto específico em Araraquara; a previsão local já é coberta pelas notas de previsão do portal."
+  },
+  {
+   "hora": "01:03",
+   "titulo": "Ferroviária empata com Palmeiras e deixa decisão do Paulista Feminino para a Fonte Luminosa",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado de jogo da Ferroviária (empate com o Palmeiras na final do Paulistão Feminino), mas já coberto pela matéria 'PAULISTÃO F: Palmeiras e Ferroviária empatam na primeira partida da final' e pela"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 2
+  "nota baixa": 3,
+  "repetida": 1
  }
 }
