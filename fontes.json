@@ -81,6 +81,13 @@
     "url": "https://portaldorapnacional.com.br/feed/"
   },
   {
+    "nome": "Jornal do Rap",
+    "categoria": "cultura",
+    "tipo": "rss",
+    "url": "https://www.jornaldorap.com.br/feed/",
+    "criada": "2026-12-17"
+  },
+  {
     "nome": "Alma Preta",
     "categoria": "cotidiano",
     "tipo": "rss",
