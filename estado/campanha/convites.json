@@ -1280,7 +1280,10 @@
    "status": "na fila de envio",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-11-convite-g3-xaracamisa-yahoo-com-br.json",
-   "enviado_em": "2026-12-11T09:02:55-03:00"
+   "enviado_em": "2026-12-11T09:02:55-03:00",
+   "lembretes": [
+    "2026-12-17T09:02:45-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -1290,7 +1293,10 @@
    "status": "na fila de envio",
    "assinatura": "Washington Andrade",
    "arquivo": "2026-12-11-convite-g3-casadospneusararaquara-gmail-com.json",
-   "enviado_em": "2026-12-11T09:02:55-03:00"
+   "enviado_em": "2026-12-11T09:02:55-03:00",
+   "lembretes": [
+    "2026-12-17T09:02:45-03:00"
+   ]
   },
   {
    "grupo": 3,
