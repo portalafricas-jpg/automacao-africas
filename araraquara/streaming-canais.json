@@ -1,0 +1,17 @@
+{
+  "_sobre": "Canais oficiais do Brasil de streamings e distribuidoras (aprovado por Washington em 17/12/2026). Para cada marca, os @ candidatos; a conferência (ferramentas/streaming_canais.py) acha o canal oficial e grava o id. Só entra canal confirmado.",
+  "canais": [
+    {"marca": "Netflix Brasil", "tipo": "streaming", "candidatos": ["@NetflixBrasil", "@netflixbr"]},
+    {"marca": "Disney+ Brasil", "tipo": "streaming", "candidatos": ["@DisneyPlusBR", "@disneyplusbrasil", "@DisneyPlusBrasil"]},
+    {"marca": "Prime Video Brasil", "tipo": "streaming", "candidatos": ["@PrimeVideoBR", "@primevideobrasil", "@PrimeVideoBrasil"]},
+    {"marca": "Max Brasil", "tipo": "streaming", "candidatos": ["@HBOMaxBrasil", "@MaxBrasil", "@HBOBrasil", "@hbomaxbr"]},
+    {"marca": "Globoplay", "tipo": "streaming", "candidatos": ["@globoplay", "@Globoplay"]},
+    {"marca": "Paramount+ Brasil", "tipo": "streaming", "candidatos": ["@ParamountPlusBrasil", "@paramountplusbr", "@ParamountPlusBR"]},
+    {"marca": "Apple TV Brasil", "tipo": "streaming", "candidatos": ["@AppleTVBrasil", "@appletvbr", "@AppleTV"]},
+    {"marca": "Warner Bros. Pictures Brasil", "tipo": "distribuidora", "candidatos": ["@WarnerBrosPicturesBrasil", "@WarnerBrosBR", "@warnerbrospicturesbr"]},
+    {"marca": "Universal Pictures Brasil", "tipo": "distribuidora", "candidatos": ["@UniversalPicturesBrasil", "@UniversalPicturesBR", "@universalbr"]},
+    {"marca": "Sony Pictures Brasil", "tipo": "distribuidora", "candidatos": ["@SonyPicturesBrasil", "@SonyPicturesBR", "@sonypicturesbr"]},
+    {"marca": "Paris Filmes", "tipo": "distribuidora", "candidatos": ["@ParisFilmes", "@parisfilmesbr"]},
+    {"marca": "Diamond Films Brasil", "tipo": "distribuidora", "candidatos": ["@DiamondFilmsBrasil", "@DiamondFilmsBR", "@diamondfilmsbr"]}
+  ]
+}

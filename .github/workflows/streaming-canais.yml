@@ -1,0 +1,37 @@
+name: Trailers de streaming - conferir canais (só leitura)
+
+# Fase 1 aprovada por Washington em 17/12/2026. Só lê o YouTube; não publica, não usa a API do Claude, não envia e-mail.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ferramentas/streaming_canais.py
+      - .github/workflows/streaming-canais.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: streaming-canais
+  cancel-in-progress: false
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir os canais
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: pip install -q requests && python3 ferramentas/streaming_canais.py
+      - name: Guardar o resultado
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add araraquara/streaming-canais.json estado/relatorios/streaming_canais.md
+          git diff --cached --quiet || git commit -m "Trailers de streaming: conferência dos canais" -q
+          git pull --rebase --autostash -q && git push -q
