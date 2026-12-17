@@ -4,7 +4,6 @@ import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { WebView } from 'react-native-webview';
-import * as Location from 'expo-location';
 import * as Notifications from 'expo-notifications';
 import Constants from 'expo-constants';
 import { BlurView } from 'expo-blur';
@@ -133,6 +132,7 @@ function duracaoDe(l, dia, s) {
   const d = s.horas.map((h) => { const t = minS(h.h); const r = vs.find((v) => v > t); return r ? r - t : 0; }).filter((x) => x >= 8 && x <= 80).sort((a, b) => a - b);
   return d.length ? d[Math.floor(d.length / 2)] : 30;
 }
+const fmtFaltam = (f) => (f > 0 ? `faltam ${fmtTempo(f)}` : 'saindo agora');
 const fmtTempo = (f) => (f < 60 ? `${f} min` : `${Math.floor(f / 60)} h ${String(f % 60).padStart(2, '0')}`);
 const fmtFalta = (f) => (f < 60 ? `em ${f} min` : `em ${Math.floor(f / 60)} h ${String(f % 60).padStart(2, '0')}`);
 async function guardar(k, v) { try { await AsyncStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
@@ -160,8 +160,6 @@ export default function App() {
   // fase 5: traçados das linhas (baixados só quando precisa), localização, permissão de avisos, lembretes e a folha de baixo
   const [tracados, setTracados] = useState(null);
   const pedindoTracados = useRef(false);
-  const [locResp, setLocResp] = useState('');
-  const [pos, setPos] = useState(null);
   const [perm, setPerm] = useState({ estado: '', quando: 0, vezes: 0 });
   const [lembretes, setLembretes] = useState([]);
   const [folha, setFolha] = useState(null);
@@ -186,7 +184,6 @@ export default function App() {
       const avGuardado = await ler('avisos', null);
       if (avGuardado) setAvisos(avGuardado);
       else { const av = { onibus: true }; MARCA.categorias.forEach((c) => { av[c.id] = bl.includes(c.id); }); setAvisos(av); }
-      setLocResp(await ler('loc', ''));
       setPerm(await ler('perm', { estado: '', quando: 0, vezes: 0 }));
       setLembretes(await ler('lembretes', []));
       uso.current = await ler('uso', 0);
@@ -217,20 +214,6 @@ export default function App() {
     }, 60000);
     return () => clearInterval(i);
   }, [pronto, visto]);
-  // localização: só se a pessoa já disse "Permitir" no nosso cartão
-  async function lerPosicao() {
-    try {
-      const r = await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced });
-      setPos({ lat: r.coords.latitude, lon: r.coords.longitude });
-    } catch (e) { setLocResp('negado'); }
-  }
-  async function pedirLocal() {
-    try {
-      const { status } = await Location.requestForegroundPermissionsAsync();
-      if (status === 'granted') { setLocResp('sim'); guardar('loc', 'sim'); lerPosicao(); } else { setLocResp('negado'); guardar('loc', 'negado'); }
-    } catch (e) { setLocResp('negado'); }
-  }
-  useEffect(() => { if (locResp === 'sim' && !pos && tela.nome === 'onibus') lerPosicao(); }, [locResp, tela.nome]);
   // avisos no celular: só pergunta ao sistema depois do "Quero receber"
   useEffect(() => {
     if (!nativo) return;
@@ -322,7 +305,6 @@ export default function App() {
     // os assuntos escolhidos para a Home já ficam ligados nos avisos (a pessoa pode mudar na tela Avisos no celular)
     salvarBlocos: (b, o) => { setBlocos(b); guardar('blocos', b); if (o) { setOcultos(o); guardar('ocultos', o); } const av = { ...avisos }; MARCA.categorias.forEach((c) => { av[c.id] = b.includes(c.id); }); setAvisos(av); guardar('avisos', av); },
     tracados, pedirTracados: () => { if (tracados || pedindoTracados.current) return; pedindoTracados.current = true; fetch(`${API}/onibus-tracados.json`).then((r) => r.json()).then(setTracados).catch(() => { pedindoTracados.current = false; }); },
-    loc: { resp: locResp, pos, pedir: pedirLocal, recusar: () => { setLocResp('nao'); guardar('loc', 'nao'); } },
     perm, folha, fecharFolha, ativarAvisos, lembretes, criarLembrete, tirarLembrete, abrirLembrete: (f) => setFolha({ tipo: 'lembrete', ...f }),
     ocultar: (id) => { const o = [...new Set([...ocultos, id])]; const b = blocos.filter((x) => x !== id); setOcultos(o); guardar('ocultos', o); setBlocos(b); guardar('blocos', b); },
     trocaModo: (m) => { setModo(m); guardar('modo', m); },
@@ -692,7 +674,7 @@ function Bento({ ctx }) {
         {linha ? <>
           <Text style={{ color: t.fraco, fontSize: 12 }} numberOfLines={1}>{linha.nome}</Text>
           <Text style={{ color: t.texto, fontSize: 18, fontWeight: '800' }}>{p ? `Próxima partida ${p.p.h}` : 'Sem mais partidas hoje'}</Text>
-          {p && <Text style={{ color: t.fraco }} numberOfLines={1}>faltam {fmtTempo(p.p.falta)} · para {destino(p.sentido)}</Text>}
+          {p && <Text style={{ color: t.fraco }} numberOfLines={1}>{fmtFaltam(p.p.falta)} · para {destino(p.sentido)}</Text>}
         </> : <>
           <Text style={{ color: t.texto, fontSize: 16, fontWeight: '700' }}>Meu ônibus</Text>
           <Text style={{ color: t.fraco }}>Toque para escolher sua linha</Text>
@@ -1544,8 +1526,6 @@ function Onibus({ ctx }) {
           <Ico n="search-outline" s={18} c={t.fraco} />
           <TextInput value={busca} onChangeText={setBusca} placeholder="Buscar linha, bairro ou rua" placeholderTextColor={t.fraco} style={{ flex: 1, color: t.texto, paddingVertical: 11, fontSize: 15 }} />
         </View>
-        {!b && <CartaoLocal ctx={ctx} />}
-        {!b && <PertoDeVoce ctx={ctx} />}
         {(onibus.avisos || []).map((a, i) => (
           <View key={i} style={{ flexDirection: 'row', gap: 8, backgroundColor: '#FFF4E0', marginHorizontal: 10, marginBottom: 8, borderRadius: 16, padding: 12 }}>
             <Ico n="information-circle-outline" s={18} c="#7A4A00" /><Text style={{ color: '#7A4A00', flex: 1 }}>{a}</Text>
@@ -1587,8 +1567,8 @@ function CartaoLinha({ ctx, l, fav }) {
               {!!seguintes.length && <Text style={{ color: t.fraco, marginTop: 3 }}>Depois: {seguintes.map((x) => x.h).join('  ·  ')}</Text>}
             </View>
             <View style={{ alignItems: 'flex-end' }}>
-              <Text style={{ color: t.fraco, fontSize: 12 }}>faltam</Text>
-              <Text style={{ color: verm, fontSize: 22, fontWeight: '800' }}>{fmtTempo(p.p.falta)}</Text>
+              <Text style={{ color: t.fraco, fontSize: 12 }}>{p.p.falta > 0 ? 'faltam' : 'saindo'}</Text>
+              <Text style={{ color: verm, fontSize: 22, fontWeight: '800' }}>{p.p.falta > 0 ? fmtTempo(p.p.falta) : 'agora'}</Text>
             </View>
           </View>
         ) : <Text style={{ color: t.fraco, marginTop: 8 }}>Sem mais partidas hoje. Veja os horários de amanhã.</Text>}
@@ -1639,7 +1619,7 @@ function PaginaLinha({ ctx, id }) {
               <Text style={{ color: t.fraco, fontSize: 12, fontWeight: '700' }}>PRÓXIMA PARTIDA</Text>
               <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10, marginTop: 4 }}>
                 <Text style={{ color: t.texto, fontSize: 34, fontWeight: '800' }}>{prox[0].h}</Text>
-                <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontSize: 17, fontWeight: '700' }}>faltam {fmtTempo(prox[0].falta)}</Text>
+                <Text style={{ color: t.escuro ? '#FF8A8A' : MARCA.corEscura, fontSize: 17, fontWeight: '700' }}>{fmtFaltam(prox[0].falta)}</Text>
               </View>
               {!!prox[0].s && <Text style={{ color: t.fraco }}>{l.siglas[prox[0].s] || prox[0].s}</Text>}
               {prox.length > 1 && <Text style={{ color: t.fraco, marginTop: 6 }}>Depois: {prox.slice(1).map((x) => x.h).join('  ·  ')}</Text>}
@@ -1734,25 +1714,9 @@ function ListaRuas({ ctx, it }) {
 }
 
 // ---------- Fase 5: mapa, localização e avisos ----------
-// Distância em metros de um ponto a um traçado (aproximação plana, boa para a escala de uma cidade).
-function distTracado(pos, pts) {
-  const k = Math.cos((pos.lat * Math.PI) / 180) * 111320; const ky = 110540;
-  let min = Infinity;
-  for (let i = 0; i < pts.length - 1; i++) {
-    const ax = (pts[i][1] - pos.lon) * k; const ay = (pts[i][0] - pos.lat) * ky;
-    const bx = (pts[i + 1][1] - pos.lon) * k; const by = (pts[i + 1][0] - pos.lat) * ky;
-    const dx = bx - ax; const dy = by - ay; const l2 = dx * dx + dy * dy;
-    const u = l2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / l2)) : 0;
-    const x = ax + u * dx; const y = ay + u * dy;
-    min = Math.min(min, Math.sqrt(x * x + y * y));
-  }
-  return min;
-}
-const fmtDist = (m) => (m < 1000 ? `${Math.max(50, Math.round(m / 50) * 50)} m` : `${(m / 1000).toFixed(1).replace('.', ',')} km`);
-
 // Mapa do trajeto (mapa gratuito OpenStreetMap, dentro do app). Traçado do sentido escolhido em vermelho; os outros em cinza.
 function MapaLinha({ ctx, id, sentido }) {
-  const { t, tracados, pedirTracados, loc } = ctx;
+  const { t, tracados, pedirTracados } = ctx;
   const [grande, setGrande] = useState(false);
   useEffect(() => { pedirTracados(); }, []);
   const tr = tracados && tracados[id];
@@ -1760,7 +1724,7 @@ function MapaLinha({ ctx, id, sentido }) {
   if (!tr || !tr.tracado.length) return null;
   let melhor = -1; let nota = 0.34;
   tr.tracado.forEach((x, i) => { const v = parecido(origem(sentido), origem(x.nome.replace(/\s*[\/_-]\s*/g, ' / '))) * 2 + parecido(destino(sentido), destino(x.nome.replace(/\s*[\/_-]\s*/g, ' / '))); if (v > nota) { nota = v; melhor = i; } });
-  const dados = JSON.stringify({ linhas: tr.tracado.map((x, i) => ({ p: x.pts, on: melhor < 0 || i === melhor })), pontos: tr.pontos, eu: loc.pos, cor: COR, mexe: grande });
+  const dados = JSON.stringify({ linhas: tr.tracado.map((x, i) => ({ p: x.pts, on: melhor < 0 || i === melhor })), pontos: tr.pontos, cor: COR, mexe: grande });
   const html = `<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><style>html,body,#m{margin:0;height:100%;background:#e8e8e8}.leaflet-control-attribution{font-size:9px}</style></head><body><div id="m"></div><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script>
 var D=${dados};var m=L.map('m',{zoomControl:D.mexe,dragging:D.mexe,scrollWheelZoom:false,doubleClickZoom:D.mexe,touchZoom:true,attributionControl:true});
 m.attributionControl.setPrefix(false);
@@ -1768,7 +1732,6 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribu
 var b=[];D.linhas.filter(function(l){return !l.on}).forEach(function(l){L.polyline(l.p,{color:'#888',weight:3,opacity:.55}).addTo(m)});
 D.linhas.filter(function(l){return l.on}).forEach(function(l){L.polyline(l.p,{color:D.cor,weight:5,opacity:.95}).addTo(m);b=b.concat(l.p)});
 D.pontos.forEach(function(p){L.circleMarker([p.lat,p.lon],{radius:6,color:D.cor,weight:2,fillColor:'#fff',fillOpacity:1}).bindTooltip(p.nome).addTo(m)});
-if(D.eu){L.circleMarker([D.eu.lat,D.eu.lon],{radius:7,color:'#fff',weight:3,fillColor:'#1E6FFF',fillOpacity:1}).bindTooltip('Você').addTo(m)}
 m.fitBounds(b.length?b:[[-21.79,-48.18]],{padding:[18,18]});
 </script></body></html>`;
   const h = grande ? 460 : 220;
@@ -1785,64 +1748,6 @@ m.fitBounds(b.length?b:[[-21.79,-48.18]],{padding:[18,18]});
       </View>
       {mapa}
       <Text style={{ color: t.fraco, fontSize: 12, padding: 10 }}>{melhor >= 0 ? 'Em vermelho, o caminho deste sentido. Em cinza, as outras variações da linha.' : 'Caminhos da linha, do mapa oficial da NovoCard.'}{grande ? ' Arraste e use dois dedos para aproximar.' : ''}</Text>
-    </View>
-  );
-}
-
-// Cartão que explica antes de pedir a localização (a pergunta do sistema só aparece para quem tocar em Permitir).
-function CartaoLocal({ ctx }) {
-  const { t, loc } = ctx;
-  if (loc.resp === 'sim' && loc.pos) return null;
-  if (loc.resp === 'nao' || loc.resp === 'negado') {
-    return (
-      <Pressable onPress={loc.pedir} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginHorizontal: 14, marginBottom: 6 }}>
-        <Ico n="navigate-outline" s={16} c={COR} />
-        <Text style={{ color: COR, fontWeight: '700', flex: 1 }}>{loc.resp === 'negado' ? 'Localização desligada. Toque para tentar de novo.' : 'Ativar localização para ver as linhas perto de você'}</Text>
-      </Pressable>
-    );
-  }
-  if (loc.resp === 'sim') return <Text style={{ color: t.fraco, marginHorizontal: 14, marginBottom: 6 }}>Procurando as linhas perto de você…</Text>;
-  return (
-    <View style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 10, borderRadius: 18, padding: 16 }}>
-      <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-        <View style={{ width: 44, height: 44, borderRadius: 22, borderWidth: 1.5, borderColor: COR, alignItems: 'center', justifyContent: 'center' }}><Ico n="navigate-outline" s={22} c={COR} /></View>
-        <Text style={{ flex: 1, color: t.texto, fontWeight: '800', fontSize: 17 }}>Ver as linhas que passam perto de você</Text>
-      </View>
-      <Text style={{ color: t.fraco, marginTop: 10, lineHeight: 21 }}>Usamos sua localização só nesta tela, para mostrar as linhas mais próximas. Ela não sai do seu celular.</Text>
-      <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
-        <Pressable onPress={loc.pedir} style={{ flex: 1, backgroundColor: COR, borderRadius: 14, paddingVertical: 12, alignItems: 'center' }}><Text style={{ color: '#fff', fontWeight: '800' }}>Permitir</Text></Pressable>
-        <Pressable onPress={loc.recusar} style={{ flex: 1, borderWidth: 1, borderColor: t.linha, borderRadius: 14, paddingVertical: 12, alignItems: 'center' }}><Text style={{ color: t.texto, fontWeight: '700' }}>Agora não</Text></Pressable>
-      </View>
-    </View>
-  );
-}
-
-// Linhas a até 400 m de quem está com a localização ligada.
-function PertoDeVoce({ ctx }) {
-  const { t, loc, tracados, pedirTracados, onibus, ir } = ctx;
-  useEffect(() => { if (loc.pos) pedirTracados(); }, [loc.pos]);
-  if (!loc.pos || !tracados) return null;
-  const perto = onibus.linhas.map((l) => {
-    const tr = tracados[l.id]; if (!tr || !tr.tracado.length) return null;
-    const d = Math.min(...tr.tracado.map((x) => distTracado(loc.pos, x.pts)));
-    return d <= 400 ? { l, d } : null;
-  }).filter(Boolean).sort((a, b) => a.d - b.d).slice(0, 6);
-  return (
-    <View style={{ marginBottom: 4 }}>
-      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18, marginHorizontal: 14, marginTop: 4, marginBottom: 8 }}>Perto de você</Text>
-      {perto.length ? perto.map(({ l, d }) => {
-        const p = proximos(l, 1)[0];
-        return (
-          <Pressable key={l.id} onPress={() => ir({ nome: 'linha', id: l.id })} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 16, padding: 12 }}>
-            <Ico n="bus-outline" s={20} c={COR} />
-            <View style={{ flex: 1 }}>
-              <Text style={{ color: t.texto, fontWeight: '700' }} numberOfLines={1}>{l.nome}</Text>
-              <Text style={{ color: t.fraco, fontSize: 13 }}>Passa a {fmtDist(d)} de você{p ? ` · próxima partida ${p.p.h}` : ''}</Text>
-            </View>
-            <Ico n="chevron-forward" s={18} c={COR} />
-          </Pressable>
-        );
-      }) : <Text style={{ color: t.fraco, marginHorizontal: 14, marginBottom: 8 }}>Nenhuma linha passa a menos de 400 metros daqui.</Text>}
     </View>
   );
 }

@@ -8,10 +8,7 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "br.com.araraquaranews.app",
-      "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "Usamos sua localização para mostrar as linhas de ônibus que passam perto de você."
-      }
+      "bundleIdentifier": "br.com.araraquaranews.app"
     },
     "android": {
       "adaptiveIcon": {
@@ -31,12 +28,6 @@
       "backgroundColor": "#FF0000"
     },
     "plugins": [
-      [
-        "expo-location",
-        {
-          "locationWhenInUsePermission": "Usamos sua localização para mostrar as linhas de ônibus que passam perto de você."
-        }
-      ],
       [
         "expo-notifications",
         {
