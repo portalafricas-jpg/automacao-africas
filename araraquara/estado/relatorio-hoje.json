@@ -2040,11 +2040,27 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia sobre disputa judicial entre empresário e o Palmeiras, de São Paulo capital, sem ligação com Araraquara e região. Pelas regras do portal, esporte dos grandes de São Paulo só entra quando é pró"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Acontece em São Vicente: Vila de Natal e AMEI Fest movimentam o final de semana",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: São Vicente não é cidade da região de governo de Araraquara nem tem ligação com a cidade; agenda de outra cidade fora da região, nota 0."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Violência contra a mulher Ajudante de pintor é preso por tentar matar namorada em Ribeirão Preto Segundo o boletim, o ci",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em Ribeirão Preto, fora da região de Araraquara e sem ligação direta com a cidade; crime fora da região não entra pela régua (só tragédia/crime grave de cidade vizinha fora da lista, e não é "
   }
  ],
  "resumo": {
   "na fila": 49,
-  "nota baixa": 104,
+  "nota baixa": 106,
   "repetida": 55,
   "publicada": 19,
   "recusada pelo redator": 19,
