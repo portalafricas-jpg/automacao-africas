@@ -712,14 +712,86 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria recusada: o fato (amistoso da base Sub-20 da Ferroviária contra o Red Bull Bragantino em Atibaia, na última quarta-feira, 16) não acontece em Araraquara nem na região de governo, e o texto é u"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "GCM de Matão prende homem por descumprimento de medida protetiva e ameaça de morte",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime em Matão (região): prisão por descumprimento de medida protetiva e ameaça de morte; violência contra a mulher, ocorrência policial em cidade da região, nota 7."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "VÍDEO: CORAL DA UNIARA SERÁ UMA DAS ATRAÇÕES DO NATAL ILUMINADO NA SEXTA-FEIRA (18/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda gratuita: Coral da Uniara no Natal Iluminado na sexta-feira (18/12). Evento com data, local e atração. Uniara deve ser citada e marcada (@uniara) e o @ do coral (@conjuntouniara)."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Como Localizar Celular pelo Número: Métodos 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo genérico de SEO sem informação local útil; não é notícia da cidade."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "São Paulo vê defesa desfalcada e pode precisar contratar mais de um zagueiro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: São Paulo FC: notícia sobre contratação/defesa desfalcada, sem data de jogo, resultado ou escalação. Especulação sobre contratações fica abaixo do limiar de 6 para notícia sem fato concreto; n"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Prefeitura solicita à ARES-PCJ intensificação do acompanhamento dos serviços da Águas de Matão",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Matão pede à ARES-PCJ fiscalização dos serviços de água da Águas de Matão: serviço essencial de água em cidade da região, com efeito direto no morador."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "São Paulo vê defesa desfalcada e pode precisar contratar mais de um zagueiro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: esporte do São Paulo fora da régua. A matéria trata de bastidores e planejamento interno do clube (saídas, rescisão, contratação de zagueiros, lesões no departamento médico), sem jogo, resul"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "GCM de Matão prende homem por descumprimento de medida protetiva e ameaça de morte",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM de Matão prende homem por descumprir medida protetiva"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "VÍDEO: CORAL DA UNIARA SERÁ UMA DAS ATRAÇÕES DO NATAL ILUMINADO NA SEXTA-FEIRA (18/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Natal Iluminado tem Coral da Uniara na sexta (18/12)"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Prefeitura solicita à ARES-PCJ intensificação do acompanhamento dos serviços da Águas de Matão",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão pede à ARES-PCJ mais fiscalização da Águas de Matão"
   }
  ],
  "resumo": {
-  "na fila": 16,
-  "nota baixa": 31,
+  "na fila": 20,
+  "nota baixa": 32,
   "repetida": 28,
-  "publicada": 4,
-  "recusada pelo redator": 6,
+  "publicada": 7,
+  "recusada pelo redator": 7,
   "sem foto": 3,
   "não abriu": 1
  }
