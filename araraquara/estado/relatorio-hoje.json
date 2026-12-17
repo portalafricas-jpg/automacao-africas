@@ -200,11 +200,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Rincão (sol com nuvens e chuva rápida), sem alerta de temporal nem estragos; não é informação útil de alto valor para o morador, fica como release de previsão de bai"
+  },
+  {
+   "hora": "05:33",
+   "titulo": "Prefeitura de Borborema (SP) abre concurso com 29 vagas e cadastro reserva",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:33",
+   "titulo": "Provas para Download",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Página genérica de site de provas para download (PCI Concursos), sem fato jornalístico, sem ligação com Araraquara e região. Release sem informação útil."
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 14,
-  "repetida": 10
+  "nota baixa": 15,
+  "repetida": 11
  }
 }
