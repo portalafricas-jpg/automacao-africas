@@ -10,7 +10,7 @@ TOKEN = os.environ["EXPO_TOKEN"].strip()
 
 def gql(q, v=None):
     req = urllib.request.Request("https://api.expo.dev/graphql", data=json.dumps({"query": q, "variables": v or {}}).encode(),
-                                 headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
+                                 headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json", "User-Agent": "eas-cli/16 robo-africas"})
     try:
         r = json.load(urllib.request.urlopen(req, timeout=60))
     except urllib.error.HTTPError as e:
