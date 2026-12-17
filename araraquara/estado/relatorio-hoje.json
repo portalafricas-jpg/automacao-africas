@@ -680,14 +680,46 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de São Paulo (capital), sobre sediar etapas da Liga das Nações de vôlei em 2027. Fora da cidade e da região de Araraquara, sem efeito direto no morador de Araraquara e sem tragédia, crime ou p"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Paulista A2: Portuguesa Santista oficializa zagueiro que jogou a Série C pelo Ituano",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Portuguesa Santista é clube da Paulista A2, fora dos quatro grandes e sem ligação direta com Araraquara. Contratação de zagueiro de clube do interior: não entra pela régua (nota 0 a 5 para o q"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "A equipe Sub-20 segue a preparação para a copinha Sil 2027.",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Notícia sobre a preparação da Sub-20 da Ferroviária para a Copinha. Esporte da Ferroviária entra na régua, mas o texto é curto e sem fato forte; o trecho do jogo contra o Bragantino em Atibaia"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Paulista A2: Portuguesa Santista oficializa zagueiro que jogou a Série C pelo Ituano",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato é de Santos (Portuguesa Santista, futebol paulista A2), cidade fora da região de governo de Araraquara e sem ligação direta com Araraquara ou com a região. Esporte de clube de outra c"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "A equipe Sub-20 segue a preparação para a copinha Sil 2027.",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria recusada: o fato (amistoso da base Sub-20 da Ferroviária contra o Red Bull Bragantino em Atibaia, na última quarta-feira, 16) não acontece em Araraquara nem na região de governo, e o texto é u"
   }
  ],
  "resumo": {
-  "na fila": 14,
+  "na fila": 16,
   "nota baixa": 31,
   "repetida": 28,
   "publicada": 4,
-  "recusada pelo redator": 4,
+  "recusada pelo redator": 6,
   "sem foto": 3,
   "não abriu": 1
  }
