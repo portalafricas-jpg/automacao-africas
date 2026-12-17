@@ -154,6 +154,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-verificar.yml: Araraquara News - verificar acesso e fotos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - apagar-duplicados.yml: Apagar cópias repetidas (uso único, 10/12/2026) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
+- app-an-politicos.yml: App AN - fotos dos políticos (Drive) (acionado sob demanda ou pelo cron-job.org)
 - app-an-previa.yml: App Araraquara News - prévia web (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, META_USER_TOKEN
 - araraquara.yml: Robô Araraquara News (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GMAIL_CONTA, IG_USER_ID, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - assessorias-envio.yml: Assessorias - envio de e-mails (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
