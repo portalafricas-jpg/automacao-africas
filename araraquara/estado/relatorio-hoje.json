@@ -1024,11 +1024,19 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Taiaçu abre concurso com 25 vagas e cadastro reserva"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Fluminense deve estrear no Carioca de 2027 no Espírito Santo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense e Carioca (Rio de Janeiro, Volta Redonda em Cariacica-ES) não têm ligação com Araraquara e região; clube de fora do escopo (não é Ferroviária nem dos quatro grandes de SP)."
   }
  ],
  "resumo": {
   "na fila": 25,
-  "nota baixa": 43,
+  "nota baixa": 44,
   "repetida": 35,
   "publicada": 10,
   "recusada pelo redator": 8,
