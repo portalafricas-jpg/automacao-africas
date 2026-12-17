@@ -621,7 +621,7 @@ function AgendaCultural({ ctx }) {
       </View>
       {itens.map(({ n, d }, i) => (
         <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, borderTopWidth: i ? 1 : 0, borderTopColor: t.linha }}>
-          <View style={{ width: 50, alignItems: 'center', backgroundColor: t.suave, borderRadius: 12, paddingVertical: 5 }}>
+          <View style={{ width: 62, alignItems: 'center', backgroundColor: t.suave, borderRadius: 12, paddingVertical: 5 }}>
             <Text style={{ color: COR, fontWeight: '800', fontSize: 11 }}>{quando(d).toUpperCase()}</Text>
             <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18 }}>{d.getDate()}</Text>
           </View>
