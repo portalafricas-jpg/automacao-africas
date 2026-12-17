@@ -962,10 +962,11 @@ function Materia({ ctx, n }) {
 function MonteHome({ ctx, embutido, aoSalvar }) {
   const { t } = ctx;
   const todos = [...MARCA.blocosExtras, ...MARCA.categorias];
-  const [sel, setSel] = useState(ctx.blocos.filter((b) => b !== 'manchetes'));
+  const [sel, setSel] = useState(ctx.blocos.filter((b) => b !== 'manchetes' && b !== 'ultimas'));
   const [oc, setOc] = useState(ctx.ocultos || []);
   const [aviso, setAviso] = useState('');
-  const ordem = [...sel, ...todos.map((b) => b.id).filter((id) => !sel.includes(id) && !oc.includes(id)), ...todos.map((b) => b.id).filter((id) => oc.includes(id))];
+  const fixo = (id) => id === 'ultimas'; // sempre no fim da Home: só tem o olho, não vai para o topo
+  const ordem = [...sel, ...todos.map((b) => b.id).filter((id) => !sel.includes(id) && !oc.includes(id) && !fixo(id)), ...todos.map((b) => b.id).filter((id) => fixo(id) && !oc.includes(id)), ...todos.map((b) => b.id).filter((id) => oc.includes(id))];
   const alterna = (id) => {
     if (oc.includes(id)) return;
     if (sel.includes(id)) { setSel(sel.filter((x) => x !== id)); setAviso(''); return; }
@@ -999,7 +1000,8 @@ function MonteHome({ ctx, embutido, aoSalvar }) {
                 <Pressable onPress={() => mover(id, 1)} hitSlop={8} accessibilityLabel="Descer"><Ico n="chevron-down" s={20} c={pos < sel.length - 1 ? t.texto : t.linha} /></Pressable>
               </>}
               <Pressable onPress={() => esconde(id)} hitSlop={8} accessibilityLabel={esc ? 'Mostrar' : 'Esconder'}><Ico n={esc ? 'eye-off-outline' : 'eye-outline'} s={21} c={esc ? COR : t.fraco} /></Pressable>
-              {!esc && <Chave on={on} onPress={() => alterna(id)} />}
+              {!esc && !fixo(id) && <Chave on={on} onPress={() => alterna(id)} />}
+              {!esc && fixo(id) && <View style={{ width: 48 }} />}
             </View>
           );
         })}
