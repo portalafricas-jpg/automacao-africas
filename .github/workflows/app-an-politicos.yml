@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: pip install -q gdown pillow
       - name: Baixar e reduzir
         run: |
@@ -37,4 +39,5 @@ jobs:
       - name: Gravar
         run: |
           git config user.name "robo-africas"; git config user.email "robo@africas.com.br"
-          git add app-an/assets/politicos && git commit -qm "App AN: fotos dos políticos" && git pull -q --rebase origin main && git push -q origin HEAD:main || echo "nada novo"
+          git add app-an/assets/politicos && git commit -qm "App AN: fotos dos políticos" || exit 0
+          for i in 1 2 3 4 5; do git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break; sleep 5; done
