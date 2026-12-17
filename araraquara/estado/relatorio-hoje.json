@@ -136,11 +136,51 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Programação de sessões de filme de outra cidade/cinema sem ligação direta com a régua; conteúdo de divulgação de sessões, sem evento gratuito ou informação útil clara para Araraquara. Já há matéria"
+  },
+  {
+   "hora": "04:32",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:32",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:32",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Borborema (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Borborema, cidade da região; sem alerta de estragos nem informação de serviço. Previsão comum do dia a dia, abaixo da régua de interesse. Não é tempestade com estrag"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 11,
-  "repetida": 5
+  "nota baixa": 12,
+  "repetida": 9
  }
 }
