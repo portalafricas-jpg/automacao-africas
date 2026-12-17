@@ -31,7 +31,9 @@ function saudacao() {
 const semAcento = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 // Vagas, concursos e processos seletivos vão para Emprego, mesmo publicados como Cotidiano no site.
 const EMPREGO = /\bvagas?\b|concurso|processo seletivo|est[áa]gio|jovem aprendiz/i;
+const CRIME = /\b(pres[oa]s?|prende[mu]?|pris[ãa]o|tr[áa]fico|traficante|assalt\w*|roub\w*|furt\w*|homic[íi]dio|assassin\w*|esfaque\w*|facada|baleado|apreendid\w*|flagrante|estupro|latroc[íi]nio)\b/i;
 function categoriaDe(nome, titulo) {
+  if (titulo && CRIME.test(titulo) && !/acidente|colis[ãa]o|esporte|falecimento/i.test(`${titulo} ${semAcento(nome)}`)) return 'policial';
   if (titulo && EMPREGO.test(titulo) && !/policial|esporte/i.test(semAcento(nome))) return 'emprego';
   const n = semAcento(nome);
   const c = MARCA.categorias.find((c) => c.chaves.some((k) => n.includes(semAcento(k))));
@@ -71,8 +73,10 @@ function trechos(h) {
   }
   return out;
 }
+// Rodapé do site de origem (privacidade, cookies, "site de origem") nunca aparece no texto.
+const RODAPE = /privacidade|cookies|site de origem|termos de uso|leia (mais|tamb[ée]m) (em|no)|publicado originalmente/i;
 function blocosTexto(html) {
-  const h = (html || '').replace(/<figure[\s\S]*?<\/figure>/gi, (f) => { const y = f.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return y ? `<yt>${y[1]}</yt>` : ''; })
+  const h = (html || '').replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, (p) => (RODAPE.test(p) ? '' : p)).replace(/<figure[\s\S]*?<\/figure>/gi, (f) => { const y = f.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return y ? `<yt>${y[1]}</yt>` : ''; })
     .replace(/<iframe[^>]+youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})[^>]*>\s*<\/iframe>/gi, '<yt>$1</yt>').replace(/<img[^>]*>/gi, '');
   const out = [];
   const re = /<(h2|h3|h4|p|li|blockquote|yt)\b[^>]*>([\s\S]*?)<\/\1>/gi;

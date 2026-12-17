@@ -234,6 +234,7 @@ se o fato não aconteceu em Araraquara. Informe a cidade em cidade_do_fato.
 tema_foto: policia só para crime, prisão ou ação policial; acidente de trânsito, rodovia, estrada interditada = transito
 (serve para qualquer cidade); cidade, prefeitura,
 saude, educacao e emprego só para fatos em Araraquara; fato de outra cidade = nenhum.
+NUNCA copie o rodapé do site de origem (privacidade, cookies, "site de origem", "leia mais em") nem ponha link para o site de origem: o leitor fica no Araraquara News.
 A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres) com a informação mais útil que não coube no título. Entregue com a ferramenta entregar_materia."""
 
 
@@ -405,6 +406,29 @@ def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
         if imagem_abre(b[3]):  # pula arquivo que não é foto ou não abre
             return b[3]
     return ""
+
+
+# ---------------- Ajuste final (17/12/2026, Washington) ----------------
+# 1) Crime vai SEMPRE para policial, de qualquer cidade (o editor às vezes manda para região).
+# 2) Nada de rodapé do site de origem no texto: privacidade, cookies, "site de origem", "leia mais em", links para a fonte.
+CRIME = re.compile(r"\b(pres[oa]s?|prende[mu]?|pris[ãa]o|tr[áa]fico|traficante|assalt\w*|roub\w*|furt\w*|homic[íi]dio|assassin\w*|"
+                   r"esfaque\w*|facada|baleado|tiros?|opera[çc][ãa]o policial|apreendid\w*|flagrante|estupro|"
+                   r"viol[êe]ncia dom[ée]stica|medida protetiva|mandado de pris[ãa]o|latroc[íi]nio)\b", re.I)
+RODAPE = re.compile(r"privacidade|cookies|site de origem|termos de uso|leia (mais|tamb[ée]m) (em|no)|publicado originalmente|"
+                    r"com informa[çc][õo]es d[eo] site|reprodu[çc][ãa]o (do|da) site", re.I)
+
+
+def ajuste_final(m):
+    texto = f"{m.get('titulo', '')} {m.get('linha_fina', '')}"
+    if m.get("categoria") != "policial" and CRIME.search(texto) and not re.search(r"acidente|colis[ãa]o|capot", texto, re.I):
+        log(f"  Crime: vai para policial (o editor tinha posto em {m.get('categoria')}).")
+        m = dict(m, categoria="policial")
+    corpo = m.get("corpo_html") or ""
+    corpo = re.sub(r"<p>(?:(?!</p>).)*?</p>", lambda x: "" if RODAPE.search(x.group(0)) else x.group(0), corpo, flags=re.S)
+    dominio = re.sub(r"^https?://(www\.)?", "", (m.get("link") or "")).split("/")[0]
+    if dominio:
+        corpo = re.sub(r'<a [^>]*href="https?://(www\.)?' + re.escape(dominio) + r'[^"]*"[^>]*>(.*?)</a>', r"\2", corpo, flags=re.S)
+    return dict(m, corpo_html=corpo)
 
 
 # ---------------- RSS ----------------
@@ -797,6 +821,7 @@ def main():
                     log(f"  Não publicada: foto já usada hoje em \"{dona.get('titulo', '')[:60]}\" e sem outra foto.")
                     registrar(mf, "repetida", f"mesma foto de: {dona.get('titulo', '')}")
                     continue
+            pronta = ajuste_final(pronta)
             open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
             publicadas.append(pronta)
             try:
