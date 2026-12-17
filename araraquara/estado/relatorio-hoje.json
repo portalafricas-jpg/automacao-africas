@@ -864,11 +864,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento enviada por funerária/grupo fúnebre: não entra pelo robô (nota 0)."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Portuguesa Santista contrata zagueiro Leandro Sergipe para a Série A2",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de zagueiro da Portuguesa Santista (Série A2), clube fora dos quatro grandes e sem ligação com Araraquara; não atende à régua."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "O vôlei de Trabiju segue conquistando espaço e enchendo nossa cidade de orgulho",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Notícia institucional de Trabiju (região), sem fato concreto nem serviço útil; texto de orgulho/divulgação genérica. Avaliado como conteúdo de engajamento de baixo peso; sugerido revisar com o"
   }
  ],
  "resumo": {
-  "na fila": 21,
-  "nota baixa": 34,
+  "na fila": 22,
+  "nota baixa": 35,
   "repetida": 34,
   "publicada": 8,
   "recusada pelo redator": 7,
