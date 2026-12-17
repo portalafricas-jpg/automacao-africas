@@ -351,6 +351,9 @@ const CartaoAgenda = ({ t }) => (
   </View>
 );
 
+// Foto leve: versão reduzida da foto da matéria (serviço gratuito wsrv.nl), para carregar rápido no celular.
+const leve = (url, w = 800) => (url && /^https?:/.test(url) ? `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=${w}&q=72&output=webp` : url);
+
 // ---------- Início ----------
 const FORMATOS = ['destaque', 'carrossel', 'grade'];
 const ehLuto = (n) => /falecimento/i.test(n.categoria || '');
