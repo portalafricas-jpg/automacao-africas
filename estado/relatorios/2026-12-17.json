@@ -548,5 +548,104 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Previsão do tempo local; sem relação com a temática racial."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - movimento negro",
+  "titulo": "São Paulo Negra das Artes",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WcmZGeHNWNHJQdG1VQVdjZ0pUVGR2SHBrZVRoUnNiNndoZzBnN3Y1a25MbjdzRG5tRnNVMjB5dS05cnN3ZE9jOHR4el9hYTB0REk5bC13dDVrQXFxSjZVNmVnU09nU3hXSHd6X1hJemZNUQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Título genérico de exposição sem informação suficiente sobre relevância racial; sem fato claro para matéria honesta."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - discriminação racial",
+  "titulo": "Pesquisa da UFSCar mostra como preconceito racial é aprendido",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUENYdTJIdGkxUkozU05vV1NpcVV0ejhPREVLdTJuOVJrU2t1VWJ4LUVWMjE3QlNybWlPbFFJTkJsanBfcENraXVtWklPSmozR0k2OVNuMURiSzBremtmcWRCRG9pOWQ1eDlpLXp5VlMwUTRNWWhWdW1MaFk5YkJFMTJEQXN3dEVqTks2UnU2a3h1M3M1SUFZZmxla3A5aGxGUFc1bFpR?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Pesquisa com dados sobre preconceito racial e como ele é aprendido; estudos sobre racismo são notícia (nota mínima 7)."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca semanal - Seu Jorge",
+  "titulo": "João Jorge é eleito presidente da Câmara Municipal de São Paulo com 46 votos",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEU4amxJR0ZHY1NmQXVTdXBEc25GTDJGX1hNTDJ3aXNEdmxmVVNjc3RhdXIyREotTzlxREtuZEJWdFM3LUM1YjJLM2ZjVXY0N095dmdXcVJndURmcHlDQk5fVFA1b0xoak5JZ0ZLWlk4RFNFOExYMmhBYl9GWlE5MF9RaTBmZlBlVk1jWjFNd1pFdDRDMDlNdDZBTzZ3b29paG1NaGRZbGpzVEdpZmZSanlnVVJ3bXFVSV9DbzV3?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Eleição de presidente da Câmara Municipal sem relação com a temática racial no texto."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - Ilê Aiyê",
+  "titulo": "Senado aprova reajuste para servidores da Câmara; texto vai à sanção",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZy1xdFRNemRBdnpSVEExSFZoMjU3ZUYtLUwyWVpSczJNYkpoaEt3Z0gtaTdLWDdPUHJ0ZGV4OUh3VWxxc3gxTWNSMHJDXzVrN0RWOTlLa3ZFYU1ldkIyVVZvZy1SVzFoWFU1cWpFVmpvQWlNZ2lQVnNEdUN6aFZCX2VRSTEzby02bjlaWkVxTnVwcndIZG1nMEdzRGFpLTJvRDBB?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Reajuste de servidores do Congresso, sem relação com a população negra."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Governo ameaça vetar novo teto do Simples sem compensação",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYzJVTm1ZR0VvLVZid2p2c2FHcE1mbFBaUHZsOG9nbVdOMGZNQUpIbERwVTVJZjlhUm1PdkVGamJzOVdwWWFnLTdsRkUxSG9FeElrLThkaVlGSjVtMlkxRTVVbzdGUmhRdWtWVC1BalN5QTl2Yk9KdUItVVhLTzd0TE8tOWFaNU9vVjNZY2Z5RHhfN3VhRHc?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Debate fiscal sobre teto do Simples; não há conexão direta com a população negra no texto."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - Ilê Aiyê",
+  "titulo": "Senado define integrantes da Comissão Representativa do Congresso",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0FHZ1RlaFBKNml1aDJCVFJJY2ppN0oxaGpnZ05TYTJCMm9RdTMzRDN1eUtBeHJRZmFKQmp3WjF1NmwwRlpjbW9jbEt4VFhKN2ktR3JvZHZKNHFVNzNtVERraWx3Y3lSTVY4VmxnNXBKZUJqazZiLVg1YnVhYW5iNXFkOFhEZ0tPRU91ZERuU3d0WnZoR24wMkIyUy1nd05p?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Composição de comissão do Congresso, sem relação com a temática racial."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca semanal - Seu Jorge",
+  "titulo": "Senado aprova em minutos cinco projetos que podem custar R$ 520 milhões aos cofres públicos em 2027",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWUNHckpCU0pZS1dPTVdPM1JleTBucTVoR0g3ZHY2bDRlNk1CQ1RyM2pYX3ptQ1VUdG5IS3JqWWZlT2kzeFpNVDNySjZkdE9TcFJYeUU3aHhhUXlhZUktMnlFN0duTkwtZ3pwY3NwU0wwVHRGNDVXZ1RxQ2pkRFlkWjNqdGtuU001VXZCUUdTZkJIUE5fNzhMdmE2WThGWWQtZ3N1dzkzSWZ1TEhoUWpfeko3dDdjNllnUnFkWWRIYXZnSTU5aEVxRTlLQXMwR25JQUsyeGNEM1BxQTFaQzlOaTY0eGo1M2dHQlE?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Votação de projetos no Senado com impacto orçamentário, sem recorte racial ou de política social no texto."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - Ilê Aiyê",
+  "titulo": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXpqUlVhYnAyRWVtWFdGaENIZzJHaWloanVkQ05ETjlQRUtDOUFORmlFQ2NESlVIUFJXNjd6aDZWMi1rRklDSHJMTUJpSTZqU3pfRFlmQXd2RlZwelE3a0RYTGdSVDN5Smh4aWVuMTZIMHo3TVNLQWJua0VDQnhqSE9HZDd4M2s2cWZBUkdhejhWVFdGMHdWc1FRQXkzeW15QUlPcUFUSGxBMWlSaXJWMQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Medida provisória de renegociação de dívidas; não traz conexão explícita com a população negra no texto informado."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - Ilê Aiyê",
+  "titulo": "Câmara aprova projeto que permite circulação de tratores em acostamento; texto segue para sanção",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORVJmLTN0SHpSODhNWUplQXNCY21vUEczZ1ItUU93OEo0YXo5Y0d6WHlaVFNLTmJtS01DeXlld3g0ODJ6UlpLRnd2a0dGOWs2UmhRY1A0bjRvYTk3S3J0R0Q0RTBNWGVsMTVmczBNdWhUa3l1VkFHWkhxMUJKNFF3dVhickRHd2FVeUg5aGhVbjdqTjMzSzl0YWZKWHktV0Y2d0MyWTNHSFE1aXpQM0szQ2VxMWl6U3hmMkNiX19KdUg0cFdOcjgwRg?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Projeto sobre circulação de tratores em acostamento, sem relação com a temática racial."
  }
 ]
