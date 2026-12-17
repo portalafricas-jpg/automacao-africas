@@ -58,7 +58,10 @@ async function arquivo(env, novas) {
   const mapa = new Map(arq.map((n) => [n.id, { ...n, urgente: false }]));
   const temNova = novas.some((n) => !mapa.has(n.id));
   novas.forEach((n) => mapa.set(n.id, n));
-  const lista = [...mapa.values()].sort((a, b) => new Date(b.data) - new Date(a.data)).slice(0, 150);
+  const vistos = new Set();
+  const lista = [...mapa.values()].sort((a, b) => new Date(b.data) - new Date(a.data)).filter((n) => {
+    const r = slug(n.resumo || '').slice(0, 60); if (r && vistos.has(r)) return false; if (r) vistos.add(r); return true;
+  }).slice(0, 150);
   if (temNova) await env.ARQ.put('materias', JSON.stringify(lista));
   return lista;
 }
@@ -123,8 +126,14 @@ export default {
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }
       try {
         // o que veio do site tem prioridade; da semana do robô entra só o que o site já não trouxe (mesmo endereço ou mesmo título)
-        const doSite = new Set(lista.flatMap((n) => [n.id, slug(n.titulo)]));
-        const extras = (await semana()).filter((n) => !doSite.has(n.id) && !doSite.has(slug(n.titulo)));
+        const resumo = (n) => slug(n.resumo || '').slice(0, 60);
+        const vistos = new Set(lista.flatMap((n) => [n.id, slug(n.titulo), resumo(n)]).filter(Boolean));
+        const extras = [];
+        for (const n of await semana()) {
+          const chaves = [n.id, slug(n.titulo), resumo(n)].filter(Boolean);
+          if (chaves.some((c) => vistos.has(c))) continue;
+          chaves.forEach((c) => vistos.add(c)); extras.push(n);
+        }
         lista = [...lista, ...extras];
       } catch (e) {}
       try { lista = await arquivo(env, lista); } catch (e) {}
