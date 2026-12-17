@@ -395,7 +395,9 @@ const CartaoAgenda = ({ t }) => (
 );
 
 // Foto leve: versão reduzida da foto da matéria (serviço gratuito wsrv.nl), para carregar rápido no celular.
-const leve = (url, w = 800) => (url && /^https?:/.test(url) ? `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=${w}&q=72&output=webp` : url);
+// Foto leve. Com altura, o recorte é feito no servidor de imagens mirando o ponto de interesse (rosto, pessoa),
+// para não cortar cabeça; sem altura, a foto vem inteira, no formato original.
+const leve = (url, w = 800, h) => (url && /^https?:/.test(url) ? `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=${w}${h ? `&h=${h}&fit=cover&a=attention` : ''}&q=72&output=webp` : url);
 
 // ---------- Início ----------
 const FORMATOS = ['destaque', 'carrossel', 'grade'];
@@ -614,7 +616,7 @@ function Manchetes({ ctx, itens }) {
         contentContainerStyle={{ paddingLeft: 10, paddingRight: 24 }} onScroll={(e) => setPag(Math.round(e.nativeEvent.contentOffset.x / (w + 10)))} scrollEventThrottle={32}>
         {itens.map((n) => (
           <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: w, height: 330, marginRight: 10, backgroundColor: '#333', borderRadius: 24, overflow: 'hidden' }}>
-            {n.foto ? <Image source={{ uri: leve(n.foto, 900) }} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
+            {n.foto ? <Image source={{ uri: leve(n.foto, 900, 660) }} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
             {!!n.foto && <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.25)', 'rgba(0,0,0,0.85)']} locations={[0.3, 0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />}
             {n.urgente && (
               <View style={{ position: 'absolute', left: 12, top: 12, backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 4, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
@@ -671,7 +673,7 @@ function Secao({ ctx, c, itens, formato, icone, titulo, verTodos }) {
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: 10 }}>
           {itens.slice(0, mini ? 6 : 8).map((n) => (
             <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: cw }}>
-              {n.foto ? <Image source={{ uri: leve(n.foto, 500) }} style={{ width: cw, height: ch, borderRadius: 16, backgroundColor: t.linha }} /> : <View style={{ width: cw, height: ch, borderRadius: 16, overflow: 'hidden' }}><CapaSemFoto /></View>}
+              {n.foto ? <Image source={{ uri: leve(n.foto, 500, 325) }} style={{ width: cw, height: ch, borderRadius: 16, backgroundColor: t.linha }} /> : <View style={{ width: cw, height: ch, borderRadius: 16, overflow: 'hidden' }}><CapaSemFoto /></View>}
               <Text style={{ color: t.texto, fontWeight: '700', fontSize: mini ? 13 : 15, lineHeight: mini ? 17 : 20, marginTop: 7 }} numberOfLines={3}>{n.titulo}</Text>
               <Text style={{ color: t.fraco, fontSize: 12, marginTop: 3 }}>{haQuanto(n.data)}</Text>
             </Pressable>
@@ -687,7 +689,7 @@ function Secao({ ctx, c, itens, formato, icone, titulo, verTodos }) {
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 10, gap: 10 }}>
           {g.map((n) => (
             <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: '48%', flexGrow: 1, backgroundColor: t.cartao, borderRadius: 18, overflow: 'hidden' }}>
-              {n.foto ? <Image source={{ uri: leve(n.foto, 500) }} style={{ width: '100%', height: 110 }} /> : <View style={{ height: 110 }}><CapaSemFoto /></View>}
+              {n.foto ? <Image source={{ uri: leve(n.foto, 500, 240) }} style={{ width: '100%', height: 110 }} /> : <View style={{ height: 110 }}><CapaSemFoto /></View>}
               <View style={{ padding: 10 }}>
                 <Text style={{ color: t.texto, fontWeight: '700', fontSize: 14, lineHeight: 18 }} numberOfLines={4}>{n.titulo}</Text>
                 <Text style={{ color: t.fraco, fontSize: 12, marginTop: 4 }}>{haQuanto(n.data)}</Text>
@@ -728,7 +730,7 @@ function CartaoGrande({ ctx, n }) {
   return (
     <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ marginHorizontal: 12, marginBottom: 14 }}>
       <View style={{ borderRadius: 16, overflow: 'hidden' }}>
-        {n.foto ? <Image source={{ uri: leve(n.foto, 900) }} style={{ width: '100%', height: 210, backgroundColor: t.linha }} /> : <View style={{ height: 150 }}><CapaSemFoto /></View>}
+        {n.foto ? <Image source={{ uri: leve(n.foto, 900, 420) }} style={{ width: '100%', height: 210, backgroundColor: t.linha }} /> : <View style={{ height: 150 }}><CapaSemFoto /></View>}
         <SeloFoto txt={nomeCat(n.cat)} />
       </View>
       <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 10 }} numberOfLines={3}>{n.titulo}</Text>
@@ -741,7 +743,7 @@ function Linha({ ctx, n }) {
   const { t, ir } = ctx;
   return (
     <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 12, paddingVertical: 10, borderTopWidth: 1, borderTopColor: t.linha }}>
-      {n.foto ? <Image source={{ uri: leve(n.foto, 240) }} style={{ width: 92, height: 92, borderRadius: 12, backgroundColor: t.linha }} /> : <View style={{ width: 92, height: 92, borderRadius: 12, overflow: 'hidden' }}><CapaSemFoto /></View>}
+      {n.foto ? <Image source={{ uri: leve(n.foto, 240, 240) }} style={{ width: 92, height: 92, borderRadius: 12, backgroundColor: t.linha }} /> : <View style={{ width: 92, height: 92, borderRadius: 12, overflow: 'hidden' }}><CapaSemFoto /></View>}
       <View style={{ flex: 1 }}>
         <Text style={{ color: COR, fontWeight: '700', fontSize: 11, letterSpacing: 0.3, textTransform: 'uppercase' }}>{nomeCat(n.cat)}</Text>
         <Text style={{ color: t.texto, fontWeight: '700', fontSize: 15, lineHeight: 20, marginTop: 2 }} numberOfLines={3}>{n.titulo}</Text>
@@ -781,7 +783,7 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
           </View>
           {luto.map((n) => (
             <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 6 }}>
-              {n.foto ? <Image source={{ uri: leve(n.foto, 160) }} style={{ width: 54, height: 54, borderRadius: 12, backgroundColor: t.linha }} />
+              {n.foto ? <Image source={{ uri: leve(n.foto, 160, 160) }} style={{ width: 54, height: 54, borderRadius: 12, backgroundColor: t.linha }} />
                 : <View style={{ width: 54, height: 54, borderRadius: 12, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Ico n="flower-outline" s={22} c={t.fraco} /></View>}
               <Text style={{ color: t.texto, fontSize: 14, flex: 1, lineHeight: 19 }} numberOfLines={2}>{n.titulo}</Text>
             </Pressable>
@@ -835,7 +837,7 @@ function AgendaCultural({ ctx }) {
         {itens.map(({ n, d }) => (
           <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: W }}>
             <View style={{ width: W, height: H, borderRadius: 18, overflow: 'hidden', backgroundColor: t.linha }}>
-              {n.foto ? <Image source={{ uri: leve(n.foto, 420) }} style={{ width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
+              {n.foto ? <Image source={{ uri: leve(n.foto, 420, 525) }} style={{ width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
               <View style={{ position: 'absolute', left: 10, top: 10, backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5, alignItems: 'center', minWidth: 58 }}>
                 <Text style={{ color: COR, fontWeight: '800', fontSize: 11 }}>{quando(d)}</Text>
                 <Text style={{ color: '#111', fontWeight: '900', fontSize: 26, lineHeight: 28 }}>{d.getDate()}</Text>
@@ -1098,7 +1100,7 @@ function Materia({ ctx, n }) {
       </View>
       <View style={{ height: 3, backgroundColor: t.linha }}><View style={{ height: 3, width: `${prog * 100}%`, backgroundColor: COR }} /></View>
       <ScrollView onScroll={rolar} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
-        {!!n.foto && <Image source={{ uri: leve(n.foto, 1000) }} style={{ width: '100%', height: 260, backgroundColor: t.linha }} resizeMode="cover" />}
+        {!!n.foto && <FotoInteira uri={leve(n.foto, 1200)} fundo={t.linha} />}
         {!!n.foto && <Text style={{ color: t.fraco, fontSize: 11, marginHorizontal: 18, marginTop: 5 }}>Foto: {credito || 'Divulgação'}</Text>}
         <View style={{ paddingHorizontal: 18, paddingTop: 12 }}>
           <Text style={{ color: t.texto, fontSize: fonte + 8, fontWeight: '800', lineHeight: (fonte + 8) * 1.22, marginVertical: 6 }}>{n.titulo}</Text>
@@ -1228,6 +1230,13 @@ function OuvirMateria({ ctx, n }) {
       {tocando && <Pressable onPress={() => pular(15)} hitSlop={8}><Ico n="play-forward-outline" s={20} c={t.texto} /></Pressable>}
     </View>
   );
+}
+
+// Foto da matéria no tamanho original: largura da tela, altura pela proporção da própria foto (nada cortado).
+function FotoInteira({ uri, fundo }) {
+  const [prop, setProp] = useState(16 / 9);
+  useEffect(() => { Image.getSize(uri, (w, h) => w && h && setProp(Math.max(0.6, w / h)), () => {}); }, [uri]);
+  return <Image source={{ uri }} style={{ width: '100%', aspectRatio: prop, backgroundColor: fundo }} resizeMode="contain" />;
 }
 
 // ---------- Monte sua Home ----------
