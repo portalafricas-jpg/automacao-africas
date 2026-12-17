@@ -1579,7 +1579,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-11-convite-g3-elaine-rodrigues-educararaquara-com.json",
-   "enviado_em": "2026-12-11T11:32:48-03:00"
+   "enviado_em": "2026-12-11T11:32:48-03:00",
+   "lembretes": [
+    "2026-12-17T11:47:50-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -1589,7 +1592,10 @@
    "status": "na fila de envio",
    "assinatura": "Washington Andrade",
    "arquivo": "2026-12-11-convite-g3-lyzpereira-ep-gmail-com.json",
-   "enviado_em": "2026-12-11T11:47:36-03:00"
+   "enviado_em": "2026-12-11T11:47:36-03:00",
+   "lembretes": [
+    "2026-12-17T11:47:50-03:00"
+   ]
   },
   {
    "grupo": 3,
