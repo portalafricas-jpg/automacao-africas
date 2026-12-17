@@ -52,5 +52,5 @@ jobs:
       - name: Gravar
         run: |
           git config user.name "robo-africas"; git config user.email "robo@africas.com.br"
-          git add app-an/estado/novocard app-an/public/onibus.json && git commit -qm "App AN: horários da NovoCard" || exit 0
+          git add app-an/estado/novocard app-an/public/onibus.json app-an/public/onibus-tracados.json && git commit -qm "App AN: horários da NovoCard" || exit 0
           for i in 1 2 3 4 5; do git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main && break; sleep 5; done

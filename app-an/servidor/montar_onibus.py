@@ -190,12 +190,26 @@ def main():
             l['tracado'], l['pontos'] = ler_kml(os.path.join(PASTA, 'kml', f'linha-{i}.kml'))
             linhas.append(l)
     linhas.sort(key=lambda l: sem_acento(l['nome']))
+    # o que mudou desde a última tabela (o servidor avisa quem favoritou a linha)
+    antes = {}
+    try:
+        velho = json.load(open(SAIDA, encoding='utf-8'))
+        antes = {l['id']: json.dumps([l.get(d) for d in ('util', 'sabado', 'domingo')], sort_keys=True) for l in velho.get('linhas', [])}
+        versao_antiga = velho.get('versao', '')
+    except Exception:
+        versao_antiga = ''
+    mudou = [l['id'] for l in linhas if l['id'] in antes and antes[l['id']] != json.dumps([l.get(d) for d in ('util', 'sabado', 'domingo')], sort_keys=True)]
+    import datetime
+    versao = datetime.datetime.utcnow().strftime('%Y-%m-%d') if (mudou or not versao_antiga) else versao_antiga
     saida = {'fonte': 'NovoCard Araraquara (novocardararaquara.com.br/linhas_horarios.php)',
              'lido': max((os.path.getmtime(c) for c in glob.glob(os.path.join(PASTA, 'linha-*.html'))), default=0),
-             'avisos': [], 'linhas': linhas}
+             'versao': versao, 'mudou': mudou if mudou else [], 'avisos': [], 'linhas': linhas}
+    # traçados ficam num arquivo à parte (o app só baixa quando abre uma linha ou o "Perto de você")
+    tracados = {l['id']: {'tracado': l.pop('tracado'), 'pontos': l.pop('pontos')} for l in linhas}
+    json.dump(tracados, open(os.path.join(os.path.dirname(SAIDA), 'onibus-tracados.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(saida, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     vazias = [l['nome'] for l in linhas if not (l['util'] or l['sabado'] or l['domingo'])]
-    print(len(linhas), 'linhas;', 'sem horário:', vazias, '; com traçado:', sum(1 for l in linhas if l['tracado']), '; pontos:', sum(len(l['pontos']) for l in linhas))
+    print(len(linhas), 'linhas;', 'sem horário:', vazias, '; com traçado:', sum(1 for v in tracados.values() if v['tracado']), '; pontos:', sum(len(v['pontos']) for v in tracados.values()))
 
 
 if __name__ == '__main__':

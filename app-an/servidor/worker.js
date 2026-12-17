@@ -231,9 +231,84 @@ async function tempo() {
     chuva: d.daily.precipitation_probability_max[0], texto, icone: d.current.is_day || !icone.includes('sunny') ? icone : 'moon-outline' };
 }
 
+
+// ---------- Avisos no celular (fase 5) ----------
+// Lista de celulares inscritos no KV (chave tk:<token>), com os assuntos (iguais aos da Home) e as linhas favoritas.
+// A cada 10 minutos: urgentes para todos; assunto escolhido no máximo 2 por assunto por dia (as de maior peso);
+// mudança na tabela da NovoCard para quem favoritou a linha. Envio pelo serviço gratuito do Expo.
+// Categorias: manter igual ao marca.js (chaves) e ao App.js (CRIME, EMPREGO).
+const CATS = [['cidade', ['cidade', 'cotidiano', 'saude', 'educacao', 'meio ambiente', 'meio-ambiente', 'pet', 'falecimento', 'tempo', 'geral']], ['politica', ['politica']], ['policial', ['policial', 'policia', 'seguranca']], ['esporte', ['esporte', 'futebol', 'ferroviaria']], ['cultura', ['cultura', 'agenda', 'cinema', 'lazer']], ['regiao', ['regiao']], ['emprego', ['emprego', 'vagas']], ['brasil', ['brasil', 'mundo', 'economia', 'tecnologia', 'internacional']]];
+const NOME_CAT = { cidade: 'Cidade', politica: 'Política', policial: 'Policial', esporte: 'Esporte', cultura: 'Cultura', regiao: 'Região', emprego: 'Emprego', brasil: 'Brasil e Mundo' };
+const sa = (t) => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const CRIME_AV = /\b(pres[oa]s?|prende[mu]?|pris[ãa]o|tr[áa]fico|traficante|assalt\w*|roub\w*|furt\w*|homic[íi]dio|assassin\w*|esfaque\w*|facada|baleado|apreendid\w*|flagrante|estupro|latroc[íi]nio)\b/i;
+const EMPREGO_AV = /\bvagas?\b|concurso|processo seletivo|est[áa]gio|jovem aprendiz/i;
+function catDe(n) {
+  if (CRIME_AV.test(n.titulo) && !/acidente|colis[ãa]o|esporte|falecimento/i.test(`${n.titulo} ${sa(n.categoria)}`)) return 'policial';
+  if (EMPREGO_AV.test(n.titulo) && !/policial|esporte/i.test(sa(n.categoria))) return 'emprego';
+  const c = CATS.find(([, ks]) => ks.some((k) => sa(n.categoria).includes(k)));
+  return c ? c[0] : 'cidade';
+}
+async function inscritos(env) {
+  const lista = []; let cursor;
+  do {
+    const r = await env.ARQ.list({ prefix: 'tk:', cursor });
+    for (const k of r.keys) { try { const v = JSON.parse(await env.ARQ.get(k.name)); if (v) lista.push(v); } catch (e) {} }
+    cursor = r.list_complete ? null : r.cursor;
+  } while (cursor);
+  return lista;
+}
+async function mandarExpo(env, msgs) {
+  for (let i = 0; i < msgs.length; i += 100) {
+    try {
+      const r = await fetch('https://exp.host/--/api/v2/push/send', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(msgs.slice(i, i + 100)) });
+      const d = await r.json();
+      // celular que desinstalou o app: tira da lista
+      (d.data || []).forEach((x, j) => { if (x.status === 'error' && x.details && x.details.error === 'DeviceNotRegistered') env.ARQ.delete('tk:' + msgs[i + j].to); });
+    } catch (e) {}
+  }
+}
+async function enviarAvisos(env) {
+  if (!env.ARQ) return;
+  const hoje = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
+  let est = {}; try { est = JSON.parse((await env.ARQ.get('av:estado')) || '{}'); } catch (e) {}
+  if (est.dia !== hoje) est = { dia: hoje, por: {}, ids: (est.ids || []).slice(-300), onibus: est.onibus };
+  const enviar = [];
+  // notícias novas (últimas 3 horas, ainda não avisadas)
+  let ns = []; try { ns = await noticias(); } catch (e) {}
+  const novas = ns.filter((n) => !est.ids.includes(n.id) && (Date.now() - new Date(n.data).getTime()) < 3 * 3600000);
+  if (!est.comecou) { est.comecou = true; est.ids.push(...ns.map((n) => n.id)); } // primeira rodada: só marca o que já existe
+  else {
+    const urg = novas.filter((n) => n.urgente);
+    const comuns = novas.filter((n) => !n.urgente).sort((a, b) => peso(b) - peso(a));
+    urg.forEach((n) => enviar.push({ n, cat: catDe(n), todos: true }));
+    comuns.forEach((n) => { const c = catDe(n); if ((est.por[c] || 0) < 2) { est.por[c] = (est.por[c] || 0) + 1; enviar.push({ n, cat: c }); } });
+    est.ids.push(...novas.map((n) => n.id));
+  }
+  // mudança de horário das linhas (onibus.json traz versao e mudou)
+  let on = null; try { on = await (await env.ASSETS.fetch(new Request('https://app-araraquara.africasplay.workers.dev/onibus.json'))).json(); } catch (e) {}
+  const mudouLinha = on && on.versao && on.versao !== est.onibus && est.onibus !== undefined ? (on.mudou || []) : [];
+  if (on && on.versao) est.onibus = on.versao;
+  if (enviar.length || mudouLinha.length) {
+    const pessoas = await inscritos(env);
+    const msgs = [];
+    for (const p of pessoas) {
+      for (const e of enviar) {
+        if (e.todos || (p.temas || []).includes(e.cat)) msgs.push({ to: p.token, title: e.todos ? 'Urgente' : NOME_CAT[e.cat], body: e.n.titulo, data: { tipo: 'materia', id: e.n.id }, sound: 'default', channelId: 'noticias' });
+      }
+      for (const id of mudouLinha) {
+        const l = (on.linhas || []).find((x) => x.id === id);
+        if (l && (p.linhas || []).includes(id) && (p.temas || []).includes('onibus')) msgs.push({ to: p.token, title: 'Ônibus', body: `A linha ${l.nome} mudou de horário. Toque para ver a tabela nova.`, data: { tipo: 'linha', id }, sound: 'default', channelId: 'onibus' });
+      }
+    }
+    await mandarExpo(env, msgs);
+  }
+  await env.ARQ.put('av:estado', JSON.stringify(est));
+}
+
 export default {
   // 6h de Brasília: relê a programação do Moviecom para o dia (o app e o robô das matérias usam esta leitura)
   async scheduled(evento, env, ctx) {
+    if (evento.cron === '*/10 * * * *') { ctx.waitUntil(enviarAvisos(env)); return; }
     if (env.ARQ) await env.ARQ.delete('moviecom');
     let base = {}; try { base = await (await env.ASSETS.fetch(new Request('https://app-araraquara.africasplay.workers.dev/filmes.json'))).json(); } catch (e) {}
     ctx.waitUntil(filmesDoDia(env, base));
@@ -241,6 +316,18 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const cors = { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json; charset=utf-8' };
+    // inscrição do celular nos avisos: { token, temas, linhas }
+    if (url.pathname === '/api/avisos' && req.method === 'POST' && env.ARQ) {
+      try {
+        const b = await req.json();
+        if (/^Expo(nent)?PushToken\[[\w-]+\]$/.test(b.token || '')) {
+          const v = { token: b.token, temas: (b.temas || []).filter((x) => typeof x === 'string').slice(0, 20), linhas: (b.linhas || []).map(String).slice(0, 30), d: new Date().toISOString().slice(0, 10) };
+          if (b.sair) await env.ARQ.delete('tk:' + b.token); else await env.ARQ.put('tk:' + b.token, JSON.stringify(v));
+          return new Response('{"ok":true}', { headers: cors });
+        }
+      } catch (e) {}
+      return new Response('{"ok":false}', { status: 400, headers: cors });
+    }
     // Áudio da matéria (R2), com avanço/retrocesso (pedaços por Range)
     if (url.pathname.startsWith('/api/audio/') && env.AUDIO) {
       const chave = 'm/' + url.pathname.slice(11).replace(/[^a-z0-9-]/g, '') + '.mp3';

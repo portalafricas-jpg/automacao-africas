@@ -4,6 +4,9 @@ import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { WebView } from 'react-native-webview';
+import * as Location from 'expo-location';
+import * as Notifications from 'expo-notifications';
+import Constants from 'expo-constants';
 import { BlurView } from 'expo-blur';
 import { Ionicons } from '@expo/vector-icons';
 import { MARCA } from './marca';
@@ -154,6 +157,17 @@ export default function App() {
   const [compacto, setCompacto] = useState(false);
   const [dados, setDados] = useState({ noticias: [], video: null, videos: [], instagram: [], podcast: [], atualizado: null, tempo: null, onibus: { linhas: [], avisos: [] } });
   const [erro, setErro] = useState('');
+  // fase 5: traçados das linhas (baixados só quando precisa), localização, permissão de avisos, lembretes e a folha de baixo
+  const [tracados, setTracados] = useState(null);
+  const pedindoTracados = useRef(false);
+  const [locResp, setLocResp] = useState('');
+  const [pos, setPos] = useState(null);
+  const [perm, setPerm] = useState({ estado: '', quando: 0, vezes: 0 });
+  const [lembretes, setLembretes] = useState([]);
+  const [folha, setFolha] = useState(null);
+  const uso = useRef(0);
+  const dadosRef = useRef(null);
+  const nativo = Platform.OS !== 'web';
   const escuro = modo === 'auto' ? sistema === 'dark' : modo === 'escuro';
   const t = escuro ? TEMAS.escuro : TEMAS.claro;
 
@@ -161,13 +175,21 @@ export default function App() {
     (async () => {
       const forcar = Platform.OS === 'web' && typeof location !== 'undefined' && location.search.includes('abertura');
       setVisto(forcar ? false : await ler('visto', false));
-      setBlocos((await ler('blocos', MARCA.blocosPadrao)).filter((b) => b !== 'manchetes'));
+      const bl = (await ler('blocos', MARCA.blocosPadrao)).filter((b) => b !== 'manchetes');
+      setBlocos(bl);
       setOcultos(await ler('ocultos', []));
       setModo(await ler('modo', 'auto'));
       setFonte(await ler('fonte', 17));
       setFavoritas(await ler('favoritas', []));
       setSalvas(await ler('salvas', []));
-      setAvisos(await ler('avisos', { cidade: true, esporte: true, onibus: true }));
+      // avisos: se a pessoa ainda não mexeu, seguem os assuntos que ela pôs na Home
+      const avGuardado = await ler('avisos', null);
+      if (avGuardado) setAvisos(avGuardado);
+      else { const av = { onibus: true }; MARCA.categorias.forEach((c) => { av[c.id] = bl.includes(c.id); }); setAvisos(av); }
+      setLocResp(await ler('loc', ''));
+      setPerm(await ler('perm', { estado: '', quando: 0, vezes: 0 }));
+      setLembretes(await ler('lembretes', []));
+      uso.current = await ler('uso', 0);
       setPronto(true);
     })();
     carregar();
@@ -181,6 +203,99 @@ export default function App() {
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }
 
+  dadosRef.current = dados;
+  // tempo de uso: depois de 3 minutos, convite dos avisos (volta em 7 dias se a pessoa disser "agora não"; no máximo 2 vezes)
+  useEffect(() => {
+    if (!pronto || !visto) return;
+    const i = setInterval(() => {
+      uso.current += 1; guardar('uso', uso.current);
+      setPerm((p) => {
+        const pode = p.estado !== 'sim' && p.vezes < 2 && (!p.quando || Date.now() - p.quando > 7 * 86400000);
+        if (uso.current >= 3 && pode) setFolha((f) => f || { tipo: 'convite' });
+        return p;
+      });
+    }, 60000);
+    return () => clearInterval(i);
+  }, [pronto, visto]);
+  // localização: só se a pessoa já disse "Permitir" no nosso cartão
+  async function lerPosicao() {
+    try {
+      const r = await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced });
+      setPos({ lat: r.coords.latitude, lon: r.coords.longitude });
+    } catch (e) { setLocResp('negado'); }
+  }
+  async function pedirLocal() {
+    try {
+      const { status } = await Location.requestForegroundPermissionsAsync();
+      if (status === 'granted') { setLocResp('sim'); guardar('loc', 'sim'); lerPosicao(); } else { setLocResp('negado'); guardar('loc', 'negado'); }
+    } catch (e) { setLocResp('negado'); }
+  }
+  useEffect(() => { if (locResp === 'sim' && !pos && tela.nome === 'onibus') lerPosicao(); }, [locResp, tela.nome]);
+  // avisos no celular: só pergunta ao sistema depois do "Quero receber"
+  useEffect(() => {
+    if (!nativo) return;
+    try {
+      Notifications.setNotificationHandler({ handleNotification: async () => ({ shouldShowBanner: true, shouldShowList: true, shouldPlaySound: true, shouldSetBadge: false }) });
+      if (Platform.OS === 'android') {
+        Notifications.setNotificationChannelAsync('noticias', { name: 'Notícias', importance: Notifications.AndroidImportance.HIGH });
+        Notifications.setNotificationChannelAsync('onibus', { name: 'Ônibus', importance: Notifications.AndroidImportance.HIGH });
+      }
+      const sub = Notifications.addNotificationResponseReceivedListener((r) => {
+        const d = r.notification.request.content.data || {};
+        if (d.tipo === 'linha' && d.id) ir({ nome: 'linha', id: String(d.id) });
+        if (d.tipo === 'materia' && d.id) { const n = (dadosRef.current.noticias || []).find((x) => x.id === d.id); if (n) ir({ nome: 'materia', n }); }
+      });
+      return () => sub.remove();
+    } catch (e) {}
+  }, []);
+  // inscrição no servidor: assuntos ligados e linhas favoritas (refeita quando mudam)
+  useEffect(() => {
+    if (!nativo || perm.estado !== 'sim') return;
+    (async () => {
+      try {
+        const projectId = Constants.expoConfig?.extra?.eas?.projectId || Constants.easConfig?.projectId;
+        if (!projectId) return;
+        const token = (await Notifications.getExpoPushTokenAsync({ projectId })).data;
+        await fetch(`${MARCA.api}/avisos`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token, temas: Object.keys(avisos).filter((k) => avisos[k]), linhas: favoritas }) });
+      } catch (e) {}
+    })();
+  }, [perm.estado, avisos, favoritas]);
+  async function ativarAvisos(depois) {
+    let ok = true;
+    if (nativo) { try { const r = await Notifications.requestPermissionsAsync(); ok = r.granted || r.status === 'granted'; } catch (e) { ok = false; } }
+    const p = ok ? { estado: 'sim', quando: Date.now(), vezes: perm.vezes } : { estado: 'negado', quando: Date.now(), vezes: perm.vezes + 1 };
+    setPerm(p); guardar('perm', p); setFolha(null);
+    if (ok && typeof depois === 'function') depois();
+  }
+  function fecharFolha(adiou) {
+    if (adiou && folha && (folha.tipo === 'convite' || folha.tipo === 'linha') && perm.estado !== 'sim') { const p = { ...perm, estado: 'depois', quando: Date.now(), vezes: perm.vezes + 1 }; setPerm(p); guardar('perm', p); }
+    setFolha(null);
+  }
+  // lembrete de partida: o próprio celular avisa, toda semana, nos dias daquela tabela
+  async function criarLembrete(f) {
+    const [hh, mm] = f.h.split(':').map(Number);
+    let m = hh * 60 + mm - f.antes; let virou = 0;
+    if (m < 0) { m += 1440; virou = -1; }
+    const dias = { util: [2, 3, 4, 5, 6], sabado: [7], domingo: [1] }[f.dia].map((d) => ((d - 1 + virou + 7) % 7) + 1);
+    const ids = [];
+    if (nativo) {
+      try {
+        const l = dados.onibus.linhas.find((x) => x.id === f.id);
+        for (const weekday of dias) {
+          ids.push(await Notifications.scheduleNotificationAsync({
+            content: { title: `Ônibus das ${f.h} em ${f.antes} min`, body: `${l ? l.nome : 'Sua linha'}: de ${origem(f.sentido)} para ${destino(f.sentido)}. Previsão pela tabela.`, data: { tipo: 'linha', id: f.id } },
+            trigger: { type: Notifications.SchedulableTriggerInputTypes.WEEKLY, weekday, hour: Math.floor(m / 60), minute: m % 60, channelId: 'onibus' },
+          }));
+        }
+      } catch (e) {}
+    }
+    const n = [...lembretes.filter((x) => !(x.id === f.id && x.h === f.h && x.sentido === f.sentido && x.dia === f.dia)), { id: f.id, sentido: f.sentido, h: f.h, dia: f.dia, antes: f.antes, ids }];
+    setLembretes(n); guardar('lembretes', n); setFolha(null);
+  }
+  async function tirarLembrete(x) {
+    if (nativo) for (const i of x.ids || []) { try { await Notifications.cancelScheduledNotificationAsync(i); } catch (e) {} }
+    const n = lembretes.filter((y) => y !== x); setLembretes(n); guardar('lembretes', n);
+  }
   const web = Platform.OS === 'web' && typeof window !== 'undefined';
   const ir = (nova) => {
     setPilha((p) => [...p, nova].slice(-12)); setMenu(false); setCompacto(false);
@@ -204,11 +319,15 @@ export default function App() {
   const ctx = {
     t, escuro, modo, fonte, ...dados, favoritas, salvas, avisos, blocos, ocultos, erro, ir, voltar, inicio, rolou, carregar,
     abrirMenu: () => setMenu(true),
-    salvarBlocos: (b, o) => { setBlocos(b); guardar('blocos', b); if (o) { setOcultos(o); guardar('ocultos', o); } },
+    // os assuntos escolhidos para a Home já ficam ligados nos avisos (a pessoa pode mudar na tela Avisos no celular)
+    salvarBlocos: (b, o) => { setBlocos(b); guardar('blocos', b); if (o) { setOcultos(o); guardar('ocultos', o); } const av = { ...avisos }; MARCA.categorias.forEach((c) => { av[c.id] = b.includes(c.id); }); setAvisos(av); guardar('avisos', av); },
+    tracados, pedirTracados: () => { if (tracados || pedindoTracados.current) return; pedindoTracados.current = true; fetch(`${API}/onibus-tracados.json`).then((r) => r.json()).then(setTracados).catch(() => { pedindoTracados.current = false; }); },
+    loc: { resp: locResp, pos, pedir: pedirLocal, recusar: () => { setLocResp('nao'); guardar('loc', 'nao'); } },
+    perm, folha, fecharFolha, ativarAvisos, lembretes, criarLembrete, tirarLembrete, abrirLembrete: (f) => setFolha({ tipo: 'lembrete', ...f }),
     ocultar: (id) => { const o = [...new Set([...ocultos, id])]; const b = blocos.filter((x) => x !== id); setOcultos(o); guardar('ocultos', o); setBlocos(b); guardar('blocos', b); },
     trocaModo: (m) => { setModo(m); guardar('modo', m); },
     trocaFonte: (d) => { const n = Math.min(26, Math.max(14, fonte + d)); setFonte(n); guardar('fonte', n); },
-    trocaFavorita: (id) => { vibrar(); const n = favoritas.includes(id) ? favoritas.filter((x) => x !== id) : [...favoritas, id]; setFavoritas(n); guardar('favoritas', n); },
+    trocaFavorita: (id) => { vibrar(); const novo = !favoritas.includes(id); const n = novo ? [...favoritas, id] : favoritas.filter((x) => x !== id); setFavoritas(n); guardar('favoritas', n); if (novo && perm.estado !== 'sim' && perm.vezes < 2) setFolha({ tipo: 'linha', id }); if (novo && !avisos.onibus) { const av = { ...avisos, onibus: true }; setAvisos(av); guardar('avisos', av); } },
     trocaSalva: (m) => { vibrar(); const ja = salvas.some((x) => x.id === m.id); const n = ja ? salvas.filter((x) => x.id !== m.id) : [{ ...m, html: m.html }, ...salvas].slice(0, 60); setSalvas(n); guardar('salvas', n); },
     trocaAviso: (id) => { const n = { ...avisos, [id]: !avisos[id] }; setAvisos(n); guardar('avisos', n); },
     concluirAbertura: () => { setVisto(true); guardar('visto', true); },
@@ -251,6 +370,7 @@ export default function App() {
       })}
       {tela.nome !== 'materia' && tela.nome !== 'monte' && <Rodape ctx={ctx} atual={tela} compacto={compacto} />}
       {menu && <Menu ctx={ctx} fechar={() => setMenu(false)} />}
+      <Folha ctx={ctx} />
     </Moldura>
   );
 }
@@ -1424,6 +1544,8 @@ function Onibus({ ctx }) {
           <Ico n="search-outline" s={18} c={t.fraco} />
           <TextInput value={busca} onChangeText={setBusca} placeholder="Buscar linha, bairro ou rua" placeholderTextColor={t.fraco} style={{ flex: 1, color: t.texto, paddingVertical: 11, fontSize: 15 }} />
         </View>
+        {!b && <CartaoLocal ctx={ctx} />}
+        {!b && <PertoDeVoce ctx={ctx} />}
         {(onibus.avisos || []).map((a, i) => (
           <View key={i} style={{ flexDirection: 'row', gap: 8, backgroundColor: '#FFF4E0', marginHorizontal: 10, marginBottom: 8, borderRadius: 16, padding: 12 }}>
             <Ico n="information-circle-outline" s={18} c="#7A4A00" /><Text style={{ color: '#7A4A00', flex: 1 }}>{a}</Text>
@@ -1497,6 +1619,8 @@ function PaginaLinha({ ctx, id }) {
   const it = s ? itinerarioDe(l, s.sentido) : null;
   const siglas = Object.entries(l.siglas || {}).filter(([k]) => s && s.horas.some((h) => h.s === k));
   const fav = favoritas.includes(l.id);
+  const meus = ctx.lembretes.filter((x) => x.id === l.id);
+  const temLembrete = (h) => s && meus.some((x) => x.h === h && x.sentido === s.sentido && x.dia === dia);
   const Titulo = ({ txt }) => <Text style={{ color: t.texto, fontWeight: '800', fontSize: 17, marginHorizontal: 14, marginTop: 18, marginBottom: 8 }}>{txt}</Text>;
   return (
     <View style={{ flex: 1 }}>
@@ -1522,21 +1646,35 @@ function PaginaLinha({ ctx, id }) {
             </View>
           ) : <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: 10 }}>Sem mais partidas hoje neste sentido.</Text>)}
           {ehHoje && it && <Trajeto ctx={ctx} l={l} s={s} it={it} />}
+          <MapaLinha ctx={ctx} id={l.id} sentido={s.sentido} />
           <Titulo txt={`Horários · ${NOMES_DIA[dia]}`} />
+          <Text style={{ color: t.fraco, marginHorizontal: 14, marginTop: -4, marginBottom: 8 }}>Toque no horário que você pega para criar um lembrete.</Text>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginHorizontal: 12 }}>
             {s.horas.map((h, i) => {
               const passou = ehHoje && minS(h.h) < agoraS();
               const proxima = ehHoje && prox[0] && prox[0].h === h.h && prox[0].s === h.s;
               return (
-                <View key={i} style={{ flexDirection: 'row', alignItems: 'baseline', gap: 2, borderWidth: 1, borderColor: proxima ? COR : t.linha, backgroundColor: proxima ? t.suave : 'transparent', borderRadius: 10, paddingHorizontal: 9, paddingVertical: 5, opacity: passou ? 0.4 : 1 }}>
+                <Pressable key={i} onPress={() => ctx.abrirLembrete({ id: l.id, sentido: s.sentido, h: h.h, dia })} accessibilityLabel={`Lembrete da partida das ${h.h}`} style={{ flexDirection: 'row', alignItems: 'baseline', gap: 2, borderWidth: 1, borderColor: proxima || temLembrete(h.h) ? COR : t.linha, backgroundColor: proxima ? t.suave : 'transparent', borderRadius: 10, paddingHorizontal: 9, paddingVertical: 5, opacity: passou && !temLembrete(h.h) ? 0.4 : 1 }}>
+                  {temLembrete(h.h) && <Ico n="alarm-outline" s={12} c={COR} />}
                   <Text style={{ color: t.texto, fontWeight: '700' }}>{h.h}</Text>
                   {!!h.s && <Text style={{ color: COR, fontSize: 10, fontWeight: '800' }}>{h.s}</Text>}
-                </View>
+                </Pressable>
               );
             })}
           </View>
           {siglas.map(([k, v]) => <Text key={k} style={{ color: t.fraco, marginHorizontal: 14, marginTop: 8 }}><Text style={{ color: COR, fontWeight: '800' }}>{k}</Text>  {v}</Text>)}
           {!ehHoje && it && <ListaRuas ctx={ctx} it={it} />}
+        </>}
+        {!!meus.length && <>
+          <Titulo txt="Meus lembretes" />
+          {meus.map((x, i) => (
+            <View key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 16, padding: 12 }}>
+              <Ico n="alarm-outline" s={20} c={COR} />
+              <View style={{ flex: 1 }}><Text style={{ color: t.texto, fontWeight: '700' }}>{x.h} · {x.antes} min antes</Text><Text style={{ color: t.fraco, fontSize: 13 }} numberOfLines={1}>{NOMES_DIA[x.dia]} · para {destino(x.sentido)}</Text></View>
+              <Pressable onPress={() => ctx.tirarLembrete(x)} hitSlop={8}><Text style={{ color: COR, fontWeight: '700' }}>Tirar</Text></Pressable>
+            </View>
+          ))}
+          {Platform.OS === 'web' && <Text style={{ color: t.fraco, fontSize: 12, marginHorizontal: 14 }}>Na prévia pelo navegador o lembrete fica salvo, mas só toca no app instalado.</Text>}
         </>}
         {(l.notas || []).map((n, i) => <Text key={i} style={{ color: t.fraco, marginHorizontal: 14, marginTop: 10 }}>{n}</Text>)}
         <Text style={{ color: t.fraco, fontSize: 12, marginHorizontal: 14, marginTop: 16 }}>Tabela oficial da NovoCard. A previsão usa os horários da tabela e pode variar com o trânsito.</Text>
@@ -1595,6 +1733,197 @@ function ListaRuas({ ctx, it }) {
   );
 }
 
+// ---------- Fase 5: mapa, localização e avisos ----------
+// Distância em metros de um ponto a um traçado (aproximação plana, boa para a escala de uma cidade).
+function distTracado(pos, pts) {
+  const k = Math.cos((pos.lat * Math.PI) / 180) * 111320; const ky = 110540;
+  let min = Infinity;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const ax = (pts[i][1] - pos.lon) * k; const ay = (pts[i][0] - pos.lat) * ky;
+    const bx = (pts[i + 1][1] - pos.lon) * k; const by = (pts[i + 1][0] - pos.lat) * ky;
+    const dx = bx - ax; const dy = by - ay; const l2 = dx * dx + dy * dy;
+    const u = l2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / l2)) : 0;
+    const x = ax + u * dx; const y = ay + u * dy;
+    min = Math.min(min, Math.sqrt(x * x + y * y));
+  }
+  return min;
+}
+const fmtDist = (m) => (m < 1000 ? `${Math.max(50, Math.round(m / 50) * 50)} m` : `${(m / 1000).toFixed(1).replace('.', ',')} km`);
+
+// Mapa do trajeto (mapa gratuito OpenStreetMap, dentro do app). Traçado do sentido escolhido em vermelho; os outros em cinza.
+function MapaLinha({ ctx, id, sentido }) {
+  const { t, tracados, pedirTracados, loc } = ctx;
+  const [grande, setGrande] = useState(false);
+  useEffect(() => { pedirTracados(); }, []);
+  const tr = tracados && tracados[id];
+  if (!tracados) return <View style={{ height: 220, marginHorizontal: 10, marginTop: 10, borderRadius: 18, backgroundColor: t.cartao, alignItems: 'center', justifyContent: 'center' }}><Text style={{ color: t.fraco }}>Carregando o mapa…</Text></View>;
+  if (!tr || !tr.tracado.length) return null;
+  let melhor = -1; let nota = 0.34;
+  tr.tracado.forEach((x, i) => { const v = parecido(origem(sentido), origem(x.nome.replace(/\s*[\/_-]\s*/g, ' / '))) * 2 + parecido(destino(sentido), destino(x.nome.replace(/\s*[\/_-]\s*/g, ' / '))); if (v > nota) { nota = v; melhor = i; } });
+  const dados = JSON.stringify({ linhas: tr.tracado.map((x, i) => ({ p: x.pts, on: melhor < 0 || i === melhor })), pontos: tr.pontos, eu: loc.pos, cor: COR, mexe: grande });
+  const html = `<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><style>html,body,#m{margin:0;height:100%;background:#e8e8e8}.leaflet-control-attribution{font-size:9px}</style></head><body><div id="m"></div><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script>
+var D=${dados};var m=L.map('m',{zoomControl:D.mexe,dragging:D.mexe,scrollWheelZoom:false,doubleClickZoom:D.mexe,touchZoom:true,attributionControl:true});
+m.attributionControl.setPrefix(false);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(m);
+var b=[];D.linhas.filter(function(l){return !l.on}).forEach(function(l){L.polyline(l.p,{color:'#888',weight:3,opacity:.55}).addTo(m)});
+D.linhas.filter(function(l){return l.on}).forEach(function(l){L.polyline(l.p,{color:D.cor,weight:5,opacity:.95}).addTo(m);b=b.concat(l.p)});
+D.pontos.forEach(function(p){L.circleMarker([p.lat,p.lon],{radius:6,color:D.cor,weight:2,fillColor:'#fff',fillOpacity:1}).bindTooltip(p.nome).addTo(m)});
+if(D.eu){L.circleMarker([D.eu.lat,D.eu.lon],{radius:7,color:'#fff',weight:3,fillColor:'#1E6FFF',fillOpacity:1}).bindTooltip('Você').addTo(m)}
+m.fitBounds(b.length?b:[[-21.79,-48.18]],{padding:[18,18]});
+</script></body></html>`;
+  const h = grande ? 460 : 220;
+  const mapa = Platform.OS === 'web' ? <iframe key={html.length + (grande ? 'g' : 'p')} srcDoc={html} title="Mapa da linha" style={{ width: '100%', height: h, border: 0, display: 'block' }} />
+    : <WebView key={grande ? 'g' : 'p'} originWhitelist={['*']} source={{ html }} style={{ height: h }} scrollEnabled={false} />;
+  return (
+    <View style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginTop: 10, borderRadius: 18, overflow: 'hidden' }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', padding: 14, paddingBottom: 10, gap: 8 }}>
+        <Ico n="map-outline" s={18} c={COR} />
+        <Text style={{ flex: 1, color: t.texto, fontWeight: '800', fontSize: 16 }}>Trajeto no mapa</Text>
+        <Pressable onPress={() => setGrande(!grande)} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
+          <Ico n={grande ? 'contract-outline' : 'expand-outline'} s={16} c={COR} /><Text style={{ color: COR, fontWeight: '700' }}>{grande ? 'Diminuir' : 'Ampliar'}</Text>
+        </Pressable>
+      </View>
+      {mapa}
+      <Text style={{ color: t.fraco, fontSize: 12, padding: 10 }}>{melhor >= 0 ? 'Em vermelho, o caminho deste sentido. Em cinza, as outras variações da linha.' : 'Caminhos da linha, do mapa oficial da NovoCard.'}{grande ? ' Arraste e use dois dedos para aproximar.' : ''}</Text>
+    </View>
+  );
+}
+
+// Cartão que explica antes de pedir a localização (a pergunta do sistema só aparece para quem tocar em Permitir).
+function CartaoLocal({ ctx }) {
+  const { t, loc } = ctx;
+  if (loc.resp === 'sim' && loc.pos) return null;
+  if (loc.resp === 'nao' || loc.resp === 'negado') {
+    return (
+      <Pressable onPress={loc.pedir} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginHorizontal: 14, marginBottom: 6 }}>
+        <Ico n="navigate-outline" s={16} c={COR} />
+        <Text style={{ color: COR, fontWeight: '700', flex: 1 }}>{loc.resp === 'negado' ? 'Localização desligada. Toque para tentar de novo.' : 'Ativar localização para ver as linhas perto de você'}</Text>
+      </Pressable>
+    );
+  }
+  if (loc.resp === 'sim') return <Text style={{ color: t.fraco, marginHorizontal: 14, marginBottom: 6 }}>Procurando as linhas perto de você…</Text>;
+  return (
+    <View style={{ backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 10, borderRadius: 18, padding: 16 }}>
+      <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+        <View style={{ width: 44, height: 44, borderRadius: 22, borderWidth: 1.5, borderColor: COR, alignItems: 'center', justifyContent: 'center' }}><Ico n="navigate-outline" s={22} c={COR} /></View>
+        <Text style={{ flex: 1, color: t.texto, fontWeight: '800', fontSize: 17 }}>Ver as linhas que passam perto de você</Text>
+      </View>
+      <Text style={{ color: t.fraco, marginTop: 10, lineHeight: 21 }}>Usamos sua localização só nesta tela, para mostrar as linhas mais próximas. Ela não sai do seu celular.</Text>
+      <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
+        <Pressable onPress={loc.pedir} style={{ flex: 1, backgroundColor: COR, borderRadius: 14, paddingVertical: 12, alignItems: 'center' }}><Text style={{ color: '#fff', fontWeight: '800' }}>Permitir</Text></Pressable>
+        <Pressable onPress={loc.recusar} style={{ flex: 1, borderWidth: 1, borderColor: t.linha, borderRadius: 14, paddingVertical: 12, alignItems: 'center' }}><Text style={{ color: t.texto, fontWeight: '700' }}>Agora não</Text></Pressable>
+      </View>
+    </View>
+  );
+}
+
+// Linhas a até 400 m de quem está com a localização ligada.
+function PertoDeVoce({ ctx }) {
+  const { t, loc, tracados, pedirTracados, onibus, ir } = ctx;
+  useEffect(() => { if (loc.pos) pedirTracados(); }, [loc.pos]);
+  if (!loc.pos || !tracados) return null;
+  const perto = onibus.linhas.map((l) => {
+    const tr = tracados[l.id]; if (!tr || !tr.tracado.length) return null;
+    const d = Math.min(...tr.tracado.map((x) => distTracado(loc.pos, x.pts)));
+    return d <= 400 ? { l, d } : null;
+  }).filter(Boolean).sort((a, b) => a.d - b.d).slice(0, 6);
+  return (
+    <View style={{ marginBottom: 4 }}>
+      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18, marginHorizontal: 14, marginTop: 4, marginBottom: 8 }}>Perto de você</Text>
+      {perto.length ? perto.map(({ l, d }) => {
+        const p = proximos(l, 1)[0];
+        return (
+          <Pressable key={l.id} onPress={() => ir({ nome: 'linha', id: l.id })} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: t.cartao, marginHorizontal: 10, marginBottom: 8, borderRadius: 16, padding: 12 }}>
+            <Ico n="bus-outline" s={20} c={COR} />
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: t.texto, fontWeight: '700' }} numberOfLines={1}>{l.nome}</Text>
+              <Text style={{ color: t.fraco, fontSize: 13 }}>Passa a {fmtDist(d)} de você{p ? ` · próxima partida ${p.p.h}` : ''}</Text>
+            </View>
+            <Ico n="chevron-forward" s={18} c={COR} />
+          </Pressable>
+        );
+      }) : <Text style={{ color: t.fraco, marginHorizontal: 14, marginBottom: 8 }}>Nenhuma linha passa a menos de 400 metros daqui.</Text>}
+    </View>
+  );
+}
+
+// Folha que sobe de baixo: convite de avisos, avisos da linha favorita e lembrete de partida.
+function Folha({ ctx }) {
+  const { t, folha, fecharFolha } = ctx;
+  if (!folha) return null;
+  let corpo = null;
+  if (folha.tipo === 'convite') corpo = <ConviteAvisos ctx={ctx} />;
+  else if (folha.tipo === 'linha') corpo = <AvisoLinha ctx={ctx} id={folha.id} />;
+  else if (folha.tipo === 'lembrete') corpo = <NovoLembrete ctx={ctx} f={folha} />;
+  return (
+    <View style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, justifyContent: 'flex-end' }}>
+      <Pressable onPress={() => fecharFolha(true)} style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(0,0,0,0.45)' }} accessibilityLabel="Fechar" />
+      <View style={{ backgroundColor: t.fundo, borderTopLeftRadius: 24, borderTopRightRadius: 24, padding: 20, paddingBottom: 28 }}>
+        <View style={{ alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: t.linha, marginBottom: 14 }} />
+        {corpo}
+      </View>
+    </View>
+  );
+}
+const BotoesFolha = ({ ctx, sim, txtSim, nao, txtNao = 'Agora não' }) => (
+  <View style={{ flexDirection: 'row', gap: 10, marginTop: 18 }}>
+    <Pressable onPress={sim} style={{ flex: 1, backgroundColor: COR, borderRadius: 14, paddingVertical: 13, alignItems: 'center' }}><Text style={{ color: '#fff', fontWeight: '800' }}>{txtSim}</Text></Pressable>
+    <Pressable onPress={nao} style={{ flex: 1, borderWidth: 1, borderColor: ctx.t.linha, borderRadius: 14, paddingVertical: 13, alignItems: 'center' }}><Text style={{ color: ctx.t.texto, fontWeight: '700' }}>{txtNao}</Text></Pressable>
+  </View>
+);
+const juntar = (l) => (l.length > 1 ? `${l.slice(0, -1).join(', ')} e ${l[l.length - 1]}` : l[0] || '');
+
+function ConviteAvisos({ ctx }) {
+  const { t, blocos, ativarAvisos, fecharFolha } = ctx;
+  const nomes = blocos.map((b) => MARCA.categorias.find((c) => c.id === b)).filter(Boolean).slice(0, 4).map((c) => c.nome);
+  return (
+    <View>
+      <View style={{ width: 52, height: 52, borderRadius: 26, borderWidth: 1.5, borderColor: COR, alignItems: 'center', justifyContent: 'center', marginBottom: 12 }}><Ico n="notifications-outline" s={26} c={COR} /></View>
+      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20 }}>Receber os avisos no celular?</Text>
+      <Text style={{ color: t.fraco, marginTop: 8, lineHeight: 22, fontSize: 15 }}>As notícias urgentes de Araraquara{nomes.length ? ` e as principais de ${juntar(nomes)}, os assuntos que você escolheu para a sua Home` : ''}. No máximo duas por assunto por dia.</Text>
+      <BotoesFolha ctx={ctx} sim={() => ativarAvisos()} txtSim="Quero receber" nao={() => fecharFolha(true)} />
+    </View>
+  );
+}
+
+function AvisoLinha({ ctx, id }) {
+  const { t, onibus, ativarAvisos, fecharFolha, ir, perm } = ctx;
+  const l = onibus.linhas.find((x) => x.id === id);
+  if (!l) return null;
+  return (
+    <View>
+      <View style={{ width: 52, height: 52, borderRadius: 26, borderWidth: 1.5, borderColor: COR, alignItems: 'center', justifyContent: 'center', marginBottom: 12 }}><Ico n="notifications-outline" s={26} c={COR} /></View>
+      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20 }}>Avisos da linha {l.nome}</Text>
+      <View style={{ flexDirection: 'row', gap: 10, marginTop: 12 }}><Ico n="swap-horizontal-outline" s={18} c={COR} /><Text style={{ flex: 1, color: t.fraco, lineHeight: 21 }}>Avisamos quando a NovoCard mudar os horários desta linha.</Text></View>
+      <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}><Ico n="alarm-outline" s={18} c={COR} /><Text style={{ flex: 1, color: t.fraco, lineHeight: 21 }}>Lembrete antes da partida: na página da linha, toque no horário que você pega.</Text></View>
+      <BotoesFolha ctx={ctx} sim={() => { if (perm.estado === 'sim') { fecharFolha(false); ir({ nome: 'linha', id }); } else ativarAvisos(() => ir({ nome: 'linha', id })); }} txtSim={perm.estado === 'sim' ? 'Escolher horário' : 'Quero receber'} nao={() => fecharFolha(true)} />
+    </View>
+  );
+}
+
+function NovoLembrete({ ctx, f }) {
+  const { t, onibus, criarLembrete, fecharFolha } = ctx;
+  const l = onibus.linhas.find((x) => x.id === f.id);
+  const [antes, setAntes] = useState(10);
+  if (!l) return null;
+  return (
+    <View>
+      <View style={{ width: 52, height: 52, borderRadius: 26, borderWidth: 1.5, borderColor: COR, alignItems: 'center', justifyContent: 'center', marginBottom: 12 }}><Ico n="alarm-outline" s={26} c={COR} /></View>
+      <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20 }}>Lembrete da partida das {f.h}</Text>
+      <Text style={{ color: t.fraco, marginTop: 6, lineHeight: 21 }}>{l.nome} · de {origem(f.sentido)} para {destino(f.sentido)} · {NOMES_DIA[f.dia]}</Text>
+      <Text style={{ color: t.texto, fontWeight: '700', marginTop: 16 }}>Avisar quanto tempo antes?</Text>
+      <View style={{ flexDirection: 'row', gap: 8, marginTop: 8 }}>
+        {[5, 10, 15, 20].map((m) => (
+          <Pressable key={m} onPress={() => setAntes(m)} style={{ flex: 1, borderWidth: 1.5, borderColor: antes === m ? COR : t.linha, backgroundColor: antes === m ? t.suave : 'transparent', borderRadius: 12, paddingVertical: 10, alignItems: 'center' }}>
+            <Text style={{ color: antes === m ? COR : t.texto, fontWeight: '800' }}>{m} min</Text>
+          </Pressable>
+        ))}
+      </View>
+      <BotoesFolha ctx={ctx} sim={() => criarLembrete({ ...f, antes })} txtSim="Criar lembrete" nao={() => fecharFolha(false)} txtNao="Cancelar" />
+    </View>
+  );
+}
+
 // ---------- Avisos ----------
 function Avisos({ ctx }) {
   const { t, avisos, trocaAviso } = ctx;
@@ -1603,7 +1932,12 @@ function Avisos({ ctx }) {
     <View style={{ flex: 1 }}>
       <Topo titulo="Avisos no celular" esquerda={<Voltar ctx={ctx} />} />
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ padding: 10, paddingBottom: 110 }}>
-        <Text style={{ color: t.fraco, textAlign: 'center', marginBottom: 10, fontSize: 15 }}>Escolha o que você quer receber.</Text>
+        {ctx.perm.estado !== 'sim' && (
+          <Pressable onPress={() => ctx.ativarAvisos()} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: COR, borderRadius: 18, padding: 14, marginBottom: 10 }}>
+            <Ico n="notifications-outline" s={22} c="#fff" /><Text style={{ flex: 1, color: '#fff', fontWeight: '800', fontSize: 16 }}>Ligar os avisos no celular</Text><Ico n="chevron-forward" s={18} c="#fff" />
+          </Pressable>
+        )}
+        <Text style={{ color: t.fraco, textAlign: 'center', marginBottom: 10, fontSize: 15 }}>Os assuntos que você escolheu para a Home já vêm ligados. No máximo dois avisos por assunto por dia.</Text>
         <View style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: t.suave, borderRadius: 18, padding: 14, marginBottom: 8, gap: 12 }}>
           <Ico n="flash-outline" s={22} c={COR} />
           <View style={{ flex: 1 }}><Text style={{ color: t.texto, fontWeight: '700', fontSize: 16 }}>Urgente</Text><Text style={{ color: t.fraco }}>Sempre ligado, para todos</Text></View>
