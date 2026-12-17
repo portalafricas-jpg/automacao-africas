@@ -3235,5 +3235,171 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "O texto original não traz o conteúdo da notícia: contém apenas menus, listas de secretarias e links de navegação do portal da Prefeitura de Campinas. Não há informações sobre o Selo Petronilha Beatriz Gonçalves e Silva (quem recebeu, critérios, data do anúncio, responsáveis ou declarações), então não é possível montar uma matéria honesta. Descartada por falta de informação suficiente (o quê, quem, onde, quando)."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - pagode",
+  "titulo": "A montanha Ba Den organiza um mercado de folhas e prepara 6 taéis de ouro para receber o visitante de número 6 milhões no dia de Ano Novo.",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHEzemVOdUNhak5NZ3Fwdmwtd3lDbnJ6aHJJZ1N5RFFMaUgweFJvOTZTTmtPaDJoSS1wSklKX0x2aHJvSS1ZaGRsTjZXOFNDeFJoWjRSd3ZEVFdjZnM0TUNldmJmeHBrbjZROW9DMmxjcHZUc0FRZjZwRnE5S2tQTFMyckJ5UjVrWkxVb1BhQ2ZMeTNBX1dFWUR6Zl91TTJKSEp6ZUpYdG9LVk4xUXFLal9mQjBUdXd1dVBPdkhn?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Itaipu esclarece como funciona a compra de terras destinadas às comunidades Avá-Guarani",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXVFSGRUam9pTkRWaUw2cmMzaEFaR3Q1U19UWlNOb0txdW1ndHhqUUlxX2VtM0ZJaWthc0stV1dNWjFhbGNLd1UzcnlPU3lNQmQ5NlZHaDM0YUN1eEY2dndNN0xwVko4N0lqNUVKUFk0T2RrZ29RUklQcFZLMWRmVGU2YUJYWW1TdUJzSTM2U3h5ZGZNNmFkelBEenFDSTZ0OUNySWlZdHl6a0NScUUtbWIyMjRjTjlzWkx6YUh6bGY?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Compra de terras para comunidades Avá-Guarani é tema de território indígena, não de população negra; questão racial não é o centro. Esclarecimento institucional sem fato novo relevante."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - Wu-Tang Clan",
+  "titulo": "Gnoticia",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtaGpRVTdOQk5pWkhxLWxJYmxNTHNIcEJaRWg2OWdZY0VtSjJEajRmODVwOHZmUGx4V0dCX1h2dE5DcVRnUk9j?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título e resumo vazios, sem conteúdo que permita matéria."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Janja ganha força e deve indicar duas ministras no governo Lula",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGw4c3JyTl9kZlgtbFU3TGd1UTcxNXQ5OEJRQU91V3hGTWF2cEN5QjRFZjhDazZ0NXM4NGRsR09JanZSYjVYZ1dSRUNFelZfd3BlS1pOUW01S1ZzMDZrNWYwWVdiVFpaTlJwck1lTkYzb3N1OUNRWlhOOVItMGd1UFpZcElIMHFtZ3hvaEE4czVCODZNakF6RGwzQkxzZE5Bb2lxYTZiQkdwLWpISFc3aw?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Especulação sobre indicação de ministras, sem relação com a temática racial."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Abertura da Ocupação Luiz Gonzaga no Itaú Cultural, em São Paulo, sobre artista negro (Gonzaga é lembrado como ícone do forró, mas a raça não é informada no resumo; ver nota). Evento de memória cultural com acervo, sem repetição no portal."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - Mestrinho",
+  "titulo": "Dominguinho, com João Gomes, Jota.pê e Mestrinho, chega à Arena Opus, em São José, em 9 de janeiro",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGhDU200SG41VWtLLWpWZUc3WElKZktVdGVkSlduV0Z3TXdoOWk0MHdTV0kxQTI4eW5VN1U4Y25NUWNUYzNxQUlYM292VHFBeGxfNWVWRUtya0Vsb19ZekY0anBpWnFXN3J0Nld1UGVrVEljRGE5VW9pd3JfbEZWdnU4NmpqU2x4c096WUF5Wkw5TGc4czNJZ1BhMUZzRGdtUTg2WUNHM1A3UlBvbzFJVzNMaUhyNHc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Show de Dominguinho com João Gomes, Jota.pê e Mestrinho em São José, em 9 de janeiro. Anúncio de show de artistas da música; sem história humana no resumo."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - Anitta",
+  "titulo": "Anitta explica por que seu bloco terá cordas no Carnaval de Salvador",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRFpPS3NUcURSNXE4U0tqWEFEeXVjT1RhdTlNY2RaSlM4dkFHLUJpT2NfZ0NlV3dUQm5lbmwxcTZrMWpRZVUxV0RSbHFwa1ZobWtPUVlkclBoZnRZdlloUmVZVDVSRUdYRGc3VnJ2S3RKZFRKU2kxRWxDSUFUcWI3Sms3MTRtY2VkeVl4ejRBZ2RCWG93MkNDR0xvOA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Anitta explica bloco com cordas no Carnaval de Salvador. Anitta não é apresentada como pessoa negra no material; sem cobertura de conquista. Assunto de carnaval, mas pouco conteúdo."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - igualdade racial",
+  "titulo": "Lula retoma negociação para definir novos ministros ainda nesta semana",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzNEREtVdHlIRzJBeEpVMW1GQVpLaUVvLWVYNXFhSlNPdUxKR2d4b092dllZWFVyc2IxanlVbXU2M3U2dnlVeWExNmtUQmgyUjYwdjdlMmJJdVN5d2xLSGhCTi12X0I1WU15Mmd5TGN6bDBlS25IUGg2QU0tUEpKYi1DcUh3ZGEyR1NsVGFMQTRfM2FIT3Q0S3JzZDFEOU1ob3B5V1pTSHhHY3ZzV1gyNzdVWk8?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Negociação de ministérios do governo Lula sem relação direta com a população negra no resumo."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - mulheres negras",
+  "titulo": "Estudo aponta que 15 de 16 modelos de IA recomendam juros maiores para pessoas negras - ANF",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWVvXzFoY3RiR3ppZDJkZloyWmF3MGdWczhLeUtMMW44MG5EenFDQVY4ODlSNDNxRFk4cFV1X3NoOEx2N3VNZ3RHOHhnMHFrM1VrTzd4dGlDMmVMZ3JlaEVpTVlCRG81OTJiVS1FaWY5Wmtodk02cDA5eUtyMlFOUThMQ0VyYUhTWk5lRTE2bjNhTHUwMFpULTl2ZmRBQ3B6R2RXZjB3VTJ6RTdHMUE?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Estudo com dados sobre racismo algorítmico: 15 de 16 modelos de IA recomendam juros maiores para pessoas negras. Pesquisa sobre desigualdade racial, nota mínima 7; fato de impacto econômico direto."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Chrigor, ex-vocalista do Exaltasamba, apresenta sucessos do pagode dos anos 1990 em João Pessoa",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMjJvLW53TGxOem9YRVRGa09rNDFCNTZiUGdGWXNUTjhVY2ZGRUluRzQzN3BCV2puRkxmUHQxZ05uZFlGZzlHamNueG9LUUFiX0Rzb29wb19qY2YyZ0dVdm54V1R2bGF6aXhtVGFHa1V1MkE2RTVHa09iZlVHN3JFZUxyLTl1MGJyblNRenBFX2hYTmxVQmZRWG9TZTN0ZnFaS1FGVUxnX2hXcno2Sl9xaVM2YlE2dkJ4by02bE0xcGlJanJvUEJLYlVVbGNRLUtFNmZHUEk5dHc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Show de pagode dos anos 1990 de Chrigor em João Pessoa. Anúncio de show sem fato relevante; não há confirmação de pessoa negra no material."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Péricles vai comandar a virada na Avenida Paulista; Réveillon também terá Joelma, Alcione e outros artistas",
+  "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOTG1GUTluSlcxT0VPTU5oeDJwY2RfM0JlLUNoM05fbU1QVkhjQkhndHBEU3VmU1hreU16V2JVamlZbVl3dTFFY1lCblRCbzlRSjVsMVcxRDQtM1c0Q2J3M1VxTElaSHJNdXBSd1pyWE1RM3g4VHRTbkpGMkxzcHZVXzRuOWNaTjVzQ3NoNEMwUnE4YkpfdmdjQnkyNlpGV2pIOVBEcnlha0h1VWpVUkhXYTVHa2NKYzh1Z2VwUlpfYl82QVUtMy1Zbng2d0NMZTlTRzIwYm9HY203VVVxMmN4bzNhbG9YSzNvZkRSQXl6X3hLQmpPenZCM2Z5QV9FdzBfTUh3LWRhYTU4b0U5QzVJT0wxckVVaGVCSXk0TEEwaVZYVjFhQU5mMXRTRQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Programação da virada na Avenida Paulista com Péricles, Joelma e Alcione. Anúncio de programação de evento sem recorte racial central."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - Virginia",
+  "titulo": "Virginia Fonseca posa de biquíni em Dubai e destaca curvas e tanquinho",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qMExCelZPcENWVUVPR1Q5NkFuTE1vNVZhc0ZTVEI5ZXllS2ZLWGt2MmxFdFVzRlRGeUF1bEZCeGlmTUV3OXRnR1hZNlVJLXdDc3pGT2hSRTg3R0tZRXQySFhEYmY3dGdmOVhMR2xvV1dBS1FOR0NsQmt2UlE?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca e conteúdo de corpo de influenciadora; fora da régua."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - Arlindo Cruz",
+  "titulo": "Festival de Natal Equatorial chega à 5ª edição com shows gratuitos na Praça Maria Aragão nesta sexta e sábado",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmo4eXprTS1YRXA2ckNEcFN2NnhfYzE3YUFCRnpQZTVrSnNyYXRhQVBDNmJvSXdLcGtxZHNSRDBmXzNfTXN0VFlWNmF4dTlBR1B6WnR3eTh4NWdaUEEtREhqYXFyaVVNTURYVmFUM29JcDltNWt2aVFLWF81Uy1zZXBTbThwNjJHekw1elFKaVpUcWJJejRlUFlLMmJmenRnbGtlLWdRejBBZFY2X2pQUUdUaWtEZkJqOG0yNkZrRHQwam14TFhZUG5JSmtTT28?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Festival de Natal com shows gratuitos em Praça de São Luís (MA). Evento cultural local sem personagem ou fato racial central."
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Busca - mulheres negras",
+  "titulo": "Estudo aponta que 15 de 16 modelos de IA recomendam juros maiores para pessoas negras - ANF",
+  "link": "https://www.anf.org.br/estudo-aponta-que-15-de-16-modelos-de-ia-recomendam-juros-maiores-para-pessoas-negras/",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "sem foto adequada",
+  "detalhe": "sem foto real da pessoa ou do fato: não publicada"
+ },
+ {
+  "hora": "09:18",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Ocupação Luiz Gonzaga abre no Itaú Cultural",
+  "foto": "Divulgação"
  }
 ]
