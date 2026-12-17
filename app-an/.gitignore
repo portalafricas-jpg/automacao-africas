@@ -1,3 +1,6 @@
 node_modules/
 dist/
 .expo/
+google-services.json
+credentials.json
+credentials/

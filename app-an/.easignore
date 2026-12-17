@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.expo/
+servidor/
+estado/
+public/
+.claude/
+*.md
