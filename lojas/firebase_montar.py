@@ -54,8 +54,7 @@ else:
 
 def g(metodo, url, corpo=None, tolera=()):
     req = urllib.request.Request(url, method=metodo, data=None if corpo is None else json.dumps(corpo).encode(),
-                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json",
-                                          "x-goog-user-project": PROJ})
+                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=60) as resp:
             b = resp.read()
@@ -77,6 +76,17 @@ def espera(op, servico):
         time.sleep(5)
         op = g("GET", raiz + op["name"])
     sys.exit("Operação demorou demais: " + str(op.get("name")))
+
+# 1b) descobre o identificador real do projeto (o nome pode ser diferente do ID)
+lista = g("GET", "https://cloudresourcemanager.googleapis.com/v1/projects?pageSize=200", tolera=(403,))
+projs = lista.get("projects", [])
+print("Projetos que essa conta enxerga:", [(x["projectId"], x.get("name")) for x in projs] or lista.get("_corpo", "")[:300])
+achado = next((x["projectId"] for x in projs if x["projectId"] == PROJ), None) or \
+         next((x["projectId"] for x in projs if (x.get("name") or "").lower() == PROJ), None)
+if not achado:
+    sys.exit(f"Essa conta não enxerga o projeto {PROJ}: a autorização veio de outra conta do Google.")
+PROJ = achado
+print("Projeto:", PROJ)
 
 # 2) APIs e Firebase
 apis = ["firebase.googleapis.com", "fcm.googleapis.com", "iam.googleapis.com", "cloudresourcemanager.googleapis.com",
