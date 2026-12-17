@@ -224,11 +224,92 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Chegada de jogadores à Portuguesa Santista, clube de Santos fora da régua; não tem ligação com Araraquara e região e não é contratação de quatro grandes nem Ferroviária. Sem efeito direto na cidade"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Nipoã (SP) abre concurso com 9 vagas e salários de até R$ 5.331,62",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Matão Matão tem sol com algumas nuvens e máxima de 29° Previsão para hoje: mínima de 22° e máxima de 29°. Redação",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Duartina (SP) abre 3 concursos com 55 vagas e cadastro de reserva",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Duartina é fora da região de governo de Araraquara (SP). Concursos de cidade fora da região não entram; é edital/concurso sem efeito direto aqui."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Ibaté tem chuva rápida nesta quinta e máxima de 27°C",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão de chuva rápida em Ibaté (cidade da região). Previsão do tempo comum, sem alerta de estragos; ficou no limite, nota abaixo de 7."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Américo Brasiliense tem sol com algumas nuvens e máxima de 28°",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo comum em Américo Brasiliense, sem alerta. Duplicada também pela matéria 6, que é o mesmo fato."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Araraquara tem menos acidentes de trânsito e queda chega a 42%",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Dado útil sobre trânsito em Araraquara (queda de 42% em acidentes), com impacto direto na cidade. Acidente dentro da cidade vai para cotidiano."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Ferramenta de inteligência artificial que identifica sexo de ossadas é criada por alunos da USP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Tecnologia de pesquisa da USP, sem ligação com Araraquara e região e sem efeito direto aqui."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Américo Brasiliense Américo Brasiliense tem sol com algumas nuvens e máxima de 28° Previsão para hoje: mínima de 21° e m",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (previsão de Américo Brasiliense). Sem alerta, previsão comum."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Chuva rápida Ibaté tem chuva rápida nesta quinta e máxima de 27°C Chuva rápida pega a cidade de tarde e à noite, com 96%",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (chuva rápida em Ibaté). Previsão comum, sem alerta; duplicada."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Araraquara tem menos acidentes de trânsito e queda chega a 42%",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Araraquara tem menos acidentes, mas mortes sobem em 2026"
   }
  ],
  "resumo": {
-  "na fila": 1,
-  "nota baixa": 16,
-  "repetida": 11
+  "na fila": 2,
+  "nota baixa": 19,
+  "repetida": 16,
+  "publicada": 1
  }
 }
