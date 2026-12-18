@@ -1344,15 +1344,79 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Angeli pede informações sobre conselho de esporte"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Angeli pede informações sobre conselho de esporte",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Homem mata companheira e morre após confronto com a GCM no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Crime (homicídio) fora de Araraquara e sem ligação com a cidade, interior de SP sem identificação de cidade da região; não é do interesse do morador de Araraquara."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Programa Mais Médicos abre seleção de 800 vagas com bolsa de R$ 14,1 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Programa federal (Mais Médicos) com seleção nacional; não tem efeito direto em Araraquara e região. Abertura de inscrições com muitas vagas é a única exceção, mas é de alcance nacional."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Edinho Silva é diplomado deputado federal em cerimônia em São Paulo",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 7: Edinho Silva é político de Araraquara; exceção da régua (17/12/2026) manda cobrir o trabalho dele sempre. Diplomação como deputado federal é fato político relevante para a cidade."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Justiça libera posse de Sérgio Janikian e muda cenário político no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians, bastidor e política interna do clube (eleição, posse de presidente): nota 0 pela régua."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Força Tática detém menores e recupera carro roubado",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorrido em São Carlos, cidade vizinha fora da região de governo de Araraquara. Pela régua editorial, só entram tragédias, problemas nas estradas e casos de engajamento; o caso (dois adolescentes"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Hotolândia inaugura nova creche com capacidade para atender 80 crianças na região do Nova Europa",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Procurado por roubo é detido pela PM",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Homem procurado por roubo é preso em São Carlos"
   }
  ],
  "resumo": {
-  "nota baixa": 71,
-  "na fila": 29,
-  "repetida": 47,
-  "não abriu": 2,
-  "publicada": 16,
+  "nota baixa": 74,
+  "na fila": 30,
+  "repetida": 48,
+  "não abriu": 3,
+  "publicada": 17,
   "sem foto": 1,
-  "recusada pelo redator": 2
+  "recusada pelo redator": 3
  }
 }
