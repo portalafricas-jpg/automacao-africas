@@ -1,0 +1,9 @@
+{
+ "id": "alertas-semana-2026-12-18",
+ "tipo": "Relatório semanal dos alertas",
+ "fase": "info",
+ "aba": "hoje",
+ "quando": "2026-12-18T17:22:50-03:00",
+ "titulo": "Alertas da semana: 7 identificados, 2 resolvidos",
+ "texto": "Cloudflare: KV chegou a 50% do limite diário grátis (2 avisos, 17/12) — Worker app-araraquara passou a gravar a ficha dos avisos só quando muda; joinha retirado.\nOutros 5 avisos (GitHub issues #28/#31, Google Play IVA Coreia, story no Facebook): falso alarme do filtro novo, ignorados."
+}
