@@ -952,14 +952,62 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Curso de Inglês do Centro de Referência Afro forma 2ª turma"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Governo assina contrato para compra de mais 16 caças Gripen para a FAB",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Compra de caças Gripen é notícia nacional de defesa, sem efeito direto em Araraquara. Três fontes tratam do mesmo fato; a da Folha é a de referência, mas o tema fica fora da linha local."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "FAB adquire mais 16 caças F-39 Gripen",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (contrato dos Gripen), nacional e sem ligação com a região. Repetida."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Brasil encomenda mais 16 caças Gripen por R$ 12,2 bilhões - 18/12/2026 - Política",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato das notícias 1 e 2 (compra de 16 Gripen). Notícia nacional, sem efeito direto na região. Não é Câmara Municipal nem prefeitura."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Procurado por roubo é detido pela PM",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Prisão de procurado por roubo em São Carlos. São Carlos fora da lista: só entra crime/prisão, e esta é prisão, então nota 7 pela régua. Ajustado para 6 por ser prisão de um procurado com manda"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Palmeiras define condição para negociar Vitor Roque após temporada de queda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Negociação do Palmeiras (Vitor Roque) é bastidor e mercado de clube grande de São Paulo, sem informação de jogo, resultado ou contratação concluída. Fica fora pela régua."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Uma experiência que une conhecimento, técnicas profissionais e muito humor, com Mauro Sátros – O Especialista em Limpeza",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Treinamento gratuito de limpeza no Teatro Municipal"
   }
  ],
  "resumo": {
-  "nota baixa": 52,
-  "na fila": 21,
-  "repetida": 31,
+  "nota baixa": 53,
+  "na fila": 22,
+  "repetida": 34,
   "não abriu": 2,
-  "publicada": 10,
+  "publicada": 11,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
