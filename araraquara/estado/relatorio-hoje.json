@@ -2104,12 +2104,36 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "1: Patrocínio do Corinthians é assunto financeiro/bastidor do clube, sem jogo, escalação ou contratação esportiva. Fora da régua de nota 6 e sem ligação com Araraquara."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Matão terá Papai Noel, carreata e cantatas de Natal",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Publieditorial: Cristhopher transforma experiência no setor funerário em um novo propósito com a Alba em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Publieditorial de empresa funerária/consultoria sem informação útil ao morador; publicidade disfarçada (nota 0-5)."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Audiência Pública Virtual Utilidade A Prefeitura de Ibitinga lançou nesta sexta-feira (18), mais uma Audiência Pública V",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Audiência pública virtual da Prefeitura de Ibitinga: aviso burocrático de participação em consulta sobre projetos, sem pauta de peso para o morador de Araraquara; fica abaixo do corte da régua para"
   }
  ],
  "resumo": {
-  "nota baixa": 110,
+  "nota baixa": 112,
   "na fila": 45,
-  "repetida": 71,
+  "repetida": 72,
   "não abriu": 5,
   "publicada": 22,
   "sem foto": 2,
