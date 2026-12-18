@@ -2256,14 +2256,46 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de esporte de time de São Paulo (Palmeiras) sem relação com Araraquara e região. Pela régua editorial, o quatro grandes de São Paulo só entram com próximo jogo, resultado, pós-jogo ou notícia "
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Santos e Athletico conhecem adversários na fase preliminar da Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos e Athletico na Libertadores: informação do próximo jogo (adversário e estreia) de grande de São Paulo, nota 6. Santos entra pela régua; Athletico é o que dá contexto. Não é resultado ne"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras x Corinthians pode voltar a Barueri; relembre histórico",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de estádio e local de jogo do Palmeiras, sem informação de jogo com data e horário, sem efeito direto em Araraquara. Não entra."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Ciclista fica gravemente ferido ao cair na SP-255 em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ciclista gravemente ferido em rodovia (SP-255) em Araraquara: acidente em rodovia vai para regiao. Acidente grave, tragédia com efeito no morador. Nota 7. Trata-se de acidente em rodovia, não "
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Santos e Athletico conhecem adversários na fase preliminar da Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Santos e Athletico conhecem adversários na Libertadores"
   }
  ],
  "resumo": {
-  "nota baixa": 118,
-  "na fila": 49,
+  "nota baixa": 119,
+  "na fila": 51,
   "repetida": 73,
   "não abriu": 5,
-  "publicada": 24,
+  "publicada": 25,
   "sem foto": 2,
   "recusada pelo redator": 8,
   "recusada": 3
