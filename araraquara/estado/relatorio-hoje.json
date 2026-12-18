@@ -2360,10 +2360,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Ciclista fica gravemente ferido ao cair na SP-255"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Prefeitura de Lagoinha - SP abre processo seletivo para professores de diversos níveis de escolaridade",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de Lagoinha (SP), cidade fora da região de governo de Araraquara e sem fato relevante; é edital/seleção burocrática sem efeito útil para o morador de Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 124,
+  "nota baixa": 125,
   "na fila": 53,
   "repetida": 74,
   "não abriu": 5,
