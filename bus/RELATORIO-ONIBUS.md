@@ -160,3 +160,9 @@ Aqui ela aparece só como "contato da CTA".
 
 ### 9.6 Motorista
 - Um motorista por ônibus. A parte do motorista fica para depois, quando for oferecida.
+
+### 9.7 O app nas lojas (fase 1, 18/12/2026)
+- Apple: "HoraBus", id 1157490807, identificador br.com.fabricadeaplicativos.app845709 (feito na Fábrica de Aplicativos),
+  na conta WL Andrade. A descrição atual já fala do "HORABUS INFORMA" (ônibus extras, acidentes, mudanças de itinerário)
+  e de notícias de Araraquara.
+- Google Play: a API do Google não lista os apps da conta; falta o link ou o pacote do HoraBus no Android.
