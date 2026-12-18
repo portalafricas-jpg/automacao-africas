@@ -1406,5 +1406,13 @@
   "busca": "\"Fagner\"",
   "grupo": 3,
   "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - Borges",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Borges\"",
+  "grupo": 2,
+  "auto": "2026-12-18"
  }
 ]
