@@ -1105,14 +1105,21 @@ def fotos_para_carrossel(item, registro):
         itens = ler_json(os.path.join(PASTA, "biblioteca", "indice.json"), {}).get("itens", {})
     except Exception:
         itens = {}
-    titulo, texto = normalizar(item.get("titulo", "")), normalizar(item.get("texto", ""))
-    achados = [(0 if normalizar(v.get("nome", "")) in titulo else 1, v) for v in itens.values()
-               if len(normalizar(v.get("nome", ""))) >= 4 and
-               (normalizar(v.get("nome", "")) in titulo or normalizar(v.get("nome", "")) in texto)]
-    for _, v in sorted(achados, key=lambda x: x[0]):
-        for f in v.get("fotos", []):
-            if f.get("status") == "conferida":
-                juntar(f.get("url"), f.get("credito", ""), v.get("nome", ""))
+    # 18/12/2026 (caso Liniker x Luedji Luna): só a PESSOA PRINCIPAL da matéria. Nunca outra pessoa só
+    # citada no texto. Pessoa principal = campo "artista"/"pessoa_principal" do robô do portal ou nome no título.
+    reg = registro.get(normalizar(item.get("titulo", ""))) or {}
+    principais = {normalizar(x) for x in (reg.get("artista"), reg.get("pessoa_principal"),
+                                          item.get("artista"), item.get("pessoa_principal")) if x}
+    titulo = normalizar(item.get("titulo", ""))
+    for v in itens.values():
+        nome = normalizar(v.get("nome", ""))
+        if len(nome) < 4:
+            continue
+        no_titulo = re.search(r"(^|\W)" + re.escape(nome) + r"(\W|$)", titulo)
+        if nome in principais or (no_titulo and not principais):
+            for f in v.get("fotos", []):
+                if f.get("status") == "conferida":
+                    juntar(f.get("url"), f.get("credito", ""), v.get("nome", ""))
     return fotos
 
 
