@@ -38,14 +38,25 @@ SERVICOS = {
     "facebookmail.com": "Meta", "meta.com": "Meta", "tiktok.com": "TikTok", "linkedin.com": "LinkedIn",
     "onesignal.com": "OneSignal", "cron-job.org": "cron-job.org", "firebase.google.com": "Firebase",
 }
+# assunto precisa falar de limite/cota/conta em risco (filtro apertado em 18/12 para não pegar barulho)
 ASSUNTO = re.compile(
-    r"limit|limite|quota|cota|usage|uso |approach|aproxima|exceed|excede|ultrapass|reached|atingi|billing|fatura|"
-    r"payment|pagamento|cobran|invoice|suspen|disabled|desativ|bloque|blocked|expir|vence|vencid|renov|token|"
-    r"rate.?limit|429|storage|armazenamento|espaço|spending|gasto|credit|crédito", re.I)
+    r"limit|limite|quota|cota|usage|uso d|approaching|aproximando|exceed|excedid|ultrapass|suspen|desativad|"
+    r"disabled|bloquead|blocked|payment (failed|declined)|pagamento (recusado|falhou|pendente)|past due|"
+    r"expir(ing|ed|ou|a em|ará em)|vence em|vencid|token|armazenamento cheio|storage (full|limit)|spending", re.I)
 VERMELHO = re.compile(
-    r"exceed|excedeu|excedido|ultrapass|reached|atingiu o limite|suspen|disabled|desativad|bloque|blocked|"
-    r"payment (failed|declined)|pagamento (recusado|falhou)|expired|expirou|vencid|\b(8\d|9\d|100) ?%", re.I)
-IGNORAR = re.compile(r"newsletter|webinar|novidades|what's new|product update|evento|event invite|promo", re.I)
+    r"exceed|excedid|ultrapass|suspen|desativad|disabled|bloquead|blocked|payment (failed|declined)|"
+    r"pagamento (recusado|falhou)|past due|expired|expirou|vencid", re.I)
+# notificações que não são de conta: reações, posts, nossos próprios avisos de issue, impostos, novidades
+IGNORAR = re.compile(r"newsletter|webinar|novidades|what's new|product update|event invite|promo|story|stories|"
+                     r"postou|publicou|curtiu|comentou|marcou|mencionou|seguir|IVA|imposto|tax|^re: \[", re.I)
+REMETENTE_IGNORAR = re.compile(r"^notifications@github\.com$", re.I)  # comentários de issue do nosso repositório
+
+
+def nivel_de(assunto):
+    pct = [int(x) for x in re.findall(r"(\d{1,3}) ?%", assunto)]
+    if pct:
+        return "vermelho" if max(pct) >= 80 else "amarelo"
+    return "vermelho" if VERMELHO.search(assunto) else "amarelo"
 
 
 def txt(v):
@@ -109,7 +120,7 @@ def main():
         cab = email.message_from_bytes(r[0][1])
         rem, assunto = txt(cab["From"]), txt(cab["Subject"])
         serv = servico_de(rem)
-        if not serv or not ASSUNTO.search(assunto) or IGNORAR.search(assunto):
+        if not serv or REMETENTE_IGNORAR.search(parseaddr(rem)[1]) or not ASSUNTO.search(assunto) or IGNORAR.search(assunto):
             continue
         chave = hashlib.sha1((cab.get("Message-ID") or assunto + (cab["Date"] or "")).encode()).hexdigest()[:12]
         if chave in vistos:
@@ -121,7 +132,7 @@ def main():
             quando = parsedate_to_datetime(cab["Date"]).astimezone(SP)
         except Exception:
             quando = datetime.now(SP)
-        nivel = "vermelho" if VERMELHO.search(assunto + " " + texto[:600]) else "amarelo"
+        nivel = nivel_de(assunto)
         novos.append({"chave": chave, "servico": serv, "assunto": assunto, "remetente": parseaddr(rem)[1],
                       "quando": quando.isoformat(timespec="minutes"), "nivel": nivel, "trecho": texto[:700],
                       "situacao": "novo"})

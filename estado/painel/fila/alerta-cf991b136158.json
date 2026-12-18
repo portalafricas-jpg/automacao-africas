@@ -1,9 +1,0 @@
-{
- "id": "alerta-cf991b136158",
- "tipo": "Alerta de conta",
- "fase": "info",
- "aba": "hoje",
- "quando": "2026-12-17T14:23-03:00",
- "titulo": "Google: [Aviso importante] Atualização das orientações sobre o IVA da Coreia do Sul para transações de faturamento alter",
- "texto": "Aviso de Google (2026-12-17 14:23).\n\nAtualização importante: as orientações sobre o IVA da Coreia do Sul para  \r\ntransações de faturamento alternativo foram atualizadas\r\n\r\nATUALIZAÇÃO DE SERVIÇO\r\n\r\nOlá, Washington,\r\n\r\nAtualizamos o artigo da Central de Ajuda sobre Alíquotas de tributos e  \r\nImposto sobre Valor Agregado (IVA)  \r\n<https://c.gle/AOA7T2Xd38BAl_1g44iPrqRf94hZKfqrsSOAH7923hiZMHwccPpemP1pOPGQwDmaLg7r8HEz-x0-__N2VSFKH1m2qbEoYKBBDBC-zdEHJ8b7M9RYaQDScxldFIfvhVkii3jqxRvp9YsNHxn8doeTdNHwr98mcQvDi-4Ga_IGiRALTlxY_CB852fMvXQ7tSHqb7ItFHxJQ-yJp-RCm5V4x89kBPyZifLJp76wbIc-RJrFR0sqKOHZxsBqJsEIl0BduvcF-Lj_ax1ZaIb2k1wwq6l4M46hb-MGaXMA78c8HvpvUIvwidFHUAsBPqIwCcSm4VD5iBbaSwYvrn59TCj0NXcleg>\r\n  em relação às responsabilidades do Impost\n\nO que fazer: abrir uma conversa com o Claude e dizer \"tem alerta de conta no vigia\". Ele lê o estado/alertas-contas.json, descobre a causa e faz ou propõe o ajuste."
-}
