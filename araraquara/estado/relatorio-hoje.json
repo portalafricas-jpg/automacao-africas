@@ -1480,12 +1480,44 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Notícia nacional de programa federal de moradia (Agência Brasil), em oito estados e dez cidades sem indicação de Araraquara ou região: sem efeito direto na cidade, não entra."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Vereador sugere isenção de IPTU para famílias com autistas",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Palmeiras renova com Bruno Bertinato e prepara análise no Paulistão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: renovação de goleiro sem Araraquara; dia a dia de elenco e bastidor do clube, nota 0 pela régua (contratação/renovação de jogador sem informação de jogo ou urgência)."
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Embraer e Saab avançam em acordo para fabricar mais 16 caças Gripen para a FAB no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Embraer/Saab e caças Gripen para a FAB: notícia nacional sem efeito direto em Araraquara região; fica abaixo da régua."
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Edinho Silva é diplomado deputado federal em cerimônia em São Paulo",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Edinho Silva recebe diploma de deputado federal"
   }
  ],
  "resumo": {
-  "nota baixa": 76,
+  "nota baixa": 78,
   "na fila": 31,
-  "repetida": 52,
+  "repetida": 54,
   "não abriu": 3,
   "publicada": 18,
   "sem foto": 1,
