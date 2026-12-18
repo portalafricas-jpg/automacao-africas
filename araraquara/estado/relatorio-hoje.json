@@ -136,11 +136,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Gavião Peixoto, sem alerta nem estragos; não é notícia útil. Previsão de chuva forte e alertas entram, mas esta é rotina de previsão diária."
+  },
+  {
+   "hora": "03:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:48",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Nova Europa, sem alerta nem estrago; não é informação útil de serviço e não há indicação de temporal forte. Cidade da região, mas o conteúdo é apenas o clima do dia."
   }
  ],
  "resumo": {
-  "nota baixa": 12,
+  "nota baixa": 13,
   "na fila": 1,
-  "repetida": 4
+  "repetida": 5
  }
 }
