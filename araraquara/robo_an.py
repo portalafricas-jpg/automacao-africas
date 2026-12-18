@@ -421,6 +421,65 @@ RODAPE = re.compile(r"privacidade|cookies|site de origem|termos de uso|leia (mai
                     r"com informa[çc][õo]es d[eo] site|reprodu[çc][ãa]o (do|da) site", re.I)
 
 
+# Vídeo do parceiro (Washington, 17/12/2026: "sempre faça isso"): matéria de jogo da Ferroviária usa como capa
+# a foto da capa do vídeo da equipe De Bate e Pronto (canal @debateepronto, parceiro que transmite os jogos)
+# e põe o vídeo em destaque logo depois do primeiro parágrafo. Sem vídeo do jogo no canal, segue a foto normal.
+CANAL_PARCEIRO = "https://www.youtube.com/@debateepronto"
+ARQ_CANAL_PARCEIRO = os.path.join(PASTA_ESTADO, "canal-parceiro.json")
+PALAVRAS_FRACAS = {"ferroviaria", "ferroviario", "guerreiras", "grenas", "locomotiva", "araraquara", "contra",
+                   "final", "feminino", "feminina", "paulista", "paulistao", "empate", "empatam", "vence", "vitoria",
+                   "derrota", "perde", "jogo", "decide", "decidem", "titulo", "campeonato", "partida", "domingo"}
+
+
+def video_do_parceiro(m):
+    texto = _sem_acento(f"{m.get('titulo', '')} {m.get('linha_fina', '')}").lower()
+    if m.get("categoria") != "esporte" or "ferrovi" not in texto or "youtube.com/embed" in (m.get("corpo_html") or ""):
+        return None
+    try:
+        canal = robo.ler_json(ARQ_CANAL_PARCEIRO, {}).get("channel_id")
+        if not canal:
+            achado = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', robo.baixar(CANAL_PARCEIRO))
+            if not achado:
+                return None
+            canal = achado.group(1)
+            robo.salvar_json(ARQ_CANAL_PARCEIRO, {"channel_id": canal, "handle": "@debateepronto"})
+        xml = robo.baixar(f"https://www.youtube.com/feeds/videos.xml?channel_id={canal}")
+    except Exception as e:
+        log(f"  Vídeo do parceiro: canal não abriu ({e}).")
+        return None
+    chave = {w for w in re.findall(r"[a-z]{5,}", texto) if w not in PALAVRAS_FRACAS}
+    limite = datetime.now(timezone.utc) - timedelta(days=4)
+    for bloco in xml.split("<entry>")[1:]:
+        vid = re.search(r"<yt:videoId>([\w-]{11})</yt:videoId>", bloco)
+        tit = re.search(r"<title>(.*?)</title>", bloco, re.S)
+        pub = re.search(r"<published>(.*?)</published>", bloco)
+        if not (vid and tit and pub):
+            continue
+        if datetime.fromisoformat(pub.group(1).replace("Z", "+00:00")) < limite:
+            continue
+        t_video = _sem_acento(html.unescape(tit.group(1))).lower()
+        if "ferrovi" in t_video and chave & set(re.findall(r"[a-z]{5,}", t_video)):
+            return vid.group(1), html.unescape(tit.group(1)).strip()
+    return None
+
+
+def aplicar_video_parceiro(m):
+    achado = video_do_parceiro(m)
+    if not achado:
+        return m
+    vid, titulo_video = achado
+    capa = next((u for u in (f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg", f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg")
+                 if imagem_abre(u)), f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg")
+    iframe = (f'<p><iframe width="560" height="315" src="https://www.youtube.com/embed/{vid}" '
+              f'title="{html.escape(titulo_video, quote=True)}" frameborder="0" allow="accelerometer; autoplay; '
+              'clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>'
+              '<p><em>Vídeo: equipe De Bate e Pronto, parceira do Araraquara News na cobertura da Ferroviária.</em></p>')
+    corpo = m.get("corpo_html") or ""
+    corpo = corpo.replace("</p>", "</p>" + iframe, 1) if "</p>" in corpo else iframe + corpo
+    log(f"  Vídeo do parceiro De Bate e Pronto na matéria (capa do vídeo): {titulo_video[:60]}")
+    return dict(m, imagem=capa, credito_imagem="Reprodução / De Bate e Pronto", corpo_html=corpo)
+
+
 def ajuste_final(m):
     texto = f"{m.get('titulo', '')} {m.get('linha_fina', '')}"
     if m.get("categoria") != "policial" and CRIME.search(texto) and not re.search(r"acidente|colis[ãa]o|capot", texto, re.I):
@@ -844,6 +903,7 @@ def main():
                     log(f"  Não publicada: foto já usada hoje em \"{dona.get('titulo', '')[:60]}\" e sem outra foto.")
                     registrar(mf, "repetida", f"mesma foto de: {dona.get('titulo', '')}")
                     continue
+            pronta = aplicar_video_parceiro(pronta)
             pronta = ajuste_final(pronta)
             open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
             publicadas.append(pronta)

@@ -110,3 +110,6 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   leva uma foto de cada atração que tiver foto.
 - Carrossel: usa todas as fotos da matéria (mínimo 4 telas, cada uma com texto diferente); com poucas fotos, completa com
   fotos conferidas da biblioteca do mesmo lugar ou artista.
+
+## Vídeo do parceiro De Bate e Pronto (Washington, 17/12/2026: "sempre faça isso")
+- Matéria de jogo da Ferroviária: quando a equipe De Bate e Pronto (canal @debateepronto, parceira que transmite os jogos) tiver o vídeo do jogo, a capa da matéria é a foto da capa do vídeo (crédito "Reprodução / De Bate e Pronto") e o vídeo entra em destaque logo depois do primeiro parágrafo. Feito pelo robô (aplicar_video_parceiro em robo_an.py).
