@@ -27,7 +27,27 @@
   }
  ],
  "google_usuarios": [],
- "erros": [
-  "google: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Pagination is not currently available. The page_size parameter must be set to -1.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
- ]
+ "erros": [],
+ "google_confere": {
+  "br.com.africas.app": {
+   "existe": false,
+   "status": 404
+  },
+  "br.com.fabricadeaplicativos.app845709": {
+   "existe": false,
+   "status": 404
+  },
+  "br.com.araraquaranews.app": {
+   "existe": false,
+   "status": 404
+  },
+  "br.com.seichonoie.app": {
+   "existe": false,
+   "status": 404
+  },
+  "br.com.fabricadeaplicativos.app1129280": {
+   "existe": false,
+   "status": 404
+  }
+ }
 }
