@@ -424,12 +424,84 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Embraer abre vagas efetivas em Gavião Peixoto"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "PAT de Araraquara tem vagas em 11 funções",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Falecimento de Ronaldo Cecil Vaz de Carvalho, aos 91 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Embraer abre vagas efetivas em Gavião Peixoto",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Dupla é presa com fios furtados de posto em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Empresas têm até esta sexta-feira para pagar a segunda parcela do décimo terceiro",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Prazo de pagamento do 13º é informação útil, mas é notícia nacional/geral sem data específica da cidade; fonte é o próprio portal, texto genérico de utilidade limitada."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Ferroviária x Palmeiras: onde assistir à final do Paulistão Feminino",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulistão Feminino da Ferroviária (Guerreiras Grenás). Porém, o mesmo jogo já aparece na lista como resultado de empate (matérias 'Ferroviária e Palmeiras empatam', 'PAULISTÃO F: Palmeiras e "
+  },
+  {
+   "hora": "08:18",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento do Sr. RONALDO CECIL VAZ DE CARVALHO",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária: não entra pelo robô."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Garçom e líder: como Rodrigo Garro \"se salvou\" em ano amargo do Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Análise de temporada do Corinthians: dia a dia/bastidor, sem informação de jogo, resultado ou contratação; não é cobertura de Araraquara."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Falecimento de Leonor Funari Formenton, aos 96 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô."
   }
  ],
  "resumo": {
-  "nota baixa": 28,
+  "nota baixa": 32,
   "na fila": 7,
-  "repetida": 13,
+  "repetida": 18,
   "não abriu": 1,
   "publicada": 4
  }
