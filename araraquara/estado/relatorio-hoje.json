@@ -1536,13 +1536,77 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "3: Arrecadação federal nacional sem efeito direto em Araraquara; notícia nacional sem efeito local. Não é da Câmara ou Prefeitura de Araraquara."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Apreensão de formigas no Aeroporto Internacional de Guarulhos expõe pressão sobre a fauna silvestre",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Apreensão de formigas em aeroporto de Guarulhos: sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Prefeitura de São Francisco - SP abre concurso com salários de até R$ 12.719,44",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de São Francisco-SP: cidade fora da região de governo de Araraquara e sem vagas relevantes; não é de prefeitura da região listada."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Santa Lúcia comemora 67 anos com show de Thaeme e Thiago nesta sexta-feira",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Show gratuito? Não confirmado no resumo; agenda de evento em Santa Lúcia (região) com data e atração, útil para o morador, mas sem indicação de gratuidade ou local completo. Entra como agenda "
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Embraer e Saab avançam em acordo para fabricar mais 16 caças Gripen para a FAB no interior de SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Acordo Embraer/Saab para caças Gripen: notícia nacional com fábrica em São José dos Campos, sem efeito direto aqui."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Homicídios dolosos caem e atingem menor patamar da série histórica no estado",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Estatística estadual de homicídios: sem fato local nem efeito direto para Araraquara e região."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Salário mínimo deve ser reajustado para R$ 1.743 em 2027, indica projeção",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Projeção de reajuste do salário mínimo para 2027: impacto direto no bolso do morador, mas é projeção nacional, não notícia local."
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Salário mínimo deve ser reajustado para R$ 1.743 em 2027, indica projeção",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Salário mínimo deve ser reajustado para R$ 1.743 em 2027, indica projeção"
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Santa Lúcia comemora 67 anos com show de Thaeme e Thiago nesta sexta-feira",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 80,
-  "na fila": 31,
-  "repetida": 55,
-  "não abriu": 3,
+  "nota baixa": 84,
+  "na fila": 33,
+  "repetida": 56,
+  "não abriu": 4,
   "publicada": 18,
   "sem foto": 1,
   "recusada pelo redator": 4
