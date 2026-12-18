@@ -1,0 +1,119 @@
+# Relatório do transporte público: do Araraquara News para o app Bus
+
+Feito em 18/12/2026 a pedido do Washington. Decisão dele nesse dia: todo o transporte público sai do app Araraquara News
+e vai para o app **Bus**, que já está publicado nas lojas e será "ressuscitado". A CTA (transporte público da cidade)
+vai pôr praticamente tudo dentro do Bus. Este arquivo junta o que já foi feito, pensado e validado no Araraquara News,
+mais a visão nova, para a aba própria do Bus.
+
+## 1. O que JÁ ESTÁ FEITO e VALIDADO (no app Araraquara News, prévia app-araraquara.africasplay.workers.dev)
+
+### Dados
+- Horários OFICIAIS da NovoCard, lidos da página pública linhas_horarios.php (formulário POST linha=<id>): 36 linhas.
+- Robô `.github/workflows/app-an-onibus-ler.yml` (toda segunda às 6h): baixa as páginas para `app-an/estado/novocard/`
+  e o KML do mapa do Google de cada linha para `app-an/estado/novocard/kml/`.
+- `app-an/servidor/montar_onibus.py` monta:
+  - `public/onibus.json`: por linha, horários por dia (útil, sábado, domingo) e sentido, siglas (AI, DU, TCI...) e notas,
+    itinerário com o nome das ruas, id do mapa do Google; marca `versao` e `mudou` quando a tabela muda;
+  - `public/onibus-tracados.json`: traçado simplificado (~13 m) de 33 linhas e 78 pontos com nome; o app só baixa quando precisa.
+- O servidor do app (Cloudflare Worker) entrega tudo em /api/home.
+
+### Telas (aprovadas em 17/12: "ficou sim", básico fechado às 15h29)
+- **Abertura:** passo "NOVIDADE — Ônibus com atualização em tempo real", com foto da cidade e celular desenhado com o
+  ônibus. Atenção: a promessa "tempo real" só vale de verdade com o GPS da frota.
+- **Monte seu app:** bloco "Meu ônibus — Horários da sua linha" (vem no padrão). Quem não escolhe ônibus não vê ônibus no rodapé.
+- **Home:** cartão "Meu ônibus" que abre a linha favorita.
+- **Aba Ônibus:** busca por linha, bairro ou RUA. Cartão de cada linha com a PRÓXIMA PARTIDA: horário grande,
+  "De X para Y", "Depois:" e "faltam N min" à direita, mais a barra "Horários, ruas e trajeto".
+  - Este cartão foi refeito depois que o Washington disse "não está intuitivo".
+- **Página da linha:**
+  - abas do dia (Hoje) e do sentido, com a próxima saída e "faltam";
+  - "Por onde passa": bolinhas por rua que se preenchem pela PREVISÃO da tabela. A duração é estimada pela saída de volta (mediana entre 8 e 80 min);
+  - grade de horários com siglas;
+  - "Trajeto no mapa": Leaflet + OpenStreetMap, grátis e dentro do app. O caminho do sentido sai em vermelho, as variações em cinza, os pontos aparecem marcados, e há o botão Ampliar.
+- **Linha favorita:** ao favoritar, abre a folha "Avisos da linha".
+  - Mudança de horário: o servidor avisa quem favoritou.
+  - Lembrete de partida: tocar no horário, escolher 5, 10, 15 ou 20 min antes. O próprio celular avisa toda semana, sem servidor.
+  - "Meus lembretes" fica na página da linha.
+- **Navegação:** voltar (pelo botão do app ou do celular) cai no mesmo lugar onde a pessoa estava.
+
+### Testado e RETIRADO
+- **"Perto de você" por localização:** saiu no mesmo dia. Washington: sem os pontos de ônibus "fica só mais um serviço".
+  Volta quando a CTA passar os pontos com localização, e aí mostra o PONTO mais perto, não só a linha.
+  A permissão de localização foi tirada do app.
+
+### Regras validadas
+- Sempre chamar de "previsão" enquanto não houver GPS da frota; nunca prometer horário exato.
+- Pedir permissão só na hora certa e sempre com um cartão nosso antes ("Permitir" ou "Agora não"); a recusa não trava nada.
+- Localização só para quem usa ônibus.
+
+## 2. O que foi PENSADO e ainda não feito (ideias do Washington)
+- Bolinhas por rua com o ônibus "andando" de verdade (hoje é pela tabela; com GPS vira real).
+- Dentro do ônibus: o GPS do celular da pessoa mostra o trajeto e os minutos até o ponto.
+- Passageiro informa "entrei neste ônibus". O cálculo tem de resistir a acidente, chuva e semáforo quebrado: dado de
+  passageiro só vale se for recente e coerente, senão volta para a tabela.
+- Painel para a coordenadora publicar avisos em tempo real.
+- Descoberta: o site da NovoCard indica o app CittaMobi, que mostra ônibus no mapa em tempo real; ou seja, a frota
+  já tem GPS.
+
+## 3. A VISÃO NOVA do Bus (conversa do Washington com a CTA em 18/12/2026)
+- **Público:** mais de 20 mil usuários por dia. A queixa principal é que o ônibus não chega na hora e ninguém avisa
+  quando há problema no caminho (semáforo quebrado, acidente). Por isso as pessoas desistem do ônibus.
+- **Concorrente:** o CittaMobi ("City Mobile"), que funciona com a lógica de escolher e favoritar a linha. O Bus terá
+  outra lógica, pedida pela CTA e pelo Washington:
+  - **DE ONDE ESTOU → PARA ONDE VOU:** o app mostra as opções com horário, minutos até o próximo, integração e quanto
+    tempo de integração a pessoa ainda tem no passe;
+  - **comprar a passagem:** pela página deles (link de compra pode sair do app).
+- **Dados que a CTA tem e vai passar:**
+  - todos os pontos mapeados com GPS (código de cada ponto);
+  - todas as linhas, que agora terão número além do nome;
+  - GPS da frota (pela empresa que coordena o GPS);
+  - semáforos com geolocalização;
+  - cadastro de idosos e estudantes.
+- **Serviços dentro do Bus:**
+  - horários e previsão;
+  - semáforos quebrados;
+  - avisos urgentes por linha;
+  - informações para idosos e estudantes;
+  - carteirinha de estudante (o estudante entra pelo Bus);
+  - empresas e vale-transporte;
+  - carteiras de trabalho.
+- **Também terá:** cultura, esporte, cinema e o resto que construímos no Araraquara News. **Sem política:** não é
+  jornal, é mobilidade urbana.
+- **Administração para a CTA:** a coordenadora gerencia tudo num painel.
+  - Acidente: o motorista é obrigado a tirar foto na hora e mandar, explicando o que houve.
+  - Ela recebe, publica no app, e o app avisa quem usa aquela linha. Pode virar notícia no Araraquara News.
+  - Relatórios depois.
+  - O próprio motorista usa o app para receber as informações.
+
+## 4. O que precisamos da CTA (para o Claude montar no GitHub e no Cloudflare)
+Formato preferido: GTFS, o padrão mundial de transporte usado pelo Google Maps. Se não tiverem, servem planilha (Excel
+ou CSV) ou acesso ao banco de dados ou a uma API.
+1. **Pontos:** código, nome, rua, latitude e longitude.
+2. **Linhas:** número, nome, sentidos e a sequência de pontos de cada sentido.
+3. **Horários:** por linha, sentido e tipo de dia (útil, sábado, domingo, feriado).
+4. **Traçado de cada linha:** o caminho no mapa.
+5. **Regras de integração:** quais linhas integram, em quanto tempo e quantas vezes.
+6. **GPS da frota, ao vivo:** acesso à API ou ao feed da empresa do GPS, com número do carro, linha, latitude,
+   longitude e hora, a cada 15 a 30 segundos. Contato técnico dessa empresa.
+7. **Semáforos:** código, local (latitude e longitude) e como recebem o aviso de "quebrado" (sistema ou planilha).
+8. **Compra da passagem e recarga:** o link de cada página (vale o link de compra saindo do app).
+9. **Idosos, estudantes e carteirinhas:** ver o cuidado abaixo antes de receber qualquer cadastro.
+
+## 5. CUIDADO IMPORTANTE (decidir antes de receber cadastro de pessoas)
+- O repositório do GitHub (automacao-africas) é PÚBLICO. Cadastro de idosos e estudantes é dado pessoal (Lei Geral de
+  Proteção de Dados) e NUNCA pode ir para o GitHub nem para arquivo público.
+- Precisa de um banco de dados privado (ex.: banco do Cloudflare com acesso restrito), contrato ou termo com a CTA
+  dizendo quem responde pelos dados, consentimento no cadastro e login para estudante e idoso.
+- Carteirinha de estudante e passe ligam com o sistema de bilhetagem (NovoCard): precisa do contato técnico deles.
+
+## 6. Por onde começar no Bus (proposta, fase a fase)
+1. Achar o app Bus nas lojas pela API (as lojas da Apple e do Google já estão conectadas) e fazer a ficha nova sem
+   trocar o identificador.
+2. Criar a "roupa" Bus no mesmo código do app (como o Araraquara News), aproveitando a abertura, a Home por blocos, as
+   matérias, a navegação, os avisos e as telas de ônibus que já existem.
+3. Com os dados da CTA: rota "de onde estou para onde vou" com integração, depois o GPS ao vivo, depois os semáforos e
+   o painel da coordenadora com o fluxo do acidente.
+4. Cadastros (idosos, estudantes, carteirinha) só depois de resolver o item 5.
+
+Arquivos de referência: app-an/PLANO.md (fases 4 e 5), app-an/RECEITA-DOS-APPS.md, app-an/servidor/montar_onibus.py,
+app-an/App.js (funções Onibus, PaginaLinha, MapaLinha), .github/workflows/app-an-onibus-ler.yml.
