@@ -1326,5 +1326,13 @@
   "busca": "\"Dira Paes\"",
   "grupo": 1,
   "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - Pitty",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Pitty\"",
+  "grupo": 2,
+  "auto": "2026-12-18"
  }
 ]
