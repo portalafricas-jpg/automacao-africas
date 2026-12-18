@@ -752,14 +752,94 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Itápolis abre inscrições para Transporte Universitário 2027"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Final do Paulista Feminino: Ferroviária e Palmeiras decidem título",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Randon abre vaga de analista de controladoria em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Itápolis realiza 1º Mutirão de Emprego em janeiro",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Itápolis abre inscrições para Transporte Universitário 2027",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Ruas do adalberto roxo i e do parque gramado precisam de recapeamento",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: [SEMPRE] da Prefeitura de Araraquara: obras de recapeamento em bairros da cidade, serviço útil para o morador. Entra com nota mínima 7 e sobe para 9 pela régua de obras/serviços."
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Embarcações pegam fogo em marina e mobilizam bombeiros no Litoral Norte de SP",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio em marina no Litoral Norte de SP: fora da região de Araraquara e sem ligação com a cidade. Notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "09:49",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DO SR. JOSÉ LOPES VACCARI TESINI.",
+   "fonte": "Busca Ferroviária",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Funerário São Carlos divulga nota de falecimento",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de São Carlos (funerária): não entra pelo robô, nota 0."
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Santos recebe sondagens de quatro clubes da Série A por Miguelito para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos com sondagens por Miguelito: bastidor de mercado de um dos quatro grandes sem data de jogo, escalação, contratação concluída ou notícia urgente. Nota 0 pela régua."
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Ruas do adalberto roxo i e do parque gramado precisam de recapeamento",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Adalberto Roxo I e Parque Gramado pedem recapeamento"
   }
  ],
  "resumo": {
-  "nota baixa": 42,
-  "na fila": 16,
-  "repetida": 23,
+  "nota baixa": 46,
+  "na fila": 17,
+  "repetida": 27,
   "não abriu": 2,
-  "publicada": 8,
+  "publicada": 9,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
