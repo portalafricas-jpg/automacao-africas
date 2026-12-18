@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { View, Text, ScrollView, Image, Pressable, TextInput, Share, Linking, Platform, SafeAreaView, RefreshControl, StatusBar, useWindowDimensions, useColorScheme, Animated, BackHandler } from 'react-native';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { View, Text, ScrollView, Image, Pressable, TextInput, Share, Linking, Platform, RefreshControl, StatusBar, useWindowDimensions, useColorScheme, Animated, BackHandler } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -359,10 +360,15 @@ export default function App() {
 
 function Moldura({ t, children }) {
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: COR }}>
-      <StatusBar barStyle="light-content" backgroundColor={COR} />
-      <View style={{ flex: 1, backgroundColor: t.fundo, maxWidth: Platform.OS === 'web' ? 520 : undefined, width: '100%', alignSelf: 'center', overflow: 'hidden' }}>{children}</View>
-    </SafeAreaView>
+    // margens seguras: nada fica embaixo da barra de status (topo) nem da barra de botões do celular (rodapé)
+    <SafeAreaProvider>
+      <SafeAreaView edges={['top', 'left', 'right']} style={{ flex: 1, backgroundColor: COR }}>
+        <StatusBar barStyle="light-content" backgroundColor={COR} />
+        <SafeAreaView edges={['bottom']} style={{ flex: 1, backgroundColor: t.fundo }}>
+          <View style={{ flex: 1, backgroundColor: t.fundo, maxWidth: Platform.OS === 'web' ? 520 : undefined, width: '100%', alignSelf: 'center', overflow: 'hidden' }}>{children}</View>
+        </SafeAreaView>
+      </SafeAreaView>
+    </SafeAreaProvider>
   );
 }
 function Topo({ titulo, esquerda, direita, logo }) {
