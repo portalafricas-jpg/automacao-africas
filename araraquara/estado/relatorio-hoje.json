@@ -2088,10 +2088,26 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Matão terá Papai Noel, carreata e cantatas de Natal"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Grêmio manifesta interesse em Bruno Rodrigues, do Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Esporte de um dos grandes de SP, mas é especulação de bastidor sobre interesse em jogador (Grêmio, clube do Rio Grande do Sul, não é um dos quatro grandes paulistas). Sem data, jogo ou contratação "
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Corinthians acerta com novo patrocinador e receberá R$ 24 milhões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Patrocínio do Corinthians é assunto financeiro/bastidor do clube, sem jogo, escalação ou contratação esportiva. Fora da régua de nota 6 e sem ligação com Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 108,
+  "nota baixa": 110,
   "na fila": 45,
   "repetida": 71,
   "não abriu": 5,
