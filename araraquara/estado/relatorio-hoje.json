@@ -2368,16 +2368,56 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Processo seletivo de Lagoinha (SP), cidade fora da região de governo de Araraquara e sem fato relevante; é edital/seleção burocrática sem efeito útil para o morador de Araraquara."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Santa Cruz anuncia a contratação do lateral-esquerdo Sávio para a temporada 2027",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santa Cruz é clube de Recife, sem ligação com Araraquara; contratação de time fora dos quatro grandes de SP. Não entra."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Defesa Civil alerta para risco de chuvas em Matão neste sábado e domingo",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Região-oficial de Matão: alerta da Defesa Civil com risco de chuva forte no fim de semana, serviço útil ao morador. Entra."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Thiago Maia inicia conversas para retornar ao Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: bastidor de negociação de contratação de jogador que está no Internacional, sem data de jogo ou fato consumado. Não entra pela régua de esporte dos quatro grandes."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "18/12/2026 - Saúde de Cândido Rodrigues estabelece prazo para agendamento de viagens.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de Cândido Rodrigues, cidade da região de governo de Araraquara. Porém, o texto é um aviso administrativo sobre prazo de agendamento do transporte da saúde, que tem utilidade limitada para o m"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Defesa Civil alerta para risco de chuvas em Matão neste sábado e domingo",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão está em alerta para chuvas neste fim de semana"
   }
  ],
  "resumo": {
-  "nota baixa": 125,
-  "na fila": 53,
+  "nota baixa": 127,
+  "na fila": 54,
   "repetida": 74,
   "não abriu": 5,
-  "publicada": 26,
+  "publicada": 27,
   "sem foto": 2,
-  "recusada pelo redator": 8,
+  "recusada pelo redator": 9,
   "recusada": 3
  }
 }
