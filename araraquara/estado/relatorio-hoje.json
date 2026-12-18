@@ -680,14 +680,86 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Randon abre vaga de analista de controladoria em Araraquara"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Chuva provoca erosão e interdição de avenida em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Chuva causa erosão e interdição de avenida em Ibaté; ibaté é cidade da região, interdição de rua é útil ao morador."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Prefeitura de Pedra Bela - SP abre processo seletivo com 20 vagas temporárias",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Processo seletivo temporário de Pedra Bela, cidade fora da região de governo; concurso pequeno, sem efeito direto."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DA SRA. NEIDE FURLAN.",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Corinthians escolhe Celso Campello para comandar área financeira em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e gestão financeira interna do Corinthians, não é jogo nem contratação de atleta; régua zera política interna do clube."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Prefeitura de Itápolis abre inscrições e renovação para o Transporte Universitário 2027 18 Dezembro 2026 Saiba mais",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Itápolis abre inscrições para Transporte Universitário 2027; serviço útil com prazo, mas é prefeitura de cidade da região, filtrado como útil."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Há alguns minutos DEZ 18 Matérias Institucionais Coopermatão e enfermeira da Associação dos Aposentados recebem homenage",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Homenagem protocolar da Câmara de Matão (Coopermatão e enfermeira); fica fora pela régua de homenagem protocolar."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Há 7 minutos DEZ 18 Matérias Institucionais Câmara entrega Títulos de Cidadania Matonense e Moções de Louvor em sessão s",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Sessão solene com títulos e moções de louvor em Matão; homenagem protocolar, fora da régua."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Chuva provoca erosão e interdição de avenida em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Prefeitura de Itápolis abre inscrições e renovação para o Transporte Universitário 2027 18 Dezembro 2026 Saiba mais",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Itápolis abre inscrições para Transporte Universitário 2027"
   }
  ],
  "resumo": {
-  "nota baixa": 37,
-  "na fila": 14,
+  "nota baixa": 42,
+  "na fila": 16,
   "repetida": 23,
-  "não abriu": 1,
-  "publicada": 7,
+  "não abriu": 2,
+  "publicada": 8,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
