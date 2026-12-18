@@ -1,0 +1,9 @@
+{
+ "id": "alerta-0fb20cf27b9f",
+ "tipo": "Alerta de conta (URGENTE)",
+ "fase": "info",
+ "aba": "hoje",
+ "quando": "2026-12-17T19:10-03:00",
+ "titulo": "Cloudflare: [Alerta] Limite diário de operações do KV atingido em 50% para a conta: Portalafricas@gmail[.]com's Account",
+ "texto": "Aviso de Cloudflare (2026-12-17 19:10).\n\nAs operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-18 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-18 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at\n\nO que fazer: abrir uma conversa com o Claude e dizer \"tem alerta de conta no vigia\". Ele lê o estado/alertas-contas.json, descobre a causa e faz ou propõe o ajuste."
+}

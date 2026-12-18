@@ -1,0 +1,9 @@
+{
+ "id": "alerta-4d52dc51317e",
+ "tipo": "Alerta de conta",
+ "fase": "info",
+ "aba": "hoje",
+ "quando": "2026-12-16T17:48-03:00",
+ "titulo": "GitHub: Re: [portalafricas-jpg/automacao-africas] 🔴 ALERTA de gastos — 16/12 (Issue #31)",
+ "texto": "Aviso de GitHub (2026-12-16 17:48).\n\nClosed #31 as completed.\r\n\r\n-- \r\nReply to this email directly or view it on GitHub: https://github.com/portalafricas-jpg/automacao-africas/issues/31?email_source=notifications_assign&email_token=B7GS73MIIAVIHWYJW4CKAED56LYJVBFGORXXA2LDOOJIFJLWMFWHKZNKGE2DMMBWGQ4TINZRUR2HS4DFVJZGK4DPONUXI33SPGBKK5TBNR2WLKRXGA2DINRVGAYTQMNEOR4XAZNFNFZXG5LFVJQXI5DSNFRHK5DFOOLYFJLWMFWHKZNEORZHKZNENZQW2ZN3ORUHEZLBMRPXAYLSORUWG2LQMFXHIX3BMN2GS5TJOR4YFJLWMFWHKZNRJFZXG5LFIV3GK3TUHJRWY33TMVSKI3TBNVS5UABAMN2XG5DPNVPXI2DSMVQWIX3TOVRHGY3SNFYHI2LPNZPWK5TFNZ2IFJLWMFWHKZNIGQYTQOJYGI4DFJDOMFWWLKDBMN2G64S7NFSIFJLWMFWHKZNFMZQWY43FURXGC3LFWRQWG5DPOJPWS427MFTWK3TUNFRV6YLQOCBKK5TBNR2WLJLJONZXKZNENZQW2ZNLORUHEZLBMRPXI6LQMWBKK5TBN\n\nO que fazer: abrir uma conversa com o Claude e dizer \"tem alerta de conta no vigia\". Ele lê o estado/alertas-contas.json, descobre a causa e faz ou propõe o ajuste."
+}
