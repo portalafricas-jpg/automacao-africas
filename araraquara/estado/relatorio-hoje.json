@@ -184,11 +184,35 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Opinião/análise nacional sobre ministros do STF, sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Boa Esperança do Sul, sem alerta nem estragos; não é notícia útil para o morador e não tem efeito direto na cidade. Nota baixa, fora da régua de serviço."
   }
  ],
  "resumo": {
-  "nota baixa": 15,
+  "nota baixa": 16,
   "na fila": 1,
-  "repetida": 7
+  "repetida": 9
  }
 }
