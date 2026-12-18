@@ -1680,14 +1680,38 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Savegnago abre 15 vagas em São Carlos nos supermercados e no RH",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vagas de emprego em São Carlos (cidade fora da lista da região): notícia comum sem tragédia, serviço de emprego de cidade vizinha não entra. Régua: São Carlos só entra com tragédia/problema de"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Campanha Natal do Bem contempla 34 entidades e garante os presentes das crianças em Matão",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Oficial de Matão, cidade da região: campanha Natal do Bem com 34 entidades e 4 mil brinquedos entregues às crianças. Conteúdo útil e de engajamento para a região."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Campanha Natal do Bem contempla 34 entidades e garante os presentes das crianças em Matão",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Campanha Natal do Bem entrega 4 mil brinquedos em Matão"
   }
  ],
  "resumo": {
   "nota baixa": 87,
-  "na fila": 34,
+  "na fila": 36,
   "repetida": 62,
   "não abriu": 4,
-  "publicada": 18,
+  "publicada": 19,
   "sem foto": 1,
   "recusada pelo redator": 4
  }
