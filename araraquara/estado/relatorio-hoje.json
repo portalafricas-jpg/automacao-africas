@@ -1408,15 +1408,79 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem procurado por roubo é preso em São Carlos"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "FAB adquire mais 16 caças Gripen por R$ 12,2 bilhões",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Suécia confirma aquisição brasileira de mais 16 caças F-39E Gripen por SEK 22,6 bilhões",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Compra de caças Gripen é notícia nacional de defesa, sem efeito direto em Araraquara; repete o mesmo fato das notícias 2 e 4."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Governo Lula fecha compra de 16 caças Gripen por R$ 12,2 bilhões",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Notícia nacional sobre compra de caças Gripen, sem ligação direta com a região; mesmo fato da notícia 1."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Prefeitura suspende obra da Vila Belmiro e exige regularização do Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos é um dos quatro grandes de SP, mas o fato é a suspensão de obra pela prefeitura de Santos, sem ligação com Araraquara; interesse baixo para o leitor local."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Embraer e Saab renovam acordo para produção de mais 16 Gripen no Brasil",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acordo Embraer/Saab para produção de Gripen no Brasil, notícia nacional de defesa sem efeito direto em Araraquara; repete o tema das notícias 1 e 2."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Prazer, Fonte Luminosa! Thiago Coelho já conheceu onde o coração grená bate mais forte.",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Apresentação de jogador na Ferroviária é bastidor de contratação sem fato novo relevante; é publicidade/conteúdo de divulgação do clube."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Prefeitura suspende obra da Vila Belmiro e exige regularização do Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato ocorreu em Santos (Vila Belmiro), fora da região de governo de Araraquara e sem efeito direto no morador de Araraquara. A régua editorial não cobre notícias de Santos sobre obras no e"
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Isencao de iptu para familias com pessoas autistas e sugerida a prefeitura",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Vereador sugere isenção de IPTU para famílias com autistas"
   }
  ],
  "resumo": {
-  "nota baixa": 74,
-  "na fila": 30,
-  "repetida": 48,
+  "nota baixa": 75,
+  "na fila": 31,
+  "repetida": 52,
   "não abriu": 3,
-  "publicada": 17,
+  "publicada": 18,
   "sem foto": 1,
-  "recusada pelo redator": 3
+  "recusada pelo redator": 4
  }
 }
