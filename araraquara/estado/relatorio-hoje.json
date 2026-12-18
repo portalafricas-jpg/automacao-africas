@@ -2408,14 +2408,54 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Negociação de transferência entre Palmeiras e Botafogo (MLS/Danilo) é novela de mercado, sem ligação direta com Araraquara e sem informação de próximo jogo, resultado ou contratação concluída; fica"
+  },
+  {
+   "hora": "23:17",
+   "titulo": "Sexta-feira (18) é dia da Feira Parque em Cena especial de Natal",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Assista: o empate entre Palmeiras e Ferroviária na final",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Congresso Nacional derruba 17 vetos presidenciais durante sessão nesta quinta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Congresso Nacional (Câmara dos Deputados/Senado federal) sem ligação direta com Araraquara; a régua exclui notícias do Congresso Nacional."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Suspeito de chacina morre em confronto com o BAEP",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ocorrência policial com morte em confronto envolvendo suspeito de homicídios em Rio Claro, fora da região de governo de Araraquara; Monte Mor não está na lista. Sem efeito direto na cidade e c"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Suspeito de chacina morre em confronto com o BAEP",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em Monte Mor e envolve investigação de homicídios em Rio Claro, fora da região de governo de Araraquara e sem ligação direta com Araraquara. Não é tragédia com efeito direto no morador de"
   }
  ],
  "resumo": {
-  "na fila": 55,
-  "nota baixa": 130,
-  "repetida": 63,
+  "na fila": 56,
+  "nota baixa": 131,
+  "repetida": 65,
   "publicada": 22,
-  "recusada pelo redator": 21,
+  "recusada pelo redator": 22,
   "sem foto": 4,
   "não abriu": 6
  }
