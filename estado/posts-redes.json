@@ -1,16 +1,5 @@
 [
  {
-  "titulo": "Seu Jorge se apresenta no Festival A Bossa em Juazeiro",
-  "link": "https://www.africas.com.br/noticia/seu-jorge-se-apresenta-no-festival-a-bossa-em-juazeiro",
-  "ig_media": "17970417474206136",
-  "ig_link": "https://www.instagram.com/p/DgNqLB-lxVP/",
-  "fb_post": "103917485738096_1143737461756250",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/seu-jorge-se-apresenta-no-festival-a-bossa-em-juazeiro1795692011.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-26T17:38:07.068183+00:00"
- },
- {
   "titulo": "Professora negra da UFPE perde cargo por cotas",
   "link": "https://www.africas.com.br/noticia/professora-negra-da-ufpe-perde-cargo-por-cotas",
   "ig_media": "18149929540560865",
@@ -4175,5 +4164,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-18T18:00:09.490577+00:00",
   "resumo": "Liniker faz show de encerramento da turnê de Caju nesta sexta-feira (18), na Arena Fonte Nova, em Salvador, com 27 números musicais e o Balé Caju Negro."
+ },
+ {
+  "titulo": "Festival de Oxum celebra ancestralidade em Porto Alegre",
+  "link": "https://www.africas.com.br/noticia/festival-de-oxum-celebra-ancestralidade-em-porto-alegre",
+  "ig_media": "18445346137183695",
+  "ig_link": "https://www.instagram.com/p/DhGf5GLB_nW/",
+  "fb_post": "103917485738096_1167861049343891",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/festival-de-oxum-celebra-ancestralidade-em-porto-alegre1797619213.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-18T19:25:12.864236+00:00",
+  "resumo": "Segunda edição do Festival de Oxum, em Porto Alegre, une religiosidade de matriz africana, cultura afro-gaúcha e debate ambiental e resgata a memória das lavadeiras negras do antigo Arroio das Lavadeiras."
  }
 ]
