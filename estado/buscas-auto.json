@@ -1398,5 +1398,13 @@
   "busca": "\"Ronaldinho Gaúcho\"",
   "grupo": 2,
   "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - Fagner",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Fagner\"",
+  "grupo": 3,
+  "auto": "2026-12-18"
  }
 ]
