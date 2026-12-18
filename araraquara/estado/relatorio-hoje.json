@@ -104,11 +104,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Balneário Rincão (SC), cidade fora da região de Araraquara e sem efeito direto aqui: fora da linha editorial."
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Gavião Peixoto, sem alerta nem estragos; não é notícia útil. Previsão de chuva forte e alertas entram, mas esta é rotina de previsão diária."
   }
  ],
  "resumo": {
-  "nota baixa": 11,
+  "nota baixa": 12,
   "na fila": 1,
-  "repetida": 1
+  "repetida": 4
  }
 }
