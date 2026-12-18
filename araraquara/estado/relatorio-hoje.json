@@ -264,10 +264,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo de Ibaté (cidade da região). Sem alerta grave nem efeito relevante: sol entre nuvens e chuva rápida. Não é serviço útil nem fato de peso; o texto é genérico e só repete boletim do"
+  },
+  {
+   "hora": "05:48",
+   "titulo": "Trânsito Carreta tomba com 27 bois e atinge caminhão na SP-304 Os 27 bovinos seguiam na carreta, e a perícia liberou o t",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Acidente em rodovia (SP-304), fora de Araraquara, vai para regiao. Carreta tombada com 27 bois e caminhão atingido, com trânsito afetado: fato de tragédia/problema na estrada da região, mas a SP-30"
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 21,
   "na fila": 1,
   "repetida": 12
  }
