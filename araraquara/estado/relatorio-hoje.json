@@ -600,15 +600,71 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Seis escolas do Lote Oeste superam 50% de execução em SP",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Governo de SP avança na construção de novas escolas do Lote Oeste, que superam 50% de execução",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia do Governo de SP sobre escolas do Lote Oeste (Guarulhos/capital), sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Homem é baleado na Vila Jacobucci",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime (tiro) em São Carlos, cidade vizinha fora da região de governo; entra por ser crime com vítima. Categoria policial com a cidade no título. Título deve indicar São Carlos."
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Itápolis realiza 1º Mutirão de Emprego com pré-entrevista e diversas oportunidades de trabalho 18 Dezembro 2026 Saiba ma",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Mutirão de emprego em Itápolis, cidade da região; serviço útil com vagas de trabalho."
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Técnico da Ferroviária contrapõe força da base e estudo tático ao forte elenco do Palmeiras na final",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Ferroviária x Palmeiras: final do Paulistão em Araraquara"
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Homem é baleado na Vila Jacobucci",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em São Carlos, fora da região de governo de Araraquara e sem efeito direto para Araraquara. Pela regra da casa, de cidades vizinhas fora da lista só entram tragédias e casos de engajament"
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Itápolis realiza 1º Mutirão de Emprego com pré-entrevista e diversas oportunidades de trabalho 18 Dezembro 2026 Saiba ma",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Itápolis realiza 1º Mutirão de Emprego em janeiro"
   }
  ],
  "resumo": {
-  "nota baixa": 35,
-  "na fila": 11,
-  "repetida": 21,
+  "nota baixa": 36,
+  "na fila": 13,
+  "repetida": 23,
   "não abriu": 1,
-  "publicada": 5,
+  "publicada": 6,
   "sem foto": 1,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 2
  }
 }
