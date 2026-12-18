@@ -48,6 +48,47 @@
   "br.com.fabricadeaplicativos.app1129280": {
    "existe": false,
    "status": 404
+  },
+  "br.com.app.gpu845709.gpu146be644af879e7c2d30bdf4151f4ef6": {
+   "existe": true,
+   "detalhes": {
+    "defaultLanguage": "pt-BR",
+    "contactWebsite": "https://www.facebook.com/horabusararaquara/",
+    "contactEmail": "horabus1@gmail.com",
+    "tracks": [
+     {
+      "track": "production",
+      "releases": [
+       {
+        "name": "7480000 (748.0)",
+        "versionCodes": [
+         "7480000"
+        ],
+        "status": "completed"
+       }
+      ]
+     },
+     {
+      "track": "beta"
+     },
+     {
+      "track": "alpha"
+     },
+     {
+      "track": "internal"
+     }
+    ],
+    "titulos": [
+     [
+      "pt-BR",
+      "HoraBus"
+     ]
+    ],
+    "assinatura_google": {
+     "status": 200,
+     "resposta": "{\n  \"generatedApks\": [\n    {\n      \"certificateSha256Hash\": \"29:F1:8F:F7:7B:91:F6:9B:1E:23:78:62:42:83:37:D2:CD:A0:BD:4F:54:6F:93:A2:CD:C2:EE:07:94:E1:16:2C\",\n      \"generatedSplitApks\": [\n        {\n "
+    }
+   }
   }
  }
 }
