@@ -656,14 +656,38 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Itápolis realiza 1º Mutirão de Emprego em janeiro"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Randon abre vaga de analista de controladoria pleno em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vaga de emprego em Araraquara (serviço útil), mas é anúncio de vaga de empresa específica, sem prazo ou detalhes além do cargo. Nota moderada, vaga de emprego útil ao morador."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Santos tenta atender Neymar, mas Coritiba não facilita",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre Santos e Coritiba (Neymar), nacional sem ligação direta com Araraquara e região; além disso é possível bastidor/opinião, não informação de jogo útil."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Randon abre vaga de analista de controladoria pleno em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Randon abre vaga de analista de controladoria em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 36,
-  "na fila": 13,
+  "nota baixa": 37,
+  "na fila": 14,
   "repetida": 23,
   "não abriu": 1,
-  "publicada": 6,
+  "publicada": 7,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
