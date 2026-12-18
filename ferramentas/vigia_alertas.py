@@ -1,15 +1,11 @@
-"""Vigia dos alertas das contas (Washington, 18/12/2026). Sem usar o Claude: custo zero.
+"""Vigia dos alertas das contas (Washington, 18/12/2026). Sem usar o Claude: custo zero. SILENCIOSO.
 
 De hora em hora lê a caixa do Gmail (GMAIL_CONTA) e procura avisos de LIMITE, COTA, COBRANÇA, SUSPENSÃO ou CHAVE
 VENCENDO enviados pelos serviços que os robôs usam (Cloudflare, GitHub, Google, Expo, Anthropic, Meta, TikTok...).
-Exemplo que motivou: "As operações do KV estão se aproximando do limite diário" (Cloudflare, 18/12/2026).
-
-Para cada aviso novo:
-  - grava em estado/alertas-contas.json (o Claude lê esse arquivo no começo de toda conversa e propõe ou faz o ajuste);
-  - põe no painel (estado/painel/fila/alerta-*.json);
-  - VERMELHO (estourou, suspenso, pagamento recusado, chave vencida, 80% ou mais): alerta no celular na hora;
-  - AMARELO (aproximando, 50%): entra na agenda do Washington no dia útil seguinte (9h, 9h10...).
-Não responde, não apaga e não marca nada no Gmail.
+Só ANOTA em estado/alertas-contas.json ("situacao": "novo"). Não avisa o Washington, não põe no painel nem na agenda.
+Quem resolve é a tarefa agendada do Claude "Resolver alertas das contas" (todo dia útil no fim da tarde): se não houver
+"novo", ela para na hora; se houver, acha a causa e corrige. Washington só é chamado quando precisa de decisão humana.
+Regra do Washington (18/12): "não preciso ficar sabendo dos alertas, só preciso que você resolva".
 """
 import email
 import hashlib
@@ -24,11 +20,9 @@ from email.utils import parseaddr, parsedate_to_datetime
 
 PASTA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(PASTA, "ferramentas"))
-import alerta_celular as AL  # noqa: E402
 
 SP = timezone(timedelta(hours=-3))
 ARQ = os.path.join(PASTA, "estado", "alertas-contas.json")
-PASTA_FILA = os.path.join(PASTA, "estado", "painel", "fila")
 DIAS = 3
 
 # serviços que os robôs usam (domínio do remetente) e o nome que aparece no painel
@@ -140,23 +134,7 @@ def main():
 
     for a in novos:
         vistos[a["chave"]] = a
-        titulo = f"{a['servico']}: {a['assunto']}"[:120]
-        explica = (f"Aviso de {a['servico']} ({a['quando'][:16].replace('T', ' ')}).\n\n{a['trecho']}\n\n"
-                   "O que fazer: abrir uma conversa com o Claude e dizer \"tem alerta de conta no vigia\". "
-                   "Ele lê o estado/alertas-contas.json, descobre a causa e faz ou propõe o ajuste.")
-        os.makedirs(PASTA_FILA, exist_ok=True)
-        json.dump({"id": "alerta-" + a["chave"], "tipo": "Alerta de conta" + (" (URGENTE)" if a["nivel"] == "vermelho" else ""),
-                   "fase": "info", "aba": "hoje", "quando": a["quando"], "titulo": titulo, "texto": explica},
-                  open(os.path.join(PASTA_FILA, f"alerta-{a['chave']}.json"), "w", encoding="utf-8"),
-                  ensure_ascii=False, indent=1)
-        try:
-            if a["nivel"] == "vermelho":
-                AL.alerta("conta-" + a["chave"], "Alerta de conta: " + titulo, explica)
-            else:
-                AL.agendar("conta-" + a["chave"], "Levar ao Claude: " + titulo, explica)
-        except Exception as e:
-            print("  aviso não enviado:", e)
-        print(f"[{a['nivel']}] {titulo}")
+        print(f"[{a['nivel']}] {a['servico']}: {a['assunto'][:100]}")
 
     os.makedirs(os.path.dirname(ARQ), exist_ok=True)
     json.dump(dict(sorted(vistos.items(), key=lambda kv: kv[1].get("quando", ""))[-300:]),
