@@ -832,12 +832,68 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Adalberto Roxo I e Parque Gramado pedem recapeamento"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Ruas do Adalberto Roxo I e do Parque Gramado precisam de recapeamento",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Adalberto Roxo I e Parque Gramado pedem recapeamento",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Uma experiência que une conhecimento, técnicas profissionais e muito humor, com Mauro Sátros – O Especialista em Limpeza",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Publicidade de palestra/serviço de limpeza de Mauro Sátros, sem ligação com Araraquara e sem informação útil; release comercial."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "A Prefeitura de Araraquara, por meio da Subsecretaria de Políticas Públicas Étnico-Raciais, celebra a conclusão da segun",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara [SEMPRE]: conclusão de turma de curso de inglês no Centro de Referência Afro, pauta de população negra e políticas étnico-raciais, com espaço prioritário."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Comunicamos o falecimento do SR. GILBERTO DE JESUS ALVES BAPTISTA",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô (funerárias cadastram direto)."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Araraquara (SP) divulga resultado final de chamamento para concessão da Rodoviária Leonardo Cruz; Sinart esteve entre as",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concessão da rodoviária de Araraquara com resultado final de chamamento é assunto de mercado/licitação, sem efeito direto no morador e sem informação útil; resultado de edital burocrático."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Força Tática detém menores e recupera carro roubado",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência policial em São Carlos (recuperação de carro roubado, adolescentes apreendidos): crime vai para policial, mas a regra fixa de categoria para cidade fora da lista é regiao; São Carlo"
   }
  ],
  "resumo": {
-  "nota baixa": 46,
-  "na fila": 17,
-  "repetida": 27,
+  "nota baixa": 48,
+  "na fila": 20,
+  "repetida": 29,
   "não abriu": 2,
   "publicada": 9,
   "sem foto": 1,
