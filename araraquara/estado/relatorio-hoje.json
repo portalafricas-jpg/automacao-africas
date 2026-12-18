@@ -1728,15 +1728,87 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: Alerta da prefeitura regional sobre proliferação do Aedes aegypti com a chegada das chuvas. Serviço útil e de saúde pública para o morador da região."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Rueda no Caso Master",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional (Caso Master, Brasília) sem efeito direto em Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Prefeitura de Matão reforça equipes de roçagem e intensifica serviços de zeladoria",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Prefeitura de Matão: roçagem e zeladoria são serviço comum, sem prazo ou efeito direto relevante ao morador. Release institucional genérico, abaixo do corte útil."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Falecimento de Débora Barreira, aos 38 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Promessa do Corinthians assina primeiro contrato profissional",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians: contratação de jovem da base (primeiro contrato profissional). Enquadra em contratação do grande de São Paulo, nota 6."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Hércules, do Fluminense, entra no radar do Palmeiras como alternativa",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: especulação de mercado (radar de volante como alternativa). Não é contratação, resultado nem informação de jogo. Bastidor, nota 0."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Com pesar, nos despedimos da Sra. Maria Alice de Souza Brito",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Promessa do Corinthians assina primeiro contrato profissional",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a notícia é de contrato de base de um clube paulista (Corinthians) sem ligação com Araraquara ou região, e não se enquadra na régua de esporte (é dia a dia de categoria de base, não jogo, fi"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Cerca de 1,29 milhão de veículos devem utilizar a Castello Branco durante feriado de Natal",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria trata de tráfego na Rodovia Castello Branco, na Grande São Paulo (Barueri, Santana de Parnaíba, capital), sem ligação com Araraquara e região. Pela régua editorial, notícia nacional/estadual s"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "CHUVA E CALOR AUMENTAM O RISCO DE PROLIFERAÇÃO DO MOSQUITO DA DENGUE CHUVA E CALOR AUMENTAM O RISCO DE PROLIFERAÇÃO DO M",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Chuva e calor aumentam risco de dengue em Ibitinga"
   }
  ],
  "resumo": {
-  "nota baixa": 87,
-  "na fila": 38,
+  "nota baixa": 92,
+  "na fila": 39,
   "repetida": 63,
   "não abriu": 4,
-  "publicada": 19,
+  "publicada": 20,
   "sem foto": 1,
-  "recusada pelo redator": 4
+  "recusada pelo redator": 6
  }
 }
