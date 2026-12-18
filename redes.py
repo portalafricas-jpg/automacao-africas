@@ -317,7 +317,7 @@ def assinatura(desenho, largura, altura, escala):
     desenho.text(((largura - w) / 2, altura - int(78 * escala)), texto, font=f, fill=COR_AMARELO)
 
 
-def tela_foto(foto, frase, autor, credito, tamanho):
+def tela_foto(foto, frase, autor, credito, tamanho, nome_destaque=""):
     """Telas extras do carrossel: foto do corpo da matéria com outra frase de impacto (layout diferente da
     tela 2: barra amarela ao lado da frase, foto mais clara) e o crédito pequeno no canto."""
     largura, altura = tamanho
@@ -332,6 +332,12 @@ def tela_foto(foto, frase, autor, credito, tamanho):
         passo = f.size * 1.18
         altura_autor = int(60 * escala) if autor else 0
         y0 = altura - int(150 * escala) - len(linhas) * passo - altura_autor
+        if nome_destaque:   # 18/12/2026: pessoa citada, nome grande em amarelo acima da frase
+            fn, ln = caber(d, nome_destaque.upper(), "forte", int(88 * escala), largura - 2 * margem, altura * 0.16)
+            yn = y0 - len(ln) * fn.size * 1.12 - int(24 * escala)
+            for linha in ln:
+                d.text((margem, yn), linha, font=fn, fill=COR_AMARELO, stroke_width=2, stroke_fill=(0, 0, 0))
+                yn += fn.size * 1.12
         d.rectangle((margem, y0 + int(6 * escala), margem + int(10 * escala), y0 + len(linhas) * passo), fill=COR_AMARELO)
         y = y0
         for linha in linhas:
@@ -657,6 +663,9 @@ FERRAMENTA = {
             "frases_extras": {"type": "array", "maxItems": 3, "description": "Até 3 outras frases fortes, diferentes da frase_destaque, para as telas com fotos.",
                               "items": {"type": "object", "properties": {"frase": {"type": "string"}, "autor": {"type": "string"}},
                                         "required": ["frase", "autor"]}},
+            "valorizar_citados": {"type": "array", "description": "Uma frase por pessoa da lista PESSOAS CITADAS, valorizando o papel dela nesta matéria.",
+                                  "items": {"type": "object", "properties": {"nome": {"type": "string"}, "frase": {"type": "string"}},
+                                            "required": ["nome", "frase"]}},
             "legenda": {"type": "string", "description": "Gancho + 1 ou 2 parágrafos curtos, de 350 a 650 caracteres, sem chamada, créditos ou hashtags."},
             "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."},
             "alt_capa": {"type": "string", "description": "Descrição da imagem da capa para o texto alternativo, com palavras-chave."},
@@ -684,6 +693,11 @@ Se não houver fala, escreva uma frase-síntese do fato e deixe autor_frase vazi
 máximo 90 caracteres cada, seguindo a mesma regra: fala LITERAL (mesmas palavras, mesma ordem) com SÓ O NOME de
 quem disse em "autor"; ou, se não houver outra fala, um dado ou fato forte da matéria com "autor" vazio.
 Nunca invente. Se a matéria não tiver material, devolva menos frases ou a lista vazia.
+
+1c) valorizar_citados: SÓ se o pedido trouxer a lista PESSOAS CITADAS. Para cada nome da lista, uma frase de
+até 90 caracteres que valorize essa pessoa e diga o papel dela NESTA matéria (ex.: participação no show, parceria,
+homenagem), usando só fatos do texto, em tom de reconhecimento. Em "nome", repita o nome exatamente como na lista.
+Se o texto não disser nada sobre a pessoa além do nome, não escreva frase para ela.
 
 2) legenda (Instagram, carrossel): siga a fórmula.
 - 1ª linha (gancho): o fato mais forte, com a palavra-chave principal (nome, cidade, tema) nas primeiras palavras.
@@ -714,6 +728,8 @@ def gerar_textos(item):
         raise RuntimeError("Chave ANTHROPIC_API_KEY não encontrada no cofre.")
     pedido = (f"Título: {item['titulo']}\nLinha fina: {item['resumo']}\nCategoria: {item['categoria']}\n"
               f"Crédito da foto: {item['credito']}\n\nTexto da matéria:\n{item['texto'][:7000]}")
+    if item.get("citados"):
+        pedido += "\n\nPESSOAS CITADAS (escreva valorizar_citados): " + "; ".join(item["citados"])
     corpo = json.dumps({
         "model": MODELO,
         "max_tokens": 2000,
@@ -1120,6 +1136,23 @@ def fotos_para_carrossel(item, registro):
             for f in v.get("fotos", []):
                 if f.get("status") == "conferida":
                     juntar(f.get("url"), f.get("credito", ""), v.get("nome", ""))
+    # 18/12/2026 (Washington): pessoa só CITADA no texto pode entrar, mas numa tela própria, com o NOME dela
+    # em destaque e uma frase que valorize o papel dela na matéria (campo "citada").
+    texto = normalizar(item.get("texto", ""))
+    for v in itens.values():
+        nome = normalizar(v.get("nome", ""))
+        if len(nome) < 4 or nome in principais or v.get("tipo") != "pessoa":
+            continue
+        if re.search(r"(^|\W)" + re.escape(nome) + r"(\W|$)", titulo):
+            continue
+        if not re.search(r"(^|\W)" + re.escape(nome) + r"(\W|$)", texto):
+            continue
+        for f in v.get("fotos", []):
+            if f.get("status") == "conferida" and f.get("url") not in vistas:
+                vistas.add(f.get("url"))
+                fotos.append({"url": f.get("url"), "credito": f.get("credito", ""), "legenda": v.get("nome", ""),
+                              "citada": v.get("nome", "")})
+                break   # uma foto por pessoa citada
     return fotos
 
 
@@ -1154,10 +1187,15 @@ def publicar_materia(item, token, pagina, ig, forcar_unica=False):
     except Exception as e:
         log(f"  Trava de nitidez não conferiu ({e}); segue com as outras travas.")
     foto = melhorar_foto(bruta)
-    textos = gerar_textos(item)
     tamanho = capa.size
     registro = {normalizar(m.get("titulo", "")): m for m in ler_json(ARQ_PUBLICADAS, [])}
     extras_fotos = fotos_para_carrossel(item, registro)
+    item["citados"] = [f["citada"] for f in extras_fotos if f.get("citada")]
+    textos = gerar_textos(item)
+    # pessoa citada sem frase de valorização não entra (nunca foto solta, sem nome e sem contexto)
+    valor = {normalizar(x.get("nome", "")): x.get("frase", "") for x in (textos.get("valorizar_citados") or [])
+             if x.get("frase")}
+    extras_fotos = [f for f in extras_fotos if not f.get("citada") or valor.get(normalizar(f["citada"]))]
     if teste_foto_unica() and (len(extras_fotos) < 2 or forcar_unica):
         legenda_ig, legenda_fb = montar_legendas(item, textos)
         fb_post, enderecos = publicar_facebook([capa], legenda_fb, item["link"], token, pagina)
@@ -1189,12 +1227,19 @@ def publicar_materia(item, token, pagina, ig, forcar_unica=False):
     alts_extras = []
     # fotos do corpo da matéria original (guardadas pelo robô do portal), até 3 telas a mais
     frases = [x for x in (textos.get("frases_extras") or []) if x.get("frase")]
-    for n, f in enumerate(extras_fotos[:3]):
-        fx = frases[n] if n < len(frases) else {}
+    n_frase = 0
+    for f in extras_fotos[:3]:
+        if f.get("citada"):
+            fx = {"frase": valor[normalizar(f["citada"])], "autor": ""}
+        else:
+            fx = frases[n_frase] if n_frase < len(frases) else {}
+            n_frase += 1
         try:
             telas.append(tela_foto(melhorar_foto(Image.open(io.BytesIO(baixar(f["url"])))),
-                                   fx.get("frase", ""), fx.get("autor", ""), f.get("credito", ""), tamanho))
-            alts_extras.append(f.get("legenda") or fx.get("frase") or "Foto da matéria")
+                                   fx.get("frase", ""), fx.get("autor", ""), f.get("credito", ""), tamanho,
+                                   nome_destaque=f.get("citada", "")))
+            alts_extras.append((f"{f['citada']}: " if f.get("citada") else "") +
+                               (fx.get("frase") or f.get("legenda") or "Foto da matéria"))
         except Exception as e:
             log(f"  Foto extra não entrou no carrossel: {e}")
     telas.append(tela_app(tamanho))
