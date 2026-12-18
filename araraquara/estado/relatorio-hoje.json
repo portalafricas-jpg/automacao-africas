@@ -1888,10 +1888,18 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema nenhum)"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Fique ligado no cronograma da coleta de galhos!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Aviso genérico de cronograma de coleta de galhos sem cidade identificada e sem informação útil concreta no título; sem conteúdo suficiente para matéria (região-oficial, serviço pouco específico)."
   }
  ],
  "resumo": {
-  "nota baixa": 97,
+  "nota baixa": 98,
   "na fila": 39,
   "repetida": 68,
   "não abriu": 4,
