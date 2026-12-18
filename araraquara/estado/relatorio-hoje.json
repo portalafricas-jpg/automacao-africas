@@ -2408,13 +2408,37 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Matão está em alerta para chuvas neste fim de semana"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Matão está em alerta para chuvas neste fim de semana",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Ciclista fica gravemente ferido ao cair na SP-255",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "18/12/2026 - Cândido Rodrigues recebe nova pá-carregadeira.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "nota baixa": 127,
   "na fila": 54,
-  "repetida": 74,
-  "não abriu": 5,
+  "repetida": 76,
+  "não abriu": 6,
   "publicada": 27,
   "sem foto": 2,
   "recusada pelo redator": 9,
