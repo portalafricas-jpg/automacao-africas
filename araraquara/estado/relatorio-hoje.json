@@ -328,12 +328,28 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Pré-Libertadores envolvendo Santos e Athletico-PR: são dois clubes de fora de São Paulo (Athletico-PR), e só o Santos é dos quatro grandes; a notícia é sorteio de adversários sem data, horário ou e"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Sol entre nuvens e pancadas de chuva em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Conheça o Everton de Viña del Mar, adversário do Santos na Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Esporte de quatro grandes (Santos) fora da régua: não é próximo jogo com data/horário/escalação nem resultado; é perfil de adversário, sem utilidade local imediata."
   }
  ],
  "resumo": {
-  "nota baixa": 25,
+  "nota baixa": 26,
   "na fila": 2,
-  "repetida": 12,
+  "repetida": 13,
   "não abriu": 1,
   "publicada": 1
  }
