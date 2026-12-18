@@ -2328,12 +2328,44 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Corinthians, mas é disputa de diretoria/posse interna do clube (presidência, bastidor institucional): régua manda nota 0 para política interna do clube. Ajustado para 0 por ser bastidor de clube pa"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Dia de Sorte acumula e vai a R$ 450 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Timemania acumula e vai a R$ 400 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Timemania) sem ligação com Araraquara e região; informação nacional sem efeito direto local."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Quina: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Quina) sem ligação com Araraquara e região; informação nacional sem efeito direto local."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Ministro Luiz Fux manda TRE-PR revalidar diplomação de Deltan Dallagnol",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Decisão do STF sobre diplomação de Deltan Dallagnol no Paraná: notícia nacional sem efeito direto em Araraquara e fora da régua de política municipal."
   }
  ],
  "resumo": {
   "na fila": 54,
-  "nota baixa": 123,
-  "repetida": 62,
+  "nota baixa": 126,
+  "repetida": 63,
   "publicada": 22,
   "recusada pelo redator": 20,
   "sem foto": 4,
