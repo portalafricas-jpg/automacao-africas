@@ -1128,14 +1128,118 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Araraquara tem plantão de vacinação no sábado"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Descarte irregular de resíduos no Valle Verde é alvo de fiscalização",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Isenção de IPTU para famílias com pessoas autistas é sugerida à Prefeitura",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Araraquara tem plantão de vacinação no sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Ferroviária contrata goleiro Thiago Coelho até 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Descarte irregular de residuos no valle verde e alvo de fiscalizacao",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Araraquara (SEMPRE): fiscalização de descarte irregular de resíduos no Valle Verde. Fato local com efeito direto no bairro."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Isencao de iptu para familias com pessoas autistas e sugerida a prefeitura",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 7: Câmara de Araraquara (SEMPRE): sugestão de isenção de IPTU para famílias com pessoas autistas. Projeto/política municipal com efeito na vida do morador."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Prefeitura de Sorocaba anuncia novas atrações do ‘Natal na Praça’",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Sorocaba, fora da região de governo de Araraquara. Sem tragédia nem efeito para o morador de Araraquara."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Enrico Crisci, da Fundesport, fecha o ano em 5º no ranking paulista de tênis",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Tênis, esporte amador da cidade (Fundesport, Araraquara). Ranking estadual, fato positivo local; régua de esporte amador da cidade."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Falecimento de Maria Alice de Souza Brito, aos 60 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Natal na Praça em Sorocaba divulga novas atrações e programação",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Natal na Praça de Sorocaba: cidade fora da região, release de agenda sem efeito para Araraquara; duplicata da notícia 3."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Pra cima, Thiago!",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post sem informação útil (título genérico, sem conteúdo jornalístico identificável sobre o fato)."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Natal: carros antigos iluminados desfilam em cidade do interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Desfile de carros iluminados em cidade do interior de SP sem identificação de Araraquara ou região; sem efeito direto aqui."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Enrico Crisci, da Fundesport, fecha o ano em 5º no ranking paulista de tênis",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Enrico Crisci, da Fundesport, fecha o ano em 5º no ranking paulista"
   }
  ],
  "resumo": {
-  "nota baixa": 59,
-  "na fila": 26,
-  "repetida": 38,
+  "nota baixa": 62,
+  "na fila": 29,
+  "repetida": 44,
   "não abriu": 2,
-  "publicada": 13,
+  "publicada": 14,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
