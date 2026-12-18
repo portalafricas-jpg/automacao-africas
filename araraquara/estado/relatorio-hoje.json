@@ -2240,15 +2240,55 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Corinthians: bastidor de negociação de empréstimo, sem data de jogo, escalação ou fato urgente. Nota 0 pela régua de dia a dia e bastidor de clube."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Trabiju tem Parada Natalina e chegada do Papai Noel",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Prêmio Finep de Inovação reconhece dez projetos estratégicos em Brasília",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Prêmio Finep em Brasília, nacional sem efeito direto em Araraquara; release sem informação útil local."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Feira Aqa Criativa chega à Praça das Bandeiras nesta sexta",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Feira gratuita na Praça das Bandeiras nesta sexta, agenda útil em Araraquara com local e data."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "São Paulo projeta dívida de R$ 1,1 bilhão até o fim de 2026",
+   "fonte": "iG Esporte",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Dívida do Estado de São Paulo em Conselho de Administração, notícia estadual sem efeito direto na vida do morador de Araraquara; fora da linha editorial."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Feira Aqa Criativa chega à Praça das Bandeiras nesta sexta",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "link do Google Notícias"
   }
  ],
  "resumo": {
-  "na fila": 52,
-  "nota baixa": 118,
-  "repetida": 60,
+  "na fila": 53,
+  "nota baixa": 120,
+  "repetida": 61,
   "publicada": 22,
   "recusada pelo redator": 19,
   "sem foto": 4,
-  "não abriu": 5
+  "não abriu": 6
  }
 }
