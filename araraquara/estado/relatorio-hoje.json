@@ -2152,16 +2152,80 @@
    "categoria": "policial",
    "destino": "recusada",
    "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Previsão: sábado de tempestade com granizo em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "A Secretaria Municipal de Agricultura e Abastecimento alerta que a campanha referente ao segundo semestre de 2026 está n",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: [SEMPRE] Prefeitura de Araraquara: campanha de vacinação obrigatória contra brucelose de bezerras, serviço útil com prazo para o produtor rural. Entra."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Comunicamos o falecimento da SRA. HILSE TERESINHA DE MELLO DELFINO",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "COMUNICADO IMPORTANTE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comunicado genérico do Daae sem conteúdo informativo no resumo; sem fato útil identificável. Não entra."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Conmebol divulga o dia dos jogos do Santos na pré-Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos (um dos quatro grandes): informação de data dos jogos da pré-Libertadores, o que se enquadra como informação de próximo jogo. Nota 6."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras não pretende esticar a corda em proposta por Danilo, do Botafogo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de contratação/negociação do Palmeiras sem contratação concretizada; não é informação de próximo jogo, pós-jogo ou final. Não entra."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Conmebol divulga o dia dos jogos do Santos na pré-Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria trata de jogos do Santos e do Athletico-PR na pré-Libertadores de 2027 (jogos fora de Araraquara e região, sem ligação direta com a cidade), o que fica na faixa de notícia nacional"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "A Secretaria Municipal de Agricultura e Abastecimento alerta que a campanha referente ao segundo semestre de 2026 está n",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Vacinação contra brucelose está na reta final"
   }
  ],
  "resumo": {
-  "nota baixa": 113,
-  "na fila": 46,
-  "repetida": 72,
+  "nota baixa": 116,
+  "na fila": 48,
+  "repetida": 73,
   "não abriu": 5,
-  "publicada": 22,
+  "publicada": 23,
   "sem foto": 2,
-  "recusada pelo redator": 6,
+  "recusada pelo redator": 7,
   "recusada": 3
  }
 }
