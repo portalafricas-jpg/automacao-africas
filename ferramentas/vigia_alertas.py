@@ -93,7 +93,13 @@ def main():
 
     imap = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=60)
     imap.login(conta, senha)
-    imap.select('"[Gmail]/All Mail"', readonly=True)
+    pasta = '"[Gmail]/All Mail"'
+    for l in imap.list()[1] or []:  # a conta é em português: acha a pasta "Todos os e-mails" pela marca \All
+        t = l.decode(errors="ignore")
+        if "\\All" in t:
+            nome = t.rsplit(' "/" ', 1)[-1].strip()
+            pasta = nome if nome.startswith('"') else f'"{nome}"'
+    imap.select(pasta, readonly=True)
     doms = " OR ".join(SERVICOS)
     _, ids = imap.search(None, "X-GM-RAW", f'"newer_than:{DIAS}d from:({doms}) -in:sent -in:drafts -in:trash"')
     nums = (ids[0] or b"").split()[-200:]
