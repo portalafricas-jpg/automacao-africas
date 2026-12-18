@@ -152,11 +152,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Nova Europa, sem alerta nem estrago; não é informação útil de serviço e não há indicação de temporal forte. Cidade da região, mas o conteúdo é apenas o clima do dia."
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Dobrada (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:04",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Américo Brasiliense, sem alerta nem estrago; não é notícia útil para o portal."
+  },
+  {
+   "hora": "04:04",
+   "titulo": "Os ministros do STF sob suspeita – Luís José Bassoli",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Opinião/análise nacional sobre ministros do STF, sem efeito direto em Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 13,
+  "nota baixa": 15,
   "na fila": 1,
-  "repetida": 5
+  "repetida": 7
  }
 }
