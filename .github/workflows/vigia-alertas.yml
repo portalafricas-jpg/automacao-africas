@@ -1,0 +1,36 @@
+name: Vigia dos alertas das contas
+
+# De hora em hora lê o Gmail e procura avisos de limite, cota, cobrança, suspensão ou chave vencendo
+# (Cloudflare, GitHub, Google, Expo, Anthropic, Meta, TikTok...). Sem usar o Claude: custo zero.
+# Vermelho: alerta no celular na hora. Amarelo: agenda do Washington no dia útil seguinte. Tudo vai para o painel
+# e para estado/alertas-contas.json (o Claude lê no começo de toda conversa).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"
+
+permissions:
+  contents: write
+
+concurrency: { group: vigia-alertas, cancel-in-progress: false }
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler os avisos
+        env:
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python ferramentas/vigia_alertas.py
+      - name: Guardar
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/alertas-contas.json estado/painel/fila estado/alertas.json estado/agenda-washington.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Vigia dos alertas das contas"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 7; done
+          exit 1
