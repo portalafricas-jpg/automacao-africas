@@ -58,12 +58,20 @@ try:
     saida["google_confere"] = {}
     base = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/"
     h = {"Authorization": f"Bearer {cred.token}"}
-    for a in saida["apple"]:
-        pk = a["bundle"]
+    extras = ["br.com.app.gpu845709.gpu146be644af879e7c2d30bdf4151f4ef6"]  # HoraBus no Android (link do Washington)
+    for pk in [a["bundle"] for a in saida["apple"]] + extras:
         r = requests.post(base + pk + "/edits", headers=h, timeout=30)
         if r.status_code == 200:
             eid = r.json()["id"]
             d = requests.get(base + pk + f"/edits/{eid}/details", headers=h, timeout=30).json()
+            tr = requests.get(base + pk + f"/edits/{eid}/tracks", headers=h, timeout=30).json()
+            li = requests.get(base + pk + f"/edits/{eid}/listings", headers=h, timeout=30).json()
+            d["tracks"] = tr.get("tracks")
+            d["titulos"] = [(l.get("language"), l.get("title")) for l in li.get("listings", [])]
+            vcs = [int(v) for t in tr.get("tracks", []) for r in t.get("releases", []) for v in r.get("versionCodes", [])]
+            if vcs:
+                g = requests.get(base + pk + f"/generatedApks/{max(vcs)}", headers=h, timeout=30)
+                d["assinatura_google"] = {"status": g.status_code, "resposta": g.text[:200]}
             requests.delete(base + pk + f"/edits/{eid}", headers=h, timeout=30)
             saida["google_confere"][pk] = {"existe": True, "detalhes": d}
         else:
