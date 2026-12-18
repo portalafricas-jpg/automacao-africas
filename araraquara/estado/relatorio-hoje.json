@@ -1976,15 +1976,40 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da compra dos Gripen (item 2), nacional e sem efeito direto na região; repetida."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Ídolo da torcida, meio-campista Paulinho Santos acerta retorno ao Votuporanguense para o Paulistão A2 de 2027",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Transferência de jogador do Votuporanguense (Noroeste paulista, fora da região de Araraquara) sem ligação direta com Araraquara ou Ferroviária. Fora da régua de esporte (não é quatro grandes nem Fe"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Fluminense acertou renovação de Karina após 52 jogos no time feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Renovação de atleta do Fluminense (time feminino do Rio de Janeiro) sem ligação com Araraquara ou Ferroviária. Notícia nacional sem efeito direto na região."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Valorizar a doula é reconhecer seu papel no acolhimento à mulher e na promoção da saúde materno-infantil, com informação",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
   }
  ],
  "resumo": {
-  "nota baixa": 104,
+  "nota baixa": 106,
   "na fila": 41,
   "repetida": 69,
   "não abriu": 4,
   "publicada": 21,
   "sem foto": 2,
-  "recusada pelo redator": 6
+  "recusada pelo redator": 6,
+  "recusada": 1
  }
 }
