@@ -2000,16 +2000,104 @@
    "categoria": "cotidiano",
    "destino": "recusada",
    "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Fundo Social doa 21 cadeiras de rodas à LACCA",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "ATENÇÃO, SERVIDORES MUNICIPAIS!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: [SEMPRE] Prefeitura de Araraquara (servidores municipais): prazo do Bradesco estendido para 21 e 22/12. Serviço com prazo, útil ao servidor."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Programação do natal na praça reúne shows e dança em sorocaba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sorocaba: fora da região de governo de Araraquara e sem efeito direto na cidade."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sesc Araraquara apresenta espetáculos de poesia e teatro de bonecos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Sesc Araraquara: espetáculos de poesia e teatro de bonecos, programação cultural. Deve citar e marcar @sescararaquara. Verificar data, horário e local."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "NESTA SEXTA (18/12) COMEÇA A PROJEÇÃO MAPEADA NA ETA FONTE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: DAAE Araraquara: projeção mapeada na ETA Fonte começa nesta sexta (18/12), atração gratuita e de interesse da cidade, com data útil."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Sebrae-SP premia unidades do Sebrae Aqui em Santo André e São Bernardo do Campo com Selo de Referência em Atendimento – ",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sebrae de Santo André e São Bernardo do Campo: fora da região e sem efeito em Araraquara."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Chegada do Papai Noel é uma das atrações mais aguardadas da programação de Natal",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: [REGIÃO-OFICIAL] Matão: programação gratuita de Natal até 23/12 com Papai Noel, útil ao morador. Entra como agenda."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "NESTA SEXTA (18/12) COMEÇA A PROJEÇÃO MAPEADA NA ETA FONTE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Natal Iluminado tem Coral da Uniara na sexta (18/12)"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "ATENÇÃO, SERVIDORES MUNICIPAIS!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Sesc Araraquara apresenta espetáculos de poesia e teatro de bonecos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Chegada do Papai Noel é uma das atrações mais aguardadas da programação de Natal",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão terá Papai Noel, carreata e cantatas de Natal"
   }
  ],
  "resumo": {
-  "nota baixa": 106,
-  "na fila": 41,
-  "repetida": 69,
-  "não abriu": 4,
-  "publicada": 21,
+  "nota baixa": 108,
+  "na fila": 45,
+  "repetida": 71,
+  "não abriu": 5,
+  "publicada": 22,
   "sem foto": 2,
   "recusada pelo redator": 6,
-  "recusada": 1
+  "recusada": 2
  }
 }
