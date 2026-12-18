@@ -165,4 +165,7 @@ Aqui ela aparece só como "contato da CTA".
 - Apple: "HoraBus", id 1157490807, identificador br.com.fabricadeaplicativos.app845709 (feito na Fábrica de Aplicativos),
   na conta WL Andrade. A descrição atual já fala do "HORABUS INFORMA" (ônibus extras, acidentes, mudanças de itinerário)
   e de notícias de Araraquara.
-- Google Play: a API do Google não lista os apps da conta; falta o link ou o pacote do HoraBus no Android.
+- Google Play: "HoraBus", pacote br.com.app.gpu845709.gpu146be644af879e7c2d30bdf4151f4ef6, na conta WL Andrade, versão
+  748.0 em produção. Assinatura pelo Google (Play App Signing): dá para mandar versões novas com a nossa chave de envio.
+  Ficha antiga: e-mail horabus1@gmail.com e site facebook.com/horabusararaquara.
+- Fase 1 concluída: o app existe nas duas lojas e pode ser atualizado pelos robôs.
