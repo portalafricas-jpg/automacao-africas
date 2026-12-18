@@ -2360,14 +2360,54 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "1: Decisão do STF sobre diplomação de Deltan Dallagnol no Paraná: notícia nacional sem efeito direto em Araraquara e fora da régua de política municipal."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Mortes de bebês por vírus sincicial respiratório no SUS caem 38,6% no país",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Dado nacional sobre VSR no SUS, sem efeito direto específico em Araraquara; notícia nacional sem efeito local."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Com pesar, nos despedimos da Sra. Maria Laide Piteli.",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto)."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Grêmio e Palmeiras divergem sobre futuro de Caio Paulista",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mercado de transferências de Grêmio e Palmeiras sobre atleta, sem informação de jogo ou contratação concluída; fora da régua."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Santos anuncia renovação com Everton Cebolinha",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Renovação de contrato do Santos (grande de SP), contratação/renovação relevante, mas sem ligação direta com Araraquara; nota 6 pela régua de contratação."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Santos anuncia renovação com Everton Cebolinha",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de futebol sobre o Santos (renovação de Everton Cebolinha), sem ligação com Araraquara e região. Pela régua editorial, notícia de clube dos quatro grandes de São Paulo só entra quando é próxim"
   }
  ],
  "resumo": {
-  "na fila": 54,
-  "nota baixa": 126,
+  "na fila": 55,
+  "nota baixa": 129,
   "repetida": 63,
   "publicada": 22,
-  "recusada pelo redator": 20,
+  "recusada pelo redator": 21,
   "sem foto": 4,
   "não abriu": 6
  }
