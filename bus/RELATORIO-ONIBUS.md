@@ -124,3 +124,11 @@ app-an/App.js (funções Onibus, PaginaLinha, MapaLinha), .github/workflows/app-
 ## 8. Ordem combinada para a aba do Bus
 Primeiro DISCUTIR O CONCEITO com o Washington (a fala acima é o ponto de partida e ele ainda vai trazer mais coisas).
 Nada é construído antes de o conceito ser discutido e aprovado.
+
+## 9. Acréscimos do Washington (aba do Bus)
+- 18/12/2026 13h55: depois da parceria fechada, não precisamos mais ler todo dia (ou toda semana) os sites de horários.
+  Quem muda os horários na CTA é a Cristiane, contato do Washington. Ela vai entrar num admin que o Claude vai criar e
+  atualizar ali mesmo (linhas, nomes e horários). Ela tem outra pasta e outro banco de dados com as linhas, os nomes e os
+  horários; quando atualizar lá, atualiza também no admin do Bus. Assim não se gasta crédito nem consulta na tabela.
+  Fala dele, na íntegra:
+  > Mais um detalhe, que as coisas vão vindo, não vão precisar ficar acessando diariamente mais os sites da CTA, depois da parceria fechada. Por quê? A pessoa que muda os horários é essa que eu tenho contato, que é a Cristiane. Ela já vai entrar num admin que você vai criar e ali ela atualiza. Então ela que vai atualizar, não precisamos mais todo gastar com crédito ou consulta na tabela da CTA. E ela também tem outra pasta, tem outro banco de dados das linhas, nomes e horários. Então quando ela for atualizar, ela já vai atualizar o admin que você vai criar para ela. Tá bom?
