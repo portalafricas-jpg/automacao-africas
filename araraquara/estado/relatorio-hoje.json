@@ -2288,11 +2288,43 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Santos e Athletico conhecem adversários na Libertadores"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "PM localiza veículo suspeito de clonagem usado em roubo a transeunte em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Roubo em São Carlos (cidade vizinha fora da lista). Crime vai para policial pela regra, mas a cidade é São Carlos, fora da região; a régua só aceita crime de vizinha fora da lista como tragédia/cas"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Corpo de idosa que estava desaparecida é encontrado às margens de rodovia no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Corpo de idosa desaparecida encontrado às margens de rodovia no interior de SP. Sem cidade informada no resumo, sem ligação clara com Araraquara; tragédia, mas localização indefinida, sem efeito di"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "18/12/2026 - Cândido Rodrigues recebe nova pá-carregadeira.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Prefeitura de Cândido Rodrigues (região). Nova pá-carregadeira é serviço/obra de baixo impacto para o morador de Araraquara; entra pela régua de prefeituras da região, mas sem utilidade prátic"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "18/12/2026 - Saúde de Cândido Rodrigues estabelece prazo para agendamento de viagens.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Cândido Rodrigues: prazo para agendamento de viagens da Saúde é serviço útil com prazo para o morador."
   }
  ],
  "resumo": {
-  "nota baixa": 119,
-  "na fila": 51,
+  "nota baixa": 121,
+  "na fila": 53,
   "repetida": 73,
   "não abriu": 5,
   "publicada": 25,
