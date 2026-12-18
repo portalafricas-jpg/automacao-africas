@@ -1232,12 +1232,44 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Enrico Crisci, da Fundesport, fecha o ano em 5º no ranking paulista"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Desfile de Natal, shows e caravana com Papai Noel: confira a programação da Estação Natal em Santa Maria",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Santa Maria não pertence à região de governo de Araraquara; notícia de agenda sem ligação com a região."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Governo federal reforça defesa aérea com compra de 16 novos caças Gripen",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "4: Compra de caças pelo governo federal: notícia nacional sem efeito direto em Araraquara. Não é política municipal; fora da régua."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Brasil compra mais 16 caças Gripen",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (compra de 16 caças Gripen); notícia nacional sem efeito direto na cidade."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Neymar provoca Palmeiras após queda no Mundial",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Provocação e bastidor de jogador do Santos em torneio de pôquer; fofoca sem informação útil, fora da régua de esporte."
   }
  ],
  "resumo": {
-  "nota baixa": 62,
+  "nota baixa": 65,
   "na fila": 29,
-  "repetida": 44,
+  "repetida": 45,
   "não abriu": 2,
   "publicada": 14,
   "sem foto": 1,
