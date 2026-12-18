@@ -252,7 +252,8 @@ async function inscritos(env) {
   const lista = []; let cursor;
   do {
     const r = await env.ARQ.list({ prefix: 'tk:', cursor });
-    for (const k of r.keys) { try { const v = JSON.parse(await env.ARQ.get(k.name)); if (v) lista.push(v); } catch (e) {} }
+    // temas e linhas vêm junto na listagem (metadados): sem uma leitura por celular
+    for (const k of r.keys) { try { const v = k.metadata || JSON.parse(await env.ARQ.get(k.name)); if (v) lista.push(v); } catch (e) {} }
     cursor = r.list_complete ? null : r.cursor;
   } while (cursor);
   return lista;
@@ -270,7 +271,7 @@ async function mandarExpo(env, msgs) {
 async function enviarAvisos(env) {
   if (!env.ARQ) return;
   const hoje = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
-  let est = {}; try { est = JSON.parse((await env.ARQ.get('av:estado')) || '{}'); } catch (e) {}
+  let est = {}; let antes = '{}'; try { antes = (await env.ARQ.get('av:estado')) || '{}'; est = JSON.parse(antes); } catch (e) {}
   if (est.dia !== hoje) est = { dia: hoje, por: {}, ids: (est.ids || []).slice(-300), onibus: est.onibus };
   const enviar = [];
   // notícias novas (últimas 3 horas, ainda não avisadas)
@@ -302,7 +303,9 @@ async function enviarAvisos(env) {
     }
     await mandarExpo(env, msgs);
   }
-  await env.ARQ.put('av:estado', JSON.stringify(est));
+  // só grava a ficha quando algo mudou (economiza as gravações grátis do KV)
+  const depois = JSON.stringify(est);
+  if (depois !== antes) await env.ARQ.put('av:estado', depois);
 }
 
 export default {
@@ -322,7 +325,7 @@ export default {
         const b = await req.json();
         if (/^Expo(nent)?PushToken\[[\w-]+\]$/.test(b.token || '')) {
           const v = { token: b.token, temas: (b.temas || []).filter((x) => typeof x === 'string').slice(0, 20), linhas: (b.linhas || []).map(String).slice(0, 30), d: new Date().toISOString().slice(0, 10) };
-          if (b.sair) await env.ARQ.delete('tk:' + b.token); else await env.ARQ.put('tk:' + b.token, JSON.stringify(v));
+          if (b.sair) await env.ARQ.delete('tk:' + b.token); else await env.ARQ.put('tk:' + b.token, JSON.stringify(v), { metadata: v });
           return new Response('{"ok":true}', { headers: cors });
         }
       } catch (e) {}
@@ -342,14 +345,6 @@ export default {
       }
       h.set('Content-Length', String(obj.size));
       return new Response(obj.body, { headers: h });
-    }
-    // Joinha das matérias (contador no KV)
-    if (url.pathname === '/api/curtir' && env.ARQ) {
-      const id = (url.searchParams.get('id') || '').replace(/[^a-z0-9-]/g, '').slice(0, 120);
-      if (!id) return new Response('{}', { headers: cors });
-      let n = parseInt((await env.ARQ.get('c:' + id)) || '0', 10);
-      if (req.method === 'POST') { n = Math.max(0, n + (url.searchParams.get('v') === '-1' ? -1 : 1)); await env.ARQ.put('c:' + id, String(n)); }
-      return new Response(JSON.stringify({ id, curtidas: n }), { headers: cors });
     }
     if (url.pathname === '/api/filmes') {
       let base = {}; try { base = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}

@@ -1355,22 +1355,9 @@ function Materia({ ctx, n }) {
   );
 }
 
-// Joinha, salvar para ler depois e compartilhar, no fim da matéria. O joinha conta no servidor do app.
+// Salvar para ler depois e compartilhar, no fim da matéria. (Joinha retirado em 18/12/2026: básico bem feito.)
 function Reacoes({ ctx, n, compartilhar }) {
   const { t } = ctx;
-  const id = n.chave || '';
-  const [qtd, setQtd] = useState(null);
-  const [curti, setCurti] = useState(false);
-  useEffect(() => {
-    if (!id) return;
-    ler('curtidas', []).then((l) => setCurti(l.includes(id)));
-    fetch(`${API}/api/curtir?id=${id}`).then((r) => r.json()).then((d) => setQtd(d.curtidas)).catch(() => {});
-  }, [id]);
-  const curtir = async () => {
-    vibrar(); const v = !curti; setCurti(v); setQtd((q) => Math.max(0, (q || 0) + (v ? 1 : -1)));
-    const l = await ler('curtidas', []); guardar('curtidas', v ? [...l, id].slice(-500) : l.filter((x) => x !== id));
-    fetch(`${API}/api/curtir?id=${id}&v=${v ? 1 : -1}`, { method: 'POST' }).catch(() => {});
-  };
   const salva = ctx.salvas.some((x) => x.id === n.id);
   const Bot = ({ ic, txt, ativo, onPress }) => (
     <Pressable onPress={onPress} style={{ flex: 1, alignItems: 'center', gap: 4, paddingVertical: 10 }}>
@@ -1381,7 +1368,6 @@ function Reacoes({ ctx, n, compartilhar }) {
     <View style={{ borderTopWidth: 1, borderBottomWidth: 1, borderColor: t.linha, marginTop: 6, marginBottom: 6 }}>
       <Text style={{ color: t.texto, fontWeight: '700', textAlign: 'center', marginTop: 12 }}>Gostou da matéria?</Text>
       <View style={{ flexDirection: 'row' }}>
-        {!!id && <Bot ic={curti ? 'thumbs-up' : 'thumbs-up-outline'} txt={qtd ? `${qtd} ${qtd === 1 ? 'joinha' : 'joinhas'}` : 'Joinha'} ativo={curti} onPress={curtir} />}
         <Bot ic={salva ? 'bookmark' : 'bookmark-outline'} txt={salva ? 'Salva' : 'Ler depois'} ativo={salva} onPress={() => ctx.trocaSalva(n)} />
         <Bot ic="share-social-outline" txt="Compartilhar" onPress={compartilhar} />
       </View>

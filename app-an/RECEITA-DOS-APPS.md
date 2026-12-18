@@ -30,7 +30,8 @@ fica em app-an/PLANO.md. Toda aba nova de app deve ler este arquivo antes de com
 - Fotos leves pelo wsrv.nl: nos cartões, recorte mirando o rosto/pessoa (a=attention) para não cortar cabeça; dentro
   da matéria, foto inteira no formato original.
 - Áudio das matérias: robô app-an-audios.yml grava com a voz do Radar (VoxCPM2, grátis, torch 2.8.0 fixo) e guarda no R2.
-- Joinha: contador no KV pelo worker (/api/curtir). Ler depois: salvo no aparelho.
+- Joinha (curtida): RETIRADO em 18/12/2026 (Washington: básico bem feito; enfeite que dá trabalho fica para depois). Ler depois: salvo no aparelho.
+- KV do Cloudflare (grátis: 1.000 gravações/apagamentos/listagens por dia, 100 mil leituras): gravar só quando algo mudou; nada de contador por toque; dados dos inscritos nos avisos vão como metadados da chave (uma listagem traz todos, sem uma leitura por celular).
 - Leitura diária de site de terceiros (ex.: Moviecom) é feita pelo próprio servidor do app no Cloudflare, uma vez por
   dia às 6h (gatilho cron), guardada no KV; se o site cair, fica a última lista conferida.
 - Teste local antes de cada envio: exportar a versão web e abrir num navegador de teste procurando erro de página.
@@ -64,7 +65,7 @@ Matéria
 - Foto de ponta a ponta no topo e crédito; categoria no topo da tela; "Aa", compartilhar e salvar discretos no topo.
 - Título, linha fina, autor (ou Redação), data e hora; "Ouvir a matéria".
 - Texto com intertítulos (H2/H3), negrito, links, listas e vídeos do YouTube dentro.
-- Fim: "Gostou da matéria?" (Joinha, Ler depois, Compartilhar), publicidade e "Mais de {assunto}".
+- Fim: "Gostou da matéria?" (Ler depois, Compartilhar), publicidade e "Mais de {assunto}".
 
 ## 4. O que ficou para as próximas fases
 - Ônibus: dados reais da empresa (pontos, ruas, GPS, painel de avisos); a promessa de "tempo real" depende disso.
@@ -74,7 +75,7 @@ Matéria
 
 ## 5. Para o app do Áfricas Play
 - Começar por uma roupa nova (marca do Áfricas) no mesmo código; reaproveitar abertura, Home por blocos, matéria,
-  áudio, joinha e o servidor do Cloudflare.
+  áudio e o servidor do Cloudflare.
 - Trocar as fontes: RSS por categoria do portal africas.com.br, canal do YouTube do Áfricas, Calendário Afro, eventos.
 - Seguir as regras editoriais do Áfricas (PADROES.md e regras fixas): foco na pessoa negra nas fotos, nada de foto de
   banco genérico, conferência foto × nome.
