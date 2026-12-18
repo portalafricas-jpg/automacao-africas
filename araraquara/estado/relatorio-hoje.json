@@ -1840,15 +1840,63 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da compra de 16 Gripen (itens 2 e 4); notícia nacional sem efeito direto na região. Embraer tem unidade em Gavião Peixoto, mas o fato não tem ligação local."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Chuva e calor aumentam risco de dengue em Ibitinga",
+   "fonte": "Busca Ibitinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Campanha Natal do Bem entrega 4 mil brinquedos em Matão",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Governo Lula entrega 264 moradias novas em Tabatinga",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Entrega de 264 moradias em Tabatinga (região). Pela régua de outras cidades, habitação é útil, mas o texto é de órgão federal (Portal Único), sem clara ligação com morador local; nota baixa, fora d"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Palmeiras encaminha a permanência do goleiro Marcelo Lomba",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de elenco do Palmeiras (renovação de goleiro reserva). Dia a dia e movimentação interna sem informação de jogo: nota 0."
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Final do Paulistão Feminino 2026: Palmeiras x Ferroviária; onde ver",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulistão Feminino Palmeiras x Ferroviária, onde ver. Informação de próximo jogo (onde assistir) de Ferroviária; porém a final já foi tratada em várias matérias do portal (primeiro jogo empat"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Savegnago abre 15 vagas em São Carlos nos supermercados e no RH",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema nenhum)"
   }
  ],
  "resumo": {
-  "nota baixa": 95,
+  "nota baixa": 97,
   "na fila": 39,
-  "repetida": 65,
+  "repetida": 68,
   "não abriu": 4,
   "publicada": 20,
-  "sem foto": 1,
+  "sem foto": 2,
   "recusada pelo redator": 6
  }
 }
