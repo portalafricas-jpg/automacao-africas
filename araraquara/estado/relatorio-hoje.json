@@ -2320,14 +2320,54 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: Prefeitura de Cândido Rodrigues: prazo para agendamento de viagens da Saúde é serviço útil com prazo para o morador."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Vacinação contra brucelose está na reta final",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Corpo de idosa que estava desaparecida é encontrado às margens de rodovia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Corpo de idosa encontrado às margens de rodovia no interior de SP; sem cidade identificada na Região de Araraquara e sem efeito direto claro. Tragédia, mas localização genérica."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Cinco transfer bans travam Internacional e ameaçam Gui Negão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Transfer bans do Internacional e acordo do atacante do Corinthians para 2027: notícia de mercado de clubes fora da régua (sem jogo, sem contratação da Ferroviária)."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Três casos de Mpox são confirmados em cidade no interior de SP; um paciente está internado",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Casos de Mpox em cidade do interior de SP sem nome da cidade; sem informação útil e localizável para o morador da região."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Ciclista fica gravemente ferido ao cair na SP-255 em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Ciclista fica gravemente ferido ao cair na SP-255"
   }
  ],
  "resumo": {
-  "nota baixa": 121,
+  "nota baixa": 124,
   "na fila": 53,
-  "repetida": 73,
+  "repetida": 74,
   "não abriu": 5,
-  "publicada": 25,
+  "publicada": 26,
   "sem foto": 2,
   "recusada pelo redator": 8,
   "recusada": 3
