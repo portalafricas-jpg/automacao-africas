@@ -1704,12 +1704,36 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Campanha Natal do Bem entrega 4 mil brinquedos em Matão"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Prefeitura promove plantão de vacinação contra covid neste sábado (19)",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Cerca de 1,29 milhão de veículos devem utilizar a Castello Branco durante feriado de Natal",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Rodovia Castello Branco com cerca de 1,29 milhão de veículos no feriado de Natal: afeta quem viaja pela região, tem efeito prático e é útil ao leitor. Notícia de rodovia, categoria regiao."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "CHUVA E CALOR AUMENTAM O RISCO DE PROLIFERAÇÃO DO MOSQUITO DA DENGUE CHUVA E CALOR AUMENTAM O RISCO DE PROLIFERAÇÃO DO M",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alerta da prefeitura regional sobre proliferação do Aedes aegypti com a chegada das chuvas. Serviço útil e de saúde pública para o morador da região."
   }
  ],
  "resumo": {
   "nota baixa": 87,
-  "na fila": 36,
-  "repetida": 62,
+  "na fila": 38,
+  "repetida": 63,
   "não abriu": 4,
   "publicada": 19,
   "sem foto": 1,
