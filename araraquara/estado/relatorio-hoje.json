@@ -1616,12 +1616,76 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Entrega de moradias do Minha Casa, Minha Vida em 10 cidades: notícia de programa federal em cidades que não são as da região de governo de Araraquara salvo se incluir Araraquara ou região; sem efei"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Agenda cultural   fim de ano 2026",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Embraer e Saab renovam acordo para a produção de 16 caças Gripen no Brasil",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Agenda esportiva   fim de ano 2026",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: [SEMPRE] Agenda esportiva de fim de ano. Notícia da Prefeitura/Câmara de Araraquara, entra sempre; agenda útil, nota mínima 7."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Embraer e Saab avançam em acordo para fabricar mais 16 caças Gripen para a FAB no interior de SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Notícia sobre Embraer/Saab e caças Gripen. Fato nacional sem efeito direto em Araraquara (fábrica em São José dos Campos, não é cidade da região). Repetida com os itens 3 e 4."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Embraer e Saab renovam o Heads of Agreement para futura produção de caças Gripen para a Força Aérea Brasileira",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato dos itens 2 e 4 (renovação do acordo Embraer/Saab para Gripen). Sem efeito direto na região. Repetida."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Brasil compra mais 16 caças Gripen e amplia parceria com Embraer",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato dos itens 2 e 3 (compra de 16 Gripen). Notícia nacional sem efeito direto na região. Repetida."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Palmeiras mira Hércules, do Fluminense, como alternativa a Danilo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Especulação de mercado do Palmeiras (possível contratação de Hércules, do Fluminense). Não é próximo jogo, resultado ou contratação concluída; bastidor de contratação, nota baixa."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Agenda esportiva   fim de ano 2026",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
   }
  ],
  "resumo": {
-  "nota baixa": 86,
-  "na fila": 33,
-  "repetida": 56,
+  "nota baixa": 87,
+  "na fila": 34,
+  "repetida": 62,
   "não abriu": 4,
   "publicada": 18,
   "sem foto": 1,
