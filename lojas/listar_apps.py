@@ -41,7 +41,7 @@ try:
     cred = service_account.Credentials.from_service_account_info(
         json.loads(os.environ["PLAY_JSON"]), scopes=["https://www.googleapis.com/auth/androidpublisher"])
     cred.refresh(Request())
-    r = requests.get("https://androidpublisher.googleapis.com/androidpublisher/v3/developers/9057758388223315712/users",
+    r = requests.get("https://androidpublisher.googleapis.com/androidpublisher/v3/developers/9057758388223315712/users?pageSize=-1",
                      headers={"Authorization": f"Bearer {cred.token}"}, timeout=30)
     if r.status_code != 200:
         raise Exception(f"{r.status_code} {r.text[:300]}")
@@ -50,6 +50,24 @@ try:
         for g in u.get("grants", []):
             pacotes.add(g.get("packageName"))
     saida["google_usuarios"] = sorted(p for p in pacotes if p)
+except Exception as e:
+    saida["erros"].append(f"google: {e}")
+
+# Google: confere se o mesmo identificador da Apple existe na conta (abre e descarta um rascunho, sem mudar nada)
+try:
+    saida["google_confere"] = {}
+    base = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/"
+    h = {"Authorization": f"Bearer {cred.token}"}
+    for a in saida["apple"]:
+        pk = a["bundle"]
+        r = requests.post(base + pk + "/edits", headers=h, timeout=30)
+        if r.status_code == 200:
+            eid = r.json()["id"]
+            d = requests.get(base + pk + f"/edits/{eid}/details", headers=h, timeout=30).json()
+            requests.delete(base + pk + f"/edits/{eid}", headers=h, timeout=30)
+            saida["google_confere"][pk] = {"existe": True, "detalhes": d}
+        else:
+            saida["google_confere"][pk] = {"existe": False, "status": r.status_code}
 except Exception as e:
     saida["erros"].append(f"google: {e}")
 
