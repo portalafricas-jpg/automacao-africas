@@ -1600,10 +1600,18 @@
    "categoria": "cultura",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "13:49",
+   "titulo": "Saiba onde solicitar serviços e atendimento de emergência em Matão!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Orientação genérica sobre canais de atendimento, sem fato novo nem informação de evento; release institucional sem informação útil e específica."
   }
  ],
  "resumo": {
-  "nota baixa": 84,
+  "nota baixa": 85,
   "na fila": 33,
   "repetida": 56,
   "não abriu": 4,
