@@ -1382,5 +1382,21 @@
   "busca": "\"Sotam\"",
   "grupo": 0,
   "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - Babi Cruz",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Babi Cruz\"",
+  "grupo": 2,
+  "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - Ronaldinho Gaúcho",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Ronaldinho Gaúcho\"",
+  "grupo": 2,
+  "auto": "2026-12-18"
  }
 ]
