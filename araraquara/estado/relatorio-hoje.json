@@ -352,13 +352,85 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Mensagem de felicitações de vereador de São Carlos, sem utilidade para o morador de Araraquara e região; São Carlos fora da lista só entra com tragédia, problema de estrada ou engajamento."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "18 DE DEZEMBRO – DIA INTERNACIONAL DO MIGRANTE",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: [SEMPRE] Prefeitura de Araraquara, Dia Internacional do Migrante. Entra sempre pela regra da Prefeitura de Araraquara (nota mínima 7). Tema de direitos humanos com efeito na comunidade local; "
+  },
+  {
+   "hora": "08:03",
+   "titulo": "PAT de Araraquara tem vagas em 11 funções; 5 não pedem experiência",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas de emprego no PAT de Araraquara (11 funções), serviço útil com prazo para o morador."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Esquema do Palmeiras impulsiona Giay, que tem melhor ano da carreira",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Análise tática de jogador do Palmeiras (Giay), sem data de jogo, resultado ou contratação; é conteúdo de bastidor/análise, fora da régua de nota 6."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Indivíduos são flagrados com grande quantidade de fios furtados de posto de combustíveis em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Crime de furto de fios em posto de combustíveis em São Carlos. São Carlos fora da lista: só entram crimes/tragédias; crime entra (policial), mas cidade vizinha não listada e sem efeito direto "
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Embraer abre vagas efetivas de técnico e mecânico em Gavião Peixoto",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas efetivas na Embraer em Gavião Peixoto (técnico e mecânico), emprego útil na região."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Nova sede da Fatec avança; investimento será superior a R$ 21,6 milhões",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: [REGIÃO-OFICIAL] Matão: obra de sede da Fatec com investimento de R$ 21,6 milhões. Obra relevante mas sem prazo ou efeito direto imediato; etapa de licitação homologada, nota intermediária."
+  },
+  {
+   "hora": "08:04",
+   "titulo": "PAT de Araraquara tem vagas em 11 funções; 5 não pedem experiência",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "PAT de Araraquara tem vagas em 11 funções"
+  },
+  {
+   "hora": "08:04",
+   "titulo": "Indivíduos são flagrados com grande quantidade de fios furtados de posto de combustíveis em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Dupla é presa com fios furtados de posto em São Carlos"
+  },
+  {
+   "hora": "08:04",
+   "titulo": "Embraer abre vagas efetivas de técnico e mecânico em Gavião Peixoto",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Embraer abre vagas efetivas em Gavião Peixoto"
   }
  ],
  "resumo": {
-  "nota baixa": 27,
-  "na fila": 2,
+  "nota baixa": 28,
+  "na fila": 7,
   "repetida": 13,
   "não abriu": 1,
-  "publicada": 1
+  "publicada": 4
  }
 }
