@@ -306,5 +306,148 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Polêmica de rede social envolvendo famosa; fofoca."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Breaking Beattz: veja agenda de shows para dezembro",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRExPMnI3cWFvMlB1WWZ2ZDVTd0RtbkpxV3dtUUJkNUJVak15VWxNck9KUXc3ZXpGYXpaWmtjYmo4XzJOcWVlUm0wcEgzaFJfNjJQTENvSlhlbEdxcTIta01QTk9mX29mOEJxU3dTN2Y3V0NyOXRhUV80QWcwcml0R29NMkduQXdWeXliUWxhWjVQeG1aN1JtX2piQVBVcTlmX0xxLVlETlZsN0JpMThia05oYUdvZ0czYWxz?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Mileide Mihaile",
+  "titulo": "O último ensaio de rua do ano teve muito samba no pé! 💃🏽 Mileide Mihaile marcou presença no último ensaio da Unidos da Tijuca e mostrou todo o seu gingado, já no clima para o Carnaval 2027. Amaram? (🎥: Divulgação)",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LczB2OGtlYmtiTUJWVVBRNVlZdVFWTmd6S3ExN21XTFRXTHZVeTlfOVV4QUJ4Q2JGTGJ4NWdRSlBiRTIycHFwamRtNTNNSWozUlNDVTBn?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca semanal - Xande de Pilares",
+  "titulo": "Remo anuncia novos planos do sócio-torcedor: veja os preços e como será o feirão de oferta",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX3hlQ05OUkZYdWR4Y2FYS0duOWdFRWVOQVoyTkN6aXZwOTZmYnJ6NElmME03cml4VXYwOURSSTJDeU43Vm5tbjluUjZpSEN6eXZtc3dkVjUyZ2ZkV1dKQWVrX2JDc19QYXUySFNodURBaHVhdVVtN05adGl4NTZSU2RlRjRVUkxKYW9aRnl5X2J3WWF2Rnp5aUZTNlFCOUFuSkppbFU1a01BRUFmbE53Sy1vaWhuSGxrZnZHek9aZF9WTERyYlVz0gHPAUFVX3lxTFBfbEJtQjB0a1JhbHpxX0dmeG83RjRrZm1xcjd2S1dqRTRMNVVXbXhMcjBSeEdsUEZOX1RnVUxiS0psM2R0aDZ3VzFuRk43ZFIyRTNpbkQzbzRrdHNjRGNKQm82UlNMdUg3cXdSWnVuLWlsenVXdTh2bkN6ZFhkdzVmWTdWbzlCT0JXOC00WmVlTkdFdGRhQm9yVC12Q2I1UlM4YXktejJsNDlNSGwtZmtoTFRsSlRLYTBhYjc5WUxNY1FoVHFWNnM5dUxfMVdmZw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Sócio-torcedor de clube de futebol, sem relação com a temática racial."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca semanal - Liniker",
+  "titulo": "Liniker encerra Bye Bye Caju na Fonte Nova; veja os horários da despedida",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTlhRTmc3SFg2TktrQktWOW8yMFAwSHdzU0hOSjJ3dWRVMVRJOUtZckJWVkpHeElDZmxiTnJWYW41a19PWjhPanAzTm1SV2QzcEtwYWFlMGoxSHhDbTBCZ0wwVHdmSGxBY3I5N3JYSFhuTFN1Q1hWNUpQOFBVQXpVMEhXRHZHSXRrajlHXzVQMGtwYzhkNkhjUmhCLW9IQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Despedida do espetáculo Bye Bye Caju de artista negra, com horários; é agenda de show e espetáculo de artista negro."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Borges lança mixtape “Regra Número 5” com nove faixas e feat’s de Meno Tody, DomLaike e mais",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUDFTUFNhZWthQi1MelRxMXc1OUlkVHFBWEtOZzhGMUJTNVJNSjFITE4ySnA1eGE3cXc1NzRlTXlQS19UNlM3dUo2X2U2UkhoOXdDNWRWZDdtdllvNFZsdTVTZFdnRTZscFE4Q1NTUVlBSC01WnfSAXZBVV95cUxOWlAxU1BTYWVrYUItTHpUcTF3NTlJZFRxQVhLTmc4RjFCUzVSTUoxSExOMkpwNXhhN3F3NTc0ZU15UEtfVDZTN3VKNl9lNlJIaDl3QzVkVmQ3bXZZbzRWbHU1U2RXZ0U2bHBROENTU1FZQUgtNVp3?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Lançamento de mixtape de artista negro (Borges), com participações de Meno Tody e DomLaike; nota mínima de lançamento."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Melody",
+  "titulo": "CDB Financial Leasing vai leiloar o cruzeiro Blue Dream Melody em janeiro de 2027",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOGFCNllFaEtCaURkemJWbjRPS0lyUk9kNldYdllUcmdXQjRYNTRKdG1KbnpHT0x3UFppNFo0b2ZnRGdGUnJJQVRaV1N5c3J3bk13eUJ5WHdERWc3R2l4VnZsLXJ0NTFSYkhCbF91RGtoWGw3YWs5SV9wU0QySmdEUl9UcEUtQTR3WmpUbzNDaEVtZk95UDI4bGFrOWIya3R3NEFwVncxWDlGNmE4UFE5d2JjYVRkSHdxd2dSbERHLWxtcmE0eFJR?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Leilão de navio de cruzeiro, sem relação com a temática racial."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Claudia Leitte",
+  "titulo": "Claudia Leitte e padre Fábio de Melo lançam faixa natalina e geram reações divididas na internet",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zcGdqbW9WUlhPcDB1SkQyVXRjZkh1RjlZc1BjS2JNTHpZZ0d3eUwtcnZkemQwR1JjU3Z4MzVFNjBfeWhqS1FrcGMwU1RiYkg1WE8yNG1FQlVWNzdBN3NnQUxHZHpLRlFGcmY3R0FiU3R5UHdoOWhIZmJB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Lançamento de faixa natalina de Claudia Leitte, que não é artista negra apresentada no texto como foco; reações divididas na internet; sem recorte racial."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca semanal - Moçambique",
+  "titulo": "Precisamos de Passar da Capacidade de Resistir à Capacidade de Crescer — Álvaro Massingue",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTY5OVl1WWpGWG9ORjVGcWROVDk1Snl4OWFFMFB4UXBJX056ajhfbzVHQmNuUXlBVENOcmFGMkhVMER2aTRvZUhvcHA0TzFwMFBYaXZHbjB0NUNkYnpHcU9sdUN1U1lCSTZyYktJZ0FqYk55WDlNTHJucU0wUFcweHhzcWsyM3RuWGZhdWpqSFR6V0E2ODk1YVc0cVJOeWNXOV9qR0Rid085dHBhOFJHVFFfc0s3Zw?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Entrevista/opinião de Álvaro Massingue sobre desenvolvimento, sem fato novo nem conexão racial; conteúdo de outro veículo com apenas fala."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Léo Santana",
+  "titulo": "Prefeitura de Ilhéus anuncia cancelamento de festa de Réveillon: 'Dificuldades e recomendação do MP'",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGl0NUc0d05NS1FoTWhlWHFIRnNfUEhqNTMtYUhTLVdyNFl4U3NNWU02WE92cjVLeG9VUC1tRjNrTUNqSXZMTlF5NWpPM3dYSDhiLTRHYXFyS09yYUp2ZFVRQ3laUEtxRkx2QmI4Q3N3MjFfY0ZrZ2Z0MFA0aElEZTRQdmoycjBJMm1MSHhVVDJoOHN4OWY5UENMSXZVaUZwUUJ0NEVBVC1RZTZ5M1k5TEsyZnlsV241ZTNGQjBfYU5McmRYM0tF?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Cancelamento de festa de Réveillon de prefeitura do interior, sem relação com a temática racial."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "Alô, Salvador! 🎉 Ivete Sangalo já tem encontro marcado com os foliões para aquecer o Carnaval! A cantora anunciou o Circuito de Mainha, que acontece no dia 10 de janeiro, prometendo muita música e energia na capital baiana. 💥 Quem vai? (📸: Reproduç",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBESUNLblFDc2dYYkpSUnQ0U0xQcHhvR3ctLVNCYnB0TUUwTU5mOE1LdDNlM3JmQTNBNTdtQXFkYUtHYVZNNnhtOHpSb3QyS0E5cTM3QWZR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Anúncio de show de artista negra no Carnaval de Salvador (Circuito de Mainha); agenda de música e carnaval, sem história humana."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Tiago Barbosa",
+  "titulo": "PM enviou foto de crime a capanga de Adilsinho",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3JrZHFibmwtRGZuNWpOampmMVVDUFQ3UVNJZ1VYUl9pNG9SV0UyTDdDMjljNlF4OUdPbk5jTWFKWVRwbjZkREtoTWg4dUQ5VWYyaEFmVFNFbTh2c1BYUWVsZGthZ2VkdDNTUE5QcFVvVXpTWHFVMWplc09JbDlJSkNDb0VHTTFBb0Y4MTU0MmhpVkh2?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria policial sobre crime e disputa entre grupos, sem relação com a temática racial e sem fato de interesse para a Agenda Preta."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca semanal - Moçambique",
+  "titulo": "El Niño atrasa plantio em Moçambique e coloca colheitas em risco",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVU45QmNnMXVGcU4wRWV5b2hGbjczN0paMFpSNTgzTTdOT1U5VVdKQVNkeUhBeE56ODlnbGgzREJDRUprUU8xN1kyNGhieFlfUV9ER2JGMkNnVy1KSXh5NmRzcWRiM2hoY2gtVS1iOHhaM2NKeEVEbUI1a0JuZWZ6YkJfSXdtazkxWUM2WEt0b3d0UG53VFN1MVQ3eGpraDNudXF6eUJfbWw4QQ?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Impacto do El Niño no plantio e nas colheitas em Moçambique, país de língua portuguesa com tema de segurança alimentar de interesse ao leitor brasileiro."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca semanal - Moçambique",
+  "titulo": "Chimanimani: um Destino de Aventura no Coração Das Montanhas",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmpBRHVPcHRUQmRKRmtHZy0wcGo2V1FGdFFTYjUyVmhTVnpmc2Y0cjFnc3Z1S3N0eVhHOVdzdU9tRFR4LTdqRWxxekNYWlc2SnZLNlcxMWJtcFpSQ3lZYWk3VldFQk9GRnJfV1dVOUhKSmZNQl9RN3l0RTQ3MVNpaV92cmRXbzdCUk5HeGRIcXBoWXNEVVVJeHFmTzFJdUZwYnNSNm5DTUZKRE9yMGRaZnhqNVpKR3NhandvUg?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria de turismo de aventura em Moçambique, conteúdo publicitário/turístico sem interesse de notícia."
  }
 ]
