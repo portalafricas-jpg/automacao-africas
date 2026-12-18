@@ -344,10 +344,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "3: Esporte de quatro grandes (Santos) fora da régua: não é próximo jogo com data/horário/escalação nem resultado; é perfil de adversário, sem utilidade local imediata."
+  },
+  {
+   "hora": "07:49",
+   "titulo": "Vereador Bira deseja a todos boas festas",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Mensagem de felicitações de vereador de São Carlos, sem utilidade para o morador de Araraquara e região; São Carlos fora da lista só entra com tragédia, problema de estrada ou engajamento."
   }
  ],
  "resumo": {
-  "nota baixa": 26,
+  "nota baixa": 27,
   "na fila": 2,
   "repetida": 13,
   "não abriu": 1,
