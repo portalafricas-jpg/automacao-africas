@@ -1000,14 +1000,86 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Treinamento gratuito de limpeza no Teatro Municipal"
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Final inédita entre Ferroviária e Palmeiras encerra temporada do Paulistão F Petrobras em 2026",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Final da Ferroviária contra o Palmeiras no Paulistão feminino (Guerreiras Grenás), decisão que envolve a equipe local; fato grande do esporte da cidade. Trata-se de matéria da final, não repet"
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Fatec de Matão avança com obra de R$ 21,6 milhões",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Obra da Fatec de Matão; a notícia repete o mesmo fato da entrada 'Nova sede da Fatec avança; investimento será superior a R$ 21,6 milhões' e não traz informação útil de serviço para o morador."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Hotolândia inaugura nova creche com capacidade para atender 80 crianças na região do Nova Europa",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Inauguração de creche com 80 vagas em Hotolândia, cidade da região de Nova Europa; serviço útil para famílias, mas cidade fora da lista de 19 municípios para cobertura ampla."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Cetesb aponta 56 praias impróprias para banho no Litoral de São Paulo",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Balneabilidade no litoral de São Paulo: notícia estadual sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Inovações de 2026 podem transformar o recrutamento em 2027",
+   "fonte": "Busca Nova Europa",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Artigo genérico sobre recrutamento e inovações de RH, sem fato local nem serviço com prazo."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Dezembro Verde 2026: campanha contra abandono e maus tratos aos animais toma as ruas de São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Campanha Dezembro Verde em São Carlos, cidade vizinha fora da lista; não é tragédia nem caso de engajamento forte, é notícia comum do dia a dia de São Carlos."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Paulistão: Ferroviária confirma goleiro que subiu à Série B pelo Santa Cruz",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação de goleiro pela Ferroviária (contratação do clube local); nota de contratação, categoria esporte, prioridade média."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Final inédita entre Ferroviária e Palmeiras encerra temporada do Paulistão F Petrobras em 2026",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Paulistão: Ferroviária confirma goleiro que subiu à Série B pelo Santa Cruz",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária contrata goleiro Thiago Coelho até 2027"
   }
  ],
  "resumo": {
-  "nota baixa": 53,
-  "na fila": 22,
-  "repetida": 34,
+  "nota baixa": 56,
+  "na fila": 25,
+  "repetida": 36,
   "não abriu": 2,
-  "publicada": 11,
+  "publicada": 12,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
