@@ -1,34 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Radar do meio-dia 26/11",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Edún Àrá Sangô lança álbum \"Elo\" em Pernambuco",
-    "link": "https://www.africas.com.br/noticia/edun-ara-sango-lanca-album-elo-em-pernambuco"
-   },
-   {
-    "titulo": "MC Hariel debate funk e preconceito na SIM SP",
-    "link": "https://www.africas.com.br/noticia/mc-hariel-debate-funk-e-preconceito-na-sim-sp"
-   },
-   {
-    "titulo": "Festival cores da saúde promove prevenção e cultura gratuita no rio",
-    "link": "https://www.africas.com.br/noticia/festival-cores-da-saude-promove-prevencao-e-cultura-gratuita-no-rio"
-   },
-   {
-    "titulo": "Espetáculo infantil Morro da batucada estreia no Sesc Pinheiros em dezembro",
-    "link": "https://www.africas.com.br/noticia/espetaculo-infantil-morro-da-batucada-estreia-no-sesc-pinheiros-em-dezembro"
-   }
-  ],
-  "ig_media": "17913249114666767",
-  "ig_link": "https://www.instagram.com/reel/DgNctItKrn7/",
-  "fb_post": "2439595133448251",
-  "yt_video": "tYkGU8Y0viA",
-  "prioridade": "reels",
-  "publicado_em": "2026-11-26T15:40:57.289643+00:00"
- },
- {
   "titulo": "Letalidade policial na Baixada Santista sobe 244%",
   "link": "https://www.africas.com.br/noticia/letalidade-policial-na-baixada-santista-sobe-244",
   "ig_media": "18123427694076065",
@@ -4184,5 +4155,19 @@
   "teste": "foto_unica_7d",
   "publicado_em": "2026-12-18T13:38:42.849919+00:00",
   "resumo": "O DetranRS instalou o Comitê Negro, de caráter permanente, com cinco titulares e cinco suplentes. O grupo vai tratar de igualdade racial, combate ao racismo e desigualdades raciais no trânsito."
+ },
+ {
+  "titulo": "IBGE: 4 milhões de mulheres sofreram violência sexual até 9 anos",
+  "link": "https://www.africas.com.br/noticia/ibge-4-milhoes-de-mulheres-sofreram-violencia-sexual-ate-9-anos",
+  "ig_media": "18494813743116338",
+  "ig_link": "https://www.instagram.com/p/DhGCsiOF9RI/",
+  "fb_post": "103917485738096_1167656452697684",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/ibge-4-milhoes-de-mulheres-sofreram-violencia-sexual-ate-9-anos1797603610.jpg",
+  "categoria": "Radar",
+  "formato": "foto_unica",
+  "teste": "foto_unica_7d",
+  "publicado_em": "2026-12-18T15:10:10.218445+00:00",
+  "resumo": "Pesquisa do IBGE mostra que 4 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual até os 9 anos. Mulheres pretas e pardas aparecem com maior prevalência de violência psicológica e física."
  }
 ]
