@@ -1800,12 +1800,52 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Chuva e calor aumentam risco de dengue em Ibitinga"
+  },
+  {
+   "hora": "15:33",
+   "titulo": "CDHU - SP abre concurso público com 100 vagas e salários de até R$ 16.388,66",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso da CDHU-SP é estadual, sem ligação direta com Araraquara e região; concurso de agência estadual não se enquadra no critério de concurso grande da cidade."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Governo Lula amplia frota da FAB com compra de 16 novos caças Gripen",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Compra de caças da FAB é notícia nacional de defesa, sem efeito direto em Araraquara; decisão de Câmara dos Deputados/governo federal fora da linha."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Palmeiras muda de rota e descarta contratação de Vitinho, do Botafogo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de mercado e planejamento do Palmeiras: dia a dia de clube, sem informação de jogo, resultado ou contratação concretizada."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Embraer vai montar 16 novos caças supersônicos Gripen da FAB",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da compra de 16 Gripen pela FAB (item 2); notícia nacional sem efeito direto na região."
+  },
+  {
+   "hora": "15:33",
+   "titulo": "Embraer e Saab avançam em acordo para fabricar mais 16 caças Gripen no Brasil",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da compra de 16 Gripen (itens 2 e 4); notícia nacional sem efeito direto na região. Embraer tem unidade em Gavião Peixoto, mas o fato não tem ligação local."
   }
  ],
  "resumo": {
-  "nota baixa": 92,
+  "nota baixa": 95,
   "na fila": 39,
-  "repetida": 63,
+  "repetida": 65,
   "não abriu": 4,
   "publicada": 20,
   "sem foto": 1,
