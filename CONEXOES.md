@@ -142,6 +142,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - alarme-repetidas.yml: Alarme de matérias repetidas (agendado (UTC): 30 10 * * *). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN
 - an-arrobas-sesc.yml: Araraquara News - @ dos artistas do Sesc (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN
 - an-arrobas-teste.yml: Araraquara News - testar @ (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN
+- an-capa-video.yml: Araraquara News - guardar capa de vídeo do YouTube (acionado sob demanda ou pelo cron-job.org)
 - an-descobrir-regiao.yml: Araraquara News - testar fontes da regiao (acionado sob demanda ou pelo cron-job.org)
 - an-descobrir.yml: Araraquara News - testar fontes (acionado sob demanda ou pelo cron-job.org)
 - an-drive-codigo.yml: Araraquara News - guardar autorização do Drive (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET
