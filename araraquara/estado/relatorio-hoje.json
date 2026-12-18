@@ -56,10 +56,34 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Tabatinga (AM), cidade fora da região e sem efeito em Araraquara."
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Cândido Rodrigues (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo de Cândido Rodrigues é da região, mas é aviso genérico de chuva rápida sem estragos ou alerta; ponto de baixa utilidade."
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Com 14 anos de história em São Carlos, Super Saldão Tend Tudo prepara reinauguração da Loja I no Centro",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Release comercial de reinauguração de loja em São Carlos; publicidade e cidade fora da régua (sem tragédia, obra de interesse regional ou efeito direto em Araraquara)."
   }
  ],
  "resumo": {
-  "nota baixa": 6,
+  "nota baixa": 9,
   "na fila": 1
  }
 }
