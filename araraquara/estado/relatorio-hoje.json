@@ -2472,11 +2472,19 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Ibaté abre matrículas para 12 cursos gratuitos"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Governo Lula entrega 264 moradias em Tabatinga pelo Minha Casa, Minha Vida",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Entrega de 264 moradias pelo Minha Casa, Minha Vida em Tabatinga, cidade da região de governo de Araraquara. Moradia é benefício útil e com efeito direto para os moradores da cidade, mas a fon"
   }
  ],
  "resumo": {
   "nota baixa": 130,
-  "na fila": 55,
+  "na fila": 56,
   "repetida": 76,
   "não abriu": 6,
   "publicada": 28,
