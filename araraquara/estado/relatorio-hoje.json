@@ -1608,10 +1608,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Orientação genérica sobre canais de atendimento, sem fato novo nem informação de evento; release institucional sem informação útil e específica."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Governo entrega 2.254 moradias do Minha Casa, Minha Vida em 10 cidades",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Entrega de moradias do Minha Casa, Minha Vida em 10 cidades: notícia de programa federal em cidades que não são as da região de governo de Araraquara salvo se incluir Araraquara ou região; sem efei"
   }
  ],
  "resumo": {
-  "nota baixa": 85,
+  "nota baixa": 86,
   "na fila": 33,
   "repetida": 56,
   "não abriu": 4,
