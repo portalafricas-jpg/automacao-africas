@@ -216,11 +216,51 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Ibitinga, sem alerta nem estragos; cidade da região, mas sem informação útil relevante. Previsão de chuva comum fica abaixo da régua de utilidade."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Previsão do tempo em Araraquara hoje: veja como fica o clima nesta sexta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão genérica do Terra, sem informação local útil; repete o tema da previsão de sexta já coberta pelo portal (previsão de tempestade com granizo para sexta)."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Chuva rápida e calor de 27°C marcam sexta em Américo Brasiliense",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Previsão para Américo Brasiliense: chuva rápida e calor de 27°C. Notícia de previsão do dia, sem alerta relevante; fica no limite da régua."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Matão terá sol entre nuvens e chuva forte nesta sexta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Previsão para Matão com chuva forte na sexta. Tem alguma utilidade para o morador de Matão, mas é previsão diária comum; baixa prioridade."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Previsão do dia Matão terá sol entre nuvens e chuva forte nesta sexta-feira Matão tem sol entre nuvens, mas chuva forte ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (previsão de Matão para sexta). Duplicada."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Clima Quente Chuva rápida e calor de 27°C marcam sexta em Américo Brasiliense Sol entre nuvens, pancadas rápidas de chuv",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (previsão de Américo Brasiliense para sexta). Duplicada."
   }
  ],
  "resumo": {
-  "nota baixa": 17,
+  "nota baixa": 19,
   "na fila": 1,
-  "repetida": 9
+  "repetida": 12
  }
 }
