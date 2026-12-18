@@ -2216,16 +2216,56 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Vacinação contra brucelose está na reta final"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Câmara de Alumínio - SP abre concurso público para o cargo de Contador",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Câmara de Alumínio - SP, cidade fora da região de governo de Araraquara e fora das exceções; concurso sem informação útil local."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Jefté, do Palmeiras, é condenado a dois anos de suspensão por doping",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras é um dos quatro grandes de SP, mas notícia de doping/suspensão do jogador é notícia de punição, não agenda de jogo; fica no limite, nota 6 pela régua de notícia urgente do clube."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Homem é preso após roubo a residência e dois veículos são recuperados em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Crime em São Carlos, cidade fora da lista da região: só entram tragédias, crimes e prisões graves; roubo com prisão e recuperação de veículos entra como ocorrência policial da cidade vizinha. Nota "
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Atlética de Direito da Uniara arrecada alimentos para cestas",
+   "fonte": "E-mail",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Atlética de Direito da Uniara arrecada alimentos para cestas"
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Jefté, do Palmeiras, é condenado a dois anos de suspensão por doping",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de esporte de time de São Paulo (Palmeiras) sem relação com Araraquara e região. Pela régua editorial, o quatro grandes de São Paulo só entram com próximo jogo, resultado, pós-jogo ou notícia "
   }
  ],
  "resumo": {
-  "nota baixa": 116,
-  "na fila": 48,
+  "nota baixa": 118,
+  "na fila": 49,
   "repetida": 73,
   "não abriu": 5,
-  "publicada": 23,
+  "publicada": 24,
   "sem foto": 2,
-  "recusada pelo redator": 7,
+  "recusada pelo redator": 8,
   "recusada": 3
  }
 }
