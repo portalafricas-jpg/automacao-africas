@@ -2448,11 +2448,35 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorreu em Monte Mor e envolve investigação de homicídios em Rio Claro, fora da região de governo de Araraquara e sem ligação direta com Araraquara. Não é tragédia com efeito direto no morador de"
+  },
+  {
+   "hora": "23:34",
+   "titulo": "Com pesar, nos despedimos da Sra. Wiera Paulicz de Freitas.",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto), nota 0."
+  },
+  {
+   "hora": "23:34",
+   "titulo": "Neymar participa de torneio de pôquer com entrada de 25 mil reais",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Neymar (Santos) em torneio de pôquer é fofoca/entretenimento sem informação útil para Araraquara; esporte fora da régua, nota 0."
+  },
+  {
+   "hora": "23:34",
+   "titulo": "Primeiro caça Gripen do Brasil retorna à Suécia após seis anos de testes",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional de Defesa (caça Gripen retorna à Suécia) sem efeito direto em Araraquara e região, nota 0."
   }
  ],
  "resumo": {
   "na fila": 56,
-  "nota baixa": 131,
+  "nota baixa": 134,
   "repetida": 65,
   "publicada": 22,
   "recusada pelo redator": 22,
