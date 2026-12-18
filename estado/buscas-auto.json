@@ -1358,5 +1358,29 @@
   "busca": "\"Chris Lima\"",
   "grupo": 0,
   "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - João Gomes",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"João Gomes\"",
+  "grupo": 2,
+  "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - Robert Visionário",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Robert Visionário\"",
+  "grupo": 1,
+  "auto": "2026-12-18"
+ },
+ {
+  "nome": "Busca - Sotam",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Sotam\"",
+  "grupo": 0,
+  "auto": "2026-12-18"
  }
 ]
