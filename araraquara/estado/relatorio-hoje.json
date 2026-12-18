@@ -1472,10 +1472,18 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Vereador sugere isenção de IPTU para famílias com autistas"
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional de programa federal de moradia (Agência Brasil), em oito estados e dez cidades sem indicação de Araraquara ou região: sem efeito direto na cidade, não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 75,
+  "nota baixa": 76,
   "na fila": 31,
   "repetida": 52,
   "não abriu": 3,
