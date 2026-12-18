@@ -496,5 +496,11 @@
   "endereco": "pamela.psassuncao@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
+ },
+ "<6b24e8a2.ef8abae7.2ad236.d0d6.GMR@mx.google.com>": {
+  "em": "2026-12-18T05:08-03:00",
+  "endereco": "andreavitoriaalesandronissel@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
