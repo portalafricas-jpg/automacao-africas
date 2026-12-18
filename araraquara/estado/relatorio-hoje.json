@@ -560,12 +560,52 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Nova sede da Fatec em Matão tem obra de R$ 21,6 mi"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Nova sede da Fatec em Matão tem obra de R$ 21,6 mi",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "São Carlos teve chuva de 95,6 mm, a 4ª maior do país",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: São Carlos fora da lista: chuva recorde nacional sem estragos nem efeito direto para o morador de Araraquara. Não é tragédia nem problema grave."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Ferroviária x Palmeiras: onde assistir à final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Final do Paulistão Feminino da Ferroviária (Guerreiras Grenás) contra o Palmeiras; informação de onde assistir ao jogo decisivo, de grande interesse local. Nota alta pela importância do jogo."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Técnico da Ferroviária contrapõe força da base e estudo tático ao forte elenco do Palmeiras na final",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Entrevista do técnico da Ferroviária sobre a final; é pré-jogo, do time da cidade, com informação tática útil, mas sem resultado."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Ferroviária x Palmeiras: onde assistir à final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
   }
  ],
  "resumo": {
-  "nota baixa": 34,
-  "na fila": 9,
-  "repetida": 19,
+  "nota baixa": 35,
+  "na fila": 11,
+  "repetida": 21,
   "não abriu": 1,
   "publicada": 5,
   "sem foto": 1,
