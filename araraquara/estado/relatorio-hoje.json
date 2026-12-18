@@ -80,10 +80,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Release comercial de reinauguração de loja em São Carlos; publicidade e cidade fora da régua (sem tragédia, obra de interesse regional ou efeito direto em Araraquara)."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga do Norte (PE): Sol com muitas nuvens durante o dia e períodos de céu nublado; n",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica de Taquaritinga, sem alerta nem estragos; não é notícia útil para o morador. Taquaritinga é cidade da região, mas previsão rotineira não tem valor editorial."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Balneário Rincão (SC): Sol com aumento de nuvens à tarde; muitas nuvens à noite, mas não cho",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Balneário Rincão (SC), cidade fora da região de Araraquara e sem efeito direto aqui: fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 9,
-  "na fila": 1
+  "nota baixa": 11,
+  "na fila": 1,
+  "repetida": 1
  }
 }
