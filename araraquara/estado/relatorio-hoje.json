@@ -312,10 +312,18 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Sol entre nuvens e pancadas de chuva em Araraquara"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Exposição de presépios celebra 30 anos com obras criativas e sustentáveis no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Exposição de presépios no interior de SP, sem ligação com Araraquara e região nem com a cidade. Notícia genérica sem efeito direto para o morador da região."
   }
  ],
  "resumo": {
-  "nota baixa": 23,
+  "nota baixa": 24,
   "na fila": 2,
   "repetida": 12,
   "não abriu": 1,
