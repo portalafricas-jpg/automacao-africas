@@ -32,10 +32,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Ranking nacional de qualidade de vida de cidade não identificada, sem ligação direta com Araraquara e região; notícia nacional sem efeito direto aqui, conteúdo de baixa utilidade e origem duvidosa "
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Educação de Araraquara alcança mais reconhecimentos nacionais",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Notícia genérica de reconhecimento da educação de Araraquara, sem data, detalhe ou efeito prático claro para o morador; fonte de baixo peso (Grupo Portal de Notícias). Sem informação útil suficient"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão do tempo de fonte externa (G1) para Araraquara. Chuva rápida no dia e à noite é útil, mas já há várias previsões de tempestade publicadas no portal nos últimos dias; sem alerta forte, fica"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Nota de falecimento",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
   }
  ],
  "resumo": {
-  "nota baixa": 3,
+  "nota baixa": 6,
   "na fila": 1
  }
 }
