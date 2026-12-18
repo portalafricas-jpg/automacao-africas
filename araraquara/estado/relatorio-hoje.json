@@ -496,13 +496,79 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento: não entra pelo robô."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Primeiro Gripen da FAB encerra período de testes e retorna para a Suécia - Rádio São Francisco 97.7 FM",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional da FAB (Gripen na Suécia), sem ligação com Araraquara e região; fonte de Anápolis (GO)."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Câmara de Araraquara vota três tambores e venda de imóveis na segunda",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: Câmara Municipal de Araraquara [SEMPRE]: votação de tambores e venda de imóveis na segunda-feira. Fato novo de pauta municipal."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Quer trabalhar na Savegnago? Há vagas abertas em Matão",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil: vagas de emprego abertas em Matão (região). Entra como notícia útil da região, com prazo e vagas."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Publieditorial: Escritório Contábil Japi, com mais de 58 anos de experiência, confiança e compromisso com seus clientes",
+   "fonte": "Comando VP",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Publieditorial de escritório contábil: publicidade, sem informação útil ao leitor."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Quer trabalhar na Savegnago? Há vagas abertas em Matão",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (matão, tema None)"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Câmara de Araraquara vota três tambores e venda de imóveis na segunda",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "politica",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Câmara de Araraquara vota dez projetos na segunda"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "18 DE DEZEMBRO – DIA INTERNACIONAL DO MIGRANTE",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto é apenas uma publicação institucional de data comemorativa (Dia Internacional do Migrante) sem fato novo, sem serviço, evento, número ou prazo. Não há informação suficiente sobre o quê, quem, on"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Nova sede da Fatec avança; investimento será superior a R$ 21,6 milhões",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Nova sede da Fatec em Matão tem obra de R$ 21,6 mi"
   }
  ],
  "resumo": {
-  "nota baixa": 32,
-  "na fila": 7,
-  "repetida": 18,
+  "nota baixa": 34,
+  "na fila": 9,
+  "repetida": 19,
   "não abriu": 1,
-  "publicada": 4
+  "publicada": 5,
+  "sem foto": 1,
+  "recusada pelo redator": 1
  }
 }
