@@ -256,10 +256,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da notícia 2 (previsão de Américo Brasiliense para sexta). Duplicada."
+  },
+  {
+   "hora": "05:33",
+   "titulo": "Selo: Previsão em Ibaté Sexta em Ibaté tem sol entre nuvens e chuva rápida Um dia com sol entre nuvens, chuvas rápidas à",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo de Ibaté (cidade da região). Sem alerta grave nem efeito relevante: sol entre nuvens e chuva rápida. Não é serviço útil nem fato de peso; o texto é genérico e só repete boletim do"
   }
  ],
  "resumo": {
-  "nota baixa": 19,
+  "nota baixa": 20,
   "na fila": 1,
   "repetida": 12
  }
