@@ -1896,14 +1896,70 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Aviso genérico de cronograma de coleta de galhos sem cidade identificada e sem informação útil concreta no título; sem conteúdo suficiente para matéria (região-oficial, serviço pouco específico)."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "O Fundo Social de Solidariedade de Araraquara, em parceria com a Estapar, realizou nesta sexta-feira (18) a doação de 21",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara (Fundo Social) entrega 21 cadeiras de rodas à LACCA; serviço social útil e marcado como [SEMPRE]."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "José Sarney é transferido para o Hospital Sírio-Libanês em São Paulo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre transferência de José Sarney, sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Sebrae-SP premia 132 unidades Sebrae Aqui com Selo de Referência em Atendimento e região de Bauru conquista seis selos",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Premiação do Sebrae-SP a unidades em outras regiões (Bauru), sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "GCM detém procurado pela Justiça após ser flagrado por videomonitoramento no Centro",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Ocorrência em Sorocaba, fora da região de governo de Araraquara e sem tragédia ou engajamento relevante."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Palmeiras se irrita com Inter e vê negócio por Bruno Gomes travar",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor de negociação de jogador do Palmeiras com o Inter; não é próximo jogo, resultado ou notícia urgente."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Santos tem apenas dois remanescentes da última Libertadores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise do elenco do Santos para 2027; sem jogo, resultado ou contratação urgente, sem ligação com Araraquara."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "O Fundo Social de Solidariedade de Araraquara, em parceria com a Estapar, realizou nesta sexta-feira (18) a doação de 21",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Fundo Social doa 21 cadeiras de rodas à LACCA"
   }
  ],
  "resumo": {
-  "nota baixa": 98,
-  "na fila": 39,
+  "nota baixa": 103,
+  "na fila": 40,
   "repetida": 68,
   "não abriu": 4,
-  "publicada": 20,
+  "publicada": 21,
   "sem foto": 2,
   "recusada pelo redator": 6
  }
