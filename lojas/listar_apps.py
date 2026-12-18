@@ -5,11 +5,28 @@ from google.auth.transport.requests import Request
 
 saida = {"apple": [], "google_usuarios": [], "erros": []}
 
+def chave_apple(t):
+    import base64, re
+    t = t.strip().replace("\\n", "\n")
+    if "BEGIN" not in t:
+        try:
+            d = base64.b64decode(t).decode()
+            if "BEGIN" in d:
+                t = d
+        except Exception:
+            pass
+    if "BEGIN" in t and "\n" not in t.strip():
+        corpo = re.sub(r"-----[^-]+-----", "", t).replace(" ", "")
+        t = "-----BEGIN PRIVATE KEY-----\n" + corpo + "\n-----END PRIVATE KEY-----\n"
+    if "BEGIN" not in t:
+        t = "-----BEGIN PRIVATE KEY-----\n" + t.replace(" ", "") + "\n-----END PRIVATE KEY-----\n"
+    return t
+
 # Apple: App Store Connect API
 try:
     tok = jwt.encode({"iss": "a7095f27-98a1-4d57-9d36-74e4e3d958ba", "iat": int(time.time()),
                       "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
-                     os.environ["ASC_KEY"], algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
+                     chave_apple(os.environ["ASC_KEY"]), algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
     r = requests.get("https://api.appstoreconnect.apple.com/v1/apps?limit=200",
                      headers={"Authorization": f"Bearer {tok}"}, timeout=30)
     r.raise_for_status()
@@ -26,7 +43,8 @@ try:
     cred.refresh(Request())
     r = requests.get("https://androidpublisher.googleapis.com/androidpublisher/v3/developers/9057758388223315712/users",
                      headers={"Authorization": f"Bearer {cred.token}"}, timeout=30)
-    r.raise_for_status()
+    if r.status_code != 200:
+        raise Exception(f"{r.status_code} {r.text[:300]}")
     pacotes = set()
     for u in r.json().get("users", []):
         for g in u.get("grants", []):

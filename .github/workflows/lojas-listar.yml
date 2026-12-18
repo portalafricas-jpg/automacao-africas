@@ -16,4 +16,4 @@ jobs:
           git config user.name robo; git config user.email robo@africas.com.br
           git add lojas/estado/apps.json
           git commit -m "lojas: lista de apps" || exit 0
-          git pull --rebase -q && git push -q
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
