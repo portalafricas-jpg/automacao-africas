@@ -2280,14 +2280,46 @@
    "categoria": "cultura",
    "destino": "não abriu",
    "detalhe": "link do Google Notícias"
+  },
+  {
+   "hora": "21:32",
+   "titulo": "IPVA 2027 em SP: pagamento começa em 11 de janeiro",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Flávio Dino dá 24 horas para o TRE do Paraná explicar diplomação de Dallagnol",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional da Justiça Eleitoral do Paraná, sem ligação com Araraquara e região; não entra."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Em busca de reforços para a zaga, São Paulo sonda zagueiro do Novorizontino",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: São Paulo é um dos quatro grandes; porém a notícia é sobre sondagem de mercado (bastidor de contratação em andamento), sem contratação concreta, então fica no limite. Nota 6 pela régua de cont"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Em busca de reforços para a zaga, São Paulo sonda zagueiro do Novorizontino",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de mercado da bola do São Paulo (sondagem por zagueiro do Novorizontino), sem ligação com Araraquara e região. Pela régua editorial, bastidor e mercado de clube de São Paulo (fora do jogo, tre"
   }
  ],
  "resumo": {
-  "na fila": 53,
-  "nota baixa": 120,
-  "repetida": 61,
+  "na fila": 54,
+  "nota baixa": 121,
+  "repetida": 62,
   "publicada": 22,
-  "recusada pelo redator": 19,
+  "recusada pelo redator": 20,
   "sem foto": 4,
   "não abriu": 6
  }
