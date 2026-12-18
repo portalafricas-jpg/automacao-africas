@@ -8,9 +8,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Negociação de atacante entre Novorizontino e Corinthians: bastidor de transferência de time do interior e de um dos quatro grandes sem informação de jogo, resultado ou contratação concretizada; não"
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Congresso Nacional aprova orçamento de 2027 com despesas de R$ 7,5 trilhões",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Orçamento aprovado pelo Congresso Nacional é notícia nacional sem efeito direto em Araraquara; a régua exclui Câmara dos Deputados e Congresso."
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Tempestade avança sobre 3.505 cidades em alerta amarelo até sábado (19) e traz granizo e ventos de 60 km/h",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alerta amarelo de tempestade com granizo e ventos de 60 km/h até sábado inclui a região; previsão de chuva forte é serviço útil, mas a notícia é nacional (3.505 cidades) e não cita Araraquara,"
   }
  ],
  "resumo": {
-  "nota baixa": 1
+  "nota baixa": 2,
+  "na fila": 1
  }
 }
