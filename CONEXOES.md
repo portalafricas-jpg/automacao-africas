@@ -198,6 +198,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - limpar-rascunhos.yml: Limpar rascunhos antigos do Gmail (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
 - linkedin-pagina.yml: LinkedIn da página do Áfricas (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, LINKEDIN_PAGINA_CLIENT_SECRET
 - linkedin.yml: LinkedIn pessoal (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, LINKEDIN_CLIENT_SECRET
+- lojas-listar.yml: lojas-listar (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_API_KEY_P, PLAY_SERVICE_ACCOUNT_JSON
 - material-evento.yml: Material de evento - baixar do Drive e gerar prévias (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - metricas.yml: Resultados das redes (agendado (UTC): 0 10 * * *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
 - paginas-publicar.yml: Publicar páginas de privacidade e termos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
@@ -255,6 +256,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
 - ANTHROPIC_API_KEY: alarme-repetidas.yml, an-redes.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml, video-assessoria.yml
+- ASC_API_KEY_P: lojas-listar.yml
 - CLOUDFLARE_API_TOKEN: admob-codigo.yml, an-drive-codigo.yml, an-ponte.yml, an-verificar.yml, app-an-audios.yml, app-an-aviso-teste.yml, app-an-eas-fcm.yml, app-an-firebase.yml, app-an-montar.yml, app-an-previa.yml, araraquara.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, tiktok.yml, triagem.yml, video-assessoria.yml, video-preparar-bruto.yml
 - EXPO_TOKEN: app-an-eas-fcm.yml, app-an-montar.yml
 - FB_PAGE_ID: ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, espelho.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, teste-direct.yml, teste-meta.yml
@@ -266,6 +268,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - LINKEDIN_PAGINA_CLIENT_SECRET: linkedin-pagina.yml
 - META_PAGE_TOKEN: an-arrobas-sesc.yml, an-arrobas-teste.yml, ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, espelho.yml, fb-apagar.yml, instagram-antigos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - META_USER_TOKEN: an-forcar-ig.yml, an-redes.yml, an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, app-an-previa.yml, araraquara.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, espelho.yml, painel-numeros.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, reels-agora.yml, teste-contas-meta.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
+- PLAY_SERVICE_ACCOUNT_JSON: lojas-listar.yml
 - UNSPLASH_ACCESS_KEY: an-transito.yml, robo.yml
 - YT_CLIENT_ID: admob-codigo.yml, admob-link.yml, an-drive-codigo.yml, an-drive-link.yml, an-verificar.yml, app-an-firebase-link.yml, app-an-firebase.yml, araraquara.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, streaming-canais.yml, streaming-trailers.yml, teste-youtube.yml, triagem.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
 - YT_CLIENT_SECRET: admob-codigo.yml, an-drive-codigo.yml, an-verificar.yml, app-an-firebase.yml, araraquara.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, streaming-canais.yml, streaming-trailers.yml, teste-youtube.yml, triagem.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
