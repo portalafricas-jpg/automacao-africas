@@ -1512,12 +1512,36 @@
    "categoria": "politica",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Edinho Silva recebe diploma de deputado federal"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Homem procurado por roubo é preso em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "O Grupo Sinsef se despede da Sra. Vicentina de Oliveira Teixeira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Receita Federal registra arrecadação recorde de R$ 253,9 bilhões em novembro",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Arrecadação federal nacional sem efeito direto em Araraquara; notícia nacional sem efeito local. Não é da Câmara ou Prefeitura de Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 78,
+  "nota baixa": 80,
   "na fila": 31,
-  "repetida": 54,
+  "repetida": 55,
   "não abriu": 3,
   "publicada": 18,
   "sem foto": 1,
