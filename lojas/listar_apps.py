@@ -1,0 +1,40 @@
+"""Lista os apps da conta WL Andrade nas lojas (só leitura). Grava lojas/estado/apps.json."""
+import json, os, time, jwt, requests
+from google.oauth2 import service_account
+from google.auth.transport.requests import Request
+
+saida = {"apple": [], "google_usuarios": [], "erros": []}
+
+# Apple: App Store Connect API
+try:
+    tok = jwt.encode({"iss": "a7095f27-98a1-4d57-9d36-74e4e3d958ba", "iat": int(time.time()),
+                      "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
+                     os.environ["ASC_KEY"], algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
+    r = requests.get("https://api.appstoreconnect.apple.com/v1/apps?limit=200",
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    r.raise_for_status()
+    for a in r.json()["data"]:
+        saida["apple"].append({"id": a["id"], "nome": a["attributes"].get("name"),
+                               "bundle": a["attributes"].get("bundleId")})
+except Exception as e:
+    saida["erros"].append(f"apple: {e}")
+
+# Google: a API não lista apps; os acessos por app dos usuários mostram os pacotes
+try:
+    cred = service_account.Credentials.from_service_account_info(
+        json.loads(os.environ["PLAY_JSON"]), scopes=["https://www.googleapis.com/auth/androidpublisher"])
+    cred.refresh(Request())
+    r = requests.get("https://androidpublisher.googleapis.com/androidpublisher/v3/developers/9057758388223315712/users",
+                     headers={"Authorization": f"Bearer {cred.token}"}, timeout=30)
+    r.raise_for_status()
+    pacotes = set()
+    for u in r.json().get("users", []):
+        for g in u.get("grants", []):
+            pacotes.add(g.get("packageName"))
+    saida["google_usuarios"] = sorted(p for p in pacotes if p)
+except Exception as e:
+    saida["erros"].append(f"google: {e}")
+
+os.makedirs("lojas/estado", exist_ok=True)
+json.dump(saida, open("lojas/estado/apps.json", "w"), ensure_ascii=False, indent=1)
+print(json.dumps(saida, ensure_ascii=False, indent=1))

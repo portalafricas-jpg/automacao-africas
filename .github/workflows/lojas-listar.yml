@@ -1,0 +1,19 @@
+name: lojas-listar
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyjwt cryptography google-auth requests
+      - run: python lojas/listar_apps.py
+        env:
+          ASC_KEY: ${{ secrets.ASC_API_KEY_P8 }}
+          PLAY_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+      - run: |
+          git config user.name robo; git config user.email robo@africas.com.br
+          git add lojas/estado/apps.json
+          git commit -m "lojas: lista de apps" || exit 0
+          git pull --rebase -q && git push -q
