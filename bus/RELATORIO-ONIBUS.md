@@ -125,10 +125,38 @@ app-an/App.js (funções Onibus, PaginaLinha, MapaLinha), .github/workflows/app-
 Primeiro DISCUTIR O CONCEITO com o Washington (a fala acima é o ponto de partida e ele ainda vai trazer mais coisas).
 Nada é construído antes de o conceito ser discutido e aprovado.
 
-## 9. Acréscimos do Washington (aba do Bus)
-- 18/12/2026 13h55: depois da parceria fechada, não precisamos mais ler todo dia (ou toda semana) os sites de horários.
-  Quem muda os horários na CTA é a Cristiane, contato do Washington. Ela vai entrar num admin que o Claude vai criar e
-  atualizar ali mesmo (linhas, nomes e horários). Ela tem outra pasta e outro banco de dados com as linhas, os nomes e os
-  horários; quando atualizar lá, atualiza também no admin do Bus. Assim não se gasta crédito nem consulta na tabela.
-  Fala dele, na íntegra:
-  > Mais um detalhe, que as coisas vão vindo, não vão precisar ficar acessando diariamente mais os sites da CTA, depois da parceria fechada. Por quê? A pessoa que muda os horários é essa que eu tenho contato, que é a Cristiane. Ela já vai entrar num admin que você vai criar e ali ela atualiza. Então ela que vai atualizar, não precisamos mais todo gastar com crédito ou consulta na tabela da CTA. E ela também tem outra pasta, tem outro banco de dados das linhas, nomes e horários. Então quando ela for atualizar, ela já vai atualizar o admin que você vai criar para ela. Tá bom?
+## 9. Decisões do Washington na aba do Bus (18/12/2026)
+Atenção: este repositório é público. O nome e o papel da pessoa de contato na CTA ficam fora daqui (combinado "em off").
+Aqui ela aparece só como "contato da CTA".
+
+### 9.1 Marca e dono
+- O nome do app é **Hora Bus** (Washington vai confirmar o nome exato na loja). Dono: WL Andrade, mesma conta das lojas
+  onde estão Araraquara News, Áfricas Play e Acontece. Continua assim.
+- Não é acordo com a CTA: é parceria com o contato da CTA. Sem logo da CTA por enquanto (talvez lá na frente).
+- Ganho: cliques e espaços publicitários; no começo, foco no AdMob.
+
+### 9.2 Horários: quem atualiza
+- Depois da parceria, nada de ler site de horários todo dia ou toda semana. O contato da CTA, que é quem muda os
+  horários, entra num admin criado pelo Claude e atualiza ali (linhas, nomes, horários). Ela tem outro banco de dados
+  com as linhas, os nomes e os horários; quando atualizar lá, atualiza também no admin do Hora Bus.
+- O contato da CTA também é o contato técnico do projeto.
+
+### 9.3 GPS da frota
+- O GPS NÃO é do CittaMobi: é da NovoCard, cuja dona é a empresa Paraty. O contato da CTA consegue pedir o acesso
+  técnico. Provavelmente do mesmo jeito que é fornecido ao CittaMobi, será fornecido ao Hora Bus.
+- Pedido do Washington: estudar como um app de transporte público recebe esses acessos.
+
+### 9.4 Araraquara News
+- Quando o Hora Bus estiver no ar, o ônibus SAI do Araraquara News.
+- No Araraquara News ficam só os alertas e as matérias que o sistema do Hora Bus gerar (semáforo quebrado, horário que
+  mudou, acidente), ligados ao nosso banco de dados. Exemplo: o motorista manda a foto do acidente, o contato da CTA
+  registra, e daí sai a matéria e o alerta para a cidade.
+
+### 9.5 Dados pessoais: NÃO teremos nenhum
+- Corrige a seção 5: não haverá banco de dados de pessoas. Estudante, idoso e pessoa com deficiência tocam num botão e
+  vão para a página da Prefeitura, onde fazem o cadastro. O Hora Bus não guarda dado pessoal nenhum.
+- Os únicos dados do Hora Bus: pontos de ônibus com localização, nomes das ruas, linhas, horários, traçados, semáforos
+  e avisos.
+
+### 9.6 Motorista
+- Um motorista por ônibus. A parte do motorista fica para depois, quando for oferecida.
