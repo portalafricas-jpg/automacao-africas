@@ -1,0 +1,33 @@
+{
+ "apple": [
+  {
+   "id": "6448585492",
+   "nome": "Áfricas Play",
+   "bundle": "br.com.africas.app"
+  },
+  {
+   "id": "1157490807",
+   "nome": "HoraBus",
+   "bundle": "br.com.fabricadeaplicativos.app845709"
+  },
+  {
+   "id": "6476938050",
+   "nome": "Araraquara News",
+   "bundle": "br.com.araraquaranews.app"
+  },
+  {
+   "id": "6480005320",
+   "nome": "Seicho No IE",
+   "bundle": "br.com.seichonoie.app"
+  },
+  {
+   "id": "1436752882",
+   "nome": "Acontece Araraquara",
+   "bundle": "br.com.fabricadeaplicativos.app1129280"
+  }
+ ],
+ "google_usuarios": [],
+ "erros": [
+  "google: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Pagination is not currently available. The page_size parameter must be set to -1.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ ]
+}
