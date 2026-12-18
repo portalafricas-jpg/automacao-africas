@@ -2290,13 +2290,14 @@
    "email": "mar.imprensa@gmail.com",
    "nome": "Mar Comunicação",
    "primeiro": "Mar Comunicação",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Washington Andrade",
    "arquivo": "2026-12-12-convite-g3-mar-imprensa-gmail-com.json",
    "enviado_em": "2026-12-12T09:17:49-03:00",
    "lembretes": [
     "2026-12-18T09:17:52-03:00"
-   ]
+   ],
+   "respondeu_em": "2026-12-18T09:33:02-03:00"
   },
   {
    "grupo": 3,
@@ -2314,7 +2315,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-12-convite-g3-ramosmarcia-ymail-com.json",
-   "enviado_em": "2026-12-12T09:17:49-03:00"
+   "enviado_em": "2026-12-12T09:17:49-03:00",
+   "lembretes": [
+    "2026-12-18T09:33:02-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -2324,7 +2328,10 @@
    "status": "na fila de envio",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-12-convite-g3-marcoacemc-gmail-com.json",
-   "enviado_em": "2026-12-12T09:32:40-03:00"
+   "enviado_em": "2026-12-12T09:32:40-03:00",
+   "lembretes": [
+    "2026-12-18T09:33:02-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -2672,10 +2679,11 @@
    "email": "sabrina@casadobomconteudo.com.br",
    "nome": "Sabrina Bombonatti",
    "primeiro": "Sabrina",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-12-convite-g3-sabrina-casadobomconteudo-com-br.json",
-   "enviado_em": "2026-12-12T13:32:33-03:00"
+   "enviado_em": "2026-12-12T13:32:33-03:00",
+   "respondeu_em": "2026-12-18T09:33:02-03:00"
   },
   {
    "grupo": 3,
