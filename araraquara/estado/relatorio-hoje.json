@@ -1952,12 +1952,36 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Fundo Social doa 21 cadeiras de rodas à LACCA"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Valorizar a doula é reconhecer seu papel no acolhimento à mulher e na promoção da saúde materno-infantil, com informação",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Texto genérico de conteúdo institucional/publicitário sobre valorização da doula, sem fato novo nem informação útil local; a marcação [SEMPRE] não se aplica, pois não é da Câmara ou Prefeitura"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Brasil compra mais 16 caças Gripen por R$ 12,2 bilhões e total de aviões chega a 52",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Compra de caças Gripen pelo governo federal: notícia nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Embraer e Saab renovam acordo para 16 caças Gripen",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da compra dos Gripen (item 2), nacional e sem efeito direto na região; repetida."
   }
  ],
  "resumo": {
-  "nota baixa": 103,
-  "na fila": 40,
-  "repetida": 68,
+  "nota baixa": 104,
+  "na fila": 41,
+  "repetida": 69,
   "não abriu": 4,
   "publicada": 21,
   "sem foto": 2,
