@@ -1,0 +1,26 @@
+name: Araraquara News - guardar capa de vídeo do YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "id do vídeo do YouTube"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  capa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install trafilatura googlenewsdecoder
+      - run: |
+          git config user.name "robo-araraquara"
+          git config user.email "robo-africas@users.noreply.github.com"
+          python araraquara/capa_video.py "${{ github.event.inputs.video }}"
+          git add araraquara/materias/capas-video
+          git commit -m "Araraquara News: capa de vídeo do parceiro" || true
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done

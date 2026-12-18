@@ -463,13 +463,36 @@ def video_do_parceiro(m):
     return None
 
 
+def guardar_capa_video(vid):
+    """O site não aceita a foto direto do YouTube (17/12/2026: matéria saiu sem imagem). Baixa a capa do vídeo,
+    guarda no repositório e devolve o endereço do GitHub, que o site já aceita (como as fotos das pautas)."""
+    pasta = os.path.join(AQUI, "materias", "capas-video")
+    os.makedirs(pasta, exist_ok=True)
+    destino = os.path.join(pasta, f"{vid}.jpg")
+    if not os.path.exists(destino):
+        for nome in ("maxresdefault", "hqdefault"):
+            try:
+                req = robo.urllib.request.Request(f"https://i.ytimg.com/vi/{vid}/{nome}.jpg", headers={"User-Agent": robo.NAVEGADORES[0]})
+                with robo.urllib.request.urlopen(req, timeout=30) as r:
+                    dados = r.read()
+                if len(dados) > 5000:
+                    open(destino, "wb").write(dados)
+                    break
+            except Exception:
+                continue
+        else:
+            return ""
+    return f"https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/materias/capas-video/{vid}.jpg"
+
+
 def aplicar_video_parceiro(m):
     achado = video_do_parceiro(m)
     if not achado:
         return m
     vid, titulo_video = achado
-    capa = next((u for u in (f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg", f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg")
-                 if imagem_abre(u)), f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg")
+    capa = guardar_capa_video(vid)
+    if not capa:
+        log("  Vídeo do parceiro: capa não baixou; segue a foto normal, mas com o vídeo dentro.")
     iframe = (f'<p><iframe width="560" height="315" src="https://www.youtube.com/embed/{vid}" '
               f'title="{html.escape(titulo_video, quote=True)}" frameborder="0" allow="accelerometer; autoplay; '
               'clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>'
@@ -477,6 +500,8 @@ def aplicar_video_parceiro(m):
     corpo = m.get("corpo_html") or ""
     corpo = corpo.replace("</p>", "</p>" + iframe, 1) if "</p>" in corpo else iframe + corpo
     log(f"  Vídeo do parceiro De Bate e Pronto na matéria (capa do vídeo): {titulo_video[:60]}")
+    if not capa:
+        return dict(m, corpo_html=corpo)
     return dict(m, imagem=capa, credito_imagem="Reprodução / De Bate e Pronto", corpo_html=corpo)
 
 
