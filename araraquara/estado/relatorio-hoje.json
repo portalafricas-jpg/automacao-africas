@@ -1264,14 +1264,54 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Provocação e bastidor de jogador do Santos em torneio de pôquer; fofoca sem informação útil, fora da régua de esporte."
+  },
+  {
+   "hora": "11:47",
+   "titulo": "A Prefeitura de Araraquara, por meio da Secretaria Municipal de Saúde, informa que neste sábado (19), das 8h às 12h, ser",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Prefeitura de Tabatinga - AM abre 180 vagas para professores em processo seletivo",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Tabatinga é do Amazonas, fora da região de Araraquara. Processo seletivo sem relevância local."
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Gustavo Santana recusa Udinese, e São Paulo prepara mudanças no ataque",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mercado da bola do São Paulo (contratações, saídas) é bastidor/notícia sem informação de jogo; não é dia de jogo, e o tema não tem ligação com Araraquara."
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Neymar provoca o Palmeiras em evento de pôquer: \"Não tem Mundial\"; vídeo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Provocação de Neymar em evento de pôquer é fofoca/bastidor, não é informação de jogo nem notícia urgente."
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Descarte irregular de residuos no valle verde e alvo de fiscalizacao",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Descarte irregular no Valle Verde é alvo de cobrança"
   }
  ],
  "resumo": {
-  "nota baixa": 65,
+  "nota baixa": 68,
   "na fila": 29,
-  "repetida": 45,
+  "repetida": 46,
   "não abriu": 2,
-  "publicada": 14,
+  "publicada": 15,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
