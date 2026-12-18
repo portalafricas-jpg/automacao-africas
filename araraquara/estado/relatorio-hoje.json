@@ -1072,14 +1072,70 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária contrata goleiro Thiago Coelho até 2027"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Treinamento gratuito de limpeza no Teatro Municipal",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Curso de Inglês do Centro de Referência Afro forma 2ª turma",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Governo de SP avança na construção de novas escolas do Lote Oeste, que superam 50% de execução",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Obras de escolas do Lote Oeste do governo estadual; sem ligação direta e útil para Araraquara, é notícia estadual genérica de andamento de obra."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Araraquara tem plantão de vacinação neste sábado em três unidades",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço útil com prazo: plantão de vacinação no sábado em três unidades de Araraquara."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Banco Central aponta déficit de US$ 4,4 bilhões nas contas externas em novembro",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Dado macroeconômico nacional (contas externas do Banco Central) sem efeito direto e útil para o morador de Araraquara."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Palmeiras negocia com Bragantino e tenta contratar destaque da temporada",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Negociação de contratação do Palmeiras, sem data, horário ou escalação de jogo; rumor de mercado fora da régua (nota 0 a 6 só com próximo jogo, contratação concretizada ou notícia urgente)."
+  },
+  {
+   "hora": "11:04",
+   "titulo": "Araraquara tem plantão de vacinação neste sábado em três unidades",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Araraquara tem plantão de vacinação no sábado"
   }
  ],
  "resumo": {
-  "nota baixa": 56,
-  "na fila": 25,
-  "repetida": 36,
+  "nota baixa": 59,
+  "na fila": 26,
+  "repetida": 38,
   "não abriu": 2,
-  "publicada": 12,
+  "publicada": 13,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
