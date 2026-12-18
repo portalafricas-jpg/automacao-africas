@@ -888,14 +888,78 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: Ocorrência policial em São Carlos (recuperação de carro roubado, adolescentes apreendidos): crime vai para policial, mas a regra fixa de categoria para cidade fora da lista é regiao; São Carlo"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Documento pede informações sobre Conselho Municipal de Esportes e Lazer",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Falecimento de José Lopes Vaccari Tesini, aos 82 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Documento pede informacoes sobre conselho municipal de esportes e lazer",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 7: [SEMPRE] Câmara ou Prefeitura de Araraquara. Documento sobre conselho municipal de esportes e lazer; entra com nota mínima 7. Título e resumo são vagos, mas é fato da cidade."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "COMO CONTAR A VERDADE SOBRE O PAPAI NOEL?",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Texto de opinião/conteúdo de bastidor sobre Papai Noel, sem notícia factual útil para o morador."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Falecimento de Neide Furlan, aos 85 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento; notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "São Paulo lança portal da transparência e abre transição de gestão aos torcedores",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo FC: bastidor político interno do clube (transição de gestão e portal de transparência), não é jogo, contratação ou notícia urgente. Nota 0 pela régua."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Homem mata companheira e morre após confronto com a GCM no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em interior de SP sem indicação de Araraquara ou região de governo; não atinge o morador da região. Fora do escopo."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "A Prefeitura de Araraquara, por meio da Subsecretaria de Políticas Públicas Étnico-Raciais, celebra a conclusão da segun",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Curso de Inglês do Centro de Referência Afro forma 2ª turma"
   }
  ],
  "resumo": {
-  "nota baixa": 48,
-  "na fila": 20,
-  "repetida": 29,
+  "nota baixa": 52,
+  "na fila": 21,
+  "repetida": 31,
   "não abriu": 2,
-  "publicada": 9,
+  "publicada": 10,
   "sem foto": 1,
   "recusada pelo redator": 2
  }
