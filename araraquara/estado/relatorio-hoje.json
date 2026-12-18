@@ -208,10 +208,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Boa Esperança do Sul, sem alerta nem estragos; não é notícia útil para o morador e não tem efeito direto na cidade. Nota baixa, fora da régua de serviço."
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Previsão do tempo hoje para Ibitinga (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Ibitinga, sem alerta nem estragos; cidade da região, mas sem informação útil relevante. Previsão de chuva comum fica abaixo da régua de utilidade."
   }
  ],
  "resumo": {
-  "nota baixa": 16,
+  "nota baixa": 17,
   "na fila": 1,
   "repetida": 9
  }
