@@ -320,10 +320,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Exposição de presépios no interior de SP, sem ligação com Araraquara e região nem com a cidade. Notícia genérica sem efeito direto para o morador da região."
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Santos e Athletico-PR conhecem adversários na Pré-Libertadores",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Pré-Libertadores envolvendo Santos e Athletico-PR: são dois clubes de fora de São Paulo (Athletico-PR), e só o Santos é dos quatro grandes; a notícia é sorteio de adversários sem data, horário ou e"
   }
  ],
  "resumo": {
-  "nota baixa": 24,
+  "nota baixa": 25,
   "na fila": 2,
   "repetida": 12,
   "não abriu": 1,
