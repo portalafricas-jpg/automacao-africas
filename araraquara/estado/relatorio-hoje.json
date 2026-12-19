@@ -720,13 +720,150 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Título sem informação útil (apenas nome de estabelecimento, sem data, local ou evento); release vazio."
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Internacional acerta empréstimo de Pedro Raul, do Corinthians; saiba detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Internacional acerta empréstimo de Pedro Raul, do Corinthians; saiba detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:17",
+   "titulo": "Palmeiras acerta saída de Felipe Teresa para o Juventude na Série A",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras acelera para 2027 e encaminha pacotão com 6 renovações; saiba os nomes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras: renovações encaminhadas (fato confirmado de contratação/renovação). Fim de semana, esporte útil com nota 5 ou mais; cabe nota 6 pela régua de clube."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras acerta saída de Felipe Teresa para o Juventude; veja detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras: saída de Felipe Teresa para o Juventude confirmada (saída confirmada). Mesmo fato das notícias 3 e 2, tratado como um só."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Felipe Teresa deixa Palmeiras e acerta com Juventude por 2 anos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (saída de Felipe Teresa para o Juventude). Repetida."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras acerta Lucas Barbosa com inclusão de Erick Belé",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras acerta Lucas Barbosa, com inclusão de Erick Belé: contratação confirmada. Fato distinto das demais."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras renova contrato com goleiro reserva e faz planejamento",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras renova contrato com goleiro reserva: renovação confirmada."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Gasto de estrangeiros bate R$ 55,5 bi, aponta o Ministério do Turismo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Gasto de estrangeiros é notícia nacional sem efeito direto na região. Fica abaixo do corte."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Internacional acerta com Pedro Raul, do Corinthians, por empréstimo; veja os detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Internacional acerta empréstimo de Pedro Raul, do Corinthians: contratação confirmada. Fato do Internacional, que não é um dos quatro grandes de SP; a régua de clube cobre o Corinthians, e o f"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Batida entre carros deixa três pessoas feridas em Boa Esperança do Sul",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente com três feridos em Boa Esperança do Sul, cidade da região de governo: ocorrência de acidente nas cidades da região vale nota 7."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Inter acerta a contratação de atacante do Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 7 (Inter acerta com atacante do Corinthians, Pedro Raul). Repetida."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Alexandre de Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Decisão judicial sobre prisão domiciliar de Rodrigo Bacellar. Não é fato local de Araraquara nem caso de polícia da cidade; fica fora da régua."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Cabo da PM e dois filhos morrem após desabamento de casa",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Desabamento de casa com morte de cabo da PM e dois filhos. Local não identificado no título; tragédia com morte, mas sem indicação de cidade da região. Nota baixa por falta de vínculo local confirm"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Corinthians acerta empréstimo de Pedro Raul ao Internacional para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato das notícias 7 e 9 (empréstimo de Pedro Raul ao Internacional). Repetida."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras acelera para 2027 e encaminha pacotão com 6 renovações; saiba os nomes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Palmeiras renova seis jogadores para 2027"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Batida entre carros deixa três pessoas feridas em Boa Esperança do Sul",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 28,
-  "nota baixa": 48,
-  "publicada": 3,
-  "na fila": 8,
-  "recusada pelo redator": 3
+  "repetida": 34,
+  "nota baixa": 51,
+  "publicada": 4,
+  "na fila": 14,
+  "recusada pelo redator": 3,
+  "não abriu": 1
  }
 }
