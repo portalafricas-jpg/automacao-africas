@@ -2616,11 +2616,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Resultado de loteria nacional sem ligação com Araraquara e região; notícia sem efeito direto na cidade."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Goleiro Thiago Coelho é o novo reforço da Ferroviária",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: Contratação da Ferroviária (masculino) com efeito direto no clube; contratação enquadra-se na régua de esporte (nota 6 para quatro grandes; Ferroviária tem peso maior). Fato novo: contrato def"
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Trânsito Vídeo: Acidente grave com 4 carros deixa 3 feridos em Boa Esperança do Sul Motorista do Gol pode não usar cinto",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Acidente com feridos em Boa Esperança do Sul (região), categoria regiao. Acidente com 3 feridos em avenida de cidade da região seria nota 7 pela régua, mas o texto é vídeo de trânsito sem serviço, "
   }
  ],
  "resumo": {
-  "nota baixa": 138,
-  "na fila": 59,
+  "nota baixa": 139,
+  "na fila": 60,
   "repetida": 80,
   "não abriu": 6,
   "publicada": 29,
