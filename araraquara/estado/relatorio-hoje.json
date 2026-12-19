@@ -360,13 +360,53 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria de esporte sobre o atacante Yuri Alberto e o Corinthians, clube dos quatro grandes de São Paulo. Pela régua editorial, nota 6 só vale para próximo jogo, resultado, pós-jogo, final, contratação"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Homem é baleado na perna e na cabeça em tentativa de homicídio no Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Homem é baleado em tentativa de homicídio e tem celular roubado na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Tentativa de homicídio com disparo e roubo de celular na Santa Lúcia, bairro de Araraquara. Crime vai para policial; fato grave acontecendo na cidade."
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Motorista é preso por suspeita de embriaguez ao volante em acidente com motociclista no Pinheiro",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "5: Motorista preso por embriaguez ao volante após acidente com motociclista no Pinheiro, em Araraquara. Há crime (embriaguez com prisão), então vai para policial. Interesse moderado: acidente com feri"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Homem é baleado na cabeça e na perna durante tentativa de homicídio em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Tentativa de homicídio em Maceió (AL): notícia nacional sem efeito direto em Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Homem é baleado em tentativa de homicídio e tem celular roubado na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em Maceió (Alagoas), fora da região de governo de Araraquara e sem ligação com a cidade ou região. Pela régua editorial, notícia de outra cidade sem efeito direto para o morador de Araraq"
   }
  ],
  "resumo": {
-  "repetida": 13,
-  "nota baixa": 28,
+  "repetida": 14,
+  "nota baixa": 30,
   "publicada": 1,
-  "na fila": 2,
-  "recusada pelo redator": 1
+  "na fila": 3,
+  "recusada pelo redator": 2
  }
 }
