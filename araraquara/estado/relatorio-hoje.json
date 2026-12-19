@@ -912,14 +912,47 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorreu em Juiz de Fora (MG), fora da região de governo de Araraquara e sem ligação direta com a cidade ou região. Notícia nacional sem efeito direto para o leitor de Araraquara, portanto fora da"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Em Porto Alegre, empresário de Tadeu admite negociação com o Inter e cita o Goiás",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Inter, não é dos quatro grandes de SP): fora da régua. Além disso é bastidor e negociação de empresário, rumor sem fato confirmado. Nota 0."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Ferroviária reforça lateral esquerda com ex-CRB com passagem pela Europa",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema None)"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Palmeiras acerta saída de Felipe Teresa para o Juventude; veja detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de transferência de jogador do Palmeiras (clube dos quatro grandes) sem informação de jogo, resultado ou fato urgente da Ferroviária ou de Araraquara. Pela régua editorial, notícia de bastidor"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Palmeiras acerta Lucas Barbosa com inclusão de Erick Belé",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "repetida": 34,
-  "nota baixa": 55,
+  "nota baixa": 56,
   "publicada": 4,
   "na fila": 16,
-  "recusada pelo redator": 4,
-  "não abriu": 1
+  "recusada pelo redator": 5,
+  "não abriu": 2,
+  "sem foto": 1
  }
 }
