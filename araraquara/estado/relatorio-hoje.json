@@ -1288,11 +1288,19 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Pedro Raul aceita reduzir salário, e Corinthians encaminha ida ao Inter",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Corinthians: negociação de salário e transferência do atacante Pedro Raul é rumor/bastidor (\"encaminha\", \"aceita reduzir salário\", condição costurada). Não é fato confirmado (contratação ou"
   }
  ],
  "resumo": {
   "repetida": 43,
-  "nota baixa": 74,
+  "nota baixa": 75,
   "publicada": 7,
   "na fila": 23,
   "recusada pelo redator": 8,
