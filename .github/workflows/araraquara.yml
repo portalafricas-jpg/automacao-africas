@@ -33,6 +33,8 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python araraquara/agenda_cultural.py
       - name: Agenda do Sesc (shows 2 a 3 dias antes, pelo guia mensal)
         continue-on-error: true

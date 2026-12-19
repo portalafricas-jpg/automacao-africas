@@ -57,11 +57,13 @@ FERRAMENTA = {"name": "agenda_cultural", "description": "Monta a agenda cultural
                 "onde": {"type": "string", "description": "Local e cidade."},
                 "preco": {"type": "string", "description": "Grátis, valor ou 'não informado'."},
                 "texto": {"type": "string", "description": "1 ou 2 frases sobre o evento, sem inventar nada."},
-                "fonte": {"type": "string", "description": "'m<N>' se veio da matéria N da lista, ou 'guia' se veio do guia do Sesc."},
+                "fonte": {"type": "string", "description": "'m<N>' se veio da matéria N, 'i<N>' se veio do post N do Instagram, ou 'guia' se veio do guia do Sesc."},
+                "foto_post": {"type": "string", "description": "'i<N>' do post do Instagram oficial que é DESTE evento (para a foto), se houver; senão vazio."},
+                "no_periodo": {"type": "boolean", "description": "true só se o evento acontece em um dos dias pedidos."},
                 "quem_aparece": {"type": "string", "description": "Quem ou o que a foto deve mostrar (artista, grupo, espetáculo, local)."},
                 "link_inscricao": {"type": "string", "description": "Link de ingresso ou inscrição, se a fonte trouxer; senão vazio."},
                 "arrobas": {"type": "array", "items": {"type": "string"}, "description": "@ oficiais citados na fonte (Sesc, artista, prefeitura)."}},
-                "required": ["nome", "quando", "onde", "texto", "fonte", "quem_aparece"]}}},
+                "required": ["nome", "quando", "onde", "texto", "fonte", "quem_aparece", "no_periodo"]}}},
         "required": ["titulo", "linha_fina", "abertura", "eventos"]}}
 
 INSTRUCAO = """Você é editor de cultura do Araraquara News (jornal de Araraquara e região, SP). Monte a agenda cultural
@@ -71,7 +73,8 @@ horário, preço nem local. Entra só o que acontece nos dias pedidos (evento de
 no período). Araraquara primeiro; depois as cidades da região (Matão, Ibaté, Américo Brasiliense, Santa Lúcia,
 Rincão, Gavião Peixoto, Motuca, Boa Esperança do Sul, Trabiju, Nova Europa, Itápolis, Tabatinga). Eventos já
 passados ficam de fora. Nada de publicidade de curso. Linguagem simples, próxima e animada, sem exagero.
-Título: começa com o nome da série e dois-pontos, diz o que tem de mais forte e não leva data. Se não houver pelo
+Eventos fora dos dias pedidos NÃO entram na lista (nem com aviso). Quando houver post do Instagram oficial do
+mesmo evento, indique-o em foto_post. Título: começa com o nome da série e dois-pontos, diz o que tem de mais forte e não leva data. Se não houver pelo
 menos 3 eventos nos dias pedidos, devolva a lista de eventos vazia."""
 
 
@@ -115,6 +118,28 @@ def materias_candidatas():
     return cultura + outras
 
 
+FONTES_IG = ["sescararaquara", "sesisp.araraquara", "prefeituradeararaquara", "prefeituradematao", "moviecomcinemas"]
+
+
+def posts_instagram():
+    """Últimos posts de foto dos perfis oficiais de cultura (mesma consulta oficial da Meta do robô do site)."""
+    try:
+        import robo_an
+    except Exception as e:
+        print(f"  Instagram das fontes indisponível ({type(e).__name__}).")
+        return []
+    saida = []
+    for u in FONTES_IG:
+        try:
+            for it in robo_an.ler_instagram({"usuario": u, "credito": f"Divulgação / @{u}"}):
+                if it.get("data") and it["data"] < datetime.now(timezone.utc) - timedelta(days=20):
+                    continue
+                saida.append({"perfil": u, "legenda": it["descricao"][:900], "fotos": it["ig"]["fotos"], "link": it["link"]})
+        except Exception as e:
+            print(f"  Instagram @{u}: {type(e).__name__}")
+    return saida[:40]
+
+
 def fotos_da_materia(m):
     urls = [m.get("imagem") or ""] + re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")
     return [u for u in dict.fromkeys(urls) if u.startswith("http") and not FOTO_PROIBIDA.search(u + " " + (m.get("credito_imagem") or ""))][:4]
@@ -134,7 +159,7 @@ def baixar(url, pasta, nome):
         return None
 
 
-def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i):
+def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts=()):
     """Devolve (caminho, legenda, crédito) da foto conferida para ESTE evento, ou None."""
     import triagem_auto as TAU
     cands, credito_padrao = [], "Divulgação"
@@ -148,6 +173,14 @@ def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i):
             cam = baixar(u, tmp, f"ev{i}-{j}.jpg")
             if cam:
                 return cam, ev["nome"], m.get("credito_imagem") or "Divulgação"
+    for ref in (ev.get("foto_post") or "", ev.get("fonte") or ""):
+        # post oficial do próprio evento no Instagram da fonte (Sesc, Sesi, Prefeitura...): foto do próprio evento
+        if ref.startswith("i") and ref[1:].isdigit() and int(ref[1:]) < len(posts):
+            p = posts[int(ref[1:])]
+            for j, u in enumerate(p["fotos"][:2]):
+                cam = baixar(u, tmp, f"ev{i}-ig{j}.jpg")
+                if cam:
+                    return cam, ev["nome"], f"Divulgação / @{p['perfil']}"
     if guia:
         palavras = re.findall(r"\w{4,}", (ev.get("quem_aparece") or ev["nome"]).lower())[:3]
         pags = {pg["pagina"] for pg in guia["paginas"] if palavras and all(p in pg["texto"].lower() for p in palavras[:2])}
@@ -170,6 +203,7 @@ def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i):
 
 def montar_agenda(tipo, serie, ini, dias, teste=False):
     mats = materias_candidatas()
+    posts = posts_instagram()
     guia, pasta_guia = None, None
     at = TA.ler(os.path.join(TA.PASTA_GUIAS, "atual.json"), None)
     if at:
@@ -183,10 +217,11 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
     texto_guia = ("\n\n".join(f"[página {pg['pagina']}]\n{pg['texto']}" for pg in guia["paginas"]))[:40000] if guia else "(sem guia)"
     pedido = (f"DATA DE HOJE: {datetime.now(SP):%d/%m/%Y} ({DIAS[datetime.now(SP).weekday()]})\n"
               f"SÉRIE: {serie}\nDIAS DA AGENDA: {periodo}\n\nMATÉRIAS DE CULTURA E REGIÃO JÁ PUBLICADAS:\n{lista}\n\n"
-              f"GUIA DO SESC ARARAQUARA:\n{texto_guia}")
+              "POSTS DO INSTAGRAM OFICIAL DAS FONTES:\n" + "\n\n".join(f"[i{i}] @{p['perfil']}: {p['legenda']}" for i, p in enumerate(posts)) +
+              f"\n\nGUIA DO SESC ARARAQUARA:\n{texto_guia}")
     linha = open(TA.ARQ_LINHA, encoding="utf-8").read()
     r = robo.enviar_claude(INSTRUCAO, pedido, FERRAMENTA, max_tokens=6000, fixo=linha)
-    eventos = r.get("eventos") or []
+    eventos = [e for e in (r.get("eventos") or []) if e.get("no_periodo") is not False]
     print(f"  {serie}: {len(eventos)} eventos escolhidos.")
     if len(eventos) < 3:
         return None, "menos de 3 eventos nos dias pedidos"
@@ -196,7 +231,7 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
     tmp = tempfile.mkdtemp()
     fotos, blocos, arrobas = [], [], set()
     for i, ev in enumerate(eventos[:10]):
-        foto = foto_do_evento(ev, mats, guia, pasta_guia, tmp, i)
+        foto = foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts)
         f = ev.get("fonte") or ""
         m = mats[int(f[1:])] if f.startswith("m") and f[1:].isdigit() and int(f[1:]) < len(mats) else None
         link_site = links.get(TA._norm(m["titulo"])) if m else ""
@@ -228,6 +263,7 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
          "arrobas": sorted(arrobas)[:4], "link_fonte": TA.SITE}
     pronta = TA.montar(m, urls[:1], fotos[0][2], None, f"agenda-cultural-{tipo}-{ini:%Y-%m-%d}", TA.SITE)
     pronta["fonte_nome"], pronta["veiculo"] = "Agenda cultural do Araraquara News", "site"
+    pronta["serie_fixa"] = True
     if not teste:
         TA.gravar(os.path.join(PASTA, pasta_rel, "materia.json"), pronta)
     return pronta, f"{len(eventos)} eventos, {len(fotos)} fotos"

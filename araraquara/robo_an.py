@@ -871,7 +871,8 @@ def main():
             # Protocolo anti-repetição v2 (17/12/2026), trava 1: mesma pessoa, mesmo fato ou mesma foto nos últimos
             # 3 dias, contando também o que entrou direto no site (assessorias, funerárias). Antes de gastar com o redator.
             ultimas = anti_repeticao.com_site([m for m in publicadas if m.get("publicado_em", "") >= (agora - timedelta(days=3)).isoformat()], RSS_GERAL_AN)
-            rep, antiga = anti_repeticao.repetida(mf, ultimas)
+            # séries fixas (agendas culturais e cinema do fim de semana) repetem assunto por natureza (19/12/2026)
+            rep, antiga = (False, {}) if mf.get("serie_fixa") else anti_repeticao.repetida(mf, ultimas)
             if rep:
                 log(f"  Repetida (mesmo fato de \"{antiga.get('titulo', '')[:60]}\"): {mf['titulo_original'][:70]}")
                 registrar(mf, "repetida", f"mesmo fato já publicado: {antiga.get('titulo', '')}")
@@ -903,7 +904,7 @@ def main():
             if not pronta:
                 continue
             # trava 1b: confere de novo com o título e a linha fina já escritos
-            rep, antiga = anti_repeticao.repetida(pronta, ultimas)
+            rep, antiga = (False, {}) if mf.get("serie_fixa") else anti_repeticao.repetida(pronta, ultimas)
             if rep is not False:
                 motivo = (f"mesmo fato já publicado: {antiga.get('titulo', '')}" if rep
                           else "suspeita de repetida sem conferência possível: não publicada por segurança")

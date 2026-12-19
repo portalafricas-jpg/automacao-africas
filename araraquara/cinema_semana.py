@@ -115,6 +115,8 @@ def main():
             fotos = [(banner(alvo["cartaz"]), "")] if alvo.get("cartaz") else []
         pronta = t.montar(m, fotos, "Divulgação/Moviecom", trailer, f"moviecom-{semana}-{alvo['id']}", m["link_fonte"])
         pronta["veiculo"], pronta["fonte_nome"] = "site", "Moviecom (programação do site)"
+        if tipo in ("semana", "fds"):
+            pronta["serie_fixa"] = True
         if any(x["id"] == pronta["id"] for x in fila):
             continue
         pasta = f"araraquara/materias/{hoje:%Y-%m-%d}-moviecom-{tipo if tipo in ('semana', 'fds') else alvo['id']}"
