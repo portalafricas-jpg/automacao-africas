@@ -1088,15 +1088,63 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Ferroviária anuncia contratação de Lucas Lovat (fato confirmado de contratação do clube da cidade), dentro da régua de esporte da Ferroviária."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "IPTU 2027 já está disponível para emissão!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Prefeitura de Araraquara (SEMPRE), serviço útil com prazo: emissão do IPTU 2027."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Prefeitura abre concurso para Guarda Civil Municipal em Borborema",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso da GCM de Borborema: cidade da região, mas é edital/concurso de cidade pequena; não é abertura com muitas vagas nem fato de peso. Fora da régua de concursos."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Urbanização transforma becos e melhora a vida de famílias no Aglomerado Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Belo Horizonte, fora da região de governo de Araraquara, sem efeito direto aqui."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "IPTU 2027 já está disponível para emissão!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "IPTU 2027 já está disponível para emissão em Araraquara"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Palmeiras acerta compra de Lucas Barbosa e cede Erick Belé ao Bragantino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria trata de transferência do Palmeiras (clube de São Paulo, fora da lista de prioridades locais). Pela régua, esporte dos quatro grandes só entra quando é próximo jogo, resultado, pós"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Ferroviária anuncia Lucas Lovat e chega a seis reforços para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "repetida": 38,
-  "nota baixa": 62,
-  "publicada": 6,
-  "na fila": 20,
-  "recusada pelo redator": 6,
-  "não abriu": 3,
+  "nota baixa": 64,
+  "publicada": 7,
+  "na fila": 21,
+  "recusada pelo redator": 7,
+  "não abriu": 4,
   "sem foto": 1
  }
 }
