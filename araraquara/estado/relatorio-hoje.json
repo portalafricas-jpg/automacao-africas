@@ -1216,15 +1216,87 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Palmeiras: matéria de explicação sobre suspensão de salários por antidoping. Não é fato novo de jogo, contratação ou saída confirmada; é bastidor/explicação de caso antigo (outubro). Nota 0"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians acerta empréstimo de Pedro Raul para clube da Série B",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: CLUBE: empréstimo de jogador do Corinthians para clube da Série B é movimentação de elenco sem fato confirmado de grande relevância; fora da régua de fato confirmado para os quatro grandes (sem pla"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Atlético-MG mira lateral da Europa; Ex-Cruzeiro acerta ida para o Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: CLUBE: rumor de mercado (Atlético-MG mira lateral) e fofoca de ex-Cruzeiro; sem fato confirmado. Cortado."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Flamengo renova com três peças importantes do elenco para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Flamengo não é um dos quatro grandes de SP; renovação de clube fora da régua. Sem ligação com Araraquara."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Promessa da base, Fred Lippert renova contrato com o Bahia até 2028",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bahia não é um dos quatro grandes de SP; renovação de promessa sem ligação com Araraquara."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians renova contrato de formação com lateral Mel Cruz até 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: Corinthians: renovação de contrato de formação anunciada é fato confirmado de clube dos quatro grandes (contratação/renovação anunciada). Fim de semana, esporte com nota 5 para a régua de fim "
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Palmeiras acerta chegada de meia-atacante por cinco temporadas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: Palmeiras: acerto de chegada de meia-atacante anunciado por fonte de imprensa baiana; informação ainda em tom de acerto, não confirmação oficial do clube. Régua de fim de semana aceita nota 5 "
+  },
+  {
+   "hora": "15:18",
+   "titulo": "MP quer saber se Robinho tem vaga para trabalhar fora da prisão",
+   "fonte": "Busca Trabiju",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Robinho é caso nacional, sem ligação direta com Araraquara e região; não é fato local."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians renova contrato de formação com lateral Mel Cruz até 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de futebol feminino do Corinthians (renovação de contrato de formação da lateral Mel Cruz, sub-20) sem ligação com Araraquara e região, sem jogo, resultado ou próximo jogo. Pelas regras editor"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Palmeiras acerta chegada de meia-atacante por cinco temporadas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "repetida": 43,
-  "nota baixa": 69,
+  "nota baixa": 74,
   "publicada": 7,
-  "na fila": 21,
-  "recusada pelo redator": 7,
-  "não abriu": 4,
+  "na fila": 23,
+  "recusada pelo redator": 8,
+  "não abriu": 5,
   "sem foto": 1
  }
 }
