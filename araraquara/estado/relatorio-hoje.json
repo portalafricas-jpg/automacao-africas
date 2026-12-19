@@ -40,10 +40,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo genérica para Santa Ernestina, cidade da região, sem alerta de estrago; sem informação útil e de alto impacto, e o texto é pouco específico."
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "fonte": "Busca Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo genérica para Gavião Peixoto, sem alerta de estrago; não é informação útil de serviço nem tem prazo. Abaixo do corte."
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão para Ibaté com temporal à noite; é útil, mas é previsão genérica do G1 sem estrago confirmado, então fica abaixo do nível de alerta para a cidade."
   }
  ],
  "resumo": {
-  "repetida": 1,
-  "nota baixa": 4
+  "repetida": 3,
+  "nota baixa": 6
  }
 }
