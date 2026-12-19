@@ -812,5 +812,71 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Releituras de músicas de Chico Buarque por Dudu Nobre, Pocah e Psirico; Chico não é pessoa negra, então não entra em Gente e Música. Sem fato racial central, nota baixa."
+ },
+ {
+  "hora": "01:32",
+  "fonte": "Busca - João Gomes",
+  "titulo": "Gravação da “Resenha dos Amigos” Reúne Priscila Senna, João Gomes e Tarcísio do Acordeon na praia do Paiva",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTV82Zm95cTdLVTRRNnZpaGpLQVRPelJ6UkptZHhUa3NydkVVMzRsTUczTVNTRmtlMDhwcVBMNnY2d0ZHcGNFd0NLTkkybDlsVy1nb1NLQXRRWVVJZFpjRDdMXzNaSmZfaGRCdWFQVXBpRjQwZDljTm1aWFFhdVN1U3BQZjkydkU0dlNRX05OX1ZLRXFMMWE4R2dXcHh2WGlHVnhwZURyWDFxNGZqSGtoZXJEYkFXY0tOZWNhQ0tIUVFPS1F3ZXZ5ejhHa19TQ0h4VWpJ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:32",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "TVE transmite espetáculo ‘Natal das Estrelas’ com Ivete Sangalo, Guilherme Arantes e Zeca Baleiro",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLXhXMklwYzAzLXZuem5SbjEtcnFmbHFiNnJNOThlTTIxSU9mUEVLNXZWd2haQ3JJWUg3Zjc2LTB4OHh1bzJBM2tmVjF4eHNnYWxlenhQbEFnRkthTnM1Z2Mtb1NGVndzaWd2c2xJSEZraEJJNEhWamQ5Xzdod0R2RHMzYWpUaGU4RFJDNFdxWHR4djR5U2J4THpSZi1POWxhRnNqend0OXYzRHJkRHdOeUNmaDl0U3RVMEQyb1d6a1BZcHMzYVNZdWFSUndpYnU4RERseHBtRlZnUQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:32",
+  "fonte": "Busca - Letícia Vitória",
+  "titulo": "Letícia Vitória canta suas dualidades em álbum de estreia de R&B",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeC1pa3dLbEtyMUdTQUxyWF8yMDBmSWF6WEFYSGR0M2ZzbnFpc3RmWVZTRUVBU1ZEOE9QdGhHOEJnWEpzNXZDdVhSTEdsZHZreE9LMEN3OGNsNWR5U3BUcXpMNUxRc01weVVPSGRZeWFYT3AxeFFpUGJ6aWxSX1N4aHFta3ZBYkdjQ25FSWh2SklXaWMtX0ppTzNR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:36",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Cinemark",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0LTdseFpVUGVZMWcxMmNDbnh4enZ5VnR1OHd4VkMwZUxvWG8tZGhVMWNqMFFQMXc5eExMOU9yVlZydkFZbS12WktsZjdVS0k?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:36",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "UCI",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85RHdMQVh5dDg4VkgyREhPMkdfaS1QMG1qN1B2RkJxOHVpUDFlZ19xYnpYUWlQOGROaWk1ejJGelpYeVVfRVlRTg?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:36",
+  "fonte": "Busca - Netto Brito",
+  "titulo": "Banda Eva lança ‘Pé de Coqueiro’ para embalar o verão com amor à Bahia",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJLX3FyZk1KUnJqU1p4a3RPaXBfZ1ZXX1F2V0pHV3FiYklRMmppLUNKNWUxME1CeWxzanBPcWQwOTBuR2VyallzSjI0aThKckpMOFlRMU1mRFhHcnRqMzdhSnN3STVLTkthcllmdG92RGk1R1Z2SXNHMW8zMDJxaEZMWHV2TGpCVlpuZS1oTHpyUQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Lançamento de single de banda de axé de Salvador, mas a Banda Eva é uma banda de trio elétrico sem vínculo claro com a temática racial no material recebido; o texto é de divulgação e não traz informação suficiente para matéria honesta sobre a relação com a população negra. Descartar."
  }
 ]
