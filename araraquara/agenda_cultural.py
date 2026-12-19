@@ -192,14 +192,22 @@ def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts=()):
             cam = baixar(u, tmp, f"ev{i}-{j}.jpg")
             if cam:
                 return cam, ev["nome"], m.get("credito_imagem") or "Divulgação"
-    for ref in (ev.get("foto_post") or "", ev.get("fonte") or ""):
-        # post oficial do próprio evento no Instagram da fonte (Sesc, Sesi, Prefeitura...): foto do próprio evento
+    for ref in dict.fromkeys([ev.get("foto_post") or "", ev.get("fonte") or ""]):
+        # post oficial no Instagram da fonte (Sesc, Sesi, Prefeitura...). Um post de agenda traz várias atrações e uma
+        # capa genérica ("agenda cultural"), então as telas passam pela conferência com ESTE evento (19/12/2026).
         if ref.startswith("i") and ref[1:].isdigit() and int(ref[1:]) < len(posts):
             p = posts[int(ref[1:])]
-            for j, u in enumerate(p["fotos"][:2]):
-                cam = baixar(u, tmp, f"ev{i}-ig{j}.jpg")
-                if cam:
-                    return cam, ev["nome"], f"Divulgação / @{p['perfil']}"
+            telas = [(f"ig{j}.jpg", c) for j, u in enumerate(p["fotos"][:7]) if (c := baixar(u, tmp, f"ev{i}-ig{j}.jpg"))]
+            if telas:
+                try:
+                    import triagem_auto as TAU
+                    ok, _ = TAU.conferir_fotos(telas, f"Evento da agenda cultural: {ev['nome']}\nA foto deve mostrar: "
+                                               f"{ev.get('quem_aparece') or ev['nome']}. Capa genérica de agenda (só texto, sem o "
+                                               f"evento) NÃO serve.\nLegenda do post: {p['legenda'][:1500]}")
+                except Exception:
+                    ok = []
+                if ok:
+                    return ok[0][0], ev["nome"], f"Divulgação / @{p['perfil']}"
     if guia:
         palavras = re.findall(r"\w{4,}", (ev.get("quem_aparece") or ev["nome"]).lower())[:3]
         pags = {pg["pagina"] for pg in guia["paginas"] if palavras and all(p in pg["texto"].lower() for p in palavras[:2])}
@@ -255,9 +263,14 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
         r["titulo"] = f"{serie}: {r.get('titulo', '').split(':', 1)[-1].strip()}"
     links = links_do_site()
     tmp = tempfile.mkdtemp()
-    fotos, blocos, arrobas = [], [], set()
+    fotos, blocos, arrobas, vistas = [], [], set(), set()
     for i, ev in enumerate(eventos[:10]):
         foto = foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts)
+        if foto:      # a mesma foto não aparece em dois eventos
+            import hashlib
+            h = hashlib.md5(open(foto[0], "rb").read()).hexdigest()
+            foto = None if h in vistas else foto
+            vistas.add(h)
         f = ev.get("fonte") or ""
         m = mats[int(f[1:])] if f.startswith("m") and f[1:].isdigit() and int(f[1:]) < len(mats) else None
         link_site = links.get(TA._norm(m["titulo"])) if m else ""
