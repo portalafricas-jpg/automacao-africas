@@ -1454,5 +1454,13 @@
   "busca": "\"Fabi Oliveira\"",
   "grupo": 1,
   "auto": "2026-12-19"
+ },
+ {
+  "nome": "Busca - Wesley Camillo",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Wesley Camillo\"",
+  "grupo": 2,
+  "auto": "2026-12-19"
  }
 ]
