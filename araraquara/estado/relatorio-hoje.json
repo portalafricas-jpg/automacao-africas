@@ -160,10 +160,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica de Boa Esperança do Sul, sem alerta de estrago nem informação de serviço; não atende à régua de cidade da região (apenas serviço útil ou tragédia). Previsão de temporal à"
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Borborema (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à n",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo para Borborema, cidade da região. Previsão genérica de temporal à noite; sem estragos nem alerta oficial, a utilidade para o morador é baixa e fica abaixo do corte de serviço útil"
   }
  ],
  "resumo": {
   "repetida": 7,
-  "nota baixa": 13
+  "nota baixa": 14
  }
 }
