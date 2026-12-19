@@ -328,12 +328,45 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Publieditorial: Escritório Contábil Japi, com mais de 58 anos de experiência, confiança e compromisso com seus clientes",
+   "fonte": "Comando VP",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Publieditorial de escritório contábil: publicidade, sem informação útil para o leitor."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Em um ano, Yuri Alberto vai de \"amor inexplicável\" a litígio com Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians (grande de SP), mas é disputa jurídica e de bastidor do clube, sem jogo, resultado ou contratação; fora da régua, abaixo do 6 pela natureza de bastidor."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento do Sr. ENIO JORGE JULIO MENEZES",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária: não entra pelo robô."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Em um ano, Yuri Alberto vai de \"amor inexplicável\" a litígio com Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre o atacante Yuri Alberto e o Corinthians, clube dos quatro grandes de São Paulo. Pela régua editorial, nota 6 só vale para próximo jogo, resultado, pós-jogo, final, contratação"
   }
  ],
  "resumo": {
   "repetida": 13,
-  "nota baixa": 26,
+  "nota baixa": 28,
   "publicada": 1,
-  "na fila": 1
+  "na fila": 2,
+  "recusada pelo redator": 1
  }
 }
