@@ -248,10 +248,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia do litoral de SP (Cotia), sem ligação com Araraquara e região; notícia sem efeito direto na cidade."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Ação de fiscalização integrada abrange Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Ação de fiscalização integrada que abrange Araraquara; sem detalhes úteis no resumo, parece release genérico de fiscalização. Pouca informação útil para o leitor."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "GAT prende dupla por tráfico em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime (tráfico) em Araraquara com prisão de dupla pelo GAT, vai para policial. Mas é repetida: o portal já publicou prisões por tráfico em Araraquara (GCM prende dois suspeitos de tráfico de drogas em"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Cinema: Tigre de Papel chega ao Moviecom em 7 de janeiro",
+   "fonte": "Moviecom (programação do site)",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Cinema: Tigre de Papel chega ao Moviecom em 7 de janeiro"
   }
  ],
  "resumo": {
-  "repetida": 11,
-  "nota baixa": 20
+  "repetida": 12,
+  "nota baixa": 21,
+  "publicada": 1
  }
 }
