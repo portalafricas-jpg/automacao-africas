@@ -3832,7 +3832,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-13-convite-g3-assisf-adriane-gmail-com.json",
-   "enviado_em": "2026-12-13T14:17:38-03:00"
+   "enviado_em": "2026-12-13T14:17:38-03:00",
+   "lembretes": [
+    "2026-12-19T14:47:47-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -3842,7 +3845,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-13-convite-g3-rd-lemos-hotmail-com.json",
-   "enviado_em": "2026-12-13T14:32:54-03:00"
+   "enviado_em": "2026-12-13T14:32:54-03:00",
+   "lembretes": [
+    "2026-12-19T14:47:47-03:00"
+   ]
   },
   {
    "grupo": 3,
