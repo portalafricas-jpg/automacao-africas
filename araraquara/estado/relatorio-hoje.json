@@ -1368,15 +1368,32 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Próximo jogo/transmissão da final do Paulistão Feminino com Ferroviária, informação útil (onde assistir de graça). Porém a final já começou (primeira partida empatou e a matéria da Ferroviária já está"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Buracos em rua dificultam acesso a garagens e causam transtornos no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Buracos em rua de 'interior de SP' sem cidade identificada, sem ligação clara com Araraquara e região; não é caso útil nem urgente. Título e resumo genéricos, sem informação para o leitor."
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Desfile de Natal reúne 330 participantes e encanta o público na Avenida Rio Branco",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
   }
  ],
  "resumo": {
   "repetida": 45,
-  "nota baixa": 79,
+  "nota baixa": 80,
   "publicada": 8,
   "na fila": 25,
   "recusada pelo redator": 8,
   "não abriu": 5,
-  "sem foto": 1
+  "sem foto": 1,
+  "recusada": 1
  }
 }
