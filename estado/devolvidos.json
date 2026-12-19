@@ -526,5 +526,11 @@
   "endereco": "sandrarocha964@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b25df97.5f057996.26ad12.0c57.GMR@mx.google.com>": {
+  "em": "2026-12-18T22:38-03:00",
+  "endereco": "caetanosabrinakelly@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
