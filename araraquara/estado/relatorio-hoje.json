@@ -2600,10 +2600,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Entrevista com conselheiro do São Paulo (bastidor e política interna de clube de fora da régua de Araraquara); sem informação útil para a cidade."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Concurso Prefeitura de Ijuí-RS tem provas neste fim de semana para 157 vagas; veja horários dos portões e gabarito",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso da Prefeitura de Ijuí-RS, cidade de outro estado, sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 136,
+  "nota baixa": 137,
   "na fila": 59,
   "repetida": 80,
   "não abriu": 6,
