@@ -1328,13 +1328,45 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Acerto de jogador com o Grêmio (clube fora dos quatro grandes de SP). Sem relação com Araraquara nem com os quatro grandes; cortado pela régua de clube."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "“Presente de Natal”: Venturi decreta reajuste de 4,82% na base de cálculo do IPTU em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Decreto de reajuste do IPTU em Ibaté (região, cidade da lista). Efeito direto no bolso do morador, mas não é serviço urgente; nota moderada."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Desfile de Natal reúne 330 participantes e encanta o público na Avenida Rio Branco",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Desfile de Natal com 330 participantes na Avenida Rio Branco. Não identifica a cidade no título; evento de fim de ano com engajamento, fim de semana. Cidade não confirmada na pauta, então fica"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Homem é baleado na perna e na cabeça durante tentativa de homicídio em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Tentativa de homicídio em Maceió: fora da região de Araraquara e sem ligação direta com a cidade; notícia nacional sem efeito local."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "“Presente de Natal”: Venturi decreta reajuste de 4,82% na base de cálculo do IPTU em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Ibaté reajusta em 4,82% base de cálculo do IPTU"
   }
  ],
  "resumo": {
   "repetida": 44,
-  "nota baixa": 78,
-  "publicada": 7,
-  "na fila": 23,
+  "nota baixa": 79,
+  "publicada": 8,
+  "na fila": 25,
   "recusada pelo redator": 8,
   "não abriu": 5,
   "sem foto": 1
