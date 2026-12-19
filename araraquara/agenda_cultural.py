@@ -83,6 +83,25 @@ def ler_url(url, limite=3_000_000):
         return r.read(limite)
 
 
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
+
+
+def menciona(texto, ini, dias, recente):
+    """O texto fala de algum dos dias da agenda? (data, '(19)', '19 de dezembro', intervalo 'de 18 a 20' ou, se a
+    matéria/post é desta semana, o nome do dia). Corta o resto antes de mandar ao Claude (o modelo se perde com muito texto)."""
+    t = (texto or "").lower()
+    for k in range(dias):
+        d = ini + timedelta(days=k)
+        if re.search(rf"\b0?{d.day}/0?{d.month}\b|\(0?{d.day}\)|\b0?{d.day} de {MESES[d.month - 1]}|\bdia 0?{d.day}\b", t):
+            return True
+        for a, b in re.findall(r"\b(?:de|entre) (\d{1,2})(?:/\d{1,2})? (?:a|e|até) (\d{1,2})\b", t):
+            if int(a) <= d.day <= int(b):
+                return True
+        if recente and re.search(rf"\b{['segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado', 'domingo'][d.weekday()]}|fim de semana", t):
+            return True
+    return False
+
+
 def links_do_site():
     """Título da matéria -> endereço dela no nosso site (RSS geral), para a agenda levar o leitor para as nossas matérias."""
     try:
@@ -201,8 +220,12 @@ def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts=()):
 
 
 def montar_agenda(tipo, serie, ini, dias, teste=False):
-    mats = materias_candidatas()
-    posts = posts_instagram()
+    fim0 = ini + timedelta(days=dias - 1)
+    uma_semana = (datetime.now(timezone.utc) - timedelta(days=6)).isoformat()
+    mats = [m for m in materias_candidatas() if menciona(m["titulo"] + " " + m["_texto"], ini, dias,
+                                                         (m.get("publicado_em") or "") >= uma_semana)]
+    posts = [p for p in posts_instagram() if menciona(p["legenda"], ini, dias, True)]
+    print(f"  {len(mats)} matérias e {len(posts)} posts falam dos dias da agenda.")
     guia, pasta_guia = None, None
     at = TA.ler(os.path.join(TA.PASTA_GUIAS, "atual.json"), None)
     if at:
