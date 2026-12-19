@@ -2576,12 +2576,36 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da notícia 1 (sucuri na Avenida Carlos Eduardo Rosim, em Boa Esperança do Sul). Repetida."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Super Sete acumula e vai a R$ 1,8 milhão; veja os números",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "+Milionária acumula e vai a R$ 129 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Loteria nacional (Milionária), sem ligação com Araraquara e região; notícia sem efeito direto na cidade."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Entrevista Exclusiva: Dr Marco Aurélio Cunha, conselheiro do SPFC",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Entrevista com conselheiro do São Paulo (bastidor e política interna de clube de fora da régua de Araraquara); sem informação útil para a cidade."
   }
  ],
  "resumo": {
-  "nota baixa": 134,
+  "nota baixa": 136,
   "na fila": 59,
-  "repetida": 79,
+  "repetida": 80,
   "não abriu": 6,
   "publicada": 29,
   "sem foto": 2,
