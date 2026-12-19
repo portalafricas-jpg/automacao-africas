@@ -136,10 +136,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "4: Previsão do tempo de Matão (cidade da região). Previsão genérica de sol com pancadas e temporal à noite; útil mas sem alerta oficial, fica em nota baixa para o portal. Nota 4 por ser previsão de ro"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão do tempo de Santa Lúcia, cidade do Paraná, sem ligação com Araraquara e região de governo. Notícia de outro estado, fora da régua."
   }
  ],
  "resumo": {
   "repetida": 7,
-  "nota baixa": 10
+  "nota baixa": 11
  }
 }
