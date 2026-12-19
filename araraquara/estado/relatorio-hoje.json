@@ -32,10 +32,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo de Tabatinga (AM), cidade fora da região de governo de Araraquara e sem ligação com a região. Notícia sem efeito para o morador; fica abaixo da linha de corte."
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo genérica para Santa Ernestina, cidade da região, sem alerta de estrago; sem informação útil e de alto impacto, e o texto é pouco específico."
   }
  ],
  "resumo": {
   "repetida": 1,
-  "nota baixa": 3
+  "nota baixa": 4
  }
 }
