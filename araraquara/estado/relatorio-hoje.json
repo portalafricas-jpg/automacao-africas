@@ -1016,13 +1016,85 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM prende procurado por estupro de vulnerável em Araraquara"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Palmeiras renova seis jogadores para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "GCM prende procurado por estupro de vulnerável em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Ferroviária faz jogo-treino contra a Inter de Bebedouro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Felipe Teresa: quem é o atacante que deixa o Palmeiras após afastamento e acerta com o Juventude",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras): bastidor de saída de jogador e acerto com outro clube, sem fato confirmado de jogo; notícia de transferência de atleta que não é contratação do clube coberto. Fora da régua."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Palmeiras acerta compra de Lucas Barbosa e cede Erick Belé ao Bragantino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube (Palmeiras): contratação anunciada de Lucas Barbosa e empréstimo de Erick Belé, fato confirmado, dentro da régua de CLUBE."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Brasil: Corinthians desliga três diretores e anuncia nova equipe antes da posse de Janikian",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians): política interna do clube (demissão de diretores e nova equipe antes da posse), fora da régua."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Pedro Raul deixa o Corinthians, acerta com o Inter e terá reencontro especial em 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians): saída de jogador para outro clube com 'reencontro especial' e tom de bastidor/rumor, sem fato confirmado de relevância."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Mpox: doença confirmada na região é transmitida pelo contato próximo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Mpox confirmada na região, sem dados de cidade, local ou orientação útil concreta no resumo; notícia genérica de saúde sem informação útil clara. Revisar se houver caso local com orientação."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Ferroviária anuncia Lucas Lovat e chega a seis reforços para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ferroviária anuncia contratação de Lucas Lovat (fato confirmado de contratação do clube da cidade), dentro da régua de esporte da Ferroviária."
   }
  ],
  "resumo": {
-  "repetida": 35,
-  "nota baixa": 58,
+  "repetida": 38,
+  "nota baixa": 62,
   "publicada": 6,
-  "na fila": 18,
+  "na fila": 20,
   "recusada pelo redator": 6,
   "não abriu": 3,
   "sem foto": 1
