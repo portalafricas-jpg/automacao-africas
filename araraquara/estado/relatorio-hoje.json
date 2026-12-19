@@ -72,10 +72,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Previsão para Ibaté com temporal à noite; é útil, mas é previsão genérica do G1 sem estrago confirmado, então fica abaixo do nível de alerta para a cidade."
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Nova Europa (cidade da região), sem estrago, alerta ou informação de alto valor; só chuva rápida e sol com nuvens. Fica abaixo do corte de utilidade."
   }
  ],
  "resumo": {
   "repetida": 3,
-  "nota baixa": 6
+  "nota baixa": 7
  }
 }
