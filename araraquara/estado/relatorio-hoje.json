@@ -2552,11 +2552,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Concurso de outro estado (SP, BERTPREV, órgão previdenciário estadual) sem ligação direta com Araraquara e região; a régua manda nota baixa para notícia sem efeito direto na cidade. Fora de Araraqu"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Palmeiras encaminha a contratação do atacante Lucas Barbosa, do Bragantino",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Esporte dos quatro grandes (Palmeiras) fora da régua: notícia de contratação/negociação ainda não concluída, mas é contratação, então entra com nota 6. Não é fato de Araraquara e não há ligaçã"
   }
  ],
  "resumo": {
   "nota baixa": 134,
-  "na fila": 57,
+  "na fila": 58,
   "repetida": 78,
   "não abriu": 6,
   "publicada": 29,
