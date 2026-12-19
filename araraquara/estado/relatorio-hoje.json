@@ -2480,16 +2480,48 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 6: Entrega de 264 moradias pelo Minha Casa, Minha Vida em Tabatinga, cidade da região de governo de Araraquara. Moradia é benefício útil e com efeito direto para os moradores da cidade, mas a fon"
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Botafogo já tem aposta para o futuro ligada a Rodrigo Caetano",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Botafogo (Rio) sem ligação com Araraquara; bastidor de clube fora da régua."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "GCM flagra dupla com drogas no Parque São Paulo",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime (tráfico) em Araraquara, GCM flagra dupla com drogas no Parque São Paulo. Repetida: mesmo fato da notícia 3 e fato da mesma ocorrência; mantém-se a nota pela cobertura policial da cidade, mas a "
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Tráfico de Drogas GCM flagra dupla com drogas no Parque São Paulo Suspeitos de 18 e 26 anos são presos pelo GAT com porç",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (GCM e GAT prendem dupla com cocaína, crack e maconha no Parque São Paulo, Araraquara). Repetida entre as novas; publicar apenas uma."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Governo Lula entrega 264 moradias em Tabatinga pelo Minha Casa, Minha Vida",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato ocorreu em Tabatinga (AM), fora da região de governo de Araraquara e fora de Araraquara. Não há ligação com Araraquara e região, trata-se de notícia nacional de entrega de moradias do"
   }
  ],
  "resumo": {
-  "nota baixa": 130,
+  "nota baixa": 131,
   "na fila": 56,
-  "repetida": 76,
+  "repetida": 78,
   "não abriu": 6,
   "publicada": 28,
   "sem foto": 2,
-  "recusada pelo redator": 9,
+  "recusada pelo redator": 10,
   "recusada": 3
  }
 }
