@@ -224,10 +224,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras fora da régua: opinião/ranking de fiascos, sem informação de próximo jogo, resultado ou contratação. Notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Ferroviária tem temporada histórica nas base feminina",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Balanço de temporada da base feminina da Ferroviária, sem data de jogo nem fato urgente; é conteúdo de bastidor/retrospectiva de baixo valor informativo imediato. Não é resultado de jogo nem inform"
   }
  ],
  "resumo": {
   "repetida": 10,
-  "nota baixa": 18
+  "nota baixa": 19
  }
 }
