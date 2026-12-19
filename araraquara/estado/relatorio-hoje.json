@@ -512,13 +512,45 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: GCM prende dois suspeitos de tráfico no Parque São Paulo"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Homem é baleado na cabeça e na perna e tem celular roubado em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Homem é baleado e tem celular roubado na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime (tiro e roubo de celular) em Santa Lúcia, cidade da região de governo de Araraquara; crime vai para policial. Caso factual com vítima baleada, relevante para o morador."
+  },
+  {
+   "hora": "10:33",
+   "titulo": "Dois homens em moto atiram contra homem e roubam celular no Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (homem baleado e celular roubado em Santa Lúcia), de outra fonte. Mantida a nota por ser caso factual, mas marcada como repetida para não duplicar a matéria."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Homem é baleado e tem celular roubado na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria trata de crime ocorrido em Maceió (Alagoas), fora da região de governo de Araraquara. Não há ligação com Araraquara e região, portanto nota 0 pela linha editorial. Recusada."
   }
  ],
  "resumo": {
-  "repetida": 20,
+  "repetida": 22,
   "nota baixa": 34,
   "publicada": 3,
-  "na fila": 5,
-  "recusada pelo redator": 2
+  "na fila": 6,
+  "recusada pelo redator": 3
  }
 }
