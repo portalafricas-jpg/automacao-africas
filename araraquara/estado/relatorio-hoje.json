@@ -544,10 +544,18 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria trata de crime ocorrido em Maceió (Alagoas), fora da região de governo de Araraquara. Não há ligação com Araraquara e região, portanto nota 0 pela linha editorial. Recusada."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Ferroviária x Palmeiras: onde assistir à final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Pré-jogo da final do Paulistão Feminino já coberto por matérias do portal (empate 1 a 1 e 'Ferroviária e Palmeiras empatam e decidem Paulistão feminino'); onde assistir é informação de jogo já ocorrid"
   }
  ],
  "resumo": {
-  "repetida": 22,
+  "repetida": 23,
   "nota baixa": 34,
   "publicada": 3,
   "na fila": 6,
