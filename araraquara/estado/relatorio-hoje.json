@@ -232,10 +232,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Balanço de temporada da base feminina da Ferroviária, sem data de jogo nem fato urgente; é conteúdo de bastidor/retrospectiva de baixo valor informativo imediato. Não é resultado de jogo nem inform"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Parque Infantil recebe Feira Municipal de Economia Criativa e Solidária neste sábado (19)",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Litoral de SP tem 56 praias impróprias para banho nesta semana",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia do litoral de SP (Cotia), sem ligação com Araraquara e região; notícia sem efeito direto na cidade."
   }
  ],
  "resumo": {
-  "repetida": 10,
-  "nota baixa": 19
+  "repetida": 11,
+  "nota baixa": 20
  }
 }
