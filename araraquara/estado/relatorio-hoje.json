@@ -1192,11 +1192,35 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Palmeiras: matéria sobre campanha na final do Paulistão feminino com a Ferroviária, já coberta pelo portal (empate e final). Não traz fato novo confirmado de jogo; repetida do tema da final."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Guarda Civil Municipal prende procurado por estupro de vulnerável no Jardim Brasil",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Pedro Raul no Inter: compare os números na Série A e na Série B",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Corinthians/Inter: transferência de jogador para outro clube (Série B) não é dos quatro grandes de SP em si; o título trata de comparação de números e reforço do Inter, sem fato confirmado "
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Entenda por que o Palmeiras suspendeu salários de Jefté no antidoping",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Palmeiras: matéria de explicação sobre suspensão de salários por antidoping. Não é fato novo de jogo, contratação ou saída confirmada; é bastidor/explicação de caso antigo (outubro). Nota 0"
   }
  ],
  "resumo": {
-  "repetida": 42,
-  "nota baixa": 67,
+  "repetida": 43,
+  "nota baixa": 69,
   "publicada": 7,
   "na fila": 21,
   "recusada pelo redator": 7,
