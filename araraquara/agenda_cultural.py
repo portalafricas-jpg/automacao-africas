@@ -42,7 +42,7 @@ DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
 SERIES = {0: ("semana", "Agenda cultural", 7), 4: ("sextou", "Sextou", 1), 5: ("sabado", "Sábado cultural", 1),
           6: ("domingo", "Domingo cultural", 1)}
 MAX_TENTATIVAS = 6
-FOTO_PROIBIDA = re.compile(r"glbimg|g1\.globo|saocarlosagora|portalmorada|araraquaraagora|wikimedia|wikipedia", re.I)
+FOTO_PROIBIDA = re.compile(r"glbimg|g1\.globo|saocarlosagora|portalmorada|araraquaraagora|regi[aã]o ?destake|wikimedia|wikipedia", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"}
 
 FERRAMENTA = {"name": "agenda_cultural", "description": "Monta a agenda cultural do Araraquara News.",
@@ -50,7 +50,7 @@ FERRAMENTA = {"name": "agenda_cultural", "description": "Monta a agenda cultural
         "titulo": {"type": "string", "description": "Começa com o nome da série e dois-pontos (ex.: 'Sextou: samba, Natal e teatro em Araraquara'). Até 90 caracteres. Sem data."},
         "linha_fina": {"type": "string", "description": "Uma frase convidativa, até 200 caracteres."},
         "abertura": {"type": "string", "description": "1 parágrafo curto de abertura (texto puro), animado e útil."},
-        "eventos": {"type": "array", "description": "Os eventos que acontecem nos dias pedidos, os mais fortes primeiro (de 3 a 10).",
+        "eventos": {"type": "array", "description": "TODOS os eventos que acontecem nos dias pedidos (até 10), os mais fortes primeiro: festivais, shows em praça e programações grandes vêm antes das atividades pequenas.",
             "items": {"type": "object", "properties": {
                 "nome": {"type": "string", "description": "Nome do evento ou atração."},
                 "quando": {"type": "string", "description": "Dia e horário, como está na fonte (ex.: 'sábado (20), às 20h')."},
