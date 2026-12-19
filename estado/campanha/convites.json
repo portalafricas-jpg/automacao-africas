@@ -3424,13 +3424,14 @@
    "email": "ana.magal@gmail.com",
    "nome": "Ana Magal",
    "primeiro": "Ana",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-13-convite-g3-ana-magal-gmail-com.json",
    "enviado_em": "2026-12-13T10:47:40-03:00",
    "lembretes": [
     "2026-12-19T10:48:02-03:00"
-   ]
+   ],
+   "respondeu_em": "2026-12-19T11:32:52-03:00"
   },
   {
    "grupo": 3,
@@ -3492,7 +3493,10 @@
    "status": "na fila de envio",
    "assinatura": "Washington Andrade",
    "arquivo": "2026-12-13-convite-g3-paraochico-outlook-com.json",
-   "enviado_em": "2026-12-13T11:17:37-03:00"
+   "enviado_em": "2026-12-13T11:17:37-03:00",
+   "lembretes": [
+    "2026-12-19T11:32:52-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -3502,7 +3506,10 @@
    "status": "na fila de envio",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-13-convite-g3-edersonbackup1-gmail-com.json",
-   "enviado_em": "2026-12-13T11:32:39-03:00"
+   "enviado_em": "2026-12-13T11:32:39-03:00",
+   "lembretes": [
+    "2026-12-19T11:32:52-03:00"
+   ]
   },
   {
    "grupo": 3,
