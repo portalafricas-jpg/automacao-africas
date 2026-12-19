@@ -448,12 +448,20 @@
    "categoria": "cultura",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Vingadores e Duna estreiam no Moviecom Jaraguá"
+  },
+  {
+   "hora": "09:41",
+   "titulo": "Cinema em Araraquara: filmes do fim de semana",
+   "fonte": "Moviecom (programação do site)",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Cinema em Araraquara: filmes do fim de semana"
   }
  ],
  "resumo": {
   "repetida": 17,
   "nota baixa": 32,
-  "publicada": 1,
+  "publicada": 2,
   "na fila": 4,
   "recusada pelo redator": 2
  }
