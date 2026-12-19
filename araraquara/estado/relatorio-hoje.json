@@ -1384,11 +1384,43 @@
    "categoria": "regiao",
    "destino": "recusada",
    "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Ibaté reajusta em 4,82% base de cálculo do IPTU",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Internacional acerta empréstimo de Pedro Raul, atacante do Corinthians, para 2027 - aRede",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Corinthians: empréstimo de atacante para 2027 é rumor/negociação de clube de outra cidade; o fato 'acerta' é de fonte não oficial (aRede), não confirmada pelo perfil oficial do clube. Não e"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Grêmio acerta a contratação de Bruno Rodrigues, do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Grêmio não é um dos quatro grandes de São Paulo, e a contratação é de jogador do Palmeiras para clube gaúcho. Fora da régua de clubes paulistas e sem ligação com Araraquara. Não entra."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Após polêmica, Palmeiras acerta saída de atacante para clube da Série A",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Palmeiras: saída de atacante para clube da Série A é fato de bastidor/negociação de fonte LANCE! sem confirmação oficial do clube. Não se enquadra como fato confirmado. Nota 0."
   }
  ],
  "resumo": {
-  "repetida": 45,
-  "nota baixa": 80,
+  "repetida": 46,
+  "nota baixa": 83,
   "publicada": 8,
   "na fila": 25,
   "recusada pelo redator": 8,
