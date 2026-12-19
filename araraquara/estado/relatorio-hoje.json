@@ -144,10 +144,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo de Santa Lúcia, cidade do Paraná, sem ligação com Araraquara e região de governo. Notícia de outro estado, fora da régua."
+  },
+  {
+   "hora": "04:04",
+   "titulo": "Previsão do tempo hoje para Taquaritinga do Norte (PE): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com po",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Taquaritinga do Norte (PE), cidade de outro estado, sem ligação com Araraquara e região. Fora da linha editorial."
   }
  ],
  "resumo": {
   "repetida": 7,
-  "nota baixa": 11
+  "nota baixa": 12
  }
 }
