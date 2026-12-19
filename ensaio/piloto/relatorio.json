@@ -1,0 +1,68 @@
+{
+ "episodio": "João Cândido (piloto Reels)",
+ "duracao_imagem": 66.67,
+ "duracao_som": 66.7,
+ "falas": [
+  "b1_0",
+  "b1_1",
+  "b1_2",
+  "b3_0",
+  "b3_1",
+  "b3_2",
+  "b3_3",
+  "b4_0",
+  "b4_1",
+  "b4_3",
+  "b5_0",
+  "b5_1",
+  "b5_2",
+  "b6_1",
+  "b7_1",
+  "b8_0"
+ ],
+ "foto_x_nome": "ok",
+ "recorte_pessoa": {
+  "c02": true,
+  "c03": false,
+  "c04": false,
+  "c05": false,
+  "c06": false,
+  "c07": true,
+  "c08": false,
+  "c09": false,
+  "c10": true,
+  "c11": true
+ },
+ "conferencia_recorte": {
+  "c02-pessoa.png": {
+   "pessoa": 0.59,
+   "duvida": 0.018,
+   "razao": 0.031
+  },
+  "c06-pessoa.png": {
+   "pessoa": 0.0,
+   "duvida": 0.013,
+   "razao": 328.909
+  },
+  "c07-pessoa.png": {
+   "pessoa": 0.607,
+   "duvida": 0.094,
+   "razao": 0.154
+  },
+  "c08-pessoa.png": {
+   "pessoa": 0.118,
+   "duvida": 0.047,
+   "razao": 0.396
+  },
+  "c10-pessoa.png": {
+   "pessoa": 0.489,
+   "duvida": 0.032,
+   "razao": 0.065
+  },
+  "c11-pessoa.png": {
+   "pessoa": 0.59,
+   "duvida": 0.018,
+   "razao": 0.031
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "episodio": "2026-12-16-dia-da-reconciliacao",
+ "formato": "deitado",
+ "arquivo": "dia-da-reconciliacao-deitado-youtube.mp4",
+ "duracao_imagem": 144.87,
+ "duracao_som": 144.9,
+ "foto_x_nome": "ok",
+ "recorte_pessoa": {
+  "c16-pessoa.png": {
+   "pessoa": 0.741,
+   "duvida": 0.017,
+   "razao": 0.023
+  }
+ }
+}

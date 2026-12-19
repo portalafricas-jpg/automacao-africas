@@ -1,0 +1,84 @@
+{
+ "episodio": "João Cândido (piloto deitado, YouTube)",
+ "duracao_imagem": 108.5,
+ "duracao_som": 108.6,
+ "falas": [
+  "b1_0",
+  "b1_1",
+  "b1_2",
+  "b2_0",
+  "b2_1",
+  "b2_2",
+  "b3_0",
+  "b3_1",
+  "b3_2",
+  "b3_3",
+  "b4_0",
+  "b4_1",
+  "b4_2",
+  "b4_3",
+  "b5_0",
+  "b5_1",
+  "b5_2",
+  "b5_3",
+  "b5_4",
+  "b6_0",
+  "b6_1",
+  "b7_0",
+  "b7_1",
+  "b8_0"
+ ],
+ "foto_x_nome": "ok",
+ "recorte_pessoa": {
+  "c02": true,
+  "c09": false,
+  "c10": false,
+  "c12": false,
+  "c15": true,
+  "c16": true,
+  "c17": true,
+  "c19": true
+ },
+ "conferencia_recorte": {
+  "c02-pessoa.png": {
+   "pessoa": 0.609,
+   "duvida": 0.019,
+   "razao": 0.031
+  },
+  "c09-pessoa.png": {
+   "pessoa": 0.0,
+   "duvida": 0.0,
+   "razao": null
+  },
+  "c10-pessoa.png": {
+   "pessoa": 0.612,
+   "duvida": 0.176,
+   "razao": 0.288
+  },
+  "c12-pessoa.png": {
+   "pessoa": 0.059,
+   "duvida": 0.082,
+   "razao": 1.392
+  },
+  "c15-pessoa.png": {
+   "pessoa": 0.461,
+   "duvida": 0.055,
+   "razao": 0.119
+  },
+  "c16-pessoa.png": {
+   "pessoa": 0.459,
+   "duvida": 0.034,
+   "razao": 0.074
+  },
+  "c17-pessoa.png": {
+   "pessoa": 0.49,
+   "duvida": 0.047,
+   "razao": 0.097
+  },
+  "c19-pessoa.png": {
+   "pessoa": 0.609,
+   "duvida": 0.019,
+   "razao": 0.031
+  }
+ }
+}
