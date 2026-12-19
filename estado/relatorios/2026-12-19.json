@@ -900,5 +900,38 @@
   "nota": 7,
   "destino": "venceu na fila",
   "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - samba",
+  "titulo": "Prefeitura do Rio sanciona Lei de Apoio às Escolas de Samba",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQzN6V0U3aHFvVjZudGtJcHNiQlVIUmk2RlJQcEp3TlZaeThTMGp1bVVxWXFNekV3MmNlc2ptaWp3Rng2Z3FvaVIzckFLcFBvUDhEMlhnWlZfV3h1TmY5c0FVZ1Q0MUhhbGNLYUVKWkMzcHJHV0NrWk4xT1I5WTBGanRJVGx3TU1CQ1hLdnBpb2w5ajRtNGtNNHpwM1Z2elh2N05Ta3Jn?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - TrapLaudo",
+  "titulo": "MCs de “Rauls”: quem é quem na Tropa dos 7 e o que tem na trilha da série da Netflix",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQmRLWDVFY2NBTm1La1hRVDFFdndqQk1HNlJHeW9tSGh5b3htb09iTUF3TkdjQmI0LWdnNjhXdk9CMFYtMmRsTndhN1k2NmhfMzlUMnR2N0RuS0sxLTMxTUJYNURhcmR0QlBv?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Matéria de guia sobre elenco e trilha de série; não traz fato novo da temática racial, apenas apresentação de elenco e trilha sem tratamento de notícia."
+ },
+ {
+  "hora": "02:03",
+  "fonte": "Busca - BK'",
+  "titulo": "Munktorps BK - Suécia - Jogos, Classificações, Elenco e Estatísticas",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNG8yWHZnNGszZ2Q2UkZ5VHBnV1gxbV94WWtYUl95WmtVYUNXZFkxanMxOE94Q3kyYW9SOHVYM0NlYmhaOUhIQmdsVTZaY3dSRjlNd2VfS1RWRElUS3dz?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Página de estatísticas e elenco de clube sueco de futebol; sem relação com a temática racial e não é notícia."
  }
 ]
