@@ -584,11 +584,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Apreensão da Receita Federal no Rio de Janeiro é notícia nacional sem ligação com Araraquara e região: nota 0 (fora da régua)."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Vítima é baleada na cabeça antes de ter o celular roubado em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em Maceió (Alagoas), fora da região de Araraquara e sem efeito direto na cidade. Não entra."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Pra cima, Lovat!",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Título sem conteúdo informativo (chamada de trem/post sem fato). Sem informação útil para o leitor; não entra."
   }
  ],
  "resumo": {
   "repetida": 24,
-  "nota baixa": 37,
+  "nota baixa": 39,
   "publicada": 3,
   "na fila": 6,
   "recusada pelo redator": 3
