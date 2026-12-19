@@ -560,11 +560,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Estatística do IBGE sobre a região de Ribeirão Preto, fora da região de governo de Araraquara e sem efeito direto no morador. Fica fora da linha editorial."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "VÍDEO: PROJETO GURI SERÁ ATRAÇÃO DO NATAL ILUMINADO NESTE SÁBADO (19/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:20",
+   "titulo": "Comunicamos o Falecimento da SRA. MIRTES DE LURDES ROCCO OLIVEIRA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (regra de falecimentos): nota 0."
+  },
+  {
+   "hora": "11:20",
+   "titulo": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio de Janeiro",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Apreensão da Receita Federal no Rio de Janeiro é notícia nacional sem ligação com Araraquara e região: nota 0 (fora da régua)."
   }
  ],
  "resumo": {
-  "repetida": 23,
-  "nota baixa": 35,
+  "repetida": 24,
+  "nota baixa": 37,
   "publicada": 3,
   "na fila": 6,
   "recusada pelo redator": 3
