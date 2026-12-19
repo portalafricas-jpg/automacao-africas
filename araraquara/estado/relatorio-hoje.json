@@ -2544,10 +2544,18 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM prende dois suspeitos de tráfico no Parque São Paulo"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "BERTPREV - SP abre concurso público com salários de até R$ 5.818,36",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de outro estado (SP, BERTPREV, órgão previdenciário estadual) sem ligação direta com Araraquara e região; a régua manda nota baixa para notícia sem efeito direto na cidade. Fora de Araraqu"
   }
  ],
  "resumo": {
-  "nota baixa": 133,
+  "nota baixa": 134,
   "na fila": 57,
   "repetida": 78,
   "não abriu": 6,
