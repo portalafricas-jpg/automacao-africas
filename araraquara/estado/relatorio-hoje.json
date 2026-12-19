@@ -216,10 +216,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Mesma previsão de Américo Brasiliense da notícia 1 (duplicata do robô). Previsão genérica, sem alerta de estragos."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Vexame mundial do Palmeiras na lista dos fiascos do ano de 2026",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras fora da régua: opinião/ranking de fiascos, sem informação de próximo jogo, resultado ou contratação. Notícia nacional sem efeito direto em Araraquara."
   }
  ],
  "resumo": {
   "repetida": 10,
-  "nota baixa": 17
+  "nota baixa": 18
  }
 }
