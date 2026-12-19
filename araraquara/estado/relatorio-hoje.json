@@ -680,11 +680,51 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Esporte de clube fora dos critérios: notícia de mercado/negociação do Grêmio, sem próximo jogo, resultado, contratação concluída ou notícia urgente, e sem ligação com Araraquara e região. Não entra"
+  },
+  {
+   "hora": "12:49",
+   "titulo": "33 anos do heptacampeonato!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de memória/aniversário do clube (33 anos do heptacampeonato): aniversário e memória são nota 0 na régua de clubes."
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Recorde de gols, liderança conquistada na penúltima rodada e Santos campeão no Teixeirão. 22 anos do OCTA!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de aniversário/memória (22 anos do OCTA) de clube paulista; não é fato confirmado novo, é homenagem."
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Ferroviária anuncia lateral com sete títulos no futebol europeu",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de lateral com sete títulos anunciada pela Ferroviária; é contratação confirmada, mas o título traz nota 6 (esporte da Ferroviária tem prioridade alta pela régua de jogo). Fim de semana"
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Acompanhe ao vivo: Palmeiras x Ferroviária pela final do Paulistão feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Transmissão ao vivo de Palmeiras x Ferroviária pela final do Paulistão feminino, jogo da Ferroviária. Porém já há matérias do portal sobre o empate de ida (Palmeiras e Ferroviária empatam na primeira "
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Studio Veranópolis",
+   "fonte": "Busca Nova Europa",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Título sem informação útil (apenas nome de estabelecimento, sem data, local ou evento); release vazio."
   }
  ],
  "resumo": {
-  "repetida": 27,
-  "nota baixa": 44,
+  "repetida": 28,
+  "nota baixa": 48,
   "publicada": 3,
   "na fila": 8,
   "recusada pelo redator": 3
