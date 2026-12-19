@@ -1600,11 +1600,43 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem é preso por matar vizinho no Jardim Maria Luiza"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Grêmio supera Cruzeiro e acerta com atacante do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Grêmio não é um dos quatro grandes de São Paulo; fora da régua. Além disso, 'acerta com atacante' é rumor/contratação de clube fora da lista."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Edson Fachin cria órgão no STF para suspender o pagamento de precatórios",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Decisão do STF (Supremo) em nível nacional, sem efeito direto em Araraquara. Notícia nacional sem efeito local; fora da régua."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Grêmio fecha acordo com Palmeiras e contrata atacante Bruno Rodrigues",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Grêmio não é um dos quatro grandes de São Paulo; mesma notícia da de id 1 (repetida)."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Palmeiras acerta compra de Lucas Barbosa e cede Erick Belé ao Bragantino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Palmeiras: transferência e empréstimo (Lucas Barbosa, Erick Belé) é contratação confirmada em tese, mas a fonte é 'O Chefão da Notícia', fora do perfil oficial/busca confirmada; trata-se de"
   }
  ],
  "resumo": {
   "repetida": 53,
-  "nota baixa": 93,
+  "nota baixa": 97,
   "publicada": 9,
   "na fila": 28,
   "recusada pelo redator": 8,
