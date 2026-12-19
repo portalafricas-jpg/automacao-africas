@@ -288,11 +288,52 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Feminicídio em Leme (outra cidade fora da lista da região, sem ligação direta com Araraquara). Crime em cidade vizinha fora da lista só entra se for tragédia; é tragédia, mas o texto é emocional, s"
+  },
+  {
+   "hora": "08:05",
+   "titulo": "Educação de Jovens e Adultos forma novas turmas em Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Formação de turmas de EJA sem indicação clara de cidade nem de efeito direto para o morador; resumo genérico, pouca informação útil. Nota baixa."
+  },
+  {
+   "hora": "08:05",
+   "titulo": "Veja quais jogadores do Palmeiras terminaram a temporada em baixa",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras fora da régua: análise de temporada e futuro de jogadores é bastidor/dia a dia do clube, sem informação de jogo, contratação ou notícia urgente."
+  },
+  {
+   "hora": "08:05",
+   "titulo": "Homem é baleado na Vila Marcelino: ex-da atual da vítima é suspeito do crime",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em São Carlos, cidade vizinha fora da lista. Tentativa de homicídio é tragédia e entraria na régua (nota 7, policial), mas o fato é de São Carlos, sem vínculo com Araraquara. Fora de linha pe"
+  },
+  {
+   "hora": "08:05",
+   "titulo": "Ferroviária x Palmeiras – Onde assistir, horário e escalações",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Final do Paulistão feminino da Ferroviária contra o Palmeiras, decisão do título estadual: jogo da Ferroviária, nota máxima. Breaking por ser resultado/jogo da Ferroviária em andamento."
+  },
+  {
+   "hora": "08:05",
+   "titulo": "Ferroviária x Palmeiras – Onde assistir, horário e escalações",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
   }
  ],
  "resumo": {
-  "repetida": 12,
-  "nota baixa": 23,
-  "publicada": 1
+  "repetida": 13,
+  "nota baixa": 26,
+  "publicada": 1,
+  "na fila": 1
  }
 }
