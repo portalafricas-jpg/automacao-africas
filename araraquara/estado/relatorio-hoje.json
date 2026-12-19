@@ -2632,12 +2632,36 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Acidente com feridos em Boa Esperança do Sul (região), categoria regiao. Acidente com 3 feridos em avenida de cidade da região seria nota 7 pela régua, mas o texto é vídeo de trânsito sem serviço, "
+  },
+  {
+   "hora": "23:47",
+   "titulo": "Prefeitura promove plantão de vacinação contra covid neste sábado (19)",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Vídeo: Acidente grave com 4 carros deixa 3 feridos em Boa Esperança do Sul",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Acidente grave com 3 feridos em Boa Esperança do Sul (região). Acidente em cidade da região vale nota 7 pela régua, mas o item é um vídeo sem detalhe de via e sem fato útil além do próprio vídeo; m"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Corinthians cede percentual de André e impõe condições ao Napol",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação de transferência do Corinthians com o Napoli (André). Notícia de transferência de jogador sem relação com a cidade, fora da régua para esporte dos quatro grandes (não é próximo jogo, res"
   }
  ],
  "resumo": {
-  "nota baixa": 139,
+  "nota baixa": 141,
   "na fila": 60,
-  "repetida": 80,
+  "repetida": 81,
   "não abriu": 6,
   "publicada": 29,
   "sem foto": 2,
