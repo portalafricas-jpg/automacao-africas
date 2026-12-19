@@ -104,10 +104,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Doação de drogas/material pela Polícia Civil de Avaré (cidade fora da região de governo de Araraquara), sem efeito direto para o morador; release sem utilidade."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Tambaú (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Previsão do tempo de Matão (cidade da região). Previsão genérica de sol com pancadas e temporal à noite; útil mas sem alerta oficial, fica em nota baixa para o portal. Nota 4 por ser previsão de ro"
   }
  ],
  "resumo": {
-  "repetida": 4,
-  "nota baixa": 9
+  "repetida": 7,
+  "nota baixa": 10
  }
 }
