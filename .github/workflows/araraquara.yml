@@ -29,7 +29,12 @@ jobs:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python araraquara/robo_an.py
-      - name: Agenda do Sesc (segunda, sexta e shows 2 a 3 dias antes, pelo guia mensal)
+      - name: Agendas culturais (segunda Agenda cultural, sexta Sextou, sábado e domingo cultural; toda a cultura)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python araraquara/agenda_cultural.py
+      - name: Agenda do Sesc (shows 2 a 3 dias antes, pelo guia mensal)
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -38,7 +43,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python araraquara/agenda_sesc.py
-      - name: Cinema em Araraquara (programação do site do Moviecom; quinta e filme novo)
+      - name: Cinema em Araraquara (Moviecom e Sesc; quinta, sábado e filme novo)
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

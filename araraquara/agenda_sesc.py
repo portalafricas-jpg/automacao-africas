@@ -2,8 +2,7 @@
 
 O guia (PDF) chega por e-mail; a triagem guarda o texto e as fotos em araraquara/guias/<guia>/ (triagem_an.py).
 Este robô roda junto do robô do Araraquara News (a cada 15 minutos) e só age nestes momentos:
-  - segunda, a partir das 7h: "Agenda cultural" da semana (segunda a domingo);
-  - sexta, a partir das 7h: o fim de semana (sexta a domingo);
+  (as agendas da semana, Sextou, Sábado cultural e Domingo cultural ficam em agenda_cultural.py desde 19/12/2026)
   - todo dia, a partir das 8h: matéria própria dos shows e espetáculos que acontecem daqui a 2 ou 3 dias (no máximo 2 por dia).
 Cinema das terças do Sesc: com o link do trailer. Sempre @sescararaquara e o @ dos artistas, quando o guia trouxer.
 As matérias vão para araraquara/estado/fila-pronta-sesc.json; o robo_an.py publica.
@@ -112,10 +111,7 @@ def main():
     semana = agora.strftime("%G-W%V")
     hoje = agora.date()
     tarefas = []
-    if agora.weekday() == 0 and agora.hour >= 7 and feitos.get("semana") != semana:
-        tarefas.append(("semana", hoje, hoje + timedelta(days=6)))
-    if agora.weekday() == 4 and agora.hour >= 7 and feitos.get("fds") != semana:
-        tarefas.append(("fds", hoje, hoje + timedelta(days=2)))
+    # 19/12/2026: a agenda da semana e a do fim de semana passaram para agenda_cultural.py (toda a cultura, não só o Sesc).
     if agora.hour >= 8 and feitos.get("shows") != hoje.isoformat():
         tarefas.append(("shows", hoje + timedelta(days=2), hoje + timedelta(days=3)))
     if not tarefas:

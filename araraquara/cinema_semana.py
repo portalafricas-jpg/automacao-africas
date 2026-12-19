@@ -11,6 +11,10 @@ de manhã. Regras:
     e o que já saiu pelo site é marcado como repetido.
   - Roda uma vez por dia (depois das 7h); o resto do dia sai sem gastar nada.
 As matérias vão para a mesma fila das pautas por e-mail (triagem_an), e o robô do Araraquara News publica.
+Sábado (19/12/2026, pedido do Washington): "Cinema em Araraquara: filmes do fim de semana", com os filmes do Moviecom
+e também os do Sesc (pelo guia mensal), quando houver. Fotos: os BANNERS oficiais (cartazes) de cada filme, do site do
+Moviecom, e não a capa do vídeo; viram o carrossel. Trava: a semana e o fim de semana só ficam marcados como feitos
+quando a matéria entra na fila (no máximo 6 tentativas no dia).
 Pendente: e-mail semanal (quinta) para Carolina Melo, gerente do Moviecom, quando o Washington passar o endereço."""
 import json
 import os
@@ -39,7 +43,11 @@ def main():
     hoje = t.agora()
     est = t.ler(ESTADO, {"dia": "", "semana": "", "vistos": [], "novidades": []})
     est.setdefault("novidades", [])
-    if est.get("dia") == f"{hoje:%Y-%m-%d}" or hoje.hour < 7:
+    dia = f"{hoje:%Y-%m-%d}"
+    tent = est.setdefault("tentativas", {})
+    fds = hoje.weekday() == 5 and est.get("fds") != dia and tent.get("fds-" + dia, 0) < 6
+    quinta_pendente = hoje.weekday() == 3 and est.get("semana") != f"{hoje:%G-%V}" and tent.get("semana-" + dia, 0) < 6
+    if hoje.hour < 7 or (est.get("dia") == dia and not fds and not quinta_pendente):
         return
     with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "robo-araraquara"}), timeout=60) as r:
         dados = json.load(r)
@@ -49,18 +57,32 @@ def main():
         return
     semana = f"{hoje:%G-%V}"
     novos = [f for f in filmes if f["id"] not in est["vistos"]]
-    quinta = hoje.weekday() == 3 and est.get("semana") != semana
+    quinta = quinta_pendente
+    ja_feito_hoje = est.get("dia") == dia
+    if quinta:
+        tent["semana-" + dia] = tent.get("semana-" + dia, 0) + 1
+    if fds:
+        tent["fds-" + dia] = tent.get("fds-" + dia, 0) + 1
     pedidos = []
+    if fds:
+        pedidos.append(("fds", None, "Escreva UMA matéria da série \"Cinema em Araraquara\" com o título começando por "
+                        "\"Cinema em Araraquara: filmes do fim de semana\" (sem data no título). Liste TODOS os filmes em cartaz no "
+                        "Moviecom do Shopping Jaraguá neste sábado e domingo (estreias primeiro), com classificação, gênero, uma frase "
+                        "sobre a história e os horários de sábado (diga que os de domingo podem mudar e que estão no link de ingressos). "
+                        "Se o guia do Sesc abaixo tiver sessão de cinema neste sábado ou domingo, inclua também, com local e horário. "
+                        "Categoria cultura, publicar_em vazio. Preencha trailer com o nome do principal filme. É a agenda fixa "
+                        "de todo sábado: NÃO é repetida das matérias de cinema da semana.\n\n"
+                        + "\n\n".join(programacao(f) for f in filmes) + cinema_do_sesc()))
     if quinta:
         pedidos.append(("semana", None, "Escreva UMA matéria da série \"Cinema em Araraquara\" com os filmes em cartaz nesta semana "
                         "no Moviecom do Shopping Jaraguá (estreias primeiro), com classificação e os horários de hoje. Categoria cultura, "
                         "publicar_em vazio. Preencha trailer com o nome do principal filme.\n\n" + "\n\n".join(programacao(f) for f in filmes)))
-    for f in novos[:3]:
+    for f in ([] if ja_feito_hoje else novos[:3]):
         pedidos.append(("filme", f, f"Escreva UMA matéria própria sobre o filme {f['nome']}, que entrou em cartaz no Moviecom do Shopping "
                         f"Jaraguá: a história (pela sinopse oficial), por que vale ver, classificação e os horários de hoje. Categoria cultura, "
                         f"publicar_em vazio. Não invente elenco nem informação que não esteja aqui.\n\n{programacao(f)}"))
     import html as _h
-    for nv in [n for n in (dados.get("novidades") or []) if n["link"] not in est["novidades"]][:2]:
+    for nv in ([] if ja_feito_hoje else [n for n in (dados.get("novidades") or []) if n["link"] not in est["novidades"]][:2]):
         titulo = _h.unescape(nv.get("titulo") or "")
         filme = next((f for f in filmes if f["nome"].split(":")[0].lower() in titulo.lower()), None)
         extra = ("\n\nEM CARTAZ NO MOVIECOM JARAGUÁ:\n" + programacao(filme)) if filme else ""
@@ -72,6 +94,7 @@ def main():
                         f"ou assunto sem ligação com o cinema daqui, responda relevante=false. Categoria cultura, publicar_em vazio.\n\n"
                         f"TÍTULO: {titulo}\nDATA: {nv['data']}\nTEXTO:\n{_h.unescape(nv.get('texto') or '')[:5000]}{extra}"))
     fila = t.ler(t.ARQ_FILA, [])
+    saiu = set()
     for tipo, f, contexto in pedidos:
         try:
             r = t.pedir_ao_claude("PROGRAMAÇÃO OFICIAL DO MOVIECOM (site do cinema, lida hoje). " + contexto, [API])
@@ -86,21 +109,42 @@ def main():
         alvo = f or filmes[0]
         trailer = {"id": alvo["trailer"], "titulo": f"Trailer de {alvo['nome']}", "thumb": f"https://i.ytimg.com/vi/{alvo['trailer']}/hqdefault.jpg"} if alvo.get("trailer") \
             else t.buscar_trailer(m.get("trailer") or alvo.get("_busca"))
-        fotos = [(alvo["cartaz"].replace("-204x300", "").replace("-205x300", ""), "")] if alvo.get("cartaz") else []
+        if tipo in ("semana", "fds"):      # banners oficiais de todos os filmes (estreias primeiro, como no texto)
+            fotos = [(banner(x["cartaz"]), f"Cartaz de {x['nome']}") for x in filmes if x.get("cartaz")][:7]
+        else:
+            fotos = [(banner(alvo["cartaz"]), "")] if alvo.get("cartaz") else []
         pronta = t.montar(m, fotos, "Divulgação/Moviecom", trailer, f"moviecom-{semana}-{alvo['id']}", m["link_fonte"])
         pronta["veiculo"], pronta["fonte_nome"] = "site", "Moviecom (programação do site)"
         if any(x["id"] == pronta["id"] for x in fila):
             continue
-        pasta = f"araraquara/materias/{hoje:%Y-%m-%d}-moviecom-{'semana' if tipo == 'semana' else alvo['id']}"
+        pasta = f"araraquara/materias/{hoje:%Y-%m-%d}-moviecom-{tipo if tipo in ('semana', 'fds') else alvo['id']}"
         t.gravar(os.path.join(t.PASTA, pasta, "materia.json"), pronta)
         fila.append(pronta)
+        saiu.add(tipo)
         print(f"  Cinema: matéria pronta na fila: {pronta['titulo']}")
     t.gravar(t.ARQ_FILA, fila[-300:])
-    est.update({"dia": f"{hoje:%Y-%m-%d}", "vistos": sorted(set(est["vistos"]) | {f["id"] for f in filmes}),
+    est.update({"dia": dia, "vistos": sorted(set(est["vistos"]) | {f["id"] for f in filmes}),
                 "novidades": (est["novidades"] + [n["link"] for n in (dados.get("novidades") or []) if n["link"] not in est["novidades"]][:2])[-60:]})
-    if quinta:
+    if "semana" in saiu:
         est["semana"] = semana
+    if "fds" in saiu:
+        est["fds"] = dia
+    est["tentativas"] = dict(list(tent.items())[-20:])
     t.gravar(ESTADO, est)
+
+
+def banner(url):
+    return url.replace("-204x300", "").replace("-205x300", "")
+
+
+def cinema_do_sesc():
+    """Páginas do guia do Sesc que falam de cinema ou filme (para o fim de semana)."""
+    at = t.ler(os.path.join(t.PASTA_GUIAS, "atual.json"), None)
+    if not at:
+        return ""
+    guia = t.ler(os.path.join(t.PASTA_GUIAS, at["pasta"], "guia.json"), None) or {}
+    pags = [pg for pg in guia.get("paginas", []) if any(w in pg["texto"].lower() for w in ("cinema", "filme", "sessão"))]
+    return ("\n\nGUIA DO SESC ARARAQUARA (páginas com cinema):\n" + "\n\n".join(pg["texto"] for pg in pags))[:12000] if pags else ""
 
 
 if __name__ == "__main__":
