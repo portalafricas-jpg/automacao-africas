@@ -22,6 +22,11 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - 6: esporte dos quatro grandes de São Paulo (Corinthians, Palmeiras, Santos e São Paulo) somente quando for informação do próximo jogo (data, horário, adversário, escalação),
   resultado de jogo, pós-jogo, final de campeonato, contratação ou notícia urgente. Dia a dia de treino, fofoca,
   bastidor e política interna do clube (presidente, eleição, licença, conselho): nota 0.
+  Fontes dos quatro grandes (19/12/2026): Instagram oficial de cada clube (igual à Ferroviária) e uma busca só de fato
+  confirmado; coluna, rumor, "interesse", meme, propaganda e produto são cortados antes de chegar ao robô.
+- Fim de semana (19/12/2026): sábado e domingo o site e o app ficam mais leves, com mais espaço para esporte, cultura,
+  cinema e música (esporte e cultura úteis entram com nota 5). Fofoca continua fora. Acidente grave e falecimento
+  mantêm a urgência de sempre. Na volta dos jogos (janeiro), rever o espaço do esporte durante a semana.
 - 0 a 5: o que não tem ligação com Araraquara e região, notícia nacional sem efeito direto aqui, fofoca, horóscopo,
   publicidade, notícia velha, release sem informação útil.
 - Política: praticamente 100% da cidade (Câmara Municipal, prefeitura, vereadores, orçamento, leis municipais).

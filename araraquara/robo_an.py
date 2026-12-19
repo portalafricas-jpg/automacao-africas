@@ -225,7 +225,21 @@ Araraquara: entram sempre, nota mínima 7. Notícias marcadas [REGIÃO-OFICIAL] 
 câmaras das outras cidades: filtre pela seção "Prefeituras e câmaras da região". Notícias marcadas [SÓ FATOS] (ex.: GCM Araraquara)
 só entram se forem CASO FACTUAL: ocorrência, prisão, flagrante, apreensão, resgate, atendimento de emergência, operação.
 Campanha, conscientização, palestra, data comemorativa, homenagem, dica, orientação, divulgação institucional ou balanço
-genérico = nota 0. Use a ferramenta avaliar_noticias."""
+genérico = nota 0. Notícias marcadas [CLUBE] são dos quatro grandes de São Paulo (perfil oficial do clube ou busca):
+só entra FATO CONFIRMADO: resultado, placar, próximo jogo (data, horário, adversário, escalação, onde assistir), contratação ou
+renovação anunciada, saída confirmada, título, lesão grave de titular. Meme, propaganda, produto, camisa, aniversário, homenagem,
+campanha, sorteio, bastidor, rumor, "interesse", opinião e política interna do clube = nota 0. Use a ferramenta avaliar_noticias."""
+
+# Fim de semana (Washington, 19/12/2026): sábado e domingo o site e o app ficam mais leves, com mais espaço para
+# esporte, cultura, cinema e música, para manter o volume diário. Urgência (acidente grave, falecimento) não muda.
+NOTA_MINIMA_FIM_DE_SEMANA = 5
+CATEGORIAS_FIM_DE_SEMANA = {"esporte", "cultura"}
+AVISO_FIM_DE_SEMANA = (" (FIM DE SEMANA: dê espaço maior a esporte, cultura, cinema e música; esporte e cultura úteis entram com nota 5 ou mais."
+                       " Fofoca, bastidor e rumor continuam nota 0. Acidente grave e falecimento seguem com a urgência de sempre.)")
+
+
+def fim_de_semana():
+    return datetime.now(FUSO_SP).weekday() >= 5
 
 INSTRUCAO_REDATOR = """
 
@@ -245,9 +259,10 @@ A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres)
 
 
 def editor_chefe(linha, noticias, recentes):
-    lista = "\n".join(f"{n['id']}. {'[SEMPRE] ' if n.get('sempre') else ''}{'[REGIÃO-OFICIAL] ' if n.get('regional') else ''}{'[SÓ FATOS] ' if n.get('so_fatos') else ''}{n['titulo']} | {n.get('descricao', '')[:250]}" for n in noticias)
+    lista = "\n".join(f"{n['id']}. {'[SEMPRE] ' if n.get('sempre') else ''}{'[REGIÃO-OFICIAL] ' if n.get('regional') else ''}{'[SÓ FATOS] ' if n.get('so_fatos') else ''}{'[CLUBE] ' if n.get('clube') else ''}{n['titulo']} | {n.get('descricao', '')[:250]}" for n in noticias)
     portal = "\n".join(f"- {r.get('titulo_original') or r.get('titulo')}" for r in recentes[-120:]) or "nenhuma"
-    pedido = (f"DATA DE HOJE: {datetime.now(FUSO_SP):%d/%m/%Y %H:%M}\n\nNOTÍCIAS NOVAS:\n{lista}\n\n"
+    aviso = AVISO_FIM_DE_SEMANA if fim_de_semana() else ""
+    pedido = (f"DATA DE HOJE: {datetime.now(FUSO_SP):%d/%m/%Y %H:%M}{aviso}\n\nNOTÍCIAS NOVAS:\n{lista}\n\n"
               f"MATÉRIAS DO PORTAL NOS ÚLTIMOS 3 DIAS:\n{portal}")
     r = robo.enviar_claude(INSTRUCAO_EDITOR, pedido, FERRAMENTA_EDITOR, fixo=linha)
     return {a.get("id"): a for a in r.get("avaliacoes", []) if isinstance(a, dict)}
@@ -797,7 +812,7 @@ def main():
                 revistos.add(item["link"])
             candidatas.append(dict(item, titulo_original=item["titulo"], fonte_nome=nome,
                                    categoria_fonte=fonte.get("categoria", ""), sempre=bool(fonte.get("sempre")), regional=bool(fonte.get("regional")),
-                                   so_fatos=bool(fonte.get("so_fatos"))))
+                                   so_fatos=bool(fonte.get("so_fatos")), clube=bool(fonte.get("clube"))))
     candidatas.sort(key=lambda i: (not i["sempre"], i["data"]))
     candidatas = candidatas[:MAX_TRIAGEM]
     log(f"Araraquara News: {len(candidatas)} notícias novas para avaliar.")
@@ -822,7 +837,8 @@ def main():
             if a.get("repetida") and not c["sempre"]:
                 registrar(c, "repetida", a.get("motivo", ""))
                 continue
-            if nota < NOTA_MINIMA:
+            minima = NOTA_MINIMA_FIM_DE_SEMANA if fim_de_semana() and a.get("categoria") in CATEGORIAS_FIM_DE_SEMANA else NOTA_MINIMA
+            if nota < minima:
                 registrar(dict(c, categoria=a.get("categoria", "")), "nota baixa", f"{nota}: {a.get('motivo', '')}")
                 continue
             categoria = a.get("categoria") if a.get("categoria") in CATEGORIAS else c["categoria_fonte"]

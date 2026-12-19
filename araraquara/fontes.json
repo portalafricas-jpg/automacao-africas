@@ -30,6 +30,57 @@
   "credito": "Divulgação / ABA Araraquara"
  },
  {
+  "nome": "Instagram Corinthians",
+  "categoria": "esporte",
+  "tipo": "instagram",
+  "usuario": "corinthians",
+  "clube": true,
+  "credito": "Divulgação / Corinthians",
+  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+ },
+ {
+  "nome": "Instagram Palmeiras",
+  "categoria": "esporte",
+  "tipo": "instagram",
+  "usuario": "palmeiras",
+  "clube": true,
+  "credito": "Divulgação / Palmeiras",
+  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+ },
+ {
+  "nome": "Instagram Santos",
+  "categoria": "esporte",
+  "tipo": "instagram",
+  "usuario": "santosfc",
+  "clube": true,
+  "credito": "Divulgação / Santos FC",
+  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+ },
+ {
+  "nome": "Instagram São Paulo",
+  "categoria": "esporte",
+  "tipo": "instagram",
+  "usuario": "saopaulofc",
+  "clube": true,
+  "credito": "Divulgação / São Paulo FC",
+  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+ },
+ {
+  "nome": "Busca quatro grandes de São Paulo",
+  "categoria": "esporte",
+  "tipo": "busca",
+  "busca": "(Corinthians OR Palmeiras OR \"Santos FC\" OR \"São Paulo FC\") (anuncia OR contrata OR renova OR acerta OR vence OR empata OR escalação)",
+  "grupo": 1,
+  "clube": true,
+  "exigir": "anuncia|contrat|renov|acert|refor[cç]o|venc|empat|derrota|escala[cç][aã]o|pr[oó]ximo jogo|onde assistir|campe[aã]o|t[ií]tulo",
+  "excluir": "rumor|especula|sonda|interesse|pode deixar|na mira|negocia[cç]|bastidor|opini[aã]o|coluna|fiasco|vexame",
+  "incluida": "19/12/2026 (Washington): só fato confirmado (resultado, contratação, renovação, próximo jogo), sem fofoca"
+ },
+ {
   "nome": "Instagram Moviecom Cinemas",
   "categoria": "cultura",
   "tipo": "instagram",
@@ -108,7 +159,9 @@
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://esporte.ig.com.br/rss/",
-  "exigir": "corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor"
+  "exigir": "corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor",
+  "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
+  "clube": true
  },
  {
   "nome": "Busca Prefeitura de Araraquara",
@@ -440,8 +493,35 @@
   "padrao_link": "/noticia/",
   "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
  },
-  {"nome": "Fala Matão - Polícia", "categoria": "policial", "tipo": "rss", "url": "https://falamatao.com.br/category/policia/feed/", "credito": "Fala Matão", "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"},
-  {"nome": "Comando VP", "categoria": "policial", "tipo": "rss", "url": "https://comandovp190.com.br/feed/", "credito": "Comando VP", "incluida": "17/12/2026 (Washington): o feed da seção Região parou em 2025; usa o feed geral. Fotos liberadas com crédito"},
-  {"nome": "Jornal Imparcial - Polícia", "categoria": "policial", "tipo": "rss", "url": "https://jornalimparcial.com.br/category/policia/feed/", "credito": "Jornal Imparcial", "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"},
-  {"nome": "Portal Morada - Polícia", "categoria": "policial", "tipo": "rss", "url": "https://portalmorada.com.br/noticias/policia/feed/", "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida"}
+ {
+  "nome": "Fala Matão - Polícia",
+  "categoria": "policial",
+  "tipo": "rss",
+  "url": "https://falamatao.com.br/category/policia/feed/",
+  "credito": "Fala Matão",
+  "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
+ },
+ {
+  "nome": "Comando VP",
+  "categoria": "policial",
+  "tipo": "rss",
+  "url": "https://comandovp190.com.br/feed/",
+  "credito": "Comando VP",
+  "incluida": "17/12/2026 (Washington): o feed da seção Região parou em 2025; usa o feed geral. Fotos liberadas com crédito"
+ },
+ {
+  "nome": "Jornal Imparcial - Polícia",
+  "categoria": "policial",
+  "tipo": "rss",
+  "url": "https://jornalimparcial.com.br/category/policia/feed/",
+  "credito": "Jornal Imparcial",
+  "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
+ },
+ {
+  "nome": "Portal Morada - Polícia",
+  "categoria": "policial",
+  "tipo": "rss",
+  "url": "https://portalmorada.com.br/noticias/policia/feed/",
+  "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida"
+ }
 ]
