@@ -80,10 +80,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Nova Europa (cidade da região), sem estrago, alerta ou informação de alto valor; só chuva rápida e sol com nuvens. Fica abaixo do corte de utilidade."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, c",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Previsão do tempo genérica para Rincão (G1), sem efeito de alerta ou estragos; fica abaixo da régua de serviço útil."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "BRASIL: Polícia Civil de Avaré doa mais de 500 kg de…",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Doação de drogas/material pela Polícia Civil de Avaré (cidade fora da região de governo de Araraquara), sem efeito direto para o morador; release sem utilidade."
   }
  ],
  "resumo": {
-  "repetida": 3,
-  "nota baixa": 7
+  "repetida": 4,
+  "nota baixa": 9
  }
 }
