@@ -152,10 +152,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Taquaritinga do Norte (PE), cidade de outro estado, sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica de Boa Esperança do Sul, sem alerta de estrago nem informação de serviço; não atende à régua de cidade da região (apenas serviço útil ou tragédia). Previsão de temporal à"
   }
  ],
  "resumo": {
   "repetida": 7,
-  "nota baixa": 12
+  "nota baixa": 13
  }
 }
