@@ -1664,15 +1664,87 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Título sem cidade identificada, sem local, sem fato claro sobre Araraquara ou região; não há como verificar ligação com a região. Notícia genérica de 'interior de SP'. Sem informação útil para o le"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras contrata Lucas Barbosa, artilheiro do Bragantino, por R$ 45 mi",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Contratação anunciada do Palmeiras (fato confirmado). Esporte dos quatro grandes com contratação: nota 6; fim de semana, nota mínima 5 para esporte útil."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Grêmio contrata atacante Bruno Rodrigues, do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Contratação confirmada do Grêmio. Grêmio não está entre os quatro grandes de SP, mas é esporte nacional sem ligação direta com Araraquara; sem efeito local, nota baixa."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Homem é encontrado amarrado e morre após briga em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Homicídio em Araraquara (briga com morte): crime vai para policial, com a cidade no título. Fato grave na cidade."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Briga termina com homem morto e suspeito detido no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Briga com morte no interior de SP, sem cidade no título; notícia sem cidade identificada e possível mesma ocorrência de Araraquara (item 3). Sem fato novo de interesse local comprovado."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Cascavel anuncia a contratação do extremo Léo Porfírio, ex-Palmeiras e Atlético-MG, para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: [CLUBE] Cascavel é clube do Paraná, não dos quatro grandes de SP; contratação de clube fora da régua. Nota baixa."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Palmeiras contrata Lucas Barbosa, artilheiro do Bragantino, por R$ 45 mi",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre contratação do Palmeiras (um dos quatro grandes), sem relação com Araraquara ou região. Pela régua editorial, notícia de transferência de clube grande de São Paulo só entra qu"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Grêmio contrata atacante Bruno Rodrigues, do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de futebol nacional (Grêmio contrata Bruno Rodrigues, ex-Palmeiras) sem ligação direta com Araraquara e região. Pela régua editorial, notícia de transferência de clube de fora do quarteto paul"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Cascavel anuncia a contratação do extremo Léo Porfírio, ex-Palmeiras e Atlético-MG, para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de contratação do Cascavel (clube de Cascavel, PR, fora da região de Araraquara). Não tem ligação com Araraquara e região e não é tragédia, crime ou problema de estrada. Pela régua editorial, "
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Homem é encontrado amarrado e morre após briga em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 55,
+  "repetida": 56,
   "nota baixa": 99,
   "publicada": 9,
-  "na fila": 28,
-  "recusada pelo redator": 8,
-  "não abriu": 5,
+  "na fila": 32,
+  "recusada pelo redator": 11,
+  "não abriu": 6,
   "sem foto": 3,
   "recusada": 1
  }
