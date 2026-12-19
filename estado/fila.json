@@ -110,28 +110,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyR3ByOGJhU3R3TUZlVVFfZzNveWNUMTZGNEItWFZtNGtaeFZlWnk0TEZ2WUlBWk02T1Fn?oc=5",
-  "titulo_original": "Beija-Flor recebe Giovanna Lancellotti, Regina Casé e Duda Almeida no último ensaio de quadra do ano",
-  "descricao": "Beija-Flor recebe Giovanna Lancellotti, Regina Casé e Duda Almeida no último ensaio de quadra do ano    Howl.link",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Flor",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Carnaval e escola de samba com ensaio de quadra; notícia sobre ensaio da Beija-Flor com personalidades. Ligada ao carnaval, nota 7 a 8, sem fato de grande impacto.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": true,
-  "artista": "Regina Casé",
-  "pilar": "base",
-  "data_original": "2026-12-18T21:54:27+00:00",
-  "criado_em": "2026-12-18T23:47:36.055248+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODJ6OEYtMWcxSFNOb3c4ZG5OMmZWNGxZSEwtcjZ0UGg5OXRFVmRvS2xEQ1FCTk5fMWsxV2NFOVJfWmt2djNGNnUwdU1lZ01pVGVJQlItMkRpeEJjaWMxYXoya3M5elVZU2ZsYXZSNGxWRVhTNFBkRWRpZXpkd0xaMU1XcWQ5eXJ4TWN6bUVfZ0VWWlFsMHk3UE5qeUQyWHFVeTMtRVZDUlQ?oc=5",
   "titulo_original": "PGE do Rio autoriza curso com bolsa para negros que querem ser procuradores",
   "descricao": "PGE do Rio autoriza curso com bolsa para negros que querem ser procuradores    Agenda do Poder",
@@ -371,6 +349,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-19T00:37:13+00:00",
   "criado_em": "2026-12-19T01:17:35.017236+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXhwR3kwN21Sb2w2YmJmeWFBV3M5WGNxb1U4MElZRUdURHhjWVRpMTBIN0kycXJJRWlkUU4zbDJ6dTJlQ2JQMDZtVjRMUHZ1aTJOWEhXZTN1S1pjTkFua2hDc2NQdGFnZTFtS2NJX2tFcVZFOWp4UktfNFlUbnBvVTJCeUxGekVPMHZpbEZlcVdvYXVmMmhHaVJUWXdiQlV0dmdPbWx4TQ?oc=5",
+  "titulo_original": "Pabllo Vittar planeja expandir o projeto Batidão Tropical até cinco volumes",
+  "descricao": "Pabllo Vittar planeja expandir o projeto Batidão Tropical até cinco volumes    Vanity Brasil",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Pabllo Vittar",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Projeto musical de artista negra (Pabllo Vittar) em expansão; é linha Gente e Música, nota mínima 7. Não há fato novo de repetição no portal.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": true,
+  "artista": "Pabllo Vittar",
+  "pilar": "agenda",
+  "data_original": "2026-12-19T01:24:17+00:00",
+  "criado_em": "2026-12-19T02:02:33.539584+00:00",
   "valido_ate": ""
  }
 ]
