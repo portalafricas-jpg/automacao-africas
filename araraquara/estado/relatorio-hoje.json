@@ -432,11 +432,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Jogo da Ferroviária, resultado de final do Paulistão feminino já coberto (empate 1x1 com Palmeiras). Mesmo fato já publicado nas matérias de empate; não traz fato novo."
+  },
+  {
+   "hora": "09:32",
+   "titulo": "Homem é baleado na cabeça e na perna e tem celular roubado na Santa Lúcia, em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime ocorrido em Maceió (AL), fora da região de governo de Araraquara e sem ligação com a cidade. Notícia nacional sem efeito direto aqui: nota 0. Pela regra fixa, crime iria para policial, mas a "
   }
  ],
  "resumo": {
   "repetida": 16,
-  "nota baixa": 31,
+  "nota baixa": 32,
   "publicada": 1,
   "na fila": 4,
   "recusada pelo redator": 2
