@@ -1,5 +1,25 @@
 {
  "dia": "2026-12-19",
- "itens": [],
- "resumo": {}
+ "itens": [
+  {
+   "hora": "00:18",
+   "titulo": "GCM prende dois suspeitos de tráfico no Parque São Paulo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Tempestade com granizo avança sobre 17 estados e mantém 3.097 cidades em alerta amarelo até domingo (20)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Alerta de tempestade com granizo em 17 estados; notícia nacional sem efeito direto específico em Araraquara e região, sem menção à região. Fora da régua."
+  }
+ ],
+ "resumo": {
+  "repetida": 1,
+  "nota baixa": 1
+ }
 }
