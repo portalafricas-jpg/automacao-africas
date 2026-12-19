@@ -1416,16 +1416,56 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Palmeiras: saída de atacante para clube da Série A é fato de bastidor/negociação de fonte LANCE! sem confirmação oficial do clube. Não se enquadra como fato confirmado. Nota 0."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "19/12/2026 - Natal em Cândido Rodrigues terá musical, shows e feira de comerciantes.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de Natal em Cândido Rodrigues com musical, shows e feira: evento gratuito/útil da região, com data e local a confirmar no texto. Nota 7 pela regra de agenda de Natal; fim de semana, man"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "19/12/2026 - Cândido Rodrigues prepara novo Plano Municipal de Educação.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Plano Municipal de Educação em preparação: tema institucional, sem efeito imediato na vida do morador; fica abaixo do corte de utilidade."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "19/12/2026 - Alunos da Apae recebem visita e presentes de Natal.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Visita e presentes de Natal a alunos da Apae: nota institucional/homenagem protocolar, sem informação útil ao leitor."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "19/12/2026 - Prefeitura de Cândido Rodrigues terá recesso de fim de ano.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Recesso de fim de ano da Prefeitura de Cândido Rodrigues: informação de serviço com efeito limitado (atendimento suspenso no período); útil mas baixo impacto, abaixo do corte de 5."
+  },
+  {
+   "hora": "17:34",
+   "titulo": "19/12/2026 - Natal em Cândido Rodrigues terá musical, shows e feira de comerciantes.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (cândido rodrigues, tema nenhum)"
   }
  ],
  "resumo": {
   "repetida": 46,
-  "nota baixa": 83,
+  "nota baixa": 86,
   "publicada": 8,
-  "na fila": 25,
+  "na fila": 26,
   "recusada pelo redator": 8,
   "não abriu": 5,
-  "sem foto": 1,
+  "sem foto": 2,
   "recusada": 1
  }
 }
