@@ -140,13 +140,15 @@ def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i):
     cands, credito_padrao = [], "Divulgação"
     f = ev.get("fonte") or ""
     if f.startswith("m") and f[1:].isdigit() and int(f[1:]) < len(mats):
+        # Foto da nossa própria matéria do evento: já passou na conferência quando a matéria saiu (inclusive cartaz ou
+        # flyer oficial, que vai inteiro). Usa direto, só barrando jornal proibido (Washington, 19/12/2026: "se você
+        # subiu fotos durante a semana, por que não aceitou?").
         m = mats[int(f[1:])]
-        credito_padrao = m.get("credito_imagem") or "Divulgação"
         for j, u in enumerate(fotos_da_materia(m)):
             cam = baixar(u, tmp, f"ev{i}-{j}.jpg")
             if cam:
-                cands.append((os.path.basename(u.split("?")[0])[:60] or f"ev{i}-{j}.jpg", cam))
-    if guia and (f == "guia" or not cands):
+                return cam, ev["nome"], m.get("credito_imagem") or "Divulgação"
+    if guia:
         palavras = re.findall(r"\w{4,}", (ev.get("quem_aparece") or ev["nome"]).lower())[:3]
         pags = {pg["pagina"] for pg in guia["paginas"] if palavras and all(p in pg["texto"].lower() for p in palavras[:2])}
         for g in [g for g in guia["fotos"] if g["pagina"] in pags][:4]:
