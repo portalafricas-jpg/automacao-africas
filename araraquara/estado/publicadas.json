@@ -5094,5 +5094,20 @@
   "credito_imagem": "Divulgação",
   "veiculo": "Região em Destake |",
   "publicado_em": "2026-12-19T19:32:47.620579+00:00"
+ },
+ {
+  "titulo": "Previsão: domingo de tempestade com granizo em Araraquara",
+  "linha_fina": "Máxima de 30 graus e mínima de 21 graus, com 88% de chance de chuva. Veja como fica o tempo nas cidades da região.",
+  "corpo_html": "<p>A previsão para Araraquara nesta domingo, 20 de dezembro é de tempestade com granizo, com temperatura máxima de <strong>30 graus</strong> e mínima de <strong>21 graus</strong>. A chance de chuva é de 88%, com até 16 milímetros.</p><p>De manhã, os termômetros devem marcar 26 graus; à tarde, 24 graus; e à noite, 22 graus. A umidade do ar varia de 61% a 98%, e o vento pode chegar a 17 quilômetros por hora.</p><h2>Na região</h2><p><strong>Matão</strong>: mínima de 21 e máxima de 31 graus, 84% de chance de chuva; <strong>Américo Brasiliense</strong>: mínima de 20 e máxima de 30 graus, 90% de chance de chuva; <strong>São Carlos</strong>: mínima de 19 e máxima de 29 graus, 86% de chance de chuva; <strong>Ibaté</strong>: mínima de 19 e máxima de 29 graus, 86% de chance de chuva; <strong>Taquaritinga</strong>: mínima de 21 e máxima de 31 graus, 88% de chance de chuva; <strong>Ibitinga</strong>: mínima de 22 e máxima de 31 graus, 82% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2026-12-20",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-20/1.png",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão: domingo de tempestade com granizo em Araraquara",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2026-12-19T21:04:06.278261+00:00",
+  "publicado_em": "2026-12-19T21:04:06.278270+00:00"
  }
 ]

@@ -1464,11 +1464,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato já coberto: a final Ferroviária x Palmeiras do Paulistão Feminino já teve matérias no portal (empate na primeira partida). Onde assistir à segunda partida é informação útil, mas a pauta é r"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Nova Funerária divulga notas de falecimento e missa de sétimo dia",
+   "fonte": "Comando VP",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0. Também é de São Carlos, fora da lista de cidades da região."
   }
  ],
  "resumo": {
   "repetida": 47,
-  "nota baixa": 86,
+  "nota baixa": 87,
   "publicada": 8,
   "na fila": 26,
   "recusada pelo redator": 8,
