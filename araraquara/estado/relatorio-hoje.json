@@ -856,14 +856,70 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Jovem é encontrada morta dentro de apartamento com faca cravada no tórax",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Caso factual de crime (morte de jovem com faca cravada), mas o título não cita a cidade; não há como confirmar que é Araraquara/região. Tratamento de crime grave: entra, mas a nota é moderada "
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Ministério da Saúde entrega 3 mil doses de vacina contra mpox a São Paulo",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Entrega de vacina a São Paulo (capital), sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Prefeitura de Mendonça - SP abre processo seletivo para diversos cargos e cadastro reserva",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de prefeitura de cidade fora da lista (Mendonça-SP) e fonte de concursos; não é útil à região."
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Autoridades brasileiras detêm cidadão alemão com mais de 900 formigas no aeroporto",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Dia 19 de dezembro de 2026: veja datas comemorativas, fatos históricos, signo e onde é feriado",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de datas comemorativas e signo, conteúdo genérico/horóscopo sem utilidade local."
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Ferroviária reforça lateral esquerda com ex-CRB com passagem pela Europa",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: Contratação confirmada na Ferroviária (reforço de lateral esquerda); esporte local, fato confirmado. Nota 7 por ser contratação do clube da cidade."
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Jovem é encontrada morta dentro de apartamento com faca cravada no tórax",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em Juiz de Fora (MG), fora da região de governo de Araraquara e sem ligação direta com a cidade ou região. Notícia nacional sem efeito direto para o leitor de Araraquara, portanto fora da"
   }
  ],
  "resumo": {
   "repetida": 34,
-  "nota baixa": 51,
+  "nota baixa": 55,
   "publicada": 4,
-  "na fila": 14,
-  "recusada pelo redator": 3,
+  "na fila": 16,
+  "recusada pelo redator": 4,
   "não abriu": 1
  }
 }
