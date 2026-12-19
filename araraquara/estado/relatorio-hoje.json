@@ -440,10 +440,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Crime ocorrido em Maceió (AL), fora da região de governo de Araraquara e sem ligação com a cidade. Notícia nacional sem efeito direto aqui: nota 0. Pela regra fixa, crime iria para policial, mas a "
+  },
+  {
+   "hora": "09:38",
+   "titulo": "Cinema em Araraquara: filmes do fim de semana",
+   "fonte": "Moviecom (programação do site)",
+   "categoria": "cultura",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Vingadores e Duna estreiam no Moviecom Jaraguá"
   }
  ],
  "resumo": {
-  "repetida": 16,
+  "repetida": 17,
   "nota baixa": 32,
   "publicada": 1,
   "na fila": 4,
