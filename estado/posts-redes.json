@@ -1,16 +1,5 @@
 [
  {
-  "titulo": "Aluno sofre injúria racial em escola de BH",
-  "link": "https://www.africas.com.br/noticia/aluno-sofre-injuria-racial-em-escola-de-bh",
-  "ig_media": "18135330187768405",
-  "ig_link": "https://www.instagram.com/p/DgOdrmoDRUi/",
-  "fb_post": "103917485738096_1144033891726607",
-  "prioridade": "breaking",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/aluno-sofre-injuria-racial-em-escola-de-bh1795741297.jpg",
-  "categoria": "Radar",
-  "publicado_em": "2026-11-27T01:08:10.407253+00:00"
- },
- {
   "titulo": "Marcos Southo celebra 27 anos com show no TAM",
   "link": "https://www.africas.com.br/noticia/marcos-southo-celebra-27-anos-com-show-no-tam",
   "ig_media": "18019415657963143",
@@ -4185,5 +4174,19 @@
   "teste": "",
   "publicado_em": "2026-12-19T15:55:00.611939+00:00",
   "resumo": "A vocalista da Banda Young e ex-participante do The Voice Brasil morreu em Goiânia, aos 48 anos, após 60 dias internada. A banda confirmou a morte nas redes sociais."
+ },
+ {
+  "titulo": "Rebeca Andrade é tricampeã mundial do salto",
+  "link": "https://www.africas.com.br/noticia/rebeca-andrade-e-tricampea-mundial-do-salto",
+  "ig_media": "18135674812697850",
+  "ig_link": "https://www.instagram.com/p/DhI2-9vh-Vd/",
+  "fb_post": "103917485738096_1168780675918595",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/rebeca-andrade-e-tricampea-mundial-do-salto1797690010.jpg",
+  "categoria": "Protagonistas",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-19T17:25:29.922676+00:00",
+  "resumo": "Com o ouro em Roterdã, a ginasta igualou Cheng Fei como única tricampeã mundial do salto feminino e fechou 2026 como Melhor Atleta do Ano pela quinta vez."
  }
 ]
