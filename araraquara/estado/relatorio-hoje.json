@@ -1736,11 +1736,27 @@
    "categoria": "policial",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "20:34",
+   "titulo": "Prefeitura de Vera Cruz - SP abre concurso com salários de até R$ 3.405,96",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Vera Cruz (cidade fora da região de governo de Araraquara, fora da lista de cidades permitidas). Edital de concurso pequeno/abertura sem destaque, sem vínculo com Araraquara; fora da ré"
+  },
+  {
+   "hora": "20:34",
+   "titulo": "Beco de terra vira rua pintada: 370 famílias de BH ganham pavimentação, drenagem e acessibilidade",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Belo Horizonte (BH), sem ligação com Araraquara e região; notícia de outra cidade sem efeito direto aqui."
   }
  ],
  "resumo": {
   "repetida": 56,
-  "nota baixa": 99,
+  "nota baixa": 101,
   "publicada": 9,
   "na fila": 32,
   "recusada pelo redator": 11,
