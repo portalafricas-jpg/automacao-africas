@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kTmRJOXFHck9ZSGp3SXE2Q2RhOTI0NzZmZ0xMMnpUTmxKdThQTDJidlIxX3gtNTBtZEhfVVpidFNkdlNzSGFNR2NqSTNMXzR3QTIwLXVGcnRNZXdwUVFQUW9naFYyeXZDalZONXE3OFY5dEZsZmczN19pWF8wUQ?oc=5",
-  "titulo_original": "Rio sanciona lei com prazos para repasses às escolas de samba",
-  "descricao": "Rio sanciona lei com prazos para repasses às escolas de samba    O Fluminense",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - escola de samba",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Lei sobre repasses às escolas de samba: cultura negra e carnaval, com efeito direto nas escolas.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": false,
-  "artista": "",
-  "pilar": "base",
-  "data_original": "2026-12-19T15:10:00+00:00",
-  "criado_em": "2026-12-19T15:47:56.878700+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://almapreta.com.br/sessao/cotidiano/5-motivos-assistir-sobre-memoria-esquecimento-documentario/",
   "titulo_original": "Cinco motivos para assistir ao documentário ‘Sobre memória e esquecimento’",
   "descricao": "Dirigido por Ricardo Martensen, documentário amplia o debate sobre o apagamento histórico no Brasil ao aproximar investigação forense e diferentes gerações da violência de Estado \n O post Cinco motivos para assistir ao documentário ‘Sobre memória e esquecimento’ apareceu primeiro em AlmaPreta .",
@@ -305,6 +283,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-19T18:40:34+00:00",
   "criado_em": "2026-12-19T18:47:49.145539+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZlByZklIQjRjOG1WMWFRdVBPb2NEckdBdWxEcV9La2hIYU9LQk1JTGZKVFhWblRjUGp1RE54UDd6N2oyX1NRWkc4Unc1aTl5UXNpcHF4Y0xYWDNqcWlKWjR0amhiVUJvakg2MTB0S185WTlWSmhUZ0J2Nld1eXVLMEwtcFhEdnYyZFFWV2J1TnUwQ1hlMDFNM2Fnem9zZ3VCRENFNkpPWmFNV3F0ZWJkcGRZZXZZVG1KaDcxSzc1MVo5Vi01YXl0czNWX013bGlxV2FYb0RJLThsbTZHQ2VRMA?oc=5",
+  "titulo_original": "Psi Gira: Psirico reúne Ivete, Ed City, Rachel Reis e Escandurras em noite de casa cheia na capital baiana",
+  "descricao": "Psi Gira: Psirico reúne Ivete, Ed City, Rachel Reis e Escandurras em noite de casa cheia na capital baiana    Se Ligue Bahia",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Psirico",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Show de pagode/samba com artistas negros (Psirico, Rachel Reis, Ed City) em Salvador, cultura negra; lançamento não, mas evento de música negra com casa cheia.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Psirico",
+  "pilar": "agenda",
+  "data_original": "2026-12-19T19:05:38+00:00",
+  "criado_em": "2026-12-19T19:17:59.581978+00:00",
   "valido_ate": ""
  }
 ]
