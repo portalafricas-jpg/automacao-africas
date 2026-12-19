@@ -944,15 +944,87 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Enrico Crisci, da Fundesport Araraquara, fecha o ano em 5º lugar no ranking da Federação Paulista de Tênis",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "O falecimento, aos 38 anos, de Daniel Carneiro de Almeida Custódio - São Carlos em Rede",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento de São Carlos (cidade fora da lista): notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Guarda Civil Municipal prende procurado por estupro de vulnerável no Jardim Brasil, em Araraquara",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime grave em Araraquara: prisão de procurado por estupro de vulnerável pela GCM no Jardim Brasil. Caso factual (prisão), vai para policial, com a cidade no título."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "A Ferroviária deu sequência à preparação para a temporada 2027 na manhã deste sábado (19), com um jogo-treino diante da ",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: Jogo-treino da Ferroviária na preparação para 2027. Não é resultado oficial de campeonato, mas é esporte útil no fim de semana (nota 5 pela régua de fim de semana)."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Mpox: doença confirmada na região é transmitida pelo contato próximo",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Texto sem conteúdo útil suficiente (sem local, orientação ou fato novo claro). Mpox confirmada na região sem dados; sem informação útil para o leitor."
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Palmeiras renova contrato com goleiro reserva e faz planejamento",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia do Palmeiras sobre renovação de contrato de goleiro reserva e planejamento interno do clube. Pelas regras editoriais, esporte dos quatro grandes entra só com informação de próximo jogo, result"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Internacional acerta com Pedro Raul, do Corinthians, por empréstimo; veja os detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:04",
+   "titulo": "A Ferroviária deu sequência à preparação para a temporada 2027 na manhã deste sábado (19), com um jogo-treino diante da ",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária faz jogo-treino contra a Inter de Bebedouro"
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Guarda Civil Municipal prende procurado por estupro de vulnerável no Jardim Brasil, em Araraquara",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM prende procurado por estupro de vulnerável em Araraquara"
   }
  ],
  "resumo": {
-  "repetida": 34,
-  "nota baixa": 56,
-  "publicada": 4,
-  "na fila": 16,
-  "recusada pelo redator": 5,
-  "não abriu": 2,
+  "repetida": 35,
+  "nota baixa": 58,
+  "publicada": 6,
+  "na fila": 18,
+  "recusada pelo redator": 6,
+  "não abriu": 3,
   "sem foto": 1
  }
 }
