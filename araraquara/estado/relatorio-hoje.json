@@ -2560,12 +2560,28 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Esporte dos quatro grandes (Palmeiras) fora da régua: notícia de contratação/negociação ainda não concluída, mas é contratação, então entra com nota 6. Não é fato de Araraquara e não há ligaçã"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Sucuri é flagrada atravessando avenida em Boa Esperança do Sul",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Animal de grande porte (sucuri) flagrada atravessando avenida em Boa Esperança do Sul, cidade da região; ocorrência com risco no trânsito, com contenção por equipes. Duas notícias sobre o mesm"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Resgate animal Sucuri é flagrada atravessando avenida em Boa Esperança do Sul Animal de grande porte tentava cruzar a Av",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (sucuri na Avenida Carlos Eduardo Rosim, em Boa Esperança do Sul). Repetida."
   }
  ],
  "resumo": {
   "nota baixa": 134,
-  "na fila": 58,
-  "repetida": 78,
+  "na fila": 59,
+  "repetida": 79,
   "não abriu": 6,
   "publicada": 29,
   "sem foto": 2,
