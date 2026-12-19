@@ -1584,13 +1584,29 @@
    "categoria": "cultura",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Homem é preso por matar vizinho no Jardim Maria Luiza",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Homicídio em Araraquara, prisão feita pela PM neste sábado. Crime grave na cidade, com fato novo."
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Homem é preso por matar vizinho no Jardim Maria Luiza",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Homem é preso por matar vizinho no Jardim Maria Luiza"
   }
  ],
  "resumo": {
   "repetida": 53,
   "nota baixa": 93,
-  "publicada": 8,
-  "na fila": 27,
+  "publicada": 9,
+  "na fila": 28,
   "recusada pelo redator": 8,
   "não abriu": 5,
   "sem foto": 3,
