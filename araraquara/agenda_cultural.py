@@ -42,7 +42,7 @@ DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
 SERIES = {0: ("semana", "Agenda cultural", 7), 4: ("sextou", "Sextou", 1), 5: ("sabado", "Sábado cultural", 1),
           6: ("domingo", "Domingo cultural", 1)}
 MAX_TENTATIVAS = 6
-FOTO_PROIBIDA = re.compile(r"glbimg|g1\.globo|saocarlosagora|portalmorada|araraquaraagora|regi[aã]o ?destake|wikimedia|wikipedia", re.I)
+FOTO_PROIBIDA = re.compile(r"glbimg|g1\.globo|saocarlosagora|portalmorada|araraquaraagora|regi[aã]o ?(em)? ?destake|wikimedia|wikipedia", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"}
 
 FERRAMENTA = {"name": "agenda_cultural", "description": "Monta a agenda cultural do Araraquara News.",
