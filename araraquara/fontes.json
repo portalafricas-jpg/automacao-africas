@@ -59,6 +59,16 @@
   "credito": "Divulgação / Sesi Araraquara"
  },
  {
+  "nome": "Instagram GCM Araraquara",
+  "categoria": "policial",
+  "tipo": "instagram",
+  "usuario": "gcm.araraquara",
+  "so_fatos": true,
+  "credito": "Divulgação / GCM Araraquara",
+  "excluir": "campanha|conscientiza|palestra|homenage|parab[eé]ns|feliz|formatura|anivers|\\bdicas?\\b|preven[cç][aã]o|educativ|natal|ano novo",
+  "incluida": "19/12/2026 (Washington): só casos factuais (ocorrências, prisões, apreensões, resgates), nunca campanhas"
+ },
+ {
   "nome": "Câmara Municipal de Araraquara",
   "categoria": "politica",
   "tipo": "pagina",

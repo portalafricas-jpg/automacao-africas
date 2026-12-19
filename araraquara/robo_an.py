@@ -222,7 +222,10 @@ ACIDENTE NÃO É CASO DE POLÍCIA: acidente em rodovia ou estrada vai para regia
 acidente em outra cidade vai para regiao. Os outros fatos de fora de Araraquara vão para regiao (nunca cotidiano, politica ou cultura);
 esporte mantém a categoria esporte. Notícias marcadas [SEMPRE] são da Câmara ou da Prefeitura de
 Araraquara: entram sempre, nota mínima 7. Notícias marcadas [REGIÃO-OFICIAL] vêm de prefeituras e
-câmaras das outras cidades: filtre pela seção "Prefeituras e câmaras da região". Use a ferramenta avaliar_noticias."""
+câmaras das outras cidades: filtre pela seção "Prefeituras e câmaras da região". Notícias marcadas [SÓ FATOS] (ex.: GCM Araraquara)
+só entram se forem CASO FACTUAL: ocorrência, prisão, flagrante, apreensão, resgate, atendimento de emergência, operação.
+Campanha, conscientização, palestra, data comemorativa, homenagem, dica, orientação, divulgação institucional ou balanço
+genérico = nota 0. Use a ferramenta avaliar_noticias."""
 
 INSTRUCAO_REDATOR = """
 
@@ -242,7 +245,7 @@ A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres)
 
 
 def editor_chefe(linha, noticias, recentes):
-    lista = "\n".join(f"{n['id']}. {'[SEMPRE] ' if n.get('sempre') else ''}{'[REGIÃO-OFICIAL] ' if n.get('regional') else ''}{n['titulo']} | {n.get('descricao', '')[:250]}" for n in noticias)
+    lista = "\n".join(f"{n['id']}. {'[SEMPRE] ' if n.get('sempre') else ''}{'[REGIÃO-OFICIAL] ' if n.get('regional') else ''}{'[SÓ FATOS] ' if n.get('so_fatos') else ''}{n['titulo']} | {n.get('descricao', '')[:250]}" for n in noticias)
     portal = "\n".join(f"- {r.get('titulo_original') or r.get('titulo')}" for r in recentes[-120:]) or "nenhuma"
     pedido = (f"DATA DE HOJE: {datetime.now(FUSO_SP):%d/%m/%Y %H:%M}\n\nNOTÍCIAS NOVAS:\n{lista}\n\n"
               f"MATÉRIAS DO PORTAL NOS ÚLTIMOS 3 DIAS:\n{portal}")
@@ -793,7 +796,8 @@ def main():
             if semente:
                 revistos.add(item["link"])
             candidatas.append(dict(item, titulo_original=item["titulo"], fonte_nome=nome,
-                                   categoria_fonte=fonte.get("categoria", ""), sempre=bool(fonte.get("sempre")), regional=bool(fonte.get("regional"))))
+                                   categoria_fonte=fonte.get("categoria", ""), sempre=bool(fonte.get("sempre")), regional=bool(fonte.get("regional")),
+                                   so_fatos=bool(fonte.get("so_fatos"))))
     candidatas.sort(key=lambda i: (not i["sempre"], i["data"]))
     candidatas = candidatas[:MAX_TRIAGEM]
     log(f"Araraquara News: {len(candidatas)} notícias novas para avaliar.")
