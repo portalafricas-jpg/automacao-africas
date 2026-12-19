@@ -168,10 +168,58 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo para Borborema, cidade da região. Previsão genérica de temporal à noite; sem estragos nem alerta oficial, a utilidade para o morador é baixa e fica abaixo do corte de serviço útil"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Araraquara e região: sábado com sol e pancadas de chuva",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Américo Brasiliense terá sol com nuvens e chuvas rápidas neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de Américo Brasiliense para o fim de semana. Mesmo fato da notícia 5 (mesma previsão, mesmo texto); um só entra, e a previsão genérica de chuva rápida tem pouca utilidade. Repetida."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Chuva e calor marcam o sábado em Matão, com pancadas à tarde",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de Matão para o sábado. Mesmo fato da notícia 4; repetida. Previsão genérica, sem alerta de estragos."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Tecnologia de reconhecimento facial ajuda GCM a prender foragido em Sorocaba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Sorocaba, fora da região de governo de Araraquara e sem efeito direto para o morador. Fora da régua."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Chuva Matão Chuva e calor marcam o sábado em Matão, com pancadas à tarde Sábado de chuva e calor em Matão, com maior cha",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Mesma previsão de chuva e calor em Matão da notícia 2 (duplicata do robô). Previsão genérica, sem alerta de estragos. Um só entra, com nota baixa."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Sol com chuva rápida Américo Brasiliense terá sol com nuvens e chuvas rápidas neste sábado Chuva de tarde e à noite no s",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Mesma previsão de Américo Brasiliense da notícia 1 (duplicata do robô). Previsão genérica, sem alerta de estragos."
   }
  ],
  "resumo": {
-  "repetida": 7,
-  "nota baixa": 14
+  "repetida": 10,
+  "nota baixa": 17
  }
 }
