@@ -186,8 +186,7 @@ def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts=()):
         pags = {pg["pagina"] for pg in guia["paginas"] if palavras and all(p in pg["texto"].lower() for p in palavras[:2])}
         for g in [g for g in guia["fotos"] if g["pagina"] in pags][:4]:
             cands.append((g["arquivo"], os.path.join(pasta_guia, g["arquivo"])))
-        if cands and f == "guia":
-            credito_padrao = "Divulgação/Sesc Araraquara"
+        credito_padrao = "Divulgação/Sesc Araraquara"
     if not cands:
         return None
     try:
@@ -198,7 +197,7 @@ def foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts=()):
         return None
     if not aprovadas:
         return None
-    return aprovadas[0][0], ev["nome"], (credito or credito_padrao)
+    return aprovadas[0][0], ev["nome"], credito_padrao     # foto do guia: crédito sempre do Sesc
 
 
 def montar_agenda(tipo, serie, ini, dias, teste=False):
@@ -215,12 +214,16 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
     lista = "\n\n".join(f"[m{i}] {m['titulo']} | cidade: {m.get('cidade_do_fato', '')} | publicada em {m.get('publicado_em', '')[:10]}\n"
                         f"{m['_texto'][:1200]}" for i, m in enumerate(mats))
     texto_guia = ("\n\n".join(f"[página {pg['pagina']}]\n{pg['texto']}" for pg in guia["paginas"]))[:40000] if guia else "(sem guia)"
-    pedido = (f"DATA DE HOJE: {datetime.now(SP):%d/%m/%Y} ({DIAS[datetime.now(SP).weekday()]})\n"
+    pedido = (f"ATENÇÃO: liste TODOS os eventos que acontecem em {periodo}, procurando em TODAS as matérias, posts e no guia. "
+              f"Evento de vários dias que inclui {periodo} conta. Programação que 'segue' ou 'continua' nesses dias conta.\n\n"
+              f"DATA DE HOJE: {datetime.now(SP):%d/%m/%Y} ({DIAS[datetime.now(SP).weekday()]})\n"
               f"SÉRIE: {serie}\nDIAS DA AGENDA: {periodo}\n\nMATÉRIAS DE CULTURA E REGIÃO JÁ PUBLICADAS:\n{lista}\n\n"
               "POSTS DO INSTAGRAM OFICIAL DAS FONTES:\n" + "\n\n".join(f"[i{i}] @{p['perfil']}: {p['legenda']}" for i, p in enumerate(posts)) +
               f"\n\nGUIA DO SESC ARARAQUARA:\n{texto_guia}")
     linha = open(TA.ARQ_LINHA, encoding="utf-8").read()
     r = robo.enviar_claude(INSTRUCAO, pedido, FERRAMENTA, max_tokens=6000, fixo=linha)
+    for e in r.get("eventos") or []:
+        print(f"    evento: {e.get('nome', '')[:60]} | {e.get('quando', '')[:40]} | fonte {e.get('fonte')} | foto {e.get('foto_post') or '-'} | no dia: {e.get('no_periodo')}")
     eventos = [e for e in (r.get("eventos") or []) if e.get("no_periodo") is not False]
     print(f"  {serie}: {len(eventos)} eventos escolhidos.")
     if len(eventos) < 3:
