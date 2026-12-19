@@ -24,3 +24,9 @@
 - [ ] Threads do AN: adiado pelo Washington para quarta 23/12 ou quinta 24/12.
 - [ ] Lista de ajustes do Washington para o AN: quarta 23/12.
 - [ ] Quando o app do Araraquara News sair nas lojas: pôr os botões da App Store e do Google Play na tela final do carrossel (araraquara/assets/tela-app-an.jpg, gerar_tela_app em redes_an.py), automático, sem pedir.
+- [ ] QUARTA 23/12/2026 (pedido do Washington, 19/12): melhorar as peças de TEMPO e ALERTA (previsão diária em tempo.py e alertas como o do Inmet).
+      Hoje é "muito vermelhão". Novo modelo: foto do tempo no fundo combinando com a previsão (nublado = céu nublado, sol = céu com sol,
+      chuva/tempestade = céu de chuva), com o vermelho da marca por cima, sem tomar tudo. Carrossel de 3 a 4 telas com texto pequeno
+      + Reels com narração (voz grátis que já usamos). Fotos: usar a pasta de tempo da biblioteca do Drive; o que faltar, buscar e
+      SALVAR na pasta de tempo do Drive para reutilizar. Mostrar prévia ao Washington antes de ligar.
+      Obs.: o alerta do Inmet de 19/12 não saiu no feed (foto fora da proporção; corrigido no mesmo dia com a foto inteira no feed).
