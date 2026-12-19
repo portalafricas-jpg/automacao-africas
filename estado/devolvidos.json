@@ -550,5 +550,11 @@
   "endereco": "marlenefranciscoredacao@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b26d884.f9aa7194.1354aa.16e1.GMR@mx.google.com>": {
+  "em": "2026-12-19T16:19-03:00",
+  "endereco": "vanescatm@yahoo.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "5.0.0"
  }
 }

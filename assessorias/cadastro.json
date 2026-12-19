@@ -3576,10 +3576,11 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "yahoo.com.br",
-   "situacao": "parado",
+   "situacao": "email_invalido",
    "convite": "pendente",
    "origem": "lista do Drive (28/11/2026): últimas cadastradas no site",
-   "obs": ""
+   "obs": "e-mail devolvido em 19/12: 5.0.0",
+   "situacao_antes": "parado"
   },
   {
    "email": "ra.ccriativa@gmail.com",
