@@ -16,10 +16,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Alerta de tempestade com granizo em 17 estados; notícia nacional sem efeito direto específico em Araraquara e região, sem menção à região. Fora da régua."
+  },
+  {
+   "hora": "01:33",
+   "titulo": "Previsão do tempo hoje para Borborema (PB): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Borborema (PB), cidade da Paraíba, fora da região de Araraquara. Sem ligação com o morador."
   }
  ],
  "resumo": {
   "repetida": 1,
-  "nota baixa": 1
+  "nota baixa": 2
  }
 }
