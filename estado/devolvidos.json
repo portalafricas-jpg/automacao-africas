@@ -532,5 +532,11 @@
   "endereco": "caetanosabrinakelly@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b264986.635bbb13.350cdc.567b.GMR@mx.google.com>": {
+  "em": "2026-12-19T06:19-03:00",
+  "endereco": "flavia@f4marketing.com.br",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; The recipient server did not accept our requests to connect. For more information, go to https://support.google.com/mail/answer/7720."
  }
 }
