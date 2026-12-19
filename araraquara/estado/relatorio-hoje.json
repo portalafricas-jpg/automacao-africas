@@ -1632,11 +1632,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Palmeiras: transferência e empréstimo (Lucas Barbosa, Erick Belé) é contratação confirmada em tese, mas a fonte é 'O Chefão da Notícia', fora do perfil oficial/busca confirmada; trata-se de"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Palmeiras x Ferroviária: Onde ver e escalações da final do futebol feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Informação de próximo jogo (onde ver e escalações) da final do Paulistão feminino, mas a Ferroviária já teve matéria sobre a final (empate na primeira partida). Fonte é Revista Fórum, não é o clube da"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Entrega nacional de moradias em dez cidades de oito estados; sem ligação direta com Araraquara e região. Notícia nacional sem efeito direto aqui."
   }
  ],
  "resumo": {
-  "repetida": 53,
-  "nota baixa": 97,
+  "repetida": 54,
+  "nota baixa": 98,
   "publicada": 9,
   "na fila": 28,
   "recusada pelo redator": 8,
