@@ -1462,5 +1462,13 @@
   "busca": "\"Wesley Camillo\"",
   "grupo": 2,
   "auto": "2026-12-19"
+ },
+ {
+  "nome": "Busca - Gabriel Medina",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Gabriel Medina\"",
+  "grupo": 0,
+  "auto": "2026-12-19"
  }
 ]
