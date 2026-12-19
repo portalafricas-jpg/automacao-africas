@@ -1296,11 +1296,43 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Corinthians: negociação de salário e transferência do atacante Pedro Raul é rumor/bastidor (\"encaminha\", \"aceita reduzir salário\", condição costurada). Não é fato confirmado (contratação ou"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Corinthians acerta empréstimo do atacante Pedro Raul",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "STF condena ex-assessor Eduardo Tagliaferro a 11 anos e 4 meses de prisão",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "5: Condenação de ex-assessor de ministro do STF (Eduardo Tagliaferro) é notícia nacional sem efeito direto em Araraquara; nota baixa. Não há ligação local direta."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Internacional acerta empréstimo de Pedro Raul, do Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande (Corinthians) com empréstimo de jogador para o Internacional: notícia de transferência de clube não-quatro-grandes da régua; o jogador é do Corinthians, mas a origem é TV Sim Brasil e "
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Bruno Rodrigues acerta em definitivo com o Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Acerto de jogador com o Grêmio (clube fora dos quatro grandes de SP). Sem relação com Araraquara nem com os quatro grandes; cortado pela régua de clube."
   }
  ],
  "resumo": {
-  "repetida": 43,
-  "nota baixa": 75,
+  "repetida": 44,
+  "nota baixa": 78,
   "publicada": 7,
   "na fila": 23,
   "recusada pelo redator": 8,
