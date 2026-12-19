@@ -42,3 +42,11 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 5. Foto: a mesma foto não é capa de duas matérias em 24 horas. Troca por outra foto da própria matéria (Áfricas) ou da biblioteca (Araraquara News); sem outra, só publica se for virada.
 6. Redes: o mesmo fato não vai duas vezes para as redes, mesmo que o site tenha duas matérias.
 7. Bloqueadas ficam registradas com o motivo (sem e-mail).
+
+## Matérias de cinema e agendas culturais: qualidade sempre (Washington, 19/12/2026)
+- Regra: usar TODAS as ferramentas que tivermos. Se temos banner, trailer e texto, tudo entra na matéria do site. Nada de fazer só uma parte.
+- Matéria de cinema (semana, fim de semana, estreia): para CADA filme, na ordem: banner oficial do filme (cartaz do site do Moviecom) → descritivo com as informações do filme (história, gênero, classificação, duração, horários) → trailer oficial do filme logo em seguida. Nunca um único trailer jogado no final.
+- Agenda cultural (Agenda cultural, Sextou, Sábado cultural, Domingo cultural): cada evento com a sua foto ou cartaz e, se houver vídeo oficial do evento ou do artista, o vídeo junto do evento.
+- Capa e recortes (site, carrossel, app): enquadrar sempre a pessoa ou o título do cartaz. Erro de 19/12: o recorte da capa dos Vingadores pegou só uma nuvem e não dava para saber que era o filme.
+- App do Araraquara News: a imagem dos filmes no app não muda agora (só registro). O banner do filme é melhor que a capa do vídeo.
+- A matéria de cinema de 19/12/2026 já publicada fica como está (o site ainda não tem API para editar).
