@@ -1648,11 +1648,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Entrega nacional de moradias em dez cidades de oito estados; sem ligação direta com Araraquara e região. Notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "IPTU 2027: acesso online já está disponível no site",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Briga termina com homem morto e suspeito detido no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Título sem cidade identificada, sem local, sem fato claro sobre Araraquara ou região; não há como verificar ligação com a região. Notícia genérica de 'interior de SP'. Sem informação útil para o le"
   }
  ],
  "resumo": {
-  "repetida": 54,
-  "nota baixa": 98,
+  "repetida": 55,
+  "nota baixa": 99,
   "publicada": 9,
   "na fila": 28,
   "recusada pelo redator": 8,
