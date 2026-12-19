@@ -272,11 +272,27 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Cinema: Tigre de Papel chega ao Moviecom em 7 de janeiro"
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Reformulação do Corinthians ameaça estadia de Gustavo Henrique",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: bastidor financeiro e elenco sem próximo jogo, treino ou resultado; fora da régua de esporte útil para Araraquara."
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Feminicídio em Leme termina com duas mortes e deixa marcas de tristeza",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Feminicídio em Leme (outra cidade fora da lista da região, sem ligação direta com Araraquara). Crime em cidade vizinha fora da lista só entra se for tragédia; é tragédia, mas o texto é emocional, s"
   }
  ],
  "resumo": {
   "repetida": 12,
-  "nota baixa": 21,
+  "nota baixa": 23,
   "publicada": 1
  }
 }
