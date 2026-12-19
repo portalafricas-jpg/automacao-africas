@@ -656,11 +656,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Apreensão de aves em cativeiro com multa no interior de SP: não há indicação de cidade da região de Araraquara, notícia sem efeito direto no morador e sem caráter de caso factual local relevante."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Inmet emite alerta laranja para tempestades em quatro estados do país",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta do Inmet para tempestades em quatro estados do país: nacional, sem efeito direto específico em Araraquara e região. Fica abaixo da régua de previsão local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Apreensão de 15 aves em cativeiro termina com multa de R$ 9,7 mil no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Apreensão de aves em cativeiro com multa em interior de SP: sem indicação de cidade da região de Araraquara, sem utilidade local clara e fora da linha editorial."
   }
  ],
  "resumo": {
   "repetida": 27,
-  "nota baixa": 41,
+  "nota baixa": 43,
   "publicada": 3,
   "na fila": 8,
   "recusada pelo redator": 3
