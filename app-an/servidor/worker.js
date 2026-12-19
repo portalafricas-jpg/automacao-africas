@@ -67,7 +67,10 @@ async function arquivo(env, novas) {
   const mes = Date.now() - 30 * 86400000;
   const final = [...lista.filter((n) => !luto(n)).slice(0, 150), ...lista.filter((n) => luto(n) && new Date(n.data).getTime() > mes)]
     .sort((a, b) => new Date(b.data) - new Date(a.data));
-  if (temNova) await env.ARQ.put('materias', JSON.stringify(final));
+  // KV grátis = 1.000 gravações/dia: só grava se a lista guardada mudou de verdade.
+  // (Antes, matéria repetida ou fora das 150 contava como "nova" a cada abertura e regravava sempre.)
+  const ids = (l) => l.map((n) => n.id).join('|');
+  if (temNova && ids(final) !== ids(arq)) await env.ARQ.put('materias', JSON.stringify(final));
   return final;
 }
 // Semana inteira: as matérias que o nosso robô publicou (repositório público), para os blocos não ficarem vazios.

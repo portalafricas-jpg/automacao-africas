@@ -77,7 +77,7 @@
   "quando": "2026-12-18T18:17-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-19 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-19 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 19/12 Worker app-araraquara regravava a lista de matérias (chave materias) a cada abertura do app, porque matéria repetida ou fora das 150 contava como nova; agora só grava se a lista mudou"
  },
  "62f5717d5f76": {
   "chave": "62f5717d5f76",
@@ -87,7 +87,7 @@
   "quando": "2026-12-18T21:12-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-19 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-19 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 19/12 Worker app-araraquara regravava a lista de matérias (chave materias) a cada abertura do app, porque matéria repetida ou fora das 150 contava como nova; agora só grava se a lista mudou"
  },
  "80d3f7cc8161": {
   "chave": "80d3f7cc8161",
@@ -97,6 +97,6 @@
   "quando": "2026-12-18T21:28-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-19 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-19 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 19/12 Worker app-araraquara regravava a lista de matérias (chave materias) a cada abertura do app, porque matéria repetida ou fora das 150 contava como nova; agora só grava se a lista mudou"
  }
 }
