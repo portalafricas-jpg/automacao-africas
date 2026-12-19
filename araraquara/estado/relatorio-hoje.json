@@ -1136,11 +1136,67 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Palmeiras passou em todos os mata-matas com a Ferroviária e agora joga pelo tri",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "IPTU 2027 já está disponível para emissão em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Chegada do Papai Noel é uma das atrações mais aguardadas",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "TIC Trens confirma fabricação no Brasil de composições que ligarão Campinas a Jundiaí",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Trem Campinas-Jundiaí fabricado no Brasil: fonte de portal externo, sem ligação direta com Araraquara; notícia nacional/regional sem efeito direto aqui."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Moraes solta ex-secretário da Polícia Civil do Rio com uso de tornozeleira",
+   "fonte": "Busca Ferroviária",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre STF e ex-secretário do Rio de Janeiro, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Com pesar, nos despedimos da Sra. Theresinha Cherubin De Souza",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Palmeiras passou em todos os mata-matas com a Ferroviária e agora joga pelo tri",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras: matéria sobre campanha na final do Paulistão feminino com a Ferroviária, já coberta pelo portal (empate e final). Não traz fato novo confirmado de jogo; repetida do tema da final."
   }
  ],
  "resumo": {
-  "repetida": 38,
-  "nota baixa": 64,
+  "repetida": 42,
+  "nota baixa": 67,
   "publicada": 7,
   "na fila": 21,
   "recusada pelo redator": 7,
