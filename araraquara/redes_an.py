@@ -127,6 +127,30 @@ def proporcao_ok(url):
         return False
 
 
+def encaixar_no_feed(m):
+    """Correção (19/12/2026): foto com texto ou falecimento fora da proporção do feed (4:5 a 1,91:1) não ficava
+    em lugar nenhum além do story. Agora a imagem vai INTEIRA, sem corte e sem nada por cima, centralizada numa
+    tela 1080x1350 com fundo da própria foto desfocado e escurecido. Devolve o endereço público ou None."""
+    try:
+        import io
+        from PIL import Image, ImageFilter, ImageEnhance
+        bruta = Image.open(io.BytesIO(requests.get(m["foto"], timeout=40, headers=UA).content)).convert("RGB")
+        larg, alt = 1080, 1350
+        esc = max(larg / bruta.width, alt / bruta.height)
+        fundo = bruta.resize((int(bruta.width * esc) + 1, int(bruta.height * esc) + 1))
+        fundo = fundo.crop(((fundo.width - larg) // 2, (fundo.height - alt) // 2,
+                            (fundo.width - larg) // 2 + larg, (fundo.height - alt) // 2 + alt))
+        fundo = ImageEnhance.Brightness(fundo.resize((larg // 4, alt // 4)).filter(ImageFilter.GaussianBlur(12))
+                                        .resize((larg, alt))).enhance(0.45)
+        k = min(larg / bruta.width, alt / bruta.height)
+        frente = bruta.resize((max(1, int(bruta.width * k)), max(1, int(bruta.height * k))), Image.LANCZOS)
+        fundo.paste(frente, ((larg - frente.width) // 2, (alt - frente.height) // 2))
+        return hospedar([(norm(m["titulo"]).replace(" ", "-")[:60] + "-inteira", fundo)], "Araraquara News: foto inteira no feed")[0]
+    except Exception as e:
+        log(f"  foto inteira para o feed não montada ({type(e).__name__}: {e})")
+    return None
+
+
 def escolher_imagem(m):
     falec = bool(FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]))
     com_texto, n = tem_texto(m["foto"])
@@ -134,7 +158,7 @@ def escolher_imagem(m):
         motivo = "falecimento" if falec else f"foto com texto escrito ({n} palavras)"
         if not m["foto"]:
             return None, None, motivo + ": sem foto original"
-        feed = m["foto"] if proporcao_ok(m["foto"]) else None
+        feed = m["foto"] if proporcao_ok(m["foto"]) else encaixar_no_feed(m)
         return feed, m["foto"], motivo + ": usa a foto original" + ("" if feed else " (fora da proporção do feed: só story)")
     feed = m["arte_post"] or (m["foto"] if m["foto"] and proporcao_ok(m["foto"]) else None)
     story = m["arte_story"] or m["foto"] or None
