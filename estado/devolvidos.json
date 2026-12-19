@@ -556,5 +556,11 @@
   "endereco": "vanescatm@yahoo.com.br",
   "acao": "inválido: não recebe mais",
   "motivo": "5.0.0"
+ },
+ "<6b270e3a.d0bbe0a9.738e0.501a.GMR@mx.google.com>": {
+  "em": "2026-12-19T20:19-03:00",
+  "endereco": "suburbiansbyz@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
