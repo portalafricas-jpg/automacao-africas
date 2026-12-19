@@ -2512,14 +2512,46 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o fato ocorreu em Tabatinga (AM), fora da região de governo de Araraquara e fora de Araraquara. Não há ligação com Araraquara e região, trata-se de notícia nacional de entrega de moradias do"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "GCM prende dois suspeitos de tráfico de drogas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime (tráfico de drogas) em Araraquara, feito pela GCM: polícia na cidade. Não há matéria igual nos últimos 3 dias sobre esta prisão."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Royal Enfield abre 59ª concessionária no Brasil, na Grande São Paulo, com mais de 1.800 metros quadrados",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Lançamento de concessionária de motos na Grande São Paulo: sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Anresf marca reunião que pode dar sinal verde à Era Lamacchia no Vasco",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "1: Bastidor e disputa administrativa de clube (Vasco, fora dos quatro grandes de SP): nota baixa, sem ligação direta com a região."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "GCM prende dois suspeitos de tráfico de drogas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM prende dois suspeitos de tráfico no Parque São Paulo"
   }
  ],
  "resumo": {
-  "nota baixa": 131,
-  "na fila": 56,
+  "nota baixa": 133,
+  "na fila": 57,
   "repetida": 78,
   "não abriu": 6,
-  "publicada": 28,
+  "publicada": 29,
   "sem foto": 2,
   "recusada pelo redator": 10,
   "recusada": 3
