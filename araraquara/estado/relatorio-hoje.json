@@ -1752,10 +1752,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Belo Horizonte (BH), sem ligação com Araraquara e região; notícia de outra cidade sem efeito direto aqui."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Ferroviária x Palmeiras: saiba onde assistir ao jogo de volta da final do Paulistão F",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato já coberto pelo portal (empate na final do Paulistão feminino, primeira partida). Matéria de 'onde assistir' do jogo de volta é duplicada entre fontes; já há cobertura do jogo e do empate."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "AO VIVO! Onde assistir Ferroviária x Palmeiras pela final do Paulistão Feminino na TV",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Duplicata da notícia 1 (mesmo jogo de volta da final do Paulistão feminino, mesma informação de onde assistir). Sem fato novo."
   }
  ],
  "resumo": {
-  "repetida": 56,
+  "repetida": 58,
   "nota baixa": 101,
   "publicada": 9,
   "na fila": 32,
