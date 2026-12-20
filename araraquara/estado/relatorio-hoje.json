@@ -296,12 +296,36 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Ferroviária e Palmeiras empatam e decidem Paulistão feminino em Araraquara"
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Uma pessoa morre e duas são baleadas em baile funk em Araraquara",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime grave em Araraquara: uma pessoa morta e duas baleadas em baile funk. Vai para policial pela regra de crime; urgência por ser fato grave recente."
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Homicídio Uma pessoa morre e duas são baleadas em baile funk em Araraquara Homem sacou arma no meio da multidão e atirou",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (homicídio no baile funk, Jardim Bandeirantes, madrugada de domingo). Repetida; a versão com detalhes é a mesma ocorrência, mantida só como referência para a matéria única."
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Uma pessoa morre e duas são baleadas em baile funk em Araraquara",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Jovem é morto e duas pessoas são baleadas em baile funk"
   }
  ],
  "resumo": {
   "nota baixa": 17,
-  "na fila": 4,
-  "repetida": 15,
-  "publicada": 1
+  "na fila": 5,
+  "repetida": 16,
+  "publicada": 2
  }
 }
