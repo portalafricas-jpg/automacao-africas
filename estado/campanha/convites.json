@@ -4285,7 +4285,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-14-convite-g3-comunicacao-samenina-agenciarace-com-br.json",
-   "enviado_em": "2026-12-14T09:47:47-03:00"
+   "enviado_em": "2026-12-14T09:47:47-03:00",
+   "lembretes": [
+    "2026-12-20T10:03:14-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -4295,7 +4298,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-14-convite-g3-imprensa-mam-org-br.json",
-   "enviado_em": "2026-12-14T09:47:47-03:00"
+   "enviado_em": "2026-12-14T09:47:47-03:00",
+   "lembretes": [
+    "2026-12-20T10:03:14-03:00"
+   ]
   },
   {
    "grupo": 3,
