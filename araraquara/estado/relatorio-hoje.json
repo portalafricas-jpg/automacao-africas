@@ -1528,10 +1528,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo acidente fatal de Matão da notícia 5 (duplicata do mesmo texto). Repetida; manter apenas a 5."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Mulher se tranca em quarto de apartamento e é salva pela PM",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Caso de São Carlos com ameaça/detenção pela PM; a régua de São Carlos só aceita tragédia, crime grave com vítima ou caso de engajamento. Ameaça sem ferimento e sem efeito direto em Araraquara, text"
   }
  ],
  "resumo": {
-  "nota baixa": 57,
+  "nota baixa": 58,
   "na fila": 37,
   "repetida": 75,
   "publicada": 15,
