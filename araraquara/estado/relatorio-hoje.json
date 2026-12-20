@@ -744,14 +744,70 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Possível perda de estádio por shows em jogos futuros: especulação sem fato confirmado de jogo, nota 0."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Jovem de 26 anos morre e duas pessoas ficam feridas após tiros em baile funk no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Grêmio anuncia contratação de Bruno Rodrigues, ex-Cruzeiro e Palmeiras, até 2029",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação confirmada de jogador do Grêmio. Grêmio não é um dos quatro grandes de São Paulo, então a régua de CLUBE não se aplica; a marcação [CLUBE] aponta para os quatro grandes, mas o Grêm"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras renova com três jovens da base e mira Paulistão com time alternativo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Renovação de jovens da base do Palmeiras. Contratação/renovação anunciada é fato confirmado, mas a notícia traz mais o plano para o Paulistão com time alternativo; mesma linha da matéria 'Palmeiras"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Inter e Corinthians divergem sobre salário e passe fixado de Gui Negão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação em aberto, divergência sobre salário e passe, sem fato confirmado. Rumor/negociação = nota 0."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Com pesar, nos despedimos do Sr. Antonio do Carmo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Jovem de 26 anos morre e duas pessoas ficam feridas após tiros em baile funk no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime em baile funk no interior de SP, sem cidade no título. Pela régua, crime vai para policial e é urgente; porém o fato já foi coberto no portal: 'Uma pessoa morre e duas são baleadas em baile funk"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Grêmio anuncia contratação de Bruno Rodrigues, ex-Cruzeiro e Palmeiras, até 2029",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de contratação de jogador do Grêmio (Porto Alegre), clube de outro estado, sem ligação com Araraquara e região. Pela régua editorial, notícia nacional sem efeito direto na cidade fica com nota"
   }
  ],
  "resumo": {
-  "nota baixa": 32,
-  "na fila": 16,
-  "repetida": 35,
+  "nota baixa": 35,
+  "na fila": 17,
+  "repetida": 37,
   "publicada": 7,
-  "recusada pelo redator": 1,
+  "recusada pelo redator": 2,
   "não abriu": 2
  }
 }
