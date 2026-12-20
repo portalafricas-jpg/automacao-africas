@@ -2192,12 +2192,36 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Araraquara tem 2 homicídios em 12 horas e chega a 8 no ano"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Hospital Regional de Sorocaba - SP abre vagas para residência em Neurocirurgia e Cardiologia",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Hospital Dr. Arnaldo - SP abre vaga para residência médica em Oncologia Clínica",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Abertura de vaga de residência médica em hospital de Mogi/SP (sem ligação com Araraquara); é divulgação de concurso/processo seletivo, sem muitas vagas nem efeito local. Release de edital de concur"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Hospital São Francisco de Assis - SP abre seleção para programas de residência médica com 7 vagas",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Seleção para residência médica de hospital de outra cidade paulista, com 7 vagas; edital de processo seletivo sem ligação direta com Araraquara e região. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 75,
+  "nota baixa": 77,
   "na fila": 46,
-  "repetida": 127,
+  "repetida": 128,
   "publicada": 17,
   "recusada pelo redator": 6,
   "não abriu": 3
