@@ -568,13 +568,21 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Chácara Sapucaia: a casa de Araraquara onde nasceu Macunaíma",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Chácara Sapucaia: a casa onde nasceu Macunaíma"
   }
  ],
  "resumo": {
   "nota baixa": 24,
   "na fila": 12,
   "repetida": 28,
-  "publicada": 6,
+  "publicada": 7,
   "recusada pelo redator": 1
  }
 }
