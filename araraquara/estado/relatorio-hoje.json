@@ -936,12 +936,52 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (Palmeiras) com negociação de jogador: rumor e 'está confiante' não são fato confirmado. Sem contratação anunciada, cortado."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Ferroviária x Palmeiras: assista ao vivo a final do Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Final do Paulistão Feminino Ferroviária x Palmeiras, jogo da Guerreiras Grenás (resultado de jogo da Ferroviária, nota 9-10). Fato novo: transmissão ao vivo e horário do jogo."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "AO VIVO! Onde assistir Ferroviária x Palmeiras de graça na Internet",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da final Ferroviária x Palmeiras (onde assistir). Repetida das notícias 1 e 4."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Ferroviária recebe o Palmeiras na Fonte Luminosa para decidir o Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da final Ferroviária x Palmeiras na Fonte Luminosa. Repetida das notícias 1, 2 e 4."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Final do Paulistão Feminino: onde assistir, horário e escalações de Ferroviária x Palmeiras",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato: onde assistir, horário e escalações da final. Repetida das notícias 1, 2 e 3; também há a matéria 'Paulistão Feminino: Palmeiras encara Ferroviária por tricampeonato inédito' no portal, do"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Ferroviária x Palmeiras: assista ao vivo a final do Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Guerreiras decidem Paulistão com Palmeiras neste domingo"
   }
  ],
  "resumo": {
   "nota baixa": 40,
-  "na fila": 21,
-  "repetida": 43,
+  "na fila": 22,
+  "repetida": 47,
   "publicada": 8,
   "recusada pelo redator": 3,
   "não abriu": 2
