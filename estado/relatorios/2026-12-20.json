@@ -2178,5 +2178,126 @@
   "destino": "publicada",
   "detalhe": "Justiça restabelece Terra Indígena Guarani Araça'í",
   "foto": "Hellen Loures"
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - pagode",
+  "titulo": "O Lam – uma terra rica em tradições revolucionárias.",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xaElLOHplYW9wTnZWOXAtRVhjWGM3Uk1ZVHhlV2l5NlQwVUxodHhpYUljR01LT2Y5aVg3czAyWEF1WlNHa1JIUkxJb0xVemlIam9pWjEwT2xYaGpqeE9aN2R4cFh0Q2IwV2JMQ1JlQW84Z2ZyWlZN?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "União Mundo da Ilha celebra 58 anos de glória e aponta ao 15.º título em 2027 - RNA",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40OFFIWnVtaXgwcURxY3p3amNGM1NzcjNreEl5OE55SmJDT2FzcWEycEF6TzRPM1Juak5CaGswc2lSZ1hQWG5GVmdsTlYwREZY?oc=5",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Notícia de Angola sobre escola de samba (União Mundo da Ilha) é cultura negra da diáspora, mas trata de aniversário e meta de título, sem fato central relevante; nota de fonte africana sobre esporte/agremiação fica na faixa de menor interesse."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - mulheres negras",
+  "titulo": "Mulheres negras concentram 42% do trabalho de cuidado não remunerado",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOExtaWYwc0s1NWFnWFBjU0hjZnh4UmcwX29hdnU5V3U3TVdOV3ItZVpUMFA5bGYwOUdMZHlvZXV3WGdOcjduUFVyM0w3VXZpV1JxbG11S2otdkVxWFFzdWtaRENKaFRNVXY5Q05fc0RxQUxvV25tdkdCVmVsbUN1NTJWZVA1RG1nNURqbGFTZFU?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "repetida",
+  "detalhe": "Dado sobre trabalho de cuidado não remunerado de mulheres negras; porém o mesmo levantamento já saiu no portal (Mulher preta é a que mais faz trabalho doméstico não remunerado), então é repetida."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - Virginia",
+  "titulo": "Novas gravações revelam que Virginia Giuffre dizia haver câmara oculta em encontro com ex-príncipe André",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTzlHNGUxTFZwOU13XzRlVWptQldIWXJaYXNLWjd6ZFU1M0tVcWF6WHNSUkJULTJBcWc5LU1uTlZ5ajFXcThRTkt2VXNBUXdWSElxZkQ2aUVsRlRVajNKb2lKZTFlVU1CX2tqbldaUTJBcjhIeGk4VENiTkNjQ2lROWZGT0tSZ2FEYzJ5cDBOMUI3c2JKWkp4RFJiNzdrS2hzeFVZVjFyOTFRUUM3eWJPNE9adHhVUEJvQlBhb3VXdDV6OHNEV1BSWHU3bUFWMEhncm5sZmRMeUhxOW1HYkx2Ng?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Caso internacional sem relação com a temática racial, envolvendo família real britânica."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Casal presidencial marca presença no concerto de encerramento da Conferência Nacional da Juventude Angolana - RNA",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZDV4d0JXc0R1UmRWOTNGQzNxTjVRMVp3RW5JOWs2UHh3dk5jdlBxUjB1cjhhVk1yOWdCTjRsT1I5a2NtTnFiZVNIT2dMeFpr?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Fonte africana de Angola sobre política e juventude (conferência nacional e presença do casal presidencial); interessa ao leitor que acompanha a África, nota mínima para o tema."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - Kenya Sade",
+  "titulo": "Katy Perry escolhe look confortável para deixar o Rio de Janeiro",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3BiZVZWSmFFeEUwNzN2dmphRll5VW11NmlRblZNN190OGJ3TEpKRU54WTJ4WFRoaHZ3LWZxbzZfWXBCWG1UVGpkV1hoVlN1RVlBNWUwcFFJWl92bWJiS1Rrbk9yTkdPMWdKdi1XN3Q3V2lZYXpfaXVDeExCcG43S0tWdjR2NllmdXdCanNSWFZILTY2TFVGRHVzZ2Uyam5tRW0tWTdmeXdwcFVxZ2hfVERXRkVGU3VDS3hOYmFvONIBzgFBVV95cUxOY3dUc0FPM2Zma1F6ZGRsZ2VLS2d5UlkwNnl1RDlFSVZIZjBrU3ltaWptT3JmenR1akgzVlp0QWRJbmNDVnBMTVhlYjRuMWY0em0wazNac2pTYlJjZFNGOXhMLVFMNXRSVC1UY3F6TFlONUhOS0F5YjZzUWVSdF9PQXRxQkM3ZmcwS0ZPM0h2QjQ1XzJDTllJWUF4bEJVU01mSVpnX3BsZjFSVW50NndjbnRwZEMtZWtuVVNiSXduN0lWaFRsSGZMTFQweFlydw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre look de celebridade sem relação com a temática racial."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca - Fabi Oliveira",
+  "titulo": "Amigo relembra trajetória de cantora Fabi Oliveira, ex-The Voice que morreu após cirurgia: 'Viveu tudo intensamente'",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTl9Zemd1M3BiS3ZFUU1yc3lHLXNUamFhQWVUdlNSVHVGdHlvUVVuVU5vVXVyUVBJTVh2SmY2Qk55OHhMVlVDNEluLWZhT0QyRk5XTVdIQUY4X1JHT2NiNjlETW1zZkhWMEhwcW53Y1pieExJR0F2OGVHTGZicUlYWnZwRWc0VXpJaGJOcW9pd0FzMlFEd0hzams4V1hDZzRGck91OGdXV0pGNmZuREFGZGFHbUpKYm9RUEtlekZTd29qR1dQS1AtMU5FdW0zdmtzT2dfX0VRZy1TSFdYb2ZwZzhpSHpZTjc4V2xIbHRKcHZ6X0ZRYTJZU1ZMVdIBigJBVV95cUxOOTdfdTM1MEZ4VHdOMVk1VFFxdlc0TXpBTm8yczlGVnBMM2tQaFlRaW8wclc4Z084ZFJjUXN6M0hIQUlXRjFrdVpudllfQ29hM3VqSmF4c290aUVHRHBjNjN1d1RyaEZ3SEdvN0FWdU1Pd0VOSFpoMWd5dHpFM190QS0zdVFPV2sxQ1A4S2FHdUc1YUdTT25ZSURTbkxsUGtsRm5GRjNrbm5zdzU5QzcyNkVaczZQSUljR01QdktSd2NfS0VTOHM1MldIS0dOd2dZdXBBRDBxVUxPdUEtQmdhdG9NTV93b1BON3AtNWtCTTllSFQ0R0dkT2Z4a0VCUmhpT3VFaGpYUVJKdw?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Morte de cantora e trajetória, mas a cor/raça da artista não é informada no texto e não há recorte racial; não se presume a raça de ninguém. Descartada por não atender à regra de raça."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Ministro do Interior apela à população do Cazenga para que seja mobilizadora do registo eleitoral - RNA",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02eDFKaEZNZk1MTmZHZ1R0MWowSWp2Vk02TEltSEg3SDlQemx1X3pxbXZZb2pxUzBTQ250V1dFMk9vYXU4R25jekRjbnlqUktWTVdHNlpn?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Chamado do ministro angolano ao registo eleitoral no Cazenga; questão eleitoral local sem recorte racial no texto, fica abaixo de 7."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Angola aborda reforço dos Sistemas de Saúde",
+  "link": "https://www.giranoticias.com/politica/2026/12/33255-angola-aborda-reforco-dos-sistemas-de-saude.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de Angola sobre sistemas de saúde sem texto suficiente para matéria honesta; material sem corpo."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Centro Técnico Audiovisual é reaberto no Rio de Janeiro",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/centro-tecnico-audiovisual-e-reaberto-no-rio-de-janeiro",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Reabertura de equipamento audiovisual no Rio sem relação com a população negra nem com o recorte do portal."
+ },
+ {
+  "hora": "07:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "União Mundo da Ilha celebra 58 anos de glória e aponta ao 15.º título em 2027 - RNA",
+  "link": "https://rna.ao/pages/new.php?uid=241603",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada: o texto original não traz informação suficiente para uma matéria honesta (não há detalhes do evento de celebração, programação, dirigentes ou fatos além de uma nota de aniversário). Além disso, é uma celebração protocolar de aniversário de agremiação carnavalesca, com pouca informação factual. A data também está defasada: a nota original é de 8 de dezembro e o material chegou com data de 20/12/2026, fora da janela de 48 horas do filtro, sem fato novo relevante."
  }
 ]
