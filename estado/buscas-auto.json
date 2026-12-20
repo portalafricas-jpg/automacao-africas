@@ -1494,5 +1494,13 @@
   "busca": "\"Ana Luiza Carneiro\"",
   "grupo": 0,
   "auto": "2026-12-20"
+ },
+ {
+  "nome": "Busca - Chico Buarque",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Chico Buarque\"",
+  "grupo": 3,
+  "auto": "2026-12-20"
  }
 ]
