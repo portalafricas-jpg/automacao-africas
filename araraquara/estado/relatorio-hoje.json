@@ -1840,11 +1840,51 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] São Paulo: negociação e contratação ainda não confirmada (encaminhada/aproximação, rumor). Só fato confirmado entra; rumor e 'aproximação' são cortados."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Embraer fará em Gavião Peixoto montagem de 16 caças Gripen",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Oficinas registram aumento na procura por revisão de carros no fim do ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Tendência de mercado/serviço genérico sem informação local útil nem prazo; não há dado de Araraquara no resumo."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Com quase 80% de aproveitamento na Fonte, Ferroviária convoca torcida para encerrar jejum no Paulistão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Chamada de torcida/bastidor sobre a final do Paulistão já coberta pelas matérias do portal (empate na final); sem fato novo confirmado."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Morte: Polícia encontra homem amarrado e com marcas de sangue - São Carlos em Rede",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de São Carlos sem tragédia confirmada de fato relevante além de achado de corpo amarrado; cidade fora da lista, caso sem identificação de crime confirmado. Ver: morte em cidade vizinha sem "
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Timemania acumula e vai a R$ 600 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Loteria nacional (Timemania) acumulada: sem ligação direta com a região, informação genérica de jogo de azar."
   }
  ],
  "resumo": {
-  "repetida": 60,
-  "nota baixa": 106,
+  "repetida": 62,
+  "nota baixa": 109,
   "publicada": 10,
   "na fila": 33,
   "recusada pelo redator": 11,
