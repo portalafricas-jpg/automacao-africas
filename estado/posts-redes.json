@@ -1,38 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Radar do meio-dia 27/11",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Policial aposentado é preso por ameaças a quilombolas",
-    "link": "https://www.africas.com.br/noticia/policial-aposentado-e-preso-por-ameacas-a-quilombolas"
-   },
-   {
-    "titulo": "Marcos Southo celebra 27 anos com show no TAM",
-    "link": "https://www.africas.com.br/noticia/marcos-southo-celebra-27-anos-com-show-no-tam"
-   },
-   {
-    "titulo": "Karinah lança As Damas do Samba com 16 clássicos",
-    "link": "https://www.africas.com.br/noticia/karinah-lanca-as-damas-do-samba-com-16-classicos"
-   },
-   {
-    "titulo": "Grupo Especial faz minidesfiles no Rio",
-    "link": "https://www.africas.com.br/noticia/grupo-especial-faz-minidesfiles-no-rio"
-   },
-   {
-    "titulo": "Sebrae seleciona 100 empreendedores negros para a África",
-    "link": "https://www.africas.com.br/noticia/sebrae-seleciona-100-empreendedores-negros-para-a-africa"
-   }
-  ],
-  "ig_media": "17905576236612225",
-  "ig_link": "https://www.instagram.com/reel/DgQC_PyoyGR/",
-  "fb_post": "1141952495218677",
-  "yt_video": "QJtEH-AC2UE",
-  "prioridade": "reels",
-  "publicado_em": "2026-11-27T15:54:01.783045+00:00"
- },
- {
   "titulo": "Alaíde Costa lança disco e faz show em BH",
   "link": "https://www.africas.com.br/noticia/alaide-costa-lanca-disco-e-faz-show-em-bh",
   "ig_media": "18172893955489649",
@@ -4203,5 +4170,19 @@
   "teste": "",
   "publicado_em": "2026-12-20T03:38:52.242046+00:00",
   "resumo": "O sambista Milton Abreu do Nascimento, o Perácio, fundador e presidente de honra da Acadêmicos do Grande Rio, morreu neste sábado (19), em Duque de Caxias. Velório será na quadra da escola."
+ },
+ {
+  "titulo": "Ivete Sangalo e Carlinhos Brown cantam em Salvador",
+  "link": "https://www.africas.com.br/noticia/ivete-sangalo-e-carlinhos-brown-cantam-em-salvador",
+  "ig_media": "18138813163762868",
+  "ig_link": "https://www.instagram.com/p/DhK3kyHt80E/",
+  "fb_post": "103917485738096_1169501939179802",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/ivete-sangalo-e-carlinhos-brown-cantam-em-salvador1797730809.jpg",
+  "categoria": "Cultura",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-20T12:09:03.953953+00:00",
+  "resumo": "No sábado (19), a 29ª edição do Movimento Você e a Paz reuniu Ivete Sangalo, Carlinhos Brown e Nando Cordel na Praça Municipal, no Centro Histórico de Salvador, com representantes de diferentes religiões."
  }
 ]
