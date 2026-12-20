@@ -1928,11 +1928,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Briga com morte e suspeito detido em 'interior de SP' sem cidade identificada: não tem ligação com Araraquara e região, nem dá para saber se é da região. Sem informação útil para o morador."
+  },
+  {
+   "hora": "23:34",
+   "titulo": "Araraquara divulga resultado final de chamamento para concessão do Terminal Rodoviário",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado final de chamamento (concessão) é resultado de processo administrativo/edital burocrático sem efeito direto na vida do morador; régua manda nota 0 para resultado de processo seletivo/edit"
   }
  ],
  "resumo": {
   "repetida": 63,
-  "nota baixa": 112,
+  "nota baixa": 113,
   "publicada": 11,
   "na fila": 34,
   "recusada pelo redator": 11,
