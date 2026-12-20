@@ -532,9 +532,14 @@
      "link": "https://www.africas.com.br/noticia/olhares-digitais-encerra-edicao-2026-com-apresentacao-de-trabalhos-de-jovens-do-caju",
      "titulo": "Projeto Olhares Digitais encerra edição de 2026 com mostra tecnológica no Caju",
      "quando": "2026-12-06T23:51:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/auto-do-belo-amor-na-pequena-africa-rj",
+     "titulo": "“Auto do Belo Amor” na Pequena África, RJ",
+     "quando": "2026-12-20T11:11:00-03:00"
     }
    ],
-   "ultima_materia": "2026-12-06T23:51:00-03:00",
+   "ultima_materia": "2026-12-20T11:11:00-03:00",
    "ativo_desde": "2026-12-01T00:07:42+00:00"
   },
   {
@@ -2197,10 +2202,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/tucco-pitanga-do-brasil-ao-mundo",
+     "titulo": "Tucco Pitanga: do Brasil ao mundo",
+     "quando": "2026-12-20T11:11:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-20T11:11:00-03:00",
+   "ativo_desde": "2026-12-20T14:31:01+00:00"
   },
   {
    "email": "ubiratano44@gmail.com",
