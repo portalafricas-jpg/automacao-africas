@@ -1,5 +1,16 @@
 {
  "dia": "2026-12-20",
- "itens": [],
- "resumo": {}
+ "itens": [
+  {
+   "hora": "00:18",
+   "titulo": "Pancadas com granizo cobrem 16 estados; 3.257 cidades seguem em alerta amarelo até segunda (21)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão nacional de alerta em 16 estados e 3.257 cidades; sem ligação direta com Araraquara e região, não é notícia local. Nota 0 a 5 pela régua."
+  }
+ ],
+ "resumo": {
+  "nota baixa": 1
+ }
 }
