@@ -1880,13 +1880,45 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Loteria nacional (Timemania) acumulada: sem ligação direta com a região, informação genérica de jogo de azar."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Ibaté instala parte da nova tubulação no acesso ao Jardim Icaraí; via segue interditada",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ibaté (região): obra com via interditada, útil ao morador; nota 7 por ser serviço/obra com interdição."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Ansal realiza mutirão para contratar motoristas de ônibus em Juiz - RCWTV",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Juiz de Fora, fora da região de governo de Araraquara e sem ligação com a cidade."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "SEBRAE-SP PREMIA UNIDADES DO SEBRAE AQUI EM SANTO ANDRÉ E SÃO BERNARDO DO CAMPO COM SELO DE REFERÊNCIA EM ATENDIMENTO",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Santo André e São Bernardo do Campo, sem ligação com Araraquara; premiação institucional."
+  },
+  {
+   "hora": "22:34",
+   "titulo": "Ibaté instala parte da nova tubulação no acesso ao Jardim Icaraí; via segue interditada",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Ibaté instala tubulação no acesso ao Jardim Icaraí"
   }
  ],
  "resumo": {
   "repetida": 62,
-  "nota baixa": 109,
-  "publicada": 10,
-  "na fila": 33,
+  "nota baixa": 111,
+  "publicada": 11,
+  "na fila": 34,
   "recusada pelo redator": 11,
   "não abriu": 6,
   "sem foto": 3,
