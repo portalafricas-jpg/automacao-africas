@@ -1304,12 +1304,108 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Acidente na Washington Luís deixa um morto em Matão"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Músico morre após carro capotar em estrada vicinal no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Araraquara tem 2 homicídios em menos de 12 horas e chega a 8 no ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Mancha Verde faz Natal para mais de 200 crianças",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Acidente na Washington Luís deixa um morto em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Acidente na Washington Luís deixa uma pessoa morta e outra gravemente ferida",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Internacional acerta empréstimo de Pedro Raul, do Corinthians; saiba detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Internacional, fora dos quatro grandes de SP). Contratação/empréstimo de clube que não é da régua; não é um dos quatro grandes de São Paulo nem Ferroviária."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Grêmio anuncia contratação de atacante do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio não está entre os quatro grandes de São Paulo; fora da régua."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Com pesar, nos despedimos do Sr Lazaro Pereira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "GCM aborda motorista suspeito de embriaguez ao volante em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Caso factual de GCM em Araraquara (abordagem de motorista suspeito de embriaguez). Ocorrência policial na cidade; tratar como suspeito. Não há menção a outra matéria igual nos últimos 3 dias."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento da Sra. SUSANA APARECIDA MARQUES",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comunicado de falecimento de funerária: nota 0."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "São Paulo recebe \"não\" do Vitória por Baralhas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor/negociação sem fato confirmado (o próprio texto diz que não rolou). Notícia de bastidor do São Paulo: nota 0."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Músico morre após carro capotar em estrada vicinal no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Falecimento de músico em acidente em estrada vicinal no interior de SP; sem cidade identificada na Região de Araraquara e sem informação de local. Notícia sem ligação clara com a região; faleciment"
   }
  ],
  "resumo": {
-  "nota baixa": 48,
-  "na fila": 33,
-  "repetida": 62,
+  "nota baixa": 54,
+  "na fila": 34,
+  "repetida": 67,
   "publicada": 13,
   "recusada pelo redator": 4,
   "não abriu": 3
