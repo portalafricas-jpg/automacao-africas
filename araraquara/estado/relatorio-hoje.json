@@ -160,10 +160,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo de Rincão (SP), cidade da região. Previsão genérica do dia sem alerta de estragos nem risco relevante; é conteúdo de baixa utilidade e não há fato grave. Fica abaixo do corte de p"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Matão, sem alerta de chuva forte nem estragos; é conteúdo sem informação útil e a cidade não é de Araraquara. Não é previsão de chuva forte para a região de Araraqua"
   }
  ],
  "resumo": {
-  "nota baixa": 14,
+  "nota baixa": 15,
   "na fila": 3,
   "repetida": 3
  }
