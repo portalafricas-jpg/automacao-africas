@@ -1648,14 +1648,206 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Palmeiras vence Ferroviária e é pentacampeão paulista feminino"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras vence Ferroviária e conquista pentacampeonato do Paulistão F",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras vence a Ferroviária de virada e conquista o pentacampeonato do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras vence a Ferroviária fora e leva o tricampeonato do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras bate Ferroviária e é campeão do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras vence Ferroviária e é pentacampeão paulista feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras vence a Ferroviária de virada e conquista o Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras vira, vence Ferroviária e conquista tri do Paulistão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:17",
+   "titulo": "Palmeiras vence a Ferroviária por 3 a 1 de virada e é campeão do Paulistão Feminino 2026",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Palmeiras vira sobre a Ferroviária e leva a taça do Paulista Feminino",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Araraquara tem 2 homicídios em 12 horas e chega a 8 no ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "O Grupo Sinsef se despede da anjinha Maria Flor Laurentino Rodrigues",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Ex-Avaí e Coritiba, atacante Alef Manga é anunciado em novo clube brasileiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes? Alef Manga é ex-Avaí/Coritiba, não é dos quatro grandes; anúncio de jogador em clube fora da régua. Sem vínculo com Araraquara."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Atacante anuncia saída do Palmeiras rumo ao Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Saída de atacante do Palmeiras para o Grêmio: contratação/saída confirmada do clube dos quatro grandes, mas a notícia não cita nome nem fato verificável no título; sem nome do atleta no resumo, não"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Santos FC renova contrato com Ídolos Eternos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: Renovação de contrato do Santos com Ídolos Eternos (programa do clube, não jogador de elenco). Fim de semana: esporte útil entra com nota 5, mas é pouco relevante."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Corinthians anuncia saída de maior artilheira do clube e de outras três jogadoras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Saída anunciada de maior artilheira do Corinthians e outras três jogadoras: saída confirmada de clube dos quatro grandes (futebol feminino)."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Ferroviária é vice-campeã do Paulistão Feminino 2026",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Resultado de jogo da Ferroviária (Guerreiras Grenás), final do Paulistão Feminino, vice-campeã. Fato grande do esporte local."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Campeão! Palmeiras vence a Ferroviária e conquista o Paulista Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras campeão sobre a Ferroviária: fato já coberto no portal (matéria 'Palmeiras conta com brilho de Brena...' e 'PAULISTÃO F: Palmeiras bate Ferroviária e conquista o pentacampeonato'). Repetida."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Neymar revela tentativa de levar Thiago Silva ao Santos: \"Ama o Fluminense\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fofoca/bastidor sobre Neymar e Thiago Silva, não é fato confirmado do clube."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Falecimento de Maria Flor Laurentino Rodrigues",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Sport Club Corinthians Paulista anuncia saída de estrelas do elenco",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Saída de estrelas do Corinthians: mesmo fato da notícia 4 (saída de artilheira e outras jogadoras). Repetida da lista."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras vence a Ferroviária de virada, é tricampeão paulista feminino e se isola como maior vencedor da competição",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras tricampeão sobre a Ferroviária: já coberto no portal (matérias de final do Paulistão Feminino). Repetida."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Ferroviária é vice-campeã do Paulistão Feminino 2026",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Palmeiras vence Ferroviária e é pentacampeão paulista feminino"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras conta com brilho de Brena, vira sobre a Ferroviária e é pentacampeão do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Palmeiras vence Ferroviária e é pentacampeão paulista feminino"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Corinthians anuncia saída de maior artilheira do clube e de outras três jogadoras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a matéria trata da saída de jogadoras do Corinthians feminino, fato sem ligação com Araraquara e região. Pela régua editorial, notícia de clube de fora da lista (quatro grandes de SP) só ent"
   }
  ],
  "resumo": {
-  "nota baixa": 61,
-  "na fila": 39,
-  "repetida": 83,
+  "nota baixa": 65,
+  "na fila": 42,
+  "repetida": 99,
   "publicada": 16,
-  "recusada pelo redator": 4,
+  "recusada pelo redator": 5,
   "não abriu": 3
  }
 }
