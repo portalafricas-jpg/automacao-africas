@@ -1935,5 +1935,60 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Fofoca sobre comparação e rivalidade entre influenciadoras, sem trabalho artístico; fora da linha."
+ },
+ {
+  "hora": "06:37",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "⠀",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pOTA0anR2OVNsMmlwdVZnaWY0SVh2RGktTVdhclBfUXFid0RwRnR3SmFVY2xONEFiVHo3QVJqNmRVY3BFWFVZamQ0WVZsdksycnc?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:37",
+  "fonte": "Busca - Borges",
+  "titulo": "Melânia Gomes, Zé Amaro e Francisca Borges encerram quinta temporada do The Emergente Show",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZmJ3SWRrcjdtcmh1dmZuOERRTEdOd1ZlemtyRk9kckJETmtmTkpjTWZNOXBsdy12QnJoMXBXNnBsZ2h5RHFpbTNaTnBkUVBPXzBOM1pjNHpiX1dtWWQzazloeEZxLVBGZVJwSUhUa1I1YklsNmp4WUdad1hGWk9jUU1QLVFxNk1MMmZ0U1prT0VVSXhJb2c1TE12NGF3OW5GbzVsQTJrRU1qWGVDamsyVUxpN3paVFFuUUIwY2o1YlZ6WTdUNW1FLUwyc2VTRjBGa2RN?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Encerramento de temporada de programa musical com artistas negros (Melânia Gomes, Zé Amaro, Francisca Borges); Gente e Música, mas sem fato humano forte e sem fonte de relevância nacional para a Agenda Preta."
+ },
+ {
+  "hora": "06:37",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Depois da Fé estreia no MAM em Salvador com Banjo Novo, Diggo e Filhos de Jorge após a Lavagem do Bonfim 2027",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa0tWbkhRT0Q1TGNzb1IzVm02OE1xMjc1dU1udWUweVdLTlc2cWhTX2E5eVpXVGI4UU5wV0hicGthSk5PeTVWYUpSajFiQ1l1SVpPaEMtcG5pV0tOdF8xUi1Ud01vTlVqeThrMnBic1RHZEtRZFZDeUQ4aWhwWHltelU5dVdGTzR3S19tWElzUmoxbzBXNFAzMzZ0bktZZEhvTlRzYlpZb1pCNUI1MzhkWlg5alQxcDl3YTlqZjY4bEh1WUhCc21Hcjl2Wmk1blpZMGVQR0ZBT25xOUh4ZE81TEowSEQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Estreia de espetáculo/evento musical com artistas negros (Banjo Novo, Diggo, Filhos de Jorge) em Salvador, após a Lavagem do Bonfim; cultura negra baiana, mas anúncio de programação sem fato humano relevante."
+ },
+ {
+  "hora": "06:37",
+  "fonte": "Busca - Borges",
+  "titulo": "Melânia Gomes, Zé Amaro e Francisca Borges encerram quinta temporada do The Emergente Show",
+  "link": "https://sapo.pt/artigo/melania-gomes-ze-amaro-e-francisca-borges-encerram-quinta-temporada-do-the-emergente-show-6b2791275c76fca25f274c41",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa: o texto é uma matéria de programa de entretenimento televisivo em Portugal (The Emergente Show, Marco de Canaveses) sem relação com a temática racial, sem pessoa negra identificada pelo original como tal e sem relevância para a Agenda Preta ou pilares do Áfricas. Trata-se de agenda de evento local com convidados, sem fato de protagonismo negro informado no texto. Além disso, a notícia é de 20/12/2026 e o fato principal (programa de fim de ano) não tem recorte racial. Não atende ao filtro de entrada nem à régua de notas (0 a 4)."
+ },
+ {
+  "hora": "06:37",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Depois da Fé estreia no MAM em Salvador com Banjo Novo, Diggo e Filhos de Jorge após a Lavagem do Bonfim 2027",
+  "link": "https://jornalgrandebahia.com.br/2026/12/depois-da-fe-estreia-no-mam-em-salvador-com-banjo-novo-diggo-e-filhos-de-jorge-apos-a-lavagem-do-bonfim-2027/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada por falta de informação suficiente para matéria honesta e por ser release/divulgação de evento com caráter promocional. O texto original, além de descrever a programação, traz detalhes de patrocínio e divulgação de atrações sem fato novo jornalístico relevante e sem relação clara com a temática racial além de menções genéricas a \"identidade afro-baiana\" e \"ancestralidade\". Não há conquista de pessoa negra nem fato racial central; o conteúdo se restringe à divulgação de um evento de entretenimento, o que, pela régua, fica no limite do conteúdo publicitário. Por precaução, descartado."
  }
 ]
