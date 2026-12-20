@@ -64,10 +64,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Trabiju, cidade da região. Não é útil como notícia de portal: é previsão genérica do dia, sem efeito direto (sem alerta de chuva forte, granizo ou estragos). O portal já cobre "
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Paulistão Feminino: o que está em jogo para Ferroviária e Palmeiras na grande decisão?",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Pré-jogo da final do Paulistão Feminino com a Ferroviária, mas o fato já foi coberto: a final Ferroviária x Palmeiras já tem matérias no portal (empate e 'Guerreiras Grenás jogam neste domingo'). Maté"
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo genérica para Tabatinga, sem alerta de estrago. Já há previsão de chuva para Araraquara no portal; não é serviço essencial nem fato grande. Fica fora."
   }
  ],
  "resumo": {
-  "nota baixa": 6,
-  "na fila": 2
+  "nota baixa": 7,
+  "na fila": 2,
+  "repetida": 1
  }
 }
