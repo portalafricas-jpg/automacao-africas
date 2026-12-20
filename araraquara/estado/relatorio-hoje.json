@@ -224,11 +224,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da notícia 2 (Matão, chuva rápida no domingo de Natal). Repetida."
+  },
+  {
+   "hora": "05:48",
+   "titulo": "Ferroviária x Palmeiras: horário e onde assistir ao jogo do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Informação de horário e transmissão do jogo Ferroviária x Palmeiras, mas o jogo já foi disputado e empatado (matéria 'Ferroviária e Palmeiras empatam e decidem Paulistão feminino' e 'Guerreiras Grenás"
   }
  ],
  "resumo": {
   "nota baixa": 16,
   "na fila": 3,
-  "repetida": 9
+  "repetida": 10
  }
 }
