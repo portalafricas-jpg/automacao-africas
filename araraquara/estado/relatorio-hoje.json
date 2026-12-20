@@ -184,11 +184,51 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Final do Paulistão Feminino Palmeiras x Ferroviária já coberta no portal (matéria 'Guerreiras Grenás jogam neste domingo pelo título' e empate na final). Notícia é 'onde assistir' de jogo já coberto e"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Rio Preto e região têm calor de até 37°C e chuva irregular",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão de calor e chuva irregular em Rio Preto e região, cidade fora da região de Araraquara sem efeito direto no morador daqui; sem serviço útil."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Chuva rápida e calor em Matão neste domingo de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de chuva rápida em Matão no domingo; mesmo fato das notícias 4 e 5 e da previsão de chuva/calor já tratada. Repetida e de baixa utilidade."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Américo Brasiliense tem sol e chuva rápida no domingo, com máxima de 32°C",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de Américo Brasiliense, repetida com a notícia 4 (mesmo texto). Clima de cidade da região com pouca utilidade."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Chuva rápida no domingo Américo Brasiliense tem sol e chuva rápida no domingo, com máxima de 32°C Chuva passageira chega",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (Américo Brasiliense, domingo com chuva rápida). Repetida."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Chuva no Natal Chuva rápida e calor em Matão neste domingo de Natal Chuva rápida no domingo, mas a máxima chega a 32°C: ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (Matão, chuva rápida no domingo de Natal). Repetida."
   }
  ],
  "resumo": {
-  "nota baixa": 15,
+  "nota baixa": 16,
   "na fila": 3,
-  "repetida": 5
+  "repetida": 9
  }
 }
