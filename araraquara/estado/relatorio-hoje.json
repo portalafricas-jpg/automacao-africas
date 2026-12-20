@@ -1824,11 +1824,27 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Resultado de loteria (Lotofácil): não é notícia local de interesse editorial; release de resultado sem informação útil para o morador, fora da régua."
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Dia de Sorte acumula e vai a R$ 900 mil; veja os números",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de sorteio de loteria (Dia de Sorte) não tem ligação com a linha editorial de notícia útil da cidade; sem serviço nem fato local relevante. Fora do escopo."
+  },
+  {
+   "hora": "22:03",
+   "titulo": "São Paulo se aproxima das contratações de Baralhas e Patrick",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] São Paulo: negociação e contratação ainda não confirmada (encaminhada/aproximação, rumor). Só fato confirmado entra; rumor e 'aproximação' são cortados."
   }
  ],
  "resumo": {
   "repetida": 60,
-  "nota baixa": 104,
+  "nota baixa": 106,
   "publicada": 10,
   "na fila": 33,
   "recusada pelo redator": 11,
