@@ -4884,7 +4884,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-14-convite-g4-imprensa-companhiadasletras-com-br.json",
-   "enviado_em": "2026-12-14T15:17:47-03:00"
+   "enviado_em": "2026-12-14T15:17:47-03:00",
+   "lembretes": [
+    "2026-12-20T15:33:03-03:00"
+   ]
   },
   {
    "grupo": 4,
@@ -4894,7 +4897,10 @@
    "status": "na fila de envio",
    "assinatura": "Thays Andrade",
    "arquivo": "2026-12-14-convite-g4-imprensa-todavialivros-com-br.json",
-   "enviado_em": "2026-12-14T15:32:40-03:00"
+   "enviado_em": "2026-12-14T15:32:40-03:00",
+   "lembretes": [
+    "2026-12-20T15:33:03-03:00"
+   ]
   },
   {
    "grupo": 4,
