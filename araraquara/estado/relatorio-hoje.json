@@ -16,9 +16,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nova traz apenas cabeçalho de rádio/web TV (Radio Sanca Web TV), sem título, resumo ou fato identificável. Sem informação útil para avaliar; não entra."
+  },
+  {
+   "hora": "01:03",
+   "titulo": "Guerreiras Grenás jogam neste domingo pelo título do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ferroviária (Guerreiras Grenás) disputa título do Paulistão Feminino neste domingo contra o Palmeiras na Fonte Luminosa: informação do próximo jogo com data e adversário. Não é repetida do fat"
   }
  ],
  "resumo": {
-  "nota baixa": 2
+  "nota baixa": 2,
+  "na fila": 1
  }
 }
