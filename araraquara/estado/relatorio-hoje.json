@@ -504,12 +504,76 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Paganelli & Rosângela levam sertanejo de raiz ao Sesc"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Falecimento de Cleusa Aparecida de Bello, aos 71 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Paganelli & Rosângela levam sertanejo de raiz ao Sesc",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Motociclista de 23 anos morre após acidente em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Palmeiras contrata Lucas Barbosa como reforço para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Contratação de Palmeiras para 2027 é fato confirmado, mas a fonte é o site futebolnews.com.br, não perfil oficial do clube nem busca de fato confirmado. Fonte fora do critério; reforço para"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Vargem Grande do Sul, cidade fora da região de governo de Araraquara e sem tragédia ou estrago; não entra."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento da Sra. ANNA CREPALDI GARCIA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerária cadastra direto no site): nota 0. Mesmo falecimento aparece também nos itens 4 e 3."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Falecimento de Ana Crepaldi Garcia, aos 89 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Falecimento de Ana Crepaldi Garcia: notas de falecimento não entram pelo robô; é o mesmo fato do item 3."
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Falecimento de Enio Jorge Julio de Menezes, aos 50 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 24,
   "na fila": 12,
-  "repetida": 24,
+  "repetida": 28,
   "publicada": 6,
   "recusada pelo redator": 1
  }
