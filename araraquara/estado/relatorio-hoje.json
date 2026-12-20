@@ -688,12 +688,68 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Motociclista de 23 anos morre após bater contra tijolos no interior de SP",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Motociclista de 23 anos morre após grave acidente no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Acidente fatal no interior de SP sem ligação clara com Araraquara e região; notícia de cidade não identificada, sem efeito direto no morador."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Palmeiras acerta venda de Felipe Teresa ao Juventude; confira os detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação e venda de jogador do Palmeiras: bastidor de mercado/rumor de clube grande, não é próximo jogo nem fato de Ferroviária; cortar."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Grêmio acerta contratação de Bruno Rodrigues; Palmeiras mantém parte dos direitos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação do Grêmio e direitos de jogador do Palmeiras: clube fora dos quatro grandes de SP e sem ligação com Araraquara; cortar."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Unidades do Sebrae Aqui no ABC recebem Selo de Referência em Atendimento",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Selo de atendimento do Sebrae do ABC: notícia institucional de outra região, sem utilidade para o morador de Araraquara."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Depay pode ser o único remanescente do ataque do Corinthians em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Especulação sobre elenco e possíveis investidas do Corinthians: rumor e bastidor de mercado, nota 0."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Palmeiras pode perder o Nubank Parque em sete jogos do Brasileirão-2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Possível perda de estádio por shows em jogos futuros: especulação sem fato confirmado de jogo, nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 26,
+  "nota baixa": 32,
   "na fila": 16,
-  "repetida": 34,
+  "repetida": 35,
   "publicada": 7,
   "recusada pelo redator": 1,
   "não abriu": 2
