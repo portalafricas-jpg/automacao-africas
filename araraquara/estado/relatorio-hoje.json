@@ -152,10 +152,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Nova Europa, cidade da região, sem alerta de estrago nem serviço relevante; é release de previsão sem informação útil (a previsão de chuva forte para Araraquara já é c"
+  },
+  {
+   "hora": "04:04",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "fonte": "Busca Rincão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo de Rincão (SP), cidade da região. Previsão genérica do dia sem alerta de estragos nem risco relevante; é conteúdo de baixa utilidade e não há fato grave. Fica abaixo do corte de p"
   }
  ],
  "resumo": {
-  "nota baixa": 13,
+  "nota baixa": 14,
   "na fila": 3,
   "repetida": 3
  }
