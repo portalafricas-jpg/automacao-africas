@@ -66,28 +66,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOODJaTDA4RlJYajZQRndyVVRoQ1YyTE1ieVNVSEZ3b0FMT3dVNkh0TmZ5N2xLd0I1MmdOaDI2ZXVHMXBGM21xU3FLOVVyZlhVcko4c2J2OHJIcUVyRWN6dWZHZnFuSUs5MVRWelc1c1dGQ1ZPTEFoSnVRR2t6cG9sWWtMVFNZTjFMaDRGc2pFTHQ1VTlTeldObzhIS1VMTWI1MGlDaEZaWGxjcnNIWjBMRl8wamZ6UVVLcWdBX0o1LUtUeF90aUpzSGJoRDB4TUh2U3dLSXFBSmFpY25JdnZveUpIRUc?oc=5",
-  "titulo_original": "Ivete Sangalo canta com Carlinhos Brown e Nando Cordel em evento pela paz no Centro Histórico de Salvador",
-  "descricao": "Ivete Sangalo canta com Carlinhos Brown e Nando Cordel em evento pela paz no Centro Histórico de Salvador    Alô Alô Bahia",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Ivete Sangalo",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Apresentação de artistas negros (Ivete Sangalo, Carlinhos Brown) em evento pela paz no Centro Histórico de Salvador; cultura negra baiana.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Ivete Sangalo",
-  "pilar": "base",
-  "data_original": "2026-12-19T23:18:33+00:00",
-  "criado_em": "2026-12-19T23:32:35.429517+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcmVMVld1X190Wjd6cXVTRXhsYUMtdVh5dmVIWlRBU3FUU0w1OUg4aTh0MWEzRkNRTUhjX0FmM2hBNWNUZm9wVWlJMHJiZUJFTHRkZHlwUXNnaU84aXQ3dGxSWGVVSDJHQ3lTd1BKTDBTcXB1WVNaMW1tYnpvWXljQlFxTm9SamFfS2kzbkh2bVVLVXluM0FESjN6T1ZiWXZpd3BPOXJCLW9wMFVpSGp5dGVQcWp1aDFVSEJyN1BxU0E?oc=5",
   "titulo_original": "Cavaliere sanciona lei que fixa prazo para pagar escolas de samba do Rio",
   "descricao": "Cavaliere sanciona lei que fixa prazo para pagar escolas de samba do Rio    Ururau Notícias",
@@ -129,6 +107,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-20T00:26:26+00:00",
   "criado_em": "2026-12-20T00:32:37.527456+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjSWl0S21va09mN3hRbW93VFNXWl9MNmw3c082ei1HN1R5dlV2YnBVYzBXVGJmUG1xVkplU2RWcDVEX0hnQ2I2Q3E1NXFnRzFQT3hMSktTd0ZLRk5PTmhweWM1bE5hMDJyS0E?oc=5",
+  "titulo_original": "Douglas Borges lança 'Fiel para Cumprir'; conheça a canção",
+  "descricao": "Douglas Borges lança 'Fiel para Cumprir'; conheça a canção    Billboard Brasil",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Billboard Brasil",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Lançamento de single de artista negro, mas o texto não confirma raça e não há dado no material; ver ajuste abaixo.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Douglas Borges",
+  "pilar": "agenda",
+  "data_original": "2026-12-20T01:00:48+00:00",
+  "criado_em": "2026-12-20T01:32:35.100839+00:00",
   "valido_ate": ""
  }
 ]
