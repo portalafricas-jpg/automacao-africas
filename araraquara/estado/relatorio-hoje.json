@@ -256,10 +256,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "SESA passa a integrar a Faculdade de Medicina de Bauru da USP"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Comunicamos o Falecimento da Sra. MARIA APARECIDA DOS SANTOS DA SILVA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: funerárias cadastram direto no site; nota 0 pela régua editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 16,
+  "nota baixa": 17,
   "na fila": 3,
   "repetida": 12,
   "publicada": 1
