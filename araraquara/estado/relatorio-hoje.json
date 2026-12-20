@@ -1096,14 +1096,38 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de contratação do Grêmio (Porto Alegre, fora da região de Araraquara e sem ligação direta com a cidade). Pela régua editorial, notícia de esporte de clube de outro estado sem efeito direto em "
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Passageiro alemão é preso no Aeroporto de Guarulhos com 949 ninhos de formigas avaliados em quase R$ 900 mil",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Caso de apreensão no Aeroporto de Guarulhos, fora da região de Araraquara e sem efeito direto na cidade. Notícia nacional sem ligação local: nota baixa."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Jovem morre e duas pessoas ficam feridas após tiros em baile funk em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Embriaguez ao volante Motorista com sinais de embriaguez é pego após denúncia de contramão GCM de Araraquara localizou o",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: GCM prende motorista embriagado após denúncia em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 42,
+  "nota baixa": 43,
   "na fila": 28,
-  "repetida": 51,
+  "repetida": 52,
   "publicada": 10,
   "recusada pelo redator": 4,
-  "não abriu": 2
+  "não abriu": 3
  }
 }
