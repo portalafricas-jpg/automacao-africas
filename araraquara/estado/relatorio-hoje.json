@@ -400,13 +400,77 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Ocorrência policial em São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias, crimes graves ou casos de engajamento de vizinhas; tráfico de drogas em bairro comum"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Guerreiras decidem Paulistão com Palmeiras neste domingo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Do Sub-7 ao Sub-20: Palmeiras termina o ano com 33 títulos na base",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes sem fato de jogo, contratação ou título do time principal; balanço de categorias de base é conteúdo institucional/engajamento do perfil do clube, fora da régua."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Jovem de 26 anos é morto a tiros durante baile funk",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Homicídio a tiros em baile funk de São Carlos; a régua manda cortar São Carlos, mas há tiro e morte, então entra como caso factual de nota 7 a 8 em regiao. Crime sempre vai para policial, com "
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Marca de Pelé e título \"inédito\": os desafios de Neymar no Santos em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria de bastidor e renovação de contrato ainda não confirmada, mais marca de Pelé e 'desafios' como pauta de opinião; sem fato confirmado."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Tragédia Motociclista de 23 anos atropela mulher, bate em tijolos e morre Acidente foi na Avenida Ludwig Eckes, na madru",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Acidente grave dentro de Araraquara (Avenida Ludwig Eckes) com morte; acidente em Araraquara vai para cotidiano, urgência de acidente grave. Não envolve crime, então não vai para policial."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Tragédia Motociclista de 23 anos atropela mulher, bate em tijolos e morre Acidente foi na Avenida Ludwig Eckes, na madru",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Motociclista de 23 anos morre após acidente em Matão"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Ferroviária x Palmeiras: onde assistir a final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Guerreiras decidem Paulistão com Palmeiras neste domingo"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Jovem de 26 anos é morto a tiros durante baile funk",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Jovem é morto e duas pessoas são baleadas em baile funk"
   }
  ],
  "resumo": {
-  "nota baixa": 18,
-  "na fila": 8,
-  "repetida": 19,
-  "publicada": 4,
+  "nota baixa": 20,
+  "na fila": 10,
+  "repetida": 22,
+  "publicada": 5,
   "recusada pelo redator": 1
  }
 }
