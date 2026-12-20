@@ -1160,13 +1160,69 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Ferroviária x Palmeiras na final do Paulista Feminino: onde assistir ao vivo, horário e escalação",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulista Feminino Ferroviária x Palmeiras com onde assistir, horário e escalação: informação de jogo confirmada e fim de semana com espaço para esporte. Já há matéria sobre o empate na final "
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Grêmio anuncia contratação de atacante do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande (Grêmio não é dos quatro grandes de SP; contratação de atacante do Palmeiras é transferência de outro clube, sem ligação direta com a régua)."
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Ex-Grêmio e Atlético-MG, Pavón acerta retorno ao Talleres",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional de clube fora dos quatro grandes de SP (Pavón, Talleres): sem ligação com Araraquara."
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Mancha Verde faz Natal para mais de 200 crianças em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ação social de Natal para mais de 200 crianças em Araraquara: engajamento local, fato positivo com efeito direto na cidade."
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Escalação do Corinthians segue em aberto com volta em dois grupos antes do Paulistão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: escalação em aberto antes do Paulistão é rumor/bastidor de treino sem fato confirmado de jogo; cortado pela régua do clube."
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Jovem é morto e duas pessoas são baleadas em festa no interior de São Paulo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em festa no interior de SP sem ligação com Araraquara e região; notícia de outra região do estado."
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Mancha Verde faz Natal para mais de 200 crianças em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Mancha Verde faz Natal para mais de 200 crianças"
   }
  ],
  "resumo": {
-  "nota baixa": 44,
-  "na fila": 29,
-  "repetida": 55,
-  "publicada": 10,
+  "nota baixa": 48,
+  "na fila": 30,
+  "repetida": 56,
+  "publicada": 11,
   "recusada pelo redator": 4,
   "não abriu": 3
  }
