@@ -80,10 +80,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo genérica para Tabatinga, sem alerta de estrago. Já há previsão de chuva para Araraquara no portal; não é serviço essencial nem fato grande. Fica fora."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Taquaritinga (cidade da região), sem alerta de estrago nem fato útil; previsão rotineira sem efeito relevante, nota 0 pela régua de release sem informação útil."
   }
  ],
  "resumo": {
-  "nota baixa": 7,
+  "nota baixa": 8,
   "na fila": 2,
   "repetida": 1
  }
