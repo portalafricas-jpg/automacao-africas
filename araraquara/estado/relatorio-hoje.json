@@ -1848,12 +1848,124 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de clube de Santos (fora da região de Araraquara), sobre renovação de contratos de ex-atletas com o Santos FC. Não tem ligação com Araraquara e região, não é tragédia, crime, serviço útil nem "
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras vira sobre a Ferroviária e conquista o Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras bate Ferroviária e conquista o Paulistão F",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras vira contra a Ferroviária e chega ao penta do Paulista feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras vence Ferroviária e leva o pentacampeonato do Paulistão F",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras faz 3 a 1 na Ferroviária e é penta do Paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras vence a Ferroviária de virada e é o maior campeão do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras vira sobre a Ferroviária e é o maior campeão do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras vira sobre a Ferroviária e leva a taça do Paulista Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulistão Feminino com a Ferroviária: resultado de jogo da Ferroviária. Mas é o mesmo fato de outras notícias da lista (Palmeiras vira sobre a Ferroviária). Repetida, a cobertura principal fi"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras faz 3 a 1 e leva Paulistão Feminino sobre a Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da final Palmeiras x Ferroviária (3 a 1). Repetida."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Paulistão Feminino: Palmeiras bate a Ferroviária de virada e leva o título",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da final Palmeiras x Ferroviária. Repetida."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Palmeiras chega a 5 títulos e se torna o maior campeão do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Recorde do Palmeiras, fato ligado à final da Ferroviária. Repetida, sem fato novo para a Ferroviária; clube grande fora do fato confirmado de jogo."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Nota oficial",
+   "fonte": "Instagram Corinthians",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: acordo de rescisão com Yuri Alberto. É fato confirmado de saída de jogador, mas o clube está em 'nota oficial' de contrato; a régua aceita saída confirmada, porém é política/bastidor d"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Bruno Rodrigues desabafa após deixar o Palmeiras: \"Momentos mais difíceis\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Desabafo de jogador após saída do Palmeiras, mensagem de despedida. Bastidor e opinião: nota 0."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Yuri Alberto consegue acordo e deixará o Corinthians; entenda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Saída de Yuri Alberto do Corinthians por acordo na Justiça, com pendências financeiras: bastidor de contrato, não é a régua de contratação ou saída confirmada de titular de peso. Nota 0 pela linha "
   }
  ],
  "resumo": {
-  "nota baixa": 65,
+  "nota baixa": 68,
   "na fila": 42,
-  "repetida": 99,
+  "repetida": 110,
   "publicada": 16,
   "recusada pelo redator": 6,
   "não abriu": 3
