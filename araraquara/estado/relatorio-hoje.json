@@ -1808,11 +1808,27 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Embraer fará em Gavião Peixoto montagem de 16 caças Gripen"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Ferroviária x Palmeiras: onde assistir à final do Paulistão F - BNT",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Informação de próximo jogo (final do Paulistão feminino, onde assistir) da Ferroviária, esporte útil no fim de semana. Porém a final já teve a primeira partida (empate com Palmeiras) e a matéria do po"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Lotofácil: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Lotofácil): não é notícia local de interesse editorial; release de resultado sem informação útil para o morador, fora da régua."
   }
  ],
  "resumo": {
-  "repetida": 59,
-  "nota baixa": 103,
+  "repetida": 60,
+  "nota baixa": 104,
   "publicada": 10,
   "na fila": 33,
   "recusada pelo redator": 11,
