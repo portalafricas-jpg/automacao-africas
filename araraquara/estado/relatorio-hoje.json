@@ -2216,12 +2216,84 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Seleção para residência médica de hospital de outra cidade paulista, com 7 vagas; edital de processo seletivo sem ligação direta com Araraquara e região. Nota 0."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras conquista o pentacampeonato estadual feminino ao bater a Ferroviária fora",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras conquista tricampeonato paulista feminino com vitória emocionante",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras conquista o penta do Paulista Feminino de virada em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras, de virada, é tricampeão paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado de jogo da Ferroviária (final do Paulistão Feminino, derrota para o Palmeiras por 3 a 1 em Araraquara). Mesmo fato das demais notícias da lista."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "De virada, Palmeiras conquista o pentacampeonato paulista feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado da final do Paulistão Feminino com a Ferroviária. Repetida: mesmo fato dos itens 1, 3, 4, 5 e 6."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras vira sobre a Ferroviária, conquista o tri e fecha 2026 com mais uma taça histórica",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado da final do Paulistão Feminino com a Ferroviária. Repetida: mesmo fato dos demais itens da lista."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Paulistão Feminino: Palmeiras vira diante da Ferroviária e conquista o título",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado da final do Paulistão Feminino com a Ferroviária. Repetida: mesmo fato dos demais itens da lista."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras vira sobre a Ferroviária por 3 a 1, em Araraquara, e conquista o Paulistão Feminino pela terceira vez seguida",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado da final do Paulistão Feminino com a Ferroviária em Araraquara. Repetida: mesmo fato dos demais itens da lista. Manter apenas uma matéria principal."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras supera a Ferroviária na decisão e conquista o quinto título paulista feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado da final do Paulistão Feminino com a Ferroviária. Repetida: mesmo fato dos demais itens da lista."
   }
  ],
  "resumo": {
   "nota baixa": 77,
   "na fila": 46,
-  "repetida": 128,
+  "repetida": 137,
   "publicada": 17,
   "recusada pelo redator": 6,
   "não abriu": 3
