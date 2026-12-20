@@ -1792,13 +1792,29 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Show em Sorocaba, fora da região de governo de Araraquara e sem ligação com a cidade. Fora da régua (nota 0 a 5)."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Embraer fará em Gavião Peixoto montagem final de 16 novos caças Gripen da Saab",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Investimento industrial da Embraer em Gavião Peixoto (cidade da região de governo), com montagem de 16 caças Gripen e impacto em emprego na região. Fato relevante para a região."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Embraer fará em Gavião Peixoto montagem final de 16 novos caças Gripen da Saab",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Embraer fará em Gavião Peixoto montagem de 16 caças Gripen"
   }
  ],
  "resumo": {
   "repetida": 59,
   "nota baixa": 103,
-  "publicada": 9,
-  "na fila": 32,
+  "publicada": 10,
+  "na fila": 33,
   "recusada pelo redator": 11,
   "não abriu": 6,
   "sem foto": 3,
