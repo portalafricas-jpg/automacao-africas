@@ -274,5 +274,71 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Notícia sem texto suficiente para uma matéria honesta; sem conteúdo racial identificável."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Investidores têm até sexta-feira (18) para agendar visitas técnicas a patrimônios históricos do Revive Brasil",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQWVBc2drSmx0RFAzQ1RiRGxjNUZqSFBBM1RxVmJEZ29rVVBoa1F3WWR5N2RoZnJYTjNXWGcwdkVVWHJiNjBUdTFuTHlNSVJPcDg2NGw1Z2wzOUNXb3lZcWhKUjFuQ3ZnbzdjaTV4VW5wVXhoQ0FIQ295TUhNS1pyOTdNQUxHNlRndk9oZVRYSG9sWmpGRVhMbGlVbU1DclhMUVFpdWg2TEJIMTFRdlJ2allWQ1k5TC0zN2dKeWpBVm1pc3pzclVvVlZHS1RVTWlpSGdkNDkzWGVpYnhQeTFXNFhEbktBRzFzcjZsQmxITDNQSFJtQWk0U205XzZxdw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Maverick",
+  "titulo": "The Rockford Files Was Born Out Of A Failed Crime Drama",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5dHpxSWMxamY2NFVCSGxxVVNaSm16ZjRwMWRmeG9ObjBRRi16d3hVOGt2RXZIcVFkdlhacDdHNkpkNDdNbm9aUlJuZ25ZVC0zb2VlcDhIMTFaWXYyS1hzRDNDVnpZaG9Ma3c?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Sem relação com a temática racial; matéria sobre série de TV estrangeira."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Serra Negra a pé: Shelton e Cordilheira têm hospedagem no centro da cidade",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamlTN0Jla1lINDdiek9qOUZWNUZjYTY1SFJMTGNKcDVZV3ZOOE9CLWxOczNKOGRpYVFOcE9mMlZjNEtJeUMzdEVjR3V2bTFKTHMxbGI4TEo5MVFxYlZqSmVidEFmREpLUTA0bHJBSDRfUHhEUGhaWUZtQy1uTUpfd2xQLTc5cll2MUFscHVvcUc2S3ZGQkRJOUdpeFhSMEh5TDVOVDI3dUpsbjVtWmZFTHFCa19mMFUyNVE?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Hospedagem de artistas em cidade turística; sem relação com a temática racial, nem fato relevante."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Do reggae ao rap: 11 artistas maranhenses para acompanhar",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1Z0dUY4UEJVM0lGaDY1emxNMlZLTkoxV3lRcnlES0x0eTRKZU5GbXN0anpIeXF3RnI1VjA2ZXdnOWlqRXdndXpsVndGUWxndWVsMGdMaDdKSDRLeV9Qd0xfd3JvN1ZhOWdXVXliNk43Sl9WSVpSb3ZNSmhvZ2JfYzVveFg0anV0Z3RTY3czTFZwSm94eUVXZ1JTQnNFamVHSG9N?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Lista de artistas maranhenses; a questão racial não é o centro e não há fato relevante de pessoa negra identificada."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Nattan",
+  "titulo": "ILHA ECOMAX CONFIRMA LUAN SANTANA E PROJETO COM NATTAN E ZÉ VAQUEIRO",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmVMbzJhVWFHZTRDWl9BMjdJZktKV29SeWNxTU5pUlRvTjItT2FOSG9xakJ3c0J4akRZNHNQUUdTUUdJdHV4cnRqM1VaaWM1UkY5Y255ZFRsX21ZM2o0TmUtcE5zSGdKdWZHMTBkRjdoU1htV0o4aUV0aXNfMVB3azZXcENlSy1RNGVlTkNMLWpRMWZIV1R4bHd4QjhYVnA0RG9IU1BKVDc3MXU2WGNv?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de line-up de festival sem relação com a temática racial e sem artista negro como foco."
+ },
+ {
+  "hora": "00:33",
+  "fonte": "Busca - Simaria",
+  "titulo": "Guga Lima lança “Maranata”, single inspirado no livro de Apocalipse e na esperança pela volta de Jesus",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQmMzWVExMEdQS3lnUjRkcFJkLXhGT0pUYVBaY3JqRmRPbGtpNnhkUFk4dVpjcVVVVzZNNG1vT1QtNXU4UGlwaHdFUnFZa3FzR29iZTFFdWdqOVhxRWZpanhSTUhOYjVWcjg1VUhqY3VEQksySUVIYlE4UmV3MzFuT0VhSV9meU1DZzl5SDI4SE5DRWxyZHg5VE90WkgtUF9GYWpoWlpTdlY4cjlNdFRxOTYycTBCYWVkZkNmaVItTzVPcDF0eW5HR2JUOHNvRUhTcnRQWmZIVm1UXzhBSEE4TA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Lançamento de single de artista sem relação com a temática racial; não há identificação de artista negro."
  }
 ]
