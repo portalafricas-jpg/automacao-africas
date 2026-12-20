@@ -104,11 +104,51 @@
    "categoria": "policial",
    "destino": "na fila",
    "detalhe": "nota 8: Caso factual de prisão por GCM (procurado pela Justiça flagrado por videomonitoramento no Centro). Crime vai para policial, com a cidade no título; a cidade não aparece no título original, por"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "fonte": "Busca Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão genérica de Gavião Peixoto, sem alerta de chuva forte nem estragos; previsão diária automática sem informação útil além do que o leitor vê no app."
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, com panc",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão diária de Ibaté; chuva forte à noite é informação de rotina, sem alerta oficial. Já há matérias de previsão de chuva em Araraquara no portal."
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão de Santa Lúcia, cidade do Paraná (fora da região de governo de Araraquara e de Ibaté); sem ligação com a região."
   }
  ],
  "resumo": {
-  "nota baixa": 9,
+  "nota baixa": 12,
   "na fila": 3,
-  "repetida": 1
+  "repetida": 3
  }
 }
