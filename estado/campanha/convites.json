@@ -4415,7 +4415,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-14-convite-g3-contato-gicomunica-com.json",
-   "enviado_em": "2026-12-14T11:02:49-03:00"
+   "enviado_em": "2026-12-14T11:02:49-03:00",
+   "lembretes": [
+    "2026-12-20T11:18:05-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -4425,7 +4428,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-14-convite-g3-silvana-sicomunicacao-com-br.json",
-   "enviado_em": "2026-12-14T11:02:49-03:00"
+   "enviado_em": "2026-12-14T11:02:49-03:00",
+   "lembretes": [
+    "2026-12-20T11:18:05-03:00"
+   ]
   },
   {
    "grupo": 3,
