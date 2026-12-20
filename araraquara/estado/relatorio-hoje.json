@@ -576,12 +576,44 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Chácara Sapucaia: a casa onde nasceu Macunaíma"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Chácara Sapucaia: a casa onde nasceu Macunaíma",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Jovem é morto a tiros em baile funk em Araraquara",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Homicídio a tiros em Araraquara, fato grave acontecendo agora (madrugada de domingo). Crime vai para policial. Trata-se de um segundo homicídio no mesmo local e tema; não há outra matéria de b"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Pôster de tetracampeão da Libertadores passando para limpar a sua TL, FamíliaPalmeiras!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Post de divulgação de pôster do Palmeiras (propaganda/produto/campanha de torcida). Não é fato confirmado: nota 0."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Jovem é morto a tiros em baile funk em Araraquara",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Jovem é morto e duas pessoas são baleadas em baile funk"
   }
  ],
  "resumo": {
-  "nota baixa": 24,
-  "na fila": 12,
-  "repetida": 28,
+  "nota baixa": 25,
+  "na fila": 13,
+  "repetida": 30,
   "publicada": 7,
   "recusada pelo redator": 1
  }
