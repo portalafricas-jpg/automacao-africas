@@ -992,14 +992,118 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM prende motorista embriagado após denúncia em Araraquara"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Motorista com sinais de embriaguez é pego após denúncia de contramão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "GCM prende motorista embriagado após denúncia em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Homem é preso com 458 comprimidos de ecstasy em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Grêmio contrata Bruno Rodrigues, ex-Cruzeiro, até 2029",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Grêmio não está entre os quatro grandes de SP; contratação de clube de fora não entra pela régua. Nota mínima por ser esporte útil no fim de semana, mas fora da lista de clubes cobertos."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Jovem morre e duas pessoas ficam feridas após tiros em baile funk em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime grave em Araraquara: jovem morto e duas feridas a tiros em baile funk. Título menciona a cidade. Tratar como suspeito/investigado se houver."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Sesi Franca vence Basquete Cearense e garante vaga na Copa Super 8 do NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Sesi Franca é de Franca, não é Ferroviária nem clube dos quatro grandes; fora da régua."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Afastado após denúncia de agressão, atacante ex-Flamengo e Palmeiras acerta com time da Série A",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Atacante de clube fora dos quatro grandes; fofoca/bastidor sobre denúncia de agressão, sem ligação com Araraquara."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Prefeitura de Araraquara libera IPTU 2027 online com desconto de 10% à vista",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara: serviço útil com prazo (IPTU 2027 online com desconto à vista). Entra sempre."
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Transmissão ao vivo de Ferroviária x Palmeiras pelo Paulistão Feminino: onde assistir",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Jogo da Ferroviária Feminina (Guerreiras Grenás) contra Palmeiras pelo Paulistão Feminino, com informação de onde assistir. Resultado de jogo da Ferroviária tem nota máxima; a transmissão é út"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Embriaguez ao volante Motorista com sinais de embriaguez é pego após denúncia de contramão GCM de Araraquara localizou o",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência policial em Araraquara (GCM localizou motorista embriagado após denúncia, condutor recusou etilômetro). Crime de embriaguez ao volante é caso de polícia, na cidade. Repetida? Há mat"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Prefeitura de Araraquara libera IPTU 2027 online com desconto de 10% à vista",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "IPTU 2027 de Araraquara já pode ser emitido online"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Transmissão ao vivo de Ferroviária x Palmeiras pelo Paulistão Feminino: onde assistir",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Guerreiras decidem Paulistão com Palmeiras neste domingo"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Grêmio contrata Bruno Rodrigues, ex-Cruzeiro, até 2029",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de contratação do Grêmio (Porto Alegre, fora da região de Araraquara e sem ligação direta com a cidade). Pela régua editorial, notícia de esporte de clube de outro estado sem efeito direto em "
   }
  ],
  "resumo": {
-  "nota baixa": 40,
-  "na fila": 23,
-  "repetida": 47,
-  "publicada": 9,
-  "recusada pelo redator": 3,
+  "nota baixa": 42,
+  "na fila": 28,
+  "repetida": 51,
+  "publicada": 10,
+  "recusada pelo redator": 4,
   "não abriu": 2
  }
 }
