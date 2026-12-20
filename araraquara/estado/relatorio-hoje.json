@@ -8,9 +8,17 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "2: Previsão nacional de alerta em 16 estados e 3.257 cidades; sem ligação direta com Araraquara e região, não é notícia local. Nota 0 a 5 pela régua."
+  },
+  {
+   "hora": "00:33",
+   "titulo": "Sábado, 19 Dezembro 2026",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nova traz apenas cabeçalho de rádio/web TV (Radio Sanca Web TV), sem título, resumo ou fato identificável. Sem informação útil para avaliar; não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 1
+  "nota baixa": 2
  }
 }
