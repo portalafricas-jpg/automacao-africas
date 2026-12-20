@@ -1472,12 +1472,68 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Caminhonete bate em poste após desviar de recicláveis em São Carlos"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Caminhonete bate em poste após desviar de recicláveis em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Corinthians anuncia saída de trio de ataque e goleira promessa no futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians) — futebol feminino, saída de jogadoras: não é fato do próprio clube de interesse da régua (contratação/saída confirmada só para masculino principal, e não há ligação com Araraqu"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Bruno Rodrigues se despede do Palmeiras e acerta com o Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras) — saída de Bruno Rodrigues para o Grêmio. Saída confirmada de jogador do quatro grandes, mas sem ligação com Araraquara e sem efeito local; a régua manda cortar notícia de clube g"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "GOOL! Palmeiras empata o jogo contra a Ferroviária",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado de jogo da Ferroviária (final Paulistão Feminino contra o Palmeiras, empate). Entra com nota máxima, mas é repetido: já há 'Assista: o empate entre Palmeiras e Ferroviária na final' e 'Pauli"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Falecimento de Elisabete Alves de Moura, aos 68 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô: nota 0."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Homem morre após carro bater em árvore na Washington Luís em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acidente fatal em rodovia (Washington Luís, Matão). Fato grave, urgência de acidente grave. Repetido: mesmo fato de 'Acidente na Washington Luís deixa uma pessoa morta e outra gravemente ferida' e da "
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Acidente fatal Homem morre após carro bater em árvore na Washington Luís em Matão Motorista de 67 anos perdeu o controle",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo acidente fatal de Matão da notícia 5 (duplicata do mesmo texto). Repetida; manter apenas a 5."
   }
  ],
  "resumo": {
-  "nota baixa": 54,
+  "nota baixa": 57,
   "na fila": 37,
-  "repetida": 71,
+  "repetida": 75,
   "publicada": 15,
   "recusada pelo redator": 4,
   "não abriu": 3
