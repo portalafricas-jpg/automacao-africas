@@ -88,11 +88,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Taquaritinga (cidade da região), sem alerta de estrago nem fato útil; previsão rotineira sem efeito relevante, nota 0 pela régua de release sem informação útil."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Santa Ernestina, sem alerta de estrago; release de clima sem informação útil para Araraquara."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "GCM detém procurado pela Justiça após ser flagrado por videomonitoramento no Centro",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Caso factual de prisão por GCM (procurado pela Justiça flagrado por videomonitoramento no Centro). Crime vai para policial, com a cidade no título; a cidade não aparece no título original, por"
   }
  ],
  "resumo": {
-  "nota baixa": 8,
-  "na fila": 2,
+  "nota baixa": 9,
+  "na fila": 3,
   "repetida": 1
  }
 }
