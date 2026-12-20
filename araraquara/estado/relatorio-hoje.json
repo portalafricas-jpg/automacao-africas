@@ -1120,12 +1120,44 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: GCM prende motorista embriagado após denúncia em Araraquara"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Ferroviária x Palmeiras: onde assistir ao vivo e escalações",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Ferroviária x Palmeiras na final do Paulista Feminino: onde assistir ao vivo, horário e escalação",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ferroviária x Palmeiras na final do Paulista Feminino: informação de próximo jogo (horário, onde assistir, escalação). Esporte da Ferroviária (Guerreiras Grenás), fim de semana: nota alta. Não"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Brasileiro do Mamelodi Sundowns é operado às pressas na cabeça",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes? Não é: Mamelodi Sundowns (África do Sul) não é Corinthians, Palmeiras, Santos ou São Paulo, e o fato é notícia nacional/estrangeira sem ligação direta com Araraquara. Fora"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Ferroviária x Palmeiras na final do Paulista Feminino: onde assistir ao vivo, horário e escalação",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Guerreiras decidem Paulistão com Palmeiras neste domingo"
   }
  ],
  "resumo": {
-  "nota baixa": 43,
-  "na fila": 28,
-  "repetida": 52,
+  "nota baixa": 44,
+  "na fila": 29,
+  "repetida": 54,
   "publicada": 10,
   "recusada pelo redator": 4,
   "não abriu": 3
