@@ -2072,12 +2072,132 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Corinthians: despedida de jogador, bastidor e acordo de rescisão sem fato confirmado de próximo jogo, contratação ou saída efetiva. Política interna/bastidor do clube, nota 0 pela régua."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras vence a Ferroviária e é campeão do Paulistão Feminino!",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras vence Ferroviária e conquista tricampeonato do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Corinthians anuncia acordo com Yuri Alberto para evitar prejuízo de R$ 164 milhões",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Corinthians acerta saída de Yuri Alberto e fixa prazo para receber por eventual venda",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Corinthians anuncia saída antecipada de Yuri Alberto",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras vence Ferroviária e conquista o Paulista feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Jiboia come galinha e é resgatada em Boa Esperança do Sul",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Paysandu vence o Remo nos pênaltis e é campeão do Parazão Sub-20 2026",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora dos quatro grandes de São Paulo (Paysandu/Remo, Pará); fora da régua editorial."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras vira contra a Ferroviária e chega ao penta do Paulista feminino",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (Palmeiras vence Ferroviária na final do Paulistão Feminino); repetida, o portal já tem a cobertura do jogo."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras vence Ferroviária de virada em Araraquara e é campeão do Paulistão Feminino pela 3ª vez seguida",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 10: Resultado de jogo da Ferroviária (Guerreiras Grenás) na final do Paulistão Feminino em Araraquara: fato grande, pós-jogo. Prioridade breaking pela régua de resultado da Ferroviária."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Corinthians acerta saída de Yuri Alberto e evita prejuízo de R$ 164 milhões",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: negociação de saída de jogador (Yuri Alberto) não é fato confirmada pela régua de clube; bastidor/negociação financeira; nota 0 (também repetida com a notícia 6)."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Jovem de 26 anos morre após tiros em baile funk em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Homicídio em baile funk em Araraquara, crime grave na cidade. Vai para policial com a cidade no título. Sem citar cor de pele; sem nome da vítima, que ainda não foi divulgado."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Corinthians anuncia acordo com Yuri Alberto",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 4 (acordo com Yuri Alberto); repetida e não é fato de interesse para a régua de clube."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Palmeiras vence Ferroviária de virada em Araraquara e é campeão do Paulistão Feminino pela 3ª vez seguida",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Palmeiras vence Ferroviária e é pentacampeão paulista feminino"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Jovem de 26 anos morre após tiros em baile funk em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Araraquara tem 2 homicídios em 12 horas e chega a 8 no ano"
   }
  ],
  "resumo": {
-  "nota baixa": 73,
-  "na fila": 44,
-  "repetida": 116,
+  "nota baixa": 75,
+  "na fila": 46,
+  "repetida": 127,
   "publicada": 17,
   "recusada pelo redator": 6,
   "não abriu": 3
