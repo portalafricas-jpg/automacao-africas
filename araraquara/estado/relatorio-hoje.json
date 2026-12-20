@@ -480,13 +480,37 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Final do Paulistão Feminino com a Ferroviária neste domingo é esporte útil e de peso, mas é pré-jogo de fato já coberto: há matéria do dia sobre o empate entre Palmeiras e Ferroviária na final e a not"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Chácara Sapucaia: a casa de Araraquara onde nasceu Macunaíma",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Matéria de patrimônio e história ligada a Araraquara (casa onde nasceu Macunaíma), útil e de cultura local com espaço maior no fim de semana. Não é coluna 'História de Araraquara' do Araraquar"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Paganelli & Rosângela levam sertanejo de raiz ao Sesc Araraquara no dia 27",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Show gratuito ou ingresso no Sesc Araraquara com data (dia 27), é agenda cultural útil da cidade. Deve citar e marcar @sescararaquara e os @ dos artistas, conforme a linha editorial."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Paganelli & Rosângela levam sertanejo de raiz ao Sesc Araraquara no dia 27",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Paganelli & Rosângela levam sertanejo de raiz ao Sesc"
   }
  ],
  "resumo": {
   "nota baixa": 20,
-  "na fila": 10,
+  "na fila": 12,
   "repetida": 24,
-  "publicada": 5,
+  "publicada": 6,
   "recusada pelo redator": 1
  }
 }
