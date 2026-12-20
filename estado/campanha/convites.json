@@ -4832,7 +4832,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-14-convite-g4-contato-laboratoriofantasma-com.json",
-   "enviado_em": "2026-12-14T14:47:45-03:00"
+   "enviado_em": "2026-12-14T14:47:45-03:00",
+   "lembretes": [
+    "2026-12-20T15:02:54-03:00"
+   ]
   },
   {
    "grupo": 4,
@@ -4842,7 +4845,10 @@
    "status": "na fila de envio",
    "assinatura": "Thays Andrade",
    "arquivo": "2026-12-14-convite-g4-imprensa-laboratoriofantasma-com.json",
-   "enviado_em": "2026-12-14T15:02:41-03:00"
+   "enviado_em": "2026-12-14T15:02:41-03:00",
+   "lembretes": [
+    "2026-12-20T15:02:54-03:00"
+   ]
   },
   {
    "grupo": 4,
