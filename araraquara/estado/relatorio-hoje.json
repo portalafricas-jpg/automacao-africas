@@ -344,12 +344,20 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Domingo cultural: Lilian Jardyn, oficinas e shows em Araraquara"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Domingo cultural: Lilian Jardyn, oficinas e shows em Araraquara",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 18,
   "na fila": 5,
-  "repetida": 17,
+  "repetida": 18,
   "publicada": 3
  }
 }
