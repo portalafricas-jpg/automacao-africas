@@ -1,16 +1,5 @@
 [
  {
-  "titulo": "Grupo Especial faz minidesfiles no Rio",
-  "link": "https://www.africas.com.br/noticia/grupo-especial-faz-minidesfiles-no-rio",
-  "ig_media": "18077576378783866",
-  "ig_link": "https://www.instagram.com/p/DgP2_jaI3KJ/",
-  "fb_post": "103917485738096_1144614681668528",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/grupo-especial-faz-minidesfiles-no-rio1795771217.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-27T14:08:42.129476+00:00"
- },
- {
   "tipo": "reels",
   "titulo": "Radar do meio-dia 27/11",
   "link": "https://www.africas.com.br",
@@ -4200,5 +4189,19 @@
   "teste": "",
   "publicado_em": "2026-12-19T22:10:19.939784+00:00",
   "resumo": "Estudante de 18 anos diz ter sido impedido de subir ao palco ao som de canto em homenagem ao orixá Xangô na formatura da Escola Bibiano de Almeida, em Rio Grande. Família registrou boletim de ocorrência."
+ },
+ {
+  "titulo": "Morre Milton Perácio, fundador da Grande Rio",
+  "link": "https://www.africas.com.br/noticia/morre-milton-peracio-fundador-da-grande-rio",
+  "ig_media": "18231973792339537",
+  "ig_link": "https://www.instagram.com/p/DhJ9LZ1B9Lz/",
+  "fb_post": "103917485738096_1169157999214196",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/morre-milton-peracio-fundador-da-grande-rio1797736802.jpg",
+  "categoria": "Protagonistas",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-20T03:38:52.242046+00:00",
+  "resumo": "O sambista Milton Abreu do Nascimento, o Perácio, fundador e presidente de honra da Acadêmicos do Grande Rio, morreu neste sábado (19), em Duque de Caxias. Velório será na quadra da escola."
  }
 ]
