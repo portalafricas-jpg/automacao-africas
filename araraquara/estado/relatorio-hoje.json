@@ -1960,13 +1960,117 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Saída de Yuri Alberto do Corinthians por acordo na Justiça, com pendências financeiras: bastidor de contrato, não é a régua de contratação ou saída confirmada de titular de peso. Nota 0 pela linha "
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Corinthians anuncia acordo com Yuri Alberto e acerta saída do atacante em janeiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:17",
+   "titulo": "Palmeiras vence Ferroviária de virada e conquista tricampeonato do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Yuri Alberto abre mão de fortuna e acerta saída do Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians masculino: saída de jogador com acerto financeiro é bastidor/política interna do clube; não é contratação nem saída confirmada de titular relevante para o morador de Araraquara. Nota 0 "
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Corinthians anuncia saída de quatro jogadoras do time feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians feminino, saída de quatro jogadoras: não é fato do clube de interesse local pela régua; sem ligação com Araraquara. Nota 0."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Corinthians anuncia acordo com Yuri Alberto e diz ter evitado prejuízo de R$ 164 mi",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (acordo com Yuri Alberto), com informação financeira do clube (prejuízo evitado): bastidor. Nota 0."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Ferroviária sai na frente, mas Palmeiras vira e é campeão paulista",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 10: Resultado da final do Paulistão feminino: Ferroviária perdeu para o Palmeiras por 2 a 1 (virada). Resultado de jogo da Ferroviária, nota máxima. Pós-jogo e placar."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Ex-Flamengo deixa Palmeiras após crise e acerta com Juventude",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: movimentação de jogador (saída para Juventude) é notícia de mercado de clube grande sem ligação com Araraquara; fofoca/bastidor de crise interna. Nota 0."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Palmeiras vence a Ferroviária e conquista o tricampeonato paulista feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 4 (final do Paulistão feminino vencida pelo Palmeiras contra a Ferroviária). Repetida; a notícia 4 cobre o resultado para o site local."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Falecimento de Apparecida de Freitas Santos, aos 88 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto). Nota 0."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Jiboia come galinha e é resgatada em quintal de Boa Esperança do Sul",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Resgate de animal (jiboia) em quintal de Boa Esperança do Sul, cidade da região de governo; atendimento da Defesa Civil, caso factual e de engajamento. Nota 7 pela régua de resgate/ocorrência "
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Resgate Jiboia come galinha e é resgatada em quintal de Boa Esperança do Sul Defesa Civil capturou a serpente no Jardim ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 8 (jiboia resgatada em Boa Esperança do Sul). Repetida; a notícia 8 já cobre o caso."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Ferroviária sai na frente, mas Palmeiras vira e é campeão paulista",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Palmeiras vence Ferroviária e é pentacampeão paulista feminino"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Jiboia come galinha e é resgatada em quintal de Boa Esperança do Sul",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Jiboia come galinha e é resgatada em Boa Esperança do Sul"
   }
  ],
  "resumo": {
-  "nota baixa": 68,
-  "na fila": 42,
-  "repetida": 110,
-  "publicada": 16,
+  "nota baixa": 72,
+  "na fila": 44,
+  "repetida": 116,
+  "publicada": 17,
   "recusada pelo redator": 6,
   "não abriu": 3
  }
