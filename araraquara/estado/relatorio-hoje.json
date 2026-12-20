@@ -800,14 +800,54 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de contratação de jogador do Grêmio (Porto Alegre), clube de outro estado, sem ligação com Araraquara e região. Pela régua editorial, notícia nacional sem efeito direto na cidade fica com nota"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Embraer e Saab avançam em acordo para produzir 16 caças Gripen em Gavião Peixoto",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Grêmio anuncia a contratação do atacante Bruno Rodrigues",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação confirmada do Grêmio, clube fora dos quatro grandes de SP: não se aplica a régua de [CLUBE]. Não é Ferroviária nem time da cidade, notícia nacional sem efeito direto em Araraquara;"
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Tiros em baile Baile funk com tiros e morte se repete em Araraquara após 21 meses Jovem de 26 anos foi morto neste domin",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime grave em Araraquara (morte a tiros em baile funk no Jardim Bandeirantes, neste domingo, 20/12). Fato factual recente, com urgência de segurança para a população. Não é repetida: a matéri"
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Grêmio anuncia a contratação do atacante Bruno Rodrigues",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de contratação de jogador do Grêmio (Porto Alegre), sem ligação com Araraquara e região. Pela régua editorial, notícia nacional de futebol sem efeito direto na cidade fica com nota 0 a 5 e não"
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Tiros em baile Baile funk com tiros e morte se repete em Araraquara após 21 meses Jovem de 26 anos foi morto neste domin",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Jovem é morto e duas pessoas são baleadas em baile funk"
   }
  ],
  "resumo": {
   "nota baixa": 35,
-  "na fila": 17,
-  "repetida": 37,
+  "na fila": 19,
+  "repetida": 39,
   "publicada": 7,
-  "recusada pelo redator": 2,
+  "recusada pelo redator": 3,
   "não abriu": 2
  }
 }
