@@ -320,12 +320,36 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Jovem é morto e duas pessoas são baleadas em baile funk"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Jovem é morto e duas pessoas são baleadas em baile funk",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Falecimento de Marileusa Branca Dantas Benelli, aos 76 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: pelas regras, notas de falecimento não entram pelo robô (funerárias cadastram direto no site). Nota 0."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Domingo cultural: Lilian Jardyn, oficinas e shows em Araraquara",
+   "fonte": "Agenda cultural do Araraquara News",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Domingo cultural: Lilian Jardyn, oficinas e shows em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 17,
+  "nota baixa": 18,
   "na fila": 5,
-  "repetida": 16,
-  "publicada": 2
+  "repetida": 17,
+  "publicada": 3
  }
 }
