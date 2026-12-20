@@ -1768,11 +1768,35 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Duplicata da notícia 1 (mesmo jogo de volta da final do Paulistão feminino, mesma informação de onde assistir). Sem fato novo."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Homem é preso por matar vizinho no Jardim Maria Luiza",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Grêmio acerta contratação para o setor ofensivo após saída de Pavon",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Grêmio não é um dos quatro grandes de São Paulo; além disso, contratação de clube de fora sem efeito direto em Araraquara. Fora da régua."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Hugo Rafael canta de graça na Praça Coronel Fernando Prestes, em Sorocaba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Show em Sorocaba, fora da região de governo de Araraquara e sem ligação com a cidade. Fora da régua (nota 0 a 5)."
   }
  ],
  "resumo": {
-  "repetida": 58,
-  "nota baixa": 101,
+  "repetida": 59,
+  "nota baixa": 103,
   "publicada": 9,
   "na fila": 32,
   "recusada pelo redator": 11,
