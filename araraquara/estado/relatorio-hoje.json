@@ -608,12 +608,28 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Jovem é morto e duas pessoas são baleadas em baile funk"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Motociclista de 23 anos morre após grave acidente no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Título sem cidade identificada (interior de SP). Não há ligação clara com Araraquara e região; sem local, não dá para confirmar. Possível que seja a mesma tragédia da Av. Ludwig Eckes em Araraquara"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Baile funk Responsável por baile funk se pronuncia após tiroteio com morte e 2 feridos Game Over diz que seguiu os proto",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Tiroteio com morte e 2 feridos em baile funk em Araraquara. Crime grave na cidade, mas é repetido: já existe a matéria 'Uma pessoa morre e duas são baleadas em baile funk em Araraquara' no portal. A d"
   }
  ],
  "resumo": {
-  "nota baixa": 25,
+  "nota baixa": 26,
   "na fila": 13,
-  "repetida": 30,
+  "repetida": 31,
   "publicada": 7,
   "recusada pelo redator": 1
  }
