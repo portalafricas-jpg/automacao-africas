@@ -24,10 +24,26 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 7: Ferroviária (Guerreiras Grenás) disputa título do Paulistão Feminino neste domingo contra o Palmeiras na Fonte Luminosa: informação do próximo jogo com data e adversário. Não é repetida do fat"
+  },
+  {
+   "hora": "01:49",
+   "titulo": "Jogos de hoje, domingo (20/12): confira os horários e onde assistir na TV",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Lista genérica de jogos de hoje na TV nacional (Hora Brasil), sem ligação específica com Araraquara ou com os clubes da régua. Não há resultado, nem jogo da Ferroviária ou dos quatro grandes confir"
+  },
+  {
+   "hora": "01:49",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Tabatinga (AM), cidade fora da região de governo de Araraquara e sem efeito direto no morador. Previsão genérica, sem estragos ou alerta."
   }
  ],
  "resumo": {
-  "nota baixa": 2,
+  "nota baixa": 4,
   "na fila": 1
  }
 }
