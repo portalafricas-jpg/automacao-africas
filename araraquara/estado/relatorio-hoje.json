@@ -1936,11 +1936,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Resultado final de chamamento (concessão) é resultado de processo administrativo/edital burocrático sem efeito direto na vida do morador; régua manda nota 0 para resultado de processo seletivo/edit"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Ferroviária x Palmeiras: where to watch the Paulistão F final",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ferroviária x Palmeiras (final do Paulistão feminino) já foi noticiada no portal (empate e assista ao jogo). Onde assistir é repetição sem fato novo; fonte em inglês de site externo."
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Corinthians: Marcelinho Carioca dispara contra gestão e cobra investigação",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians [CLUBE]: crítica de ex-jogador à gestão e cobrança de investigação é bastidor e política interna do clube, sem fato confirmado de jogo, contratação ou saída. Nota 0."
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Gabriel Medina festeja tetra com bandeira do Atlético; saiba o seu time",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Gabriel Medina: surfe, não é um dos quatro grandes do futebol paulista; celebração com bandeira, brincadeira e torcida são produto/fofoca/meme. Nota 0."
   }
  ],
  "resumo": {
-  "repetida": 63,
-  "nota baixa": 113,
+  "repetida": 64,
+  "nota baixa": 115,
   "publicada": 11,
   "na fila": 34,
   "recusada pelo redator": 11,
