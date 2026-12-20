@@ -1840,6 +1840,14 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a matéria trata da saída de jogadoras do Corinthians feminino, fato sem ligação com Araraquara e região. Pela régua editorial, notícia de clube de fora da lista (quatro grandes de SP) só ent"
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Santos FC renova contrato com Ídolos Eternos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de clube de Santos (fora da região de Araraquara), sobre renovação de contratos de ex-atletas com o Santos FC. Não tem ligação com Araraquara e região, não é tragédia, crime, serviço útil nem "
   }
  ],
  "resumo": {
@@ -1847,7 +1855,7 @@
   "na fila": 42,
   "repetida": 99,
   "publicada": 16,
-  "recusada pelo redator": 5,
+  "recusada pelo redator": 6,
   "não abriu": 3
  }
 }
