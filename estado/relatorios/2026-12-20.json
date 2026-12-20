@@ -1528,5 +1528,137 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Calendário de futebol do Bahia, sem relação com a temática racial."
+ },
+ {
+  "hora": "05:17",
+  "fonte": "Busca - Gabriel Medina",
+  "titulo": "Gabriel Medina é tetracampeão mundial de surfe e só fica atrás de Kelly Slater em títulos",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzJweEVWSFBHZmtLbUo5SmJyUllxT3g5U0RFTUJFUkhQblN0b25BSEpjX0JxUWgzVy1XdVhWVmdfZDlNajdCQklxSWdRSGNSdUZWbU1wckx3eldiTVhhTjRwb0ZFUGEwV1pLZ1dya1cycXNUdW8xYWlyai1OOXhGc0dLUU4zb3g4LWk3Tld2V2tHY3RIYWprQk5sMEFfNWcwMlJKYWNB?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Forbes UK: Potencial turístico de Angola desperta interesse de especialistas internacionais",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMWpGT0NXUkUtNWg2OXI2Uk5ub1gwYjV2dzVjWkRZVjBqdmhzdGg4bmtQQ2hMcl94bUM5Z1dGVE9OdkQ4aFYtSDdqalo4a3pDMVFvR1h4eFdDWkxGVjRqZ1QwdjZWTnpKdUg2ZHNGS2ZwOGQ3cGtLeU9pc3dJNUdUVTNJQ21BclNuZEp4RWszOEZsMlhuVWtrU3lPS3JVNlBDbEtSQ3hmQk8xN2RmMkRjcWNuYTZkaUtJbkZqX3FSWWctcmEyM2txbVRXUGNLcE1udkFwODAyRWFJVkk?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Turismo em Angola sem relação com a temática racial e sem interesse claro para o leitor do Áfricas."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Mário João recorda o dia em que o Benfica foi recebido com hostilidades em Viena: «Salazar, fascistas, Angola, Moçambique...»",
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOSTJzWFRCalJZQkhfZElPNXpBUzBvTXU3MFZQWF9tSU5ra0xQREZsakdiQ1BJZUJwZjZUa2ctblB2alZTcGVCa0dLdE5lWlc1MDNQb1UyYXVrQk55amlBU25KeU5xaEZxUXA5UndjWnY1eTV4c0NZZlByR0FicHRrRDFmai1zU0dJblhuUjJ3X2RIQ1BIV1RTZmpPVlhmdnR0bVJucGl2ckRrMjhJTWhjcjdEN2VKLXg3U0tQZXhYT01xaW84YUdZRlNvQkh3dVlURDlWb3JudllNR0h2U0RveGlDR1pCaDBMVUNmaURCckh1R2JiWHl0d21hcnJRcWx4WEtNOTRnNDFUOVpsNTRlaHhfaDFnYjBidEN3TA?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Esporte de clube europeu com memória de futebol; esporte africano e assunto fora da temática."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "JOÃO LOURENÇO REAFIRMA CONFIANÇA NA FORÇA TRANSFORMADORA DA JUVENTUDE ANGOLANA",
+  "link": "https://press.digi.ao/artigo/joao-lourenco-reafirma-confianca-na-forca-transformadora-da-juventude-angolana/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Discurso presidencial sobre juventude angolana; sem ligação com o Brasil nem com a população negra em foco, e há quatro notícias semelhantes da mesma conferência."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "EXECUTIVO GARANTE CONCRETIZAÇÃO DAS RECOMENDAÇÕES DA JUVENTUDE EM ACÇÕES DE DESENVOLVIMENTO",
+  "link": "https://press.digi.ao/artigo/executivo-garante-concretizacao-das-recomendacoes-da-juventude-em-accoes-de-desenvolvimento/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "repetida",
+  "detalhe": "Mesma Conferência Nacional da Juventude angolana já coberta; ato burocrático de governo sem fato novo relevante."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "JOÃO LOURENÇO REAFIRMA JUVENTUDE COMO PRIORIDADE DAS POLÍTICAS PÚBLICAS",
+  "link": "https://press.digi.ao/artigo/joao-lourenco-reafirma-juventude-como-prioridade-das-politicas-publicas/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "repetida",
+  "detalhe": "Repetição do mesmo discurso sobre juventude da Conferência Nacional angolana."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "CONCERTO DE ENCERRAMENTO CELEBRA TALENTO E PROTAGONISMO DA JUVENTUDE ANGOLANA",
+  "link": "https://press.digi.ao/artigo/concerto-de-encerramento-celebra-talento-e-protagonismo-da-juventude-angolana/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "repetida",
+  "detalhe": "Encerramento da mesma Conferência Nacional da Juventude, já coberta, sem fato novo relevante."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Busca - Jesus Luz",
+  "titulo": "Jesus na 'Paixão de Cristo', Carlo Porto lamenta uso da religião na política: 'Triste ver a fé das pessoas sendo roubada'",
+  "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPb0NQMnFsQkRjLXYxV05JTHhIV0MwQ093RmNjdXl6RE0zekpBeUw2YXJaNVQtdVdKSDRwMjJzWjhEUzVZRE1SXzkza2Jxcm9CWmZ4RUJoekNWaHQwYkNCX01VWXgwQnN3MnZCTThxWXdSQkFLY1cyQ3JsVHpNQ3pCZG1BUWRoVTBiZ3JhbkF3anRBWVh6b0FjaHh3UFl2bnN3QW9mejJ5VUdNOTYzY3ppMnB6U05iTmlmaTdheW9oVFBOR1lDcG1nUVoxTmFaY0tDMHhuai1xU2dpbThTTGY2NVNQWFdJOTFrSmRieG5IVVJVa2VhZk5CLUw3TXJXaEhzcWs4WklEd0JVVFgwNklPaTF6c2pGbnpJa215QXVuQVE2UUpGd1BLdA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Polêmica sobre religião e política com ator sem relação com a temática racial; não é notícia da agenda negra."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Angola: Hospital dos Queimados atendeu mais de 5.300 em quatro meses",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3cwcW4xMjREaTF1ME80S2NBNVRhMnZENzcxb25LUTV3MEJZRmJFallDWHkyOHhkZ2h1UlJ6RHprUDFtUE5pdFpTbGFaRkg5bTBMU0ozVUF4MFpkQXlMMHZQeVctcjJEaHcyMVpGdnBydW13d09SRzRad3lQZXc4YVQzeWFsZnEzTV9qWUkzMm1ueHl5SjZSVjEzNW5iZnNoM2NyTlN5NjN2M2ZNd2ZaZFJvYw?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Estatística hospitalar angolana sem ligação com o Brasil nem com a temática racial."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "DigiPress (Angola)",
+  "titulo": "SME ALERTA PARA BURLAS NA SUPOSTA CAMPANHA DE EMISSÃO DO PASSAPORTE ELECTRÓNICO",
+  "link": "https://press.digi.ao/artigo/sme-alerta-para-burlas-na-suposta-campanha-de-emissao-do-passaporte-electronico/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Alerta de burla sobre documento em Angola; utilidade pública sem interesse para a pauta do Áfricas."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "José de Lima Massano desafia jovens angolanos a apostar no sector Agrícola",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNelFhX3NTbXFQOTFkcEZDbHc0WEJqYmxjcU9Cam92V0Y1a1lLRTAzRUJQajFKWm1xOHhsTWlXUDdBVGU0WXpXVVZCa0NoV21iT1JZUUZsM2ZUeVJMcVJNOXVYNkdFVlREbVhRWXJpdENJZzU5LTFqdlUwenBVRFVGM0NPOFNXTF90bE40R1Ita2tqbmM1TjR4blBWRjRjd29Eb3pldGRRQjNEbEhxdkZxaHQtdFBHaWhWUUtVMGdZeTlCNzlSM05VM2haaHZYcXpVcVU1SHBOaXN3akU2dkNr?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Fala de dirigente angolano incentivando jovens no agro; sem fato relevante nem conexão com o Brasil."
+ },
+ {
+  "hora": "05:18",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Imersões técnicas de preservação encerram atividades da Rede Nacional de Arquivos Audiovisuais em 2026",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/imersoes-tecnicas-de-preservacao-encerram-atividades-da-rede-nacional-de-arquivos-audiovisuais-em-2026",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de preservação audiovisual sem recorte racial e sem texto suficiente para matéria honesta."
  }
 ]
