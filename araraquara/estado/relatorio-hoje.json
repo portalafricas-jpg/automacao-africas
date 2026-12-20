@@ -56,10 +56,18 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 8: Notícia sobre a SESA (saúde pública de Araraquara) integrar a Faculdade de Medicina de Bauru da USP. Fato com efeito direto na saúde pública da cidade. Categoria: cotidiano, não regiao (é Arar"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Trabiju, cidade da região. Não é útil como notícia de portal: é previsão genérica do dia, sem efeito direto (sem alerta de chuva forte, granizo ou estragos). O portal já cobre "
   }
  ],
  "resumo": {
-  "nota baixa": 5,
+  "nota baixa": 6,
   "na fila": 2
  }
 }
