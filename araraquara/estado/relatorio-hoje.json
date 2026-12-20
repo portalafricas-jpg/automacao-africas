@@ -1536,13 +1536,125 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "2: Caso de São Carlos com ameaça/detenção pela PM; a régua de São Carlos só aceita tragédia, crime grave com vítima ou caso de engajamento. Ameaça sem ferimento e sem efeito direto em Araraquara, text"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras bate Ferroviária e conquista o Paulistão F",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras vence Ferroviária e conquista tri do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras vence Ferroviária de virada e é tricampeão do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras vira contra a Ferroviária e conquista o Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras vira contra a Ferroviária e chega ao penta do Paulista feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Ferroviária e Palmeiras decidem o Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Bruna Linzmeyer acompanha final entre Ferroviária e Palmeiras",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Bastidor e fofoca de celebridade (iG Gente) sobre a final; não é informação útil e a régua manda cortar fofoca."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Publieditorial: vereador Bira deseja a todos boas festas",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Publieditorial de vereador de São Carlos (mensagem de fim de ano); publicidade e cidade fora da lista sem tragédia ou problema."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Milly Lacombe: Palmeiras levanta a taça que faltava e decreta o fim de um ano arrebatador",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Coluna de opinião sobre a final do Palmeiras; sem fato novo útil, o fato já está coberto pelo resultado."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Corinthians encaminha acordo com Yuri Alberto para evitar rescisão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande: acordo de rescisão/dívida com atacante é política interna e negociação financeira, sem fato confirmado de jogo, contratação ou saída; cortado."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras conta com brilho de Brena, vira sobre a Ferroviária e é pentacampeão do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 8: Resultado da final do Paulistão Feminino com a Ferroviária: Palmeiras vence de virada e é pentacampeão. Resultado de jogo da Ferroviária, nota máxima e urgente."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Palmeiras vence a Ferroviária de virada e conquista o Paulistão Feminino pela quinta vez",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo resultado da final (Palmeiras vence a Ferroviária de virada); repete a notícia 5, mantida só como fonte alternativa."
+  },
+  {
+   "hora": "17:48",
+   "titulo": "PAULISTÃO F: Palmeiras bate Ferroviária e conquista o pentacampeonato",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Matéria local (AFI) do resultado da final da Ferroviária contra o Palmeiras, com contexto de Araraquara na Arena Fonte Luminosa; resultado de jogo da Ferroviária."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "PAULISTÃO F: Palmeiras bate Ferroviária e conquista o pentacampeonato",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Palmeiras vence Ferroviária e é pentacampeão paulista feminino"
   }
  ],
  "resumo": {
-  "nota baixa": 58,
-  "na fila": 37,
-  "repetida": 75,
-  "publicada": 15,
+  "nota baixa": 61,
+  "na fila": 39,
+  "repetida": 83,
+  "publicada": 16,
   "recusada pelo redator": 4,
   "não abriu": 3
  }
