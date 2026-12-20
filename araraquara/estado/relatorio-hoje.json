@@ -232,11 +232,36 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Informação de horário e transmissão do jogo Ferroviária x Palmeiras, mas o jogo já foi disputado e empatado (matéria 'Ferroviária e Palmeiras empatam e decidem Paulistão feminino' e 'Guerreiras Grenás"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Guerreiras Grenás jogam neste domingo pelo título do Paulistão Feminino",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Assista: o empate entre Palmeiras e Ferroviária na final"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "GCM detém procurado pela Justiça após ser flagrado por videomonitoramento no Centro",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Curso de Inglês do Centro de Referência Afro forma 2ª turma"
+  },
+  {
+   "hora": "06:04",
+   "titulo": "SESA passará a integrar a Faculdade de Medicina de Bauru da USP e fortalecerá a saúde pública de Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "SESA passa a integrar a Faculdade de Medicina de Bauru da USP"
   }
  ],
  "resumo": {
   "nota baixa": 16,
   "na fila": 3,
-  "repetida": 10
+  "repetida": 12,
+  "publicada": 1
  }
 }
