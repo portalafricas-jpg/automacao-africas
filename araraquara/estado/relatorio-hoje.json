@@ -928,10 +928,18 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem é preso com 458 comprimidos de ecstasy em São Carlos"
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Palmeiras negocia joia do Grêmio agenciada pelo irmão de Ronaldinho Gaúcho",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras) com negociação de jogador: rumor e 'está confiante' não são fato confirmado. Sem contratação anunciada, cortado."
   }
  ],
  "resumo": {
-  "nota baixa": 39,
+  "nota baixa": 40,
   "na fila": 21,
   "repetida": 43,
   "publicada": 8,
