@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://www.jornaldorap.com.br/noticias/dupla-emanuelles-lanca-album-de-estreia-emanuelles-ao-vivo-com-participacoes-gospel/",
-  "titulo_original": "Dupla Emanuelles lança álbum de estreia “Emanuelles Ao Vivo” com participações gospel",
-  "descricao": "As irmãs gêmeas Emanuelle e Emanuella, naturais de Belém do Pará, lançam o primeiro álbum… \n O post Dupla Emanuelles lança álbum de estreia “Emanuelles Ao Vivo” com participações gospel apareceu primeiro em Jornal do Rap .",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Jornal do Rap",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Lançamento de álbum de estreia de dupla musical, gospel; o material não informa raça das irmãs, então a inclusão como Gente e Música depende de confirmação.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": true,
-  "artista": "Emanuelles",
-  "pilar": "agenda",
-  "data_original": "2026-12-20T12:30:40+00:00",
-  "criado_em": "2026-12-20T12:47:55.860021+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmgwVGVsZEhaQ1E4Q0Q1a3NCczA2aFJpUXcxdlRSeEhRb3pxbXZ0bWVZMzFuOEVxRU5rVmtwb0NrYmZuT3JZSC13REtIdmNzNGI5ZWVkSldtOGlHS2tITFI1RXhmWTdWeWlUU3JQeTBzMXNkczZiV2hsNTBnZl9GaklGUFA3Y2piTXRYelBiTVNOczJLWFBJbFJjUUNkRjM1bTNHdnJ6SDJIMmZqcmlVSA?oc=5",
   "titulo_original": "Bateria e comissão de frente da Brinco da Marquesa se sobressaem no ensaio técnico",
   "descricao": "Bateria e comissão de frente da Brinco da Marquesa se sobressaem no ensaio técnico    Carnavalesco",
@@ -41,6 +19,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-20T12:39:07+00:00",
   "criado_em": "2026-12-20T13:02:51.740740+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://www.jornaldorap.com.br/noticias/yuri-redicopa-dj-danilinho-beat-sempre-sendo-comentado/",
+  "titulo_original": "Yuri Redicopa e DJ Danilinho Beat lançam o single “Sempre Sendo Comentado”",
+  "descricao": "Yuri Redicopa e DJ Danilinho Beat apresentam o single “Sempre Sendo Comentado”, faixa que aposta… \n O post Yuri Redicopa e DJ Danilinho Beat lançam o single “Sempre Sendo Comentado” apareceu primeiro em Jornal do Rap .",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Jornal do Rap",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Lançamento de single de artistas (Yuri Redicopa e DJ Danilinho Beat), que parecem ser artistas negros de rap; artista negro com lançamento é notícia, mas a raça dos artistas não está informada no texto, então o campo artista fica vazio por precaução.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Yuri Redicopa",
+  "pilar": "agenda",
+  "data_original": "2026-12-20T13:00:59+00:00",
+  "criado_em": "2026-12-20T13:17:50.765879+00:00",
   "valido_ate": ""
  }
 ]
