@@ -352,12 +352,61 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Paulistão Feminino: Palmeiras encara Ferroviária por tricampeonato inédito",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Final do Paulistão Feminino com a Ferroviária (Guerreiras Grenás) contra o Palmeiras; jogo da Ferroviária é nota 9-10 e urgente hoje."
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Jogos de hoje: final do Paulista Feminino, Arsenal x Manchester United e Real Madrid; veja onde assistir",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Agenda geral de vários jogos (Arsenal, Manchester United, Real Madrid) com a final feminina; o fato útil já está coberto pela notícia 1 e 3. Mantida como repetida e de baixo peso."
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Ferroviária x Palmeiras: onde assistir a final do Paulistão Feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 8: Onde assistir a final do Paulistão Feminino da Ferroviária, informação útil do jogo de hoje, com prazo imediato."
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Força Tática tira de circulação indivíduo e apreende drogas",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Operação policial com detenção e apreensão de drogas, mas em São Carlos (cidade fora da lista da região); só entra por ser caso factual de crime. Nota 6 pela distância da cidade; categoria pol"
+  },
+  {
+   "hora": "07:49",
+   "titulo": "Paulistão Feminino: Palmeiras encara Ferroviária por tricampeonato inédito",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Guerreiras decidem Paulistão com Palmeiras neste domingo"
+  },
+  {
+   "hora": "07:49",
+   "titulo": "Força Tática tira de circulação indivíduo e apreende drogas",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Ocorrência policial em São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias, crimes graves ou casos de engajamento de vizinhas; tráfico de drogas em bairro comum"
   }
  ],
  "resumo": {
   "nota baixa": 18,
-  "na fila": 5,
-  "repetida": 18,
-  "publicada": 3
+  "na fila": 8,
+  "repetida": 19,
+  "publicada": 4,
+  "recusada pelo redator": 1
  }
 }
