@@ -4572,7 +4572,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-14-convite-g3-jessicaamaral-depropositocomunica-com.json",
-   "enviado_em": "2026-12-14T12:31:25-03:00"
+   "enviado_em": "2026-12-14T12:31:25-03:00",
+   "lembretes": [
+    "2026-12-20T12:33:01-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -4582,7 +4585,10 @@
    "status": "na fila de envio",
    "assinatura": "Washington Andrade",
    "arquivo": "2026-12-14-convite-g3-carlosromero26-gmail-com.json",
-   "enviado_em": "2026-12-14T12:31:25-03:00"
+   "enviado_em": "2026-12-14T12:31:25-03:00",
+   "lembretes": [
+    "2026-12-20T12:33:01-03:00"
+   ]
   },
   {
    "grupo": 3,
