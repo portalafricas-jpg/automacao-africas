@@ -1880,5 +1880,60 @@
   "nota": 8,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "06:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Benzadeus tem ano consolidado com 'Benza Elas' e parcerias",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sekc2SVNRTjI1RUZSLWZ3Y1E1d3htQk1qRUNSVlBRMVItWjRmSmlPVFBwOHZ5T0tEMGNfN28yUUpPSDc4QzN3aXJFM1Z6dlluRTN3QkpsZFJrbERGQU1ZbkhjZmxMcDBfUFlj?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Serviços e infraestrutura inovadores, em preparação para o Festival da Pagoda Huong de 2027.",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFpEN1RDakFDNXVycTEtdTE1b3kwSTNldl95QndzU3hQT0VvTjBTNTVrV2lDVkJPNjk0ZzBrcG9rdkQxZURaMzRsb05sZTdsYjVZdVVsc2F0T0RCdzlJZHdIcWRWazBsS0dvTV9tWHJnMXo4V29hcERMVk5HQldrcXh5bkZhUmNaTzVwaUwwVEY1WTQ5NHlV?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:19",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Casal presidencial marca presença no concerto de encerramento da Conferência Nacional da Juventude Angolana - RNA",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wcE5ScUFuQ0VSSW9JZ3Npb2Zma05tRzRod1QxaF9xSGdoM0RkdlllckZtV2ZFSWtqYXRTbjgwYUxqTTRseUl0bXJtVWJGNnNVSlVuQ1ZB?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de Angola sobre juventude e concerto de encerramento; interna, sem ligação direta com o Brasil, nota 7 pela régua de países de língua portuguesa e sociedade."
+ },
+ {
+  "hora": "06:19",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Presidente da República reafirma apoio financeiro e institucional aos jovens empreendedores - RNA",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ekxCTkVZRXhtVkZVMk9pTzIzbnBJdVRCVkNqUjMtMUlNWDdFbl95al8wcUxiUU1nbThkb3BfOWJvZzN6SWo4QTRYbDlvMlhpU2xfNV93?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Presidente angolano reafirma apoio financeiro a jovens empreendedores; economia e emprego em país de língua portuguesa, nota 7."
+ },
+ {
+  "hora": "06:19",
+  "fonte": "Busca - Virginia",
+  "titulo": "Mari Menezes fala sobre comparação com Virginia Fonseca: 'Tentam criar uma rivalidade'",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTi1JUXNzYTVTNmM1LXBtdTAyNUh0QWpVMlFwd1p0YV9RTURGa05YMWdpNDMtZ3oxLU1lYWdWZ3c0UXFwWENOd1NlYjBFZnRHb1dubUlTNDB1Y2w2cnQ1WDBQV296aEVyd0szOENkMThDZi1hVTNfYnNxS0l3Nld4aHI4VjNYeWJmT3o0cXRRN0xIc0RmMUlmMVRRUERIQUhMUGFnNGRzemVZOVhyZWpsM0I3WEduNWNOSXBsdmlNVGJDdjRoTWRmVUJVNGVkTUFHaHRMNUM2a1RnbDlwekRXZ9IB7wFBVV95cUxPR2o1QlVBU3ZmdjBwV0JfX3Z0UWFzRlZuWW1hOFBEa0NaNDZXNHBsUXJEWjFuSmxlaF81OWZ1cm55RlVGeklGWkhCQVBrbGY4Ym9sT252a0M1NTZYcHlyaWNwX3ktd3JSbXNHbW9jc0hDbkctOWtqUDZhSjdnenM3dnV3WVE2b0NVYlRQd2lEcmo4NUFYY0hPSUlmMFF0X3VaVGFTVjZINTBONFp4S3hsR0hWQ2NKQ1l1TVI0VWNzTFU3alA5dktiSUhjRFlwSW4tWkViVlMyU0FLUndqMm5mLWJ4RFBoWmNqaVZoSFg3dw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre comparação e rivalidade entre influenciadoras, sem trabalho artístico; fora da linha."
  }
 ]
