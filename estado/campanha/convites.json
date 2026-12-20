@@ -4493,7 +4493,10 @@
    "status": "na fila de envio",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-14-convite-g3-alberto-montecastro-gmail-com.json",
-   "enviado_em": "2026-12-14T11:47:38-03:00"
+   "enviado_em": "2026-12-14T11:47:38-03:00",
+   "lembretes": [
+    "2026-12-20T11:47:50-03:00"
+   ]
   },
   {
    "grupo": 3,
@@ -4503,7 +4506,10 @@
    "status": "na fila de envio",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-14-convite-g3-kelly-santos-midiapentefino-com-br.json",
-   "enviado_em": "2026-12-14T11:47:38-03:00"
+   "enviado_em": "2026-12-14T11:47:38-03:00",
+   "lembretes": [
+    "2026-12-20T11:47:50-03:00"
+   ]
   },
   {
    "grupo": 3,
