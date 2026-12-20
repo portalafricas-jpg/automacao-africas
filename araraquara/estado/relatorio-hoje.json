@@ -40,10 +40,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo para Tabatinga (AM), cidade fora da região de governo de Araraquara e sem efeito direto no morador. Previsão genérica, sem estragos ou alerta."
+  },
+  {
+   "hora": "02:04",
+   "titulo": "Previsão do tempo hoje para Taquaritinga do Norte (PE): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com po",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Taquaritinga do Norte (PE), cidade fora da região de Araraquara e sem ligação com o morador. Não entra."
+  },
+  {
+   "hora": "02:04",
+   "titulo": "SESA passará a integrar a Faculdade de Medicina de Bauru da USP e fortalecerá a saúde pública de Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Notícia sobre a SESA (saúde pública de Araraquara) integrar a Faculdade de Medicina de Bauru da USP. Fato com efeito direto na saúde pública da cidade. Categoria: cotidiano, não regiao (é Arar"
   }
  ],
  "resumo": {
-  "nota baixa": 4,
-  "na fila": 1
+  "nota baixa": 5,
+  "na fila": 2
  }
 }
