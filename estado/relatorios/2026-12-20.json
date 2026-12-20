@@ -648,5 +648,82 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Previsão do tempo sem relação com a temática racial; não é notícia para o portal."
+ },
+ {
+  "hora": "01:48",
+  "fonte": "SRzd - Carnaval",
+  "titulo": "Morre Milton Perácio, fundador e presidente da Grande Rio",
+  "link": "https://srzd.com/blog/carnaval/rio-de-janeiro/morre-milton-peracio-fundador-e-presidente-grande-rio/",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:52",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Morre Milton Perácio, fundador e presidente da Grande Rio",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX09WRFJRU1pZbjVBekJPTTQ0RUYwVnAtUWwya2pfeDItQzRvX1BpZ0hTQ091N2hhYUxPd1RBUko0cEptMzVoT1JPUHU1M1dfMUZ5Zll1S040ekRZM0Z0ZDFMQzRzMmo1bEhnSUwyenVtMld1YlR5a2F4d05pY2lNLTFIRzFxWmZsUEFKV3d1SlB1emthbTNPNjFMZUU5N3BvZGRMd1RqdWlIc2c3cVF1LUxLN0puZUVfNFRYNkktVHRWR1FxREE2ZlRwd1c4RHBwSFgzdFphSlRDa2JveHFxTmQ4Tzl1QQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:53",
+  "fonte": "Busca - MaLu",
+  "titulo": "BK",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05cW5vMl9QdWFsLXgxcEdqNUc2ZERJUEE3MWk3bThEdEpjWUFsOEFESUhoMlFsaC04X0tPQThjLUFvZDFYUnJzWGdjYlo?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título sem conteúdo suficiente para matéria honesta; sem fato identificável."
+ },
+ {
+  "hora": "01:53",
+  "fonte": "Busca - Flor",
+  "titulo": "Cerimónia do içar das bandeiras em comemoração do 27.º Aniversário da Região Administrativa Especial de Macau na Praça Flor de Lótus, organizada pelo Governo da Região Administrativa Especial de Macau.",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FUFZub0RPRkRyYVVTUm51RTB3TWQzMlFQcE9ESllwZ2pOUklkVDBVTW9xTkdEWEtqWlQ5dnFDVEhKTkdlcjVaVmswNEs2enc?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Cerimônia protocolar de aniversário de região chinesa, sem relação com a temática racial nem com a África."
+ },
+ {
+  "hora": "01:53",
+  "fonte": "Busca - Dudu Nobre",
+  "titulo": "Xuxa leva campanha Segunda Sem Carne ao Maracanã",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZU1UwWERqeFVXaFp3QnB5di1MYjBHdUNZZmpELTdja3k3QUlReC00enpQZkdtRU9vUWxxSWIzMFE0MDBsRURxb0VoU09nVXI0MElHRktuSlEzeUs0YkxnQlZlYW9Uci1jQ2FaTHZVRlBHbkdfbENJbUhFanNucjg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Campanha alimentar de apresentadora sem relação com a temática racial."
+ },
+ {
+  "hora": "01:53",
+  "fonte": "Busca - Dudu Nobre",
+  "titulo": "Whindersson e Daniela Araújo lançam “Amor Puro” no Natal",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmEwRWxiN0wyWml4eFR0LU5TYTVJWWtENnM3Tk9lZXhEXzZ3cWMyT1dDWUdYMFdoZTlQVTdCVDd4el9paFNHV2phU00wUnNhN2hLZjRRY2M5VjkwdHhwbFdOZnk1dkhDaHBTWjMxSWFIUjUzejVKN3RXTldQYmNGdDJuS1B1dw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Lançamento de música de artistas sem identificação de pessoas negras no material; não há informação para verificar raça."
+ },
+ {
+  "hora": "01:53",
+  "fonte": "Busca - Léo Foguete",
+  "titulo": "Ronaldinho Gaúcho surpreende ao se juntar a Wanessa Camargo e Natanzinho Lima em projeto que ninguém esperava",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFdGRzAwNnJyUVZXcGU1RDlyLVc1c2hjaUNkY0k1TnpBNHZqRWFkSzFlZnVybzA1VTA0OEtkVXhZdVQ0RmlFR1QyVEZTajdzdERPTWljYUgyU1Z4cVZtZHZGQ3hIeDY0RWRaRXpyajQwUTlSUDVGRkhpelBPekktMlkxY2ZTeVlRODVCUmlaanF6WE1qZ0Qxdg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de projeto de famosos sem recorte racial e sem pessoa negra identificada no material; não é Gente e Música segura."
  }
 ]
