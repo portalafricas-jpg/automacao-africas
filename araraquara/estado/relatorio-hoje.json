@@ -168,11 +168,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Matão, sem alerta de chuva forte nem estragos; é conteúdo sem informação útil e a cidade não é de Araraquara. Não é previsão de chuva forte para a região de Araraqua"
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Palmeiras x Ferroviária decidem Paulistão Feminino no domingo",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Palmeiras x Ferroviária na final do Paulistão Feminino: onde assistir ao vivo e horário",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulistão Feminino Palmeiras x Ferroviária já coberta no portal (matéria 'Guerreiras Grenás jogam neste domingo pelo título' e empate na final). Notícia é 'onde assistir' de jogo já coberto e"
   }
  ],
  "resumo": {
   "nota baixa": 15,
   "na fila": 3,
-  "repetida": 3
+  "repetida": 5
  }
 }
