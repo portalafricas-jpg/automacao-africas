@@ -1424,13 +1424,61 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM aborda motorista suspeito de dirigir embriagado"
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Ferroviária x Palmeiras na final do Paulista Feminino: onde assistir ao vivo, horário e escalação",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 10: Final do Paulista Feminino com a Ferroviária (Guerreiras Grenás) contra o Palmeiras: jogo da Ferroviária, nota máxima. Não é repetida, mas há a matéria 'Paulistão Feminino: Palmeiras encara F"
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Gol das Guerreiras Grenás! Ferroviária 1x0 Palmeiras.📲 #RecordNews #ElasComABola ⚽#Shorts",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Vídeo de gol da Ferroviária 1x0 Palmeiras na final. Mesmo fato das demais matérias do jogo (gol já registrado no portal). Entra apenas como complemento do jogo em andamento."
+  },
+  {
+   "hora": "16:49",
+   "titulo": "AO VIVO: Palmeiras feminino: onde assistir ao jogo contra a Ferroviária pela final do Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Transmissão 'onde assistir' do Palmeiras feminino: clube da capital com informação de transmissão. A final já está coberta pela Ferroviária; é a mesma partida, sem fato novo para o portal e sem a Ferr"
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Caminhonete bate contra poste após motorista tentar desviar de recicláveis em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Acidente em São Carlos, cidade fora da lista da região. Entra apenas se for acidente grave; a notícia fala de homem de 61 anos ferido após colisão em poste, sem indicação de gravidade maior, e"
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Ferroviária x Palmeiras na final do Paulista Feminino: onde assistir ao vivo, horário e escalação",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Guerreiras decidem Paulistão com Palmeiras neste domingo"
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Caminhonete bate contra poste após motorista tentar desviar de recicláveis em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Caminhonete bate em poste após desviar de recicláveis em São Carlos"
   }
  ],
  "resumo": {
   "nota baixa": 54,
-  "na fila": 35,
-  "repetida": 68,
-  "publicada": 14,
+  "na fila": 37,
+  "repetida": 71,
+  "publicada": 15,
   "recusada pelo redator": 4,
   "não abriu": 3
  }
