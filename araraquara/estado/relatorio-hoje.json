@@ -1912,11 +1912,27 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Ibaté instala tubulação no acesso ao Jardim Icaraí"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Ibaté instala tubulação no acesso ao Jardim Icaraí",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Briga termina com homem morto e suspeito detido no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Briga com morte e suspeito detido em 'interior de SP' sem cidade identificada: não tem ligação com Araraquara e região, nem dá para saber se é da região. Sem informação útil para o morador."
   }
  ],
  "resumo": {
-  "repetida": 62,
-  "nota baixa": 111,
+  "repetida": 63,
+  "nota baixa": 112,
   "publicada": 11,
   "na fila": 34,
   "recusada pelo redator": 11,
