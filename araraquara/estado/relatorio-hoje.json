@@ -144,10 +144,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão de Santa Lúcia, cidade do Paraná (fora da região de governo de Araraquara e de Ibaté); sem ligação com a região."
+  },
+  {
+   "hora": "03:48",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Nova Europa, cidade da região, sem alerta de estrago nem serviço relevante; é release de previsão sem informação útil (a previsão de chuva forte para Araraquara já é c"
   }
  ],
  "resumo": {
-  "nota baixa": 12,
+  "nota baixa": 13,
   "na fila": 3,
   "repetida": 3
  }
