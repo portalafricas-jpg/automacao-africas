@@ -1502,5 +1502,13 @@
   "busca": "\"Chico Buarque\"",
   "grupo": 3,
   "auto": "2026-12-20"
+ },
+ {
+  "nome": "Busca - Mazza e Maneva",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Mazza e Maneva\"",
+  "grupo": 0,
+  "auto": "2026-12-20"
  }
 ]
