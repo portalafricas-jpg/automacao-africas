@@ -2064,10 +2064,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Jiboia come galinha e é resgatada em Boa Esperança do Sul"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Yuri Alberto se despede do Corinthians: \"Jamais sairia pelos fundos\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: despedida de jogador, bastidor e acordo de rescisão sem fato confirmado de próximo jogo, contratação ou saída efetiva. Política interna/bastidor do clube, nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 72,
+  "nota baixa": 73,
   "na fila": 44,
   "repetida": 116,
   "publicada": 17,
