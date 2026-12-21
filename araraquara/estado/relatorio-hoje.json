@@ -2288,13 +2288,69 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Resultado da final do Paulistão Feminino com a Ferroviária. Repetida: mesmo fato dos demais itens da lista."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Ex-Flamengo deixa Palmeiras após crise e acerta com Juventude",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora (Palmeiras): movimentação de jogador ex-Flamengo com bastidor/crise interna; não é contratação confirmada de clube dos quatro grandes como fato de interesse. Sem ligação local. Nota 0"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Real Madrid vence Deportivo La Coruña com dois do aniversariante Mbappé",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Real Madrid x Deportivo: jogo de clube europeu, sem ligação com Araraquara e fora da régua (os quatro grandes de SP apenas)."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "A despedida da pequena Maria Flor Laurentino Rodrigues - São Carlos em Rede",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Despedida de criança: notícia de falecimento, que não entra pelo robô (nota 0)."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Palmeiras conquista o tricampeonato paulista feminino e Arsenal vence clássico inglês em domingo movimentado",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras feminino conquista tricampeonato paulista: resultado/título confirmado do Palmeiras, mas o portal já publicou a final Palmeiras x Ferroviária e o pentacampeonato masculino. Fim de semana, es"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Vídeo mostra batida entre moto e caminhonete na Djalma Dutra",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Batida entre moto e caminhonete na Djalma Dutra, dentro de Araraquara: acidente sem crime vai para cotidiano. Ocorrência de trânsito local com vídeo; utilidade moderada, engajamento."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Corinthians anuncia acordo para saída de Yuri Alberto e encerra disputa judicial",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: saída de jogador com acordo judicial. Notícia de bastidor e disputa interna do clube, sem jogo, contratação de chegada ou fato de peso para o público local; nota 0."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Vídeo mostra batida entre moto e caminhonete na Djalma Dutra",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Vídeo mostra batida entre moto e caminhonete na Djalma Dutra"
   }
  ],
  "resumo": {
-  "nota baixa": 77,
-  "na fila": 46,
-  "repetida": 137,
-  "publicada": 17,
+  "nota baixa": 81,
+  "na fila": 47,
+  "repetida": 138,
+  "publicada": 18,
   "recusada pelo redator": 6,
   "não abriu": 3
  }
