@@ -1264,15 +1264,127 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Exposição em cidade do Agreste de Pernambuco, sem ligação com Araraquara e região; notícia de outro estado sem efeito direto aqui."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Corinthians anuncia saída de quatro jogadoras do futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Corinthians anuncia saída de Vic Albuquerque e mais três jogadoras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Luiz Araújo anuncia morte do irmão e se despede com foto de infância",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento de familiar (morte do irmão) e despedida pessoal; não entra pelo robô e não é fato do clube. Nota 0."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Corinthians anuncia saídas de Vic Albuquerque e outras três jogadoras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Saída de jogadoras do Corinthians feminino é movimentação de elenco sem data de jogo, e não consta na lista de fatos confirmados de contratação/renovação/saída do clube. Fonte UOL, não perfil ofici"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Mamba-Ampab conquistou quatro títulos regionais de basquete",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Matão sobre títulos regionais de basquete de equipe amadora, sem efeito de agenda ou serviço, e sem fato novo útil; fora da régua de interesse para a região."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Time do exterior anuncia a chegada do técnico Tiago Nunes, ex-Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Time do exterior contratando Tiago Nunes não é dos quatro grandes de São Paulo nem Ferroviária; sem ligação com Araraquara. Nota 0."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Ex-Athletico desabafa ao sair do Palmeiras e acerta com rival da Série A",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Desabafo e transferência de ex-jogador do Palmeiras para rival da Série A (fonte de tabloide/UmDois). Bastidor e rumor, sem fato confirmado de clube oficial. Nota 0."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Palmeiras chega ao 5º título e se isola como maior campeão do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras feminino conquista o 5º Paulistão Feminino: final de campeonato de um dos quatro grandes, fato confirmado. Régua permite nota 6 (final de campeonato). Já existe matéria do portal sob"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Unesp deve plantar 30 mil mudas na região do Ribeirão das Cruzes",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Plantio de mudas pela Unesp em área de Araraquara é ação ambiental de instituição sem serviço útil ou prazo; release sem informação de uso para o morador. Nota 0."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Semana terá calor de até 36°C e pancadas de chuva em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Previsão de calor de até 36°C e pancadas de chuva em Matão: previsão de clima útil para morador da região, mas a régua dá nota 7 só para previsão de chuva forte. Previsão comum sem alerta de e"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Hugo Souza, do Corinthians, anuncia nascimento de Pétala, filha dele com Rauany Barcellos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Nascimento de filha de jogador do Corinthians é fato pessoal e de bastidor, não é fato confirmado do clube. Nota 0."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Rumo tem três vagas em Araraquara; eletromecânico vence nesta segunda",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Rumo abre três vagas em Araraquara; prazo acaba hoje"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras chega ao 5º título e se isola como maior campeão do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Palmeiras vence Ferroviária e é pentacampeão paulista feminino"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Semana terá calor de até 36°C e pancadas de chuva em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 54,
-  "nota baixa": 56,
-  "na fila": 26,
+  "repetida": 57,
+  "nota baixa": 63,
+  "na fila": 28,
   "sem foto": 2,
-  "publicada": 13,
-  "não abriu": 5,
+  "publicada": 14,
+  "não abriu": 6,
   "recusada pelo redator": 1,
   "recusada": 1
  }
