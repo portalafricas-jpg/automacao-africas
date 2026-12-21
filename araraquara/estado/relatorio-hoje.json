@@ -2632,16 +2632,48 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Golpe do falso funcionário de internet gera empréstimo de R$ 3 mil em Araraquara"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "De olho em 2027, Santos renova contrato com Willian Arão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube grande (Santos): renovação de contrato anunciada e confirmada (formalizada no BID da CBF). Fato confirmado de contratação/renovação, entra com nota 6."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "NEYMAR RENOVA ATÉ O FIM DE 2027!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube grande (Santos): renovação de contrato anunciada até o fim de 2027, fato confirmado. Entra com nota 6, mas é a mesma régua do item 1 e não há fato novo de jogo; mantida em nota de renova"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "De olho em 2027, Santos renova contrato com Willian Arão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre renovação de contrato de jogador do Santos. Pela régua editorial, o Santos é um dos quatro grandes de São Paulo, e notícia de contrato (renovação de jogador) só entra com nota"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "NEYMAR RENOVA ATÉ O FIM DE 2027!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de esporte do Santos (time de outra cidade/estado, sem ligação direta com Araraquara e região), fora da régua do portal: o Santos não é um dos quatro grandes de São Paulo listados para entrar "
   }
  ],
  "resumo": {
   "repetida": 84,
   "nota baixa": 155,
-  "na fila": 50,
+  "na fila": 52,
   "sem foto": 2,
   "publicada": 24,
   "não abriu": 10,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 5,
   "recusada": 1
  }
 }
