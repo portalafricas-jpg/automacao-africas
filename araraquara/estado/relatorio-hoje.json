@@ -832,11 +832,27 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "São Paulo investe R$ 300 mil e amplia participação nos direitos de Luis Osorio",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negócio interno do clube (participação nos direitos econômicos de jogador do São Paulo), rumor de interesse europeu e valorização: não é fato confirmado de jogo, contratação ou renovação; cortado p"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Uma manhã de domingo especial na rededrogaven!",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Texto sem informação útil (título repetido como resumo), sem data, local ou atração; conteúdo de publicidade/release genérico, não há fato a publicar."
   }
  ],
  "resumo": {
   "repetida": 43,
-  "nota baixa": 30,
+  "nota baixa": 32,
   "na fila": 18,
   "sem foto": 2,
   "publicada": 6,
