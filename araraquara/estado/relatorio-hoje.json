@@ -2008,11 +2008,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Agenda oficial de Cido Ferrari (prefeito de Cândido Rodrigues? não confirmado) sobre formatura de escola técnica; trata-se de cerimônia protocolar de fim de ano, sem efeito direto e sem informação "
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Ibaté reforça proibição e alerta sobre riscos de fogos com estampido e cerol",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Ibaté: alerta de campanha/orientação sobre fogos e cerol, sem fato factual novo. Orientação genérica, sem caso ou ocorrência; nota baixa."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Primeiro caça Gripen do Brasil, que voa duas vezes mais rápido que o som, embarca num navio em Navegantes e volta para a",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre caça Gripen (Santa Catarina, Suécia). Sem efeito direto em Araraquara; a montagem em Gavião Peixoto já aparece em matéria anterior do portal, então o assunto não tem fato nov"
   }
  ],
  "resumo": {
   "repetida": 68,
-  "nota baixa": 109,
+  "nota baixa": 111,
   "na fila": 40,
   "sem foto": 2,
   "publicada": 18,
