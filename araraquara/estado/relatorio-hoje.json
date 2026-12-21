@@ -2352,14 +2352,94 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Parada Natalina leva Papai Noel a Trabiju"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Confira o resumo da sessao extraordinaria desta segunda feira 21",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 9: [SEMPRE] Resumo de sessão extraordinária da Câmara de Araraquara nesta segunda-feira; decisão da Câmara com efeito na cidade."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "🏆 Palestrinas dominando! Nossa @macamillo_g fala sobre o título paulista conquistado pelo Palmeiras no futebol feminino ",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras feminino: fala de jogadora sobre título, bastidor/opinião de clube, sem fato confirmado novo; nota 0 pela régua de quatro grandes (fonte Instagram, opinião)."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Corpo de homem é encontrado dentro de carro em vala às margens da Washington Luís",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Corpo encontrado em carro em vala na Washington Luís em Cordeirópolis; fato trágico, mas cidade fora da região de Araraquara e sem ligação direta com Araraquara; nota dentro do limite de tragédia d"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Polícia Ladrão furta fios de cobre do ar-condicionado de igreja em Araraquara Furto aconteceu na madrugada de sábado na ",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Furto de fios de cobre em igreja em Araraquara: crime vai para policial; caso factual em Araraquara, porém de baixo impacto."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Polícia Casal de idosos descobre dívida de R$ 6 mil que não reconhece em Araraquara Redação",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Golpe de dívida não reconhecida; caso de golpe sem prisão nem vítima grave, baixa utilidade para a régua."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Polícia Moradores de Araraquara perdem R$ 3,5 mil da conta sem autorização Redação",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Golpe bancário de R$ 3,5 mil; alerta de golpe, sem caso factual de prisão ou emergência."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Polícia Falso funcionário de internet faz empréstimo de R$ 3 mil em nome de morador Redação",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Golpe do falso funcionário de internet; caso de golpe com prejuízo, sem prisão, pouco relevante."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Polícia Suspeito pula muros, briga com PM e é preso após furto em casa de Araraquara Redação",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 6: Prisão de suspeito após furto em casa em Araraquara; ocorrência policial factual com prisão."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Polícia Ladrão furta fios de cobre do ar-condicionado de igreja em Araraquara Furto aconteceu na madrugada de sábado na ",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Ladrão furta fios de cobre de igreja em Araraquara"
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Confira o resumo da sessao extraordinaria desta segunda feira 21",
+   "fonte": "Câmara Municipal de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Câmara de Araraquara aprova rodeios, escolas e venda de imóveis"
   }
  ],
  "resumo": {
   "repetida": 76,
-  "nota baixa": 138,
-  "na fila": 44,
+  "nota baixa": 143,
+  "na fila": 47,
   "sem foto": 2,
-  "publicada": 20,
+  "publicada": 22,
   "não abriu": 10,
   "recusada pelo redator": 3,
   "recusada": 1
