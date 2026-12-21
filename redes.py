@@ -1319,7 +1319,12 @@ def main_publicar():
     registro = {normalizar(m.get("titulo", "")): m for m in ler_json(ARQ_PUBLICADAS, [])}
 
     # 1) Novidades do site entram na fila (na primeira rodada, só as das últimas 3 horas)
-    itens = ler_rss_site()
+    # 21/12/2026: se o site recusar o RSS (403), a rodada segue com a fila e as campanhas, sem novidades.
+    try:
+        itens = ler_rss_site()
+    except Exception as e:
+        log(f"Aviso: o RSS do site não respondeu depois de 3 tentativas ({e}); rodada segue sem novidades do site.")
+        itens = []
     cadastro_assessorias.registrar(itens, log)  # assessorias: só lê e anota (27/11/2026)
     limite_inicio = datetime.fromisoformat(estado["inicio"]) - timedelta(hours=3)
     novas = 0
