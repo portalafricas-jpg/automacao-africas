@@ -96,10 +96,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo para Fernando Prestes, cidade da região sem efeito relevante; não é alerta de chuva forte nem estrago. Além disso, a previsão de chuva/tempo do dia já está coberta pela matéria lo"
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Tabatinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo para Tabatinga; já há matéria de previsão sobre Araraquara e região nos últimos 3 dias e não traz informação útil nova relevante."
   }
  ],
  "resumo": {
-  "repetida": 7,
+  "repetida": 8,
   "nota baixa": 5
  }
 }
