@@ -383,5 +383,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 16h08 (materias/2026-12-21-casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena.json)",
   "em": "21/12/2026 15:38"
+ },
+ {
+  "id": "auto-heloa-lanca-11-filmes-para-o-album-arida",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/heloa-lanca-11-filmes-para-o-album-arida.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 17h48 (materias/2026-12-21-heloa-lanca-11-filmes-para-o-album-arida.json)",
+  "em": "21/12/2026 17:18"
  }
 ]

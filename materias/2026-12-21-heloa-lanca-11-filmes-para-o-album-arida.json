@@ -5,13 +5,16 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/heloa-lanca-11-filmes-para-o-album-arida/heloa-lanca-11-filmes-para-o-album-arida-1.jpg",
  "credito_imagem": "Fotos: Divulgação Assessoria Bianco",
- "publicar_em": "",
+ "publicar_em": "2026-12-21T17:48:01-03:00",
  "fotos_extras": [],
  "assessoria": {
   "email": "yasmim@assessoriabianco.com",
   "nome": "Assessoria Bianco",
   "empresa": "Assessoria Bianco"
  },
- "pendente": [],
- "origem": "triagem automática 21/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 21/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "21/12/2026 17:18",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/heloa-lanca-11-filmes-para-o-album-arida"
 }
