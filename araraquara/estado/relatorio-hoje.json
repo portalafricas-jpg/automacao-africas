@@ -208,10 +208,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica para Nova Europa, sem efeito direto relevante; o mesmo tempo já foi coberto em 'Sol entre nuvens e pancadas de chuva em Araraquara e região'. Sem fato novo."
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Rincão, sem informação útil de serviço ou alerta. Já há matéria de previsão para Araraquara e região no portal nos últimos 3 dias, então é repetida e de baixo valor."
   }
  ],
  "resumo": {
-  "repetida": 19,
+  "repetida": 20,
   "nota baixa": 7
  }
 }
