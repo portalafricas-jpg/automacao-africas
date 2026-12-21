@@ -896,12 +896,52 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "PAT de Matão tem vagas de ajudante e açougueiro"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Vigilância em Saúde suspende atendimento na terça",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Morcego com raiva é identificado em Araraquara; Centro tem bloqueio",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Morcego com raiva em Araraquara com bloqueio no Centro: risco à saúde pública e interdição de área, informação útil e com efeito imediato na cidade."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "De saída do Corinthians, Yuri Alberto cogita ficar no Brasil sob condições",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: rumor e 'interesse' sobre destino de jogador (cogita, aceita ouvir clubes). Não é fato confirmado; cortado pela régua dos quatro grandes."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Corrida de Santo Onofre já tem mais de 1,1 mil inscritos em Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Corrida de Santo Onofre em Araraquara com mais de 1,1 mil inscritos: evento esportivo/popular da cidade com informação útil para o leitor (inscrições e data)."
+  },
+  {
+   "hora": "11:03",
+   "titulo": "Há 34 anos, o Tricolor vencia a Copa Conmebol!",
+   "fonte": "Instagram São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: efeméride/publicidade de conquista antiga (há 34 anos), com link de produto/campanha. Não é fato novo confirmado; nota 0."
   }
  ],
  "resumo": {
-  "repetida": 43,
-  "nota baixa": 35,
-  "na fila": 19,
+  "repetida": 44,
+  "nota baixa": 37,
+  "na fila": 21,
   "sem foto": 2,
   "publicada": 8,
   "não abriu": 5
