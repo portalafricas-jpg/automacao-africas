@@ -936,14 +936,78 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: São Paulo: efeméride/publicidade de conquista antiga (há 34 anos), com link de produto/campanha. Não é fato novo confirmado; nota 0."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Assaí abre vagas de açougue e jovem aprendiz em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "PAT de Matão tem vagas de ajudante e açougueiro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "PAT Araraquara oferece 16 oportunidades de emprego nesta segunda-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Serviço útil (vagas de emprego no PAT Araraquara). Já há matérias do portal sobre o PAT de Araraquara nesta semana (PAT de Araraquara tem 16 vagas nesta segunda), então é repetida."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Yuri Alberto anuncia despedida do Corinthians e agradece à torcida: “Saio de cabeça erguida”",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e saída de jogador anunciada pelo próprio clube, sem ligação com Araraquara e sem fato esportivo útil para o leitor local; política interna/saída de atleta de clube grande cai na régua de "
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Yuri Alberto acerta saída do Corinthians por R$ 164 milhões",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de transferência por valor de multa vinda de fonte não oficial (TN Sul), sem confirmação oficial do clube; rumor/negociação de clube grande fora da régua de fato confirmado."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Corinthians anuncia saída de quatro atletas do futebol profissional",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Saída de quatro atletas do futebol profissional do Corinthians: fato de bastidor de clube, sem efeito direto em Araraquara e sem resultado, jogo, contratação ou título."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Grêmio anuncia contratação de atacante ex-Palmeiras e Cruzeiro: \"Novo capítulo\"",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de clube grande de fonte não oficial de terceiros (NSC Total), fora de Araraquara, sem a confirmação do perfil oficial do clube; a régua permite contratação confirmada, mas a fonte não "
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Morcego com raiva é identificado em Araraquara; Centro tem bloqueio",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Morcego com raiva é identificado em Araraquara"
   }
  ],
  "resumo": {
-  "repetida": 44,
-  "nota baixa": 37,
+  "repetida": 47,
+  "nota baixa": 41,
   "na fila": 21,
   "sem foto": 2,
-  "publicada": 8,
+  "publicada": 9,
   "não abriu": 5
  }
 }
