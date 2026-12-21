@@ -2432,12 +2432,20 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Batida entre Gol e Polo mata uma pessoa na Washington Luís"
+  },
+  {
+   "hora": "23:48",
+   "titulo": "Palmeiras vira sobre a Ferroviária, é tricampeão paulista feminino e vira o maior vencedor do torneio",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Resultado de jogo da Ferroviária/Palmeiras: a notícia traz Palmeiras (clube de São Paulo) e a Ferroviária, mas é fonte externa (diariodenoticias.com.br) e o fato já aparece em várias matérias do porta"
   }
  ],
  "resumo": {
   "nota baixa": 81,
   "na fila": 51,
-  "repetida": 141,
+  "repetida": 142,
   "publicada": 19,
   "recusada pelo redator": 8,
   "não abriu": 4
