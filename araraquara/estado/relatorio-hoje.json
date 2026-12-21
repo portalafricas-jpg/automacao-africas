@@ -1240,11 +1240,35 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Prefeitura de Araraquara divulga boletim semanal da dengue"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Prefeitura de Araraquara divulga boletim semanal da dengue",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Via Expressa é interditada para reparo do Daae",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Exposição no Agreste de Pernambuco aborda histórias de mulheres em situação de cárcere",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Exposição em cidade do Agreste de Pernambuco, sem ligação com Araraquara e região; notícia de outro estado sem efeito direto aqui."
   }
  ],
  "resumo": {
-  "repetida": 52,
-  "nota baixa": 55,
+  "repetida": 54,
+  "nota baixa": 56,
   "na fila": 26,
   "sem foto": 2,
   "publicada": 13,
