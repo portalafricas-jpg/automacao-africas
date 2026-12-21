@@ -544,13 +544,94 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Raízen tem 13 vagas de emprego em Araraquara e Ibaté"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Jovem de 26 anos morre e outras duas pessoas são baleadas durante baile funk em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Uma pessoa morre e outra fica ferida após batida entre carros em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Acidente grave dentro de Araraquara com morte: falecimento e acidente grave mantêm urgência. Acidente dentro da cidade vai para cotidiano, sem crime aparente."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Rumo tem três vagas em Araraquara; eletromecânico vence nesta segunda",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Vagas de emprego em Araraquara (PAT): serviço útil, mas a notícia traz 3 vagas e prazo de seleção de um dia; ainda assim é emprego local útil. Nota moderada."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Ferroviária perde de virada para o Palmeiras e fica sem título em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 10: Resultado de jogo da Ferroviária (masculino): nota 9 a 10 pela régua, breaking."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Cursinho gratuito da Unesp em Araraquara abre inscrições para 250 vagas",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Abertura de inscrições para 250 vagas de cursinho gratuito em Araraquara: serviço útil com prazo, e abertura com muitas vagas."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Comunicamos o falecimento do SR. HERMINIO LUIZ PALOMBO (mais conhecido LUIS PALOMBO - RADIALISTA)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô, nota 0."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Araraquara pode chegar a 34°C e ter pancadas de chuva nesta segunda (21)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Previsão de chuva forte e calor em Araraquara nesta segunda: clima útil para o morador."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Rodízio Municipal de Veículos é suspenso em São Paulo nesta segunda-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Rodízio em São Paulo capital: notícia nacional/estadual sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Brasilux se mantém em expansão após 30 anos de consolidação nacional",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Release empresarial de marca sem ligação com Araraquara e região; sem informação útil."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Ferroviária perde de virada para o Palmeiras e fica sem título em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 35,
-  "nota baixa": 20,
-  "na fila": 7,
+  "repetida": 36,
+  "nota baixa": 23,
+  "na fila": 12,
   "sem foto": 2,
-  "publicada": 4
+  "publicada": 4,
+  "não abriu": 1
  }
 }
