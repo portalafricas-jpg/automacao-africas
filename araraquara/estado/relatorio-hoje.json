@@ -2048,12 +2048,172 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Publicidade de loja (drop de streetwear com a Ferroviária): produto/propaganda, nota 0."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Rodovias da Arteris na região de Araraquara devem ter 1,6 milhão de veículos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Previsão: terça-feira de garoa fraca em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Falecimento de Susana Aparecida Marques, aos 61 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Helena lidera o ranking de nomes mais registrados em Araraquara em 2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Ranking de nomes registrados em Araraquara: sem utilidade prática, não é fato útil ao morador nem serviço. Fora da régua."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Corinthians acerta venda de meia e bate recorde de transferências",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: transferência de meia é contratação/venda, mas fonte não é perfil oficial e a notícia é de site de terceiros sem confirmação clara de fato; corte por régua de clube (fonte não oficial)"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "STF aprova acordo de R$ 1 bilhão entre a União e o estado de Rondônia",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: STF e acordo com Rondônia: nacional, sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Câmara dos Deputados aprova novas regras de segurança para academias no país",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Câmara dos Deputados: não entra. Nacional."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Plenário do STF analisa nesta segunda-feira o adiamento da reforma tributária",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: STF e reforma tributária: nacional, sem efeito direto local."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Gui Negão, do Corinthians, acerta termos com o Novorizontino, mas ainda espera oferta da Turquia",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: rumor de negociação com Novorizontino e 'espera oferta da Turquia'. Rumor/interesse = nota 0."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "MP autoriza empréstimo de R$ 3 bilhões da Caixa ao Banco de Brasília",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Empréstimo federal ao Banco de Brasília: nacional/distrital, sem relação com Araraquara."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Mirassol renova com zagueiro para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mirassol não está entre os quatro grandes de SP; fora da régua."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras vence Ferroviária e conquista tricampeonato paulista",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras x Ferroviária: final do Paulistão Feminino, já coberta pelo portal (matéria 'Palmeiras bate Ferroviária e conquista o pentacampeonato' e 'Paulistão Feminino: Palmeiras encara Ferroviária por"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Governador de Sergipe presidirá o Consórcio Nordeste em 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Consórcio Nordeste, governador de Sergipe: nacional, sem efeito em Araraquara."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Anvisa proíbe produto antimofo: alerta nacional de consumo sem caso local. Abaixo do corte."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Sorocaba tem Natal gratuito no Parque dos Espanhóis na terça (22)",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Natal em Sorocaba: fora da região de governo de Araraquara e fora das cidades vizinhas com cobertura. Nota 0."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Natal e Ano Novo devem levar cerca de 1,3 milhão de veículos às rodovias",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Movimento de veículos nas rodovias no Natal e Ano Novo: útil, mas a região já tem a matéria '1,3 milhão de veículos devem circular em rodovias da região de Araraquara' na lista do portal. Repetida; no"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Falecimento de Silvana Aparecida Pires, aos 61 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (regra de falecimentos)."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Copa beneficente da Igreja São José arrecada mais de 120 kg de alimentos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Copa beneficente da igreja: iniciativa local, mas sem serviço útil nem fato de peso; release com informação limitada. Abaixo do corte."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "São Paulo acerta com zagueiro do Novorizontino e aguarda Portuguesa",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: negociação com zagueiro aguardando Portuguesa; a notícia é de aguardo/negociação e depende de aval, não é fato confirmado (contratação anunciada). Nota 0."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Procon acha diferença de até 47,52% em preços de produtos de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Procon: diferença de preços em produtos de Natal é útil ao consumidor, com orientação prática para as compras de fim de ano. Nota mediana para serviço útil."
   }
  ],
  "resumo": {
-  "repetida": 69,
-  "nota baixa": 113,
-  "na fila": 40,
+  "repetida": 74,
+  "nota baixa": 127,
+  "na fila": 41,
   "sem foto": 2,
   "publicada": 18,
   "não abriu": 10,
