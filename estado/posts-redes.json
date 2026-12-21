@@ -1,34 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Radar do meio-dia 28/11",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Jajá, referência do samba de Goiânia, morre aos 75",
-    "link": "https://www.africas.com.br/noticia/jaja-referencia-do-samba-de-goiania-morre-aos-75"
-   },
-   {
-    "titulo": "Cantor de pagode Pedro Guimarães é baleado e morre em SP",
-    "link": "https://www.africas.com.br/noticia/cantor-de-pagode-pedro-guimaraes-e-baleado-e-morre-em-sp"
-   },
-   {
-    "titulo": "Camilly Victória lança EP \"Fique Mais um Pouco\"",
-    "link": "https://www.africas.com.br/noticia/camilly-victoria-lanca-ep-fique-mais-um-pouco"
-   },
-   {
-    "titulo": "Beija-Flor leva força do Marajó aos minidesfiles",
-    "link": "https://www.africas.com.br/noticia/beija-flor-leva-forca-do-marajo-aos-minidesfiles"
-   }
-  ],
-  "ig_media": "18021955094957270",
-  "ig_link": "https://www.instagram.com/reel/DgSmEdSzSvf/",
-  "fb_post": "1660205305457776",
-  "yt_video": "2MlKN-Vi9H0",
-  "prioridade": "reels",
-  "publicado_em": "2026-11-28T15:38:55.753952+00:00"
- },
- {
   "titulo": "Áfricas Play leva mídia negra à CASE 2026 na USP",
   "link": "https://www.africas.com.br/noticia/africas-play-leva-midia-negra-a-case-2026-na-usp",
   "ig_media": "18049505618834286",
@@ -4191,5 +4162,19 @@
   "teste": "",
   "publicado_em": "2026-12-21T17:53:44.656304+00:00",
   "resumo": "Igreja do Rosário dos Pretos, em Salvador, realiza de 7 a 10 de janeiro de 2027 a festa de Santo Antônio de Categeró, com missas, manifestações culturais e feijoada no dia 12."
+ },
+ {
+  "titulo": "Iza e Paolla Oliveira brilham na Imperatriz",
+  "link": "https://www.africas.com.br/noticia/iza-e-paolla-oliveira-brilham-na-imperatriz",
+  "ig_media": "18102841175691790",
+  "ig_link": "https://www.instagram.com/p/DhOOIb3B_LL/",
+  "fb_post": "103917485738096_1170852279044768",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/iza-e-paolla-oliveira-brilham-na-imperatriz1797880809.jpg",
+  "categoria": "Cultura",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-21T19:24:01.660540+00:00",
+  "resumo": "As rainhas Iza e Paolla Oliveira brilharam no último ensaio de rua de 2026 da Imperatriz Leopoldinense, em Ramos, Zona Norte do Rio, em meio aos preparativos para o carnaval 2027."
  }
 ]
