@@ -935,10 +935,19 @@
    "tipo": "assessoria",
    "instagram": "",
    "empresa": "gmail.com",
-   "situacao": "parado",
+   "situacao": "ativo",
    "convite": "pendente",
    "origem": "lista do Drive (27/11/2026)",
-   "obs": ""
+   "obs": "",
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/noticia/curso-de-teatro-da-cenica-celebra-carolina-maria-de-jesus",
+     "titulo": "Curso de teatro da Cênica celebra Carolina Maria de Jesus",
+     "quando": "2026-12-21T17:14:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-21T17:14:00-03:00",
+   "ativo_desde": "2026-12-21T20:22:56+00:00"
   },
   {
    "email": "contato@gpresscomunicacao.com.br",
@@ -4067,9 +4076,14 @@
      "link": "https://www.africas.com.br/noticia/adriana-lessa-presta-depoimento-a-decradi-e-investigacao-sobre-denuncia-de-racismo-avanca-em-sao-paulo",
      "titulo": "Adriana Lessa presta depoimento à DECRADI e investigação sobre denúncia de racismo avança em São Paulo",
      "quando": "2026-12-17T10:03:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/noticia/cndh-leva-a-onu-caso-da-presenca-nazista-na-amazonia-e-busca-reparacao-historica",
+     "titulo": "CNDH leva à ONU caso da presença nazista na Amazônia e busca reparação histórica",
+     "quando": "2026-12-21T17:14:00-03:00"
     }
    ],
-   "ultima_materia": "2026-12-17T10:03:00-03:00",
+   "ultima_materia": "2026-12-21T17:14:00-03:00",
    "ativo_desde": "2026-12-07T12:07:35+00:00"
   },
   {
@@ -5705,6 +5719,18 @@
    "convite": "pendente",
    "origem": "Washington na conversa (17/12/2026)",
    "obs": ""
+  },
+  {
+   "email": "contatobitita@gmail.com",
+   "nome": "(a confirmar)",
+   "apelidos": [],
+   "tipo": "novo",
+   "instagram": "",
+   "empresa": "gmail.com",
+   "situacao": "novo",
+   "convite": "pendente",
+   "origem": "achado na matéria: Curso de teatro da Cênica celebra Carolina Maria de Jesus",
+   "obs": "https://www.africas.com.br/noticia/curso-de-teatro-da-cenica-celebra-carolina-maria-de-jesus"
   }
  ],
  "sem_email": [
