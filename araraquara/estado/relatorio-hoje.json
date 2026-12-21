@@ -432,12 +432,76 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Agenda cultural de Araraquara: Natal, shows e cinema na semana"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Agenda cultural de Araraquara: Natal, shows e cinema na semana",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "PAT de Araraquara abre 16 vagas nesta segunda",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Domingo trágico na Washington Luís: acidentes, mortos e feridos - São Carlos em Rede",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acidentes graves e mortos na Washington Luís, rodovia. Mesmo fato coberto pelas matérias do portal (acidente fatal na Washington Luís em Araraquara no domingo, 20/12). Sem fato novo de verdade; nota m"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Motorista de Matão morre em colisão na SP-310 em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 9: Morte de motorista em colisão na SP-310, em Araraquara. Acidente em rodovia vai para regiao; fato grave e morte. Não é matéria repetida do portal."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Morre o radialista Luiz Palombo, o grande defensor da música sertaneja",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Corinthians anuncia saída de Vic Albuquerque e mais 3 jogadoras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Saída de jogadoras do Corinthians (feminino) é movimentação de elenco, não é o caso de contratação ou renovação confirmada para o clube da linha; a notícia cita saída confirmada, porém o clube é o "
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Jovem de 23 anos morre em acidente após atropelar pedestre no interior de SP",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Acidente em Porto Ferreira, cidade fora da região de governo de Araraquara e fora da lista de tragédias aceitas (a notícia não traz dado de gravidade local além de morte genérica, sem ligação com A"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Motorista de Matão morre em colisão na SP-310 em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
   }
  ],
  "resumo": {
-  "repetida": 31,
-  "nota baixa": 13,
-  "na fila": 5,
+  "repetida": 35,
+  "nota baixa": 16,
+  "na fila": 6,
   "sem foto": 2,
   "publicada": 3
  }
