@@ -720,14 +720,126 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Coca-Cola Andina abre vagas efetivas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Motorista morre após batida entre carros em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Acidente fatal dentro de Araraquara (morte de motorista em batida); acidente grave dentro da cidade vai para cotidiano, urgência alta. Sem matéria anterior no portal sobre esta batida."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Palmeiras acerta com Lucas Barbosa e inclui promessa da base no negócio com o Bragantino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: negociação/contratação em andamento com bastidor de negócio com o Bragantino; não é fato confirmado conforme régua de clubes (acerto anunciado ainda não oficial)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Grêmio anuncia atacante que não vingou no Palmeiras como 1º reforço para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio, clube fora dos quatro grandes de SP; sem relação com Araraquara."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Palmeiras vence a Ferroviária de virada e conquista o Paulista Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulista Feminino já coberta no portal (Palmeiras pentacampeonato / tricampeonato); notícia repetida de fato já publicado."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Grave acidente mata motorista em rodovia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente grave com morte em rodovia no interior de SP, sem cidade identificada; sem vínculo claro com a região. Se for na região de Araraquara, vai para regiao. Nota reduzida pela falta de loc"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Assaí abre vagas de auxiliar de açougue e aprendiz em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço útil: vagas de emprego em Araraquara (auxiliar de açougue e aprendiz)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Ecovias Noroeste Paulista informa cronograma de obras de 21/12 a 27/12/2026",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Cronograma de obras de concessionária em rodovias; informação útil só se houver interdição relevante, release genérico por ora."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Ceia de Natal fica 15% mais cara; cebola sobe 138% em 12 meses",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Matéria de preços de ceia de Natal; dado econômico geral, sem serviço ou fato local direto."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Homem é encontrado amarrado, ensanguentado e morre após briga entre vizinhos",
+   "fonte": "Comando VP",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Morte no bairro Maria Luiza após briga entre vizinhos, já coberta no portal (Homem é preso por matar vizinho no Jardim Maria Luiza)."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Fluminense se aproxima de meta de redução salarial para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense não é dos quatro grandes de SP; bastidor financeiro sem relação com Araraquara."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Motorista morre após batida entre carros em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Assaí abre vagas de auxiliar de açougue e aprendiz em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Assaí abre vagas de açougue e jovem aprendiz em Araraquara"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Grave acidente mata motorista em rodovia no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
   }
  ],
  "resumo": {
-  "repetida": 39,
-  "nota baixa": 25,
-  "na fila": 15,
+  "repetida": 43,
+  "nota baixa": 30,
+  "na fila": 18,
   "sem foto": 2,
-  "publicada": 5,
-  "não abriu": 4
+  "publicada": 6,
+  "não abriu": 5
  }
 }
