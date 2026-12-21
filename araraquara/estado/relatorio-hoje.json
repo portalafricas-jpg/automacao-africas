@@ -2464,14 +2464,142 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Campanha de Natal da ACISC de São Carlos com sorteio; é São Carlos sem tragédia, problema de estrada ou caso de engajamento relevante para Araraquara. Divulgação institucional/promocional de outra "
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Confira o resumo da Sessão Extraordinária desta segunda-feira (21)",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Câmara de Araraquara aprova rodeios, escolas e venda de imóveis",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Ladrão furta fios de cobre do ar-condicionado de igreja em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Ladrão furta fios de cobre de igreja em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Suspeito pula muros, briga com PM e é preso após furto em casa de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Parada Natalina leva Papai Noel a Trabiju",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Clube da Série A anuncia contratação de ex-Flamengo que estava no CRB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Contratação de clube da Série A não identificado (não é um dos quatro grandes de SP) e sem relação com a região; fora da régua."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Açougueira morre após bater moto contra poste no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Acidente de moto em 'interior de SP' sem cidade identificada, sem ligação clara com Araraquara e região; não há como confirmar que é da região."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Estatística do TJ-RJ (Rio de Janeiro), notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Falso funcionário de internet faz empréstimo de R$ 3 mil em nome de morador",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Golpe com vítima em Araraquara (falso funcionário de internet faz empréstimo de R$ 3 mil). Crime de golpe com vítima na cidade, utilidade de alerta ao morador. Categoria policial por ser crime"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Moradores de Araraquara perdem R$ 3,5 mil da conta sem autorização",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Golpe bancário com vítimas em Araraquara (R$ 3,5 mil retirados sem autorização). Crime na cidade, alerta útil ao morador. Pode ser repetida do mesmo golpe da notícia 4, mas são casos com valor"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Casal de idosos descobre dívida de R$ 6 mil que não reconhece em Araraquara",
+   "fonte": "Busca Trabiju",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Casal de idosos com dívida de R$ 6 mil não reconhecida em Araraquara. Alerta útil ao morador sobre possível fraude; não é crime registrado explicitamente, então fica em cotidiano."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Unesp - SP abre concurso para professor substituto no Instituto de Química de Araraquara",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de concurso para professor substituto da Unesp: edital burocrático, fora da régua."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Corinthians x Cruzeiro hoje às 20h pelo NBB: onde assistir ao vivo, horário, local e como chegam os times",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians x Cruzeiro é basquete (NBB), não futebol; e o clube/jogo não é da Ferroviária. Corinthians é um dos quatro grandes, mas a régua exige fato confirmado de jogo; aqui a informação é de pró"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "São Paulo se reunirá com Lucas Moura para tratar de renovação",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Reunião para renovação e intenção de reduzir salário: rumor e bastidor/política interna, sem fato confirmado."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Casal de idosos descobre dívida de R$ 6 mil que não reconhece em Araraquara",
+   "fonte": "Busca Trabiju",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Casal de idosos encontra dívida de R$ 6 mil em Araraquara"
   }
  ],
  "resumo": {
-  "repetida": 77,
-  "nota baixa": 146,
-  "na fila": 47,
+  "repetida": 83,
+  "nota baixa": 152,
+  "na fila": 50,
   "sem foto": 2,
-  "publicada": 22,
+  "publicada": 23,
   "não abriu": 10,
   "recusada pelo redator": 3,
   "recusada": 1
