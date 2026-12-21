@@ -624,14 +624,62 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Raízen tem 13 vagas de emprego em Araraquara e Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Embraer e Saab: acordo para 16 Gripen no Brasil",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Acordo Embraer e Saab para caças Gripen é notícia nacional de defesa. Tem ligação indireta com Gavião Peixoto (montagem final), mas a notícia é sobre o acordo nacional, sem efeito direto na vida do"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Coca-Cola Andina abre vagas de repositor e auxiliar em Araraquara",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas de emprego em Araraquara (repositor e auxiliar) são serviço útil, com nota 7 pela régua. Não há matéria igual no portal nos últimos 3 dias; a vaga da Raízen é de outra empresa."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Uma pessoa morre e outra fica ferida após batida entre carros em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Cursinho gratuito da Unesp em Araraquara abre inscrições para 250 vagas",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Araraquara pode chegar a 34°C e ter pancadas de chuva nesta segunda (21)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 36,
-  "nota baixa": 23,
-  "na fila": 12,
+  "repetida": 37,
+  "nota baixa": 24,
+  "na fila": 13,
   "sem foto": 2,
   "publicada": 4,
-  "não abriu": 1
+  "não abriu": 4
  }
 }
