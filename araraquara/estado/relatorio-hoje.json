@@ -2432,11 +2432,43 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Câmara de Araraquara aprova rodeios, escolas e venda de imóveis"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Parada Natalina leva magia e Papai Noel às famílias nos 31 anos de Trabiju",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Notícias - Secretaria da Educação do Estado de São Paulo",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Página genérica de notícias da Secretaria da Educação do Estado de São Paulo, sem fato concreto identificado; sem efeito direto comprovado em Araraquara."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Mulher de Medina diz que deram bandeira com símbolo do Atlético Mineiro a ele 'de sacanagem'",
+   "fonte": "Busca Dobrada",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fofoca sobre a mulher de Medina e bandeira de clube, sem fato esportivo da Ferroviária ou dos quatro grandes; fofoca fora da linha editorial."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Campanha de Natal da ACISC entra na reta final e terá sorteio aberto ao público no dia 29",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Campanha de Natal da ACISC de São Carlos com sorteio; é São Carlos sem tragédia, problema de estrada ou caso de engajamento relevante para Araraquara. Divulgação institucional/promocional de outra "
   }
  ],
  "resumo": {
-  "repetida": 76,
-  "nota baixa": 143,
+  "repetida": 77,
+  "nota baixa": 146,
   "na fila": 47,
   "sem foto": 2,
   "publicada": 22,
