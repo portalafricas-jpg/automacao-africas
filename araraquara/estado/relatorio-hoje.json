@@ -672,14 +672,30 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Jovem de 23 anos morre após acidente de trânsito e mulher fica ferida",
+   "fonte": "Comando VP",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acidente fatal em Matão (cidade da região), com morte de jovem. Porém é repetido: a mesma tragédia já aparece nas matérias dos últimos 3 dias ('Tragédia Motociclista de 23 anos atropela mulher, bate e"
+  },
+  {
+   "hora": "09:48",
+   "titulo": "Coca-Cola Andina abre vagas de repositor e auxiliar em Araraquara",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Coca-Cola Andina abre vagas efetivas em Araraquara"
   }
  ],
  "resumo": {
-  "repetida": 37,
+  "repetida": 38,
   "nota baixa": 24,
   "na fila": 13,
   "sem foto": 2,
-  "publicada": 4,
+  "publicada": 5,
   "não abriu": 4
  }
 }
