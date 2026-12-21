@@ -1840,11 +1840,19 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "SHOW DA VIRADA 2027!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Post genérico de divulgação sem data, horário, local nem informação útil; release sem informação útil (nota 0 pela régua de release)."
   }
  ],
  "resumo": {
   "repetida": 66,
-  "nota baixa": 94,
+  "nota baixa": 95,
   "na fila": 38,
   "sem foto": 2,
   "publicada": 16,
