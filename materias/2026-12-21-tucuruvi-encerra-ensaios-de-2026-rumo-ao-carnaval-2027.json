@@ -5,7 +5,7 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027-1.jpg",
  "credito_imagem": "Renato Cipriano / Divulgação Tucuruvi",
- "publicar_em": "",
+ "publicar_em": "2026-12-21T06:37:52-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Renato Cipriano",
   "empresa": "Renato Cipriano"
  },
- "pendente": [],
- "origem": "triagem automática 21/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 21/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "21/12/2026 06:07",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027"
 }

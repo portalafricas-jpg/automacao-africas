@@ -353,5 +353,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 19h17 (materias/2026-12-17-mc-marks-ganha-sessao-inedita-no-we4sessions.json)",
   "em": "17/12/2026 18:47"
+ },
+ {
+  "id": "auto-tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 06h37 (materias/2026-12-21-tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027.json)",
+  "em": "21/12/2026 06:07"
  }
 ]
