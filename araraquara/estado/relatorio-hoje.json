@@ -1848,14 +1848,70 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Post genérico de divulgação sem data, horário, local nem informação útil; release sem informação útil (nota 0 pela régua de release)."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Excelência no atendimento: Sebrae Aqui de Taquaritinga conquista Selo Prata em reconhecimento estadual",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Selo de atendimento do Sebrae Taquaritinga: divulgação institucional sem informação útil ao morador."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Dias Toffoli homologa acordo no STF que adia reforma tributária em dois meses",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Decisão do STF sobre reforma tributária: Câmara dos Deputados/STF nacional sem efeito direto em Araraquara; fora da régua."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Natal e Ano Novo devem levar 1,3 milhão de veículos às rodovias",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de 1,3 milhão de veículos nas rodovias no Natal e Ano Novo; tema útil para a região, mas duplicado com o item 5 (mesmo fato)."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Real Sport e Hortências são campeões do Amador de Araraquara 2026",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Campeões do Amador de Araraquara 2026: esporte amador da cidade com resultado final de campeonato."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "1,3 milhão de veículos devem circular em rodovias da região de Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão de 1,3 milhão de veículos em rodovias da região de Araraquara: informação útil para o morador (trânsito de fim de ano). Principal versão do fato."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Real Sport e Hortências são campeões do Amador de Araraquara 2026",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Real Sport e Hortências são campeões do Amador 2026"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "1,3 milhão de veículos devem circular em rodovias da região de Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "1,3 milhão de veículos devem circular na região no fim de ano"
   }
  ],
  "resumo": {
-  "repetida": 66,
-  "nota baixa": 95,
-  "na fila": 38,
+  "repetida": 67,
+  "nota baixa": 97,
+  "na fila": 40,
   "sem foto": 2,
-  "publicada": 16,
+  "publicada": 18,
   "não abriu": 10,
   "recusada pelo redator": 3,
   "recusada": 1
