@@ -320,11 +320,27 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Adolescente é apreendido com moto furtada em São Carlos"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Noite Polar Iluminada por Fenómeno Ótico Inspira Visão Cultural de Kiruna 2029",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional sobre fenômeno ótico na Suécia (Kiruna 2029), sem ligação com Araraquara e região; fora da linha editorial."
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Uma brincadeira interrompida e uma vida que partiu cedo demais: menino de 5 anos morre após acidente com linha de pipa",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Morte de criança de 5 anos por acidente com linha de pipa: não há indicação de que seja em Araraquara ou região; sem local informado no resumo, não atende à régua de interesse local. Nota 0 por fal"
   }
  ],
  "resumo": {
   "repetida": 25,
-  "nota baixa": 9,
+  "nota baixa": 11,
   "na fila": 3,
   "sem foto": 2,
   "publicada": 1
