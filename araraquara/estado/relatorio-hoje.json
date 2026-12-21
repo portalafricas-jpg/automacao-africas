@@ -408,13 +408,37 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Acidente na Washington Luís deixa um morto em Matão"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Morre aos 82 anos José Aldo Demarchi, ex-deputado estadual e ex-prefeito de Rio Claro",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Morre aos 82 anos José Aldo Demarchi, ex-deputado estadual e ex-prefeito de Rio Claro",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (funerárias cadastram direto no site). Nota 0."
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Agenda cultural de Araraquara: Natal, shows e cinema na semana",
+   "fonte": "Agenda cultural do Araraquara News",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Agenda cultural de Araraquara: Natal, shows e cinema na semana"
   }
  ],
  "resumo": {
-  "repetida": 30,
-  "nota baixa": 12,
+  "repetida": 31,
+  "nota baixa": 13,
   "na fila": 5,
   "sem foto": 2,
-  "publicada": 2
+  "publicada": 3
  }
 }
