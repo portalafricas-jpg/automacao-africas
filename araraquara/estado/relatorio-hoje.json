@@ -64,10 +64,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Tabatinga (AM), cidade sem ligação com Araraquara e região; Tabatinga citada aqui é a do Amazonas, não a da região de governo de Araraquara."
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Com pesar, nos despedimos da Sra. Apparecida de Freitas Santos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Fernando Prestes (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Fernando Prestes, cidade da região sem efeito relevante; não é alerta de chuva forte nem estrago. Além disso, a previsão de chuva/tempo do dia já está coberta pela matéria lo"
   }
  ],
  "resumo": {
-  "repetida": 5,
-  "nota baixa": 3
+  "repetida": 7,
+  "nota baixa": 5
  }
 }
