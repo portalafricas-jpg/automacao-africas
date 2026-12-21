@@ -1518,5 +1518,13 @@
   "busca": "\"Milton Perácio\"",
   "grupo": 2,
   "auto": "2026-12-21"
+ },
+ {
+  "nome": "Busca - Ana Castela",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Ana Castela\"",
+  "grupo": 1,
+  "auto": "2026-12-21"
  }
 ]
