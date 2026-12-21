@@ -1904,11 +1904,67 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "1,3 milhão de veículos devem circular na região no fim de ano"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: rumor/política interna sobre acordo de jogador sem fato confirmado claro; cortado pela régua de clubes (rumor e bastidor = nota 0)."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "VÍDEO: BALÉ SOCIAL DA ZONA NORTE SE APRESENTA NO NATAL ILUMINADO NESTA SEGUNDA (21/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "5: Apresentação de balé social no Natal Iluminado nesta segunda: evento gratuito de cultura em Araraquara com data; útil, mas pequeno e já é dia 21 (hoje). Nota 5 pela pauta de fim de semana/evento lo"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Náutico anuncia filho de Fernandão, ídolo do Internacional, como reforço",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Náutico (clube fora dos quatro grandes de SP): fora da linha editorial."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Hugo Souza, do Corinthians, anuncia nascimento da filha Pétala",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: anúncio pessoal de nascimento de filha de jogador; não é fato esportivo confirmado da régua (bastidor/vida pessoal)."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Falecimento de Vinicius Thomaz do Nascimento, aos 26 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Atenção!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico 'Atenção!' sem conteúdo informativo; sem fato identificável. Não é possível avaliar a utilidade; se for da Prefeitura/Câmara de Araraquara, revisar com o texto completo."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Corinthians acerta venda de meia e bate recorde de transferências",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: transferência/venda de jogador com fonte Terra, não é fato confirmado da lista de exceções exigida para clubes grandes sem busca oficial; tratado como negócio de mercado. Cortar."
   }
  ],
  "resumo": {
   "repetida": 67,
-  "nota baixa": 97,
+  "nota baixa": 104,
   "na fila": 40,
   "sem foto": 2,
   "publicada": 18,
