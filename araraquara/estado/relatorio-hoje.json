@@ -40,9 +40,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Paulistão Feminino: Palmeiras é um dos quatro grandes, mas a notícia sobre o pentacampeonato é fato confirmado e relevante. Porém, a lista do portal já traz 'PAULISTÃO F: Palmeiras bate Ferroviária e "
+  },
+  {
+   "hora": "01:03",
+   "titulo": "Granizo e ventos de até 60 km/h atingem quase 2 mil cidades de 12 estados sob alerta amarelo",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta meteorológico nacional sob alerta amarelo em 12 estados; não é notícia de Araraquara e região, sem efeito direto local (a previsão local já é coberta por outras matérias)."
   }
  ],
  "resumo": {
-  "repetida": 5
+  "repetida": 5,
+  "nota baixa": 1
  }
 }
