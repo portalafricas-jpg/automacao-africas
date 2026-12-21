@@ -216,10 +216,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica para Rincão, sem informação útil de serviço ou alerta. Já há matéria de previsão para Araraquara e região no portal nos últimos 3 dias, então é repetida e de baixo valor."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Matão, sem alerta nem estragos; já há matérias de previsão de Araraquara e região nos últimos 3 dias e notícia de Defesa Civil sobre chuva em Matão. Não é notícia útil "
   }
  ],
  "resumo": {
-  "repetida": 20,
+  "repetida": 21,
   "nota baixa": 7
  }
 }
