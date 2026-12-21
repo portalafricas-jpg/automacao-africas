@@ -2232,11 +2232,19 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Procon acha diferença de até 47,52% em preços de Natal"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Açougueira morre após bater moto contra poste no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sem cidade identificada no título (interior de SP), sem ligação clara com Araraquara e região; trata-se de acidente de trânsito com vítima fatal fora de Araraquara e sem localização. Não at"
   }
  ],
  "resumo": {
   "repetida": 74,
-  "nota baixa": 129,
+  "nota baixa": 130,
   "na fila": 41,
   "sem foto": 2,
   "publicada": 19,
