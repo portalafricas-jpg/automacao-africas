@@ -2208,14 +2208,38 @@
    "categoria": "cotidiano",
    "destino": "na fila",
    "detalhe": "nota 6: Procon: diferença de preços em produtos de Natal é útil ao consumidor, com orientação prática para as compras de fim de ano. Nota mediana para serviço útil."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Produtos da ceia de Natal podem até dobrar de valor, dependendo da região",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Matéria nacional/genérica sobre preços da ceia de Natal, sem recorte local de Araraquara e região; já há matéria do Procon sobre diferença de preços nos últimos 3 dias, o que torna esta repetida em"
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Governo autoriza negociar empréstimo de 10,5 bilhões de coroas suecas para caças",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia internacional/nacional sobre empréstimo para caças na Suécia, sem ligação direta com Araraquara e região. Não entra."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Procon acha diferença de até 47,52% em preços de produtos de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Procon acha diferença de até 47,52% em preços de Natal"
   }
  ],
  "resumo": {
   "repetida": 74,
-  "nota baixa": 127,
+  "nota baixa": 129,
   "na fila": 41,
   "sem foto": 2,
-  "publicada": 18,
+  "publicada": 19,
   "não abriu": 10,
   "recusada pelo redator": 3,
   "recusada": 1
