@@ -2040,11 +2040,19 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Alerta de golpe/fraude de vigilância sanitária é orientação genérica de prevenção, sem caso factual nem informação útil de serviço; fonte Policial Padrão, sem efeito direto comprovado. Não entra."
+  },
+  {
+   "hora": "18:05",
+   "titulo": "Das arquibancadas às ruas, carregamos no peito nossa identidade e vestimos a nossa história.",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Publicidade de loja (drop de streetwear com a Ferroviária): produto/propaganda, nota 0."
   }
  ],
  "resumo": {
   "repetida": 69,
-  "nota baixa": 112,
+  "nota baixa": 113,
   "na fila": 40,
   "sem foto": 2,
   "publicada": 18,

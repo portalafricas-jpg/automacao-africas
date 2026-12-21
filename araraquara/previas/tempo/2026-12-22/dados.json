@@ -1,0 +1,230 @@
+{
+ "araraquara": {
+  "cidade": "Araraquara",
+  "dia": "2026-12-22",
+  "max": 32,
+  "min": 22,
+  "chuva_prob": 45,
+  "chuva_mm": 0.3,
+  "vento": 14,
+  "umidade_min": 56,
+  "umidade_max": 92,
+  "codigo": 51,
+  "texto": "Garoa fraca",
+  "horas": {
+   "manha": {
+    "temp": 28,
+    "chuva": 0,
+    "codigo": 0
+   },
+   "tarde": {
+    "temp": 31,
+    "chuva": 24,
+    "codigo": 3
+   },
+   "noite": {
+    "temp": 26,
+    "chuva": 6,
+    "codigo": 2
+   }
+  },
+  "fonte": "Open-Meteo"
+ },
+ "climatempo": {
+  "ok": true,
+  "tamanho": 1130631,
+  "achou_data": true,
+  "trecho": "22/12): Tempestades no Sul e pancadas de chuva em outras regiões Ver mais notícias Consulte a previsão do tempo e clima para a agricultura e boletins especiais para Araraquara. Acesse Recomendados para você Índices Churrasco Tá valendo Mesmo que as condições de tempo não sejam ideais, dá pra aproveitar o churrasco. Mosquitos Alto Ambiente propício à proliferação de mosquitos. Redobre os cuidados em casa e no corpo. ",
+  "temperaturas": []
+ },
+ "regiao": [
+  {
+   "cidade": "Matão",
+   "dia": "2026-12-22",
+   "max": 33,
+   "min": 23,
+   "chuva_prob": 16,
+   "chuva_mm": 0.3,
+   "vento": 13,
+   "umidade_min": 54,
+   "umidade_max": 92,
+   "codigo": 51,
+   "texto": "Garoa fraca",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 32,
+     "chuva": 12,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Américo Brasiliense",
+   "dia": "2026-12-22",
+   "max": 32,
+   "min": 22,
+   "chuva_prob": 31,
+   "chuva_mm": 0.0,
+   "vento": 11,
+   "umidade_min": 54,
+   "umidade_max": 93,
+   "codigo": 3,
+   "texto": "Nublado",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 2,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 31,
+     "chuva": 18,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 25,
+     "chuva": 2,
+     "codigo": 2
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "São Carlos",
+   "dia": "2026-12-22",
+   "max": 30,
+   "min": 21,
+   "chuva_prob": 55,
+   "chuva_mm": 0.3,
+   "vento": 12,
+   "umidade_min": 58,
+   "umidade_max": 91,
+   "codigo": 51,
+   "texto": "Garoa fraca",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 2,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 30,
+     "chuva": 31,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 24,
+     "chuva": 2,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibaté",
+   "dia": "2026-12-22",
+   "max": 30,
+   "min": 21,
+   "chuva_prob": 55,
+   "chuva_mm": 0.5,
+   "vento": 12,
+   "umidade_min": 59,
+   "umidade_max": 91,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 2,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 29,
+     "chuva": 31,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 24,
+     "chuva": 2,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Taquaritinga",
+   "dia": "2026-12-22",
+   "max": 32,
+   "min": 22,
+   "chuva_prob": 59,
+   "chuva_mm": 1.2,
+   "vento": 10,
+   "umidade_min": 56,
+   "umidade_max": 95,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 32,
+     "chuva": 35,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 26,
+     "chuva": 8,
+     "codigo": 2
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibitinga",
+   "dia": "2026-12-22",
+   "max": 32,
+   "min": 23,
+   "chuva_prob": 47,
+   "chuva_mm": 0.5,
+   "vento": 9,
+   "umidade_min": 60,
+   "umidade_max": 92,
+   "codigo": 51,
+   "texto": "Garoa fraca",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 32,
+     "chuva": 24,
+     "codigo": 51
+    },
+    "noite": {
+     "temp": 27,
+     "chuva": 4,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  }
+ ],
+ "titulo": "Previsão: terça-feira de garoa fraca em Araraquara",
+ "linha_fina": "Máxima de 32 graus e mínima de 22 graus, com 45% de chance de chuva. Veja como fica o tempo nas cidades da região."
+}

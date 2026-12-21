@@ -6031,5 +6031,20 @@
   "credito_imagem": "Divulgação/Ecovias Noroeste Paulista",
   "veiculo": "Araraquara Agora",
   "publicado_em": "2026-12-21T19:02:57.925357+00:00"
+ },
+ {
+  "titulo": "Previsão: terça-feira de garoa fraca em Araraquara",
+  "linha_fina": "Máxima de 32 graus e mínima de 22 graus, com 45% de chance de chuva. Veja como fica o tempo nas cidades da região.",
+  "corpo_html": "<p>A previsão para Araraquara nesta terça-feira, 22 de dezembro é de garoa fraca, com temperatura máxima de <strong>32 graus</strong> e mínima de <strong>22 graus</strong>. A chance de chuva é de 45%.</p><p>De manhã, os termômetros devem marcar 28 graus; à tarde, 31 graus; e à noite, 26 graus. A umidade do ar varia de 56% a 92%, e o vento pode chegar a 14 quilômetros por hora.</p><h2>Na região</h2><p><strong>Matão</strong>: mínima de 23 e máxima de 33 graus, 16% de chance de chuva; <strong>Américo Brasiliense</strong>: mínima de 22 e máxima de 32 graus, 31% de chance de chuva; <strong>São Carlos</strong>: mínima de 21 e máxima de 30 graus, 55% de chance de chuva; <strong>Ibaté</strong>: mínima de 21 e máxima de 30 graus, 55% de chance de chuva; <strong>Taquaritinga</strong>: mínima de 22 e máxima de 32 graus, 59% de chance de chuva; <strong>Ibitinga</strong>: mínima de 23 e máxima de 32 graus, 47% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2026-12-22",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-22/1.png",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão: terça-feira de garoa fraca em Araraquara",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2026-12-21T21:06:31.876417+00:00",
+  "publicado_em": "2026-12-21T21:06:31.876424+00:00"
  }
 ]
