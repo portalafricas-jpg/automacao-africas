@@ -1376,12 +1376,52 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "13:35",
+   "titulo": "São Paulo suspende rodízio de carros até 8 de janeiro",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Rodízio de carros em São Paulo capital não tem ligação direta com Araraquara e região; notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "13:35",
+   "titulo": "Embraer e Saab renovam o Heads of Agreement para futura produção de caças Gripen para a Força Aérea Brasileira",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Embraer e Saab renovam acordo para caças Gripen. Há ligação indireta pela montagem final em Gavião Peixoto, mas o fato é de nível nacional/industrial e a matéria da montagem já cobre o tema local. "
+  },
+  {
+   "hora": "13:35",
+   "titulo": "Empresa ameaça cobrar R$ 28 milhões do Corinthians por rompimento contratual",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Disputa contratual entre empresa e Corinthians: não é resultado, contratação, saída confirmada, título ou lesão. Assunto de bastidor/ desdobramento administrativo do clube, fora da régua."
+  },
+  {
+   "hora": "13:35",
+   "titulo": "Suspeito voltou a baile funk e matou jovem de 26 anos no interior de SP, diz delegado",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Homicídio de jovem de 26 anos em baile funk no interior de SP. Crime grave. Categoria policial conforme regra de crime. Porém o título não cita a cidade, e o texto indica interior de SP; é pre"
+  },
+  {
+   "hora": "13:35",
+   "titulo": "Suspeito voltou a baile funk e matou jovem de 26 anos no interior de SP, diz delegado",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Araraquara tem 2 homicídios em 12 horas e chega a 8 no ano"
   }
  ],
  "resumo": {
-  "repetida": 57,
-  "nota baixa": 63,
-  "na fila": 28,
+  "repetida": 58,
+  "nota baixa": 66,
+  "na fila": 29,
   "sem foto": 2,
   "publicada": 14,
   "não abriu": 6,
