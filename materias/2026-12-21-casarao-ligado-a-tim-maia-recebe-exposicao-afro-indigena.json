@@ -5,7 +5,7 @@
  "categoria": "cultura",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena/casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena-1.jpg",
  "credito_imagem": "Divulgação",
- "publicar_em": "",
+ "publicar_em": "2026-12-21T16:08:09-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena/casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena/casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "Falaí Assessoria",
   "empresa": "Falaí Assessoria"
  },
- "pendente": [],
- "origem": "triagem automática 21/12/2026 (assessoria nova, primeira pauta)"
+ "origem": "triagem automática 21/12/2026 (assessoria nova, primeira pauta)",
+ "aprovado": true,
+ "aprovado_em": "21/12/2026 15:38",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/casarao-ligado-a-tim-maia-recebe-exposicao-afro-indigena"
 }
