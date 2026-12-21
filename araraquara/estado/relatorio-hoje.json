@@ -528,13 +528,29 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Aracaju (outra cidade sem ligação com a região). Fora da área de cobertura."
+  },
+  {
+   "hora": "09:05",
+   "titulo": "Raízen tem 13 vagas de emprego em Araraquara e Ibaté",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vagas de emprego em Araraquara e Ibaté: serviço útil (emprego), com cidades da região. Não há matéria igual nos últimos 3 dias."
+  },
+  {
+   "hora": "09:05",
+   "titulo": "Raízen tem 13 vagas de emprego em Araraquara e Ibaté",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Raízen tem 13 vagas de emprego em Araraquara e Ibaté"
   }
  ],
  "resumo": {
   "repetida": 35,
   "nota baixa": 20,
-  "na fila": 6,
+  "na fila": 7,
   "sem foto": 2,
-  "publicada": 3
+  "publicada": 4
  }
 }
