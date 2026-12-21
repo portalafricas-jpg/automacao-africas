@@ -2240,12 +2240,44 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia sem cidade identificada no título (interior de SP), sem ligação clara com Araraquara e região; trata-se de acidente de trânsito com vítima fatal fora de Araraquara e sem localização. Não at"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "Corinthians não paga direitos de imagem de jogadores há cinco meses",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: assunto de bastidor e gestão interna do clube (pagamento de direitos de imagem, sem fato confirmado de jogo, contratação ou saída). Sem fato esportivo confirmado, cortado pela régua do"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "O NOVO SÓCIO REI CHEGOU!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de marketing de programa de sócio do clube (produto/propaganda). Cortado pela régua dos quatro grandes."
+  },
+  {
+   "hora": "19:03",
+   "titulo": "morte de mulher em acidente na rodovia Washington Luís deixa família e amigos de luto",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente fatal na Rodovia Washington Luís (SP-310), na região de Araraquara: acidente em rodovia vai para regiao. Morte, tragédia com efeito regional. Como há mais de uma matéria sobre o mesmo"
+  },
+  {
+   "hora": "19:03",
+   "titulo": "morte de mulher em acidente na rodovia Washington Luís deixa família e amigos de luto",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
   }
  ],
  "resumo": {
-  "repetida": 74,
-  "nota baixa": 130,
-  "na fila": 41,
+  "repetida": 75,
+  "nota baixa": 132,
+  "na fila": 42,
   "sem foto": 2,
   "publicada": 19,
   "não abriu": 10,
