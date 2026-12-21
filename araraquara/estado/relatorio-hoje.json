@@ -1000,14 +1000,38 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Morcego com raiva é identificado em Araraquara"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Sebrae - SP abre seleção para Advogado Sênior com salário de R$ 17.263,00",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Seleção de emprego em concurso/processo seletivo do Sebrae-SP para advogado sênior, sem ligação direta com Araraquara e sem efeito local; anúncio de vaga genérico (régua: editais e processos seleti"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Encantos de Natal movimenta Ibaté com caravanas iluminadas e shows até dia 27",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda de Natal em Ibaté (cidade da região): caravanas iluminadas e shows até dia 27, programação gratuita útil ao morador. Não há matéria igual nos últimos 3 dias."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Encantos de Natal movimenta Ibaté com caravanas iluminadas e shows até dia 27",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Encantos de Natal em Ibaté tem caravanas e shows até 27"
   }
  ],
  "resumo": {
   "repetida": 47,
-  "nota baixa": 41,
-  "na fila": 21,
+  "nota baixa": 42,
+  "na fila": 22,
   "sem foto": 2,
-  "publicada": 9,
+  "publicada": 10,
   "não abriu": 5
  }
 }
