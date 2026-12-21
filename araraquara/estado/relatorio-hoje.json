@@ -1216,15 +1216,40 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Palmeiras: bastidor e análise de elenco/planejamento para a próxima temporada, sem fato confirmado de jogo, contratação ou saída. Cortado."
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Alzheimer: mapa revela cuidado gratuito além das consultas",
+   "fonte": "Busca Nova Europa",
+   "categoria": "saude",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de saúde nacional/genérica sobre Alzheimer (mapa de cuidado gratuito de outra fonte, sem ligação direta com Araraquara e região). Não há fato local nem serviço útil identificado. Nota 0. Ca"
+  },
+  {
+   "hora": "12:49",
+   "titulo": "MANUTENÇÃOEMERGENCIAL PRÓXIMO AOCENTRO DE RESERVAÇÃO DO PARQUE SÃO PAULO (21/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "12:49",
+   "titulo": "CONFIRA O BOLETIM SEMANAL DA DENGUE!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura de Araraquara divulga boletim semanal da dengue"
   }
  ],
  "resumo": {
   "repetida": 52,
-  "nota baixa": 54,
+  "nota baixa": 55,
   "na fila": 26,
   "sem foto": 2,
-  "publicada": 12,
+  "publicada": 13,
   "não abriu": 5,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "recusada": 1
  }
 }
