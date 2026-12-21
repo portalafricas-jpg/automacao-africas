@@ -152,10 +152,58 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Nota de falecimento: pelas regras, notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo fir",
+   "fonte": "Busca Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão genérica de Gavião Peixoto, sem efeito direto; já há matéria de previsão para Araraquara e região nas últimas 3 dias."
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Etec de Registro - SP abre processo seletivo para docente em Cajati",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de docente da Etec em Cajati: edital burocrático de outra cidade, fora da régua."
   }
  ],
  "resumo": {
-  "repetida": 13,
-  "nota baixa": 6
+  "repetida": 18,
+  "nota baixa": 7
  }
 }
