@@ -1416,11 +1416,19 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Araraquara tem 2 homicídios em 12 horas e chega a 8 no ano"
+  },
+  {
+   "hora": "13:49",
+   "titulo": "Santos supera R$ 1,3 bilhão em dívidas e Conselho Fiscal cobra mudanças",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora de Araraquara; a notícia é de bastidor financeiro/política interna do clube (Conselho Fiscal, dívidas, relatório). Régua do esporte: política interna e bastidor = nota 0. Não é fato c"
   }
  ],
  "resumo": {
   "repetida": 58,
-  "nota baixa": 66,
+  "nota baixa": 67,
   "na fila": 29,
   "sem foto": 2,
   "publicada": 14,
