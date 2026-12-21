@@ -2024,11 +2024,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Notícia nacional sobre caça Gripen (Santa Catarina, Suécia). Sem efeito direto em Araraquara; a montagem em Gavião Peixoto já aparece em matéria anterior do portal, então o assunto não tem fato nov"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Técnico da Ferroviária lamenta empate após parada técnica e exalta peso do Palmeiras na final",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Pós-jogo da Ferroviária na final do Paulistão Feminino, mas o fato já foi coberto pelas matérias do portal (final Palmeiras x Ferroviária: pentacampeonato). Fonte de jornal de opinião, sem fato novo; "
+  },
+  {
+   "hora": "17:48",
+   "titulo": "Alerta de fraude da vigilância sanitária é emitido pela prefeitura",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Alerta de golpe/fraude de vigilância sanitária é orientação genérica de prevenção, sem caso factual nem informação útil de serviço; fonte Policial Padrão, sem efeito direto comprovado. Não entra."
   }
  ],
  "resumo": {
-  "repetida": 68,
-  "nota baixa": 111,
+  "repetida": 69,
+  "nota baixa": 112,
   "na fila": 40,
   "sem foto": 2,
   "publicada": 18,
