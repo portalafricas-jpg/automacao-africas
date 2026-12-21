@@ -128,10 +128,34 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica de Américo Brasiliense (G1, nacional), sem efeito direto relevante; o portal já publicou previsão de chuva para Araraquara e região nos últimos 3 dias."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancad",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica de G1 para Araraquara, já coberta pela matéria 'Sol entre nuvens e pancadas de chuva em Araraquara e região' dos últimos dias; sem informação nova e útil além do clima comum"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Com pesar, nos despedimos do Sr Marcio Aparecido Venancio Bernardo.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: pelas regras, notas de falecimento não entram pelo robô (nota 0)."
   }
  ],
  "resumo": {
-  "repetida": 11,
-  "nota baixa": 5
+  "repetida": 13,
+  "nota baixa": 6
  }
 }
