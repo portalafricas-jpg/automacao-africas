@@ -104,10 +104,34 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo para Tabatinga; já há matéria de previsão sobre Araraquara e região nos últimos 3 dias e não traz informação útil nova relevante."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Dobrada (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de ch",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica de Américo Brasiliense (G1, nacional), sem efeito direto relevante; o portal já publicou previsão de chuva para Araraquara e região nos últimos 3 dias."
   }
  ],
  "resumo": {
-  "repetida": 8,
+  "repetida": 11,
   "nota baixa": 5
  }
 }
