@@ -1576,11 +1576,27 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Prefeitura de Engenheiro Coelho - SP abre processo seletivo com 78 vagas e cadastro reserva",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Processo seletivo de Engenheiro Coelho (cidade da região). Edital/seleção de vagas sem indicação de muitas vagas de concurso grande; 78 vagas com cadastro reserva é processo seletivo, que cai em ed"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Brasil fecha compra de mais 16 caças Gripen com a sueca Saab por R$ 12,2 bilhões",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Compra de caças Gripen pelo governo federal. Notícia nacional sem efeito direto em Araraquara; o único vínculo é a montagem em Gavião Peixoto, que já aparece em outra notícia da lista. Não é Câmara"
   }
  ],
  "resumo": {
   "repetida": 60,
-  "nota baixa": 76,
+  "nota baixa": 78,
   "na fila": 33,
   "sem foto": 2,
   "publicada": 15,
