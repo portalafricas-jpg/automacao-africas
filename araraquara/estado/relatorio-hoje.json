@@ -1440,16 +1440,152 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "3: Decisão do STF (Alexandre de Moraes) sobre penas de condenados por atos golpistas: é notícia nacional, sem efeito direto em Araraquara. Não é da Câmara ou Prefeitura de Araraquara. Fora da régua de"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Rumo abre três vagas em Araraquara; prazo acaba hoje",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "VIA EXPRESSA É INTERDITADA PARA MANUTENÇÃO NA REDE DE ESGOTO (21/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Interdição de via em Araraquara para manutenção de esgoto. Serviço/trânsito interrompido na cidade. Mas já há matéria do portal sobre a mesma interdição (Via Expressa perto da Rodoviária, reparo do Da"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "YURI ALBERTO FORA DO CORINTHIANS | NEYMAR AINDA NÃO RENOVA | PAULISTÃO É CRUCIAL PARA QUEM? | F SHOW - YouTube",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Coluna/bastidor e rumor do Corinthians (Yuri Alberto fora, Neymar não renova). Régua: rumor e bastidor = nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Mulher transforma o quintal de casa em São Paulo para atrair passarinhos, mas precisa mudar a estratégia para conquistar",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de São Paulo capital/Correio Braziliense sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Grêmio: Renato Gaúcho manda buscar e contrata atacante do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube fora dos quatro grandes de SP (Grêmio). Contratação de clube não listado; fora da régua."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Suspeito voltou a baile funk e matou jovem de 26 anos em Araraquara, diz delegado",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Homicídio de jovem de 26 anos em Araraquara, crime grave. Porém o portal já publicou sobre baile funk com morte (Uma pessoa morre e duas são baleadas em baile funk em Araraquara) e sobre o hom"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Estrada rural de Araraquara fica tomada pela lama após as chuvas",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Estrada rural de Araraquara tomada pela lama após chuvas. Problema de infraestrutura local, útil mas de impacto restrito; sem prazo ou serviço claro."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Bibliotecas municipais têm novo horário nas férias escolares",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Novo horário das bibliotecas municipais nas férias escolares: serviço útil da cidade, com informação prática. Vem do Araraquara Agora (fonte da prefeitura/biblioteca); tratar como serviço de A"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Parte dos trens que ligarão Campinas a São Paulo será fabricada em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Trens Campinas-São Paulo fabricados em Araraquara: fato com ligação local (fabricação na cidade), mas é tema de empresa/projeto estadual, sem efeito direto imediato no morador."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Consórcio Nordeste reúne governadores para debater clima e investimentos",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Consórcio Nordeste: governadores do Nordeste, sem ligação com Araraquara. Notícia nacional sem efeito direto."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Hugo Souza, goleiro do Corinthians, anuncia nascimento da primeira filha",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: aniversário/vida pessoal de jogador (nascimento de filha). Não é fato esportivo; nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Corinthians acerta venda de Duda Sampaio e bate recorde no futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians acerta venda de Duda Sampaio: contratação/saída confirmada de jogadora de um dos quatro grandes (futebol feminino), com recorde. Fato confirmado, nota 6."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DO SR. JOSÉ DIOGENES LOURENÇO.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô, nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Bibliotecas municipais têm novo horário nas férias escolares",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Bibliotecas municipais têm novo horário nas férias"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Corinthians acerta venda de Duda Sampaio e bate recorde no futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de transferência de jogadora do Corinthians para o Kansas City (EUA). Não tem ligação direta com Araraquara e região, é notícia nacional de esporte sem efeito local; pela régua editorial, o es"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Suspeito voltou a baile funk e matou jovem de 26 anos em Araraquara, diz delegado",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Parte dos trens que ligarão Campinas a São Paulo será fabricada em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 58,
-  "nota baixa": 69,
-  "na fila": 29,
+  "repetida": 60,
+  "nota baixa": 76,
+  "na fila": 33,
   "sem foto": 2,
-  "publicada": 14,
-  "não abriu": 6,
-  "recusada pelo redator": 1,
+  "publicada": 15,
+  "não abriu": 8,
+  "recusada pelo redator": 2,
   "recusada": 1
  }
 }
