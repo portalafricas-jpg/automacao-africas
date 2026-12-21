@@ -848,14 +848,62 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Texto sem informação útil (título repetido como resumo), sem data, local ou atração; conteúdo de publicidade/release genérico, não há fato a publicar."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Verão começa com 56 praias impróprias para banho no litoral de SP",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Praias impróprias no litoral de SP: notícia estadual sem efeito direto em Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Férias escolares: acidentes com crianças exigem atenção dentro e fora de casa",
+   "fonte": "Busca Nova Europa",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Dica genérica de segurança infantil nas férias (orientação, não é caso factual). Nota baixa."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Lula cobra CBF por vantagem de europeus no Intercontinental",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras): cobrança política do presidente da República à CBF, sem fato confirmado do time nem próximo jogo. Notícia nacional fora da régua de clubes."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "PAT – Vagas para Matão",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: REGIÃO-OFICIAL, vagas de emprego em Matão (PAT) com contato. Serviço útil, mas é anúncio de vagas avulsas sem prazo; nota mediana. Ao mesmo tempo, o PAT de Matão tem vagas do dia; mantém-se co"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "A Prefeitura de Araraquara, por meio da Secretaria de Saúde, informa que o atendimento presencial e on-line da Vigilânci",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Vigilância em Saúde suspende atendimento na terça"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "PAT – Vagas para Matão",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "PAT de Matão tem vagas de ajudante e açougueiro"
   }
  ],
  "resumo": {
   "repetida": 43,
-  "nota baixa": 32,
-  "na fila": 18,
+  "nota baixa": 35,
+  "na fila": 19,
   "sem foto": 2,
-  "publicada": 6,
+  "publicada": 8,
   "não abriu": 5
  }
 }
