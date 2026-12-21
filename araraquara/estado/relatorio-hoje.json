@@ -2272,12 +2272,68 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento do Sr. JOSÉ GARCIA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "São Paulo acerta com zagueiro do Novorizontino e aguarda Portuguesa",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: acerto com zagueiro ainda não confirmado (aguarda Portuguesa); contratação anunciada não confirmada, fonte Jogada 10 não é perfil oficial do clube."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional (Congresso) sem efeito direto e imediato em Araraquara e região."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Mulher de 34 anos morre em acidente na Washington Luís; motorista do outro carro se recusou a fazer bafômetro",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Acidente grave com morte na Rodovia Washington Luís (SP-310), rodovia: categoria regiao. Fato com vítima fatal e motorista que se recusou ao bafômetro. Mas o portal já publicou acidente fatal "
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Karatê de Trabiju conquista 29 medalhas na final do Campeonato Brasileiro",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Esporte amador de Trabiju (região), fora da régua de 6-8, mas útil e com conquista de destaque; nota 5 no fim de semana."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Falecimento de Quitéria do Nascimento Ferreira, aos 66 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Mulher de 34 anos morre em acidente na Washington Luís; motorista do outro carro se recusou a fazer bafômetro",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
   }
  ],
  "resumo": {
-  "repetida": 75,
-  "nota baixa": 132,
-  "na fila": 42,
+  "repetida": 76,
+  "nota baixa": 137,
+  "na fila": 43,
   "sem foto": 2,
   "publicada": 19,
   "não abriu": 10,
