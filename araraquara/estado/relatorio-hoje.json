@@ -1640,14 +1640,70 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Confira o abre e fecha da Prefeitura de Araraquara no período do Natal",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara (sempre entra); horário de atendimento no período de Natal é serviço útil com prazo. Não há outra matéria igual no portal nos últimos 3 dias."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Hospital de Américo Brasiliense recebe R$ 3,5 mi da CPFL",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Hospital de Américo Brasiliense recebe recurso da CPFL. Fato de outra cidade sem efeito direto e claro na vida do morador de Araraquara; fica no limite, abaixo do corte útil."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Prefeitura de Araraquara fecha no Natal; veja o que abre e fecha",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (fechamento da Prefeitura no Natal e o que abre e fecha). Mantida apenas a versão mais completa; esta é duplicata."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Pix bate novo recorde e supera 331 milhões de transações em um único dia",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Recorde do Pix é nacional, com efeito indireto sobre o morador. Sem ligação local; nota baixa, sem urgência."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Obras na Faria Lima no Natal: trechos e horários",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Obras na Faria Lima (SP capital) no Natal: fato de cidade fora da região, sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Dívida do Santos aumenta para R$ 1,3 bilhões e clube é cobrado",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes: assunto de dívida e política interna/administrativa do clube, sem fato de jogo, contratação ou título. Cortado pela régua."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Confira o abre e fecha da Prefeitura de Araraquara no período do Natal",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura de Araraquara fecha no Natal; veja o abre e fecha"
   }
  ],
  "resumo": {
-  "repetida": 60,
-  "nota baixa": 82,
-  "na fila": 34,
+  "repetida": 61,
+  "nota baixa": 85,
+  "na fila": 36,
   "sem foto": 2,
-  "publicada": 15,
+  "publicada": 16,
   "não abriu": 9,
   "recusada pelo redator": 2,
   "recusada": 1
