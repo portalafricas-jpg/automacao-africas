@@ -1024,14 +1024,63 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Encantos de Natal em Ibaté tem caravanas e shows até 27"
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Palmeiras se torna maior campeão do Paulistão Feminino; veja lista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Notícia de título de campeonato já coberta pelo portal (Paulistão Feminino, pentacampeonato/final). Lista de campeões sem fato novo; é matéria de fonte externa sem informação nova para a Ferroviária."
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Ex-companheiro prevê retorno de Carlos Tévez ao Corinthians como treinador",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Opinião de ex-jogador e especulação sobre futuro técnico do Corinthians: não é fato confirmado, é opinião/rumor."
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Santos recebe investida por Luisão, mas Cuca tenta evitar saída do zagueiro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Investida por jogador e interesse de outros clubes: rumor/interesse, não fato confirmado. Sem contratação ou saída confirmada."
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Às vésperas do Natal temos mais três noites de apresentações artística e culturais!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: [REGIÃO-OFICIAL] Agenda cultural gratuita de apresentações artísticas na Casa da Cultura (nesta segunda, terça e quarta, às 20h). Conteúdo útil com data e horário; cidade de origem não confirm"
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Corrida de Santo Onofre já tem mais de 1,1 mil inscritos em Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Corrida de Santo Onofre tem mais de 1,1 mil inscritos"
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Às vésperas do Natal temos mais três noites de apresentações artística e culturais!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original insuficiente: não informa quais são as apresentações, quais grupos ou artistas participam nem o endereço completo da Casa da Cultura. Falta o básico (o quê, quem) para uma matéria factu"
   }
  ],
  "resumo": {
-  "repetida": 47,
-  "nota baixa": 42,
-  "na fila": 22,
+  "repetida": 48,
+  "nota baixa": 44,
+  "na fila": 23,
   "sem foto": 2,
-  "publicada": 10,
-  "não abriu": 5
+  "publicada": 11,
+  "não abriu": 5,
+  "recusada pelo redator": 1
  }
 }
