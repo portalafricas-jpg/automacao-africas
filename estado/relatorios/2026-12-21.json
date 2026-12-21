@@ -977,5 +977,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Horóscopo, conteúdo que não é notícia."
+ },
+ {
+  "hora": "04:02",
+  "fonte": "Busca semanal - Benedita da Silva",
+  "titulo": "Margareth Menezes agradece permanência no MinC apesar de críticas do setor",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekZfTjlHNVR0T2lNanZ2dlZHSXBIQ21DaU1GaDh3YVJOa0k4S0l2YzBiN1VUSkNMWWdqUkx4enBvTHlEdF9KTC10X1laSkRvbFA5NkhHQ2RuYTZYZWxGVjVCRzJxR3JWSy1pWDhYc2NjVG0xdTJlYmlUcUdwTTJDck13UHFjME83MXF1QlVjcDNuQVMtYll4aW1FdTlIeE1CbnFGWTRZcnYyaU1rOFdPVXFLWWZfT2Y4UzMtSzhvTGRFNVU?oc=5",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 2,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - Pabllo Vittar",
+  "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0hlNHlnMV9MbFdXenFYUWthTXNnUURFZnZ1Z1RNRUFjZHdUenlSMEs2TmRNV3VVZmZsVkpHZTVhcDFOd0xuLVlhMUJKSC13QnREbUVrS1Y2TDJBMWdib3o4RjhIck9vTXN4cDVDN1FIeE1UTzY3c1NDYjlvTUV0TFlTSmtJeXFuY3pWX2pnMjZ3YUV1YTZnQl9BTQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Lista de shows na posse de Lula não traz relação clara com a temática racial; é agenda de evento sem recorte negro no título, e a matéria apenas lista atrações. Sem fato racial relevante."
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - Teto",
+  "titulo": "BC fixa teto para dinheiro recebido à noite e em feriados",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0NMUndvUnFvQWxPTklRVDM5MlpzVHBkSk4wT2lqZF9obmFZMnBhY0l4Q3B1Zml3SHVObXpjc0ZCNE1HR3RjZ180dFdVSVNzaEQ0X0NLS2hVR0Z4RHNqeHozZ1JqTUdpOW9mcGxJMU9GeW54M3NVOF9oeGRNQ2RZdUp4ekFOSmRSUHdkTFFvVEZDQU0z?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Norma do Banco Central sobre teto para dinheiro em espécie recebido à noite e em feriados; sem relação com a população negra no resumo recebido e sem conexão com a Agenda Preta."
  }
 ]
