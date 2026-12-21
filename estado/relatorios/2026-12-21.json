@@ -328,5 +328,60 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Horóscopo: conteúdo que não é notícia."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Pabllo Vittar",
+  "titulo": "Ney Matogrosso e Pabllo são confirmados na posse de Lula",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOclFNaXFROGpYX3VJSTl0MXd3dk1wNnpGclhaWmVYcVVqX3NWSVRGaWxNZTI2TXZnamFoRlNwOUlBQmpubFJkMmF3RHgtZnpXR2dhMlpHeTJuZm5ydWRYWDk0YjNOUW9IQmpZcEwyekF4LVlYdmY5SGNpOHQ3dUN2TldRcTd3M054VWJNd0FZdk9Hd0thQVZ4Z1oxT0lheUtnNG5qRmd1dkdDRXZGUHdkTTlRZEV1NkJNbEFkMUpPQVhydDhYS05pNjlpONIBywFBVV95cUxOclFNaXFROGpYX3VJSTl0MXd3dk1wNnpGclhaWmVYcVVqX3NWSVRGaWxNZTI2TXZnamFoRlNwOUlBQmpubFJkMmF3RHgtZnpXR2dhMlpHeTJuZm5ydWRYWDk0YjNOUW9IQmpZcEwyekF4LVlYdmY5SGNpOHQ3dUN2TldRcTd3M054VWJNd0FZdk9Hd0thQVZ4Z1oxT0lheUtnNG5qRmd1dkdDRXZGUHdkTTlRZEV1NkJNbEFkMUpPQVhydDhYS05pNjlpOA?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Gabriel Medina",
+  "titulo": "Brasil — Críticas à bandeira do Atlético na vitória de Gabriel Medina",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdll3NHl0STJ3S0V0bThMVmhqSE1ENEFpbF9sTUNoZHlVM05odE5lQVNheExEYjZsM2owaExqWWt6dnkyX01JRHQ5N0ZhMnR3Z2lGNHlIejFCQ1U2am44c2JDUm05U1RGaHlha2d6QUJHemhvNWtHQWRnck1oNjNrMDJJYnBWSlREWUhXMWd0X3M5NjMtYXV2aWN5WlNsX1phNDBQdmg0QTZLdw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Sem relação com a temática racial; crítica a bandeira de clube não é notícia para o Áfricas."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Turma do Pagode",
+  "titulo": "Réveillon e Natal no Litoral Norte do RS esperam milhões na economia",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkN5QWdDTmFRUURxaUtTZDV5dzF6MXRfQTBBZlRSUEs3aG1wMVpPbXRkVV9lcTlGazc3NTJqYlh2VmRaSUFzWk9aaFdCQzlOWDY3bjBGLVMxOHhqSHV1aWh0ZjJnVU9CbUxwSnlHU1FlM2pkTEVfM004ZU41QzlGSk5IYjVUMVJiN1M0MWRZQ0pNN1gzOGFjRkdvLUUzR2J0dGFxdmdIUm1tQlc0NWI2STQ2dzVqM0JmazNPUS1GdUp2a3lWeWpxN0JDOHRBV3JwOTBZ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Economia de férias no litoral gaúcho, sem relação com a população negra."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Carnaval 2027: ensaios técnicos gratuitos no Sambódromo do Anhembi seguem até 24 de janeiro",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlWVFQYjRLMkZuNUdTcjFycTU3WHpZN0NjdHVaUmYxT0Fmc29YU0ZKQVJ1cnFnbkNBQXU4a3ZaMnZoaTlxSDd2UHRSazIzLUZNY1V0QktGTU54TFJBSTZMM2xSNWhIenozOGJMSzNucHV5Y25BbnBMdVQ4bEs4dW8?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Carnaval e escolas de samba: ensaios técnicos no Anhembi, cultura negra. Só data e local, sem pessoa nem história, então é agenda."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Teto",
+  "titulo": "STF mantém teto de juros do consignado do INSS em 1,85% ao mês; veja o que muda",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NTlhTOW12cU1DVkViTzdpaU4yc00wSDhqN3JYakVORkJuOFgwSWkyU2lDU1pSa3c0RTJUU3dGdEJqRExBSE9taUFlb0F5c0YybVdsaFlGLXRFbVB0Z0dFQ0NhT1FNUkdfM3c?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Decisão do STF sobre juros do consignado do INSS, que atinge aposentados e trabalhadores de menor renda, mas a questão racial não é o centro. Nota 6 pela régua de políticas de renda, sem recorte racial explícito."
  }
 ]
