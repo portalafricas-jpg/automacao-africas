@@ -2592,14 +2592,54 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Casal de idosos encontra dívida de R$ 6 mil em Araraquara"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Casal de idosos encontra dívida de R$ 6 mil em Araraquara",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:34",
+   "titulo": "Unicamp - SP abre concursos para professor doutor com salários de até R$ 16,9 mil",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso da Unicamp (Campinas, fora da região de Araraquara) para professor doutor. Não é útil para o morador de Araraquara e região; edital/seleção burocrática sem efeito local."
+  },
+  {
+   "hora": "20:34",
+   "titulo": "Prefeitura de São João das Duas Pontes - SP anuncia seleção para Professores, Enfermeiro e Auxiliar de Saúde Bucal",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Seleção da Prefeitura de São João das Duas Pontes (cidade fora da região de Araraquara) para professores, enfermeiro e auxiliar de saúde bucal. Divulgação de processo seletivo sem ligação com a reg"
+  },
+  {
+   "hora": "20:34",
+   "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Decisão do STF sobre reforma tributária: notícia nacional da Corte, sem efeito direto em Araraquara. Não é Câmara nem prefeitura da cidade. Fica fora da linha editorial."
+  },
+  {
+   "hora": "20:34",
+   "titulo": "Falso funcionário de internet faz empréstimo de R$ 3 mil em nome de morador",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Golpe do falso funcionário de internet gera empréstimo de R$ 3 mil em Araraquara"
   }
  ],
  "resumo": {
-  "repetida": 83,
-  "nota baixa": 152,
+  "repetida": 84,
+  "nota baixa": 155,
   "na fila": 50,
   "sem foto": 2,
-  "publicada": 23,
+  "publicada": 24,
   "não abriu": 10,
   "recusada pelo redator": 3,
   "recusada": 1
