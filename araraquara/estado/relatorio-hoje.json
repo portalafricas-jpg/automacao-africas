@@ -1104,14 +1104,94 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Corinthians (clube de SP) com conteúdo de aniversário de título e homenagem/celebração, sem fato novo ou próximo jogo; cortado pela régua de clubes."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Morcego com raiva é identificado em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Programa Pé-de-Meia paga nova parcela para estudantes do ensino médio",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Pé-de-Meia é programa federal nacional, sem efeito direto específico em Araraquara; notícia genérica de pagamento nacional, fica abaixo da régua de interesse local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras vence o Paulista Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras Feminino vs Paulista: não é Ferroviária; clube dos quatro grandes sem fato confirmado de próximo jogo ou resultado relevante aqui. Também repetido pelo tema do Paulistão Feminino já coberto "
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras acerta compra de Lucas Barbosa e cede Erick Belé",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de Palmeiras, mas de fonte que não é perfil oficial nem busca confirmada (Mix Vale); regra dos quatro grandes exige fonte oficial. Fica cortada."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Via Expressa é interditada para reparo do Daae perto da Rodoviária",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Interdição de via em Araraquara para reparo do Daae perto da Rodoviária: serviço útil e interdição de rua, com impacto no trânsito."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Portuguesa acerta com Daniel Fuzato, ex-Vasco e Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Portuguesa não é dos quatro grandes; fora da régua de esporte. Fonte Portal Goleada, sem interesse local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Boletim Focus eleva projeção da inflação para 2027 e reduz estimativa para juros",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Boletim Focus é tema econômico nacional, sem efeito direto específico em Araraquara; notícia nacional sem ligação local."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Procurado pela Justiça é preso após alerta de videomonitoramento em Sorocaba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Prisão em Sorocaba, fora da região de governo de Araraquara e sem efeito direto no morador; caso factual mas de outra cidade fora da lista, sem gravidade que justifique."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "MANUTENÇÃOEMERGENCIAL PRÓXIMO AOCENTRO DE RESERVAÇÃO DO PARQUE SÃO PAULO (21/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Manutenção emergencial do Daae no Parque São Paulo, em Araraquara, com possível falta de água: serviço essencial, com data (21/12)."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Via Expressa é interditada para reparo do Daae perto da Rodoviária",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Via Expressa é interditada para reparo do Daae"
   }
  ],
  "resumo": {
-  "repetida": 49,
-  "nota baixa": 47,
-  "na fila": 23,
+  "repetida": 51,
+  "nota baixa": 52,
+  "na fila": 25,
   "sem foto": 2,
-  "publicada": 11,
+  "publicada": 12,
   "não abriu": 5,
   "recusada pelo redator": 1
  }
