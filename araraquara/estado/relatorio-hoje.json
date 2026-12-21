@@ -1696,16 +1696,136 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Prefeitura de Araraquara fecha no Natal; veja o abre e fecha"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Prefeitura de Araraquara fecha no Natal; veja o abre e fecha",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Bibliotecas municipais têm novo horário nas férias",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Suspeito voltou a baile funk e matou jovem de 26 anos no interior de SP, diz delegado",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Crime em baile funk no interior de SP sem indicação de cidade da região de Araraquara; fora da régua (cidade não identificada como da região)."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Motorista morre após colisão entre dois carros na Washington Luís, em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente grave com morte em rodovia/estrada (Washington Luís) vai para regiao; fato grave acontecendo. Título diz Araraquara, mas acidente em rodovia vai para regiao. Possível repetição do aci"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Paróquia Santa Cruz lança pedra fundamental da futura igreja de Nossa Senhora Desatadora dos Nós",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Pedra fundamental de igreja: evento institucional religioso sem utilidade factual para o morador."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians anuncia acordo com Yuri Alberto e confirma saída do atacante",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Fato confirmado do Corinthians: saída de Yuri Alberto por acordo, contrato encerrado. Contratação/saída confirmada entra com nota 6."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Votação do projeto de Inteligência Artificial na Câmara dos Deputados é adiada",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Projeto na Câmara dos Deputados, fora da régua (nacional sem efeito direto em Araraquara)."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians fecha acordo e encerra contrato de Yuri Alberto",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 4 (encerramento do contrato de Yuri Alberto com o Corinthians)."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Clube de SP anuncia acordo com Yuri Alberto após atacante pedir rescisão contratual",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 4 (acordo com Yuri Alberto), sem fato novo."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "San Lorenzo procura Palmeiras, mas não consegue antecipar receita por Giay",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação de venda de direitos de Giay: rumor/negociação sem fato confirmado; Palmeiras não fechou o negócio."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Falecimento de Maria Isabel Barreto Real Dias, aos 76 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Falecimento de José Diogens Lourenço, aos 80 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento não entra pelo robô."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Fluminense vai faturar com venda de Richarlison para Turquia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação financeira de transferência (Richarlison) de clube de fora; bastidor/rumor sem ligação com o morador, nota 0 pela régua de clubes (só fato confirmado de venda com interesse direto; aqui "
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians anuncia acordo com Yuri Alberto e confirma saída do atacante",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de esporte sobre o Corinthians (quatro grandes de São Paulo) envolvendo acordo trabalhista do atacante Yuri Alberto. Pela régua editorial, o conteúdo de clube grande só entra com informação de"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Motorista morre após colisão entre dois carros na Washington Luís, em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
   }
  ],
  "resumo": {
-  "repetida": 61,
-  "nota baixa": 85,
-  "na fila": 36,
+  "repetida": 66,
+  "nota baixa": 92,
+  "na fila": 38,
   "sem foto": 2,
   "publicada": 16,
   "não abriu": 9,
-  "recusada pelo redator": 2,
+  "recusada pelo redator": 3,
   "recusada": 1
  }
 }
