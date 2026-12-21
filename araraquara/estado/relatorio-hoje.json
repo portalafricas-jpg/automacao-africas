@@ -248,10 +248,36 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesma previsão de Matão em outro formato (versão com chamada e redação). Não traz fato novo. Repetida da notícia 1."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Homem é preso após furtar peças de alumínio e torneira de escola em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Furto em escola de São Carlos (cidade fora da lista da região). Crime vai para policial, mas a regra para São Carlos só admite tragédias, crimes graves, prisões de alto impacto e casos de engajamen"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Homem é preso após agredir mãe e irmã",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prisão por violência doméstica em São Carlos. Pela regra de São Carlos, prisão é caso que entra (nota 7). Categoria: como é de outra cidade, fica em regiao; a regra de crime indica policial, p"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Homem é preso após agredir mãe e irmã",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema policia)"
   }
  ],
  "resumo": {
   "repetida": 24,
-  "nota baixa": 7
+  "nota baixa": 8,
+  "na fila": 1,
+  "sem foto": 1
  }
 }
