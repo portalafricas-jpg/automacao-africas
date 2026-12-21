@@ -224,10 +224,34 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica para Matão, sem alerta nem estragos; já há matérias de previsão de Araraquara e região nos últimos 3 dias e notícia de Defesa Civil sobre chuva em Matão. Não é notícia útil "
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Araraquara e região: sol entre nuvens e pancadas à tarde",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Matão tem sol com muitas nuvens e máxima de 33°",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de Matão, sem alerta de chuva forte nem estrago; a previsão geral de sol entre nuvens e pancadas já está no portal. Repetida: mesmo assunto da matéria do portal de Araraquara e regiã"
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Matão Matão tem sol com muitas nuvens e máxima de 33° Previsão para hoje: mínima de 22° e máxima de 33°. Redação",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesma previsão de Matão em outro formato (versão com chamada e redação). Não traz fato novo. Repetida da notícia 1."
   }
  ],
  "resumo": {
-  "repetida": 21,
+  "repetida": 24,
   "nota baixa": 7
  }
 }
