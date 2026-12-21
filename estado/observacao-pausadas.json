@@ -1,14 +1,4 @@
 {
-  "https://opais.ao/opiniao/pontual-fez-se-luz/": {
-    "fonte": "O País (Angola)",
-    "titulo": "PONTUAL: Fez-se luz",
-    "visto": "2026-12-14T03:32:31.597127-03:00"
-  },
-  "https://opais.ao/editorial/editorial-colegio-cardinalicio/": {
-    "fonte": "O País (Angola)",
-    "titulo": "Editorial: Colégio Cardinalício",
-    "visto": "2026-12-14T03:32:31.597127-03:00"
-  },
   "https://opais.ao/mundo/franca-militantes-dos-verdes-aprovam-coligacao-com-franca-insubmissa-e-apoiam-melenchon/": {
     "fonte": "O País (Angola)",
     "titulo": "França: Militantes dos Verdes aprovam coligação com França Insubmissa e apoiam Mélenchon",
@@ -1103,5 +1093,15 @@
     "fonte": "O País (Angola)",
     "titulo": "Presidente da República reforça verbas para acelerar construção de casas e conforta famílias sinistradas de Benguela",
     "visto": "2026-12-20T23:02:37.062380-03:00"
+  },
+  "https://opais.ao/opiniao/pontual-cardeal/": {
+    "fonte": "O País (Angola)",
+    "titulo": "PONTUAL: Cardeal",
+    "visto": "2026-12-21T03:32:37.791052-03:00"
+  },
+  "https://opais.ao/editorial/editorial-diversificacao-economica/": {
+    "fonte": "O País (Angola)",
+    "titulo": "Editorial: Diversificação económica",
+    "visto": "2026-12-21T03:32:37.791052-03:00"
   }
 }
