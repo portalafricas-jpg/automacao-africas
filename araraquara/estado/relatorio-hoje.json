@@ -1592,15 +1592,63 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "3: Compra de caças Gripen pelo governo federal. Notícia nacional sem efeito direto em Araraquara; o único vínculo é a montagem em Gavião Peixoto, que já aparece em outra notícia da lista. Não é Câmara"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Ferroviária perde de virada para o Palmeiras e fica com o vice-campeonato em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Resultado de jogo da Ferroviária (vice-campeonato em Araraquara). Régua: nota 9-10, prioridade breaking."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Palmeiras fica perto de Lucas Barbosa, mas ainda negocia bases salariais",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: negociação de salário e bastidor de contratação ainda sem fato confirmado (acordo de salário pendente). Nota 0 pela régua de clube."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Grêmio pode ceder jovem lateral para ter Luiz Araújo, do Flamengo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio: rumor de troca e interesse em Luiz Araújo. Rumor = nota 0."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Presença de John Kennedy no CT do Fluminense anima para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense: bastidor de preparação física de jogador, sem fato confirmado. Nota 0."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Paulistão A4: Vocem acerta retorno de goleiro ex-Ponte Preta e Sport Recife",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Paulistão A4, time fora dos quatro grandes e sem ligação com Araraquara. Nota 0."
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Ferroviária perde de virada para o Palmeiras e fica com o vice-campeonato em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "repetida": 60,
-  "nota baixa": 78,
-  "na fila": 33,
+  "nota baixa": 82,
+  "na fila": 34,
   "sem foto": 2,
   "publicada": 15,
-  "não abriu": 8,
+  "não abriu": 9,
   "recusada pelo redator": 2,
   "recusada": 1
  }
