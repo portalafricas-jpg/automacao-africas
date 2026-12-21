@@ -1424,11 +1424,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube de fora de Araraquara; a notícia é de bastidor financeiro/política interna do clube (Conselho Fiscal, dívidas, relatório). Régua do esporte: política interna e bastidor = nota 0. Não é fato c"
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Em Taquaritinga: Prefeitura sanciona nova lei que permite parcelamento de dívidas municipais em até 36 vezes",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Taquaritinga (região de governo): lei municipal de parcelamento de dívidas em até 36 vezes tem efeito direto na vida do morador. Entra, mas como notícia de peso médio, sem urgência. Nota baixa pela"
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Alexandre de Moraes reduz penas de mais 27 condenados por atos golpistas",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Decisão do STF (Alexandre de Moraes) sobre penas de condenados por atos golpistas: é notícia nacional, sem efeito direto em Araraquara. Não é da Câmara ou Prefeitura de Araraquara. Fora da régua de"
   }
  ],
  "resumo": {
   "repetida": 58,
-  "nota baixa": 67,
+  "nota baixa": 69,
   "na fila": 29,
   "sem foto": 2,
   "publicada": 14,
