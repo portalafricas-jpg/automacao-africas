@@ -688,12 +688,44 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Coca-Cola Andina abre vagas efetivas em Araraquara"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "A Prefeitura de Araraquara, por meio da Secretaria de Saúde, informa que o atendimento presencial e on-line da Vigilânci",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara (SEMPRE): suspensão do atendimento da Vigilância em Saúde na terça (22) por manutenção elétrica; serviço de saúde com data, útil ao morador."
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Sebrae-SP premia unidades do Sebrae Aqui em Santo André e São Bernardo",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Premiação do Sebrae-SP a unidades de Santo André e São Bernardo: fora da região de Araraquara, sem efeito direto aqui; release institucional."
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Grave acidente mata motorista em rodovia no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente grave em rodovia no interior de SP com morte: tragédia em rodovia, vai para regiao. Texto sem detalhes de cidade, mas é acidente grave; nota 7 pela régua de tragédia em rodovia. Pode "
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Grave acidente mata motorista em rodovia no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
   }
  ],
  "resumo": {
-  "repetida": 38,
-  "nota baixa": 24,
-  "na fila": 13,
+  "repetida": 39,
+  "nota baixa": 25,
+  "na fila": 15,
   "sem foto": 2,
   "publicada": 5,
   "não abriu": 4
