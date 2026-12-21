@@ -2344,14 +2344,54 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Vídeo mostra batida entre moto e caminhonete na Djalma Dutra"
+  },
+  {
+   "hora": "22:20",
+   "titulo": "Joseense Yuri Alberto acerta saída do Timão e abre mão de R$164MI",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians: saída de Yuri Alberto confirmada (acerto de saída). Fato confirmado de contratação/saída, mas há 'acerta' com valor de R$164mi; é fato de transferência. Repetida com a 3 (mesmo fa"
+  },
+  {
+   "hora": "22:20",
+   "titulo": "Vozinha renova com o Colo-Colo e pode enfrentar Palmeiras ou Flamengo na Libertadores 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: Colo-Colo não é quatro grandes de SP: fora da régua de clube. Renovação de jogador de clube chileno sem ligação direta com Araraquara; fim de semana, mas não é Ferroviária nem quatro grandes. "
+  },
+  {
+   "hora": "22:20",
+   "titulo": "Corinthians acerta saída de Yuri Alberto e evita prejuízo de R$ 164 mi - aRede",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (saída de Yuri Alberto do Corinthians com evitação de prejuízo de R$164 mi). Fato confirmado, mas repetido."
+  },
+  {
+   "hora": "22:20",
+   "titulo": "Joseense Yuri Alberto acerta saída do Timão e abre mão de R$164MI",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria sobre saída de Yuri Alberto do Corinthians: é fofoca/bastidor de clube de São Paulo sem ligação direta com Araraquara e região. Pela régua, política interna e negociação de clube dos quatro gr"
+  },
+  {
+   "hora": "22:20",
+   "titulo": "Vozinha renova com o Colo-Colo e pode enfrentar Palmeiras ou Flamengo na Libertadores 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "nota baixa": 81,
-  "na fila": 47,
-  "repetida": 138,
+  "na fila": 49,
+  "repetida": 139,
   "publicada": 18,
-  "recusada pelo redator": 6,
-  "não abriu": 3
+  "recusada pelo redator": 7,
+  "não abriu": 4
  }
 }
