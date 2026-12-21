@@ -107,7 +107,7 @@
   "quando": "2026-12-19T16:42-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-20 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-20 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 21/12 Worker tiktok-africas regravava cada vídeo \"enviado\" na fila do KV a cada consulta de situação (robô a cada 15 min, até 10 por rodada); agora só grava se a situação mudou"
  },
  "1de9990891e5": {
   "chave": "1de9990891e5",
@@ -117,7 +117,7 @@
   "quando": "2026-12-19T21:04-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-20 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-20 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 21/12 Worker tiktok-africas regravava cada vídeo \"enviado\" na fila do KV a cada consulta de situação (robô a cada 15 min, até 10 por rodada); agora só grava se a situação mudou"
  },
  "66ed3ef6ad4c": {
   "chave": "66ed3ef6ad4c",
@@ -127,7 +127,7 @@
   "quando": "2026-12-20T16:40-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-21 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-21 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 21/12 Worker tiktok-africas regravava cada vídeo \"enviado\" na fila do KV a cada consulta de situação (robô a cada 15 min, até 10 por rodada); agora só grava se a situação mudou"
  },
  "6238473139e2": {
   "chave": "6238473139e2",
@@ -137,6 +137,6 @@
   "quando": "2026-12-20T21:21-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-21 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-21 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 21/12 Worker tiktok-africas regravava cada vídeo \"enviado\" na fila do KV a cada consulta de situação (robô a cada 15 min, até 10 por rodada); agora só grava se a situação mudou"
  }
 }

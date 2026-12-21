@@ -231,6 +231,7 @@ async function situacao(env, id) {
   if (!bruto) throw new Error("não encontrado");
   const item = JSON.parse(bruto);
   if (!item.publish_id) return item;
+  const antes = JSON.stringify(item);
   const tok = await token(env);
   const s = await tiktok("/v2/post/publish/status/fetch/", tok.access_token, { publish_id: item.publish_id });
   item.status_tiktok = (s.data && s.data.status) || (s.error && s.error.code) || "";
@@ -242,7 +243,9 @@ async function situacao(env, id) {
     item.estado = "rascunho_no_app";   // está na caixa de entrada do TikTok; Washington toca em Publicar
     await apagarArquivos(env, item);
   } else if (item.status_tiktok === "FAILED") item.estado = "falhou";
-  await env.KV.put("tiktok:fila:" + item.id, JSON.stringify(item));
+  // só grava quando a situação mudou (o robô consulta a cada 15 min; economiza as gravações grátis do KV)
+  const depois = JSON.stringify(item);
+  if (depois !== antes) await env.KV.put("tiktok:fila:" + item.id, depois);
   return item;
 }
 
