@@ -1992,11 +1992,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de falecimento (quem era Rodolfo Sanches): notas de falecimento não entram pelo robô, nota 0."
+  },
+  {
+   "hora": "17:04",
+   "titulo": "Menina de 4 anos se afoga em piscina e é socorrida em quartel de bombeiros em Balneário Rincão",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Balneário Rincão é em Santa Catarina, fora de Araraquara e da região de governo; não tem ligação com a cidade."
+  },
+  {
+   "hora": "17:04",
+   "titulo": "Agenda Oficial: Prefeito Cido Ferrari participa de Formatura de estudantes da ETEC",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Agenda oficial de Cido Ferrari (prefeito de Cândido Rodrigues? não confirmado) sobre formatura de escola técnica; trata-se de cerimônia protocolar de fim de ano, sem efeito direto e sem informação "
   }
  ],
  "resumo": {
   "repetida": 68,
-  "nota baixa": 107,
+  "nota baixa": 109,
   "na fila": 40,
   "sem foto": 2,
   "publicada": 18,
