@@ -1968,11 +1968,35 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (Corinthians): post de meme/bandeira sobre Gabriel Medina, que não é esporte do clube nem fato do futebol; conteúdo de meme, produto e torcida, cortado pela régua de [CLUBE]."
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Ambulantes do Show da Virada 2026 devem fazer credenciamento",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Credenciamento de ambulantes do Show da Virada em Matão: informação de serviço pouco útil ao morador de Araraquara, de cidade da região; sem prazo ou dado claro. Nota baixa, fora da régua."
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Palmeiras vira sobre a Ferroviária e conquista o quinto Paulista feminino",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Final do Paulistão Feminino entre Palmeiras e Ferroviária já coberta pelo portal (pentacampeonato/tricampeonato). Fonte de jornal de Varginha; fato repetido."
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Músico alegre e dedicado: quem era Rodolfo Sanches, que morreu após carro capotar no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento (quem era Rodolfo Sanches): notas de falecimento não entram pelo robô, nota 0."
   }
  ],
  "resumo": {
-  "repetida": 67,
-  "nota baixa": 105,
+  "repetida": 68,
+  "nota baixa": 107,
   "na fila": 40,
   "sem foto": 2,
   "publicada": 18,
