@@ -272,12 +272,61 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema policia)"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Previsão do tempo em Araraquara hoje: veja como fica o clima nesta segunda-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão do tempo para Araraquara nesta segunda-feira: serviço útil (clima), mas o texto é de portal nacional (Terra) e a previsão de chuva forte/tempestade já foi coberta por matérias do port"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Colisão traseira deixa vítima fatal na Washington Luís",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Colisão traseira com vítima fatal na Washington Luís (rodovia). Mesmo fato já coberto pelo portal: 'Acidente fatal Batida entre Gol e Polo mata uma pessoa na Washington Luís em Araraquara' e 'Acidente"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Inter acerta contratação de centroavante do Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de centroavante do Corinthians pelo Inter (time de outro estado, não é clube da lista de quatro grandes de SP como Corinthians? Corinthians é dos grandes, mas a notícia é sobre o Inter "
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Adolescente é apreendido com motocicleta furtada após perseguição",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência policial em São Carlos (apreensão de motocicleta furtada após perseguição). Crime (furto) em cidade da região: deve ir para policial conforme regra de crime, mas a regra de notas pa"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Previsão do tempo em Araraquara hoje: veja como fica o clima nesta segunda-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (araraquara, tema nenhum)"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Adolescente é apreendido com motocicleta furtada após perseguição",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Adolescente é apreendido com moto furtada em São Carlos"
   }
  ],
  "resumo": {
-  "repetida": 24,
-  "nota baixa": 8,
-  "na fila": 1,
-  "sem foto": 1
+  "repetida": 25,
+  "nota baixa": 9,
+  "na fila": 3,
+  "sem foto": 2,
+  "publicada": 1
  }
 }
