@@ -54,6 +54,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - Ad Manager (site): não ligado. Plano em app-an/PLANO.md, fase 7 (depois da publicação da versão 1 do app).
 
 ## Histórico de mudanças (a mais nova em cima)
+- 21/12/2026 7h40: ROBÔ DAS REDES (redes.py): se o RSS do site recusar (403) depois das 3 tentativas, a rodada não para mais; segue com a fila e as campanhas, sem novidades do site naquela rodada.
 - 17/12/2026 10h56: ADMOB CONECTADO (só leitura), ver 'Já conectado'. Ad Manager fica para a fase 7 do app.
 - 16/12/2026 20h40: APP ARARAQUARA NEWS: prévia web no Cloudflare (Worker app-araraquara, https://app-araraquara.africasplay.workers.dev, robô app-an-previa.yml a cada envio em app-an/). Fases e decisões em app-an/PLANO.md. Tempo pelo Open-Meteo (grátis, sem chave).
 - 16/12/2026 18h25: LOJAS DE APP CONECTADAS (App Store Connect API e Google Play Developer API), ver 'Já conectado'. Início da atualização do app Araraquara News (Expo, mesma ficha nas lojas).

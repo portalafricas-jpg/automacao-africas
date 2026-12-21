@@ -57,6 +57,7 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
 
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 21/12/2026 · Painel da manhã · Robô das redes não cai mais quando o site recusa o RSS (9 falhas em 72 h); demais falhas foram passageiras e voltaram sozinhas. · ninguém
 - 16/12/2026 · TikTok · AUTOMÁTICO: vídeo que sai no YouTube Shorts (Short de matéria, Radar, campanhas, Calendário Afro) sai também no TikTok, Público, sem crédito do Claude. Antigos não entram. E-mail só se algo falhar. · Washington
 - 16/12/2026 · TikTok · Conta @africasplay CONECTADA na Produção (conferido pelo robô; vale até 16/12/2027). Mesa pronta para publicar com o sim do Washington. · Washington
 - 16/12/2026 · TikTok/tarefas · Conferência diária da auditoria do TikTok DESLIGADA (aprovado em 11/12). Mesa do TikTok: a ligação antiga do Sandbox era recusada e escondia o botão Conectar; agora o Worker apaga a ligação recusada e a mesa volta a mostrar Conectar (falta ligar a conta na Produção, feito pelo Claude no Chrome do Washington quando conectado). Tarefas agendadas ligadas (painel da manhã, revisão mensal) passam a começar pelas regras fixas ("você faz, Washington autoriza"); a do teste da foto única só pode ser mudada na conversa dela. · Washington
