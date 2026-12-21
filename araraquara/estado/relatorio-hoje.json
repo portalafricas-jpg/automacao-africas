@@ -1184,12 +1184,44 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Via Expressa é interditada para reparo do Daae"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Encantos de Natal em Ibaté tem caravanas e shows até 27",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "CONFIRA O BOLETIM SEMANAL DA DENGUE!",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Araraquara (SEMPRE). Boletim semanal da dengue com situação epidemiológica, útil ao morador. Repetido: o portal já publicou matéria sobre dengue e chuva/calor nos últimos dias, m"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Micro-ônibus perde freio, invade casa e derruba poste em Campinas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato de Campinas, fora da região de governo de Araraquara e fora da lista de cidades vizinhas com cobertura; não tem ligação com Araraquara."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Abel Ferreira consolida trio de zaga e muda a força defensiva do Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Palmeiras: bastidor e análise de elenco/planejamento para a próxima temporada, sem fato confirmado de jogo, contratação ou saída. Cortado."
   }
  ],
  "resumo": {
-  "repetida": 51,
-  "nota baixa": 52,
-  "na fila": 25,
+  "repetida": 52,
+  "nota baixa": 54,
+  "na fila": 26,
   "sem foto": 2,
   "publicada": 12,
   "não abriu": 5,
