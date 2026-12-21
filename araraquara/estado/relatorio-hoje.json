@@ -1816,15 +1816,39 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Máquina de guerra que rompe a barreira do som atravessa cidade de SC durante a madrugada antes de se despedir do Brasil",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Santa Catarina (NSC), fora da região de Araraquara e sem efeito direto na cidade; curiosidade nacional sem ligação com o morador daqui."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Há 13 minutos DEZ 21 Comunicados de Audiência Pública Audiência Pública com a finalidade de discutir o encerramento das ",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Audiência pública da concessionária sem indicação de cidade da região de Araraquara; trata de isenções e serviços de concessionária de outra localidade, sem informação útil para o morador daqui. Re"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Pix bate novo recorde e supera 331 milhões de transações em um único dia",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "repetida": 66,
-  "nota baixa": 92,
+  "nota baixa": 94,
   "na fila": 38,
   "sem foto": 2,
   "publicada": 16,
-  "não abriu": 9,
+  "não abriu": 10,
   "recusada pelo redator": 3,
   "recusada": 1
  }
