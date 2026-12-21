@@ -48,10 +48,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Alerta meteorológico nacional sob alerta amarelo em 12 estados; não é notícia de Araraquara e região, sem efeito direto local (a previsão local já é coberta por outras matérias)."
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Onda de calor deve manter máximas de até 37 °C em São Paulo até domingo (27)",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão de onda de calor em São Paulo capital/estado, sem ligação direta com Araraquara e região; notícia nacional/estadual sem efeito direto aqui. Nota baixa, fora da régua de entrada."
   }
  ],
  "resumo": {
   "repetida": 5,
-  "nota baixa": 1
+  "nota baixa": 2
  }
 }
