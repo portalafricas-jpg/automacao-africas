@@ -336,10 +336,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Morte de criança de 5 anos por acidente com linha de pipa: não há indicação de que seja em Araraquara ou região; sem local informado no resumo, não atende à régua de interesse local. Nota 0 por fal"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Tragédia na SP-310: colisão entre dois carros deixa uma pessoa morta e outra ferida em Araraquara",
+   "fonte": "Comando VP",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acidente fatal na SP-310 (rodovia), trata-se do mesmo fato da notícia 2 e de matéria do portal do dia 20/12 (acidente fatal na Washington Luís, km 262). Só o título e o resumo da própria notícia mudam"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Motorista de Matão morre em colisão na SP-310 em Araraquara",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo acidente fatal da SP-310 da notícia 1; a vítima é de Matão, mas o fato é em rodovia de Araraquara. Já há matéria do portal sobre a colisão fatal na Washington Luís (km 262, domingo, 20/12). Repe"
   }
  ],
  "resumo": {
-  "repetida": 25,
+  "repetida": 27,
   "nota baixa": 11,
   "na fila": 3,
   "sem foto": 2,
