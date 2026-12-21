@@ -8,9 +8,33 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Palmeiras vence a Ferroviária de virada e conquista o penta paulista",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Batida entre Gol e Polo mata uma pessoa na Washington Luís",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Palmeiras vence a Ferroviária de virada e conquista o tricampeonato paulista",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Notícia de clube de fora (Palmeiras) e o fato já aparece no portal ('Palmeiras bate Ferroviária e conquista o pentacampeonato' e 'Paulistão Feminino: Palmeiras encara Ferroviária por tricampeonato iné"
   }
  ],
  "resumo": {
-  "repetida": 1
+  "repetida": 4
  }
 }
