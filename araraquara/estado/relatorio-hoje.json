@@ -1072,11 +1072,43 @@
    "categoria": "cultura",
    "destino": "recusada pelo redator",
    "detalhe": "Texto original insuficiente: não informa quais são as apresentações, quais grupos ou artistas participam nem o endereço completo da Casa da Cultura. Falta o básico (o quê, quem) para uma matéria factu"
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Corrida de Santo Onofre tem mais de 1,1 mil inscritos",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:04",
+   "titulo": "Governo de SP entrega 60 km de duplicações com R$ 343 milhões em investimentos",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Entrega de duplicações e investimento estadual em rodovias de SP sem ligação direta com Araraquara e região; não é caso factual local."
+  },
+  {
+   "hora": "12:04",
+   "titulo": "Rodovias da Ecovias Noroeste Paulista têm esquema especial de obras no Natal",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Esquema especial de obras no Natal nas rodovias da Ecovias Noroeste Paulista; informação de trânsito de rodovia, mas sem trecho específico na região de Araraquara e sem efeito direto comprovado no "
+  },
+  {
+   "hora": "12:04",
+   "titulo": "Exatamente há um ano, em 21 de dezembro de 2025, o Timão conquistava a Copa do Brasil!",
+   "fonte": "Instagram Corinthians",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians (clube de SP) com conteúdo de aniversário de título e homenagem/celebração, sem fato novo ou próximo jogo; cortado pela régua de clubes."
   }
  ],
  "resumo": {
-  "repetida": 48,
-  "nota baixa": 44,
+  "repetida": 49,
+  "nota baixa": 47,
   "na fila": 23,
   "sem foto": 2,
   "publicada": 11,
