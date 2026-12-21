@@ -352,13 +352,69 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo acidente fatal da SP-310 da notícia 1; a vítima é de Matão, mas o fato é em rodovia de Araraquara. Já há matéria do portal sobre a colisão fatal na Washington Luís (km 262, domingo, 20/12). Repe"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Palmeiras vence a Ferroviária e conquista o pentacampeonato do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Adolescente é apreendido com moto furtada em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "PAT de Araraquara tem 16 vagas nesta segunda; alimentador de produção lidera",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil com prazo: vagas de emprego no PAT de Araraquara nesta segunda. Não há matéria igual nos últimos 3 dias com esta oferta do dia."
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Paulistão Feminino: Palmeiras vence a Ferroviária e se isola como maior campeão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande (Palmeiras) com resultado de jogo, mas a Ferroviária não é o foco; a régua de esporte dos quatro grandes entra com resultado, porém esta notícia é de jogo do Palmeiras contra a Ferrovi"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Mais uma família de luto: homem morre após carro bater violentamente contra árvore na rodovia Washington Luís",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Acidente grave em rodovia com morte (SP-310, Matão). Acidente em rodovia vai para regiao. Fato grave; porém há outras matérias do mesmo acidente de domingo (Acidente na Washington Luís deixa u"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "PAT de Araraquara tem 16 vagas nesta segunda; alimentador de produção lidera",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "PAT de Araraquara abre 16 vagas nesta segunda"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Mais uma família de luto: homem morre após carro bater violentamente contra árvore na rodovia Washington Luís",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Acidente na Washington Luís deixa um morto em Matão"
   }
  ],
  "resumo": {
-  "repetida": 27,
-  "nota baixa": 11,
-  "na fila": 3,
+  "repetida": 30,
+  "nota baixa": 12,
+  "na fila": 5,
   "sem foto": 2,
-  "publicada": 1
+  "publicada": 2
  }
 }
