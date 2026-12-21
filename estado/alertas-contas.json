@@ -128,5 +128,15 @@
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-21 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-21 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
   "situacao": "novo"
+ },
+ "6238473139e2": {
+  "chave": "6238473139e2",
+  "servico": "Cloudflare",
+  "assunto": "[Alerta] Limite diário de operações do KV atingido em 50% para a conta: Portalafricas@gmail[.]com's Account",
+  "remetente": "noreply@notify.cloudflare.com",
+  "quando": "2026-12-20T21:21-03:00",
+  "nivel": "amarelo",
+  "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-21 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-21 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
+  "situacao": "novo"
  }
 }
