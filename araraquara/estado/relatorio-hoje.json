@@ -2392,14 +2392,38 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo de chuva para Ibaté e São Carlos. Ibaté está na região, mas a previsão é genérica e a notícia é repetida: já há matérias do portal sobre previsão e chuva (sol entre nuvens e pancadas"
+  },
+  {
+   "hora": "23:17",
+   "titulo": "Cruzeiro acerta contratações vindas do Flamengo e do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Grêmio supera Cruzeiro e acerta contratação de atacante do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube dos quatro grandes (Grêmio não é um dos quatro grandes de SP, mas a notícia traz contratação de atacante do Palmeiras, então a regra de CLUBE não se aplica ao Grêmio). Fato: Grêmio vence"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Grêmio supera Cruzeiro e acerta contratação de atacante do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre transferência do Grêmio (Bruno Rodrigues, ex-Palmeiras) sem ligação com Araraquara e região. Pelo critério editorial, notícia nacional de futebol sem efeito direto na cidade ou na região"
   }
  ],
  "resumo": {
   "nota baixa": 81,
-  "na fila": 49,
-  "repetida": 140,
+  "na fila": 50,
+  "repetida": 141,
   "publicada": 18,
-  "recusada pelo redator": 7,
+  "recusada pelo redator": 8,
   "não abriu": 4
  }
 }
