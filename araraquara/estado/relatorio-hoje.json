@@ -200,10 +200,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Processo seletivo de docente da Etec em Cajati: edital burocrático de outra cidade, fora da régua."
+  },
+  {
+   "hora": "03:48",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chu",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Nova Europa, sem efeito direto relevante; o mesmo tempo já foi coberto em 'Sol entre nuvens e pancadas de chuva em Araraquara e região'. Sem fato novo."
   }
  ],
  "resumo": {
-  "repetida": 18,
+  "repetida": 19,
   "nota baixa": 7
  }
 }
