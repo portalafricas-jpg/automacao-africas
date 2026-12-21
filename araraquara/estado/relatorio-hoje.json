@@ -56,10 +56,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Previsão de onda de calor em São Paulo capital/estado, sem ligação direta com Araraquara e região; notícia nacional/estadual sem efeito direto aqui. Nota baixa, fora da régua de entrada."
+  },
+  {
+   "hora": "01:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Tabatinga (AM), cidade sem ligação com Araraquara e região; Tabatinga citada aqui é a do Amazonas, não a da região de governo de Araraquara."
   }
  ],
  "resumo": {
   "repetida": 5,
-  "nota baixa": 2
+  "nota baixa": 3
  }
 }
