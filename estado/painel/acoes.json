@@ -363,5 +363,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 06h37 (materias/2026-12-21-tucuruvi-encerra-ensaios-de-2026-rumo-ao-carnaval-2027.json)",
   "em": "21/12/2026 06:07"
+ },
+ {
+  "id": "auto-seu-jorge-lanca-versao-de-as-curvas-da-estrada-de-santos",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/seu-jorge-lanca-versao-de-as-curvas-da-estrada-de-santos.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 12h38 (materias/2026-12-21-seu-jorge-lanca-versao-de-as-curvas-da-estrada-de-santos.json)",
+  "em": "21/12/2026 12:08"
  }
 ]
