@@ -5090,7 +5090,10 @@
    "status": "na fila de envio",
    "assinatura": "Larissa Mariano",
    "arquivo": "2026-12-14-convite-g4-imprensa-gavioes-com-br.json",
-   "enviado_em": "2026-12-14T16:47:45-03:00"
+   "enviado_em": "2026-12-14T16:47:45-03:00",
+   "lembretes": [
+    "2026-12-21T09:03:01-03:00"
+   ]
   },
   {
    "grupo": 4,
@@ -5100,7 +5103,10 @@
    "status": "na fila de envio",
    "assinatura": "Vitor Lúcio Andrade",
    "arquivo": "2026-12-14-convite-g4-contato-mocidadeunidadamooca-com-br.json",
-   "enviado_em": "2026-12-14T17:02:47-03:00"
+   "enviado_em": "2026-12-14T17:02:47-03:00",
+   "lembretes": [
+    "2026-12-21T09:03:01-03:00"
+   ]
   },
   {
    "grupo": 4,
