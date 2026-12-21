@@ -496,11 +496,43 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Batida entre Gol e Polo mata uma pessoa na Washington Luís"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Ibaté lamenta morte do ex-deputado Aldo Demarchi",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Guarda Civil socorre pessoa em situação de crise em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Ibaté: ocorrência de socorro a pessoa em crise, sem crime nem gravidade clara; caso factual de baixo impacto para o morador. Nota baixa."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Embraer e Saab renovam o acordo para futura produção de caças Gripen adicionais para a FAB",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/aeronáutica sem efeito direto em Araraquara; fora da linha editorial. (Não é Gavião Peixoto na notícia de origem; fato de produção de caças sem ligação direta com a cidade.)"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Saiba quais serviços de limpeza a Prefeitura realizará nesta segunda-feira, 21",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Aracaju (outra cidade sem ligação com a região). Fora da área de cobertura."
   }
  ],
  "resumo": {
   "repetida": 35,
-  "nota baixa": 16,
+  "nota baixa": 20,
   "na fila": 6,
   "sem foto": 2,
   "publicada": 3
