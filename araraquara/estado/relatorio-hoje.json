@@ -120,11 +120,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo para Santa Lúcia, cidade da região. Não é informação de serviço com efeito direto relevante nem fato grave; é previsão genérica de site nacional sem dado local confirmado. Nota ba"
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Nova Europa, cidade da região, sem alerta de chuva forte ou estragos; é conteúdo automático de baixo valor informativo, abaixo da régua de utilidade."
   }
  ],
  "resumo": {
-  "nota baixa": 11,
-  "repetida": 3,
+  "nota baixa": 12,
+  "repetida": 4,
   "na fila": 1
  }
 }
