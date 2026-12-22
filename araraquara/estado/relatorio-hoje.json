@@ -968,10 +968,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube grande com saída encaminhada e rumor de transferência para a China antes de confirmação; bastidor e rumor, não é fato confirmado."
+  },
+  {
+   "hora": "11:04",
+   "titulo": "Ex-arcebispo de Teresina, Dom Sérgio é nomeado pelo papa para São Paulo",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nomeação de arcebispo de São Paulo, sem ligação direta com Araraquara e região; notícia nacional/religiosa sem efeito direto aqui."
+  },
+  {
+   "hora": "11:04",
+   "titulo": "Papa escolhe cardeal nascido a 90 km de Ribeirão como novo arcebispo de SP",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nomeação de arcebispo de São Paulo; notícia nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "11:04",
+   "titulo": "Há alguns minutos DEZ 22 Comunicados - Demais Comunicados Matérias Institucionais Câmara Municipal de Matão entra em rec",
+   "fonte": "Câmara de Matão",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Recesso administrativo de Câmara de Matão é comunicado institucional sem efeito relevante ao morador; não é serviço útil nem decisão com efeito na vida das pessoas."
   }
  ],
  "resumo": {
-  "nota baixa": 68,
+  "nota baixa": 71,
   "repetida": 31,
   "na fila": 12,
   "publicada": 8,
