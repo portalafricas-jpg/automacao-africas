@@ -1736,10 +1736,26 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorreu em São Carlos, fora da região de governo de Araraquara e sem efeito direto para Araraquara. Pela regra, cidades vizinhas fora da lista só entram para tragédias, crimes, mortes e casos de "
+  },
+  {
+   "hora": "15:34",
+   "titulo": "FAMESP - SP abre seleções para Médico Radiologista e Técnico de Manutenção em Botucatu",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Concurso/seleção da FAMESP em Botucatu, cidade fora da região de governo de Araraquara. Seleção pública sem efeito direto para o morador de Araraquara; não é vaga local nem concurso grande da cidad"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "NATAL DE MATÃO – UMA NOITE DE ENCANTAMENTO E EMOÇÃO!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Evento de Natal em Matão, mas o texto é publicação institucional/release sobre chegada do Papai Noel, sem data, horário ou local de agenda útil. Divulgação de evento já ocorrido (segunda-feira, 21)"
   }
  ],
  "resumo": {
-  "nota baixa": 121,
+  "nota baixa": 123,
   "repetida": 52,
   "na fila": 22,
   "publicada": 15,
