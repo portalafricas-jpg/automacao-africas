@@ -24,7 +24,7 @@ def _perguntar(conteudo, nome, campos):
     chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
     if not chave:
         return None
-    corpo = {"model": MODELO, "max_tokens": 200, "messages": [{"role": "user", "content": conteudo}],
+    corpo = {"model": MODELO, "max_tokens": 600, "messages": [{"role": "user", "content": conteudo}],
              "tools": [{"name": nome, "description": "Resultado da conferência.",
                         "input_schema": {"type": "object", "properties": campos, "required": list(campos)}}],
              "tool_choice": {"type": "tool", "name": nome}}
@@ -66,7 +66,7 @@ def melhor_foto(titulo, urls):
             "pessoa identificável que o leitor acharia ser da notícia sem ser, é cartaz com texto de outro assunto, brasão ou logotipo "
             "solto, ou não tem relação com o tema. Foto neutra do tema (carteira de trabalho, fachada, ferramenta) é boa. "
             "Responda o número, ou 0 se nenhuma serve."})
-        r = _perguntar(conteudo, "escolher", {"motivo": {"type": "string"}, "numero": {"type": "integer"}})
+        r = _perguntar(conteudo, "escolher", {"numero": {"type": "integer"}, "motivo": {"type": "string", "description": "até 12 palavras"}})
         if not r:
             return None
         n = int(r["numero"])
