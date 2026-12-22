@@ -1160,14 +1160,103 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Aniversário de técnico do Palmeiras: a régua zera aniversário de clube grande."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras Acerta Chegada De Lucas Barbosa Por R$ 45 Milhões Para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "COMUNICADO COLETA SELETIVA TERÁ ALTERAÇÕES NO FIM DE ANO",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara [SEMPRE]: alteração na coleta seletiva no fim de ano, serviço útil com cronograma alterado."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Neymar renova com o Santos até o fim de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de Neymar com o Santos é fato confirmado, mas a régua manda cortar: a regra de clube permite renovação anunciada; porém é notícia nacional sem efeito direto em Araraquara e a régua de 6 p"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "SERVIÇO EMERGENCIAL NO PARQUE SÃO PAULO (22/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço emergencial do Daae no Parque São Paulo hoje (22/12): serviço essencial de água interrompido na cidade."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Região de Araraquara, que inclui São Carlos, recebe 24 frascos da vacina da mpox",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Distribuição de frascos da vacina da mpox para a região; informação de saúde com alcance local limitado, sem prazo ou serviço claro ao público."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Corinthians acerta venda de Duda Sampaio e bate recorde no futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Venda de Duda Sampaio é do Corinthians; notícia de transação de atleta sem ligação com Ferroviária nem serviço local. Fora da régua de fato útil para Araraquara."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Pai que vendia água no semáforo é abordado por estar com o filho",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Abordagem a pai que vendia água no semáforo: não é caso factual de crime claro, é fato de cotidiano sem utilidade pública; tratamento sensível e sem valor editorial de serviço."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Presidente do Corinthians quebra silêncio e detona Yuri Alberto",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e política interna do clube (declarações do presidente do Corinthians sobre atacante): nota 0 pela régua."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Chamado de 'lenda', Kaká grava desafio com o BTS no CT do São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Desafio de Kaká com o BTS é meme/entretenimento e propaganda de programa; nota 0."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "SERVIÇO EMERGENCIAL NO PARQUE SÃO PAULO (22/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "o texto reescrito pôs Araraquara num fato de outra cidade"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "COMUNICADO COLETA SELETIVA TERÁ ALTERAÇÕES NO FIM DE ANO",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Coleta seletiva terá mudanças no fim de ano"
   }
  ],
  "resumo": {
-  "nota baixa": 86,
-  "repetida": 37,
-  "na fila": 12,
-  "publicada": 8,
+  "nota baixa": 92,
+  "repetida": 38,
+  "na fila": 14,
+  "publicada": 9,
   "não abriu": 1,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "recusada": 1
  }
 }
