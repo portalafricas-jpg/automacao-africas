@@ -584,12 +584,116 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Mecânico de 40 anos é morto em tentativa de roubo em São Carlos"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Palmeiras acerta chegada de Lucas Barbosa por R$ 45 milhões para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Rodovias da região de Araraquara devem ter cerca de 2,9 milhões de veículos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Palmeiras acerta chegada de Lucas Barbosa por R$ 45 milhões para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação confirmada de clube dos quatro grandes (Palmeiras), fato confirmado com valor e ano. Entra com nota 6."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Tigres, do México, anuncia contratação de técnico ex-Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube mexicano (Tigres), sem ligação com Araraquara e região; notícia de outro clube, não dos quatro grandes."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento da Sra. IZAIRA PERUCHI BRAZOROTTO.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento cadastrada por funerária: não entra pelo robô."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Cruzeiro Basquete vence Corinthians e impede recorde no NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Basquete (Cruzeiro x Corinthians no NBB) não é um dos quatro grandes em futebol nem Ferroviária; fora da régua de esporte."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "PAT de Araraquara tem 14 vagas nesta terça; loja de utilidades abre 5",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço útil em Araraquara: vagas de emprego no PAT com prazo (terça-feira). Loja de utilidades é complemento, mas o foco é emprego."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Gui Negão se acerta com Novorizontino; Corinthians aguarda propostas do exterior",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Transferência de jogador (Gui Negão) e rumor de propostas sobre Corinthians: rumor/bastidor, sem fato confirmado dos quatro grandes."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "NBB: Corinthians perde para o Cruzeiro, Flamengo vence Osasco e Minas mantém liderança",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de basquete (NBB), não é esporte dos quatro grandes em futebol nem Ferroviária."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Papa Leão XIV nomeia novo arcebispo de São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Nomeação de arcebispo em São Paulo capital: notícia nacional/religiosa sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Imprensa espanhola diz que Neymar mudou a história do Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Opinião/análise de imprensa espanhola sobre Neymar: não é fato confirmado, cortado pela régua dos quatro grandes."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "PAT de Araraquara tem 14 vagas nesta terça; loja de utilidades abre 5",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "PAT de Araraquara tem 14 vagas nesta terça-feira"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Palmeiras acerta chegada de Lucas Barbosa por R$ 45 milhões para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Palmeiras acerta contratação de Lucas Barbosa"
   }
  ],
  "resumo": {
-  "nota baixa": 43,
-  "repetida": 24,
-  "na fila": 4,
-  "publicada": 2
+  "nota baixa": 50,
+  "repetida": 26,
+  "na fila": 6,
+  "publicada": 4
  }
 }
