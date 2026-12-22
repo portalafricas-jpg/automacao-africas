@@ -4,9 +4,6 @@ on:
   push:
     branches: [main]
     paths: [araraquara/clientes.json]
-  workflow_run:            # pega carona no robô do AN, que roda a cada 15 min (pedido de 22/12: atualização em tempo real)
-    workflows: ["Robô Araraquara News"]
-    types: [completed]
   schedule:
     - cron: "23 10,13,16,19,22 * * *"   # 7h23, 10h23, 13h23, 16h23 e 19h23 de Brasília
 permissions:

@@ -5,6 +5,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # só para chamar o rodízio de clientes
 
 concurrency:
   group: robo-araraquara
@@ -79,3 +80,9 @@ jobs:
           git diff --cached --quiet || git commit -m "Robô Araraquara News: atualização dos RSS"
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
           exit 1
+      - name: Chamar o rodízio de clientes (atualiza junto, a cada 15 min)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/an-clientes.yml/dispatches" -f ref=main
