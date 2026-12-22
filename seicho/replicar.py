@@ -112,7 +112,7 @@ def adaptar(legenda):
               "de hoje. Responda somente com o texto adaptado.\n\nLEGENDA:\n" + legenda)
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=120,
                       headers={"x-api-key": chave, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                      json={"model": "claude-haiku-5-5", "max_tokens": 4000,
+                      json={"model": "claude-haiku-5-5", "max_tokens": 4000, "thinking": {"type": "disabled"},
                             "messages": [{"role": "user", "content": pedido}]})
     j = r.json()
     if "content" not in j or not j["content"]:
