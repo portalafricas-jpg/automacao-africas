@@ -1,31 +1,5 @@
 [
  {
-  "tipo": "reels_youtube",
-  "titulo": "Radar do meio-dia 29/11 (só YouTube)",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Caminhada do Samba reúne nove blocos em Salvador",
-    "link": "https://www.africas.com.br/noticia/caminhada-do-samba-reune-nove-blocos-em-salvador"
-   },
-   {
-    "titulo": "Salgueiro apresenta enredo sobre Xica da Silva",
-    "link": "https://www.africas.com.br/noticia/salgueiro-apresenta-enredo-sobre-xica-da-silva"
-   },
-   {
-    "titulo": "Celo Dut lança \"Rei das Ruas\" na Casa Rosa",
-    "link": "https://www.africas.com.br/noticia/celo-dut-lanca-rei-das-ruas-na-casa-rosa"
-   },
-   {
-    "titulo": "Espetáculo Erê celebra 36 anos do Bando",
-    "link": "https://www.africas.com.br/noticia/espetaculo-ere-celebra-36-anos-do-bando"
-   }
-  ],
-  "yt_video": "nbZhs-04SO0",
-  "prioridade": "reels",
-  "publicado_em": "2026-11-29T15:41:36.539919+00:00"
- },
- {
   "titulo": "Alcione é tema de especial na TV Brasil",
   "link": "https://www.africas.com.br/noticia/alcione-e-tema-de-especial-na-tv-brasil",
   "ig_media": "17991499301881320",
@@ -4223,5 +4197,19 @@
   "teste": "",
   "publicado_em": "2026-12-22T22:53:55.623974+00:00",
   "resumo": "A cantora paraense Zaynara, de Cametá, está entre os jovens incluídos na lista Forbes Under 30 de 2026, publicada na edição 148 da revista, ao lado de Fafá de Belém e Gaby Amarantos."
+ },
+ {
+  "titulo": "Jovem grávida morta em incêndio no Paraná",
+  "link": "https://www.africas.com.br/noticia/jovem-gravida-morta-em-incendio-no-parana",
+  "ig_media": "17883602949692030",
+  "ig_link": "https://www.instagram.com/p/DhRR2wONP9l/",
+  "fb_post": "103917485738096_1172030922260237",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/jovem-gravida-morta-em-incendio-no-parana1797982814.jpg",
+  "categoria": "Radar",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-22T23:54:10.034940+00:00",
+  "resumo": "Kauane Cenzário Cordeiro, de 23 anos, foi encontrada morta em apartamento incendiado em Campo Mourão. Ela havia relatado agressões do companheiro, que está preso preventivamente."
  }
 ]
