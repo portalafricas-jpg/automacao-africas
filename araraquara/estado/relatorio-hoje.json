@@ -1752,10 +1752,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Evento de Natal em Matão, mas o texto é publicação institucional/release sobre chegada do Papai Noel, sem data, horário ou local de agenda útil. Divulgação de evento já ocorrido (segunda-feira, 21)"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Cetesb aponta 32% das praias paulistas como impróprias para banho",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Balanço da Cetesb sobre praias paulistas, sem ligação direta com Araraquara e região; notícia estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Fluminense e clube paraguaio se acertam por futuro de meia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fluminense não é um dos quatro grandes de São Paulo; notícia de transferência de jogador de clube fora da régua, sem ligação com a região."
+  },
+  {
+   "hora": "15:49",
+   "titulo": "São Paulo planeja a saída de pelo menos nove jogadores; saiba quais",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] sem fato confirmado: planejamento de saída de jogadores e redução de folha é rumor/bastidor de elenco, não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 123,
+  "nota baixa": 126,
   "repetida": 52,
   "na fila": 22,
   "publicada": 15,
