@@ -320,11 +320,52 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Ocorrência policial em São Carlos (cidade fora da lista da região). Recuperação de moto furtada e detenção não é tragédia, problema de estrada ou caso de engajamento relevante para Araraquara; não "
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Real Sport e Hortências conquistam títulos do Campeonato Amador de Araraquara 2026",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:34",
+   "titulo": "PM apreende 60 pássaros silvestres e prende três suspeitos de tráfico de animais",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Apreensão de pássaros em Alagoas: fato de outro estado, sem ligação com Araraquara e região. Notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Prefeituras de 8 Estados relatam falta de canetas de insulina no SUS",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Falta de canetas de insulina em prefeituras de 8 Estados: notícia nacional sem efeito direto em Araraquara e região, sem indicação de falta na região."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Com sete títulos em solo europeu, lateral-esquerdo Lucas Lovat reforça a Ferroviária",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação confirmada de lateral-esquerdo pela Ferroviária, clube local. Notícia de contratação anunciada, útil para o torcedor, porém sem prazo ou urgência. Nota de esporte local mantida no "
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Com sete títulos em solo europeu, lateral-esquerdo Lucas Lovat reforça a Ferroviária",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária contrata o lateral Lucas Lovat para 2027"
   }
  ],
  "resumo": {
-  "nota baixa": 25,
-  "repetida": 14,
-  "na fila": 1
+  "nota baixa": 27,
+  "repetida": 15,
+  "na fila": 2,
+  "publicada": 1
  }
 }
