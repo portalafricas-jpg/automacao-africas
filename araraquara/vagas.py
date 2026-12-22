@@ -170,7 +170,7 @@ def titulo(vagas):
     nomes = list(dict.fromkeys(v["empresa"] for v in sorted(vagas, key=lambda v: -int(v["destaque"]))))
     for q in (3, 2, 1):
         n = nomes[:q]
-        t = f"{len(vagas)} vagas em Araraquara: {', '.join(n[:-1]) + ' e ' + n[-1] if len(n) > 1 else n[0]}"
+        t = f"{len(vagas)} vagas de emprego em Araraquara: {', '.join(n[:-1]) + ' e ' + n[-1] if len(n) > 1 else n[0]}"
         if len(t) <= 70:
             return t
     return f"{len(vagas)} vagas de emprego em Araraquara"
@@ -238,6 +238,7 @@ def telas(vagas, tit, foto_capa, destino, credito="", foco=0.5):
     i.paste(im, (0, 0), sombra.resize((W, alt_foto)))
     d.rectangle((0, 0, W, 16), fill=V)
     numero, resto = tit.split(" em Araraquara", 1)
+    numero = numero.replace(" de emprego", "")
     fn = R.fonte("extra", 150)
     d.text((m, 770), numero, font=fn, fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
     d.rectangle((m, 965, m + 150, 975), fill=V)
@@ -335,6 +336,8 @@ def main():
     with urllib.request.urlopen(urllib.request.Request(f"https://lh3.googleusercontent.com/d/{foto}", headers=UA), timeout=40) as r:
         capa = Image.open(io.BytesIO(r.read())).convert("RGB")
     rel = f"araraquara/materias/vagas-{dia}"
+    if os.path.exists(os.path.join(PASTA, rel)):      # refeita no mesmo dia: pasta nova, para a foto não contar como repetida
+        rel += f"-{agora:%H%M}"
     nomes = telas(vagas, tit, capa, os.path.join(PASTA, rel), credito, foco)
     capa.save(os.path.join(PASTA, rel, "foto-1.jpg"), "JPEG", quality=90)
     dest = ", ".join(dict.fromkeys(v["cargo"].lower() for v in vagas if v["destaque"])) or vagas[0]["cargo"].lower()
