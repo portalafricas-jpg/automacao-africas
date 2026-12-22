@@ -231,7 +231,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - teste-direct.yml: Teste do direct com botões (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
 - teste-efeitos.yml: Teste de efeitos (zoom e transições, só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - teste-hyperframes.yml: Teste do HyperFrames (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP
-- teste-legendas.yml: Testar legendas (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY
+- teste-legendas.yml: Testar legendas (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, META_USER_TOKEN
 - teste-meta.yml: Teste da chave da Meta (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - teste-narracao-radar.yml: Teste do Radar com narração e legenda (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN
 - teste-radar-hyperframes.yml: Teste do Radar com HyperFrames (só gera vídeo, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP
@@ -275,7 +275,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
 - LINKEDIN_PAGINA_CLIENT_SECRET: linkedin-pagina.yml
 - META_PAGE_TOKEN: an-arrobas-sesc.yml, an-arrobas-teste.yml, ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, fb-apagar.yml, instagram-antigos.yml, ler-videos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
-- META_USER_TOKEN: an-forcar-ig.yml, an-redes.yml, an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, app-an-previa.yml, araraquara.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, ler-videos.yml, painel-numeros.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
+- META_USER_TOKEN: an-forcar-ig.yml, an-redes.yml, an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, app-an-previa.yml, araraquara.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, ler-videos.yml, painel-numeros.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-legendas.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
 - PLAY_SERVICE_ACCOUNT_JSON: lojas-listar.yml
 - UNSPLASH_ACCESS_KEY: an-transito.yml, robo.yml
 - YT_CLIENT_ID: admob-codigo.yml, admob-link.yml, an-drive-codigo.yml, an-drive-link.yml, an-verificar.yml, app-an-firebase-link.yml, app-an-firebase.yml, araraquara.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, streaming-canais.yml, streaming-trailers.yml, teste-youtube.yml, triagem.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
