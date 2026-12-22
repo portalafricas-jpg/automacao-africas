@@ -674,7 +674,7 @@ def publicar(mf, linha, agora, usadas):
     if not r.get("aprovada"):
         registrar(mf, "recusada pelo redator", r.get("motivo", ""))
         return None
-    corpo = robo.limpar_html(r.get("corpo_html"), [l["url"] for l in original["links_uteis"]])
+    corpo = robo.limpar_html(re.sub(r"(?i)\s*<br\s*/?>\s*", "</p><p>", r.get("corpo_html") or ""), [l["url"] for l in original["links_uteis"]])
     if "araraquara" not in original["texto"].lower() and "araraquara" not in mf["titulo_original"].lower() and \
             "araraquara" in (corpo + " " + (r.get("titulo") or "")).lower():
         registrar(mf, "recusada", "o texto reescrito pôs Araraquara num fato de outra cidade")
