@@ -720,10 +720,18 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Polícia prende suspeito de tráfico e apreende 2,7 kg em Ibaté"
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Com 2.889 moradores, a cidade paulista que ganhou nome no ano do primeiro trem, 1908, só tem 25 cidades do Brasil à fren",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional de ranking de qualidade de vida de cidade pequena sem ligação com Araraquara e região; sem efeito direto no morador, sem serviço útil e sem fato local. Fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 52,
+  "nota baixa": 53,
   "repetida": 26,
   "na fila": 7,
   "publicada": 5
