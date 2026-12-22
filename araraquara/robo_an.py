@@ -847,7 +847,7 @@ def main():
                 continue
             if not item["data"]:
                 item["data"] = datetime.fromisoformat(primeira["links"].setdefault(item["link"], agora.isoformat()))
-            if agora - item["data"] > timedelta(hours=24 if semente else JANELA_HORAS):
+            if agora - item["data"] > timedelta(hours=24 if semente else fonte.get("janela_horas", JANELA_HORAS)):
                 marcar(item["link"])
                 continue
             if any(robo.mesmo_fato_palavras(item["titulo"], m.get("titulo_original") or "") for m in recentes) or \

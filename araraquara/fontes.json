@@ -134,6 +134,7 @@
   "categoria": "cotidiano",
   "tipo": "rss",
   "url": "https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml",
+  "janela_horas": 24,
   "sempre": true,
   "credito": "Divulgação / Prefeitura de Araraquara"
  },
