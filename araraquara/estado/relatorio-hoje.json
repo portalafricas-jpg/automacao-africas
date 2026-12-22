@@ -872,12 +872,86 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão genérica de Santa Lúcia (sem alerta de chuva forte ou estragos); clima de cidade da região sem efeito relevante, abaixo da régua de utilidade."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Federação Mexicana suspende 10 jogadores por apostas esportivas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Federação mexicana, sem ligação com Araraquara nem com os clubes de referência; fora da régua."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Homem é preso com mais de 2 kg de drogas em casa de Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prisão com drogas em Ibaté, cidade da região; ocorrência policial vale nota 7 e categoria policial pela regra de crime."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "São Paulo prepara barca e deve ter ao menos nove saídas para 2027",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Barca em São Paulo capital, sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Domingo de muita diversão e boas disputas em Trabiju!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Evento de domingo em Trabiju, cidade da região; agenda de diversão com data, mas o texto original traz só o título e sem detalhes de local e horário suficientes para o leitor."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Andritz abre 58 vagas pela unidade de Araraquara; 23 são na cidade",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Andritz abre 58 vagas em Araraquara; 23 na cidade"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Homem é preso com mais de 2 kg de drogas em casa de Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Rio Claro confirma 3 casos de mpox; veja transmissão e vacina",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato de Rio Claro (fora da região de governo de Araraquara e fora da lista de cidades que entram). Caso de mpox sem morte nem tragédia: não se enquadra na regra de cidades vizinhas (só tragédia, crime"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Domingo de muita diversão e boas disputas em Trabiju!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Torneio de Truco movimenta aniversário de Trabiju"
   }
  ],
  "resumo": {
-  "nota baixa": 62,
+  "nota baixa": 65,
   "repetida": 31,
-  "na fila": 10,
-  "publicada": 6
+  "na fila": 12,
+  "publicada": 8,
+  "não abriu": 1,
+  "recusada pelo redator": 1
  }
 }
