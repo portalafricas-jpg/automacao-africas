@@ -224,10 +224,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica de Tabatinga (cidade da região); sem alerta, estragos ou efeito relevante. Não é clima de Araraquara e não traz informação útil ao morador; abaixo do corte."
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Dobrada (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo para Dobrada, cidade da região. Não é alerta de chuva forte nem temporal com estragos; é previsão genérica do dia, sem utilidade relevante para o morador."
+  },
+  {
+   "hora": "04:03",
+   "titulo": "VÍDEO: Porca de estimação de 60 kg ganha banquete de aniversário no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Vídeo de entretenimento sobre porca de estimação em outro estado/interior de SP, sem ligação com Araraquara e região. Fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 17,
+  "nota baixa": 19,
   "repetida": 10,
   "na fila": 1
  }
