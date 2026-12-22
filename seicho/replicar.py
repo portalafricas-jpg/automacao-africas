@@ -115,9 +115,11 @@ def adaptar(legenda):
                       json={"model": "claude-haiku-5-5", "max_tokens": 900,
                             "messages": [{"role": "user", "content": pedido}]})
     j = r.json()
-    if "content" not in j:
+    if "content" not in j or not j["content"]:
         raise ErroMeta(f"Claude não adaptou a legenda: {str(j)[:150]}")
     corpo = "".join(b.get("text", "") for b in j["content"] if b.get("type") == "text").strip()
+    if not corpo:
+        raise ErroMeta(f"Claude devolveu a legenda vazia (blocos: {[b.get('type') for b in j['content']]})")
     return f"{corpo}\n\n{CONTATO}\n\n{HASHTAGS}"
 
 
