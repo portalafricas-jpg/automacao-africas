@@ -1,0 +1,230 @@
+{
+ "araraquara": {
+  "cidade": "Araraquara",
+  "dia": "2026-12-23",
+  "max": 32,
+  "min": 22,
+  "chuva_prob": 16,
+  "chuva_mm": 0.0,
+  "vento": 14,
+  "umidade_min": 45,
+  "umidade_max": 96,
+  "codigo": 3,
+  "texto": "Nublado",
+  "horas": {
+   "manha": {
+    "temp": 28,
+    "chuva": 0,
+    "codigo": 2
+   },
+   "tarde": {
+    "temp": 32,
+    "chuva": 4,
+    "codigo": 3
+   },
+   "noite": {
+    "temp": 26,
+    "chuva": 0,
+    "codigo": 3
+   }
+  },
+  "fonte": "Open-Meteo"
+ },
+ "climatempo": {
+  "ok": true,
+  "tamanho": 1128582,
+  "achou_data": true,
+  "trecho": "23/12 0.0mm Dia mais chuvoso 02/01 26.3mm Vento máximo 30/12 13Km/h Rajada máxima 04/01 33Km/h <div class=\"wrapper-chart\" id=\"wrapper-chart-0\" data-weather-state=\"success\" data-weather-source-state=\"success\" data-infos=\"[{&quot;date&quot;:&quot;2026-12-22&quot;,&quot;sun&quot;:{&quot;sunshine&quot;:&quot;05:26:43&quot;,&quot;sunset&quot;:&quot;18:54:47&quot;},&quot;textIcon&quot;:{&quot;icon&quot;:{&quot;dawn&quot;:&quot;4tn&quot;,&quot;morning&quot;:&quot;2r&quot;,&quot;afternoon&quot;:&quot;2r&quot;,&quot;night&quot;:&quot;4tn&quot;,&quot;day&quot;:&quot;4t&quot;},&quot;text&quot;:{&quot;pt&quot;:&quot;Sol com muitas nuvens e per\\u00edodos de c\\u00e9u nublado. Noite com pancadas de chuva.&quot;,&quot;en&quot;:&quot;Sun with many clouds and periods of cloudy sky. Night with rain showers.&",
+  "temperaturas": []
+ },
+ "regiao": [
+  {
+   "cidade": "Matão",
+   "dia": "2026-12-23",
+   "max": 34,
+   "min": 23,
+   "chuva_prob": 7,
+   "chuva_mm": 0.0,
+   "vento": 13,
+   "umidade_min": 44,
+   "umidade_max": 93,
+   "codigo": 3,
+   "texto": "Nublado",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 0,
+     "codigo": 2
+    },
+    "tarde": {
+     "temp": 34,
+     "chuva": 6,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Américo Brasiliense",
+   "dia": "2026-12-23",
+   "max": 32,
+   "min": 21,
+   "chuva_prob": 7,
+   "chuva_mm": 0.0,
+   "vento": 12,
+   "umidade_min": 46,
+   "umidade_max": 97,
+   "codigo": 3,
+   "texto": "Nublado",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 2
+    },
+    "tarde": {
+     "temp": 32,
+     "chuva": 6,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 25,
+     "chuva": 0,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "São Carlos",
+   "dia": "2026-12-23",
+   "max": 31,
+   "min": 22,
+   "chuva_prob": 13,
+   "chuva_mm": 0.0,
+   "vento": 13,
+   "umidade_min": 47,
+   "umidade_max": 90,
+   "codigo": 3,
+   "texto": "Nublado",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 2
+    },
+    "tarde": {
+     "temp": 31,
+     "chuva": 10,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 24,
+     "chuva": 0,
+     "codigo": 2
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibaté",
+   "dia": "2026-12-23",
+   "max": 31,
+   "min": 21,
+   "chuva_prob": 13,
+   "chuva_mm": 0.4,
+   "vento": 13,
+   "umidade_min": 50,
+   "umidade_max": 90,
+   "codigo": 51,
+   "texto": "Garoa fraca",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 2
+    },
+    "tarde": {
+     "temp": 31,
+     "chuva": 10,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 24,
+     "chuva": 0,
+     "codigo": 2
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Taquaritinga",
+   "dia": "2026-12-23",
+   "max": 34,
+   "min": 22,
+   "chuva_prob": 20,
+   "chuva_mm": 0.0,
+   "vento": 13,
+   "umidade_min": 40,
+   "umidade_max": 96,
+   "codigo": 3,
+   "texto": "Nublado",
+   "horas": {
+    "manha": {
+     "temp": 28,
+     "chuva": 0,
+     "codigo": 2
+    },
+    "tarde": {
+     "temp": 34,
+     "chuva": 6,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibitinga",
+   "dia": "2026-12-23",
+   "max": 34,
+   "min": 22,
+   "chuva_prob": 2,
+   "chuva_mm": 0.0,
+   "vento": 10,
+   "umidade_min": 45,
+   "umidade_max": 92,
+   "codigo": 3,
+   "texto": "Nublado",
+   "horas": {
+    "manha": {
+     "temp": 28,
+     "chuva": 0,
+     "codigo": 1
+    },
+    "tarde": {
+     "temp": 34,
+     "chuva": 2,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  }
+ ],
+ "titulo": "Previsão: quarta-feira de nublado em Araraquara",
+ "linha_fina": "Máxima de 32 graus e mínima de 22 graus, com 16% de chance de chuva. Veja como fica o tempo nas cidades da região."
+}

@@ -2048,14 +2048,70 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária no Paulistão 2027: veja datas e horários"
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Domingo (27) tem “Praçambá na Virada” na Praça das Bandeiras",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Feira e samba gratuitos em Araraquara com data, horário e local (domingo, 27/12, 17h às 22h, Praça das Bandeiras). Agenda útil, nota 7; fim de semana mantém espaço para cultura."
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Citricultores têm até 15 de janeiro para entregar relatório de cancro cítrico e greening",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Secretaria Municipal de Agricultura de Araraquara com prazo de entrega de relatório (até 15/01) para citricultores. Serviço útil com prazo, da prefeitura."
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Prefeitura disponibiliza cartão de identificação para pessoas com diabetes",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Araraquara disponibiliza cartão de identificação para pessoas com diabetes. Serviço de saúde útil da prefeitura, sempre entra."
+  },
+  {
+   "hora": "18:04",
+   "titulo": "NATAL DE MATÃO – UMA NOITE DE ENCANTAMENTO E EMOÇÃO!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Evento de Natal em Matão (chegada do Papai Noel, Coro Marias) de prefeitura da região. Registro de festa protocolar sem informação útil de serviço ou agenda; engajamento moderado. Nota abaixo "
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Nova Funerária divulga notas de falecimento",
+   "fonte": "Comando VP",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento (funerária). Falecimentos não entram pelo robô: nota 0."
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Domingo (27) tem “Praçambá na Virada” na Praça das Bandeiras",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Praça das Bandeiras recebe Praçambá na Virada"
+  },
+  {
+   "hora": "18:04",
+   "titulo": "NATAL DE MATÃO – UMA NOITE DE ENCANTAMENTO E EMOÇÃO!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 143,
+  "nota baixa": 144,
   "repetida": 57,
-  "na fila": 28,
-  "publicada": 19,
-  "não abriu": 4,
+  "na fila": 32,
+  "publicada": 20,
+  "não abriu": 5,
   "recusada pelo redator": 4,
   "recusada": 1
  }
