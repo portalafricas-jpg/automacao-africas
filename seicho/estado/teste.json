@@ -1,0 +1,162 @@
+{
+ "quando": "22/12/2026 16:15",
+ "origem": "seichonoieoficial",
+ "destino": "seichonoieararaquara",
+ "destino_id": "17841454350800544",
+ "paginas_alcancadas": 14,
+ "destino_encontrado": true,
+ "oficial": {
+  "usuario": "seichonoieoficial",
+  "nome": "SEICHO-NO-IE DO BRASIL",
+  "seguidores": 115021,
+  "total_posts": 6466,
+  "lidos_agora": 50,
+  "tipos": {
+   "VIDEO": 10,
+   "IMAGE": 31,
+   "CAROUSEL_ALBUM": 9
+  },
+  "posts_por_dia": {
+   "22/12": 2,
+   "21/12": 3,
+   "20/12": 3,
+   "19/12": 1,
+   "18/12": 2,
+   "17/12": 2,
+   "16/12": 2,
+   "15/12": 1,
+   "14/12": 3,
+   "13/12": 2,
+   "12/12": 1,
+   "11/12": 1,
+   "10/12": 2,
+   "09/12": 4,
+   "08/12": 2,
+   "07/12": 3,
+   "06/12": 2,
+   "05/12": 1,
+   "04/12": 2,
+   "03/12": 2,
+   "02/12": 1,
+   "01/12": 5,
+   "30/11": 1,
+   "29/11": 1,
+   "28/11": 1
+  },
+  "horarios": [
+   "05:14",
+   "05:32",
+   "05:33",
+   "05:34",
+   "05:35",
+   "05:35",
+   "05:36",
+   "05:36",
+   "05:37",
+   "05:37",
+   "05:37",
+   "05:38",
+   "05:38",
+   "05:38",
+   "05:38",
+   "05:39",
+   "05:41",
+   "05:45",
+   "05:46",
+   "05:47",
+   "05:48",
+   "05:49",
+   "05:49",
+   "06:56",
+   "07:36",
+   "07:37",
+   "07:46",
+   "08:10",
+   "08:57",
+   "09:08",
+   "09:21",
+   "09:27",
+   "09:28",
+   "09:34",
+   "10:40",
+   "11:05",
+   "11:27",
+   "12:55",
+   "13:01",
+   "13:01",
+   "13:12",
+   "15:01",
+   "16:30",
+   "17:19",
+   "17:58",
+   "19:02",
+   "19:54",
+   "21:24",
+   "23:06",
+   "23:29"
+  ],
+  "ultimos": [
+   {
+    "data": "2026-12-22T11:10:18+0000",
+    "tipo": "VIDEO",
+    "link": "https://www.instagram.com/reel/DhP6ZPYv7kv/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-22T08:36:04+0000",
+    "tipo": "IMAGE",
+    "link": "https://www.instagram.com/p/DhPo05dBdii/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-21T15:55:05+0000",
+    "tipo": "CAROUSEL_ALBUM",
+    "link": "https://www.instagram.com/p/DhN2RmthUrV/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-21T11:57:07+0000",
+    "tipo": "CAROUSEL_ALBUM",
+    "link": "https://www.instagram.com/p/DhNbCsQB5J3/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-21T08:35:07+0000",
+    "tipo": "IMAGE",
+    "link": "https://www.instagram.com/p/DhND695vvck/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-21T02:06:39+0000",
+    "tipo": "IMAGE",
+    "link": "https://www.instagram.com/p/DhMXdzVhHVg/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-20T10:46:27+0000",
+    "tipo": "VIDEO",
+    "link": "https://www.instagram.com/reel/DhKuHZOHwRd/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-20T08:34:10+0000",
+    "tipo": "IMAGE",
+    "link": "https://www.instagram.com/p/DhKfA9WicLN/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-19T08:32:05+0000",
+    "tipo": "IMAGE",
+    "link": "https://www.instagram.com/p/DhH5_CqBrJf/",
+    "legenda_tem": true
+   },
+   {
+    "data": "2026-12-18T12:34:09+0000",
+    "tipo": "VIDEO",
+    "link": "https://www.instagram.com/reel/DhFw2tkhh2R/",
+    "legenda_tem": true
+   }
+  ]
+ },
+ "conclusao": "Leitura OK."
+}
