@@ -1384,13 +1384,69 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Naming rights da Arena Corinthians é negociação comercial e rumor de bastidor/interesse do clube. Sem fato confirmado (contratação, jogo, título); cortado pela régua de clubes."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "SERTPREV de Sertãozinho - SP abre concurso público com salários de até R$ 9.240,00",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso do SERTPREV de Sertãozinho, cidade fora da região de governo de Araraquara e sem ligação direta com o morador; é edital/concurso de outra cidade, fora da régua."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Das hélices às asas: eVTOL da Eve faz a transição completa a 157 km/h",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional sobre eVTOL da Eve, sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Carro voador elétrico da Embraer completa transição de voo em São Paulo",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Teste de voo do carro voador da Embraer em São Paulo; sem ligação direta com Araraquara e região, notícia nacional sem efeito local."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Prefeitura de Matão prorroga prazo do REFIS 2026",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Prefeitura de Matão, região oficial: prorrogação de prazo de adesão ao REFIS 2026 com efeito no contribuinte (serviço útil com prazo). Decreto citado tem data de 21/12/2026, mas a pauta é útil"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Palmeiras adia estreia da camisa de 2027 após troca no patrocínio máster",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Uniforme e patrocínio do Palmeiras: produto/camisa e bastidor comercial, sem fato de jogo ou contratação; cortado."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "Vídeo flagra assalto em que adolescente de 13 anos mata mecânico no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Caso de assalto com morte de mecânico em interior de SP sem cidade identificada no título e sem ligação com Araraquara; além disso o título está incompleto e o resumo é vazio. Fora da régua."
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Prefeitura de Matão prorroga prazo do REFIS 2026",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Matão prorroga prazo do REFIS 2026 até janeiro"
   }
  ],
  "resumo": {
-  "nota baixa": 103,
+  "nota baixa": 108,
   "repetida": 42,
-  "na fila": 15,
-  "publicada": 10,
+  "na fila": 16,
+  "publicada": 11,
   "não abriu": 1,
   "recusada pelo redator": 1,
   "recusada": 1
