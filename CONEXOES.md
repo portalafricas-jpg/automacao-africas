@@ -5,6 +5,7 @@ Toda conversa que fizer uma conexão nova, ganhar uma autorização ou mudar o e
 A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml sempre que um robô muda.
 
 ## Como acessar
+- 22/12/2026 14h50: RODÍZIO DE CLIENTES do Araraquara News no ar: código no painel, em Config > Site, campo "Head". Mudanças no cartão são feitas em aplicativo-africasplay/an/clientes.js, sem mexer no painel. Lista em araraquara/clientes.json.
 - 17/12/2026 09h50: PAINEL DO ARARAQUARA NEWS = 3WControl Gestor (3wcontrol.com.br), login com código de verificação (captcha) a cada entrada: robô NÃO entra sozinho (não burlar). A 3W Control respondeu ao Washington: sem API nem usuário sem código por segurança; conexão MCP em desenvolvimento, com teste fechado para clientes selecionados; prometeram avisar. Até lá: site segue pelo RSS; correções e exclusões no painel só com login feito pelo Washington.
 - Repositório principal: portalafricas-jpg/automacao-africas. Numa conversa nova, se o GitHub não responder, usar add_repo (owner=portalafricas-jpg, repo=automacao-africas, access=push) e clonar. Não perguntar ao Washington.
 - Segundo repositório: portalafricas-jpg/aplicativo-africasplay (landing pages em aplicativo.africas.com.br, GitHub Pages).
