@@ -41,11 +41,11 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 - [x] dlvr.it desligado; Portal Cidade no Facebook recebe tudo; Deinter 3 como fonte.
 
 ## 4 VAGAS (em prévia)
-- [ ] Alerta diário do Google (caixa do Áfricas): matéria única + carrossel; matéria separada só para empresa grande; vaga sem empresa ou sem link confiável não entra.
+- [ ] Alerta diário do Google (caixa do Áfricas): matéria única + carrossel; matéria separada só para empresa grande; vaga sem empresa ou sem link confiável não entra. Layout aprovado por ele em 22/12. APP entrega UM link: a matéria com todas, cada vaga com o botão da candidatura. O robô confirma na página da empresa quando dá (assai.gupy.io e piracanjuba.gupy.io abrem e trazem link por vaga).
 
 ## 5 DINHEIRO (prioridade pedida por ele em 22/12)
 - [ ] Rodízio de clientes no fim da matéria: robô guarda o último post de cada cliente no GitHub, site só mostra. Mesma peça depois nas linhas de ônibus (Hora Bus) e no app.
-- [ ] Clientes com Instagram achado e lido pela API: @unimedararaquara, @galpaoestofados, @vilacopos.araraquara, @skinaoconstrucao, @araraquara.adn. Falta o de Casa dos Pneus. Ele confirma a lista.
+- [ ] Clientes com Instagram achado e lido pela API: @unimedararaquara, @galpaoestofados (principal; o grupo tem também @galpaoplanejados e @galpaomobilidade, ele escolhe), @vilacopos.araraquara, @skinaoconstrucao, @araraquara.adn. Falta o de Casa dos Pneus. Ele confirma a lista.
 - [ ] Venda "Divulgue seu Instagram": página de cadastro na Base de Clientes (Pix, boleto, cartão), confirmação entra e sai sozinha do rodízio, relatório semanal de vendas, cobranças e pendências; usar as outras ferramentas da Base.
 - [ ] Banner comercial entre as matérias e carrossel de divulgação do projeto.
 - [ ] Artigos pagos: responder, cobrar antes (valores e regras no documento dele), publicar e agradecer; nada de sexo, drogas ou ilegal. DISCUTIR: publicidade precisa estar identificada.
