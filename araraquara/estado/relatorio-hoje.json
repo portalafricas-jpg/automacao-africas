@@ -1296,10 +1296,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube que não é um dos quatro grandes de São Paulo (Botafogo, Atlético e Juventude fora da régua). Transferência de jogador de outro clube, sem relação com Ferroviária, Corinthians, Palmeiras, Sant"
+  },
+  {
+   "hora": "12:46",
+   "titulo": "Saúde nos Bairros é lançado em Matão",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Lançamento de programa de saúde em Matão (região-oficial). Sem resumo útil suficiente para o morador; sem informação de serviço no título, sem data nem local claros. Não entra."
+  },
+  {
+   "hora": "12:46",
+   "titulo": "Carro colide em poste na Av. São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Acidente de carro contra poste na Av. São Carlos, em São Carlos (cidade vizinha fora da lista). Não é tragédia grave (sem morte, vítimas ou dano relevante informado); fica fora da régua para cidade"
   }
  ],
  "resumo": {
-  "nota baixa": 96,
+  "nota baixa": 98,
   "repetida": 40,
   "na fila": 14,
   "publicada": 9,
