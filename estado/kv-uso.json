@@ -1,5 +1,5 @@
 {
- "medido": "2026-12-22T20:26:38Z",
+ "medido": "2026-12-22T20:47:37Z",
  "erros": null,
  "linhas": [
   [
@@ -12,25 +12,25 @@
    "2026-12-20",
    "app-an-arquivo",
    "read",
-   21
+   19
   ],
   [
    "2026-12-20",
    "app-an-arquivo",
    "write",
-   4
+   3
   ],
   [
    "2026-12-20",
    "assessorias",
    "list",
-   109
+   100
   ],
   [
    "2026-12-20",
    "assessorias",
    "read",
-   1662
+   1554
   ],
   [
    "2026-12-20",
@@ -102,7 +102,7 @@
    "2026-12-22",
    "app-an-arquivo",
    "read",
-   131
+   133
   ],
   [
    "2026-12-22",
@@ -114,13 +114,13 @@
    "2026-12-22",
    "assessorias",
    "list",
-   525
+   535
   ],
   [
    "2026-12-22",
    "assessorias",
    "read",
-   8537
+   8694
   ],
   [
    "2026-12-22",
@@ -136,48 +136,6 @@
   ]
  ],
  "minutos": [
-  [
-   "16:30",
-   "app-an-arquivo",
-   "list",
-   1
-  ],
-  [
-   "16:30",
-   "app-an-arquivo",
-   "write",
-   1
-  ],
-  [
-   "16:33",
-   "assessorias",
-   "list",
-   4
-  ],
-  [
-   "16:35",
-   "assessorias",
-   "list",
-   2
-  ],
-  [
-   "16:39",
-   "assessorias",
-   "list",
-   1
-  ],
-  [
-   "16:40",
-   "app-an-arquivo",
-   "list",
-   1
-  ],
-  [
-   "16:40",
-   "app-an-arquivo",
-   "write",
-   1
-  ],
   [
    "16:48",
    "assessorias",
@@ -540,6 +498,30 @@
   ],
   [
    "20:25",
+   "assessorias",
+   "list",
+   3
+  ],
+  [
+   "20:32",
+   "assessorias",
+   "list",
+   1
+  ],
+  [
+   "20:33",
+   "assessorias",
+   "list",
+   4
+  ],
+  [
+   "20:36",
+   "assessorias",
+   "list",
+   2
+  ],
+  [
+   "20:39",
    "assessorias",
    "list",
    1
