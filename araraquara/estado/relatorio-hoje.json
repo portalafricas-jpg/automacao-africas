@@ -216,10 +216,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo para Santa Lúcia (PR), cidade de outro estado, fora da região de governo de Araraquara; sem ligação com a cidade."
+  },
+  {
+   "hora": "03:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica de Tabatinga (cidade da região); sem alerta, estragos ou efeito relevante. Não é clima de Araraquara e não traz informação útil ao morador; abaixo do corte."
   }
  ],
  "resumo": {
-  "nota baixa": 16,
+  "nota baixa": 17,
   "repetida": 10,
   "na fila": 1
  }
