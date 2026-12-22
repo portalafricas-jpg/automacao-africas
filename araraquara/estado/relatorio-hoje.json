@@ -2936,11 +2936,19 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "23:03",
+   "titulo": "Fred conquista segundo título como técnico do Sub-20 do Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre o Sub-20 do Fluminense, clube fora dos quatro grandes de São Paulo e sem ligação com Araraquara; não atende à régua de esporte (Ferroviária e quatro grandes de SP)."
   }
  ],
  "resumo": {
   "repetida": 91,
-  "nota baixa": 172,
+  "nota baixa": 173,
   "na fila": 56,
   "sem foto": 2,
   "publicada": 27,
