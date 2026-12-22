@@ -28,7 +28,8 @@ ARQ_REG = os.path.join(PASTA, "estado", "replicados.json")
 ARQ_PREVIA = os.path.join(PASTA, "previas", "previa.json")
 SP = timezone(timedelta(hours=-3))
 
-CONTATO = ("📍 Seicho-No-Ie Araraquara: Av. Jorge Haddad, 1150 - Jardim da Estações, Araraquara - SP, 14810-300\n"
+CONTATO = ("Venha nos visitar! A Seicho-No-Ie de Araraquara espera por você.\n\n"
+           "📍 Seicho-No-Ie Araraquara: Av. Jorge Haddad, 1150 - Jardim da Estações, Araraquara - SP, 14810-300\n"
            "📞 Telefone / WhatsApp: (16) 3339-4424\n"
            "📘 Agenda e avisos locais: facebook.com/seichonoieararaquara")
 HASHTAGS = "#SeichoNoIe #Araraquara #Gratidão #Aprendizado"
