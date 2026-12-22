@@ -81,6 +81,12 @@ def main():
         dias[t.strftime("%d/%m")] = dias.get(t.strftime("%d/%m"), 0) + 1
         tipos[m.get("media_type")] = tipos.get(m.get("media_type"), 0) + 1
     rel["oficial"]["tipos"] = tipos
+    nomes = ["seg", "ter", "qua", "qui", "sex", "sab", "dom"]
+    semana = {}
+    for m in midias:
+        t = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(SP)
+        semana.setdefault(nomes[t.weekday()], []).append(t.strftime("%H:%M"))
+    rel["oficial"]["por_dia_da_semana"] = {k: sorted(v) for k, v in semana.items()}
     rel["oficial"]["posts_por_dia"] = dias
     rel["oficial"]["horarios"] = sorted(horas)
     rel["oficial"]["ultimos"] = [{"data": m["timestamp"], "tipo": m.get("media_type"),
