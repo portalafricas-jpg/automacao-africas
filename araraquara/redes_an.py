@@ -682,6 +682,18 @@ def refazer_instagram(link, itens, estado):
     gravar(ARQ_ESTADO, estado)
 
 
+def posts_do_site(acesso):
+    """Posts que o compartilhamento do próprio site (AutoShareAraraquara) já pôs no Instagram. 22/12/2026: duas matérias
+    saíram duas vezes, uma por ele e outra por nós. Devolve {título normalizado: id do post}."""
+    try:
+        ig, tok = acesso["instagram"]
+        ultimos = meta("GET", f"{ig}/media", tok, {"fields": "id,caption", "limit": "25"}).get("data", [])
+    except Exception as e:
+        log(f"Não deu para ver os últimos posts do Instagram ({str(e)[:80]}).")
+        return {}
+    return {norm((p.get("caption") or "").split("\n")[0]): p["id"] for p in ultimos if "link da bio" in (p.get("caption") or "").lower()}
+
+
 def main():
     cfg = ler(ARQ_CONFIG, {})
     modos = {r: cfg.get(r, "desligado") for r in ("instagram", "stories", "facebook", "portal_cidade")}
@@ -733,6 +745,7 @@ def main():
         url_tela_app()
     ultimo_feed = estado.get("ultimo_feed")
     feitos = 0
+    do_site = posts_do_site(acesso) if novas and modos["instagram"] == "publicar" else {}
     for m in novas:
         if feitos >= POR_RODADA:
             break
@@ -766,8 +779,15 @@ def main():
         log(f"   imagem: {motivo}\n   chamadas ({origem}): IG «{textos['instagram'][:90]}» | FB «{textos['facebook'][:90]}» | Portal Cidade «{textos['portal_cidade'][:90]}»")
         if not feed and not story:
             ficha["pendencia"] = "sem imagem utilizável: revisão humana"
+        ja_saiu = do_site.get(norm(m["titulo"]))
         for rede in ("instagram", "stories", "facebook", "portal_cidade"):
             modo = modos[rede]
+            if ja_saiu and rede in ("instagram", "facebook"):      # o site já postou nessas duas: não repete
+                ficha["redes"][rede] = "já postado pelo compartilhamento do site"
+                log(f"   {rede}: já postado pelo compartilhamento do site")
+                if rede == "instagram":
+                    estado.setdefault("posts_ig", {})[ja_saiu] = m["link"]      # o Comente APP responde nesse post
+                continue
             img = story if rede == "stories" else feed
             if modo == "desligado":
                 continue
