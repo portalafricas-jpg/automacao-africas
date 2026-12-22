@@ -32,6 +32,8 @@ import mesmo_fato  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import olho  # noqa: E402  (confere a foto antes de usar)
+sys.path.insert(1, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import legenda_interesse as interesse  # noqa: E402  regra única das legendas (22/12/2026)
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 RSS = "https://www.araraquaranews.com.br/noticias.xml"
@@ -474,10 +476,10 @@ HASHTAG_FIXA = "#AraraquaraNews"
 LIMITE_LEGENDA = 700
 FERRAMENTA = {"name": "textos_redes", "description": "Textos das redes para uma matéria do Araraquara News.",
     "input_schema": {"type": "object", "properties": {
-        "legenda": {"type": "string", "description": "Gancho + 1 ou 2 parágrafos curtos + pergunta, de 350 a 650 caracteres, sem chamada, créditos ou hashtags."},
+        "legenda": {"type": "string", "description": "Gancho + 1 parágrafo curto, de 180 a 450 caracteres, sem pergunta, chamada, créditos ou hashtags."},
         "gancho_portal_cidade": {"type": "string", "description": "Outra 1ª linha, diferente do gancho da legenda, mais curiosa, até 125 caracteres."},
-        "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."}},
-        "required": ["legenda", "gancho_portal_cidade", "hashtags"]}}
+        "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."}, **interesse.CAMPOS},
+        "required": ["legenda", "gancho_portal_cidade", "hashtags", "curiosidade", "risco"]}}
 INSTRUCAO = """Você escreve os textos das redes sociais do Araraquara News (araraquaranews.com.br), jornal regional
 de Araraquara e região (SP), próximo das pessoas e atento ao que acontece na cidade. Linha: chamar a atenção sem
 mentir, provocar curiosidade sem enganar, ter impacto sem perder a educação. Pode: pergunta provocativa,
@@ -529,7 +531,7 @@ def chamadas(m):
     gerado, origem = None, "Claude"
     chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
     if chave:
-        corpo = {"model": MODELO, "max_tokens": 1500, "system": INSTRUCAO,
+        corpo = {"model": MODELO, "max_tokens": 1500, "system": INSTRUCAO + interesse.REGRA,
                  "messages": [{"role": "user", "content": f"Título: {m['titulo']}\nLinha fina: {m['resumo']}\nCategoria: {m['categoria']}\n"
                                                          f"Crédito da foto: {m.get('credito','')}\n\nTexto da matéria:\n{m['texto'][:7000]}"}],
                  "tools": [FERRAMENTA], "tool_choice": {"type": "tool", "name": "textos_redes"}}
@@ -544,7 +546,8 @@ def chamadas(m):
         except Exception as e:
             origem = f"Claude falhou ({type(e).__name__})"
     gerado = gerado or {}
-    corpo = cortar_legenda((gerado.get("legenda") or f"{m['titulo']}\n\n{m['resumo']}").strip())
+    falec = bool(FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]))
+    corpo = interesse.sem_pergunta(cortar_legenda((gerado.get("legenda") or m["titulo"]).strip()))
     tags = []
     for h in [HASHTAG_FIXA] + list(gerado.get("hashtags") or []):
         h = "#" + re.sub(r"[^\wÀ-ÿ]", "", h.lstrip("#"))
@@ -552,7 +555,7 @@ def chamadas(m):
             tags.append(h)
     tags = tags[:5]
     creditos = "\n".join(c for c in [credito_texto(m), f"📸 Foto: {m['credito']}" if m.get("credito") else ""] if c)
-    instagram = "\n\n".join(p for p in [corpo, CHAMADA_INSTAGRAM, creditos, " ".join(tags)] if p)
+    instagram = "\n\n".join(p for p in [corpo, interesse.chamada(gerado, falec), creditos, " ".join(tags)] if p)
     facebook = "\n\n".join(p for p in [corpo, CHAMADA_FACEBOOK.format(link=m["link"]), creditos, " ".join(tags[:3])] if p)
     gancho = (gerado.get("gancho_portal_cidade") or "").strip()
     corpo_pc = (gancho + "\n\n" + corpo.split("\n\n", 1)[1]) if gancho and "\n\n" in corpo else corpo
