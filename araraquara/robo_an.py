@@ -18,6 +18,7 @@ from urllib.parse import urljoin, urlparse
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 import robo  # noqa: E402
+import frase_quebrada  # noqa: E402  (22/12/2026)
 import mesmo_fato as anti_repeticao  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
 sys.path.insert(0, AQUI)
 import olho  # noqa: E402  confere a foto antes de usar (22/12/2026)
@@ -574,7 +575,7 @@ def ajuste_final(m):
     dominio = re.sub(r"^https?://(www\.)?", "", (m.get("link") or "")).split("/")[0]
     if dominio:
         corpo = re.sub(r'<a [^>]*href="https?://(www\.)?' + re.escape(dominio) + r'[^"]*"[^>]*>(.*?)</a>', r"\2", corpo, flags=re.S)
-    return tirar_video_ausente(dict(m, corpo_html=corpo))
+    return frase_quebrada.limpar_materia(tirar_video_ausente(dict(m, corpo_html=corpo)), log)
 
 
 # ---------------- RSS ----------------

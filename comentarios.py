@@ -23,6 +23,7 @@ from email.message import EmailMessage
 import requests
 
 import comente_app_seguir as seguir
+import respostas_comentarios as falas  # respostas variadas (22/12/2026)
 
 API = "https://graph.facebook.com/v26.0/"
 EMAIL_AVISOS = os.environ.get("GMAIL_CONTA", "")  # Secret GMAIL_CONTA no GitHub
@@ -34,8 +35,8 @@ LIMITE_POR_RODADA = 40      # trava de segurança
 LOJA_ANDROID = "https://play.google.com/store/apps/details?id=br.com.app.gpu2633271.gpuc8cfd42c63ec76c640904e227254c57c"
 LOJA_IPHONE = "https://apps.apple.com/app/id6448585492"
 
-RESPOSTA_OK = "Te respondemos no direct!"
-RESPOSTA_SEM_DIRECT = "Não conseguimos te mandar no direct 😕 O link do app Áfricas Play está na nossa bio."
+ONDE_ACHAR = "O link do app Áfricas Play está na nossa bio."
+USADAS = []   # respostas nossas já vistas nesta rodada, para não repetir
 
 MODELO = "claude-haiku-5-5"
 LIMITE_CLAUDE = 25          # comentários classificados por rodada (trava de custo)
@@ -189,6 +190,7 @@ INSTRUCAO = (
     "responda SÓ com o que está no texto da matéria; se a resposta não estiver lá, diga que a matéria completa "
     "traz os detalhes e convide a comentar APP para receber o link no direct. Nunca invente fatos. Para os "
     "outros tipos, deixe a resposta vazia.")
+INSTRUCAO += falas.TOM
 
 FERRAMENTA = {
     "name": "classificar",
@@ -221,6 +223,8 @@ def classificar(comentario, post):
         texto_da_materia(post["link"])
     pedido = (f"Post: {post['titulo']}\n\nTexto da matéria:\n{materia or '(indisponível)'}\n\n"
               f"Comentário de @{comentario.get('username', '')}: {comentario.get('text', '')}")
+    if USADAS:
+        pedido += "\n\nRESPOSTAS RECENTES (não repetir):\n" + "\n".join(f"- {t}" for t in USADAS[-12:])
     corpo = {"model": MODELO, "max_tokens": 400, "system": INSTRUCAO,
              "messages": [{"role": "user", "content": pedido}],
              "tools": [FERRAMENTA], "tool_choice": {"type": "tool", "name": "classificar"}}
@@ -228,7 +232,10 @@ def classificar(comentario, post):
         "x-api-key": CLAUDE_CHAVE, "anthropic-version": "2023-06-01"}).json()
     for bloco in r.get("content", []):
         if bloco.get("type") == "tool_use":
-            return bloco["input"].get("tipo", "outro"), (bloco["input"].get("resposta") or "").strip()[:220]
+            resposta = (bloco["input"].get("resposta") or "").strip()[:220]
+            if resposta:
+                USADAS.append(resposta)
+            return bloco["input"].get("tipo", "outro"), resposta
     raise RuntimeError(f"Claude não classificou: {str(r)[:200]}")
 
 
@@ -317,11 +324,13 @@ def main():
     for post in recentes:
         try:
             dados = meta("GET", f"{post['ig_media']}/comments",
-                         {"fields": "id,text,username,timestamp,hidden,replies{username}", "limit": "50"})
+                         {"fields": "id,text,username,timestamp,hidden,replies{username,text}", "limit": "50"})
         except RuntimeError as e:
             log(f"Não leu os comentários de '{post['titulo'][:50]}': {e}")
             continue
         comentarios = dados.get("data", [])
+        USADAS.extend(r.get("text") or "" for c in comentarios for r in (c.get("replies") or {}).get("data", [])
+                      if (r.get("username") or "").lower() == nosso)
         # quem já foi atendido neste post não recebe de novo
         atendidos = {c.get("username", "").lower() for c in comentarios
                      if any((r.get("username") or "").lower() == nosso for r in (c.get("replies") or {}).get("data", []))}
@@ -348,9 +357,12 @@ def main():
             if seguir.vale_para(PERFIL_NOME, autor):
                 ok, no_comentario = seguir.comecar(sys.modules[__name__], PERFIL_NOME, c["id"], post)
             else:
-                ok, no_comentario = mandar_direct(c["id"], *mensagem_direct(post)), RESPOSTA_OK
+                ok, no_comentario = mandar_direct(c["id"], *mensagem_direct(post)), \
+                    falas.enviado(post["titulo"], e_falecimento(post), USADAS[-8:])
+            publica = no_comentario if ok else falas.escolher(falas.NAO_ENVIADO, []).format(onde=ONDE_ACHAR)
+            USADAS.append(publica)
             try:
-                meta("POST", f"{c['id']}/replies", {"message": no_comentario if ok else RESPOSTA_SEM_DIRECT})
+                meta("POST", f"{c['id']}/replies", {"message": publica})
             except RuntimeError as e:
                 log(f"  resposta no comentário falhou ({e})")
             atendidos.add(autor)
