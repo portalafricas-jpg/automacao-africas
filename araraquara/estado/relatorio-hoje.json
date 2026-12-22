@@ -1264,11 +1264,43 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: São Paulo: reapresentação em janeiro e incerteza sobre aproveitamento no elenco é bastidor e especulação; não é fato confirmado. Cortar."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "eVTOL de subsidiária da Embraer atinge 157 km/h em teste de transição",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional/aeronáutica sobre eVTOL da Embraer sem efeito direto em Araraquara e região. Mesmo fato aparece nos itens 2 e 3."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Eve, da Embraer, faz voo inédito com protótipo de 'carro voador' elétrico",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 1 (teste do eVTOL da Embraer/Eve), sem ligação direta com Araraquara. Cobertura nacional sem efeito local."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Carro voador da Embraer voa pela primeira vez sustentado apenas pelas asas",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato dos itens 1 e 2 (voo do carro voador da Embraer). Sem efeito direto na região."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Júnior Santos deixa o Botafogo e encaminha acerto com Juventude",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube que não é um dos quatro grandes de São Paulo (Botafogo, Atlético e Juventude fora da régua). Transferência de jogador de outro clube, sem relação com Ferroviária, Corinthians, Palmeiras, Sant"
   }
  ],
  "resumo": {
-  "nota baixa": 94,
-  "repetida": 38,
+  "nota baixa": 96,
+  "repetida": 40,
   "na fila": 14,
   "publicada": 9,
   "não abriu": 1,
