@@ -57,6 +57,9 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
 
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 22/12/2026 · Araraquara News · FOTOS: araraquara/olho.py olha a imagem antes de usar. Placa ou painel ao fundo não é mais "cartaz" (a foto sai com o título do site); foto de reserva só entra se combinar com a matéria, senão a matéria não sai. Pasta de emprego do Drive está fraca (igreja, basquete, jardinagem): falta limpar e completar. Teste: an-teste-foto.yml. · todas as abas
+- 22/12/2026 · Anúncios · Páginas Rio, São Paulo e Salvador: saiu "Novembro Negro" e eventos encerrados; entrou "Agenda de cultura negra". Etiquetas de medição do Ricardo mantidas. · Ricardo
+- 22/12/2026 · Tarefas de 23/12 · As 10 tarefas agendadas foram PAUSADAS (não apagadas) e serão feitas em blocos na conversa de 22/12 "organização do crédito". Ordem: fotos e layout do AN; Comente APP + legendas + respostas; fontes e vagas; agendas e cinema; assessorias e abertura do app. · todas as abas
 - 22/12/2026 · Acessos · Prefeituras de Araraquara e Matão ainda recusam o robô (erro 403, testado 22/12 de manhã). TikTok: pedido de postagem direta em análise desde 16/12 (2 a 4 semanas); até lá o vídeo vai como rascunho para o app e precisa de um toque. LinkedIn da página: postando pelo robô. · todas as abas
 - 22/12/2026 · Voz · Versão da peça de voz (torch) fixada em 2.8.0 nos 12 robôs que narram: a versão nova derrubava a narração e parou os Shorts e o Resumo das 19h. NÃO soltar a versão. · todas as abas que fazem vídeo
 - 21/12/2026 · Painel da manhã · Robô das redes não cai mais quando o site recusa o RSS (9 falhas em 72 h); demais falhas foram passageiras e voltaram sozinhas. · ninguém
