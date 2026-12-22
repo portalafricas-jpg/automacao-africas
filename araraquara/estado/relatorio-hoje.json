@@ -160,11 +160,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo genérica para Américo Brasiliense (cidade da região), sem estragos nem alerta; é previsão rotineira, com pouca utilidade para o morador. Não entra pela régua de clima (só previsão"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão do tempo genérica para Araraquara do G1 (sol e pancadas de chuva). Não traz alerta de chuva forte, granizo ou estragos; é conteúdo rotineiro, com pouca utilidade extra e sem fato novo rele"
   }
  ],
  "resumo": {
-  "nota baixa": 13,
-  "repetida": 6,
+  "nota baixa": 14,
+  "repetida": 9,
   "na fila": 1
  }
 }
