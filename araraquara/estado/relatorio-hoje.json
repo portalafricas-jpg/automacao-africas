@@ -1064,11 +1064,51 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Homenagem protocolar da Prefeitura (nome de via a atleta); matéria institucional sem utilidade para o morador, cortada pela régua."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Denúncia leva Força Tática a quase 2 mil porções de drogas em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Vídeo mostra momento em que alagoano é atropelado e morto em São Paulo",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Atropelamento em São Paulo capital, fora da região de Araraquara, sem ligação com a cidade. Notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Eve Air Mobility, da Embraer, realiza 1º voo de transição total do eVTOL",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/tecnológica sobre voo de eVTOL da Embraer em outra região, sem efeito direto em Araraquara. Mesmo fato aparece nos itens 3 e 4."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Eve, da Embraer, conclui teste de transição de seu carro voador e espera certificação até 2028",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 2 (teste de transição do eVTOL da Eve/Embraer), sem efeito direto em Araraquara. Notícia nacional."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Subsidiária da Embraer conclui testes para voos de aeronave elétrica",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato dos itens 2 e 3 (testes da subsidiária da Embraer), sem efeito direto em Araraquara. Notícia nacional."
   }
  ],
  "resumo": {
-  "nota baixa": 77,
-  "repetida": 34,
+  "nota baixa": 79,
+  "repetida": 37,
   "na fila": 12,
   "publicada": 8,
   "não abriu": 1,
