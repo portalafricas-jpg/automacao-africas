@@ -792,12 +792,84 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Morcego com raiva no Centro de Araraquara: o que fazer"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Morcego com raiva no Centro de Araraquara: o que fazer",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "PAT de Araraquara tem 14 vagas nesta terça-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Polícia prende suspeito de tráfico e apreende 2,7 kg em Ibaté",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Palmeiras acerta contratação de Lucas Barbosa",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Cruzeiro impede recorde do Corinthians, Minas vence e Flamengo supera Osasco",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora (Cruzeiro, Corinthians): não são dos quatro grandes de SP e não é Ferroviária; resumo de rodada de outros esportes sem relação com Araraquara."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Cruzeiro Basquete vence o Corinthians em Mogi e quebra sequência de seis vitórias paulistas no NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Basquete do Cruzeiro vs Corinthians no NBB: clube mineiro e esporte fora da régua; sem ligação com Araraquara."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "apa Leão XIV nomeia Dom Sérgio da Rocha para Arquidiocese de São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nomeação eclesiástica em São Paulo capital: notícia nacional/religiosa sem efeito direto na região."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Cuca vê espaço para troca e cita trio do Santos em negociação por Jacy",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos (um dos quatro grandes): é negociação/rumor de contratação de Jacy, 'interesse' e troca ainda não confirmada; cortado pela régua de CLUBE."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Andritz abre 58 vagas pela unidade de Araraquara; 23 são na cidade",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Vagas de emprego em Araraquara (58 vagas, 23 na cidade): serviço útil para o morador, nota 7 a 8."
   }
  ],
  "resumo": {
-  "nota baixa": 58,
-  "repetida": 26,
-  "na fila": 9,
+  "nota baixa": 62,
+  "repetida": 30,
+  "na fila": 10,
   "publicada": 6
  }
 }
