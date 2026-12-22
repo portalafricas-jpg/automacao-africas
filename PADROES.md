@@ -68,3 +68,8 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 - Além de nome e foto, o robô desconfia do ASSUNTO parecido (`mesmo_fato.py`) e o Claude confere: mesmo fato não sai; fato que mudou de estado sai.
 - Janela de 5 dias (eram 3), contando o que entra direto no site. PAT, boletim e previsão só são repetidos no mesmo dia.
 - Para medir de novo: Actions > "Testar legendas (não publica)" > repetidas.
+
+## Vagas de emprego, só Araraquara News (aprovado em 22/12/2026)
+- `araraquara/vagas.py`: página única por dia (depois das 11h) com um botão por vaga + carrossel. APP entrega o link da página.
+- Capa: foto da empresa mais conhecida da lista (`fotos-empresas.json`, só foto conferida), que escurece até o título. Sem barra preta. Sem foto da empresa, imagem de vagas do dia.
+- Vaga sem empresa identificada, repetida em 10 dias ou fora da página da empresa não entra. Mínimo de 4.

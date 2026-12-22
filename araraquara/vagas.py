@@ -167,7 +167,7 @@ def escolher(brutas):
 
 
 def titulo(vagas):
-    nomes = list(dict.fromkeys(v["empresa"] for v in sorted(vagas, key=lambda v: not v["destaque"])))
+    nomes = list(dict.fromkeys(v["empresa"] for v in sorted(vagas, key=lambda v: -int(v["destaque"]))))
     for q in (3, 2, 1):
         n = nomes[:q]
         t = f"{len(vagas)} vagas em Araraquara: {', '.join(n[:-1]) + ' e ' + n[-1] if len(n) > 1 else n[0]}"
@@ -198,7 +198,18 @@ def corpo(vagas):
 
 
 # ---------------------------------------------------------------- telas do carrossel (layout aprovado em 22/12/2026)
-def telas(vagas, tit, foto_capa, destino):
+def foto_da_empresa(vagas):
+    """(endereço, crédito, foco) da empresa mais conhecida que tem foto conferida; senão, a imagem de vagas do dia."""
+    banco = ler(os.path.join(AQUI, "fotos-empresas.json"), {})
+    for v in sorted(vagas, key=lambda v: not v["destaque"]):
+        for k, f in banco.items():
+            if isinstance(f, dict) and k in norm(v["empresa"]).split():
+                v["destaque"] = 2      # a empresa da foto vem primeiro no título
+                return f["id"], f["credito"], f["foco"]
+    return CAPAS[datetime.now(SP).weekday()], "", 0.5
+
+
+def telas(vagas, tit, foto_capa, destino, credito="", foco=0.5):
     import redes as R
     from PIL import Image, ImageDraw
     W, H, m, V = 1080, 1350, 80, R.COR_VERMELHO
@@ -212,15 +223,34 @@ def telas(vagas, tit, foto_capa, destino):
     def guardar(i):
         saida.append(f"tela-{len(saida) + 1}.jpg")
         i.save(os.path.join(destino, saida[-1]), "JPEG", quality=90)
+    # capa sem barra preta (Washington, 22/12/2026): foto da empresa mais conhecida, que escurece aos poucos até o título
+    alt_foto = 930
+    im = foto_capa.convert("RGB")
+    esc = max(W / im.width, alt_foto / im.height)
+    im = im.resize((round(im.width * esc) + 1, round(im.height * esc) + 1), Image.LANCZOS)
+    x = min(max(round(im.width * foco - W / 2), 0), im.width - W)
+    im = im.crop((x, 0, x + W, alt_foto))
     i, d = base()
-    i.paste(R.cobrir(foto_capa.convert("RGB"), W, 800), (0, 0))
-    d.rectangle((0, 800, W, 814), fill=V)
-    d.text((m, 850), "ARARAQUARA NEWS  |  EMPREGO", font=R.fonte("forte", 34), fill=V)
-    f, linhas = R.caber(d, tit, "extra", 80, W - 2 * m, 340)
-    y = 905
+    sombra = Image.new("L", (1, alt_foto), 255)
+    for y in range(alt_foto):
+        q = max(0, (y - alt_foto * 0.60) / (alt_foto * 0.40))
+        sombra.putpixel((0, y), round(255 * (1 - q) ** 1.4))
+    i.paste(im, (0, 0), sombra.resize((W, alt_foto)))
+    d.rectangle((0, 0, W, 16), fill=V)
+    numero, resto = tit.split(" em Araraquara", 1)
+    fn = R.fonte("extra", 150)
+    d.text((m, 770), numero, font=fn, fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+    d.rectangle((m, 965, m + 150, 975), fill=V)
+    nomes = resto.lstrip(": ").strip()
+    f, linhas = R.caber(d, f"em Araraquara{': ' + nomes if nomes else ''}", "extra", 68, W - 2 * m, 250)
+    y = 1000
     for t in linhas:
         d.text((m, y), t, font=f, fill="white")
         y += f.size * 1.16
+    d.text((m, H - 62), "Arraste para ver as vagas", font=R.fonte("media", 32), fill=R.COR_CINZA)
+    if credito:
+        fc = R.fonte("media", 22)
+        d.text((W - 24 - d.textlength("Foto: " + credito, font=fc), 28), "Foto: " + credito, font=fc, fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
     guardar(i)
     grupos = []
     for v in vagas:      # até 4 por tela, sem misturar áreas quando dá
@@ -295,22 +325,23 @@ def main():
     vagas = escolher(brutas)
     if len(vagas) < MINIMO:
         return print(f"Vagas: só {len(vagas)} com empresa e link confiáveis; juntam com as de amanhã.")
+    foto, credito, foco = foto_da_empresa(vagas)
     tit = titulo(vagas)
     if teste:
         return print("@@@JSON " + json.dumps({"titulo": tit, "vagas": vagas}, ensure_ascii=False))
     import io
     import triagem_an as TA
     from PIL import Image
-    with urllib.request.urlopen(urllib.request.Request(f"https://lh3.googleusercontent.com/d/{CAPAS[agora.weekday()]}", headers=UA), timeout=40) as r:
+    with urllib.request.urlopen(urllib.request.Request(f"https://lh3.googleusercontent.com/d/{foto}", headers=UA), timeout=40) as r:
         capa = Image.open(io.BytesIO(r.read())).convert("RGB")
     rel = f"araraquara/materias/vagas-{dia}"
-    nomes = telas(vagas, tit, capa, os.path.join(PASTA, rel))
+    nomes = telas(vagas, tit, capa, os.path.join(PASTA, rel), credito, foco)
     capa.save(os.path.join(PASTA, rel, "foto-1.jpg"), "JPEG", quality=90)
     dest = ", ".join(dict.fromkeys(v["cargo"].lower() for v in vagas if v["destaque"])) or vagas[0]["cargo"].lower()
     m = {"titulo": tit, "linha_fina": f"Lista reúne vagas de {dest} e outras funções. Veja a empresa, a área e onde se candidatar em cada uma.",
          "corpo_html": corpo(vagas), "categoria": "cotidiano", "cidade_do_fato": "Araraquara", "tema_foto": "nenhum", "nota": 9, "prioridade": "alta",
          "publicar_em": "", "arrobas": [], "link_fonte": TA.SITE}
-    pronta = TA.montar(m, [(TA.RAW + rel + "/foto-1.jpg", "")], "Arquivo Araraquara News", None, f"vagas-{dia}", TA.SITE)
+    pronta = TA.montar(m, [(TA.RAW + rel + "/foto-1.jpg", "")], credito or "Arquivo Araraquara News", None, f"vagas-{dia}", TA.SITE)
     pronta.update(fonte_nome="Vagas do Araraquara News", veiculo="site", serie_fixa=True)
     fila = ler(ARQ_FILA, [])
     fila.append(pronta)
