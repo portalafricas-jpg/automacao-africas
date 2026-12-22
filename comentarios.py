@@ -131,20 +131,39 @@ def mensagem_direct(post):
                         {"type": "web_url", "url": LOJA_IPHONE, "title": "Baixar no iPhone"},
                         {"type": "web_url", "url": com_utm(SITE, "site"), "title": "Visitar o site"}]}}}
         return mensagem, f"{texto}\n\nBaixe o app Áfricas Play: {APP_PAGINA}"
-    texto = f"Oi! 👋 Aqui está a matéria completa:\n{post['titulo']}\n\n{CONVITE}"
-    mensagem = {"attachment": {"type": "template", "payload": {
-        "template_type": "button", "text": texto[:640],
-        "buttons": [{"type": "web_url", "url": com_utm(post["link"], "materia"), "title": "Ler a matéria"},
-                    {"type": "web_url", "url": APP_PAGINA, "title": "Baixar o app"},
-                    {"type": "web_url", "url": com_utm(SITE, "site"), "title": "Visitar o site"}]}}}
-    reserva = (f"Oi! Aqui está a matéria completa: {post['titulo']}\n{post['link']}\n\n"
-               f"Baixe o app Áfricas Play: {APP_PAGINA}")
-    return mensagem, reserva
+    botoes = [("Ler a matéria", com_utm(post["link"], "materia")), ("Baixar o app", APP_PAGINA), ("Visitar o site", com_utm(SITE, "site"))]
+    if e_falecimento(post):
+        return caixa(f"Aqui estão as informações divulgadas:\n\n{post['titulo']}", botoes[:1]), caixa(post["titulo"], botoes[:1])
+    return (cartao(post["titulo"], "Aqui está a matéria completa.", botoes, foto_da_materia(post["link"])),
+            caixa(f"Aqui está a matéria completa:\n\n{post['titulo']}", botoes))
+
+
+def e_falecimento(post):
+    return bool(seguir.FALECIMENTO.search(post.get("titulo") or ""))
+
+
+def _botoes(lista):
+    """(título, endereço) abre um link; só o título é botão de resposta."""
+    return [{"type": "web_url", "url": b[1], "title": b[0]} if isinstance(b, tuple)
+            else {"type": "postback", "title": b, "payload": b.upper().replace(" ", "_")} for b in lista[:3]]
+
+
+def cartao(titulo, subtitulo, botoes, foto=""):
+    """Cartão com foto, título e até três botões (Washington, 22/12/2026: resposta do direct é sempre caixa, nunca texto)."""
+    c = {"title": titulo[:80], "subtitle": subtitulo[:80], "buttons": _botoes(botoes)}
+    if foto:
+        c["image_url"] = foto
+    return {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [c]}}}
+
+
+def caixa(texto, botoes):
+    """Caixa simples com botões, usada quando o cartão com foto não passa e em falecimento."""
+    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": texto[:640], "buttons": _botoes(botoes)}}}
 
 
 def mandar_direct(comentario_id, mensagem, reserva=None):
     """Tenta a mensagem com botões; se o Instagram recusar, manda o texto reserva."""
-    tentativas = [mensagem] + ([{"text": reserva}] if reserva else [])
+    tentativas = [mensagem] + ([reserva if isinstance(reserva, dict) else {"text": reserva}] if reserva else [])
     for msg in tentativas:
         corpo = {"recipient": {"comment_id": comentario_id}, "message": msg}
         for onde in (PAGINA, IG):

@@ -18,10 +18,10 @@ MAX_CONVITES = 3
 
 # Caixas com botões (Washington, 22/12/2026): nada de texto solto nem emoji de celular; até três opções por caixa.
 ABERTURA = [
-    "Ah, que bom que você quer saber mais! A matéria completa está aqui comigo.",
-    "Oi! Vi o seu comentário. Tem muito mais informação na matéria.",
-    "Oi, tudo bem? Separei a matéria completa para você.",
-    "Que legal que você se interessou! A matéria inteira está pronta para você.",
+    "Que bom que você quer saber mais! A matéria completa está aqui.",
+    "Vi o seu comentário! Tem muito mais informação na matéria.",
+    "Oi! Separei a matéria completa para você.",
+    "Que legal que você se interessou! A matéria está pronta.",
 ]
 CONVITE = [
     "Falta só um passo! O link é para quem acompanha a gente. Siga o {arroba} e depois toque em \"Já segui\".",
@@ -76,18 +76,13 @@ def _enviar(c, destino, mensagem):
     return None
 
 
-def _caixa(texto, *botoes):
-    """Caixa com botões. Cada botão é (título, endereço) ou só o título (botão de resposta)."""
-    lista = [{"type": "web_url", "url": b[1], "title": b[0]} if isinstance(b, tuple)
-             else {"type": "postback", "title": b, "payload": b.upper().replace(" ", "_")} for b in botoes]
-    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": texto[:640], "buttons": lista[:3]}}}
-
-
 def comecar(c, perfil, comentario_id, post):
     """Passo 1. Devolve (deu certo, resposta para o comentário)."""
     if FALECIMENTO.search(post.get("titulo", "")) and config(perfil).get("falecimento_direto", True):
         return c.mandar_direct(comentario_id, *c.mensagem_direct(post)), NO_COMENTARIO_FALECIMENTO
-    r = _enviar(c, {"comment_id": comentario_id}, _caixa(random.choice(ABERTURA), "Quero o link"))
+    convite, foto = random.choice(ABERTURA), c.foto_da_materia(post["link"]) if post.get("link") else ""
+    r = (_enviar(c, {"comment_id": comentario_id}, c.cartao(post.get("titulo", ""), convite, ["Quero o link"], foto))
+         or _enviar(c, {"comment_id": comentario_id}, c.caixa(convite, ["Quero o link"])))
     if not r or not r.get("recipient_id"):   # botão recusado: manda o link como antes, para ninguém ficar sem
         return c.mandar_direct(comentario_id, *c.mensagem_direct(post)), random.choice(NO_COMENTARIO)
     d = _ler(perfil)
@@ -134,13 +129,13 @@ def continuar(c, perfil, arroba, endereco):
                 del d[pessoa]
                 continue
             texto = random.choice(CONVITE if p["convites"] == 0 else AINDA_NAO).format(arroba=arroba)
-            if _enviar(c, {"id": pessoa}, _caixa(texto, ("Seguir", endereco), "Já segui")):
+            if _enviar(c, {"id": pessoa}, c.caixa(texto, [("Seguir", endereco), "Já segui"])):
                 p["convites"] += 1
                 p["em"] = datetime.now(timezone.utc).isoformat()
             continue
         for post in p["posts"]:
             msg, reserva = c.mensagem_direct(post)
-            if _enviar(c, {"id": pessoa}, msg) or _enviar(c, {"id": pessoa}, {"text": reserva}):
+            if _enviar(c, {"id": pessoa}, msg) or _enviar(c, {"id": pessoa}, reserva if isinstance(reserva, dict) else {"text": reserva}):
                 enviados += 1
             time.sleep(0.5)
         del d[pessoa]

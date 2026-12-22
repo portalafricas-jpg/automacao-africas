@@ -77,14 +77,16 @@ def pelo_endereco(titulo):
 
 
 def mensagem_direct(post):
+    """Cartão com foto da matéria. "Baixar o app" entra como 2º botão quando o app do Araraquara News sair nas lojas."""
     tem_link = post["link"] != SITE
-    texto = (f"Oi! 👋 Aqui está a matéria completa:\n{post['titulo']}" if tem_link else
-             f"Oi! 👋 A matéria \"{post['titulo']}\" está no site do Araraquara News:")
-    texto += "\n\nSiga o Araraquara News para não perder as próximas! 👇"
-    botoes = [{"type": "web_url", "url": c.com_utm(post["link"], "materia"), "title": "Ler a matéria" if tem_link else "Abrir o site"},
-              {"type": "web_url", "url": PERFIL, "title": "Seguir o AN"}]
-    msg = {"attachment": {"type": "template", "payload": {"template_type": "button", "text": texto[:640], "buttons": botoes}}}
-    return msg, f"{texto}\n{post['link']}"
+    botoes = [("Ler a matéria" if tem_link else "Abrir o site", c.com_utm(post["link"], "materia"))]
+    if tem_link:
+        botoes.append(("Visitar o site", c.com_utm(SITE, "site")))
+    if c.e_falecimento(post):
+        return c.caixa(f"Aqui estão as informações divulgadas:\n\n{post['titulo']}", botoes[:1]), c.caixa(post["titulo"], botoes[:1])
+    foto = c.foto_da_materia(post["link"]) if tem_link else ""
+    return (c.cartao(post["titulo"], "Aqui está a matéria completa.", botoes, foto),
+            c.caixa(f"Aqui está a matéria completa:\n\n{post['titulo']}", botoes))
 
 
 def main():
