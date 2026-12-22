@@ -1816,15 +1816,95 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "legenda do Instagram curta demais para matéria"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "OPERAÇÃO TAPA-BURACOS PROGRAMAÇÃO DA SEMANA",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara (SEMPRE). Serviço de manutenção de vias com programação da semana, útil para o morador. Não é repetida na lista nem no portal."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Napoli acerta André com o Corinthians por 10 milhões de euros",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians): rumor/interesse de negociação ('acerta' por fonte de notícia não oficial de fato confirmado). Fonte não é o perfil oficial; cortado."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Santos FC renova contrato com Neymar Jr até dezembro de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Santos): renovação de contrato com Neymar anunciada por fonte de imprensa (Boqnews), não pelo perfil oficial do clube. Em regra, só fato confirmado de fonte oficial; cortado por cautela. Sem"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "O ex-meio-campista Zé Roberto, campeão Paulista pelo Santos em 2007, palestrou para os MeninosDaVila que estão em prepar",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Santos): bastidor de palestra para categoria de base, sem fato confirmado (é dia a dia de treino/bastidor). Nota 0."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Fluminense vai reformar CT de Xerém com recursos da parceria",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube não é dos quatro grandes de SP (Fluminense) e não tem ligação com Araraquara. Fora da régua."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Combustíveis em Araraquara: diesel cai e GNV sobe na semana",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil para o morador (preço de combustíveis em Araraquara na semana). Fonte Araraquara Agora; fato útil e sem repetição no portal nos últimos 3 dias."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Falecimento de Luiz Gregório Mendes, aos 74 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô: nota 0."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "OPERAÇÃO TAPA-BURACOS PROGRAMAÇÃO DA SEMANA",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original não traz informação suficiente para matéria: a programação é anunciada apenas como \"confira\" e não lista as ruas, bairros ou regiões, horários nem os dias de cada ação. Só há o período "
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Combustíveis em Araraquara: diesel cai e GNV sobe na semana",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Diesel cai e GNV sobe em Araraquara na semana"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Cinema em Araraquara: estreias e sessões de Natal",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Cinema em Araraquara: estreias e sessões de Natal"
   }
  ],
  "resumo": {
-  "nota baixa": 127,
+  "nota baixa": 132,
   "repetida": 54,
-  "na fila": 23,
-  "publicada": 15,
+  "na fila": 25,
+  "publicada": 17,
   "não abriu": 4,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 4,
   "recusada": 1
  }
 }
