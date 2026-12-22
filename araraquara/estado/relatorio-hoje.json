@@ -312,10 +312,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo para Araraquara e região (sol, nuvens e máxima de 34°). Clima é útil, mas o portal já cobriu a previsão de terça-feira (garoa fraca) e o conteúdo é do dia a dia; repetição com as pre"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Força Tática recupera moto furtada e detém indivíduo",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Ocorrência policial em São Carlos (cidade fora da lista da região). Recuperação de moto furtada e detenção não é tragédia, problema de estrada ou caso de engajamento relevante para Araraquara; não "
   }
  ],
  "resumo": {
-  "nota baixa": 24,
+  "nota baixa": 25,
   "repetida": 14,
   "na fila": 1
  }
