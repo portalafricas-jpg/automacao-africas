@@ -288,10 +288,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Ranking nacional de nomes registrados no Brasil. Notícia nacional sem efeito direto na região, fora da linha editorial."
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Previsão do tempo hoje para Cândido Rodrigues (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Cândido Rodrigues, cidade da região. Não é alerta de chuva forte nem estragos; é rotina diária e sem informação útil relevante."
   }
  ],
  "resumo": {
-  "nota baixa": 23,
+  "nota baixa": 24,
   "repetida": 12,
   "na fila": 1
  }
