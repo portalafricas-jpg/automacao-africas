@@ -120,16 +120,6 @@
   "incluida": "19/12/2026 (Washington): só casos factuais (ocorrências, prisões, apreensões, resgates), nunca campanhas"
  },
  {
-  "nome": "Instagram Agentes de Trânsito de Araraquara",
-  "categoria": "policial",
-  "tipo": "instagram",
-  "usuario": "agentesdetransitoararaquara",
-  "so_fatos": true,
-  "credito": "Divulgação / Agentes de Trânsito de Araraquara",
-  "excluir": "palestra|formatura|curso|\\baulas?\\b|simp[oó]sio|comenda|homenage|medalha|solenidade|posse|visita|reuni[aã]o|pol[ií]tic|vereador|deputad|campanha|conscientiza|preven[cç][aã]o|educativ|\\bdicas?\\b|parab[eé]ns|feliz|anivers|natal|ano novo|concurso",
-  "incluida": "21/12/2026 (Washington): só ação e operação, prisão, crimes e crimes esclarecidos; nada de palestra, formatura, curso, aula, simpósio, comenda, política ou campanha"
- },
- {
   "nome": "Instagram Polícia Civil (Deinter 3)",
   "categoria": "policial",
   "tipo": "instagram",

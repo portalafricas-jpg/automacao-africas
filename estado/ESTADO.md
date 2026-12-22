@@ -57,6 +57,9 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
 
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 22/12/2026 · Prioridades (Washington) · Ordem: 1) zerar as 10 tarefas; 2) Araraquara News completo; 3) Áfricas, mesma sequência; 4) apps nas lojas (Araraquara News, depois Áfricas); 5) Hora Bus até 15/01/2027. YouTube (inclusive prévia de lançamento) só quando ele chamar. Cada etapa fecha e não volta. · todas as abas
+- 22/12/2026 · Comente APP · Dois passos (comente_app_seguir.py + comente-app-seguir.json): botão "Quero o link", confere se segue, convite, link. DESLIGADO para o público; só @washington_andrade1 passa pelo fluxo novo, nos dois perfis. Ligar com o sim dele (ligado: true). · todas as abas
+- 22/12/2026 · Araraquara News · Fonte nova: @policiacivil_sp_deinter3 (só fatos). @agentesdetransitoararaquara fora: a Meta recusa a leitura (conta provavelmente não é profissional). · todas as abas
 - 22/12/2026 · Araraquara News · FOTOS: araraquara/olho.py olha a imagem antes de usar. Placa ou painel ao fundo não é mais "cartaz" (a foto sai com o título do site); foto de reserva só entra se combinar com a matéria, senão a matéria não sai. Pasta de emprego do Drive está fraca (igreja, basquete, jardinagem): falta limpar e completar. Teste: an-teste-foto.yml. · todas as abas
 - 22/12/2026 · Anúncios · Páginas Rio, São Paulo e Salvador: saiu "Novembro Negro" e eventos encerrados; entrou "Agenda de cultura negra". Etiquetas de medição do Ricardo mantidas. · Ricardo
 - 22/12/2026 · Tarefas de 23/12 · As 10 tarefas agendadas foram PAUSADAS (não apagadas) e serão feitas em blocos na conversa de 22/12 "organização do crédito". Ordem: fotos e layout do AN; Comente APP + legendas + respostas; fontes e vagas; agendas e cinema; assessorias e abertura do app. · todas as abas
