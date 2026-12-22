@@ -14,12 +14,15 @@ import os
 import re
 import smtplib
 import ssl
+import sys
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 
 import requests
+
+import comente_app_seguir as seguir
 
 API = "https://graph.facebook.com/v26.0/"
 EMAIL_AVISOS = os.environ.get("GMAIL_CONTA", "")  # Secret GMAIL_CONTA no GitHub
@@ -74,6 +77,7 @@ def pediu_app(texto):
 
 APP_PAGINA = "https://app.africas.com.br"          # página do portal com as duas lojas (Android e iPhone)
 PERFIL = "https://www.instagram.com/africasplay/"
+PERFIL_NOME, ARROBA = "africas", "@africasplay"   # usado pelo Comente APP em dois passos
 SITE = "https://africas.com.br"                  # botão "Visitar o site" (aprovado em 03/12/2026)
 CONVITE = "No app Áfricas Play ela abre direto. E siga o Áfricas para não perder as próximas! 👇"
 
@@ -322,15 +326,22 @@ def main():
                 continue
             if autor in atendidos:
                 continue
-            ok = mandar_direct(c["id"], *mensagem_direct(post))
+            if seguir.vale_para(PERFIL_NOME, autor):
+                ok, no_comentario = seguir.comecar(sys.modules[__name__], PERFIL_NOME, c["id"], post)
+            else:
+                ok, no_comentario = mandar_direct(c["id"], *mensagem_direct(post)), RESPOSTA_OK
             try:
-                meta("POST", f"{c['id']}/replies", {"message": RESPOSTA_OK if ok else RESPOSTA_SEM_DIRECT})
+                meta("POST", f"{c['id']}/replies", {"message": no_comentario if ok else RESPOSTA_SEM_DIRECT})
             except RuntimeError as e:
                 log(f"  resposta no comentário falhou ({e})")
             atendidos.add(autor)
             respondidos += 1
             log(f"Comente APP: @{autor} em '{post['titulo'][:50]}' -> {'direct enviado' if ok else 'sem direct'}")
             time.sleep(1)
+    try:
+        seguir.continuar(sys.modules[__name__], PERFIL_NOME, ARROBA, PERFIL)
+    except Exception as e:
+        log(f"Comente APP em dois passos: falhou nesta rodada ({type(e).__name__}: {str(e)[:120]})")
     salvar_vistos(vistos)
     log(f"Fim: {respondidos} pedidos de APP atendidos, {chamadas_claude} outros comentários avaliados, "
         f"{len(recentes)} posts olhados.")

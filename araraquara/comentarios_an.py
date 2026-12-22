@@ -103,6 +103,7 @@ def main():
         "classifique como elogio e responda curto e respeitoso, sem emoji alegre (ex.: 'Sentimos muito pela perda.'). "
         "Nada de promessa de novas informações nem de boato.")
     c.mensagem_direct = mensagem_direct
+    c.PERFIL, c.PERFIL_NOME, c.ARROBA = PERFIL, "araraquara", "@araraquara_news"
     limite = datetime.now(timezone.utc) - timedelta(hours=c.HORAS_OLHANDO)
     midias = c.meta("GET", f"{c.IG}/media", {"fields": "id,caption,permalink,timestamp", "limit": "60"}).get("data", [])
     materias = materias_do_site()
