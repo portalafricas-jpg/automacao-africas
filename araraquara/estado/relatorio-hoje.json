@@ -368,10 +368,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Homem é morto em roubo de moto em São Carlos, menores são detidos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: São Carlos: crime com vítima fatal (homicídio em roubo) entra como tragédia com nota 7 pela régua; porém é crime, e a regra fixa manda para policial, mas a cidade é São Carlos (fora da região), ent"
   }
  ],
  "resumo": {
-  "nota baixa": 27,
+  "nota baixa": 28,
   "repetida": 16,
   "na fila": 2,
   "publicada": 1
