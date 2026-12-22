@@ -2,12 +2,19 @@
 (status, título, data, foto e crédito; nos feeds, os últimos itens). Não publica nada."""
 import re, sys, requests, html
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+try:
+    print("ENDERECO do robô:", requests.get("https://api.ipify.org", timeout=15).text, "| hora:", __import__("datetime").datetime.utcnow().isoformat())
+except Exception:
+    pass
 for url in [a for a in sys.argv[1:] if not a.startswith("--")]:
     print("\n=====", url)
     try:
         r = requests.get(url, headers=UA, timeout=40)
         t = r.text
         print("status", r.status_code, "| tamanho", len(t))
+        if r.status_code >= 400:   # mostra o motivo da recusa, para mandar ao suporte do site
+            print("RECUSA servidor:", r.headers.get("server"), "| ray:", r.headers.get("cf-ray"), "| motivo:", re.sub(r"\s+", " ", re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", t, flags=re.S))[:500])
+            continue
         if "<rss" in t[:500] or "<feed" in t[:500]:
             for it in re.findall(r"<item>(.*?)</item>", t, re.S)[:6]:
                 ti = re.search(r"<title>(.*?)</title>", it, re.S); da = re.search(r"<pubDate>(.*?)</pubDate>", it)
