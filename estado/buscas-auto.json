@@ -1566,5 +1566,13 @@
   "busca": "\"Mangueira\"",
   "grupo": 1,
   "auto": "2026-12-22"
+ },
+ {
+  "nome": "Busca - MC GP",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"MC GP\"",
+  "grupo": 3,
+  "auto": "2026-12-22"
  }
 ]
