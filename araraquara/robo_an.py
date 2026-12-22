@@ -18,6 +18,7 @@ from urllib.parse import urljoin, urlparse
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 import robo  # noqa: E402
+import feed_completo
 import frase_quebrada  # noqa: E402  (22/12/2026)
 import mesmo_fato as anti_repeticao  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
 sys.path.insert(0, AQUI)
@@ -655,7 +656,8 @@ def publicar(mf, linha, agora, usadas):
             registrar(mf, "não abriu", "legenda do Instagram curta demais para matéria")
             return None
     else:
-        original = robo.extrair_materia(mf["link"], mf["titulo_original"], mf.get("descricao", ""))
+        original = feed_completo.materia(mf["link"]) if feed_completo.serve(mf["link"]) else None      # Prefeitura: texto e fotos do XML
+        original = original or robo.extrair_materia(mf["link"], mf["titulo_original"], mf.get("descricao", ""))
     if not ig and len(original["texto"]) < 400:
         registrar(mf, "não abriu", "texto original curto ou bloqueado")
         return None

@@ -1,15 +1,18 @@
-"""Teste pedido pelo suporte dos sites das Prefeituras: abre cada página uma vez, com o nome do nosso robô. Só mostra o resultado."""
-import re, requests
-from datetime import datetime, timedelta, timezone
-BOT = "AraraquaraNewsBot/1.0 (+https://www.araraquaranews.com.br)"
-try: print("@@@ IP", requests.get("https://api.ipify.org", timeout=15).text)
-except Exception: pass
-for u in ("https://www.araraquara.sp.gov.br/", "https://www.araraquara.sp.gov.br/noticias", "https://www.araraquara.sp.gov.br/rss", "https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml",
-          "https://www.matao.sp.gov.br/", "https://www.matao.sp.gov.br/feed/"):
-    q = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m %H:%M:%S")
-    try:
-        r = requests.get(u, headers={"User-Agent": BOT}, timeout=25)
-        t = re.search(r"<title[^>]*>(.*?)</title>", r.text, re.S | re.I)
-        print(f"@@@ {q} {u} -> {r.status_code} | {(t.group(1).strip() if t else '')[:80]} | {len(r.text)} | ray {r.headers.get('cf-ray', '-')} | final {r.url}")
-    except Exception as e:
-        print(f"@@@ {q} {u} -> ERRO {type(e).__name__} {str(e)[:120]}")
+"""Mostra o que o robô tira do XML da Prefeitura: texto, fotos e crédito. Só lê."""
+import os, sys, re, requests
+RAIZ=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0]=[RAIZ, os.path.join(RAIZ,"araraquara")]
+import feed_completo as f, robo, json
+import xml.etree.ElementTree as ET
+its=f._itens(f.FEEDS["araraquara.sp.gov.br"][0]); links=list(dict.fromkeys((i.findtext("link") or "").strip() for i in its))
+print("@@@ BRUTO", re.sub(r"\s+"," ",ET.tostring(its[0],encoding="unicode"))[-700:])
+vis=set(str(json.load(open(os.path.join(RAIZ,"araraquara","estado","vistos.json")))).split("'"))
+for l in links:
+    m=f.materia(l); print("@@@", "visto" if l in vis else "NOVO ", l[29:90], "| letras", len(m["texto"]), "| fotos", 1*bool(m["imagem"])+len(m["fotos_corpo"]), "|", m["credito_foto"], "| links", len(m["links_uteis"]))
+m=f.materia(links[0]); print("@@@ TEXTO", m["texto"][:500].replace("\n"," // ")); print("@@@ FIM", m["texto"][-300:].replace("\n"," // "))
+u=next(f.materia(l)["imagem"] for l in links if f.materia(l)["imagem"])
+from PIL import Image; import io
+for v in (u,u.replace("/m_","/g_"),u.replace("/m_","/")):
+    r=requests.get(v,headers={"User-Agent":robo.NAVEGADORES[0]},timeout=25); t=""
+    try: t=Image.open(io.BytesIO(r.content)).size
+    except Exception: pass
+    print("@@@ FOTO",v[-60:],r.status_code,len(r.content),t)
