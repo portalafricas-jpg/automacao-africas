@@ -392,10 +392,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Efemeride de data histórica (títulos passados de Corinthians e Manchester City). Não é fato novo, nem resultado, próximo jogo, contratação ou notícia urgente; é conteúdo de bastidor/curiosidade e d"
+  },
+  {
+   "hora": "07:33",
+   "titulo": "Saiba quais serviços de limpeza a Prefeitura realizará nesta terça-feira, 22",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia da Prefeitura de Aracaju (Sergipe), sem ligação com Araraquara e região. Notícia fora de contexto: nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 30,
+  "nota baixa": 31,
   "repetida": 16,
   "na fila": 2,
   "publicada": 1
