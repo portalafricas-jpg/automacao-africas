@@ -33,7 +33,7 @@ def norm(t):
 def materias_do_site():
     for u in FEEDS:
         try:
-            x = requests.get(u, timeout=30, headers={"User-Agent": "Mozilla/5.0 (robo-araraquara-news)"}).text
+            x = requests.get(u, timeout=30, headers={"User-Agent": "Mozilla/5.0 (robo-araraquara-news)"}).content.decode("utf-8", "replace")
         except Exception:
             continue
         itens = re.findall(r"<item>(.*?)</item>", x, re.S)
