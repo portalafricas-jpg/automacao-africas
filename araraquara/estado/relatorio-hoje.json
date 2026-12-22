@@ -520,12 +520,76 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Trânsito tranquilo em Niterói não tem ligação com Araraquara e região; release sem informação útil."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Papa nomeia cardeal Sérgio da Rocha arcebispo metropolitano de São Paulo",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Papa nomeia Cardeal Sérgio da Rocha arcebispo de São Paulo - Notícias",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Papa Leão XIV nomeia cardeal Sergio da Rocha como novo arcebispo de São Paulo",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Cardeal Sérgio da Rocha é nomeado arcebispo metropolitano de São Paulo",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Dom Sérgio da Rocha é nomeado arcebispo de São Paulo",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Nomeação de arcebispo de São Paulo é notícia nacional/religiosa sem efeito direto em Araraquara; repetida da mesma notícia (item 2)."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Papa Leão XIV nomeia cardeal Sergio da Rocha como novo arcebispo de São Paulo; posse será em fevereiro de 2027",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nomeação de arcebispo de São Paulo é notícia nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Sonhos interrompidos pela violência: mecânico de 40 anos é morto diante da namorada e menores e causa revolta na populaç",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 10: Crime de roubo com morte em São Carlos, cidade vizinha fora da lista. Entra como tragédia/crime (nota 7 a 10 pela gravidade); categoria policial por ser crime, com a cidade no título."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Sonhos interrompidos pela violência: mecânico de 40 anos é morto diante da namorada e menores e causa revolta na populaç",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Mecânico de 40 anos é morto em tentativa de roubo em São Carlos"
   }
  ],
  "resumo": {
-  "nota baixa": 42,
-  "repetida": 19,
-  "na fila": 3,
-  "publicada": 1
+  "nota baixa": 43,
+  "repetida": 24,
+  "na fila": 4,
+  "publicada": 2
  }
 }
