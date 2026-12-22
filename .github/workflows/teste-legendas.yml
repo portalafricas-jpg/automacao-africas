@@ -5,7 +5,7 @@ on:
       qual:
         description: O que testar
         type: choice
-        options: [legendas, respostas, repetidas, prefeituras]
+        options: [legendas, respostas, repetidas, prefeituras, vagas]
         default: legendas
 permissions:
   contents: read
@@ -21,4 +21,5 @@ jobs:
       - run: pip install -q requests pillow numpy "opencv-contrib-python-headless<5" cryptography
       - env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
         run: python "ferramentas/teste_${{ inputs.qual }}.py"

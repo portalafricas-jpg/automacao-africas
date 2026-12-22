@@ -46,3 +46,10 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto.
 - 22/12/2026: ETAPA 2 pronta (legendas novas, respostas variadas, trava de frase quebrada). Falta medir as legendas de 23 a 29/12. Próxima: etapa 3, repetidas.
 
 - 22/12/2026: ETAPA 3 pronta (repetidas, protocolo v3). Próxima: etapa 4, fontes e material.
+
+## Relido o documento inteiro em 22/12/2026 (13h): o que faltava na lista única
+4. FONTES: vagas do Google chegam TODO DIA na caixa do Áfricas (remetente "Alertas de vagas do Google", 1 a 10 vagas). Só Araraquara News. Pedido dele: carrossel de vagas, matéria única ou uma por vaga; estudar com ele antes de ligar. Adoção: página miaudoteararaquara da Prefeitura, 1 carrossel por semana com os novos + Reels narrado (bloqueada junto com o site da Prefeitura).
+4b. PUBLICAR DIRETO NO SITE (depende do robô com login): categorias sem RSS (eventos na agenda por data, Sesc, futebol, emprego, patrocínio).
+6. FORMATOS: quadro Sextou (sexta) e Informação útil (na semana); Stories com link; Canal de Transmissão, Notas e Destaques (ver se dá para automatizar); comparar formatos depois de 30 dias.
+2b. CAMPANHA DO APP: "Um presente para você" (caixa de presente, botões das lojas), só quando o app estiver nas lojas.
+7. DINHEIRO: campanha "Divulgue seu Instagram" nas matérias e nas linhas de ônibus; horário de ônibus em tempo real; banner comercial entre as matérias; linha do tempo com volta às aulas; resposta automática a pedidos de artigo pago.
