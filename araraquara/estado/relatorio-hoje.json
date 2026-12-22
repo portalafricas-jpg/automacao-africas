@@ -1632,14 +1632,62 @@
    "categoria": "cultura",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Cinema em Araraquara: filmes do fim de semana"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Natal e Ano Novo devem levar 1,3 milhão de veículos às rodovias da região",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Obras nas rodovias da Ecovias Noroeste Paulista terão mudanças no Natal",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Obras em rodovias da Ecovias Noroeste Paulista (rodovia, obras no Natal). Não é de Araraquara especificamente e a notícia é genérica; pode ter utilidade para quem viaja, mas sem detalhes da cidade."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Grêmio está perto de negociar Wagner Leonardo com o Bahia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande (Grêmio, não é dos quatro grandes de SP). Rumor de negociação de jogador com outro clube: bastidor/rumor, fora da régua."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Corinthians prepara renegociação com Depay por dívida milionária",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: renegociação de contrato, bastidor e política interna/gestão, sem fato confirmado. Regra de clube: nota 0."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Araraquara recebe 4.650 doses extras de vacina contra Covid-19",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Lixo se acumula em terrenos de Araraquara e moradores cobram providências",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 117,
-  "repetida": 49,
+  "nota baixa": 120,
+  "repetida": 50,
   "na fila": 20,
   "publicada": 15,
-  "não abriu": 1,
+  "não abriu": 3,
   "recusada pelo redator": 1,
   "recusada": 1
  }
