@@ -944,10 +944,34 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Torneio de Truco movimenta aniversário de Trabiju"
+  },
+  {
+   "hora": "10:46",
+   "titulo": "MP denuncia 18 suspeitos de fraude com cartões que causou prejuízo de R$ 1,5 mi em AL, SP e DF",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fraude com cartões em AL, SP e DF: sem ligação com Araraquara e região, notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "10:46",
+   "titulo": "A Polícia Civil inaugurou, nesta segunda-feira (21), a Sala DDM 24 horas junto à CPJ de Franca, ampliando o atendimento ",
+   "fonte": "Instagram Polícia Civil (Deinter 3)",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sala DDM 24 horas em Franca: notícia de outra cidade sem efeito direto na região de Araraquara; fora da régua de regiao."
+  },
+  {
+   "hora": "10:46",
+   "titulo": "Robson tem saída encaminhada do Palmeiras para o futebol chinês",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande com saída encaminhada e rumor de transferência para a China antes de confirmação; bastidor e rumor, não é fato confirmado."
   }
  ],
  "resumo": {
-  "nota baixa": 65,
+  "nota baixa": 68,
   "repetida": 31,
   "na fila": 12,
   "publicada": 8,
