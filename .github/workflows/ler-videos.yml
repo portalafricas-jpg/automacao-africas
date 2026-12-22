@@ -1,0 +1,46 @@
+name: Ler vídeos de referência (só estudo)
+
+# Pedido do Washington em 22/12/2026. Assiste aos Reels públicos de um perfil e mostra quadros, cortes, volume e fala.
+# Grátis: não usa a API do Claude, não publica e não guarda o vídeo. Resultado apagado em 3 dias.
+on:
+  workflow_dispatch:
+    inputs:
+      perfis:
+        description: "Perfis do Instagram separados por vírgula"
+        required: true
+      quantos:
+        description: "Quantos vídeos por perfil (os mais vistos)"
+        default: "2"
+      link:
+        description: "Link de um post só (opcional)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          pip install -q faster-whisper
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Ler
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PERFIS: ${{ inputs.perfis }}
+          QUANTOS: ${{ inputs.quantos }}
+          LINK: ${{ inputs.link }}
+        run: python3 ferramentas/ler_videos.py "$PERFIS" "$QUANTOS" "$LINK"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: leitura
+          path: leitura-videos
+          retention-days: 3
