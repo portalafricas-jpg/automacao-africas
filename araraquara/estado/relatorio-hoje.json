@@ -1488,13 +1488,85 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "12 vagas de emprego em Araraquara: Assaí Atacadista e CPFL Energia"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Lixo se acumula em terrenos de Araraquara e moradores cobram providências",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Acúmulo de lixo em terrenos de Araraquara com cobrança de moradores; tema de cidade com possível providência da prefeitura, mas sem prazo ou serviço claro."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Araraquara recebe 4.650 doses extras de vacina contra Covid-19",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Doses extras de vacina contra Covid-19 chegando a Araraquara: serviço de saúde útil para o morador."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DO SR. RICARDO RUFFINO.",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento, cadastrada pelas funerárias; não entra pelo robô."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "2: Fala de ministro sobre frente ampla no Congresso Nacional; notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Corinthians prega otimismo, e André Ramalho pode renovar contrato",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: bastidor e rumor de renovação sem fato confirmado; cortado pela régua dos quatro grandes."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "CBF anuncia data, horário e estádio da Supercopa, entre Flamengo e Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Supercopa entre Flamengo e Palmeiras: jogo fora dos quatro grandes de SP como fonte de interesse direto e sem ligação com Ferroviária; a régua limita o Palmeiras a próximo jogo confirmado, mas a fo"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "VÍDEO: ‘CAROL SOARES EM RITMOS DE NATAL’ É ATRAÇÃO DO NATAL ILUMINADO NESTA TERÇA (22/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Atração do Natal Iluminado nesta terça (22/12) em Araraquara, evento gratuito da Daae com data e local: agenda útil."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Falecimento de Ricardo Ruffino, aos 62 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento; não entra pelo robô."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "VÍDEO: ‘CAROL SOARES EM RITMOS DE NATAL’ É ATRAÇÃO DO NATAL ILUMINADO NESTA TERÇA (22/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Natal Iluminado tem Carol Soares em Ritmos de Natal"
   }
  ],
  "resumo": {
-  "nota baixa": 109,
+  "nota baixa": 114,
   "repetida": 45,
-  "na fila": 16,
-  "publicada": 13,
+  "na fila": 19,
+  "publicada": 14,
   "não abriu": 1,
   "recusada pelo redator": 1,
   "recusada": 1
