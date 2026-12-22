@@ -192,11 +192,35 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "5: Previsão do tempo genérica para Araraquara do G1 (sol e pancadas de chuva). Não traz alerta de chuva forte, granizo ou estragos; é conteúdo rotineiro, com pouca utilidade extra e sem fato novo rele"
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:34",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Motuca",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Motuca, cidade da região, sem alerta, estragos ou serviço relevante; previsão genérica de rotina sem informação útil. Nota 0 pela régua (clima comum sem efeito)."
+  },
+  {
+   "hora": "03:34",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chu",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Santa Lúcia (PR), cidade de outro estado, fora da região de governo de Araraquara; sem ligação com a cidade."
   }
  ],
  "resumo": {
-  "nota baixa": 14,
-  "repetida": 9,
+  "nota baixa": 16,
+  "repetida": 10,
   "na fila": 1
  }
 }
