@@ -1104,10 +1104,26 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato dos itens 2 e 3 (testes da subsidiária da Embraer), sem efeito direto em Araraquara. Notícia nacional."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Litoral de SP inicia o verão com 56 praias impróprias para banho; apenas uma está liberada em Praia Grande",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de praias do litoral paulista (Praia Grande), sem ligação direta com Araraquara e região; notícia sem efeito direto aqui."
+  },
+  {
+   "hora": "11:48",
+   "titulo": "Corinthians negocia futuro de Gui Negão entre Novorizontino e exterior",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes (Corinthians) com rumor de negociação e 'interesse' de atacante: rumor, cortado pela régua (nota 0)."
   }
  ],
  "resumo": {
-  "nota baixa": 79,
+  "nota baixa": 81,
   "repetida": 37,
   "na fila": 12,
   "publicada": 8,
