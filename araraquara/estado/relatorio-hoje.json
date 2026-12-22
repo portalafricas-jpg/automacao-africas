@@ -1896,11 +1896,67 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Cinema em Araraquara: estreias e sessões de Natal"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Carro voador da Embraer atinge velocidade de 157 km/h em voo inédito no interior de SP",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:34",
+   "titulo": "São Paulo",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico sem conteúdo informativo ('São Paulo | São Paulo', portal de Franca); não é notícia de Araraquara nem região."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Eve (EVEB31): Carro voador da Embraer completa testes de voo e mira certificação",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de mercado financeiro sobre ação da Eve, sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Lucão Fernandes recebe OAB e discute agenda para 2027",
+   "fonte": "Busca Ibaté",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de agenda de Lucão Fernandes com a OAB; não há ligação clara com Araraquara e não é fato municipal relevante."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Ponta Grossa soma 22 mil serviços urbanos até novembro",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Ponta Grossa (PR), fora da região de governo de Araraquara."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Casa do Trabalhador de PG soma 3.169 colocações em 2026",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia da Casa do Trabalhador de Ponta Grossa (PR), fora da região de Araraquara."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Carro voador da Embraer atinge velocidade de 157 km/h em voo inédito no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Voo de teste do carro voador da Embraer, sem efeito direto em Araraquara e região; notícia nacional/setorial sem relevância local."
   }
  ],
  "resumo": {
-  "nota baixa": 132,
-  "repetida": 54,
+  "nota baixa": 138,
+  "repetida": 55,
   "na fila": 25,
   "publicada": 17,
   "não abriu": 4,
