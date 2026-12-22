@@ -45,12 +45,14 @@ def main():
     except Exception:
         antes = {}
     c.TOKEN, c.PAGINA, c.IG = an.chave_da_conta()
-    lista, usados = [], {"clientes.json"}
+    lista, usados, cheio = [], {"clientes.json"}, False
     for cli in json.load(open(os.path.join(AQUI, "clientes.json"), encoding="utf-8"))["clientes"]:
         if not cli.get("ativo"):
             continue
         u, ficha, d = cli["usuario"], None, None
         try:
+            if cheio:
+                raise RuntimeError("limite de consultas da Meta: usa o post guardado")
             d = c.meta("GET", c.IG, {"fields": f"business_discovery.username({u}){{name,profile_picture_url,media.limit(3){{caption,media_type,media_url,thumbnail_url,permalink,timestamp}}}}"})["business_discovery"]
             for m in d.get("media", {}).get("data", []):
                 url = m.get("thumbnail_url") or (m.get("media_url") if m["media_type"] != "VIDEO" else None)
@@ -70,6 +72,7 @@ def main():
                          "logo": BASE + logo, "texto": frase(m.get("caption"), cli["nome"]), "video": m["media_type"] == "VIDEO", "data": m["timestamp"][:10]}
                 break
         except Exception as e:
+            cheio = cheio or "request limit" in str(e).lower() or "(#4)" in str(e)      # deixa a cota para as respostas e os posts
             print(f"  {cli['nome']}: não atualizou agora ({str(e)[:90]})")
         ficha = ficha or antes.get(u)
         if ficha:

@@ -79,3 +79,4 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 ## Rodízio de clientes, Araraquara News (22/12/2026)
 - `araraquara/clientes.json` tem a lista (ativo true/false). O robô lê o último post 5 vezes por dia; o site só mostra o pronto, um cliente por página aberta.
 - Só a palavra "Publicidade" em cima. Aparece em todas as matérias, inclusive falecimento (decisão dele, 22/12). Dois botões pequenos na mesma linha: "Ver no Instagram" e "Divulgue sua loja" (WhatsApp).
+- Cliente novo no rodízio (22/12/2026): ANTES de pôr no ar, conferir na biografia a cidade, o endereço ou o DDD 16 (o primeiro @ do Skinão era de São Gonçalo/RJ). Não rodar testes seguidos na Meta: a cota por hora é a mesma das respostas e dos posts.
