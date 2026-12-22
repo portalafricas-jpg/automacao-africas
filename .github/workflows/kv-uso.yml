@@ -1,0 +1,18 @@
+name: Medir uso do KV
+# Só leitura: mede operações do KV da Cloudflare por espaço (48h) e grava estado/kv-uso.json.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python ferramentas/kv_uso.py
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      - run: |
+          git config user.name "robo-africas"; git config user.email "robo-africas@users.noreply.github.com"
+          git add estado/kv-uso.json; git diff --cached --quiet && exit 0
+          git commit -m "Uso do KV: medição"; for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
