@@ -2016,13 +2016,45 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Sorocaba fica fora da região de governo de Araraquara e não é tragédia, estrada ou caso de engajamento; é divulgação de passeio turístico de outra cidade. Nota 0."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Ferroviária no Paulistão 2027: confira datas, horários e onde assistir",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Ferroviária no Paulistão 2027 com datas, horários e onde assistir: informação de próximo jogo do clube local, útil ao torcedor."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Seedorf aponta nomes como prioridade para renovar no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande (Corinthians): opinião e planejamento de elenco do técnico, sem fato confirmado. Entrevista/opinião cortada pela régua."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Data e horário definidos para a Supercopa Rei!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube grande (Corinthians) com data e horário de Supercopa, próximo jogo confirmado. Post oficial, nota 6 pela régua de próximo jogo."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Ferroviária no Paulistão 2027: confira datas, horários e onde assistir",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária no Paulistão 2027: veja datas e horários"
   }
  ],
  "resumo": {
-  "nota baixa": 142,
+  "nota baixa": 143,
   "repetida": 57,
-  "na fila": 26,
-  "publicada": 18,
+  "na fila": 28,
+  "publicada": 19,
   "não abriu": 4,
   "recusada pelo redator": 4,
   "recusada": 1
