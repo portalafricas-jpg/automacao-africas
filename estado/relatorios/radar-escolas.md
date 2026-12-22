@@ -1,55 +1,35 @@
-# Radar das escolas de samba — 21/12/2026 12:52
+# Radar das escolas de samba — 22/12/2026 11:25
 
 Só leitura (consulta gratuita da Meta). Nada foi baixado, publicado ou enviado.
 
 - Escolas lidas: 31 de 31
-- Posts novos: 77
-- Bons para pauta: 45
+- Posts novos: 43
+- Bons para pauta: 25
 
 ## Bons para pauta
 
-- **Beija-Flor de Nilópolis** (vídeo, 21572 curtidas, desfile): Hoje foi dia de Soberana no domingao pra gente fazer um convite muito especial! Será um prazer ter a mellmuzzillo desfilando com a gente no  — https://www.instagram.com/reel/DhL2kPYzcwR/
-- **Acadêmicos do Grande Rio** (foto, 8904 curtidas, ensaio): Informamos que o ensaio de rua agendado para a noite deste domingo está cancelado. — https://www.instagram.com/p/DhLY08nxAH7/
-- **Estação Primeira de Mangueira** (vídeo, 6542 curtidas, ensaio): Nosso último ensaio de rua do ano, nação!⚡️💚🩷 Vamos com tudo rumo ao Carnaval 2027! 📹 douglaslied #mangueira — https://www.instagram.com/reel/DhL8DCGRGCe/
-- **Imperatriz Leopoldinense** (carrossel, 5967 curtidas, rainha): 👑 RAINHA PAOLLA 👑 📸 wagnerrodriguesrj — https://www.instagram.com/p/DhMao2gFk5V/
-- **Estação Primeira de Mangueira** (foto, 4008 curtidas, ensaio, samba-enredo): Mais uma tarde de domingo na Visconde de Niterói. Posso te esperar na Tardezinha da Mangueira? Hoje é o último domingo de ensaio de 2026, en — https://www.instagram.com/p/DhLaSysR9M4/
-- **Imperatriz Leopoldinense** (foto, 2596 curtidas, ensaio): Ela já se encontra por Ramos pro último ensaio 💚 Trabalho lindo danidara8 ✨ Sempre um prazer ver nossos enredos através da sua arte. 📸 wagne — https://www.instagram.com/p/DhLj944P4sy/
-- **Imperatriz Leopoldinense** (carrossel, 1735 curtidas, ensaio): Que ensaio lindo 🤍 Fechamos 2026 daquele jeito! Que show minha escola. Bora com tudo por mais! Isso é GRESIL! 📸 wagnerrodriguesrj — https://www.instagram.com/p/DhMJRYfFuDN/
-- **Portela** (carrossel, 1654 curtidas, ensaio, comunidade): ÚLTIMO ENSAIO DO ANO!✅🤩 Falta pouco para “o momento sonhado”!💙 MUITO OBRIGADA, COMUNIDADE PORTELENSE! Fotos: henrifps_ — https://www.instagram.com/p/DhMNA94Edm7/
-- **Imperatriz Leopoldinense** (carrossel, 1568 curtidas, ensaio): Hoje não tem mistério! É aquela dobradinha que vocês tanto gostam pra fechar o ano: ENSAIO DE RUA + PAGODE NA QUADRA 💚✨ Vambora?! Todos os c — https://www.instagram.com/p/DhLFBQ5FsOq/
-- **Portela** (vídeo, 1182 curtidas, ensaio, comunidade): ÚLTIMO ENSAIO DO ANOOOO!!! Bora, minha comunidade!!!🤩🦅 Vídeo: mariia_marquess — https://www.instagram.com/reel/DhL61fpRH_b/
-- **Mancha Verde** (vídeo, 1140 curtidas, ensaio): ENSAIO DE RUA CARNAVAL 2027 — https://www.instagram.com/reel/DhMKwdJk8yP/
-- **Portela** (vídeo, 1047 curtidas, comunidade): Chuva, canto forte e uma comunidade cantando com a alma! É de arrepiar, é de emocionar!💙🥹 Vídeo: mariia_marquess — https://www.instagram.com/reel/DhMLRJgx1CZ/
-- **Vai-Vai** (vídeo, 1033 curtidas, ensaio): O nosso último Ensaio de Rua foi assim: cheio de samba, chuva e axé! ✨ Obrigado a toda a nação da mocidadealegre que turbinou o ensaio e sac — https://www.instagram.com/reel/DhLmEtryKaz/
-- **Unidos de Vila Isabel** (vídeo, 956 curtidas, comunidade): Obrigada, salgueirooriginal ! 🤍🩵❤️🤍 Foi uma noite incrível, minha querida coirmã! Para nós, é sempre um prazer riscar o chão desse terreiro, — https://www.instagram.com/reel/DhLlUmfxwTS/
-- **Mancha Verde** (foto, 935 curtidas, ensaio): HOJE É DIA DE ENSAIO DE RUA! 💚 Concentração na quadra às 18h. — https://www.instagram.com/p/DhGg9wfzLxJ/
-- **Vai-Vai** (vídeo, 760 curtidas, ensaio, bateria): Bom mesmo é fazer o último ensaio do ano brilhando com a bombriloficial 🖤🤍 Além de muita emoção e samba no pé, as mulheres da nossa bateriap — https://www.instagram.com/reel/DhNUi6YJ4hw/
-- **Acadêmicos do Salgueiro** (carrossel, 740 curtidas, comunidade): FOI LINDO, VILA! Que sábado especial tivemos na Silva Teles! Encerramos o nosso Salgueiro Convida deste ano com muito samba, alegria e a pre — https://www.instagram.com/p/DhL-XOhGq7u/
-- **Dragões da Real** (vídeo, 686 curtidas, ensaio, comunidade): Nosso último ensaio de 2026 foi mágico! Obrigado, comunidade de gente feliz, por todo o amor, dedicação e comprometimento de cada um de você — https://www.instagram.com/reel/DhLjqDdoOVo/
-- **Mocidade Independente de Padre Miguel** (vídeo, 589 curtidas, comunidade): Ontem eu vivi mais um daqueles dias que só quem estava presente consegue entender. Nossa revolução é construída com momentos como esse, que  — https://www.instagram.com/reel/DhLvgLRRZC1/
-- **Acadêmicos do Tucuruvi** (carrossel, 584 curtidas, comunidade): 💙💛 O Natal fica ainda mais especial quando é compartilhado! Nossa ação social que aconteceu hoje foi cercada de abraços apertados, sorrisos  — https://www.instagram.com/p/DhLzC1WEcbN/
-- **Dragões da Real** (carrossel, 545 curtidas, ensaio): Último ensaio 2026! Álbum completo no Facebook 📸 lizcyau — https://www.instagram.com/p/DhLHqDCFr8x/
-- **Dragões da Real** (foto, 470 curtidas, comunidade): É AMANHÃ, COMUNIDADE DE GENTE FELIZ! Chegou a hora de celebrar! - Entrada liberada a partir das 19h30 - Cooler liberado! - Traga sua contrib — https://www.instagram.com/p/DhL3kY0o1vq/
-- **Mancha Verde** (vídeo, 447 curtidas, ensaio, comunidade): Fechamos o ano com chave de ouro! 💚 Nosso agradecimento a toda a comunidade e a todos os setores que estiveram presentes no ensaio de rua. D — https://www.instagram.com/reel/DhNwF-7y_tE/
-- **Portela** (vídeo, 408 curtidas, desfile): BOM DIAAA, FAMÍLIA!!! Faltam 50 dias para o nosso desfile!🤩🦅 Vídeo: mariia_marquess — https://www.instagram.com/reel/DhNurfqRxwW/
-- **Camisa Verde e Branco** (carrossel, 320 curtidas, ensaio): É HOJE, FAMÍLIA! 🍀💚 Chegou o momento de ocupar as ruas da Barra Funda! 🥁 Hoje é dia do nosso PRIMEIRO ENSAIO DE RUA rumo ao Carnaval 2027! É — https://www.instagram.com/p/DhLjmOPkSYz/
-- **Unidos da Tijuca** (foto, 256 curtidas, ensaio): Seguimos firmes na preparação para o Carnaval 2027! Amanhã é dia de ensaio setorizado das alas 1 a 8, às 19h30, em nossa quadra. Contamos co — https://www.instagram.com/p/DhLCwE-vpA-/
-- **Unidos do Porto da Pedra** (vídeo, 167 curtidas, comunidade, desfile): Há caminhos que escolhemos. E há encontros que parecem ter sido escritos pelo destino muito antes de acontecerem. Da avenida Paulista à Marq — https://www.instagram.com/reel/DhNwMTExIwo/
-- **Estrela do Terceiro Milênio** (foto, 164 curtidas, ensaio, comunidade): ⭐🦉 É HOJE, COMUNIDADE! VAMOS FAZER O GRAJAÚ TREMER! ❤️🤍💚💙 Chegou o dia do nosso último ensaio do ano! 🥁 É hora de reunir a família Milênio,  — https://www.instagram.com/p/DhLEcAxTPoB/
-- **Acadêmicos do Tatuapé** (carrossel, 158 curtidas, ensaio): 2º ensaio de Rua! Congo Kinshasa: o coração da África, a herança viva de um povo que resiste ao tempo. 📸 bnsfotografia #AcadêmicosDoTatuapé  — https://www.instagram.com/p/DhLGLxLBiOv/
-- **Acadêmicos do Tatuapé** (carrossel, 138 curtidas, ensaio): 2º ensaio de Rua! Congo Kinshasa: o coração da África, a herança viva de um povo que resiste ao tempo. 📸 bnsfotografia #AcadêmicosDoTatuapé  — https://www.instagram.com/p/DhLF8fIBA81/
-- **Acadêmicos do Tatuapé** (vídeo, 119 curtidas, bateria): 🎙️ Fala, Tatuapé! 💙🤍 Hoje é dia de ouvir quem comanda a nossa bateria! 🥁 Mestre Cassiano relembra sua trajetória no samba, fala da volta à A — https://www.instagram.com/reel/DhL0b9PCUTn/
-- **Acadêmicos do Tatuapé** (carrossel, 100 curtidas, ensaio): 2º ensaio de Rua! 📸 bnsfotografia #AcadêmicosDoTatuapé #CongoKinshasa #EscolaDaZL #EnsaioDeRua #Carnaval2027 — https://www.instagram.com/p/DhLKE_QBwXi/
-- **X-9 Paulistana** (vídeo, 98 curtidas, ensaio): Que show da nossa X-9 Paulistana no primeiro ensaio técnico no Anhembi! 🔥 Olha só os melhores momentos que separamos pra vocês, com imagens  — https://www.instagram.com/reel/DhNbcbUzqNX/
-- **Acadêmicos do Tatuapé** (carrossel, 91 curtidas, ensaio): 2º ensaio de Rua! 📸 bnsfotografia #AcadêmicosDoTatuapé #CongoKinshasa #EscolaDaZL #EnsaioDeRua #Carnaval2027 — https://www.instagram.com/p/DhLJPbHB0xy/
-- **Acadêmicos do Tatuapé** (carrossel, 83 curtidas, ensaio): 2º ensaio de Rua! Congo Kinshasa: o coração da África, a herança viva de um povo que resiste ao tempo. 📸 bnsfotografia #AcadêmicosDoTatuapé  — https://www.instagram.com/p/DhLGbg6Bo5_/
-- **Acadêmicos do Tatuapé** (carrossel, 83 curtidas, ensaio): 2º ensaio de Rua! Congo Kinshasa: o coração da África, a herança viva de um povo que resiste ao tempo. 📸 bnsfotografia #AcadêmicosDoTatuapé  — https://www.instagram.com/p/DhLGFupBnAG/
-- **Acadêmicos do Tatuapé** (carrossel, 82 curtidas, ensaio): 2º ensaio de Rua! 📸 bnsfotografia #AcadêmicosDoTatuapé #CongoKinshasa #EscolaDaZL — https://www.instagram.com/p/DhLKSY-B3U2/
-- **Acadêmicos do Tatuapé** (carrossel, 80 curtidas, ensaio): 2º ensaio de Rua! 📸 bnsfotografia #AcadêmicosDoTatuapé #CongoKinshasa #EscolaDaZL — https://www.instagram.com/p/DhLKaKfB4WO/
-- **Acadêmicos do Tatuapé** (carrossel, 77 curtidas, ensaio): 2º ensaio de Rua! 📸 bnsfotografia #AcadêmicosDoTatuapé #CongoKinshasa #EscolaDaZL — https://www.instagram.com/p/DhLKJp3BN5Z/
-- **Acadêmicos do Tatuapé** (foto, 59 curtidas, ensaio): Vista-se de branco, traga sua alegria e venha celebrar a amizade e o samba com a nossa família! 💙🤍 Para ilustrar esse encontro tão especial, — https://www.instagram.com/p/DhN0rc5Bn3u/
-- **Acadêmicos do Tatuapé** (carrossel, 58 curtidas, ensaio): 2º ensaio de Rua! Congo Kinshasa: o coração da África, a herança viva de um povo que resiste ao tempo. 📸 bnsfotografia #AcadêmicosDoTatuapé  — https://www.instagram.com/p/DhLFrazB0vy/
-- **União de Maricá** (carrossel, 0 curtidas, comunidade): 🥰 Nossa confraternização de fim de ano foi linda! Um dia de muita alegria, carinho e celebração ao lado de quem faz a União de Maricá aconte — https://www.instagram.com/p/DhLlZ3sJfGj/
-- **Mocidade Alegre** (foto, 0 curtidas, comunidade): É com profundo pesar que a Mocidade Alegre recebe a notícia do falecimento de Milton Abreu do Nascimento, o eterno Perácio, fundador e presi — https://www.instagram.com/p/DhLQCFIh7mf/
-- **Tom Maior** (foto, 0 curtidas, ensaio): 🎄❤️ É HOJE! Vamos juntos celebrar o nosso último ensaio de rua do ano e dar mais um importante passo rumo ao #Carnaval2027. Veeeeeeem todo m — https://www.instagram.com/p/DhLGyQUu6S0/
-- **Tom Maior** (carrossel, 0 curtidas, ensaio): 🌦️ Nossa diretora-geral de Harmonia, Erica Ferreira, traz a previsão do tempo para hoje: um verdadeiro maremoto vermelho e amarelo! Às 17h,  — https://www.instagram.com/p/DhLLNMAoFNJ/
+- **Acadêmicos do Grande Rio** (foto, 6545 curtidas, ensaio): Nosso tradicional último ensaio do ano com uma causa ainda mais especial. Vamos nos reunir para homenagear o legado do nosso eterno Perácio. — https://www.instagram.com/p/DhOTLllRRVc/
+- **Estação Primeira de Mangueira** (foto, 4929 curtidas, ensaio, barracão, comunidade, desfile): Horrana Meirelles é a nova musa da Mangueira! Horrana estreou como passista na Mangueira do Amanhã aos cinco anos de idade. No ano seguinte  — https://www.instagram.com/p/DhOJPu5Rp5H/
+- **Unidos do Viradouro** (foto, 4562 curtidas, comunidade): Alô, comunidade! Faltam apenas 50 dias para pisarmos forte na Avenida novamente. Vamos com garra e paixão, mostrando toda a potência do noss — https://www.instagram.com/p/DhOyPbfvBm4/
+- **Paraíso do Tuiuti** (carrossel, 4305 curtidas, bateria, carnavalesco, desfile): O Carnaval de 2027 ainda nem chegou à Marquês de Sapucaí, mas o Paraíso do Tuiuti já começa a planejar os próximos passos para o desfile de  — https://www.instagram.com/p/DhO3pgQDXLe/
+- **Acadêmicos do Grande Rio** (foto, 2969 curtidas, ensaio, rainha): A Rainha na Sapucaí! 👑 Madrugada de ensaio da nossa comissão de frente com uma presença muito especial. Que o #Carnaval2027 seja cercado das — https://www.instagram.com/p/DhPR5uXxxCS/
+- **Vai-Vai** (carrossel, 2048 curtidas, ensaio): Nosso último final de semana do ano foi incrível! Dobradinha de ensaio de rua + ensaio geral na quadra! 📸makinibenanse #Carnaval2027 #Escola — https://www.instagram.com/p/DhO2rgHDaC_/
+- **Portela** (vídeo, 1547 curtidas, ensaio): Bora conferir os melhores momentos do nosso último ensaio do ano?💙🤩 Dia 03 de janeiro estamos de volta, hein?! E dessa vez, nosso encontro s — https://www.instagram.com/reel/DhOo6-rRoXx/
+- **Unidos do Porto da Pedra** (vídeo, 1015 curtidas, ensaio): COMEÇAMOS O NOSSO ENSAIO NO SETOR 11!! 🔥 — https://www.instagram.com/reel/DhO4tZiRhZ7/
+- **Mancha Verde** (vídeo, 942 curtidas, ensaio): Mais do nosso Ensaio de Rua, porque sim! 🤣💚 atriacriativo — https://www.instagram.com/reel/DhOSWhXyrLJ/
+- **Acadêmicos do Grande Rio** (foto, 916 curtidas, ensaio): Hoje é dia do tradicional último ensaio do ano, e com uma causa ainda mais especial. Vamos nos reunir para homenagear o legado do nosso eter — https://www.instagram.com/p/DhPSTBERSLK/
+- **Unidos da Tijuca** (vídeo, 786 curtidas, ensaio): O que será que uma coreógrafa e um casal de mestre-sala e porta-bandeira conversam durante um ensaio? Fomos acompanhar Marcinho e Cris na Ma — https://www.instagram.com/reel/DhOiVERs_v3/
+- **União de Maricá** (carrossel, 674 curtidas, comunidade): 🎄 Que venha um Natal ESPECIAL! Hoje foi dia de fortalecer ainda mais os laços com a nossa comunidade! Realizamos a distribuição de cestas na — https://www.instagram.com/p/DhOl7DiDZD4/
+- **Mancha Verde** (carrossel, 578 curtidas, ensaio): As fotos do ensaio de rua já estão disponíveis na Fotop! 📸 💚 Acesse pelo link nos stories e encontre a sua foto. 📸 galhego.producoes — https://www.instagram.com/p/DhOAMIvmat2/
+- **Camisa Verde e Branco** (vídeo, 428 curtidas, ensaio, comunidade): O samba ecoou pelas ruas da Barra Funda! 💚🤍 Nosso primeiro ensaio de rua e último ensaio do ano foi marcado pela energia da nossa comunidade — https://www.instagram.com/reel/DhOgJBYBUT0/
+- **Estrela do Terceiro Milênio** (vídeo, 422 curtidas, ensaio, comunidade): ⭐🦉 OBRIGADO, COMUNIDADE! VOCÊS FORAM INCRÍVEIS, FANTÁSTICOS E EXTRAORDINÁRIOS! ❤️🤍💚💙 Que festa, que energia, que momento vive o nosso Grajaú — https://www.instagram.com/reel/DhOd4tmznxS/
+- **Acadêmicos do Tucuruvi** (vídeo, 383 curtidas, ensaio, comunidade, bateria): 💙💛 Que energia no último ensaio de rua de 2026! Foi incrível, daqueles de arrepiar e ficar na memória. Pedimos licença por tantas alusões, m — https://www.instagram.com/reel/DhOnYZ-xuYr/
+- **Acadêmicos do Salgueiro** (vídeo, 214 curtidas, comunidade): O encanto do Natal tomou conta do nosso Morro do Salgueiro! Ontem foi dia de receber o Papai Noel e viver momentos de alegria e carinho junt — https://www.instagram.com/reel/DhN2h_QBIR8/
+- **Império de Casa Verde** (carrossel, 211 curtidas, ensaio): Confiram alguns clicks do nosso ensaio de rua !!! Fotos: Ricardo Matsukawa — https://www.instagram.com/p/DhO5_pKo6qP/
+- **Barroca Zona Sul** (carrossel, 186 curtidas, ensaio, comunidade): Nosso último Ensaio Turbinado do ano foi marcado por muita alegria, samba e uma energia contagiante! Nosso agradecimento especial à coirmã I — https://www.instagram.com/p/DhQF2jjJHIW/
+- **X-9 Paulistana** (vídeo, 144 curtidas, ensaio): O Anhembi virou um rio de alegria com os canoeiros Xisnoveanos! 🛶🔥 Olha de perto a 2ª parte desse showzaço da nossa X-9 no 1º ensaio técnico — https://www.instagram.com/reel/DhOZQtVTY3g/
+- **Unidos do Porto da Pedra** (vídeo, 140 curtidas, samba-enredo): Na ceia, na virada ou no churrasco de fim de ano, o nosso samba não pode faltar! 🎶 Chegue em 2027 cantando junto com o Porto da Pedra o noss — https://www.instagram.com/reel/DhN_I-GRHt-/
+- **X-9 Paulistana** (vídeo, 111 curtidas, ensaio, bateria, desfile): No último Ensaio Técnico, vivemos grandes emoções, mas uma delas nos transportou diretamente para 2003. ❤️💚🤍 Após 23 anos, a Pulsação Nota M — https://www.instagram.com/reel/DhQAO0HTlmv/
+- **Dom Bosco de Itaquera** (foto, 46 curtidas, ensaio, comunidade, desfile): 💙💛 VOCÊ SONHA EM DESFILAR NO SAMBÓDROMO DO ANHEMBI? Chegou a sua oportunidade! Venha desfilar nas Alas da Comunidade Dom Bosco e seja mais u — https://www.instagram.com/p/DhP5a3tn0mv/
+- **Unidos do Viradouro** (vídeo, 0 curtidas, rainha): Começando a semana de festas com a energia da rainha! Brilha, bellinhadelfim! 👑✨🇦🇹 — https://www.instagram.com/reel/DhOXsqOpdjx/
+- **Tom Maior** (foto, 0 curtidas, ensaio, comunidade): ❤️💛 GRATIDÃO, COMUNIDADE! Foram exatamente 1.528 componentes que tomaram conta da Rua Sérgio Tomás em nosso último ensaio de rua do ano, rea — https://www.instagram.com/p/DhOkBEOO2b7/
