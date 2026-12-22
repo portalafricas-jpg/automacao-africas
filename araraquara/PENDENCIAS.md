@@ -41,7 +41,7 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 - [x] dlvr.it desligado; Portal Cidade no Facebook recebe tudo; Deinter 3 como fonte.
 
 ## 4 VAGAS (em prévia)
-- [ ] Alerta diário do Google (caixa do Áfricas): matéria única + carrossel; matéria separada só para empresa grande; vaga sem empresa ou sem link confiável não entra. Layout aprovado por ele em 22/12. APP entrega UM link: a matéria com todas, cada vaga com o botão da candidatura. O robô confirma na página da empresa quando dá (assai.gupy.io e piracanjuba.gupy.io abrem e trazem link por vaga).
+- [ ] Alerta diário do Google (caixa do Áfricas): matéria única + carrossel; matéria separada só para empresa grande; vaga sem empresa ou sem link confiável não entra. Layout aprovado por ele em 22/12. APP entrega UM link: a matéria com todas, cada vaga com o botão da candidatura. O robô confirma na página da empresa quando dá (assai.gupy.io e piracanjuba.gupy.io abrem e trazem link por vaga). Sem página da empresa: página pública da vaga no Google, montada só com o código da vaga (htidocid) do alerta, sem o rastreio da caixa dele; ele testa no celular se abre. Robô ainda NÃO montado: segue o modelo de agenda_cultural.py (matéria pronta na fila + serie_fixa) e as telas aprovadas.
 
 ## 5 DINHEIRO (prioridade pedida por ele em 22/12)
 - [ ] Rodízio de clientes no fim da matéria: robô guarda o último post de cada cliente no GitHub, site só mostra. Mesma peça depois nas linhas de ônibus (Hora Bus) e no app.
