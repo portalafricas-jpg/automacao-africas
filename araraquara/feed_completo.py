@@ -38,6 +38,20 @@ def _texto(h):
     return "\n\n".join(x for x in linhas if x)
 
 
+def _maior(u):
+    """O XML manda a foto média (m_); a mesma foto existe em tamanho grande (g_)."""
+    g = u.replace("/imagem/m_", "/imagem/g_")
+    if g != u:
+        try:
+            req = robo.urllib.request.Request(g, headers={"User-Agent": robo.NAVEGADORES[0]})
+            with robo.urllib.request.urlopen(req, timeout=20) as r:
+                if r.status == 200 and r.headers.get("content-type", "").startswith("image"):
+                    return g
+        except Exception:
+            pass
+    return u
+
+
 def materia(link):
     """Mesmo formato de robo.extrair_materia. Devolve None se a notícia não estiver mais no XML."""
     url, nome = FEEDS[_casa(link)]
@@ -56,6 +70,7 @@ def materia(link):
     for u in re.findall(r"https?://[^\s\"'<>&]+?\.(?:jpe?g|png|webp)", html.unescape(html.unescape(bruto)), re.I):
         if "brasao" not in u.lower() and "/logo" not in u.lower() and u not in fotos:
             fotos.append(u)
+    fotos = [_maior(u) for u in fotos]
     texto = _texto(corpo)
     m = re.search(r"(?im)^(?:fotos?|cr[ée]ditos?)\s*(?:da foto)?\s*:\s*(.{3,60})$", texto)
     credito = f"{m.group(1).strip()} / {nome}" if m and nome.lower() not in m.group(1).lower() else f"Divulgação / {nome}"
