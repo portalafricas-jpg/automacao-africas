@@ -1440,13 +1440,21 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Matão prorroga prazo do REFIS 2026 até janeiro"
+  },
+  {
+   "hora": "13:42",
+   "titulo": "12 vagas em Araraquara: Assaí Atacadista e CPFL Energia",
+   "fonte": "Vagas do Araraquara News",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "12 vagas em Araraquara: Assaí Atacadista e CPFL Energia"
   }
  ],
  "resumo": {
   "nota baixa": 108,
   "repetida": 42,
   "na fila": 16,
-  "publicada": 11,
+  "publicada": 12,
   "não abriu": 1,
   "recusada pelo redator": 1,
   "recusada": 1
