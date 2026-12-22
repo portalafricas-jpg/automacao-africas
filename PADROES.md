@@ -78,4 +78,4 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 
 ## Rodízio de clientes, Araraquara News (22/12/2026)
 - `araraquara/clientes.json` tem a lista (ativo true/false). O robô lê o último post 5 vezes por dia; o site só mostra o pronto, um cliente por página aberta.
-- Sempre com a palavra "Publicidade". Não aparece em página de falecimento.
+- Só a palavra "Publicidade" em cima. Aparece em todas as matérias, inclusive falecimento (decisão dele, 22/12). Dois botões pequenos na mesma linha: "Ver no Instagram" e "Divulgue sua loja" (WhatsApp).
