@@ -2104,14 +2104,86 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Previsão: quarta-feira de nublado em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Praça das Bandeiras recebe Praçambá na Virada",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Novorizontino anuncia a contratação de Eduardo, ex-Mirassol",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Contratação de Novorizontino, que não é um dos quatro grandes de São Paulo. Fora da régua de clubes."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Atlético-PI anuncia zagueira Carol Pardal, ex-Corinthians, para a temporada 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Atlético-PI não é dos quatro grandes de São Paulo nem Ferroviária. Fora da régua."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional da Anvisa sem efeito direto específico em Araraquara e região; sem ligação local."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "É com profundo pesar que a Ferroviária comunica o falecimento de João Carlos Sehn, pai do meio-campista Albano.",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento (pai de jogador da Ferroviária): notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Motociclista de 26 anos morre após bater contra caminhão em rodovia da região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Acidente grave em rodovia da região com morte de motociclista; acidente em rodovia vai para regiao. Tragédia, entra com nota 7 pela regra de rodovias e acidentes graves na região."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Data e horário definidos para a Supercopa Rei!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "legenda do Instagram curta demais para matéria"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Motociclista de 26 anos morre após bater contra caminhão em rodovia da região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Motociclista de 26 anos morre em colisão com caminhão na SP-215"
   }
  ],
  "resumo": {
-  "nota baixa": 144,
-  "repetida": 57,
-  "na fila": 32,
-  "publicada": 20,
-  "não abriu": 5,
+  "nota baixa": 148,
+  "repetida": 59,
+  "na fila": 33,
+  "publicada": 21,
+  "não abriu": 6,
   "recusada pelo redator": 4,
   "recusada": 1
  }
