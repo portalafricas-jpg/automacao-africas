@@ -1318,5 +1318,49 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Relembrança de acontecimentos da vida pessoal e polêmicas de uma artista: fofoca, sem fato novo de carreira."
+ },
+ {
+  "hora": "05:32",
+  "fonte": "Agência Gov - Igualdade racial",
+  "titulo": "Povos tradicionais Lula anuncia regularização fundiária que beneficia mais de 2,9 mil famílias quilombolas",
+  "link": "https://agenciagov.ebc.com.br/noticias/202606/lula-anuncia-medidas-de-regularizacao-fundiaria-que-beneficiam-mais-de-2-9-mil-familias",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "05:32",
+  "fonte": "Agência Gov - Igualdade racial",
+  "titulo": "Política quilombola Governo do Brasil avança na regularização fundiária quilombola em diversos estados do país",
+  "link": "https://agenciagov.ebc.com.br/noticias/202606/governo-do-brasil-avanca-na-regularizacao-fundiaria-quilombola-em-diversos-estados-do-pais",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "05:33",
+  "fonte": "Busca - Lucas dos Prazeres",
+  "titulo": "Sem Papai Noel e neve, espetáculo celebra Natal com a cara do Brasil no Recife",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mYnVOdmxXbEUxcWlhU0hFYlpSVklpZWxaMGJGRmtBTEFHdVJmcENnaFpnTVJUYWZtY2NRMnBfb3hvT0Z4eWNSV0dhdDJBNnhHY19neHNaQ2tIMEZnY3dYQ3hkWGFneWVtRklzOHdnT0FXbUZWVVgzVXlsbHBLbEE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Espetáculo de Natal no Recife sem relação direta com a temática racial no texto; não há personagem negro nem conexão com a Agenda Preta."
+ },
+ {
+  "hora": "05:33",
+  "fonte": "Busca - G.A",
+  "titulo": "Esta scooter possui um tanque de combustível grande e incomum: o dobro do tamanho de um tanque de uma Honda SH, além de um assento flexível.",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLVFXcnY2Q3BZNFVuSVRUbERZSFY5UV9HdUxSRTBvdm9Zd0pmajNFZUxxSWNDc3g3Mk9LRWdJTDRKeDk3ZmUwazNxQmpfXzVhckRBLWNGRVhCczBYUEV3OUlQX09sSjRVMG1ra3VsZEtabHlKekR6MDkwTHdRT1pfOEpvUWs4d2daOWhwME1DVjRfWlhnTlpDdDNQYjQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Lançamento de scooter sem relação com a temática racial; conteúdo fora da linha do portal."
  }
 ]
