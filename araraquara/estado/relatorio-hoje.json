@@ -240,11 +240,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Vídeo de entretenimento sobre porca de estimação em outro estado/interior de SP, sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Fernando Prestes (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Fernando Prestes (cidade da região), sem alerta de chuva forte, estragos ou risco; é previsão de rotina, sem informação útil além do dia a dia. Abaixo do corte de pu"
   }
  ],
  "resumo": {
-  "nota baixa": 19,
-  "repetida": 10,
+  "nota baixa": 20,
+  "repetida": 11,
   "na fila": 1
  }
 }
