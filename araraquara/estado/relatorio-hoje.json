@@ -2920,10 +2920,18 @@
    "categoria": "politica",
    "destino": "publicada",
    "detalhe": "Santa Casa de Araraquara recebe R$ 2,4 milhões"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "GiraFeira encerra atividades em Araraquara",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
-  "repetida": 90,
+  "repetida": 91,
   "nota baixa": 172,
   "na fila": 56,
   "sem foto": 2,
