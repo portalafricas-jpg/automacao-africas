@@ -2025,5 +2025,104 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Saúde pública: fila de exame para pacientes com câncer; a questão racial não aparece no resumo, mas a política de saúde atinge diretamente a população mais pobre, maioria negra. Nota mínima do filtro é 7, mas o texto não traz recorte nem fato além da fila, então fica abaixo."
+ },
+ {
+  "hora": "07:52",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Cientista político conquista condenação inédita por racismo e será 1º professor negro titular do IFCS/UFRJ",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHUyMUZXc2VmQVB1QW9oamdvTEtMMF9scThUeHJmNGk0WFQwcy1Wc0RwVllESEcxX2RyTUI3TXFPVkd0VFVXaGF1a0RJT0w5NHlVRzMtRmR2UEZTaXk1VUtvb2F3WUtfeVVoWTVSWXdsRHlWems4SUNkeDFMZEQwZ3B4aUE5VmpSVFB6alAtRGZ0Zw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Busca - Flor",
+  "titulo": "Estudo revela que alterações climáticas estão a mudar sabor do Queijo da Serra",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2taNWtOUElWaTVQZk51UjFFdXJIMVN4aUNkOVM4bmFERlc5aUNRdUQ4dWd1eThmQzRHTEloVEpIeV9pZ2hPT2VtSE9xaEN1UGt0OUFuTXpBejM5dWZsNTVGdWZORzhGd05nSGZPUS1sYVJpWU9kZFJ2RXBHME5aV1ZMR0ZfM2twVmJqTmJUVjZRcHF2a3hWN2VQdVIwWjI2UkRUZDZRcmQwQ2taeEFHUE9tVXFPVU0?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sobre queijo e clima, sem relação com a temática racial."
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Alma Preta",
+  "titulo": "Cientista político conquista condenação inédita por racismo e será 1º professor negro titular do IFCS/UFRJ",
+  "link": "https://almapreta.com.br/sessao/cotidiano/cientista-politico-condenacao-inedita-racismo/",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Conquista de professor negro: condenação inédita por racismo e primeiro titular negro do IFCS/UFRJ. Trata-se de conquista e de Justiça contra racismo."
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Busca - Racismo",
+  "titulo": "Casal homoafetivo diz ter sido alvo de racismo e LGBTfobia no Jardim Botânico",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFRHcHAwbVhWaWppYmxmcmFjT2t5YXltbVRPV3hjQXNoQUFBNWIzVkR2c2lUdHlBWFUybzRPQ2VFRFk3MEdZakt2TG8zU3RxYWxlWnZCcDN5NjNVenJUbjRDbWJCS1Z4UjZCdmQ4R0FybTUwdWJSZUpQd2pZUm0zd3BGTkZuMGs3TmlLaTdkZzhYaUlPZG1VTTNfZzluVzQwQm5uSF9TdFo5WG5uY2wzcW10SDJuNG1VWlpYVU9rbW0tV09IbmlERHcweGZGaHF6VXJ4Vk5tY9IB5gFBVV95cUxOWjRwVTZOYU5MTXdlaWE0NmNyeFRGLXBiM0kxRl9qSGQ4Wlhla0NJcC1NMHVaaDEybllWdHJZb2pueVNqNTB2VFhaQ2h6bkk3VHQzalB6VUxiMDZRLVZjdHRod3ZMNlg3UVB4QktaYlp3MzRpcVZ5dmJpYVdmVVpoRGRsSjZOM2tQZHFLbzNyQzI2aWtxSF8zTGswRV9xZVhlZEhHYS00QVJpSzJtak5DYVQ3VHNuWmNvMkt2QkVZSXM5dlVxN09GdW55QWFMUHg1OXJDWEFIU1VrNWNxNmlwYXBlYTMtZw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Denúncia de racismo, mas o texto é de um veículo grande (O Globo) sem fonte oficial, com apenas relato de um casal; pouco material para matéria honesta e sem fato verificável além da denúncia."
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Busca - Racismo",
+  "titulo": "Nova lei institui 21 Dias de Ativismo contra violência e racismo",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVW9JS0JVS1Y2VmZENVJNVmQ4cWpOSFVTaDhyQTRiUFB2Tkxrd2RNUE1xYUJnb1hVUWpGaXZ4c25RaXQ4bGpYcVcyVnZiUGdOSENrWG9qR0p1UlU0TjE2aVFPdHR2cERDUkgyaUtFZUtsSnYwU25xTWZjeVFvMFpsaUVZVmwweUxtVzVjV2huSXZndzhKRkpNSmR1ZE9CaGNadDV3djliNFFwUmdONEY1aA?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Lei que institui 21 Dias de Ativismo contra violência e racismo; a questão racial está no centro, mas o título sugere ato legislativo local sem detalhes suficientes para nota maior."
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Busca - Flor",
+  "titulo": "Queijo da Serra pode mudar de sabor e de textura com as alterações climáticas",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDVoV2laZFRXZy1nX3J6X1Bza2xqdE90WkVXbHNQUUxqQmhlV3lPQ3JPOVo2TnZzS2Zmc1hDMWFQRnduUWZvWUlWWHFiTVFESE5HSVBsMG9mc1dXZHlQOUV6RTZaLVVkbnpxZEhaOVNoZml0M0FRWFhQSUpiNzMydkF0MXNFOU1kVmxKWDh2T1hPLWpaeW1PZ2R3?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "repetida",
+  "detalhe": "Mesmo tema da notícia 1 (queijo e clima), sem relação com a temática racial."
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Busca - Léo Foguete",
+  "titulo": "CCON e Parque Mutirama recebem programação especial na semana de Natal e Ano Novo",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUVIzS3F0SjBwaDJQQmlqekV4cU8zdW5ENTktaUY1ZkY5WTdSRXhHcHU0MGR6SUJNQWYtdFRVazBQZXpzbVZtd2NrQ1VaaUJwVUs1ak9USlpUbXYyekR5X29MbXlDZ2Y4dEdQazlIRHVmTmw2SkQ2TkVBU2ctVTNVU0xsLVlVZVp0Tk1TdXNXcGRHcXdRTUo3ZW1MMFNlaU5ReUJvdW12ckFtSi1qckVpMWxFNHc2RmxnUHRucg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Programação de parque e centro cultural sem relação com a temática racial."
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Embaixador de Angola na ONU defende representação de África no Conselho de Segurança",
+  "link": "https://www.giranoticias.com/politica/2026/12/33296-embaixador-de-angola-na-onu-defende-representacao-de-africa-no-conselho-de-seguranca.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Embaixador de Angola na ONU defende representação africana no Conselho de Segurança; política internacional de país de língua portuguesa, interesse para o leitor da diáspora."
+ },
+ {
+  "hora": "07:53",
+  "fonte": "Alma Preta",
+  "titulo": "Cientista político conquista condenação inédita por racismo e será 1º professor negro titular do IFCS/UFRJ",
+  "link": "https://almapreta.com.br/sessao/cotidiano/cientista-politico-condenacao-inedita-racismo/",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "sem foto adequada",
+  "detalhe": "sem foto real da pessoa ou do fato: não publicada"
  }
 ]
