@@ -2808,14 +2808,126 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (Corinthians): política interna do clube e bastidor (fala do presidente eleito sobre saída de jogador, salários atrasados). Não é fato confirmado de contratação, saída formal, título ou lesão"
+  },
+  {
+   "hora": "22:17",
+   "titulo": "Corinthians acerta retorno de Lúcio Blanco para comandar a administração da Neo Química Arena",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Golpe do falso funcionário de internet gera empréstimo de R$ 3 mil em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Dia de Sorte acumula e vai a R$ 1,2 milhão; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Dupla Sena acumula e vai a R$ 850 mil; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "GiraFeira encerra atividades em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Encerramento de atividades de loja/serviço da GiraFeira em Araraquara; fato local com efeito para moradores, sem matéria anterior sobre o tema nos últimos 3 dias."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "FIM DE SEMANA ILUMINADO NO DAAE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Fim de semana iluminado no DAAE (serviço municipal, autarquia de água e esgoto de Araraquara); informação útil, porém de pouco impacto direto, possivelmente ação de iluminação/evento. Não é re"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "3: Nomeação federal de secretária-geral do Itamaraty (Ministério das Relações Exteriores); notícia nacional sem efeito direto em Araraquara. Nota baixa."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Edinho anuncia R$ 2,4 milhões para a Santa Casa de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: Edinho Silva é político de Araraquara, cobertura obrigatória (exceção de 17/12/2026); anúncio de R$ 2,4 milhões para a Santa Casa local, com impacto direto na saúde da cidade."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Corinthians anuncia novo diretor de futebol",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: anúncio de novo diretor de futebol é política interna do clube/bastidor de gestão, não se enquadra em contratação de jogador nem fato de campo; fora da régua (política interna = nota 0"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Corinthians acerta retorno de Lúcio Blanco para comandar a administração da Neo Química Arena",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: retorno de Lúcio Blanco para administração da arena é gestão/política interna do clube, não é contratação de jogador nem fato esportivo; fonte não oficial (Perrengue Mato Grosso). Nota"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Lotomania acumula e vai a R$ 7 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Lotomania acumulada: resultado de loteria nacional sem vínculo direto com Araraquara, notícia de interesse geral, sem utilidade local específica."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Janikian anuncia qual será o novo diretor estatutário do Corinthians a partir de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: definição de diretor estatutário para 2027 é política interna do clube (gestão), fora da régua; fonte Estadão, sem fato de jogo ou contratação de atleta."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "GiraFeira encerra atividades em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "GiraFeira encerra atividades em Araraquara"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Edinho anuncia R$ 2,4 milhões para a Santa Casa de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Santa Casa de Araraquara recebe R$ 2,4 milhões"
   }
  ],
  "resumo": {
-  "repetida": 86,
-  "nota baixa": 167,
-  "na fila": 53,
+  "repetida": 90,
+  "nota baixa": 172,
+  "na fila": 56,
   "sem foto": 2,
-  "publicada": 25,
+  "publicada": 27,
   "não abriu": 11,
   "recusada pelo redator": 6,
   "recusada": 1
