@@ -76,6 +76,9 @@ def main():
             print(f"  {cli['nome']}: não atualizou agora ({str(e)[:90]})")
         ficha = ficha or antes.get(u)
         if ficha:
+            ficha.pop("whatsapp", None)
+            if cli.get("whatsapp"):      # cliente que prefere receber no WhatsApp (o cartão troca o botão do Instagram)
+                ficha["whatsapp"] = cli["whatsapp"]
             lista.append(ficha)
             usados |= {os.path.basename(ficha["imagem"]), os.path.basename(ficha["logo"])}
             print(f"  {ficha['nome']} [{(d.get('name') or '') if d else ''}]: post de {ficha['data']} | {ficha['texto']}")
