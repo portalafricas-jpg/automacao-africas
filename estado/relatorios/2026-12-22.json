@@ -812,5 +812,49 @@
   "nota": 5,
   "destino": "nota baixa",
   "detalhe": "Show gratuito de Djavan em festival; é agenda de show de artista negro, mas o Gente e Música exige nota mínima 7 e a notícia é só anúncio de programação sem fato relevante além do show."
+ },
+ {
+  "hora": "02:17",
+  "fonte": "Ministério da Cultura",
+  "titulo": "MinC publica composição do Grupo de Trabalho e avança na construção do Plano Nacional das Culturas dos Povos Indígenas",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-publica-composicao-do-grupo-de-trabalho-e-avanca-na-construcao-do-plano-nacional-das-culturas-dos-povos-indigenas",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "02:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Cuiabá terá novamente Réveillon cristão no Parque das Águas",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUEFJUU05MmVYODBjUWQzOWdNcjlOODVFZVdKQ09qZzl3X1Y4UXYyY2YwTl9BQ0dRdnZGWVFEV2hLeEpmcVdfSU9lM2MyU2ZETlJvN2FvdWNMRjBhb25QZU02YldTTVRvcGlsdnBqQmtFNmRVRi1vaEUxWFIyYjlOeUVRNnM2OEpadldMZEZGSjdJQWVZNVZvbVFpMW5lWm5OalplcENGM0VyWFZSdjNZ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "02:18",
+  "fonte": "Busca - pagode",
+  "titulo": "Durante a temporada de festivais, o Pagode Huong ajusta os preços do teleférico e reforça a gestão dos serviços.",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEN3d3E1V0hRM0FVX3k1NTJwT29pNk9Yai1OOE1WTy0tNzNKYWQxbDJ3bFBqcmVCOVNWM1E5eUJSV2hBSkQ3Y3pqUjhKdVVSeUZOb1NwNFNmWDZhekgtVURvVW4wcXBfakpoWUxLdk1yUThKTUYxYzI4U0Q3SDdBZGg2ZmJyYWRQbHZNeTZIRjRuOHFpN3U0?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Texto sobre teleférico e preços no Vietnã, sem relação com a temática racial; título e nome não correspondem a um fato da agenda negra. Descartar."
+ },
+ {
+  "hora": "02:18",
+  "fonte": "Busca - Luísa Sonza",
+  "titulo": "Luísa Sonza comemora 4 meses de noivado e compartilha registros ao lado de Luis Ribeirinho",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1ZjeGhPZTZjNUJGTVhFTXFBdVl1TXhBaWpoWGZNdzYyYUliQnJPYjBNNWRXbHlzRUZpa2p2VllHR3FWV3lld0hydldoWjNjREJobXlYY28tWktCQmVad0xmMXhYa0Z3X0JRcGc5bE13YWE1MGx6bmdha1ZJdWNZNE9tSjZNRDdQMWpZcE9mWFZROEYxQWd0LUMzWElVMEwtU3pMOW9PRno3Wkp6b0Z0MEdnMjlfcFFpeXNtSHV5cEp4OGtFWl9OS3FaOUhtVlNBb1RxVzdwR0p4QVpKS2c?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Comemoração de noivado é vida privada e fofoca de famosa; não é notícia. Descartar."
  }
 ]
