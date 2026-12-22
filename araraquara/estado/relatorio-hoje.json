@@ -1248,10 +1248,26 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Coleta seletiva terá mudanças no fim de ano"
+  },
+  {
+   "hora": "12:28",
+   "titulo": "Gui Negão acerta empréstimo com clube da Série A, mas vive impasse com Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes (Corinthians): bastidor de empréstimo e impasse com o clube. Não é fato confirmado de jogo, contratação ou saída confirmada; cortar."
+  },
+  {
+   "hora": "12:28",
+   "titulo": "Maílton volta ao São Paulo valorizado, mas sem vaga garantida no elenco",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: reapresentação em janeiro e incerteza sobre aproveitamento no elenco é bastidor e especulação; não é fato confirmado. Cortar."
   }
  ],
  "resumo": {
-  "nota baixa": 92,
+  "nota baixa": 94,
   "repetida": 38,
   "na fila": 14,
   "publicada": 9,
