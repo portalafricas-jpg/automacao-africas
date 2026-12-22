@@ -1,6 +1,34 @@
 {
- "dias": [],
- "vagas": {},
- "posts": {},
- "tentativas": {}
+ "dias": [
+  "2026-12-22"
+ ],
+ "vagas": {
+  "operador a do comercio padaria araraquara luiz tonin atacadista e supermercados s a": "2026-12-22",
+  "operador a de loja assai atacadista o atacadista com 50 anos de tradicao vemserassai": "2026-12-22",
+  "job for full time employee recepcionista jr araraquara sp full time employee laboratorio buainain": "2026-12-22",
+  "estoquista repositor polo wear": "2026-12-22",
+  "estagiario administrativo ohana construtora": "2026-12-22",
+  "assistente administrativo pcd big dutchman": "2026-12-22",
+  "assistente administrativo comercial grupo js": "2026-12-22",
+  "analista de pesquisa de mercado junior okiar intelligence": "2026-12-22",
+  "eletricista transmissao grupo cpfl energia": "2026-12-22",
+  "eletromecanico com foco em refrigeracao araraquara sp servtec": "2026-12-22",
+  "professor de natacao idtr consultoria de solucoes integradas": "2026-12-22",
+  "operador de central araraquara sp sp inpev": "2026-12-22"
+ },
+ "posts": {
+  "12 vagas de emprego em araraquara assai atacadista e cpfl energia": {
+   "pasta": "araraquara/materias/vagas-2026-12-22-1358",
+   "telas": [
+    "tela-1.jpg",
+    "tela-2.jpg",
+    "tela-3.jpg",
+    "tela-4.jpg",
+    "tela-5.jpg"
+   ]
+  }
+ },
+ "tentativas": {
+  "2026-12-22": 1
+ }
 }

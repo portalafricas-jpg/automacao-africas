@@ -1456,11 +1456,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:58",
+   "titulo": "12 vagas em Araraquara: Assaí Atacadista e CPFL Energia",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 108,
-  "repetida": 43,
+  "repetida": 44,
   "na fila": 16,
   "publicada": 12,
   "não abriu": 1,
