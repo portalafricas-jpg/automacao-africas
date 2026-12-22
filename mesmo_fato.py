@@ -11,7 +11,11 @@
 #     dizendo a mesma coisa = MESMO fato (não publica);
 #   - compara também com o RSS geral do site (pega o que assessorias e funerárias digitam direto no site).
 # Usado pelo robô do portal, pelo robô das redes, pelo robô do Araraquara News, pelas redes do AN e pelo alarme.
+# Versão 3 (22/12/2026): notícia sem nome próprio também repete (ex.: "GCM prende motorista embriagado" x "GCM aborda motorista
+# suspeito de dirigir embriagado", 20/12). Agora o ASSUNTO parecido (palavras importantes em comum) também manda conferir, e as
+# conferências começam pela mais parecida, não pela mais recente.
 import json
+import math
 import os
 import re
 import time
@@ -150,20 +154,46 @@ def _quando(m):
     return q.isoformat() if hasattr(q, "isoformat") else ""
 
 
+PALAVRAS_VAZIAS = set(
+    "para com por que uma dos das nos nas seu sua seus suas pela pelo pelas pelos mais entre apos sobre segundo foram sera esta "
+    "este essa esse isso como ate sem tem ter foi sao ser estao ainda tambem quando onde ano anos dia dias nesta neste desta deste "
+    "noite tarde manha feira segunda terca quarta quinta sexta sabado domingo hoje caso informou disse cidade regiao janeiro "
+    "dezembro novembro veja saiba mil milhoes depois antes contra parte primeiro primeira grande novo nova novos novas".split())
+SIGLAS = {"gcm", "pat", "iptu", "ipva", "pm", "upa", "daae", "prf", "mst", "pec"}
+ASSUNTO_MINIMO = 0.25   # medido em 790 matérias reais dos dois portais
+
+
+def palavras_do_assunto(m):
+    t = normalizar(". ".join(x for x in (m.get("titulo") or m.get("titulo_original"),
+                                         m.get("linha_fina") or m.get("resumo") or (m.get("descricao") or "")[:400]) if x))
+    return {w if w.isdigit() else w[:6] for w in t.split()
+            if w not in PALAVRAS_VAZIAS and not re.fullmatch(r"20[23]\d", w)
+            and (len(w) >= 4 or w in SIGLAS or (w.isdigit() and len(w) >= 2))}
+
+
 def suspeitas(nova, lista):
-    """Matérias da lista que podem ser o mesmo fato: mesma foto, mesma pessoa/nome forte, ou 2 nomes em comum.
-    Devolve as mais recentes primeiro, no máximo MAX_CONFERENCIAS."""
-    e_nova = entidades(texto_de(nova))
-    f_nova = fotos_de(nova)
+    """Matérias da lista que podem ser o mesmo fato: mesma foto, mesma pessoa/nome forte, 2 nomes em comum ou assunto
+    parecido. Devolve as mais parecidas primeiro, no máximo MAX_CONFERENCIAS."""
+    e_nova, f_nova, p_nova = entidades(texto_de(nova)), fotos_de(nova), palavras_do_assunto(nova)
+    lista = [m for m in lista if m is not nova and not (nova.get("link") and m.get("link") == nova.get("link"))]
+    palavras = [palavras_do_assunto(m) for m in lista]
+    vezes = {}
+    for p in palavras + [p_nova]:
+        for w in p:
+            vezes[w] = vezes.get(w, 0) + 1
+    peso = {w: math.log((len(lista) + 2) / (v + .5)) for w, v in vezes.items()}   # palavra rara vale mais
+    soma = lambda ps: sum(peso[w] for w in ps)
     achadas = []
-    for m in lista:
-        if m is nova or (nova.get("link") and m.get("link") == nova.get("link")):
-            continue
+    for m, p in zip(lista, palavras):
+        comuns = p & p_nova
+        menor = min(soma(p), soma(p_nova))
+        nota = soma(comuns) / menor if menor > 0 else 0
         fortes, total = nomes_em_comum(e_nova, entidades(texto_de(m)))
-        if fortes >= 1 or total >= 2 or (f_nova and f_nova & fotos_de(m)):
-            achadas.append(m)
-    achadas.sort(key=_quando, reverse=True)
-    return achadas[:MAX_CONFERENCIAS]
+        foto = bool(f_nova and f_nova & fotos_de(m))
+        if fortes >= 1 or total >= 2 or foto or (nota >= ASSUNTO_MINIMO and len(comuns) >= 4):
+            achadas.append((nota + foto, _quando(m), m))
+    achadas.sort(key=lambda x: x[:2], reverse=True)
+    return [m for _, _, m in achadas[:MAX_CONFERENCIAS]]
 
 
 def conferir(nova, antiga):
@@ -182,7 +212,9 @@ def conferir(nova, antiga):
         "venceu ou perdeu; evento marcado e agora foi cancelado ou adiado; jogo de ida e agora jogo de volta; "
         "anúncio e agora estreia ou lançamento de fato.\n"
         "DIFERENTE = são fatos diferentes, mesmo envolvendo a mesma pessoa, time ou cidade (ex.: um show e, em "
-        "outro assunto, um prêmio; o mesmo tipo de evento em cidades diferentes).\n\n"
+        "outro assunto, um prêmio; o mesmo tipo de evento em cidades diferentes; dois crimes ou acidentes com vítima, "
+        "local ou circunstância diferentes; serviço que se renova, com dados novos: vagas do PAT ou de uma empresa, previsão "
+        "do tempo, boletim da dengue, agenda do dia).\n\n"
         f"JÁ PUBLICADA: {texto_de(antiga)[:700]}\n\nNOVA: {texto_de(nova)[:700]}"
     )
     corpo = json.dumps({"model": MODELO, "max_tokens": 1000,
