@@ -75,3 +75,7 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 - Vaga sem empresa identificada, repetida em 10 dias ou fora da página da empresa não entra. Mínimo de 4.
 - O site apaga cor de fundo: botão sempre em texto vermelho com contorno, no mesmo parágrafo da vaga. RSS do site é lido sempre em UTF-8.
 - Carrossel: as 5 telas prontas em `araraquara/materias/vagas-DATA/`; nunca a arte do site. Modelo aprovado: post de 22/12/2026.
+
+## Rodízio de clientes, Araraquara News (22/12/2026)
+- `araraquara/clientes.json` tem a lista (ativo true/false). O robô lê o último post 5 vezes por dia; o site só mostra o pronto, um cliente por página aberta.
+- Sempre com a palavra "Publicidade". Não aparece em página de falecimento.
