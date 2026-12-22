@@ -10,18 +10,8 @@ def manda(nome,im,q):
 def posts(u,n=12):
     return c.meta("GET",c.IG,{"fields":f"business_discovery.username({u}){{name,biography,website,followers_count,profile_picture_url,media.limit({n}){{caption,media_type,media_url,thumbnail_url,permalink,timestamp}}}}"})["business_discovery"]
 def abre(url): return Image.open(io.BytesIO(requests.get(url,timeout=40).content)).convert("RGB")
-u="skinaodaconstrucao_"
-d=posts(u); print("@@@",d.get("name"),"|",(d.get("biography") or "").replace("\n"," / "),"|",d.get("website"),"|",d.get("followers_count"))
-W=Image.new("RGB",(4*330,3*420),"white")
-for k,m in enumerate(d["media"]["data"]):
-    url=m.get("thumbnail_url") or (m.get("media_url") if m["media_type"]!="VIDEO" else None)
-    print("@@@",k,m["timestamp"][:10],m["media_type"],m["permalink"],(m.get("caption") or "")[:260].replace("\n"," "))
-    if url: im=abre(url); im.thumbnail((320,410)); W.paste(im,((k%4)*330,(k//4)*420))
-manda(u,W,72)
-for u,link in (("galpaoestofados","DhLQf2zBKZO"),("galpaoestofados","DhK4YU5Qk2_"),("unimedararaquara","DgpUco5h1Gl"),("unimedararaquara","DgpUZKCBtwD"),("unimedararaquara","DgpUgeThBlX")):
-    x=posts(u,30)
-    for m in x["media"]["data"]:
-        if link in m["permalink"]:
-            im=abre(m.get("thumbnail_url") or m["media_url"]); im.thumbnail((1080,1350)); manda(f"{u}-{link}",im,88); print("@@@ ok",link,im.size)
-    im=abre(x["profile_picture_url"]); im.thumbnail((240,240)); 
-    if link in("DhLQf2zBKZO","DgpUco5h1Gl"): manda(u+"-logo",im,90)
+x=posts("skinaodaconstrucao_",20)
+for m in x["media"]["data"]:
+    if "DgxOkU9BOtv" in m["permalink"] or "DhFjKsZhRUo" in m["permalink"]:
+        im=abre(m["media_url"]); im.thumbnail((1080,1350)); manda("skinao-"+m["permalink"].rstrip("/").split("/")[-1],im,88)
+im=abre(x["profile_picture_url"]); im.thumbnail((240,240)); manda("skinao-logo",im,90)
