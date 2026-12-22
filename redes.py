@@ -660,6 +660,7 @@ FERRAMENTA = {
     "input_schema": {
         "type": "object",
         "properties": {
+            **interesse.CAMPOS,
             "frase_destaque": {"type": "string", "description": "Frase forte para a tela 2, até 90 caracteres."},
             "autor_frase": {"type": "string", "description": "Só o nome de quem disse, sem cargo ou função; senão vazio."},
             "frases_extras": {"type": "array", "maxItems": 3, "description": "Até 3 outras frases fortes, diferentes da frase_destaque, para as telas com fotos.",
@@ -672,7 +673,6 @@ FERRAMENTA = {
             "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."},
             "alt_capa": {"type": "string", "description": "Descrição da imagem da capa para o texto alternativo, com palavras-chave."},
             "alt_destaque": {"type": "string", "description": "Descrição da tela da frase para o texto alternativo."},
-            **interesse.CAMPOS,
         },
         "required": ["frase_destaque", "autor_frase", "legenda", "hashtags", "alt_capa", "alt_destaque", "curiosidade", "risco"],
     },

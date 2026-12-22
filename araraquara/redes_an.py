@@ -475,10 +475,10 @@ CHAMADA_FACEBOOK = "👉 Leia a matéria completa: {link}"
 HASHTAG_FIXA = "#AraraquaraNews"
 LIMITE_LEGENDA = 700
 FERRAMENTA = {"name": "textos_redes", "description": "Textos das redes para uma matéria do Araraquara News.",
-    "input_schema": {"type": "object", "properties": {
+    "input_schema": {"type": "object", "properties": {**interesse.CAMPOS,
         "legenda": {"type": "string", "description": "Gancho + 1 parágrafo curto, de 180 a 450 caracteres, sem pergunta, chamada, créditos ou hashtags."},
         "gancho_portal_cidade": {"type": "string", "description": "Outra 1ª linha, diferente do gancho da legenda, mais curiosa, até 125 caracteres."},
-        "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."}, **interesse.CAMPOS},
+        "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."}},
         "required": ["legenda", "gancho_portal_cidade", "hashtags", "curiosidade", "risco"]}}
 INSTRUCAO = """Você escreve os textos das redes sociais do Araraquara News (araraquaranews.com.br), jornal regional
 de Araraquara e região (SP), próximo das pessoas e atento ao que acontece na cidade. Linha: chamar a atenção sem
