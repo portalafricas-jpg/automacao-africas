@@ -1592,11 +1592,51 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Rua Princesa Izabel terá interdições entre 23 e 26/12"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Rua Princesa Izabel terá interdições entre 23 e 26/12",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Natal Iluminado tem Carol Soares em Ritmos de Natal",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "12 vagas de emprego em Araraquara: Assaí Atacadista e CPFL Energia",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:48",
+   "titulo": "Verão começa com 56 praias impróprias para banho no litoral de SP; veja lista",
+   "fonte": "Busca Tabatinga",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional/estadual sobre praias do litoral de SP, sem ligação direta com Araraquara e região; não entra pela régua (0 a 5). Nota baixa."
+  },
+  {
+   "hora": "14:49",
+   "titulo": "Vingadores: Doutor Destino chega ao Moviecom",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Cinema em Araraquara: filmes do fim de semana"
   }
  ],
  "resumo": {
-  "nota baixa": 116,
-  "repetida": 45,
+  "nota baixa": 117,
+  "repetida": 49,
   "na fila": 20,
   "publicada": 15,
   "não abriu": 1,
