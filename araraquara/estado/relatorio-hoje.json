@@ -136,11 +136,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Nova Europa, cidade da região, sem alerta de chuva forte ou estragos; é conteúdo automático de baixo valor informativo, abaixo da régua de utilidade."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:04",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à no",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo genérica para Américo Brasiliense (cidade da região), sem estragos nem alerta; é previsão rotineira, com pouca utilidade para o morador. Não entra pela régua de clima (só previsão"
   }
  ],
  "resumo": {
-  "nota baixa": 12,
-  "repetida": 4,
+  "nota baixa": 13,
+  "repetida": 6,
   "na fila": 1
  }
 }
