@@ -296,11 +296,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Cândido Rodrigues, cidade da região. Não é alerta de chuva forte nem estragos; é rotina diária e sem informação útil relevante."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Previsão do tempo em Araraquara hoje: veja como fica o clima nesta terça-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão genérica do Terra, sem fonte local e sem informação útil nova; já há previsão local do dia no portal (Araraquara Agora) e a notícia é de veículo nacional sem efeito específico além do clima j"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Araraquara e região têm sol e aumento de nuvens de manhã e máxima de 34°",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo para Araraquara e região (sol, nuvens e máxima de 34°). Clima é útil, mas o portal já cobriu a previsão de terça-feira (garoa fraca) e o conteúdo é do dia a dia; repetição com as pre"
   }
  ],
  "resumo": {
   "nota baixa": 24,
-  "repetida": 12,
+  "repetida": 14,
   "na fila": 1
  }
 }
