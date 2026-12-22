@@ -93,7 +93,7 @@ def mensagem_direct(post):
 def main():
     c.TOKEN, c.PAGINA, c.IG = chave_da_conta()
     c.ARQ_VISTOS = os.path.join(c.PASTA, "cache", "comentarios-vistos-an.json")
-    c.RESPOSTA_SEM_DIRECT = "Não conseguimos te mandar no direct 😕 Procure a matéria em araraquaranews.com.br"
+    c.ONDE_ACHAR = "A matéria está em araraquaranews.com.br"
     c.INSTRUCAO = c.INSTRUCAO.replace("do Áfricas Play, portal de jornalismo negro", "do Araraquara News, portal de notícias de Araraquara e região")
     # Regra fixa de falecimento (carta do Washington, 16/12/2026)
     c.INSTRUCAO += (

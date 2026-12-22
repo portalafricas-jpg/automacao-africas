@@ -20,6 +20,7 @@ from urllib.parse import urljoin, urlparse
 from filtro import Filtro
 import revisao_filtro
 import mesmo_fato as anti_repeticao
+import frase_quebrada   # trava de frase quebrada (22/12/2026)
 
 try:
     import trafilatura
@@ -1374,7 +1375,7 @@ def publicar(materia_fila, linha_editorial, agora):
         log(f"  Aviso: título com {len(titulo)} caracteres (limite {LIMITE_TITULO}).")
     if len(texto_principal(resultado.get("corpo_html"))) > LIMITE_CORPO + 300:
         log("  Aviso: texto principal acima do limite mesmo depois da revisão.")
-    return dict(materia_fila, **{
+    return frase_quebrada.limpar_materia(dict(materia_fila, **{
         "titulo": titulo,
         "linha_fina": cortar_linha_fina(decodificar(resultado.get("linha_fina"))),
         "corpo_html": corpo,
@@ -1386,7 +1387,7 @@ def publicar(materia_fila, linha_editorial, agora):
         "palavras_chave": resultado.get("palavras_chave") or [],
         "hashtags": [h if h.startswith("#") else "#" + h for h in (resultado.get("hashtags") or [])],
         "publicado_em": agora.isoformat(),
-    })
+    }), log)
 
 
 def main():

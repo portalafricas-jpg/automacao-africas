@@ -1,6 +1,12 @@
 name: Testar legendas (não publica)
 on:
   workflow_dispatch:
+    inputs:
+      qual:
+        description: O que testar
+        type: choice
+        options: [legendas, respostas]
+        default: legendas
 permissions:
   contents: read
 jobs:
@@ -15,4 +21,4 @@ jobs:
       - run: pip install -q requests pillow numpy "opencv-contrib-python-headless<5" cryptography
       - env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python ferramentas/teste_legendas.py
+        run: python "ferramentas/teste_${{ inputs.qual }}.py"
