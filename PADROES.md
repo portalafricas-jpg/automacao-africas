@@ -57,3 +57,9 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 - Autor do texto, crédito da foto, arrobas e hashtags continuam sempre.
 - Falecimento: sóbrio, sem pergunta. Risco à saúde ou à segurança: a legenda traz a orientação e o telefone (só se estiver na matéria).
 - Medir de 23 a 29/12 contra 16 a 22/12: comentários APP, envios, alcance e seguidores novos.
+
+## Respostas aos comentários e frase quebrada: Áfricas e Araraquara News (22/12/2026)
+- Falas em `respostas_comentarios.py`: variadas, em três tons (comum, notícia séria, falecimento). Não repetir as últimas.
+- Só afirmar o que está na matéria; não tomar lado sobre polícia, política ou suspeito; nunca negar que as respostas são automáticas.
+- Crítica continua sem resposta do robô: vai por e-mail para a redação.
+- `frase_quebrada.py`: anotação de rascunho ("de 42 anos? não informado") sai do título, da linha fina e do corpo antes de publicar.
