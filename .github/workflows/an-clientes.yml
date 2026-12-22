@@ -1,0 +1,36 @@
+name: Araraquara News - rodízio de clientes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [araraquara/clientes.json]
+  schedule:
+    - cron: "23 10,13,16,19,22 * * *"   # 7h23, 10h23, 13h23, 16h23 e 19h23 de Brasília
+permissions:
+  contents: write
+concurrency: an-clientes
+jobs:
+  clientes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Último post de cada cliente
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          SAIDA: ${{ runner.temp }}/clientes
+        run: |
+          git clone -q --depth 1 --branch clientes "https://github.com/${{ github.repository }}" "$SAIDA" 2>/dev/null || mkdir -p "$SAIDA"
+          rm -rf "$SAIDA/.git"
+          python araraquara/clientes.py
+      - name: Guardar no galho clientes (um commit só)
+        env:
+          SAIDA: ${{ runner.temp }}/clientes
+          TOKEN: ${{ github.token }}
+        run: |
+          cd "$SAIDA" && git init -q -b clientes && git config user.name robo-araraquara && git config user.email robo-africas@users.noreply.github.com
+          git add -A && git commit -qm "Rodízio de clientes" && git push -q -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" clientes

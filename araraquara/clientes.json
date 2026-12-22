@@ -1,0 +1,10 @@
+{
+ "_explicacao": "Clientes do rodízio 'Divulgue seu Instagram' do Araraquara News. ativo=false tira do ar na próxima rodada. Só entra perfil comercial público.",
+ "clientes": [
+  {"nome": "Unimed Araraquara", "usuario": "unimedararaquara", "ativo": true},
+  {"nome": "Galpão Estofados", "usuario": "galpaoestofados", "ativo": true},
+  {"nome": "Vilacopos", "usuario": "vilacopos.araraquara", "ativo": true},
+  {"nome": "Skinão da Construção", "usuario": "skinaoconstrucao", "ativo": true},
+  {"nome": "ADN Construtora", "usuario": "araraquara.adn", "ativo": true}
+ ]
+}
