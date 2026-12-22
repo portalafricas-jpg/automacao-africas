@@ -1360,11 +1360,35 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Prefeitura orienta sobre divergências no IPTU 2027"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Prefeitura orienta sobre divergências no IPTU 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "3: Operação da PF sobre lavagem de dinheiro de apostas, com alvos ligados a Flávio Bolsonaro (senador) e Willer Tomaz. Fato nacional sem efeito direto em Araraquara; não há ligação local. Não é caso p"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "BYD entra na disputa pelos naming rights da Arena Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Naming rights da Arena Corinthians é negociação comercial e rumor de bastidor/interesse do clube. Sem fato confirmado (contratação, jogo, título); cortado pela régua de clubes."
   }
  ],
  "resumo": {
-  "nota baixa": 101,
-  "repetida": 41,
+  "nota baixa": 103,
+  "repetida": 42,
   "na fila": 15,
   "publicada": 10,
   "não abriu": 1,
