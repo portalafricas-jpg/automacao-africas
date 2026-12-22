@@ -30,6 +30,9 @@ import requests
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import mesmo_fato  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import olho  # noqa: E402  (confere a foto antes de usar)
+
 PASTA = os.path.dirname(os.path.abspath(__file__))
 RSS = "https://www.araraquaranews.com.br/noticias.xml"
 ARQ_CONFIG = os.path.join(PASTA, "redes-an-config.json")
@@ -154,6 +157,11 @@ def encaixar_no_feed(m):
 def escolher_imagem(m):
     falec = bool(FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]))
     com_texto, n = tem_texto(m["foto"])
+    # Correção (22/12/2026): placa ou painel ao fundo não é cartaz. O robô olha a imagem quando há letras nela.
+    if not falec and m["foto"] and n >= 2:
+        visto = olho.e_cartaz(m["foto"])
+        if visto is not None:
+            com_texto = visto
     if falec or com_texto:
         motivo = "falecimento" if falec else f"foto com texto escrito ({n} palavras)"
         if not m["foto"]:

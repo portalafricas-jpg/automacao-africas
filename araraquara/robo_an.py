@@ -19,6 +19,8 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 import robo  # noqa: E402
 import mesmo_fato as anti_repeticao  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
+sys.path.insert(0, AQUI)
+import olho  # noqa: E402  confere a foto antes de usar (22/12/2026)
 
 RSS_GERAL_AN = "https://www.araraquaranews.com.br/noticias.xml"
 
@@ -400,14 +402,17 @@ def guardar_na_biblioteca(m):
         log(f"  Drive: não guardou a foto ({str(e)[:80]}).")
 
 
-def foto_da_biblioteca(tema, cidade, usadas):
+def foto_da_biblioteca(tema, cidade, usadas, titulo=""):
     if tema not in TEMAS_BIBLIOTECA or not cidade:
         return None
     bib = robo.ler_json(ARQ_BIBLIOTECA, {"itens": {}})
-    for f in reversed(bib["itens"].get(f"{tema}|{_sem_acento(cidade)}", [])):
-        if f["url"] not in usadas and imagem_abre(f["url"]):
-            return f["url"], f.get("credito") or "Arquivo Araraquara News"
-    return None
+    livres = [f for f in reversed(bib["itens"].get(f"{tema}|{_sem_acento(cidade)}", []))
+              if f["url"] not in usadas and imagem_abre(f["url"])][:6]
+    if livres and titulo:   # 22/12/2026: olha as fotos e só usa se combinar com a matéria
+        escolhida = olho.melhor_foto(titulo, [f["url"] for f in livres])
+        if escolhida is not None:
+            livres = [f for f in livres if f["url"] == escolhida]
+    return (livres[0]["url"], livres[0].get("credito") or "Arquivo Araraquara News") if livres else None
 
 
 def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
@@ -423,10 +428,16 @@ def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
             continue  # foto com nome de outra cidade (ex.: pedágio de Bueno de Andrada num acidente em São Carlos)
         pontos = len(palavras & set(re.findall(r"[a-z]{4,}", nome))) + (2 if cid and cid in nome else 0)
         boas.append((pontos, f["url"] not in usadas, random.random(), f["url"]))
-    for b in sorted(boas, reverse=True)[:6]:
-        if imagem_abre(b[3]):  # pula arquivo que não é foto ou não abre
-            return b[3]
-    return ""
+    abertas = [b[3] for b in sorted(boas, reverse=True)[:12] if imagem_abre(b[3])]  # pula o que não é foto ou não abre
+    if titulo:   # 22/12/2026: olha as fotos em vez de sortear; tenta dois grupos de seis
+        for grupo in (abertas[:6], abertas[6:12]):
+            escolhida = olho.melhor_foto(titulo, grupo) if grupo else ""
+            if escolhida is None:
+                return abertas[0]
+            if escolhida:
+                return escolhida
+        return ""
+    return abertas[0] if abertas else ""
 
 
 # ---------------- Ajuste final (17/12/2026, Washington) ----------------
@@ -584,7 +595,7 @@ def publicar(mf, linha, agora, usadas):
             return "esperar_foto"      # foto ainda subindo para o GitHub; tenta na próxima rodada
         if not imagem:
             cidade = (mf.get("cidade_do_fato") or "").strip().lower()
-            achada = foto_da_biblioteca(mf.get("tema_foto"), cidade, usadas)
+            achada = foto_da_biblioteca(mf.get("tema_foto"), cidade, usadas, mf["titulo"])
             if not achada and mf.get("tema_foto") not in ("nenhum", "", None) and ("araraquara" in cidade or mf.get("tema_foto") == "transito"):
                 url = foto_reserva(mf.get("tema_foto"), usadas, agora, cidade, mf["titulo"])
                 achada = (url, "Arquivo Araraquara News") if url else None
@@ -675,7 +686,7 @@ def publicar(mf, linha, agora, usadas):
                                                            or "araraquaraagora" in urlparse(imagem or "").netloc.lower())
     if emprego_agora:
         cidade = (r.get("cidade_do_fato") or "").strip().lower()
-        achada = foto_da_biblioteca("emprego", cidade, usadas)
+        achada = foto_da_biblioteca("emprego", cidade, usadas, titulo)
         if achada:
             imagem, credito = achada
         else:
@@ -699,11 +710,14 @@ def publicar(mf, linha, agora, usadas):
             imagem, credito = do_corpo["url"], do_corpo["credito"]
         elif outra:
             imagem, credito = outra
-        elif foto_da_biblioteca(r.get("tema_foto"), cidade, usadas):
-            imagem, credito = foto_da_biblioteca(r.get("tema_foto"), cidade, usadas)
+        elif (da_bib := foto_da_biblioteca(r.get("tema_foto"), cidade, usadas, titulo)):
+            imagem, credito = da_bib
             log("  Foto da biblioteca do Araraquara News (mesmo tema e mesma cidade).")
         elif r.get("tema_foto") == "transito" or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
             imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora, cidade, titulo), "Arquivo Araraquara News"
+            if not imagem:   # nenhuma foto do banco combina: melhor não publicar do que sair com foto errada
+                registrar(mf, "sem foto", f"nenhuma foto do banco combina (tema {r.get('tema_foto')})")
+                return None
         else:
             registrar(mf, "sem foto", f"sem foto liberada e sem foto de banco adequada ({cidade or 'cidade?'}, tema {r.get('tema_foto')})")
             return None
@@ -938,7 +952,7 @@ def main():
             dona = anti_repeticao.foto_repetida(pronta.get("imagem"), do_dia_fotos)
             if dona:
                 usadas_mais = set(usadas) | {m.get("imagem") for m in do_dia_fotos}
-                outra = foto_da_biblioteca(pronta.get("tema_foto"), pronta.get("cidade_do_fato") or "Araraquara", usadas_mais)
+                outra = foto_da_biblioteca(pronta.get("tema_foto"), pronta.get("cidade_do_fato") or "Araraquara", usadas_mais, pronta["titulo"])
                 if not outra:
                     reserva = foto_reserva(pronta.get("tema_foto"), usadas_mais, agora, pronta.get("cidade_do_fato") or "", pronta["titulo"])
                     outra = (reserva, "Arquivo Araraquara News") if reserva else None
