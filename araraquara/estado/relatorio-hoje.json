@@ -400,11 +400,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia da Prefeitura de Aracaju (Sergipe), sem ligação com Araraquara e região. Notícia fora de contexto: nota 0."
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Confira o abre e fecha da Prefeitura de Araraquara no período do Natal",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:04",
+   "titulo": "Despedida que virou tragédia: homem de 40 anos é morto a tiros diante da namorada durante tentativa de roubo em São Carl",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Homicídio em São Carlos: crime vai para policial pela regra fixa, mas a cidade é de fora da região de governo e só entra tragédia/crime. Crime é tragédia; a regra fixa manda para policial. Nota 7 p"
   }
  ],
  "resumo": {
-  "nota baixa": 31,
-  "repetida": 16,
+  "nota baixa": 32,
+  "repetida": 17,
   "na fila": 2,
   "publicada": 1
  }
