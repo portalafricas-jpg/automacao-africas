@@ -10,7 +10,8 @@ from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import robo
 
-FEEDS = {"araraquara.sp.gov.br": ("https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml", "Prefeitura de Araraquara")}
+FEEDS = {"araraquara.sp.gov.br": ("https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml", "Prefeitura de Araraquara"),
+         "matao.sp.gov.br": ("https://ecrie20.com.br/matao.sp.gov.br/feed.xml", "Prefeitura de Matão")}
 _CACHE = {}
 
 
