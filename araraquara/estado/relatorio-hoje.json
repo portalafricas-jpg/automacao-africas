@@ -2784,11 +2784,27 @@
    "categoria": "policial",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Tricampeonato do Paulistão Feminino: Palmeiras venceu a Ferroviária por 3 a 1, em Araraquara, e fechou a final com 4 a 2",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:49",
+   "titulo": "Novo presidente do Corinthians diz que contrato de Memphis é \"muito alto\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians): declaração de presidente sobre contrato de jogador é política interna e bastidor do clube, sem fato confirmado como próximo jogo, contratação, saída ou título. Nota 0 pela régu"
   }
  ],
  "resumo": {
-  "repetida": 85,
-  "nota baixa": 165,
+  "repetida": 86,
+  "nota baixa": 166,
   "na fila": 53,
   "sem foto": 2,
   "publicada": 25,
