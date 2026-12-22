@@ -495,7 +495,6 @@ legenda (Instagram): siga a fórmula.
 - O objetivo é despertar a vontade de ler a matéria completa. Entregue o fato, NÃO entregue o ouro.
   É PROIBIDO colocar na legenda: endereço, horário, preço, datas, programação detalhada, falas completas,
   números detalhados, nomes de todos os envolvidos e o desfecho. Isso fica para a matéria.
-- Termine com UMA pergunta curta e aberta ao público, ligada ao fato, que convide a comentar. Nada genérico.
 - Sem emojis, sem hashtags, sem @, sem link, sem créditos e sem chamada final (são colocados depois).
 - ENTRE 350 E 650 CARACTERES no total. Separe os parágrafos com uma linha em branco.
 gancho_portal_cidade: outra 1ª linha para a página Portal Cidade, diferente da do gancho, mais curiosa.
@@ -547,7 +546,8 @@ def chamadas(m):
             origem = f"Claude falhou ({type(e).__name__})"
     gerado = gerado or {}
     falec = bool(FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]))
-    corpo = interesse.corpo_final(gerado, cortar_legenda((gerado.get("legenda") or m["titulo"]).strip()))
+    corpo = interesse.corpo_final(gerado, cortar_legenda((gerado.get("legenda") or m["titulo"]).strip()),
+                                  " ".join(str(m.get(k) or "") for k in ("titulo", "resumo", "texto")))
     tags = []
     for h in [HASHTAG_FIXA] + list(gerado.get("hashtags") or []):
         h = "#" + re.sub(r"[^\wÀ-ÿ]", "", h.lstrip("#"))

@@ -781,7 +781,8 @@ def montar_legendas(item, textos):
         if len(h) > 1 and h.lower() not in [t.lower() for t in tags]:
             tags.append(h)
     tags = tags[:5]
-    corpo = interesse.corpo_final(textos, cortar_legenda(textos["legenda"].strip()))
+    corpo = interesse.corpo_final(textos, cortar_legenda(textos["legenda"].strip()),
+                                  " ".join(str(item.get(k) or "") for k in ("titulo", "resumo", "texto")))
     creditos = "\n".join(c for c in [credito_texto(item), f"📸 Foto: {item['credito']}" if item["credito"] else ""] if c)
     arrobas = " ".join("@" + c for c in EXPO_COLAB) if eh_expo(item) else ""
     instagram = "\n\n".join(p for p in [corpo, interesse.chamada(textos, bool(re.search(r"falec|vel[oó]rio|\bmorre", item["titulo"], re.I)), funeraria=False), creditos, arrobas, " ".join(tags)] if p)

@@ -50,3 +50,10 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 - Capa e recortes (site, carrossel, app): enquadrar sempre a IMAGEM principal (a pessoa ou a figura do cartaz), nunca o título escrito. Sempre tem imagem. Erro de 19/12: o recorte da capa dos Vingadores pegou só uma nuvem e não dava para saber que era o filme.
 - App do Araraquara News: a imagem dos filmes no app não muda agora (só registro). O banner do filme é melhor que a capa do vídeo.
 - A matéria de cinema de 19/12/2026 já publicada fica como está (o site ainda não tem API para editar).
+
+## Legendas do Instagram: Áfricas e Araraquara News (aprovado em 22/12/2026)
+- Regra única em `legenda_interesse.py`, usada pelos dois robôs. Atenção, interesse, desejo e UM pedido só: "Quer saber ...? Digite APP e receba a matéria no direct."
+- Sem data, preço, endereço nem desfecho; sem pergunta genérica ao público (substitui a regra de 10/12).
+- Autor do texto, crédito da foto, arrobas e hashtags continuam sempre.
+- Falecimento: sóbrio, sem pergunta. Risco à saúde ou à segurança: a legenda traz a orientação e o telefone (só se estiver na matéria).
+- Medir de 23 a 29/12 contra 16 a 22/12: comentários APP, envios, alcance e seguidores novos.

@@ -12,7 +12,7 @@ for q in quer:
         usadas.append(m); t, o = an.chamadas(m); print(f"@@@ AN | {m['titulo']} [{o}]\n{t['instagram']}\n@@@FIM")
 n = 0
 for m in redes.ler_rss_site():
-    if n >= int(os.environ.get("AFRICAS") or 0): break
+    if n >= int(os.environ.get("AFRICAS") or 1): break
     try:
         t = redes.gerar_textos(m); print(f"@@@ AFRICAS | {m['titulo']} [risco={t.get('risco')}]\n{redes.montar_legendas(m, t)[0]}\n@@@FIM"); n += 1
     except Exception as e:
