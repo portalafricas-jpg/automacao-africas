@@ -1984,10 +1984,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Supercopa entre Flamengo e Palmeiras não envolve os clubes da régua em jogo de Ferroviária; é notícia de clube de fora (Flamengo) sem fato útil para Araraquara. Mesmo que o Palmeiras seja um dos qu"
+  },
+  {
+   "hora": "17:03",
+   "titulo": "Movimento nas rodovias no Natal e Ano Novo",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia genérica de movimento de rodovias no Natal e Ano Novo, de Mobilidade Sampa (São Paulo capital), sem ligação direta com Araraquara e região. Não é serviço local; fica abaixo da linha de cort"
   }
  ],
  "resumo": {
-  "nota baixa": 139,
+  "nota baixa": 140,
   "repetida": 56,
   "na fila": 26,
   "publicada": 18,
