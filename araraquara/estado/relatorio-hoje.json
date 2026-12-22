@@ -2664,14 +2664,54 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de esporte do Santos (time de outra cidade/estado, sem ligação direta com Araraquara e região), fora da régua do portal: o Santos não é um dos quatro grandes de São Paulo listados para entrar "
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Série A4 do Paulista de 2027 divulga tabela básica; confira os jogos",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Tabela básica de Série A4 do Paulista de 2027 não tem ligação com Araraquara nem com a Ferroviária; fora da régua."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Corinthians atrasa 13º salário e vale-alimentação de Natal dos funcionários",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians atrasando 13º salário de funcionários é bastidor e política interna do clube; cortado pela régua de clubes."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "NEYMAR JR está oficialmente DE VOLTA à CONMEBOL LIBERTADORES!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de marketing/propaganda sobre Neymar e a Libertadores; não é fato confirmado de jogo, contratação ou resultado."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Câmara Câmara de Trabiju elege Robinho como novo presidente Robson Ribeiro de Souza venceu Vanderlei Amaral por 5 votos ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Eleição de presidente da Câmara de Trabiju é fato político de cidade da região, mas não há efeito direto relevante para o morador; não é [REGIÃO-OFICIAL] de utilidade clara e a régua manda filtrar."
+  },
+  {
+   "hora": "21:04",
+   "titulo": "Moradores de Araraquara perdem R$ 3,5 mil da conta sem autorização",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Dois moradores de Araraquara perdem R$ 3,5 mil"
   }
  ],
  "resumo": {
   "repetida": 84,
-  "nota baixa": 155,
+  "nota baixa": 159,
   "na fila": 52,
   "sem foto": 2,
-  "publicada": 24,
+  "publicada": 25,
   "não abriu": 10,
   "recusada pelo redator": 5,
   "recusada": 1
