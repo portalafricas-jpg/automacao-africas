@@ -13,8 +13,8 @@ Ordem: atenção (1ª linha), interesse (o que está em jogo), desejo (o que a p
 - Seja honesto: não prometa o que a matéria não traz e não esconda que é suspeita, rumor ou negociação.
 - curiosidade: complete "Quer saber ...?" com o que a matéria responde, até 70 caracteres (ex.: "Quer saber quais produtos e quanto muda?").
 - RISCO: decida primeiro. É true quando a pessoa precisa agir para se proteger (animal com raiva, surto, produto perigoso, golpe em curso,
-  temporal, via interditada, vacina, pessoa desaparecida). Aí NADA se esconde: a legenda diz O QUE FAZER e o QUE NÃO FAZER, com o telefone
-  ou local de atendimento que estiver no texto (até 600 caracteres). Proibido escrever "a matéria explica o que fazer". Curiosidade vazia.
+  temporal, via interditada, vacina, pessoa desaparecida). Aí a legenda tem só 1 parágrafo com o fato, e o campo
+  "orientacao" diz O QUE FAZER e o QUE NÃO FAZER, com telefone ou local de atendimento do texto. Curiosidade vazia.
   Notícia de crime já ocorrido, prisão, vaga ou evento é false.
 - FALECIMENTO: tom sóbrio, "Informamos, com pesar, o falecimento de NOME", idade se houver, e uma frase curta de sentimentos.
   Nunca causa da morte, horário nem endereço, e nada sobre a família ou a trajetória que o texto não diga. Deixe curiosidade vazia.
@@ -22,6 +22,7 @@ Ordem: atenção (1ª linha), interesse (o que está em jogo), desejo (o que a p
 CAMPOS = {
     "risco": {"type": "boolean", "description": "true só se a legenda precisa trazer orientação de segurança."},
     "curiosidade": {"type": "string", "description": "Uma pergunta que começa com 'Quer saber', até 70 caracteres. Vazia em falecimento."},
+    "orientacao": {"type": "string", "description": "Só quando risco=true: o que fazer, o que não fazer e o telefone ou local que estiverem no texto, em frases diretas para o leitor, até 350 caracteres. Copie os dados do texto, não invente. Vazio quando risco=false."},
 }
 PADRAO = "Quer saber todos os detalhes?"
 
@@ -49,3 +50,12 @@ def sem_pergunta(corpo):
         frases.pop()
     partes[-1] = " ".join(frases)
     return "\n\n".join(p for p in partes if p.strip())
+
+
+def corpo_final(textos, corpo):
+    """Em caso de risco, a orientação entra na legenda: fato (1º parágrafo) + o que fazer."""
+    corpo = sem_pergunta(corpo)
+    orientacao = (textos.get("orientacao") or "").strip()
+    if textos.get("risco") is True and orientacao:
+        return corpo.split("\n\n")[0] + "\n\n" + orientacao
+    return corpo

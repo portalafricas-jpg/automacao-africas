@@ -674,7 +674,7 @@ FERRAMENTA = {
             "alt_capa": {"type": "string", "description": "Descrição da imagem da capa para o texto alternativo, com palavras-chave."},
             "alt_destaque": {"type": "string", "description": "Descrição da tela da frase para o texto alternativo."},
         },
-        "required": ["frase_destaque", "autor_frase", "legenda", "hashtags", "alt_capa", "alt_destaque", "curiosidade", "risco"],
+        "required": ["frase_destaque", "autor_frase", "legenda", "hashtags", "alt_capa", "alt_destaque", "curiosidade", "risco", "orientacao"],
     },
 }
 
@@ -781,7 +781,7 @@ def montar_legendas(item, textos):
         if len(h) > 1 and h.lower() not in [t.lower() for t in tags]:
             tags.append(h)
     tags = tags[:5]
-    corpo = interesse.sem_pergunta(cortar_legenda(textos["legenda"].strip()))
+    corpo = interesse.corpo_final(textos, cortar_legenda(textos["legenda"].strip()))
     creditos = "\n".join(c for c in [credito_texto(item), f"📸 Foto: {item['credito']}" if item["credito"] else ""] if c)
     arrobas = " ".join("@" + c for c in EXPO_COLAB) if eh_expo(item) else ""
     instagram = "\n\n".join(p for p in [corpo, interesse.chamada(textos, bool(re.search(r"falec|vel[oó]rio|\bmorre", item["titulo"], re.I)), funeraria=False), creditos, arrobas, " ".join(tags)] if p)
