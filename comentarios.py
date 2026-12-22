@@ -34,7 +34,7 @@ LIMITE_POR_RODADA = 40      # trava de segurança
 LOJA_ANDROID = "https://play.google.com/store/apps/details?id=br.com.app.gpu2633271.gpuc8cfd42c63ec76c640904e227254c57c"
 LOJA_IPHONE = "https://apps.apple.com/app/id6448585492"
 
-RESPOSTA_OK = "Te mandamos o link no direct! 📲"
+RESPOSTA_OK = "Te respondemos no direct!"
 RESPOSTA_SEM_DIRECT = "Não conseguimos te mandar no direct 😕 O link do app Áfricas Play está na nossa bio."
 
 MODELO = "claude-haiku-5-5"

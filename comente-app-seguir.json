@@ -2,7 +2,19 @@
  "obs": "Comente APP em dois passos (22/12/2026). ligado=false: só as contas de testar_com passam pelo fluxo novo; o público segue recebendo o link direto. Ligar só com o sim do Washington.",
  "falecimento_direto": true,
  "perfis": {
-  "africas": {"ligado": false, "testar_com": ["washington_andrade1"]},
-  "araraquara": {"ligado": false, "testar_com": ["washington_andrade1"]}
+  "africas": {
+   "ligado": false,
+   "testar_com": [
+    "washington_andrade1",
+    "araraquara_news"
+   ]
+  },
+  "araraquara": {
+   "ligado": false,
+   "testar_com": [
+    "washington_andrade1",
+    "africasplay"
+   ]
+  }
  }
 }

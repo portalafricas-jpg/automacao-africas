@@ -16,20 +16,19 @@ FALECIMENTO = re.compile(r"falec|vel[oó]rio|sepultament|nota de pesar|enterro|l
 HORAS_JANELA = 23      # a Meta só permite responder até 24 h depois da mensagem da pessoa
 MAX_CONVITES = 3
 
+# Caixas com botões (Washington, 22/12/2026): nada de texto solto nem emoji de celular; até três opções por caixa.
 ABERTURA = [
-    "Ah, que bom que você quer saber mais! 😊 A matéria completa está aqui comigo. Toque em \"Quero o link\" que eu te mando agora.",
-    "Oi! Vi seu comentário 👋 Tem muito mais informação na matéria. Toque em \"Quero o link\" e ela chega aqui no direct.",
-    "Oi, tudo bem? Separei a matéria completa para você 📲 É só tocar em \"Quero o link\".",
-    "Que legal que você se interessou! 🙌 Toque em \"Quero o link\" que eu te envio a matéria inteira.",
+    "Ah, que bom que você quer saber mais! A matéria completa está aqui comigo.",
+    "Oi! Vi o seu comentário. Tem muito mais informação na matéria.",
+    "Oi, tudo bem? Separei a matéria completa para você.",
+    "Que legal que você se interessou! A matéria inteira está pronta para você.",
 ]
 CONVITE = [
-    "Falta só um passo! O link é um presente para quem acompanha a gente 💛 Siga o {arroba} aqui: {perfil}\n\nDepois toque em \"Já segui\" que a matéria chega na hora.",
-    "Quase lá! 😊 Siga o {arroba} para receber esta e as próximas notícias: {perfil}\n\nSeguiu? Toque em \"Já segui\".",
+    "Falta só um passo! O link é para quem acompanha a gente. Siga o {arroba} e depois toque em \"Já segui\".",
+    "Quase lá! Siga o {arroba} para receber esta e as próximas notícias. Seguiu? Toque em \"Já segui\".",
 ]
-AINDA_NAO = [
-    "Ainda não apareceu aqui para mim 🤔 Confira se você tocou em \"Seguir\" no {arroba}: {perfil}\n\nDepois é só tocar em \"Já segui\" de novo.",
-]
-NO_COMENTARIO = ["Te chamei no direct! 📲", "Já te respondi no direct 😉", "Olha o seu direct! 📩", "Mandei no seu direct 📲"]
+AINDA_NAO = ["Ainda não apareceu aqui para mim. Confira se você tocou em \"Seguir\" no {arroba} e toque em \"Já segui\" de novo."]
+NO_COMENTARIO = ["Te respondemos no direct!", "Já te respondi no direct.", "Olha o seu direct!", "Enviamos no seu direct."]
 NO_COMENTARIO_FALECIMENTO = "Enviamos as informações no seu direct."
 
 
@@ -77,15 +76,18 @@ def _enviar(c, destino, mensagem):
     return None
 
 
-def _com_botao(texto, botao):
-    return {"text": texto[:950], "quick_replies": [{"content_type": "text", "title": botao, "payload": botao.upper().replace(" ", "_")}]}
+def _caixa(texto, *botoes):
+    """Caixa com botões. Cada botão é (título, endereço) ou só o título (botão de resposta)."""
+    lista = [{"type": "web_url", "url": b[1], "title": b[0]} if isinstance(b, tuple)
+             else {"type": "postback", "title": b, "payload": b.upper().replace(" ", "_")} for b in botoes]
+    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": texto[:640], "buttons": lista[:3]}}}
 
 
 def comecar(c, perfil, comentario_id, post):
     """Passo 1. Devolve (deu certo, resposta para o comentário)."""
     if FALECIMENTO.search(post.get("titulo", "")) and config(perfil).get("falecimento_direto", True):
         return c.mandar_direct(comentario_id, *c.mensagem_direct(post)), NO_COMENTARIO_FALECIMENTO
-    r = _enviar(c, {"comment_id": comentario_id}, _com_botao(random.choice(ABERTURA), "Quero o link"))
+    r = _enviar(c, {"comment_id": comentario_id}, _caixa(random.choice(ABERTURA), "Quero o link"))
     if not r or not r.get("recipient_id"):   # botão recusado: manda o link como antes, para ninguém ficar sem
         return c.mandar_direct(comentario_id, *c.mensagem_direct(post)), random.choice(NO_COMENTARIO)
     d = _ler(perfil)
@@ -131,8 +133,8 @@ def continuar(c, perfil, arroba, endereco):
             if p["convites"] >= MAX_CONVITES:
                 del d[pessoa]
                 continue
-            texto = random.choice(CONVITE if p["convites"] == 0 else AINDA_NAO).format(arroba=arroba, perfil=endereco)
-            if _enviar(c, {"id": pessoa}, _com_botao(texto, "Já segui")):
+            texto = random.choice(CONVITE if p["convites"] == 0 else AINDA_NAO).format(arroba=arroba)
+            if _enviar(c, {"id": pessoa}, _caixa(texto, ("Seguir", endereco), "Já segui")):
                 p["convites"] += 1
                 p["em"] = datetime.now(timezone.utc).isoformat()
             continue
