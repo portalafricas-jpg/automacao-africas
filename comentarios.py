@@ -187,8 +187,8 @@ INSTRUCAO = (
     "'me segue', venda); outro (só emoji, marcação de amigo, comentário neutro, conversa entre seguidores).\n"
     "Resposta: português do Brasil, tom acolhedor e direto, no máximo 160 caracteres, no máximo 1 emoji, sem "
     "hashtag, sem link. Elogio: agradeça de forma variada e natural (nunca a mesma frase pronta). Pergunta: "
-    "responda SÓ com o que está no texto da matéria; se a resposta não estiver lá, diga que a matéria completa "
-    "traz os detalhes e convide a comentar APP para receber o link no direct. Nunca invente fatos. Para os "
+    "responda SÓ com o que está no texto da matéria; se couber, convide a comentar "
+    "APP para receber a matéria no direct. Nunca invente fatos. Para os "
     "outros tipos, deixe a resposta vazia.")
 INSTRUCAO += falas.TOM
 
