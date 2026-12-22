@@ -80,12 +80,13 @@ def mensagem_direct(post):
     """Cartão com foto da matéria. "Baixar o app" entra como 2º botão quando o app do Araraquara News sair nas lojas."""
     tem_link = post["link"] != SITE
     botoes = [("Ler a matéria" if tem_link else "Abrir o site", c.com_utm(post["link"], "materia"))]
+    botoes.append(("Seguir", PERFIL))
     if tem_link:
         botoes.append(("Visitar o site", c.com_utm(SITE, "site")))
     if c.e_falecimento(post):
         return c.caixa(f"Aqui estão as informações divulgadas:\n\n{post['titulo']}", botoes[:1]), c.caixa(post["titulo"], botoes[:1])
     foto = c.foto_da_materia(post["link"]) if tem_link else ""
-    return (c.cartao(post["titulo"], "Aqui está a matéria completa.", botoes, foto),
+    return (c.cartao(post["titulo"], "Aqui está a matéria completa. Siga e receba as próximas!", botoes, foto),
             c.caixa(f"Aqui está a matéria completa:\n\n{post['titulo']}", botoes))
 
 

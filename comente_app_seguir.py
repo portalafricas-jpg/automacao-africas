@@ -117,6 +117,10 @@ def continuar(c, perfil, arroba, endereco):
             if not _ultima_resposta(c, pessoa, desde):
                 continue
         except Exception as e:
+            if "Advanced Access" in str(e):   # sem a permissão da Meta não há como seguir: não insiste
+                del d[pessoa]
+                c.log("  Meta: falta o Acesso Avançado das mensagens; pedido encerrado")
+                continue
             c.log(f"  conversa não lida agora ({str(e)[:90]}); tenta na próxima rodada")
             continue
         try:

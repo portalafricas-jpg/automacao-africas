@@ -4,17 +4,12 @@
  "perfis": {
   "africas": {
    "ligado": false,
-   "testar_com": [
-    "washington_andrade1",
-    "araraquara_news"
-   ]
+   "testar_com": []
   },
   "araraquara": {
    "ligado": false,
-   "testar_com": [
-    "washington_andrade1",
-    "africasplay"
-   ]
+   "testar_com": []
   }
- }
+ },
+ "bloqueio": "22/12/2026: a Meta recusa ler a conversa de quem não é da equipe do aplicativo (erro 200: falta o Acesso Avançado de instagram_manage_messages). Só ligar depois de aprovado."
 }
