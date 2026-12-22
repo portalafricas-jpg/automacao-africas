@@ -70,6 +70,8 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 - Para medir de novo: Actions > "Testar legendas (não publica)" > repetidas.
 
 ## Vagas de emprego, só Araraquara News (aprovado em 22/12/2026)
-- `araraquara/vagas.py`: página única por dia (depois das 11h) com um botão por vaga + carrossel. APP entrega o link da página.
+- `araraquara/vagas.py`: página única por dia (a partir das 8h10, para o carrossel sair por volta das 9h; sem 4 vagas novas, espera o alerta do dia) com um botão por vaga + carrossel. APP entrega o link da página.
 - Capa: foto da empresa mais conhecida da lista (`biblioteca/fotos-empresas.json`; o robô guarda sozinho no Drive, pasta Empresas, toda foto de divulgação conferida), que escurece até o título. Sem barra preta. Sem foto da empresa, imagem de vagas do dia.
 - Vaga sem empresa identificada, repetida em 10 dias ou fora da página da empresa não entra. Mínimo de 4.
+- O site apaga cor de fundo: botão sempre em texto vermelho com contorno, no mesmo parágrafo da vaga. RSS do site é lido sempre em UTF-8.
+- Carrossel: as 5 telas prontas em `araraquara/materias/vagas-DATA/`; nunca a arte do site. Modelo aprovado: post de 22/12/2026.

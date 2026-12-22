@@ -27,7 +27,7 @@ SP = timezone(timedelta(hours=-3))
 ARQ_CONFIG = os.path.join(AQUI, "vagas-config.json")
 ARQ_FEITAS = os.path.join(AQUI, "estado", "vagas-feitas.json")
 ARQ_FILA = os.path.join(AQUI, "estado", "fila-pronta-sesc.json")
-MINIMO, MAXIMO, HORA = 4, 12, 11        # o alerta chega entre 8h30 e 11h05
+MINIMO, MAXIMO, HORA = 4, 12, "08:10"   # entra no site logo cedo para o carrossel sair por volta das 9h (Washington, 22/12/2026)
 CAPAS = ["1UloXz7K2sdcfdMg2lSLP_L1S65jeIHM8", "18wOhhRr9aGsi3cNLoXnhTjKNYcxdGS5s", "1Qgex6LSXMSaH6V4ERwKJ2lLn6Z3CkNbM",
          "1qCjPyTCYP7HQZAlH5w2LBgKc8Q6gqNUQ", "14r5aYM81_U3jZdy-xHf1-faSBxtdVzpB", "1eFeinjuRUJQjFJMZt1rbYsKLWjtXGm99",
          "1QXQx_KD3A8XmgAMqQ4JH5mflsMujr_E9"]   # uma por dia da semana (biblioteca, já conferidas)
@@ -316,16 +316,17 @@ def main():
     dia = f"{agora:%Y-%m-%d}"
     feitas = ler(ARQ_FEITAS, {"dias": [], "vagas": {}, "posts": {}, "tentativas": {}})
     if not teste:
-        if not ler(ARQ_CONFIG, {}).get("ligado") or agora.hour < HORA or agora.hour >= 18 or dia in feitas["dias"] or feitas["tentativas"].get(dia, 0) >= 3:
+        if not ler(ARQ_CONFIG, {}).get("ligado") or f"{agora:%H:%M}" < HORA or agora.hour >= 18 or dia in feitas["dias"] or feitas["tentativas"].get(dia, 0) >= 3:
             return
-        feitas["tentativas"] = {dia: feitas["tentativas"].get(dia, 0) + 1}
-        gravar(ARQ_FEITAS, feitas)
     corte = f"{agora - timedelta(days=10):%Y-%m-%d}"
     feitas["vagas"] = {k: d for k, d in feitas["vagas"].items() if d >= corte}
     brutas = [v for v in do_alerta() if v["chave"] not in feitas["vagas"]][:25]
     print(f"Vagas: {len(brutas)} novas no alerta.")
     if len(brutas) < MINIMO:
-        return print("Vagas: poucas hoje; juntam com as de amanhã.")
+        return print("Vagas: poucas por enquanto; espera o próximo alerta.")
+    if not teste:      # só conta tentativa quando gasta o Claude; com poucas vagas cedo, espera o alerta do dia chegar
+        feitas["tentativas"] = {dia: feitas["tentativas"].get(dia, 0) + 1}
+        gravar(ARQ_FEITAS, feitas)
     vagas = escolher(brutas)
     if len(vagas) < MINIMO:
         return print(f"Vagas: só {len(vagas)} com empresa e link confiáveis; juntam com as de amanhã.")
