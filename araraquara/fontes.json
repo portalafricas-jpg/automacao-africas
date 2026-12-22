@@ -138,6 +138,22 @@
   "sempre": true
  },
  {
+  "nome": "RSS Prefeitura de Araraquara (ecrie20)",
+  "categoria": "cotidiano",
+  "tipo": "rss",
+  "url": "https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml",
+  "sempre": true,
+  "credito": "Divulgação / Prefeitura de Araraquara"
+ },
+ {
+  "nome": "RSS Prefeitura de Matão (ecrie20)",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://ecrie20.com.br/matao.sp.gov.br/feed.xml",
+  "regional": true,
+  "credito": "Divulgação / Prefeitura de Matão"
+ },
+ {
   "nome": "Portal Morada",
   "categoria": "cotidiano",
   "tipo": "rss",
