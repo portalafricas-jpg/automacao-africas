@@ -2704,16 +2704,72 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Dois moradores de Araraquara perdem R$ 3,5 mil"
+  },
+  {
+   "hora": "21:20",
+   "titulo": "Natal na Praça tem Naldinho Costa e Aviva Samba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Natal na Praça com shows gratuitos; agenda cultural útil. Nota 7 para evento gratuito com data/local, mas a notícia não traz data, horário nem local no resumo, então 6."
+  },
+  {
+   "hora": "21:20",
+   "titulo": "Janikian anuncia Fernando Alba como diretor de futebol do Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: política interna do clube (nomeação de diretor de futebol, bastidor de gestão). Fora da régua, nota 0."
+  },
+  {
+   "hora": "21:20",
+   "titulo": "De olho em 2027, Santos renova contrato com Willian Arão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: renovação de Willian Arão para 2027 é contratação/renovação confirmada, mas é notícia de fonte não oficial (Jogada 10) e sem fato urgente; a régua exige fonte oficial do clube ou busca de f"
+  },
+  {
+   "hora": "21:20",
+   "titulo": "Câmara de Trabiju elege Robinho como novo presidente",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Câmara de Trabiju elegendo presidente: eleição de Mesa Diretora de câmara de outra cidade não é útil nem relevante para o morador. Fica fora (0 a 4)."
+  },
+  {
+   "hora": "21:20",
+   "titulo": "Santos anuncia renovação de Neymar: \"O Príncipe da Vila segue em casa\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: renovação de Neymar. Renovação confirmada anunciada pelo clube, mas a régua exige fonte oficial do clube ou busca confirmada; texto com tom de release e chamada de marketing ('O Príncipe da"
+  },
+  {
+   "hora": "21:20",
+   "titulo": "Grêmio exerce opção de compra de Diego Caito e paga R$ 2 milhões ao Goiás",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio é clube fora dos quatro grandes de São Paulo; não entra pela régua de esporte."
+  },
+  {
+   "hora": "21:20",
+   "titulo": "Natal na Praça tem Naldinho Costa e Aviva Samba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorre em Sorocaba, fora da região de governo de Araraquara e fora da lista de cidades vizinhas com cobertura (só tragédias, estradas, crimes ou engajamento). Evento de agenda cultural de São Car"
   }
  ],
  "resumo": {
   "repetida": 84,
-  "nota baixa": 159,
-  "na fila": 52,
+  "nota baixa": 164,
+  "na fila": 53,
   "sem foto": 2,
   "publicada": 25,
   "não abriu": 10,
-  "recusada pelo redator": 5,
+  "recusada pelo redator": 6,
   "recusada": 1
  }
 }
