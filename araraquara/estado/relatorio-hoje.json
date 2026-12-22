@@ -1560,13 +1560,45 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Natal Iluminado tem Carol Soares em Ritmos de Natal"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "COMUNICADO INTERDIÇÃO DE TRÂNSITO NA RUA PRINCESA IZABEL",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Prefeitura de Araraquara (SEMPRE). Interdição de trânsito em rua da cidade, serviço útil com efeito direto no trânsito."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Carro voador da Eve atinge 157 km/h e completa transição no ar",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia internacional/nacional sobre carro voador, sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Reforço do Grêmio, Bruno Rodrigues dispara: \"Cruzeiro não me quis\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio não é dos quatro grandes de SP; rumor de transferência de atacante de outro clube. Não entra."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "COMUNICADO INTERDIÇÃO DE TRÂNSITO NA RUA PRINCESA IZABEL",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Rua Princesa Izabel terá interdições entre 23 e 26/12"
   }
  ],
  "resumo": {
-  "nota baixa": 114,
+  "nota baixa": 116,
   "repetida": 45,
-  "na fila": 19,
-  "publicada": 14,
+  "na fila": 20,
+  "publicada": 15,
   "não abriu": 1,
   "recusada pelo redator": 1,
   "recusada": 1
