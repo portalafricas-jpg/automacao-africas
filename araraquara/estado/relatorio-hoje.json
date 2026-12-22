@@ -8,9 +8,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Franca, cidade fora da região de governo de Araraquara e sem tragédia, rodovia ou engajamento local. Fato de PM recuperando moto furtada em outra cidade não entra."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Unesp - SP abre concurso para professor assistente na área de análises clínicas em Araraquara",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Adeus! Palmeiras acerta a saída de dois atacantes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: saída de atacantes é política interna/bastidor de transferência sem fato confirmado claro; régua de clube exige fato confirmado. Fonte Terra (busca), tratar como não confirmado."
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Unesp reabre inscrições de concurso para professor assistente em Araraquara SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital/abertura de concurso da Unesp de professor assistente; concurso acadêmico sem muitas vagas para a cidade. Não atende ao critério de abertura com muitas vagas."
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Tempestades com granizo sacodem o Brasil até quarta (23): mais de 3 mil cidades em alerta amarelo",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta de tempestade com granizo em nível nacional (mais de 3 mil cidades); sem efeito direto específico em Araraquara, já há previsão local de tempestade no portal. Nota nacional sem efeito direto"
   }
  ],
  "resumo": {
-  "nota baixa": 1
+  "nota baixa": 4,
+  "repetida": 1
  }
 }
