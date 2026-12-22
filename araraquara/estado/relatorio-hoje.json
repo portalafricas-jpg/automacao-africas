@@ -992,11 +992,83 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Recesso administrativo de Câmara de Matão é comunicado institucional sem efeito relevante ao morador; não é serviço útil nem decisão com efeito na vida das pessoas."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Andritz abre 58 vagas em Araraquara; 23 na cidade",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Torneio de Truco movimenta aniversário de Trabiju",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Bahia acerta com jogador do Grêmio em contrato extenso",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de jogador do Bahia, clube fora dos quatro grandes de SP; sem ligação com Araraquara."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Inter anuncia ex-Flamengo e Palmeiras para Série B de 2027 a pedido de Jair Ventura",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia do Inter (RS) sobre elenco para Série B; clube fora dos quatro grandes e sem ligação com a região."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Moradora de Araraquara (SP) transforma quintal em ponto de encontro para aves",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Matéria de interesse humano sobre moradora de Araraquara; sem serviço útil nem fato relevante, engajamento moderado."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Morcego positivo para raiva gera bloqueio em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Morcego positivo para raiva com bloqueio no Centro de Araraquara; é o mesmo fato da matéria 'Morcego com raiva é identificado em Araraquara; Centro tem bloqueio' dos últimos dias. Sem fato novo."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Corinthians encaminha renovação de André Ramalho com corte salarial de 50%",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de zagueiro do Corinthians com corte salarial é bastidor e negociação em andamento, sem fato confirmado; cortado pela régua de clubes."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Onda de calor deve atingir 38 °C em 12 cidades de São Paulo nos próximos três dias",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Onda de calor em cidades de São Paulo, sem menção a Araraquara e região; notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Há 7 minutos DEZ 22 Matérias Institucionais Jogador matonense \"Canela\" é homenageado com nome de dispositivo viário Famí",
+   "fonte": "Câmara de Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem protocolar da Prefeitura (nome de via a atleta); matéria institucional sem utilidade para o morador, cortada pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 71,
-  "repetida": 31,
+  "nota baixa": 77,
+  "repetida": 34,
   "na fila": 12,
   "publicada": 8,
   "não abriu": 1,
