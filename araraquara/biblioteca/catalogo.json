@@ -442,8 +442,9 @@
   },
   "1EARkjZENT51FA9QBtOSq1FljatuLrAbg": {
    "nome": "emprego-araraquara-pat-de-araraquara-abre-20-vagas-de-emprego-nesta-segunda.jpg",
-   "serve": true,
-   "o_que_mostra": "Trabalhadoras de uniforme branco em linha de embalagem, com caixas de papelão; logotipo de empresa visível em caixas"
+   "serve": false,
+   "o_que_mostra": "Trabalhadoras de uniforme branco em linha de embalagem, com caixas de papelão; logotipo de empresa visível em caixas",
+   "motivo": "marca de outra empresa visível (caso Andritz, 22/12)"
   },
   "1jHBjmgahwh36g66TFQE4UHpQzRlaesM8": {
    "nome": "emprego-araraquara-pat-de-araraquara-abre-24-vagas-de-emprego.jpg",
