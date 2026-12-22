@@ -12,3 +12,12 @@ except Exception as e: print("@@@ erro novos",str(e)[:200])
 for m in ("reach","views"):
     try: print("@@@",m,c.meta("GET",f"{c.IG}/insights",{"metric":m,"period":"day","metric_type":"total_value","since":i,"until":f})["data"][0].get("total_value"))
     except Exception as e: print("@@@ erro",m,str(e)[:200])
+import re, requests
+B={"User-Agent":"AraraquaraNewsBot/1.0 (+https://www.araraquaranews.com.br)"}
+x=requests.get("https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml",headers=B,timeout=25).content.decode("utf-8","replace")
+it=re.findall(r"<item>.*?</item>",x,re.S); print("@@@ itens",len(it))
+for t in it[:3]: print("@@@ ITEM",len(t),re.sub(r"\s+"," ",t)[:900])
+print("@@@ datas",re.findall(r"<pubDate>(.*?)</pubDate>",x)[:4])
+im=list(dict.fromkeys(re.findall(r"https?://[^\s\"'<>]+?\.(?:jpe?g|png|webp)",x,re.I))); print("@@@ imagens",len(im))
+for u in im[:2]:
+    r=requests.get(u,headers=B,timeout=25); print("@@@ foto",u[:140],r.status_code,len(r.content))
