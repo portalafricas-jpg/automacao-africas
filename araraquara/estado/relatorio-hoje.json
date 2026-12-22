@@ -2760,15 +2760,39 @@
    "categoria": "cultura",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorre em Sorocaba, fora da região de governo de Araraquara e fora da lista de cidades vizinhas com cobertura (só tragédias, estradas, crimes ou engajamento). Evento de agenda cultural de São Car"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Dois moradores de Araraquara perdem R$ 3,5 mil",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:34",
+   "titulo": "CRB anuncia contratação do atacante Caio Matheus, destaque na base do São Paulo",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube da Série B/Série C, não é um dos quatro grandes de São Paulo nem da Ferroviária. Contratação de atacante de base de outro clube não entra na régua de esporte."
+  },
+  {
+   "hora": "21:35",
+   "titulo": "Polícia Suspeito pula muros, briga com PM e é preso após furto em casa de Araraquara Redação",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "repetida": 84,
-  "nota baixa": 164,
+  "repetida": 85,
+  "nota baixa": 165,
   "na fila": 53,
   "sem foto": 2,
   "publicada": 25,
-  "não abriu": 10,
+  "não abriu": 11,
   "recusada pelo redator": 6,
   "recusada": 1
  }
