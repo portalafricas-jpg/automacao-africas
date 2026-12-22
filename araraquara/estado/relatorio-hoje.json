@@ -256,11 +256,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Fernando Prestes (cidade da região), sem alerta de chuva forte, estragos ou risco; é previsão de rotina, sem informação útil além do dia a dia. Abaixo do corte de pu"
+  },
+  {
+   "hora": "04:34",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:34",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão do tempo de Gavião Peixoto (cidade da região). Não é previsão de chuva forte, temporal ou estragos; é previsão comum do dia a dia, sem informação de alerta. Abaixo do limite de 7, mas é cl"
+  },
+  {
+   "hora": "04:34",
+   "titulo": "Fraudes na venda de livros para prefeituras movimentam R$ 1,4 bi",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fraudes na venda de livros para prefeituras é fato nacional (Alagoas), sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "04:34",
+   "titulo": "Helena é o nome mais registrado no Brasil pelo 3º ano seguido",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ranking nacional de nomes registrados no Brasil. Notícia nacional sem efeito direto na região, fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 20,
-  "repetida": 11,
+  "nota baixa": 23,
+  "repetida": 12,
   "na fila": 1
  }
 }
