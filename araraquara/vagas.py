@@ -200,12 +200,12 @@ def corpo(vagas):
 # ---------------------------------------------------------------- telas do carrossel (layout aprovado em 22/12/2026)
 def foto_da_empresa(vagas):
     """(endereço, crédito, foco) da empresa mais conhecida que tem foto conferida; senão, a imagem de vagas do dia."""
-    banco = ler(os.path.join(AQUI, "fotos-empresas.json"), {})
+    import fotos_empresas
     for v in sorted(vagas, key=lambda v: not v["destaque"]):
-        for k, f in banco.items():
-            if isinstance(f, dict) and k in norm(v["empresa"]).split():
-                v["destaque"] = 2      # a empresa da foto vem primeiro no título
-                return f["id"], f["credito"], f["foco"]
+        f = fotos_empresas.da_empresa(v["empresa"])
+        if f:
+            v["destaque"] = 2      # a empresa da foto vem primeiro no título
+            return f["id"], f["credito"], f["foco"]
     return CAPAS[datetime.now(SP).weekday()], "", 0.5
 
 

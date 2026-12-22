@@ -71,5 +71,5 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 
 ## Vagas de emprego, só Araraquara News (aprovado em 22/12/2026)
 - `araraquara/vagas.py`: página única por dia (depois das 11h) com um botão por vaga + carrossel. APP entrega o link da página.
-- Capa: foto da empresa mais conhecida da lista (`fotos-empresas.json`, só foto conferida), que escurece até o título. Sem barra preta. Sem foto da empresa, imagem de vagas do dia.
+- Capa: foto da empresa mais conhecida da lista (`biblioteca/fotos-empresas.json`; o robô guarda sozinho no Drive, pasta Empresas, toda foto de divulgação conferida), que escurece até o título. Sem barra preta. Sem foto da empresa, imagem de vagas do dia.
 - Vaga sem empresa identificada, repetida em 10 dias ou fora da página da empresa não entra. Mínimo de 4.
