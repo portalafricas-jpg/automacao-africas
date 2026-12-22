@@ -128,6 +128,8 @@ def respostas_por_email(cobrancas):
             refs = (m.get("In-Reply-To") or "") + " " + (m.get("References") or "")
             try:
                 data = email.utils.parsedate_to_datetime(m.get("Date"))
+                if data and data.tzinfo is None:   # 22/12/2026: e-mail com data sem fuso travava todas as cobranças
+                    data = data.replace(tzinfo=timezone.utc)
             except Exception:
                 data = None
             for c in cobrancas:
@@ -222,6 +224,10 @@ def main():
             gravar(arq, tirar(c))
             enviar = True
             print("Cobrança na fila de envio:", c["para"])
+        elif agora >= c["_liberar"] + timedelta(days=2):
+            # 22/12/2026: venceu há dias (as cobranças ficaram travadas por erro de data): não solta matéria velha nas redes
+            encerrar(arq, tirar(c), "prazo vencido há mais de 2 dias: segue segurada nas redes (matéria velha)")
+            print("Vencida há dias, encerrada sem soltar nas redes:", c["para"])
         elif agora >= c["_liberar"]:
             liberar_redes(c["materia"])
             marcar_espera(c, "sem material no prazo: carrossel liberado sem collab; vídeo com o que temos (prévia no painel)")
