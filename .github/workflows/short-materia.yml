@@ -35,7 +35,7 @@ jobs:
       - name: Instalar ferramentas (voz, legenda, imagem, vídeo)
         if: steps.chave.outputs.ligado == 'sim'
         run: |
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.8.0" "torchaudio==2.8.0" --index-url https://download.pytorch.org/whl/cpu
           pip install -q "voxcpm>=2.0.3" soundfile faster-whisper pillow requests numpy "opencv-contrib-python-headless<5" cryptography
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Montar e publicar o Short

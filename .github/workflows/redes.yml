@@ -68,7 +68,7 @@ jobs:
         if: steps.radar.outputs.narrar == 'sim'
         continue-on-error: true
         run: |
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.8.0" "torchaudio==2.8.0" --index-url https://download.pytorch.org/whl/cpu
           pip install -q "voxcpm>=2.0.3" soundfile faster-whisper
 
       - name: Rodar o robô das redes
