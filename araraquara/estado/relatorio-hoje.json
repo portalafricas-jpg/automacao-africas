@@ -1976,10 +1976,18 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Big Dutchman abre 10 vagas de emprego em Araraquara"
+  },
+  {
+   "hora": "16:55",
+   "titulo": "Supercopa: CBF confirma data e local da final entre Flamengo e Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Supercopa entre Flamengo e Palmeiras não envolve os clubes da régua em jogo de Ferroviária; é notícia de clube de fora (Flamengo) sem fato útil para Araraquara. Mesmo que o Palmeiras seja um dos qu"
   }
  ],
  "resumo": {
-  "nota baixa": 138,
+  "nota baixa": 139,
   "repetida": 56,
   "na fila": 26,
   "publicada": 18,
