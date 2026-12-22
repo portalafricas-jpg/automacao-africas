@@ -1,5 +1,18 @@
 {
  "_explicacao": "Fotos de divulgação das empresas (biblioteca do Drive) para a capa das vagas. foco = centro horizontal da foto, de 0 a 1. Só entra foto conferida com o nome da empresa.",
- "assai": {"id": "1284Nu4wAJ7S7Huu-D2Oyr8RlrNWRM2kR", "credito": "Divulgação/Assaí Atacadista", "foco": 0.33},
- "raizen": {"id": "1LVDql-VZpFwWmIMETzelhneq0M8l7seh", "credito": "Divulgação/Raízen", "foco": 0.6}
+ "assai": {
+  "id": "1284Nu4wAJ7S7Huu-D2Oyr8RlrNWRM2kR",
+  "credito": "Divulgação/Assaí Atacadista",
+  "foco": 0.33
+ },
+ "raizen": {
+  "id": "1LVDql-VZpFwWmIMETzelhneq0M8l7seh",
+  "credito": "Divulgação/Raízen",
+  "foco": 0.6
+ },
+ "embraer": {
+  "id": "1ABKO8OynPZeNlFz6NM8cNqI6a4dfEQdH",
+  "credito": "Divulgação/Embraer",
+  "foco": 0.4
+ }
 }
