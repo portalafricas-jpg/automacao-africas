@@ -1464,13 +1464,37 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Moradores se assustam com novos valores do IPTU 2027 em Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Assunto do IPTU 2027 já coberto pelo portal (IPTU 2027 disponível, desconto de 10% à vista, orientação sobre divergências). Nota jornalística sobre reação dos moradores não traz informação útil nova; "
+  },
+  {
+   "hora": "14:03",
+   "titulo": "Prefeitura disponibiliza cartão de identificação para pessoas com diabetes",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Cartão de identificação para pessoas com diabetes é divulgação institucional de um serviço de saúde, sem prazo, endereço ou ação imediata para o leitor. Pela régua é conteúdo de baixo valor; se o c"
+  },
+  {
+   "hora": "14:03",
+   "titulo": "12 vagas de emprego em Araraquara: Assaí Atacadista e CPFL Energia",
+   "fonte": "Vagas do Araraquara News",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "12 vagas de emprego em Araraquara: Assaí Atacadista e CPFL Energia"
   }
  ],
  "resumo": {
-  "nota baixa": 108,
-  "repetida": 44,
+  "nota baixa": 109,
+  "repetida": 45,
   "na fila": 16,
-  "publicada": 12,
+  "publicada": 13,
   "não abriu": 1,
   "recusada pelo redator": 1,
   "recusada": 1
