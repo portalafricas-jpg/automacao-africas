@@ -1598,5 +1598,21 @@
   "busca": "\"Caetano Veloso\"",
   "grupo": 3,
   "auto": "2026-12-22"
+ },
+ {
+  "nome": "Busca - Tony Salles",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Tony Salles\"",
+  "grupo": 2,
+  "auto": "2026-12-22"
+ },
+ {
+  "nome": "Busca - Priscilla",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Priscilla\"",
+  "grupo": 3,
+  "auto": "2026-12-22"
  }
 ]
