@@ -2280,10 +2280,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Amistoso de pré-temporada da Portuguesa, clube fora dos quatro grandes e da Ferroviária, na capital; não tem ligação com Araraquara e região e não é esporte amador da cidade."
+  },
+  {
+   "hora": "20:04",
+   "titulo": "Prefeitura de Balneário Rincão - SC abre concurso para 15 vagas e cadastro reserva",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Balneário Rincão - SC, cidade de outro estado sem ligação com Araraquara e região; é divulgação de concurso de outra prefeitura, fora da região de governo de Araraquara (o homônimo Rinc"
   }
  ],
  "resumo": {
-  "nota baixa": 155,
+  "nota baixa": 156,
   "repetida": 64,
   "na fila": 33,
   "publicada": 22,
