@@ -19,12 +19,18 @@ BASE = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/cl
 
 def frase(legenda, nome):
     """1ª frase útil da legenda, sem hashtag, arroba solta nem emoji repetido, até 110 caracteres."""
+    junto = ""
     for linha in (legenda or "").split("\n"):
         t = re.sub(r"#\w+", "", linha)
         t = re.sub(r"[^\w\s.,!?%$:;()/@+ºª°\"'“”-]", "", t)
-        t = re.sub(r"\s+", " ", t).strip(" -.")
-        if len(re.findall(r"[A-Za-zÀ-ÿ]", t)) >= 12:
-            return t if len(t) <= 110 else t[:110].rsplit(" ", 1)[0].rstrip(",;:- ") + "..."
+        t = re.sub(r"\s+", " ", t).strip(" -")
+        if len(re.findall(r"[A-Za-zÀ-ÿ]", t)) < 4:
+            continue
+        junto = f"{junto}{'' if junto[-1] in '.!?:' else '.'} {t}" if junto else t
+        if len(junto) >= 40:      # título curto ("Aviso importante") ganha a frase seguinte
+            break
+    if len(junto) >= 12:
+        return junto if len(junto) <= 110 else junto[:110].rsplit(" ", 1)[0].rstrip(",;:- ") + "..."
     return f"Veja a novidade de {nome} no Instagram."
 
 
