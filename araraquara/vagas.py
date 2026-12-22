@@ -35,6 +35,10 @@ GUPY = {"assai": "assai", "piracanjuba": "piracanjuba"}   # empresas com página
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"}
 
 
+# sites e agências que anunciam sem dizer quem contrata: nunca entram
+SEM_EMPRESA = re.compile(r"jobbol|caderno nacional|lab vagas|confidencial|empresa parceira|nao informad", re.I)
+
+
 def norm(t):
     t = unicodedata.normalize("NFD", (t or "").lower())
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in t if unicodedata.category(c) != "Mn")).strip()
@@ -150,6 +154,8 @@ def escolher(brutas):
         if not x.get("entra") or not 0 <= x.get("n", -1) < len(brutas):
             continue
         b = brutas[x["n"]]
+        if SEM_EMPRESA.search(norm(b["empresa"])):
+            continue
         if not (palavras(x["empresa"]) & palavras(b["empresa"]) or norm(x["empresa"]) in norm(b["empresa"])):
             continue      # empresa que não está no alerta não entra
         v = por_link({"cargo": x["cargo"].strip(), "cargo_original": b["cargo"], "empresa": x["empresa"].strip(), "area": x["area"], "selo": x["selo"], "via": b["via"],
