@@ -1,22 +1,29 @@
-"""Compara o Instagram do Araraquara News com o de concorrentes pela consulta oficial (só números públicos)."""
-import os, sys
-from datetime import datetime
-from statistics import median
+"""Consulta (não publica): últimos posts do cliente Galpão e links diretos das vagas nas páginas de carreira das empresas."""
+import json, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [RAIZ, os.path.join(RAIZ, "araraquara")]
-import comentarios as c, comentarios_an as an
+import requests, comentarios as c, comentarios_an as an
 c.TOKEN, c.PAGINA, c.IG = an.chave_da_conta()
-eu = c.meta("GET", c.IG, {"fields": "followers_count,media_count"}); print("@@@ NOS", eu)
-for u in ("araraquara_news", "araraquaraagora", "falaararaquara", "fala_araraquara", "fala.araraquara", "falacidadeararaquara", "falacidade", "falacidade.araraquara", "araraquaraordinaria", "portalmorada", "acidadeon.araraquara"):
+for u in ("galpaoestofados", "galpaoplanejados", "galpaoplanejados.araraquara", "galpaoplanejadosararaquara", "galpao.planejados", "galpaomobilidade", "galpaomoveis", "galpaomoveisararaquara", "grupogalpao"):
     try:
-        d = c.meta("GET", c.IG, {"fields": f"business_discovery.username({u}){{name,followers_count,media_count,media.limit(50){{media_type,timestamp,like_count,comments_count,view_count,caption}}}}"})["business_discovery"]
-    except Exception as e:
-        print(f"@@@ @{u} -> {str(e)[:60]}"); continue
-    l = d.get("media", {}).get("data", [])
-    if not l: continue
-    t = [datetime.strptime(x["timestamp"], "%Y-%m-%dT%H:%M:%S%z") for x in l]; dias = max((t[0] - t[-1]).total_seconds() / 86400, .1)
-    print(f"@@@ @{u} | {d.get('name')} | {d['followers_count']} seg | {len(l)/dias:.1f} posts/dia | 1o {t[0]:%d/%m} ultimo {t[-1]:%d/%m}")
-    for tipo in ("VIDEO", "CAROUSEL_ALBUM", "IMAGE"):
-        g = [x for x in l if x["media_type"] == tipo]
-        if g: print(f"@@@    {tipo}: {len(g)} | curtidas mediana {median(x.get('like_count') or 0 for x in g):.0f} | comentarios media {sum(x.get('comments_count') or 0 for x in g)/len(g):.1f} | views mediana {median(x.get('view_count') or 0 for x in g):.0f} max {max(x.get('view_count') or 0 for x in g)}")
-    for x in sorted(l, key=lambda x: -((x.get("view_count") or 0) + 10 * (x.get("like_count") or 0)))[:3]: print("@@@      top", x["media_type"], x.get("view_count"), x.get("like_count"), (x.get("caption") or "").split("\n")[0][:80])
+        d = c.meta("GET", c.IG, {"fields": f"business_discovery.username({u}){{name,biography,website,followers_count,media.limit(12){{caption,timestamp,media_type,permalink}}}}"})["business_discovery"]
+        print(f"@@@ @{u} | {d.get('name')} | {d.get('followers_count')} | {(d.get('biography') or '')!r} | {d.get('website')}")
+        for m in d.get("media", {}).get("data", []): print("@@@   ", m["timestamp"][:16], m["media_type"], m["permalink"], "|", (m.get("caption") or "").replace("\n", " ")[:90])
+    except Exception as e: print(f"@@@ @{u} -> {str(e)[:50]}")
+for e in ("assai", "vemserassai", "cpfl", "cpflenergia", "piracanjuba", "grupopiracanjuba", "inpev", "servtec", "bigdutchman", "luiztonin", "tonin", "ohana", "okiar", "grupojs"):
+    u = f"https://{e}.gupy.io/"
+    try:
+        x = requests.get(u, timeout=20)
+        n = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', x.text, re.S)
+        vs = []
+        def anda(o):
+            if isinstance(o, dict):
+                if o.get("title") and o.get("id") and "workplace" in o: vs.append(o)
+                for v in o.values(): anda(v)
+            elif isinstance(o, list):
+                for v in o: anda(v)
+        if n: anda(json.loads(n.group(1)))
+        a = [v for v in vs if "araraquara" in json.dumps(v, ensure_ascii=False).lower()]
+        print(f"@@@ {x.status_code} {u} vagas={len(vs)} araraquara={len(a)}")
+        for v in a[:12]: print(f"@@@    {v['title']} -> {u}jobs/{v['id']}")
+    except Exception as ex: print("@@@", type(ex).__name__, u)
