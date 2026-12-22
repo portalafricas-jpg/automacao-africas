@@ -1328,13 +1328,45 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Rumor e 'conversas avançadas' sobre jogador do Santos Laguna, sem fato confirmado: cortado pela régua dos quatro grandes."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Coleta seletiva terá mudanças no fim de ano",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Prefeitura orienta contribuintes sobre divergências no IPTU 2027",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Araraquara (SEMPRE, nota mínima 7). Mas é orientação sobre IPTU 2027 e o portal já publicou 'IPTU 2027 já está disponível para emissão!' e 'Prefeitura de Araraquara libera IPTU 2"
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Papa Leão XIV nomeia Sérgio da Rocha novo arcebispo de São Paulo",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nomeação de arcebispo de São Paulo: assunto religioso/institucional sem efeito direto na vida do morador de Araraquara e região; notícia nacional sem ligação local."
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Prefeitura orienta contribuintes sobre divergências no IPTU 2027",
+   "fonte": "Instagram Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura orienta sobre divergências no IPTU 2027"
   }
  ],
  "resumo": {
-  "nota baixa": 100,
-  "repetida": 40,
-  "na fila": 14,
-  "publicada": 9,
+  "nota baixa": 101,
+  "repetida": 41,
+  "na fila": 15,
+  "publicada": 10,
   "não abriu": 1,
   "recusada pelo redator": 1,
   "recusada": 1
