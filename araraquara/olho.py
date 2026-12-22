@@ -64,7 +64,8 @@ def melhor_foto(titulo, urls):
             f"Matéria de um jornal local de Araraquara: \"{titulo}\".\nEscolha a foto ilustrativa que melhor combina. Recuse foto que: "
             "contradiz o tom (vaga de emprego com pessoa triste ou desesperada), mostra outra empresa, marca ou cidade pelo nome, mostra "
             "pessoa identificável que o leitor acharia ser da notícia sem ser, é cartaz com texto de outro assunto, brasão ou logotipo "
-            "solto, ou não tem relação com o tema. Foto neutra do tema (carteira de trabalho, fachada, ferramenta) é boa. "
+            "solto, ou não tem relação com o tema. Foto neutra do tema (carteira de trabalho, fachada, ferramenta) é boa. Só em matéria de emprego, "
+            "imagem genérica de há vagas ou carteira de trabalho, sem empresa, data, telefone ou número de vagas, também serve. "
             "Responda o número, ou 0 se nenhuma serve."})
         r = _perguntar(conteudo, "escolher", {"numero": {"type": "integer"}, "motivo": {"type": "string", "description": "até 12 palavras"}})
         if not r:
