@@ -162,7 +162,7 @@ PALAVRAS_VAZIAS = set(
 SIGLAS = {"gcm", "pat", "iptu", "ipva", "pm", "upa", "daae", "prf", "mst", "pec"}
 DIAS_JANELA = 5         # antes eram 3: Raízen, Trabiju e Encantos de Natal voltaram 4 e 5 dias depois
 # serviço que volta com dado novo: só é repetida se sair no mesmo dia
-RENOVA = re.compile(r"boletim|\bpat\b|previs[ãa]o do tempo|^previs[ãa]o:|gira ?feira", re.I)
+RENOVA = re.compile(r"boletim|^\d+ vagas (?:de emprego )?em araraquara|\bpat\b|previs[ãa]o do tempo|^previs[ãa]o:|gira ?feira", re.I)
 ASSUNTO_MINIMO = 0.25   # medido em 790 matérias reais dos dois portais
 
 

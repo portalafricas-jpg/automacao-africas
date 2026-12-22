@@ -632,6 +632,10 @@ def telas_instagram(m, feed, motivo):
     Correção (17/12/2026, 18h, Washington): foto com texto escrito e falecimento NUNCA ganham a faixa preta,
     nem em foto única nem em carrossel. A 1ª tela é a imagem original inteira, sem nada por cima (a própria
     imagem já traz as informações). A capa própria com faixa preta fica desligada (CAPA_PROPRIA_LIGADA)."""
+    import vagas as pagina_vagas      # página de vagas: carrossel próprio, já montado (22/12/2026)
+    prontas = pagina_vagas.do_post(m["titulo"])
+    if prontas:
+        return prontas[:10]
     telas = telas_carrossel(m, feed)
     if telas and CAPA_PROPRIA_LIGADA and "usa a foto original" in motivo:
         capa = capa_titulo(m)

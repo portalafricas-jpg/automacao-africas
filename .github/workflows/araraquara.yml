@@ -45,6 +45,13 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python araraquara/agenda_sesc.py
+      - name: Vagas de emprego do dia (alerta do Google; liga em araraquara/vagas-config.json)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python araraquara/vagas.py
       - name: Cinema em Araraquara (Moviecom e Sesc; quinta, sábado e filme novo)
         continue-on-error: true
         env:
