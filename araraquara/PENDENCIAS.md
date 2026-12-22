@@ -31,25 +31,52 @@
       SALVAR na pasta de tempo do Drive para reutilizar. Mostrar prévia ao Washington antes de ligar.
       Obs.: o alerta do Inmet de 19/12 não saiu no feed (foto fora da proporção; corrigido no mesmo dia com a foto inteira no feed).
 
-# LISTA ÚNICA DO ARARAQUARA NEWS (22/12/2026, relatório do Washington no Drive "Araraquara News")
-Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto.
-1. FOTOS E LAYOUT: [x] placa ao fundo não é cartaz; [x] foto de reserva conferida; [ ] limpar pasta de emprego do Drive; [ ] texto não pode dizer "vídeo mostra" se a matéria não tem vídeo; [ ] usar a arte do site como 1ª tela também no carrossel, 2ª tela com outra foto ou a tela do APP.
-2. COMENTE APP E LEGENDAS: [ ] ligar os dois passos (sim dado, condicionado ao teste dele); [ ] legendas AIDA que criam interesse; [ ] respostas humanas; [ ] convite do app depois do link (dentro das 24 h da Meta); [ ] depois, avaliar palavra por assunto (VAGAS, AGENDA, SERVIÇO).
-3. REPETIDAS: [ ] mesmo fato em duas matérias (ex.: GCM, motorista embriagado, 21/12).
-4. FONTES E MATERIAL: [x] Polícia Civil Deinter 3; [ ] Daae; [ ] site da Ferroviária; [ ] Futebol Interior (4 grandes); [ ] vagas do e-mail do Google; [ ] pautas dele de 15/12 que não entraram; [ ] vídeo da GCM; [ ] adoção de animais da Prefeitura (semanal); [ ] fotos do WhatsApp (Secom não manda por e-mail: pegar no grupo SECOM Araraquara 2025; grupo Notícias da Região: só acidente e crime, sem vítima nem rosto).
-5. VEREADORES: [ ] lista do Drive (e-mail e @); [ ] e-mail com link + pedido de foto, vídeo bruto e entrevista, assinado só por Washington; [ ] marcar e pedir collab; [ ] carrossel especial (título; foto do vereador com frase; tela do APP); [ ] pedir o @ da vereadora Maria Paula; depois deputados.
-6. FORMATOS: [ ] vídeo de foto com título grande e som; [ ] Reels narrado; [ ] agendas, cinema (banner, texto, trailer por filme) e tempo; [ ] quadros Na Tela e Onde Ir (Memória de Araraquara fora, Washington 22/12); [ ] resumo diário de falecimentos.
-7. DINHEIRO: [ ] espaço rotativo de clientes (último post do Instagram no fim da matéria) + Base de Clientes; [ ] artigos pagos; [ ] campanhas 2027 (Carnaval 9/2, Consumidor 15/3, Mães 9/5, Namorados 12/6, Pais 8/8, Black Friday 26/11) com o Ricardo.
-8. PAINEL simples + resultados (comentários APP, cliques, seguidores, por assunto).
-9. APLICATIVO nas lojas (depois: rádio Uniara, a combinar).
+# LISTA ÚNICA DO ARARAQUARA NEWS (refeita linha por linha em 22/12/2026, 13h; substitui as anteriores)
+Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pedido à Meta por último, depois do Áfricas.
 
-- 22/12/2026: ETAPA 2 pronta (legendas novas, respostas variadas, trava de frase quebrada). Falta medir as legendas de 23 a 29/12. Próxima: etapa 3, repetidas.
+## Prontas
+- [x] 1 FOTOS E LAYOUT: olho confere a foto; "vídeo mostra" só com vídeo; arte do site na 1ª tela; pasta de emprego limpa.
+- [x] 2 COMENTE APP E LEGENDAS: cartão com botões; legendas novas; respostas variadas; frase quebrada. Medir de 23 a 29/12.
+- [x] 3 REPETIDAS: protocolo v3 (assunto, 5 dias).
+- [x] dlvr.it desligado; Portal Cidade no Facebook recebe tudo; Deinter 3 como fonte.
 
-- 22/12/2026: ETAPA 3 pronta (repetidas, protocolo v3). Próxima: etapa 4, fontes e material.
+## 4 VAGAS (em prévia)
+- [ ] Alerta diário do Google (caixa do Áfricas): matéria única + carrossel; matéria separada só para empresa grande; vaga sem empresa ou sem link confiável não entra.
 
-## Relido o documento inteiro em 22/12/2026 (13h): o que faltava na lista única
-4. FONTES: vagas do Google chegam TODO DIA na caixa do Áfricas (remetente "Alertas de vagas do Google", 1 a 10 vagas). Só Araraquara News. Pedido dele: carrossel de vagas, matéria única ou uma por vaga; estudar com ele antes de ligar. Adoção: página miaudoteararaquara da Prefeitura, 1 carrossel por semana com os novos + Reels narrado (bloqueada junto com o site da Prefeitura).
-4b. PUBLICAR DIRETO NO SITE (depende do robô com login): categorias sem RSS (eventos na agenda por data, Sesc, futebol, emprego, patrocínio).
-6. FORMATOS: quadro Sextou (sexta) e Informação útil (na semana); Stories com link; Canal de Transmissão, Notas e Destaques (ver se dá para automatizar); comparar formatos depois de 30 dias.
-2b. CAMPANHA DO APP: "Um presente para você" (caixa de presente, botões das lojas), só quando o app estiver nas lojas.
-7. DINHEIRO: campanha "Divulgue seu Instagram" nas matérias e nas linhas de ônibus; horário de ônibus em tempo real; banner comercial entre as matérias; linha do tempo com volta às aulas; resposta automática a pedidos de artigo pago.
+## 5 DINHEIRO (prioridade pedida por ele em 22/12)
+- [ ] Rodízio de clientes no fim da matéria: robô guarda o último post de cada cliente no GitHub, site só mostra. Mesma peça depois nas linhas de ônibus (Hora Bus) e no app.
+- [ ] Clientes com Instagram achado e lido pela API: @unimedararaquara, @galpaoestofados, @vilacopos.araraquara, @skinaoconstrucao, @araraquara.adn. Falta o de Casa dos Pneus. Ele confirma a lista.
+- [ ] Venda "Divulgue seu Instagram": página de cadastro na Base de Clientes (Pix, boleto, cartão), confirmação entra e sai sozinha do rodízio, relatório semanal de vendas, cobranças e pendências; usar as outras ferramentas da Base.
+- [ ] Banner comercial entre as matérias e carrossel de divulgação do projeto.
+- [ ] Artigos pagos: responder, cobrar antes (valores e regras no documento dele), publicar e agradecer; nada de sexo, drogas ou ilegal. DISCUTIR: publicidade precisa estar identificada.
+- [ ] Campanhas 2027 com carrossel e vídeo prontos e antecedência combinada com o Ricardo: volta às aulas, Carnaval 9/2, Consumidor 15/3, Mães 9/5, Namorados 12/6, Pais 8/8, Black Friday 26/11 (conteúdo, espaço no site, app e Hora Bus).
+
+## 6 REELS E ENGAJAMENTO (pedido reforçado em 22/12)
+- [ ] Reels do Araraquara News: hoje não existe. Voz narrada, ganchos nos 3 primeiros segundos, palavras grandes, efeitos e transições melhores que "música e 2 fotos".
+- [ ] "Documentário": juntar 2 ou 3 casos (ex.: acidentes) em um vídeo narrado.
+- [ ] Testar a voz do Washington (VoxCPM2, grátis). Imagem dele: só depois e se for gratuito.
+- [ ] Estudar os concorrentes: Araraquara Agora e o segundo perfil (ele manda o nome).
+- [ ] Carrossel especial da Câmara: título; foto do vereador com frase; tela do APP.
+- [ ] Quadros: Na Tela (quinta), Sextou (sexta), Onde Ir (sábado), Informação útil (na semana); guia diário da cidade. Memória de Araraquara: fora.
+- [ ] Tempo e alertas no modelo novo (foto do céu, menos vermelho) em carrossel e Reels.
+- [ ] Falecimentos: foto original; resumo diário em carrossel ou Reels.
+- [ ] Stories com link; Canal de Transmissão, Notas e Destaques: ver o que dá para automatizar.
+- [ ] Comparar formatos depois de 30 dias: alcance de não seguidores, seguidores novos, envios, salvamentos, retenção.
+
+## 7 FONTES E MATERIAL
+- [ ] Daae; site da Ferroviária; Futebol Interior (Ferroviária e os 4 grandes); pautas dele de 15/12 que não entraram; vídeo da GCM.
+- [ ] Adoção de animais: carrossel semanal com os novos + Reels narrado (depende do desbloqueio do site da Prefeitura).
+- [ ] Fotos do WhatsApp (grupos SECOM e Notícias da Região), sem vítima, rosto ou placa. Desbloqueio de Prefeitura e Matão com o suporte.
+
+## 8 VEREADORES
+- [ ] Lista do Drive; e-mail com o link, pedindo fotos, vídeo bruto e entrevista, assinado só por Washington; marcar e pedir collab; pedir o @ da Maria Paula; depois deputado estadual e, a partir de janeiro, federal.
+
+## 9 CONVERSÃO E PAINEL
+- [ ] Palavra por assunto (APP, NOTÍCIA, SERVIÇO, AGENDA, VAGAS, CURSO, ENTREVISTA, ASSISTIR), escolhida pelo robô, uma por post. Avaliar depois de medir o APP.
+- [ ] Segunda oportunidade: matérias relacionadas para quem leu; convite do app dentro das 24 horas da Meta.
+- [ ] Painel: comentários, cliques, seguidores e instalações por assunto.
+- [ ] Botão tirar do ar / corrigir e publicar direto no site o que não tem RSS (agenda de eventos por data, Sesc, futebol, emprego, patrocínio): depende do login do site no cofre.
+- [ ] Threads do Araraquara News. Alarme para ação que passar de 2 minutos.
+
+## 10 APLICATIVO
+- [ ] App nas lojas; campanha "Um presente para você"; botões das lojas na tela final; rádio Uniara; horário de ônibus em tempo real.
