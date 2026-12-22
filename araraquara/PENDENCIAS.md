@@ -45,7 +45,7 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 
 ## 5 DINHEIRO (prioridade pedida por ele em 22/12)
 - [x] (NO AR em 22/12, 14h50: araraquara/clientes.py, clientes.json, galho "clientes", cartão em aplicativo.africas.com.br/an/clientes.js, instalado no campo Head do painel; carrega em cerca de 1 segundo; botão "Divulgue sua loja aqui" vai para o WhatsApp comercial) Rodízio de clientes no fim da matéria: robô guarda o último post de cada cliente no GitHub, site só mostra. Mesma peça depois nas linhas de ônibus (Hora Bus) e no app.
-- [ ] Clientes com Instagram achado e lido pela API: @unimedararaquara, @galpaoestofados (confirmado por ele em 22/12), @vilacopos.araraquara, @skinaoconstrucao, @araraquara.adn. Falta o de Casa dos Pneus. Ele confirma a lista.
+- [x] Clientes do rodízio (22/12, 15h): 9 na lista, em araraquara/clientes.json. Entrar ou sair é só mudar o arquivo.
 - [ ] Venda "Divulgue seu Instagram": página de cadastro na Base de Clientes (Pix, boleto, cartão), confirmação entra e sai sozinha do rodízio, relatório semanal de vendas, cobranças e pendências; usar as outras ferramentas da Base.
 - [ ] Banner comercial entre as matérias e carrossel de divulgação do projeto.
 - [ ] Artigos pagos: responder, cobrar antes (valores e regras no documento dele), publicar e agradecer; nada de sexo, drogas ou ilegal. DISCUTIR: publicidade precisa estar identificada.
