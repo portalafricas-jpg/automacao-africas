@@ -4,11 +4,32 @@
  "destino_id": "17841454350800544",
  "credito": "Seicho-No-Ie do Brasil",
  "horario": "19:00 (horário de Brasília), todo dia",
- "ligado": false,
- "modo": "ensaio",
+ "ligado": true,
+ "modo": "publicar",
  "adaptar_legenda": true,
- "bloquear_eventos": ["cerimônia", "cerimonia", "palestra", "entrada franca", "inscreva", "inscrições", "ingresso", "seminário", "encontro", "evento", "salão nobre", "sede central", "jabaquara", "grande purificação"],
+ "bloquear_eventos": [
+  "cerimônia",
+  "cerimonia",
+  "palestra",
+  "entrada franca",
+  "inscreva",
+  "inscrições",
+  "ingresso",
+  "seminário",
+  "encontro",
+  "evento",
+  "salão nobre",
+  "sede central",
+  "jabaquara",
+  "grande purificação"
+ ],
  "destacar_fotos_de_fora": true,
  "incluir_youtube_e_podcast": true,
- "obs": "Serviço social. Projeto próprio, separado do Araraquara News e do Áfricas Play. Começa desligado; liga só com o sim do Washington. Regras do Washington (22/12/2026): (1) material genérico replica; (2) atividade local de outra cidade (cerimônia, evento, endereço fixo) não replica; (3) post de tema geral com foto de outra cidade replica, com a legenda adaptada para Araraquara e as fotos em destaque; (4) YouTube e podcast do oficial entram, porque o público de Araraquara e região pode acessar. Modos: desligado, ensaio (monta e mostra, não publica) ou publicar."
+ "obs": "Serviço social. Projeto próprio. Ligado em 22/12/2026 com o sim do Washington. Até 22/12 (fim do dia): de hora em hora, 1 post por rodada, de ontem e hoje. A partir de 23/12: 3 posts por dia (8h, 12h e 19h, horário de Brasília), ajustados depois da leitura do padrão do oficial. Regras: material genérico replica; evento local de outra cidade não replica; legenda adaptada para Araraquara com o contato da unidade; vídeo e podcast ainda ficam para a etapa seguinte.",
+ "data_horarios": "2026-12-23",
+ "horarios_dia": [
+  8,
+  12,
+  19
+ ]
 }

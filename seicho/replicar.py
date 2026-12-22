@@ -174,42 +174,51 @@ def preparar(m, fotos, dados_contas):
             "legenda": legenda, "imagem": url}
 
 
+def data_sp(m):
+    return datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(SP).date()
+
+
 def main():
     modo_ensaio = "--ensaio" in sys.argv
     token = (os.environ.get("META_USER_TOKEN") or "").strip()
     if not token:
         raise ErroMeta("sem META_USER_TOKEN")
+    agora = datetime.now(SP)
+    hoje = agora.date()
+    ontem = hoje - timedelta(days=1)
     dados_contas = contas(token)
-    posts = ler_oficial(CFG["destino_id"] if CFG.get("destino_id") else dados_contas["instagram"][0], token)
+    posts = ler_oficial(dados_contas["instagram"][0], token)
     reg = ler(ARQ_REG, {"replicados": [], "semeado": False})
-    feitos = set(reg["replicados"])
 
     if not reg.get("semeado") and not modo_ensaio:
-        # Primeira rodada: não republica o histórico. Marca tudo o que já existe como visto.
-        reg["replicados"] = [m["id"] for m in posts]
+        # Primeira rodada: marca como visto tudo de antes de ontem. Ontem e hoje ficam para postar.
+        reg["replicados"] = list(set(reg["replicados"]) | {m["id"] for m in posts if data_sp(m) < ontem})
         reg["semeado"] = True
         gravar(ARQ_REG, reg)
-        log(f"Histórico marcado como visto ({len(posts)} posts). A partir de agora só posts novos.")
-        return
+        log(f"Histórico anterior a {ontem:%d/%m} marcado como visto.")
 
+    feitos = set(reg["replicados"])
     candidatos = []
     for m in posts:
-        if m["id"] in feitos:
+        if m["id"] in feitos or data_sp(m) < ontem:
             continue
         ok, info = elegivel(m)
         if ok:
             candidatos.append((m, info))
         else:
             log(f"não replica {m['id']}: {info}")
+            feitos.add(m["id"])   # não tenta de novo
+    reg["replicados"] = sorted(feitos | set(reg["replicados"]))
+    gravar(ARQ_REG, reg)
 
     if modo_ensaio:
         if not candidatos:
             log("Nenhum post elegível para a prévia.")
             return
-        m, fotos = candidatos[-1]   # o mais recente elegível
+        m, fotos = candidatos[-1]
         pacote = preparar(m, fotos, dados_contas)
         pacote["modo"] = "ensaio"
-        pacote["gerado_em"] = datetime.now(SP).strftime("%d/%m/%Y %H:%M")
+        pacote["gerado_em"] = agora.strftime("%d/%m/%Y %H:%M")
         gravar(ARQ_PREVIA, pacote)
         log(json.dumps(pacote, ensure_ascii=False, indent=1))
         return
@@ -217,25 +226,41 @@ def main():
     if CFG.get("modo") != "publicar" or not CFG.get("ligado"):
         log("Robô desligado ou em ensaio: nada publicado.")
         return
+    if not candidatos:
+        log("Nada novo para publicar.")
+        return
+
+    # Até hoje (fim do dia): de hora em hora, 1 post por rodada. Depois: só nos horários fixos do dia.
+    inicio_horarios = datetime.strptime(CFG.get("data_horarios", "2099-01-01"), "%Y-%m-%d").date()
+    if hoje < inicio_horarios:
+        vezes = 1
+    elif agora.hour in CFG.get("horarios_dia", []):
+        vezes = 1
+    else:
+        log(f"Fora dos horários de postagem ({agora:%H:%M}).")
+        return
+
     publicados = 0
-    for m, fotos in candidatos[:3]:
-        pacote = preparar(m, fotos, dados_contas)
-        ig_id, ig_tok = dados_contas["instagram"]
-        fb_id, fb_tok = dados_contas["facebook"]
+    for m, fotos in candidatos:
+        if publicados >= vezes:
+            break
         try:
+            pacote = preparar(m, fotos, dados_contas)
+            ig_id, ig_tok = dados_contas["instagram"]
+            fb_id, fb_tok = dados_contas["facebook"]
             publicar_ig(ig_id, ig_tok, pacote["imagem"], pacote["legenda"])
             log(f"Instagram: publicado {m['id']}")
+            try:
+                publicar_fb(fb_id, fb_tok, pacote["imagem"], pacote["legenda"])
+                log(f"Facebook: publicado {m['id']}")
+            except ErroMeta as e:
+                log(f"Facebook falhou em {m['id']}: {e}")
         except ErroMeta as e:
-            log(f"Instagram falhou em {m['id']}: {e}")
+            log(f"falhou em {m['id']}: {e}")
             continue
-        try:
-            publicar_fb(fb_id, fb_tok, pacote["imagem"], pacote["legenda"])
-            log(f"Facebook: publicado {m['id']}")
-        except ErroMeta as e:
-            log(f"Facebook falhou em {m['id']}: {e}")
-        reg["replicados"].append(m["id"])
-        publicados += 1
+        reg["replicados"] = sorted(set(reg["replicados"]) | {m["id"]})
         gravar(ARQ_REG, reg)
+        publicados += 1
     log(f"Rodada: {publicados} publicado(s).")
 
 

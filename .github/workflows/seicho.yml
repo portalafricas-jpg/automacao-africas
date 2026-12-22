@@ -1,0 +1,36 @@
+name: Seicho-No-Ie - replicação do oficial
+
+on:
+  schedule:
+    - cron: "0 * * * *"   # de hora em hora; o robô decide se posta (ver seicho/config.json)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seicho
+  cancel-in-progress: false
+
+jobs:
+  replicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Replicar os posts elegíveis
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 seicho/replicar.py
+      - name: Guardar o registro
+        run: |
+          git config user.name "robo-seicho"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add seicho/estado seicho/previas seicho/config.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Seicho-No-Ie: registro da replicação"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
