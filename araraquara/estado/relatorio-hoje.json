@@ -1680,15 +1680,71 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians acerta volta de administrador à Neo Química Arena",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Corinthians acerta retorno de Lúcio Blanco como chefe da administração da Neo Química Arena",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Corinthians: contratação/retorno de dirigente anunciado é fato confirmado (regra de clube aceita contratação ou renovação anunciada), mas trata-se de administração interna do clube (ch"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "CBF anuncia sede da Supercopa Rei 2027 entre Palmeiras e Flamengo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Sede de Supercopa entre Palmeiras e Flamengo: notícia nacional sem ligação direta com Araraquara e região; fora da régua de clubes (não é jogo confirmado com data/horário do Palmeiras de Araraquara"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Vídeo mostra adolescentes matando motociclista em assalto em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Latrocínio em São Carlos (cidade fora da lista da região): tragédia com morte e crime, entra como nota 9 pela regra de crime; crime sempre vai para policial, com a cidade no título. Notícia no"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Latrocínio Vídeo mostra adolescentes matando motociclista em assalto em São Carlos Bruno Hilário Ferreira, de 40 anos, f",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 3 (latrocínio em São Carlos, adolescentes apreendidos, motociclista morto). Repetida da notícia 3 na mesma lista; manter apenas uma matéria."
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Corinthians acerta retorno de Lúcio Blanco como chefe da administração da Neo Química Arena",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: notícia de bastidor interno do Corinthians (contratação de administrador da arena do clube, sem jogo, sem data de jogo, sem informação útil para o morador de Araraquara e região). Pelas regr"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Vídeo mostra adolescentes matando motociclista em assalto em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em São Carlos, fora da região de governo de Araraquara e sem efeito direto para Araraquara. Pela regra, cidades vizinhas fora da lista só entram para tragédias, crimes, mortes e casos de "
   }
  ],
  "resumo": {
-  "nota baixa": 120,
-  "repetida": 50,
-  "na fila": 20,
+  "nota baixa": 121,
+  "repetida": 52,
+  "na fila": 22,
   "publicada": 15,
   "não abriu": 3,
-  "recusada pelo redator": 1,
+  "recusada pelo redator": 3,
   "recusada": 1
  }
 }
