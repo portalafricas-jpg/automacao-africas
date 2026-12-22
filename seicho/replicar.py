@@ -28,7 +28,7 @@ ARQ_REG = os.path.join(PASTA, "estado", "replicados.json")
 ARQ_PREVIA = os.path.join(PASTA, "previas", "previa.json")
 SP = timezone(timedelta(hours=-3))
 
-CONTATO = ("📍 Seicho-No-Ie Araraquara: Av. Jorge Haddad, 1150 - Jardim Tabapuã (Vila Xavier), Araraquara - SP, 14810-300\n"
+CONTATO = ("📍 Seicho-No-Ie Araraquara: Av. Jorge Haddad, 1150 - Jardim da Estações, Araraquara - SP, 14810-300\n"
            "📞 Telefone / WhatsApp: (16) 3339-4424\n"
            "🗺 Regionais e endereços: https://sni.org.br/onde-encontrar/regionais-em-portugues/\n"
            "📘 Agenda e avisos locais: facebook.com/seichonoieararaquara")
@@ -118,7 +118,7 @@ def adaptar(legenda):
     if "content" not in j or not j["content"]:
         raise ErroMeta(f"Claude não adaptou a legenda: {str(j)[:150]}")
     corpo = "".join(b.get("text", "") for b in j["content"] if b.get("type") == "text").strip()
-    if not corpo:
+    if not corpo or corpo[-1] not in ".!?…)\"'”:😊🙏✨💛🌟👏❤️":
         raise ErroMeta(f"Claude devolveu a legenda vazia (blocos: {[b.get('type') for b in j['content']]})")
     return f"{corpo}\n\n{CONTATO}\n\n{HASHTAGS}"
 
