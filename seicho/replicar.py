@@ -238,7 +238,10 @@ def main():
     if hoje < inicio_horarios:
         vezes = 1
     else:
-        # Depois de 23/12: sempre 1 a 2 horas depois de o oficial postar (o horário real vem da leitura).
+        # Depois de 23/12: só de segunda a sexta, 1 hora depois de cada post do oficial.
+        if agora.weekday() >= 5:
+            log("Fim de semana: não replica (regra de segunda a sexta).")
+            return
         atraso = CFG.get("atraso_horas", 1)
         candidatos = [(m, f) for m, f in candidatos
                       if agora - datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(SP) >= timedelta(hours=atraso)]
