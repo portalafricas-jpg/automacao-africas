@@ -688,12 +688,44 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Palmeiras acerta contratação de Lucas Barbosa"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Força Tática prende suspeito e apreende quase 2 mil porções de drogas em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Crime em Ibaté (cidade da região): prisão e apreensão de quase 2 mil porções de drogas. Caso policial factual, vai para policial com a cidade no título. Nota 9 por ser operação policial de por"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Alagoano morre atropelado em São Paulo após carro atingir ciclofaixa",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Atropelamento em São Paulo capital, fora da região de Araraquara e sem ligação direta com a cidade. Não atende a régua (nota 0 a 5, sem efeito direto aqui). Acidente em outra cidade iria para regia"
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Saidinha de Natal acabou em 2024, mas milhares de presos ainda devem deixar as cadeias: entenda por quê",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional sobre saidinha de Natal e presos em todo o Brasil, sem efeito direto em Araraquara e região. Fica fora da linha editorial."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Força Tática prende suspeito e apreende quase 2 mil porções de drogas em Ibaté",
+   "fonte": "Busca Ibaté",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Polícia prende suspeito de tráfico e apreende 2,7 kg em Ibaté"
   }
  ],
  "resumo": {
-  "nota baixa": 50,
+  "nota baixa": 52,
   "repetida": 26,
-  "na fila": 6,
-  "publicada": 4
+  "na fila": 7,
+  "publicada": 5
  }
 }
