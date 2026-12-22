@@ -1992,11 +1992,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Notícia genérica de movimento de rodovias no Natal e Ano Novo, de Mobilidade Sampa (São Paulo capital), sem ligação direta com Araraquara e região. Não é serviço local; fica abaixo da linha de cort"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Big Dutchman abre 10 vagas de emprego em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Janikian acerta com a XP no Corinthians: clube deve receber R$ 65 milhões em breve",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians) com notícia de negociação de patrocínio/XP e valor a receber: é bastidor financeiro e rumor/negócio sem fato esportivo (jogo, contratação de atleta, saída confirmada). Não atend"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Secretaria de Turismo abre novas datas para a Rota das Luzes do City Tour na próxima semana",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sorocaba fica fora da região de governo de Araraquara e não é tragédia, estrada ou caso de engajamento; é divulgação de passeio turístico de outra cidade. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 140,
-  "repetida": 56,
+  "nota baixa": 142,
+  "repetida": 57,
   "na fila": 26,
   "publicada": 18,
   "não abriu": 4,
