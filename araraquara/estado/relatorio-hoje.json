@@ -72,10 +72,26 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 6: Corinthians: resultado de jogo (Cruzeiro vence o Corinthians) é fato confirmado do quatro grandes, nota 6. Fim de semana: esporte útil entra; mantém nota 6 por ser resultado."
+  },
+  {
+   "hora": "01:33",
+   "titulo": "STF analisa se ministro pode derrubar decisão individual de colega",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia do STF (Câmara dos Deputados não, mas STF é nacional) sem efeito direto em Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "01:33",
+   "titulo": "Fatec Teodoro Sampaio - SP abre 7 processos seletivos para professores de ensino superior",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Abertura de 7 processos seletivos para professores da Fatec Teodoro Sampaio, cidade fora da região de governo de Araraquara. Processo seletivo sem muitas vagas e sem efeito direto para o morador; f"
   }
  ],
  "resumo": {
-  "nota baixa": 7,
+  "nota baixa": 9,
   "repetida": 1,
   "na fila": 1
  }
