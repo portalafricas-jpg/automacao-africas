@@ -5,5 +5,7 @@
  "horario": "19:00 (horário de Brasília), todo dia",
  "ligado": false,
  "modo": "ensaio",
- "obs": "Serviço social. Projeto próprio, separado do Araraquara News e do Áfricas Play. Começa desligado: só liga com o sim do Washington depois do teste de leitura. Modos: desligado, ensaio (monta e mostra, não publica) ou publicar."
+ "so_generico": true,
+ "palavras_evento": ["sede central", "salão nobre", "jabaquara", "regional", "núcleo", "av.", "avenida", "rua ", "cerimônia", "cerimonia", "palestra", "entrada franca", "inscri", "inscreva", "horário", "hora", "telefone", "11 ", "tel", "sni", "ofícios religiosos", "evento", "encontro", "seminário", "ingresso"],
+ "obs": "Serviço social. Projeto próprio, separado do Araraquara News e do Áfricas Play. Começa desligado: só liga com o sim do Washington depois do teste de leitura. Regra do Washington (22/12/2026): só replica material genérico (que serve a qualquer seguidor); atividade com local, data ou endereço fora de Araraquara (ex.: cerimônia na Sede Central de São Paulo) não entra; fica registrado como não replicado. Modos: desligado, ensaio (monta e mostra, não publica) ou publicar."
 }
