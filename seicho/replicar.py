@@ -118,8 +118,10 @@ def adaptar(legenda):
     if "content" not in j or not j["content"]:
         raise ErroMeta(f"Claude não adaptou a legenda: {str(j)[:150]}")
     corpo = "".join(b.get("text", "") for b in j["content"] if b.get("type") == "text").strip()
-    if not corpo or corpo[-1] not in ".!?…)\"'”:😊🙏✨💛🌟👏❤️":
-        raise ErroMeta(f"Claude devolveu a legenda vazia (blocos: {[b.get('type') for b in j['content']]})")
+    if not corpo:
+        raise ErroMeta(f"Claude devolveu a legenda vazia (motivo: {j.get('stop_reason')})")
+    if j.get("stop_reason") == "max_tokens":
+        raise ErroMeta("a legenda ficou cortada pelo limite de texto")
     return f"{corpo}\n\n{CONTATO}\n\n{HASHTAGS}"
 
 
