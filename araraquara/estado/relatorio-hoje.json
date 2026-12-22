@@ -2288,14 +2288,30 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Concurso de Balneário Rincão - SC, cidade de outro estado sem ligação com Araraquara e região; é divulgação de concurso de outra prefeitura, fora da região de governo de Araraquara (o homônimo Rinc"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "São Paulo acerta a contratação de seu primeiro reforço para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube dos quatro grandes (São Paulo). Contratação anunciada e confirmada é critério de nota 6. Fonte é busca/Howl, mas o fato é contratação confirmada, então entra com nota 6."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "São Paulo acerta a contratação de seu primeiro reforço para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "nota baixa": 156,
   "repetida": 64,
-  "na fila": 33,
+  "na fila": 34,
   "publicada": 22,
-  "não abriu": 6,
+  "não abriu": 7,
   "recusada pelo redator": 4,
   "recusada": 1
  }
