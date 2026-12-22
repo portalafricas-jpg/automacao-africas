@@ -416,12 +416,100 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Homicídio em São Carlos: crime vai para policial pela regra fixa, mas a cidade é de fora da região de governo e só entra tragédia/crime. Crime é tragédia; a regra fixa manda para policial. Nota 7 p"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Em Araraquara, Vigilância Ambiental faz ações e declara guerra aos morcegos positivos para raiva",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Vigilância Ambiental em Araraquara; já há matéria 'Morcego com raiva é identificado em Araraquara; Centro tem bloqueio' nos últimos 3 dias. Ação de saúde pública com efeito no morador; fato novo é a a"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "paiN Gaming anuncia saída do jungler Samkz da equipe",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de e-sports (paiN Gaming, jungler Samkz), fora da linha de Araraquara e não é um dos quatro grandes de SP."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "De infância traumática à glória: Carlos Miguel se consolida no Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Perfil/história de goleiro do Palmeiras, sem fato confirmado de jogo, contratação ou resultado; bastidor e perfil fora da régua."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Hemorio convoca voluntários para reforçar estoques de sangue no verão",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Campanha de doação de sangue de alcance nacional (Hemorio, Rio de Janeiro), sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Uma noite de magia, alegria e celebração em Trabiju!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Evento de Trabiju (Parada Natalina) de prefeitura da região. Matéria de celebração, mas se a pauta trouxer data, horário e local vira agenda útil; o texto sem essas informações é pouco útil, e"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Karatê de Trabiju: 29 medalhas e um ano para se orgulhar!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Balanço esportivo de Trabiju (karatê, 29 medalhas) da prefeitura da região: conquista local, mas é um balanço de ano sem agenda ou serviço, fora da régua de utilidade."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Homem é morto a tiros durante assalto no interior de SP; 3 menores são apreendidos",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em cidade fora da região e sem indicação de Araraquara; sem ligação direta com a cidade (interior de SP genérico)."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Recordes e \"porta dos fundos\": balanço da era Yuri Alberto no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise/balanço de carreira de jogador do Corinthians (era Yuri Alberto), opinião e disputa jurídica interna: fora da régua."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Tigres, do México, anuncia contratação de técnico ex-Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de técnico por clube mexicano (Tigres); clube estrangeiro, não é um dos quatro grandes de SP."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Papa Leão XIV nomeia o Cardeal Sergio da Rocha como Arcebispo de São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Nomeação eclesiástica em São Paulo capital, notícia nacional/regional sem efeito direto para o morador de Araraquara."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Uma noite de magia, alegria e celebração em Trabiju!",
+   "fonte": "Prefeitura de Trabiju",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Parada Natalina leva Papai Noel a Trabiju"
   }
  ],
  "resumo": {
-  "nota baixa": 32,
-  "repetida": 17,
-  "na fila": 2,
+  "nota baixa": 40,
+  "repetida": 19,
+  "na fila": 3,
   "publicada": 1
  }
 }
