@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Espetáculo Erê celebra 36 anos do Bando",
-  "link": "https://www.africas.com.br/noticia/espetaculo-ere-celebra-36-anos-do-bando",
-  "ig_media": "18084080030463014",
-  "ig_link": "https://www.instagram.com/p/DgU-3dHnbGJ/",
-  "fb_post": "103917485738096_1146716871458309",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/espetaculo-ere-celebra-36-anos-do-bando1795954817.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-29T13:53:35.449649+00:00",
-  "resumo": "Montagem do Bando de Teatro Olodum, que denuncia o genocídio de crianças e adolescentes negros, chega ao Sesc Guarulhos e ao Sesc Vila Mariana em dezembro, com oficina e roda de conversa gratuitas."
- },
- {
   "titulo": "Pitiko lança álbum acústico com MPB e samba rock",
   "link": "https://www.africas.com.br/noticia/pitiko-lanca-album-acustico-com-mpb-e-samba-rock",
   "ig_media": "18120070978819179",
@@ -4204,5 +4192,34 @@
   "teste": "",
   "publicado_em": "2026-12-22T19:24:12.566814+00:00",
   "resumo": "Memorial reinaugurado no terceiro andar da Casa de Cultura Mario Quintana preserva acervo do poeta e ativista gaúcho que ajudou a propor o 20 de Novembro como Dia da Consciência Negra."
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo do dia 22/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Policiais são denunciados por tortura no RJ",
+    "link": "https://www.africas.com.br/noticia/policiais-sao-denunciados-por-tortura-no-rj"
+   },
+   {
+    "titulo": "Quilombo de Parelhas recebe título coletivo de terra",
+    "link": "https://www.africas.com.br/noticia/quilombo-de-parelhas-recebe-titulo-coletivo-de-terra"
+   },
+   {
+    "titulo": "Daniel Zarmanno assina figurinos da Corte do Carnaval",
+    "link": "https://www.africas.com.br/noticia/daniel-zarmanno-assina-figurinos-da-corte-do-carnaval"
+   },
+   {
+    "titulo": "Memorial Oliveira Silveira ganha novo espaço em Porto Alegre",
+    "link": "https://www.africas.com.br/noticia/memorial-oliveira-silveira-ganha-novo-espaco-em-porto-alegre"
+   }
+  ],
+  "ig_media": "18063295580597091",
+  "ig_link": "https://www.instagram.com/reel/DhRE1dso8xK/",
+  "fb_post": "1492079769794115",
+  "yt_video": "-uDfXySGrQQ",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-22T22:01:05.254311+00:00"
  }
 ]
