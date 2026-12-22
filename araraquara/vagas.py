@@ -178,7 +178,9 @@ def titulo(vagas):
 
 def corpo(vagas):
     e = html.escape
-    c = [f"<p>Araraquara tem {len(vagas)} vagas anunciadas nesta lista, com oportunidades em {', '.join(a.lower() for a in dict.fromkeys(v['area'] for v in vagas))}. "
+    areas = [a.lower() for a in dict.fromkeys(v["area"] for v in vagas)]
+    em = "; ".join(areas[:-1]) + "; e " + areas[-1] if len(areas) > 1 else areas[0]
+    c = [f"<p>Esta lista reúne {len(vagas)} vagas anunciadas em Araraquara, com oportunidades em {em}. "
          "Toque no botão de cada vaga para ver os requisitos e se candidatar.</p>"]
     area = ""
     for v in vagas:
