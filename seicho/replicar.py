@@ -237,11 +237,12 @@ def main():
     inicio_horarios = datetime.strptime(CFG.get("data_horarios", "2099-01-01"), "%Y-%m-%d").date()
     if hoje < inicio_horarios:
         vezes = 1
-    elif agora.hour in CFG.get("horarios_dia", []):
-        vezes = 1
     else:
-        log(f"Fora dos horários de postagem ({agora:%H:%M}).")
-        return
+        # Depois de 23/12: sempre 1 a 2 horas depois de o oficial postar (o horário real vem da leitura).
+        atraso = CFG.get("atraso_horas", 1)
+        candidatos = [(m, f) for m, f in candidatos
+                      if agora - datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(SP) >= timedelta(hours=atraso)]
+        vezes = 1
 
     publicados = 0
     for m, fotos in candidatos:

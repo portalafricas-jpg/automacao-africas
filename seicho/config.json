@@ -25,11 +25,12 @@
  ],
  "destacar_fotos_de_fora": true,
  "incluir_youtube_e_podcast": true,
- "obs": "Serviço social. Projeto próprio. Ligado em 22/12/2026 com o sim do Washington. Até 22/12 (fim do dia): de hora em hora, 1 post por rodada, de ontem e hoje. A partir de 23/12: 3 posts por dia (8h, 12h e 19h, horário de Brasília), ajustados depois da leitura do padrão do oficial. Regras: material genérico replica; evento local de outra cidade não replica; legenda adaptada para Araraquara com o contato da unidade; vídeo e podcast ainda ficam para a etapa seguinte. PAUSADO em 22/12/2026 (19h54): aguardando a definição do texto de convite no final das legendas.",
+ "obs": "Serviço social. Projeto próprio. Ligado em 22/12/2026 com o sim do Washington. Até 22/12 (fim do dia): de hora em hora, 1 post por rodada, de ontem e hoje. A partir de 23/12: cada post do oficial é replicado 1 a 2 horas depois de ele postar, de segunda a sexta (padrão lido em 22/12). Regras: material genérico replica; evento local de outra cidade não replica; legenda adaptada para Araraquara com o contato da unidade; vídeo e podcast ainda ficam para a etapa seguinte. PAUSADO em 22/12/2026 (19h54): aguardando a definição do texto de convite no final das legendas.",
  "data_horarios": "2026-12-23",
  "horarios_dia": [
   8,
   12,
   19
- ]
+ ],
+ "atraso_horas": 1
 }
