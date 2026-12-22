@@ -209,7 +209,7 @@ def main():
         if ok:
             candidatos.append((m, info))
         else:
-            log(f"não replica {m['id']}: {info}")
+            log(f"não replica {m['id']} ({data_sp(m):%d/%m}): {info} | {(m.get('caption') or '')[:220]!r}")
             feitos.add(m["id"])   # não tenta de novo
     reg["replicados"] = sorted(feitos | set(reg["replicados"]))
     gravar(ARQ_REG, reg)
