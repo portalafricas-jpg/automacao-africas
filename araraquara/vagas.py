@@ -189,8 +189,8 @@ def corpo(vagas):
             c.append(f"<h2>{e(area)}</h2>")
         selo = f" ({v['selo'].capitalize().replace('pcd', 'PCD')})" if v["selo"] else ""
         texto = "Candidatar-se no site da empresa" if v["direto"] else "Ver a vaga e se candidatar"
-        c.append(f'<p><strong>{e(v["cargo"])}</strong>{selo}<br>{e(v["empresa"])}</p>'
-                 f'<p><a href="{e(v["link"], quote=True)}" target="_blank" rel="nofollow noopener" style="display:inline-block;color:#dc1e26;border:2px solid #dc1e26;'
+        c.append(f'<p><strong>{e(v["cargo"])}</strong>{selo}<br>{e(v["empresa"])}<br>'
+                 f'<a href="{e(v["link"], quote=True)}" target="_blank" rel="nofollow noopener" style="display:inline-block;color:#dc1e26;border:2px solid #dc1e26;'
                  f'padding:8px 16px;border-radius:8px;font-weight:bold;text-decoration:underline">👉 {texto}</a></p>')
     c.append("<h2>Antes de se candidatar</h2><p>As vagas podem ser preenchidas a qualquer momento. A seleção é feita pelas empresas, "
              "não pelo Araraquara News. Desconfie de quem pede dinheiro para participar do processo seletivo.</p>")
@@ -303,7 +303,10 @@ def telas(vagas, tit, foto_capa, destino, credito="", foco=0.5):
 
 def do_post(tit):
     """Usado pelo robô das redes: endereços das telas prontas da matéria de vagas com este título (ou None)."""
-    f = ler(ARQ_FEITAS, {}).get("posts", {}).get(norm(tit))
+    import difflib
+    posts = ler(ARQ_FEITAS, {}).get("posts", {})
+    achado = difflib.get_close_matches(norm(tit), list(posts), 1, 0.9)      # aguenta um acento trocado no título
+    f = posts[achado[0]] if achado else None
     return [f"https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/{f['pasta']}/{t}" for t in f["telas"]] if f else None
 
 

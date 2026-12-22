@@ -72,6 +72,16 @@ def norm(t):
 
 
 # ---------------------------------------------------------------- RSS do site
+def desembaralhar(t):
+    """O RSS do site às vezes entrega acento embaralhado ("Assa√≠" no lugar de "Assaí"): conserta (22/12/2026)."""
+    def troca(m):
+        try:
+            return m.group(0).encode("mac_roman").decode("utf-8")
+        except Exception:
+            return m.group(0)
+    return re.sub("[√¬‚][^\\s\\w<>]{0,2}|√\\w", troca, t or "")
+
+
 def campo(it, *nomes):
     for n in nomes:
         m = re.search(rf"<{n}[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{n}>", it, re.S)
@@ -86,7 +96,7 @@ def atributo(it, tag, attr="url"):
 
 
 def ler_rss():
-    x = requests.get(RSS, timeout=40, headers=UA).text
+    x = desembaralhar(requests.get(RSS, timeout=40, headers=UA).content.decode("utf-8", "replace"))
     itens = []
     for it in re.findall(r"<item>(.*?)</item>", x, re.S):
         conteudo = campo(it, "content:encoded")
