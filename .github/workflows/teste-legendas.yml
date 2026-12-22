@@ -5,7 +5,7 @@ on:
       qual:
         description: O que testar
         type: choice
-        options: [legendas, respostas, repetidas]
+        options: [legendas, respostas, repetidas, prefeituras]
         default: legendas
 permissions:
   contents: read
