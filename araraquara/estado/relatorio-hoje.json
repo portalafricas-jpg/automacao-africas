@@ -2312,10 +2312,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Carro voador da Embraer em Gavião Peixoto é notícia de inovação, sem utilidade direta ao morador nem serviço; cidade da região, mas fato sem efeito prático na vida local. Abaixo do corte de publica"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Para defender o Inter, Tadeu toma decisão sobre dívida milionária do Goiás",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre dívida do Goiás e decisão de Tadeu para defender o Inter: clube fora dos quatro grandes de São Paulo e sem ligação com Araraquara. Não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 157,
+  "nota baixa": 158,
   "repetida": 64,
   "na fila": 34,
   "publicada": 22,
