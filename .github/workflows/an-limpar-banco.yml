@@ -1,0 +1,30 @@
+name: Araraquara News - conferir banco de fotos do Drive
+on:
+  workflow_dispatch:
+    inputs:
+      temas:
+        description: "Temas separados por espaço (ou --contar)"
+        default: "emprego"
+permissions:
+  contents: write
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow trafilatura googlenewsdecoder
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TEMAS: ${{ inputs.temas }}
+        run: python araraquara/limpar_banco.py $TEMAS
+      - name: Guardar o catálogo
+        run: |
+          git config user.name "robo-araraquara"; git config user.email "robo@users.noreply.github.com"
+          git add araraquara/biblioteca/catalogo.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -qm "Banco de fotos conferido"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep 5; done; exit 1

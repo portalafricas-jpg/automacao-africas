@@ -423,7 +423,10 @@ def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
     cid = _sem_acento(cidade)
     palavras = {w for w in re.findall(r"[a-z]{4,}", _sem_acento(titulo))}
     boas = []
+    catalogo = robo.ler_json(os.path.join(AQUI, "biblioteca", "catalogo.json"), {}).get(tema, {})
     for f in fotos_do_banco(tema, agora):
+        if catalogo.get(f["url"].rsplit("/", 1)[-1], {}).get("serve") is False:
+            continue  # reprovada na limpeza do banco (araraquara/limpar_banco.py)
         nome = _sem_acento(f["nome"]).replace("-", " ").replace("_", " ")
         if any(c in nome and c not in cid for c in CIDADES_CONHECIDAS):
             continue  # foto com nome de outra cidade (ex.: pedágio de Bueno de Andrada num acidente em São Carlos)
@@ -535,6 +538,32 @@ def aplicar_video_parceiro(m):
     return dict(m, imagem=capa, credito_imagem="Reprodução / De Bate e Pronto", corpo_html=corpo)
 
 
+# 22/12/2026 (Washington): o texto só fala em "vídeo mostra" / "veja o vídeo" se a matéria tiver o vídeo dentro dela.
+TEM_VIDEO = re.compile(r"<iframe|<video|youtube\.com/embed|youtu\.be/", re.I)
+CITA_VIDEO = re.compile(r"\b(v[íi]deos?|imagens|grava[çc](?:[ãa]o|[õo]es))\s+(que\s+)?(mostra\w*|registra\w*|flagra\w*|exibe\w*|revela\w*)|"
+                        r"\b(veja|assista|confira)\b[^.<]{0,30}\bv[íi]deo|\bn[oe]s?t?e? v[íi]deo\b|\bv[íi]deo abaixo\b", re.I)
+
+
+def tirar_video_ausente(m):
+    corpo = m.get("corpo_html") or ""
+    if TEM_VIDEO.search(corpo):
+        return m
+    def limpa(t):
+        frases = re.split(r"(?<=[.!?])\s+", t)
+        ficam = [f for f in frases if not CITA_VIDEO.search(re.sub(r"<[^>]+>", "", f))]
+        return " ".join(ficam)
+    novo = re.sub(r"<p>(.*?)</p>", lambda x: (lambda t: f"<p>{t}</p>" if re.sub(r"<[^>]+>", "", t).strip() else "")(limpa(x.group(1))), corpo, flags=re.S)
+    if len(re.sub(r"<[^>]+>", "", novo)) < 0.6 * len(re.sub(r"<[^>]+>", "", corpo)):
+        novo = corpo      # tiraria texto demais: mantém o corpo e só acerta título e linha fina
+    titulo = re.sub(r"^(v[íi]deo|imagens)\s+(mostram?|registram?|flagram?)\s+", "", m.get("titulo", ""), flags=re.I)
+    titulo = re.sub(r"[;,:]?\s*\(?(veja|assista|confira)( ao| o)? v[íi]deo\)?\s*$", "", titulo, flags=re.I).strip()
+    titulo = titulo[:1].upper() + titulo[1:]
+    linha = limpa(m.get("linha_fina", "")) or m.get("linha_fina", "")
+    if (novo, titulo, linha) != (corpo, m.get("titulo", ""), m.get("linha_fina", "")):
+        log("  Texto citava vídeo que não está na matéria: trecho retirado.")
+    return dict(m, corpo_html=novo, titulo=titulo, linha_fina=linha)
+
+
 def ajuste_final(m):
     texto = f"{m.get('titulo', '')} {m.get('linha_fina', '')}"
     if m.get("categoria") != "policial" and CRIME.search(texto) and not re.search(r"acidente|colis[ãa]o|capot", texto, re.I):
@@ -545,7 +574,7 @@ def ajuste_final(m):
     dominio = re.sub(r"^https?://(www\.)?", "", (m.get("link") or "")).split("/")[0]
     if dominio:
         corpo = re.sub(r'<a [^>]*href="https?://(www\.)?' + re.escape(dominio) + r'[^"]*"[^>]*>(.*?)</a>', r"\2", corpo, flags=re.S)
-    return dict(m, corpo_html=corpo)
+    return tirar_video_ausente(dict(m, corpo_html=corpo))
 
 
 # ---------------- RSS ----------------

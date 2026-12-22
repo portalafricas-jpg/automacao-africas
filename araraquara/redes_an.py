@@ -453,7 +453,8 @@ def telas_carrossel(m, capa):
     if len(m.get("fotos", [])) < 2 or not fotos:
         # matéria muito chamativa com uma foto só (urgente, crime, prisão, acidente, tragédia):
         # capa + tela do APP, para puxar o pedido do link (Washington, 16/12/2026). Falecimento também.
-        if chamativa(m):
+        # 22/12/2026 (relatório do Washington): a arte do site é sempre a 1ª tela; sem outra foto, a 2ª é a tela do APP.
+        if chamativa(m) or (capa and capa == m.get("arte_post")):
             tela = url_tela_app()
             return [capa, tela] if tela else None
         return None
