@@ -728,12 +728,76 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional de ranking de qualidade de vida de cidade pequena sem ligação com Araraquara e região; sem efeito direto no morador, sem serviço útil e sem fato local. Fora da linha editorial."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Natal na estrada: quinta e domingo terão pico nas rodovias",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Pico de rodovias no Natal de Diário de Olímpia (cidade fora da região de Araraquara). Notícia nacional/estadual sem efeito direto específico; sem ligação direta com Araraquara, porém é informação d"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Resultado Quina 7192: veja cidades das apostas premiadas no sorteio",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de sorteio de loteria (Quina) de outra cidade: sem relação com Araraquara e região."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Rio Claro confirma 3 casos de mpox; veja transmissão e vacina",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Rio Claro está fora da região e não é cidade listada. Casos de mpox não são tragédia, crime, prisão, incêndio, golpe ou rodovia. Pela régua de São Carlos e vizinhas, apenas tragédias/problemas"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Papa Leão XIV nomeia Sergio da Rocha como oitavo Arcebispo de SP",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Nomeação eclesiástica em São Paulo capital/Salvador: notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Morcego com raiva em Araraquara: o que fazer e como se proteger",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Morcego com raiva identificado em Araraquara com bloqueio no Centro: risco de saúde pública imediato, orientação útil ao morador. Repetido com matéria anterior 'Morcego com raiva é identificad"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Dom Sérgio da Rocha deixa a Arquidiocese de São Salvador para assumir nova missão",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Mudança de arcebispo na Bahia, notícia nacional/religiosa sem efeito direto em Araraquara. Mesmo fato da notícia 4."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Há alguns minutos DEZ 22 Matérias Institucionais Câmara de Matão entrega Títulos de Cidadania Matonense aos médicos Rodo",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: [REGIÃO-OFICIAL] Câmara de Matão: homenagem protocolar (títulos de cidadania), enquadra-se em homenagem protocolar fora da régua (nota 0 a 4)."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Morcego com raiva em Araraquara: o que fazer e como se proteger",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Morcego com raiva no Centro de Araraquara: o que fazer"
   }
  ],
  "resumo": {
-  "nota baixa": 53,
+  "nota baixa": 58,
   "repetida": 26,
-  "na fila": 7,
-  "publicada": 5
+  "na fila": 9,
+  "publicada": 6
  }
 }
