@@ -2264,11 +2264,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "5: Unesp é órgão estadual de ensino superior, sem efeito direto em Araraquara; é edital/abertura de inscrições de olimpíada científica (nacional), sem ligação específica com a cidade. Pela régua, notí"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Brena faz a diferença e Palmeiras é campeão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras é um dos quatro grandes; o título de campeão já foi coberto pelo portal (PAULISTÃO F: Palmeiras bate Ferroviária e conquista o pentacampeonato) e esta é matéria de jornal de terceiro com o m"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Pré-temporada: Portuguesa recebe Pouso Alegre em amistoso na capital",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Amistoso de pré-temporada da Portuguesa, clube fora dos quatro grandes e da Ferroviária, na capital; não tem ligação com Araraquara e região e não é esporte amador da cidade."
   }
  ],
  "resumo": {
-  "nota baixa": 154,
-  "repetida": 63,
+  "nota baixa": 155,
+  "repetida": 64,
   "na fila": 33,
   "publicada": 22,
   "não abriu": 6,
