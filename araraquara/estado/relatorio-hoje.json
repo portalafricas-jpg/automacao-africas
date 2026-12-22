@@ -112,10 +112,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo genérica para Trabiju de uma rede nacional, sem estragos nem alerta. Não é notícia útil nem fato novo relevante para o portal."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo para Santa Lúcia, cidade da região. Não é informação de serviço com efeito direto relevante nem fato grave; é previsão genérica de site nacional sem dado local confirmado. Nota ba"
   }
  ],
  "resumo": {
-  "nota baixa": 10,
+  "nota baixa": 11,
   "repetida": 3,
   "na fila": 1
  }
