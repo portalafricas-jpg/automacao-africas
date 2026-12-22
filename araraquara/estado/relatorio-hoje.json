@@ -504,10 +504,26 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Parada Natalina leva Papai Noel a Trabiju"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "PM prende suspeito de assaltos com moto roubada em Duque de Caxias",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Duque de Caxias fica fora da região de governo de Araraquara e não tem ligação com a cidade; notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Trânsito segue tranquilo nas ruas de Niterói",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Trânsito tranquilo em Niterói não tem ligação com Araraquara e região; release sem informação útil."
   }
  ],
  "resumo": {
-  "nota baixa": 40,
+  "nota baixa": 42,
   "repetida": 19,
   "na fila": 3,
   "publicada": 1
