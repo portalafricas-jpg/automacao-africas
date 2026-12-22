@@ -2928,6 +2928,14 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:48",
+   "titulo": "FIM DE SEMANA ILUMINADO NO DAAE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
@@ -2936,7 +2944,7 @@
   "na fila": 56,
   "sem foto": 2,
   "publicada": 27,
-  "não abriu": 11,
+  "não abriu": 12,
   "recusada pelo redator": 6,
   "recusada": 1
  }
