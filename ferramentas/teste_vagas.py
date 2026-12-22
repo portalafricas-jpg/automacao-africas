@@ -8,7 +8,7 @@ b = requests.get("https://www.araraquaranews.com.br/noticias.xml", timeout=40, h
 for t in re.findall(rb"<title>.*?</title>", b.content, re.S):
     if b"vagas de emprego em Arar" in t: print("@@@ cru", t)
 c.TOKEN, c.PAGINA, c.IG = an.chave_da_conta()
-d = c.meta("GET", "17882486112572928", {"fields": "caption,permalink,comments_count,children{media_url}"}); print("@@@", d["permalink"], d.get("comments_count")); print("@@@LEG", ascii(d["caption"]))
+d = c.meta("GET", "18122425883084970", {"fields": "caption,permalink,comments_count,children{media_url}"}); print("@@@", d["permalink"], d.get("comments_count")); print("@@@LEG", ascii(d["caption"]))
 for n, k in enumerate(d["children"]["data"]):
     i = Image.open(io.BytesIO(requests.get(k["media_url"], timeout=30).content)).convert("RGB"); i.thumbnail((500, 700)); f = io.BytesIO(); i.save(f, "JPEG", quality=75); t = base64.b64encode(f.getvalue()).decode()
     for z in range(0, len(t), 6000): print(f"@@@B64 ig{n} {t[z:z+6000]}")
