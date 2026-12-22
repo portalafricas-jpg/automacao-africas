@@ -1635,7 +1635,7 @@ def main():
                 if ultima_africa and agora - ultima_africa < timedelta(hours=INTERVALO_AFRICA_HORAS):
                     continue  # espera o intervalo entre matérias da África
             # Protocolo anti-repetição, trava 1 (27/11/2026): antes de gastar com o redator
-            tres_dias = (agora - timedelta(days=3)).isoformat()
+            tres_dias = (agora - timedelta(days=anti_repeticao.DIAS_JANELA)).isoformat()
             ultimas = [m for m in publicadas if m.get("criado_em", "") >= tres_dias]
             # v2 (17/12/2026): compara também com o RSS geral do site (assessorias e matérias digitadas no painel)
             ultimas = anti_repeticao.com_site(ultimas, RSS_GERAL_SITE)

@@ -44,3 +44,5 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto.
 9. APLICATIVO nas lojas (depois: rádio Uniara, a combinar).
 
 - 22/12/2026: ETAPA 2 pronta (legendas novas, respostas variadas, trava de frase quebrada). Falta medir as legendas de 23 a 29/12. Próxima: etapa 3, repetidas.
+
+- 22/12/2026: ETAPA 3 pronta (repetidas, protocolo v3). Próxima: etapa 4, fontes e material.

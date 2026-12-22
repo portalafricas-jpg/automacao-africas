@@ -160,6 +160,9 @@ PALAVRAS_VAZIAS = set(
     "noite tarde manha feira segunda terca quarta quinta sexta sabado domingo hoje caso informou disse cidade regiao janeiro "
     "dezembro novembro veja saiba mil milhoes depois antes contra parte primeiro primeira grande novo nova novos novas".split())
 SIGLAS = {"gcm", "pat", "iptu", "ipva", "pm", "upa", "daae", "prf", "mst", "pec"}
+DIAS_JANELA = 5         # antes eram 3: Raízen, Trabiju e Encantos de Natal voltaram 4 e 5 dias depois
+# serviço que volta com dado novo: só é repetida se sair no mesmo dia
+RENOVA = re.compile(r"boletim|\bpat\b|previs[ãa]o do tempo|^previs[ãa]o:|gira ?feira", re.I)
 ASSUNTO_MINIMO = 0.25   # medido em 790 matérias reais dos dois portais
 
 
@@ -183,8 +186,12 @@ def suspeitas(nova, lista):
             vezes[w] = vezes.get(w, 0) + 1
     peso = {w: math.log((len(lista) + 2) / (v + .5)) for w, v in vezes.items()}   # palavra rara vale mais
     soma = lambda ps: sum(peso[w] for w in ps)
+    titulo = nova.get("titulo") or nova.get("titulo_original") or ""
+    dia = (_quando(nova) if nova.get("publicado_em") else datetime.now(timezone.utc).isoformat())[:10]
     achadas = []
     for m, p in zip(lista, palavras):
+        if RENOVA.search(titulo) and RENOVA.search(m.get("titulo") or "") and _quando(m)[:10] != dia:
+            continue
         comuns = p & p_nova
         menor = min(soma(p), soma(p_nova))
         nota = soma(comuns) / menor if menor > 0 else 0
@@ -303,8 +310,8 @@ def do_site(url_rss):
                 quando = parsedate_to_datetime(campo("pubDate"))
             except Exception:
                 quando = None
-            if quando and datetime.now(timezone.utc) - quando > timedelta(days=3):
-                continue  # só os últimos 3 dias
+            if quando and datetime.now(timezone.utc) - quando > timedelta(days=DIAS_JANELA):
+                continue
             itens.append({"titulo": campo("title"), "linha_fina": campo("description")[:400], "link": campo("link"),
                           "imagem": _html.unescape(foto.group(1)) if foto else "",
                           "publicado_em": quando.isoformat() if quando else "", "do_site": True})

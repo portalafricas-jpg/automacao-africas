@@ -63,3 +63,8 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 - Só afirmar o que está na matéria; não tomar lado sobre polícia, política ou suspeito; nunca negar que as respostas são automáticas.
 - Crítica continua sem resposta do robô: vai por e-mail para a redação.
 - `frase_quebrada.py`: anotação de rascunho ("de 42 anos? não informado") sai do título, da linha fina e do corpo antes de publicar.
+
+## Matérias repetidas, protocolo v3: Áfricas e Araraquara News (22/12/2026)
+- Além de nome e foto, o robô desconfia do ASSUNTO parecido (`mesmo_fato.py`) e o Claude confere: mesmo fato não sai; fato que mudou de estado sai.
+- Janela de 5 dias (eram 3), contando o que entra direto no site. PAT, boletim e previsão só são repetidos no mesmo dia.
+- Para medir de novo: Actions > "Testar legendas (não publica)" > repetidas.
