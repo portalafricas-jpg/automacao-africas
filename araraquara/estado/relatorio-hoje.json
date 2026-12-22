@@ -1312,10 +1312,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Acidente de carro contra poste na Av. São Carlos, em São Carlos (cidade vizinha fora da lista). Não é tragédia grave (sem morte, vítimas ou dano relevante informado); fica fora da régua para cidade"
+  },
+  {
+   "hora": "12:53",
+   "titulo": "Santos empossa Marcelo Teixeira e define comando do Conselho Deliberativo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Política interna do clube (posse de presidente e mesa do Conselho Deliberativo do Santos): nota 0 pela régua dos quatro grandes."
+  },
+  {
+   "hora": "12:53",
+   "titulo": "Clube mexicano precisa liberar vaga de estrangeiro por Nuno Moreira, do Vasco",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor e 'conversas avançadas' sobre jogador do Santos Laguna, sem fato confirmado: cortado pela régua dos quatro grandes."
   }
  ],
  "resumo": {
-  "nota baixa": 98,
+  "nota baixa": 100,
   "repetida": 40,
   "na fila": 14,
   "publicada": 9,
