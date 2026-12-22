@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por >/dev/null
-          pip install -q requests pillow
+          pip install -q requests pillow numpy "opencv-contrib-python-headless<5"
       - name: Redes do Araraquara News
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

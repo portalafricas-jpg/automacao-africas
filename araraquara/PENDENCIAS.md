@@ -61,6 +61,7 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 - [ ] Tempo e alertas no modelo novo (foto do céu, menos vermelho) em carrossel e Reels.
 - [ ] Falecimentos: foto original; resumo diário em carrossel ou Reels.
 - [ ] Stories com link; Canal de Transmissão, Notas e Destaques: ver o que dá para automatizar.
+- [ ] Rosto na 1ª tela: a arte com título é cortada pelo PRÓPRIO SITE, que não localiza rosto. O localizador (tratamento_foto.py) foi ligado nas nossas telas em 22/12; avaliar fazer a nossa capa no lugar da arte do site.
 - [ ] Comparar formatos depois de 30 dias: alcance de não seguidores, seguidores novos, envios, salvamentos, retenção.
 
 ## 7 FONTES E MATERIAL
