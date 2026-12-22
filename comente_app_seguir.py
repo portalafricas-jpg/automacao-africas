@@ -99,6 +99,9 @@ def comecar(c, perfil, comentario_id, post):
 def _ultima_resposta(c, pessoa, desde):
     conversas = c.meta("GET", f"{c.PAGINA}/conversations", {"platform": "instagram", "user_id": pessoa,
                        "fields": "messages.limit(5){from,created_time}"}).get("data", [])
+    todas = [m for x in conversas for m in (x.get("messages") or {}).get("data", [])]
+    c.log(f"  conversa: {len(conversas)} achada(s), {len(todas)} mensagem(ns), "
+          f"{sum((m.get('from') or {}).get('id') == pessoa for m in todas)} da pessoa; última: {max([m['created_time'] for m in todas], default='-')}")
     horas = [datetime.strptime(m["created_time"], "%Y-%m-%dT%H:%M:%S%z") for x in conversas
              for m in (x.get("messages") or {}).get("data", []) if (m.get("from") or {}).get("id") == pessoa]
     novas = [h for h in horas if h > desde]
