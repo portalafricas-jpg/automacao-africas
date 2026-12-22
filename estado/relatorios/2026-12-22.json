@@ -1065,5 +1065,27 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Texto poético sem fato jornalístico nem relação com a população negra; conteúdo que não é notícia."
+ },
+ {
+  "hora": "04:02",
+  "fonte": "Busca - Gabriel Medina",
+  "titulo": "Gabriel Medina conquista o tetracampeonato mundial de surfe ao vencer Ethan Ewing no Havaí",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR25mTHI2cDFTZjBXVm93d25LZ0NsYlY2ZldvX0VfSXVNVTBIMnlzWG5UV0ZhSk9mMm5vVUNmMUg0NF9jRW1teEtNUFhpU0RQaW8xWktET214blBDUktjWlpRVklhV3Nrc2JXR3dxa3lsWHFTTnBRaVJ3cjEzLWU4NVVCMlU?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "04:02",
+  "fonte": "Busca - Racismo",
+  "titulo": "Igreja Lagoinha se manifesta após ser acusada de racismo por interromper música de Xangô em formatura",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0RVbzZHRjFmN3pCU2thaXI3a1JwLThwZHJZU09sNm42VElzN0ZsZmllTGN1MER5enZXSTA5Q05Md012WmF5ekJETm1qS09XZ3Fzc3NRb0pRcVE3TjNjbnlzNzVCLUduTDFLZzdtbkhXcHA2WFdleW1WNy1INTQ0d3BkcXp5Y1F3cDRQVXRXYU5uVmRsVnF4Z1hFY3N3ck9QY1E1eGo3X3BlY0wzTUNQalE5WUw4UTk3V2JLQ29qLTVtWmJsbkQ0bGpn?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
  }
 ]
