@@ -933,5 +933,27 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Dica de jardinagem sem relação com a temática racial."
+ },
+ {
+  "hora": "03:03",
+  "fonte": "Jornal do Rap",
+  "titulo": "MIKE lança hoje o álbum “Hang in There, It Gets Worse”, com Max B",
+  "link": "https://www.jornaldorap.com.br/rap-internacional/mike-album-hang-in-there-it-gets-worse/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "03:03",
+  "fonte": "Busca - samba",
+  "titulo": "Paolla Oliveira samba sob chuva em ensaio da Imperatriz: 'Já com vontade de voltar'",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVhWZFYyUlY1WVllS3pWMzYyYktOWWQtT296cWZEa1hyVm1sREJXUVhwYW1GMm9INHVwS3ROU0ZJZHlZMHdoR3QyVzJqWHRQM2tRY3FUaElPanRoNVVKNWdZWHcwaXFFaFU3UTUtWnVETzlLQlpVdUt4UnpWdFBvdE51U1pCWUdXTFJxS1pKSjQyT0tLN09iT01XYUQ1UDJucjdSWEptRnZhdUZyNlpFY3JiRHd4VUVTTzlwSUs5bkVoMm5LWXZlbU9kN2M2RDNB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
  }
 ]
