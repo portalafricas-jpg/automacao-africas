@@ -1776,14 +1776,54 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] sem fato confirmado: planejamento de saída de jogadores e redução de folha é rumor/bastidor de elenco, não entra."
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Jovens são arremessados de moto após bater em carro na fuga da polícia em SP",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Jovens são arremessados de moto ao bater em carro durante fuga da polícia",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Jovens são arremessados de moto ao bater em carro durante fuga da polícia Veja vídeo",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Jovens arremessados de moto em fuga da polícia. Não há cidade no título e a notícia não traz local em Araraquara; fuga da polícia envolve crime/ocorrência policial, mas sem cidade identificada. Aci"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "A Ferroviária já conhece as datas e os horários dos compromissos que terá pela primeira fase do paulistao Sil 2027. Vamo",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 8: Calendário da Ferroviária na primeira fase do Paulistão Sub-2027: informação de próximo jogo (datas e horários), com interesse direto para a torcida. Fato confirmado do clube da cidade, com ut"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "A Ferroviária já conhece as datas e os horários dos compromissos que terá pela primeira fase do paulistao Sil 2027. Vamo",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "legenda do Instagram curta demais para matéria"
   }
  ],
  "resumo": {
-  "nota baixa": 126,
-  "repetida": 52,
-  "na fila": 22,
+  "nota baixa": 127,
+  "repetida": 54,
+  "na fila": 23,
   "publicada": 15,
-  "não abriu": 3,
+  "não abriu": 4,
   "recusada pelo redator": 3,
   "recusada": 1
  }
