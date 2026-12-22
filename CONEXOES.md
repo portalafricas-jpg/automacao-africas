@@ -157,6 +157,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-redes.yml: Araraquara News - redes sociais (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, GITHUB_TOKEN, META_USER_TOKEN
 - an-sondar.yml: Araraquara News - sondar fontes (diagnóstico) (acionado sob demanda ou pelo cron-job.org)
 - an-tempo.yml: Araraquara News - previsão do tempo (modelo, não publica) (acionado sob demanda ou pelo cron-job.org)
+- an-teste-foto.yml: Araraquara News - testar conferência de fotos (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY
 - an-transito.yml: Araraquara News - fotos de trânsito (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
 - an-verificar.yml: Araraquara News - verificar acesso e fotos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
@@ -259,7 +260,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - yt-privar.yml: Deixar vídeos privados no YouTube (acionado sob demanda ou pelo cron-job.org). Chaves: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
-- ANTHROPIC_API_KEY: alarme-repetidas.yml, an-redes.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml, video-assessoria.yml
+- ANTHROPIC_API_KEY: alarme-repetidas.yml, an-redes.yml, an-teste-foto.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, robo.yml, short-materia.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml, video-assessoria.yml
 - ASC_API_KEY_P: lojas-listar.yml
 - CLOUDFLARE_API_TOKEN: admob-codigo.yml, an-drive-codigo.yml, an-ponte.yml, an-verificar.yml, app-an-audios.yml, app-an-aviso-teste.yml, app-an-eas-fcm.yml, app-an-firebase.yml, app-an-montar.yml, app-an-previa.yml, araraquara.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, tiktok.yml, triagem.yml, video-assessoria.yml, video-preparar-bruto.yml
 - EXPO_TOKEN: app-an-eas-fcm.yml, app-an-montar.yml
