@@ -96,11 +96,27 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Vigilância Ambiental realiza ações de bloqueio após identificação de morcego positivo para raiva em",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Morcego com raiva em São Carlos: cidade fora da lista da região, sem tragédia nem efeito direto ao morador de Araraquara. Já há matéria do portal sobre morcego com raiva em Araraquara com bloqueio no "
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Previsão do tempo genérica para Trabiju de uma rede nacional, sem estragos nem alerta. Não é notícia útil nem fato novo relevante para o portal."
   }
  ],
  "resumo": {
-  "nota baixa": 9,
-  "repetida": 2,
+  "nota baixa": 10,
+  "repetida": 3,
   "na fila": 1
  }
 }
