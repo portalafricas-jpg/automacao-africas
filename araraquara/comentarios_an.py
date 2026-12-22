@@ -111,9 +111,11 @@ def main():
     midias = c.meta("GET", f"{c.IG}/media", {"fields": "id,caption,permalink,timestamp", "limit": "60"}).get("data", [])
     materias = materias_do_site()
     try:
-        POSTS_ROBO = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado", "redes-an.json"), encoding="utf-8")).get("posts_ig", {})
+        POSTS_ROBO = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado", "redes-an.json"), encoding="utf-8"))
+        TITULOS = {l: f.get("titulo") for l, f in POSTS_ROBO.get("materias", {}).items()}   # título inteiro no cartão
+        POSTS_ROBO = POSTS_ROBO.get("posts_ig", {})
     except Exception:
-        POSTS_ROBO = {}
+        POSTS_ROBO, TITULOS = {}, {}
     posts = []
     for m in midias:
         quando = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
@@ -122,6 +124,7 @@ def main():
         titulo = (m.get("caption") or "").strip().split("\n")[0][:200] or "Araraquara News"
         # posts feitos pelo robô das redes (redes_an.py): o link vem da ficha do post, nunca de palpite
         link = POSTS_ROBO.get(m["id"]) or achar_link(titulo, materias) or SITE
+        titulo = TITULOS.get(link) or titulo
         posts.append({"ig_media": m["id"], "publicado_em": quando.isoformat(), "titulo": titulo,
                       "link": link, "ig_link": m.get("permalink", "")})
     achados = sum(p["link"] != SITE for p in posts)
