@@ -22,4 +22,6 @@ jobs:
       - env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
         run: python "ferramentas/teste_${{ inputs.qual }}.py"

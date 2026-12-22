@@ -45,7 +45,7 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 
 ## 5 DINHEIRO (prioridade pedida por ele em 22/12)
 - [ ] Rodízio de clientes no fim da matéria: robô guarda o último post de cada cliente no GitHub, site só mostra. Mesma peça depois nas linhas de ônibus (Hora Bus) e no app.
-- [ ] Clientes com Instagram achado e lido pela API: @unimedararaquara, @galpaoestofados (principal; o grupo tem também @galpaoplanejados e @galpaomobilidade, ele escolhe), @vilacopos.araraquara, @skinaoconstrucao, @araraquara.adn. Falta o de Casa dos Pneus. Ele confirma a lista.
+- [ ] Clientes com Instagram achado e lido pela API: @unimedararaquara, @galpaoestofados (confirmado por ele em 22/12), @vilacopos.araraquara, @skinaoconstrucao, @araraquara.adn. Falta o de Casa dos Pneus. Ele confirma a lista.
 - [ ] Venda "Divulgue seu Instagram": página de cadastro na Base de Clientes (Pix, boleto, cartão), confirmação entra e sai sozinha do rodízio, relatório semanal de vendas, cobranças e pendências; usar as outras ferramentas da Base.
 - [ ] Banner comercial entre as matérias e carrossel de divulgação do projeto.
 - [ ] Artigos pagos: responder, cobrar antes (valores e regras no documento dele), publicar e agradecer; nada de sexo, drogas ou ilegal. DISCUTIR: publicidade precisa estar identificada.
