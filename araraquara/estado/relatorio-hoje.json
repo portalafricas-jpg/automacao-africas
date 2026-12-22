@@ -40,10 +40,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Alerta de tempestade com granizo em nível nacional (mais de 3 mil cidades); sem efeito direto específico em Araraquara, já há previsão local de tempestade no portal. Nota nacional sem efeito direto"
+  },
+  {
+   "hora": "00:33",
+   "titulo": "5º Circuito de Rua Arnon de Mello reúne milhares de pessoas na praia de Pajuçara",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Maceió (Alagoas), sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "00:33",
+   "titulo": "Fatec Ribeirão Preto - SP abre processo seletivo para professor de ensino superior na área de gestão",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de professor da Fatec Ribeirão Preto: edital burocrático, fora da régua (resultado/processo seletivo sem muitas vagas e fora da cidade)."
   }
  ],
  "resumo": {
-  "nota baixa": 4,
+  "nota baixa": 6,
   "repetida": 1
  }
 }
