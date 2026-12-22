@@ -5,6 +5,7 @@ conta; o link da matéria vem do RSS do site, achado pelo título (1ª linha da 
 import json, os, re, sys, tempfile, unicodedata
 from datetime import datetime, timedelta, timezone
 import requests
+from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import comentarios as c
 
@@ -76,8 +77,15 @@ def pelo_endereco(titulo):
     return ""
 
 
+ZAP_VENDA = "https://wa.me/5516997907987?text=" + quote("Olá! Vi o vídeo no Instagram do Araraquara News e quero divulgar minha loja.")
+
+
 def mensagem_direct(post):
     """Cartão com foto da matéria. "Baixar o app" entra como 2º botão quando o app do Araraquara News sair nas lojas."""
+    if post.get("venda"):      # campanha "Comente LOJA": leva direto ao WhatsApp do Washington
+        botoes = [("Falar no WhatsApp", ZAP_VENDA), ("Ver o site", c.com_utm(SITE, "venda"))]
+        texto = "Que bom que você quer divulgar a sua loja no Araraquara News! Toque no botão abaixo e fale com a gente para receber todas as informações."
+        return c.caixa(texto, botoes), c.caixa(texto, botoes[:1])
     tem_link = post["link"] != SITE
     botoes = [("Ler a matéria" if tem_link else "Abrir o site", c.com_utm(post["link"], "materia"))]
     botoes.append(("Seguir", PERFIL))
@@ -108,7 +116,18 @@ def main():
     c.mensagem_direct = mensagem_direct
     c.PERFIL, c.PERFIL_NOME, c.ARROBA = PERFIL, "araraquara", "@araraquara_news"
     limite = datetime.now(timezone.utc) - timedelta(hours=c.HORAS_OLHANDO)
-    midias = c.meta("GET", f"{c.IG}/media", {"fields": "id,caption,permalink,timestamp", "limit": "60"}).get("data", [])
+    midias = c.meta("GET", f"{c.IG}/media", {"fields": "id,caption,permalink,timestamp,comments_count", "limit": "60"}).get("data", [])
+    # posts de campanha continuam sendo respondidos depois de saírem da lista dos 60 últimos
+    try:
+        campanha = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "campanhas-ig.json"), encoding="utf-8"))["posts"]
+    except Exception:
+        campanha = []
+    for i in campanha:
+        if i not in [m["id"] for m in midias]:
+            try:
+                midias.append(c.meta("GET", i, {"fields": "id,caption,permalink,timestamp,comments_count"}))
+            except Exception as e:
+                c.log(f"Post de campanha {i} não foi lido ({str(e)[:80]})")
     materias = materias_do_site()
     try:
         POSTS_ROBO = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado", "redes-an.json"), encoding="utf-8"))
@@ -119,14 +138,17 @@ def main():
     posts = []
     for m in midias:
         quando = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
-        if quando < limite:
+        if quando < limite and m["id"] not in campanha:
             continue
         titulo = (m.get("caption") or "").strip().split("\n")[0][:200] or "Araraquara News"
         # posts feitos pelo robô das redes (redes_an.py): o link vem da ficha do post, nunca de palpite
         link = POSTS_ROBO.get(m["id"]) or achar_link(titulo, materias) or SITE
         titulo = TITULOS.get(link) or titulo
         posts.append({"ig_media": m["id"], "publicado_em": quando.isoformat(), "titulo": titulo,
-                      "link": link, "ig_link": m.get("permalink", "")})
+                      "link": link, "ig_link": m.get("permalink", ""), "sem_comentario": m.get("comments_count") == 0})
+        if m["id"] in campanha or "comente loja" in (m.get("caption") or "").lower():
+            posts[-1].update(venda=True, link=SITE, fala="Enviamos as informações no seu direct! Se não aparecer, olhe em Solicitações de mensagens.")
+            posts[-1]["publicado_em"] = max(quando, datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
     achados = sum(p["link"] != SITE for p in posts)
     c.log(f"{len(posts)} posts do @araraquara_news nas últimas {c.HORAS_OLHANDO} h; link da matéria achado em {achados}.")
     arq = os.path.join(tempfile.gettempdir(), "posts-an.json")

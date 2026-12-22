@@ -70,9 +70,14 @@ def meta(metodo, caminho, dados=None, json_corpo=None):
     return corpo
 
 
-def pediu_app(texto):
+PEDE_LOJA = r"\b(loja|lojas|quero|valor|valores|preco|quanto|interesse|interessado|interessada|informacao|informacoes|divulgar|anunciar)\b"
+
+
+def pediu_app(texto, post=None):
     t = unicodedata.normalize("NFD", (texto or "").lower())
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    if (post or {}).get("venda") and re.search(PEDE_LOJA, t):      # campanha "Comente LOJA" do Araraquara News
+        return True
     return re.search(r"\b(app|aplicativo|apps)\b", t) is not None
 
 
@@ -324,6 +329,8 @@ def main():
     vistos = ler_vistos()
     chamadas_claude = 0
     for post in recentes:
+        if post.get("sem_comentario"):      # poupa a cota por hora da Meta (22/12/2026)
+            continue
         try:
             dados = meta("GET", f"{post['ig_media']}/comments",
                          {"fields": "id,text,username,timestamp,hidden,replies{username,text}", "limit": "50"})
@@ -344,7 +351,7 @@ def main():
                 continue
             ja_respondido = any((r.get("username") or "").lower() == nosso
                                 for r in (c.get("replies") or {}).get("data", []))
-            if not pediu_app(c.get("text")):
+            if not pediu_app(c.get("text"), post):
                 if ja_respondido or c["id"] in vistos or not CLAUDE_CHAVE or chamadas_claude >= LIMITE_CLAUDE:
                     continue
                 chamadas_claude += 1
@@ -356,11 +363,11 @@ def main():
                 continue
             if autor in atendidos:
                 continue
-            if seguir.vale_para(PERFIL_NOME, autor):
+            if not post.get("venda") and seguir.vale_para(PERFIL_NOME, autor):
                 ok, no_comentario = seguir.comecar(sys.modules[__name__], PERFIL_NOME, c["id"], post)
             else:
                 ok, no_comentario = mandar_direct(c["id"], *mensagem_direct(post)), \
-                    falas.enviado(post["titulo"], e_falecimento(post), USADAS[-8:])
+                    post.get("fala") or falas.enviado(post["titulo"], e_falecimento(post), USADAS[-8:])
             publica = no_comentario if ok else falas.escolher(falas.NAO_ENVIADO, []).format(onde=ONDE_ACHAR)
             USADAS.append(publica)
             try:
