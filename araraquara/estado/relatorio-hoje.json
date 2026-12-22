@@ -376,10 +376,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: São Carlos: crime com vítima fatal (homicídio em roubo) entra como tragédia com nota 7 pela régua; porém é crime, e a regra fixa manda para policial, mas a cidade é São Carlos (fora da região), ent"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Mulher é presa e PM recupera objetos roubados de vítima",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ocorrência em São Carlos sem vínculo direto com Araraquara: não é tragédia, morte, prisão grave com efeito direto para o morador de Araraquara. Como é prisão de receptação, pela régua de São Carlos"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "22 de dezembro no futebol: títulos históricos de Corinthians e Manchester City marcam a data",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Efemeride de data histórica (títulos passados de Corinthians e Manchester City). Não é fato novo, nem resultado, próximo jogo, contratação ou notícia urgente; é conteúdo de bastidor/curiosidade e d"
   }
  ],
  "resumo": {
-  "nota baixa": 28,
+  "nota baixa": 30,
   "repetida": 16,
   "na fila": 2,
   "publicada": 1
