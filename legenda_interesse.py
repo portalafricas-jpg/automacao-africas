@@ -52,10 +52,12 @@ def sem_pergunta(corpo):
     return "\n\n".join(p for p in partes if p.strip())
 
 
-def corpo_final(textos, corpo):
+def corpo_final(textos, corpo, fonte):
     """Em caso de risco, a orientação entra na legenda: fato (1º parágrafo) + o que fazer."""
     corpo = sem_pergunta(corpo)
     orientacao = (textos.get("orientacao") or "").strip()
-    if textos.get("risco") is True and orientacao:
+    existentes = set(re.findall(r"\d+", fonte))
+    confere = all(n in existentes for n in re.findall(r"\d+", orientacao))   # telefone só se estiver na matéria
+    if textos.get("risco") is True and orientacao and confere:
         return corpo.split("\n\n")[0] + "\n\n" + orientacao
     return corpo
