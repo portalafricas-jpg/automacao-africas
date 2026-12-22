@@ -360,11 +360,19 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária contrata o lateral Lucas Lovat para 2027"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Ferroviária contrata o lateral Lucas Lovat para 2027",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 27,
-  "repetida": 15,
+  "repetida": 16,
   "na fila": 2,
   "publicada": 1
  }
