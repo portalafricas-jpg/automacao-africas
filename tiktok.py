@@ -362,14 +362,16 @@ INICIO_AUTO = "2026-12-16T13:00"
 PREFIXOS_AUTO = ("short-", "radar-", "camp-", "cal-", "mat-")
 
 
-def avisar():
+def avisar(itens=None):
     """A partir das 18h, UM alerta no celular por dia só se algum vídeo não conseguiu sair (ficou na fila)."""
     agora = _agora_sp()
     hoje = agora.strftime("%Y-%m-%d")
     estado = threads.ler_json(ARQ_AVISO, {})
     if agora.hour < 18 or estado.get("dia") == hoje:
         return
-    parados = [i for i in _api("/api/fila").get("itens", []) if i.get("estado") in ("na_fila", "falhou")
+    if itens is None:
+        itens = _api("/api/fila").get("itens", [])
+    parados = [i for i in itens if i.get("estado") in ("na_fila", "falhou")
                and (i.get("criado") or "")[:10] == hoje and i["id"].startswith(PREFIXOS_AUTO)]
     if not parados:
         return
@@ -398,6 +400,7 @@ def tentar_de_novo(limite=3):
              and i["id"].startswith(PREFIXOS_AUTO)]
     for item in novos[:limite]:
         publicar_auto(item)
+    return None if novos else itens   # se publicou algo agora, o aviso relê a fila
 
 
 def rodada():
@@ -405,12 +408,13 @@ def rodada():
         colher_calendario()
     except Exception as erro:
         log(f"TikTok: Calendário Afro falhou: {erro}")
+    itens = None   # 22/12/2026: uma só listagem da fila por rodada (economia do KV grátis)
     try:
-        tentar_de_novo()
+        itens = tentar_de_novo()
     except BaseException as erro:
         log(f"TikTok: nova tentativa falhou: {erro}")
     try:
-        avisar()
+        avisar(itens)
     except BaseException as erro:
         log(f"TikTok: aviso falhou: {erro}")
 

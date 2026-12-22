@@ -187,6 +187,12 @@ def main():
         c["_liberar"] = min(quando(c["liberar_em"]), lim) if lim else quando(c["liberar_em"])
         c["_enviar"] = min(quando(c["enviar_em"]), lim - timedelta(hours=12)) if lim else quando(c["enviar_em"])
     # só consulta Cloudflare e caixa a cada rodada se há cobrança ativa (as respostas param o relógio)
+    # 22/12/2026: economia do KV grátis (1.000 listagens/dia). Consulta só na 1ª rodada de cada hora
+    # ou quando alguma cobrança vence agora (enviar ou liberar); nas outras rodadas não há o que decidir.
+    vence = any((not c.get("cobranca_enviada") and agora >= c["_enviar"]) or agora >= c["_liberar"] for _, c in cobrancas)
+    if not vence and agora.minute >= 15:
+        print("Nada vence nesta rodada; respostas conferidas na próxima hora cheia.")
+        return
     try:
         pagina = respostas_pela_pagina()
         por_email = respostas_por_email([c for _, c in cobrancas])
