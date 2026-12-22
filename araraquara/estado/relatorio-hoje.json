@@ -2944,16 +2944,80 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia sobre o Sub-20 do Fluminense, clube fora dos quatro grandes de São Paulo e sem ligação com Araraquara; não atende à régua de esporte (Ferroviária e quatro grandes de SP)."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Janikian anuncia qual será o novo diretor estatutário do Corinthians a partir de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Santa Casa de Araraquara recebe R$ 2,4 milhões",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Corinthians: Janikian anuncia novo diretor de futebol",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians: anúncio de novo diretor de futebol. Não se encaixa claramente em contratação/saída de jogador; trata-se de nomeação de cargo diretivo do clube (política interna), o que a régua cl"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Janikian anuncia qual será o novo diretor estatutário do Corinthians a partir de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (anúncio de diretor estatutário do Corinthians): política interna do clube, nota 0. Repetida entre as notícias novas."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Motta diz que inquérito no caso Master comprovará correção de conduta",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre inquérito do caso Master envolvendo Motta (Câmara dos Deputados). Sem efeito direto em Araraquara; não entra."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Super Sete acumula e vai a R$ 1,9 milhão; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Resultado da Super Sete (loteria) com prêmio acumulado de R$ 1,9 milhão. É informação útil e de interesse geral do leitor, mas sem vínculo local direto; nota moderada."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Super Sete acumula e vai a R$ 1,9 milhão; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (são paulo, tema nenhum)"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Corinthians: Janikian anuncia novo diretor de futebol",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de bastidor e política interna do Corinthians (montagem da diretoria do clube pelo presidente eleito). Pela régua editorial, política interna e bastidor de clube têm nota 0 e não entram no sit"
   }
  ],
  "resumo": {
-  "repetida": 91,
-  "nota baixa": 173,
-  "na fila": 56,
-  "sem foto": 2,
+  "repetida": 94,
+  "nota baixa": 174,
+  "na fila": 58,
+  "sem foto": 3,
   "publicada": 27,
   "não abriu": 12,
-  "recusada pelo redator": 6,
+  "recusada pelo redator": 7,
   "recusada": 1
  }
 }
