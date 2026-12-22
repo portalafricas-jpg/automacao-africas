@@ -2216,13 +2216,45 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube Santos: palestra e bastidor de treino/preparação para a Copinha não é fato confirmado (próximo jogo, contratação, resultado); cortado pela régua."
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Gazeta de Limeira",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título e resumo genéricos sem conteúdo informativo (apenas o nome do veículo); não há fato a avaliar."
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Santos define local da pré-temporada e estreará no Estadual no interior",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Santos: local de pré-temporada e treinos é dia a dia/bastidor de treino, não fato confirmado de jogo, contratação ou título; nota 0 pela régua."
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Citricultores têm até 15 de janeiro para entregar relatório de cancro cítrico e greening",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Curso de Inglês do Centro de Referência Afro forma 2ª turma"
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Prefeitura disponibiliza cartão de identificação para pessoas com diabetes",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Prefeitura lança cartão de identificação para diabéticos"
   }
  ],
  "resumo": {
-  "nota baixa": 151,
-  "repetida": 61,
+  "nota baixa": 153,
+  "repetida": 62,
   "na fila": 33,
-  "publicada": 21,
+  "publicada": 22,
   "não abriu": 6,
   "recusada pelo redator": 4,
   "recusada": 1
