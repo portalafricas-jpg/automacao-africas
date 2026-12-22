@@ -1,0 +1,2858 @@
+{
+ "emprego": {
+  "1Z2GCxLy_yjPpy_BQTDMCGfqEcUtEf6JI": {
+   "nome": "02132853866f14ec2f4f5a6464ff3d7d.jpg",
+   "serve": false,
+   "o_que_mostra": "Recorte de jornal com \"VAGAS DE EMPREGO\" circulado em vermelho; trechos de anúncios legíveis ao fundo"
+  },
+  "1UloXz7K2sdcfdMg2lSLP_L1S65jeIHM8": {
+   "nome": "07.01.20-ha-vagas.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa vermelha \"HÁ VAGAS\" segurada por mão, com carteira de trabalho ao fundo; sem empresa visível"
+  },
+  "1Q8xKLakZrshxAv-MAEsZBSlNb_xBrPfC": {
+   "nome": "10142407_10278_GD.jpeg",
+   "serve": true,
+   "o_que_mostra": "Ilustração genérica com o texto \"VAGAS DE EMPREGO\", documentos, laptop e lupas; sem empresa ou telefone visíveis."
+  },
+  "1QLxE_O-BeHQ9A-40eHPJ6eC9toS24Xn4": {
+   "nome": "50403164132_2f754c5b80_o.jpg",
+   "serve": true,
+   "o_que_mostra": "Texto genérico \"Vagas de emprego abertas!\" em fundo amarelo, sem data, telefone ou empresa."
+  },
+  "1F8ZI-54DRfPbtQR-J-VRB6StI53I53Yf": {
+   "nome": "Abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz \"Emprego Vagas Abertas\" com texto sobreposto; mulher sorridente em reunião. Não há empresa visível."
+  },
+  "14iZLa5hJfwpQwfvte58wMFRRY1dVSZFx": {
+   "nome": "Araraquara Empregos Vagas Atuais e Como Candidatar-se.jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhador de capacete amarelo pintando parede com rolo, ao lado do texto \"Emprego: vagas de emprego\". Sem empresa ou telefone visível."
+  },
+  "16rtjL7DoOXN2P0SnDT1Y8KHyljUC-Hcu": {
+   "nome": "cabelereiro.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGO VAGAS ABERTAS\" sobre foto de salão com cadeira e espelhos; sem empresa visível"
+  },
+  "1-2xnYbLLXwXZSFbbJjjFz7NArGtRwTVi": {
+   "nome": "CHEFE DE COZINHA.jpg",
+   "serve": false,
+   "o_que_mostra": "Cozinheiro de chapéu e jaleco em cozinha; arte com texto \"Emprego Vagas abertas\"; sem empresa visível"
+  },
+  "1P8s3_h1ydmt653LfOlhbR1PDGScxwIZM": {
+   "nome": "Cópia de 02132853866f14ec2f4f5a6464ff3d7d.jpg",
+   "serve": false,
+   "o_que_mostra": "Recorte de jornal com texto \"VAGAS DE EMPREGO\" circulado em vermelho; trechos ilegíveis"
+  },
+  "1LeLBYAFOTEvYD5zKiMjKlHyHjE2WoaND": {
+   "nome": "Cópia de 07.01.20-ha-vagas.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa vermelha \"HÁ VAGAS\" segurada sobre carteira de trabalho azul; sem empresa visível."
+  },
+  "1XBuN3WlRZ7kiBpj3LSvVLE5OeZbHEZea": {
+   "nome": "Cópia de 10142407_10278_GD.jpeg",
+   "serve": true,
+   "o_que_mostra": "Ilustração genérica com o texto \"VAGAS DE EMPREGO\", documentos, laptop e lupas; sem empresa ou telefone."
+  },
+  "1Hda-NRjmHhz7Mo-IaUnSNO8cibbZwCOp": {
+   "nome": "Cópia de 50403164132_2f754c5b80_o.jpg",
+   "serve": true,
+   "o_que_mostra": "Texto genérico \"Vagas de emprego abertas!\" em letra manuscrita sobre fundo amarelo; sem data, telefone ou empresa."
+  },
+  "1ul-OCs1Zu0IofJM6fY3nf5072Bew-bl4": {
+   "nome": "Cópia de Abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz \"Emprego Vagas Abertas\" com mulher sorrindo em reunião; sem empresa visível"
+  },
+  "1I92ccrWXUPKtyAweQOU5JnhVhY3FDoML": {
+   "nome": "Cópia de Araraquara Empregos Vagas Atuais e Como Candidatar-se.jpg",
+   "serve": true,
+   "o_que_mostra": "Pintor com capacete amarelo rolando parede azul e amarela; texto genérico \"Emprego: vagas de emprego\". Sem empresa ou telefone."
+  },
+  "1KPGAI2CpzWIQnN7OQIpXNvV4nYdYtrmf": {
+   "nome": "Cópia de cabelereiro.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGO VAGAS ABERTAS\" sobre foto de salão com cadeira e espelhos; sem empresa visível"
+  },
+  "1vYH3BYOHUmeyT81x94K36XI1RGkVVQEA": {
+   "nome": "Cópia de CHEFE DE COZINHA.jpg",
+   "serve": false,
+   "o_que_mostra": "Chef cozinhando em cozinha profissional, com texto \"Emprego Vagas abertas\" sobreposto; sem empresa visível"
+  },
+  "1WSs8xB2aE6mCLbHJBZxs7PTuop_m_RlO": {
+   "nome": "Cópia de dfa76d67397d95427b2e449d3ea18614.jpeg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho azul com faixa \"HÁ VAGAS\"; sem empresa ou telefone visível"
+  },
+  "1IVf1ZwSoeFZMY7U1kIusx0wSg8pzPvxE": {
+   "nome": "Cópia de emprego (1).jpg",
+   "serve": "the",
+   "o_que_mostra": "Nenhuma marca ou empresa visível; arte com \"VAGA EMPREGO\" e mulher sorridente de braços cruzados."
+  },
+  "1EJL9ooa2-ddp59WEt-Z_zjb0vTwoPVRv": {
+   "nome": "Cópia de Gemini_Generated_Image_ic6k94ic6k94ic6k.png",
+   "serve": false,
+   "o_que_mostra": "Cartaz \"34 vagas\" com funções e marca \"Divulgação\" e \"PAT Araraquara\""
+  },
+  "1iq1epcvCaN75j1-o7g5aFxQcH8HIdt1r": {
+   "nome": "Cópia de home-office.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" sobre avenida com prédios espelhados; sem empresa visível"
+  },
+  "1TcXjrgqaSQWkOZo1aFHwlPGx198id7Gv": {
+   "nome": "Cópia de Mais-de-135-vagas-de-emprego-nas-agncias-do-Sine-a-partir-desta-segunda",
+   "serve": false,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" sobre silhuetas de pessoas; sem data, telefone ou empresa."
+  },
+  "1goueJMyO5qslLmm4aBfCkPF1zz5ZjhGS": {
+   "nome": "Cópia de mecanico.jpg",
+   "serve": true,
+   "o_que_mostra": "Mecânico de camisa azul trabalhando em motor com lanterna; banner \"Emprego Vagas abertas\", sem empresa visível"
+  },
+  "1x67nZqsosL5v0V0_koWK6YKty3CcmhER": {
+   "nome": "Cópia de Oportunidades de Carreira Vagas Variadas Aguardam por Você! (1).jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente com pano e chave inglesa; texto \"VAGA DE EMPREGO\" e setas verdes, sem empresa ou telefone"
+  },
+  "1rey5hKpuoOKttQ372e7ev_91n4e-37tG": {
+   "nome": "Cópia de Oportunidades de Carreira Vagas Variadas Aguardam por Você!.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"Empregos Vagas Abertas\" e botão \"Saiba mais\", sem empresa visível"
+  },
+  "1vxsK-gx_c1UUcTIYTvxQjujYyhYBS9B5": {
+   "nome": "Cópia de Oportunidades de Emprego Santa Casa e Unimed Contratando.jpg",
+   "serve": "sim",
+   "o_que_mostra": "Profissional de saúde de uniforme azul com estetoscópio; texto genérico \"Emprego Vagas\", sem empresa ou telefone"
+  },
+  "1gBxMDJ8xlo2NAlxOPy-16aIpUvOJCcZ6": {
+   "nome": "Cópia de pat.png",
+   "serve": false,
+   "o_que_mostra": "Balcão de atendimento com placa \"Posto de Atendimento ao Trabalhador (PAT)\"; placa identifica serviço público, sem empresa"
+  },
+  "13fE-VRQxp94CZhxsAk3y9AweAVKY3sUb": {
+   "nome": "Cópia de pedreiro 3.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGO VAGAS ABERTAS\" sobre foto de obra com pedreiro e colher de pedreiro"
+  },
+  "1eFeinjuRUJQjFJMZt1rbYsKLWjtXGm99": {
+   "nome": "Cópia de pedreiro.jpg",
+   "serve": "falso",
+   "o_que_mostra": "Trabalhador sorridente de capacete branco; texto \"Emprego Vagas abertas\" sobreposto, sem empresa visível"
+  },
+  "1S035spIFasXwvyY_xNxjgYu3Ko2OEIA5": {
+   "nome": "Cópia de PIZZAIOLO.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de avental servindo pizza; texto \"VAGAS ABERTAS\" no design, sem empresa visível"
+  },
+  "1u4QDHkmPU68Q3UkqQcLRg3IEytbgtuxG": {
+   "nome": "Cópia de serralheiro.mp4",
+   "serve": false,
+   "o_que_mostra": "Imagem muito clara e desbotada; texto vermelho ilegível no topo, possível cartaz ou logotipo"
+  },
+  "1bK6tKMzLF2_xJkchDU9mCItNPETAEmOT": {
+   "nome": "Cópia de Trabalho em Araraquara Encontre sua Oportunidade!.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de boné azul cuidando de arbustos no jardim, com texto \"Emprego Vagas abertas\"; sem empresa visível"
+  },
+  "1mV2HyPVmBUlhhHYVH0BlYwnW6VcKwPl6": {
+   "nome": "Cópia de Vagas abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente de avental azul com texto \"Emprego Vagas abertas\"; nenhuma empresa visível"
+  },
+  "1H_ZOA1Mu6b1hLKsHez7V7MLxR2jbtTwf": {
+   "nome": "Cópia de vagas-de-emprego-750x482-2.jpg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho e Previdência Social azul sobre teclado de notebook, com a faixa \"Vagas de Emprego\" e fundo da bandeira do Brasil; nenhuma empresa visível."
+  },
+  "18wOhhRr9aGsi3cNLoXnhTjKNYcxdGS5s": {
+   "nome": "Cópia de vagas-de-emprego-abertas.jpg",
+   "serve": "{\"type\": \"boolean\"}",
+   "o_que_mostra": "Lousa com a frase \"VAGAS DE EMPREGO ABERTAS!\" segurada por duas mãos"
+  },
+  "1QTGPBKRQ6DUtbcrXYFa-xTjWuATcgNoK": {
+   "nome": "dfa76d67397d95427b2e449d3ea18614.jpeg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho azul com faixa \"HÁ VAGAS\"; sem empresa ou telefone visível"
+  },
+  "1O5oFeW6S9GqRKmnkazq1Oz3RFDPBH0yQ": {
+   "nome": "emprego (1).jpg",
+   "serve": "Sim",
+   "o_que_mostra": "Arte com a palavra \"VAGA EMPREGO\" e mulher sorridente de blazer, braços cruzados; sem data, telefone ou empresa."
+  },
+  "1XUJCGagWnTl_Pgqxt5-ZHh1rGvN4ZHuF": {
+   "nome": "Gemini_Generated_Image_ic6k94ic6k94ic6k.png",
+   "serve": false,
+   "o_que_mostra": "Cartaz com \"34 vagas\" e \"PAT Araraquara\", com ícones de funções e marca Divulgação"
+  },
+  "1Qgex6LSXMSaH6V4ERwKJ2lLn6Z3CkNbM": {
+   "nome": "home-office.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" sobre avenida com prédios espelhados; sem empresa visível"
+  },
+  "1QYUR_kN5mhIURSLh5Cq1WKN2L2_uzwXP": {
+   "nome": "Mais-de-135-vagas-de-emprego-nas-agncias-do-Sine-a-partir-desta-segunda-29.jpg",
+   "serve": false,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" sobre silhuetas de pessoas; sem empresa visível"
+  },
+  "1qCjPyTCYP7HQZAlH5w2LBgKc8Q6gqNUQ": {
+   "nome": "mecanico.jpg",
+   "serve": true,
+   "o_que_mostra": "Mecânico de camisa azul trabalhando em motor; banner \"Emprego Vagas abertas\"; nenhuma empresa visível"
+  },
+  "14mQSmZJ1jEWd5cLAOJplnQtU7XPN7SlE": {
+   "nome": "Oportunidades de Carreira Vagas Variadas Aguardam por Você! (1).jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente com boné e pano, texto \"VAGA DE EMPREGO\" e chaves; sem empresa ou telefone visível"
+  },
+  "14l8FOwExprEC7ZmqtNRRnwap_1DN0IiH": {
+   "nome": "Oportunidades de Carreira Vagas Variadas Aguardam por Você!.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGOS VAGAS ABERTAS\" e \"Saiba mais\"; sorridente mulher de laranja"
+  },
+  "14r5aYM81_U3jZdy-xHf1-faSBxtdVzpB": {
+   "nome": "Oportunidades de Emprego Santa Casa e Unimed Contratando.jpg",
+   "serve": "sim",
+   "o_que_mostra": "Profissional de saúde com uniforme azul e estetoscópio, com o texto genérico \"Emprego Vagas\"; sem empresa ou telefone visível"
+  },
+  "1T1kt8ZdHNgqhjNQeykOCrM3Ljm9clMQP": {
+   "nome": "pat.png",
+   "serve": true,
+   "o_que_mostra": "Atendente em balcão de Posto de Atendimento ao Trabalhador (PAT), com folhetos e placa azul do PAT"
+  },
+  "1duOKLHhthaCn2ZmAXAiH6x4nv6vQahP_": {
+   "nome": "pedreiro 3.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz \"EMPREGO VAGAS ABERTAS\" sobre foto de obra com pedreiro alisando cimento; sem empresa visível"
+  },
+  "11qaTw6PZtO-dY5Us0Q2EqkYCjZTM4VfI": {
+   "nome": "pedreiro.jpg",
+   "serve": false,
+   "o_que_mostra": "Trabalhador sorridente de capacete com texto \"Emprego Vagas abertas\"; é cartaz com texto, não imagem genérica"
+  },
+  "12iYv7FmONNdn1-eU6XZhd__o_v7eDtjV": {
+   "nome": "PIZZAIOLO.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de avental servindo pizza; texto \"VAGAS ABERTAS\" em banner, sem empresa visível"
+  },
+  "1rkaOBldf5QY4aqtBPr2o2jxHGCAS8aw-": {
+   "nome": "serralheiro.mp4",
+   "serve": false,
+   "o_que_mostra": "Imagem totalmente branca, sem conteúdo visível; não há empresa ou texto identificável."
+  },
+  "1r4IEQdYTuBqKd_QI61p4izhLhe2-xFDy": {
+   "nome": "Trabalho em Araraquara Encontre sua Oportunidade!.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem com boné azul cuidando de arbustos em jardim; texto \"Emprego Vagas abertas\" sobreposto, sem empresa visível"
+  },
+  "1GI3jOrGiwL3jaRerVQ91u1-pcqxpSo8v": {
+   "nome": "Vagas abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente de avental jeans com texto \"Emprego Vagas abertas\"; sem empresa ou marca visível"
+  },
+  "1QXQx_KD3A8XmgAMqQ4JH5mflsMujr_E9": {
+   "nome": "vagas-de-emprego-750x482-2.jpg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho e Previdência Social azul sobre teclado de notebook, bandeira do Brasil e texto \"Vagas de Emprego\""
+  },
+  "1QDZihUy42mFg2vNHk5qyGO_OgdmXZjaH": {
+   "nome": "vagas-de-emprego-abertas.jpg",
+   "serve": true,
+   "o_que_mostra": "Lousa com \"VAGAS DE EMPREGO ABERTAS!\" segurada por mãos; sem empresa, data ou telefone"
+  },
+  "1zLE9hYsVV9TFei09LtIFBPV7h-DXYocR": {
+   "nome": "02132853866f14ec2f4f5a6464ff3d7d.jpg",
+   "serve": false,
+   "o_que_mostra": "Recorte de jornal com o título \"VAGAS DE EMPREGO\" circulado em vermelho; trechos de texto ilegíveis ao redor."
+  },
+  "1ysJ4FiUB8j8-OfnSrriblK_q45xK-NrJ": {
+   "nome": "07.01.20-ha-vagas.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa vermelha \"HÁ VAGAS\" segurada sobre carteira de trabalho azul; sem empresa ou telefone visível."
+  },
+  "1Azm-KUf9o8mNJEl__qTIi8CT-j-fta2P": {
+   "nome": "10142407_10278_GD.jpeg",
+   "serve": true,
+   "o_que_mostra": "Ilustração genérica com o texto \"VAGAS DE EMPREGO\", documentos, lupa, laptop; sem empresa ou telefone."
+  },
+  "1mxJwPjL9kHXZIKF-BY5FjLhMnYvAkRKC": {
+   "nome": "50403164132_2f754c5b80_o.jpg",
+   "serve": true,
+   "o_que_mostra": "Texto manuscrito \"Vagas de emprego abertas!\" sobre fundo amarelo, sem data, telefone ou empresa."
+  },
+  "1o_PXZBZihVeLWOdb5bBkz8DYHP0H3kOf": {
+   "nome": "Abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz \"Emprego Vagas Abertas\" com mulher sorridente lendo papel em reunião; sem empresa visível"
+  },
+  "1dW1KsSHIeKg8BXYsDMKuIXI5EbD5Z5X3": {
+   "nome": "Araraquara Empregos Vagas Atuais e Como Candidatar-se.jpg",
+   "serve": true,
+   "o_que_mostra": "Pintor de capacete amarelo pintando parede azul e amarela; texto genérico \"Emprego Vagas de Emprego\", sem empresa ou telefone"
+  },
+  "1okHeAzanQFuIJsCvMHo2eU7Nk5h5uL99": {
+   "nome": "bueno de andradas.jpg",
+   "serve": false,
+   "o_que_mostra": "Estação ferroviária com trilhos, bancos e plataforma; placa com nome da estação, sem vagas ou empresa"
+  },
+  "1y8M2-zRs0xPGNrAY0Y7c66gpuW6z_Dz3": {
+   "nome": "cabelereiro.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGO VAGAS ABERTAS\" sobre foto de salão com cadeira e espelhos; não há empresa visível."
+  },
+  "1OQoB_vPL8QRU1ktJJGduXSk7COoWiToB": {
+   "nome": "CHEFE DE COZINHA.jpg",
+   "serve": false,
+   "o_que_mostra": "Chef de cozinha temperando frigideira; banner \"Emprego Vagas abertas\" sem empresa ou telefone"
+  },
+  "1L4IJFBoJd6nhHJo8J3NeIdEZy1rsk-p4": {
+   "nome": "cidade.jfif",
+   "serve": false,
+   "o_que_mostra": "Igreja com cúpula dourada, palmeiras e bancos em praça; sem relação com emprego"
+  },
+  "1DZL4gDk1uN2oRyFF8IBCZHPyjfNR-1jL": {
+   "nome": "comerciao de araraquara.jpg",
+   "serve": false,
+   "o_que_mostra": "Rua comercial com palmeiras, lojas e placas como \"Danny\"; sem pessoas ou trabalho."
+  },
+  "13cEPw0HUWsuVxatW0FsTwiXlB76-t1tk": {
+   "nome": "Cópia de 07.01.20-ha-vagas.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa vermelha \"HÁ VAGAS\" segurada à frente de carteira de trabalho azul; sem empresa ou telefone visível"
+  },
+  "1HYH0bHRbyrRH28claseG5Q6UzjZ76h5w": {
+   "nome": "Cópia de 10142407_10278_GD.jpeg",
+   "serve": true,
+   "o_que_mostra": "Ilustração genérica com o texto \"VAGAS DE EMPREGO\", documentos, lupa e laptop; sem empresa ou telefone visível."
+  },
+  "1jp3OY7HXTh5R_PXn1s742FU4xCe4gYol": {
+   "nome": "Cópia de Abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGO VAGAS ABERTAS\" sobre foto de entrevista; sem empresa visível"
+  },
+  "1YtW7M3oDv9V_wFiqnBliXd4cL0iGWLfu": {
+   "nome": "Cópia de Araraquara Empregos Vagas Atuais e Como Candidatar-se.jpg",
+   "serve": true,
+   "o_que_mostra": "Pintor de capacete amarelo pintando parede azul e amarela; texto genérico \"Emprego - Vagas de emprego\", sem empresa ou telefone"
+  },
+  "1hTYClexn29I-726TBI32x1-67-3Ex-J-": {
+   "nome": "Cópia de cabelereiro.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGO VAGAS ABERTAS\" sobre foto de salão com cadeira e espelhos; sem marca visível."
+  },
+  "1_q1BHcAGssrRdTqUwmR_Azxl9c7VqI8j": {
+   "nome": "Cópia de CHEFE DE COZINHA.jpg",
+   "serve": false,
+   "o_que_mostra": "Chef cozinhando em cozinha profissional, com texto \"Emprego Vagas abertas\" sobreposto; sem marca ou empresa visível"
+  },
+  "1_qMwKegparSW_cFVjDJcb_zjeTRo9U-j": {
+   "nome": "Cópia de dfa76d67397d95427b2e449d3ea18614.jpeg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho azul com faixa \"HÁ VAGAS\"; sem empresa ou telefone visível"
+  },
+  "1DY26tNkzIlJMrlh4ajZQYEwY5lA7x02S": {
+   "nome": "Cópia de emprego (1).jpg",
+   "serve": "Sim",
+   "o_que_mostra": "Arte com texto \"VAGA EMPREGO\" e mulher sorridente de blazer claro; sem data, telefone ou empresa."
+  },
+  "1gNTRtNKpRohv0TEgOFIO90CrBbRrdEqP": {
+   "nome": "Cópia de home-office.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" sobre avenida com prédios espelhados; sem empresa visível"
+  },
+  "1TFizw2dR3EBPggiUXKGdxc-8HYfF7Ugz": {
+   "nome": "Cópia de Mais-de-135-vagas-de-emprego-nas-agncias-do-Sine-a-partir-desta-segunda",
+   "serve": false,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" com silhuetas de pessoas ao fundo; sem empresa visível"
+  },
+  "1EzqOeOhyatIsd57lggDiQl4atT7v49Zo": {
+   "nome": "Cópia de mecanico.jpg",
+   "serve": true,
+   "o_que_mostra": "Mecânico de camisa azul trabalhando em motor com lanterna; banner \"Emprego Vagas abertas\", sem empresa visível."
+  },
+  "1-8fCmEOXWQWMQ35-wHnU4_fgy96mI0l2": {
+   "nome": "Cópia de Oportunidades de Carreira Vagas Variadas Aguardam por Você! (1).jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente com boné e pano, texto \"VAGA DE EMPREGO\", chaves e roda; sem empresa visível"
+  },
+  "1bIJcvOyLo5vcikJcXiBcAlwBbqVdH6IU": {
+   "nome": "Cópia de Oportunidades de Carreira Vagas Variadas Aguardam por Você!.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGOS VAGAS ABERTAS\" e botão \"Saiba mais\"; não há empresa visível"
+  },
+  "1RrjfxRmfqgcStbjZt6ww1fRNDpraON_g": {
+   "nome": "Cópia de Oportunidades de Emprego Santa Casa e Unimed Contratando.jpg",
+   "serve": "sim",
+   "o_que_mostra": "Profissional de saúde de uniforme azul com estetoscópio, com o texto \"Emprego Vagas\" sobreposto; sem empresa ou telefone visível."
+  },
+  "1ZQFA3Nfbr5bDbPY4nW337derG8MYTE4_": {
+   "nome": "Cópia de pat.png",
+   "serve": true,
+   "o_que_mostra": "Atendimento em balcão com sinalização \"Posto de Atendimento ao Trabalhador (PAT)\"; folhetos azuis, atendente ao computador"
+  },
+  "196nuimGVJ1b5p7rXTpyZxfzKG8avKKfW": {
+   "nome": "Cópia de pedreiro 3.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz \"EMPREGO VAGAS ABERTAS\" sobre foto de obra; sem empresa visível"
+  },
+  "1Dhl93PUAOIRCUcsZKGleEYsbMJY8kGah": {
+   "nome": "Cópia de pedreiro.jpg",
+   "serve": "falso",
+   "o_que_mostra": "Trabalhador sorridente de capacete com texto \"Emprego Vagas abertas\"; não mostra empresa visível"
+  },
+  "1dFVvC8qyTPRZlu82x-LiGphfkqDEdreo": {
+   "nome": "Cópia de PIZZAIOLO.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de avental pizzaiolo com pizza; texto \"VAGAS ABERTAS\" em destaque, sem empresa visível"
+  },
+  "1oz9TI-y9RZv2G0UWtlYbckYjBC8N8aqL": {
+   "nome": "Cópia de Trabalho em Araraquara Encontre sua Oportunidade!.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem com boné azul cuidando de arbustos no jardim; texto \"Emprego Vagas abertas\" sobreposto; sem empresa visível."
+  },
+  "1QOj4Yi-zGDj0HmUnX50CXna3rQnswBsX": {
+   "nome": "Cópia de Vagas abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente de avental jeans com texto \"Emprego Vagas abertas\"; é cartaz com texto, não imagem genérica"
+  },
+  "16mRGanIsDVEkIjffvcLQPhOTogOOfD7S": {
+   "nome": "Cópia de vagas-de-emprego-750x482-2.jpg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho e Previdência Social azul sobre notebook, com texto \"Vagas de Emprego\" e bandeira do Brasil ao fundo; sem empresa visível"
+  },
+  "1FZQk34-uZ-E1GtIFdajTlZg1keZcd3kr": {
+   "nome": "Cópia de vagas-de-emprego-abertas.jpg",
+   "serve": true,
+   "o_que_mostra": "Lousa com a frase \"VAGAS DE EMPREGO ABERTAS!\", mãos segurando; sem empresa visível"
+  },
+  "131D-Z7_gn8sulvMmMBhuni_QgYBPzTA4": {
+   "nome": "dfa76d67397d95427b2e449d3ea18614.jpeg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho com faixa \"HÁ VAGAS\"; sem empresa ou telefone visível"
+  },
+  "1RS_2jK2VSvuAkEXPy_wofZit8vv3Lstm": {
+   "nome": "emprego (1).jpg",
+   "serve": "falso",
+   "o_que_mostra": "Arte com a palavra \"VAGA EMPREGO\" e mulher sorridente de blazer; sem empresa visível"
+  },
+  "1-7zxyIKTsxG4a2Ln_BYe_mJyKIIHUsto": {
+   "nome": "emprego-araraquara-araraquara-fecha-outubro-com-217-vagas-a-menos.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de camisa social com as mãos na cabeça, aparentando estresse ou desespero, sobre mesa com calculadora e laptop; sem marcas visíveis."
+  },
+  "1EARkjZENT51FA9QBtOSq1FljatuLrAbg": {
+   "nome": "emprego-araraquara-pat-de-araraquara-abre-20-vagas-de-emprego-nesta-segunda.jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadoras de uniforme branco em linha de embalagem, com caixas de papelão; logotipo de empresa visível em caixas"
+  },
+  "1jHBjmgahwh36g66TFQE4UHpQzRlaesM8": {
+   "nome": "emprego-araraquara-pat-de-araraquara-abre-24-vagas-de-emprego.jpg",
+   "serve": false,
+   "o_que_mostra": "Carteira de Trabalho com gráfico vermelho em queda; placa \"EMPREGOS\" ao fundo"
+  },
+  "1LVDql-VZpFwWmIMETzelhneq0M8l7seh": {
+   "nome": "emprego-araraquara-raizen-abre-13-vagas-de-emprego-em-araraquara-e-ibate.jpg",
+   "serve": false,
+   "o_que_mostra": "Refinaria/planta industrial com placa grande da empresa Raizen em primeiro plano"
+  },
+  "1LTKOgG2ut6mX_D2MsuOSPmv5bW_l21RC": {
+   "nome": "emprego-araraquara-rumo-abre-vagas-de-eletromecanico-e-maquinista-em-araraquara.",
+   "serve": false,
+   "o_que_mostra": "Cinco trabalhadores com capacetes e uniformes da Rumo, em frente a caminhão com logotipo da empresa"
+  },
+  "1kAsD0egOGCynRrgdruswnix4IkjyD6og": {
+   "nome": "emprego-araraquara-sesi-sp-abre-vaga-de-treinador-de-basquete-feminino.jpg",
+   "serve": false,
+   "o_que_mostra": "Time feminino de basquete reunido em quadra; banners de SESI e Fundação Sesi visíveis"
+  },
+  "1M9Nj7z3ozUIuU8XnUOrnhi3wHNogZAoO": {
+   "nome": "emprego-itapolis-itapolis-realiza-1-mutirao-de-emprego-em-janeiro.png",
+   "serve": false,
+   "o_que_mostra": "Cartaz de mutirão de emprego com data (12/Janeiro), local PAT Itápolis e logo da Prefeitura de Itápolis"
+  },
+  "1ZO7bvlJ1KeytLMvjDezBB_hUHIGidvZN": {
+   "nome": "Gemini_Generated_Image_ic6k94ic6k94ic6k.png",
+   "serve": false,
+   "o_que_mostra": "Cartaz \"VAGAS 34 PAT Araraquara\" com funções e marca \"Divulgação\""
+  },
+  "1mnAPjngoMCi6keRpbH-wo9SoDyIGW1S-": {
+   "nome": "home-office.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" sobre avenida com prédios espelhados; sem empresa visível"
+  },
+  "1v8s5gdoW_29JdGmwMbOVrcqY-2WWI8Kr": {
+   "nome": "Mais-de-135-vagas-de-emprego-nas-agncias-do-Sine-a-partir-desta-segunda-29.jpg",
+   "serve": false,
+   "o_que_mostra": "Placa circular azul \"Há vagas Emprego\" sobre silhuetas de pessoas; sem empresa visível"
+  },
+  "1qalk9BYyo6QLAU1rERUkdF-Tn7uKILxG": {
+   "nome": "mecanico.jpg",
+   "serve": true,
+   "o_que_mostra": "Mecânico de camisa azul trabalhando em motor com lanterna; texto \"Emprego Vagas abertas\" sobreposto. Nenhuma empresa visível."
+  },
+  "14O71WUiKfmHjhfQS5lGlyr8tJ9a636A-": {
+   "nome": "Oportunidades de Carreira Vagas Variadas Aguardam por Você! (1).jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente com pano, chaves e pneu; texto \"VAGA DE EMPREGO\", sem empresa ou telefone visível"
+  },
+  "15XE61VQI-7XBCSws99OzlNzWXJCjcleo": {
+   "nome": "Oportunidades de Carreira Vagas Variadas Aguardam por Você!.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"Empregos Vagas Abertas\" e botão \"Saiba mais\"; sem marca ou empresa visível"
+  },
+  "1JJFZ8AvaSLkkXe22FyT3XluizBs8FLHM": {
+   "nome": "Oportunidades de Emprego Santa Casa e Unimed Contratando.jpg",
+   "serve": "falso",
+   "o_que_mostra": "Profissional de saúde de uniforme azul com estetoscópio; texto \"Emprego Vagas\" sobreposto. Sem empresa visível."
+  },
+  "1kJ5xw1FfxmDio5auMLJWv9DN3chHRfYo": {
+   "nome": "parvores.jpg",
+   "serve": false,
+   "o_que_mostra": "Calçada de pedras com árvores e fachadas; sem vagas, trabalho ou empresa visível"
+  },
+  "1gGIHtreJH-vHVrAwFWq6LYY7ods-mqFH": {
+   "nome": "pat.png",
+   "serve": true,
+   "o_que_mostra": "Atendimento em balcão com placa \"Posto de Atendimento ao Trabalhador (PAT)\" e folhetos; sem empresa visível"
+  },
+  "1IMwG4YtR9Ef9BEt9nkS7ciLk8H8VKPLL": {
+   "nome": "pedreiro 3.jpg",
+   "serve": false,
+   "o_que_mostra": "Cartaz com texto \"EMPREGO VAGAS ABERTAS\" sobre foto de obra com pessoa alisando concreto"
+  },
+  "1yWhNjkhjhmr1aycAmIdBWdtwsCdlzYxF": {
+   "nome": "pedreiro.jpg",
+   "serve": "falso",
+   "o_que_mostra": "Trabalhador sorridente de capacete branco; texto \"Emprego Vagas abertas\" sobreposto; sem empresa visível"
+  },
+  "1dBLq0qHz1TK_kPesUR0rsTOWEsg_BKk3": {
+   "nome": "PIZZAIOLO.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de avental pizza no balcão; cartaz \"VAGAS ABERTAS\" sem empresa, data ou telefone."
+  },
+  "1NqosIZNctNF-JjfTLIOZlt7YXvw487sE": {
+   "nome": "praça de araraquara.jpg",
+   "serve": false,
+   "o_que_mostra": "Igreja com cúpula, palmeiras e bancos em praça; sem relação com emprego"
+  },
+  "1gAu8CN_Xlwtqxo4tUhkuubT1ykP9_l8A": {
+   "nome": "serralheiro.mp4",
+   "serve": false,
+   "o_que_mostra": "Imagem muito clara e desfocada; texto vermelho ilegível no topo, possível cartaz com nome ou chamada"
+  },
+  "1HU9mRw4kkBQax6hFL9sIfYCu7L5PpguJ": {
+   "nome": "Trabalho em Araraquara Encontre sua Oportunidade!.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de boné e uniforme cuidando de arbustos; texto \"Emprego Vagas abertas\" sobreposto; sem empresa visível"
+  },
+  "1gOaeMnpIXxQkKdvtu3rFBtiZxs7VWNkl": {
+   "nome": "Vagas abertas.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorridente de avental escuro com texto \"Emprego Vagas abertas\"; não há empresa visível."
+  },
+  "1RVQ8fo11uLEqbf3fCh_QaGxB8EG1T551": {
+   "nome": "vagas-de-emprego-750x482-2.jpg",
+   "serve": true,
+   "o_que_mostra": "Carteira de Trabalho e Previdência Social azul sobre teclado de notebook, com faixa \"Vagas de Emprego\" e bandeira do Brasil; sem empresa visível"
+  },
+  "1CzNKhTlNpr6OBkvyiLq7ccf0g2laxdeB": {
+   "nome": "vagas-de-emprego-abertas.jpg",
+   "serve": true,
+   "o_que_mostra": "Lousa com as palavras \"VAGAS DE EMPREGO ABERTAS!\", sem data, telefone ou empresa"
+  },
+  "1JmdqHhe-ilQVNKwRDnXQrGwLERTTwrBm": {
+   "nome": "vagas-de-emprego-em-araraquara-confira-as-oportunidades-5cb9b.jpg",
+   "serve": false,
+   "o_que_mostra": "Texto \"EMPREGO VAGAS ABERTAS\" sobreposto; mulher sorridente com papéis em reunião. Sem empresa visível."
+  },
+  "18ysA8YMBLtEMGD3bO_unWlWoLyPQS2fd": {
+   "nome": "vagas-de-emprego-em-araraquara-oportunidades-imperdiveis-401ac.jpg",
+   "serve": true,
+   "o_que_mostra": "Placa azul \"Há vagas Emprego\" sobre avenida com prédios espelhados; sem empresa visível"
+  }
+ },
+ "cidade": {
+  "1wf1tzl9rlpjRdt-o89caZ_qyojCQHJLf": {
+   "nome": "camara-2.webp",
+   "serve": true,
+   "o_que_mostra": "Fachada da Câmara Municipal com prédio histórico, bandeiras e placa \"Câmara Municipal\" (Araraquara)"
+  },
+  "1wKNy37d7UBPLKAi_nRb5mIbCvJOMS2Qz": {
+   "nome": "camara.jpeg",
+   "serve": true,
+   "o_que_mostra": "Prédio da Câmara Municipal com bandeiras e placa \"Câmara Municipal\" visível"
+  },
+  "1w-QcU_duc76DZkqZP5CYSf3bDTPRQuoa": {
+   "nome": "centro_de_araraquara_imagem_aerea.jpg",
+   "serve": true,
+   "o_que_mostra": "Vista aérea de cidade com igreja de cúpula, prédios e logotipo azul de hotel ou empresa"
+  },
+  "1iiuEJvIvkbNDxN7hMcWAC4VKdv878V5D": {
+   "nome": "centrodeararaquara.jpeg",
+   "serve": true,
+   "o_que_mostra": "Rua comercial com pedestres, faixa de pedestres, placa de 40 km/h e lojas; placas e letreiros visíveis"
+  },
+  "1wFhNXeU9WyYkBFR3LYPvhv7MUxz0l8yE": {
+   "nome": "Cidade Araraquara.png",
+   "serve": true,
+   "o_que_mostra": "Vista aérea de cidade com catedral de cúpula clara, prédios e casario; hotel visível à esquerda"
+  },
+  "1wSmz1ito0Lukb-O8ke7sLCr9JamRs5Q6": {
+   "nome": "CmaradeAraraquaraaprovarecursosparaconclusodaPontedosMachados_Tamanho_2_image.we",
+   "serve": true,
+   "o_que_mostra": "Palácio Vereador Carlos Alberto Manzi, sede da Câmara de Araraquara, com placa visível"
+  },
+  "1wkeAeP9gBV-81z85odtEBMX1nb60QOZs": {
+   "nome": "câmara municipal.png",
+   "serve": true,
+   "o_que_mostra": "Prédio escolar com placa \"Prefeito Fernando Carlos Alberto Março\" e bandeira de São Paulo"
+  },
+  "1GXLjPAJoXBIJTIdcHHOM5Dn-_rqGMbde": {
+   "nome": "praça.jpg",
+   "serve": true,
+   "o_que_mostra": "Praça com palmeiras, placa \"Praça Pedro...\" e carro de época; visível placa marrom de praça"
+  },
+  "1wXD2GSeD5HGgIUBBeNIkacbGPHTedamQ": {
+   "nome": "prefeitura-640x434.jpg",
+   "serve": true,
+   "o_que_mostra": "Prédio alto com fachada de brises e pilar branco, rua com fiação; sem marca visível"
+  },
+  "1uaevL0_K6xB2syzayubKEoqmTv9arnEk": {
+   "nome": "centro_de_araraquara_imagem_aerea.jpg",
+   "serve": true,
+   "o_que_mostra": "Vista aérea de Araraquara: catedral com cúpula, prédios e logotipo de hotel visível"
+  },
+  "1-mbwfRLDQ4f7GD2laoryfLyiNjzKmfhs": {
+   "nome": "centrodeararaquara.jpeg",
+   "serve": true,
+   "o_que_mostra": "Rua comercial com pedestres, faixa de pedestres, sinal de 40 km/h e placas de lojas (Araraquara)"
+  },
+  "12wNVFaD5jTWpUR1tFceLcd4Ov-iLr3SP": {
+   "nome": "Cidade Araraquara.png",
+   "serve": true,
+   "o_que_mostra": "Vista aérea de cidade com catedral neogótica, prédios e casario; visível hotel com letreiro."
+  },
+  "1EZ5e853Z_p0crwi3oZ-svH2NMLNOrXgJ": {
+   "nome": "cidade-araraquara-bibliotecas-municipais-tem-novo-horario-nas-ferias.jpg",
+   "serve": true,
+   "o_que_mostra": "Prédio escolar com grades, árvores e placa azul na entrada; nenhuma marca visível legível"
+  },
+  "1sVGR15KqotYyjV4KNb_hFxxDoSzaxmdu": {
+   "nome": "cidade-araraquara-chacara-sapucaia-a-casa-onde-nasceu-macunaima.jpg",
+   "serve": true,
+   "o_que_mostra": "Casa térrea antiga em preto e branco, manuscrito e retrato de homem; sem marca ou empresa visível"
+  },
+  "1ZglJqXcj7pupq58_UN5UIUn-6tDgLmec": {
+   "nome": "cidade-araraquara-cinema-em-araraquara-filmes-do-fim-de-semana.jpg",
+   "serve": false,
+   "o_que_mostra": "Pôster de Vingadores: Doomsday (Marvel), com figura de capa verde e logo da Marvel; nada de Araraquara."
+  },
+  "14xTMuGklToe71GOc4uwI93Q9fibc_XpC": {
+   "nome": "cidade-araraquara-comercio-de-araraquara-espera-vendas-menores-no-natal.jpg",
+   "serve": false,
+   "o_que_mostra": "Boneco de Natal com faixa \"Feliz Natal\", enfeites natalinos; logo EPTV na legenda."
+  },
+  "1ywxiQiMwTvn1xVvWX-8DFmDoMjOI6X2D": {
+   "nome": "cidade-araraquara-daae-faz-limpeza-em-reservatorio-e-20-bairros-podem-ter-baixa-",
+   "serve": true,
+   "o_que_mostra": "Praça com piso de concreto, prédio branco e árvores; sem marca ou empresa visível"
+  },
+  "1Zwow7Xz0FnZn57wk6E1YWqGW8UBimwae": {
+   "nome": "cidade-araraquara-descarte-irregular-no-valle-verde-e-alvo-de-cobranca.png",
+   "serve": false,
+   "o_que_mostra": "Terreno com lixo e entulho espalhados na beira de rua; sem marca ou empresa visível"
+  },
+  "1_V5x5w-r5IQ_iFKtDqWBVKQxd1u36Rgf": {
+   "nome": "cidade-araraquara-diesel-dispara-19-e-puxa-alta-dos-combustiveis-em-araraquara.j",
+   "serve": true,
+   "o_que_mostra": "Bico de abastecimento amarelo de posto de combustível, com mão segurando; sem marcas visíveis."
+  },
+  "1lhtx0HxZLNAqjElnBvNAkWTG5PR3WjxG": {
+   "nome": "cidade-araraquara-empresas-de-araraquara-se-preparam-para-fim-da-escala-6x1.jpg",
+   "serve": false,
+   "o_que_mostra": "Fachada de prédio com letreiro \"Ramos Presentes\" e vitrines; é cartaz de empresa visível."
+  },
+  "14cxtMDHsuKclpIAmkdMrGAGPE6EExDQ_": {
+   "nome": "cidade-araraquara-girafeira-encerra-atividades-em-araraquara.jpg",
+   "serve": true,
+   "o_que_mostra": "Feira noturna ao ar livre com barracas, mesas e público; sem marcas ou empresas visíveis."
+  },
+  "1JNwCkhAq_aSU7LVPgTSQFniL0KdboO1f": {
+   "nome": "cidade-araraquara-limpeza-do-reservatorio-do-daae-pode-baixar-pressao-em-13-bair",
+   "serve": true,
+   "o_que_mostra": "Estação de tratamento de água com tubulações azuis, tanques e placa \"Reservatório Pavilhão R-12\"; sem marca visível de empresa."
+  },
+  "1et6BP28JKf8tiUd1sfZEtxXNf2AN8bRg": {
+   "nome": "cidade-araraquara-microexplosao-derruba-arvores-e-danos-em-araraquara.jpg",
+   "serve": true,
+   "o_que_mostra": "Telhado de metal arrancado e galho grande caído após vendaval; sem marcas ou empresas visíveis."
+  },
+  "1BEwtoTftg3fP2v6ZMpXdntqA6yuWhdTg": {
+   "nome": "cidade-araraquara-morcego-com-raiva-no-centro-de-araraquara-o-que-fazer.jpg",
+   "serve": false,
+   "o_que_mostra": "Morcegos marrons pendurados em folha verde; sem relação com Araraquara, nenhuma marca ou empresa visível."
+  },
+  "1ECupfkx1xQNjZLuXxP9LdmN4nVCVWvKT": {
+   "nome": "cidade-araraquara-museu-ferroviario-inaugura-exposicao-sobre-a-historia-da-efa.j",
+   "serve": true,
+   "o_que_mostra": "Exposição com painéis sobre a história do lugar da E.F.A. e retrato de homem em moldura; placas legíveis"
+  },
+  "1-59mO3XthxBaR7UwrIegPtSkk7O-5c_q": {
+   "nome": "cidade-araraquara-natal-sem-fome-arrecada-mais-de-9-toneladas-em-araraquara.jpg",
+   "serve": true,
+   "o_que_mostra": "Voluntários do Fundo Social de Araraquara separando alimentos em campanha Natal sem Fome; logo da Prefeitura de Araraquara"
+  },
+  "1higJogvjWVRpphnyXNowlp3AcKlnG0AY": {
+   "nome": "cidade-araraquara-requerimento-cobra-salva-vidas-no-complexo-aquatico.jpg",
+   "serve": true,
+   "o_que_mostra": "Estádio com piscina e palmeiras; cenário urbano, sem logotipos ou textos visíveis"
+  },
+  "1je0souVmnXJMI1veYjm7z4G389TBgh7F": {
+   "nome": "praça.jpg",
+   "serve": true,
+   "o_que_mostra": "Praça com palmeiras, placa \"Praça Pedro Medeiros\" e Fusca branco; visível marca de placa de rua."
+  },
+  "1iPcPfnivd_Z5X7F9ND8mIBBwCvODoRZc": {
+   "nome": "Randon-Araraquara-scaled.jpg",
+   "serve": false,
+   "o_que_mostra": "Fachada da empresa Randon com placa \"RANDON\" e logotipo \"Randon Implementos\" visíveis"
+  }
+ },
+ "saude": {
+  "1Q3jA59a6Ua5RVI8ihHsPN8dx5NUMKkGH": {
+   "nome": "05 maio.jpg",
+   "serve": true,
+   "o_que_mostra": "Paramédicos com EPI descarregam paciente em maca de ambulância \"MEDIC\"; cena de saúde pública"
+  },
+  "12mzCAIaxC5Xb3xh2Qp7vcPluN2QmUGmt": {
+   "nome": "0930mc0430 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Enfermaria/UTI com leitos, equipamentos médicos e profissionais de saúde; sem marca ou empresa visível"
+  },
+  "1L8FR9MIWjnDtjMvcCDpqyusj5NRPWmx_": {
+   "nome": "0yomke63gq0wog0pr0z2z2bsk (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoa de jaleco branco e luvas segurando máscara cirúrgica verde; nenhuma marca ou empresa visível."
+  },
+  "1MeNU013iIlVhs8U8Mtj0u5BE5H0IF4vw": {
+   "nome": "1291mn440miccinl9vajli7i2 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Jovem de perfil usando máscara respiratória PFF2 com válvula, marca \"BUNGO\" visível, fundo verde desfocado."
+  },
+  "1CggMm6jjx9T5OBBux-P43EX9c8XtWY44": {
+   "nome": "1cpw1szwuxb8a5cazzfdyliel (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Homem idoso de máscara respiratória PFF2 em preto e branco; sem marca ou empresa visível"
+  },
+  "12aWbcegVSIhYRr_j1OQeWT6ZGAeFcMq7": {
+   "nome": "2020-01-23t045934z_617180148_rc2gle9kt6wc_rtrmadp_3_china-health-750x430 (Copy).",
+   "serve": true,
+   "o_que_mostra": "Pessoas com máscaras cirúrgicas e de proteção em sala de espera; nenhuma marca ou empresa visível."
+  },
+  "1qr5Lt2VOkuqxfm2vT-Ti5IjTIs36zLRO": {
+   "nome": "2020-02-12t102450z_565612932_rc2yye9ftxwa_rtrmadp_3_china-health (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissionais de saúde com EPIs levam idosa em cadeira de rodas por corredor de hospital; sem marca visível."
+  },
+  "1aW5rzzw_lFD2FaK0LkhjBmco7oeNAkaV": {
+   "nome": "2020-03-11t191836z_1270186719_rc2vhf9hz00u_rtrmadp_3_health-coronavirus-usa (Cop",
+   "serve": true,
+   "o_que_mostra": "Homem de máscara cirúrgica e chapéu caminhando sob árvores sem folhas; nenhuma marca ou empresa visível."
+  },
+  "1UxRLygJvt1S1UJSWS4UY6e_gqQwO5duC": {
+   "nome": "2020-03-12t160553z_812882524_rc2gif9a9hth_rtrmadp_3_health-coronavirus-italy (1)",
+   "serve": true,
+   "o_que_mostra": "Homem de máscara respiratória ao telefone em fila de pessoas com máscaras; nenhuma marca ou empresa visível."
+  },
+  "1Sw-BTbyVgU9GXq6-JDWmC2Q0QezAcCP3": {
+   "nome": "2020-04-01t132400z_1_lynxmpeg30405_rtroptp_4_health-coronavirus-china-scientists",
+   "serve": true,
+   "o_que_mostra": "Mão com luva azul segurando tubo de ensaio rotulado \"COVID-19 Antibodies\"; sem marca ou empresa visível."
+  },
+  "1Ee4DjeBcmvgJaDSZ8qaXRBn8GPln9GtS": {
+   "nome": "2020-05-07t000000z_2124538607_rc2rjg9klkcc_rtrmadp_3_health-coronavirus-brazil-h",
+   "serve": true,
+   "o_que_mostra": "Equipe de saúde com EPIs atendendo paciente em leito de hospital; sem marca ou empresa visível"
+  },
+  "1L5yqZwGmfrHgmdwZFEdJs7ZzXBxhTo0h": {
+   "nome": "2020-05-07t190357z_1_lynxmpeg461xz_rtroptp_4_health-coronavirus-brazil-hospital ",
+   "serve": true,
+   "o_que_mostra": "Hospital com leitos em fileira, profissionais de jaleco e EPI atendendo pacientes; sem marcas visíveis."
+  },
+  "1KheYx-o2mwKsVU-tBBM5twVwYttwG7nD": {
+   "nome": "2020-05-08t200410z_1969494249_rc2kkg94coev_rtrmadp_3_health-coronavirus-brazil (",
+   "serve": true,
+   "o_que_mostra": "Pessoas de máscara em cemitério; trabalhador com traje de proteção sanitária. Sem marcas ou empresas visíveis."
+  },
+  "16GPQu9_8Wz9FesSntu2-oqtYpHDb1EeZ": {
+   "nome": "2020-05-13t011050z_1606059104_rc2dng9oe8ch_rtrmadp_3_health-coronavirus-brazil (",
+   "serve": true,
+   "o_que_mostra": "Ambulância com equipe de saúde em EPI, ventilador e tubos; nenhuma marca ou empresa visível."
+  },
+  "1f5PIyZHKhP2JWMlQKkEq_xjt41bD0G_3": {
+   "nome": "2020-05-21t000000z_962030204_rc21tg9v9we3_rtrmadp_3_health-coronavirus-iraq-lock",
+   "serve": "sim",
+   "o_que_mostra": "Mão enluvada segurando teste rápido de anticorpos COVID-19 (marca visível: Biozek/Bioeasy)"
+  },
+  "1Sz62DfppYSV9HfHVJovl8OnmIOlazrG2": {
+   "nome": "20200122170128_7098272ea7da089e3d6f552da3b65b49867a50e223961c3c0583d7084b0ec015 ",
+   "serve": true,
+   "o_que_mostra": "Ilustração 3D de vírus (coronavírus) em tons amarelo e azul; sem texto, marca ou empresa visível."
+  },
+  "1mSrnrBrwB-PxrkkYYhFZu3_Y9EfehFlA": {
+   "nome": "20200204093507_1200_675_-_coronavirus (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão com luva branca segurando tubo de teste rotulado \"Coronavirus\"; sem marca ou empresa visível."
+  },
+  "1W4NJ6UwLBw71h18AvEazCrHkaCe25ypi": {
+   "nome": "20200228074520_GT8V7sIEfM (Copy).jpg",
+   "serve": "sim",
+   "o_que_mostra": "Profissionais de saúde com EPI completo cuidando de paciente em UTI; sem marca ou empresa visível."
+  },
+  "1W-cnt_glNnKGutbOarnHTxKTm5JDxjDL": {
+   "nome": "20200401181806decreto_coronavirus.jpg",
+   "serve": true,
+   "o_que_mostra": "Arte verde com vírus e a palavra \"CORONAVÍRUS\" em destaque, com \"URGENTE\"; sem marca ou empresa visível"
+  },
+  "1yPEeItB2OCw2n4EeViZVBbf1jJBK_olI": {
+   "nome": "2020427450195g (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde ajustando máscara facial em homem; cena de saúde pública, sem marcas ou empresas visíveis."
+  },
+  "1FXCx0Y3SoSbFTguNW45xN759oyyfBmY5": {
+   "nome": "2232_F1D1560242A3E3B1 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Coveiros com trajes brancos de proteção sepultando vítimas em cemitério, com flores; sem marcas visíveis."
+  },
+  "1mC4vM4CUINxSQLA9BdpgqQmF08bHEbGX": {
+   "nome": "2651902299-suicidio-assistido (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão de adulto segurando a mão de criança com acesso intravenoso (soro), em ambiente hospitalar; sem marcas ou empresas visíveis."
+  },
+  "1OgXHG2GWfV4YFGvTZWfY2QIA5VjwjqiE": {
+   "nome": "3jxbudm4bgfjw0zax21f8jcuz (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Máscara descartável branca caída sobre grade de bueiro; sem marca ou empresa visível."
+  },
+  "1VTZneN-y3qWS8ivIb6RfjihcNKnih66W": {
+   "nome": "5e742f523f0fa (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão enluvada segurando tubo de teste rotulado \"Coronavirus\", com outros tubos ao fundo; sem marca ou empresa visível"
+  },
+  "1LJBBsl00CEQC5i4NNTdqDGdzom2jGaE6": {
+   "nome": "5hq72m2u1y6f4wyzhp65n99x3 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Frascos de vacina contra influenza, com rótulo do Instituto Butantan, em fileira"
+  },
+  "1EBaCHMH-LBH8z-7W6CpvehkrMwfoV0M2": {
+   "nome": "602x338_cmsv2_a0ced287-f973-5ce9-80c0-265104a5412d-4559460 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Equipe com trajes de proteção e máscaras higienizando vagão de metrô; nenhuma marca ou empresa visível"
+  },
+  "1jLZucIqwwBq-uaPs2zj4H1mHS6G9wwM_": {
+   "nome": "602x338_cmsv2_eca64fd4-019e-578e-b615-23d0a1206d72-4546662 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissionais de saúde com trajes de proteção e máscaras, analisando exame de tomografia pulmonar"
+  },
+  "1XUvn5V8mWvtr4tDFZfpUqH2k-T_ZjBel": {
+   "nome": "74dpv7y4nmlrq0r6jczc9al34 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Recepção de unidade de saúde com logotipo do SUS na parede"
+  },
+  "1G3QsHTrJNpPU6msc5MxCMrA2pi2cPBzL": {
+   "nome": "7t4gawwktfbbi4edot9w8alv1 (1) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mãos enluvadas manuseando amostra em saco plástico com etiqueta de risco biológico e tubos de ensaio; sem marca visível"
+  },
+  "18ggLm5nx3_AIttJ1vr85UPzzwXOkvxOm": {
+   "nome": "8fw6gk59vleng4y7fk9x4yhdq (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Paciente deitada com cânula de oxigênio e aparelho no dedo; imagem borrada, sem marca ou empresa visível."
+  },
+  "19B-haPIhwyOqayrknVhOabhIG0DPljA6": {
+   "nome": "945719- hemorio_0026 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Tubos de coleta de sangue com rótulos e tampas coloridas, em bandeja metálica; sem marca visível."
+  },
+  "1NlxVPn5Pa5WRJEP-iPU9fIENdlu7El6J": {
+   "nome": "9rjnritrn1qzhkr6t53edaaix (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Equipe com EPIs brancos atendendo paciente em maca ao lado de ambulância; logo \"SAMU\" visível"
+  },
+  "1PqJRcU7TWvAHlzj8pGOYS2-040nqwqmk": {
+   "nome": "_112752039_gettyimages-1213995427_tx (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Cemitério com covas e cruzes; dois homens de máscara se abraçando. Sem marca ou empresa visível."
+  },
+  "1vG74wpfX8jHkh0ITpPtFoB2LDflR54RS": {
+   "nome": "alemanha-teste-vacina-CLOSE-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Médico segurando frasco de vacina contra COVID-19 com estetoscópio; nenhuma marca ou empresa visível"
+  },
+  "1IajswkE1BRyuBSmx-ACu17hikxKzWhqV": {
+   "nome": "anticoagulante (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mãos com luvas azuis preparando seringa e frasco de vacina; sem marca ou empresa visível."
+  },
+  "1T_g1CYXeesd9mh2SyKX98HX7HqCKKC8f": {
+   "nome": "b72f3894-48d2-4e2f-8441-a42035c727f2 (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Mulheres com toucas e máscaras costurando tecidos em ateliê; nenhuma marca ou empresa visível."
+  },
+  "1_68aqPSge5kCmkrAW168K8jr5L18dE5Y": {
+   "nome": "banner covid (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Banner \"Araraquara e Região - Coronavírus\" com ilustração de vírus e botão \"Clique aqui\"; sem empresa identificável"
+  },
+  "1C7qLT-sAcR2ME0ubGUFP9fET2dRZ3E6A": {
+   "nome": "Biotecnologia da Uniara entrega 65 protetores faciais à Santa Casa e contabiliza",
+   "serve": false,
+   "o_que_mostra": "Duas pilhas de máscaras descartáveis brancas e pretas em uma mesa; sem marca visível"
+  },
+  "1dbpGkXTB5BKW9rf6EfC1xCwkm7kadp3e": {
+   "nome": "Brasil-testa-remedio-covid-close-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Equipe cirúrgica de verde em centro cirúrgico com foco de luz; sem marcas ou empresas visíveis"
+  },
+  "1B2dwJS5V1hpoiYOEyH9ozvtsVQMZHrEg": {
+   "nome": "Capturar (Copy).JPG",
+   "serve": true,
+   "o_que_mostra": "Mulher de máscara cirúrgica azul, ilustrando saúde pública; sem logotipo, texto ou empresa visível."
+  },
+  "1oXUUYHMkKGPTeCs_zg-RrFDkUtGPNjR8": {
+   "nome": "cientistas-inalavel-close-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Dois homens em laboratório com pipeta e tubos de ensaio; nenhuma marca ou empresa visível."
+  },
+  "1vAWgGmrCXn2RnYpu8AN7gmUsd3i97trg": {
+   "nome": "ciências (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão com luva branca pingando líquido em tubo plástico de laboratório; sem marca ou empresa visível."
+  },
+  "1YI6vYstG0Uo8v-OsTQU0Z_XxDHILaktj": {
+   "nome": "coleta-amostra-testes-pcr-covid-19cvinicius-magalhaes_1879 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de EPI branco coletando amostra nasal de paciente para teste; sem marcas visíveis."
+  },
+  "1z6SbXS6P8mC1w5u1_tYl8VVyz6kd6GGb": {
+   "nome": "corona02 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Tubo de sangue com etiqueta 2019-nCoV, marcado POSITIVE, com luvas azuis; sem marca ou empresa visível."
+  },
+  "10piVjHtZQNX_tH8a4nnn_076NJLfs1G-": {
+   "nome": "coronavirus-butantan (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Micrografia colorida de vírus laranja sobre superfície celular; sem marca ou empresa visível"
+  },
+  "13MpQKpo24WpNjXqBSCWWcR0oMFxx9jkN": {
+   "nome": "coronavirus-fernando-frazao-696x416 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Tubos de coleta de sangue com tampas coloridas e etiquetas de código de barras; sem marca ou empresa legível."
+  },
+  "1ozbbWY3PvCpTjpQ8OMXlj-JA8Q6yrbUu": {
+   "nome": "CORONAVIRUS-URGENTE (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ilustração de vírus em 3D com faixa vermelha \"URGENTE\"; sem marca ou empresa visível"
+  },
+  "1_XHpLqGIFnKDQ0rLabLPUxsXc5I5VWwH": {
+   "nome": "coronavirus0503209810 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com máscara, face shield e luvas coletando amostra com swab para teste; logo de empresa na máscara."
+  },
+  "1xia5DxjNB5t41sfMAcDKsCj27kKieG-v": {
+   "nome": "coronavirus0603209844 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Homem lavando as mãos em pia pública com cartaz \"Coronavírus\" e dispenser de álcool em gel"
+  },
+  "1R8Oepyu9zXt9T007f5j8ynYmBNMVnA2p": {
+   "nome": "coronavirus1.jpg",
+   "serve": true,
+   "o_que_mostra": "Profissionais com trajes de proteção transportando paciente em maca em hospital; sem marca ou empresa visível"
+  },
+  "1EZ65cGd_yznszxp3XT1fsuLFZlY7T3gg": {
+   "nome": "covid.jpg",
+   "serve": "sim",
+   "o_que_mostra": "Hospital com profissionais de EPI, paciente internado, leito 25; logo Araraquara News"
+  },
+  "1pEvzyLebcFPS-BaldQPIouHrKxTp7tEm": {
+   "nome": "cuidados-coronavírus- (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mãos com álcool em gel saindo de dispenser de frasco transparente; sem marca ou empresa visível."
+  },
+  "1lVz_gkd0ga1QbbS7oD_7THgzPaUTaAdX": {
+   "nome": "Curso-Vidraceiro-Senai-Inscrição-300x168 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Pessoa com luvas brancas trabalhando em vidro ou superfície espelhada; cena de oficina, sem relação com saúde pública."
+  },
+  "12bm_wYt1ZYi5EFlULQ9oQsU5tpJEdyND": {
+   "nome": "d8n3ykwkvwfkm06dpshszqh1n (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoa com roupa de proteção hospitalar e robô UV de desinfecção \"Eden\", marca visível"
+  },
+  "17Vhsfp6FGFLAvoyaXlFZu9so293JVfJ8": {
+   "nome": "descontaminacao_hran_3103201238_0 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoas com roupas de proteção pulverizando desinfetante em rua, com ambulância ao fundo; logo parcial no macacão"
+  },
+  "12aOn-FH9OeQLJ3cQA-u0p75xnbk19ciF": {
+   "nome": "diagnostico_laboratorial_de_casos_suspeitos_do_novo_coronavirus_2801209409 (Copy",
+   "serve": "sim",
+   "o_que_mostra": "Profissional de jaleco e touca em laboratório, com logotipo do Instituto Oswaldo Cruz (120 anos)"
+  },
+  "1tiedd4vbkWzTlkB9WFYnxiuFvwGsHjyI": {
+   "nome": "download (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de jaleco branco em laboratório com tubos de amostras de sangue; nenhuma marca ou empresa visível"
+  },
+  "1nYsRkK16fgTsrcDyRDZIm3nzq_HhencP": {
+   "nome": "Enfermeira toca violino para pacientes de Covid após turno (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde de máscara e touca tocando violino em corredor de hospital, com equipamentos médicos ao redor; sem marcas ou empresas visíveis."
+  },
+  "1tD6ySa90_haDyZZ9m2hmHcYNpPIZreSd": {
+   "nome": "equipamentos-ala-covid-3 (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Equipamento de ar com logotipo \"Enebras\" em ambiente interno, com duto branco"
+  },
+  "1oFhhJJU6fCOeeEObf6LS6uKm-rB3F2ad": {
+   "nome": "f5b5sovf46rnalk7742cpc0gg (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Modelo 3D de vírus (estilo coronavírus) com proteína spike; sem marca ou empresa visível."
+  },
+  "1ZqYQJIaGopkYSP3wawHi8zhF2IwZ-m99": {
+   "nome": "FK-Biotec (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pesquisadora de jaleco e luvas azuis pipetando em laboratório; logo parcial na manga do jaleco"
+  },
+  "1uLZ1eYv9s5EDsszO4vY7unBRHohO599c": {
+   "nome": "foto02 Vacinação de prevenção a gripe na Unidade de Saúde da Família  do Jardim ",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde de máscara aplicando vacina em idoso dentro de carro; nenhuma marca ou empresa visível"
+  },
+  "1H44ZsGxp7nmviwm5eJLcExFvW5-WUTwT": {
+   "nome": "foto03 Hospital de Campanha é instalado na Vila Xavier 3abr20 Tetê Viviani (Copy",
+   "serve": true,
+   "o_que_mostra": "Sala com leitos hospitalares azuis separados por divisórias; sem marcas ou empresas visíveis."
+  },
+  "1sBE3xI0mUiUcDPep9leS22BnCEAwMc8k": {
+   "nome": "foto03 Polo de Atendimento do coronavírus na Igreja de Jesus Cristo dos Santos d",
+   "serve": true,
+   "o_que_mostra": "Leitos hospitalares numerados (09 e 10) em área com divisórias; logotipo azul ao fundo."
+  },
+  "1PNnWoGp-xe_8ljX9lgKcCYv5wOD15TMA": {
+   "nome": "foto04 Dez respiradores eletrônicos enviados pelo Governo do Estado chegam a Ara",
+   "serve": true,
+   "o_que_mostra": "Ventilador pulmonar hospitalar em carrinho, com caixas embaladas ao fundo; sem marca visível legível"
+  },
+  "1Fs44ODUmB-u_TsjLuWS0sQjRwV7KigGW": {
+   "nome": "foto06 Vacinação de prevenção a gripe no NGA3 25mar20 Tetê Viviani (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde de jaleco e touca aplicando vacina em homem dentro de carro; sem marca visível"
+  },
+  "1z9G2LC0NYheohKZssFGymvdSzOJWhtR1": {
+   "nome": "foto07 Obra do hospital de campanha no Jardim Ártico segue em ritmo forte  24abr",
+   "serve": true,
+   "o_que_mostra": "Leitos hospitalares brancos com colchões azuis em enfermaria ampla; nenhuma marca ou empresa visível."
+  },
+  "1iN0PImcptjP6sMHO2tNZWwjCtUyczmPC": {
+   "nome": "hospital.jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada do Hospital da Solidariedade, com logotipos de governo e prefeitura visíveis"
+  },
+  "1UJM4kboii7ubyqaLH1dJjoVxMO8DAdnF": {
+   "nome": "hospital_de_campanha_covid-19_complexo_esportivo_do_ibirapuera-em-SP-Rovena-Rosa",
+   "serve": true,
+   "o_que_mostra": "Profissionais de saúde com máscaras e aparelhos hospitalares em enfermaria com leitos numerados; sem marca ou empresa visível"
+  },
+  "1cgILIe0Z5_uNt-3YEvWlakj0zwxWMWz5": {
+   "nome": "Idoso de 90 anos com covid-19 tem alta.jpg",
+   "serve": true,
+   "o_que_mostra": "Idoso em cadeira de rodas recebe alta em hospital, com equipe de saúde e balões rosa; legenda \"Idoso de 90 anos com COVID tem alta\""
+  },
+  "1v3PspYZM8xmBHjt7Zi6DrolheiqiajpX": {
+   "nome": "int___bergamo__na_italia__tem_dificuldade_para_sepultar_seus_mortos___coronaviru",
+   "serve": true,
+   "o_que_mostra": "Caixão sendo levado em cemitério por homens com máscara e traje de proteção; nenhuma marca ou empresa visível."
+  },
+  "1zhs-7wtCjVC9urk6bRAL9VF89b3eyeqE": {
+   "nome": "janaina-feliz-enfermeira-2 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com roupa de proteção, máscara, óculos e touca azul; ajusta a touca. Sem marca legível."
+  },
+  "1JmMg5oGsYBeca5upJWFX66CXJWOSFGMr": {
+   "nome": "luto.jpg",
+   "serve": true,
+   "o_que_mostra": "Arte \"LUTO\" com vírus Covid-19 e logo Araraquara News; tema de saúde pública"
+  },
+  "1jNP3vzRQVRoCvZ9O83Lihxt0TQmboY43": {
+   "nome": "mc3a1scaras (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mãos costurando máscaras de tecido brancas sobre mesa; nenhuma marca ou empresa visível"
+  },
+  "11BQtAzCEWneCE_IrS3MD7znFfS3shUjI": {
+   "nome": "medica_covid-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com touca, máscara e avental azul em cirurgia, com instrumentos cirúrgicos ao fundo; sem marca ou empresa visível."
+  },
+  "1-5TtiW6swE8pQxP6aQIsZkdnlxe1URxX": {
+   "nome": "mexicana_plasma1-600x420 (Copy).jpg",
+   "serve": "sim",
+   "o_que_mostra": "Profissionais de saúde com EPIs e idosa de touca e máscara; cartaz sobre prevenção de contágio e logotipo governamental"
+  },
+  "10OHpb8xzkryxwwqS4ZxdFHpy_kaTZebW": {
+   "nome": "noticia_199124 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Equipe médica de jaleco, máscara e luvas empurrando maca com paciente; soro ao fundo. Sem marcas ou empresas visíveis."
+  },
+  "1fX_3vStwreqETDKjSSowa4yhrqPSiwwz": {
+   "nome": "primeira-brasileira-vacina-close-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com touca, máscara e protetor facial, em ambiente de vacinação; sem marca visível"
+  },
+  "1bgOV23HUdd0WpeDGzrlcIObcq_rj9zah": {
+   "nome": "profissionais-saude-anhembi-close-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissionais de saúde com aventais e toucas dançando em enfermaria com leitos; placas E24 e E25"
+  },
+  "1wWjIrm22bjIFyjA8mMIXHUEDR6Lf_xXG": {
+   "nome": "Protetores_faciais_2 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Três profissionais de saúde com EPIs ao lado de ambulâncias do SAMU; logotipo SAMU visível."
+  },
+  "1q31nkPPGpZWeDlzHL4RcAxtmxel6nY1C": {
+   "nome": "remedios_agencia_brasil (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Blisters de comprimidos vermelhos, amarelos e prateados; sem marca ou empresa visível."
+  },
+  "1x5uad832W-W8LFObSS09XtbK6NfmnzJe": {
+   "nome": "roma (Copy).jpg",
+   "serve": "sim",
+   "o_que_mostra": "Duas pessoas com macacões brancos de proteção sanitizando uma igreja; há um botão de play sobreposto"
+  },
+  "1g91XPJkXBVZDW8bEuEUHF-emQcWZWSyE": {
+   "nome": "sanitização (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoa de macacão branco e máscara pulverizando desinfetante em sala com cadeiras; logotipo TV Paraíba Notícia no canto"
+  },
+  "1BcrhyXHLwEZ2xK5ITf7RgBWqvEWQbb-h": {
+   "nome": "sanitização 2_2 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de macacão branco pulverizando desinfetante em quarto de hospital; nenhuma marca ou empresa visível"
+  },
+  "1fIKcLRaX2B94e991zoVprufZqdOUPmKY": {
+   "nome": "saude20206224 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com EPI colhe amostra de idosa; ao fundo, placa \"Divina Qula\""
+  },
+  "1eIs9YwYXsN1Jp7jROW64_P5vErZDziQ0": {
+   "nome": "shutterstock_1622495458 (Copy).png",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com máscara e touca segura tubo de coleta rotulado \"Coronavirus\"; nenhuma marca ou empresa visível."
+  },
+  "1tvtV8rrQD5F4EnxPLTY70mxbwqACQ3jy": {
+   "nome": "spray_usp-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Médico de jaleco e máscara segurando spray nasal e termômetro digital; sem marca ou empresa visível."
+  },
+  "1hCiXuwbpazBVjeKwJuE3hqfELTicYzKr": {
+   "nome": "tecido-covid-vendas-close-600x420 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Dois homens de máscara em laboratório manuseando líquido em frasco; logotipo visível na bata."
+  },
+  "1EauZDpp8SrhzThS9D01D1RV3k82sJ7vh": {
+   "nome": "tenda-covid-close-600x420 (1) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissionais de saúde com EPI em centro cirúrgico, cobertos por campo plástico; sem marca ou empresa visível"
+  },
+  "1WmioJMuFj6Q6UGSjIE6fPRB4QtB_hiC9": {
+   "nome": "teste-coronavirus- (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mãos com luvas azuis segurando tubo de coleta com swab; nenhuma marca ou empresa visível"
+  },
+  "1K6q1OzVp5ylRL7wXnEJZIXRqYHEgRDcn": {
+   "nome": "Teste-vacina-alemanha-cloe (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoa de jaleco e luvas azuis segurando aparelho de laboratório com tubo; sem marca ou empresa visível"
+  },
+  "1IWwyKweKHikP0uKsfHc1ogKOb_voRk6h": {
+   "nome": "teste_saliva-696x487 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão segurando pequena cápsula transparente de plástico com líquido azul; sem marca ou empresa visível."
+  },
+  "1gU6F8gTEJlt8qJHG-D_6X-MlPrilU4n2": {
+   "nome": "unnamed (1) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ilustração de vírus da COVID-19 em azul com o texto \"Coronavirus COVID-19\"; sem empresa ou marca"
+  },
+  "1-Rvzy5h9fxuftepwjGxKPlzm1c4slWV5": {
+   "nome": "UPA VIla Xavier (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância branca e vermelha do SAMU estacionada sob cobertura; logotipos SAMU e Corpo de Bombeiros visíveis"
+  },
+  "1LF7gTokr_22k2eHWmuG4tpieUmIn0W5A": {
+   "nome": "0930mc0430 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ala hospitalar com leitos, pacientes e equipe de saúde trabalhando; nenhuma marca ou empresa visível"
+  },
+  "1cJN-AuxdhCLT3GWK7Qi1mhvDfmtKTiB2": {
+   "nome": "1017569-df_28112016-img_5545 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão com luva branca fazendo teste de glicemia no dedo com glicosímetro; sem marca visível."
+  },
+  "1mDmnsWbOMRqkbHprOyHVdQthzRXT3sL8": {
+   "nome": "20170802_00_internacao_hospital (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de luvas aplica injeção em soro de paciente deitada no hospital; camiseta com sigla HFAB"
+  },
+  "1tcwJEx1zeYYMWuKUJtCa5EnN2Pi-zzZ4": {
+   "nome": "2020-03-17t201437z_2121953516_rc2wlf95tlfr_rtrmadp_3_health-coronavirus-germany ",
+   "serve": true,
+   "o_que_mostra": "Quarto de hospital com leito, monitores e respiradores; nenhuma marca ou empresa visível."
+  },
+  "1DUnQwdqV7-KlR4PSJ_sNXrplwxhN471Y": {
+   "nome": "2tqykgkcs3jyaloz1uglj7bzg (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com máscara analisando radiografia de tórax; sem marca ou empresa visível."
+  },
+  "1LA4q_qWFZ6UfkAdGLQzXGwqkj_Goga7p": {
+   "nome": "31472a13-c60d-48ab-bc4d-110455f94cd5 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 estacionada na rua, com socorrista de uniforme ao lado"
+  },
+  "1PJFS6wuxT5Cp00zLMfMhdn6ACuBVgUMZ": {
+   "nome": "38dt5egmyu9pshzdgmhur9zy5 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Doação de sangue: enfermeira coleta sangue de braço de paciente com bolsa; sem marca ou empresa visível"
+  },
+  "1pgJ5XuQv05eoIfa9hhDJyCqq4A3WjwmI": {
+   "nome": "44f70pigk9j2n8lirh2nczofy (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de jaleco, luvas e óculos operando equipamento de laboratório; nenhuma marca ou empresa visível"
+  },
+  "1V8R2aklF-sBtm_47ll4872FJ6HvAIWHc": {
+   "nome": "74916d27-d3ae-4b0c-aed9-36f837949fef (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Agente de saúde com macacão e máscara fazendo nebulização de fumaça em área urbana; sem marca visível"
+  },
+  "1yCn6CmkOkt1in5XkuzNtFfkAK-82FrVy": {
+   "nome": "92360529_2536293543353369_1560036403713146880_o (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Unidade de saúde com tendas brancas, carros estacionados e placa de identificação; sem marca legível."
+  },
+  "1AH1HScwgRH3l3CpzHlcv_lna_BhujwJl": {
+   "nome": "acf5gg3rch9f3g5n8m5n688k0 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Blisters de comprimidos coloridos (rosa, amarelo, laranja e branco); nenhuma marca ou empresa visível."
+  },
+  "1_lJYOJDK0nuibaOjpQ6jboSs_LyKFUT3": {
+   "nome": "Assalto-Coletivo-Trio-Suspeito-Baleado-Samu-Ambulância.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 em rua, com logotipo do SAMU e do Ministério da Saúde."
+  },
+  "1nbkdSom2_ZdgRDx1-sszkDWoADsh-VBM": {
+   "nome": "Bombeiro-viatura-11_08_11 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância vermelha dos Bombeiros de Minas Gerais, número 193, com logotipo e faixas"
+  },
+  "1RZZATwWwtDpexK1I7tJX5Z3uJS_dcpYN": {
+   "nome": "Capturar.JPG4 (Copy).JPG",
+   "serve": true,
+   "o_que_mostra": "Pessoa de costas recebendo vacina no braço, com luvas e seringa; sem marca ou empresa visível."
+  },
+  "1OHYLdSRdW87of2BPq2y1zNNNiJpdwgED": {
+   "nome": "cartão-sus (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Cartões do SUS (Cartão Nacional de Saúde), com logotipo do SUS visível"
+  },
+  "1fTWMODuFlNQX7DB6M4Prm8O8INEkBaJO": {
+   "nome": "centro_henrique_penna_de_bio_manguinhos_da_fiocruz_4_0 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Três profissionais de jaleco, touca e máscara trabalhando em bancada estéril; sem marca ou empresa visível."
+  },
+  "1jHrF3eYrC3lXgpZb79mUYlmsm7Gih6XP": {
+   "nome": "cfb59fa22d8242947ff8572225430aed_XL (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Dois bombeiros uniformizados ao lado de caminhão vermelho com \"Bombeiros 193\" e \"Corpo de...\""
+  },
+  "1ZUw6YIfoWC_rILUD5QlrxQUby2oE4aYJ": {
+   "nome": "d05b8229-59b9-4d98-8886-defe0dc2fdfc (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Gestante de blusa azul sentada, mãos entrelaçadas; sem marca ou empresa visível."
+  },
+  "1I1UVNUg5LIDUHr9eCxh4gL6o-812G5-D": {
+   "nome": "dengue_ações (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Homens separando sucata e lixo metálico em terreno a céu aberto; nenhuma marca visível"
+  },
+  "1Xlgafcb66opy7jwsFz-yJ97VrRUnOztU": {
+   "nome": "e5151999-9e9e-4d67-9497-dde04bf3f93f (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Técnica de laboratório com luvas e jaleco, frascos de amostras com tampas azuis; sem marca visível"
+  },
+  "1Y5EQXHBAxiLvU_YkH_EShfjn8kbK2RPO": {
+   "nome": "marido-e-irmao-sao-acusados-de-agredir-mulher-com-facao-no-antenor-garcia-4_b620",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe de socorristas atendendo paciente em maca"
+  },
+  "1a0H0cWFzRavhPTZiQEjuMVCUbP8xjGbM": {
+   "nome": "pacientes-cancer-758x396 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Consulta médica: estetoscópio vermelho na mesa e médico tocando paciente idosa; sem marcas ou empresas visíveis."
+  },
+  "1ExBrJ3HrkQLLaEdkSVrezGNMkMMEy6lZ": {
+   "nome": "remedios (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão pegando caixa de remédio em farmácia; blísteres de comprimidos; sem marcas ou empresas legíveis"
+  },
+  "1rCHV8JeeyCNEJRGCQOCJGp_0om3lcAhc": {
+   "nome": "Saiba-quando-o-Samu-deve-ser-acionado_foto-Carla-Cleto-18.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe de socorristas; logotipos SAMU e Brasil visíveis"
+  },
+  "1vYkSxU998ek9U4nKVqpe7OuFHjBG-dPC": {
+   "nome": "samu (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com logotipo Renault, Serviço de Atendimento Móvel de Urgência"
+  },
+  "124N6wHIlnohxYJ4PDWm9tM1f2fV6-Aca": {
+   "nome": "samu-11.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com paciente em maca sendo atendido à noite"
+  },
+  "1J4k8N8OHknDVJkvTOCZCsNoBtrlRndDD": {
+   "nome": "SAMU.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com logotipo do Serviço de Atendimento Móvel de Urgência"
+  },
+  "1lH8Z_B3rDDz_Y7lBrJMPXICgysXWUR4K": {
+   "nome": "samu091046 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com paramédicos retirando maca; logotipo SAMU visível."
+  },
+  "1qeI7egH54qamKHVQ8r-a7fCBxYLccb0s": {
+   "nome": "samu19211.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com logotipo de Serviço de Atendimento Móvel de Urgência e marca Renault"
+  },
+  "1HwbsvTZOxbFYL2mjvjj6yn3CPJ5P_ei7": {
+   "nome": "samu2 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 em via urbana à noite; logotipo SAMU visível"
+  },
+  "1aV6SUvVCozVNUCMOXzMO2S1NK9VFpB_Z": {
+   "nome": "samu4 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe médica atendendo, logotipo Brasil e Mhale visíveis."
+  },
+  "1JJqxRpF0CW9pbfX278IwLL_6FtlwGwf9": {
+   "nome": "samu6 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe de socorristas descarregando maca; logo SAMU visível."
+  },
+  "1DvZZCY_kL7U4VtFKCl5EWSchYxIw8pE4": {
+   "nome": "samu_0.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 (Serviço de Atendimento Móvel de Urgência), com logotipo e bandeira do Brasil."
+  },
+  "1xXo3CM2SpRsSqhDku0awtGFrkLKcKYhy": {
+   "nome": "saúde.png",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192, Unidade de Suporte Básico, com logotipo do SAMU visível"
+  },
+  "1ymYK1VNBBbjfeAttWfXErGptiRfxXvTJ": {
+   "nome": "sirene-850600.jpg",
+   "serve": false,
+   "o_que_mostra": "Viatura policial com luzes vermelhas e brancas acesas à noite; sem marca legível."
+  },
+  "1Nl_JdrkBBYneK-X8mF82Sqg-uXrUqRLu": {
+   "nome": "sirene.jpg",
+   "serve": false,
+   "o_que_mostra": "Luzes vermelhas e azuis de viatura policial à noite; nenhuma marca ou empresa visível."
+  },
+  "1DioaCVfvJWrfKVXWvs_88C6yhf1EHx9k": {
+   "nome": "size_960_16_9_cerveja71 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Pessoa bebendo líquido amarelado em copo de vidro; nenhuma marca ou empresa visível"
+  },
+  "1a-aM3j8RWRDTIDO_bAz_NdBwBGw0Jhvq": {
+   "nome": "size_960_16_9_mulher-mamografia3 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mamografia em monitor com rótulo \"PROFIL GAUCHE\"; profissional de touca ao fundo, sem marca ou empresa visível"
+  },
+  "12YbdJ_22wnu-0opUnBKvdCY1eSJ7nBM3": {
+   "nome": "terapia (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mãos com luvas azuis aplicando injeção no abdômen de paciente; sem marca ou empresa visível."
+  },
+  "1b5VMfbaagJwctAemvqT2JEsVL5Xmfjbh": {
+   "nome": "unnamed (2) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Fileira de macas com lençóis brancos em sala de atendimento; nenhuma marca ou empresa visível"
+  },
+  "1Gu47Bvb0gT3FYqNZWKoNmMl2mFOnc979": {
+   "nome": "vacina_gripe_ (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoa recebendo injeção no braço com seringa; nenhuma marca ou empresa visível"
+  },
+  "17QYSGx8NpNKxdx3NWANDXw41kytgw7Of": {
+   "nome": "Vacinação (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Seringa com agulha sendo segurada por mão, fundo escuro; sem marca ou empresa visível."
+  },
+  "1H9I1MW7sHK-Zz-Ot3nWYQednZp5q8toA": {
+   "nome": "whatsapp-image-2019-12-25-at-31353-pm (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Equipe do SAMU 192 transportando maca para ambulância; veículo com logotipo do SAMU"
+  },
+  "15Gfa6tXXc_4f1PM0ImQnjPmgI13tAJfU": {
+   "nome": "whatsapp-image-2020-02-11-at-50646-pm-3 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do Corpo de Bombeiros e maca com socorristas atendendo vítima na rua; logo São Carlos Agora"
+  },
+  "10auk9XLk9mMSyGN_foxA7m2FlpaQmcn_": {
+   "nome": "wisconsin-vive-tarde-de-terror-1123884 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Ambulância, equipe de resgate e viatura da polícia de Milwaukee; mostra \"Incident Command Post\" e bombeiros."
+  },
+  "17loTngAQMrJVlLvQXsn9KnJKVfywCu6E": {
+   "nome": "wmX-617x463x4-559ae1efc8fa843e8e7a18262fb9a0697f9e39fa49380 (Copy) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Equipe de resgate em ambulância atendendo paciente em maca, com oxigênio; uniformes sem marca visível legível."
+  },
+  "1nALAEqmrIqEWAXxLwarWSomy9v0XceVk": {
+   "nome": "xestudantes-de-medicina.jpg.pagespeed.ic.vBN4_Rj2Rj (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Equipe médica com máscaras e aventais em sala de cirurgia de hospital público; nenhuma marca ou empresa visível"
+  },
+  "10GrHLblQIPqLeUTxDuTvFsH78_pDhYXX": {
+   "nome": "0930mc0430 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambiente hospitalar com leitos, equipamentos médicos e profissionais de saúde; nenhuma marca ou empresa visível"
+  },
+  "17dgCYctNZFDMgy_1WMMeY3BRPmywQ8F8": {
+   "nome": "1017569-df_28112016-img_5545 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Medição de glicemia no dedo com glicosímetro e luva; nenhuma marca ou empresa legível"
+  },
+  "1UuVeet_mInDZ2e_M05WCdGNdJuXYiUkG": {
+   "nome": "20170802_00_internacao_hospital (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de luvas aplicando soro/injeção em paciente internado; camiseta com letras \"HFAB\" visíveis"
+  },
+  "1gw9roCXTDtz3bXDiTH9khvZfR5GlPROM": {
+   "nome": "2020-03-17t201437z_2121953516_rc2wlf95tlfr_rtrmadp_3_health-coronavirus-germany ",
+   "serve": true,
+   "o_que_mostra": "Quarto de UTI hospitalar com leito, monitores e ventiladores; sem marcas ou empresas visíveis legíveis."
+  },
+  "1fnnXcOR3x91uD5ex3Nws_RS6pRgVkSG6": {
+   "nome": "2tqykgkcs3jyaloz1uglj7bzg (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de saúde com máscara analisando radiografia de tórax; sem marca ou empresa visível."
+  },
+  "1OxY8DxZK7dib5pCAtZ_IRgGgr0uO7ZpP": {
+   "nome": "31472a13-c60d-48ab-bc4d-110455f94cd5 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 estacionada na rua, com socorrista de uniforme ao lado"
+  },
+  "15ZdYrQRLfI2b31Fr2pAQLWgnnwXeeRXv": {
+   "nome": "38dt5egmyu9pshzdgmhur9zy5 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Doação de sangue: enfermeira coleta sangue de braço de paciente com bolsa; sem marca ou empresa visível"
+  },
+  "1BWazOkLlhna1Cj21qu2HJyFtepUr3D5q": {
+   "nome": "44f70pigk9j2n8lirh2nczofy (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de jaleco, luvas roxas e óculos operando equipamento de laboratório; nenhuma marca ou empresa visível"
+  },
+  "19Mnqi4a75PeIkpXp1pDVlCnWSdGZuofE": {
+   "nome": "92360529_2536293543353369_1560036403713146880_o (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Unidade de saúde com tendas brancas, carros e placa de estabelecimento de saúde; sem empresa identificável"
+  },
+  "1HjBphB8G14pRKv3E25U9r3jklZ7LyQv4": {
+   "nome": "acf5gg3rch9f3g5n8m5n688k0 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Blísteres de comprimidos rosas, amarelos e brancos; nenhuma marca ou empresa visível"
+  },
+  "1LYo0KkjrUenWuMlszLCNzHpqNCrpb_2C": {
+   "nome": "Assalto-Coletivo-Trio-Suspeito-Baleado-Samu-Ambulância.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 estacionada à noite, com logotipo do SAMU e Ministério da Saúde."
+  },
+  "1vncZCE79jWRr9aL8Ky8Olxz9TcGkkBTk": {
+   "nome": "Bombeiro-viatura-11_08_11 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do Corpo de Bombeiros de Minas Gerais, número 193, em área externa"
+  },
+  "1Ol1nUd_XI3_OkxrFwzNAS07SIKfkI9po": {
+   "nome": "Capturar.JPG4 (Copy).JPG",
+   "serve": true,
+   "o_que_mostra": "Pessoa de costas recebendo injeção no braço, com luvas; nenhuma marca ou empresa visível."
+  },
+  "1ZifvvDwcPEpGYiTd1YgoymGvPnbRL008": {
+   "nome": "centro_henrique_penna_de_bio_manguinhos_da_fiocruz_4_0 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Três profissionais de jaleco, touca e máscara trabalhando em bancada estéril; sem marcas ou empresas visíveis."
+  },
+  "13OFiiuJRJXk4fQvEv9KoNQTgaziFfvCN": {
+   "nome": "cfb59fa22d8242947ff8572225430aed_XL (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Dois bombeiros uniformizados ao lado de viatura com \"Bombeiros 193\" e \"Corpo de...\""
+  },
+  "14uuRwd-e7MFiPKvm6DfsK3tulc3pSSM3": {
+   "nome": "dengue_ações (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Homens separando sucata e lixo metálico em terreno; sem marca ou empresa visível"
+  },
+  "1e0GDoKQQ5-PM7BgukU1YfRp1fBwFfWuR": {
+   "nome": "e5151999-9e9e-4d67-9497-dde04bf3f93f (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Técnica de laboratório com luvas e jaleco, frascos de amostras com tampas azuis; sem marca visível"
+  },
+  "1P_NoXo9iDeSopM8H6dZTS7cNScAG3Oou": {
+   "nome": "marido-e-irmao-sao-acusados-de-agredir-mulher-com-facao-no-antenor-garcia-4_b620",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe prestando atendimento a paciente em maca"
+  },
+  "10eInLeW7FCn2KZrY8Ai15bNzYCF-N1z2": {
+   "nome": "remedios (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Mão pegando caixa de remédio em prateleira de farmácia; blister de comprimidos azuis; sem marca legível."
+  },
+  "1ui8LkziN7qXSU25T9AgeRaDdrnbiYgIW": {
+   "nome": "Saiba-quando-o-Samu-deve-ser-acionado_foto-Carla-Cleto-18.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe médica atendendo, logotipo do SAMU e Brasil visíveis"
+  },
+  "1ZF0e-Nu0AtpucjxINF23jqwe4SgJaKWN": {
+   "nome": "samu (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com logotipo do Serviço de Atendimento Móvel de Urgência e marca Renault"
+  },
+  "1_U18TvB2xcDBI641iPxmigV4eeSwpjtb": {
+   "nome": "samu-11.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância SAMU 192 com paciente em maca sendo atendido à noite"
+  },
+  "1GMjrOKfF2tDFcJhWYUP1MGWcGBIm8kWF": {
+   "nome": "SAMU.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192, serviço de atendimento móvel de urgência, da saúde pública"
+  },
+  "1hRhOXacQpu6OHLDLj-mFtu69_G-gXFIe": {
+   "nome": "samu091046 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com paramédicos retirando maca; logotipo SAMU visível"
+  },
+  "1ZkSblsARSfMpNN19N7ZcjVDDSZX-InAB": {
+   "nome": "samu19211.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com logotipo Renault, em serviço de urgência"
+  },
+  "1DU_yRJM-X7UEiR6X2neS4zvDTSJgCqVz": {
+   "nome": "samu2 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 em via urbana à noite, com logotipo do SAMU."
+  },
+  "1uoli9E1KFZB6yQjphiz6FIdQvHh1kD89": {
+   "nome": "samu4 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe médica; logotipos do SAMU e do Brasil"
+  },
+  "1ezSYwUhjqUw977g-x3K3nJc3ikx3PpAV": {
+   "nome": "samu6 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 com equipe de socorristas descarregando maca; visível logo do SAMU"
+  },
+  "1I4TLr2Tn0CVP_12aLo06_78vdazdsirn": {
+   "nome": "samu_0.jpg",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 (Serviço de Atendimento Móvel de Urgência), com logotipo e bandeira do Brasil"
+  },
+  "17pN3n-SGiAcvhTODwQKTvRpYBSJKurQW": {
+   "nome": "saude-araraquara-araraquara-aprova-semana-contra-depressao-em-idosos.jpg",
+   "serve": false,
+   "o_que_mostra": "Idosa pensativa, com as mãos juntas, sentada em cozinha; sem marca ou empresa visível"
+  },
+  "1mgBM14rSW1AE3kEw8o0ItrNtTUH-GaCQ": {
+   "nome": "saude-araraquara-araraquara-tem-plantao-de-vacinacao-no-sabado.jpg",
+   "serve": true,
+   "o_que_mostra": "Profissional de jaleco aplicando injeção no braço de paciente; sem marca ou empresa visível"
+  },
+  "1suqxp8r-B5W2Ycr5S3ifZUHXNXMeOKGP": {
+   "nome": "saude-araraquara-fim-de-ano-araraquara-orienta-sobre-saude-mental.jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada do CAPS II \"Dr. Nelson Fernandes\", com logotipos de governo e parceiros"
+  },
+  "1Jc74tIZXUw2WaTQTxbrB_S2hetXM40FR": {
+   "nome": "saude-araraquara-morcego-com-raiva-e-identificado-em-araraquara.jpg",
+   "serve": false,
+   "o_que_mostra": "Morcegos marrons agrupados sobre folha verde; nenhuma marca ou empresa visível."
+  },
+  "1MnuR609ZzM9rEGPy-jltUUWiTdN5W6Rd": {
+   "nome": "saude-araraquara-santa-casa-de-araraquara-recebe-r-2-4-milhoes.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem de meia-idade com barba grisalha falando, fundo de parede clara e quadro antigo; sem tema de saúde pública e sem marca ou empresa visível."
+  },
+  "1SMNqGr-400GyT0juM7JcTnpxvFTrlPSF": {
+   "nome": "saude-araraquara-sesa-de-araraquara-passa-a-integrar-a-fmbru-da-usp.jpg",
+   "serve": true,
+   "o_que_mostra": "Fila de atendimento em unidade de saúde com banco azul, mesas de cadastro e atendentes; sinalização \"Posto de Saúde\" visível"
+  },
+  "1v5zNpCLgEwWAOFXJdiQH769LFCqbXZDo": {
+   "nome": "saude-araraquara-sesa-passa-a-integrar-a-faculdade-de-medicina-de-bauru-da-usp.j",
+   "serve": false,
+   "o_que_mostra": "Três homens de pé em sala com bandeiras; nenhuma marca ou empresa visível, sem relação com saúde pública"
+  },
+  "1XmHF3pIYxzhiunN7YNwvi92Zc4TM6jDt": {
+   "nome": "saude-araraquara-sp-repassa-r-400-2-mi-e-cria-378-leitos-na-regiao.jpg",
+   "serve": true,
+   "o_que_mostra": "Enfermaria com vários leitos hospitalares azuis e brancos; nenhuma marca ou empresa visível"
+  },
+  "1yoj2AHIsOIoPxLHZVySblLYmvnqobIuo": {
+   "nome": "saúde.png",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192, Unidade de Suporte Básico, com logotipo do SAMU visível"
+  },
+  "1A2QXvTz6fAVJtPMgf3bquyrGdaG6D9lV": {
+   "nome": "xestudantes-de-medicina.jpg.pagespeed.ic.vBN4_Rj2Rj (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Equipe médica em sala de cirurgia de hospital público, com aventais e máscaras; nenhuma marca visível."
+  }
+ },
+ "educacao": {
+  "1ebfgCRZr8WBNHwXvpxQB8VhP0l9gzwqG": {
+   "nome": "Abertas as inscries para o vestibular online da Fatec .jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada da Fatec Araraquara com placa e logotipo do Centro Paula Souza; imagem sobre educação."
+  },
+  "1y77uIQDkE2wB_jMIJq59pfGmZb3SQtkW": {
+   "nome": "felecimento (1).png",
+   "serve": true,
+   "o_que_mostra": "Pilha de livros coloridos sobre grama verde; sem pessoas, textos ou marcas visíveis."
+  },
+  "1KL5a8zEup3mlqyiPYOXlNW9xLNLYtv8b": {
+   "nome": "mca_abr_0311191645 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoas lendo listas afixadas no \"Bloco C\" de um mural; parece edital de vestibular ou chamada escolar."
+  },
+  "1NjhgQspnR9EFuQgLH7Ajkd3MTdkK-oZy": {
+   "nome": "record-concurso-publico-balanco-geral-manha-13032018134154782 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Professor escrevendo na lousa em sala de aula; aluno usando celular. Nenhuma marca ou empresa visível."
+  },
+  "1hbj_sY8aR3T9xo43OIkaFiWbuAHHexHw": {
+   "nome": "sala_de_aula (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Sala de aula universitária com alunos lendo e professor no quadro-negro; sem marcas visíveis."
+  },
+  "1r-oCPiUnnH6hnWzkKSFGb3lmoV-ZsSde": {
+   "nome": "sala_de_aula_ensino_medio (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Sala de aula com alunos sentados em carteiras e professor ao fundo, lousa com texto; nenhuma marca ou empresa visível."
+  },
+  "1fiEM4M7w75r7T0XketpALEQUjvLWgiMO": {
+   "nome": "transporte-escolar (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Crianças embarcando em ônibus escolar amarelo; mochila com marca Leisure visível."
+  },
+  "1K8veT1rNrayLy43kClXWc46DEhrcs1ZJ": {
+   "nome": "volta-as-aulas (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Três crianças sorrindo com mochila, na frente de ônibus escolar amarelo; nenhuma marca ou empresa visível"
+  },
+  "15OIpYRLLgVCxS9f4SoT3AjzccAo6pCFh": {
+   "nome": "depositphotos_163602238-stock-photo-mom-and-dad-helping-daughter.jpg",
+   "serve": true,
+   "o_que_mostra": "Família com livros e caderno em mesa; mãe ajuda filha no estudo, pai segura livro. Sem marcas."
+  },
+  "1UOjpiCcDQEvo7eu6oLbPzWOsnJohyVM6": {
+   "nome": "educacao-araraquara-cuca-abre-250-vagas-em-cursinho-gratuito-da-unesp.jpg",
+   "serve": true,
+   "o_que_mostra": "Sala de aula com alunos sentados em carteiras, usando cadernos; nenhuma marca ou empresa visível."
+  },
+  "13Pv8cq6LDSooru0EbFwpXPMk0vKX8Ki9": {
+   "nome": "educacao-araraquara-medicina-da-uniara-cai-para-nota-2-no-enamed.jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada de prédio com logotipo UNIARA, instituição de ensino superior; imagem nítida."
+  },
+  "1LQ_rLyvzVdoI7MeGYib8T2-489ponJ0F": {
+   "nome": "educacao-araraquara-prefeitura-nao-tem-previsao-para-hora-aula-de-50-min.jpg",
+   "serve": true,
+   "o_que_mostra": "Sala de aula com mesa hexagonal, cadeiras coloridas e prateleiras com materiais didáticos; sem marcas visíveis."
+  },
+  "163DkdgT4SFIxSfd9pQYyftThRg4qTSau": {
+   "nome": "educacao-araraquara-professora-da-unesp-de-araraquara-recebe-alta-honraria-cient",
+   "serve": true,
+   "o_que_mostra": "Mulher idosa de blazer branco diante de muro de tijolos e plantas; sem marca ou empresa visível"
+  },
+  "1MjXg1QBVYSFpondF5Lhz6JjkB_dRrVt2": {
+   "nome": "educação sala de aula.jfif",
+   "serve": true,
+   "o_que_mostra": "Um professor sorridente ajuda duas crianças com lição em sala de aula; sem marcas ou empresas visíveis."
+  },
+  "1Szf8oJkXQL23LbqlQ04JawhzaFAakdy0": {
+   "nome": "f5fa06157cedbe71a3f1ec972f349548-full.jpg",
+   "serve": true,
+   "o_que_mostra": "Família em cozinha usando tablet com criança e materiais escolares; sem marcas ou empresas visíveis"
+  },
+  "1ptvpJkK0nLaPF51k1Ox_qXPHsLmYy12U": {
+   "nome": "image-happy-african-american-male-260nw-4225009317.webp",
+   "serve": true,
+   "o_que_mostra": "Sala de aula: homem sorridente ajuda menina a escrever num caderno; outras crianças ao fundo. Marca do banco de imagens (shutterstock) na parte inferior."
+  }
+ },
+ "prefeitura": {
+  "1emFjPVUgmugQzIvjDorjRbzurg6KuX4Z": {
+   "nome": "00000028 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Prédio público moderno com palmeiras, possível prefeitura; sem logotipo ou cartaz visível"
+  },
+  "1NJzqJNuKix--KKgGF4FxBGKudVivpktN": {
+   "nome": "001-Corte-gua-640x430 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Trabalhador de macacão azul com chave inglesa instalando encanamento branco em caixa de parede; sem marca visível."
+  },
+  "1FQOuQpiIlvd5x6qV3YQ9TksGAA_udieO": {
+   "nome": "081ad25f-61fb-460f-b4bd-7c2b97f6cf0d (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Obras de tubulação subterrânea com escavadeira e trabalhadores; sem marca ou empresa visível"
+  },
+  "1bG_tTYtE9Pk_ihrIJsfPeUKvkk2XLs5p": {
+   "nome": "106620821_3033468663368670_6465697886773277345_o (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Escavadeira JCB abrindo vala em rua para reparo de tubulação; operador de camisa azul observa. Logo JCB visível."
+  },
+  "1CH41dx3A-CsGuXj6CC-TVIUtLVTB_WIM": {
+   "nome": "11051d19-1479-4b4a-bf7c-b4c202ac5b06 (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Rio de águas barrentas com margem erodida e vegetação; sem prédio ou serviço público visível"
+  },
+  "17zYWed6E2Py9PqH457gWBvMZkwVX_HeQ": {
+   "nome": "1532683 (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Prato de comida típica com arroz, feijão, ovo frito, carne e fritas; salada ao fundo. Sem marca ou empresa visível."
+  },
+  "1aTB7q0fJas64m-QvTtsnarwdMsQLakpi": {
+   "nome": "18e5dd81-5182-43bd-9187-bb3bb17ecbbe (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Caixas plásticas pretas com abacaxis, pepinos e abobrinhas; ao fundo, placa com texto parcial \"GURA\" e \"LIMEN\""
+  },
+  "1cQUSEFsPRentUTQDtMxqaoBo8FhMGaM-": {
+   "nome": "1cd8b162-26ca-432e-8d08-580f6ba092de (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Mutirão ao ar livre com tendas azuis, cadeiras brancas e camisetas laranja \"Pró-Vida\"; sem logotipo legível"
+  },
+  "13kuBTkzSWFiE5WM0t21dTJnhMYPhwH9v": {
+   "nome": "1º colocado - Felipe Vitor Batista dos Santos (1) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Render de ponto de ônibus com abrigo e bancos numa calçada; texto miúdo na parte inferior, sem marca legível"
+  },
+  "1c8Xso9UxSMjgPoSbm88V1tWY_HBSzlpm": {
+   "nome": "22-08-2019-11-13-26 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Homem de boné tendo pressão arterial medida por médico de jaleco com estetoscópio; ambiente de atendimento público"
+  },
+  "1ETlwlONnt1ft7ahHPC6FJcwil5Y4WCsJ": {
+   "nome": "261c2770-02dd-4613-9e06-7ff120fbf40c (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Trabalhador fazendo jardinagem em praça pública, com carrinhos de mão e ferramentas; sem marca ou empresa visível"
+  },
+  "1CUk8Lbjz6ZjNZyv4KkWIuRjqZZU1stxu": {
+   "nome": "29273a3ba9310fa6b52aafb6684b7d57 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Placas de Área Azul (estacionamento rotativo municipal) em rua com carros; sinalização pública."
+  },
+  "18VPKrPBWkRmj2Rx1bfFrVrIpfwhOP_g9": {
+   "nome": "2c129895-616f-444c-a795-44dff91fe366 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Retroescavadeira amarela abrindo estrada de terra em mata; operador de colete, sem marca visível"
+  },
+  "1pYIeppfXLhQuMr7Gu98E4QmDd5rGOEkK": {
+   "nome": "2d539686-7e3c-432d-97ba-ef1027eed386 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores uniformizados fazendo tapa-buracos com caminhão em rua; nenhuma marca ou empresa visível"
+  },
+  "1sMH727TGzd8zZezNQHMhSqe_Z3mw4Ycy": {
+   "nome": "2e7bc6fa-26b8-4341-b9d8-16ebe50b88f3 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores instalando tubulação de água azul em vala; sem marca ou empresa visível"
+  },
+  "1Z3TMrBIRJ795doi0SU9bvQP-9t085AXI": {
+   "nome": "34880b27-cde1-4046-8513-b36917c30b34 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores instalando tubulação de água azul em vala, com acessórios azuis; sem logotipo visível"
+  },
+  "1CjASeuW_Y7k02djas4WANFzBhR90EliF": {
+   "nome": "350905111776561 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Recorte de jornal com círculo vermelho e \"VAGAS DE EMPREGO\"; anúncios com nomes de empresas e telefones visíveis."
+  },
+  "1qV3GdaHNE4Rv2e6Btcf7zBFMG-A_jCKb": {
+   "nome": "353735-admin (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Filhote de pastor alemão correndo em gramado com folhas; sem prefeitura ou serviço público, nenhuma marca ou empresa visível."
+  },
+  "1Aa7rglTz7wePjyuS9sdEljc8vsUZEeuE": {
+   "nome": "3b343d8b-e0b2-4fa8-b864-1402b8d80837 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Pá carregadeira amarela descarregando mato em caminhão VW branco; marcas Volkswagen e logo na pá"
+  },
+  "1jnGudOdr17y46Pt78WW4Ga9MGyu8gLLc": {
+   "nome": "3b3e1319-14a6-4edc-b684-5de85fec4d90 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Agentes de trânsito municipais em motos amarelas com barreira amarela; logotipo visível na moto."
+  },
+  "1buhB-9mz5C_uPqKKJE8JU3_5FghgUlpz": {
+   "nome": "3b511ab4-3217-4938-9fc8-69be22cc53db (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada da UBS Dr. Rafael Sorbo, Secretaria Municipal de Saúde, com logotipos de Sta. Angelina e Araçatuba"
+  },
+  "1z1eg5BO_KTyFlA_jMEoOZRIgShX2bdvK": {
+   "nome": "3bdcea90-6f6a-4119-aca0-1381250b50cc (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Rua recém-asfaltada com casas, muros e calçadas; nenhuma marca ou empresa visível"
+  },
+  "1JLjW0SIbBvgx4Bzj2BsE78xiBScsa5ey": {
+   "nome": "3fcd016b-ab85-4736-88fc-79ba3be7e0be (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Caminhão basculante caído em buraco de estrada molhada; nenhuma marca ou empresa legível"
+  },
+  "1O8T2W_i9Deura6CEDEUHPxgiYUCP3fk3": {
+   "nome": "4007af30-1db4-49a7-81f7-23c26b8f2f08 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Atendimento em repartição pública com guichês numerados, placa \"Atendimento Preferencial\" e atendentes; sem marcas visíveis."
+  },
+  "1MeT_xQzBfgOb6fwCtHmbNRf8NDEQ0NNO": {
+   "nome": "48a1ab29-e2ba-4ec0-af05-a1b14e433026 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Trabalhador de capacete manuseando grandes tubos de metal empilhados em pátio; sem marca ou empresa visível."
+  },
+  "1vtECJPIurngRExUupuZ6ROQ0d8q1fIBe": {
+   "nome": "49a3e263-f429-4c33-a740-0fa1131b4a25 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Ponte com iluminação pública em LED, postes e guarda-corpo azul; sem marca ou empresa visível."
+  },
+  "1i9KW9d09Mk9g47MKehevwt-sJwzHBAQA": {
+   "nome": "4af107f6-5269-45e0-9833-11dde92f87d8 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Mutirão de limpeza em casa precária, com voluntárias recolhendo lixo em saco; sem marca visível"
+  },
+  "15oDSTGu1dFw8pwoTGvHaI543RjkhLGXD": {
+   "nome": "4c1393b7-f7c9-465f-bcf6-e7b0a71e450c (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Buraco grande no asfalto de uma rua, com terra exposta; sem marca ou empresa visível."
+  },
+  "10PPS9uS7Nl7lIlYOaFxHS4Zt46n_BITj": {
+   "nome": "5161e018-369d-411d-8e40-8489ac801a5f (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Guardas municipais de uniforme azul ao lado de viatura na rua; sem marca ou empresa visível"
+  },
+  "1-sdmkUZ3xqPDLZGulbKksHafGXVEQz_R": {
+   "nome": "56778edf-94f1-4a13-9345-d2964df9c225 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Rua recém-asfaltada com faixas amarelas, placa de PARE e casas; sem marca visível"
+  },
+  "1NPUBAQGGs1kHtkw16lrfOjK85xyiwwFD": {
+   "nome": "578846c9-78cf-46ec-a633-9bcadad58b11 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Obra de calçada e rua de terra com meio-fio em construção; sem marca ou empresa visível"
+  },
+  "1g6_EV3js5qjlAs5RrFS0fY0wtqSfixMh": {
+   "nome": "57f86d96-f4db-4c19-8365-3f3b1bc30e04 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Entrada do Parque do Basalto com portal, fita de isolamento amarela e equipamentos de obra"
+  },
+  "1Bn9nt8K_LzAXgcwXgr7QLGYV9l_78qeE": {
+   "nome": "5bd5cf22-969d-4eb3-a014-1e58f55c6a01 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Caminhão Ford Cargo da prefeitura recolhendo galhos com três garis uniformizados na rua"
+  },
+  "1JL-vyJHC1m0t7Vc7io-TYWIQZ7as4Vxm": {
+   "nome": "611a284e-3290-4869-be89-5ef5b0de391f (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Escavadeira amarela trabalhando em vala com tubulação azul; obra de rede hidráulica, sem marca ou empresa visível."
+  },
+  "1xXo5KqSsUiJ3EIsSjkJo2vOW0wUuQf2p": {
+   "nome": "67842213-0850-4193-8cdf-443480527b6c (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Caixa plástica com legumes e verduras; texto \"Mesa Brasil Sesc São Paulo\" na caixa"
+  },
+  "1gEIu7mTpskniHuUWzUMcCRQPsHToobCY": {
+   "nome": "69bb265046fa6d9bc62d6e7aeda4cdacb33c9356-800x533-800x533 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Silhueta de pessoa caminhando em ponte com postes de iluminação ao entardecer; sem marcas ou empresas visíveis"
+  },
+  "1vSCcyIXH74MP2Z8CikwY0rsqdwvCBk4t": {
+   "nome": "7v2su26r0zy8b8cj2l7n172h7 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Criança sendo vacinada no braço por profissional de saúde com seringa; sem marca ou empresa visível"
+  },
+  "1j2H5wseDD2px5wRgThahnUoJk3HEVobO": {
+   "nome": "81c2ac59-ab04-43fc-b4f1-389fd4caacfb (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Atendimento em guichês de órgão público com painel 01 e 03; atendente e cidadão de máscara e protetor facial."
+  },
+  "1_qTX1_ohluBsPqCwbyT1yeoJrMZtDLok": {
+   "nome": "82234883_10212627311317199_2595643445020196864_o (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Pôr do sol sobre cidade com prédios e um prédio iluminado; nenhuma marca ou empresa visível"
+  },
+  "15ZKmzf3QeadaXq4HPaQGSGvz2oa2xYe3": {
+   "nome": "853cc923-9cd4-4636-a61d-71322d969965 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Canal com mato alto e calçada de terra ao lado de rua asfaltada; sem marcas ou empresas visíveis"
+  },
+  "173CLADmXWyFudSP2uTXni7kJwEPpKGmt": {
+   "nome": "87173350 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Mão com giz escrevendo fórmulas matemáticas em quadro-negro; tema escolar, não de prefeitura ou serviços públicos."
+  },
+  "1UE-TO7Hyj3GYWHGqu4d2JS3Kg9Z0A3d5": {
+   "nome": "92ba035f-f2dd-4317-ade3-851e7fe8b0cb (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Grande reservatório cilíndrico de água elevado em área urbana; sem marca ou empresa visível"
+  },
+  "180fH-T5_Rsf1Jw_d22mzu9bSlAxEllwE": {
+   "nome": "934c5257-68e8-4215-a38c-9ab8d9401785 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Caminhão de coleta seletiva com brasões de prefeitura e logotipos de órgãos municipais"
+  },
+  "10gvAcXJKLhmN4vFjBaN5DEuUyrmkkYj4": {
+   "nome": "936816-rj_condominio_moradia-18 (1) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Conjunto habitacional popular com prédios de apartamentos, crianças brincando na rua e lixeiras; nítido."
+  },
+  "1vjP-cV09zpnfWNPcVF-As6YRoyyVQDDz": {
+   "nome": "996bdd51-0a4e-4efd-af6f-254ea14b621c (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Pessoas em área pública com mudas e varas de bambu, sem marca ou empresa visível."
+  },
+  "1ju7GMNhpLrF2cbBCSKqXCez-owirbcQa": {
+   "nome": "9dbc27861b8579b53a726666a51672f5 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Viaduto urbano ao pôr do sol com prédios e marca Climatempo no canto"
+  },
+  "1TaiePPzfTi6TS0IlWkpRgtV1W9Uw05Hj": {
+   "nome": "_DSC0002 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ônibus urbanos em corredor com abrigo verde; placas de \"Fousa\" e \"Onda\" visíveis."
+  },
+  "1wpheOaxKWcBFbU0kKkFCzXy9Q5cN1zoI": {
+   "nome": "_foto03 Reforma no Ginásio da Ginástica Artística no Cear 28fev20 Tetê Viviani (",
+   "serve": true,
+   "o_que_mostra": "Dois trabalhadores com capacete azul fazendo reparos em prédio público; camisetas com logotipo pequeno"
+  },
+  "1i8MKda8wgekgqV5ohLSzh76w3ReqSk4i": {
+   "nome": "a4765164-dd34-4fc4-a30f-65c14defc61d (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Obras de drenagem: tubos corrugados de concreto/plástico sendo instalados por operários uniformizados; sem marca visível"
+  },
+  "1BMP-vRnZH2uH8u_1p8jy_R5DNvac9B-K": {
+   "nome": "atendimento2.jpg",
+   "serve": true,
+   "o_que_mostra": "Atendimento em repartição pública com guichês, painel \"01\" e placa \"Atendimento Preferencial\"; caption sobre prefeitura."
+  },
+  "1HcO6_U9nZPCeKclbWvMv_ddlBigDHtHP": {
+   "nome": "b3f73399-4b3d-41f7-9e2d-2cb61fb5951f (1) (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Agentes em uniforme azul recolhem toras de madeira e entulho em via urbana pública"
+  },
+  "1UPWFQEyOStrzEJHfWdnpbGIixWtduK4M": {
+   "nome": "bb7123d2-2545-4a20-807a-68f6e2b4d7e6 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Via pública recém-pintada com faixas, setas, \"PARE\" e cones; sinalização viária municipal"
+  },
+  "1F5jUnaIVzBddCZMC4nVcUCPXko8qIbxC": {
+   "nome": "Capturar (Copy).JPG",
+   "serve": true,
+   "o_que_mostra": "Retroescavadeira New Holland em obra de rua, com trincheira e tampa de bueiro; visível logotipo da New Holland na máquina."
+  },
+  "175DjjpZFgI2lxHqkON4kINaf-GGmkuvu": {
+   "nome": "cestas básicas _Rede de Solidariedade (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Sacolas e fardos de alimentos empilhados em depósito; nenhuma marca ou empresa legível."
+  },
+  "1AXL0TI6Da84B5AQjP69s8tQi8oasInk6": {
+   "nome": "ck0oc70qprve4gmoif9pa67mv (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Farmácia com prateleiras de remédios e mão de jaleco pegando caixa; sem prefeitura ou serviço público claro"
+  },
+  "1Kvk4xiNWh268dhT48frZ-W25KiiLJCiF": {
+   "nome": "comercio 2 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Rua comercial vazia com lojas fechadas; placas de \"Ilumina\" e \"Lojas\" visíveis"
+  },
+  "1VfDl3iZT_4VlwYoBg2VcKNC8xedHfSzw": {
+   "nome": "conteúdo digital (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Crianças usando computadores em sala; logo Prefeitura Municipal de Araraquara, Secretaria da Educação"
+  },
+  "1DNuEFuLcXT86g9yF805CtDOVw6YvCtfB": {
+   "nome": "Cronograma_serviços (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Retroescavadeira amarela Randon abrindo buraco em rua; serviço público de obra urbana."
+  },
+  "1MquEl5IA61QgQDQNJAc1UF56CX3Sayyw": {
+   "nome": "d9a3b11f-f38e-4bcc-82c4-cfa71960b19d (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Homem de azul e luvas amarelas consertando cano em vala de terra; sem marca ou empresa visível"
+  },
+  "16ZUlQdSHHuFEt4sRwpH0x6HvpG8tS56D": {
+   "nome": "daae _ fonte luminosa (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Fonte iluminada com jatos coloridos em frente a prédio histórico iluminado à noite; sem marca ou empresa visível"
+  },
+  "1DPZSKJVbEwnuic0uyZ55vw6zmUq4gi2g": {
+   "nome": "DAAE ARARAQUARA (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Prédio público com fonte, palmeiras e estátua; sem marca ou empresa visível"
+  },
+  "1YHG09FCPsbXPpKBoUdr9yFFKb5xj_jX_": {
+   "nome": "download.jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada de prédio com a placa \"Casa da Cultura Luís Antônio Martinez Corrêa\", com escadaria e grade de ferro"
+  },
+  "1i2LZvyRc3ZKHS9dP_AM5cNGaHCo_wW8I": {
+   "nome": "e0e4a4a2-1d96-455e-8904-0003334e6071 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Trabalhador pintando faixas amarelas em asfalto novo, com cones laranja; sem marca ou empresa visível"
+  },
+  "1j4wLhFoQVmb397bvvntC77mgn4ZztR7d": {
+   "nome": "ebf7cae138507f6039c5a093b6d609255682591dw (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Duas pessoas de macacão azul descarregam corpo de van perto de columbário; sem marca ou empresa visível"
+  },
+  "1WWI_d9n0oBkeR4WP5qNUPATNBVDSDXj2": {
+   "nome": "EdinhoSilva-840x460 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Homem de barba falando a jornalistas, com microfone; sem marca ou empresa visível"
+  },
+  "16StP_ZiDZGmEGQGkV6cKgpTOY1OG8J59": {
+   "nome": "educação_conteudo digital (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Crianças usando computadores em sala; logo da Prefeitura Municipal de Araraquara e Secretaria da Educação"
+  },
+  "1okdnNPTByEaUTpjyUJa52lapqBc_5omQ": {
+   "nome": "f67a722b-f6e2-4b1f-9b46-060c135279d5 (1) (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores uniformizados fazendo reparo de asfalto em via pública, com rolo compactador; uniformes azuis com logotipo pequeno"
+  },
+  "13KK9qrxCjLdUWs1F55TaCry_eBU2R0vz": {
+   "nome": "fbe2eab0-5aa8-41a4-8b63-85324c284822 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Terminal de ônibus urbano com ônibus da empresa Paraty e passageiros embarcando"
+  },
+  "1nrJkm5Eae8jtKW5m3GPxgpVLI7qP019d": {
+   "nome": "feira Territorio pos (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Ação social com tenda azul, mesa com pães e placa \"PÃO\"; logo \"Cristal\" visível ao fundo"
+  },
+  "12EROR5ZvXoUM5WG8-yPmxDr2Bkkuoiqy": {
+   "nome": "feira-de-alimentos-saudaveis-araraquara1 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Feira ou mercado de frutas com cartazes de preço; sem relação com prefeitura ou serviços públicos."
+  },
+  "1Ci6sr0OuaQlkHQ5OacKgIr33FEicenuT": {
+   "nome": "ffac9f92-bca9-4767-a033-13f4fece208d (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Crianças brincando em parque com árvores; cena recreativa, sem prefeitura ou serviço público visível."
+  },
+  "1mzkDkPO6yGue842TQszA--YHSSl9NaeF": {
+   "nome": "fileg_434813 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Cachorro golden retriever com fone de ouvido branco, sem relação com prefeitura ou serviços públicos; sem marca visível."
+  },
+  "1RiS9tZZPO3HjHI3xEYF63TFgrB2BUx2P": {
+   "nome": "filhote-750x430 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Cachorro bege comendo ração em tigela de metal; sem marca ou empresa visível."
+  },
+  "1s2HJWsIMSZlVqGkUCm6RhgAmxYRlW83d": {
+   "nome": "foto 1 Construção de lombofaixa na Rua Caetano Nigro na região do Jardim Imperad",
+   "serve": true,
+   "o_que_mostra": "Trabalhador com uniforme azul e chapéu de palha operando máquina em faixa de pedestre nova; sem logotipos visíveis."
+  },
+  "1_n1Zqko_iM60Jw3-tk5x5ZB3R6L65oj1": {
+   "nome": "foto01 Avança obra de hospital de campanha no Jardim Ártico 3abr20 Tetê Viviani ",
+   "serve": true,
+   "o_que_mostra": "Retroescavadeira amarela com operador em obra pública; sem marca ou empresa visível"
+  },
+  "18ZMzimHR-hwHtLBwj-QL1A8ve-jVdvh0": {
+   "nome": "foto01 Cobertura na quadra do Del Rey é uma demanda do Orçamento Participativo 1",
+   "serve": true,
+   "o_que_mostra": "Quadra poliesportiva coberta com estrutura metálica azul, arquibancada e tabela de basquete; sem marca ou empresa visível."
+  },
+  "16C_I96zdhYqT-Lbsh0YhtEBiWTX-mJ4N": {
+   "nome": "foto01 Equipe de tapa buraco atua no Jardim Brasília 20fev20 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Operário com pá espalhando asfalto em buraco de rua; caminhão azul ao fundo"
+  },
+  "1WGFzPTZcx4m35GZKvG3wwy323wXGOK4M": {
+   "nome": "foto01 Gradis de proteção na Via Expressa foram realinhados e fixados nessa quar",
+   "serve": true,
+   "o_que_mostra": "Via urbana molhada com cones, cavaletes de sinalização e obra; sem marcas ou empresas visíveis."
+  },
+  "17QSP-TgJWf17EFPVJvVGiyB0hJ5C8uI-": {
+   "nome": "foto01 Nova ala do CER Carmelita Garcez entra na fase de cobertura 3mar20 Tetê V",
+   "serve": true,
+   "o_que_mostra": "Obra de prédio público inacabado com placa \"Escola Municipal Carmelita Garcia\" visível"
+  },
+  "19uy58B2raDVVO3SvVdziCpEcj_XQzJUU": {
+   "nome": "foto01 Nova sinalização em trecho da Rua Miguel Bucalem no Parque Iguatemi (1) (",
+   "serve": true,
+   "o_que_mostra": "Rua asfaltada com a palavra \"DEVAGAR\" pintada, cones de sinalização; sem marca ou empresa visível"
+  },
+  "1_uILd4ykPU6InXyvF6KFlYF61j6UBLrp": {
+   "nome": "foto01 Recapeamento asfáltico em trecho da Rua Imaculada Conceição no Santana 8a",
+   "serve": true,
+   "o_que_mostra": "Equipe asfaltando rua com rolo compactador DYNAPAC e caminhão; serviço público de pavimentação"
+  },
+  "1Op4s5LZIDzfJpYS7dB3x9lAH9ooYlR3-": {
+   "nome": "foto01 Reforma na Casa Transitória tem ritmo forte 28abr20 Tetê Viviani  (Copy).",
+   "serve": false,
+   "o_que_mostra": "Obra de construção com blocos, cimento e betoneira; nenhuma marca ou empresa visível"
+  },
+  "1XBsJ_JxOaNxUpKx7nsdX-uA75lOItSB9": {
+   "nome": "foto01 Tpa buraco na Rua Nove de Julho (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores uniformizados fazendo reparo de asfalto com caminhão basculante e cones na rua"
+  },
+  "1vGNKu2KiYmGqfupPnoSg4Bu7WWGQ9orX": {
+   "nome": "foto02 Apoiadores no combate ao mosquito da dengue atuam no Parque Residencial S",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores uniformizados (azul e colete) limpando rua e calçada com enxada e vassoura; sem marca ou empresa visível."
+  },
+  "1NxBbZKn_OcJ9HciL1hNS-kq22sju2w4D": {
+   "nome": "foto02 Construção de lombofaixa na Avenida Padre Manoel da Nobrega 09mar20 Tetê ",
+   "serve": true,
+   "o_que_mostra": "Caminhão betoneira azul com logo de empresa, trabalhadores uniformizados fazendo obra de calçada"
+  },
+  "1ZamV8oNIwKHWNdHNn2eiif6zuCswYZAm": {
+   "nome": "foto02 Coordenadoria de Mobilidade Urbana instala abrigo no Residencial  Alameda",
+   "serve": true,
+   "o_que_mostra": "Ponto de ônibus com cobertura azul e banco em praça pública; sem marcas ou empresa visíveis"
+  },
+  "1gCiyc_D7ZWdg7oGkm1R7hAHCEZEZLGDs": {
+   "nome": "foto02 Doações de cestas básicas do Daae para a Rede de Solidariedade 20abr20 Ce",
+   "serve": true,
+   "o_que_mostra": "Sacos de alimentos e caixas com logotipo verde de marca de alimentos sobre palete"
+  },
+  "1MELbYJIF7-s6_vLLKM-WOwUuiaFqUWBP": {
+   "nome": "foto02 Equipe de limpeza atua na região do Jardim Tamoio  11fev20 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores com roçadeira capinando e roçando a margem de uma avenida; sem marcas visíveis"
+  },
+  "1GFqoIvKKjfrk9avXluN062GCydOG961f": {
+   "nome": "foto02 Obras de reforma e ampliação do CER Carmelita Garcez I, no São José, aten",
+   "serve": true,
+   "o_que_mostra": "Trabalhador da obra na escola Amelita Garcez I, com carrinho de mão e concreto."
+  },
+  "18KFRcb6VPOntpQMSep0VwxMUROSwyQAc": {
+   "nome": "foto02 Operação tapa buraco na Avenida Lindo Bernabe na Vila José Bonifácio (Cop",
+   "serve": true,
+   "o_que_mostra": "Operário em rolo compactador asfaltando rua; trabalhadores ao fundo, sem marca visível"
+  },
+  "1zJV7BH4z32jsjBh4-iVSlW0CyXl7y9dK": {
+   "nome": "foto02 Rotatória em obra de adequações na Avenida Belmiro Rozatto na região nord",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores uniformizados em azul fazendo obra de drenagem ou pavimentação em via pública"
+  },
+  "1JQM6xqnTXGKtP-CdvpSJc3jXzOCF9iRi": {
+   "nome": "foto02 Área de Lazer do Altos de Pinheiros é remodelada pela Prefeitura 12mar20 ",
+   "serve": true,
+   "o_que_mostra": "Praça pública com jardim, pergolado azul e gramado; nenhuma marca ou empresa visível."
+  },
+  "1jIBOtHXAdd92tw-e-jUltnTARXWJxKJo": {
+   "nome": "foto03 Apoiadores no combate à dengue efetuam limpeza em área pública no Valle V",
+   "serve": true,
+   "o_que_mostra": "Trabalhador com uniforme azul e vassoura limpando calçada; caminhão e casas ao fundo, sem marca visível"
+  },
+  "1sQGT8g291Z5tU9n6uY7ZsSbhoCoEx4XQ": {
+   "nome": "foto03 Local que sediará bolsão de entulho do Valle Verde 07mar20 Celso Luís Gal",
+   "serve": true,
+   "o_que_mostra": "Terreno de terra vermelha aplainado, com céu azul e nuvens; nenhuma marca ou empresa visível."
+  },
+  "1cMgk_JGA7Idi5p2ZirjfR8ueVuYV5Oye": {
+   "nome": "foto03 Obras de reforma do Ginásio de Ginástica Artística 17abr20 Celso Luís Gal",
+   "serve": false,
+   "o_que_mostra": "Homem com máscara aplicando massa em parede; sem marca ou empresa visível"
+  },
+  "1y-IEf8gFoYDdVnV4fep85wkN13rmZ2B1": {
+   "nome": "foto03 Obras do Hospital da Solidariedade, para atendimento a casos de coronavír",
+   "serve": true,
+   "o_que_mostra": "Trabalhador de capacete amarelo e macacão azul espalhando argamassa em piso de obra; nenhuma marca ou empresa visível."
+  },
+  "1Vsu0D9-PEmTQxnP5NVHwAR45PS5MmUtz": {
+   "nome": "foto03 Remodelação na Área de Lazer Benedicto Primani entra na fase de paisagism",
+   "serve": true,
+   "o_que_mostra": "Praça pública com calçada de tijolos, árvores jovens, gramado e parquinho; sem marca ou empresa visível."
+  },
+  "12iaf47Jyb0VjYf1WPCDPv9EM9909YQ_w": {
+   "nome": "foto03 Serviços de drenagem prosseguem na Rua Fortunato Anselmo Pagliarini na Ch",
+   "serve": true,
+   "o_que_mostra": "Obra de rede subterrânea com escavadeira e caminhão em terreno; sem marca visível"
+  },
+  "17HxGyQtqwrKjQlOLQNey2U-F6A_wLCew": {
+   "nome": "foto04 Avança obra de drenagem no Parque Residencial São Paulo 6mar20 Tetê Vvian",
+   "serve": true,
+   "o_que_mostra": "Obra de rede subterrânea com trabalhadores, valas e tubulação; sem marca ou empresa visível"
+  },
+  "1y8tzVRGsKiK6iwpJDry2X8rgYqITMjHE": {
+   "nome": "foto04 Equipe da Coordenadoria de Mobilidade Urbana e reforça sinalização de tra",
+   "serve": true,
+   "o_que_mostra": "Rua recém-pintada com faixas de pedestre e cones; obra de sinalização viária pública, sem marcas ou empresas visíveis"
+  },
+  "1shQkqGRFf13HKznRaqpMb8b8v9wM_4i7": {
+   "nome": "foto04 Equipe de tapa buracos atua na Vila Sanatana 19fev20 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores operando tapa-buraco com asfalto de caminhão basculante em via urbana; sem marca visível"
+  },
+  "1T-iFF7fMuv0yDjbgzKvrIkC3C__apoJ8": {
+   "nome": "foto04 Equipe do Daae efetua reparos em tampa de poço de visitas no Jardim Brasi",
+   "serve": true,
+   "o_que_mostra": "Operário municipal tapando buraco na rua com asfalto, ao lado de carrinho de mão e cone; sem marca ou empresa visível."
+  },
+  "1uQUedPrF0M43h7ZhByU7VCjSbzULU_cX": {
+   "nome": "foto04 Obra de recapeamento asfáltico no Iguatemi 16abr20 Tetê Viviani (Copy).jp",
+   "serve": true,
+   "o_que_mostra": "Obras de asfalto em rua: rolo compactador, máquina pavimentadora e trabalhadores uniformizados de laranja; nenhuma marca visível."
+  },
+  "1Uryy8IFS1L9Ab54PS4flJfCtvXWXX5mK": {
+   "nome": "foto04 Obra de reforma e ampliação no CER Carmelita Garcez prossegue em ritmo fo",
+   "serve": true,
+   "o_que_mostra": "Obra pública com operários de colete amarelo; uniforme traz marca \"SEMAR\" visível."
+  },
+  "1Qyy_LrRPbEf-35-mPJQdj1bPaJPjYRjx": {
+   "nome": "foto04 Prefeitura conclui pavimentação asfáltica no acesso ao Parque Gramado 13m",
+   "serve": true,
+   "o_que_mostra": "Rua recém-asfaltada com pintura \"PARE\" e placa de Pare; carro branco ao fundo. Sem marca ou empresa visível."
+  },
+  "1KkQ6jb0gk7nP3GuGS4kDR8IS2Edsz4l2": {
+   "nome": "foto04 Recape na Avenida Manoel de Abreu tem início nessa segunda feira 17fev20 ",
+   "serve": true,
+   "o_que_mostra": "Caminhão basculante e máquina asfaltando rua; logotipo visível em caminhão"
+  },
+  "1lSx5_Vqae9ygxb9hDStp1cNDNoT_1AMU": {
+   "nome": "foto04-Remodela25C325A725C325A3o-no-Terminal-agrada-usu25C325A1rios-06out16-Tet2",
+   "serve": true,
+   "o_que_mostra": "Terminal de ônibus urbano com ônibus verde e sinalização de trânsito; serviço público de transporte"
+  },
+  "1V6oLDgH3k-XaDoWVEZGHv-_wKO2Gkl93": {
+   "nome": "foto05 Equipe de tapa buracos atua na Vila Santana 19fev20 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Caminhão de obra tapando buraco na rua de terra, com dois trabalhadores; nenhuma marca ou empresa visível."
+  },
+  "1nNr0pgI7FVnMEoMcbpAKkotgamqc8i7I": {
+   "nome": "foto05 Programa Guardando o Amanhã é realizado nesta semana  na Emef Professora ",
+   "serve": true,
+   "o_que_mostra": "Menino de uniforme estudando em sala de aula de escola pública; sem marca ou empresa visível"
+  },
+  "1F6af0K0MtzNA5j1ZcWL_hgNHeYGqS2Cm": {
+   "nome": "foto06 Construção de escola na região do Valle Verde 24jan20 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Obra de praça pública com pavimento de tijolos, lâmpadas e trabalhadores de capacete; sem marca visível"
+  },
+  "1cVsvvEC1OnctbJQTXAXQ8vMSOVF3Ftz2": {
+   "nome": "foto07 Operação tapa buraco na Rua Nove de Julho 26mar20 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Rolo compactador asfaltando rua; operários e caminhão; placas de loja ao fundo"
+  },
+  "1HtQtQK4teuN5mqS_wYpjBP7AtO1zpzUg": {
+   "nome": "fungota (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Fachada da Fundação Araraquara de Saúde (FUNDAÇÃO ARARAQUARA), prédio da sede administrativa"
+  },
+  "1J2d5xTIrFy_47gSyOHoqhi17ttcBjBme": {
+   "nome": "gas-de-cozinha (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Botijões de gás de cozinha (GLP) em close, com marcas em relevo; não é tema de prefeitura ou serviço público."
+  },
+  "1_m_QOhwIne4goVXS_Syfpe2Rb0MzFGun": {
+   "nome": "Gerson da Farmácia_Campos Ville (2) (Copy).JPG",
+   "serve": true,
+   "o_que_mostra": "Rua de asfalto remendado e casas azuis; sem marca ou empresa visível"
+  },
+  "1MPsDidPKYgUl3f4bnmvgO-uqOG9T83R7": {
+   "nome": "higienizacaoUPAoceania_fto_dayseeuzebio-8 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Dois trabalhadores com macacões e pulverizadores costas desinfetando área externa com lixeiras coloridas; sem marca visível"
+  },
+  "1MjlDY_Axj_bEzsF6ln_6KIjIgPHohDRX": {
+   "nome": "hospital_das_clinicas_sp_030820185212 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Tubos de coleta de sangue com tampas amarelas em rack; etiquetas brancas com textos ilegíveis"
+  },
+  "1MvCaj3l9CrB3B9Kn0Ao9oDKUpMOsvj-u": {
+   "nome": "IMG_1911 (Copy).JPG",
+   "serve": true,
+   "o_que_mostra": "Atendimento em repartição com filas, balcões e placa do Santander ao fundo"
+  },
+  "1qMn9LKBonIqK9LgkiaRqt-MH0gR-gjGs": {
+   "nome": "IMG_3254 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Igreja com torres e cúpula dourada, em praça arborizada; sem marca ou empresa visível."
+  },
+  "1zA1Cb9QgHSX8iCiCcD-f-GEYhmy8CZgs": {
+   "nome": "img_5accf5e54cd19 (Copy).png",
+   "serve": true,
+   "o_que_mostra": "Fachada de prédio público com marquise, vaga de estacionamento e carros; sem logotipo visível"
+  },
+  "1tZniAg6DEmslxoMwFhfuSadQfyQLnICO": {
+   "nome": "interliga_pqsp5 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores instalando tubulação de água em vala, com conexões azuis; nenhuma marca ou empresa visível"
+  },
+  "1v8cA8fE_59fIhg8y5M0tW14ftiiEJ0oG": {
+   "nome": "mortes-coronavírus-1024x615 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Coveiros com trajes de proteção enterrando caixão; coroa de flores; sem marca ou empresa visível"
+  },
+  "1sH07F4eQvvqXspKqqfYaGjzkF28J1uIS": {
+   "nome": "obras zeladoria 2 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Pista de kart ou autódromo com kerb amarelo e azul; sem prefeitura ou serviço público visível"
+  },
+  "1B-aqzRinR_5du0uXVbHs5JrYplRO6lZv": {
+   "nome": "Olga Ferreira Campos (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pessoas com máscaras entregando cestas de alimentos em pátio de escola pública; sem marca ou empresa visível."
+  },
+  "1ru2lencFc9B3emRRZotkMEVra1JmbOnh": {
+   "nome": "Parlamentares pedem manutenção no Vale do Sol (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Grama alta em área pública ao lado de prédio azul com grades; sem logotipo ou empresa visível"
+  },
+  "1u-0TPHAMRUSZ1IEn5lggkO-qYh3c7n7i": {
+   "nome": "pedreiro-construcao-civl (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Pedreiro assentando tijolos em obra; sem marca ou empresa visível, tema de construção civil"
+  },
+  "1nD4qdhwZR0shxmZRCGDNDVHpd8NNshP9": {
+   "nome": "Pinheirinho (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Lago com praia lotada, palco com estrutura metálica e público; sem marca ou empresa visível"
+  },
+  "1oS7wM_d1hQECe0aGfJ0TGAC1Fgemcxwx": {
+   "nome": "piscinas pinheirinho (Copy).jpeg",
+   "serve": false,
+   "o_que_mostra": "Piscina ao ar livre com árvores ao fundo; nenhuma marca ou empresa visível."
+  },
+  "1TRCOGG8JqGT-FrFTcsemC2QC4x2W_Zy-": {
+   "nome": "podae (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhadores de uniforme azul retirando galhos caídos em rua; sem marca ou empresa visível."
+  },
+  "1TWRxwGGDOlQtsJdT34jqNAl4E705gyIu": {
+   "nome": "polo de atendimento da UPA da Vila Xavier 2 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Banner \"Polo de Atendimento\" da Prefeitura de Araraquara e Secretaria Municipal da Saúde contra o coronavírus"
+  },
+  "1p9gMNMZrY2bIKz3wOB45QEUxMzsOwVzJ": {
+   "nome": "prefeitura março (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Prédio da Prefeitura de Araraquara, com placa azul \"Prefeitura de Araraquara\" e logotipo da prefeitura."
+  },
+  "11RymXOQM2sNst8NF5KwiqXmpNxni2hWl": {
+   "nome": "Professor_Escola_RodolfoBuhrer_Divulgação (Copy).png",
+   "serve": true,
+   "o_que_mostra": "Sala de aula com alunos e professora no quadro-negro; nenhuma marca ou empresa visível"
+  },
+  "1DEpwxFDWSM2aHVa1ogH3RMdoi-y72Vxl": {
+   "nome": "Rafael de Angeli - Altos de Pinheiros (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Rua asfaltada com buracos e poças d'água; duas pessoas observam; muro de casa ao fundo. Sem marca ou empresa visível."
+  },
+  "1RDgyy6bPTi3OnHpP8dKMCJ0Qul5k0Zxb": {
+   "nome": "Rampas de Acesso (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Ônibus de transporte urbano e canaleta de concreto na rua; sem logotipo legível de empresa"
+  },
+  "1wRRR_M1Hua-Q4vmaZ1jlsmGb_bPTlEpa": {
+   "nome": "recape 2 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Rolo compactador amarelo DYNAPAC asfaltando rua; serviço público de pavimentação."
+  },
+  "1sOHBGXA-uy0iwY8guWZX3d8vgWmjETds": {
+   "nome": "recape avenida Ceará (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Rolo compactador DYNAPAC asfaltando rua; operário com colete e máquina da Autem Engenharia"
+  },
+  "1H0b5Bm9pCiC1GE46ZztM3ngdpf41i4v_": {
+   "nome": "REDE SOLIDARIEDADE_2EDIÇÃO (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Pallets com sacolas plásticas de alimentos, possivelmente cestas básicas para doação; marcas parcialmente visíveis."
+  },
+  "1s-gkJIVQmVR1R6caCltCZIalIeSkg1NS": {
+   "nome": "reparo_Serv (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Trabalhador de uniforme azul consertando tubulação em vala de terra vermelha; sem marca ou empresa visível"
+  },
+  "1cf0LTCGmsqDRzeDuDpEUQaFfh4d70O1j": {
+   "nome": "sao_carlos_1024x576_21102019055903 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Radar fotográfico de trânsito em via pública, com tripé e equipamento; sem marca visível."
+  },
+  "1Mb1r6US4-nLcaF--XUrfGXOnblVcBPLf": {
+   "nome": "thumbnail-for-62439 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Prato de comida com arroz, feijão, carne, legumes e salada em pratos azuis; sem marca ou empresa visível."
+  },
+  "1hMKBbiS_SY_QUDPq8am-QrAVp7EJyCMN": {
+   "nome": "transito (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Rua comercial com lojas fechadas, palmeiras e placas de Danny e Pernambucanas"
+  },
+  "1jNh3u8ADsc103Icim_Uh_h6tV9tmi_c9": {
+   "nome": "unnamed (1) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada da Maternidade Gota de Leite Vovó Hotinha, com logotipo Gota de Leite visível"
+  },
+  "11qowqm8uWkyAT6SFt_-lxJbs1rBzIrqZ": {
+   "nome": "unnamed (2) (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Terminal de ônibus urbano com ônibus verde da Viação Jerusalém (linha 139) e marca visível"
+  },
+  "1QjoxpgFIPbn_RSzGBKooYwpwRfGXUZHI": {
+   "nome": "vagas-para-o-curso-de-pintor-com-bolsa-auxilio-correio-nogueirense (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Dois trabalhadores com capacete amarelo e luvas pintando parede branca com rolo; sem marca ou empresa visível."
+  },
+  "1D4gC16Q6Apv9rQfYSM8LNOkzkz_DtCqu": {
+   "nome": "WhatsApp Image 2019-12-22 at 08.47.01 (1) (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Retroescavadeira amarela em rua de cidade, serviço público; sem marca visível legível"
+  },
+  "1RuLc2LvYO_sv3TGqO_sJwqB0LCAGES-L": {
+   "nome": "WhatsApp Image 2019-12-22 at 08.47.01 (Copy).jpeg",
+   "serve": true,
+   "o_que_mostra": "Obra na rua com retroescavadeira, caminhão e placas de desvio; visível \"Casa\" e \"Ferreiros\" em fachadas"
+  },
+  "117zB7cXheQMc7mHLnEYb9AdHSJdz1xTa": {
+   "nome": "centro_de_araraquara_imagem_aerea.jpg",
+   "serve": false,
+   "o_que_mostra": "Vista aérea de cidade com prédios, igreja de cúpula e hotel com letreiro azul"
+  },
+  "1PJlw0w4LuVcIOxfxUOhXOqCEEhfiUTP1": {
+   "nome": "Cidade Araraquara.png",
+   "serve": true,
+   "o_que_mostra": "Vista aérea de cidade com igreja de cúpula e prédios; há um hotel com letreiro visível"
+  },
+  "1hUtCP3-HLWV2c-3DlW3qnhyvJKUFJWe8": {
+   "nome": "prefeitura-640x434.jpg",
+   "serve": true,
+   "o_que_mostra": "Prédio público de vários andares com fachada de brise-soleil, sem logotipos ou cartazes visíveis."
+  },
+  "1eB4_DzsXUQB50najWpOIxaL75PiU7QtR": {
+   "nome": "prefeitura-araraquara-araraquara-tera-castracao-e-microchip-gratis-para-pets.jpg",
+   "serve": true,
+   "o_que_mostra": "Cão caramelo com coleira rosa sendo vacinado por veterinário de azul; sem marca ou empresa visível"
+  },
+  "1Ce9e1e_Ny1A3YzRX8D_zPwI0uHI7x5Ap": {
+   "nome": "prefeitura-araraquara-camara-de-araraquara-aprova-rodeios-escolas-e-venda-de-imo",
+   "serve": false,
+   "o_que_mostra": "Plenário de câmara municipal com vereadores em mesa, crucifixo e painel; não é prefeitura nem serviço público claro."
+  },
+  "1ep_7AVYNQA_NuloB_llMizsN5WhD5XeY": {
+   "nome": "prefeitura-araraquara-camara-de-araraquara-entra-em-recesso-de-fim-de-ano.png",
+   "serve": false,
+   "o_que_mostra": "Arte com brasão e ampulheta: \"Estamos em recesso parlamentar\", Legislativo de Araraquara"
+  },
+  "1s2vtwo5a_pMYMU5mKu6SmN-oht9aw7CA": {
+   "nome": "prefeitura-araraquara-camara-de-araraquara-vota-dez-projetos-na-segunda.jpg",
+   "serve": true,
+   "o_que_mostra": "Fachada iluminada do Paço Municipal Carlos Alberto Barco, com o nome do prédio visível"
+  },
+  "1PEsLSArLOwtOaGhBlhrcFSTvIkE9-gEN": {
+   "nome": "prefeitura-araraquara-edinho-silva-investimentos-e-obras-marcam-2026-em-araraqua",
+   "serve": true,
+   "o_que_mostra": "Grupo de pessoas posando ao redor de equipamento de tomografia em hospital; sem logotipo visível"
+  },
+  "1aFDmsuiwSCzz76sDYwTtqxTd32UKw2e1": {
+   "nome": "prefeitura-araraquara-iptu-2027-de-araraquara-ja-pode-ser-emitido-online.webp",
+   "serve": true,
+   "o_que_mostra": "Prédio público moderno de vários andares com bandeiras, sem cartaz, logotipo ou texto legível"
+  },
+  "1R0_hk6DhHLqrN295GVAxe5KhaRxCTlT5": {
+   "nome": "prefeitura-araraquara-plano-diretor-pesquisadores-propoem-mudar-mapas-ambientais",
+   "serve": true,
+   "o_que_mostra": "Audiência pública na Câmara Municipal sobre revisão do Plano Diretor (LC 860), com mesa de vereadores e brasão oficial"
+  },
+  "1awUcrY4M4lfxRBLTP6DjKNguX30BDO3h": {
+   "nome": "prefeitura-araraquara-prefeitura-de-araraquara-nao-tera-recesso-no-fim-do-ano.jp",
+   "serve": true,
+   "o_que_mostra": "Placa azul \"Prefeitura de Araraquara\" em frente ao prédio da prefeitura"
+  },
+  "1sufmKmNtChGW-dUhnTowfq-Nt5Ga9EUb": {
+   "nome": "prefeitura-araraquara-servidores-do-daae-se-capacitam-em-heteroidentificacao.jpg",
+   "serve": true,
+   "o_que_mostra": "Grupo de servidores com crachás em sala de reunião; sem empresa ou cartaz visível."
+  },
+  "1FdC26W-249GJRcjuthsjf8FB7tsFTpbY": {
+   "nome": "prefeitura-sao-paulo-edinho-silva-recebe-diploma-de-deputado-federal.jpg",
+   "serve": false,
+   "o_que_mostra": "Homem sorrindo em evento com microfone; sem prefeitura ou serviço público visível"
+  }
+ },
+ "regiao": {
+  "1xPsDXe0asLOPRed0f_7k7vcKj_4WubJf": {
+   "nome": "2015_9_2_11_47_4_5426.jpg",
+   "serve": false,
+   "o_que_mostra": "Rodovia com caminhões e carros; placas e logotipos de empresas visíveis, não é de cidades"
+  },
+  "1I4-O0niD37_jqirpwhDPGJH_0jzQKYrR": {
+   "nome": "20nov2012---trafego-tranquilo-na-rodovia-dos-imigrantes-em-sao-paulo---sentido-l",
+   "serve": true,
+   "o_que_mostra": "Rodovia com carros e motos; placas verdes de sinalização, sem marca ou empresa legível"
+  },
+  "1QH2_KJVCUB0W7ny5_ksyGi1uDQ3KVY7a": {
+   "nome": "5913871_x720 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Entrada do AME e Hospital Estadual Américo Brasiliense, com placas visíveis"
+  },
+  "10vaQzqVDKZ5Elcnyhse1Fh8G847uxnpW": {
+   "nome": "pedadiodebuenodeandrada.jpeg",
+   "serve": true,
+   "o_que_mostra": "Portaria de entrada com placa \"Município de Araraquara\" e brasão; imagem nítida."
+  },
+  "1xUzq5E0TfY3RTZ3p7Karz7oRGoWBW15E": {
+   "nome": "região.png",
+   "serve": false,
+   "o_que_mostra": "Rodovia com carros em movimento e placas de sinalização; nenhuma marca ou empresa visível."
+  },
+  "1xX1Xd4tEJ_J9lvDHt-9IhMxkMR33tKMP": {
+   "nome": "saúde.png",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192, com a faixa \"Unidade de Suporte Básico\" e \"Serviço de Atendimento Móvel de Urgência\""
+  },
+  "1g3268AnUHl4fp6vaDm_pXV97Pij0hQoD": {
+   "nome": "2015_9_2_11_47_4_5426.jpg",
+   "serve": false,
+   "o_que_mostra": "Rodovia com caminhões e carros; placas de sinalização azul e verde; visível logo Mercedes-Benz no caminhão."
+  },
+  "1Dade_gvOGCxNBQFndKuTbY4j9pkafuJ4": {
+   "nome": "20nov2012---trafego-tranquilo-na-rodovia-dos-imigrantes-em-sao-paulo---sentido-l",
+   "serve": true,
+   "o_que_mostra": "Rodovia com carros e motos; placas verdes sem nome de empresa legível."
+  },
+  "1yEduXyit7vm0uVLu3pqOedjTTHO2g71C": {
+   "nome": "bloqueio-policia-rodoviaria-rodovia.jpg",
+   "serve": false,
+   "o_que_mostra": "Policial militar rodoviário com colete e boné em estrada; colete diz \"Polícia Militar Rodoviária\""
+  },
+  "1AAw1mSBx6qq1eDe3TyVBmIT-Pwy-RWkB": {
+   "nome": "policia-rodoviaria-2.jpeg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Militar (Chevrolet, placa FUE-8825) e policial em rodovia; sem cartaz ou logotipo solto"
+  },
+  "1uCaGlz0EuHYVS3TsENRRTpL2dOwsEwNQ": {
+   "nome": "policia-rodoviaria-3.jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Militar em rodovia, com policial fiscalizando caminhão-cegonha; logotipo da PM visível"
+  },
+  "1lNQKKfCh2tWUUgzToMgS-GmFW4TNp1vl": {
+   "nome": "policia-rodoviaria-transito-4.jpeg",
+   "serve": true,
+   "o_que_mostra": "Policial Militar de São Paulo com colete \"Polícia\" fiscalizando rodovia ao lado de viatura da Polícia Militar"
+  },
+  "1ZANYA-2AKy_MS46ocM4smru7kPVdAq7I": {
+   "nome": "prf-policia-rodoviaria-federal.webp",
+   "serve": false,
+   "o_que_mostra": "Policial rodoviário federal (PRF) de costas com fuzil, ao lado de viatura da PRF na estrada"
+  },
+  "1xPYmhOAexgjdJ5Ql9c6n184JNchrjbaf": {
+   "nome": "regiao-ibate-ibate-abre-matriculas-para-12-cursos-gratuitos.jpg",
+   "serve": true,
+   "o_que_mostra": "Prédio com mural colorido de figuras de ginástica e peixes; sem logotipo ou texto visível"
+  },
+  "1AjPc-VJyrgikDPO7eOzSW6ryK9l2O2q3": {
+   "nome": "regiao-ibitinga-chuva-e-calor-aumentam-risco-de-dengue-em-ibitinga.png",
+   "serve": false,
+   "o_que_mostra": "Cartaz sobre dengue com mosquito, logo da Prefeitura de Ibitinga"
+  },
+  "1jggpygSIM_VgdywNG4Uyb2IyE3Jn6zYO": {
+   "nome": "região.png",
+   "serve": false,
+   "o_que_mostra": "Rodovia com carros e placa de sinalização; não mostra cidade de Araraquara"
+  },
+  "1Zt0rNUyKw9adWRTqoZldYSHrupo_lnxd": {
+   "nome": "rodovia-1.jpg",
+   "serve": false,
+   "o_que_mostra": "Avenida movimentada com trânsito, árvores, prédios e ônibus articulado; nenhuma marca ou empresa legível"
+  },
+  "1rw_SldmDm3uTV84J3dwYoX73wkZ2k89u": {
+   "nome": "rodovia-caminhoes-trafego.jpg",
+   "serve": false,
+   "o_que_mostra": "Rodovia com caminhões e carros; placas de sinalização azul e verde, não urbana de Araraquara"
+  },
+  "1tMb9iOy6GzEUSBxWDfMLbeTLYNaSaE6I": {
+   "nome": "rodovia-motos-carros.jpg",
+   "serve": true,
+   "o_que_mostra": "Rodovia com carros e motos; placas verdes de sinalização, sem nome de empresa legível"
+  },
+  "1pR9IgBl8RCv2U5eCsC0w0IW-GQnRow0M": {
+   "nome": "samu-192-ambulancia.png",
+   "serve": true,
+   "o_que_mostra": "Ambulância do SAMU 192 (Unidade de Suporte Básico), com logotipo do Serviço de Atendimento Móvel de Urgência"
+  }
+ },
+ "policia": {
+  "1Bvn11fcXNHKYR8oMNFrcKNysSGa7HH32": {
+   "nome": "083672_crop (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Silhueta de criança sentada no chão ao lado de um sapato; sem marca ou empresa visível."
+  },
+  "1yaRSMF1-1YlmajHl2i_dN_TSCUD8ElTg": {
+   "nome": "21369539_1069323786503583_2601163287885920064_n (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Viaturas da Polícia Militar (Polícia) enfileiradas em frente à sede; banner \"Polícia\""
+  },
+  "14OXraYh6zCCxWWGSg-XbWnA1GBW9yC1V": {
+   "nome": "abusoinfantil.jpg",
+   "serve": false,
+   "o_que_mostra": "Boneca de pano de cabelo de lã em cama; pessoa de costas, sem marca ou empresa visível"
+  },
+  "15k7u6ERenmn8Xu4J2I5aQ092BR3RsuA4": {
+   "nome": "ameaça-com-faca.jpg",
+   "serve": true,
+   "o_que_mostra": "Mão masculina empunhando faca de cozinha em fundo escuro; sem marca ou empresa visível"
+  },
+  "1tdkSY--A9rJOrihAx9dVBuLQrchzQFfp": {
+   "nome": "araraquara2 (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Vista aérea de cidade com igreja de cúpula e prédios; nenhuma polícia ou segurança visível."
+  },
+  "10PrzTYLbPKNysEUJMkTPS9KJzlcFkQSI": {
+   "nome": "BALCO DE MEPREGO (Copy).jpg",
+   "serve": false,
+   "o_que_mostra": "Banner \"Balcão de Emprego\" com logotipo Araraquara News; não é tema de polícia e segurança"
+  },
+  "1Tm_IPCruNAf8OfmGdy0LVgiXWf2YzdTF": {
+   "nome": "capa-policia-civil-realiza-operacao-contra-o-trafico-em-sao-carlos-e-aguas-de-ch",
+   "serve": true,
+   "o_que_mostra": "Policial de colete com a inscrição \"Polícia Civil\", distintivo e prancheta com documento."
+  },
+  "1xN1YRjzo0jicwnXxg4PV2ODans3H2H7I": {
+   "nome": "carro de policia (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Viaturas brancas e vermelhas da Polícia Militar estacionadas na rua, com a palavra \"Polícia\" visível."
+  },
+  "1qV5AaFuYpCN0gAlH9VnW92M8e_N6xZcY": {
+   "nome": "carrosde1policia_trailblazer.jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia (Força Tática) com a marca \"Polícia\" e brasão, fundo dourado"
+  },
+  "1l4IyuAv801J2RKjBrkLpRMb9ygr9RsCg": {
+   "nome": "delegacia-araraquara-1.jpeg",
+   "serve": true,
+   "o_que_mostra": "Fachada da Polícia Civil, Plantão Policial e Cartório da Polícia Judiciária; placa \"Polícia\" e logo da Polícia Civil."
+  },
+  "1hWYvkgzAVInfP9C5GWYrlZJlk00vwADE": {
+   "nome": "delegacia-araraquara-2.jpeg",
+   "serve": true,
+   "o_que_mostra": "Fachada de delegacia com banner \"POLÍCIA\" e brasão; ao fundo, loja Pão de Açúcar/Drogasil"
+  },
+  "1SLZYLczFW3F9AbJumjMf5IMTfxJrM42b": {
+   "nome": "estrada.jpeg",
+   "serve": true,
+   "o_que_mostra": "Policial rodoviário com radar e viatura da Polícia Militar em rodovia; logotipo \"Polícia\" visível"
+  },
+  "1mW40evpScqfZPhkHkxgRP_r5VGwSbWAe": {
+   "nome": "faca-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Mão masculina empunhando faca de cozinha em fundo escuro; sem marcas ou empresas visíveis."
+  },
+  "1xnEuC_DYzgdG8SMVhFuRNYUYqwrtWY3O": {
+   "nome": "faca-facada-2.png",
+   "serve": true,
+   "o_que_mostra": "Homem de jeans segurando faca em meio a fundo escuro; sem marca ou empresa visível"
+  },
+  "1KF57bFUo7f-j1S1ETE3xprp56Dfk1Szd": {
+   "nome": "plantao-policial-araraquara.jpeg",
+   "serve": true,
+   "o_que_mostra": "Fachada de delegacia com letreiro \"Polícia Civil\" e brasão, à noite; imagem nítida."
+  },
+  "1X_J4UUMj2U69Zq07ZLcHnEJZj_qpgU4Z": {
+   "nome": "PM-prende-ladrões-que-furtavam-rodas-de-carros-em-São-Caetano-foto-pm-sp-ilustra",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia (Polícia Militar de São Paulo), Chevrolet, com a palavra \"Polícia\" visível"
+  },
+  "1-eiPWN7t_s8Q84N1P5RsgcqYKVFKSlsm": {
+   "nome": "policia (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia (São Paulo) estacionada em frente a prédio com placa \"Polícia\""
+  },
+  "1E168Pm8KozzqQX6V_oWHnQEk-wp1QMgC": {
+   "nome": "policia 2 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Militar de São Paulo (Chevrolet), com logotipo e faixa \"Polícia\" visíveis"
+  },
+  "1Z2vGYJdh1bYAi46U6hGMqyz6kBkP0PlR": {
+   "nome": "policia 5 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Tática (Polícia Militar), com a palavra \"Polícia\" e a marca Chevrolet visíveis."
+  },
+  "1xFHdPH7xKrvtVxNWcDyfTmeIGoBt0PLM": {
+   "nome": "policia.jpeg",
+   "serve": true,
+   "o_que_mostra": "Viaturas da Secretaria Municipal de Segurança Pública com giroflex aceso, número 945 e 883"
+  },
+  "1yG9sYOvu13sV9qAbzRWgbG0XhJPFYvYB": {
+   "nome": "policia.png",
+   "serve": true,
+   "o_que_mostra": "Giroflex vermelho de viatura policial sobre carro branco; marca \"Federal\" visível no equipamento"
+  },
+  "1oDzHILxJykkqS_SCQLLDJpPVLgCHJTAM": {
+   "nome": "preso-algemado.jpg",
+   "serve": true,
+   "o_que_mostra": "Mãos masculinas algemadas atrás das costas, sem marca ou empresa visível."
+  },
+  "1T1Vs9gk0mYrWwl0Acgun_AbhEuSzIgsy": {
+   "nome": "qru__500x320_06072017075700 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Giroflex vermelho (luz de emergência) sobre teto de viatura branca; nenhuma marca ou empresa legível."
+  },
+  "1RxmLoXTmDPAEUkg5b-mDI49O6_MbVthT": {
+   "nome": "terminaldeonibusararaquara.jpg",
+   "serve": false,
+   "o_que_mostra": "Ônibus azul-claro em ponto de terminal com cobertura verde; sem tema policial"
+  },
+  "1mLVZwAne0LgqTqVsVtNEGVe_L8t3d4T5": {
+   "nome": "transito.jpg",
+   "serve": true,
+   "o_que_mostra": "Agentes de trânsito uniformizados de costas, com a palavra \"TRÂNSITO\" nas camisas"
+  },
+  "1QwOCjWdOQUZ4-7g2BHwPh8JtoFmCzleg": {
+   "nome": "viatura (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Militar (Força Tática, São Paulo), com logotipo e placa CFY-5625 visíveis"
+  },
+  "1tUI1UGQd_M07kV6Sxek6kWtIIKJjDTvQ": {
+   "nome": "viatura-PM.jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Militar (São Paulo), modelo Fiat, identificação C190, com luzes no teto."
+  },
+  "10NHW9wC3y_AzyGvHE0Z0jQDD9vhXwlYe": {
+   "nome": "viatura-pm8 (Copy).jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia (Volkswagen Parati branco e vermelho, com a inscrição \"Polícia\", giroflex e placa DJP-8404)"
+  },
+  "1QlL0oUX2JxmeQ0Q1pzGpus1CAdX0UObZ": {
+   "nome": "viatura-policia-civil-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura preta e branca da Polícia Civil de São Paulo, com brasão e sirene no teto."
+  },
+  "1xp0RfjnB5Z0r1julLAEdh0n2fb0jWFFZ": {
+   "nome": "viatura-policia-civil-2.jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura preta da Polícia Civil com giroflex, em rua arborizada; logotipo da Polícia Civil visível"
+  },
+  "1cROHLQuESlCBY8JXA7Q3NSi2ij3s5z0i": {
+   "nome": "viatura-policia-militar-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia com luzes vermelhas acesas, faixa \"Polícia\", placa RSY-1Y46 visível"
+  },
+  "108rkN8FEMJSMUuzxzUmskvMa1n2K5gYa": {
+   "nome": "viatura-policia-militar-2.webp",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia (Chevrolet, \"Polícia\" e logotipo da PM) com policiais ao fundo; nítida"
+  },
+  "1OE8ytV5A2uogeFRL6W5DTMUldHMQmdvy": {
+   "nome": "violenciacontramulher.jpg",
+   "serve": false,
+   "o_que_mostra": "Punho masculino cerrado e mulher encolhida, em preto e branco; sem marca ou empresa visível"
+  }
+ },
+ "transito": {
+  "138zDwBtfU1VgkrwuNF5xYs2rmjvRrhvG": {
+   "nome": "acidente-moto-capacete.png",
+   "serve": true,
+   "o_que_mostra": "Moto caída na estrada e capacete no asfalto; nenhuma marca ou empresa visível."
+  },
+  "1xbdz4AEj2d-JK9MeKFIUBneVoSx2Nx4b": {
+   "nome": "bloqueio-policia-rodoviaria-rodovia.jpg",
+   "serve": true,
+   "o_que_mostra": "Policial militar rodoviário em estrada com cones e carros; texto \"Polícia Militar Rodoviária\" no colete"
+  },
+  "1Na39YlR7cR9RPl8RSdZWw4S0j6XZ7_k8": {
+   "nome": "caminhao-rodovia-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Caminhão baú branco em rodovia com serra ao fundo; nenhuma marca ou empresa visível"
+  },
+  "1wUhcE1n5pRfkmlXwCC_deZIADkp0vFrT": {
+   "nome": "caminhao-serra-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Caminhão branco numa estrada sinuosa com guard-rail e faixa amarela, ao lado de penhasco; logo pequena na lateral"
+  },
+  "14yvC9eXwGt1J_SLfdkQZ-e8Z3YZZAxZC": {
+   "nome": "cone-pista-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Cone laranja e branco de sinalização sobre asfalto molhado; nenhuma marca ou empresa visível"
+  },
+  "16kPDgQelx6EbhDYMRje0upS1sCgrKqYi": {
+   "nome": "pedagio-bueno-de-andrada-araraquara.jpeg",
+   "serve": true,
+   "o_que_mostra": "Cabine e cancela de pedágio/fiscalização com placas \"Município de Araraquara\"; tema de trânsito e estradas."
+  },
+  "1PI-XOPG6aP_bKXq0P96np5ARccjuAOsP": {
+   "nome": "policia-rodoviaria-2.jpeg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Militar (Chevrolet, placa FUE-8825) e policial em rodovia; marca Polícia visível"
+  },
+  "12hX12EIycnBxndqFhDW7OY2c-klhOeiu": {
+   "nome": "policia-rodoviaria-3.jpg",
+   "serve": true,
+   "o_que_mostra": "Viatura da Polícia Militar em rodovia, com policial e carros-cegonha; logo da PM visível"
+  },
+  "1UBJqJUdKLKtdzsHfuWulacFqCZszFa2Y": {
+   "nome": "policia-rodoviaria-transito-4.jpeg",
+   "serve": true,
+   "o_que_mostra": "Policial rodoviário com viatura da Polícia Militar em rodovia; logotipo \"Polícia\" visível no carro."
+  },
+  "16h_0c4BGWpeZUUYtRMJ8sy4M-88MWdLI": {
+   "nome": "prf-policia-rodoviaria-federal.webp",
+   "serve": true,
+   "o_que_mostra": "Policial rodoviário federal (PRF) de costas com fuzil, viatura azul e amarela da PRF em rodovia"
+  },
+  "1Voep1QUJ0JT9IUfffglGk6GZ4xZPNATS": {
+   "nome": "rodovia-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Avenida movimentada com carros, ônibus e corredor; nenhuma marca ou empresa visível."
+  },
+  "1y4Azjxa2EWMo9ujuxVx8Lc8FoH9Xyl2C": {
+   "nome": "rodovia-caminhoes-trafego.jpg",
+   "serve": true,
+   "o_que_mostra": "Rodovia com vários veículos, caminhão branco e placas de sinalização; há logotipo de empresa visível"
+  },
+  "1gbp-xQ0FD0tFrB5nkgSr3OBWfI3RVvWH": {
+   "nome": "rodovia-entardecer-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Caminhão de carga em rodovia ao entardecer; não há marca ou empresa legível"
+  },
+  "1hAut4HHlCgtzYxBb_ZcYKnKqoqQ-aPn4": {
+   "nome": "rodovia-motos-carros.jpg",
+   "serve": true,
+   "o_que_mostra": "Rodovia movimentada com carros e motos; placas de sinalização verdes, sem marca legível"
+  },
+  "1eUQzLRBlLPyHllD46-AuF8Lf7V-e-cbL": {
+   "nome": "rodovia-pista-dupla.png",
+   "serve": true,
+   "o_que_mostra": "Rodovia com tráfego intenso de carros, caminhão e placa de sinalização aérea; nenhuma marca visível."
+  },
+  "10WS339MK84iDbQsslxLH5RCzyqMX0Aci": {
+   "nome": "samu-192-ambulancia.png",
+   "serve": false,
+   "o_que_mostra": "Ambulância do SAMU 192, com faixa \"Unidade de Suporte Básico\" e \"Serviço de Atendimento Móvel de Urgência\""
+  },
+  "1at1UeQSWIb3Nk_0QX396CTdlOU-G2jFG": {
+   "nome": "sirene-viatura-1.jpg",
+   "serve": true,
+   "o_que_mostra": "Luzes vermelhas e azuis de viatura policial no teto de um carro, à noite. Nenhuma marca ou empresa visível."
+  },
+  "1o22vfQO0D6uda5fHKnR4-bEuZSsehb0l": {
+   "nome": "viatura-policia-rodoviaria-1.jpeg",
+   "serve": true,
+   "o_que_mostra": "Viaturas da Polícia Militar Rodoviária (branco e amarelo) em estrada; texto \"Polícia Militar\" visível"
+  }
+ }
+}
