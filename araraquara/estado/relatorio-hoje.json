@@ -1120,10 +1120,50 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube dos quatro grandes (Corinthians) com rumor de negociação e 'interesse' de atacante: rumor, cortado pela régua (nota 0)."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "ONG INDEFESOS | RJ on Instagram: \"🚨 PRECISAMOS DE VENTILADORES! Por favor, estamos precisando de ventiladores! Nossos In",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Campanha de doação de ventiladores de ONG de animais no RJ; sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Ex-arcebispo de Teresina, Dom Sérgio da Rocha é nomeado por Leão XIV como arcebispo de SP",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nomeação de arcebispo em São Paulo capital; notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Nasce Pétala, filha de Hugo Souza; goleiro ainda espera outra menina",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Nascimento de filha de goleiro do Corinthians: vida pessoal/fofoca, não é fato de jogo nem fato confirmado de clube."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Depois de 19 anos, Dom Odilo se despede da Arquiodicese de SP: “Continuo como um fiel”",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Despedida de Dom Odilo da Arquidiocese de SP; notícia de fora da região sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Abel Ferreira completa 48 anos nesta terça-feira",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Aniversário de técnico do Palmeiras: a régua zera aniversário de clube grande."
   }
  ],
  "resumo": {
-  "nota baixa": 81,
+  "nota baixa": 86,
   "repetida": 37,
   "na fila": 12,
   "publicada": 8,
