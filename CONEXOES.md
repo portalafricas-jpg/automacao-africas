@@ -146,6 +146,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-arrobas-sesc.yml: Araraquara News - @ dos artistas do Sesc (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN
 - an-arrobas-teste.yml: Araraquara News - testar @ (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN
 - an-capa-video.yml: Araraquara News - guardar capa de vídeo do YouTube (acionado sob demanda ou pelo cron-job.org)
+- an-clientes.yml: Araraquara News - rodízio de clientes (agendado (UTC): 23 10,13,16,19,22 * * *). Chaves: META_USER_TOKEN
 - an-descobrir-regiao.yml: Araraquara News - testar fontes da regiao (acionado sob demanda ou pelo cron-job.org)
 - an-descobrir.yml: Araraquara News - testar fontes (acionado sob demanda ou pelo cron-job.org)
 - an-drive-codigo.yml: Araraquara News - guardar autorização do Drive (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET
@@ -275,7 +276,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
 - LINKEDIN_PAGINA_CLIENT_SECRET: linkedin-pagina.yml
 - META_PAGE_TOKEN: an-arrobas-sesc.yml, an-arrobas-teste.yml, ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, fb-apagar.yml, instagram-antigos.yml, ler-videos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
-- META_USER_TOKEN: an-forcar-ig.yml, an-redes.yml, an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, app-an-previa.yml, araraquara.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, ler-videos.yml, painel-numeros.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-legendas.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
+- META_USER_TOKEN: an-clientes.yml, an-forcar-ig.yml, an-redes.yml, an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, app-an-previa.yml, araraquara.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, ler-videos.yml, painel-numeros.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-legendas.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
 - PLAY_SERVICE_ACCOUNT_JSON: lojas-listar.yml
 - UNSPLASH_ACCESS_KEY: an-transito.yml, robo.yml
 - YT_CLIENT_ID: admob-codigo.yml, admob-link.yml, an-drive-codigo.yml, an-drive-link.yml, an-verificar.yml, app-an-firebase-link.yml, app-an-firebase.yml, araraquara.yml, painel-acoes.yml, painel-numeros.yml, redes.yml, short-materia.yml, streaming-canais.yml, streaming-trailers.yml, teste-youtube.yml, triagem.yml, yt-agendar-aprovado.yml, yt-canal.yml, yt-capas.yml, yt-criar-playlist.yml, yt-dados.yml, yt-diagnostico.yml, yt-editar.yml, yt-numeros.yml, yt-ordenar-playlist.yml, yt-playlist.yml, yt-privar.yml
