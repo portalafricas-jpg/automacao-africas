@@ -59,6 +59,8 @@ COR_AMARELO = (255, 204, 0)
 COR_VERMELHO = (220, 30, 38)
 COR_CINZA = (200, 200, 200)
 
+import legenda_interesse as interesse  # regra única das legendas (22/12/2026)
+
 # Chamada da Fase 1. Quando o "comente APP" estiver ligado (Fase 2), troca aqui.
 CHAMADA_INSTAGRAM = "👉🏿 Quer ler a matéria completa? Comente APP que a gente te manda o link no direct."
 CHAMADA_FACEBOOK = "👉🏿 Leia a matéria completa: {link}"
@@ -666,12 +668,13 @@ FERRAMENTA = {
             "valorizar_citados": {"type": "array", "description": "Uma frase por pessoa da lista PESSOAS CITADAS, valorizando o papel dela nesta matéria.",
                                   "items": {"type": "object", "properties": {"nome": {"type": "string"}, "frase": {"type": "string"}},
                                             "required": ["nome", "frase"]}},
-            "legenda": {"type": "string", "description": "Gancho + 1 ou 2 parágrafos curtos, de 350 a 650 caracteres, sem chamada, créditos ou hashtags."},
+            "legenda": {"type": "string", "description": "Gancho + 1 parágrafo curto, de 180 a 450 caracteres, sem pergunta, chamada, créditos ou hashtags."},
             "hashtags": {"type": "array", "items": {"type": "string"}, "description": "De 3 a 4 hashtags específicas da matéria."},
             "alt_capa": {"type": "string", "description": "Descrição da imagem da capa para o texto alternativo, com palavras-chave."},
             "alt_destaque": {"type": "string", "description": "Descrição da tela da frase para o texto alternativo."},
+            **interesse.CAMPOS,
         },
-        "required": ["frase_destaque", "autor_frase", "legenda", "hashtags", "alt_capa", "alt_destaque"],
+        "required": ["frase_destaque", "autor_frase", "legenda", "hashtags", "alt_capa", "alt_destaque", "curiosidade", "risco"],
     },
 }
 
@@ -733,7 +736,7 @@ def gerar_textos(item):
     corpo = json.dumps({
         "model": MODELO,
         "max_tokens": 2000,
-        "system": INSTRUCAO + (INSTRUCAO_PERGUNTA if regra_conteudo_ligada() else ""),
+        "system": INSTRUCAO + interesse.REGRA,   # 22/12/2026: substitui a pergunta ao público de 10/12
         "messages": [{"role": "user", "content": pedido}],
         "tools": [FERRAMENTA],
         "tool_choice": {"type": "tool", "name": FERRAMENTA["name"]},
@@ -778,10 +781,10 @@ def montar_legendas(item, textos):
         if len(h) > 1 and h.lower() not in [t.lower() for t in tags]:
             tags.append(h)
     tags = tags[:5]
-    corpo = cortar_legenda(textos["legenda"].strip())
+    corpo = interesse.sem_pergunta(cortar_legenda(textos["legenda"].strip()))
     creditos = "\n".join(c for c in [credito_texto(item), f"📸 Foto: {item['credito']}" if item["credito"] else ""] if c)
     arrobas = " ".join("@" + c for c in EXPO_COLAB) if eh_expo(item) else ""
-    instagram = "\n\n".join(p for p in [corpo, CHAMADA_INSTAGRAM, creditos, arrobas, " ".join(tags)] if p)
+    instagram = "\n\n".join(p for p in [corpo, interesse.chamada(textos, bool(re.search(r"falec|vel[oó]rio|\bmorre", item["titulo"], re.I)), funeraria=False), creditos, arrobas, " ".join(tags)] if p)
     facebook = "\n\n".join(p for p in [corpo, CHAMADA_FACEBOOK.format(link=item["link"]), creditos,
                                          " ".join(tags[:3])] if p)
     return instagram, facebook
