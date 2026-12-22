@@ -3008,11 +3008,59 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de bastidor e política interna do Corinthians (montagem da diretoria do clube pelo presidente eleito). Pela régua editorial, política interna e bastidor de clube têm nota 0 e não entram no sit"
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Mcdonalds inicia parcelamento de lanches em 3x em lojas selecionadas para \"testes\"",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional de rede de fast food sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Prudência",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título sem informação útil e sem ligação com Araraquara e região; Gazeta de Alagoas."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Tenorinho Malta será interlocutor entre o Sertão e o governador eleito JHC",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Política de Alagoas, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Senado já recusou limitar canetadas do Supremo",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional do Congresso e do STF sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Prefeitura de Gastão Vidigal - SP abre concurso com salários de até R$ 12.764,30",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Gastão Vidigal (SP), cidade fora da região de governo de Araraquara; edital/concurso de cidade sem vínculo com a região."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Palmeiras aprova orçamento de R$ 1,3 bilhão para 2027 e prevê superávit",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube estima arrecadação e orçamento interno: política interna e bastidor do Palmeiras, sem fato de jogo ou contratação confirmada."
   }
  ],
  "resumo": {
   "repetida": 94,
-  "nota baixa": 174,
+  "nota baixa": 180,
   "na fila": 58,
   "sem foto": 3,
   "publicada": 27,
