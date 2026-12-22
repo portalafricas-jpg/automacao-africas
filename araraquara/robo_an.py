@@ -407,7 +407,8 @@ def foto_da_biblioteca(tema, cidade, usadas, titulo=""):
         return None
     bib = robo.ler_json(ARQ_BIBLIOTECA, {"itens": {}})
     livres = [f for f in reversed(bib["itens"].get(f"{tema}|{_sem_acento(cidade)}", []))
-              if f["url"] not in usadas and imagem_abre(f["url"])][:6]
+              if f["url"] not in usadas and not (tema == "emprego" and "araraquaraagora" in f["url"])  # regra de 17/12/2026
+              and imagem_abre(f["url"])][:6]
     if livres and titulo:   # 22/12/2026: olha as fotos e só usa se combinar com a matéria
         escolhida = olho.melhor_foto(titulo, [f["url"] for f in livres])
         if escolhida is not None:
@@ -428,9 +429,9 @@ def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
             continue  # foto com nome de outra cidade (ex.: pedágio de Bueno de Andrada num acidente em São Carlos)
         pontos = len(palavras & set(re.findall(r"[a-z]{4,}", nome))) + (2 if cid and cid in nome else 0)
         boas.append((pontos, f["url"] not in usadas, random.random(), f["url"]))
-    abertas = [b[3] for b in sorted(boas, reverse=True)[:12] if imagem_abre(b[3])]  # pula o que não é foto ou não abre
-    if titulo:   # 22/12/2026: olha as fotos em vez de sortear; tenta dois grupos de seis
-        for grupo in (abertas[:6], abertas[6:12]):
+    abertas = [b[3] for b in sorted(boas, reverse=True)[:24] if imagem_abre(b[3])]  # pula o que não é foto ou não abre
+    if titulo:   # 22/12/2026: olha as fotos em vez de sortear; até quatro grupos de seis
+        for grupo in (abertas[:6], abertas[6:12], abertas[12:18], abertas[18:24]):
             escolhida = olho.melhor_foto(titulo, grupo) if grupo else ""
             if escolhida is None:
                 return abertas[0]
