@@ -56,10 +56,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Processo seletivo de professor da Fatec Ribeirão Preto: edital burocrático, fora da régua (resultado/processo seletivo sem muitas vagas e fora da cidade)."
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Janikian anuncia qual será o novo diretor estatutário do Corinthians a partir de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: anúncio de diretor estatutário é política interna do clube (diretoria), não fato de jogo, contratação ou título. Régua manda nota 0."
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Cruzeiro vence o Corinthians pela primeira vez e encerra a sequência de sete vitórias do Timão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Corinthians: resultado de jogo (Cruzeiro vence o Corinthians) é fato confirmado do quatro grandes, nota 6. Fim de semana: esporte útil entra; mantém nota 6 por ser resultado."
   }
  ],
  "resumo": {
-  "nota baixa": 6,
-  "repetida": 1
+  "nota baixa": 7,
+  "repetida": 1,
+  "na fila": 1
  }
 }
