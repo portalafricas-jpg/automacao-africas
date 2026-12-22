@@ -713,6 +713,7 @@ def main():
         log(f"Primeira rodada: {len(itens)} matérias antigas marcadas; a partir de agora só as novas vão para as redes.")
         return
     novas = [m for m in reversed(itens) if m["link"] and m["link"] not in mats]
+    novas = [m for m in novas if m["titulo"] not in (cfg.get("segurar") or [])]   # página com erro espera a correção (22/12/2026)
     if "--ultima" in sys.argv and itens and not (mats.get(itens[0]["link"]) or {}).get("redes"):
         novas = [itens[0]]   # teste: a matéria mais recente do RSS (só se ainda não foi para nenhuma rede)
     log(f"Novas no RSS: {len(novas)}.")

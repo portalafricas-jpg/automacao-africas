@@ -190,8 +190,8 @@ def corpo(vagas):
         selo = f" ({v['selo'].capitalize().replace('pcd', 'PCD')})" if v["selo"] else ""
         texto = "Candidatar-se no site da empresa" if v["direto"] else "Ver a vaga e se candidatar"
         c.append(f'<p><strong>{e(v["cargo"])}</strong>{selo}<br>{e(v["empresa"])}</p>'
-                 f'<p><a href="{e(v["link"], quote=True)}" target="_blank" rel="nofollow noopener" style="display:inline-block;background:#dc1e26;color:#ffffff;'
-                 f'padding:10px 18px;border-radius:8px;font-weight:bold;text-decoration:none">{texto}</a></p>')
+                 f'<p><a href="{e(v["link"], quote=True)}" target="_blank" rel="nofollow noopener" style="display:inline-block;color:#dc1e26;border:2px solid #dc1e26;'
+                 f'padding:8px 16px;border-radius:8px;font-weight:bold;text-decoration:underline">👉 {texto}</a></p>')
     c.append("<h2>Antes de se candidatar</h2><p>As vagas podem ser preenchidas a qualquer momento. A seleção é feita pelas empresas, "
              "não pelo Araraquara News. Desconfie de quem pede dinheiro para participar do processo seletivo.</p>")
     return "".join(c)
