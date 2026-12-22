@@ -2176,11 +2176,51 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Motociclista de 26 anos morre em colisão com caminhão na SP-215"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Ao menos 13 cidades de 8 Estados registram falta de insulina no SUS",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Motociclista de 26 anos morre em colisão com caminhão na SP-215",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Cidades de oito estados relatam falta de insulina fornecida pelo Ministério da Saúde",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Falta de insulina em oito estados é notícia nacional sem indicação de efeito direto em Araraquara e região; não há informação local útil."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Câmeras flagram descarte irregular no Cajuru e multas passam de R$ 2 mil",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Descarte irregular e multas no Cajuru são de outra cidade (Cajuru, SP), sem ligação com Araraquara e região; não entra."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Zé Roberto palestra para o time do Santos que vai jogar a Copinha",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube Santos: palestra e bastidor de treino/preparação para a Copinha não é fato confirmado (próximo jogo, contratação, resultado); cortado pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 148,
-  "repetida": 59,
+  "nota baixa": 151,
+  "repetida": 61,
   "na fila": 33,
   "publicada": 21,
   "não abriu": 6,
