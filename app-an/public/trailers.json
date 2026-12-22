@@ -1,7 +1,17 @@
 {
- "atualizado": "2026-12-22T16:57+00:00",
+ "atualizado": "2026-12-22T22:08+00:00",
  "dias_no_topo": 3,
  "trailers": [
+  {
+   "id": "ZrnPy9VVtXQ",
+   "titulo": "Disney Twisted-Wonderland | Temporada 2 | Trailer Oficial Legendado | Disney+",
+   "marca": "Disney+ Brasil",
+   "tipo": "streaming",
+   "publicado": "2026-12-22T18:30:37Z",
+   "canal": "UCApaSzvP6jM9rfs8UbcqD1g",
+   "nome": "Disney Twisted-Wonderland",
+   "topo_ate": "2026-12-25T18:30:37+00:00"
+  },
   {
    "id": "W0lDl_J94sE",
    "titulo": "A Lenda de Zelda | Trailer Oficial | Legendado",
@@ -103,26 +113,6 @@
    "topo_ate": "2026-12-19T16:01:12+00:00"
   },
   {
-   "id": "vfOCJpId6Xk",
-   "titulo": "Yellowjackets | Trailer Oficial | 4ª temporada | Paramount+Brasil",
-   "marca": "Paramount+ Brasil",
-   "tipo": "streaming",
-   "publicado": "2026-12-16T13:00:29Z",
-   "canal": "UCAnCxJ1Weh2pUAKJW0bro0Q",
-   "nome": "Yellowjackets",
-   "topo_ate": "2026-12-19T13:00:29+00:00"
-  },
-  {
-   "id": "etbjSE1uzes",
-   "titulo": "Mayor Of Kingstown | Trailer Oficial | 5ª Temporada | Paramount+ Brasil",
-   "marca": "Paramount+ Brasil",
-   "tipo": "streaming",
-   "publicado": "2026-12-15T16:04:06Z",
-   "canal": "UCAnCxJ1Weh2pUAKJW0bro0Q",
-   "nome": "Mayor Of Kingstown",
-   "topo_ate": "2026-12-18T16:04:06+00:00"
-  },
-  {
    "id": "jf6BsenCPKc",
    "titulo": "Duna: Parte Três l Trailer Final com Acessibilidade",
    "marca": "Warner Bros. Pictures Brasil",
@@ -131,26 +121,6 @@
    "canal": "UCEOVI4AmQE01FDKNFunkV2w",
    "nome": "Duna: Parte Três",
    "topo_ate": "2026-12-18T13:02:00+00:00"
-  },
-  {
-   "id": "3M5m71bTR2Y",
-   "titulo": "O Cavaleiro dos Sete Reinos - Temporada 2 | Teaser Oficial | HBO Max",
-   "marca": "Max Brasil",
-   "tipo": "streaming",
-   "publicado": "2026-12-10T16:01:42Z",
-   "canal": "UCR7ZwQz60rW9dK59Dirdc8w",
-   "nome": "O Cavaleiro dos Sete Reinos - Temporada 2",
-   "topo_ate": "2026-12-13T16:01:42+00:00"
-  },
-  {
-   "id": "va2wbHrkrb4",
-   "titulo": "Percy Jackson e os Olimpianos | Trailer Oficial Legendado | Disney+",
-   "marca": "Disney+ Brasil",
-   "tipo": "streaming",
-   "publicado": "2026-11-02T17:13:22Z",
-   "canal": "UCApaSzvP6jM9rfs8UbcqD1g",
-   "nome": "Percy Jackson e os Olimpianos",
-   "topo_ate": "2026-11-05T17:13:22+00:00"
   }
  ]
 }
