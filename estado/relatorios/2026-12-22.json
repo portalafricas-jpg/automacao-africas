@@ -317,5 +317,60 @@
   "nota": 4,
   "destino": "nota baixa",
   "detalhe": "Inauguração de instituto militar de defesa em Angola sem ligação com a temática racial nem com o Brasil; protocolar e burocrática."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Racismo",
+  "titulo": "Professor relata agressão durante corrida no Jardim Veneza, em Ponta Grossa, e suspeita de racismo",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNExTMVdfSHNvV1l2NkFtcUduQTZqMU02S2IxMEpfblhfcl8zanRZMzRhWWVzQ280bVdQZXExUjB3YkY0TzctYkhuZkZ0TFZjOFY1eGMyaTItNUJoZzlRUTJiZnUxR1A4c2pBbFF1SU8xcEpFLXBiZGxmalJoTHI0aUpBRVk3UnFpLVcyRW94QjJNa2xHQWpldVZlV1VkQzNvU1BvQ2tQQ2Z3UTlJZS01c3JITU1ndXdXWUU5RjN1OA?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 8,
+  "destino": "repetida",
+  "detalhe": "Suspeita de racismo em agressão a professor; repetida, pois a mesma história saiu no portal nos últimos 5 dias como 'Eu só gritava para eles pararem: professor relata agressão durante corrida em PG'."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Busca - Calcinha Preta",
+  "titulo": "#OPINIÃO 📝 Dora Kramer | Apontado como um presidente excessivamente brando, com atuação aquém da balbúrdia disciplinar e da falência ética no Supremo Tribunal Federal, Luiz Edson Fachin tomou em voz baixa uma decisão de alta eficácia no mome",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MNF9kNUt5U1h4eGhybGdqTGtiX2tLdWZYc0UyQjYxaVVQOWM5bEpwNlZZTXhaZGRzd3lNSHlaN3BZamxVY3FRRGdvOXktV2IzdGc?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Artigo de opinião de Dora Kramer, de outro veículo, sobre o STF; não é notícia e não tem relação com a temática racial."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Agência Gov - Igualdade racial",
+  "titulo": "20 de Novembro Novas histórias: a igualdade racial pelo olhar de quem faz o serviço público",
+  "link": "https://agenciagov.ebc.com.br/noticias/202611/a-igualdade-racial-pelo-olhar-de-quem-faz-o-servico-publico",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Texto de divulgação sobre o serviço público e a igualdade racial no Dia da Consciência Negra; o conteúdo concreto é insuficiente para matéria honesta e a questão racial é tema, mas sem fato novo claro."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Agência Gov - Igualdade racial",
+  "titulo": "Consciência Negra Desde 2023, Incra consolida 91 títulos de territórios quilombolas e reconhece outros 109",
+  "link": "https://agenciagov.ebc.com.br/noticias/202611/avancos-na-regularizacao-de-territorios-quilombolas-ganham-destaque-no-dia-da-consciencia-negra",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Ação do Incra sobre titulação de territórios quilombolas, ligada ao eixo de direito à terra e ao território da Agenda Preta; dados concretos de governo federal."
+ },
+ {
+  "hora": "00:48",
+  "fonte": "Agência Gov - Igualdade racial",
+  "titulo": "Raça e ambiente Consciência Negra e crise climática: como o Brasil busca enfrentar o racismo ambiental",
+  "link": "https://agenciagov.ebc.com.br/noticias/202611/consciencia-negra-e-crise-climatica-como-o-brasil-busca-enfrentar-o-racismo-ambiental-nas-cidades",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Texto de chamada sem conteúdo suficiente para matéria; racismo ambiental aparece como tema, mas sem fato concreto suficiente."
  }
 ]
