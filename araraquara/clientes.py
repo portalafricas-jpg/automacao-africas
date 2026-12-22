@@ -49,9 +49,9 @@ def main():
     for cli in json.load(open(os.path.join(AQUI, "clientes.json"), encoding="utf-8"))["clientes"]:
         if not cli.get("ativo"):
             continue
-        u, ficha = cli["usuario"], None
+        u, ficha, d = cli["usuario"], None, None
         try:
-            d = c.meta("GET", c.IG, {"fields": f"business_discovery.username({u}){{profile_picture_url,media.limit(3){{caption,media_type,media_url,thumbnail_url,permalink,timestamp}}}}"})["business_discovery"]
+            d = c.meta("GET", c.IG, {"fields": f"business_discovery.username({u}){{name,profile_picture_url,media.limit(3){{caption,media_type,media_url,thumbnail_url,permalink,timestamp}}}}"})["business_discovery"]
             for m in d.get("media", {}).get("data", []):
                 url = m.get("thumbnail_url") or (m.get("media_url") if m["media_type"] != "VIDEO" else None)
                 if not url:
@@ -75,7 +75,7 @@ def main():
         if ficha:
             lista.append(ficha)
             usados |= {os.path.basename(ficha["imagem"]), os.path.basename(ficha["logo"])}
-            print(f"  {ficha['nome']}: post de {ficha['data']} | {ficha['texto']}")
+            print(f"  {ficha['nome']} [{(d.get('name') or '') if d else ''}]: post de {ficha['data']} | {ficha['texto']}")
     if not lista:
         raise SystemExit("Nenhum cliente lido: mantém o que está no ar.")
     for a in os.listdir(SAIDA):      # guarda só o último post de cada um
