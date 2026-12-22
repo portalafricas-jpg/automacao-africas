@@ -33,6 +33,8 @@ NAO_ENVIADO = [
     "Seu direct não aceitou a mensagem. {onde}",
     "Não consegui enviar no seu direct. {onde}",
 ]
+PERGUNTA_ROBO = re.compile(r"\b(?:[ée]|s[ãa]o|voc[êe]s?|isso)\b[^.!?]{0,25}\b(?:rob[ôo]s?|bot|autom[áa]tic[oa]s?|intelig[êe]ncia artificial|ia)\b[^.!]{0,15}\?", re.I)
+E_AUTOMATICO = "Sim, as respostas por aqui são automáticas. A redação acompanha os comentários."
 TOM = (
     "\nTOM DAS RESPOSTAS: escreva como alguém da redação que leu o comentário. Pegue uma palavra ou ideia do que a pessoa "
     "disse e responda a ela, em uma ou duas frases curtas, simples, do jeito que se fala. Nada de frase de atendimento "

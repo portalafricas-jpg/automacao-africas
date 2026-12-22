@@ -187,8 +187,8 @@ INSTRUCAO = (
     "'me segue', venda); outro (só emoji, marcação de amigo, comentário neutro, conversa entre seguidores).\n"
     "Resposta: português do Brasil, tom acolhedor e direto, no máximo 160 caracteres, no máximo 1 emoji, sem "
     "hashtag, sem link. Elogio: agradeça de forma variada e natural (nunca a mesma frase pronta). Pergunta: "
-    "responda SÓ com o que está no texto da matéria; se couber, convide a comentar "
-    "APP para receber a matéria no direct. Nunca invente fatos. Para os "
+    "responda SÓ com o que está no texto da matéria; se couber, termine com 'Comente "
+    "APP aqui que a gente te manda a matéria.' (exatamente assim: a pessoa COMENTA APP, não chama no direct). Nunca invente fatos. Para os "
     "outros tipos, deixe a resposta vazia.")
 INSTRUCAO += falas.TOM
 
@@ -219,6 +219,8 @@ def texto_da_materia(link, cache={}):
 
 
 def classificar(comentario, post):
+    if falas.PERGUNTA_ROBO.search(comentario.get("text") or ""):   # sempre a verdade, sem depender do modelo
+        return "pergunta", falas.E_AUTOMATICO
     materia = "\n".join(f"- {m['titulo']}" for m in post["links"]) if post.get("links") else \
         texto_da_materia(post["link"])
     pedido = (f"Post: {post['titulo']}\n\nTexto da matéria:\n{materia or '(indisponível)'}\n\n"
