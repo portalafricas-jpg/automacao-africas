@@ -30,7 +30,6 @@ SP = timezone(timedelta(hours=-3))
 
 CONTATO = ("📍 Seicho-No-Ie Araraquara: Av. Jorge Haddad, 1150 - Jardim da Estações, Araraquara - SP, 14810-300\n"
            "📞 Telefone / WhatsApp: (16) 3339-4424\n"
-           "🗺 Regionais e endereços: https://sni.org.br/onde-encontrar/regionais-em-portugues/\n"
            "📘 Agenda e avisos locais: facebook.com/seichonoieararaquara")
 HASHTAGS = "#SeichoNoIe #Araraquara #Gratidão #Aprendizado"
 
@@ -108,7 +107,7 @@ def adaptar(legenda):
     pedido = ("Adapte esta legenda de Instagram da Seicho-No-Ie para a unidade de Araraquara (SP). Regras: "
               "escreva em português, mantenha a mensagem e o tom; troque referências a lugares de outra cidade "
               "por Araraquara ou por nenhum lugar, sem inventar endereço; tire as linhas que mandam procurar "
-              "a Seicho-No-Ie na capital ou por site; não coloque hashtags; não use siglas; não coloque datas "
+              "a Seicho-No-Ie na capital ou por site, e qualquer link do site sni.org.br; não coloque hashtags; não use siglas; não coloque datas "
               "de hoje. Responda somente com o texto adaptado.\n\nLEGENDA:\n" + legenda)
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=120,
                       headers={"x-api-key": chave, "anthropic-version": "2023-06-01", "content-type": "application/json"},
