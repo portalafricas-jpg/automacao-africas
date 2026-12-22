@@ -4,7 +4,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [RAIZ, os.path.join(RAIZ, "araraquara")]
 import redes, redes_an as an
 itens, _ = an.ler_rss()
-quer = (os.environ.get("PALAVRAS") or "falecimento,raiva,golpe,dengue,interdi").split(",")
+quer = (os.environ.get("PALAVRAS") or "raiva,golpe,dengue,interdi").split(",")
 usadas = []
 for q in quer:
     m = next((x for x in itens if q.lower() in x["titulo"].lower() and x not in usadas), None)
