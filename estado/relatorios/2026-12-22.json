@@ -372,5 +372,104 @@
   "nota": 5,
   "destino": "nota baixa",
   "detalhe": "Texto de chamada sem conteúdo suficiente para matéria; racismo ambiental aparece como tema, mas sem fato concreto suficiente."
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Ministério da Cultura",
+  "titulo": "MinC, MMA e UFC lançam projeto Ecoar Territórios no Cariri cearense",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-mma-e-ufc-lancam-projeto-ecoar-territorios-no-cariri-cearense",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - samba",
+  "titulo": "Verão na RECORD: lançamento do clipe oficial reúne artistas em roda de samba na praia",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTVpMR09TRURUdFZaM2NCZm45ekpyb0Z6RGl3Y3ZvYTFDTVlTQTNhT05rLVhkVmo1ZGRzWTBBb3pwMTNYakd4Yms0aGF6bzBpajk2UUVkSmJtMVRXU2s0R3kzYmVaNnRhb29aTnNjY1ItTmhZVG5EdWxjclRhVm9ldmN2SWM1NHMySHFLVlVZd3gzXzg5NVBvaVppWnhvVnhxR3l2V2NpdXFrN3A1eXZ2LVRQeFU2dnNwR3JBRU9JTVRRNXMxWlFCNDJCeU9MX3hVZ1JlUlln?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Kendrick Lamar",
+  "titulo": "Orochi soma quase um bilhão de streams no Spotify em 2026",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNE11NzZlQ3c5WU93ZzZkc3Zscm41VVktTWZYa1dhLXREX1JwMEpoamN4SFd4QWVQSEYxc1lYeVJFYUFzSDdnV3VKRE5Sd0RhYUZmM0tKVExBcGhkQU9iT0ZGQXBSUFdFS1o4R005aG9tT2dveXI4RDNOekdHdUdPUTNraEV1Z9IBhgFBVV95cUxPNE11NzZlQ3c5WU93ZzZkc3Zscm41VVktTWZYa1dhLXREX1JwMEpoamN4SFd4QWVQSEYxc1lYeVJFYUFzSDdnV3VKRE5Sd0RhYUZmM0tKVExBcGhkQU9iT0ZGQXBSUFdFS1o4R005aG9tT2dveXI4RDNOekdHdUdPUTNraEV1Zw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:07",
+  "fonte": "Busca - Gabriel Medina",
+  "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOclIxMHNEcWZsY240bUhmLWZRVEN2T05vWmJfczh5TjFYR0NrNUEyUFhhTUdqOFlNMzIwbzFYX0NUVXpPOFQ4MUdTR3lYWTdUbFNPS1Y5RWczRHVKdVdITXo0MlVWamJndUpWc0VXV2RuSXFsVFdGMjJsdzJvYjVfa2RYM2VzeU1LWFlGRG5Da2UzRmJjTjJvcy12eFlJMzRzWG9VdmhRNjNmNjNxbzNQUHZYYXc4c3dLSmNBTC13?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:08",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Paraíso do Tuiuti anuncia renovações para o Carnaval de 2028",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12a3ZkME14S0VxRElNNlZPdVlJcWprNUgtS2FId0ZvcDdTRnN4LTQ0MWdWMUV3TExNLVFhajZPdjYtQmY0cm9LMjVrVDUwVUV3WjNnei1uYWdpaDFMQU9HN3FrZkd6c203UkoyZ3lENm5tWWpjYlM4?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de renovações de carnaval de 2028 sem pessoa nem fato racial central; é agenda de escola de samba, sem história humana. Pouca informação para matéria honesta."
+ },
+ {
+  "hora": "01:08",
+  "fonte": "Busca - Gabriel Medina",
+  "titulo": "Gabriel Medina conquista o tetracampeonato mundial de surfe ao vencer Ethan Ewing no Havaí",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR25mTHI2cDFTZjBXVm93d25LZ0NsYlY2ZldvX0VfSXVNVTBIMnlzWG5UV0ZhSk9mMm5vVUNmMUg0NF9jRW1teEtNUFhpU0RQaW8xWktET214blBDUktjWlpRVklhV3Nrc2JXR3dxa3lsWHFTTnBRaVJ3cjEzLWU4NVVCMlU?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Atleta negro? Não há informação segura sobre a autodeclaração de Gabriel Medina no material; conquista de tetracampeonato mundial é notícia forte. Sem certeza de raça, a nota fica em 7 como conquista esportiva. Cobertura de conquista de tetracampeonato já publicada? Não consta nas matérias recentes do portal que citem Medina como tetra, mas há duas entradas do mesmo fato (Medina tetra) nas matérias recentes, ambas com o mesmo fato."
+ },
+ {
+  "hora": "01:08",
+  "fonte": "Busca - Teto",
+  "titulo": "Caixa limita em R$ 1.500 o teto da antecipação do FGTS desde novembro",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZWZxT01XUUtYSlRLVVduZWMydzdUODE5SEtMZi0xRmZUUE9EQXFuaEhjY04zNFFIOXBieVpWcFN2ZXlmOFdMdTM5S01LcmNVMWUyWDJkbUREc0Z5OTdyUGJuNmM0bUczYzZ2dlJfbDdhVUpOelNKYk1RRGpoX1JyZkJhR1hwY1B2U1ZrcC1vYndXdld1Y1liTEIxMjJJeEtTNUFKazZCNHVoWms?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Regra de teto de antecipação do FGTS é política pública de renda, mas o fato já está em vigor desde novembro e o material não traz gancho novo; sem informação suficiente para matéria honesta."
+ },
+ {
+  "hora": "01:08",
+  "fonte": "Busca - samba",
+  "titulo": "Ases do Pagode homenageia dez nomes da história do samba em Manaus neste sábado (26)",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOODNSMC00VTlDdF82YkRQS0J5XzRna2tnTXU2a3pXVkkyd2FUS3hWSjB0NkJmWnhxWUEtU0NLejBlX0tmclJ2cTZoc0pWZHBVTkdLYmZvN2xrTDFrQkJxcmtkMlN1YjlJeEJzZGV1Sno2U3hGeUxzZDl2SWxrYU5PQVdnckhlLWpLRXUta1pyUXR5WUtpa3p1TmhjYzFxNlplUVNTRC1XcFBpZklMczdReXB6RTJlVi0xd2ZRQmlraDA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Homenagem a dez nomes do samba em Manaus, evento de samba com memória, mas sem nomes ou personagem específico no resumo; é agenda, centro não é a questão racial."
+ },
+ {
+  "hora": "01:08",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Circulação rodoviária na EN 100 está reposta",
+  "link": "https://www.giranoticias.com/sociedade/2026/12/33292-circulacao-rodoviaria-na-en-100-esta-reposta.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Notícia de circulação rodoviária em via africana sem interesse ao leitor brasileiro nem fato relevante; é conteúdo local e operacional."
  }
 ]
