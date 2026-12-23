@@ -2072,11 +2072,35 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Natal e Ano Novo: o que abre e fecha em Araraquara"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Programa Saúde nos Bairros inicia atendimento pelo Residencial Vila Flórida e levará serviços de prevenção a toda Matão",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Fique ligado no cronograma da coleta de galhos!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia genérica de coleta de galhos sem cidade identificada no trecho e sem informação útil completa (apenas telefone e cronograma sem detalhes); release sem informação útil. Não é caso de cobertu"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Programa Saúde nos Bairros inicia atendimento pelo Residencial Vila Flórida e levará serviços de prevenção a toda Matão",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Matão, região-oficial: programa Saúde nos Bairros com atendimento de prevenção, data e local (Praça do Jardim Paraíso, 29 e 30/12). Útil para o morador, mas trecho de serviço de saúde de cidade da "
   }
  ],
  "resumo": {
-  "nota baixa": 127,
-  "repetida": 72,
+  "nota baixa": 129,
+  "repetida": 73,
   "na fila": 35,
   "publicada": 19,
   "recusada pelo redator": 2,
