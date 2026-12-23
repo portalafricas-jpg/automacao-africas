@@ -30,7 +30,8 @@ Atualizado em 23/12/2026
 - Números do painel: `painel_numeros.py`, pelo `painel-numeros.yml`.
 - Não rodar testes seguidos na Meta. A cota por hora é a mesma das respostas e dos posts.
 
-## Regras e decisões do Washington (com a data)
+## Regras e decisões do Washington
+- 23/12: matéria com mais de uma foto vira carrossel, uma foto por tela, com o amarelo do Áfricas nas telas com texto (no lugar do vermelho). Vale para Áfricas, Araraquara News e qualquer site novo. (com a data)
 - 23/12/2026, Comente APP: o cartão de um passo vale para todos. O fluxo de dois passos fica desligado para o público até o sim do Washington.
 - 23/12/2026, direct: cartão com foto e botões, sem emoji de celular. Até três botões por caixa. Falecimento: só o botão "Ler a matéria", sem pergunta.
 - 22/12/2026, legendas: um pedido só, "Quer saber ...? Digite APP e receba a matéria no direct." Sem data, preço, endereço, desfecho nem pergunta genérica ao público.

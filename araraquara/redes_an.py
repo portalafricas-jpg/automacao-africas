@@ -335,7 +335,7 @@ def desenhar_tela_texto(foto_url, item, credito):
         fa, la = R.caber(d, item["apoio"], "forte", 54, larg - 2 * m, 140)
         y = alt - 130 - len(la) * fa.size * 1.18 - 20 - len(linhas) * f.size * 1.02
         for linha in linhas:
-            d.text((m, y), linha, font=f, fill=R.COR_VERMELHO, stroke_width=3, stroke_fill=(0, 0, 0))
+            d.text((m, y), linha, font=f, fill=R.COR_AMARELO, stroke_width=3, stroke_fill=(0, 0, 0))
             y += f.size * 1.02
         y += 20
         for linha in la:
@@ -346,12 +346,12 @@ def desenhar_tela_texto(foto_url, item, credito):
         passo = f.size * 1.18
         fa = R.fonte("media", 36)
         y0 = alt - 130 - len(linhas) * passo - 60
-        d.rectangle((m, y0 + 6, m + 10, y0 + len(linhas) * passo), fill=R.COR_VERMELHO)
+        d.rectangle((m, y0 + 6, m + 10, y0 + len(linhas) * passo), fill=R.COR_AMARELO)
         y = y0
         for linha in linhas:
             d.text((m + 36, y), linha, font=f, fill=R.COR_TEXTO, stroke_width=2, stroke_fill=(0, 0, 0))
             y += passo
-        d.text((m + 36, y + 14), item["apoio"], font=fa, fill=R.COR_VERMELHO)
+        d.text((m + 36, y + 14), item["apoio"], font=fa, fill=R.COR_AMARELO)
     if credito:
         fc = R.fonte("media", 26)
         txt = f"Foto: {credito}"
