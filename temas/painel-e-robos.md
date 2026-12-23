@@ -7,7 +7,6 @@ Atualizado em 23/12/2026
 - A planilha do painel foi aposentada em 09/12. Os dados agora vêm da etiqueta `painel-dados` do Gmail.
 - Os robôs de gastos e de alertas de conta rodam sem o Claude.
 - Em 23/12 de manhã, 4 falhas passageiras (robô do portal, Araraquara News, Postagem rápida e Botões do painel) voltaram sozinhas.
-- As prefeituras de Araraquara e Matão recusam o robô (erro 403, testado em 22/12).
 - Versão da voz (torch) fixada em 2.8.0 nos robôs que narram. Vale desde 22/12.
 
 ## Como se faz
@@ -38,7 +37,6 @@ Atualizado em 23/12/2026
 ## Falta
 - Simplificar o painel (pedido de 09/12). Nada registrado de que foi feito.
 - Números do TikTok: precisam do escopo user.info.stats, só depois da auditoria do Direct Post. Não mexer no app durante a análise.
-- Prefeituras de Araraquara e Matão: resolver o erro 403.
 - Resumo semanal de alertas no painel às sextas: conferir se está rodando.
 
 ## Onde abrir mais

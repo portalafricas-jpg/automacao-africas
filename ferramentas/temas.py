@@ -104,7 +104,10 @@ def diario():
             dif = "\n".join(l[:400] for l in git("show", "--format=", "--unified=0", h, "--", *textos[:6]).splitlines() if l[:1] in "+-" and l[:3] not in ("+++", "---"))[:2500] if textos else ""
             partes.append(f"* {assunto} [{', '.join(arqs[:5])}]\n{dif}")
         atual = ler(f"temas/{t['arquivo']}.md")
-        pedido = f"DATA de hoje: {HOJE}\n\n### Arquivo atual do tema\n{atual}\n\n### O que mudou desde ontem (do mais antigo para o mais novo)\n" + limpo("\n".join(partes))[:26000]
+        lista = ""
+        if "araraquara/PENDENCIAS.md" in t["fontes"]:      # a lista única de etapas manda na parte Falta
+            lista = "### Lista oficial de etapas (para a parte Falta vale só ela: use o que é deste tema e está sem [x])\n" + ler("araraquara/PENDENCIAS.md").split("# LISTA ÚNICA")[-1][:9000] + "\n\n"
+        pedido = lista + f"DATA de hoje: {HOJE}\n\n### Arquivo atual do tema\n{atual}\n\n### O que mudou desde ontem (do mais antigo para o mais novo)\n" + limpo("\n".join(partes))[:26000]
         try:
             novo = claude(f"Você mantém a memória de UM tema de um projeto: {t['titulo']}. Devolva o arquivo inteiro atualizado com o que mudou. "
                           "Mantenha tudo o que continua valendo, palavra por palavra quando possível; troque o que ficou velho em vez de acumular; tire de Falta o que ficou pronto. "

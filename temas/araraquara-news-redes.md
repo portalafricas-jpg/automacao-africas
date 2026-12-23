@@ -11,6 +11,7 @@ Atualizado em 23/12/2026
 - Legendas novas no AN: interesse e um pedido só, "Digite APP" (22/12). Medir de 23 a 29/12 contra 16 a 22/12.
 - Threads do AN: ainda não começou.
 - Facebook AraraquaraNews: a Meta limitou a conta por alguns dias (16/12). Não está confirmado se voltou a publicar.
+- O site (3W Control) tem compartilhamento automático próprio, o "AutoShareAraraquara", que em 22/12 repetiu 2 posts. O robô agora confere e não repete; falta desligar esse compartilhamento no painel (ele ou o suporte).
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 - Regras: araraquara/REGRAS-REDES.md

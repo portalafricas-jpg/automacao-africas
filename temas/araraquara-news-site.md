@@ -51,16 +51,14 @@ Atualizado em 23/12/2026
 - 22/12: ordem geral: 1) zerar as tarefas; 2) Araraquara News completo; 3) Áfricas; 4) apps nas lojas; 5) Hora Bus até 15/01/2027. Cada etapa fecha e não volta. YouTube só quando ele chamar.
 
 ## Falta
-- Etapa 1 (fotos e layout): limpar a pasta de emprego no Drive; texto não pode dizer "vídeo mostra" se a matéria não tem vídeo; arte do site como 1ª tela também no carrossel, com 2ª tela de outra foto ou a tela do APP.
-- Etapa 2 (Comente APP e legendas): ligar os dois passos só com o sim dele; legendas AIDA; respostas humanas; convite do app depois do link; medir legendas de 23 a 29/12.
-- Etapa 4 (fontes): Daae; site da Ferroviária; Futebol Interior (quatro grandes); vagas do e-mail do Google (estudar com ele antes); pautas de 15/12 que não entraram; vídeo da GCM; adoção de animais (bloqueada pelo site da Prefeitura); fotos do WhatsApp (Secom pelo grupo SECOM Araraquara 2025).
-- Fotos da assessoria na matéria do site; vídeo montado pelo robô (não feito; vídeo bruto guardado).
-- Robô para corrigir o painel com login do cofre: depende de decisão sobre a 3W Control.
-- Facebook AN: a Meta limitou a conta em 16/12; conferir se voltou a publicar.
-- Threads do AN: adiado para 23 ou 24/12.
-- Falecimento: resumo diário em carrossel ou Reels (sem decisão).
-- Rosto na 1ª tela: avaliar capa própria no lugar da arte do site.
-- Etapas 5 a 9 (vereadores, formatos, dinheiro, painel, app nas lojas): todas pendentes.
+- Lista de ajustes do Washington para o AN e alarme para ação que passar de 2 minutos.
+- Peças de tempo e alerta: foto do céu combinando com a previsão, menos vermelho. Mostrar prévia antes.
+- Fontes: Daae, site da Ferroviária, Futebol Interior, pautas dele de 15/12 que não entraram, vídeo da GCM. Matão: XML instável, com o suporte.
+- Adoção de animais: carrossel semanal (a página da Prefeitura segue bloqueada).
+- Fotos dos grupos de WhatsApp, sem vítima, rosto ou placa.
+- Matéria de Ibaté de 22/12 com linha fina quebrada: só pelo painel.
+- Vereadores: lista do Drive, e-mail com o link, marcar e pedir collab.
+- Etapas de todo o AN, com o que já fechou: araraquara/PENDENCIAS.md, a partir de "LISTA ÚNICA".
 
 ## Onde abrir mais
 - araraquara/PENDENCIAS.md

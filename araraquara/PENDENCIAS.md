@@ -38,6 +38,10 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 - [x] 1 FOTOS E LAYOUT: olho confere a foto; "vídeo mostra" só com vídeo; arte do site na 1ª tela; pasta de emprego limpa.
 - [x] 2 COMENTE APP E LEGENDAS: cartão com botões; legendas novas; respostas variadas; frase quebrada. Medir de 23 a 29/12.
 - [x] 3 REPETIDAS: protocolo v3 (assunto, 5 dias).
+- [x] 4 VAGAS: página com botões e carrossel, todo dia (validada em 22/12).
+- [x] 5, parte 1, RODÍZIO DE CLIENTES: no ar, 9 clientes, peças de WhatsApp enviadas (validada em 22/12).
+- [x] 7, parte 1, PREFEITURA pelo XML (validada em 22/12, 18h44).
+- [x] Post repetido no Instagram: trava no ar (22/12, 20h17).
 - [x] dlvr.it desligado; Portal Cidade no Facebook recebe tudo; Deinter 3 como fonte.
 
 ## 4 VAGAS (LIGADAS em 22/12/2026, primeira página e carrossel no ar)
