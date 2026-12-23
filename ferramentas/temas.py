@@ -36,7 +36,7 @@ def ler(p, corte=60000):
         return ""
 
 
-def claude(sistema, texto, tokens=3500):
+def claude(sistema, texto, tokens=12000):
     corpo = json.dumps({"model": "claude-haiku-5-5", "max_tokens": tokens, "system": sistema,
                         "messages": [{"role": "user", "content": texto}]}).encode()
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=corpo, headers={
@@ -146,7 +146,7 @@ if __name__ == "__main__":
     if modo == "criar":
         falhas = 0
         for t in TEMAS:
-            if len(sys.argv) < 3 or not sys.argv[2] or t["arquivo"] == sys.argv[2]:
+            if t["arquivo"] == (sys.argv[2:] or [""])[0] or (not (sys.argv[2:] or [""])[0] and not ler(f"temas/{t['arquivo']}.md")):
                 try:
                     criar(t)
                 except Exception as e:
