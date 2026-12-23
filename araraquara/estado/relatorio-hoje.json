@@ -1208,13 +1208,54 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Prisão por manter animais silvestres em cativeiro, mas sem cidade no título (interior de SP): sem ligação com Araraquara e região, notícia estadual sem efeito direto."
+  },
+  {
+   "hora": "11:33",
+   "titulo": "Ídolo vê Lucas como \"Neymar do São Paulo\" e pede renovação",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (São Paulo): situação contratual indefinida, opinião de ídolo e pedido de renovação sem fato confirmado. Bastidor e rumor, cortado pela régua."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "ATENÇÃO!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Prefeitura de Araraquara fecha no Natal; veja o abre e fecha"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Coca-Cola Andina tem 4 vagas em Araraquara, Ibaté e São Carlos",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Coca-Cola Andina abre vagas efetivas em Araraquara"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Violência doméstica Homem é esfaqueado em São Carlos após esposa danificar carro Vítima, de 45 anos, foi operada após fe",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (são carlos, tema nenhum)"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Flagrante ambiental Câmeras flagram descarte irregular de lixo no Cajuru e geram multas em Ibaté Imagens mostram um cami",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Câmeras flagram descarte irregular de lixo em Ibaté"
   }
  ],
  "resumo": {
-  "nota baixa": 73,
-  "repetida": 51,
+  "nota baixa": 74,
+  "repetida": 53,
   "na fila": 18,
-  "publicada": 8,
-  "recusada pelo redator": 1
+  "publicada": 9,
+  "recusada pelo redator": 1,
+  "sem foto": 1
  }
 }
