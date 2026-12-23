@@ -1,0 +1,33 @@
+name: Narração livre (texto sob pedido, só gera áudio)
+on:
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: "Texto a narrar (sem siglas, números por extenso)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  narrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar motor de voz (CPU)
+        run: |
+          pip install "torch==2.8.0" "torchaudio==2.8.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install "voxcpm>=2.0.3" soundfile
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Gravar o texto recebido
+        env:
+          TEXTO: ${{ inputs.texto }}
+        run: printf '%s' "$TEXTO" > narracao-livre/texto.txt
+      - name: Gerar a narração
+        run: python narracao-livre/gerar.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: narracao-feminina
+          path: saida/narracao-feminina.mp3
