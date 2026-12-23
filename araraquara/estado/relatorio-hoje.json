@@ -2320,14 +2320,62 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de São Paulo (capital) sobre a posse da diretoria do Corinthians, com dados de política interna do clube (presidente, eleição, conselho). Pela linha editorial, política interna de clube (presi"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Palmeiras acerta com joia ex-Cruzeiro e tenta atacante do Grêmio",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Sob nova gestão, Corinthians anuncia saída da diretora Iris Sesso após duas Libertadores",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Política interna do clube (saída de diretora): nota 0 pela régua dos quatro grandes."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras acerta com joia ex-Cruzeiro e tenta atacante do Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor/bastidor de contratação ('acerta' e 'tenta'): não é fato confirmado, nota 0."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras contrata 2º reforço para próxima temporada",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação anunciada do Palmeiras (2º reforço para a próxima temporada): fato confirmado, dentro da régua de 6."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "O TERNO CONTINUA COM O CAMISA 6!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de marketing/renovação com tom de propaganda e produto de camisa; não é fato urgente e a régua pede fato confirmado sem propaganda. Renovação do Santos é fato confirmado, mas o texto é institu"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras contrata 2º reforço para próxima temporada",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de contratação do Palmeiras (time de São Paulo) sem relação com Araraquara e região, sem informação do próximo jogo ou fato urgente. Pela régua editorial, notícia nacional/de outro clube sem e"
   }
  ],
  "resumo": {
-  "nota baixa": 147,
-  "repetida": 80,
-  "na fila": 37,
+  "nota baixa": 150,
+  "repetida": 81,
+  "na fila": 38,
   "publicada": 19,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 4,
   "sem foto": 2,
   "não abriu": 2
  }
