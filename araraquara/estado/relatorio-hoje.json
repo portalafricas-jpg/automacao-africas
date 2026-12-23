@@ -2512,10 +2512,34 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Descarte irregular de lixo em Ibaté é tema já coberto pelo portal (flagrante ambiental no Cajuru com multas em Ibaté) nas matérias dos últimos 3 dias; sem fato novo. Ibaté é cidade da região, categori"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Palmeiras prevê retorno de Paulinho para o Paulistão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: previsão de retorno de lesionado para campeonato futuro é rumor/prognóstico, sem fato confirmado. Régua de clube: só fato confirmado entra."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Após cinco dias de atraso, Corinthians paga bônus de Natal aos funcionários",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: bastidor/atraso de pagamento de funcionários do clube é política interna e bastidor, não entra."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Tadeu foi uma das últimas contratações avalizadas por Hailé Pinheiro no Goiás",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Goiás (não é clube de Araraquara nem dos quatro grandes), assunto de bastidor de contratações de outro clube. Fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 160,
+  "nota baixa": 163,
   "repetida": 83,
   "na fila": 41,
   "publicada": 19,
