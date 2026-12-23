@@ -1,0 +1,40 @@
+name: Publicar Reels do Araraquara News
+
+# Publica o Reels aprovado (vídeo na branch reels-an-saida). Acionado à mão.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: reels-an-saida
+          path: saida
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: pip install -q pillow requests numpy
+      - name: Publicar o Reels
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python ferramentas/publicar_reels_an.py
+      - name: Guardar o registro
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo@africas.local"
+          git add araraquara/estado/posts-redes.json || true
+          git commit -m "Registro do Reels do Araraquara News" || true
+          git push || true
