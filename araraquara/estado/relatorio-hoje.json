@@ -1864,12 +1864,44 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Polícia prende suspeitos de furtos e tráfico em Pedregulho"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Chuva forte, vento e granizo atingem a região do Jardim Iguatemi",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Temporal com chuva forte, vento e granizo em Araraquara (Jardim Iguatemi): clima com estragos, útil ao morador. Sem crime, acidente ou serviço interrompido confirmado; nota 7 pela utilidade e "
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Operação fiscaliza ferros-velhos em Araraquara e emite duas notificações",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesma operação de fiscalização em ferros-velhos de Araraquara das notícias 3 e de matéria do portal; repetida. Fato já coberto pela notícia 3, que é mais completa. Não é crime nem prisão."
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Fiscalização em ferros-velhos é realizada nas regiões Oeste, São José e Carmo",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Operação conjunta da GCM, PM e Fiscalização de Posturas em ferros-velhos de Araraquara (Oeste, São José e Carmo) nesta quarta-feira, 23. Fiscalização da cidade com efeito direto; sem prisão, e"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Santos aumenta valor por Jacy, mas Coritiba tenta segurar zagueiro",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor de transferência do Santos (zagueiro Jacy, Coritiba): 'interesse', negociação não confirmada. Pela régua do clube, rumor é cortado (nota 0)."
   }
  ],
  "resumo": {
-  "nota baixa": 114,
-  "repetida": 66,
-  "na fila": 31,
+  "nota baixa": 115,
+  "repetida": 67,
+  "na fila": 33,
   "publicada": 16,
   "recusada pelo redator": 2,
   "sem foto": 2,
