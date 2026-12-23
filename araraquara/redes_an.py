@@ -668,6 +668,42 @@ def telas_instagram(m, feed, motivo):
 CAPA_PROPRIA_LIGADA = False
 
 
+def fotos_da_origem(m):
+    """Fotos do post de origem (Instagram) de uma matéria, na ordem do post, pelo título em publicadas.json."""
+    import glob
+    base = os.path.dirname(os.path.abspath(__file__))
+    pub = ler(os.path.join(base, "estado", "publicadas.json"), [])
+    sc = next((re.search(r"instagram\.com/p/([^/]+)/", p.get("link", "")) for p in pub
+               if p.get("titulo") == m.get("titulo") and "instagram.com/p/" in p.get("link", "")), None)
+    if not sc:
+        return []
+    pastas = glob.glob(os.path.join(base, "materias", "instagram", f"*-{sc.group(1)}"))
+    if not pastas:
+        return []
+    pasta = os.path.basename(pastas[0])
+    arquivos = sorted(glob.glob(os.path.join(pastas[0], "foto-*.jpg")),
+                      key=lambda p: int(re.search(r"foto-(\d+)", p).group(1)))
+    return [f"https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/materias/instagram/{pasta}/{os.path.basename(a)}"
+            for a in arquivos]
+
+
+def guardar_fotos_biblioteca(m):
+    """Biblioteca do Araraquara News: todas as fotos da matéria, só as repetidas ficam de fora (23/12/2026)."""
+    if m.get("tema_foto") in ("policia", "transito") or m.get("categoria") == "policial":
+        return
+    arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), "biblioteca", "indice.json")
+    bib = ler(arq, {"regras": "Fotos liberadas das matérias do Araraquara News, por tema e cidade. "
+                              "Foto de crime e de acidente não é gravada.", "itens": {}})
+    tema = m.get("tema_foto") or "nenhum"
+    cidade = unicodedata.normalize("NFKD", m.get("cidade_do_fato") or "").encode("ascii", "ignore").decode().lower()
+    lista = bib["itens"].setdefault(f"{tema}|{cidade or 'sem-cidade'}", [])
+    for url in m.get("fotos") or []:
+        if not any(f["url"] == url for f in lista):
+            lista.append({"url": url, "credito": m.get("credito_imagem", ""), "titulo": m.get("titulo", ""),
+                          "link": m.get("link", ""), "data": datetime.now(SP).date().isoformat()})
+    gravar(arq, bib)
+
+
 def refazer_instagram(link, itens, estado):
     """Republica só no feed do Instagram uma matéria (o post anterior foi apagado pelo Washington).
     Não mexe em story, Facebook nem Portal Cidade."""
@@ -675,7 +711,12 @@ def refazer_instagram(link, itens, estado):
     if not m:
         log("Matéria não está mais no RSS geral do site; nada feito.")
         return
-    log(f"== Refazer no Instagram: {m['titulo']}")
+    # 23/12/2026: o RSS traz uma foto só; as fotos do post de origem ficam na pasta materias/instagram/<data>-<código>
+    fotos_origem = fotos_da_origem(m)
+    if len(fotos_origem) > len(m.get("fotos") or []):
+        m["fotos"] = fotos_origem
+        m["imagem"] = fotos_origem[0]
+    log(f"== Refazer no Instagram: {m['titulo']} ({len(m.get('fotos') or [])} fotos)")
     feed, _, motivo = imagens_post(m)
     log(f"   imagem: {motivo}")
     if not feed:
@@ -686,6 +727,7 @@ def refazer_instagram(link, itens, estado):
     telas = telas_instagram(m, feed, motivo)
     pid = ig_carrossel(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, feed, textos["instagram"])
     log(f"   {'carrossel com ' + str(len(telas)) + ' telas' if telas else 'foto única'}: publicado ({pid})")
+    guardar_fotos_biblioteca(m)
     estado.setdefault("posts_ig", {})[pid] = m["link"]
     ficha = estado.setdefault("materias", {}).setdefault(m["link"], {"titulo": m["titulo"]})
     ficha.setdefault("redes", {})["instagram"] = pid
