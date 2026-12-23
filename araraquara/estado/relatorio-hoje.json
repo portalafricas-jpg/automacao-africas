@@ -496,10 +496,18 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "PAT de Araraquara tem 14 vagas; 11 não pedem experiência"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Homem fica gravemente ferido ao ser esfaqueado no bairro Cidade Aracy, esposa é suspeita do crime",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato em São Carlos, cidade fora da lista. Tentativa de homicídio com vítima só entra como caso de engajamento, mas o fato relata esfaqueamento grave (tragédia), então se mantém: porém o vínculo com"
   }
  ],
  "resumo": {
-  "nota baixa": 31,
+  "nota baixa": 32,
   "repetida": 26,
   "na fila": 3,
   "publicada": 2
