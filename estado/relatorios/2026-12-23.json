@@ -8198,5 +8198,49 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Especulação de mercado sobre atacante; sem relação com a temática racial."
+ },
+ {
+  "hora": "12:53",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "12:53",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix divulga trailer de Jão: Memórias Póstumas, documentário com acesso inédito ao cantor, que estreia em 3 de dezembro →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-releases-trailer-for-jao-tales-from-the-void",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "12:57",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "L7nnon e Camila Damião protagonizam nova comédia romântica da Netflix, embalada por sambas de Jorge Aragão →",
+  "link": "https://about.netflix.com/pt_br/news/l7nnon-e-camila-damiao-protagonizam-nova-comedia-romantica",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Lançamento de comédia romântica com artistas negros (L7nnon, Camila Damião) e sambas de Jorge Aragão; lançamento de artista negro é notícia nota mínima 7, sem repetição no portal."
+ },
+ {
+  "hora": "12:57",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix divulga trailer de Vicentina Pede Desculpas, com atuação emocionante de Rejane Faria →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-unveils-trailer-for-on-behalf-of-my-son-featuring-an-emotional-performance-by-rejane-faria",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Trailer de série/filme com atuação de Rejane Faria, atriz negra; lançamento de obra de artista negra, sem repetição no portal."
  }
 ]
