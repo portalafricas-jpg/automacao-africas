@@ -47,7 +47,7 @@ Atualizado em 23/12/2026
 
 ## Reels do AN (modelo aprovado em 23/12/2026)
 Vale para toda matéria que chega por e-mail ou pela aba Enviar material. Se a matéria já está no site, faz só o Reels, sem republicar a matéria.
-- Capa: a primeira tela fica fixa antes de tocar: frame do vídeo, logo, selo e o título da notícia (modelo em araraquara/reels/capa_modelo.png).
+- Capa (obrigatória, regra de 23/12/2026): a imagem da grade do perfil é a capa montada por araraquara/reels/capa.py (frame do vídeo, logo, selo e o título da notícia). Ela tem de ser enviada como cover_url ao publicar, senão o Instagram usa o primeiro frame do vídeo e a capa some. Antes de dizer que um Reels está pronto, conferir que a capa vai no envio. Erro de 23/12: o primeiro Reels saiu com o frame automático e a capa não foi enviada. Modelo em araraquara/reels/capa_modelo.png.
 - Logo: wordmark (app-an/assets/logo-branco.png), canto superior esquerdo, 300 px. Nunca o ícone com quadrado preto.
 - Abertura (0 a 4,4 s): o título é narrado e fica embaixo, na legenda padrão. O selo "POLÍCIA · ARARAQARA" (ou a área) aparece acima dessa legenda só nesse trecho. Não há título em cima.
 - Narração: voz masculina padrão (vozes-padrao/masculina.wav). Começa pelo assunto, em frases curtas e cortes no fim de frase, a cada 6 s. Diz quem prendeu só quando for Polícia Federal.
