@@ -352,10 +352,44 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Título genérico de rádio (Antena 10 FM) sem informação útil nem fato identificável; release vazio."
+  },
+  {
+   "hora": "06:19",
+   "titulo": "GCM detém suspeito de furtar placas de bronze em cemitério de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato já coberto: 'Homem é detido furtando placas de bronze no Cemitério São Bento' na lista de matérias novas. Crime vai para policial, mas é repetida; nota baixa para não duplicar."
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Previsão do tempo: região terá calor de até 37°C",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão do tempo com calor de até 37°C na região: serviço útil e clima de alcance regional. Categoria regiao por ser notícia de fora de Araraquara (Região em Destake). Sem repetição, mas há p"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Falecimento de Orlando Santo, aos 91 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Previsão do tempo: região terá calor de até 37°C",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Previsão: Araraquara pode chegar a 37°C nesta quarta"
   }
  ],
  "resumo": {
-  "nota baixa": 25,
-  "repetida": 19
+  "nota baixa": 26,
+  "repetida": 20,
+  "na fila": 1,
+  "publicada": 1
  }
 }
