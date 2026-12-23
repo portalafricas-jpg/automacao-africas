@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
-          for f in araraquara/estado/redes-an.json araraquara/previas/redes-an-ensaio.json araraquara/assets/tela-app-an.jpg; do [ -f "$f" ] && git add "$f"; done
+          for f in araraquara/biblioteca/indice.json araraquara/estado/redes-an.json araraquara/previas/redes-an-ensaio.json araraquara/assets/tela-app-an.jpg; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -qm "Araraquara News: registro das redes"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
