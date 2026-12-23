@@ -1,0 +1,22 @@
+name: tempo-fotos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python ferramentas/tempo_fotos.py
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+      - run: |
+          git config user.name "robo-tempo"
+          git config user.email "robo-tempo@users.noreply.github.com"
+          git add tempo/fotos
+          git commit -m "tempo: fotos de sol, chuva e nublado" || echo "sem mudanças"
+          git push
