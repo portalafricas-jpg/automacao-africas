@@ -1800,13 +1800,77 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Feira Parque em Cena acontece neste domingo, 27"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Achados & Perdidos: O dia em que Milton Neves tornou-se Cidadão Mauaense",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem/bastidor de Milton Neves em Mauá, sem ligação com Araraquara e região; não entra."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de São Carlos: falecimentos entram com nota 0."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Clube russo entra na disputa para contratar Martinelli, do Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor de interesse de clube russo em Martinelli, do Fluminense; não é do quarteto paulista nem fato confirmado."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "A Polícia Civil do Estado de São Paulo, através da Delegacia de Pedregulho, com apoio da DISE e da Unidade K9 de Franca,",
+   "fonte": "Instagram Polícia Civil (Deinter 3)",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caso factual de operação policial com mandados de busca e apreensão por furtos em Pedregulho, cidade da região; ocorrência policial vale nota 7. Crime vai para policial, mas a regra fixa de ca"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "ATENÇÃO! Prefeitura informa como funcionarão os serviços assistenciais, de saúde meio ambiente neste fim de ano.",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Orientação de funcionamento de serviços no fim de ano da Prefeitura de Araraquara; repete o 'Confira o abre e fecha da Prefeitura de Araraquara no período do Natal' já publicado. Mantida como duplicat"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "ATENÇÃO!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo comunicado da Prefeitura de Araraquara da notícia 5, duplicado; manter apenas uma."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Inter de Limeira bate Guarani em jogo-treino com Lei do Ex",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Jogo-treino de Guarani contra Inter de Limeira: não é Ferroviária nem quatro grandes; fora da régua e sem utilidade para Araraquara."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "A Polícia Civil do Estado de São Paulo, através da Delegacia de Pedregulho, com apoio da DISE e da Unidade K9 de Franca,",
+   "fonte": "Instagram Polícia Civil (Deinter 3)",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Polícia prende suspeitos de furtos e tráfico em Pedregulho"
   }
  ],
  "resumo": {
-  "nota baixa": 110,
-  "repetida": 64,
-  "na fila": 30,
-  "publicada": 15,
+  "nota baixa": 114,
+  "repetida": 66,
+  "na fila": 31,
+  "publicada": 16,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
