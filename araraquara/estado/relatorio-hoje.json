@@ -408,11 +408,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de São Carlos: prisão de homem com mandado em bairro de São Carlos. Crime fora de Araraquara, mas a régua de São Carlos só aceita tragédia, morte, crime, prisão... Esta é prisão, então pela"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Palmeiras vence no TJSP disputa milionária por ISS com prefeitura",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Disputa judicial/financeira do clube com prefeitura (bastidor institucional, não jogo nem contratação). Fora da régua de fato confirmado para os quatro grandes."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Corinthians acerta saída de Yuri Alberto e Zenit pode cobrar se atacante sair livre",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Saída de jogador com rumor de cobrança do Zenit; fonte não oficial (brasileirao.com.br), 'acerta saída' sem confirmação oficial do clube. Não é contratação nem saída confirmada pelo clube."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Piranhas atacam banhistas em represa do interior de SP; menino de 10 anos é mordido",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Ataque de piranhas em represa do interior de SP com menino mordido. Não há indicação de que seja em Araraquara ou região de governo; fato sem efeito direto claro e sem cidade informada, por isso no"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Cinema: Moviecom ajusta horários no Natal e Ano Novo",
+   "fonte": "Moviecom (programação do site)",
+   "categoria": "cultura",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Cinema em Araraquara: estreias e sessões de Natal"
   }
  ],
  "resumo": {
-  "nota baixa": 28,
-  "repetida": 21,
+  "nota baixa": 31,
+  "repetida": 22,
   "na fila": 1,
   "publicada": 1
  }
