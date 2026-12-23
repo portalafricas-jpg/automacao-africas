@@ -1,0 +1,16 @@
+name: Teste do envio de material
+on:
+  workflow_dispatch:
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testa o Worker
+        env:
+          CHAVE: ${{ secrets.MATERIAL_CHAVE }}
+        run: |
+          B=https://material-fad933f3.africasplay.workers.dev
+          echo "sem chave: $(curl -s -o /dev/null -w '%{http_code}' "$B/estado?ids=x")"
+          echo "com chave: $(curl -s -H "x-chave: $CHAVE" "$B/estado?ids=x")"
+          printf 'teste' > t.jpg
+          echo "arquivo: $(curl -s -X POST -H "x-chave: $CHAVE" -H 'content-type: image/jpeg' -H 'x-nome: teste.jpg' --data-binary @t.jpg "$B/arquivo")"
