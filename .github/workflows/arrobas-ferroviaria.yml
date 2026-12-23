@@ -1,0 +1,20 @@
+name: Ler arrobas da Ferroviária e Guerreiras (não publica)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  leitura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          GMAIL_CONTA: ${{ secrets.GMAIL_CONTA }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+        run: python ferramentas/arrobas_ferroviaria.py
