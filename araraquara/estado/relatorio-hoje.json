@@ -2456,13 +2456,53 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Defesa Civil alerta para calor e tempestades na região"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Câmeras flagram homem furtando placas de bronze no Cemitério São Bento",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Defesa Civil alerta para calor e tempestades na região",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Polícia Civil e GCM prendem dois por tráfico em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Furto Câmeras flagram homem furtando placas de bronze no Cemitério São Bento Ao ver a viatura da GCM, ele largou uma moc",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Homem é detido furtando placas de bronze no Cemitério São Bento",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Homem é detido furtando placas de bronze em Araraquara"
   }
  ],
  "resumo": {
   "nota baixa": 169,
-  "repetida": 64,
+  "repetida": 68,
   "na fila": 38,
-  "publicada": 24,
+  "publicada": 25,
   "não abriu": 7,
   "recusada pelo redator": 4,
   "recusada": 1
