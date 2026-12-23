@@ -2,6 +2,8 @@
 (status, título, data, foto e crédito; nos feeds, os últimos itens). Não publica nada."""
 import re, sys, requests, html
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+if "--identificado" in sys.argv:   # nome próprio do robô, para o suporte dos sites liberar
+    UA = {"User-Agent": "RoboAraraquaraNews/1.0 (+https://www.araraquaranews.com.br)"}
 try:
     print("ENDERECO do robô:", requests.get("https://api.ipify.org", timeout=15).text, "| hora:", __import__("datetime").datetime.utcnow().isoformat())
 except Exception:
