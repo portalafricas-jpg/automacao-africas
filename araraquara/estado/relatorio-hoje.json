@@ -1496,10 +1496,26 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "1: Publicidade/engajamento de concessionária com carro plotado; sem informação útil para a cidade. Fora da linha editorial."
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Grêmio mira acesso à A3 com Marciano no comando",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio é clube gaúcho, fora dos quatro grandes de São Paulo e sem ligação com Araraquara. Notícia de acesso à A3 não interessa."
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Comunicado – Prefeitura de Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico 'Comunicado – Prefeitura de Araraquara' sem conteúdo informativo; o resumo não traz o fato. Sem informação útil para avaliar; não entra sem detalhe. Se for comunicado com serviço/pr"
   }
  ],
  "resumo": {
-  "nota baixa": 90,
+  "nota baixa": 92,
   "repetida": 56,
   "na fila": 24,
   "publicada": 11,
