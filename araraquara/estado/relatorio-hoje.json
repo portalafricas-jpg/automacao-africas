@@ -2496,10 +2496,26 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem é detido furtando placas de bronze em Araraquara"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Carro voador da Eve, da Embraer, faz 1º voo apoiado nas asas e chega a 157 km/h",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/corporativa sobre carro voador da Embraer sem ligação direta com Araraquara e região; sem efeito direto no morador."
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Unifesp - SP abre vaga para professor substituto em Engenharia Química",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de processo seletivo de professor substituto da Unifesp (SP), fora da cidade e sem interesse útil ao leitor local; enquadra-se em edital burocrático."
   }
  ],
  "resumo": {
-  "nota baixa": 169,
+  "nota baixa": 171,
   "repetida": 68,
   "na fila": 38,
   "publicada": 25,
