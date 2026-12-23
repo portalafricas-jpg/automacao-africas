@@ -2024,13 +2024,61 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Fiscalização em ferros-velhos de Araraquara gera notificações"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Rompimento de adutora prolonga falta de água em BH e Nova Lima",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Rompimento de adutora em Belo Horizonte e Nova Lima: fora da região de Araraquara, sem ligação com a cidade. Notícia nacional/de outra região sem efeito direto aqui."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Julien Alfred supera rival por cinco milésimos e encerra 2026 com título nos 200 m",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Atletismo internacional (Julien Alfred, 200 m): não tem ligação com Araraquara e região e não é um dos quatro grandes nem a Ferroviária."
+  },
+  {
+   "hora": "16:33",
+   "titulo": "São Paulo libera Maik para acertar com clube da Ucrânia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo libera Maik para clube da Ucrânia: transferência e direitos econômicos, notícia de bastidor/negociação. Pela régua de clubes, só entra contratação ou saída confirmada e aqui é uma saída d"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Natal e Ano Novo 2026: veja o que abre e o que fecha em São Carlos, Araraquara e Rio Claro",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil de fim de ano: o que abre e o que fecha em São Carlos, Araraquara e Rio Claro no Natal e Ano Novo. Informação de serviço com efeito direto para o morador, mas não há fato novo em "
+  },
+  {
+   "hora": "16:33",
+   "titulo": "Fiscalização em ferros-velhos é realizada nas regiões Oeste, São José e Carmo",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Fiscalização em ferros-velhos de Araraquara gera notificações"
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Natal e Ano Novo 2026: veja o que abre e o que fecha em São Carlos, Araraquara e Rio Claro",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Natal e Ano Novo: o que abre e fecha em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 124,
-  "repetida": 71,
-  "na fila": 34,
-  "publicada": 18,
+  "nota baixa": 127,
+  "repetida": 72,
+  "na fila": 35,
+  "publicada": 19,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
