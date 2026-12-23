@@ -164,14 +164,14 @@
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/",
-  "exigir": "ferrovi|guerreira|gren[aá]"
+  "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
  },
  {
   "nome": "Futebol Interior",
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://www.futebolinterior.com.br/rss/",
-  "exigir": "ferrovi|guerreira|gren[aá]"
+  "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
  },
  {
   "nome": "iG Esporte",
