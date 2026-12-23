@@ -7305,5 +7305,20 @@
   "credito_imagem": "Arquivo Araraquara News",
   "veiculo": "G1",
   "publicado_em": "2026-12-23T19:32:56.186380+00:00"
+ },
+ {
+  "titulo": "Previsão: quinta-feira de garoa em Araraquara",
+  "linha_fina": "Máxima de 34 graus e mínima de 24 graus, com 24% de chance de chuva. Veja como fica o tempo nas cidades da região.",
+  "corpo_html": "<p>A previsão para Araraquara nesta quinta-feira, 24 de dezembro é de garoa, com temperatura máxima de <strong>34 graus</strong> e mínima de <strong>24 graus</strong>. A chance de chuva é de 24%, com até 1 milímetros.</p><p>De manhã, os termômetros devem marcar 30 graus; à tarde, 34 graus; e à noite, 25 graus. A umidade do ar varia de 43% a 83%, e o vento pode chegar a 15 quilômetros por hora.</p><h2>Na região</h2><p><strong>Matão</strong>: mínima de 24 e máxima de 36 graus, 25% de chance de chuva; <strong>Américo Brasiliense</strong>: mínima de 23 e máxima de 33 graus, 24% de chance de chuva; <strong>São Carlos</strong>: mínima de 23 e máxima de 32 graus, 22% de chance de chuva; <strong>Ibaté</strong>: mínima de 23 e máxima de 32 graus, 22% de chance de chuva; <strong>Taquaritinga</strong>: mínima de 24 e máxima de 35 graus, 37% de chance de chuva; <strong>Ibitinga</strong>: mínima de 24 e máxima de 34 graus, 10% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2026-12-24",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-24/1.png",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão: quinta-feira de garoa em Araraquara",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2026-12-23T21:04:05.411951+00:00",
+  "publicado_em": "2026-12-23T21:04:05.411962+00:00"
  }
 ]
