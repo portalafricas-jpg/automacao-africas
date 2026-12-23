@@ -2407,5 +2407,71 @@
   "nota": 7,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Câmara de Palmas reconhece atuação de associação que desenvolve ações sociais e culturais - ANF",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjBReWFkVTk5QmFHZ3hScktiQ052MHlIekstbWJsbko1YzZJU0Z6ckhiZ1FNbzhaOGtMVUVNWExBSzg1c2NrcVJHdE5EVWxVZVdkbExoU2ZNUnJpUEtmVTByaHQ3aExiZ1JqYzBhMFk4WVlKWkFsRFRqdkQtWmY0amw4NENGYWNXcWZpeF9nZE9JR05PVDJHYjdkbFlnb1pZM1dFVWZJR1VHMERfVTF3LUprbw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Borges",
+  "titulo": "Álbum póstumo homenageia Lô Borges em seu 75º aniversário",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdElHclkxYkU5ZVR3eVpEUzhLcFhRTE5laGVZOEoyQ1paOG15ZlJXTHZ0aXlKa0ZuYlZ5WENqMmszMHN6OTBtVUNrSGdFd3U4bkcxX0RRclZlU2hqYThjN1QtYkplaHJDZHUxekJtWDRidEZYWWFMbTN5S3czTmlQYTgza3BvZTN3Y2hyRmg3SEhKRFF6?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Álbum homenageando Lô Borges, artista que não é negro pelo que consta; sem informação de raça no resumo, então não entra como Gente e Música. Nota mínima de cultura."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Alma Preta",
+  "titulo": "Quem protege as mulheres negras cristãs quando a misoginia reivindica a proteção do sagrado?",
+  "link": "https://almapreta.com.br/sessao/quilombo/quem-protege-mulheres-negras-cristas-misoginia/",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Texto opinativo sobre misoginia e setores religiosos; parece artigo de opinião, conteúdo de outro veículo, não notícia."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Ivete Sangalo",
+  "titulo": "De Gilberto Gil a Ivete Sangalo, as festas mais disputadas do Réveillon",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFYweEt3OVZhM25WUlJ5ZFlYR2sxQktneUJCcC1ISWk2aWFvUl80TElpMkRXeTNkZXBla043MG5BR3UyZUFVb3A5Uk1tOEtYMVRDRXJQamw5UlZrdW55TjYwOWk1ajVWTGlGOFlPd2MzcXFIQ0Qzd1RxdjJ5NnFGT2xkamcyUWxqSW1wRFlwaXNRYzNfaEZUeFNUUnZkUFZJZmVicTJuUWE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Lista de festas de Réveillon, sem relação com a temática racial e sem fato de interesse para a população negra."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - G.A",
+  "titulo": "'100 Days of Deception' é o melhor drama coreano de 2026.",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pxSDI1Y3J6VnZQOUtlVWJpMzdQczJtUkxwWWVMVk9PRTFvdGs5QXFMN1dKVkxMVGJ6czhSOWc1XzVUSzM2aU96eWc0N0tYVWdabm9UZVJCck5kMkpHUEdCUU00REltVzk3Rl9yS2NwQ0xYMGRra1NaQXJubGRRclRDbw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Recomendação de drama coreano, sem relação com a temática racial."
+ },
+ {
+  "hora": "07:33",
+  "fonte": "Busca - Borges",
+  "titulo": "Álbum póstumo homenageia Lô Borges em seu 75º aniversário",
+  "link": "https://diariodoestadogo.com.br/album-postumo-homenageia-lo-borges-em-seu-75o-aniversario/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por falta de relação com a temática racial e com a Agenda Preta, e por conteúdo que não é notícia. A matéria trata de um álbum póstumo de Lô Borges, tributo ao artista. Lô Borges não é apresentado no texto como pessoa negra, e a raça não é o centro do fato. Além disso, o texto original é de seção de \"famosos\" e traz trechos de conteúdo promocional e de enquadramento de entretenimento genérico, sem informação de relevância para a população negra. Não há como garantir raça ou recorte racial honesto para a matéria."
  }
 ]
