@@ -387,21 +387,23 @@ def guardar_na_biblioteca(m):
     cidade = m.get("cidade_do_fato") or ""
     chave = f"{tema}|{_sem_acento(cidade) or 'sem-cidade'}"
     lista = bib["itens"].setdefault(chave, [])
-    if any(f["url"] == m["imagem"] for f in lista):
-        return
-    lista.append({"url": m["imagem"], "credito": m.get("credito_imagem", ""), "titulo": m.get("titulo", ""),
-                  "link": m.get("link", ""), "data": m.get("publicado_em", "")[:10]})
-    bib["itens"][chave] = lista[-MAX_POR_ASSUNTO:]
+    # 23/12/2026 (Washington): guardar TODAS as fotos da matéria, sem limite; só as repetidas ficam de fora
+    fotos = [m["imagem"]] + [f for f in (m.get("fotos") or []) if f != m["imagem"]]
+    for url in fotos:
+        if not url or any(f["url"] == url for f in lista):
+            continue
+        lista.append({"url": url, "credito": m.get("credito_imagem", ""), "titulo": m.get("titulo", ""),
+                      "link": m.get("link", ""), "data": m.get("publicado_em", "")[:10]})
+        # cópia no Drive, pasta "Biblioteca Araraquara News/<tema>", com cidade e assunto no nome do arquivo
+        try:
+            import drive_an
+            nome = re.sub(r"[^a-z0-9]+", "-", _sem_acento(f"{tema} {cidade} {m.get('titulo', '')} {len(lista)}")).strip("-")
+            if drive_an.gravar_foto(url, tema, nome):
+                log(f"  Foto guardada no Drive (Biblioteca Araraquara News/{tema}).")
+        except Exception as e:
+            log(f"  Drive: não guardou a foto ({str(e)[:80]}).")
     os.makedirs(os.path.dirname(ARQ_BIBLIOTECA), exist_ok=True)
     robo.salvar_json(ARQ_BIBLIOTECA, bib)
-    # cópia no Drive, pasta "Biblioteca Araraquara News/<tema>", com cidade e assunto no nome do arquivo
-    try:
-        import drive_an
-        nome = re.sub(r"[^a-z0-9]+", "-", _sem_acento(f"{tema} {cidade} {m.get('titulo', '')}")).strip("-")
-        if drive_an.gravar_foto(m["imagem"], tema, nome):
-            log(f"  Foto guardada no Drive (Biblioteca Araraquara News/{tema}).")
-    except Exception as e:
-        log(f"  Drive: não guardou a foto ({str(e)[:80]}).")
 
 
 def foto_da_biblioteca(tema, cidade, usadas, titulo=""):
