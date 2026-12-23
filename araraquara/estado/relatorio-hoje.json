@@ -2208,12 +2208,84 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Conteúdo de perfil de torcida com médias históricas de gols de jogadores do Corinthians (ídolos de 2011 a 2024). É estatística/bastidor sem fato novo ou próximo jogo confirmado; fora da régua de cl"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Previsão: quinta-feira de garoa em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras vence ação milionária contra a prefeitura de São Paulo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ação judicial do clube contra a prefeitura de São Paulo: não é fato esportivo nem tem ligação com Araraquara; fonte tmc.com.br não é perfil oficial nem busca de fato confirmado. Fora da régua."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Medicamento de alto custo que pode chegar ao SUS: serviço de saúde com efeito para o morador, mas é notícia nacional sem prazo nem ação local; nota moderada."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras contrata atacante Juma Abushiri para período de testes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: período de testes de atacante é bastidor/contratação não confirmada; fonte não oficial. Fora da régua."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: 'acerta' e 'busca' são rumor/negociação, não fato confirmado. Fora da régua."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Mais de 100 mil alunos. Milhares de medalhas. Conquistas históricas. Um ano que mostrou a força do SESI Esporte.",
+   "fonte": "Instagram Sesi Basquete Feminino",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Balanço institucional do SESI Esporte, sem fato novo nem serviço; é divulgação institucional."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "A Polícia Civil do Estado de São Paulo, através da Delegacia de Orlândia realizou uma operação de combate ao tráfico de ",
+   "fonte": "Instagram Polícia Civil (Deinter 3)",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Operação em Orlândia (fora da região de governo de Araraquara). Crime, mas cidade não listada; regra de cidades vizinhas não cobre caso de tráfico sem efeito direto; sem vítima nem impacto ao morad"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Brasil passa de 3 milhões de veículos no ano, maior marca desde 2014",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Dado nacional de venda de veículos, sem efeito direto em Araraquara; notícia nacional sem efeito local."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Santos tem dez dias para pagar Cuiabá e Coritiba e evitar transfer bans",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: pendência financeira e transfer ban de Santos é política interna/negociação, não fato esportivo de jogo ou contratação confirmada. Fora da régua."
   }
  ],
  "resumo": {
-  "nota baixa": 138,
-  "repetida": 78,
-  "na fila": 35,
+  "nota baixa": 145,
+  "repetida": 79,
+  "na fila": 36,
   "publicada": 19,
   "recusada pelo redator": 2,
   "sem foto": 2,
