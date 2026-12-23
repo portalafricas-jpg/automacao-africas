@@ -1,2 +1,3 @@
-# automacao-africas
-Robô de conteúdo do portal Áfricas: reescreve notícias e gera os RSS por categoria
+# Automação Áfricas Play e Araraquara News
+
+Toda conversa nova começa por [COMECE-AQUI.md](COMECE-AQUI.md).

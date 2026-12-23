@@ -1,7 +1,6 @@
-# Conexões do Áfricas Play (fonte única para todas as conversas)
+# Conexões do Áfricas Play (HISTÓRICO, arquivo grande)
 
-Toda conversa nova do Claude lê este arquivo ANTES de responder ao Washington, e nunca diz que algo "não está conectado" sem checar aqui.
-Toda conversa que fizer uma conexão nova, ganhar uma autorização ou mudar o estado de algo atualiza este arquivo na hora (commit no repositório).
+**Conversa nova: leia COMECE-AQUI.md, não este.** Aqui é só para procurar um detalhe com grep. Mudança de estado entra no COMECE-AQUI.md; o detalhe técnico, aqui.
 A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml sempre que um robô muda.
 
 ## Como acessar
