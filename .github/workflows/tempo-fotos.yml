@@ -19,4 +19,5 @@ jobs:
           git config user.email "robo-tempo@users.noreply.github.com"
           git add -f tempo/fotos
           git commit -m "tempo: fotos de sol, chuva e nublado" || echo "sem mudanças"
+          git pull -q --rebase origin main
           git push
