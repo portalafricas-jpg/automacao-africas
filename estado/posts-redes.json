@@ -1,29 +1,5 @@
 [
  {
-  "titulo": "Governo anuncia regularização de territórios quilombolas",
-  "link": "https://www.africas.com.br/noticia/governo-anuncia-regularizacao-de-territorios-quilombolas",
-  "ig_media": "17967270876240372",
-  "ig_link": "https://www.instagram.com/p/DgVcArSCY1h/",
-  "fb_post": "103917485738096_1146952251434771",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/governo-anuncia-regularizacao-de-territorios-quilombolas1795971678.jpg",
-  "categoria": "Radar",
-  "publicado_em": "2026-11-29T18:08:15.243110+00:00",
-  "resumo": "Medidas do governo federal beneficiam 2.947 famílias em 17 estados, incluindo o Paraná, com títulos, decretos e investimentos em territórios quilombolas. Anúncio será feito no Palácio do Planalto."
- },
- {
-  "titulo": "MinC e UFRB abrem curso gratuito sobre artes negras",
-  "link": "https://www.africas.com.br/noticia/minc-e-ufrb-abrem-curso-gratuito-sobre-artes-negras",
-  "ig_media": "18121325518972209",
-  "ig_link": "https://www.instagram.com/p/DgVhLBzDfIp/",
-  "fb_post": "103917485738096_1146983671431629",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/minc-e-ufrb-abrem-curso-gratuito-sobre-artes-negras1795952405.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-29T18:53:26.212043+00:00",
-  "resumo": "Escola Solano Trindade abre inscrições gratuitas, a distância, para curso de 160 horas sobre produção artística negra na diáspora, com foco no Brasil. Inscrições vão até 19 de março de 2027."
- },
- {
   "titulo": "Alcione completa 79 anos com homenagem na TV",
   "link": "https://www.africas.com.br/noticia/alcione-completa-79-anos-com-homenagem-na-tv",
   "ig_media": "17997568500076739",
@@ -4215,5 +4191,41 @@
   "teste": "",
   "publicado_em": "2026-12-23T13:31:04.906487+00:00",
   "resumo": "O Governo da Bahia publicou no Diário Oficial do Estado o resultado do edital Ouro Negro 2027, que financia blocos afro, afoxés e entidades culturais do Carnaval de Salvador e de outras festas populares."
+ },
+ {
+  "titulo": "Alison dos Santos quebra recorde mundial e vence prêmio",
+  "link": "https://www.africas.com.br/noticia/alison-dos-santos-quebra-recorde-mundial-e-vence-premio",
+  "ig_media": "17985639786147093",
+  "ig_link": "https://www.instagram.com/p/DhS8dPZJQVs/",
+  "fb_post": "103917485738096_1172696848860311",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/alison-dos-santos-quebra-recorde-mundial-e-vence-premio1798039213.jpg",
+  "categoria": "Protagonistas",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-23T15:25:46.490988+00:00",
+  "resumo": "Brasileiro terminou 2026 invicto nos 400m com barreiras, venceu o tricampeonato da Diamond League e foi eleito o melhor atleta masculino do mundo pela World Athletics."
+ },
+ {
+  "tipo": "reels_youtube",
+  "titulo": "Radar do meio-dia 23/12 (só YouTube)",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Vini Jr. desabafa sobre racismo e exalta ídolos negros",
+    "link": "https://www.africas.com.br/noticia/vini-jr-desabafa-sobre-racismo-e-exalta-idolos-negros"
+   },
+   {
+    "titulo": "Ouro Negro 2027: Bahia divulga blocos selecionados",
+    "link": "https://www.africas.com.br/noticia/ouro-negro-2027-bahia-divulga-blocos-selecionados"
+   },
+   {
+    "titulo": "Alison dos Santos quebra recorde mundial e vence prêmio",
+    "link": "https://www.africas.com.br/noticia/alison-dos-santos-quebra-recorde-mundial-e-vence-premio"
+   }
+  ],
+  "yt_video": "pHyFqkJFfDY",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-23T15:51:09.396313+00:00"
  }
 ]
