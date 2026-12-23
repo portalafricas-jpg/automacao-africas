@@ -2456,14 +2456,62 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (matão, tema nenhum)"
+  },
+  {
+   "hora": "20:20",
+   "titulo": "Palmeiras acerta empréstimo de ex-joia do Cruzeiro para time sub-20",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de empréstimo de base (sub-20) do Palmeiras: não é contratação de elenco principal nem fato de peso; notícia de clube sem informação útil ao leitor de Araraquara."
+  },
+  {
+   "hora": "20:20",
+   "titulo": "Santos frustra Grêmio e renova com Arthur Melo até 2028",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de jogador do Santos: fonte ogol.com.br é busca de rumor/negociação; a régua aceita renovação anunciada, mas o título 'frustra Grêmio' indica disputa de bastidor. Não entra."
+  },
+  {
+   "hora": "20:20",
+   "titulo": "Luís Antônio Martinez Corrêa: quem foi o diretor de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria de história/biografia (coluna 'História de Araraquara' do Araraquara Agora) não entra."
+  },
+  {
+   "hora": "20:20",
+   "titulo": "Temporal com chuva e ventania destelha duas casas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Temporal com estragos em Araraquara (duas casas destelhadas): serviço/clima com efeito direto na cidade; estragos justificam cobertura."
+  },
+  {
+   "hora": "20:20",
+   "titulo": "Hugo Rodallega renova com Independiente Santa Fe após temporada artilheira",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de jogador de clube colombiano, sem ligação com os quatro grandes de SP nem com a Ferroviária."
+  },
+  {
+   "hora": "20:20",
+   "titulo": "Temporal com chuva e ventania destelha duas casas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original sem informação suficiente para uma matéria: só traz a linha de apoio \"Ventania atingiu a região do Cecap e provocou estragos em imóveis\" e o título. Não há horário do temporal, número d"
   }
  ],
  "resumo": {
-  "nota baixa": 156,
+  "nota baixa": 160,
   "repetida": 82,
-  "na fila": 40,
+  "na fila": 41,
   "publicada": 19,
-  "recusada pelo redator": 5,
+  "recusada pelo redator": 6,
   "sem foto": 3,
   "não abriu": 2
  }
