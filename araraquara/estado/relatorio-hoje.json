@@ -2400,14 +2400,30 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (ADM): bastidor, fofoca e 'segredo' sobre renovação, sem fato confirmado; cortado pela régua."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Zenit ameaça acionar a Fifa contra o Corinthians após acordo com Yuri Alberto",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube dos quatro grandes (Corinthians). Fato confirmado: acordo de antecipação de contrato de Yuri Alberto e ameaça da Fifa pelo Zenit. Tem fato concreto (acordo firmado e disputa com clube ru"
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Zenit ameaça acionar a Fifa contra o Corinthians após acordo com Yuri Alberto",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria sobre o Corinthians (clube de São Paulo, fora da régua de cobertura permitida) e negociação do atacante Yuri Alberto com o Zenit, sem relação com a Ferroviária nem com Araraquara e região. Pel"
   }
  ],
  "resumo": {
   "nota baixa": 154,
   "repetida": 81,
-  "na fila": 38,
+  "na fila": 39,
   "publicada": 19,
-  "recusada pelo redator": 4,
+  "recusada pelo redator": 5,
   "sem foto": 2,
   "não abriu": 2
  }
