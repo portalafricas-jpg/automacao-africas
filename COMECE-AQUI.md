@@ -67,6 +67,7 @@ Cada tema tem o que está pronto, como se faz, as decisões do Washington e o qu
 - `CONEXOES.md` e `estado/ESTADO.md` são históricos grandes: nunca ler inteiros, procurar com `grep`.
 
 ## Regras de trabalho
+- **Resultado, não narração (regra do Washington):** antes de qualquer ação, faça sem narrar. Não conte o passo a passo, não explique o que está tentando, não avise erro intermediário nem tentativa. Entregue só o resultado (o que ficou pronto e funcionando) e, se precisar dele, a pergunta curta. Não gaste crédito explicando trajetória.
 - Uma etapa por vez; termina, ele valida e não volta. Prévia antes de publicar. Responder em português, resultado primeiro, sem gastar crédito à toa.
 - **Nome das abas:** mesma linha de assunto, mesmo nome com número: "Hora Bus", "Hora Bus 1", "Hora Bus 2". Só muda o nome se o assunto for outro, e o Claude avisa.
 - **Quando ele validar uma etapa** ("finalizado", "sim", "ok"): na mesma hora, sem perguntar, atualizar o tema: a etapa sai de Falta e o jeito aprovado entra em Como está hoje (trocar o que ficou velho, não acumular; até 6 mil caracteres). Conexão, robô ou link novo entra também nesta página. Assunto novo: criar o tema em `temas/temas.json`.
