@@ -11,7 +11,7 @@
 const CABEC = {
   "access-control-allow-origin": "*",
   "access-control-allow-methods": "GET, POST, OPTIONS",
-  "access-control-allow-headers": "content-type, x-nome",
+  "access-control-allow-headers": "content-type, x-nome, x-chave",
 };
 const LIMITE_ARQUIVO = 100 * 1048576;
 const TIPOS_CONTA = ["africas", "araraquara", "pessoal"];
