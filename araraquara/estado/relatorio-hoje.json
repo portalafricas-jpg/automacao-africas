@@ -1344,10 +1344,50 @@
    "categoria": "politica",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Instituto Humaniza - SP abre processo seletivo com 73 vagas para a área da saúde",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de instituto de outro estado (SP genérico, sem ligação clara com Araraquara) e divulgação de vagas sem vínculo com a cidade; edital/processo seletivo sem efeito direto na região."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Carro voador da Embraer está mais perto de virar realidade após teste inédito no Brasil",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional sobre teste da Embraer (carro voador) sem efeito direto em Araraquara e região; a Embraer tem vagas em Gavião Peixoto, mas a notícia do teste não traz informação útil local."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Palmeiras descarta negociar Vitor Roque e fecha portas para propostas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande (Palmeiras) com notícia de negociação/rumor de bastidor e política de contratação sem fato confirmado de jogo ou contratação; regra de [CLUBE] exige fato confirmado."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Marcão brinca com cobiça sobre Martinelli: \"Tira esses caras daí!\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Declaração de treinador em tom de brincadeira sobre cobiça por jogador e interesse não confirmado; rumor e bastidor, nota 0 pela régua de [CLUBE]."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Postagem do Balda News rende enxurrada de reclamações sobre o IPTU ao vereador",
+   "fonte": "Busca Câmara de Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "5: Reclamações de moradores sobre IPTU, tema de interesse local, mas trata de postagem de perfil e repercussão de vereador sem fato novo de peso; é conteúdo de baixa utilidade prática, com nota média."
   }
  ],
  "resumo": {
-  "nota baixa": 77,
+  "nota baixa": 82,
   "repetida": 54,
   "na fila": 22,
   "publicada": 9,
