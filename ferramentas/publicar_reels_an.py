@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.join(RAIZ, "araraquara"))
 import ao_vivo
 import redes as R
 
-ARQ = os.path.join(RAIZ, "saida", "reels.mp4")
+ARQ = os.path.join(RAIZ, "saida", "saida", "reels.mp4")
 LEGENDA = ("Um homem é preso por tráfico de drogas no Parque São Paulo, em Araraquara.\n\n"
            "Quer saber mais? Digite APP e receba a matéria completa no direct.\n\n@araraquara_news")
 LINK_MATERIA = "https://regiaoemdestake.com.br/gcm-trafico-drogas-parque-sao-paulo-araraquara/"
