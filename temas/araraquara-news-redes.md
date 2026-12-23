@@ -100,3 +100,8 @@ Antes de montar qualquer carrossel, story, Reels ou capa do Araraquara News ou d
 3. Tamanho de letra fixo; título grande em branco sobre degradê escuro embaixo; destaque em amarelo; frases curtas; foto de ponta a ponta, sem faixa preta.
 4. Antes de mostrar qualquer tela, conferir cada uma contra essa lista e dizer, na prévia, que o padrão foi seguido.
 5. Não publicar sem o "sim" dele. Substituir peça já no ar só depois do "sim" e apagar a anterior antes.
+
+## Capa do carrossel do Araraquara News (ajuste do Washington, 23/12/2026, print IMG_0501)
+- Modelo: foto inteira de ponta a ponta; degradê escuro embaixo; tag amarela com a editoria em maiúsculas (ex.: COTIDIANO) acima do título; título centralizado, branco, negrito, em 3 linhas; ">> Leia em araraquaranews.com.br" embaixo, centralizado.
+- Proibido: faixa no alto, título alinhado à esquerda, logo no canto, subtítulo "Arraste para ver" e texto de apoio na capa.
+- Telas seguintes: mesmo padrão de campanha (foto inteira, texto grande, destaque amarelo).
