@@ -2,6 +2,7 @@
 Atualizado em 23/12/2026
 
 ## Como está hoje
+- Carrossel do AN (regra de 23/12/2026, aprovada pelo Washington): sempre que a matéria tiver mais de uma foto, o carrossel leva todas: 1ª tela a foto original inteira, depois uma tela por foto com texto diferente, tela final do APP. Foto fora da proporção 4:5 vai inteira em 1080x1350, nunca some. Modelo: Ferroviária faz jogo-treino (23/12/2026, 5 telas). Para republicar um post: an-redes.yml com refazer_ig=link, depois que ele apagar o anterior.
 - O robô publica as redes do Araraquara News desde 16/12/2026, às 14h30.
 - Contas: Instagram @araraquara_news, página Facebook AraraquaraNews e página Facebook "Portal Cidade, Araraquara".
 - O Portal Cidade recebe tudo que vai para o Facebook do Araraquara News, com chamada própria.

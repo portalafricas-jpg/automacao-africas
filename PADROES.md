@@ -14,6 +14,7 @@ Toda aba nova lê este arquivo junto com estado/ESTADO.md e CONEXOES.md.
 | Radar (Reels do meio-dia e das 19h) | video.py | redes.yml |
 | Estilo geral de vídeo | manual-estilo-video.md | — |
 | Carrossel | redes.py (fotos da matéria primeiro, mínimo 4 telas, texto diferente em cada) | redes.yml |
+| Carrossel do Araraquara News | araraquara/redes_an.py, telas_carrossel: TODAS as fotos da matéria entram (foto fora da proporção 4:5 vai inteira em 1080x1350, nunca descartada), 1ª tela a foto original inteira, tela final do APP por último. Aprovado em 23/12/2026 (Ferroviária) | an-redes.yml |
 | Páginas do Áfricas | skill padrao-paginas-africas (formulário das assessorias) | cloudflare/formulario.js |
 
 ## Vídeo de fala — o que não pode faltar
