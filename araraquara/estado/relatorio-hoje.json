@@ -2504,11 +2504,19 @@
    "categoria": "cotidiano",
    "destino": "recusada pelo redator",
    "detalhe": "Texto original sem informação suficiente para uma matéria: só traz a linha de apoio \"Ventania atingiu a região do Cecap e provocou estragos em imóveis\" e o título. Não há horário do temporal, número d"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "Descarte irregular de lixo preocupa moradores em Ibaté (SP)",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Descarte irregular de lixo em Ibaté é tema já coberto pelo portal (flagrante ambiental no Cajuru com multas em Ibaté) nas matérias dos últimos 3 dias; sem fato novo. Ibaté é cidade da região, categori"
   }
  ],
  "resumo": {
   "nota baixa": 160,
-  "repetida": 82,
+  "repetida": 83,
   "na fila": 41,
   "publicada": 19,
   "recusada pelo redator": 6,
