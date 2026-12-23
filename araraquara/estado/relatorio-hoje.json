@@ -840,10 +840,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "EcoNoroeste abre vaga de operador de pedágio em Matão"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Vista a história. World Tour 60",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Divulgação de produto/drop de loja de roupa (DOGA RAW x Ferroviária), sem informação útil de fato; é publicidade e produto, fora da régua."
   }
  ],
  "resumo": {
-  "nota baixa": 50,
+  "nota baixa": 51,
   "repetida": 38,
   "na fila": 12,
   "publicada": 4,
