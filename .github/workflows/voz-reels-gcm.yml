@@ -3,7 +3,7 @@ on:
   push:
     branches: [voz-reels-gcm]
 permissions:
-  contents: read
+  contents: write
 jobs:
   vozes:
     runs-on: ubuntu-latest
@@ -23,7 +23,9 @@ jobs:
           mkdir -p saida
           python ferramentas/voz_reels_gcm.py
           ls -la saida
-      - uses: actions/upload-artifact@v4
-        with:
-          name: voz-reels-gcm
-          path: saida/
+      - name: Guardar a narração num ramo separado (voz-reels-gcm-saida)
+        run: |
+          git config user.name "Robô Áfricas"; git config user.email "robo@africas.com.br"
+          git checkout --orphan voz-reels-gcm-saida
+          git rm -rq --cached . && mkdir -p vozes && cp saida/*.wav saida/tempos.json vozes/
+          git add vozes && git commit -qm "Narração do Reels GCM" && git push -f origin voz-reels-gcm-saida
