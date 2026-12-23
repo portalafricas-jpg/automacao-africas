@@ -2320,10 +2320,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia sobre dívida do Goiás e decisão de Tadeu para defender o Inter: clube fora dos quatro grandes de São Paulo e sem ligação com Araraquara. Não entra."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Cardeal Sergio Da Rocha É Nomeado Arcebispo De São Paulo Pelo Papa Leão XIV.",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Nomeação de arcebispo de São Paulo pelo Papa: notícia nacional/religiosa sem efeito direto em Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "São Paulo busca novo CEO e abre vaga no LinkedIn; entenda",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] São Paulo buscando CEO via LinkedIn: bastidor e política interna do clube, não é fato confirmado de jogo, contratação ou saída. Nota 0 pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 158,
+  "nota baixa": 160,
   "repetida": 64,
   "na fila": 34,
   "publicada": 22,
