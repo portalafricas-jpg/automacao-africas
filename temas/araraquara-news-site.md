@@ -31,6 +31,7 @@ Atualizado em 23/12/2026
 - Cultura, séries fixas: "Agenda cultural de Araraquara" (segunda), "Cinema em Araraquara" (quinta a quarta) e "Fim de semana em Araraquara" (sexta).
 - Fotos: toda foto da pauta entra no corpo, com legenda e crédito. A capa é a foto mais forte da própria matéria.
 - Jogo da Ferroviária com vídeo da De Bate e Pronto: capa com "Reprodução / De Bate e Pronto" e vídeo logo após o 1º parágrafo (aplicar_video_parceiro em robo_an.py).
+- Vídeos da TV Ferroviária (canal @tvferroviaria) e da Guerreiras TV (@GuerreirasTV): matéria de futebol da Ferroviária ou das Guerreiras puxa o vídeo novo do canal (4 dias), capa do vídeo com crédito do canal e vídeo logo após o 1º parágrafo. Validado por Washington em 23/12/2026 (aplicar_video_parceiro e video_de_canal em robo_an.py; estado em canal-tvferroviaria.json e canal-guerreirastv.json).
 
 ## Regras e decisões do Washington (com a data)
 - 10/12: crime vai sempre para "policial"; acidente não é caso de polícia.
