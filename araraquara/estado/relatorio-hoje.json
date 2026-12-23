@@ -584,10 +584,26 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Publieditorial (propaganda) de empresa do setor funerário; não é notícia e não tem informação útil para o morador."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Há 54 anos, a Segunda Academia conquistava o Brasil!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Memória de aniversário de título de 1972 (postagem de Instagram sem fato novo, mais efeméride/homenagem). Nota 0 pela régua de CLUBE: não é fato confirmado."
+  },
+  {
+   "hora": "09:03",
+   "titulo": "FELIZ ANIVERSÁRIO, CHULAPA!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem de aniversário de ex-jogador (Chulapa). Aniversário e homenagem são nota 0 pela régua de CLUBE."
   }
  ],
  "resumo": {
-  "nota baixa": 38,
+  "nota baixa": 40,
   "repetida": 28,
   "na fila": 4,
   "publicada": 2,
