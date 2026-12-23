@@ -3,6 +3,7 @@
 Atualizado em 23/12/2026
 
 ## Como está hoje
+- 23/12/2026: fontes do Futebol Interior (Ferroviária, Corinthians, Santos, São Paulo e Palmeiras) validadas por Washington; filtro atualizado com os 4 grandes.
 - O site recebe matérias por RSS, por categoria. O robô araraquara.yml roda a cada 15 min pelo robo.yml. Feed geral: www.araraquaranews.com.br/noticias.xml.
 - Prefeitura de Araraquara e Matão entram pelo XML oficial (feed_completo.py), com texto e fotos. Começou em 22/12. O XML de Matão às vezes dá erro 403. O Instagram de Matão segue como reserva.
 - O Instagram da Prefeitura de Araraquara foi DESLIGADO como fonte em 22/12 (o XML substitui). Notícia da Prefeitura vale por 24 horas na fila; as outras fontes, 3 horas.
@@ -54,9 +55,8 @@ Atualizado em 23/12/2026
 ## Falta
 - Lista de ajustes do Washington para o AN e alarme para ação que passar de 2 minutos.
 - Peças de tempo e alerta: foto do céu combinando com a previsão, menos vermelho. Mostrar prévia antes.
-- Fontes: Daae, site da Ferroviária, Futebol Interior, pautas dele de 15/12 que não entraram, vídeo da GCM. Matão: XML instável, com o suporte.
+- Fontes: Daae e site da Ferroviária (falta o endereço do Daae). Matão: XML instável, com o suporte; desbloqueio da Prefeitura em andamento pelo suporte, em outra aba. Vídeo da GCM e fotos dos grupos de WhatsApp: já enviados por ele, em outra aba.
 - Adoção de animais: carrossel semanal (a página da Prefeitura segue bloqueada).
-- Fotos dos grupos de WhatsApp, sem vítima, rosto ou placa.
 - Matéria de Ibaté de 22/12 com linha fina quebrada: só pelo painel.
 - Vereadores: lista do Drive, e-mail com o link, marcar e pedir collab.
 - Etapas de todo o AN, com o que já fechou: araraquara/PENDENCIAS.md, a partir de "LISTA ÚNICA".

@@ -73,7 +73,8 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 - [ ] Comparar formatos depois de 30 dias: alcance de não seguidores, seguidores novos, envios, salvamentos, retenção.
 
 ## 7 FONTES E MATERIAL
-- [ ] Daae; site da Ferroviária; Futebol Interior (Ferroviária e os 4 grandes); pautas dele de 15/12 que não entraram; vídeo da GCM.
+- [x] Futebol Interior (Ferroviária e os 4 grandes) validado 23/12. Pautas de 15/12: descartadas por ele.
+- [ ] Daae (falta o endereço); site da Ferroviária (confirmar endereço). Vídeo da GCM e fotos do WhatsApp: já enviados, em outra aba.
 - [ ] Adoção de animais: carrossel semanal com os novos + Reels narrado (depende do desbloqueio do site da Prefeitura).
 - [ ] Fotos do WhatsApp (grupos SECOM e Notícias da Região), sem vítima, rosto ou placa. Desbloqueio de Prefeitura e Matão com o suporte.
 
