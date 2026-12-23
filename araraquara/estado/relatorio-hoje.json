@@ -2376,13 +2376,45 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: São Paulo: consulta por Barletta e postura do Sport é interesse/rumor, sem fato confirmado. Nota 0."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Quina: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Resultado de loteria nacional (Quina) sem ligação direta com Araraquara; informação de prêmio genérica, sem efeito local. Notícia de resultado de loteria não é prioridade e fica no limite da régua."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Dia de Sorte acumula e vai a R$ 1,5 milhão; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Resultado de loteria (Dia de Sorte) de alcance nacional, sem efeito direto em Araraquara. Não é fato da cidade."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Polícia Civil e GCM prendem dois suspeitos de tráfico de drogas em Matão",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Crime de tráfico com prisão de dois suspeitos em Matão, cidade da região de governo de Araraquara. Caso factual (prisão e apreensão), categoria policial por regra fixa, com a cidade no título."
+  },
+  {
+   "hora": "21:49",
+   "titulo": "Polícia Civil e GCM prendem dois suspeitos de tráfico de drogas em Matão",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Polícia Civil e GCM prendem dois por tráfico em Matão"
   }
  ],
  "resumo": {
-  "nota baixa": 165,
+  "nota baixa": 167,
   "repetida": 64,
-  "na fila": 34,
-  "publicada": 22,
+  "na fila": 35,
+  "publicada": 23,
   "não abriu": 7,
   "recusada pelo redator": 4,
   "recusada": 1
