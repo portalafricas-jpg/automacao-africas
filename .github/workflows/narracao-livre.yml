@@ -31,6 +31,6 @@ jobs:
         run: |
           git config user.name "Robô Áfricas"; git config user.email "robo@africas.com.br"
           git checkout --orphan narracao-livre-saida
-          git rm -rq --cached . && mkdir -p saida-narracao && cp saida/narracao-feminina.mp3 saida-narracao/
+          git rm -rq --cached . && mkdir -p saida-narracao && cp saida/narracao-feminina.mp3 saida/tempos.json saida-narracao/
           git add saida-narracao && git commit -qm "Narração livre gerada"
           git push -f origin narracao-livre-saida
