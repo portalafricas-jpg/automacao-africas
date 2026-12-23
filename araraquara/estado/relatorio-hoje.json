@@ -1112,12 +1112,108 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Post de aniversário de jogador (Narciso): homenagem e aniversário do clube, nota 0 pela régua de [CLUBE]."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Vacina contra mpox: região de Araraquara recebe 24 frascos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Calor sufocante põe Araraquara em alerta vermelho",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Homem é esfaqueado em São Carlos após esposa danificar carro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Embraer abre seis vagas técnicas em Gavião Peixoto",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Homem é preso em São Carlos após ser levado no capô de carro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Carro quase atinge pedestre após batida em cruzamento",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Batida em cruzamento sem vítima grave; quase atropelamento sem dano relevante. Não há cidade indicada e o fato não tem efeito direto no morador."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Mirassol 2.0? Novorizontino contrata trio de jogadores do maior rival",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de clube não é dos quatro grandes; Novorizontino fora da régua. Rivalidade e bastidor, fonte de coluna/rumor."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Paulistão 2027 com Corinthians na abertura: onde assistir ao vivo aos jogos da primeira rodada",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Calendário do Paulistão com Corinthians na abertura: é próximo jogo, mas a fonte é site de terceiros sem confirmação oficial do clube e não traz data/horário/adversário confirmados no resumo; além "
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Retrospectiva 2026: São Paulo tem ano de caos político e insucesso em campo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retrospectiva e análise de política interna do São Paulo (impeachment, eleição), sem fato novo de jogo; bastidor político do clube."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "ATENÇÃO!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara informa funcionamento de serviços de saúde e assistência no fim de ano (feriados e pontos facultativos). Utilidade pública com datas."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "ATENÇÃO! Prefeitura informa como funcionarão os serviços assistenciais e de saúde neste fim de ano.",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo comunicado da Prefeitura de Araraquara sobre funcionamento dos serviços no fim de ano (duplicata do item 5)."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Homem é preso por manter 26 animais silvestres e exóticos em cativeiro no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Prisão por manter animais silvestres em cativeiro, mas sem cidade no título (interior de SP): sem ligação com Araraquara e região, notícia estadual sem efeito direto."
   }
  ],
  "resumo": {
-  "nota baixa": 68,
-  "repetida": 45,
-  "na fila": 17,
+  "nota baixa": 73,
+  "repetida": 51,
+  "na fila": 18,
   "publicada": 8,
   "recusada pelo redator": 1
  }
