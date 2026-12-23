@@ -1,0 +1,22 @@
+name: Seicho-No-Ie - apagar um post replicado no Facebook
+
+on:
+  workflow_dispatch:
+    inputs:
+      hora:
+        description: "Horário do post, HH:MM de hoje (Brasília)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  apagar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apagar
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+        run: python3 seicho/apagar.py "${{ github.event.inputs.hora }}"

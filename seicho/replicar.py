@@ -107,7 +107,9 @@ def adaptar(legenda):
         raise ErroMeta("sem ANTHROPIC_API_KEY para adaptar a legenda")
     pedido = ("Adapte esta legenda de Instagram da Seicho-No-Ie para a unidade de Araraquara (SP). Regras: "
               "escreva em português, mantenha a mensagem e o tom; troque referências a lugares de outra cidade "
-              "por Araraquara ou por nenhum lugar, sem inventar endereço; tire as linhas que mandam procurar "
+              "por nenhum lugar; NUNCA diga que uma foto, imagem ou paisagem é de Araraquara ou de outra cidade que não seja a da foto original, "
+              "e nunca troque o nome de um lugar mostrado na foto (ex.: não troque Avenida Paulista, MASP, Vila Velha ou Convento da Penha por Araraquara); "
+              "se a legenda falar de um lugar da foto, deixe o lugar real ou tire a menção; sem inventar endereço; tire as linhas que mandam procurar "
               "a Seicho-No-Ie na capital ou por site, e qualquer link do site sni.org.br; não coloque hashtags; não use siglas; não coloque datas "
               "de hoje. Responda somente com o texto adaptado.\n\nLEGENDA:\n" + legenda)
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=120,
@@ -229,17 +231,26 @@ def main():
     if CFG.get("modo") != "publicar" or not CFG.get("ligado"):
         log("Robô desligado ou em ensaio: nada publicado.")
         return
+    forcar = os.environ.get("FORCAR_ID", "").strip()
+    if forcar:
+        candidatos = [(m, f) for m, f in ler_oficial(dados_contas["instagram"][0], token) if m["id"] == forcar and elegivel(m)[0]
+                      for f in [elegivel(m)[1]]]
+        if not candidatos:
+            log("O post pedido não é elegível.")
+            return
     if not candidatos:
         log("Nada novo para publicar.")
         return
 
     # Até hoje (fim do dia): de hora em hora, 1 post por rodada. Depois: só nos horários fixos do dia.
     inicio_horarios = datetime.strptime(CFG.get("data_horarios", "2099-01-01"), "%Y-%m-%d").date()
-    if hoje < inicio_horarios:
+    if forcar:
+        vezes = 1
+    elif hoje < inicio_horarios:
         vezes = 1
     else:
         # Depois de 23/12: só de segunda a sexta, 1 hora depois de cada post do oficial.
-        if agora.weekday() >= 5:
+        if agora.weekday() >= 5 and not forcar:
             log("Fim de semana: não replica (regra de segunda a sexta).")
             return
         atraso = CFG.get("atraso_horas", 1)
