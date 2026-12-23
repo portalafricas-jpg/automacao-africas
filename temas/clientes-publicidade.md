@@ -1,5 +1,5 @@
 # Clientes e publicidade do Araraquara News
-Atualizado em 23/12/2026
+Atualizado em 23/12/2026 (aviso por e-mail do clique no Galpão validado)
 
 ## Como está hoje
 - O rodízio "Divulgue seu Instagram" está no ar desde 22/12/2026, 14h50. Ele mostra no fim da matéria o último post de cada cliente.
@@ -11,8 +11,10 @@ Atualizado em 23/12/2026
 - Os "10 milhões de acessos" ficaram de fora até o Washington mandar o print do painel.
 - No AdMob, o AN está só no Android, com 2 blocos de anúncio.
 - Capa e 9 peças de WhatsApp dos clientes estão prontas e entregues (22/12). O Washington ainda vai encaminhá-las.
+- Aviso por e-mail a cada clique no "Fale no WhatsApp" do Galpão, validado em 23/12/2026: o clique passa pelo worker clique-an, que grava no KV e leva ao WhatsApp. A cada 5 minutos o robô manda um e-mail por clique e apaga o registro. O aviso vai para a caixa do Washington (portalafricas@gmail.com), porque o contato@araraquaranews.com.br recusa mensagens. O e-mail mostra o nome do cliente, o @, o horário, a publicação e o WhatsApp do cliente (não o de quem clicou, que não chega ao robô).
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
+- Aviso do clique: worker `cloudflare/clique.js` (nome `clique-an`, KV `cliques-araraquara-news`); robô `araraquara/cliques_an.py` (`avisar`), workflow `.github/workflows/an-clique-avisos.yml` (a cada 5 minutos). Destino: Secret `AVISO_DESTINO`, ou a conta do Gmail se o Secret não existir. Publicar o worker de novo: `an-clique-publicar.yml`. Endereço em `araraquara/cliques-an.json`. Botão no site: `an/clientes.js` (repositório aplicativo-africasplay).
 - Lista de clientes: `araraquara/clientes.json`. Para entrar ou sair, mude o campo "ativo" (true ou false). A mudança vale na próxima rodada.
 - Robô: `araraquara/clientes.py`. Ele guarda o último post de cada cliente no GitHub (galho "clientes"). O site só mostra.
 - Rodízio no GitHub: `.github/workflows/an-clientes.yml`. Roda em horários fixos e também é chamado pelo `.github/workflows/araraquara.yml`, que roda a cada 15 minutos.
@@ -48,7 +50,6 @@ Atualizado em 23/12/2026
 - Venda "Divulgue seu Instagram": cadastro, Pix, boleto e cartão, confirmação que entra e sai sozinha do rodízio, relatório semanal e cobranças. Usar as ferramentas da Base de Clientes.
 - Banner comercial entre as matérias e carrossel de divulgação do projeto.
 - Rodízio nas linhas de ônibus (Hora Bus) e no app.
-- Aviso por e-mail do clique no WhatsApp do Galpão.
 - Campanhas 2027 com antecedência, combinadas com o Ricardo: volta às aulas, Carnaval (9/2), Consumidor (15/3), Mães (9/5), Namorados (12/6), Pais (8/8) e Black Friday (26/11).
 - AdMob: falta o iOS.
 
