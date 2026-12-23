@@ -16,7 +16,11 @@ LINK_MATERIA = "https://jornalimparcial.com.br/2026/12/23/homem-e-detido-furtand
 import video
 CAPA_URL = os.environ.get("CAPA_URL", "")  # capa publicada na branch de saída (imagem da grade)
 tk, pag, ig, nome = ao_vivo._conta_destino("araraquara")
-midia, link = video.publicar_instagram(ARQ, LEGENDA, tk, ig, capa_url=CAPA_URL or None)
+try:
+    midia, link = video.publicar_instagram(ARQ, LEGENDA, tk, ig, capa_url=CAPA_URL or None)
+except Exception as e:
+    print("Com capa falhou (" + str(e)[:160] + "). Tentando sem capa.")
+    midia, link = video.publicar_instagram(ARQ, LEGENDA, tk, ig)
 try:
     video.publicar_facebook(ARQ, LEGENDA, tk, pag)
 except Exception as e:
