@@ -464,12 +464,44 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: GCM prende dois suspeitos de tráfico no Parque São Paulo"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "PAT de Araraquara tem 14 vagas nesta quarta; 11 não pedem experiência",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil de emprego com data (PAT, nesta quarta, 14 vagas). Porém há várias notícias de PAT semanais na lista (terça, segunda); o de hoje é o mais atual e tem fato novo. Nota 7 pela utilid"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Carro e moto batem de frente em Matão; laudo aponta motorista embriagado",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Acidente em rodovia/estrada vai para regiao. Matão é cidade da região, acidente com motociclista socorrido: nota 7. Repetida: mesmo fato (Carro e moto batem de frente em Matão) aparece nas notícias 2 "
+  },
+  {
+   "hora": "07:48",
+   "titulo": "Acidente Carro e moto batem de frente em Matão; laudo aponta motorista embriagado Motociclista foi socorrido pelo Samu e",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (acidente em Matão, motorista embriagado, laudo). Acidente em cidade da região vai para regiao, nota 7. Repetida: duplicata da notícia 2."
+  },
+  {
+   "hora": "07:49",
+   "titulo": "PAT de Araraquara tem 14 vagas nesta quarta; 11 não pedem experiência",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "PAT de Araraquara tem 14 vagas; 11 não pedem experiência"
   }
  ],
  "resumo": {
   "nota baixa": 31,
-  "repetida": 24,
-  "na fila": 2,
-  "publicada": 1
+  "repetida": 26,
+  "na fila": 3,
+  "publicada": 2
  }
 }
