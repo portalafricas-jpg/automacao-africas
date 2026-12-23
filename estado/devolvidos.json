@@ -622,5 +622,17 @@
   "endereco": "renato.cipriano@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b2bc4d4.1d8758ad.2bf576.a37b.GMR@mx.google.com>": {
+  "em": "2026-12-23T10:04-03:00",
+  "endereco": "contato@araraquaranews.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550 5.7.1 SPFBL blocked by unwanted content. See http://spfbl.net/en/feedback"
+ },
+ "<6b2bc553.2c16d788.3ab94e.7aea.GMR@mx.google.com>": {
+  "em": "2026-12-23T10:04-03:00",
+  "endereco": "contato@araraquaranews.com.br",
+  "acao": "inválido: não recebe mais",
+  "motivo": "smtp; 550 5.7.1 SPFBL blocked by unwanted content. See http://spfbl.net/en/feedback"
  }
 }
