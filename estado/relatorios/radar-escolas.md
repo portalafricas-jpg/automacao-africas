@@ -1,35 +1,32 @@
-# Radar das escolas de samba — 22/12/2026 11:25
+# Radar das escolas de samba — 23/12/2026 11:07
 
 Só leitura (consulta gratuita da Meta). Nada foi baixado, publicado ou enviado.
 
 - Escolas lidas: 31 de 31
-- Posts novos: 43
-- Bons para pauta: 25
+- Posts novos: 41
+- Bons para pauta: 22
 
 ## Bons para pauta
 
-- **Acadêmicos do Grande Rio** (foto, 6545 curtidas, ensaio): Nosso tradicional último ensaio do ano com uma causa ainda mais especial. Vamos nos reunir para homenagear o legado do nosso eterno Perácio. — https://www.instagram.com/p/DhOTLllRRVc/
-- **Estação Primeira de Mangueira** (foto, 4929 curtidas, ensaio, barracão, comunidade, desfile): Horrana Meirelles é a nova musa da Mangueira! Horrana estreou como passista na Mangueira do Amanhã aos cinco anos de idade. No ano seguinte  — https://www.instagram.com/p/DhOJPu5Rp5H/
-- **Unidos do Viradouro** (foto, 4562 curtidas, comunidade): Alô, comunidade! Faltam apenas 50 dias para pisarmos forte na Avenida novamente. Vamos com garra e paixão, mostrando toda a potência do noss — https://www.instagram.com/p/DhOyPbfvBm4/
-- **Paraíso do Tuiuti** (carrossel, 4305 curtidas, bateria, carnavalesco, desfile): O Carnaval de 2027 ainda nem chegou à Marquês de Sapucaí, mas o Paraíso do Tuiuti já começa a planejar os próximos passos para o desfile de  — https://www.instagram.com/p/DhO3pgQDXLe/
-- **Acadêmicos do Grande Rio** (foto, 2969 curtidas, ensaio, rainha): A Rainha na Sapucaí! 👑 Madrugada de ensaio da nossa comissão de frente com uma presença muito especial. Que o #Carnaval2027 seja cercado das — https://www.instagram.com/p/DhPR5uXxxCS/
-- **Vai-Vai** (carrossel, 2048 curtidas, ensaio): Nosso último final de semana do ano foi incrível! Dobradinha de ensaio de rua + ensaio geral na quadra! 📸makinibenanse #Carnaval2027 #Escola — https://www.instagram.com/p/DhO2rgHDaC_/
-- **Portela** (vídeo, 1547 curtidas, ensaio): Bora conferir os melhores momentos do nosso último ensaio do ano?💙🤩 Dia 03 de janeiro estamos de volta, hein?! E dessa vez, nosso encontro s — https://www.instagram.com/reel/DhOo6-rRoXx/
-- **Unidos do Porto da Pedra** (vídeo, 1015 curtidas, ensaio): COMEÇAMOS O NOSSO ENSAIO NO SETOR 11!! 🔥 — https://www.instagram.com/reel/DhO4tZiRhZ7/
-- **Mancha Verde** (vídeo, 942 curtidas, ensaio): Mais do nosso Ensaio de Rua, porque sim! 🤣💚 atriacriativo — https://www.instagram.com/reel/DhOSWhXyrLJ/
-- **Acadêmicos do Grande Rio** (foto, 916 curtidas, ensaio): Hoje é dia do tradicional último ensaio do ano, e com uma causa ainda mais especial. Vamos nos reunir para homenagear o legado do nosso eter — https://www.instagram.com/p/DhPSTBERSLK/
-- **Unidos da Tijuca** (vídeo, 786 curtidas, ensaio): O que será que uma coreógrafa e um casal de mestre-sala e porta-bandeira conversam durante um ensaio? Fomos acompanhar Marcinho e Cris na Ma — https://www.instagram.com/reel/DhOiVERs_v3/
-- **União de Maricá** (carrossel, 674 curtidas, comunidade): 🎄 Que venha um Natal ESPECIAL! Hoje foi dia de fortalecer ainda mais os laços com a nossa comunidade! Realizamos a distribuição de cestas na — https://www.instagram.com/p/DhOl7DiDZD4/
-- **Mancha Verde** (carrossel, 578 curtidas, ensaio): As fotos do ensaio de rua já estão disponíveis na Fotop! 📸 💚 Acesse pelo link nos stories e encontre a sua foto. 📸 galhego.producoes — https://www.instagram.com/p/DhOAMIvmat2/
-- **Camisa Verde e Branco** (vídeo, 428 curtidas, ensaio, comunidade): O samba ecoou pelas ruas da Barra Funda! 💚🤍 Nosso primeiro ensaio de rua e último ensaio do ano foi marcado pela energia da nossa comunidade — https://www.instagram.com/reel/DhOgJBYBUT0/
-- **Estrela do Terceiro Milênio** (vídeo, 422 curtidas, ensaio, comunidade): ⭐🦉 OBRIGADO, COMUNIDADE! VOCÊS FORAM INCRÍVEIS, FANTÁSTICOS E EXTRAORDINÁRIOS! ❤️🤍💚💙 Que festa, que energia, que momento vive o nosso Grajaú — https://www.instagram.com/reel/DhOd4tmznxS/
-- **Acadêmicos do Tucuruvi** (vídeo, 383 curtidas, ensaio, comunidade, bateria): 💙💛 Que energia no último ensaio de rua de 2026! Foi incrível, daqueles de arrepiar e ficar na memória. Pedimos licença por tantas alusões, m — https://www.instagram.com/reel/DhOnYZ-xuYr/
-- **Acadêmicos do Salgueiro** (vídeo, 214 curtidas, comunidade): O encanto do Natal tomou conta do nosso Morro do Salgueiro! Ontem foi dia de receber o Papai Noel e viver momentos de alegria e carinho junt — https://www.instagram.com/reel/DhN2h_QBIR8/
-- **Império de Casa Verde** (carrossel, 211 curtidas, ensaio): Confiram alguns clicks do nosso ensaio de rua !!! Fotos: Ricardo Matsukawa — https://www.instagram.com/p/DhO5_pKo6qP/
-- **Barroca Zona Sul** (carrossel, 186 curtidas, ensaio, comunidade): Nosso último Ensaio Turbinado do ano foi marcado por muita alegria, samba e uma energia contagiante! Nosso agradecimento especial à coirmã I — https://www.instagram.com/p/DhQF2jjJHIW/
-- **X-9 Paulistana** (vídeo, 144 curtidas, ensaio): O Anhembi virou um rio de alegria com os canoeiros Xisnoveanos! 🛶🔥 Olha de perto a 2ª parte desse showzaço da nossa X-9 no 1º ensaio técnico — https://www.instagram.com/reel/DhOZQtVTY3g/
-- **Unidos do Porto da Pedra** (vídeo, 140 curtidas, samba-enredo): Na ceia, na virada ou no churrasco de fim de ano, o nosso samba não pode faltar! 🎶 Chegue em 2027 cantando junto com o Porto da Pedra o noss — https://www.instagram.com/reel/DhN_I-GRHt-/
-- **X-9 Paulistana** (vídeo, 111 curtidas, ensaio, bateria, desfile): No último Ensaio Técnico, vivemos grandes emoções, mas uma delas nos transportou diretamente para 2003. ❤️💚🤍 Após 23 anos, a Pulsação Nota M — https://www.instagram.com/reel/DhQAO0HTlmv/
-- **Dom Bosco de Itaquera** (foto, 46 curtidas, ensaio, comunidade, desfile): 💙💛 VOCÊ SONHA EM DESFILAR NO SAMBÓDROMO DO ANHEMBI? Chegou a sua oportunidade! Venha desfilar nas Alas da Comunidade Dom Bosco e seja mais u — https://www.instagram.com/p/DhP5a3tn0mv/
-- **Unidos do Viradouro** (vídeo, 0 curtidas, rainha): Começando a semana de festas com a energia da rainha! Brilha, bellinhadelfim! 👑✨🇦🇹 — https://www.instagram.com/reel/DhOXsqOpdjx/
-- **Tom Maior** (foto, 0 curtidas, ensaio, comunidade): ❤️💛 GRATIDÃO, COMUNIDADE! Foram exatamente 1.528 componentes que tomaram conta da Rua Sérgio Tomás em nosso último ensaio de rua do ano, rea — https://www.instagram.com/p/DhOkBEOO2b7/
+- **Estação Primeira de Mangueira** (foto, 5520 curtidas, fantasia): O primeiro grito de Carnaval de 2027 vai ser na Mangueira! No dia 2 de janeiro, o Palácio do Samba vira um grande baile para receber o ano c — https://www.instagram.com/p/DhQqkpsNUJk/
+- **Acadêmicos do Grande Rio** (carrossel, 4179 curtidas, ensaio, rainha): Aquele presente especial da Rainha pra fechar o último ensaio do ano com chave de ouro! ♥️🇭🇺 📸 ep_ewerton — https://www.instagram.com/p/DhSX-rWG8o2/
+- **Unidos do Viradouro** (vídeo, 3549 curtidas, comunidade): Saudade de uma terça à noite com a nossa comunidade. Quadra lotada, aquela energia de sempre e muito amor pelo nosso pavilhão. Logo, logo a  — https://www.instagram.com/reel/DhRYe00NIN3/
+- **Beija-Flor de Nilópolis** (vídeo, 3331 curtidas, ensaio): Hoje foi dia de Soberana no Enredo e Samba do RJ1! 💙 O nosso querido miltoncunhaoficial contou um pouquinho sobre a história da Pajé Zeneida — https://www.instagram.com/reel/DhQb7RoRROp/
+- **Beija-Flor de Nilópolis** (carrossel, 2384 curtidas, bateria): Já imaginou passar os seus domingos de verão com a Beija-Flor? ☀️💙 Nos dias 10, 17, 24 e 31 de janeiro, vamos levar Nilópolis pra Zona Sul,  — https://www.instagram.com/p/DhQyMILG8c0/
+- **Beija-Flor de Nilópolis** (carrossel, 1343 curtidas, bateria): Ontem foi dia de confraternização da nossa bateria_soberana! 💙 Celebramos mais um ano de muito trabalho, dedicação e sucesso! Que 2027 seja  — https://www.instagram.com/p/DhRGt3tE9VP/
+- **Unidos de Vila Isabel** (vídeo, 1292 curtidas, comunidade): Fazer o bem com propósito, compaixão e paixão pela nossa comunidade! Poder retribuir todo o amor recebido com um gesto de carinho natalino e — https://www.instagram.com/reel/DhQ30t7sl1M/
+- **Unidos da Tijuca** (vídeo, 853 curtidas, ensaio, comunidade): Foi nesse clima e com toda essa energia que aconteceu a festança da família tijucana em mais um ensaio de quadra! Desejamos um Feliz Natal a — https://www.instagram.com/reel/DhRkWvohggf/
+- **Paraíso do Tuiuti** (vídeo, 793 curtidas, comunidade): 📺 É dia de Tuiuti na telinha! Nesta quarta-feira (23), a partir das 11h45, o quadro Enredo e Samba, da RJTV, na TV Globo, será dedicado ao P — https://www.instagram.com/reel/DhRizfVt0ZV/
+- **Unidos de Vila Maria** (vídeo, 614 curtidas, ensaio, comunidade): Ensaio bom é com muita alegria...e Sábado teve alegria, sim senhor!🥳🛕 Nosso primeiro Ensaio Técnico foi marcante. Digno da energia que a Com — https://www.instagram.com/reel/DhRS1UdtxbO/
+- **Paraíso do Tuiuti** (vídeo, 565 curtidas, ensaio, comunidade): A comunidade do Quilombo do Samba deu mais um show de força, alegria e paixão no nosso último ensaio de rua! E já estamos de olho em 2028! A — https://www.instagram.com/reel/DhQvt6cy9Vg/
+- **Mancha Verde** (vídeo, 392 curtidas, ensaio): Nosso Ensaio de Rua foi sensacional! E a boa notícia é que em janeiro tem outro! 💚 Mas o nosso primeiro encontro do ano já tem endereço: o S — https://www.instagram.com/reel/DhSlB_FTg4J/
+- **Unidos da Tijuca** (carrossel, 260 curtidas, ensaio): Já garantiu o presente de Natal daquele amigo que ama a Unidos da Tijuca? A Boutique do Pavão está recheada de opções para presentear quem c — https://www.instagram.com/p/DhQ4Yvwm5Sw/
+- **Acadêmicos do Tucuruvi** (vídeo, 201 curtidas, comunidade): 💙💛 O Natal Solidário do Tucuruvi foi um dia marcante para a nossa comunidade, especialmente para as crianças que viveram cada momento dessa  — https://www.instagram.com/reel/DhQcG0DxPPR/
+- **Acadêmicos do Tatuapé** (foto, 146 curtidas, ensaio, comunidade): Nosso tradicional Ensaio do Branco está chegando e queremos contar com a participação de toda a nossa comunidade para preparar uma mesa repl — https://www.instagram.com/p/DhQU0GnwkiH/
+- **Colorado do Brás** (carrossel, 118 curtidas, ensaio, comunidade): O último ensaio de 2026 foi daqueles para guardar na memória! ❤️🤍 A nossa comunidade marcou presença, cantou, sambou e mostrou mais uma vez  — https://www.instagram.com/p/DhRdnmCG2KL/
+- **Acadêmicos do Tatuapé** (foto, 74 curtidas, ensaio): Vai ter Holy Fest no nosso Ensaio do Branco! 🌈💙🤍 Prepare-se para uma noite de alegria, samba e uma verdadeira explosão de cores! 📅 Sábado, 2 — https://www.instagram.com/p/DhStq7aBG8k/
+- **X-9 Paulistana** (vídeo, 69 curtidas, ensaio): Choveu o dia inteiro, mas bastou a X-9 Paulistana pisar no Anhembi para o céu abrir! 🌧️➡️🌅 ​Na hora do nosso hino, o entardecer colorido deu — https://www.instagram.com/reel/DhSk_qTzCnw/
+- **Acadêmicos do Tatuapé** (foto, 64 curtidas, samba-enredo): Já salva nosso samba na playlist de Natal! 🎧💙🤍 Entre um panetone e outro, aperta o play em "Congo Kinshasa", o samba-enredo da Acadêmicos do — https://www.instagram.com/p/DhQnUHbBKlh/
+- **X-9 Paulistana** (vídeo, 61 curtidas, desfile): De 2003 para 2027, a emoção atravessa gerações! ❤️💚🤍 Na transmissão ao vivo da ligacarnavalsp, a nossa diretora das Baianas, Denize Julião,  — https://www.instagram.com/reel/DhQAM7UzjY4/
+- **Estrela do Terceiro Milênio** (foto, 16 curtidas, comunidade): O IMPOSSÍVEL SE TORNA REAL QUANDO A COMUNIDADE ACREDITA! É o amor pelo pavilhão que nos une e nos faz chegar cada vez mais longe! 🦉 MILÊNIO  — https://www.instagram.com/p/DhSxEpizVbC/
+- **Beija-Flor de Nilópolis** (vídeo, 4 curtidas, comunidade, bateria): Our story has a home, but our energy knows no boundaries! 💙 This January, we’re bringing a piece of Nilópolis to Rio’s South Zone. Four Sund — https://www.instagram.com/reel/DhQh1XVxMlN/
