@@ -431,7 +431,7 @@ function Abertura({ ctx }) {
   const ref = useRef(null);
   const [pag, setPag] = useState(0);
   const EX = MARCA.passosExtras || [];
-  const total = 4 + EX.length; const ULT = total - 1;
+  const total = 3 + EX.length; const ULT = total - 1;
   const ir = (p) => setPag(p);
   const fim = () => ctx.concluirAbertura();
   const pagina = (filho) => <View style={{ flex: 1, paddingHorizontal: 26 }}>{filho}</View>;
@@ -497,18 +497,7 @@ function Abertura({ ctx }) {
             </View>
           </Foto>
           <Titulo>Boas-vindas ao novo {MARCA.nome}</Titulo>
-          <Texto>Notícias da cidade e da região, horários de ônibus e o que importa em Araraquara, tudo num só lugar.</Texto>
-        </>),
-        pagina(<>
-          <View style={{ marginHorizontal: -26, height: 390, marginBottom: 10 }}>
-            <Image source={F.onibus} style={{ position: 'absolute', width: '100%', height: 280 }} resizeMode="cover" />
-            <LinearGradient colors={['rgba(0,0,0,0.05)', 'rgba(0,0,0,0.35)', t.fundo]} locations={[0, 0.45, 0.72]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
-            <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0 }}><Celular /></View>
-          </View>
-          <Selo>NOVIDADE</Selo>
-          <Titulo>Ônibus com atualização em tempo real</Titulo>
-          <Destaque t={t} txt="O horário da sua linha em **um toque**. **Sem cadastro**, sem senha, sem complicação." />
-          <Vantagens t={t} itens={['Veja **quanto falta** para passar no seu ponto', 'Suas linhas salvas: **abriu, já aparece**', '**Aviso** quando o horário mudar']} />
+          <Texto>Notícias da cidade e da região e o que importa em Araraquara, tudo num só lugar.</Texto>
         </>),
         pagina(<>
           <Foto src={F.urgente}><Mini ic="flash-outline" a="Urgente" b="Você é o primeiro a saber" /></Foto>
@@ -597,7 +586,7 @@ function Inicio({ ctx }) {
   const pecas = [];
   let nAssunto = 0;
   ordem.forEach((b) => {
-    if (b === 'onibus') { pecas.push(<Bento key="onibus" ctx={ctx} />); return; }
+    if (b === 'onibus') return;
     const c = visiveis.find((x) => x.id === b);
     if (!c) return;
     const doAssunto = noticias.filter((n) => n.cat === b && !ehLuto(n));
@@ -1972,7 +1961,6 @@ function Menu({ ctx, fechar }) {
   const opcoes = [
     ['grid-outline', 'Monte seu app', () => ir({ nome: 'monte' })],
     ['star-outline', 'Favoritos', () => ir({ nome: 'favoritos' })],
-    ['bus-outline', 'Ônibus', () => ir({ nome: 'onibus' })],
     ['play-circle-outline', 'Vídeos', () => ir({ nome: 'videos' })],
     ['notifications-outline', 'Avisos no celular', () => ir({ nome: 'avisos' })],
     ...MARCA.categorias.map((c) => [c.atalho?.icone || c.icone, c.atalho?.nome === 'Agenda' ? 'Cultura e agenda' : c.nome, () => ir({ nome: 'categoria', id: c.id })]),
