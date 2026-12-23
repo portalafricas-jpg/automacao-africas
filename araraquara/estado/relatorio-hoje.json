@@ -1512,13 +1512,109 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Título genérico 'Comunicado – Prefeitura de Araraquara' sem conteúdo informativo; o resumo não traz o fato. Sem informação útil para avaliar; não entra sem detalhe. Se for comunicado com serviço/pr"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Corinthians não renova com diretora de futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Maior superlua desde 2018 é hoje; veja o horário",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Caso Zultir: sócio é indiciado por mandar matar empresário em Bento",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Caso de Bento (cidade fora da região de Araraquara? Bento Gonçalves não é da região) e sem ligação com Araraquara; indiciamento de sócio em caso nacional sem efeito local."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Unesp Araraquara - SP abre concursos para professor titular com salário de R$ 25.261,98",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital/abertura de concurso de professor titular da Unesp; sem muitas vagas gerais nem concurso da Prefeitura. Burocrático, fora da régua."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Corinthians anuncia saída de diretora do futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: saída de diretora do futebol feminino é política interna do clube, nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Palmeiras dá chapéu em clube belga e acerta com meia-atacante africano",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: contratação de meia-atacante africano por clube belga é notícia de mercado sem confirmação de anúncio oficial do clube no contexto; rumor/bastidor, cortado. Sem fato confirmado claro par"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "PRAÇA DO DAAE FICA ABERTA NO NATAL E FECHA PARA MANUTENÇÃO NA SEGUNDA-FEIRA (28/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço útil da Prefeitura/DAAE de Araraquara: praça aberta no Natal e fechamento para manutenção na segunda (28/12). Informação de funcionamento com data."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Palmeiras acerta Lucas Barbosa por € 8 mi e renova com Lomba e Bertinato",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras: contratação confirmada (Lucas Barbosa) com renovação de dois atletas. Fato confirmado de mercado, mas valor divergente entre fontes (€ 8 mi vs R$ 45 mi) e é o mesmo fato da notícia "
+  },
+  {
+   "hora": "14:19",
+   "titulo": "São Paulo abre vaga no LinkedIn para contratar novo CEO para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: vaga de CEO no LinkedIn é política interna/administrativa do clube, sem fato esportivo; nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "De Fla a Cruzeiro e Santos, Gabigol coleciona mansões de até R$ 25 milhões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Gabigol: fofoca, mansões e bastidor de jogador; sem fato confirmado de contratação ou saída. Nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "PRAÇA DO DAAE FICA ABERTA NO NATAL E FECHA PARA MANUTENÇÃO NA SEGUNDA-FEIRA (28/12)",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Praça do Daae fica aberta no Natal e fecha na segunda"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Palmeiras acerta Lucas Barbosa por € 8 mi e renova com Lomba e Bertinato",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Palmeiras acerta contratação de Lucas Barbosa"
   }
  ],
  "resumo": {
-  "nota baixa": 92,
-  "repetida": 56,
-  "na fila": 24,
-  "publicada": 11,
+  "nota baixa": 98,
+  "repetida": 59,
+  "na fila": 26,
+  "publicada": 12,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
