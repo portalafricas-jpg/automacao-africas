@@ -47,6 +47,8 @@ for v in sorted(glob.glob(f"{ENT}/*.mp4")):
     if os.path.exists(f"{SAI}/{base}_fala.json"): continue
     if os.environ.get("SO_VIDEO") and base != os.environ["SO_VIDEO"]: continue
     print("processando", base)
-    transcrever(v, base)
+    tem_audio = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", v], capture_output=True, text=True).stdout.strip() != ""
+    if tem_audio: transcrever(v, base)
+    else: print("sem faixa de áudio, pula a transcrição:", base)
     mascara(v, base)
 print("fim")
