@@ -992,7 +992,8 @@
    "arquivo": "2026-12-10-convite-g3-alessandra-rsvprp-com.json",
    "enviado_em": "2026-12-10T15:02:56-03:00",
    "lembretes": [
-    "2026-12-16T09:32:47-03:00"
+    "2026-12-16T09:32:47-03:00",
+    "2026-12-23T09:33:04-03:00"
    ]
   },
   {
@@ -1005,7 +1006,8 @@
    "arquivo": "2026-12-10-convite-g3-andreavitoriaalesandronissel-gmail-com.json",
    "enviado_em": "2026-12-10T15:17:42-03:00",
    "lembretes": [
-    "2026-12-16T09:47:47-03:00"
+    "2026-12-16T09:47:47-03:00",
+    "2026-12-23T09:33:04-03:00"
    ]
   },
   {
@@ -3549,13 +3551,14 @@
    "email": "camiladeavilacomunicacao@gmail.com",
    "nome": "Camila de Ávila",
    "primeiro": "Camila",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Ricardo Martins",
    "arquivo": "2026-12-13-convite-g3-camiladeavilacomunicacao-gmail-com.json",
    "enviado_em": "2026-12-13T11:47:44-03:00",
    "lembretes": [
     "2026-12-19T12:02:57-03:00"
-   ]
+   ],
+   "respondeu_em": "2026-12-23T09:33:04-03:00"
   },
   {
    "grupo": 3,
