@@ -67,6 +67,14 @@ NAVEGADORES = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
 ]
+# Site que libera o robô pelo nome (23/12/2026, suporte das prefeituras): vai só o nome próprio, sem se passar por navegador.
+ROBO_AN = "RoboAraraquaraNews/1.0 (+https://www.araraquaranews.com.br)"
+LIBERADOS_PELO_NOME = ("ecrie20.com.br",)
+
+
+def navegadores(url):
+    return [ROBO_AN] if urlparse(url).netloc.lower().endswith(LIBERADOS_PELO_NOME) else NAVEGADORES
+
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 ARQ_FONTES = os.path.join(PASTA, "fontes.json")
@@ -103,7 +111,7 @@ def salvar_json(caminho, dados):
 def baixar(url, tempo=30):
     """Abre a página como um navegador comum; se o site recusar, tenta com outro navegador."""
     erro = None
-    for nav in NAVEGADORES:
+    for nav in navegadores(url):
         req = urllib.request.Request(url, headers={
             "User-Agent": nav,
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",

@@ -44,7 +44,7 @@ def _maior(u):
     g = u.replace("/imagem/m_", "/imagem/g_")
     if g != u:
         try:
-            req = robo.urllib.request.Request(g, headers={"User-Agent": robo.NAVEGADORES[0]})
+            req = robo.urllib.request.Request(g, headers={"User-Agent": robo.navegadores(g)[0]})
             with robo.urllib.request.urlopen(req, timeout=20) as r:
                 if r.status == 200 and r.headers.get("content-type", "").startswith("image"):
                     return g
