@@ -600,10 +600,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Homenagem de aniversário de ex-jogador (Chulapa). Aniversário e homenagem são nota 0 pela régua de CLUBE."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "O Grupo Sinsef se despede da Sra. Quitéria do Nascimento Ferreira",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Atlético-PI anuncia zagueira Carol Pardal, ex-Corinthians, para a temporada 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube fora dos quatro grandes de São Paulo (Atlético-PI); contratação de time piauiense não tem ligação com Araraquara e região. Fica fora da régua."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Falecimento de Marcos Roberto Alves Claudino, aos 52 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
   }
  ],
  "resumo": {
-  "nota baixa": 40,
+  "nota baixa": 43,
   "repetida": 28,
   "na fila": 4,
   "publicada": 2,
