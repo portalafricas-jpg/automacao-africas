@@ -26,7 +26,8 @@ NOME_WORKER = "clique-an"
 NOME_KV = "cliques-araraquara-news"
 ARQ_CONFIG = os.path.join(AQUI, "cliques-an.json")
 ARQ_CODIGO = os.path.join(RAIZ, "cloudflare", "clique.js")
-DESTINO = "contato@araraquaranews.com.br"
+# Destino do aviso: a caixa definida no Secret AVISO_DESTINO; sem ele, a própria conta do Gmail do robô.
+DESTINO = os.environ.get("AVISO_DESTINO") or os.environ.get("GMAIL_CONTA", "")
 BRASIL = timezone(timedelta(hours=-3))
 
 
