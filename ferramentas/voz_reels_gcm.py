@@ -3,10 +3,7 @@ import json, os, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, RAIZ)
 import narracao
 FALAS = [
-    "A Guarda Civil Municipal de Araraquara prendeu um homem por tráfico de drogas no Parque São Paulo.",
-    "Durante a abordagem, os agentes apreenderam maconha, cocaína e crack, além de dois celulares e dinheiro.",
-    "Um dos abordados admitiu a venda de drogas no local. O outro disse que fazia o papel de olheiro.",
-    "Um deles foi preso em flagrante por tráfico. O outro foi liberado para responder em liberdade.",
+    "Quer ler a matéria completa? Comente APP.",
 ]
 os.makedirs("saida", exist_ok=True)
 narracao.VOZ_MODELO = os.path.join(RAIZ, "vozes-padrao", "masculina.wav")   # locutor masculino aprovado
