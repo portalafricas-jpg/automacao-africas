@@ -114,7 +114,9 @@ def corpo_materia(ara, regiao, urls):
 def publicar_site(ara, regiao, urls, pasta):
     import robo_an
     dia = ara["dia"]
-    titulo = f"Previsão do tempo em Araraquara para {T.data_extenso(dia)}"
+    d = datetime.strptime(dia, "%Y-%m-%d")
+    meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+    titulo = f"Previsão do tempo em Araraquara para {d.day} {meses[d.month - 1]}"
     m = {"titulo": titulo, "linha_fina": f"Máxima de {ara['max']}° e chance de chuva de {ara['chuva_prob']}%",
          "corpo_html": corpo_materia(ara, regiao, urls), "categoria": "cotidiano",
          "link": f"https://www.araraquaranews.com.br/previsao-do-tempo/{dia}",
