@@ -1,0 +1,71 @@
+# Aplicativo Araraquara News
+
+Atualizado em 23/12/2026
+
+## Como está hoje
+- App em Expo na pasta app-an/. Prévia web: https://app-araraquara.africasplay.workers.dev (com ?abertura, mostra a abertura de novo).
+- Fases 1 a 5 fechadas: abertura, Home, matérias, permissões no momento certo. O ônibus tinha fase própria, mas saiu do Araraquara News em 18/12.
+- Fase 6 (build, lojas, teste) em andamento. Fase 7 (publicidade e números) ainda não começou.
+- Android: APK de teste montado em 17/12 (versão 71.0.0). Em 18/12 saiu o APK 2 (versionCode 2) com margens seguras. O aviso de teste chegou ao celular do Washington.
+- Home por assuntos em blocos. Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
+
+## Como se faz
+Arquivos:
+- app-an/PLANO.md (fases e histórico)
+- app-an/RECEITA-DOS-APPS.md (ler antes de qualquer aba de app)
+- app-an/marca.js (roupa do Araraquara News)
+- app-an/servidor/worker.js (servidor do Cloudflare)
+- app-an/servidor/montar_filmes.py
+- app-an/app.json (projectId do EAS)
+- eas.json (perfil 'teste')
+
+Robôs (.github/workflows):
+- app-an-previa.yml: publica a prévia a cada envio em app-an/
+- app-an-audios.yml: áudio das matérias
+- app-an-politicos.yml: fotos dos vereadores
+- app-an-montar.yml: APK de teste
+- app-an-aviso-teste.yml: aviso de teste
+- app-an-firebase.yml e app-an-firebase-link.yml
+- vigia-alertas.yml: alertas das contas (silencioso)
+- admob-link.yml e admob-codigo.yml
+- araraquara.yml: passo cinema_semana.py (matérias de cinema)
+
+Rotas do servidor: /api/home, /api/avisos, /api/filmes (com ?novo=1 relê na hora).
+Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
+
+## Regras e decisões do Washington (com a data)
+- 16/12: uma fase por vez. Validar, fechar e não voltar.
+- 16/12: abertura com boas-vindas e passos extras. Sem pedido de permissão na abertura.
+- 16/12 à noite: a pessoa escolhe no mínimo 4 assuntos, sem máximo. Os não escolhidos vêm depois.
+- 17/12: Educação não vira assunto ("esqueça educação").
+- 17/12: nunca sair do app, salvo link de compra ou reserva. Vídeo abre dentro do app.
+- 17/12: nunca a pergunta do sistema direto. Antes, um cartão nosso ("Permitir" / "Agora não").
+- 17/12 (18h41): localização e "Perto de você" tirados. expo-location desinstalado.
+- 17/12: vídeo na faixa de cima, com miniatura pequena. Nada de cartão de vídeo no meio da Home.
+- 17/12: fotos nos cartões recortadas para não cortar a cabeça. Dentro da matéria, foto inteira.
+- 18/12: joinha retirado. Fica só "Ler depois".
+- 18/12: transporte público sai do Araraquara News e vai para o app Bus.
+- 18/12: AdMob fica só leitura. A fase 7 decide se libera edição.
+- 18/12: alertas das contas são resolvidos pelo Claude sem avisar. Só o que precisa de decisão humana chega ao Washington.
+- Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
+
+## Falta
+- ABERTURA NO ANDROID (pendente para a manhã de 23/12): o texto de cada passo é cortado pelo botão Continuar. Regra: todo o conteúdo de cada passo cabe no box, sem rolar. Pode-se encolher a foto do topo, ajustar espaços ou encurtar a lista. Referência: celular Vivo MG 35.
+- Depois da abertura: vídeos, favoritos, lojas (imagens e textos), teste interno, publicação.
+- Google Play: pedir a troca da chave de envio pela nova (Play App Signing).
+- Lojas, feito pelo Washington no site: aceitar contratos e termos, declaração de comerciante no Google (até fev/2027) e questionários de privacidade e segurança de dados.
+- Fase 7: ligar o Ad Manager (API e cadastro do robô), cadastrar o iOS no AdMob, definir a conta dona e os sites atendidos, e ler os números.
+- Alerta "sessão da Câmara começando" (fica para a fase de notificações).
+- Fonte do podcast e canal do YouTube do Araraquara News. Hoje o vídeo do dia é do De Bate e Pronto.
+- Deputados: fotos e lista pendentes (não há registro de conclusão).
+- Moviecom: o Washington precisa aprovar o texto do e-mail semanal antes do primeiro envio.
+- Sesc: o site bloqueia leitura vinda do Cloudflare. Continua o guia mensal por e-mail.
+- Admin para fixar vídeo à mão: depois.
+
+## Onde abrir mais
+- app-an/PLANO.md
+- app-an/RECEITA-DOS-APPS.md
+- bus/RELATORIO-ONIBUS.md
+- CONEXOES.md
+- lojas/estado/ultima-montagem.json
+- anuncios/estado/admob.json

@@ -1,0 +1,51 @@
+# Vídeos, narração e YouTube
+Atualizado em 23/12/2026
+
+## Como está hoje
+- Vídeos saem no YouTube (canal @Africasplay) como Shorts e vídeos longos.
+- Short de matéria única está ligado desde 29/11/2026. Roda às 7h45, 13h45 e 19h45 e publica às 9h, 15h e 21h, só no YouTube.
+- Radar do meio-dia é narrado e sai só no YouTube (desde 29/11/2026). Radar das 19h segue em todas as redes.
+- Radar narrado usa o locutor masculino. A palavra falada aparece em amarelo, e a música abaixa na fala.
+- Campanhas (ex.: Expo) entram sozinhas pelo campanha.py, no padrão visual de 01/12/2026.
+- Calendário Afro está SUSPENSO desde 16/12/2026 (decisão do Washington).
+
+## Como se faz (arquivos, robôs e comandos, com o nome exato)
+- Robôs: short_materia.py (workflow short-materia.yml), video.py (redes.yml), campanha.py, narracao.py (chave radar_narracao).
+- YouTube: youtube.py. Antes de enviar, confere no canal se um vídeo com o mesmo título subiu nas últimas 3 horas (desde 29/11/2026). Vídeo agendado usa publicar_em. Quem envia grava youtube.txt na pasta do episódio ou do aprovado.
+- Agendamento de episódio: yt-agendar-aprovado.yml, a partir de agendamentos/ARQUIVO.json.
+- Final de todo vídeo: tela final padrão do Radar (hyperframes_radar.py, tela "c-final"). No YouTube Shorts, o texto é "[assunto] no" + "APP" + "Áfricas Play". Link na descrição não é clicável. Por isso Reels e Short saem em arquivos diferentes.
+- Vídeo com "Comente APP" precisa entrar no robô Comente APP.
+- Vídeo bruto e gaveta: guardar com `bash guardar_midia.sh "mensagem" caminho/do/video.mp4` (galho "midia"). Nunca .mp4 no galho main. Os robôs leem com midia.arquivo().
+- Foto de vídeo: Wikipédia e Wikimedia Commons estão suspensos para vídeos (09/12/2026). Sem foto real do fato, o vídeo não sai. Travas: sem foto ilustrativa de banco e sem foto de pessoa tirada de outro site.
+- Modelos de efeito: video-hyperframes/teste_hyperframes.py, teste_efeitos_calendario.py, piloto_calendario.py e piloto_calendario_deitado.py.
+- Vozes padrão: vozes-padrao/masculina.mp3 e feminina.mp3. Calendário: calendario-fm.wav e calendario-historiador.wav.
+- Narração: VoxCPM2 (gratuito, roda no GitHub, workflow teste-voz.yml).
+
+## Regras e decisões do Washington (com a data)
+- 28/11/2026: nunca alterar o vídeo original. Nada sai sem prévia e sem o "sim" do Washington.
+- 28/11/2026: áudio final em -14 LUFS. Legenda de até 3 palavras, embaixo, palavra falada em amarelo. Nunca cobrir o rosto.
+- 28/11/2026: sem data, "hoje" ou "desta manhã" dentro do vídeo. No YouTube, data nem no título nem na descrição.
+- 28/11/2026: material de terceiros só liberado para imprensa, com crédito. Trailer entra como link, nunca baixado.
+- 29/11/2026: toda foto parada tem movimento lento (Ken Burns). Foto de pessoa: zoom de 1,00 a 1,16 no rosto. Momento de emoção: de 1,00 a 1,10.
+- 29/11/2026: imagem em primeiro plano. Não escurecer a foto inteira para pôr texto.
+- 29/11/2026: depósito de mídia guarda até 15 dias. Fica para sempre o banco-fotos/ e auditorias/ (nunca apagados).
+- 29/11/2026: a limpeza tem tudo o que é de "parar de guardar" e o Calendário Afro episódios ficam PRIVADOS até a hora.
+- 02/12/2026: gaveta: testes saem com 2 dias, pilotos com 15 dias. Aprovado só sai 15 dias depois de ir ao YouTube.
+- 03/12/2026: final de vídeo é regra para todo vídeo (campanhas/PADRAO-VISUAL.md).
+- 29/11/2026: Calendário Afro com dois vídeos por episódio (vertical e deitado). Suspenso em 16/12/2026.
+- 30/11/2026: se o robô do Short não rodou, o robô das redes aciona o short-materia.yml.
+- 16/12/2026: Calendário Afro SUSPENSO. Nada dele vai ao TikTok enquanto estiver suspenso.
+
+## Falta
+- Decidir se o Calendário Afro volta, e quando.
+- Calendário Afro ainda usa Wikimedia Commons para heróis históricos (calendario_imagens.py). Aguarda decisão.
+- Voz clonada do Washington ainda não testada.
+- Relatório antigo dizia que o VoxCPM2 não estava ligado aos robôs de vídeo. A nota mais nova diz que o Radar narrado já usa o motor. Confirmar.
+
+## Onde abrir mais
+- manual-estilo-video.md
+- campanhas/PADRAO-VISUAL.md
+- PADROES.md
+- vozes-padrao/LEIA-ME.md
+- musicas/LEIA-ME.md
+- Histórico de conexões (conexoes)
