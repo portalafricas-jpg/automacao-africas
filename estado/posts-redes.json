@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Jonathan Haagensen estreia na direção com comédia",
-  "link": "https://www.africas.com.br/noticia/jonathan-haagensen-estreia-na-direcao-com-comedia",
-  "ig_media": "17894352636458835",
-  "ig_link": "https://www.instagram.com/p/DgXJ5JsnXAU/",
-  "fb_post": "103917485738096_1147569294706400",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/jonathan-haagensen-estreia-na-direcao-com-comedia1796000495.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-30T10:08:26.870531+00:00",
-  "resumo": "O ator Jonathan Haagensen estreia na direção de longas-metragens com “Minha Primeira Namorada”, comédia romântica com pagode que vai ao ar na Tela Quente, da TV Globo, no dia 30 de novembro."
- },
- {
   "titulo": "Margareth Menezes canta com Lazzo Matumbi em Salvador",
   "link": "https://www.africas.com.br/noticia/margareth-menezes-canta-com-lazzo-matumbi-em-salvador",
   "ig_media": "17946786513366141",
@@ -4202,5 +4190,34 @@
   "teste": "",
   "publicado_em": "2026-12-23T21:08:45.284894+00:00",
   "resumo": "Presidente Lula anuncia a deputada federal capixaba Jack Rocha (PT-ES) para comandar o Ministério da Igualdade Racial, terceira chefe da pasta desde sua criação em 2023."
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo do dia 23/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Vini Jr. desabafa sobre racismo e exalta ídolos negros",
+    "link": "https://www.africas.com.br/noticia/vini-jr-desabafa-sobre-racismo-e-exalta-idolos-negros"
+   },
+   {
+    "titulo": "Ouro Negro 2027: Bahia divulga blocos selecionados",
+    "link": "https://www.africas.com.br/noticia/ouro-negro-2027-bahia-divulga-blocos-selecionados"
+   },
+   {
+    "titulo": "Alison dos Santos quebra recorde mundial e vence prêmio",
+    "link": "https://www.africas.com.br/noticia/alison-dos-santos-quebra-recorde-mundial-e-vence-premio"
+   },
+   {
+    "titulo": "Jack Rocha é anunciada ministra da Igualdade Racial",
+    "link": "https://www.africas.com.br/noticia/jack-rocha-e-anunciada-ministra-da-igualdade-racial"
+   }
+  ],
+  "ig_media": "18130827865915331",
+  "ig_link": "https://www.instagram.com/reel/DhTpoMetnya/",
+  "fb_post": "3101126186901746",
+  "yt_video": "S6YMjy4rHEU",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-23T22:00:57.690143+00:00"
  }
 ]
