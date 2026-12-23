@@ -184,10 +184,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica de Américo Brasiliense, sem alerta de chuva forte, estragos ou efeito relevante. Nota abaixo do corte, sem utilidade local clara."
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muita",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; no",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas ",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Matão, sem alerta de chuva forte nem estragos; sem utilidade relevante para o portal de Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 17,
-  "repetida": 6
+  "nota baixa": 18,
+  "repetida": 8
  }
 }
