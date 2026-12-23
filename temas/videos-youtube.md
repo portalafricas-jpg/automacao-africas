@@ -10,6 +10,7 @@ Atualizado em 23/12/2026
 - Calendário Afro está SUSPENSO desde 16/12/2026 (decisão do Washington).
 - A narração (VoxCPM2) está com torch 2.8.0 fixado nos workflows de voz (22/12/2026). Isso corrigiu a parada dos vídeos narrados.
 - Leitor de vídeos de referência (22/12/2026): mostra o formato de Reels públicos, só para estudo.
+- Narração livre feminina validada pelo Washington em 23/12/2026 (robô narracao-livre.yml, texto sob pedido, voz feminina). Padrão: respiro de 0,8 s no começo, chamada final soletrada "A P P", e música de fundo afrobeat-1 por baixo da fala (ducking, fade in e out, -14 LUFS).
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 - Robôs: short_materia.py (workflow short-materia.yml), video.py (redes.yml), campanha.py, narracao.py (chave radar_narracao).
