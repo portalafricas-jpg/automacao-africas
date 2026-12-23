@@ -504,12 +504,61 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Fato em São Carlos, cidade fora da lista. Tentativa de homicídio com vítima só entra como caso de engajamento, mas o fato relata esfaqueamento grave (tragédia), então se mantém: porém o vínculo com"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "PAT de Araraquara tem 14 vagas; 11 não pedem experiência",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Cadu Santoro acerta com o Atlético-MG após tentar levar Everson para o Bahia",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor/negociação de transferência de Everson e Cadu Santoro com o Atlético-MG; não é um dos quatro grandes de SP e não é fato confirmado do clube paulista. Sem interesse para o portal."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "23 de dezembro no futebol – Quatro títulos brasileiros e grandes decisões marcam a data",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Efeméride de futebol nacional ('23 de dezembro no futebol'), sem fato confirmado de clube paulista nem ligação direta com Araraquara."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento do SR OSVALDO MANCINI",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento da funerária: não entra pelo robô (nota 0)."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Jovem de 19 anos é preso por receptação de veículo furtado",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ocorrência policial (receptação, prisão em flagrante) em São Carlos, cidade fora da lista da região. Pela regra, só entra caso de crime/prisão; é prisão por receptação com veículo furtado, mas"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Jovem de 19 anos é preso por receptação de veículo furtado",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorrido em São Carlos, cidade fora da região de governo de Araraquara. A régua só aceita de São Carlos tragédias, problemas nas estradas, crimes com engajamento e casos de grande impacto; este c"
   }
  ],
  "resumo": {
-  "nota baixa": 32,
-  "repetida": 26,
-  "na fila": 3,
-  "publicada": 2
+  "nota baixa": 35,
+  "repetida": 27,
+  "na fila": 4,
+  "publicada": 2,
+  "recusada pelo redator": 1
  }
 }
