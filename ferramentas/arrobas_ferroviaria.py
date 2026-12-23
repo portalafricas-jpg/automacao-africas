@@ -18,8 +18,8 @@ def campo(after):
 
 for conta in CONTAS:
     print(f"@@@ ==== {conta}")
-    marcados=defaultdict(list); total=0; cursor=None; paginas=0
-    while paginas<12:
+    marcados=defaultdict(list); total=0; cursor=None; paginas=0; com_arroba=0; exemplos=[]
+    while paginas<40:
         paginas+=1
         try:
             r=c.meta("GET",c.IG,{"fields":campo(cursor).replace("{conta}",conta)})
@@ -34,14 +34,19 @@ for conta in CONTAS:
             ts=time.mktime(time.strptime(m["timestamp"][:19],"%Y-%m-%dT%H:%M:%S"))
             if ts<LIMITE: parar=True; break
             total+=1
+            cap=m.get("caption") or ""
+            if "@" in cap:
+                com_arroba+=1
+            elif len(exemplos)<3: exemplos.append(cap)
             for linha in (m.get("caption") or "").splitlines():
                 for h in PADRAO.findall(linha):
                     if h.lower() in IGNORAR: continue
                     if len(marcados[h.lower()])<3: marcados[h.lower()].append(linha.strip()[:110])
                     else: marcados[h.lower()].append(None)
         cursor=midia.get("paging",{}).get("cursors",{}).get("after")
-        if parar or not midia.get("paging",{}).get("next") or not cursor: break
-    print(f"@@@ posts lidos ({DIAS} dias): {total} em {paginas} página(s)")
+        if parar or not posts or not cursor: break
+    print(f"@@@ posts lidos ({DIAS} dias): {total} em {paginas} página(s); com @ nas legendas: {com_arroba}")
+    for amostra in exemplos[:3]: print("@@@ legenda:", amostra.replace(chr(10)," / ")[:160])
     for h,ctx in sorted(marcados.items(), key=lambda kv:-len(kv[1])):
         vezes=len(ctx); exemplo=next((x for x in ctx if x), "")
         print(f"@@@ @{h} | {vezes}x | {exemplo}")
