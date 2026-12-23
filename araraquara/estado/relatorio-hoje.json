@@ -1896,13 +1896,53 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Rumor de transferência do Santos (zagueiro Jacy, Coritiba): 'interesse', negociação não confirmada. Pela régua do clube, rumor é cortado (nota 0)."
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Feira Parque em Cena acontece neste domingo, 27",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:03",
+   "titulo": "Fundesport mantém acompanhamento psicológico a atletas",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Santos apresenta proposta oficial pelo zagueiro Jacy, do Coritiba",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor de transferência/proposta de clube grande sem fato confirmado (apenas apresentação de proposta, sem contratação anunciada). Régua: 'interesse' e rumor cortados. Jacy é do Coritiba, não da Fer"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Que neste Natal não faltem motivos pra sorrir, gente querida pra abraçar e sobremesa pra repetir. Boas festas!",
+   "fonte": "Instagram Sesi Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Mensagem genérica de Natal sem informação útil, sem fato, serviço ou notícia; release de felicitação."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Chuva forte, vento e granizo atingem a região do Jardim Iguatemi",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Temporal com granizo atinge região do Jardim Iguatemi"
   }
  ],
  "resumo": {
-  "nota baixa": 115,
-  "repetida": 67,
+  "nota baixa": 117,
+  "repetida": 69,
   "na fila": 33,
-  "publicada": 16,
+  "publicada": 17,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
