@@ -74,7 +74,7 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 
 ## 7 FONTES E MATERIAL
 - [x] Futebol Interior (Ferroviária e os 4 grandes) validado 23/12. Pautas de 15/12: descartadas por ele.
-- [ ] Daae (falta o endereço); site da Ferroviária (confirmar endereço). Vídeo da GCM e fotos do WhatsApp: já enviados, em outra aba.
+- [x] Daae e site da Ferroviária: RSS configurados 23/12 (testados). Vídeo da GCM e fotos do WhatsApp: já enviados, em outra aba.
 - [ ] Adoção de animais: carrossel semanal com os novos + Reels narrado (depende do desbloqueio do site da Prefeitura).
 - [ ] Fotos do WhatsApp (grupos SECOM e Notícias da Região), sem vítima, rosto ou placa. Desbloqueio de Prefeitura e Matão com o suporte.
 
