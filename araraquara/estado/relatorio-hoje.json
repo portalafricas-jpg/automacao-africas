@@ -1624,13 +1624,45 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube de fora da Ferroviária (Palmeiras) com assunto de doping/suspensão jurídica, que não é fato de jogo, contratação, saída confirmada, título ou lesão de titular. Fica fora pela régua de clubes "
+  },
+  {
+   "hora": "14:49",
+   "titulo": "Estudantes do UNASP revitalizaram praça pública em Hortolândia com projeto de ação comunitária",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Hortolândia não está na região de governo de Araraquara nem é útil ao morador; projeto de ação comunitária sem efeito direto na região (notícia de cidade fora da lista)."
+  },
+  {
+   "hora": "14:49",
+   "titulo": "Urgente: Defesa Civil faz alerta de chuva com risco de granizo em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alerta da Defesa Civil de chuva com risco de granizo em Araraquara: previsão de temporal com possível dano, serviço útil e alerta oficial para a cidade. Não há matéria igual nos últimos 3 dias"
+  },
+  {
+   "hora": "14:49",
+   "titulo": "Urgente: Defesa Civil faz alerta de chuva com risco de granizo em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Defesa Civil alerta para calor e tempestades na região"
+  },
+  {
+   "hora": "14:49",
+   "titulo": "Mini Papa, bebê abençoado pelo papa, visita a Prefeitura",
+   "fonte": "E-mail",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Mini Papa, bebê abençoado pelo papa, visita a Prefeitura"
   }
  ],
  "resumo": {
-  "nota baixa": 100,
-  "repetida": 59,
-  "na fila": 26,
-  "publicada": 12,
+  "nota baixa": 101,
+  "repetida": 60,
+  "na fila": 27,
+  "publicada": 13,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
