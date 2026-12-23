@@ -434,7 +434,7 @@ function Abertura({ ctx }) {
   const total = 3 + EX.length; const ULT = total - 1;
   const ir = (p) => setPag(p);
   const fim = () => ctx.concluirAbertura();
-  const pagina = (filho) => <View style={{ flex: 1, paddingHorizontal: 26 }}>{filho}</View>;
+  const pagina = (filho) => <ScrollView style={{ flex: 1, paddingHorizontal: 26 }} contentContainerStyle={{ paddingBottom: 170 }} showsVerticalScrollIndicator={false}>{filho}</ScrollView>;
   const Foto = ({ src, children, topo }) => (
     <View style={{ marginHorizontal: -26, height: 330, marginBottom: 14 }}>
       <Image source={src} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" />
@@ -513,7 +513,7 @@ function Abertura({ ctx }) {
           <Destaque t={t} txt={p.texto} />
           {!!p.vantagens && <Vantagens t={t} itens={p.vantagens} />}
         </>)),
-        pagina(<View style={{ flex: 1, marginHorizontal: -14, paddingTop: 50 }}><MonteHome ctx={ctx} embutido aoSalvar={fim} /></View>),
+        <View style={{ flex: 1, paddingHorizontal: 26 }}><View style={{ flex: 1, marginHorizontal: -14, paddingTop: 50 }}><MonteHome ctx={ctx} embutido aoSalvar={fim} /></View></View>,
       ][pag]}</View>
       {pag !== ULT && (
         <View style={{ padding: 20, gap: 10 }}>
@@ -1020,7 +1020,7 @@ function AgendaCultural({ ctx }) {
           <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: W }}>
             <View style={{ width: W, height: H, borderRadius: 18, overflow: 'hidden', backgroundColor: t.linha }}>
               {n.foto ? <Image source={{ uri: leve(n.foto, 420, 525) }} style={{ width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
-              <View style={{ position: 'absolute', left: 10, top: 10, backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5, alignItems: 'center', minWidth: 58 }}>
+              <View style={{ position: 'absolute', left: 8, bottom: 8, backgroundColor: '#fff', borderRadius: 10, paddingHorizontal: 7, paddingVertical: 3, alignItems: 'center', minWidth: 44 }}>
                 <Text style={{ color: COR, fontWeight: '800', fontSize: 11 }}>{quando(d)}</Text>
                 <Text style={{ color: '#111', fontWeight: '900', fontSize: 26, lineHeight: 28 }}>{d.getDate()}</Text>
                 <Text style={{ color: '#666', fontWeight: '700', fontSize: 10 }}>{MESES[d.getMonth()].slice(0, 3).toUpperCase()}</Text>
@@ -1925,7 +1925,7 @@ function Videos({ ctx, id }) {
 function Rodape({ ctx, atual, compacto }) {
   const { t, blocos, ir, noticias } = ctx;
   // Ônibus vem primeiro (utilidade do dia a dia); depois os assuntos na ordem da Home. No máximo 2 atalhos.
-  const ordem = [...blocos.filter((b) => b === 'onibus'), ...blocos.filter((b) => b !== 'onibus' && b !== 'manchetes' && b !== 'ultimas')];
+  const ordem = blocos.filter((b) => b !== 'onibus' && b !== 'manchetes' && b !== 'ultimas');
   const atalhos = ordem.slice(0, 2).map((b) => {
     if (b === 'onibus') return { id: b, icone: 'bus-outline', nome: 'Ônibus', ir: { nome: 'onibus' } };
     if (b === 'videos') return { id: b, icone: 'play-circle-outline', nome: 'Vídeos', ir: { nome: 'videos' } };
