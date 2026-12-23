@@ -2416,15 +2416,55 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria sobre o Corinthians (clube de São Paulo, fora da régua de cobertura permitida) e negociação do atacante Yuri Alberto com o Zenit, sem relação com a Ferroviária nem com Araraquara e região. Pel"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Notícias - Secretaria da Educação do Estado de São Paulo",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Página genérica da Secretaria da Educação do Estado, sem fato concreto nem ligação direta com Araraquara; sem informação útil."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Governo Tarcísio oficializa extinção da FURP e cria a Butantan Farma",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia estadual (extinção da FURP e criação da Butantan Farma) sem efeito direto identificado em Araraquara; notícia nacional/estadual fora da linha local."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Está com dúvidas sobre o IPTU 2027?",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Serviço útil sobre IPTU 2027, mas já há matéria do portal sobre divergências no IPTU 2027 (prefeitura orienta contribuintes); portanto é repetida e o conteúdo de serviço já está coberto."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "SP-310: Carreta com encomendas da internet pega fogo em Matão",
+   "fonte": "Portal Morada",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Incêndio em carreta na SP-310 em Matão: acidente em rodovia vai para regiao; fato em andamento, motorista saiu ileso, rodovia com efeito no trânsito regional."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "SP-310: Carreta com encomendas da internet pega fogo em Matão",
+   "fonte": "Portal Morada",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (matão, tema nenhum)"
   }
  ],
  "resumo": {
-  "nota baixa": 154,
-  "repetida": 81,
-  "na fila": 39,
+  "nota baixa": 156,
+  "repetida": 82,
+  "na fila": 40,
   "publicada": 19,
   "recusada pelo redator": 5,
-  "sem foto": 2,
+  "sem foto": 3,
   "não abriu": 2
  }
 }
