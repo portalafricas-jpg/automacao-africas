@@ -5,7 +5,8 @@ Atualizado em 23/12/2026
 ## Como está hoje
 - O site recebe matérias por RSS, por categoria. O robô araraquara.yml roda a cada 15 min pelo robo.yml. Feed geral: www.araraquaranews.com.br/noticias.xml.
 - Prefeitura de Araraquara e Matão entram pelo XML oficial (feed_completo.py), com texto e fotos. Começou em 22/12 (primeira matéria às 18h04). O XML de Matão às vezes dá erro 403. O Instagram de Matão segue como reserva.
-- A Prefeitura também é lida pelo Instagram oficial (@prefeituradeararaquara) desde 15/12, junto com Matão e Ferroviária.
+- O Instagram da Prefeitura de Araraquara foi DESLIGADO como fonte em 22/12 (o XML substitui). Notícia da Prefeitura vale por 24 horas na fila; as outras fontes, 3 horas.
+- Limites: 4 matérias por hora e 30 por dia (urgente fica fora do limite).
 - Vagas do Google (alerta diário): ligadas em 22/12, na primeira página e no carrossel. Matéria única; matéria separada só para empresa grande. Vaga sem empresa ou sem link confiável não entra.
 - Rodízio de clientes no fim da matéria: no ar desde 22/12 (clientes.py, clientes.json, cartão aplicativo.africas.com.br/an/clientes.js). Hoje são 9 clientes. Entrar ou sair é só mudar o arquivo.
 - Fotos novas da assessoria vão para a pasta "Biblioteca Araraquara News" no Drive e para o carrossel. Hoje não entram na matéria do site.
@@ -36,14 +37,13 @@ Atualizado em 23/12/2026
 - 19/12: fim de semana, esporte e cultura úteis ganham mais espaço; fofoca continua fora.
 - 19/12: esporte dos quatro grandes só com informação de jogo, resultado ou contratação confirmada.
 - 22/12: YouTube fora por enquanto. Pedido à Meta fica por último.
-- 22/12: link de vaga: a empresa quando há página; senão busca do Google com cargo e empresa (robô vagas.py, desligado, liga em vagas-config.json).
+- 22/12: link de vaga: a empresa quando há página; senão busca do Google com cargo e empresa (robô vagas.py, LIGADO desde 22/12, todo dia às 8h10).
 - 22/12: campanha "Divulgue sua loja" NÃO publica agora (ele vai decidir depois).
 
 ## Falta
-- Quarta 23/12: lista de ajustes do Washington para o AN, e protocolo de tempo das ações (nenhuma passa de 2 minutos; criar alarme).
+- Quarta 23/12: ligar @agentesdetransitoararaquara e @policiacivil_sp_deinter3 (só casos); lista de ajustes do Washington para o AN, e protocolo de tempo das ações (nenhuma passa de 2 minutos; criar alarme).
 - Fotos da assessoria na matéria do site, e vídeo montado pelo robô no padrão (robô ainda não feito; vídeo bruto guardado).
 - Robô para corrigir o painel com login do cofre: depende de decisão sobre a 3W Control.
-- Vagas: falta o sim do Washington para o link; conferir se o site mantém o desenho dos botões.
 - Facebook AN: a Meta limitou a conta em 16/12; conferir se voltou a publicar.
 - Threads do AN: adiado para 23 ou 24/12.
 - Fontes a abrir: Daae, site da Ferroviária, Futebol Interior, pautas de 15/12 que não entraram, vídeo da GCM.

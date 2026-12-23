@@ -3,12 +3,15 @@ Atualizado em 23/12/2026
 
 ## Como está hoje
 - O rodízio "Divulgue seu Instagram" está no ar desde 22/12/2026, 14h50. Ele mostra no fim da matéria o último post de cada cliente.
-- São 9 clientes na lista: Unimed Araraquara, Galpão Estofados, Vilacopos, Skinão da Construção, ADN Construtora, Casa dos Pneus, Seicho-No-Ie Araraquara, Agência UIA e Juntus Informática.
+- São 9 clientes na lista: Unimed Araraquara, Galpão Estofados, Vilacopos, Skinão da Construção (@skinaodaconstrucao_, o de Araraquara; o @skinaoconstrucao é de São Gonçalo, RJ), ADN Construtora, Casa dos Pneus, Seicho-No-Ie Araraquara, Agência UIA e Juntus Informática.
 - O botão "Divulgue sua loja aqui" leva ao WhatsApp comercial.
 - A campanha "Divulgue sua loja" está pronta, mas NÃO foi publicada. O Washington decidiu esperar.
 - O Instagram do AN foi medido em 22/12: 15.877 seguidores, média de 28 novos por dia nos últimos 30 dias, 1.486.120 visualizações e 179.972 contas alcançadas.
 - Os "10 milhões de acessos" ficaram de fora até o Washington mandar o print do painel.
 - No AdMob, o AN está só no Android, com 2 blocos de anúncio. Falta o iOS.
+
+- Atualiza a cada 15 minutos. Botões: "Ver no Instagram" e "Divulgue sua loja"; no Galpão, verde, "Fale no WhatsApp", com o link da propaganda na mensagem.
+- Capa e peças de WhatsApp aprovadas: `site/modelos/capa-clientes-whatsapp.py` e `peca-clientes-whatsapp.py`.
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 - Lista de clientes: `araraquara/clientes.json`. Para entrar ou sair, mude o campo "ativo" (true ou false). A mudança vale na próxima rodada.
@@ -28,6 +31,9 @@ Atualizado em 23/12/2026
 - 22/12: a mesma peça do rodízio vai depois para as linhas de ônibus (Hora Bus) e para o app.
 - 22/12: artigos pagos são cobrados antes. Não se aceita sexo, drogas ou nada ilegal. Valores e regras estão no documento dele.
 - 17/12: o painel 3W Control não tem API. A 3W prometeu avisar quando a conexão MCP estiver pronta.
+
+- 22/12: texto de venda soma ("seu público + o nosso"), nunca diz que o cliente não é visto. Destacar que é inédito em Araraquara.
+- 22/12: cliente novo só entra depois de conferir a cidade no perfil.
 
 ## Falta
 - Print do painel com os 10 milhões de acessos.
