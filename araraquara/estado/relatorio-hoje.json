@@ -336,10 +336,26 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Calor de 35°C em Américo Brasiliense, duplicata do item 2 e da previsão regional."
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Temporais e queda de preço apertam as contas de produtores de frutas e café na região de Ribeirão Preto, SP",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia de Ribeirão Preto, fora da região de governo de Araraquara, sem tragédia nem efeito direto para o morador de Araraquara. Notícia nacional/regional sem ligação direta com a cidade."
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Antena 10 FM",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico de rádio (Antena 10 FM) sem informação útil nem fato identificável; release vazio."
   }
  ],
  "resumo": {
-  "nota baixa": 23,
+  "nota baixa": 25,
   "repetida": 19
  }
 }
