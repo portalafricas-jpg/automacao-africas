@@ -168,10 +168,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Análise genérica de prefeitos paulistas sobre expectativas para 2027, sem fato concreto da região de Araraquara nem efeito direto para o morador."
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Dobrada (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muita",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:04",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noi",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica de Américo Brasiliense, sem alerta de chuva forte, estragos ou efeito relevante. Nota abaixo do corte, sem utilidade local clara."
   }
  ],
  "resumo": {
-  "nota baixa": 16,
-  "repetida": 5
+  "nota baixa": 17,
+  "repetida": 6
  }
 }
