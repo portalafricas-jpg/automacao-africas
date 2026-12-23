@@ -2296,10 +2296,18 @@
    "categoria": "cotidiano",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Grêmio negocia transferência de Ronald para o Fortaleza",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Grêmio não é um dos quatro grandes de São Paulo. Além disso, a notícia é de negociação e rumor de transferência (\"negocia\"), sem fato confirmado, e não tem ligação com Araraquara e região. "
   }
  ],
  "resumo": {
-  "nota baixa": 146,
+  "nota baixa": 147,
   "repetida": 80,
   "na fila": 36,
   "publicada": 19,
