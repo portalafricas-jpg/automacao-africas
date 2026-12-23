@@ -224,7 +224,10 @@ def hospedar(pecas, msg="Araraquara News: telas"):
     raiz = os.path.dirname(PASTA)
     rels = []
     for nome, img in pecas:
-        rel = f"araraquara/capas/{nome}.jpg"
+        # 23/12/2026: nomes iguais (ex.: "-inteira" de várias fotos) sobrescreviam o mesmo arquivo e o carrossel repetia uma foto
+        import hashlib
+        marca = hashlib.md5(img.tobytes()).hexdigest()[:10]
+        rel = f"araraquara/capas/{nome}-{marca}.jpg"
         os.makedirs(os.path.join(raiz, os.path.dirname(rel)), exist_ok=True)
         img.save(os.path.join(raiz, rel), "JPEG", quality=90)
         rels.append(rel)

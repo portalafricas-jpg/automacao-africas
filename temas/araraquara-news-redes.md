@@ -27,6 +27,7 @@ Atualizado em 23/12/2026
 - Imagens: tratamento_foto.py (localizador de rosto, ligado nas telas do AN em 22/12). Tela final do app: araraquara/assets/tela-app-an.jpg, função gerar_tela_app em redes_an.py.
 
 ## Regras e decisões do Washington (com a data)
+- 23/12 (regra do Washington): matéria com mais de uma foto vira carrossel, com cada foto numa tela. Nomes de arquivo das telas agora têm marca única (antes, fotos com o mesmo nome se sobrescreviam e o carrossel repetia uma foto).
 - 16/12: só publica o que está no RSS geral do site (www.araraquaranews.com.br/noticias.xml). Nunca do banco do robô, nem das pastas de feed, nem de matéria recém-criada.
 - 16/12: até 3 matérias por rodada, com 12 min entre posts do feed. Matéria urgente pula a fila.
 - 16/12: número que não está na matéria é recusado pela checagem.
