@@ -624,10 +624,26 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "USP - SP abre concurso público para professor titular no Departamento de Letras Modernas",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de concurso de professor titular da USP (outra cidade, instituição de ensino fora da linha editorial). Edital burocrático sem efeito direto na região: nota 0."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Morre Clint Eastwood, ícone de Hollywood que marcou gerações como ator e diretor",
+   "fonte": "Portal Morada",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "3: Morte de Clint Eastwood, ator e diretor de Hollywood: notícia nacional/internacional sem ligação direta com Araraquara e região. Falecimento de figura pública fora da cidade; notas de falecimento n"
   }
  ],
  "resumo": {
-  "nota baixa": 43,
+  "nota baixa": 45,
   "repetida": 28,
   "na fila": 4,
   "publicada": 2,
