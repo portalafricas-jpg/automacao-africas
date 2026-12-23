@@ -33,7 +33,7 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 | Páginas e formulários (Cloudflare e aplicativo.africas.com.br) | `formulario-publicar.yml`, `paginas-publicar.yml`, repositório aplicativo-africasplay |
 
 ## Links que ele usa
-- **Washington — Enviar material** (página manual, serve a todos os sites: Áfricas Play, Araraquara News e as próximas, como A Grande Travessia): https://claude.ai/artifact/6jLYBJTzLgvwpZmQJ3ehc8. É para o que ele recebe na rua ou no WhatsApp. Não é o caminho do que o robô pega dos sites ou do e-mail (esses já são automáticos: RSS e triagem).
+- **Washington — Enviar material** (página manual, serve a todos os sites: Áfricas Play, Araraquara News e as próximas, como A Grande Travessia): https://claude.ai/artifact/6jLYBJTzLgvwpZmQJ3ehc8. É para o que ele recebe na rua ou no WhatsApp. Destinos: Dia a dia, Araraquara News (envio vai para "Guardar para produção"; a aprovação automática para o Araraquara News ainda não está ligada) e eventos. Não é o caminho do que o robô pega dos sites ou do e-mail (esses já são automáticos: RSS e triagem).
 - **Painel Áfricas Play:** https://claude.ai/artifact/QPjUM2rGmoMx2c8hexoTGu
 - Mesa do TikTok: https://aplicativo.africas.com.br/tiktok/
 - Formulário das assessorias: https://formulario-africas.africasplay.workers.dev
