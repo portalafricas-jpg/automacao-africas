@@ -1,0 +1,29 @@
+name: Araraquara News - voz do Reels GCM Parque São Paulo (só gera áudio)
+on:
+  push:
+    branches: [voz-reels-gcm]
+permissions:
+  contents: read
+jobs:
+  vozes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar motor de voz (CPU)
+        run: |
+          pip install "torch==2.8.0" "torchaudio==2.8.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install "voxcpm>=2.0.3" soundfile faster-whisper
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Gerar narração
+        run: |
+          mkdir -p saida
+          python ferramentas/voz_reels_gcm.py
+          ls -la saida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voz-reels-gcm
+          path: saida/
