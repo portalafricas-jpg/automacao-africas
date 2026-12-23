@@ -968,12 +968,76 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Embraer abre seis vagas técnicas em Gavião Peixoto"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Nova previsão, velho problema: falta de água continua em mais de 50 bairros de BH e Nova Lima",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Falta de água em BH e Nova Lima, fora da região de Araraquara; sem ligação com o morador."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Eve conclui transição completa de seu eVTOL e demonstra voo sustentado pelas asas",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/tecnologia aeronáutica sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "USP - SP oferece vaga de Professor Titular com vencimentos de R$ 25.261,98 na FFLCH",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Edital de concurso de USP em São Paulo, fora da região; vaga de professor titular, sem efeito local."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "O maior artilheiro da história são-paulina comemora 73 anos nesta quarta-feira!",
+   "fonte": "Instagram São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Aniversário de ex-jogador do São Paulo: post de homenagem/aniversário, nota 0 pela régua de clubes."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Violência doméstica Homem é esfaqueado em São Carlos após esposa danificar carro Vítima, de 45 anos, foi operada após fe",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência de violência doméstica com vítima esfaqueada em São Carlos; cidade vizinha fora da lista, mas é caso factual grave (tragédia/crime) que entra com nota 7. Categoria regiao, pois não "
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Descumprimento de medida protetiva Homem é preso após ser levado no capô do carro da namorada Geisa Ferreira da Silva",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prisão por descumprimento de medida protetiva, caso factual de crime; o título não cita a cidade, mas a regra exige crime em policial. Nota 7 por ser prisão/violência contra a mulher; cidade n"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Flagrante ambiental Câmeras flagram descarte irregular de lixo no Cajuru e geram multas em Ibaté Imagens mostram um cami",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Flagrante ambiental com multas em Ibaté, cidade da região; serviço/fiscalização útil e de engajamento, categoria regiao."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Momento fofura Parque Ecológico de São Carlos registra nascimento de sauins ameaçados Dois filhotes de sauim-de-coleira ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nascimento de sauins em parque de São Carlos: notícia de cotidiano de outra cidade, sem tragédia nem efeito direto para o morador de Araraquara; nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 59,
+  "nota baixa": 64,
   "repetida": 42,
-  "na fila": 13,
+  "na fila": 16,
   "publicada": 6,
   "recusada pelo redator": 1
  }
