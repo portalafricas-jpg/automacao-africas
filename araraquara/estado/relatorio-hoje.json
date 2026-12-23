@@ -2592,10 +2592,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube grande de SP (Palmeiras) sem fato confirmado: vídeo de confusão em jogo-treino, bastidor e polêmica, não entra pela régua."
+  },
+  {
+   "hora": "23:33",
+   "titulo": "Presidente do Corinthians provoca Flamengo e Palmeiras: \"Inveja da gente\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Provocação/declaração de dirigente do Corinthians sobre rivais: política interna e opinião do clube, sem fato confirmado (resultado, próximo jogo, contratação, título). Régua de clube: nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 176,
+  "nota baixa": 177,
   "repetida": 72,
   "na fila": 38,
   "publicada": 26,
