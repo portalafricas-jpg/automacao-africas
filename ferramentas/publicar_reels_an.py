@@ -9,12 +9,8 @@ import ao_vivo
 import redes as R
 
 ARQ = os.path.join(RAIZ, "saida", "saida", "reels.mp4")
-LEGENDA = ("Um homem é detido por furto de placas de bronze no Cemitério São Bento, em Araraquara.
-
-"
-           "Quer saber mais? Digite APP e receba a matéria completa no direct.
-
-@araraquara_news")
+LEGENDA = ("Um homem é detido por furto de placas de bronze no Cemitério São Bento, em Araraquara.\n\n"
+           "Quer saber mais? Digite APP e receba a matéria completa no direct.\n\n@araraquara_news")
 LINK_MATERIA = "https://jornalimparcial.com.br/2026/12/23/homem-e-detido-furtando-placas-de-bronze-no-cemiterio-sao-bento-2/"
 
 import video
