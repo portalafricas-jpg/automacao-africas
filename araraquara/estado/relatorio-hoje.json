@@ -1256,14 +1256,103 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "5: Evento de samba em Araraquara no domingo (fim de semana, cultura útil com nota 5). Evento gratuito com local e dia, mas sem horário confirmado no resumo; cultura da cidade com espaço leve no fim de"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Câmeras flagram descarte irregular de lixo em Ibaté",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Novorizontino contrata meia ex-Cruzeiro, Fluminense e Botafogo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Contratação anunciada do Novorizontino, mas o clube não é dos quatro grandes de SP; a régua cobre só Corinthians, Palmeiras, Santos e São Paulo. Fora da régua: nota 0 como esporte de c"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Corinthians renova com André Ramalho após corte de 50% no salário",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Corinthians renova com André Ramalho: renovação anunciada é fato confirmado. Ressalva: a notícia menciona corte de 50% no salário, o que é detalhe de bastidor; o fato da renovação em s"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Corinthians confirma a saída de Carol Nogueira após enquete em que 90,2% dos votantes rejeitam a renovação da atacante",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Corinthians confirma saída de Carol Nogueira: saída confirmada pelo clube é fato confirmado. A enquete de torcedores é detalhe de bastidor e não deve ser destaque."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Câmara de Matão entra em recesso administrativo e parlamentar",
+   "fonte": "Busca Matão",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 8: [REGIÃO-OFICIAL] Câmara de Matão entrando em recesso administrativo e parlamentar. Pouco útil para o morador, mas é decisão institucional sem pauta relevante; a régua manda filtrar aviso de se"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Calorão de 5 graus acima do normal cobre 17 estados e deixa 2.237 cidades em alerta vermelho até segunda (28)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Alerta de calor nacional (17 estados), sem fato específico de Araraquara; notícia nacional sem efeito direto aqui. Porém há alerta vermelho para Araraquara em outra notícia da lista, então o tema é"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Falecimento de Genivaldo da Silva, aos 62 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Novorizontino contrata meia ex-Cruzeiro, Fluminense e Botafogo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre contratação do Novorizontino, clube de Novo Horizonte, cidade que não faz parte da região de governo de Araraquara nem é Araraquara. O texto não tem ligação direta com Araraquara e regiã"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Corinthians renova com André Ramalho após corte de 50% no salário",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (são paulo, tema nenhum)"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Corinthians confirma a saída de Carol Nogueira após enquete em que 90,2% dos votantes rejeitam a renovação da atacante",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Câmara de Matão entra em recesso administrativo e parlamentar",
+   "fonte": "Busca Matão",
+   "categoria": "politica",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 75,
-  "repetida": 53,
-  "na fila": 18,
+  "nota baixa": 77,
+  "repetida": 54,
+  "na fila": 22,
   "publicada": 9,
-  "recusada pelo redator": 1,
-  "sem foto": 1
+  "recusada pelo redator": 2,
+  "sem foto": 2,
+  "não abriu": 2
  }
 }
