@@ -264,10 +264,82 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Previsão do tempo genérica de Tabatinga, sem alerta nem efeito relevante; faixa 0 a 5 da régua."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Previsão do tempo em Araraquara (SP) hoje: veja como fica o clima nesta quarta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Calor de 35°C em Matão nesta quarta-feira com sol entre nuvens",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Araraquara e região terão sol entre nuvens e calor sem chuva",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão genérica de sol entre nuvens e calor, sem chuva. Sem informação útil nova; repete a previsão diária já coberta por outras notícias de clima."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Calor de 35°C em Américo Brasiliense nesta quarta-feira, 23",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de calor em Américo Brasiliense, mesma notícia de clima já publicada em outras versões (item 7). Repetida e sem efeito útil amplo."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Ibaté: sol e calor nesta quarta, máxima de 33°C",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de sol e calor em Ibaté. Repete a mesma previsão de calor da região (itens 5 e 6). Sem fato novo relevante."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Palmeiras vence no TJSP disputa milionária por ISS com prefeitura",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Disputa judicial entre Palmeiras e prefeitura por ISS. Assunto de bastidor/administrativo do clube e sem ligação direta com o morador; não é jogo, contratação ou fato esportivo confirmado."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Previsão do Tempo Ibaté: sol e calor nesta quarta, máxima de 33°C Sol cedo, nuvens à tarde e máxima de 33°C pedem roupa ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de sol e calor em Ibaté, duplicata do item 3."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Quente e sem chuva Calor de 35°C em Matão nesta quarta-feira com sol entre nuvens Hoje tem sol entre nuvens em Matão, se",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de calor de 35°C em Matão, mesma previsão de calor regional dos demais itens. Repetida em essência."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Calor e sol hoje Calor de 35°C em Américo Brasiliense nesta quarta-feira, 23 Com céu de sol entre nuvens, o calor de 35°",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Calor de 35°C em Américo Brasiliense, duplicata do item 2 e da previsão regional."
   }
  ],
  "resumo": {
-  "nota baixa": 22,
-  "repetida": 11
+  "nota baixa": 23,
+  "repetida": 19
  }
 }
