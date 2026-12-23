@@ -9,9 +9,13 @@ import ao_vivo
 import redes as R
 
 ARQ = os.path.join(RAIZ, "saida", "saida", "reels.mp4")
-LEGENDA = ("Um homem é preso por tráfico de drogas no Parque São Paulo, em Araraquara.\n\n"
-           "Quer saber mais? Digite APP e receba a matéria completa no direct.\n\n@araraquara_news")
-LINK_MATERIA = "https://regiaoemdestake.com.br/gcm-trafico-drogas-parque-sao-paulo-araraquara/"
+LEGENDA = ("Um homem é detido por furto de placas de bronze no Cemitério São Bento, em Araraquara.
+
+"
+           "Quer saber mais? Digite APP e receba a matéria completa no direct.
+
+@araraquara_news")
+LINK_MATERIA = "https://jornalimparcial.com.br/2026/12/23/homem-e-detido-furtando-placas-de-bronze-no-cemiterio-sao-bento-2/"
 
 import video
 CAPA_URL = os.environ.get("CAPA_URL", "")  # capa publicada na branch de saída (imagem da grade)
@@ -25,7 +29,7 @@ print(nome + ": Reels publicado " + link)
 if link.startswith("http"):
     arq = os.path.join(R.PASTA_ESTADO, "posts-redes.json")
     posts = R.ler_json(arq, [])
-    posts.append({"titulo": "GCM prende dois suspeitos de tráfico no Parque São Paulo", "link": LINK_MATERIA,
+    posts.append({"titulo": "Homem é detido furtando placas de bronze em Araraquara", "link": LINK_MATERIA,
                   "ig_media": "", "ig_link": link, "prioridade": "manual",
                   "publicado_em": R.datetime.now(R.timezone.utc).isoformat()})
     R.salvar_json(arq, posts)

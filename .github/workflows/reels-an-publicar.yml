@@ -30,6 +30,7 @@ jobs:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          CAPA_URL: https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/reels-an-saida/saida/capa.jpg
         run: python ferramentas/publicar_reels_an.py
       - name: Guardar o registro
         run: |
