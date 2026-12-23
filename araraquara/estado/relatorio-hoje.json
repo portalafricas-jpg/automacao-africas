@@ -2512,13 +2512,53 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Edital de processo seletivo de professor substituto da Unifesp (SP), fora da cidade e sem interesse útil ao leitor local; enquadra-se em edital burocrático."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Homem é detido furtando placas de bronze em Araraquara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Lotofácil acumula e vai a R$ 5 milhões; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Loteria nacional sem ligação direta com Araraquara e região; não é notícia local útil."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "GCM DETÉM INDIVÍDUO POR FURTO DE PLACAS DE BRONZE NO CEMITÉRIO SÃO BENTO",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime (furto) em Araraquara, com GCM detendo suspeito. Repetida: mesmo fato da notícia 'Homem é detido furtando placas de bronze no Cemitério São Bento' da lista."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Atraso salarial: Corinthians adia reapresentação para véspera do Paulistão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: atraso salarial e adiamento de reapresentação é política interna/bastidor do clube, não fato confirmado de jogo; fora da régua."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Polícia Militar realiza operação de combate a “Rolezinhos” na Zona Norte de Araraquara",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "PM faz operação contra rolezinhos na Zona Norte"
   }
  ],
  "resumo": {
-  "nota baixa": 171,
-  "repetida": 68,
+  "nota baixa": 173,
+  "repetida": 70,
   "na fila": 38,
-  "publicada": 25,
+  "publicada": 26,
   "não abriu": 7,
   "recusada pelo redator": 4,
   "recusada": 1
