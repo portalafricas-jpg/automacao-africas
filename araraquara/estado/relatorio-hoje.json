@@ -1656,11 +1656,67 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Mini Papa, bebê abençoado pelo papa, visita a Prefeitura"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "NATAL DE MATÃO 2026: NOITE SUBLIME, REPLETA DE MÚSICA E MAGIA!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:03",
+   "titulo": "Mini Papa, bebê abençoado pelo papa, visita a Prefeitura",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Mantida decisão que busca preservar serviço de iluminação pública em SP",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia de São Paulo capital sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Jovens em moto roubada batem em carro ao fugir da PM e são arremessados em SP",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Perseguição em São Paulo capital, sem ligação com Araraquara; fora da régua de interesse local."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "NATAL DE MATÃO 2026: NOITE SUBLIME, REPLETA DE MÚSICA E MAGIA!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Balanço/cobertura de evento de Natal de Matão, já passado; cobertura institucional sem serviço útil, sem data futura ou informação de utilidade para o leitor."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "23/12/2026 - Decreto oficializa o recesso de final de ano em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Decreto de recesso de fim de ano em Cândido Rodrigues: informação administrativa de pouca utilidade ao morador, sem efeito prático relevante."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "23/12/2026 - Cândido Rodrigues encerra Natal com Musical e entrega de brinquedos.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Balanço de evento de Natal em Cândido Rodrigues (musical e entrega de brinquedos), já ocorrido; cobertura institucional de baixo interesse."
   }
  ],
  "resumo": {
-  "nota baixa": 101,
-  "repetida": 60,
+  "nota baixa": 106,
+  "repetida": 62,
   "na fila": 27,
   "publicada": 13,
   "recusada pelo redator": 2,
