@@ -8,6 +8,7 @@ Atualizado em 23/12/2026
 - O formulário v3 está publicado (09/12/2026). Recebe redes, Instagram, collab, fotos e vídeos.
 - A triagem automática está ligada desde 09/12/2026. Lê a caixa portalafricas@ (redacao@ em cópia).
 - Spam, e-mails do Araraquara News, newsletter e post pago são ignorados.
+- A cobrança das assessorias consulta as respostas no KV uma vez por hora, na primeira rodada. Nas outras rodadas, só consulta se alguma cobrança vence naquele momento.
 
 ## Como se faz
 **Arquivos**
@@ -21,6 +22,7 @@ Atualizado em 23/12/2026
 
 **Robôs**
 - `triagem.yml` roda `ferramentas/triagem_auto.py` a cada 15 min.
+- `ferramentas/cobranca_assessorias.py` cuida das cobranças. Lê o KV no máximo 1x por hora.
 - `ferramentas/liberar_quando_no_site.py` roda em :02, :17, :32 e :47 e confere o RSS geral (`https://www.africas.com.br/noticias.xml`).
 - `ferramentas/agendados.py` roda a cada rodada.
 - `formulario.js` tem o pedido "fotos" (página de fotos).
@@ -28,7 +30,7 @@ Atualizado em 23/12/2026
 
 **Armazenamento**
 - R2 `africas-assessorias`: `fotos/<token>/`, `videos/<token>/`, `audios/`.
-- KV guarda as respostas do formulário.
+- KV guarda as respostas do formulário. O plano grátis tem 1.000 listagens por dia.
 
 **Modelos**
 - Textos da triagem: 1 (primeira pauta), 2 (lembrete da plataforma), 3 (cobrança), 4 (convite após material por e-mail), 5 (pedido de fotos).
@@ -42,6 +44,7 @@ Atualizado em 23/12/2026
 ## Regras e decisões do Washington
 - **27/11/2026:** protocolo aprovado. O e-mail é a chave do cadastro.
 - **29/11/2026:** `novo` é assessoria que se cadastrou recentemente. Não existe pedido de pauta: as assessorias mandam a pauta pronta.
+- **29/11/2026, estoque:** vídeos brutos no R2 são apagados em 30 dias. Banco de fotos e tabela de arrobas ficam para sempre.
 - **09/12/2026, autonomia:** conferir a matéria só pelo RSS geral. Nunca abrir o site pelo navegador nem pedir confirmação ao Washington.
 - **09/12/2026, espera pelo material:**
   1. A matéria sai com o que tem.
@@ -69,7 +72,9 @@ Atualizado em 23/12/2026
 - **09/12/2026, crédito em vídeo:** "Vídeo cedido e autorizado por [nome], [assessoria] (@assessoria)". Só com fotos: "Imagens autorizadas por [nome], [assessoria]".
 - **09/12/2026, arrobas:** o espaço `assessoria` vale mais que o `sistema`. Nome marcado "a confirmar" não entra na legenda.
 - **09/12/2026, collab:** até 3 perfis; com "quero a assessoria no collab", sobram 2.
-- **29/11/2026, estoque:** vídeos brutos no R2 são apagados em 30 dias. Banco de fotos e tabela de arrobas ficam para sempre.
+- **22/12/2026, KV grátis:** a cobrança das assessorias consulta o KV só na 1ª rodada de cada hora, ou quando alguma cobrança vence.
+- **22/12/2026, data sem fuso:** e-mail com data sem fuso travava as cobranças. Agora a data recebe UTC.
+- **22/12/2026, prazo vencido:** cobrança vencida há mais de 2 dias é encerrada e não solta matéria nas redes. A matéria segue segurada.
 - **Vale o mais novo:** a triagem diária de 08/12 foi substituída pela automação de 09/12.
 
 ## Falta
@@ -85,3 +90,4 @@ Atualizado em 23/12/2026
 - `assessorias/cadastro.json`
 - `assessorias/arrobas.json`
 - `ferramentas/triagem_auto.py`
+- `ferramentas/cobranca_assessorias.py`

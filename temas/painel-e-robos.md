@@ -8,6 +8,7 @@ Atualizado em 23/12/2026
 - Os robôs de gastos e de alertas de conta rodam sem o Claude.
 - Em 23/12 de manhã, 4 falhas passageiras (robô do portal, Araraquara News, Postagem rápida e Botões do painel) voltaram sozinhas.
 - As prefeituras de Araraquara e Matão recusam o robô (erro 403, testado em 22/12).
+- Versão da voz (torch) fixada em 2.8.0 nos robôs que narram. Vale desde 22/12.
 
 ## Como se faz
 - `painel_numeros.py` (robô `painel-numeros.yml`): roda a cada 30 min e grava o pacote de números na etiqueta `painel-dados`.
@@ -16,6 +17,7 @@ Atualizado em 23/12/2026
 - Correções pedidas no painel ficam em `estado/painel/correcoes.json`.
 - Acionador: o cron-job.org dispara `painel-numeros`, `painel-acoes` e `ao-vivo`, porque o agendador do GitHub atrasava. Fica no `redes.yml`.
 - `vigia-gastos.yml`: todo dia útil às 9h confere espaço do repositório, gasto do Claude e saúde dos robôs. Relatório na segunda. Alerta vermelho na hora, por e-mail.
+- `kv-uso.yml` (só manual): mede as operações do KV da Cloudflare das últimas 48h e grava `estado/kv-uso.json`. Só leitura.
 - `vigia-alertas.yml`: de hora em hora, em silêncio, lê o Gmail e grava `estado/alertas-contas.json` com "situacao": "novo".
 - Tarefa do Claude "Resolver alertas das contas" (dias úteis, 17h17): resolve os alertas "novo" e marca "resolvido". Não avisa o Washington do que resolveu. Só o que pede decisão humana vai para a agenda dele.
 - `limpa-midia.yml`: apaga o galho `midia` com mais de 7 dias. Vídeo nunca vai para o main. Guardar com `bash guardar_midia.sh "mensagem" caminho/do/video.mp4`.
@@ -44,5 +46,6 @@ Atualizado em 23/12/2026
 - CONEXOES.md
 - estado/painel/ (fila, acoes.json, correcoes.json)
 - estado/alertas-contas.json
-- vigia-gastos.yml e painel_numeros.py
+- estado/kv-uso.json
+- vigia-gastos.yml, kv-uso.yml e painel_numeros.py
 - araraquara/PENDENCIAS.md

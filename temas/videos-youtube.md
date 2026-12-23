@@ -8,6 +8,8 @@ Atualizado em 23/12/2026
 - Radar narrado usa o locutor masculino. A palavra falada aparece em amarelo, e a música abaixa na fala.
 - Campanhas (ex.: Expo) entram sozinhas pelo campanha.py, no padrão visual de 01/12/2026.
 - Calendário Afro está SUSPENSO desde 16/12/2026 (decisão do Washington).
+- A narração (VoxCPM2) está com torch 2.8.0 fixado nos workflows de voz (22/12/2026). Isso corrigiu a parada dos vídeos narrados.
+- Leitor de vídeos de referência (22/12/2026): mostra o formato de Reels públicos, só para estudo.
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 - Robôs: short_materia.py (workflow short-materia.yml), video.py (redes.yml), campanha.py, narracao.py (chave radar_narracao).
@@ -19,7 +21,8 @@ Atualizado em 23/12/2026
 - Foto de vídeo: Wikipédia e Wikimedia Commons estão suspensos para vídeos (09/12/2026). Sem foto real do fato, o vídeo não sai. Travas: sem foto ilustrativa de banco e sem foto de pessoa tirada de outro site.
 - Modelos de efeito: video-hyperframes/teste_hyperframes.py, teste_efeitos_calendario.py, piloto_calendario.py e piloto_calendario_deitado.py.
 - Vozes padrão: vozes-padrao/masculina.mp3 e feminina.mp3. Calendário: calendario-fm.wav e calendario-historiador.wav.
-- Narração: VoxCPM2 (gratuito, roda no GitHub, workflow teste-voz.yml).
+- Narração: VoxCPM2 (gratuito, roda no GitHub, workflow teste-voz.yml). Os workflows calendario-voz*.yml, calendario-montar.yml e formulario-audios.yml instalam torch==2.8.0 e torchaudio==2.8.0.
+- Leitor de vídeos de referência: ler-videos.yml (campos perfis, quantos, link) → ferramentas/ler_videos.py. Usa a consulta oficial da Meta (business_discovery) e mostra visualizações, duração, cortes, volume e fala. Não usa a API do Claude. Quando a Meta não entrega o vídeo (música protegida ou download desligado), fica só a capa. O resultado (artifact "leitura") some em 3 dias.
 
 ## Regras e decisões do Washington (com a data)
 - 28/11/2026: nunca alterar o vídeo original. Nada sai sem prévia e sem o "sim" do Washington.
@@ -35,6 +38,7 @@ Atualizado em 23/12/2026
 - 29/11/2026: Calendário Afro com dois vídeos por episódio (vertical e deitado). Suspenso em 16/12/2026.
 - 30/11/2026: se o robô do Short não rodou, o robô das redes aciona o short-materia.yml.
 - 16/12/2026: Calendário Afro SUSPENSO. Nada dele vai ao TikTok enquanto estiver suspenso.
+- 22/12/2026: leitor de Reels públicos é só para estudo pedido pelo Washington. Não publica e não guarda o vídeo. O vídeo é apagado no fim e nunca é republicado nem reaproveitado.
 
 ## Falta
 - Decidir se o Calendário Afro volta, e quando.
@@ -42,10 +46,11 @@ Atualizado em 23/12/2026
 - Voz clonada do Washington ainda não testada.
 - Relatório antigo dizia que o VoxCPM2 não estava ligado aos robôs de vídeo. A nota mais nova diz que o Radar narrado já usa o motor. Confirmar.
 
-## Onde abrir mais
+## Onde abrir mais (só o nome dos arquivos)
 - manual-estilo-video.md
 - campanhas/PADRAO-VISUAL.md
 - PADROES.md
 - vozes-padrao/LEIA-ME.md
 - musicas/LEIA-ME.md
+- ferramentas/ler_videos.py
 - Histórico de conexões (conexoes)

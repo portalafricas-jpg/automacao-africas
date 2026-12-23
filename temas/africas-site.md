@@ -1,5 +1,4 @@
 # Portal Áfricas: site, fontes e matérias
-
 Atualizado em 23/12/2026
 
 ## Como está hoje
@@ -16,11 +15,12 @@ Atualizado em 23/12/2026
 - Rodar um robô: gh api -X POST repos/portalafricas-jpg/automacao-africas/actions/workflows/ARQUIVO.yml/dispatches -f ref=main
 - Repositório principal: automacao-africas. Segundo repositório: aplicativo-africasplay (landing pages em aplicativo.africas.com.br).
 - Robô do portal: acionado pelo cron-job.org nos minutos :02, :17, :32 e :47. Nome do arquivo do robô: nada registrado.
+- Repetidas: mesmo_fato.py (compara o assunto), anti_repeticao (janela de 5 dias) e robo.py.
 - Redes: redes.py. Ele também chama tiktok.publicar_materia() e grava o registro do dia em estado/tiktok-materias.json.
 - Fotos: tratamento_foto.py (rosto centralizado e ampliação). Prévia: previa-tratamento.yml. Biblioteca de fotos: biblioteca/indice.json.
 - Calendário Afro: calendario_imagens.py.
 - Worker do TikTok: cloudflare/tiktok.js, que guarda as fotos no R2 e as apaga depois de publicadas.
-- Comentários: comentarios.yml.
+- Comentários: comentarios.yml e comentarios.py, com as frases de respostas em respostas_comentarios.py.
 - Se o GitHub não responder numa conversa nova: usar add_repo (owner=portalafricas-jpg, repo=automacao-africas, access=push) e clonar.
 - Painel do Araraquara News: não entrar com robô, porque exige código de verificação (captcha). Correções só com login do Washington.
 
@@ -33,11 +33,12 @@ Atualizado em 23/12/2026
 - 25/11: Gente e Música é prioridade. Entretenimento negro sem fofoca, nota mínima 7.
 - 25/11: Expo África Brasil vale nota mínima 8. Não conta no limite diário das fontes África.
 - Limite: no máximo 5 matérias por dia de fontes africanas (breaking não conta).
-- Repetidas: fato que já saiu nos últimos 5 dias não sai de novo, salvo fato novo de verdade.
+- 22/12 (protocolo v3 de repetidas): além de nome e foto, o robô compara o assunto (mesmo_fato.py) e o Claude confere. Mesmo fato não sai; fato que mudou de estado sai. A janela é de 5 dias (antes 3), contando o que entra direto no site. Boletim, PAT e previsão do tempo só repetem no mesmo dia.
 - Filtro de 48 horas: notícia com mais de 48 horas não entra, salvo atualização relevante.
 - 16/12: TikTok recebe as matérias automaticamente, com fotos da matéria.
 - 21/12: se o RSS do site recusar (erro 403) depois das 3 tentativas, a rodada segue com a fila e as campanhas.
 - 02/12: matéria sem título, linha fina ou texto volta para a fila e tenta mais uma vez (no máximo duas).
+- 22/12: respostas aos comentários são variadas e não repetem as últimas 12. Sem direct, a resposta manda ver o link na bio.
 - Formato: título até 60 caracteres; linha fina até 350; corpo até 3.500 caracteres, em HTML com só h2, p e strong.
 - O robô não escreve o convite para o Instagram. Ele coloca sozinho.
 
