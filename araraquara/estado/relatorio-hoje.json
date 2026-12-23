@@ -2152,11 +2152,51 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Corinthians: abertura de vendas de ingressos para basquete é divulgação de venda/produto, não se encaixa na régua (só próximo jogo de futebol com data, horário, adversário e escalação; aqui"
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Motociclista morre após bater em caminhão em rodovia do interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:34",
+   "titulo": "Hospital São Francisco de Assis - SP abre vagas para Residência em Medicina Intensiva",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de residência médica de hospital fora da linha editorial (edital/processo seletivo sem interesse para o leitor local); não é fato da cidade."
+  },
+  {
+   "hora": "17:34",
+   "titulo": "Ibaté tem anúncio da Copinha Infantil de 2027 e famílias ainda precisam checar as regras",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Copinha Infantil é divulgação de campeonato sem informação útil ao morador; texto genérico de checagem de regras, sem fato concreto."
+  },
+  {
+   "hora": "17:34",
+   "titulo": "River Plate monitora Canobbio, e Fluminense pede R$ 50 milhões",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube não é da Ferroviária nem dos quatro grandes de SP; rumor de transferência (River Plate monitora, pede R$ 50 milhões) é rumor/interesse, cortado pela régua."
+  },
+  {
+   "hora": "17:34",
+   "titulo": "Caso Yuri Alberto: Zenit ameaça processar o Corinthians na Fifa",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: caso de disputa jurídica com o Zenit, sem fato confirmado de jogo, contratação ou saída; é bastidor/ameaça, cortado pela régua de clube."
   }
  ],
  "resumo": {
-  "nota baixa": 132,
-  "repetida": 77,
+  "nota baixa": 136,
+  "repetida": 78,
   "na fila": 35,
   "publicada": 19,
   "recusada pelo redator": 2,
