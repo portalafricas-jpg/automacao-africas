@@ -32,9 +32,17 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Política interna do clube (eleição do Conselho Deliberativo do Santos): nota 0 pela régua."
+  },
+  {
+   "hora": "01:33",
+   "titulo": "Previsão do tempo hoje para Borborema (PB): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com pou",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Borborema, cidade da Paraíba (PB), sem ligação com Araraquara e região de governo; previsão genérica sem utilidade para o leitor de Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 4
+  "nota baixa": 5
  }
 }
