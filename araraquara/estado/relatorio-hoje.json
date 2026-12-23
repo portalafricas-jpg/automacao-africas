@@ -1,5 +1,40 @@
 {
  "dia": "2026-12-23",
- "itens": [],
- "resumo": {}
+ "itens": [
+  {
+   "hora": "00:18",
+   "titulo": "Unifacisa vence Pato Basquete e iguala recorde no NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Basquete (NBB) de clube que não é um dos quatro grandes de SP nem Ferroviária; fora da régua."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Prefeitos paulistas projetam 2027 com expectativas de novas parcerias e fortalecimento da saúde pública",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia genérica sobre prefeitos paulistas, sem efeito direto específico em Araraquara e região."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "\"Mudou a história\": jornal espanhol exalta relação de Neymar com o Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Repercussão de imprensa espanhola sobre Neymar e Santos: opinião/bastidor, sem fato confirmado."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Santos: Fernando Akaoui é reeleito presidente do Conselho Deliberativo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Política interna do clube (eleição do Conselho Deliberativo do Santos): nota 0 pela régua."
+  }
+ ],
+ "resumo": {
+  "nota baixa": 4
+ }
 }
