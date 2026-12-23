@@ -1,546 +1,558 @@
 [
- {
-  "nome": "Instagram Prefeitura de Matão",
-  "categoria": "regiao",
-  "tipo": "instagram",
-  "usuario": "prefeituradematao",
-  "regional": true,
-  "credito": "Divulgação / Prefeitura de Matão"
- },
- {
-  "nome": "Instagram Ferroviária",
-  "categoria": "esporte",
-  "tipo": "instagram",
-  "usuario": "ferroviariasaf",
-  "credito": "Divulgação / Ferroviária"
- },
- {
-  "nome": "Instagram ABA Araraquara",
-  "categoria": "esporte",
-  "tipo": "instagram",
-  "usuario": "abaararaquara",
-  "credito": "Divulgação / ABA Araraquara"
- },
- {
-  "nome": "Instagram Corinthians",
-  "categoria": "esporte",
-  "tipo": "instagram",
-  "usuario": "corinthians",
-  "clube": true,
-  "credito": "Divulgação / Corinthians",
-  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
- },
- {
-  "nome": "Instagram Palmeiras",
-  "categoria": "esporte",
-  "tipo": "instagram",
-  "usuario": "palmeiras",
-  "clube": true,
-  "credito": "Divulgação / Palmeiras",
-  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
- },
- {
-  "nome": "Instagram Santos",
-  "categoria": "esporte",
-  "tipo": "instagram",
-  "usuario": "santosfc",
-  "clube": true,
-  "credito": "Divulgação / Santos FC",
-  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
- },
- {
-  "nome": "Instagram São Paulo",
-  "categoria": "esporte",
-  "tipo": "instagram",
-  "usuario": "saopaulofc",
-  "clube": true,
-  "credito": "Divulgação / São Paulo FC",
-  "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-  "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
- },
- {
-  "nome": "Busca quatro grandes de São Paulo",
-  "categoria": "esporte",
-  "tipo": "busca",
-  "busca": "(Corinthians OR Palmeiras OR \"Santos FC\" OR \"São Paulo FC\") (anuncia OR contrata OR renova OR acerta OR vence OR empata OR escalação)",
-  "grupo": 1,
-  "clube": true,
-  "exigir": "anuncia|contrat|renov|acert|refor[cç]o|venc|empat|derrota|escala[cç][aã]o|pr[oó]ximo jogo|onde assistir|campe[aã]o|t[ií]tulo",
-  "excluir": "rumor|especula|sonda|interesse|pode deixar|na mira|negocia[cç]|bastidor|opini[aã]o|coluna|fiasco|vexame",
-  "incluida": "19/12/2026 (Washington): só fato confirmado (resultado, contratação, renovação, próximo jogo), sem fofoca"
- },
- {
-  "nome": "Instagram Moviecom Cinemas",
-  "categoria": "cultura",
-  "tipo": "instagram",
-  "usuario": "moviecomcinemas",
-  "credito": "Divulgação / Moviecom",
-  "exigir": "araraquara"
- },
- {
-  "nome": "Instagram Sesc Araraquara",
-  "categoria": "cultura",
-  "tipo": "instagram",
-  "usuario": "sescararaquara",
-  "credito": "Divulgação / Sesc Araraquara"
- },
- {
-  "nome": "Instagram Sesi Araraquara",
-  "categoria": "cultura",
-  "tipo": "instagram",
-  "usuario": "sesisp.araraquara",
-  "credito": "Divulgação / Sesi Araraquara"
- },
- {
-  "nome": "Instagram Sesi Basquete Feminino",
-  "categoria": "esporte",
-  "tipo": "instagram",
-  "usuario": "sesisp.araraquarabasquete",
-  "credito": "Divulgação / Sesi Araraquara"
- },
- {
-  "nome": "Instagram GCM Araraquara",
-  "categoria": "policial",
-  "tipo": "instagram",
-  "usuario": "gcm.araraquara",
-  "so_fatos": true,
-  "credito": "Divulgação / GCM Araraquara",
-  "excluir": "campanha|conscientiza|palestra|homenage|parab[eé]ns|feliz|formatura|anivers|\\bdicas?\\b|preven[cç][aã]o|educativ|natal|ano novo",
-  "incluida": "19/12/2026 (Washington): só casos factuais (ocorrências, prisões, apreensões, resgates), nunca campanhas"
- },
- {
-  "nome": "Instagram Polícia Civil (Deinter 3)",
-  "categoria": "policial",
-  "tipo": "instagram",
-  "usuario": "policiacivil_sp_deinter3",
-  "so_fatos": true,
-  "credito": "Divulgação / Polícia Civil (Deinter 3)",
-  "excluir": "palestra|formatura|curso|\\baulas?\\b|simp[oó]sio|comenda|homenage|medalha|solenidade|posse|visita|reuni[aã]o|pol[ií]tic|vereador|deputad|campanha|conscientiza|preven[cç][aã]o|educativ|\\bdicas?\\b|parab[eé]ns|feliz|anivers|natal|ano novo|concurso",
-  "incluida": "21/12/2026 (Washington): só ação e operação, prisão, crimes e crimes esclarecidos; nada de palestra, formatura, curso, aula, simpósio, comenda, política ou campanha"
- },
- {
-  "nome": "Câmara Municipal de Araraquara",
-  "categoria": "politica",
-  "tipo": "pagina",
-  "url": "https://www.camara-arq.sp.gov.br/Noticia",
-  "padrao_link": "/noticias/",
-  "sempre": true
- },
- {
-  "nome": "RSS Prefeitura de Araraquara (ecrie20)",
-  "categoria": "cotidiano",
-  "tipo": "rss",
-  "url": "https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml",
-  "janela_horas": 24,
-  "sempre": true,
-  "credito": "Divulgação / Prefeitura de Araraquara"
- },
- {
-  "nome": "RSS Prefeitura de Matão (ecrie20)",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://ecrie20.com.br/matao.sp.gov.br/feed.xml",
-  "regional": true,
-  "credito": "Divulgação / Prefeitura de Matão"
- },
- {
-  "nome": "Portal Morada",
-  "categoria": "cotidiano",
-  "tipo": "rss",
-  "url": "https://portalmorada.com.br/feed/"
- },
- {
-  "nome": "g1 São Carlos e Araraquara",
-  "categoria": "cotidiano",
-  "tipo": "pagina",
-  "url": "https://g1.globo.com/sp/sao-carlos-regiao/",
-  "padrao_link": "/sao-carlos-regiao/noticia/"
- },
- {
-  "nome": "Futebol Interior - Ferroviária",
-  "categoria": "esporte",
-  "tipo": "rss",
-  "url": "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/",
-  "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
- },
- {
-  "nome": "Futebol Interior",
-  "categoria": "esporte",
-  "tipo": "rss",
-  "url": "https://www.futebolinterior.com.br/rss/",
-  "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
- },
- {
-  "nome": "iG Esporte",
-  "categoria": "esporte",
-  "tipo": "rss",
-  "url": "https://esporte.ig.com.br/rss/",
-  "exigir": "corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor",
-  "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
-  "clube": true
- },
- {
-  "nome": "Busca Prefeitura de Araraquara",
-  "categoria": "cotidiano",
-  "tipo": "busca",
-  "busca": "\"Prefeitura de Araraquara\"",
-  "grupo": 0
- },
- {
-  "nome": "Busca Araraquara",
-  "categoria": "cotidiano",
-  "tipo": "busca",
-  "busca": "Araraquara",
-  "grupo": 1
- },
- {
-  "nome": "Busca Câmara de Araraquara",
-  "categoria": "politica",
-  "tipo": "busca",
-  "busca": "\"Câmara de Araraquara\" OR \"vereador\" Araraquara",
-  "grupo": 2
- },
- {
-  "nome": "Busca Ferroviária",
-  "categoria": "esporte",
-  "tipo": "busca",
-  "busca": "Ferroviária Araraquara OR \"Guerreiras Grenás\"",
-  "grupo": 3
- },
- {
-  "nome": "Busca Américo Brasiliense",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Américo Brasiliense\" SP",
-  "grupo": 0
- },
- {
-  "nome": "Busca Boa Esperança do Sul",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Boa Esperança do Sul\" SP",
-  "grupo": 1
- },
- {
-  "nome": "Busca Borborema",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Borborema\" SP",
-  "grupo": 2
- },
- {
-  "nome": "Busca Cândido Rodrigues",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Cândido Rodrigues\" SP",
-  "grupo": 3
- },
- {
-  "nome": "Busca Dobrada",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Dobrada\" SP",
-  "grupo": 0
- },
- {
-  "nome": "Busca Fernando Prestes",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Fernando Prestes\" SP",
-  "grupo": 1
- },
- {
-  "nome": "Busca Gavião Peixoto",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Gavião Peixoto\" SP",
-  "grupo": 2
- },
- {
-  "nome": "Busca Ibitinga",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Ibitinga\" SP",
-  "grupo": 3
- },
- {
-  "nome": "Busca Itápolis",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Itápolis\" SP",
-  "grupo": 0
- },
- {
-  "nome": "Busca Matão",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Matão\" SP",
-  "grupo": 1
- },
- {
-  "nome": "Busca Motuca",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Motuca\" SP",
-  "grupo": 2
- },
- {
-  "nome": "Busca Nova Europa",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Nova Europa\" SP",
-  "grupo": 3
- },
- {
-  "nome": "Busca Rincão",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Rincão\" SP",
-  "grupo": 0
- },
- {
-  "nome": "Busca Santa Ernestina",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Santa Ernestina\" SP",
-  "grupo": 1
- },
- {
-  "nome": "Busca Santa Lúcia",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Santa Lúcia\" SP",
-  "grupo": 2
- },
- {
-  "nome": "Busca Tabatinga",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Tabatinga\" SP",
-  "grupo": 3
- },
- {
-  "nome": "Busca Taquaritinga",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Taquaritinga\" SP",
-  "grupo": 0
- },
- {
-  "nome": "Busca Trabiju",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Trabiju\" SP",
-  "grupo": 1
- },
- {
-  "nome": "Câmara de Américo Brasiliense",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://www.camaraamericobrasiliense.sp.gov.br/RSS",
-  "regional": true
- },
- {
-  "nome": "Câmara de Ibitinga",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://www.ibitinga.sp.leg.br/RSS",
-  "regional": true
- },
- {
-  "nome": "Câmara de Taquaritinga",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://www.camarataquaritinga.sp.gov.br/RSS",
-  "regional": true
- },
- {
-  "nome": "Prefeitura de Dobrada",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://www.dobrada.sp.gov.br/index.php?format=feed&type=rss",
-  "regional": true
- },
- {
-  "nome": "Prefeitura de Trabiju",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://trabiju.sp.gov.br/feed/",
-  "regional": true
- },
- {
-  "nome": "Câmara de Trabiju",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://trabiju.sp.leg.br/feed/",
-  "regional": true
- },
- {
-  "nome": "Prefeitura de Cândido Rodrigues",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.candidorodrigues.sp.gov.br/noticias",
-  "regional": true,
-  "padrao_link": "/noticias/"
- },
- {
-  "nome": "Câmara de Cândido Rodrigues",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.camaracandidorodrigues.sp.gov.br/noticias",
-  "regional": true,
-  "padrao_link": "/noticias/"
- },
- {
-  "nome": "Prefeitura de Fernando Prestes",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.fernandoprestes.sp.gov.br/",
-  "regional": true,
-  "padrao_link": "/portal/noticias/0/3/"
- },
- {
-  "nome": "Prefeitura de Ibitinga",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.ibitinga.sp.gov.br/",
-  "regional": true,
-  "padrao_link": "/portal/noticias/0/3/"
- },
- {
-  "nome": "Prefeitura de Itápolis",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.itapolis.sp.gov.br/",
-  "regional": true,
-  "padrao_link": "/portal/noticias/0/3/"
- },
- {
-  "nome": "Prefeitura de Santa Ernestina",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.santaernestina.sp.gov.br/",
-  "regional": true,
-  "padrao_link": "/portal/noticias/0/3/"
- },
- {
-  "nome": "Câmara de Matão",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.camaramatao.sp.gov.br/portal/noticias",
-  "regional": true,
-  "padrao_link": "/portal/noticias/0/"
- },
- {
-  "nome": "Câmara de Motuca",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.camaramotuca.sp.gov.br/portal/noticias",
-  "regional": true,
-  "padrao_link": "/portal/noticias/0/"
- },
- {
-  "nome": "Prefeitura de Rincão",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.rincao.sp.gov.br/",
-  "regional": true,
-  "padrao_link": "/noticia/"
- },
- {
-  "nome": "Câmara de Rincão",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.camararincao.sp.gov.br/",
-  "regional": true,
-  "padrao_link": "/noticia/"
- },
- {
-  "nome": "Câmara de Ibaté",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://www.camaraibate.sp.gov.br/",
-  "padrao_link": "/noticias/",
-  "regional": true
- },
- {
-  "nome": "Busca Ibaté",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Ibaté\" SP",
-  "grupo": 2
- },
- {
-  "nome": "Busca Prefeitura de Matão",
-  "categoria": "regiao",
-  "tipo": "busca",
-  "busca": "\"Prefeitura de Matão\"",
-  "grupo": 3
- },
- {
-  "nome": "São Carlos Agora - Região",
-  "categoria": "regiao",
-  "tipo": "rss",
-  "url": "https://www.saocarlosagora.com.br/regiao/feed",
-  "pausada": true,
-  "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
- },
- {
-  "nome": "São Carlos Agora - Segurança",
-  "categoria": "policial",
-  "tipo": "rss",
-  "url": "https://www.saocarlosagora.com.br/seguranca/feed",
-  "pausada": true,
-  "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
- },
- {
-  "nome": "Araraquara Agora - Polícia",
-  "categoria": "policial",
-  "tipo": "pagina",
-  "url": "https://araraquaraagora.com/policia",
-  "padrao_link": "/noticia/",
-  "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
- },
- {
-  "nome": "Araraquara Agora - Região",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://araraquaraagora.com/editoria/9/regiao",
-  "padrao_link": "/noticia/",
-  "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
- },
- {
-  "nome": "Fala Matão - Polícia",
-  "categoria": "policial",
-  "tipo": "rss",
-  "url": "https://falamatao.com.br/category/policia/feed/",
-  "credito": "Fala Matão",
-  "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
- },
- {
-  "nome": "Comando VP",
-  "categoria": "policial",
-  "tipo": "rss",
-  "url": "https://comandovp190.com.br/feed/",
-  "credito": "Comando VP",
-  "incluida": "17/12/2026 (Washington): o feed da seção Região parou em 2025; usa o feed geral. Fotos liberadas com crédito"
- },
- {
-  "nome": "Jornal Imparcial - Polícia",
-  "categoria": "policial",
-  "tipo": "rss",
-  "url": "https://jornalimparcial.com.br/category/policia/feed/",
-  "credito": "Jornal Imparcial",
-  "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
- },
- {
-  "nome": "Portal Morada - Polícia",
-  "categoria": "policial",
-  "tipo": "rss",
-  "url": "https://portalmorada.com.br/noticias/policia/feed/",
-  "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida"
- }
+  {
+    "nome": "Instagram Prefeitura de Matão",
+    "categoria": "regiao",
+    "tipo": "instagram",
+    "usuario": "prefeituradematao",
+    "regional": true,
+    "credito": "Divulgação / Prefeitura de Matão"
+  },
+  {
+    "nome": "Instagram Ferroviária",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "ferroviariasaf",
+    "credito": "Divulgação / Ferroviária"
+  },
+  {
+    "nome": "Instagram ABA Araraquara",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "abaararaquara",
+    "credito": "Divulgação / ABA Araraquara"
+  },
+  {
+    "nome": "Instagram Corinthians",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "corinthians",
+    "clube": true,
+    "credito": "Divulgação / Corinthians",
+    "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+  },
+  {
+    "nome": "Instagram Palmeiras",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "palmeiras",
+    "clube": true,
+    "credito": "Divulgação / Palmeiras",
+    "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+  },
+  {
+    "nome": "Instagram Santos",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "santosfc",
+    "clube": true,
+    "credito": "Divulgação / Santos FC",
+    "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+  },
+  {
+    "nome": "Instagram São Paulo",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "saopaulofc",
+    "clube": true,
+    "credito": "Divulgação / São Paulo FC",
+    "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+  },
+  {
+    "nome": "Busca quatro grandes de São Paulo",
+    "categoria": "esporte",
+    "tipo": "busca",
+    "busca": "(Corinthians OR Palmeiras OR \"Santos FC\" OR \"São Paulo FC\") (anuncia OR contrata OR renova OR acerta OR vence OR empata OR escalação)",
+    "grupo": 1,
+    "clube": true,
+    "exigir": "anuncia|contrat|renov|acert|refor[cç]o|venc|empat|derrota|escala[cç][aã]o|pr[oó]ximo jogo|onde assistir|campe[aã]o|t[ií]tulo",
+    "excluir": "rumor|especula|sonda|interesse|pode deixar|na mira|negocia[cç]|bastidor|opini[aã]o|coluna|fiasco|vexame",
+    "incluida": "19/12/2026 (Washington): só fato confirmado (resultado, contratação, renovação, próximo jogo), sem fofoca"
+  },
+  {
+    "nome": "Instagram Moviecom Cinemas",
+    "categoria": "cultura",
+    "tipo": "instagram",
+    "usuario": "moviecomcinemas",
+    "credito": "Divulgação / Moviecom",
+    "exigir": "araraquara"
+  },
+  {
+    "nome": "Instagram Sesc Araraquara",
+    "categoria": "cultura",
+    "tipo": "instagram",
+    "usuario": "sescararaquara",
+    "credito": "Divulgação / Sesc Araraquara"
+  },
+  {
+    "nome": "Instagram Sesi Araraquara",
+    "categoria": "cultura",
+    "tipo": "instagram",
+    "usuario": "sesisp.araraquara",
+    "credito": "Divulgação / Sesi Araraquara"
+  },
+  {
+    "nome": "Instagram Sesi Basquete Feminino",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "sesisp.araraquarabasquete",
+    "credito": "Divulgação / Sesi Araraquara"
+  },
+  {
+    "nome": "Instagram GCM Araraquara",
+    "categoria": "policial",
+    "tipo": "instagram",
+    "usuario": "gcm.araraquara",
+    "so_fatos": true,
+    "credito": "Divulgação / GCM Araraquara",
+    "excluir": "campanha|conscientiza|palestra|homenage|parab[eé]ns|feliz|formatura|anivers|\\bdicas?\\b|preven[cç][aã]o|educativ|natal|ano novo",
+    "incluida": "19/12/2026 (Washington): só casos factuais (ocorrências, prisões, apreensões, resgates), nunca campanhas"
+  },
+  {
+    "nome": "Instagram Polícia Civil (Deinter 3)",
+    "categoria": "policial",
+    "tipo": "instagram",
+    "usuario": "policiacivil_sp_deinter3",
+    "so_fatos": true,
+    "credito": "Divulgação / Polícia Civil (Deinter 3)",
+    "excluir": "palestra|formatura|curso|\\baulas?\\b|simp[oó]sio|comenda|homenage|medalha|solenidade|posse|visita|reuni[aã]o|pol[ií]tic|vereador|deputad|campanha|conscientiza|preven[cç][aã]o|educativ|\\bdicas?\\b|parab[eé]ns|feliz|anivers|natal|ano novo|concurso",
+    "incluida": "21/12/2026 (Washington): só ação e operação, prisão, crimes e crimes esclarecidos; nada de palestra, formatura, curso, aula, simpósio, comenda, política ou campanha"
+  },
+  {
+    "nome": "Câmara Municipal de Araraquara",
+    "categoria": "politica",
+    "tipo": "pagina",
+    "url": "https://www.camara-arq.sp.gov.br/Noticia",
+    "padrao_link": "/noticias/",
+    "sempre": true
+  },
+  {
+    "nome": "RSS Prefeitura de Araraquara (ecrie20)",
+    "categoria": "cotidiano",
+    "tipo": "rss",
+    "url": "https://ecrie20.com.br/araraquara.sp.gov.br/feed.xml",
+    "janela_horas": 24,
+    "sempre": true,
+    "credito": "Divulgação / Prefeitura de Araraquara"
+  },
+  {
+    "nome": "RSS Prefeitura de Matão (ecrie20)",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://ecrie20.com.br/matao.sp.gov.br/feed.xml",
+    "regional": true,
+    "credito": "Divulgação / Prefeitura de Matão"
+  },
+  {
+    "nome": "Portal Morada",
+    "categoria": "cotidiano",
+    "tipo": "rss",
+    "url": "https://portalmorada.com.br/feed/"
+  },
+  {
+    "nome": "g1 São Carlos e Araraquara",
+    "categoria": "cotidiano",
+    "tipo": "pagina",
+    "url": "https://g1.globo.com/sp/sao-carlos-regiao/",
+    "padrao_link": "/sao-carlos-regiao/noticia/"
+  },
+  {
+    "nome": "Futebol Interior - Ferroviária",
+    "categoria": "esporte",
+    "tipo": "rss",
+    "url": "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/",
+    "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
+  },
+  {
+    "nome": "Futebol Interior",
+    "categoria": "esporte",
+    "tipo": "rss",
+    "url": "https://www.futebolinterior.com.br/rss/",
+    "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
+  },
+  {
+    "nome": "DAAE Araraquara",
+    "categoria": "cotidiano",
+    "tipo": "rss",
+    "url": "https://daaeararaquara.com.br/feed/"
+  },
+  {
+    "nome": "Ferroviária - site oficial",
+    "categoria": "esporte",
+    "tipo": "rss",
+    "url": "https://ferroviariasaf.com/feed/"
+  },
+  {
+    "nome": "iG Esporte",
+    "categoria": "esporte",
+    "tipo": "rss",
+    "url": "https://esporte.ig.com.br/rss/",
+    "exigir": "corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor",
+    "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
+    "clube": true
+  },
+  {
+    "nome": "Busca Prefeitura de Araraquara",
+    "categoria": "cotidiano",
+    "tipo": "busca",
+    "busca": "\"Prefeitura de Araraquara\"",
+    "grupo": 0
+  },
+  {
+    "nome": "Busca Araraquara",
+    "categoria": "cotidiano",
+    "tipo": "busca",
+    "busca": "Araraquara",
+    "grupo": 1
+  },
+  {
+    "nome": "Busca Câmara de Araraquara",
+    "categoria": "politica",
+    "tipo": "busca",
+    "busca": "\"Câmara de Araraquara\" OR \"vereador\" Araraquara",
+    "grupo": 2
+  },
+  {
+    "nome": "Busca Ferroviária",
+    "categoria": "esporte",
+    "tipo": "busca",
+    "busca": "Ferroviária Araraquara OR \"Guerreiras Grenás\"",
+    "grupo": 3
+  },
+  {
+    "nome": "Busca Américo Brasiliense",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Américo Brasiliense\" SP",
+    "grupo": 0
+  },
+  {
+    "nome": "Busca Boa Esperança do Sul",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Boa Esperança do Sul\" SP",
+    "grupo": 1
+  },
+  {
+    "nome": "Busca Borborema",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Borborema\" SP",
+    "grupo": 2
+  },
+  {
+    "nome": "Busca Cândido Rodrigues",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Cândido Rodrigues\" SP",
+    "grupo": 3
+  },
+  {
+    "nome": "Busca Dobrada",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Dobrada\" SP",
+    "grupo": 0
+  },
+  {
+    "nome": "Busca Fernando Prestes",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Fernando Prestes\" SP",
+    "grupo": 1
+  },
+  {
+    "nome": "Busca Gavião Peixoto",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Gavião Peixoto\" SP",
+    "grupo": 2
+  },
+  {
+    "nome": "Busca Ibitinga",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Ibitinga\" SP",
+    "grupo": 3
+  },
+  {
+    "nome": "Busca Itápolis",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Itápolis\" SP",
+    "grupo": 0
+  },
+  {
+    "nome": "Busca Matão",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Matão\" SP",
+    "grupo": 1
+  },
+  {
+    "nome": "Busca Motuca",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Motuca\" SP",
+    "grupo": 2
+  },
+  {
+    "nome": "Busca Nova Europa",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Nova Europa\" SP",
+    "grupo": 3
+  },
+  {
+    "nome": "Busca Rincão",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Rincão\" SP",
+    "grupo": 0
+  },
+  {
+    "nome": "Busca Santa Ernestina",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Santa Ernestina\" SP",
+    "grupo": 1
+  },
+  {
+    "nome": "Busca Santa Lúcia",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Santa Lúcia\" SP",
+    "grupo": 2
+  },
+  {
+    "nome": "Busca Tabatinga",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Tabatinga\" SP",
+    "grupo": 3
+  },
+  {
+    "nome": "Busca Taquaritinga",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Taquaritinga\" SP",
+    "grupo": 0
+  },
+  {
+    "nome": "Busca Trabiju",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Trabiju\" SP",
+    "grupo": 1
+  },
+  {
+    "nome": "Câmara de Américo Brasiliense",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://www.camaraamericobrasiliense.sp.gov.br/RSS",
+    "regional": true
+  },
+  {
+    "nome": "Câmara de Ibitinga",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://www.ibitinga.sp.leg.br/RSS",
+    "regional": true
+  },
+  {
+    "nome": "Câmara de Taquaritinga",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://www.camarataquaritinga.sp.gov.br/RSS",
+    "regional": true
+  },
+  {
+    "nome": "Prefeitura de Dobrada",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://www.dobrada.sp.gov.br/index.php?format=feed&type=rss",
+    "regional": true
+  },
+  {
+    "nome": "Prefeitura de Trabiju",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://trabiju.sp.gov.br/feed/",
+    "regional": true
+  },
+  {
+    "nome": "Câmara de Trabiju",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://trabiju.sp.leg.br/feed/",
+    "regional": true
+  },
+  {
+    "nome": "Prefeitura de Cândido Rodrigues",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.candidorodrigues.sp.gov.br/noticias",
+    "regional": true,
+    "padrao_link": "/noticias/"
+  },
+  {
+    "nome": "Câmara de Cândido Rodrigues",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.camaracandidorodrigues.sp.gov.br/noticias",
+    "regional": true,
+    "padrao_link": "/noticias/"
+  },
+  {
+    "nome": "Prefeitura de Fernando Prestes",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.fernandoprestes.sp.gov.br/",
+    "regional": true,
+    "padrao_link": "/portal/noticias/0/3/"
+  },
+  {
+    "nome": "Prefeitura de Ibitinga",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.ibitinga.sp.gov.br/",
+    "regional": true,
+    "padrao_link": "/portal/noticias/0/3/"
+  },
+  {
+    "nome": "Prefeitura de Itápolis",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.itapolis.sp.gov.br/",
+    "regional": true,
+    "padrao_link": "/portal/noticias/0/3/"
+  },
+  {
+    "nome": "Prefeitura de Santa Ernestina",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.santaernestina.sp.gov.br/",
+    "regional": true,
+    "padrao_link": "/portal/noticias/0/3/"
+  },
+  {
+    "nome": "Câmara de Matão",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.camaramatao.sp.gov.br/portal/noticias",
+    "regional": true,
+    "padrao_link": "/portal/noticias/0/"
+  },
+  {
+    "nome": "Câmara de Motuca",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.camaramotuca.sp.gov.br/portal/noticias",
+    "regional": true,
+    "padrao_link": "/portal/noticias/0/"
+  },
+  {
+    "nome": "Prefeitura de Rincão",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.rincao.sp.gov.br/",
+    "regional": true,
+    "padrao_link": "/noticia/"
+  },
+  {
+    "nome": "Câmara de Rincão",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.camararincao.sp.gov.br/",
+    "regional": true,
+    "padrao_link": "/noticia/"
+  },
+  {
+    "nome": "Câmara de Ibaté",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://www.camaraibate.sp.gov.br/",
+    "padrao_link": "/noticias/",
+    "regional": true
+  },
+  {
+    "nome": "Busca Ibaté",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Ibaté\" SP",
+    "grupo": 2
+  },
+  {
+    "nome": "Busca Prefeitura de Matão",
+    "categoria": "regiao",
+    "tipo": "busca",
+    "busca": "\"Prefeitura de Matão\"",
+    "grupo": 3
+  },
+  {
+    "nome": "São Carlos Agora - Região",
+    "categoria": "regiao",
+    "tipo": "rss",
+    "url": "https://www.saocarlosagora.com.br/regiao/feed",
+    "pausada": true,
+    "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
+  },
+  {
+    "nome": "São Carlos Agora - Segurança",
+    "categoria": "policial",
+    "tipo": "rss",
+    "url": "https://www.saocarlosagora.com.br/seguranca/feed",
+    "pausada": true,
+    "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
+  },
+  {
+    "nome": "Araraquara Agora - Polícia",
+    "categoria": "policial",
+    "tipo": "pagina",
+    "url": "https://araraquaraagora.com/policia",
+    "padrao_link": "/noticia/",
+    "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
+  },
+  {
+    "nome": "Araraquara Agora - Região",
+    "categoria": "regiao",
+    "tipo": "pagina",
+    "url": "https://araraquaraagora.com/editoria/9/regiao",
+    "padrao_link": "/noticia/",
+    "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
+  },
+  {
+    "nome": "Fala Matão - Polícia",
+    "categoria": "policial",
+    "tipo": "rss",
+    "url": "https://falamatao.com.br/category/policia/feed/",
+    "credito": "Fala Matão",
+    "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
+  },
+  {
+    "nome": "Comando VP",
+    "categoria": "policial",
+    "tipo": "rss",
+    "url": "https://comandovp190.com.br/feed/",
+    "credito": "Comando VP",
+    "incluida": "17/12/2026 (Washington): o feed da seção Região parou em 2025; usa o feed geral. Fotos liberadas com crédito"
+  },
+  {
+    "nome": "Jornal Imparcial - Polícia",
+    "categoria": "policial",
+    "tipo": "rss",
+    "url": "https://jornalimparcial.com.br/category/policia/feed/",
+    "credito": "Jornal Imparcial",
+    "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
+  },
+  {
+    "nome": "Portal Morada - Polícia",
+    "categoria": "policial",
+    "tipo": "rss",
+    "url": "https://portalmorada.com.br/noticias/policia/feed/",
+    "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida"
+  }
 ]
