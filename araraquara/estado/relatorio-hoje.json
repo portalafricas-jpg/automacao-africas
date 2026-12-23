@@ -2280,11 +2280,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube: pendência financeira e transfer ban de Santos é política interna/negociação, não fato esportivo de jogo ou contratação confirmada. Fora da régua."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Copasa adia normalização e bairros de BH e Nova Lima podem ficar sem água na véspera de Natal",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Belo Horizonte e Nova Lima, fora da região de governo de Araraquara e sem ligação direta com Araraquara e região. Não é tragédia nem fato com efeito direto no morador de Araraquara; fica"
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS"
   }
  ],
  "resumo": {
-  "nota baixa": 145,
-  "repetida": 79,
+  "nota baixa": 146,
+  "repetida": 80,
   "na fila": 36,
   "publicada": 19,
   "recusada pelo redator": 2,
