@@ -1104,10 +1104,18 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Homem é preso em São Carlos após ser levado no capô de carro"
+  },
+  {
+   "hora": "11:03",
+   "titulo": "FELIZ ANIVERSÁRIO, NARCISO!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de aniversário de jogador (Narciso): homenagem e aniversário do clube, nota 0 pela régua de [CLUBE]."
   }
  ],
  "resumo": {
-  "nota baixa": 67,
+  "nota baixa": 68,
   "repetida": 45,
   "na fila": 17,
   "publicada": 8,
