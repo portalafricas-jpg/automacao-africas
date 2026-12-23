@@ -56,9 +56,33 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo para Taquaritinga do Norte (PE), cidade de Pernambuco, sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Rota das luzes do city tour em sorocaba tem novas datas em dezembro",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sorocaba não está na região de governo de Araraquara nem é tragédia/problema de estrada; city tour com luzes de Natal é notícia sem ligação com a região."
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Fernando Prestes (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Fernando Prestes é serviço útil, mas já há previsão de Araraquara publicada nos últimos dias e a de Fernando Prestes é previsão genérica de rotina sem alerta; sem espaço no s"
+  },
+  {
+   "hora": "02:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite c",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão genérica do tempo para Santa Ernestina, sem alerta, sem informação útil além da rotina diária."
   }
  ],
  "resumo": {
-  "nota baixa": 7
+  "nota baixa": 10
  }
 }
