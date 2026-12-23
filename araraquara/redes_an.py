@@ -679,7 +679,21 @@ def fotos_da_origem(m):
     sc = next((re.search(r"instagram\.com/p/([^/]+)/", p.get("link", "")) for p in pub
                if p.get("titulo") == m.get("titulo") and "instagram.com/p/" in p.get("link", "")), None)
     if not sc:
-        return []
+        # 23/12/2026: matéria de e-mail de assessoria: fotos na própria pasta materias/email-*, pelo título
+        for mj in glob.glob(os.path.join(base, "materias", "email-*", "materia.json")):
+            try:
+                if json.load(open(mj, encoding="utf-8")).get("titulo") == m.get("titulo"):
+                    pastas = [os.path.dirname(mj)]
+                    break
+            except Exception:
+                continue
+        else:
+            return []
+        pasta = os.path.basename(pastas[0])
+        arquivos = sorted(glob.glob(os.path.join(pastas[0], "foto-*.jpg")),
+                          key=lambda p: int(re.search(r"foto-(\d+)", p).group(1)))
+        return [f"https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/materias/{pasta}/{os.path.basename(a)}"
+                for a in arquivos]
     pastas = glob.glob(os.path.join(base, "materias", "instagram", f"*-{sc.group(1)}"))
     if not pastas:
         return []
