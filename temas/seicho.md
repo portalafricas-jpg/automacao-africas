@@ -1,9 +1,11 @@
 # Seicho-No-Ie Araraquara
-Atualizado em 23/12/2026
+Atualizado em 23/12/2026 (09h45)
 
 ## Como está hoje
 - A unidade de Araraquara replica posts do perfil oficial @seichonoieoficial no Instagram (@seichonoieararaquara) e no Facebook da unidade.
-- O robô está ligado, no modo publicar. Foi ligado em 22/12/2026, às 20h11, com o sim do Washington.
+- O robô está ligado, no modo publicar. Religado em 23/12/2026, às 9h38, com o adaptador corrigido.
+- Regra de lugar: a legenda nunca diz que a foto é de Araraquara e nunca troca o lugar mostrado na foto (ex.: Vila Velha, Convento da Penha).
+- Post de Vila Velha das 8h12 de 23/12 foi refeito com a legenda certa. O post da Avenida Paulista de 00h08 de 23/12 não foi mexido (decisão do Washington).
 - Vídeo e podcast ficam de fora nesta fase. YouTube e podcast entram em outra etapa.
 - Se o post vem de outra cidade e fala de evento local, não replica.
 
@@ -12,6 +14,8 @@ Atualizado em 23/12/2026
 - Robô: `seicho/replicar.py`.
 - Prévia, sem publicar: `python seicho/replicar.py --ensaio`. Grava `seicho/previas/previa.json`.
 - Publicar: `python seicho/replicar.py`.
+- Publicar um post escolhido (mesmo com a replicação pausada): workflow `seicho.yml` com o campo forcar_id, ID do post oficial.
+- Apagar no Facebook: workflow `seicho-apagar.yml` com o horário HH:MM. A API da Meta não apaga no Instagram: isso é feito no app.
 - Registro do que já foi replicado: `seicho/estado/replicados.json`. Ele impede repetir post.
 - Imagens baixadas: pasta `seicho/capas/`. Elas sobem com `guardar_midia.sh`.
 - Legenda: o Claude (Haiku) adapta o texto para Araraquara. Depois, o robô acrescenta o bloco de contato da unidade e as hashtags.
@@ -34,12 +38,11 @@ Atualizado em 23/12/2026
 - 22/12/2026: as palavras "inscreva" e "encontro" saíram da lista de bloqueio, por serem de temas gerais.
 
 ## Falta
-- Horário antigo ainda no config: o campo "horario" diz 19:00 todo dia, e "horarios_dia" diz 8, 12 e 19. Isso conflita com a regra nova (1 hora depois, seg a sex). Vale a regra nova. O código não usa "horarios_dia".
+- Campo "horario" e "horarios_dia" no config estão antigos (19h e 8/12/19). Não valem: a regra vigente é 1 hora depois, seg a sex.
 - A docstring do robô diz "no máximo 3 por rodada". O código publica 1 por rodada.
-- O telefone da unidade ainda é o marcador [telefone] no código.
 - A regra de segunda a sexta é checada no dia em que o robô roda, não no dia do post.
-- Frequência de hora em hora: não está escrita nas fontes do código.
-- Texto de convite aprovado em 22/12: não está nas fontes.
+- Frequência do robô: de hora em hora (workflow `seicho.yml`, cron).
+- Texto de convite aprovado em 22/12 (aparece no código como o bloco de contato da unidade, com "Venha nos visitar!").
 - Vídeo e podcast: etapa seguinte, ainda sem data.
 
 ## Onde abrir mais (só o nome dos arquivos)
