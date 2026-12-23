@@ -4,7 +4,7 @@
  "destino_id": "17841454350800544",
  "credito": "Seicho-No-Ie do Brasil",
  "horario": "19:00 (horário de Brasília), todo dia",
- "ligado": false,
+ "ligado": true,
  "modo": "publicar",
  "adaptar_legenda": true,
  "bloquear_eventos": [
@@ -23,7 +23,7 @@
  ],
  "destacar_fotos_de_fora": true,
  "incluir_youtube_e_podcast": true,
- "obs": "Serviço social. Projeto próprio. Ligado em 22/12/2026 com o sim do Washington. Até 22/12 (fim do dia): de hora em hora, 1 post por rodada, de ontem e hoje. A partir de 23/12: cada post do oficial é replicado 1 hora depois de ele postar, só de segunda a sexta (padrão lido em 22/12; escolha do Washington em 22/12 às 20h19). Regras: material genérico replica; evento local de outra cidade não replica; legenda adaptada para Araraquara com o contato da unidade; vídeo e podcast ainda ficam para a etapa seguinte. Texto de convite aprovado em 22/12/2026 (20h11). Ligado em 22/12/2026 às 20h11. Palavras 'inscreva' e 'encontro' saíram da lista de bloqueio (são de temas gerais). PAUSADO em 23/12/2026 (9h32): legenda com lugar errado (foto de outra cidade atribuída a Araraquara). Corrigir o adaptador antes de religar.",
+ "obs": "Serviço social. Projeto próprio. Ligado em 22/12/2026 com o sim do Washington. Até 22/12 (fim do dia): de hora em hora, 1 post por rodada, de ontem e hoje. A partir de 23/12: cada post do oficial é replicado 1 hora depois de ele postar, só de segunda a sexta (padrão lido em 22/12; escolha do Washington em 22/12 às 20h19). Regras: material genérico replica; evento local de outra cidade não replica; legenda adaptada para Araraquara com o contato da unidade; vídeo e podcast ainda ficam para a etapa seguinte. Texto de convite aprovado em 22/12/2026 (20h11). Ligado em 22/12/2026 às 20h11. Palavras 'inscreva' e 'encontro' saíram da lista de bloqueio (são de temas gerais). Religado em 23/12/2026 (9h38) com o adaptador corrigido: nunca dizer que a foto é de Araraquara nem trocar o lugar mostrado na foto. Post de Vila Velha (08h12) refeito.",
  "data_horarios": "2026-12-23",
  "horarios_dia": [
   8,

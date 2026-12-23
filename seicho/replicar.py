@@ -266,6 +266,7 @@ def main():
             pacote = preparar(m, fotos, dados_contas)
             ig_id, ig_tok = dados_contas["instagram"]
             fb_id, fb_tok = dados_contas["facebook"]
+            log(f"legenda: {pacote['legenda'][:240]!r}")
             publicar_ig(ig_id, ig_tok, pacote["imagem"], pacote["legenda"])
             log(f"Instagram: publicado {m['id']}")
             try:
