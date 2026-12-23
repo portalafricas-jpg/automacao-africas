@@ -1,0 +1,52 @@
+# Clientes e publicidade do Araraquara News
+Atualizado em 23/12/2026
+
+## Como está hoje
+- O rodízio "Divulgue seu Instagram" está no ar desde 22/12/2026, 14h50. Ele mostra no fim da matéria o último post de cada cliente.
+- São 9 clientes na lista: Unimed Araraquara, Galpão Estofados, Vilacopos, Skinão da Construção, ADN Construtora, Casa dos Pneus, Seicho-No-Ie Araraquara, Agência UIA e Juntus Informática.
+- O botão "Divulgue sua loja aqui" leva ao WhatsApp comercial.
+- A campanha "Divulgue sua loja" está pronta, mas NÃO foi publicada. O Washington decidiu esperar.
+- O Instagram do AN foi medido em 22/12: 15.877 seguidores, média de 28 novos por dia nos últimos 30 dias, 1.486.120 visualizações e 179.972 contas alcançadas.
+- Os "10 milhões de acessos" ficaram de fora até o Washington mandar o print do painel.
+- No AdMob, o AN está só no Android, com 2 blocos de anúncio. Falta o iOS.
+
+## Como se faz (arquivos, robôs e comandos, com o nome exato)
+- Lista de clientes: `araraquara/clientes.json`. Para entrar ou sair, mude o campo "ativo" (true ou false). A mudança vale na próxima rodada.
+- Robô: `araraquara/clientes.py`. Ele guarda o último post de cada cliente no GitHub. O site só mostra.
+- Cartão no site: `aplicativo-africasplay/an/clientes.js`, publicado em aplicativo.africas.com.br/an/clientes.js.
+- Ligação no painel: Config > Site, campo "Head". Mudanças no cartão são feitas no arquivo, sem mexer no painel.
+- Vídeo da campanha: `site/modelos/video-divulgue-sua-loja.html` e `.py`. Material em `campanha-divulgue-sua-loja` e `voz-campanha`.
+- Palavra "Comente LOJA": já ligada.
+- Painel 3W Control: login com código de verificação. O robô NÃO entra sozinho. Correções e exclusões só com login feito pelo Washington.
+
+## Regras e decisões do Washington (com a data)
+- 22/12: o rodízio só aceita perfil comercial público.
+- 22/12: a mensagem aos clientes foi aprovada. Capa e 9 peças foram entregues, e ele encaminha.
+- 22/12, 17h56: campanha "Divulgue sua loja" NÃO publicada agora. Conversamos depois.
+- 22/12: antes de publicar a campanha, precisa do aval de Galpão, Unimed e Skinão, e do print dos 10 milhões.
+- 22/12: aviso por e-mail a cada clique no WhatsApp do Galpão. Ele disse "ok pode ser".
+- 22/12: a mesma peça do rodízio vai depois para as linhas de ônibus (Hora Bus) e para o app.
+- 22/12: artigos pagos são cobrados antes. Não se aceita sexo, drogas ou nada ilegal. Valores e regras estão no documento dele.
+- 17/12: o painel 3W Control não tem API. A 3W prometeu avisar quando a conexão MCP estiver pronta.
+
+## Falta
+- Print do painel com os 10 milhões de acessos.
+- Aval de Galpão, Unimed e Skinão, antes de publicar a campanha.
+- Decidir quando publicar a campanha "Divulgue sua loja".
+- Discutir: publicidade precisa estar identificada nos artigos pagos.
+- Venda "Divulgue seu Instagram": cadastro, Pix, boleto e cartão, confirmação que entra e sai sozinha do rodízio, relatório semanal e cobranças. Usar as ferramentas da Base de Clientes.
+- Banner comercial entre as matérias e carrossel de divulgação do projeto.
+- Rodízio nas linhas de ônibus (Hora Bus) e no app.
+- Aviso por e-mail do clique no WhatsApp do Galpão.
+- Campanhas 2027 com antecedência, combinadas com o Ricardo: volta às aulas, Carnaval (9/2), Consumidor (15/3), Mães (9/5), Namorados (12/6), Pais (8/8) e Black Friday (26/11).
+- AdMob: falta o iOS.
+- Nada registrado sobre o robô de publicidade no painel do AN e sobre o arquivo que faz o rodízio no GitHub.
+
+## Onde abrir mais (só o nome dos arquivos)
+- araraquara/PENDENCIAS.md
+- araraquara/clientes.json
+- araraquara/clientes.py
+- aplicativo-africasplay/an/clientes.js
+- site/modelos/video-divulgue-sua-loja.html
+- anuncios/estado/admob.json
+- app-an/PLANO.md
