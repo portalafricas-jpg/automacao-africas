@@ -522,8 +522,57 @@ def guardar_capa_video(vid):
     return f"https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/materias/capas-video/{vid}.jpg"
 
 
+# 23/12/2026 (Washington): vídeos dos canais da TV Ferroviária e das Guerreiras Grenás entram do mesmo jeito
+# (matéria com o vídeo incorporado e a capa do vídeo). Só matérias de futebol da Ferroviária ou das Guerreiras.
+CANAIS_TV = [
+    {"handle": "https://www.youtube.com/@tvferroviaria", "arq": os.path.join(PASTA_ESTADO, "canal-tvferroviaria.json"),
+     "credito": "Reprodução / TV Ferroviária", "nome": "TV Ferroviária"},
+    {"handle": "https://www.youtube.com/@GuerreirasTV", "arq": os.path.join(PASTA_ESTADO, "canal-guerreirastv.json"),
+     "credito": "Reprodução / Guerreiras TV", "nome": "Guerreiras TV"},
+]
+
+
+def video_de_canal(m, canal_cfg):
+    texto = _sem_acento(f"{m.get('titulo', '')} {m.get('linha_fina', '')}").lower()
+    if m.get("categoria") != "esporte" or not re.search(r"ferrovi|guerreira", texto) or "youtube.com/embed" in (m.get("corpo_html") or ""):
+        return None
+    try:
+        canal = robo.ler_json(canal_cfg["arq"], {}).get("channel_id")
+        if not canal:
+            achado = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', robo.baixar(canal_cfg["handle"]))
+            if not achado:
+                return None
+            canal = achado.group(1)
+            robo.salvar_json(canal_cfg["arq"], {"channel_id": canal, "handle": canal_cfg["handle"]})
+        xml = robo.baixar(f"https://www.youtube.com/feeds/videos.xml?channel_id={canal}")
+    except Exception as e:
+        log(f"  Vídeo de {canal_cfg['nome']}: canal não abriu ({e}).")
+        return None
+    chave = {w for w in re.findall(r"[a-z]{5,}", texto) if w not in PALAVRAS_FRACAS}
+    limite = datetime.now(timezone.utc) - timedelta(days=4)
+    for bloco in xml.split("<entry>")[1:]:
+        vid = re.search(r"<yt:videoId>([\w-]{11})</yt:videoId>", bloco)
+        tit = re.search(r"<title>(.*?)</title>", bloco, re.S)
+        pub = re.search(r"<published>(.*?)</published>", bloco)
+        if not (vid and tit and pub):
+            continue
+        if datetime.fromisoformat(pub.group(1).replace("Z", "+00:00")) < limite:
+            continue
+        t_video = _sem_acento(html.unescape(tit.group(1))).lower()
+        if chave & set(re.findall(r"[a-z]{5,}", t_video)):
+            return vid.group(1), html.unescape(tit.group(1)).strip()
+    return None
+
+
 def aplicar_video_parceiro(m):
     achado = video_do_parceiro(m)
+    credito, nome = "Reprodução / De Bate e Pronto", "De Bate e Pronto"
+    if not achado:
+        for canal in CANAIS_TV:
+            achado = video_de_canal(m, canal)
+            if achado:
+                credito, nome = canal["credito"], canal["nome"]
+                break
     if not achado:
         return m
     vid, titulo_video = achado
@@ -533,13 +582,13 @@ def aplicar_video_parceiro(m):
     iframe = (f'<p><iframe width="560" height="315" src="https://www.youtube.com/embed/{vid}" '
               f'title="{html.escape(titulo_video, quote=True)}" frameborder="0" allow="accelerometer; autoplay; '
               'clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>'
-              '<p><em>Vídeo: equipe De Bate e Pronto, parceira do Araraquara News na cobertura da Ferroviária.</em></p>')
+              f'<p><em>Vídeo: {nome}.</em></p>')
     corpo = m.get("corpo_html") or ""
     corpo = corpo.replace("</p>", "</p>" + iframe, 1) if "</p>" in corpo else iframe + corpo
-    log(f"  Vídeo do parceiro De Bate e Pronto na matéria (capa do vídeo): {titulo_video[:60]}")
+    log(f"  Vídeo de {nome} na matéria (capa do vídeo): {titulo_video[:60]}")
     if not capa:
         return dict(m, corpo_html=corpo)
-    return dict(m, imagem=capa, credito_imagem="Reprodução / De Bate e Pronto", corpo_html=corpo)
+    return dict(m, imagem=capa, credito_imagem=credito, corpo_html=corpo)
 
 
 # 22/12/2026 (Washington): o texto só fala em "vídeo mostra" / "veja o vídeo" se a matéria tiver o vídeo dentro dela.
