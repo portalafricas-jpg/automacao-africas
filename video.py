@@ -657,13 +657,15 @@ def legenda(escolhidas, semana, agora_sp, turno="noite"):
 
 
 # ---------------- Publicação ----------------
-def publicar_instagram(caminho, texto, token, ig, colaboradores=()):
+def publicar_instagram(caminho, texto, token, ig, colaboradores=(), capa_url=None):
     """Envio direto do arquivo ao Instagram (upload resumível, o caminho oficial para Reels)."""
     tamanho = os.path.getsize(caminho)
     dados = {"media_type": "REELS", "upload_type": "resumable", "caption": texto,
              "share_to_feed": "true", "thumb_offset": "800"}
     if colaboradores:
         dados["collaborators"] = json.dumps(list(colaboradores))
+    if capa_url:  # capa escolhida (Araraquara News, 23/12/2026): é a imagem da grade do perfil
+        dados["cover_url"] = capa_url
     c = R.meta("POST", f"{ig}/media", token, dados)
     with open(caminho, "rb") as f:
         r = requests.post(c["uri"], data=f.read(), timeout=300, headers={

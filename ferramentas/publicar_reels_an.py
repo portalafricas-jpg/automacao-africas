@@ -13,10 +13,15 @@ LEGENDA = ("Um homem é preso por tráfico de drogas no Parque São Paulo, em Ar
            "Quer saber mais? Digite APP e receba a matéria completa no direct.\n\n@araraquara_news")
 LINK_MATERIA = "https://regiaoemdestake.com.br/gcm-trafico-drogas-parque-sao-paulo-araraquara/"
 
+import video
+CAPA_URL = os.environ.get("CAPA_URL", "")  # capa publicada na branch de saída (imagem da grade)
 tk, pag, ig, nome = ao_vivo._conta_destino("araraquara")
-resultado = ao_vivo.publicar({"formato": "reels", "legenda": LEGENDA}, open(ARQ, "rb").read(), "video/mp4", tk, pag, ig)
-print(nome + ": " + resultado)
-link = resultado.split()[-1] if resultado.split() else ""
+midia, link = video.publicar_instagram(ARQ, LEGENDA, tk, ig, capa_url=CAPA_URL or None)
+try:
+    video.publicar_facebook(ARQ, LEGENDA, tk, pag)
+except Exception as e:
+    print("Facebook falhou:", e)
+print(nome + ": Reels publicado " + link)
 if link.startswith("http"):
     arq = os.path.join(R.PASTA_ESTADO, "posts-redes.json")
     posts = R.ler_json(arq, [])
