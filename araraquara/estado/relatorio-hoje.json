@@ -848,13 +848,133 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "2: Divulgação de produto/drop de loja de roupa (DOGA RAW x Ferroviária), sem informação útil de fato; é publicidade e produto, fora da régua."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "EcoNoroeste abre vaga de operador de pedágio em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Descumprimento de medida protetiva Homem é preso após fugir agarrado ao capô de carro Geisa Ferreira da Silva",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Yuri Alberto acerta saída do Corinthians e tenta reviver fase de 2024",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: saída de jogador confirmada? Trata-se de acerto de saída, mas o texto é de bastidor/rumor de Agora Litoral; sem fato confirmado oficial, cortado."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "O Grupo Sinsef se despede do Sr. Marcos Roberto Alves Claudino",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Comunicamos o falecimento do SR. ROBERTO PIZZANE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Câmeras flagram furto de placas de túmulos em cemitério de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Furto de placas de túmulos em cemitério de Araraquara é crime (policial). Há matéria recente sobre homem detido furtando placas de bronze no Cemitério São Bento, mesmo fato; sem fato novo, é repetida."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "INMET emite alerta vermelho de onda de calor para 17 estados nesta quarta-feira",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta nacional de onda de calor em 17 estados; sem efeito direto específico em Araraquara, fora da linha local."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Vacina contra mpox: região de Araraquara recebe 24 frascos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vacina contra mpox chegando à região de Araraquara: serviço de saúde útil ao morador."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Dois presos por tráfico em Matão; objetos de furto são apurados",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime de tráfico em Matão (policial, região). Repetida: 'Polícia Civil e GCM prendem dois suspeitos de tráfico de drogas em Matão' cobre o mesmo fato."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Barra anuncia a contratação de meia cria do Corinthians e ex-Figueirense",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Barra não é um dos quatro grandes; contratação de clube de outra divisão/estadual não entra na linha do esporte."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Palmeiras renova com Abel Ferreira após eliminação na Copa do Brasil",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de técnico do Palmeiras é política interna do clube; cortado pela régua."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Homem é preso após fugir agarrado ao capô de carro",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "5: Prisão em ocorrência policial, mas sem cidade no título; fato de crime, categoria policial. Local incerto, nota baixa por falta de informação de cidade."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Violência doméstica Homem é esfaqueado em São Carlos após ex-esposa danificar carro Homem de 45 anos foi operado após go",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Violência doméstica com esfaqueamento em São Carlos: tragédia/crime em cidade fora da lista, entra como caso factual; porém crime vai para policial, com a cidade no título. Nota 7 pela régua de tra"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Vacina contra mpox: região de Araraquara recebe 24 frascos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Vacina contra mpox: região de Araraquara recebe 24 frascos"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Embraer tem seis vagas técnicas em Gavião Peixoto; veja requisitos",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Embraer abre seis vagas técnicas em Gavião Peixoto"
   }
  ],
  "resumo": {
-  "nota baixa": 51,
-  "repetida": 38,
-  "na fila": 12,
-  "publicada": 4,
+  "nota baixa": 59,
+  "repetida": 42,
+  "na fila": 13,
+  "publicada": 6,
   "recusada pelo redator": 1
  }
 }
