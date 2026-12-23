@@ -248,10 +248,26 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "5: Falta de insulina no SUS em 13 cidades de 8 Estados: notícia nacional sem ligação direta com Araraquara e região, sem recorte local. Não entra pela régua (0 a 5)."
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Previsão do tempo hoje para Cândido Rodrigues (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão do tempo genérica de Cândido Rodrigues, sem informação útil nem alerta; notícia de clima comum da região (nota 0 a 5)."
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com mui",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão do tempo genérica de Tabatinga, sem alerta nem efeito relevante; faixa 0 a 5 da régua."
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 22,
   "repetida": 11
  }
 }
