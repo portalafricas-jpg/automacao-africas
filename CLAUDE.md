@@ -1,5 +1,5 @@
-<!-- Cópia do COMECE-AQUI.md, lida sozinha quando o repositório é anexado. Mudou um, copie no outro. -->
-# COMECE AQUI (toda conversa nova lê só este arquivo antes de responder)
+<!-- Cópia automática do COMECE-AQUI.md. Mude lá, não aqui. -->
+# COMECE AQUI (toda conversa nova lê este arquivo e só o tema do assunto)
 
 Vale para tudo: Áfricas, Araraquara News, Portal Cidade, Acontece, Seicho-No-Ie, Hora Bus, apps e páginas pessoais do Washington.
 **Está tudo conectado.** Proibido responder "não tenho acesso", "não está conectado" ou "preciso de chave" sem ter lido esta página e tentado pelo robô.
@@ -43,14 +43,33 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 ## O que NÃO está ligado (só isto)
 Notificação do app pelo OneSignal, Google Analytics, AdSense e Ad Manager nos robôs; Flickr do Ministério da Igualdade Racial; X (não será pago). TikTok publica como rascunho até sair a auditoria. Facebook do Araraquara News com limite temporário da Meta (22/12/2026). Áudio e vídeo do WhatsApp só com ele mandando o arquivo.
 
-## Onde está o resto (abrir só o que for preciso)
-- Araraquara News: `araraquara/PENDENCIAS.md` (etapas). Áfricas: `estado/ESTADO.md` e `estado/pendencias/`.
+## Temas: abrir SÓ o do assunto pedido
+Cada tema tem o que está pronto, como se faz, as decisões do Washington e o que falta. Se ele falar de algo feito em outra aba, a resposta está no tema. Se uma skill disser diferente do tema, **vale o tema**, que é atualizado todo dia.
+<!-- TEMAS -->
+| Abrir | Quando o assunto for |
+|---|---|
+| `temas/araraquara-news-site.md` | matéria, fonte, prefeitura, RSS, categoria, vagas de emprego, agenda, cinema, previsão do tempo, foto de matéria |
+| `temas/araraquara-news-redes.md` | post, carrossel, Reels, legenda, repetido, Instagram, Facebook, Comente APP do Araraquara News |
+| `temas/clientes-publicidade.md` | rodízio de clientes, Galpão, Unimed, Skinão, banner, Divulgue sua loja, venda, Base de Clientes, Pix |
+| `temas/africas-site.md` | matéria do Áfricas, categoria, linha editorial, foto, fontes do portal |
+| `temas/africas-redes.md` | Instagram, Facebook, TikTok, LinkedIn, Threads, Comente APP, carrossel e legenda do Áfricas |
+| `temas/videos-youtube.md` | vídeo, Reels, Short, YouTube, voz, narração, música, Calendário Afro, Radar |
+| `temas/app-araraquara-news.md` | app do Araraquara News, lojas, prévia, notificação, trailers, rádio, áudio das matérias |
+| `temas/app-africas.md` | app Áfricas, nova versão do app, lojas, notificação do Áfricas |
+| `temas/hora-bus.md` | Hora Bus, ônibus, linhas, horários, CTA, NovoCard, passageiro |
+| `temas/assessorias-emails.md` | assessoria, e-mail, pauta recebida, formulário, convite, resposta de e-mail |
+| `temas/eventos.md` | feira, evento, Expo, CASE, palestra, cobertura, Enviar material |
+| `temas/painel-e-robos.md` | painel, gasto, crédito, erro de robô, alerta, espaço do GitHub |
+| `temas/seicho.md` | Seicho, replicar post do perfil oficial |
+| `temas/paginas-pessoais.md` | Instagram, Facebook e LinkedIn pessoais, conteúdo como CEO |
+<!-- /TEMAS -->
 - Antes de produzir qualquer peça: `PADROES.md` e a linha editorial.
-- `CONEXOES.md` é o arquivo morto, com o histórico. É enorme: **nunca ler inteiro**, procurar com `grep`.
+- `CONEXOES.md` e `estado/ESTADO.md` são históricos grandes: nunca ler inteiros, procurar com `grep`.
 
 ## Regras de trabalho
 - Uma etapa por vez; termina, ele valida e não volta. Prévia antes de publicar. Responder em português, resultado primeiro, sem gastar crédito à toa.
 - **Nome das abas:** mesma linha de assunto, mesmo nome com número: "Hora Bus", "Hora Bus 1", "Hora Bus 2". Só muda o nome se o assunto for outro, e o Claude avisa.
-- **Ao trocar de aba:** antes, atualizar a lista da frente (PENDENCIAS ou ESTADO) e esta página se algo novo foi conectado. O texto de passagem tem só: nome da aba, "leia COMECE-AQUI.md", o que ficou pronto e o próximo passo.
-- Conexão, robô ou link novo entra **nesta página** na mesma hora. Manter com menos de 7 mil caracteres.
+- **Ao terminar qualquer etapa:** atualizar o tema na hora (trocar o que ficou velho, não acumular; até 6 mil caracteres). Conexão, robô ou link novo entra também nesta página. Assunto novo: criar o tema em `temas/temas.json`.
+- **Garantia:** o robô `temas.yml` relê todo dia, às 5h20, o que as conversas mudaram e atualiza os temas que alguém esqueceu.
+- **Ao trocar de aba:** o texto de passagem tem só nome da aba, "leia COMECE-AQUI.md", o que ficou pronto e o próximo passo.
 - Repositório público: nada de chave, senha, e-mail pessoal, telefone ou conversa.
