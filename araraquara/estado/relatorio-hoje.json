@@ -1712,13 +1712,101 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "4: Balanço de evento de Natal em Cândido Rodrigues (musical e entrega de brinquedos), já ocorrido; cobertura institucional de baixo interesse."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Praça do Daae fica aberta no Natal e fecha na segunda",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Centro da cidade recebe Feira Parque em Cena neste domingo (27)",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Agenda gratuita em Araraquara (feira no centro, domingo, 27), com data e local; evento útil. Fim de semana, cultura útil."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Psicologia do Esporte: Fundesport desenvolve trabalho de acompanhamento psicológico com atletas, alunos e comunidade",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: [SEMPRE] da Fundesport, órgão da Prefeitura de Araraquara. Notícia institucional de esporte; entra por ser da Prefeitura, mas é conteúdo de divulgação sem fato urgente."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Está com dúvidas sobre o IPTU 2027?",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: [SEMPRE] Prefeitura de Araraquara: atendimento presencial para IPTU 2027, serviço útil com prazo."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Tottenham: não é um dos quatro grandes de São Paulo; além disso, minimização de necessidade de contratação é rumor/opinião de clube estrangeiro."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Briosa contrata goleiro do Santos FC por empréstimo e anuncia mais três reforços para a temporada",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Briosa (Santos, Ferroviária não) é clube de Santos? Briosa é a Ferroviária? Não: Briosa é o clube de Varginha/Santos? Sem vínculo confirmado como Corinthians, Palmeiras, Santos ou São Paulo como fa"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Comunicamos o falecimento do SR. DANIEL FERNANDO BERTI",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô: nota 0."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians anuncia saída de Íris Sesso da gestão do futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: saída de gestora do futebol feminino é política interna do clube (gestão/administração), nota 0 pela régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Está com dúvidas sobre o IPTU 2027?",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Prefeitura orienta sobre divergências no IPTU 2027"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Psicologia do Esporte: Fundesport desenvolve trabalho de acompanhamento psicológico com atletas, alunos e comunidade",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Fundesport mantém acompanhamento psicológico a atletas"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Centro da cidade recebe Feira Parque em Cena neste domingo (27)",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Feira Parque em Cena acontece neste domingo, 27"
   }
  ],
  "resumo": {
-  "nota baixa": 106,
-  "repetida": 62,
-  "na fila": 27,
-  "publicada": 13,
+  "nota baixa": 110,
+  "repetida": 64,
+  "na fila": 30,
+  "publicada": 15,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
