@@ -552,11 +552,35 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorrido em São Carlos, cidade fora da região de governo de Araraquara. A régua só aceita de São Carlos tragédias, problemas nas estradas, crimes com engajamento e casos de grande impacto; este c"
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Final de Ano: O que abre e o que fecha em Ibitinga Final de Ano: O que abre e o que fecha em Ibitinga A Prefeitura da Es",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "USP - SP abre concurso público para professor titular em língua e literatura grega",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso público da USP de São Paulo para professor titular de grego: edital burocrático e sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Saiba quais serviços de limpeza a Prefeitura realizará nesta quarta-feira, 23",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia da Prefeitura de Aracaju (Sergipe), sem qualquer ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 35,
-  "repetida": 27,
+  "nota baixa": 37,
+  "repetida": 28,
   "na fila": 4,
   "publicada": 2,
   "recusada pelo redator": 1
