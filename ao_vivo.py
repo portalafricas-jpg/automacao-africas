@@ -197,6 +197,18 @@ def main():
                 tk, ig_p = ctx
                 pag_p = R.meta("GET", "me", tk, {"fields": "id"})["id"]
                 resultado = "Pessoal: " + publicar(dados, arquivo, tipo, tk, pag_p, ig_p)
+            elif dados.get("conta") == "araraquara":  # Araraquara News: página e Instagram da conta araraquara_news (23/12/2026)
+                import sys as _s
+                _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "araraquara"))
+                import redes_an
+                if dados.get("formato") == "story":
+                    raise RuntimeError("story do Araraquara News ainda não tem arte própria")
+                c = redes_an.contas()
+                if "facebook" not in c or "instagram" not in c:
+                    raise RuntimeError("não achei a página e o Instagram do Araraquara News na chave da Meta")
+                fb_id, fb_tok = c["facebook"]
+                ig_id, ig_tok = c["instagram"]
+                resultado = "Araraquara News: " + publicar(dados, arquivo, tipo, fb_tok, fb_id, ig_id)
             else:
                 resultado = publicar(dados, arquivo, tipo, token, pagina, ig)
             R.log(f"AO VIVO {envio}: {resultado}")
