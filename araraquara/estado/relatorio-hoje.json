@@ -1936,13 +1936,101 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Temporal com granizo atinge região do Jardim Iguatemi"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Temporal com granizo atinge região do Jardim Iguatemi",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Polícia prende suspeitos de furtos e tráfico em Pedregulho",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Com pesar, nos despedimos do Sr. Alayr Cruz",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Corinthians anuncia saída de diretora responsável pelo futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: saída de diretora do futebol feminino do Corinthians é política interna do clube (presidência/direção), sem regra de fato confirmado que dê nota; cortado. Nota 0."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Fiscalização em ferros-velhos em Araraquara gera notificações",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Fiscalização em ferros-velhos em Araraquara gera notificações; fiscalização é caso factual de ação do poder público em Araraquara. Categoria: a notícia é fiscalização administrativa, não crime"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "PVC vê Corinthians sem escalação definida para o Paulista",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: análise prévia de escalação do Corinthians para o Paulista é rumor/opinião, não fato confirmado. Nota 0."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Feliz Natal!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Região-oficial: mensagem institucional de fim de ano, sem informação útil. Nota 0."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Falecimento de Lucia Gianoti Lustre, aos 87 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Palmeiras vence Prefeitura de SP em ação de R$ 367 milhões sobre ISS",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: ação judicial sobre ISS do Palmeiras contra a Prefeitura de SP é assunto institucional/financeiro do clube, não jogo, contratação ou fato esportivo; sem utilidade para o leitor de Araraquara"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Audiência Pública Virtual Utilidade A Prefeitura de Ibitinga lançou nesta quarta-feira (23), mais uma Audiência Pública ",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Região-oficial (Ibitinga): aviso de audiência pública virtual sem pauta de peso; enquadra-se em aviso institucional/ouvidoria. Nota 0."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Fiscalização em ferros-velhos em Araraquara gera notificações",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Fiscalização em ferros-velhos de Araraquara gera notificações"
   }
  ],
  "resumo": {
-  "nota baixa": 117,
-  "repetida": 69,
-  "na fila": 33,
-  "publicada": 17,
+  "nota baixa": 124,
+  "repetida": 71,
+  "na fila": 34,
+  "publicada": 18,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
