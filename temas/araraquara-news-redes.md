@@ -92,3 +92,11 @@ Padrão a partir de 23/12/2026 (decisão do Washington): toda matéria do Araraq
 - araraquara/comentarios-fb-an.json
 - araraquara/estado/redes-an.json
 - araraquara/tratamento_foto.py
+
+## Protocolo de peça (regra do Washington, 23/12/2026: "não errar mais")
+Antes de montar qualquer carrossel, story, Reels ou capa do Araraquara News ou do Áfricas:
+1. Ler este tema e o padrão da peça: campanhas/PADRAO-VISUAL.md (campanhas e carrossel) e a seção "Reels do AN". Não montar de memória nem "do jeito que achar".
+2. Usar o modelo aprovado do código (redes_an.py, desenhar_tela_texto) ou o padrão de campanha, sem criar layout novo.
+3. Tamanho de letra fixo; título grande em branco sobre degradê escuro embaixo; destaque em amarelo; frases curtas; foto de ponta a ponta, sem faixa preta.
+4. Antes de mostrar qualquer tela, conferir cada uma contra essa lista e dizer, na prévia, que o padrão foi seguido.
+5. Não publicar sem o "sim" dele. Substituir peça já no ar só depois do "sim" e apagar a anterior antes.
