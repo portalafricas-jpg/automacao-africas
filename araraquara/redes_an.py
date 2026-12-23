@@ -461,7 +461,18 @@ def chamativa(m):
 def telas_carrossel(m, capa):
     """Capa (a mesma imagem do post) + TODAS as outras fotos da matéria (ex.: post da Prefeitura com várias
     imagens) + tela final do APP. Só monta carrossel se a matéria tiver 2 ou mais fotos."""
-    fotos = [f for f in m.get("fotos", []) if f != capa and proporcao_ok(f)]
+    # 23/12/2026 (Washington): foto fora da proporção do feed (ex.: 0,799) não pode cair do carrossel.
+    # Vai inteira, encaixada em 1080x1350, como as outras telas.
+    fotos = []
+    for f in m.get("fotos", []):
+        if f == capa:
+            continue
+        if proporcao_ok(f):
+            fotos.append(f)
+        else:
+            enc = encaixar_no_feed({"foto": f, "titulo": m["titulo"]})
+            if enc:
+                fotos.append(enc)
     if len(m.get("fotos", [])) < 2 or not fotos:
         # matéria muito chamativa com uma foto só (urgente, crime, prisão, acidente, tragédia):
         # capa + tela do APP, para puxar o pedido do link (Washington, 16/12/2026). Falecimento também.
