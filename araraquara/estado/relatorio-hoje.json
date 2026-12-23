@@ -2552,10 +2552,18 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "PM faz operação contra rolezinhos na Zona Norte"
+  },
+  {
+   "hora": "23:03",
+   "titulo": "Novo arcebispo de São Paulo: Dom Sérgio da Rocha sucede Dom Odilo Scherer",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre a Igreja Católica em São Paulo, sem efeito direto na vida do morador de Araraquara e região; não é fato da cidade nem da região. Fora da linha editorial (nota 0 a 5)."
   }
  ],
  "resumo": {
-  "nota baixa": 173,
+  "nota baixa": 174,
   "repetida": 70,
   "na fila": 38,
   "publicada": 26,
