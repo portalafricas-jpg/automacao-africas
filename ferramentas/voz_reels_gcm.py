@@ -3,6 +3,7 @@ import json, os, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, RAIZ)
 import narracao
 FALAS = [
+    "Um homem é preso por tráfico de drogas no Parque São Paulo, em Araraquara.",
     "Quer ler a matéria completa? Comente APP.",
 ]
 os.makedirs("saida", exist_ok=True)
