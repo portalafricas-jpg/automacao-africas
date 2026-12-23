@@ -1608,10 +1608,26 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Palmeiras acerta contratação de Lucas Barbosa"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Pacientes celebram o Natal em hospitais do RJ",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional (hospitais do Rio de Janeiro), sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Jefté, do Palmeiras, vai ao CAS para reduzir suspensão por doping",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora da Ferroviária (Palmeiras) com assunto de doping/suspensão jurídica, que não é fato de jogo, contratação, saída confirmada, título ou lesão de titular. Fica fora pela régua de clubes "
   }
  ],
  "resumo": {
-  "nota baixa": 98,
+  "nota baixa": 100,
   "repetida": 59,
   "na fila": 26,
   "publicada": 12,
