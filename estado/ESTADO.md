@@ -57,6 +57,7 @@ Conexões e chaves: `CONEXOES.md`. Painel: https://claude.ai/artifact/QPjUM2rGmo
 - Fábrica (cliques do painel e limpeza do histórico): passou para terça 8/12 18h20.
 
 ## Diário das abas (uma linha por mudança, mais nova em cima)
+- 23/12/2026 · Araraquara News · carrossel: regra de que todas as fotos da matéria entram (foto fora de 4:5 vai inteira, nunca some); Ferroviária republicada com 5 telas. Quem precisa saber: todas as abas, regra em PADROES.md e temas/araraquara-news-redes.md.
 - 23/12/2026 · Painel da manhã · 4 falhas passageiras (robô do portal, Araraquara News, Postagem rápida, Botões do painel) resolvidas sozinhas; métricas e limpeza de mídia atrasadas disparadas; painel atualizado. · ninguém
 - 22/12/2026 · Prioridades (Washington) · Ordem: 1) zerar as 10 tarefas; 2) Araraquara News completo; 3) Áfricas, mesma sequência; 4) apps nas lojas (Araraquara News, depois Áfricas); 5) Hora Bus até 15/01/2027. YouTube (inclusive prévia de lançamento) só quando ele chamar. Cada etapa fecha e não volta. · todas as abas
 - 22/12/2026 · Comente APP · EXIGIR SEGUIR ESTÁ BLOQUEADO PELA META: o aplicativo não tem Acesso Avançado de instagram_manage_messages, então o robô não lê o toque nem sabe quem segue (só funciona com contas da equipe). O cartão de um passo funciona para todos. Próximo: pedir o acesso à Meta, com o sim do Washington. · todas as abas
