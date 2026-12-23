@@ -1424,13 +1424,61 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Ferroviária faz jogo-treino com Rio Claro na Fonte"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Botafogo anuncia a contratação de Paulo Pezzolano como novo treinador",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Ferroviária faz jogo-treino com Rio Claro na Fonte",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Palmeiras acerta com atacante da Tanzânia para período de testes; conheça",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras acerta atacante para período de testes: não é contratação confirmada nem próximo jogo; fonte de notícia de agência com rumor/testes, sem fato confirmado de peso."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Botafogo anuncia Paulo Pezzolano como técnico para temporada de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Botafogo não é um dos quatro grandes de São Paulo; fora da régua do portal."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Maior superlua desde 2018 é hoje; veja o horário em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Fenômeno astronômico de hoje com horário em Araraquara: informação útil e de engajamento para a cidade, com horário local."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Maior superlua desde 2018 é hoje; veja o horário em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Maior superlua desde 2018 é hoje; veja o horário"
   }
  ],
  "resumo": {
-  "nota baixa": 85,
-  "repetida": 54,
-  "na fila": 23,
-  "publicada": 10,
+  "nota baixa": 87,
+  "repetida": 56,
+  "na fila": 24,
+  "publicada": 11,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
