@@ -576,10 +576,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia da Prefeitura de Aracaju (Sergipe), sem qualquer ligação com Araraquara e região."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Publieditorial: Cristhopher transforma experiência no setor funerário em um novo propósito com a Alba em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Publieditorial (propaganda) de empresa do setor funerário; não é notícia e não tem informação útil para o morador."
   }
  ],
  "resumo": {
-  "nota baixa": 37,
+  "nota baixa": 38,
   "repetida": 28,
   "na fila": 4,
   "publicada": 2,
