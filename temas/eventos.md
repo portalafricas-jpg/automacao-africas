@@ -43,6 +43,7 @@ Atualizado em 23/12/2026
 
 ## Falta
 
+- Página "Washington — Enviar material": o botão Araraquara News existe, mas a aprovação dele NÃO está ligada. Os botões Aprovar só publicam no Áfricas. Falta: ligar a aprovação do Araraquara News (vídeo, foto e texto) ao robô do Araraquara News. Até lá, o envio para o Araraquara News só fica guardado.
 - App "Áfricas Play – Perfil" para o LinkedIn pessoal ainda não foi criado. Hoje o LinkedIn pessoal é publicado pelo Chrome do Washington.
 - Cada peça de evento depende do "sim" do Washington antes de ir para campanhas/.
 - Nada registrado sobre o plano de eventos de 2027.
