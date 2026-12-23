@@ -92,28 +92,63 @@ def subir(pasta):
     subprocess.run(["git", "config", "user.email", "robo-tempo@users.noreply.github.com"], cwd=RAIZ, check=True)
     subprocess.run(["git", "add", "-f", rel], cwd=RAIZ, check=True)
     subprocess.run(["git", "commit", "-m", f"tempo: telas do carrossel {os.path.basename(pasta)}"], cwd=RAIZ)
-    subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], cwd=RAIZ, check=True)
-    subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=RAIZ, check=True)
+    for _ in range(3):
+        if subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], cwd=RAIZ).returncode == 0 and subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=RAIZ).returncode == 0:
+            break
     base = f"https://raw.githubusercontent.com/{REPO}/main/{rel}"
     return [f"{base}/{i}.jpg" for i in range(1, 5)]
+
+def corpo_materia(ara, regiao, urls):
+    partes = [
+        f"<p>Araraquara terá {ara['texto'].lower()} amanhã, com máxima de {ara['max']}° e mínima de {ara['min']}°. "
+        f"A chance de chuva é de {ara['chuva_prob']}%.</p>",
+        f"<img src='{urls[1]}' alt='Previsão por período'>",
+        "<p>Veja como fica ao longo do dia: a manhã, a tarde e a noite.</p>",
+        f"<img src='{urls[2]}' alt='Previsão nas cidades da região'>",
+        "<p>Na região, as cidades seguem com temperaturas parecidas, com a mesma chance de chuva.</p>",
+        f"<img src='{urls[3]}' alt='Digite APP e receba mais informações no direct'>",
+        "<p>Para receber mais informações, digite APP no direct do Araraquara News.</p>",
+    ]
+    return "\n".join(partes)
+
+def publicar_site(ara, regiao, urls, pasta):
+    import robo_an
+    dia = ara["dia"]
+    titulo = f"Previsão do tempo em Araraquara para {T.data_extenso(dia)}"
+    m = {"titulo": titulo, "linha_fina": f"Máxima de {ara['max']}° e chance de chuva de {ara['chuva_prob']}%",
+         "corpo_html": corpo_materia(ara, regiao, urls), "categoria": "cotidiano",
+         "link": f"https://www.araraquaranews.com.br/previsao-do-tempo/{dia}",
+         "imagem": urls[0], "credito_imagem": "Arte Araraquara News", "titulo_original": titulo,
+         "fonte_nome": "Previsão do tempo", "prioridade": "alta", "nota": 8,
+         "data_original": datetime.now(timezone.utc).isoformat(), "publicado_em": datetime.now(timezone.utc).isoformat()}
+    open(os.path.join(robo_an.PASTA_FEEDS, "cotidiano.xml"), "w", encoding="utf-8").write(robo_an.montar_rss(m))
+    pub = robo_an.robo.ler_json(robo_an.ARQ_PUBLICADAS, [])
+    pub.append(m)
+    robo_an.robo.salvar_json(robo_an.ARQ_PUBLICADAS, pub[-500:])
+    print("Site: previsão publicada no RSS de Cidade")
+
+def facebook_album(pag, tok, urls, legenda):
+    ids = [R.meta("POST", f"{pag}/photos", tok, {"url": u, "published": "false"})["id"] for u in urls]
+    dados = {"message": legenda}
+    for i, fid in enumerate(ids):
+        dados[f"attached_media[{i}]"] = '{"media_fbid":"%s"}' % fid
+    return R.meta("POST", f"{pag}/feed", tok, dados)["id"]
 
 def main():
     ara = T.previsao("Araraquara")
     regiao = [T.previsao(c) for c in T.CIDADES_REGIAO][:4]
-    dia = ara["dia"]
-    extenso = T.data_extenso(dia).upper()
-    pasta = os.path.join(RAIZ, "tempo", "telas", dia)
-    telas(ara, regiao, extenso, pasta)
+    pasta = os.path.join(RAIZ, "tempo", "telas", ara["dia"])
+    telas(ara, regiao, T.data_extenso(ara["dia"]).upper(), pasta)
     urls = subir(pasta)
+    publicar_site(ara, regiao, urls, pasta)
     legenda = (f"Araraquara terá {ara['texto'].lower()} amanhã, com máxima de {ara['max']}° e mínima de {ara['min']}°. "
                f"Chance de chuva de {ara['chuva_prob']}%. Digite APP e receba mais informações no direct.")
-    time_ok = True
     contas = R.contas()
     ig, tok = contas["instagram"]
     print("IG carrossel:", R.ig_carrossel(ig, tok, urls, legenda))
     if "facebook" in contas:
         pag, tok_fb = contas["facebook"]
-        print("FB foto:", R.fb_foto(pag, tok_fb, urls[0], legenda, ""))
+        print("FB álbum:", facebook_album(pag, tok_fb, urls, legenda))
 
 if __name__ == "__main__":
     main()
