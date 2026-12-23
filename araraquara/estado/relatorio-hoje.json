@@ -1472,10 +1472,34 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Maior superlua desde 2018 é hoje; veja o horário"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Litoral de SP inicia o verão com 56 praias impróprias para banho; apenas uma está liberada em Praia Grande",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia do litoral paulista (Praia Grande, ABCD), sem ligação direta com Araraquara e região. Notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Empresário revela recusa do Palmeiras em proposta por Giay",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de São Paulo (Palmeiras) com notícia de bastidor/rumor sobre proposta por jogador do Napoli, sem fato confirmado. Cortar."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Bill Motors realiza sonho de Angélica com carro plotado de rosa",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "1: Publicidade/engajamento de concessionária com carro plotado; sem informação útil para a cidade. Fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 87,
+  "nota baixa": 90,
   "repetida": 56,
   "na fila": 24,
   "publicada": 11,
