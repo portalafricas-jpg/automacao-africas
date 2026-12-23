@@ -384,11 +384,27 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Previsão: Araraquara pode chegar a 37°C nesta quarta"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Previsão: Araraquara pode chegar a 37°C nesta quarta",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:48",
+   "titulo": "Dupla é detida em flagrante pela GM e vai para a cadeia",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Furto com prisão em flagrante, mas em São Carlos (cidade fora da lista da região). Só entram tragédias, crimes graves e casos de engajamento de São Carlos; furto de rotina com prisão não entra. Cri"
   }
  ],
  "resumo": {
-  "nota baixa": 26,
-  "repetida": 20,
+  "nota baixa": 27,
+  "repetida": 21,
   "na fila": 1,
   "publicada": 1
  }
