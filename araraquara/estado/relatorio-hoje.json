@@ -104,10 +104,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo de Gavião Peixoto, cidade da região, mas é só previsão genérica sem estrago ou alerta; abaixo do corte."
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com m",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão genérica do tempo para Nova Europa, de portal nacional (G1), sem efeito direto ou informação útil; não é notícia local nem serviço relevante."
   }
  ],
  "resumo": {
-  "nota baixa": 12,
+  "nota baixa": 13,
   "repetida": 1
  }
 }
