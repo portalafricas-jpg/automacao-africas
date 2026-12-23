@@ -208,10 +208,50 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Matão, sem alerta de chuva forte nem estragos; sem utilidade relevante para o portal de Araraquara."
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Motuca (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas",
+   "fonte": "Busca Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chu",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:34",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas ",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:34",
+   "titulo": "Previsão do tempo hoje para Borborema (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com mui",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica para Borborema sem alerta, estragos ou informação útil; cidade da região, mas previsão comum sem efeito relevante. Nota abaixo da régua de conteúdo útil."
+  },
+  {
+   "hora": "04:34",
+   "titulo": "13 cidades de 8 Estados relatam falta de insulina no SUS",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Falta de insulina no SUS em 13 cidades de 8 Estados: notícia nacional sem ligação direta com Araraquara e região, sem recorte local. Não entra pela régua (0 a 5)."
   }
  ],
  "resumo": {
-  "nota baixa": 18,
-  "repetida": 8
+  "nota baixa": 20,
+  "repetida": 11
  }
 }
