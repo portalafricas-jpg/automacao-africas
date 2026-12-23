@@ -2104,11 +2104,59 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:17",
+   "titulo": "Corinthians anuncia saída de Iris Sesso do futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Natal e Ano Novo 2026: veja o que abre e o que fecha em São Carlos, Araraquara e Rio Claro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Fiscalização em ferros-velhos de Araraquara gera notificações",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Corinthians anuncia saída de Íris Sesso da gestão do futebol feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Corinthians: saída de dirigente de futebol feminino é política interna do clube (gestão/presidência), não entra pela régua."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DA SRA. LUCIA GIANOTI LUSTRE.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (nota 0)."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Corinthians anuncia abertura de vendas para penúltimo jogo do basquete no ano",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Corinthians: abertura de vendas de ingressos para basquete é divulgação de venda/produto, não se encaixa na régua (só próximo jogo de futebol com data, horário, adversário e escalação; aqui"
   }
  ],
  "resumo": {
-  "nota baixa": 129,
-  "repetida": 74,
+  "nota baixa": 132,
+  "repetida": 77,
   "na fila": 35,
   "publicada": 19,
   "recusada pelo redator": 2,
