@@ -9,7 +9,7 @@ import datetime, json, os, re, subprocess, sys, urllib.request
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASTA = os.path.join(RAIZ, "temas")
 LIMITE = 6000
-HOJE = (datetime.datetime.utcnow() - datetime.timedelta(hours=3)).strftime("%d/%m/%Y")
+HOJE = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))).strftime("%d/%m/%Y")
 TEMAS = json.load(open(os.path.join(PASTA, "temas.json"), encoding="utf-8"))
 FORMATO = """Formato (markdown, português simples, frases curtas, no máximo 4.500 caracteres):
 # TÍTULO
@@ -40,7 +40,7 @@ def claude(sistema, texto, tokens=3500):
     corpo = json.dumps({"model": "claude-haiku-5-5", "max_tokens": tokens, "system": sistema,
                         "messages": [{"role": "user", "content": texto}]}).encode()
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=corpo, headers={
-        "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        "x-api-key": os.environ["ANTHROPIC_API_KEY"].strip(), "anthropic-version": "2023-06-01", "content-type": "application/json"})
     r = json.load(urllib.request.urlopen(req, timeout=180))
     print("   uso:", r["usage"]["input_tokens"], "entrada,", r["usage"]["output_tokens"], "saída")
     if r.get("stop_reason") == "max_tokens":
