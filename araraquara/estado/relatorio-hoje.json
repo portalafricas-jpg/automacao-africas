@@ -2336,10 +2336,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] São Paulo buscando CEO via LinkedIn: bastidor e política interna do clube, não é fato confirmado de jogo, contratação ou saída. Nota 0 pela régua."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Mercado da bola 2027: Neymar fica no Santos e Yuri Alberto acerta saída do Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mercado da bola: rumor e 'acerta saída' sem confirmação oficial; bastidor de contratação não confirmada. Corta conforme régua de clubes (só fato confirmado)."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Represa do Broa registra três ataques de piranhas neste fim de ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Represa do Broa fica em Itirapina/Brotas, fora da região de Araraquara; ataques de piranha são caso de engajamento, mas sem ligação direta com a região. Notícia de fora, sem risco imediato ao morad"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Natal na Praça termina com coral e samba rock",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Natal na Praça termina com coral e samba rock: evento já encerrado (notícia velha de cobertura de fim de evento), não é agenda futura; sem utilidade para o leitor."
   }
  ],
  "resumo": {
-  "nota baixa": 160,
+  "nota baixa": 163,
   "repetida": 64,
   "na fila": 34,
   "publicada": 22,
