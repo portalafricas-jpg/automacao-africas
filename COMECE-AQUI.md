@@ -33,7 +33,7 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 | Páginas e formulários (Cloudflare e aplicativo.africas.com.br) | `formulario-publicar.yml`, `paginas-publicar.yml`, repositório aplicativo-africasplay |
 
 ## Links que ele usa
-- **Enviar material** (subir fotos, vídeos e texto; feira, Expo, CASE 26): https://claude.ai/artifact/6jLYBJTzLgvwpZmQJ3ehc8
+- **Washington — Enviar material** (página manual, serve a todos os sites: Áfricas Play, Araraquara News e as próximas, como A Grande Travessia): https://claude.ai/artifact/6jLYBJTzLgvwpZmQJ3ehc8. É para o que ele recebe na rua ou no WhatsApp. Não é o caminho do que o robô pega dos sites ou do e-mail (esses já são automáticos: RSS e triagem).
 - **Painel Áfricas Play:** https://claude.ai/artifact/QPjUM2rGmoMx2c8hexoTGu
 - Mesa do TikTok: https://aplicativo.africas.com.br/tiktok/
 - Formulário das assessorias: https://formulario-africas.africasplay.workers.dev
@@ -62,6 +62,7 @@ Cada tema tem o que está pronto, como se faz, as decisões do Washington e o qu
 | `temas/seicho.md` | Seicho, replicar post do perfil oficial |
 | `temas/paginas-pessoais.md` | Instagram, Facebook e LinkedIn pessoais, conteúdo como CEO |
 <!-- /TEMAS -->
+- **Site: RSS até a API.** Hoje o site recebe matéria só pelo RSS. Quando o site liberar a API que está em desenvolvimento, o Claude migra do RSS para a API sem pedir autorização e avisa o Washington depois.
 - Antes de produzir qualquer peça: `PADROES.md` e a linha editorial.
 - `CONEXOES.md` e `estado/ESTADO.md` são históricos grandes: nunca ler inteiros, procurar com `grep`.
 

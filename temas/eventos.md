@@ -1,11 +1,11 @@
-# Eventos e página Enviar material
+# Eventos e página Washington — Enviar material
 
 Atualizado em 23/12/2026
 
 ## Como está hoje
 
 - Todo evento que o Áfricas participa segue o padrão da campanha da Expo África Brasil 2026.
-- O plano de cada evento aparece na página "Enviar material — Áfricas", no bloco "Plano do evento".
+- O plano de cada evento aparece na página "Washington — Enviar material", no bloco "Plano do evento".
 - Cada peça tem uma situação: falta material → em produção → prévia pronta → aprovada → publicada.
 - A Expo de 2, 3 e 4/12 foi publicada no padrão visual, com o "sim" do Washington.
 - Cobranças de evento foram corrigidas para só 3 e 4/12 (29/11).
