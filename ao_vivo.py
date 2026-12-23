@@ -165,7 +165,7 @@ def publicar(dados, arquivo, tipo, token, pagina, ig):
     return "Story publicado no Instagram"
 
 
-def main():
+def _main_email():
     token = os.environ["META_PAGE_TOKEN"]
     pagina, ig = os.environ["FB_PAGE_ID"], os.environ["IG_USER_ID"]
     tentativas = R.ler_json(ARQ_TENTATIVAS, {})
@@ -229,6 +229,79 @@ def main():
     imap.expunge()
     imap.logout()
     R.salvar_json(ARQ_TENTATIVAS, tentativas)
+
+
+
+def _conta_destino(conta):
+    """Devolve (token, página, Instagram, nome) da conta pedida pela página."""
+    if conta == "pessoal":
+        import pessoal
+        ctx = pessoal.contexto()
+        if not ctx:
+            raise RuntimeError("a chave das páginas pessoais não respondeu")
+        tk, ig_p = ctx
+        return tk, R.meta("GET", "me", tk, {"fields": "id"})["id"], ig_p, "Pessoal"
+    if conta == "araraquara":
+        import sys as _s
+        _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "araraquara"))
+        import redes_an
+        c = redes_an.contas()
+        if "facebook" not in c or "instagram" not in c:
+            raise RuntimeError("não achei a página e o Instagram do Araraquara News na chave da Meta")
+        return c["facebook"][1], c["facebook"][0], c["instagram"][0], "Araraquara News"
+    return os.environ["META_PAGE_TOKEN"], os.environ["FB_PAGE_ID"], os.environ["IG_USER_ID"], "Áfricas"
+
+
+def processar_fila_material():
+    """Fila da página "Enviar material" (Worker material-africas no Cloudflare; sem Gmail).
+    Lê os pedidos m:<id> no KV, baixa cada arquivo do R2, publica e grava a situação em s:<id>."""
+    import mimetypes
+    import urllib.parse
+    from cloudflare_publicar import api, balde, conta
+    import cloudflare_material as M
+    cid = conta()
+    ns = M.namespace_fila(cid)
+    bucket = balde(cid)
+    lista = api("GET", f"/accounts/{cid}/storage/kv/namespaces/{ns}/keys?prefix=m:&limit=50").get("result") or []
+    for item in lista:
+        nome_chave = item["name"]
+        pid = nome_chave[2:]
+        p = json.loads(api("GET", f"/accounts/{cid}/storage/kv/namespaces/{ns}/values/{urllib.parse.quote(nome_chave)}", cru=True))
+        contas = p.get("contas") or [p.get("conta", "africas")]
+        detalhes, erro = [], ""
+        try:
+            for chave in p.get("chaves", []):
+                bruto = api("GET", f"/accounts/{cid}/r2/buckets/{bucket}/objects/{urllib.parse.quote(chave)}", cru=True)
+                tipo = mimetypes.guess_type(chave)[0] or "image/jpeg"
+                ext = os.path.splitext(chave)[1] or ".jpg"
+                with tempfile.NamedTemporaryFile(suffix=ext, delete=False) as f:
+                    f.write(bruto)
+                    caminho = f.name
+                for c in contas:
+                    tk, pag, ig, nome = _conta_destino(c)
+                    dados = {"formato": p.get("formato", "post"), "frase": p.get("frase", ""),
+                             "legenda": p.get("legenda", ""), "alt": (p.get("texto") or "")[:100]}
+                    detalhes.append(nome + ": " + publicar(dados, caminho, tipo, tk, pag, ig))
+                os.unlink(caminho)
+        except Exception as e:
+            erro = str(e)[:300]
+        situacao = {"status": "erro" if erro else "publicado", "detalhe": erro or "; ".join(detalhes),
+                    "atualizado": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+        api("PUT", f"/accounts/{cid}/storage/kv/namespaces/{ns}/values/{urllib.parse.quote('s:' + pid)}",
+            json.dumps(situacao).encode(), {"Content-Type": "application/json"})
+        api("DELETE", f"/accounts/{cid}/storage/kv/namespaces/{ns}/values/{urllib.parse.quote(nome_chave)}")
+        R.log(f"MATERIAL {pid}: {situacao['status']} {situacao['detalhe'][:200]}")
+
+
+def main():
+    try:
+        _main_email()
+    except Exception as e:
+        R.log(f"AO VIVO e-mail: {e}")
+    try:
+        processar_fila_material()
+    except (SystemExit, Exception) as e:
+        R.log(f"MATERIAL: fila não lida ({e})")
 
 
 if __name__ == "__main__":

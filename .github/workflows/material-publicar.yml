@@ -1,0 +1,29 @@
+name: Enviar material - publicar Worker
+
+# Publica o Worker de envio de material (cloudflare/material.js). Acionado à mão.
+# O nome do Worker é passado na hora e não fica gravado no repositório.
+on:
+  workflow_dispatch:
+    inputs:
+      nome:
+        description: "nome do Worker (material-<sufixo>)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          MATERIAL_CHAVE: ${{ secrets.MATERIAL_CHAVE }}
+          NOME_WORKER: ${{ github.event.inputs.nome }}
+        run: python cloudflare_material.py "$NOME_WORKER"
