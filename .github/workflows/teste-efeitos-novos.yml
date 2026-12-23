@@ -37,4 +37,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           ls ensaio/efeitos-novos/*.mp4 >/dev/null 2>&1 || exit 0
-          bash guardar_midia.sh "Teste de efeitos novos do HyperFrames" ensaio/efeitos-novos/efeitos-novos.mp4
+          bash guardar_midia.sh "Teste de efeitos novos do HyperFrames" ensaio/efeitos-novos/titulo.mp4 ensaio/efeitos-novos/numero.mp4 ensaio/efeitos-novos/zoom.mp4
