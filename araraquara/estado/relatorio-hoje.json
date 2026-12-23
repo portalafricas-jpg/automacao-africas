@@ -1392,13 +1392,45 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor e renovações sem fato confirmado (situação de Gabigol indefinida, 'devem renovar' é rumor). Política de renovação em andamento não é fato confirmado; nota 0 pela régua do clube."
+  },
+  {
+   "hora": "13:04",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento do Sr. Lynn Sanders Paiva",
+   "fonte": "Busca Rincão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento cadastrada pela funerária: não entra pelo robô (nota 0)."
+  },
+  {
+   "hora": "13:04",
+   "titulo": "A Ferroviária segue intensificando sua preparação para a temporada 2027. Na manhã desta quarta-feira (23), a equipe gren",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ferroviária: treino de preparação para 2027 (jogo-treino). É bastidor de treino, sem resultado oficial nem fato de peso; nota baixa. Não é resultado de jogo oficial."
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Motorista de app pula de carro em movimento para escapar de assalto no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "5: Tentativa de assalto a motorista de app no interior de SP, sem cidade definida no título e sem ligação clara com Araraquara e região. Caso factual de crime, mas sem efeito direto na região; fora da"
+  },
+  {
+   "hora": "13:04",
+   "titulo": "A Ferroviária segue intensificando sua preparação para a temporada 2027. Na manhã desta quarta-feira (23), a equipe gren",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Ferroviária faz jogo-treino com Rio Claro na Fonte"
   }
  ],
  "resumo": {
-  "nota baixa": 83,
+  "nota baixa": 85,
   "repetida": 54,
-  "na fila": 22,
-  "publicada": 9,
+  "na fila": 23,
+  "publicada": 10,
   "recusada pelo redator": 2,
   "sem foto": 2,
   "não abriu": 2
