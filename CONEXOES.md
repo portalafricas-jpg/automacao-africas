@@ -163,7 +163,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - an-teste-foto.yml: Araraquara News - testar conferência de fotos (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY
 - an-transito.yml: Araraquara News - fotos de trânsito (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
 - an-verificar.yml: Araraquara News - verificar acesso e fotos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-- ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
+- ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: CLOUDFLARE_API_TOKEN, FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - apagar-duplicados.yml: Apagar cópias repetidas (uso único, 10/12/2026) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - app-an-audios.yml: App AN - áudio das matérias (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - app-an-aviso-teste.yml: App AN - aviso de teste (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
@@ -209,6 +209,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - linkedin.yml: LinkedIn pessoal (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, LINKEDIN_CLIENT_SECRET
 - lojas-listar.yml: lojas-listar (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_API_KEY_P, PLAY_SERVICE_ACCOUNT_JSON
 - material-evento.yml: Material de evento - baixar do Drive e gerar prévias (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
+- material-publicar.yml: Enviar material - publicar Worker (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, MATERIAL_CHAVE
 - metricas.yml: Resultados das redes (agendado (UTC): 0 10 * * *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
 - paginas-publicar.yml: Publicar páginas de privacidade e termos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - painel-acoes.yml: Botões do painel (agendado (UTC): 7,37 * * * *). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
@@ -272,7 +273,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
 - ANTHROPIC_API_KEY: alarme-repetidas.yml, an-limpar-banco.yml, an-redes.yml, an-teste-foto.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, robo.yml, seicho-previa.yml, seicho.yml, short-materia.yml, temas.yml, teste-legendas.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml, video-assessoria.yml
 - ASC_API_KEY_P: lojas-listar.yml
-- CLOUDFLARE_API_TOKEN: admob-codigo.yml, an-drive-codigo.yml, an-ponte.yml, an-verificar.yml, app-an-audios.yml, app-an-aviso-teste.yml, app-an-eas-fcm.yml, app-an-firebase.yml, app-an-montar.yml, app-an-previa.yml, araraquara.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, kv-uso.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, tiktok.yml, triagem.yml, video-assessoria.yml, video-preparar-bruto.yml
+- CLOUDFLARE_API_TOKEN: admob-codigo.yml, an-drive-codigo.yml, an-ponte.yml, an-verificar.yml, ao-vivo.yml, app-an-audios.yml, app-an-aviso-teste.yml, app-an-eas-fcm.yml, app-an-firebase.yml, app-an-montar.yml, app-an-previa.yml, araraquara.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, kv-uso.yml, material-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, tiktok.yml, triagem.yml, video-assessoria.yml, video-preparar-bruto.yml
 - EXPO_TOKEN: app-an-eas-fcm.yml, app-an-montar.yml
 - FB_PAGE_ID: ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, diag-direct.yml, espelho.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-direct.yml, teste-meta.yml
 - GITHUB_TOKEN: ajuste-buscas.yml, alarme-repetidas.yml, an-redes.yml, calendario-montar.yml, calendario-voz-salvar.yml, expo-reels.yml, ferramentas-video.yml, grupos.yml, limpa-midia.yml, material-evento.yml, piloto-calendario-deitado.yml, piloto-calendario.yml, previa-tratamento.yml, redes.yml, repostar-liniker.yml, robo.yml, seicho-previa.yml, seicho.yml, short-materia.yml, streaming-trailers.yml, teste-efeitos.yml, teste-hyperframes.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-short-materia.yml, video-assessoria.yml, video-preparar-bruto.yml, vigia-gastos.yml, yt-agendar-aprovado.yml
@@ -281,6 +282,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - IG_USER_ID: an-arrobas-sesc.yml, an-arrobas-teste.yml, an-forcar-ig.yml, ao-vivo.yml, apagar-duplicados.yml, araraquara.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, instagram-antigos.yml, ler-videos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-direct.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
 - LINKEDIN_CLIENT_SECRET: linkedin.yml
 - LINKEDIN_PAGINA_CLIENT_SECRET: linkedin-pagina.yml
+- MATERIAL_CHAVE: material-publicar.yml
 - META_PAGE_TOKEN: an-arrobas-sesc.yml, an-arrobas-teste.yml, ao-vivo.yml, apagar-duplicados.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, fb-apagar.yml, instagram-antigos.yml, ler-videos.yml, metricas.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
 - META_USER_TOKEN: an-clientes.yml, an-forcar-ig.yml, an-redes.yml, an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, app-an-previa.yml, araraquara.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, ler-videos.yml, painel-numeros.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, seicho-previa.yml, seicho-teste.yml, seicho.yml, teste-contas-meta.yml, teste-legendas.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
 - PLAY_SERVICE_ACCOUNT_JSON: lojas-listar.yml
