@@ -1,0 +1,22 @@
+name: Foto do Coronel Prado (site da Câmara)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - run: python ferramentas/foto_coronel_prado.py
+      - run: |
+          git config user.name "claude-robo"
+          git config user.email "robo@africasplay.com.br"
+          git add app-an/assets/politicos/coronel-prado.jpg
+          git commit -m "Foto do Coronel Prado do site da Câmara" || true
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 4; done
