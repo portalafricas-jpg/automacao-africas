@@ -71,7 +71,7 @@ def quando_em_brasilia(iso):
 def mensagem(r):
     cliente = r.get("cliente") or "cliente"
     e = EmailMessage()
-    e["From"] = "Araraquara News <contato@araraquaranews.com.br>"
+    e["From"] = f"Avisos Araraquara News <{os.environ['GMAIL_CONTA']}>"   # o contato@ não aceita mensagem de si mesmo (bounce 23/12)
     e["To"] = DESTINO
     e["Subject"] = f"Clique no WhatsApp: {cliente}"
     e["Date"] = formatdate(localtime=False)
