@@ -2368,10 +2368,42 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de contratação do Palmeiras (time de São Paulo) sem relação com Araraquara e região, sem informação do próximo jogo ou fato urgente. Pela régua editorial, notícia nacional/de outro clube sem e"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Rompimento de adutora afeta abastecimento de água em 52 bairros de MG",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Rompimento de adutora em 52 bairros de Minas Gerais: fora da região de Araraquara, sem efeito direto no morador local."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Santos pode sofrer novo transfer ban por dívidas com Cuiabá e Coritiba",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: notícia de dívida e transfer ban, rumor/bastidor institucional sem fato de jogo; fora da régua de fato confirmado do clube."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Procura-se Nino",
+   "fonte": "Comando VP",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de perfil sem informação útil identificável (Procura-se Nino), sem contexto de fato confirmado."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "O ADM já sabia da renovação, mas guardou segredo...",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (ADM): bastidor, fofoca e 'segredo' sobre renovação, sem fato confirmado; cortado pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 150,
+  "nota baixa": 154,
   "repetida": 81,
   "na fila": 38,
   "publicada": 19,
