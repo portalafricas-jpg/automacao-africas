@@ -233,8 +233,12 @@ def main():
         return
     forcar = os.environ.get("FORCAR_ID", "").strip()
     if forcar:
-        candidatos = [(m, f) for m, f in ler_oficial(dados_contas["instagram"][0], token) if m["id"] == forcar and elegivel(m)[0]
-                      for f in [elegivel(m)[1]]]
+        candidatos = []
+        for m in posts:
+            if m["id"] == forcar:
+                ok, fotos = elegivel(m)
+                if ok:
+                    candidatos.append((m, fotos))
         if not candidatos:
             log("O post pedido não é elegível.")
             return
