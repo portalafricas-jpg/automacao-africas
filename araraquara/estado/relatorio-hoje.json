@@ -2560,11 +2560,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional sobre a Igreja Católica em São Paulo, sem efeito direto na vida do morador de Araraquara e região; não é fato da cidade nem da região. Fora da linha editorial (nota 0 a 5)."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "PM faz operação contra rolezinhos na Zona Norte",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Polícia Civil e GCM prendem dois suspeitos de tráfico de drogas em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Sorocaba abre mais três noites de passeios gratuitos de ônibus pela decoração de Natal",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Sorocaba, fora da região de Araraquara e sem ligação com a cidade; passeio de ônibus com decoração de Natal não é fato relevante para o morador daqui."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Vídeo: jogo-treino em São Paulo tem pancadaria envolvendo ex-Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande de SP (Palmeiras) sem fato confirmado: vídeo de confusão em jogo-treino, bastidor e polêmica, não entra pela régua."
   }
  ],
  "resumo": {
-  "nota baixa": 174,
-  "repetida": 70,
+  "nota baixa": 176,
+  "repetida": 72,
   "na fila": 38,
   "publicada": 26,
   "não abriu": 7,
