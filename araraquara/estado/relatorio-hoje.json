@@ -136,10 +136,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica de Itápolis (G1), sem alerta, sem efeito relevante para o morador; notícia de clima de rotina de outra cidade da região, sem estragos ou aviso."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; no",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muita",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com mu",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Previsão do tempo genérica do dia (sol com muitas nuvens). Sem alerta de chuva forte, sem utilidade relevante além do clima comum; abaixo da linha de corte."
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Prefeitos paulistas projetam 2027 com expectativas de novas parcerias e fortalecimento da saúde pública",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Análise genérica de prefeitos paulistas sobre expectativas para 2027, sem fato concreto da região de Araraquara nem efeito direto para o morador."
   }
  ],
  "resumo": {
-  "nota baixa": 14,
-  "repetida": 3
+  "nota baixa": 16,
+  "repetida": 5
  }
 }
