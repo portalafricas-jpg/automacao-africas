@@ -2360,10 +2360,26 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Natal na Praça termina com coral e samba rock: evento já encerrado (notícia velha de cobertura de fim de evento), não é agenda futura; sem utilidade para o leitor."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "De olho em concorrência para Hugo Souza, Corinthians avalia volta de Cássio",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: cogitação de retorno de Cássio, rumor e 'avalia' sem fato confirmado. Bastidor de contratação não confirmada: corta (nota 0)."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "São Paulo faz consulta por Barletta, mas Sport endurece postura",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo: consulta por Barletta e postura do Sport é interesse/rumor, sem fato confirmado. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 163,
+  "nota baixa": 165,
   "repetida": 64,
   "na fila": 34,
   "publicada": 22,
