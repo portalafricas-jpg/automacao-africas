@@ -635,7 +635,12 @@ def cuidar_esperas(imap):
             os.remove(arq)
             print("Espera vencida (20 dias ou evento passou):", tk)
             continue
-        if not any(r.get("tipo") == "redes" for r in rs):
+        n_redes = sum(1 for r in rs if r.get("tipo") == "redes")
+        if not n_redes:
+            continue
+        # 23/12/2026: pauta já recusada com as fotos que vieram não volta a ser lida (KV grátis e crédito);
+        # só tenta de novo se a assessoria mandar mais fotos pela página.
+        if p.get("redes_vistas", 0) >= n_redes:
             continue
         try:
             recebidas = fotos_da_pagina(tk)
@@ -665,6 +670,7 @@ def cuidar_esperas(imap):
             cartao_painel("fotos-" + tk, "Fotos recebidas não passaram na conferência", p["classificacao"].get("titulo_pauta", ""),
                           f"A {p['assessoria']} mandou {len(fotos)} foto(s) pela página, mas nenhuma passou na conferência foto × nome. A matéria não foi publicada.", "Conferir")
             p["fotos_recusadas"] = agora().isoformat(timespec="seconds")
+            p["redes_vistas"] = n_redes
             gravar(arq, p)
             continue
         cred = cred or "; ".join(x for x in creditos if x)
@@ -675,6 +681,9 @@ def cuidar_esperas(imap):
             print("Fotos chegaram; matéria pronta (entra sozinha em 30 minutos):", s)
         else:
             print("Fotos chegaram, mas a matéria não foi montada:", motivo)
+            p["nao_montada"] = (motivo or "")[:300]
+            p["redes_vistas"] = n_redes
+            gravar(arq, p)
 
 
 # ---------------------------------------------------------------- forçados (pedidos à mão)
