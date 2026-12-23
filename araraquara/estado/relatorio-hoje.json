@@ -400,10 +400,18 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Furto com prisão em flagrante, mas em São Carlos (cidade fora da lista da região). Só entram tragédias, crimes graves e casos de engajamento de São Carlos; furto de rotina com prisão não entra. Cri"
+  },
+  {
+   "hora": "07:03",
+   "titulo": "Homem procurado pela justiça é detido pela PM no Jardim Araucária",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de São Carlos: prisão de homem com mandado em bairro de São Carlos. Crime fora de Araraquara, mas a régua de São Carlos só aceita tragédia, morte, crime, prisão... Esta é prisão, então pela"
   }
  ],
  "resumo": {
-  "nota baixa": 27,
+  "nota baixa": 28,
   "repetida": 21,
   "na fila": 1,
   "publicada": 1
