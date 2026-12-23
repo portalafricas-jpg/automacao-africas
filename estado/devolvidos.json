@@ -634,5 +634,11 @@
   "endereco": "contato@araraquaranews.com.br",
   "acao": "inválido: não recebe mais",
   "motivo": "smtp; 550 5.7.1 SPFBL blocked by unwanted content. See http://spfbl.net/en/feedback"
+ },
+ "<6b2bf9ec.9c999820.367e2e.ec24.GMR@mx.google.com>": {
+  "em": "2026-12-23T13:49-03:00",
+  "endereco": "andreavitoriaalesandronissel@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
