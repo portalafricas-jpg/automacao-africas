@@ -24,6 +24,8 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 | Comente APP e respostas | `comentarios.yml` (Instagram e Facebook, a cada 2 minutos) |
 | Páginas pessoais do Washington | `ao-vivo.yml`, com conta "pessoal" |
 | E-mails: africas, contato e redacao do Áfricas, e os do Araraquara News | conector Gmail da conta principal; leitura automática em `triagem.yml` |
+| Resultados das redes e painel | `metricas.yml` (7h), `painel-numeros.yml` |
+| Links prontos para os grupos do Facebook | `grupos.yml` (dias úteis, 8h) |
 | Narração grátis (voz masculina e feminina aprovadas) | `narracao.py`, `teste-voz.yml` |
 | Fotos | Drive (Biblioteca Araraquara News e pastas do Áfricas) e banco de fotos dos robôs |
 | Rodízio de clientes no site do Araraquara News | `araraquara/clientes.json` e, no repositório aplicativo-africasplay, `an/clientes.js` |
