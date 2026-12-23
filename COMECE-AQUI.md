@@ -70,6 +70,6 @@ Cada tema tem o que está pronto, como se faz, as decisões do Washington e o qu
 - Uma etapa por vez; termina, ele valida e não volta. Prévia antes de publicar. Responder em português, resultado primeiro, sem gastar crédito à toa.
 - **Nome das abas:** mesma linha de assunto, mesmo nome com número: "Hora Bus", "Hora Bus 1", "Hora Bus 2". Só muda o nome se o assunto for outro, e o Claude avisa.
 - **Quando ele validar uma etapa** ("finalizado", "sim", "ok"): na mesma hora, sem perguntar, atualizar o tema: a etapa sai de Falta e o jeito aprovado entra em Como está hoje (trocar o que ficou velho, não acumular; até 6 mil caracteres). Conexão, robô ou link novo entra também nesta página. Assunto novo: criar o tema em `temas/temas.json`.
-- **Garantia:** o robô `temas.yml` relê todo dia, às 5h20, o que as conversas mudaram e atualiza os temas que alguém esqueceu.
+- **Garantia:** o robô `temas.yml` renova a cópia CLAUDE.md a cada mudança deste arquivo e relê todo dia, às 5h20, o que as conversas mudaram e atualiza os temas que alguém esqueceu.
 - **Ao trocar de aba:** o texto de passagem tem só nome da aba, "leia COMECE-AQUI.md", o que ficou pronto e o próximo passo.
 - Repositório público: nada de chave, senha, e-mail pessoal, telefone ou conversa.

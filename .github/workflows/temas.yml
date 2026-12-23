@@ -11,6 +11,9 @@ on:
       tema:
         description: "só para criar: nome do tema (vazio = todos)"
         default: ""
+  push:                    # mudou o índice: renova a cópia CLAUDE.md na hora, sem IA e sem custo
+    branches: [main]
+    paths: [COMECE-AQUI.md, temas/temas.json]
   schedule:
     - cron: "20 8 * * *"   # 5h20 de Brasília
 
@@ -31,7 +34,7 @@ jobs:
       - name: Atualizar os temas
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          MODO: ${{ inputs.modo || 'diario' }}
+          MODO: ${{ inputs.modo || (github.event_name == 'push' && 'conferir') || 'diario' }}
           TEMA: ${{ inputs.tema }}
         run: python ferramentas/temas.py "$MODO" "$TEMA"
       - name: Guardar
