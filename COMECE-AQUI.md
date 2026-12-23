@@ -61,6 +61,7 @@ Cada tema tem o que está pronto, como se faz, as decisões do Washington e o qu
 | `temas/painel-e-robos.md` | painel, gasto, crédito, erro de robô, alerta, espaço do GitHub |
 | `temas/seicho.md` | Seicho, replicar post do perfil oficial |
 | `temas/paginas-pessoais.md` | Instagram, Facebook e LinkedIn pessoais, conteúdo como CEO |
+| `temas/enviar-material.md` | foto, vídeo ou texto recebido na aba Enviar material; carrossel, Reels, Short, post, matéria |
 <!-- /TEMAS -->
 - **Site: RSS até a API.** Hoje o site recebe matéria só pelo RSS. Quando o site liberar a API que está em desenvolvimento, o Claude migra do RSS para a API sem pedir autorização e avisa o Washington depois.
 - Antes de produzir qualquer peça: `PADROES.md` e a linha editorial.
