@@ -80,9 +80,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão genérica do tempo para Santa Ernestina, sem alerta, sem informação útil além da rotina diária."
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com m",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:33",
+   "titulo": "USP - SP abre concurso para professor titular com salário de R$ 24.309,11 na área de ciências farmacêuticas",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso da USP para professor titular: edital burocrático de universidade, sem relação direta com Araraquara e região. Fora da régua."
+  },
+  {
+   "hora": "02:33",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite co",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo de Gavião Peixoto, cidade da região, mas é só previsão genérica sem estrago ou alerta; abaixo do corte."
   }
  ],
  "resumo": {
-  "nota baixa": 10
+  "nota baixa": 12,
+  "repetida": 1
  }
 }
