@@ -1032,13 +1032,85 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Nascimento de sauins em parque de São Carlos: notícia de cotidiano de outra cidade, sem tragédia nem efeito direto para o morador de Araraquara; nota 0."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Câmeras flagram descarte irregular de lixo no Cajuru e geram multas em Ibaté",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Homem é preso após ser levado no capô do carro da namorada",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Homem é esfaqueado em São Carlos após ex-esposa danificar carro",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Parque Ecológico de São Carlos registra nascimento de sauins ameaçados",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: São Carlos, fora da lista: notícia de rotina sobre fauna, sem tragédia, problema de estrada ou engajamento direto ao morador de Araraquara. Régua: nota 0 a 4."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Bebês ganham fotos com gorro de Natal na Santa Casa de São Carlos",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: São Carlos, fora da lista: foto de Natal na Santa Casa, sem tragédia nem utilidade para o morador de Araraquara. Entretenimento sem valor editorial pela régua."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Calor sufocante põe Araraquara em alerta vermelho até segunda (28)",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Alerta vermelho de calor em Araraquara até segunda (28): serviço útil e risco à saúde da população, com efeito direto na cidade. Fato grande de clima com prazo."
+  },
+  {
+   "hora": "10:48",
+   "titulo": "ÁREA AZUL EM IBITINGA: SUA OPINIÃO É IMPORTANTE! PARTICIPE DA PESQUISA Segurança e... A Prefeitura Municipal da Estância",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ibitinga: pesquisa de opinião sobre Área Azul é institucional, convite para participar de pesquisa, sem fato novo nem efeito imediato. Não entra pela régua de prefeituras da região."
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Calor sufocante põe Araraquara em alerta vermelho até segunda (28)",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Calor sufocante põe Araraquara em alerta vermelho"
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Descumprimento de medida protetiva Homem é preso após ser levado no capô do carro da namorada Geisa Ferreira da Silva",
+   "fonte": "Araraquara Agora - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Homem é preso em São Carlos após ser levado no capô de carro"
   }
  ],
  "resumo": {
-  "nota baixa": 64,
-  "repetida": 42,
-  "na fila": 16,
-  "publicada": 6,
+  "nota baixa": 67,
+  "repetida": 45,
+  "na fila": 17,
+  "publicada": 8,
   "recusada pelo redator": 1
  }
 }
