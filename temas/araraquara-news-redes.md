@@ -45,6 +45,21 @@ Atualizado em 23/12/2026
 - Convite do app (só na fase 2, quando o app estiver nas lojas): vai na próxima vez que a pessoa escrever APP, dentro das 24 h da Meta, uma vez por pessoa. Também vai nas publicações e stories do lançamento. Nada fora da janela.
 - 23/12: protocolo de tempo: nenhuma ação passa de 2 minutos. Criar alarme para quem passar disso.
 
+## Reels do AN (modelo aprovado em 23/12/2026)
+Vale para toda matéria que chega por e-mail ou pela aba Enviar material. Se a matéria já está no site, faz só o Reels, sem republicar a matéria.
+- Capa: a primeira tela fica fixa antes de tocar: frame do vídeo, logo, selo e o título da notícia (modelo em araraquara/reels/capa_modelo.png).
+- Logo: wordmark (app-an/assets/logo-branco.png), canto superior esquerdo, 300 px. Nunca o ícone com quadrado preto.
+- Abertura (0 a 4,4 s): o título é narrado e fica embaixo, na legenda padrão. O selo "POLÍCIA · ARARAQARA" (ou a área) aparece acima dessa legenda só nesse trecho. Não há título em cima.
+- Narração: voz masculina padrão (vozes-padrao/masculina.wav). Começa pelo assunto, em frases curtas e cortes no fim de frase, a cada 6 s. Diz quem prendeu só quando for Polícia Federal.
+- Legenda: até 3 palavras, embaixo, com a palavra falada em amarelo (#ffcc00). Uma sai antes de a próxima entrar, sem sobrepor.
+- Palavras-chave: no máximo 2 por vídeo, animadas, com respiro de alguns segundos (ex.: "TRÁFICO", "FLAGRANTE").
+- Números e datas: podem aparecer animados (quantidade, valor, idade e data do fato, por decisão do Washington em 23/12). Nunca "hoje" nem data de publicação.
+- Música: noticias-1.mp3 a 0,22, abaixa sob a fala (sidechain) e termina com fade. Áudio final em −14 LUFS.
+- Final (3 s): tela final padrão do AN, com "Comente APP" e os botões das lojas. Ainda usa o ícone antigo (logo-an.png): trocar só com o sim do Washington.
+- Legenda da rede: gancho, "Quer saber mais? Digite APP e receba a matéria completa no direct." e @araraquara_news. Sem data, preço nem endereço.
+- Publicação: Instagram e Facebook do AN pelo caminho do ao_vivo (conta "araraquara"), pelo workflow reels-an-publicar.yml, acionado à mão. O arquivo fica na branch reels-an-saida.
+- Gerador: araraquara/reels/gerar_reels_an.py (cópia; os caminhos são locais e precisam ser ajustados para o robô).
+
 ## Falta
 - Confirmar se a página AraraquaraNews voltou a publicar após a limitação da Meta.
 - Threads do AN: adiado para 23/12 ou 24/12. Precisa de threads_read_replies e threads_manage_replies e de nova autorização.
@@ -55,7 +70,7 @@ Atualizado em 23/12/2026
 - Pegar o @ do Instagram e a página do Facebook de todos os vereadores e do prefeito de Araraquara, e dos prefeitos da região, para marcar nas postagens.
 - Peças de tempo e alerta (fase das redes): foto do céu combinando com a previsão, menos vermelho, carrossel e Reels. Mostrar prévia ao Washington antes de ligar.
 - Quando o app sair nas lojas: botões da App Store e do Google Play na tela final do carrossel, automático.
-- Reels do AN: ainda não existe. Voz narrada, ganchos nos 3 primeiros segundos.
+- Reels do AN: modelo aprovado e publicado (ver a seção "Reels do AN"). Falta o Facebook, que a Meta limita (código 368), e medir o resultado.
 - Carrossel especial da Câmara: título, foto do vereador com frase, tela do APP.
 - Comparar formatos depois de 30 dias: alcance de não seguidores, seguidores novos, envios, salvamentos e retenção.
 - Stories com link, Canal de Transmissão, Notas e Destaques: ver o que dá para automatizar.
