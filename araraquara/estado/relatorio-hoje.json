@@ -1248,10 +1248,18 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Câmeras flagram descarte irregular de lixo em Ibaté"
+  },
+  {
+   "hora": "12:04",
+   "titulo": "Feira Parque em Cena tem roda de samba no Parque Infantil domingo",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "5: Evento de samba em Araraquara no domingo (fim de semana, cultura útil com nota 5). Evento gratuito com local e dia, mas sem horário confirmado no resumo; cultura da cidade com espaço leve no fim de"
   }
  ],
  "resumo": {
-  "nota baixa": 74,
+  "nota baixa": 75,
   "repetida": 53,
   "na fila": 18,
   "publicada": 9,
