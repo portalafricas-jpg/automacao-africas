@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 * * * *"   # de hora em hora; o robô decide se posta (ver seicho/config.json)
   workflow_dispatch:
+    inputs:
+      forcar_id:
+        description: "ID do post oficial para replicar agora (opcional)"
+        required: false
 
 permissions:
   contents: write
@@ -24,6 +28,7 @@ jobs:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCAR_ID: ${{ github.event.inputs.forcar_id }}
         run: python3 seicho/replicar.py
       - name: Guardar o registro
         run: |

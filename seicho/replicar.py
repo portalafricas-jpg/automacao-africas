@@ -228,7 +228,7 @@ def main():
         log(json.dumps(pacote, ensure_ascii=False, indent=1))
         return
 
-    if CFG.get("modo") != "publicar" or not CFG.get("ligado"):
+    if not os.environ.get("FORCAR_ID", "").strip() and (CFG.get("modo") != "publicar" or not CFG.get("ligado")):
         log("Robô desligado ou em ensaio: nada publicado.")
         return
     forcar = os.environ.get("FORCAR_ID", "").strip()
