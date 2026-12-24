@@ -2576,11 +2576,35 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Ônibus de Araraquara terão horário de férias"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Ônibus de Araraquara terão horário de férias",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Em Taquaritinga: 8º FESTTAQ reúne talentos das artes cênicas, premia espetáculos e homenageia Tuca Sant’Anna",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "5: Festival de artes cênicas em Taquaritinga (cidade da região): evento cultural, mas sem data, horário ou local claros no resumo; cobertura de premiação e homenagem tem pouco efeito útil para o morad"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Dirigente que levou Ronaldo Fenômeno para o Corinthians morre aos 82 anos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento de ex-dirigente do Corinthians: notas de falecimento não entram pelo robô (nota 0)."
   }
  ],
  "resumo": {
-  "nota baixa": 165,
-  "repetida": 84,
+  "nota baixa": 167,
+  "repetida": 85,
   "na fila": 42,
   "publicada": 20,
   "recusada pelo redator": 6,
