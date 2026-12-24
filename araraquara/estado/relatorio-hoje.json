@@ -1928,11 +1928,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Projeto de vereador de Matão para programa de agricultura familiar; ainda em tramitação, sem efeito direto imediato."
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Acho que o Papai Noel acertou no nosso presente este ano, viu?",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de clube sem fato confirmado (comemoração/meme de Natal, sem resultado, jogo, contratação ou escalação). Cortado pela régua de [CLUBE]."
+  },
+  {
+   "hora": "19:04",
+   "titulo": "27 NOV 2026 - 12h25 NOV 27 Matérias Institucionais Venda de área municipal será discutida em audiência pública Encontro ",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria institucional de Câmara de cidade da região (Nova Europa/ outra) com aviso de audiência pública sobre venda de área municipal. Não há efeito claro ao morador de Araraquara; aviso de evento "
+  },
+  {
+   "hora": "19:04",
+   "titulo": "27 NOV 2026 - 11h57 NOV 27 Matérias Institucionais Vereadores participam da assinatura da ordem de serviço da creche do ",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Assinatura de ordem de serviço de creche e decreto de CIP de outra cidade da região: institucional, sem fato de peso para o morador de Araraquara. Fica fora."
+  },
+  {
+   "hora": "19:04",
+   "titulo": "27 NOV 2026 - 11h55 NOV 27 Matérias Institucionais Câmara promove reflexão sobre a Consciência Negra e entrega Troféu Pa",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem protocolar de Câmara de outra cidade (Troféu Padre Batista, reflexão sobre Consciência Negra). Homenagem protocolar, nota institucional; fica fora pela régua."
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 141,
+  "nota baixa": 145,
   "repetida": 58,
   "publicada": 7,
   "sem foto": 1,
