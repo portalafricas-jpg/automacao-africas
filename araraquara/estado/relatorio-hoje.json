@@ -1576,15 +1576,39 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Convocação de sessão ordinária de junho de 2026: aviso sem pauta relevante e notícia antiga."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Carro voador da Embraer bate 157 km/h após transição completa",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/tecnológica sem ligação com Araraquara e região; não entra."
+  },
+  {
+   "hora": "17:33",
+   "titulo": "Prefeitura convida comunidade para escuta publica sobre a politica nacional aldir blanc",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Escuta pública da prefeitura de cidade da região sobre política nacional Aldir Blanc (cultura); tem efeito direto para o morador e é consulta pública útil, mas sem data/local claros no resumo,"
+  },
+  {
+   "hora": "17:34",
+   "titulo": "Prefeitura convida comunidade para escuta publica sobre a politica nacional aldir blanc",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a notícia é de Fernando Prestes, cidade da região de governo de Araraquara, mas o texto original traz data inconsistente (sexta-feira, 4 de dezembro, quando a publicação é de 24/12/2026 e 4 "
   }
  ],
  "resumo": {
-  "na fila": 20,
-  "nota baixa": 111,
+  "na fila": 21,
+  "nota baixa": 112,
   "repetida": 46,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
-  "recusada pelo redator": 9
+  "recusada pelo redator": 10
  }
 }
