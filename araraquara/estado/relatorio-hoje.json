@@ -1960,13 +1960,45 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Homenagem protocolar de Câmara de outra cidade (Troféu Padre Batista, reflexão sobre Consciência Negra). Homenagem protocolar, nota institucional; fica fora pela régua."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Força-tarefa reúne equipes da Prefeitura e moradores após temporal no Cecap",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara [SEMPRE] mobilizando força-tarefa após temporal nos bairros Cecap I e II; serviço/ocorrência útil ao morador. Não há matéria igual nos últimos 3 dias."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Time recém promovido a Série A anuncia zagueira tricampeã da América pelo Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] de time que não é um dos quatro grandes nem a Ferroviária (fonte Meu Timão, anúncio de zagueira de outro clube); fora da régua de esporte."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "O Grupo Sinsef se despede de Marcos Daniel Luiz",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Força-tarefa reúne equipes da Prefeitura e moradores após temporal no Cecap",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Temporal derruba árvores e postes no Cecap"
   }
  ],
  "resumo": {
-  "na fila": 21,
-  "nota baixa": 145,
+  "na fila": 22,
+  "nota baixa": 147,
   "repetida": 58,
-  "publicada": 7,
+  "publicada": 8,
   "sem foto": 1,
   "não abriu": 3,
   "recusada pelo redator": 10
