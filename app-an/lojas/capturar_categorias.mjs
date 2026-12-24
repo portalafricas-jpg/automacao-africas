@@ -53,6 +53,10 @@ for (const [nome, acao] of trilhas) {
   const ok = ATALHO[nome] ? true : await acao(p);
   if (!ok) { console.log('não achei a aba:', nome); falhas.push(nome); await p.close(); continue; }
   if (await eMateria(p)) { console.log('matéria abriu no lugar da aba, não salvo:', nome); falhas.push(nome); await p.close(); continue; }
+  // espera as imagens carregarem antes de tirar a foto
+  await p.waitForLoadState('networkidle').catch(() => {});
+  await p.evaluate(async () => { const imgs = [...document.images]; await Promise.all(imgs.map((i) => i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 8000); }))); });
+  await p.waitForTimeout(3000);
   await foto(p, nome);
   await p.close();
 }
