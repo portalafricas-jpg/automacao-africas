@@ -2088,12 +2088,44 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Página institucional genérica de acesso à informação, sem fato novo; release sem informação útil."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Temporal derruba árvores e postes no Cecap",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Grêmio acerta contratação de João Klauss, substituto de Carlos Vinícius",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio não está na régua de grandes de São Paulo; clube fora da lista (Corinthians, Palmeiras, Santos, São Paulo). Sem ligação com Araraquara."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "Feliz Natal",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Post genérico de Natal sem informação útil; release vazio."
+  },
+  {
+   "hora": "20:03",
+   "titulo": "02 SET 2024 - 08h24 SET 02 URNA DA CIDADANIA A URNA DA CIDADANIA FOI CRIADA COM OBJETIVO DE RECOLHER RECLAMAÇÕES, SUGEST",
+   "fonte": "Câmara de Motuca",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia antiga (set/2024), institucional, sem fato novo nem informação útil; Urna da Cidadania é texto protocolar de outra cidade."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 158,
-  "repetida": 59,
+  "nota baixa": 161,
+  "repetida": 60,
   "publicada": 8,
   "sem foto": 1,
   "não abriu": 3,
