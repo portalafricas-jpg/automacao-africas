@@ -176,11 +176,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia sobre praias impróprias no litoral de SP: sem ligação direta com Araraquara e região, notícia estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuve",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:04",
+   "titulo": "Previsão do tempo hoje para Itápolis (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "fonte": "Busca Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo de Itápolis (G1), cidade da região, mas é previsão genérica de fonte nacional sem serviço útil; não é aviso de temporal ou calor extremo. Fica abaixo da linha de entrada."
   }
  ],
  "resumo": {
   "na fila": 2,
-  "nota baixa": 13,
-  "repetida": 7
+  "nota baixa": 14,
+  "repetida": 8
  }
 }
