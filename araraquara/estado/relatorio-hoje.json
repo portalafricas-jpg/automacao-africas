@@ -1008,15 +1008,39 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Notícia de praias do litoral de SP (fora da região de Araraquara), sem efeito direto na cidade ou região. Informação de balneabilidade estadual, não útil para o morador de Araraquara."
+  },
+  {
+   "hora": "14:04",
+   "titulo": "São Paulo pode perder destaque de 2026 para rival do Brasileirão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor e 'interesse' de rivais em lateral do São Paulo (CLUBE): sem fato confirmado, cortado pela régua."
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Palmeiras fecha a contratação de meia que atua no futebol ucraniano",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: CLUBE: Palmeiras fecha contratação anunciada de Cauan Baptistella (acordo com FC Kharkiv). Contratação confirmada dos quatro grandes entra com nota 6; é fato confirmado, não rumor."
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Palmeiras fecha a contratação de meia que atua no futebol ucraniano",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de esporte sobre contratação do Palmeiras (quatro grandes de SP) por empréstimo de jogador do futebol ucraniano. Pela régua editorial, contratação entra com nota 6 apenas quando for informação"
   }
  ],
  "resumo": {
-  "na fila": 13,
-  "nota baixa": 64,
+  "na fila": 14,
+  "nota baixa": 65,
   "repetida": 34,
   "publicada": 6,
   "sem foto": 1,
   "não abriu": 2,
-  "recusada pelo redator": 6
+  "recusada pelo redator": 7
  }
 }
