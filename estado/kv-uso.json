@@ -1,138 +1,90 @@
 {
- "medido": "2026-12-23T20:24:09Z",
+ "medido": "2026-12-24T20:24:35Z",
  "erros": null,
  "linhas": [
   [
-   "2026-12-21",
+   "2026-12-22",
    "app-an-arquivo",
    "list",
    1
   ],
   [
-   "2026-12-21",
+   "2026-12-22",
    "app-an-arquivo",
    "read",
-   21
+   23
   ],
   [
-   "2026-12-21",
+   "2026-12-22",
    "app-an-arquivo",
-   "write",
-   10
-  ],
-  [
-   "2026-12-21",
-   "assessorias",
-   "list",
-   110
-  ],
-  [
-   "2026-12-21",
-   "assessorias",
-   "read",
-   1766
-  ],
-  [
-   "2026-12-21",
-   "assessorias",
    "write",
    5
   ],
   [
-   "2026-12-21",
+   "2026-12-22",
+   "assessorias",
+   "list",
+   96
+  ],
+  [
+   "2026-12-22",
+   "assessorias",
+   "read",
+   1439
+  ],
+  [
+   "2026-12-22",
+   "assessorias",
+   "write",
+   4
+  ],
+  [
+   "2026-12-22",
    "segredos-robo",
    "read",
    3
   ],
   [
-   "2026-12-22",
+   "2026-12-23",
    "app-an-arquivo",
    "delete",
    1
   ],
   [
-   "2026-12-22",
+   "2026-12-23",
    "app-an-arquivo",
    "list",
-   11
+   10
   ],
   [
-   "2026-12-22",
+   "2026-12-23",
    "app-an-arquivo",
    "read",
-   154
+   160
   ],
   [
-   "2026-12-22",
+   "2026-12-23",
    "app-an-arquivo",
    "write",
    30
   ],
   [
-   "2026-12-22",
-   "assessorias",
-   "list",
-   620
-  ],
-  [
-   "2026-12-22",
-   "assessorias",
-   "read",
-   9952
-  ],
-  [
-   "2026-12-22",
-   "assessorias",
-   "write",
-   39
-  ],
-  [
-   "2026-12-22",
-   "segredos-robo",
-   "read",
-   14
-  ],
-  [
-   "2026-12-23",
-   "app-an-arquivo",
-   "delete",
-   1
-  ],
-  [
-   "2026-12-23",
-   "app-an-arquivo",
-   "list",
-   10
-  ],
-  [
-   "2026-12-23",
-   "app-an-arquivo",
-   "read",
-   127
-  ],
-  [
-   "2026-12-23",
-   "app-an-arquivo",
-   "write",
-   27
-  ],
-  [
    "2026-12-23",
    "assessorias",
    "list",
-   420
+   466
   ],
   [
    "2026-12-23",
    "assessorias",
    "read",
-   6678
+   7869
   ],
   [
    "2026-12-23",
    "assessorias",
    "write",
-   23
+   31
   ],
   [
    "2026-12-23",
@@ -144,7 +96,7 @@
    "2026-12-23",
    "cliques-araraquara-news",
    "list",
-   5
+   6
   ],
   [
    "2026-12-23",
@@ -162,13 +114,91 @@
    "2026-12-23",
    "material-africas",
    "list",
-   33
+   47
   ],
   [
    "2026-12-23",
    "segredos-robo",
    "read",
    9
+  ],
+  [
+   "2026-12-24",
+   "app-an-arquivo",
+   "delete",
+   1
+  ],
+  [
+   "2026-12-24",
+   "app-an-arquivo",
+   "list",
+   6
+  ],
+  [
+   "2026-12-24",
+   "app-an-arquivo",
+   "read",
+   255
+  ],
+  [
+   "2026-12-24",
+   "app-an-arquivo",
+   "write",
+   16
+  ],
+  [
+   "2026-12-24",
+   "assessorias",
+   "list",
+   222
+  ],
+  [
+   "2026-12-24",
+   "assessorias",
+   "read",
+   6334
+  ],
+  [
+   "2026-12-24",
+   "assessorias",
+   "write",
+   21
+  ],
+  [
+   "2026-12-24",
+   "cliques-araraquara-news",
+   "delete",
+   2
+  ],
+  [
+   "2026-12-24",
+   "cliques-araraquara-news",
+   "list",
+   3
+  ],
+  [
+   "2026-12-24",
+   "cliques-araraquara-news",
+   "read",
+   2
+  ],
+  [
+   "2026-12-24",
+   "cliques-araraquara-news",
+   "write",
+   2
+  ],
+  [
+   "2026-12-24",
+   "material-africas",
+   "list",
+   85
+  ],
+  [
+   "2026-12-24",
+   "segredos-robo",
+   "read",
+   11
   ]
  ],
  "minutos": [
@@ -176,28 +206,10 @@
    "16:24",
    "assessorias",
    "list",
-   1
-  ],
-  [
-   "16:30",
-   "app-an-arquivo",
-   "write",
-   1
-  ],
-  [
-   "16:30",
-   "assessorias",
-   "list",
    2
   ],
   [
-   "16:31",
-   "assessorias",
-   "list",
-   2
-  ],
-  [
-   "16:33",
+   "16:32",
    "assessorias",
    "list",
    1
@@ -205,6 +217,12 @@
   [
    "16:33",
    "material-africas",
+   "list",
+   1
+  ],
+  [
+   "16:38",
+   "assessorias",
    "list",
    1
   ],
@@ -215,22 +233,10 @@
    1
   ],
   [
-   "16:40",
-   "app-an-arquivo",
-   "write",
-   1
-  ],
-  [
-   "16:45",
-   "app-an-arquivo",
-   "write",
-   1
-  ],
-  [
    "16:48",
    "assessorias",
    "list",
-   5
+   1
   ],
   [
    "16:48",
@@ -239,16 +245,22 @@
    1
   ],
   [
-   "17:03",
+   "16:53",
    "assessorias",
    "list",
-   5
+   1
   ],
   [
-   "17:03",
+   "16:55",
    "assessorias",
-   "write",
-   3
+   "list",
+   1
+  ],
+  [
+   "17:02",
+   "assessorias",
+   "list",
+   1
   ],
   [
    "17:03",
@@ -257,44 +269,38 @@
    1
   ],
   [
-   "17:04",
+   "17:07",
    "assessorias",
    "list",
    1
   ],
   [
-   "17:04",
+   "17:10",
+   "assessorias",
+   "list",
+   1
+  ],
+  [
+   "17:10",
    "assessorias",
    "write",
    1
   ],
   [
-   "17:09",
-   "assessorias",
-   "list",
-   1
-  ],
-  [
-   "17:11",
-   "assessorias",
-   "list",
-   1
-  ],
-  [
-   "17:17",
-   "assessorias",
-   "list",
-   1
-  ],
-  [
    "17:18",
    "assessorias",
    "list",
-   4
+   1
   ],
   [
    "17:18",
    "material-africas",
+   "list",
+   1
+  ],
+  [
+   "17:23",
+   "assessorias",
    "list",
    1
   ],
@@ -305,16 +311,22 @@
    1
   ],
   [
-   "17:30",
-   "app-an-arquivo",
+   "17:25",
+   "assessorias",
    "write",
    1
   ],
   [
-   "17:33",
+   "17:30",
+   "cliques-araraquara-news",
+   "list",
+   1
+  ],
+  [
+   "17:32",
    "assessorias",
    "list",
-   5
+   1
   ],
   [
    "17:33",
@@ -323,13 +335,19 @@
    1
   ],
   [
-   "17:39",
+   "17:37",
+   "material-africas",
+   "list",
+   1
+  ],
+  [
+   "17:38",
    "assessorias",
    "list",
    1
   ],
   [
-   "17:47",
+   "17:40",
    "assessorias",
    "list",
    1
@@ -338,43 +356,31 @@
    "17:48",
    "assessorias",
    "list",
-   4
+   1
   ],
   [
    "17:48",
    "material-africas",
+   "list",
+   1
+  ],
+  [
+   "17:53",
+   "assessorias",
    "list",
    1
   ],
   [
    "17:54",
    "assessorias",
+   "list",
+   1
+  ],
+  [
+   "18:00",
+   "assessorias",
    "write",
    3
-  ],
-  [
-   "17:55",
-   "assessorias",
-   "list",
-   1
-  ],
-  [
-   "17:55",
-   "assessorias",
-   "write",
-   1
-  ],
-  [
-   "18:00",
-   "app-an-arquivo",
-   "write",
-   1
-  ],
-  [
-   "18:00",
-   "cliques-araraquara-news",
-   "list",
-   1
   ],
   [
    "18:02",
@@ -384,39 +390,33 @@
   ],
   [
    "18:03",
-   "assessorias",
-   "list",
-   4
-  ],
-  [
-   "18:03",
    "material-africas",
    "list",
    1
   ],
   [
-   "18:05",
+   "18:08",
    "assessorias",
    "list",
    1
   ],
   [
-   "18:10",
+   "18:09",
    "assessorias",
    "list",
    1
   ],
   [
-   "18:17",
+   "18:09",
    "assessorias",
-   "list",
+   "write",
    1
   ],
   [
    "18:18",
    "assessorias",
    "list",
-   4
+   1
   ],
   [
    "18:18",
@@ -425,10 +425,10 @@
    1
   ],
   [
-   "18:25",
+   "18:23",
    "assessorias",
    "list",
-   1
+   2
   ],
   [
    "18:30",
@@ -443,10 +443,10 @@
    1
   ],
   [
-   "18:33",
+   "18:32",
    "assessorias",
    "list",
-   5
+   1
   ],
   [
    "18:33",
@@ -455,26 +455,14 @@
    1
   ],
   [
-   "18:40",
-   "app-an-arquivo",
-   "list",
-   1
-  ],
-  [
-   "18:40",
-   "app-an-arquivo",
-   "write",
-   1
-  ],
-  [
-   "18:40",
+   "18:38",
    "assessorias",
    "list",
    1
   ],
   [
    "18:40",
-   "material-africas",
+   "assessorias",
    "list",
    1
   ],
@@ -482,11 +470,17 @@
    "18:48",
    "assessorias",
    "list",
-   5
+   1
   ],
   [
-   "18:53",
+   "18:48",
    "material-africas",
+   "list",
+   1
+  ],
+  [
+   "18:52",
+   "assessorias",
    "list",
    1
   ],
@@ -497,39 +491,45 @@
    1
   ],
   [
-   "19:03",
-   "assessorias",
-   "list",
-   5
-  ],
-  [
-   "19:03",
-   "material-africas",
-   "list",
-   1
-  ],
-  [
-   "19:04",
-   "assessorias",
-   "list",
-   1
-  ],
-  [
-   "19:18",
-   "assessorias",
-   "list",
-   5
-  ],
-  [
-   "19:18",
-   "material-africas",
-   "list",
-   1
-  ],
-  [
-   "19:20",
+   "19:00",
    "app-an-arquivo",
    "write",
+   1
+  ],
+  [
+   "19:03",
+   "assessorias",
+   "list",
+   1
+  ],
+  [
+   "19:03",
+   "material-africas",
+   "list",
+   1
+  ],
+  [
+   "19:08",
+   "assessorias",
+   "list",
+   1
+  ],
+  [
+   "19:10",
+   "assessorias",
+   "list",
+   1
+  ],
+  [
+   "19:18",
+   "assessorias",
+   "list",
+   1
+  ],
+  [
+   "19:18",
+   "material-africas",
+   "list",
    1
   ],
   [
@@ -539,15 +539,9 @@
    1
   ],
   [
-   "19:22",
-   "cliques-araraquara-news",
+   "19:24",
+   "assessorias",
    "list",
-   1
-  ],
-  [
-   "19:30",
-   "app-an-arquivo",
-   "write",
    1
   ],
   [
@@ -558,24 +552,18 @@
   ],
   [
    "19:33",
-   "assessorias",
-   "list",
-   5
-  ],
-  [
-   "19:33",
    "material-africas",
    "list",
    1
   ],
   [
-   "19:40",
-   "app-an-arquivo",
-   "write",
+   "19:38",
+   "assessorias",
+   "list",
    1
   ],
   [
-   "19:40",
+   "19:39",
    "assessorias",
    "list",
    1
@@ -585,12 +573,6 @@
    "assessorias",
    "list",
    1
-  ],
-  [
-   "19:48",
-   "assessorias",
-   "list",
-   5
   ],
   [
    "19:48",
@@ -605,10 +587,16 @@
    1
   ],
   [
-   "20:03",
+   "19:55",
    "assessorias",
    "list",
-   5
+   1
+  ],
+  [
+   "20:02",
+   "assessorias",
+   "list",
+   1
   ],
   [
    "20:03",
@@ -617,16 +605,22 @@
    1
   ],
   [
-   "20:10",
+   "20:08",
    "assessorias",
    "list",
    1
   ],
   [
-   "20:18",
+   "20:09",
    "assessorias",
    "list",
-   5
+   1
+  ],
+  [
+   "20:17",
+   "assessorias",
+   "list",
+   1
   ],
   [
    "20:18",
