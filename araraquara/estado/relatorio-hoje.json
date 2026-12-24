@@ -856,11 +856,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube dos quatro grandes (Corinthians) com tema de registro de jogadores e pendências financeiras; não é jogo, contratação confirmada nem resultado. Fora da régua de fato confirmado para esporte."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Atacante do Santos vira alvo do Mirassol para a próxima temporada",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes (Santos) com notícia de bastidor e rumor: interesse do Mirassol em atacante que não faz parte dos planos do técnico. Não é fato confirmado (sem contratação anunciada, saída"
   }
  ],
  "resumo": {
   "na fila": 12,
-  "nota baixa": 48,
+  "nota baixa": 49,
   "repetida": 33,
   "publicada": 6,
   "sem foto": 1,
