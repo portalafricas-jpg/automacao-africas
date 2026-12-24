@@ -16,7 +16,7 @@ Atualizado em 24/12/2026
 - Vagas do Google: alerta diário ligado desde 22/12, na primeira página e no carrossel. Matéria única. Robô do link da vaga (vagas.py) montado e desligado.
 - Rodízio de clientes no fim da matéria: no ar desde 22/12, 9 clientes.
 - Clique no WhatsApp do Galpão: aviso por e-mail a cada clique (cliques_an.py, a cada 5 min), validado 23/12.
-- Tempo: carrossel de 4 telas às 19h30, validado em 23/12. Título com data curta (ex.: "24 dez").
+- Tempo: 4 telas aprovadas em 23/12, no ar às 19h30 pelo robô principal (araraquara.yml chama tempo.py e tempo_carrossel.py). A matéria entra no RSS de Cidade e o redes_an.py faz o carrossel quando ela sai no site. A versão vermelha das 18h foi apagada em 24/12. Data curta ("25 dez").
 - Painel 3W Control: o robô NÃO entra sozinho (login com código). Correções só com login do Washington.
 - Comentários: Comente APP ligado. Respostas no Facebook do AN e do Portal Cidade ligadas. Crítica vai por e-mail à redação.
 - dlvr.it desligado. O Portal Cidade no Facebook recebe tudo.
@@ -58,7 +58,7 @@ Atualizado em 24/12/2026
 - Reels: voz narrada, ganchos, palavras grandes. Testar voz do Washington (VoxCPM2). Documentário de 2 ou 3 casos.
 - Concorrentes: discutir menos posts e mais vídeo.
 - Carrossel da Câmara; quadros Na Tela, Sextou, Onde Ir, Informação útil.
-- TEMPO: nome longo (Américo Brasiliense) invade a coluna; música de fundo depende de vídeo; última tela no padrão do app (fundo preto).
+- TEMPO: música de fundo depende de transformar em vídeo.
 - Rosto na 1ª tela: avaliar capa própria no lugar da arte do site.
 - Adoção de animais: carrossel semanal (site da Prefeitura bloqueado).
 - Fotos do WhatsApp (SECOM e Notícias da Região), sem vítima, rosto ou placa.
