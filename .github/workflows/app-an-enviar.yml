@@ -1,0 +1,32 @@
+name: App AN - enviar build 71.0.0 para análise na App Store
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_id:
+        description: "id do build no EAS"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pyjwt cryptography
+      - name: chave da Apple para o EAS
+        env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
+        run: python3 lojas/chave_apple_eas.py
+      - name: subir o build para o App Store Connect
+        env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1, EXPO_ASC_API_KEY_PATH: "/tmp/AuthKey_TLWVT7GWDT.p8", EXPO_ASC_KEY_ID: "TLWVT7GWDT", EXPO_ASC_ISSUER_ID: "a7095f27-98a1-4d57-9d36-74e4e3d958ba" }
+        run: npx --yes eas-cli@latest submit -p ios --id "${{ github.event.inputs.build_id }}" --non-interactive
+      - name: anexar e enviar para análise
+        env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
+        run: PYTHONPATH=lojas python3 lojas/enviar_apple.py

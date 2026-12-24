@@ -1,0 +1,60 @@
+"""Anexa o build iOS mais novo à versão 71.0.0 e envia para análise da App Store.
+
+Só roda depois que o eas submit subiu o build para o App Store Connect.
+"""
+import os, time, sys, requests, jwt
+from lojas_chave_listar import chave_listar
+
+APP = "6476938050"
+VERSAO = "71.0.0"
+A = "https://api.appstoreconnect.apple.com/v1"
+tok = jwt.encode({"iss": "a7095f27-98a1-4d57-9d36-74e4e3d958ba", "iat": int(time.time()),
+                  "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
+                 chave_listar(os.environ["ASC_KEY"]), algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
+H = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}
+
+
+def pedir(m, c, corpo=None):
+    r = requests.request(m, A + c, headers=H, json=corpo, timeout=120)
+    if r.status_code >= 300:
+        print("ERRO", m, c, r.status_code, r.text[:600])
+        sys.exit(1)
+    return r.json() if r.text else {}
+
+
+vs = pedir("GET", f"/apps/{APP}/appStoreVersions?limit=20")["data"]
+vid = next(x["id"] for x in vs if x["attributes"]["versionString"] == VERSAO)
+
+# espera o build processar no App Store Connect (até ~25 min)
+bid = None
+for _ in range(50):
+    bs = pedir("GET", f"/builds?filter[app]={APP}&limit=10")["data"]
+    for b in bs:
+        at = b["attributes"]
+        if at.get("version") == "2" and at.get("processingState") == "VALID":
+            bid = b["id"]
+            break
+    if bid:
+        break
+    print("aguardando o build processar...")
+    time.sleep(30)
+if not bid:
+    print("ERRO: build não ficou válido no App Store Connect a tempo")
+    sys.exit(1)
+print("build", bid)
+
+# anexa o build à versão
+pedir("PATCH", f"/appStoreVersions/{vid}/relationships/build",
+      {"data": {"type": "builds", "id": bid}})
+print("build anexado")
+
+# envia para análise
+rs = pedir("POST", "/reviewSubmissions", {"data": {"type": "reviewSubmissions",
+           "attributes": {"platform": "IOS"},
+           "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})["data"]["id"]
+pedir("POST", "/reviewSubmissionItems", {"data": {"type": "reviewSubmissionItems",
+      "relationships": {"reviewSubmission": {"data": {"type": "reviewSubmissions", "id": rs}},
+                        "appStoreVersion": {"data": {"type": "appStoreVersions", "id": vid}}}}})
+pedir("PATCH", f"/reviewSubmissions/{rs}", {"data": {"type": "reviewSubmissions", "id": rs,
+      "attributes": {"submitted": True}}})
+print("ENVIADO PARA ANÁLISE:", VERSAO, "envio", rs)
