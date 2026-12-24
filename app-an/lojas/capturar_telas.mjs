@@ -16,7 +16,8 @@ await pagina.goto(URL, { waitUntil: 'networkidle', timeout: 90000 });
 await pagina.waitForTimeout(4000);
 
 // Na tela Monte seu app, liga 4 assuntos pelo botão de cada linha e entra.
-if (await pagina.getByText('Monte seu app').isVisible().catch(() => false)) {
+await pagina.getByText('Entrar no app', { exact: true }).first().waitFor({ timeout: 15000 }).catch(() => {});
+if (await pagina.getByText('Entrar no app', { exact: true }).first().isVisible().catch(() => false)) {
   const chaves = pagina.locator('[role="switch"], input[type="checkbox"]');
   const total = await chaves.count();
   console.log('chaves encontradas:', total);
