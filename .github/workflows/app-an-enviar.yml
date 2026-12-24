@@ -24,6 +24,9 @@ jobs:
       - name: chave da Apple para o EAS
         env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
         run: python3 lojas/chave_apple_eas.py
+      - name: pacotes do app
+        working-directory: app-an
+        run: npm ci --silent
       - name: subir o build para o App Store Connect
         env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1, EXPO_ASC_API_KEY_PATH: "/tmp/AuthKey_TLWVT7GWDT.p8", EXPO_ASC_KEY_ID: "TLWVT7GWDT", EXPO_ASC_ISSUER_ID: "a7095f27-98a1-4d57-9d36-74e4e3d958ba" }
         working-directory: app-an
