@@ -1832,12 +1832,108 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Edital de divulgação geral de notas: resultado de processo seletivo, nota 0."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "JUL 03 EDITAL DE DIVULGAÇÃO DOS GABARITOS DAS PROVAS OBJETIVAS - Professor de Ed. Básica II Artes (30...",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "01 DEZ 2026 - 14h56 DEZ 01 Comunicados de Audiência Pública Comunicado: Audiência Pública precedente à votação do Projet",
+   "fonte": "Câmara de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Corinthians utiliza aporte de R$ 40 milhões para quitar salários e dívidas fiscais",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: operação financeira e dívidas do clube, não é fato esportivo do jogo, contratação ou título. Política/finanças internas do clube, fora da régua."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "JUL 16 EDITAL DE RETIFICAÇÃO E HOMOLOGAÇÃO DOS GABARITOS DAS PROVAS OBJETIVAS",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital burocrático de retificação e homologação de gabaritos de concurso/processo seletivo; sem vagas ou resultado de concurso grande."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "JUL 10 EDITAL DE DIVULGAÇÃO DO JULGAMENTO DOS RECURSOS REFERENTES AOS GABARITOS DAS PROVAS...",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital burocrático de julgamento de recursos de gabaritos; sem interesse para o leitor."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "05 DEZ 2024 - 14h56 DEZ 05 Comunicados - Demais Comunicados Comunicado: Publicações dos atos oficiais no Diário Oficial ",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Comunicado institucional de publicação de atos no Diário Oficial da Câmara de Matão, sem informação útil; notícia de 2024, velha."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "04 DEZ 2026 - 09h23 DEZ 04 Matérias Institucionais Vereadores participam da inauguração da primeira usina fotovoltaica d",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Inauguração de usina fotovoltaica em Matão é matéria institucional com economia aos cofres públicos; relevância local baixa, sem serviço ao morador. Abaixo do corte útil."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "04 DEZ 2026 - 09h22 DEZ 04 Matérias Institucionais Comissão discute regulamentação da lei que enquadra ADIs no magistéri",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Reunião de comissão da Câmara de Matão sobre regulamentação de piso do magistério; é sessão/comissão de rotina, tema com alguma relevância para professores, mas sem decisão aprovada."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "04 DEZ 2026 - 09h21 DEZ 04 Matérias Institucionais Vereador sugere monitoramento para inibir vandalismo em praças e parq",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Projeto de vereador de Matão sobre monitoramento de praças; proposta sem aprovação, baixa utilidade imediata."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "04 DEZ 2026 - 09h19 DEZ 04 Matérias Institucionais Claudia Maniscalco Toledo recebe Título de Cidadã Matonense e Centro ",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem protocolar (título de cidadã e honra ao mérito) de Matão."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "03 DEZ 2026 - 16h06 DEZ 03 Comunicados de Audiência Pública Comunicado: Audiência Pública precedente à votação dos Proje",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Comunicado de audiência pública de Matão sobre projetos de lei; aviso de rotina, sem pauta de grande impacto descrita. Abaixo do corte."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "27 NOV 2026 - 12h29 NOV 27 Matérias Institucionais Política municipal de apoio à agricultura familiar é proposta na Câma",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Projeto de vereador de Matão para programa de agricultura familiar; ainda em tramitação, sem efeito direto imediato."
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 131,
-  "repetida": 56,
+  "nota baixa": 141,
+  "repetida": 58,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
