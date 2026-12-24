@@ -2552,13 +2552,37 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "5: Palmeiras: valor de premiação da Libertadores-2026 divulgado pela Conmebol é fato confirmado, mas é repercussão financeira sem efeito direto para o morador de Araraquara; fica no limite, sem urgênc"
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Comunicado",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:34",
+   "titulo": "Comunicado",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: [SEMPRE] Prefeitura de Araraquara: horários especiais do transporte coletivo nas férias escolares (28/12/2026 a 04/02/2027). Serviço útil com prazo, entra com nota 7."
+  },
+  {
+   "hora": "21:34",
+   "titulo": "Comunicado",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "Ônibus de Araraquara terão horário de férias"
   }
  ],
  "resumo": {
   "nota baixa": 165,
-  "repetida": 83,
-  "na fila": 41,
-  "publicada": 19,
+  "repetida": 84,
+  "na fila": 42,
+  "publicada": 20,
   "recusada pelo redator": 6,
   "sem foto": 3,
   "não abriu": 2
