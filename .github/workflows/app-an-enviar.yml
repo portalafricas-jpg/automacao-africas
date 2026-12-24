@@ -30,7 +30,16 @@ jobs:
       - name: subir o build para o App Store Connect
         env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1, EXPO_ASC_API_KEY_PATH: "/tmp/AuthKey_TLWVT7GWDT.p8", EXPO_ASC_KEY_ID: "TLWVT7GWDT", EXPO_ASC_ISSUER_ID: "a7095f27-98a1-4d57-9d36-74e4e3d958ba" }
         working-directory: app-an
-        run: npx --yes eas-cli@latest submit -p ios --id "${{ github.event.inputs.build_id }}" --non-interactive --verbose
+        run: set -o pipefail; npx --yes eas-cli@latest submit -p ios --id "${{ github.event.inputs.build_id }}" --non-interactive --verbose 2>&1 | tee /tmp/sub.txt
       - name: anexar e enviar para análise
         env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
         run: PYTHONPATH=lojas python3 lojas/enviar_apple.py
+      - name: motivo da recusa do envio (registro do Expo)
+        if: failure()
+        env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}" }
+        run: |
+          SID=$(grep -o 'submissions/[0-9a-f-]*' /tmp/sub.txt | head -1 | cut -d/ -f2)
+          curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql \
+            -d "{\"query\":\"{ submissionById(id: \\\"$SID\\\") { id status error { message errorCode } logFileUrls } }\"}" | head -c 3000
+          echo
+          for u in $(curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql -d "{\"query\":\"{ submissionById(id: \\\"$SID\\\") { logFileUrls } }\"}" | grep -o 'https://[^"]*'); do curl -s "$u" | tail -c 2500; echo; done
