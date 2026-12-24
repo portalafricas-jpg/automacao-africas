@@ -808,15 +808,47 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorreu em São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias/crimes com efeito para o leitor de Araraquara; porém, homicídio em São Carlos é crime grave "
+  },
+  {
+   "hora": "11:34",
+   "titulo": "O que a Embraer passou a fazer no Brasil com o programa Gripen",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre a Embraer e o programa Gripen, sem efeito direto em Araraquara e região. Fora da régua de entrada (nacional sem efeito local)."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Entre as 10 melhores do Brasil em qualidade de vida por dois anos seguidos, esta cidade paulista tem 2.763 moradores e u",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Cidade paulista de fora da região de governo de Araraquara, sem tragédia, crime ou fato útil ao morador de Araraquara; conteúdo de ranking e festa sem efeito local."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "São Paulo fecha a contratação de zagueiro do Bahia para 2027",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube dos quatro grandes (São Paulo) com contratação anunciada e confirmada (acordo com o Bahia pelo zagueiro Kanu para 2027). Fato confirmado de contratação, nota 6."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "São Paulo fecha a contratação de zagueiro do Bahia para 2027",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de transferência do São Paulo (Kanu, do Bahia) sem relação com Araraquara e região. Pela régua editorial, notícia nacional sem efeito direto na cidade tem nota 0 a 5 e fica fora. Esporte de cl"
   }
  ],
  "resumo": {
-  "na fila": 11,
-  "nota baixa": 44,
+  "na fila": 12,
+  "nota baixa": 46,
   "repetida": 33,
   "publicada": 6,
   "sem foto": 1,
   "não abriu": 2,
-  "recusada pelo redator": 4
+  "recusada pelo redator": 5
  }
 }
