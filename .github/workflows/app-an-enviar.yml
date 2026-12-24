@@ -25,6 +25,7 @@ jobs:
         env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
         run: |
           python3 lojas/chave_apple_eas.py
+          openssl pkey -in /tmp/AuthKey_TLWVT7GWDT.p8 -out /tmp/AuthKey_pkcs8.p8 >/dev/null 2>&1 && mv /tmp/AuthKey_pkcs8.p8 /tmp/AuthKey_TLWVT7GWDT.p8 && echo "chave convertida para PKCS8" || echo "chave nao pode ser convertida"
           openssl pkcs8 -nocrypt -in /tmp/AuthKey_TLWVT7GWDT.p8 -noout >/dev/null 2>&1 && echo "chave PKCS8 ok" || echo "chave com formato errado"
       - name: pacotes do app
         working-directory: app-an
