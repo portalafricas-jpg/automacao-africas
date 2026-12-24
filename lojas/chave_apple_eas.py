@@ -12,7 +12,8 @@ def chave_apple_texto(t):
             pass
     if "BEGIN" in t:
         corpo = re.sub(r"-----[^-]+-----", "", t).replace(" ", "").replace("\n", "")
-        t = "-----BEGIN PRIVATE KEY-----\n" + corpo + "\n-----END PRIVATE KEY-----\n"
+        linhas = "\n".join(corpo[i:i + 64] for i in range(0, len(corpo), 64))
+        t = "-----BEGIN PRIVATE KEY-----\n" + linhas + "\n-----END PRIVATE KEY-----\n"
     return t
 
 if __name__ == "__main__":
