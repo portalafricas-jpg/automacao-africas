@@ -19,6 +19,6 @@ jobs:
         with: { node-version: 22 }
       - env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EXPO_NO_TELEMETRY: 1 }
         run: |
-          npx --yes eas-cli@latest build:view ${{ github.event.inputs.build }} --json > /tmp/b.json 2>/tmp/err.txt || true
-          python3 -c "import json;b=json.load(open('/tmp/b.json'));print('STATUS',b.get('status'));print('ERRO',b.get('error'));print('FASE',b.get('buildDetailsPageUrl'))" || cat /tmp/err.txt
+          cd app-an && npx --yes eas-cli@latest build:view ${{ github.event.inputs.build }} --json > /tmp/b.json 2>/tmp/err.txt || true
+          cd app-an; python3 -c "import json;b=json.load(open('/tmp/b.json'));print('STATUS',b.get('status'));print('ERRO',b.get('error'));print('FASE',b.get('buildDetailsPageUrl'))" || cat /tmp/err.txt; cd $GITHUB_WORKSPACE
           tail -c 1500 /tmp/err.txt || true
