@@ -23,7 +23,23 @@ jobs:
         with: { node-version: 22, cache: npm, cache-dependency-path: app-an/package-lock.json }
       - run: python lojas/chaveiro_an.py
         env: { CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}" }
-      - env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1 }
+      - name: chave da Apple para o EAS
+        env: { ASC_KEY: "${{ secrets.ASC_KEY }}" }
+        run: |
+          python3 - <<'PY'
+import os,re,base64
+t=os.environ["ASC_KEY"].strip().replace("\\n","\n")
+if "BEGIN" not in t:
+    try:
+        d=base64.b64decode(t).decode()
+        if "BEGIN" in d: t=d
+    except Exception: pass
+if "BEGIN" in t:
+    corpo=re.sub(r"-----[^-]+-----","",t).replace(" ","").replace("\n","")
+    t="-----BEGIN PRIVATE KEY-----\n"+corpo+"\n-----END PRIVATE KEY-----\n"
+open("/tmp/AuthKey_TLWVT7GWDT.p8","w").write(t)
+PY
+      - env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1, EXPO_ASC_API_KEY_PATH: "/tmp/AuthKey_TLWVT7GWDT.p8", EXPO_ASC_KEY_ID: "TLWVT7GWDT", EXPO_ASC_ISSUER_ID: "a7095f27-98a1-4d57-9d36-74e4e3d958ba", EAS_NO_VCS: 1, EXPO_NO_TELEMETRY: 1 }
         run: |
           # monta numa cópia fora do repositório: assim sobem só os arquivos do app (sem o repositório inteiro)
           # e o google-services.json, que não fica no repositório público
