@@ -818,14 +818,14 @@ function Manchetes({ ctx, itens }) {
   );
 }
 
-function Cabecalho({ ctx, icone, titulo, verTodos, acao = 'Ver todos', mais }) {
+function Cabecalho({ ctx, icone, titulo, verTodos, acao = 'Ver todos', mais, pequeno }) {
   const { t } = ctx;
   const [menu, setMenu] = useState(false);
   return (
     <View style={{ marginBottom: 10 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 }}>
-        {icone && <Ico n={icone} s={26} c={t.texto} />}
-        <Text style={{ flex: 1, color: t.texto, fontSize: 28, fontWeight: '800' }}>{titulo}</Text>
+        {icone && <Ico n={icone} s={pequeno ? 19 : 26} c={t.texto} />}
+        <Text style={{ flex: 1, color: t.texto, fontSize: pequeno ? 19 : 28, fontWeight: '800' }}>{titulo}</Text>
         {verTodos && <Pressable onPress={verTodos} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: COR, fontWeight: '600' }}>{acao}</Text><Ico n="chevron-forward" s={16} c={COR} /></Pressable>}
         {mais && <Pressable onPress={() => setMenu(!menu)} hitSlop={10} accessibilityLabel="Mais opções" style={{ paddingLeft: 6 }}><Ico n="ellipsis-horizontal" s={20} c={t.fraco} /></Pressable>}
       </View>
@@ -1209,7 +1209,7 @@ function CarrosselInstagram({ ctx }) {
   const perfil = 'https://www.instagram.com/araraquara_news/';
   return (
     <View style={{ marginTop: 22 }}>
-      <Cabecalho ctx={ctx} icone="logo-instagram" titulo="@araraquara_news" verTodos={() => Linking.openURL(perfil)} acao="Seguir" />
+      <Cabecalho ctx={ctx} icone="logo-instagram" titulo="Instagram" pequeno verTodos={() => Linking.openURL(perfil)} acao="Seguir" />
       <ScrollView ref={ref} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 10, gap: G }}
         onScrollBeginDrag={() => { pausa.current = Date.now() + 8000; }} onScroll={(e) => { pos.current = Math.round(e.nativeEvent.contentOffset.x / (L + G)); }} scrollEventThrottle={64}>
         {instagram.map((m) => (
