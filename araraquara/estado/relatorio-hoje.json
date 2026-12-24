@@ -1248,11 +1248,35 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Crime em São Carlos, cidade fora da lista da região: só entra tragédia/crime. Homicídio é tragédia e cidade vizinha, então pela regra entraria em regiao com nota 7; porém a descrição é um texto lit"
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Taquaritinga do Norte divulga resultado preliminar de concurso para condutor escolar; recursos até 29 de dezembro",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado preliminar de concurso e prazo de recurso de cidade fora da região de governo (Taquaritinga do Norte não está na lista; é edital burocrático). Nota 0."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Melhores desempenhos defensivos do Timão por temporada",
+   "fonte": "Busca Itápolis",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo de análise/estatística de temporadas do Corinthians, sem fato confirmado de jogo, contratação ou placar. Dia a dia e opinião de clube: nota 0."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Corinthians recebe aporte e quita salários, 13º e parcelas com a União",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "4: Notícia sobre pendências financeiras do Corinthians (aporte da União, salários, transfer ban). Não é jogo, contratação, título ou lesão; é política/financeira interna do clube. Régua pede fato conf"
   }
  ],
  "resumo": {
   "na fila": 18,
-  "nota baixa": 84,
+  "nota baixa": 87,
   "repetida": 34,
   "publicada": 7,
   "sem foto": 1,
