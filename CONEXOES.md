@@ -173,7 +173,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - app-an-firebase-link.yml: App AN - Firebase (link de autorização) (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, YT_CLIENT_ID
 - app-an-firebase.yml: App AN - Firebase (montar) (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET
 - app-an-lojas-telas.yml: App Araraquara News - telas para a loja (acionado sob demanda ou pelo cron-job.org)
-- app-an-montar.yml: App AN - montar app (Expo/EAS) (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, EXPO_TOKEN
+- app-an-montar.yml: App AN - montar app (Expo/EAS) (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_KEY, CLOUDFLARE_API_TOKEN, EXPO_TOKEN
 - app-an-onibus-ler.yml: App AN - ler horários da NovoCard (acionado sob demanda ou pelo cron-job.org)
 - app-an-politicos.yml: App AN - fotos dos políticos (Drive) (acionado sob demanda ou pelo cron-job.org)
 - app-an-previa.yml: App Araraquara News - prévia web (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, META_USER_TOKEN
@@ -286,6 +286,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
 - ANTHROPIC_API_KEY: alarme-repetidas.yml, an-limpar-banco.yml, an-redes.yml, an-teste-foto.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, robo.yml, seicho-previa.yml, seicho.yml, short-materia.yml, temas.yml, teste-legendas.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml, video-assessoria.yml
 - ASC_API_KEY_P: lojas-listar.yml
+- ASC_KEY: app-an-montar.yml
 - CLOUDFLARE_API_TOKEN: admob-codigo.yml, an-clique-avisos.yml, an-clique-publicar.yml, an-drive-codigo.yml, an-ponte.yml, an-verificar.yml, ao-vivo.yml, app-an-audios.yml, app-an-aviso-teste.yml, app-an-eas-fcm.yml, app-an-firebase.yml, app-an-montar.yml, app-an-previa.yml, araraquara.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, kv-uso.yml, material-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, tiktok.yml, triagem.yml, video-assessoria.yml, video-preparar-bruto.yml
 - EXPO_TOKEN: app-an-eas-fcm.yml, app-an-montar.yml
 - FB_PAGE_ID: ao-vivo.yml, apagar-duplicados.yml, carrossel-an-publicar.yml, comentarios.yml, diag-direct.yml, espelho.yml, metricas.yml, painel-numeros.yml, redes.yml, reels-agora.yml, reels-an-publicar.yml, repostar-liniker.yml, teste-direct.yml, teste-meta.yml
