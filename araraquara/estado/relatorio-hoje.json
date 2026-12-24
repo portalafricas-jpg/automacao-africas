@@ -1712,12 +1712,52 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: REGIÃO-OFICIAL: mensagem institucional de Natal da Câmara de Matão, sem informação útil."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Previsão: sexta-feira de garoa fraca em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Palmeiras vence Prefeitura de SP em ação de R$367 milhões sobre ISS",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de bastidor jurídico/institucional de clube, sem jogo, contratação ou título; não cumpre a régua dos quatro grandes."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Arquivos - Lei Aldir Blanc",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico de arquivo sem conteúdo útil nem fato identificável."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Comunicado às pessoas jurídicas A Prefeitura Municipal de Santa Ernestina comunica que, a partir de 1º de janeiro de 202",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comunicado administrativo de 2025 (nota fiscal), notícia velha e sem informação útil para o leitor de hoje."
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Participe: CRAS quer ouvir sua opinião sobre cursos e oficinas https://docs.google.com/forms/d/e/1FAIpQLScj_kZNQ_pPW8JU5",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Pesquisa de opinião institucional do CRAS de Santa Ernestina, de 2025; sem efeito direto e sem prazo útil."
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 121,
-  "repetida": 51,
+  "nota baixa": 125,
+  "repetida": 52,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
