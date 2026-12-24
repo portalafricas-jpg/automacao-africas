@@ -2048,12 +2048,52 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Sessão solene de entrega de título de cidadão em Rincão; homenagem protocolar, fora da régua."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Uva-passa, chocolate e osso: o que o cachorro não pode comer na ceia",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Dica genérica de pet na ceia, sem fato local nem informação urgente; não entra."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "04 DEZ 2026 - 11h03 DEZ 04 ELEIÇÃO DA MESA DIRETORA - BIÊNIO 2027/2028. ELEIÇÃO DA MESA DIRETORA - BIÊNIO 2027/2028. 165",
+   "fonte": "Câmara de Motuca",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Câmara de Rincão (região), eleição da Mesa de dezembro já passada; aviso protocolar de sessão, fora da régua. Também é de cidade da região sem efeito útil."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Cmara municipal de rinco transfere sesso ordinria para o dia 3 de novembro.html",
+   "fonte": "Câmara de Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Aviso de transferência de sessão ordinária da Câmara de Rincão sem pauta relevante; fora da régua."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Transfere ponto facultativo do dia do servidor pblico para 30 de outubro.html",
+   "fonte": "Câmara de Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ponto facultativo do Dia do Servidor transferido, data de outubro já passada; notícia velha e burocrática."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Acesso a Informação - SIC",
+   "fonte": "Câmara de Rincão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Página institucional genérica de acesso à informação, sem fato novo; release sem informação útil."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 154,
-  "repetida": 58,
+  "nota baixa": 158,
+  "repetida": 59,
   "publicada": 8,
   "sem foto": 1,
   "não abriu": 3,
