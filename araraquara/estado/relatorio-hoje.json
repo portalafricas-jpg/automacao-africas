@@ -712,12 +712,28 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Quatro Guerreiras Grenás são premiadas no Paulistão"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Ferroviária conhece datas e horários dos jogos do Paulistão 2027",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:48",
+   "titulo": "Quatro Guerreiras Grenás são premiadas no Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "na fila": 9,
   "nota baixa": 40,
-  "repetida": 30,
+  "repetida": 32,
   "publicada": 6,
   "sem foto": 1,
   "não abriu": 2,
