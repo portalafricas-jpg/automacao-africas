@@ -164,6 +164,7 @@
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/",
+  "janela_horas": 6,
   "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
  },
  {
@@ -171,15 +172,17 @@
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://www.futebolinterior.com.br/rss/",
+  "janela_horas": 6,
   "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
  },
  {"nome": "DAAE Araraquara", "categoria": "cotidiano", "tipo": "rss", "url": "https://daaeararaquara.com.br/feed/"},
- {"nome": "Ferroviária - site oficial", "categoria": "esporte", "tipo": "rss", "url": "https://ferroviariasaf.com/feed/"},
+ {"nome": "Ferroviária - site oficial", "categoria": "esporte", "tipo": "rss", "url": "https://ferroviariasaf.com/feed/", "janela_horas": 6},
  {
   "nome": "iG Esporte",
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://esporte.ig.com.br/rss/",
+  "janela_horas": 6,
   "exigir": "ferrovi|guerreira|gren[aá]|corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor",
   "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
   "clube": true
@@ -189,6 +192,7 @@
   "categoria": "esporte",
   "tipo": "pagina",
   "url": "https://esporte.ig.com.br/noticias/",
+  "janela_horas": 6,
   "padrao_link": "/",
   "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras",
   "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos"
