@@ -24,4 +24,7 @@ jobs:
           npx --yes eas-cli@latest build:view ${{ github.event.inputs.build }} --json > /tmp/b.json 2> /tmp/err.txt || true
           echo "--- JSON ---"; head -c 3000 /tmp/b.json || true
           echo "--- ERRO ---"; head -c 3000 /tmp/err.txt || true
+          python3 -c "import json;print(json.load(open('/tmp/b.json'))['logFileUrls'][0])" > /tmp/logurl.txt 2>/dev/null || python3 -c "import json;print(json.load(open('/tmp/b.json'))['logFileUrls'][0])" || true
+          curl -s "$(cat /tmp/logurl.txt)" -o /tmp/log.txt || true
+          echo "--- LOG (fim) ---"; tail -c 4000 /tmp/log.txt || true
           exit 0
