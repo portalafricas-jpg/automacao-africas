@@ -728,15 +728,31 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:04",
+   "titulo": "Araraquara terá 14 feriados em 2027; confira quais dá para emendar",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Calendário de feriados de 2027 com possível emenda; utilidade leve para o morador, mas sem prazo nem serviço direto. Não é notícia de Câmara ou prefeitura, então nota modesta."
+  },
+  {
+   "hora": "11:04",
+   "titulo": "ESPECIAL SUPERCOPA DO BRASIL: Corinthians derruba Flamengo e quebra jejum de 35 anos",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria recusada: o texto é um especial retrospectivo sobre a Supercopa do Brasil de 1º de fevereiro de 2026, disputada em Brasília, sem ligação direta com Araraquara ou região. Pela régua editorial, "
   }
  ],
  "resumo": {
   "na fila": 9,
-  "nota baixa": 40,
+  "nota baixa": 41,
   "repetida": 32,
   "publicada": 6,
   "sem foto": 1,
   "não abriu": 2,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 2
  }
 }
