@@ -623,7 +623,7 @@ function Inicio({ ctx }) {
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
-          {pecas.flatMap((p, i) => (i === 0 ? [p] : [<View key={`sep${i}`} style={{ height: 14, backgroundColor: 'rgba(128,128,128,0.22)' }} />, p]))}
+          {pecas}
           <PodcastFaixa ctx={ctx} />
           {!!ultimas.length && <View style={{ marginTop: 24 }}>
             <Cabecalho ctx={ctx} icone="time-outline" titulo="Últimas postagens" mais={() => ctx.ocultar('ultimas')} />
@@ -824,8 +824,8 @@ function Cabecalho({ ctx, icone, titulo, verTodos, acao = 'Ver todos', mais }) {
   return (
     <View style={{ marginBottom: 10 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 }}>
-        {icone && <Ico n={icone} s={19} c={t.texto} />}
-        <Text style={{ flex: 1, color: t.texto, fontSize: 19, fontWeight: '800' }}>{titulo}</Text>
+        {icone && <Ico n={icone} s={26} c={t.texto} />}
+        <Text style={{ flex: 1, color: t.texto, fontSize: 28, fontWeight: '800' }}>{titulo}</Text>
         {verTodos && <Pressable onPress={verTodos} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: COR, fontWeight: '600' }}>{acao}</Text><Ico n="chevron-forward" s={16} c={COR} /></Pressable>}
         {mais && <Pressable onPress={() => setMenu(!menu)} hitSlop={10} accessibilityLabel="Mais opções" style={{ paddingLeft: 6 }}><Ico n="ellipsis-horizontal" s={20} c={t.fraco} /></Pressable>}
       </View>
@@ -970,7 +970,7 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
     </View>
   );
   return (
-    <View style={{ marginTop: 24 }}>
+    <View style={{ marginTop: 18, marginHorizontal: 10, backgroundColor: 'rgba(128,128,128,0.16)', borderRadius: 22, paddingTop: 16, paddingBottom: 14 }}>
       <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} mais={() => ctx.ocultar(c.id)} />
       {c.id === 'politica' && <FileiraPoliticos ctx={ctx} />}
       {c.id === 'cultura' ? ordemCultura.map((p) => p === 'noticias' ? pecaNoticias : p === 'agenda' ? <AgendaCultural key="agenda" ctx={ctx} /> : p === 'filmes' ? <FilmesDaSemana key="filmes" ctx={ctx} /> : <TrailersStreaming key="streaming" ctx={ctx} />) : pecaNoticias}
