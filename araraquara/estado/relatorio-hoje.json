@@ -432,13 +432,45 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Agenda cultural: Bingo, O Cão Espetacular no Sesc"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Fim do “rolê”: Força Tática prende homem e apreende motocicleta adulterada",
+   "fonte": "Portal Morada - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Prisão de homem e apreensão de moto adulterada pela Força Tática. Mesmo fato da notícia 2 (operação contra rolezinho na Zona Norte, moto recuperada), que já aparece no portal como 'Polícia Militar rea"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Moto adulterada é recuperada em operação contra “Rolezinho” na Zona Norte de Araraquara",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesma operação da notícia 1 e da matéria já publicada no portal sobre a operação de combate a rolezinhos na Zona Norte. Sem fato novo além do que já foi publicado."
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Homem é morto dentro de comércio no bairro Cidade Aracy",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em São Carlos (bairro Cidade Aracy, Rua José Zavaglia), fora da região de governo de Araraquara. Cidade vizinha fora da lista: homicídio é tragédia e entra com nota 7 pela regra, mas a cidade"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "9 vagas de emprego em Araraquara: Allied, Capgemini e Sicoob UniCentro",
+   "fonte": "Vagas do Araraquara News",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "9 vagas de emprego em Araraquara: Allied, Capgemini e Sicoob UniCentro"
   }
  ],
  "resumo": {
   "na fila": 4,
-  "nota baixa": 22,
-  "repetida": 23,
-  "publicada": 4,
+  "nota baixa": 23,
+  "repetida": 25,
+  "publicada": 5,
   "sem foto": 1
  }
 }
