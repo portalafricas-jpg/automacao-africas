@@ -256,11 +256,27 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica para Araraquara, sem alerta nem informação útil além do que o portal já publicou várias vezes (previsões diárias repetidas nos últimos dias). Release sem efeito relevante."
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuven",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Borborema (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Borborema (cidade da região) sem efeito útil relevante; é previsão genérica de agregador nacional (G1), sem alerta, sem dado útil ao morador de Araraquara. Não entra pela régua"
   }
  ],
  "resumo": {
   "na fila": 2,
-  "nota baixa": 17,
-  "repetida": 13
+  "nota baixa": 18,
+  "repetida": 14
  }
 }
