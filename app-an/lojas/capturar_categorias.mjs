@@ -1,4 +1,4 @@
-// Cada tela começa de uma carga limpa da Home: toca na aba (barra de baixo), no sino ou no menu Mais, e tira a foto.
+// Cada tela começa de uma carga limpa da Home: toca na aba pelo nome (barra de baixo), no sino ou no menu Mais, confere que é a aba certa e tira a foto.
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 
@@ -14,7 +14,20 @@ const abrir = async () => {
   await p.waitForTimeout(6000);
   return p;
 };
-const tocar = async (p, x, y) => { await p.mouse.click(x, y); await p.waitForTimeout(2000); };
+// Matéria aberta no lugar da aba: tem o texto de matéria (narração ou "Por Redação").
+const eMateria = async (p) => (await p.getByText('Ouvir a matéria', { exact: true }).count()) > 0
+  || (await p.getByText('Por Redação', { exact: false }).count()) > 0;
+// Toca num texto visível na barra de baixo (y acima de 780 px) ou em qualquer lugar se não houver barra.
+const tocarRodape = async (p, t) => {
+  const itens = p.getByText(t, { exact: true });
+  const n = await itens.count();
+  for (let i = 0; i < n; i++) {
+    const el = itens.nth(i);
+    const box = await el.boundingBox().catch(() => null);
+    if (box && box.y > 780) { await el.click({ force: true }); await p.waitForTimeout(2500); return true; }
+  }
+  return false;
+};
 const tocarTexto = async (p, t) => {
   const el = p.getByText(t, { exact: true }).first();
   if (await el.isVisible().catch(() => false)) { await el.click({ force: true }).catch(() => {}); await p.waitForTimeout(2000); return true; }
@@ -23,19 +36,23 @@ const tocarTexto = async (p, t) => {
 const foto = async (p, nome) => { await p.screenshot({ path: `${SAIDA}/${nome}.png` }); console.log('foto:', nome); };
 
 const trilhas = [
-  ['esporte', async (p) => { await tocar(p, 202, 839); return true; }],
-  ['mais', async (p) => tocar(p, 348, 839)],
-  ['politica', async (p) => { await tocar(p, 348, 839); return tocarTexto(p, 'Política'); }],
-  ['cultura', async (p) => { await tocar(p, 348, 839); return tocarTexto(p, 'Cultura'); }],
-  ['agenda', async (p) => { await tocar(p, 348, 839); return tocarTexto(p, 'Agenda'); }],
-  ['monte-sua-home', async (p) => { await tocar(p, 348, 839); return tocarTexto(p, 'Monte sua Home'); }],
-  ['alertas', async (p) => { await tocar(p, 404, 25); return true; }],
+  ['esporte', async (p) => tocarRodape(p, 'Esporte')],
+  ['mais', async (p) => tocarRodape(p, 'Mais')],
+  ['politica', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Política')],
+  ['cultura', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Cultura')],
+  ['agenda', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Agenda')],
+  ['monte-sua-home', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Monte sua Home')],
+  ['alertas', async (p) => { await p.mouse.click(404, 25); await p.waitForTimeout(2500); return true; }],
 ];
+const falhas = [];
 for (const [nome, acao] of trilhas) {
   const p = await abrir();
   const ok = await acao(p);
-  if (ok) await foto(p, nome); else console.log('não achei:', nome);
+  if (!ok) { console.log('não achei a aba:', nome); falhas.push(nome); await p.close(); continue; }
+  if (await eMateria(p)) { console.log('matéria abriu no lugar da aba, não salvo:', nome); falhas.push(nome); await p.close(); continue; }
+  await foto(p, nome);
   await p.close();
 }
 await browser.close();
 console.log('categorias salvas:', fs.readdirSync(SAIDA));
+if (falhas.length) { console.log('falhas:', falhas.join(', ')); process.exit(1); }
