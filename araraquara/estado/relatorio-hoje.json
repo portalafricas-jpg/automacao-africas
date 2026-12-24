@@ -1000,11 +1000,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (Palmeiras): vídeo de férias pilotando carro personalizado, bastidor e fofoca do técnico, sem fato confirmado de jogo, contratação ou renovação. Régua de clubes: corta."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Litoral de São Paulo registra 54 praias impróprias neste Natal; confira",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia de praias do litoral de SP (fora da região de Araraquara), sem efeito direto na cidade ou região. Informação de balneabilidade estadual, não útil para o morador de Araraquara."
   }
  ],
  "resumo": {
   "na fila": 13,
-  "nota baixa": 63,
+  "nota baixa": 64,
   "repetida": 34,
   "publicada": 6,
   "sem foto": 1,
