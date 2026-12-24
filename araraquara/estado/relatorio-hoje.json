@@ -960,11 +960,43 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria sobre o zagueiro João Basso, ex-Cuiabá, que está livre no mercado. Fato ocorre em Cuiabá (MT), sem ligação com Araraquara e região: notícia nacional de futebol sem efeito direto na cidade, for"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Palmeiras acerta retorno ao Brasil de ex-Cruzeiro e corre para fechar com atacante do Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras) com rumor e 'corre para fechar' sem fato confirmado; notícia de contratação não confirmada, fica fora pela régua de CLUBE."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Palmeiras surpreende e acerta chegada de atacante do exterior",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras) com 'surpreende e acerta' sem fato confirmado oficial; rumor/interesse fica fora. Também parece repetir o fato da notícia 1 e da matéria de 2 dias atrás sobre Lucas Barbosa."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Rota das Luzes: Sorocaba terá mais três passeios gratuitos de ônibus para ver a decoração de Natal",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sorocaba fica fora da região de governo de Araraquara e não é tragédia, estrada ou caso de engajamento; é notícia comum de outra cidade."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Casemiro relembra passagem pela base do São Paulo em vídeo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (São Paulo/Casemiro) com vídeo de relembrança e bastidor, sem fato confirmado de jogo, contratação ou título; fica fora."
   }
  ],
  "resumo": {
   "na fila": 13,
-  "nota baixa": 58,
+  "nota baixa": 62,
   "repetida": 34,
   "publicada": 6,
   "sem foto": 1,
