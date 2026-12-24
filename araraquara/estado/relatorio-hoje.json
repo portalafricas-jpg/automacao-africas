@@ -336,12 +336,60 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Matão em alerta máximo de calor: Grande Perigo até 28/12",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Ibaté tem alerta máximo de calor até segunda-feira (28/12)",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Alerta máximo de calor em Ibaté: serviço útil e de risco à saúde, mas repete o mesmo fato da notícia 5 e da notícia 2 (alerta de calor da região, já coberto em 'Calor sufocante põe Araraquara em alert"
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Araraquara e região em Grande Perigo por calor até segunda-feira",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Alerta de calor em Araraquara e região até segunda-feira. Fato já coberto pela Defesa Civil e pelo alerta vermelho de Araraquara no portal nos últimos dias: repetida."
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Mulheres já são quase metade dos alunos de escola técnica voltada ao agronegócio no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Matéria sobre escola técnica do agronegócio no interior de SP, sem ligação direta com Araraquara e sem informação de serviço local. Fica abaixo da linha de corte."
+  },
+  {
+   "hora": "06:33",
+   "titulo": "ALERTA MÁXIMO Matão em alerta máximo de calor: Grande Perigo até 28/12 Matão enfrenta calor extremo até 28/12, com máxim",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Alerta máximo de calor em Matão, com previsão de pancadas de chuva. Serviço útil para a região, mas repete o mesmo alerta de calor já coberto (notícias 1, 2 e 5 e matérias do portal). Repetida."
+  },
+  {
+   "hora": "06:33",
+   "titulo": "Alerta Máximo Ibaté tem alerta máximo de calor até segunda-feira (28/12) Sem chuva até sábado, o calor de 36°C segue fir",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Alerta máximo de calor em Ibaté até segunda-feira (28/12), com previsão de chuva no domingo e na segunda. Mesmo fato da notícia 1: duplicata."
   }
  ],
  "resumo": {
   "na fila": 4,
-  "nota baixa": 18,
-  "repetida": 17,
+  "nota baixa": 19,
+  "repetida": 22,
   "publicada": 2,
   "sem foto": 1
  }
