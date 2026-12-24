@@ -58,7 +58,7 @@ try:
     saida["google_confere"] = {}
     base = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/"
     h = {"Authorization": f"Bearer {cred.token}"}
-    extras = ["br.com.app.gpu845709.gpu146be644af879e7c2d30bdf4151f4ef6"]  # HoraBus no Android (link do Washington)
+    extras = ["br.com.app.gpu845709.gpu146be644af879e7c2d30bdf4151f4ef6", "br.com.app.gpu1790768.gpua94bcb5dbc4a88328419089403ed4821"]  # HoraBus no Android (link do Washington)
     for pk in [a["bundle"] for a in saida["apple"]] + extras:
         r = requests.post(base + pk + "/edits", headers=h, timeout=30)
         if r.status_code == 200:
