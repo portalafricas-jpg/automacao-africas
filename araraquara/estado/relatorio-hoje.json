@@ -744,15 +744,79 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria recusada: o texto é um especial retrospectivo sobre a Supercopa do Brasil de 1º de fevereiro de 2026, disputada em Brasília, sem ligação direta com Araraquara ou região. Pela régua editorial, "
+  },
+  {
+   "hora": "11:18",
+   "titulo": "América-MG contrata ex-Corinthians, Fluminense e Cruzeiro para Série C",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de clube de Série C de Minas Gerais, não é um dos quatro grandes de São Paulo; fora da régua."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Planejamento para 2027: Palmeiras acerta com Lucas Barbosa e mira até três reforços no elenco",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Palmeiras: contratação de Lucas Barbosa já coberta pela matéria do portal dos últimos 3 dias (Palmeiras acerta chegada de Lucas Barbosa por R$ 45 milhões para 2027); mirar reforços é especulação."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Lomba renova com o Palmeiras aos 40 anos e encerra a busca por um goleiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras: renovação confirmada do goleiro Lomba, fato confirmado de contratação/renovação; fonte de portal, não perfil oficial, mas o fato é confirmado."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Homem é morto a tiros em lava-rápido no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Homicídio em lava-rápido no interior de SP; cidade não identificada no título, sem ligação clara com Araraquara. Crime vai para policial, mas sem cidade identificada e sem efeito direto, nota "
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: acerto com revelação para sub-20 e busca por atacante do Grêmio são rumores/negociações não confirmadas; fora da régua."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Botafogo recebe quatro propostas por Danilo e avalia novas investidas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Botafogo não é um dos quatro grandes de SP; além disso, são propostas e avaliação, sem fato confirmado (rumor)."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Lomba renova com o Palmeiras aos 40 anos e encerra a busca por um goleiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: a notícia é de renovação de contrato de um jogador do Palmeiras, ainda sem anúncio oficial do clube e com base em informação de terceiros (segundo a Agência RTI Esporte). Não é resultado, jo"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Homem é morto a tiros em lava-rápido no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias/crimes com efeito para o leitor de Araraquara; porém, homicídio em São Carlos é crime grave "
   }
  ],
  "resumo": {
-  "na fila": 9,
-  "nota baixa": 41,
-  "repetida": 32,
+  "na fila": 11,
+  "nota baixa": 44,
+  "repetida": 33,
   "publicada": 6,
   "sem foto": 1,
   "não abriu": 2,
-  "recusada pelo redator": 2
+  "recusada pelo redator": 4
  }
 }
