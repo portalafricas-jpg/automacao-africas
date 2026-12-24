@@ -6,9 +6,21 @@ from cryptography import x509
 from cryptography.x509.oid import NameOID
 from chave_apple_eas import chave_apple_texto
 
+from cryptography.hazmat.primitives.serialization import load_pem_private_key
+bruta = os.environ["ASC_KEY"]
+candidatas = [chave_apple_texto(bruta), bruta.strip().replace("\\n", "\n"), bruta.strip()]
+chave_ok = None
+for i, cand in enumerate(candidatas):
+    try:
+        load_pem_private_key(cand.encode(), password=None)
+        chave_ok = cand; print("chave válida na tentativa", i + 1); break
+    except Exception:
+        pass
+if chave_ok is None:
+    raise SystemExit("nenhuma forma de ler a chave: confira o formato do segredo ASC_KEY (tamanho %d, linhas %d)" % (len(bruta), bruta.count("\n")))
 tok = jwt.encode({"iss": "a7095f27-98a1-4d57-9d36-74e4e3d958ba", "iat": int(time.time()),
                   "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
-                 chave_apple_texto(os.environ["ASC_KEY"]), algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
+                 chave_ok, algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
 h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}
 base = "https://api.appstoreconnect.apple.com/v1/certificates"
 r = requests.get(base + "?filter[certificateType]=IOS_DISTRIBUTION&limit=50", headers=h, timeout=30)
