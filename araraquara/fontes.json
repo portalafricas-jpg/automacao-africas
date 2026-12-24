@@ -180,7 +180,7 @@
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://esporte.ig.com.br/rss/",
-  "exigir": "corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor",
+  "exigir": "ferrovi|guerreira|gren[aá]|corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor",
   "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
   "clube": true
  },
