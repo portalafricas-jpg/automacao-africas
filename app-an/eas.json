@@ -26,7 +26,10 @@
   "submit": {
     "producao": {
       "ios": {
-        "ascAppId": "6476938050"
+        "ascAppId": "6476938050",
+        "ascApiKeyPath": "/tmp/AuthKey_TLWVT7GWDT.p8",
+        "ascApiKeyId": "TLWVT7GWDT",
+        "ascApiKeyIssuerId": "a7095f27-98a1-4d57-9d36-74e4e3d958ba"
       }
     }
   }
