@@ -11,15 +11,22 @@ const aparelhos = {
 };
 
 const browser = await chromium.launch();
-const pagina = await browser.newPage({ ...aparelhos.iphone.viewport, deviceScaleFactor: aparelhos.iphone.scale });
+const pagina = await browser.newPage({ viewport: aparelhos.iphone.viewport, deviceScaleFactor: aparelhos.iphone.scale, isMobile: true, hasTouch: true });
 await pagina.goto(URL, { waitUntil: 'networkidle', timeout: 90000 });
 await pagina.waitForTimeout(4000);
 
-// Na tela Monte seu app, escolhe 4 assuntos (o mínimo) e entra.
+// Na tela Monte seu app, liga 4 assuntos pelo botão de cada linha e entra.
 if (await pagina.getByText('Monte seu app').isVisible().catch(() => false)) {
-  for (const a of ['Cidade', 'Esporte', 'Cultura', 'Política']) {
-    await pagina.getByText(a, { exact: true }).first().click().catch(() => {});
-    await pagina.waitForTimeout(400);
+  const chaves = pagina.locator('[role="switch"], input[type="checkbox"]');
+  const total = await chaves.count();
+  console.log('chaves encontradas:', total);
+  for (const idx of [0, 1, 2, 4]) {
+    if (idx < total) {
+      const c = chaves.nth(idx);
+      const ligado = (await c.getAttribute('aria-checked')) === 'true' || (await c.isChecked().catch(() => false));
+      if (!ligado) await c.click({ force: true }).catch(() => {});
+      await pagina.waitForTimeout(300);
+    }
   }
   await pagina.getByText('Entrar no app', { exact: true }).first().click().catch(() => {});
   await pagina.waitForTimeout(3000);
