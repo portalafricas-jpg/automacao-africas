@@ -1336,12 +1336,116 @@
    "categoria": "cotidiano",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "02/12/2026 - Cândido Rodrigues recebe dois triciclos de carga.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:33",
+   "titulo": "30/11/2026 - Sub-12 de Cândido Rodrigues vence semifinal e está na final da MDB Cup.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Veranópolis entrega Praça da Pedreira revitalizada na véspera de Natal",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Veranópolis é cidade do Rio Grande do Sul, fora da região de Araraquara; sem ligação com o portal."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Carro voador da Embraer voa apoiado nas asas pela primeira vez, a 157 km/h",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/internacional sem efeito direto em Araraquara; tecnologia sem ligação com a região."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "08/12/2026 - Feira do Cras terá venda de peças artesanais.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 08/12, velha; feira de peças artesanais sem informação útil com data atual."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "07/12/2026 - Sub-12 de Cândido Rodrigues fica com o vice-campeonato da MDB Cup.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 07/12, velha; esporte amador de Cândido Rodrigues já passado."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "04/12/2026 - Natal nas escolas municipais tem participação do prefeito e entrega de presentes.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 04/12, velha; natal nas escolas já ocorrido."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "03/12/2026 - Praças de Cândido Rodrigues recebem melhorias e ganham novo visual.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 03/12, velha; melhorias em praças de Cândido Rodrigues sem utilidade imediata."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "03/12/2026 - Cândido Rodrigues conquista selo por ações de alimentação infantil.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 03/12, velha; selo já conquistado, sem efeito útil agora."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "03/12/2026 - Em Brasília, em busca de recursos para a Saúde.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 03/12, velha; viagem a Brasília sem fato útil ao morador."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "02/12/2026 - Cândido Rodrigues recebe caminhonete para a Defesa Civil.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 02/12, velha; entrega de caminhonete já ocorrida."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "01/12/2026 - Alimentação saudável é tema de encontro com gestantes.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 01/12, velha; encontro com gestantes já realizado, sem utilidade atual."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "27/11/2026 - Cândido Rodrigues celebra aniversariantes de novembro e dezembro nas escolas.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de 27/11, velha; celebração de aniversariantes sem utilidade."
   }
  ],
  "resumo": {
   "na fila": 20,
-  "nota baixa": 90,
-  "repetida": 37,
+  "nota baixa": 101,
+  "repetida": 39,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
