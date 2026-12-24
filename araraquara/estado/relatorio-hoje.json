@@ -1992,11 +1992,67 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "Temporal derruba árvores e postes no Cecap"
+  },
+  {
+   "hora": "19:34",
+   "titulo": "Unifesp - SP abre vaga para professor substituto na área de Direito e Metodologia Científica",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de processo seletivo de professor substituto de universidade federal (Unifesp), burocrático e sem muitas vagas; nota 0 pela régua de editais."
+  },
+  {
+   "hora": "19:34",
+   "titulo": "11 DEZ 2026 - 12h20 DEZ 11 RECESSO PARLAMENTAR. SOBRE O RECESSO PARLAMENTAR. 1012 visualizações",
+   "fonte": "Câmara de Motuca",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "1: Câmara de Motuca sobre recesso parlamentar, aviso institucional sem efeito direto para o morador; nota baixa, fora da régua de prefeituras e câmaras da região."
+  },
+  {
+   "hora": "19:34",
+   "titulo": "04 DEZ 2026 - 11h00 DEZ 04 19ª SESSÃO ORDINÁRIA DO ANO DE 2026. PRÓXIMA SESSÃO ORDINÁRIA SERÁ REALIZADA EM 07 DE DEZEMBR",
+   "fonte": "Câmara de Motuca",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Aviso de sessão ordinária da Câmara de Motuca sem pauta relevante; fica fora pela régua de câmaras da região."
+  },
+  {
+   "hora": "19:34",
+   "titulo": "30 OUT 2026 - 13h09 OUT 30 CÂMARA MUNICIPAL DE MOTUCA PROMOVE CAPACITAÇÃO SOBRE EMENDAS PARLAMENTARES. CÂMARA MUNICIPAL ",
+   "fonte": "Câmara de Motuca",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Capacitação institucional da Câmara de Motuca sobre emendas parlamentares; evento interno, sem efeito direto na vida do morador e publicado em outubro (notícia velha)."
+  },
+  {
+   "hora": "19:34",
+   "titulo": "26 OUT 2026 - 18h22 OUT 26 Câmara Mirim de Motuca realiza a 4ª Sessão e fortalece a participação dos jovens na vida públ",
+   "fonte": "Câmara de Motuca",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Matéria institucional sobre Câmara Mirim de Motuca, publicada em outubro; homenagem/divulgação protocolar, notícia velha."
+  },
+  {
+   "hora": "19:34",
+   "titulo": "22 SET 2026 - 08h40 SET 22 CÂMARA MUNICIPAL DE MOTUCA REALIZA A 14ª SESSÃO ORDINÁRIA E AVANÇA NA MODERNIZAÇÃO DO LEGISLA",
+   "fonte": "Câmara de Motuca",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Sessão ordinária e modernização do Legislativo de Motuca em setembro; aviso institucional sem pauta relevante e notícia velha."
+  },
+  {
+   "hora": "19:34",
+   "titulo": "Sesso solene entrega de titulo de cidado rinconense.html",
+   "fonte": "Câmara de Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Sessão solene de entrega de título de cidadão em Rincão; homenagem protocolar, fora da régua."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 147,
+  "nota baixa": 154,
   "repetida": 58,
   "publicada": 8,
   "sem foto": 1,
