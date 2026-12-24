@@ -3,7 +3,7 @@ import { chromium } from 'playwright';
 import fs from 'node:fs';
 
 const URL = 'https://app-araraquara.africasplay.workers.dev/';
-const SAIDA = 'app-an/lojas/telas';
+const SAIDA = 'telas';
 fs.mkdirSync(SAIDA, { recursive: true });
 
 const aparelhos = {
