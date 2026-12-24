@@ -1032,15 +1032,87 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de esporte sobre contratação do Palmeiras (quatro grandes de SP) por empréstimo de jogador do futebol ucraniano. Pela régua editorial, contratação entra com nota 6 apenas quando for informação"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "De aluno a bailarino profissional: jovem de Araraquara é contratado pelo Bolshoi para 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Jovem de Araraquara contratado pelo Bolshoi: fato local com engajamento, mas não é serviço nem decisão pública; nota 7 pelo impacto na cidade."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Santos acerta com ex-Grêmio e negocia com ex-Flamengo para Libertadores 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes com rumor/negociação ('negocia'); sem fato confirmado. Corta."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Cine Teatro Matão: confira a programação",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Programação de cinema de Matão: agenda útil da região, mas tratada como release de programação; nota baixa."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Ex-Corinthians, Gabriel Pereira renova até 2030 com o Al-Rayyan, do Catar",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de jogador do Al-Rayyan (Catar), ex-Corinthians; não é clube dos quatro grandes atual e não tem ligação com Araraquara."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Supermercados de Araraquara têm movimento intenso na véspera de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Movimento de supermercados na véspera de Natal: matéria de fato sem utilidade clara; quase nada de serviço novo."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Corinthians inicia reformulação com novo presidente e anuncia saída de três nomes, incluindo ex-Inter",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e política interna do clube (novo presidente, reformulação, saídas): nota 0 pela régua."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Grêmio acerta com destaque do Remo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio não é dos quatro grandes de SP; acerto com jogador do Remo sem ligação local. Corta."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Fiéis lotam Catedral de Sorocaba em celebração na véspera de Natal",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Sorocaba, fora da região de governo de Araraquara e sem efeito direto aqui; nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "De aluno a bailarino profissional: jovem de Araraquara é contratado pelo Bolshoi para 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "na fila": 14,
-  "nota baixa": 65,
+  "na fila": 15,
+  "nota baixa": 72,
   "repetida": 34,
   "publicada": 6,
   "sem foto": 1,
-  "não abriu": 2,
+  "não abriu": 3,
   "recusada pelo redator": 7
  }
 }
