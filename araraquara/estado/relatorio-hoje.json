@@ -240,11 +240,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo do dia para Américo Brasiliense, cidade da região. Não é alerta nem fato relevante: é previsão genérica de rotina, sem efeito direto na vida do morador, e o portal já publica prev"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; no",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com po",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Araraquara, sem alerta nem informação útil além do que o portal já publicou várias vezes (previsões diárias repetidas nos últimos dias). Release sem efeito relevante."
   }
  ],
  "resumo": {
   "na fila": 2,
   "nota baixa": 17,
-  "repetida": 11
+  "repetida": 13
  }
 }
