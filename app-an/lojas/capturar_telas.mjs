@@ -15,6 +15,16 @@ const pagina = await browser.newPage({ ...aparelhos.iphone.viewport, deviceScale
 await pagina.goto(URL, { waitUntil: 'networkidle', timeout: 90000 });
 await pagina.waitForTimeout(4000);
 
+// Na tela Monte seu app, escolhe 4 assuntos (o mínimo) e entra.
+if (await pagina.getByText('Monte seu app').isVisible().catch(() => false)) {
+  for (const a of ['Cidade', 'Esporte', 'Cultura', 'Política']) {
+    await pagina.getByText(a, { exact: true }).first().click().catch(() => {});
+    await pagina.waitForTimeout(400);
+  }
+  await pagina.getByText('Entrar no app', { exact: true }).first().click().catch(() => {});
+  await pagina.waitForTimeout(3000);
+}
+
 // Se aparecer a abertura, pula com o botão de continuar (quantas vezes forem preciso).
 for (let i = 0; i < 6; i++) {
   const btn = pagina.getByText(/^(Continuar|Pular|Começar|Entrar no app|Entrar)$/).first();
