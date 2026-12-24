@@ -2120,12 +2120,36 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia antiga (set/2024), institucional, sem fato novo nem informação útil; Urna da Cidadania é texto protocolar de outra cidade."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Previsão do tempo em Araraquara para 25 dez",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Correria de última hora movimenta supermercados na véspera de Natal em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: São Carlos, notícia comum do dia a dia (comércio na véspera de Natal) sem tragédia, crime, rodovia ou engajamento relevante para Araraquara. Não interessa."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Confira como ficam as temperaturas no Natal na região de São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: São Carlos, previsão de temperatura de Natal sem estragos nem alerta. Notícia comum de São Carlos, fora da linha de tragédias e estradas. Não interessa, e a previsão do tempo de Araraquara já é cob"
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 161,
-  "repetida": 60,
+  "nota baixa": 163,
+  "repetida": 61,
   "publicada": 8,
   "sem foto": 1,
   "não abriu": 3,
