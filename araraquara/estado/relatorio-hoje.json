@@ -1272,12 +1272,76 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "4: Notícia sobre pendências financeiras do Corinthians (aporte da União, salários, transfer ban). Não é jogo, contratação, título ou lesão; é política/financeira interna do clube. Régua pede fato conf"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Incêndio destrói carreta com encomendas na SP-310",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Música e transformação pessoal são temas de série especial de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Série especial de Natal do G1, sem ligação com Araraquara e região; não é notícia útil para o portal."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço de saúde útil: idosos e gestantes com vacina da covid atrasada, orientação para o leitor se vacinar; tema de saúde da região."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Palmeiras acerta empréstimo de meia Cauan Baptistella, ex-Cruzeiro, para a base",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: empréstimo de jogador para a base é movimentação de clube sem efeito para o leitor de Araraquara, fora da régua (não é contratação do time principal confirmada nem próximo jogo)."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Recolhimento de produtos pela Anvisa (alvejante, esmaltes, finalizador) é informação útil ao consumidor, com efeito direto para quem comprou."
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Palmeiras acerta venda de Erick Belé ao Red Bull Bragantino e prepara anúncio de Lucas Barbosa",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Venda de jogador do Palmeiras ao Red Bull Bragantino e anúncio de Lucas Barbosa: bastidor de negociação ainda não é fato confirmado de jogo ou contratação anunciada pelo clube; o portal já publicou"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo"
   }
  ],
  "resumo": {
-  "na fila": 18,
-  "nota baixa": 87,
-  "repetida": 34,
+  "na fila": 20,
+  "nota baixa": 90,
+  "repetida": 37,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
