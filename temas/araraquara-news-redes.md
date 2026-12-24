@@ -102,6 +102,7 @@ Antes de montar qualquer carrossel, story, Reels ou capa do Araraquara News ou d
 5. Não publicar sem o "sim" dele. Substituir peça já no ar só depois do "sim" e apagar a anterior antes.
 
 ## Capa do carrossel do Araraquara News (ajuste do Washington, 23/12/2026, print IMG_0501)
-- Modelo: foto inteira de ponta a ponta; degradê escuro embaixo; tag amarela com a editoria em maiúsculas (ex.: COTIDIANO) acima do título; título centralizado, branco, negrito, em 3 linhas; ">> Leia em araraquaranews.com.br" embaixo, centralizado.
+- Modelo: foto inteira de ponta a ponta; degradê escuro na metade de baixo; tag amarela com a editoria em maiúsculas (ex.: COTIDIANO) logo acima do título; título centralizado, branco, negrito, no RODAPÉ (terminando cerca de 200 px acima da base), em no máximo 3 linhas; ">> Leia em araraquaranews.com.br" na base, centralizado.
+- Tamanho do título: o maior que caiba em 940 px de largura, sem nunca cortar nas bordas (ajustar o tamanho, não cortar). Conferir a largura de cada linha antes de mostrar.
 - Proibido: faixa no alto, título alinhado à esquerda, logo no canto, subtítulo "Arraste para ver" e texto de apoio na capa.
 - Telas seguintes: mesmo padrão de campanha (foto inteira, texto grande, destaque amarelo).
