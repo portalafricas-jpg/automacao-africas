@@ -15,5 +15,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests pyjwt cryptography
-      - run: cd lojas && python3 ficha_apple.py
+      - run: PYTHONPATH=lojas python3 lojas/ficha_apple.py
         env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
