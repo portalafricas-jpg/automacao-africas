@@ -7,10 +7,10 @@ const SAIDA = 'telas-categorias';
 fs.mkdirSync(SAIDA, { recursive: true });
 const browser = await chromium.launch();
 
-const abrir = async () => {
+const abrir = async (aba = '') => {
   const p = await browser.newPage({ viewport: { width: 430, height: 932 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
   await p.addInitScript(() => { localStorage.setItem('visto', 'true'); });
-  await p.goto(URL, { waitUntil: 'networkidle', timeout: 90000 });
+  await p.goto(aba ? `${URL}?aba=${aba}` : URL, { waitUntil: 'networkidle', timeout: 90000 });
   await p.waitForTimeout(6000);
   return p;
 };
@@ -36,7 +36,6 @@ const tocarTexto = async (p, t) => {
 const foto = async (p, nome) => { await p.screenshot({ path: `${SAIDA}/${nome}.png` }); console.log('foto:', nome); };
 
 const trilhas = [
-  ['esporte', async (p) => tocarRodape(p, 'Esporte')],
   ['mais', async (p) => tocarRodape(p, 'Mais')],
   ['politica', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Política')],
   ['cultura', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Cultura')],
@@ -45,11 +44,12 @@ const trilhas = [
   ['alertas', async (p) => { await p.mouse.click(404, 25); await p.waitForTimeout(2500); return true; }],
 ];
 const falhas = [];
+const ATALHO = { esporte: 'esporte' };
 const SO = process.env.SO || '';
 for (const [nome, acao] of trilhas) {
   if (SO && nome !== SO) continue;
-  const p = await abrir();
-  const ok = await acao(p);
+  const p = await abrir(ATALHO[nome] || '');
+  const ok = ATALHO[nome] ? true : await acao(p);
   if (!ok) { console.log('não achei a aba:', nome); falhas.push(nome); await p.close(); continue; }
   if (await eMateria(p)) { console.log('matéria abriu no lugar da aba, não salvo:', nome); falhas.push(nome); await p.close(); continue; }
   await foto(p, nome);
