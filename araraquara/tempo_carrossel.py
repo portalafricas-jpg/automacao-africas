@@ -74,9 +74,10 @@ def telas(ara, regiao, dia_extenso, pasta):
     for k, c in enumerate(regiao[:4]):
         y = 370 + k * 200
         d.rounded_rectangle([80, y, 1000, y + 160], radius=30, fill=(20, 20, 20))
-        s = 54
-        while d.textlength(c["cidade"], font=T.fonte("Bold", s)) > 340: s -= 1      # nome longo não invade a coluna
-        d.text((120, y + 77), c["cidade"], font=T.fonte("Bold", s), fill=BRANCO, anchor="lm")
+        nome, tam = c["cidade"], 54
+        if d.textlength(nome, font=T.fonte("Bold", tam)) > 340:      # nome longo vai em duas linhas, sem invadir a coluna
+            nome, tam = nome.replace(" ", "\n", 1), 46
+        d.multiline_text((120, y + 85), nome, font=T.fonte("Bold", tam), fill=BRANCO, anchor="lm", spacing=0)
         d.text((480, y + 50), f"{c['min']}°", font=T.fonte("Bold", 54), fill=CINZA)
         d.text((650, y + 50), f"{c['max']}°", font=T.fonte("Bold", 54), fill=AMARELO)
         d.text((800, y + 50), f"{c['chuva_prob']}%", font=T.fonte("Bold", 54), fill=BRANCO)
