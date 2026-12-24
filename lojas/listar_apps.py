@@ -80,5 +80,25 @@ except Exception as e:
     saida["erros"].append(f"google: {e}")
 
 os.makedirs("lojas/estado", exist_ok=True)
+
+# Apple: só leitura das versões do Araraquara News (versão em preparação e build)
+try:
+    tok = jwt.encode({"iss": "a7095f27-98a1-4d57-9d36-74e4e3d958ba", "iat": int(time.time()),
+                      "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
+                     chave_apple(os.environ["ASC_KEY"]), algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
+    h = {"Authorization": f"Bearer {tok}"}
+    r = requests.get("https://api.appstoreconnect.apple.com/v1/apps/6476938050/appStoreVersions?limit=10",
+                     headers=h, timeout=30)
+    r.raise_for_status()
+    saida["apple_versoes_an"] = [{"id": v["id"], "versao": v["attributes"].get("versionString"),
+                                  "estado": v["attributes"].get("appStoreState")} for v in r.json()["data"]]
+    r = requests.get("https://api.appstoreconnect.apple.com/v1/apps/6476938050/builds?limit=5&sort=-uploadedDate",
+                     headers=h, timeout=30)
+    r.raise_for_status()
+    saida["apple_builds_an"] = [{"versao": b["attributes"].get("version"), "estado": b["attributes"].get("processingState"),
+                                 "enviado": b["attributes"].get("uploadedDate")} for b in r.json()["data"]]
+except Exception as e:
+    saida["erros"].append(f"apple_versoes_an: {e}")
+
 json.dump(saida, open("lojas/estado/apps.json", "w"), ensure_ascii=False, indent=1)
 print(json.dumps(saida, ensure_ascii=False, indent=1))
