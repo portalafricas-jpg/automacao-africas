@@ -840,11 +840,27 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de transferência do São Paulo (Kanu, do Bahia) sem relação com Araraquara e região. Pela régua editorial, notícia nacional sem efeito direto na cidade tem nota 0 a 5 e fica fora. Esporte de cl"
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Litoral de SP tem 54 praias impróprias para banho no Natal; veja a lista completa",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Balneabilidade no litoral de SP, sem ligação direta com Araraquara e região; notícia estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Fifa retira transfer bans que ameaçavam Corinthians de rebaixamento",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes (Corinthians) com tema de registro de jogadores e pendências financeiras; não é jogo, contratação confirmada nem resultado. Fora da régua de fato confirmado para esporte."
   }
  ],
  "resumo": {
   "na fila": 12,
-  "nota baixa": 46,
+  "nota baixa": 48,
   "repetida": 33,
   "publicada": 6,
   "sem foto": 1,
