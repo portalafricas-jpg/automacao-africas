@@ -296,11 +296,37 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 6: Alerta de calor extremo em Américo Brasiliense até segunda-feira, com previsão de chuva no fim de semana. Serviço útil para a região de governo, mas o portal já publicou alertas de calor e pre"
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Pajero e moto Tiger furtadas são recuperadas pela Polícia Militar em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "PM recupera Pajero e moto Tiger furtadas em Matão"
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Prefeitura de Araraquara oficializa construção de quadra na EMEF Olga Ferreira Campos",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "politica",
+   "destino": "publicada",
+   "detalhe": "Araraquara vai construir quadra coberta na EMEF Olga Ferreira Campos"
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Calor Extremo Américo Brasiliense em Grande Perigo por calor até segunda-feira Américo Brasiliense tem calor extremo até",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (américo brasiliense, tema None)"
   }
  ],
  "resumo": {
   "na fila": 4,
   "nota baixa": 18,
-  "repetida": 15
+  "repetida": 15,
+  "publicada": 2,
+  "sem foto": 1
  }
 }
