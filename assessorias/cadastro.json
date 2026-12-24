@@ -2421,9 +2421,19 @@
      "link": "https://www.africas.com.br/coluna/a-roupa-que-a-gente-escolhe-vestir",
      "titulo": "A roupa que a gente escolhe vestir",
      "quando": "2026-11-12T18:29:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/coluna/quando-o-celular-do-piloto-apita-quem-olha-a-rua",
+     "titulo": "Quando o celular do piloto apita, quem olha a rua?",
+     "quando": "2026-12-24T17:55:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/coluna/quando-o-celular-do-piloto-apita-quem-olha-a-rua",
+     "titulo": "Quando o celular do piloto apita, quem olha a rua?",
+     "quando": "2026-12-24T17:55:00-03:00"
     }
    ],
-   "ultima_materia": "2026-11-12T18:29:00-03:00",
+   "ultima_materia": "2026-12-24T17:55:00-03:00",
    "mesma_pessoa": [
     "saletemasoacademico@gmail.com"
    ]
@@ -5709,7 +5719,20 @@
    "obs": "segundo e-mail da colunista",
    "mesma_pessoa": [
     "saletemasocreative@gmail.com"
-   ]
+   ],
+   "materias": [
+    {
+     "link": "https://www.africas.com.br/coluna/quando-o-celular-do-piloto-apita-quem-olha-a-rua",
+     "titulo": "Quando o celular do piloto apita, quem olha a rua?",
+     "quando": "2026-12-24T17:55:00-03:00"
+    },
+    {
+     "link": "https://www.africas.com.br/coluna/quando-o-celular-do-piloto-apita-quem-olha-a-rua",
+     "titulo": "Quando o celular do piloto apita, quem olha a rua?",
+     "quando": "2026-12-24T17:55:00-03:00"
+    }
+   ],
+   "ultima_materia": "2026-12-24T17:55:00-03:00"
   },
   {
    "email": "velupta@gmail.com",
