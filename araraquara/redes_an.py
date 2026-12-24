@@ -96,7 +96,14 @@ def atributo(it, tag, attr="url"):
 
 
 def ler_rss():
-    x = desembaralhar(requests.get(RSS, timeout=40, headers=UA).content.decode("utf-8", "replace"))
+    for vez in range(3):      # às vezes o site responde vazio: espera um pouco e pede de novo (24/12/2026)
+        r = requests.get(RSS, timeout=40, headers=UA)
+        x = desembaralhar(r.content.decode("utf-8", "replace"))
+        if "<item>" in x:
+            break
+        log(f"RSS do site veio sem matérias (resposta {r.status_code}, {len(x)} letras).")
+        if vez < 2:
+            time.sleep(25)
     itens = []
     for it in re.findall(r"<item>(.*?)</item>", x, re.S):
         conteudo = campo(it, "content:encoded")

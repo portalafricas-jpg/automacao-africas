@@ -103,7 +103,7 @@ def publicar_site(ara, regiao, urls, pasta):
     titulo = f"Previsão do tempo em Araraquara para {data_curta(dia)}"
     m = {"titulo": titulo, "linha_fina": f"Máxima de {ara['max']}° e chance de chuva de {ara['chuva_prob']}%",
          "corpo_html": corpo_materia(ara, regiao, urls), "categoria": "cotidiano",
-         "link": f"https://www.araraquaranews.com.br/previsao-do-tempo/{dia}",
+         "link": f"https://www.araraquaranews.com.br/previsao-do-tempo/{dia}-araraquara",
          "imagem": urls[0], "credito_imagem": "Arte Araraquara News", "titulo_original": titulo,
          "fonte_nome": "Previsão do tempo", "prioridade": "alta", "nota": 8,
          "data_original": datetime.now(timezone.utc).isoformat(), "publicado_em": datetime.now(timezone.utc).isoformat()}
