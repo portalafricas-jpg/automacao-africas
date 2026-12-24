@@ -56,10 +56,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Matão é cidade da região, mas recuperação de veículos furtados é ocorrência de crime: por regra, categoria policial com cidade no título. Notícia factual de recuperação de veículo com detenção por "
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Contratação/acerto do Palmeiras com revelação para o sub-20 e busca de atacante: notícia de bastidor e negociação não confirmada, sem fato confirmado. Além disso, o tema já foi coberto no portal (Palm"
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Pajero e moto Tiger furtadas são recuperadas pela Polícia Militar em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime (furto de veículo e moto) com recuperação pela PM em Matão: vai para policial com a cidade no título. Notícia de cidade da região com ocorrência policial vale nota 7."
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Super Sete acumula e vai a R$ 2 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Super Sete acumulado) é serviço sem caráter factual útil para o morador na régua editorial; não há notícia de cidade, não entra."
   }
  ],
  "resumo": {
-  "na fila": 1,
-  "nota baixa": 6
+  "na fila": 2,
+  "nota baixa": 7,
+  "repetida": 1
  }
 }
