@@ -632,11 +632,35 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o fato (Palmeiras campeão da Copa do Brasil em 6 de dezembro, em Brasília) não tem ligação com Araraquara e região. É notícia nacional de esporte sem efeito direto na cidade, e a régua de no"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Falecimento de Dava Siqueira da Silva",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (as funerárias cadastram direto no site). Além disso, é de Araraquara Agora, sem relação com a cidade no sentido útil."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Rota das Luzes terá mais três passeios em Sorocaba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Rota das Luzes em Sorocaba fica fora de Araraquara e região de governo; não é tragédia, problema de estrada nem caso de engajamento para a região. Fica fora."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Atacante Lucca, campeão brasileiro por dois clubes, chega ao América",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Chegada de atacante ao América-MG: o clube não é dos quatro grandes de São Paulo, e a notícia não é de clube paulista na régua. Fora da linha editorial."
   }
  ],
  "resumo": {
   "na fila": 7,
-  "nota baixa": 33,
+  "nota baixa": 36,
   "repetida": 30,
   "publicada": 5,
   "sem foto": 1,
