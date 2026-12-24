@@ -80,11 +80,19 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Resultado de loteria (Super Sete acumulado) é serviço sem caráter factual útil para o morador na régua editorial; não há notícia de cidade, não entra."
+  },
+  {
+   "hora": "01:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com te",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Tabatinga (AM), cidade fora da região de governo de Araraquara e sem ligação com a região. Notícia nacional/regional sem efeito direto aqui: nota 0."
   }
  ],
  "resumo": {
   "na fila": 2,
-  "nota baixa": 7,
+  "nota baixa": 8,
   "repetida": 1
  }
 }
