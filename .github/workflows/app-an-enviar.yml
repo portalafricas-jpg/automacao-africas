@@ -43,3 +43,9 @@ jobs:
             -d "{\"query\":\"{ submissionById(id: \\\"$SID\\\") { id status error { message errorCode } logFileUrls } }\"}" | head -c 3000
           echo
           for u in $(curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql -d "{\"query\":\"{ submissionById(id: \\\"$SID\\\") { logFileUrls } }\"}" | grep -o 'https://[^"]*'); do curl -s "$u" | tail -c 2500; echo; done
+      - name: diagnostico do Expo
+        if: failure()
+        env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}" }
+        run: bash /dev/stdin <<'SH'
+          curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql -d '{"query":"{ __schema { queryType { fields { name } } } }"}' | grep -o '"name":"[a-zA-Z]*[Ss]ubmi[a-zA-Z]*"' | sort -u | head -20
+SH
