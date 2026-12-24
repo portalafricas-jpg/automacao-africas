@@ -1496,12 +1496,92 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Audiência pública da LOA 2027 de 01/10/2026, notícia velha de meses atrás."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "21/08/2026 - Câmara Municipal realiza 8ª Sessão Extraordinária nesta segunda-feira, 24 de agosto.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "07/08/2026 - Câmara Municipal realiza 5ª Sessão Ordinária nesta segunda-feira, 10 de agosto.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "30/06/2026 - Câmara Municipal realiza 6ª Sessão Extraordinária para deliberar sobre importantes projetos.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "10/06/2026 - Câmara Municipal antecipa 4ª Sessão Ordinária de 2026 para esta sexta-feira, dia 12.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Confira os horários das missas de Natal em Sorocaba, São Roque e Itu",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Missas de Natal em Sorocaba, São Roque e Itu: fora da região de Araraquara, notícia de rotina sem efeito direto na cidade."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Que gafe! Atacante do Grêmio se veste de vermelho e posta foto",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Grêmio não é um dos quatro grandes de São Paulo; além disso é gafe e bastidor, sem fato confirmado relevante."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "09/09/2026 - Câmara Municipal realiza 6ª Sessão Ordinária nesta sexta-feira, 11 de setembro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Aviso de sessão ordinária de setembro de 2026, notícia antiga e sem pauta relevante; data já passada."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "17/08/2026 - Aviso de Dispensa de Licitação.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Aviso de dispensa de licitação de agosto de 2026: edital burocrático e notícia antiga."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "22/07/2026 - Câmara Municipal realiza 7ª Sessão Extraordinária para deliberar sobre importantes Projetos de Lei.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Sessão extraordinária de julho de 2026: notícia antiga, sem fato novo."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "03/06/2026 - 04ª Sessão Ordinária - 2026, a Realizar-se no dia 15/06/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Convocação de sessão ordinária de junho de 2026: aviso sem pauta relevante e notícia antiga."
   }
  ],
  "resumo": {
   "na fila": 20,
-  "nota baixa": 105,
-  "repetida": 42,
+  "nota baixa": 111,
+  "repetida": 46,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
