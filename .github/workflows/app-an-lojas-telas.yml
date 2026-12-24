@@ -1,0 +1,22 @@
+name: App Araraquara News - telas para a loja
+# Tira as telas reais da prévia web do app, nas medidas da loja, e salva em app-an/lojas/telas/.
+on:
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  capturar:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: app-an/lojas } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm init -y >/dev/null && npm install playwright@1 && npx playwright install --with-deps chromium
+      - run: node capturar_telas.mjs
+      - name: Guardar as telas no repositório
+        working-directory: .
+        run: |
+          git config user.name "robo-lojas"; git config user.email "robo@africasplay.local"
+          git add -f app-an/lojas/telas
+          git commit -m "app AN: telas reais para a loja" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main

@@ -1,0 +1,46 @@
+// Tira fotos reais do app (versão web publicada) nas medidas das lojas e salva em app-an/lojas/telas/.
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+
+const URL = 'https://app-araraquara.africasplay.workers.dev/';
+const SAIDA = 'app-an/lojas/telas';
+fs.mkdirSync(SAIDA, { recursive: true });
+
+const aparelhos = {
+  iphone: { viewport: { width: 430, height: 932 }, scale: 3 }   // 1290 x 2796, medida da App Store
+};
+
+const browser = await chromium.launch();
+const pagina = await browser.newPage({ ...aparelhos.iphone.viewport, deviceScaleFactor: aparelhos.iphone.scale });
+await pagina.goto(URL, { waitUntil: 'networkidle', timeout: 90000 });
+await pagina.waitForTimeout(4000);
+
+// Se aparecer a abertura, pula com o botão de continuar (quantas vezes forem preciso).
+for (let i = 0; i < 6; i++) {
+  const btn = pagina.getByText(/^(Continuar|Pular|Começar|Entrar)$/).first();
+  if (await btn.isVisible().catch(() => false)) { await btn.click(); await pagina.waitForTimeout(1200); } else break;
+}
+await pagina.waitForTimeout(1500);
+
+// Inventário do texto visível (para conferir os rótulos reais das telas).
+const textos = await pagina.locator('body').innerText();
+fs.writeFileSync(`${SAIDA}/textos-inicio.txt`, textos);
+await pagina.screenshot({ path: `${SAIDA}/inicio.png` });
+
+const rotulos = ['Cidade', 'Esporte', 'Política', 'Cultura', 'Agenda', 'Monte sua Home'];
+for (const r of rotulos) {
+  const alvo = pagina.getByText(r, { exact: true }).first();
+  if (await alvo.isVisible().catch(() => false)) {
+    await alvo.click().catch(() => {});
+    await pagina.waitForTimeout(2500);
+    const nome = r.toLowerCase().replace(/\s+/g, '-').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    await pagina.screenshot({ path: `${SAIDA}/${nome}.png` });
+    await fs.promises.writeFile(`${SAIDA}/textos-${nome}.txt`, await pagina.locator('body').innerText());
+    await pagina.goBack().catch(() => {});
+    await pagina.waitForTimeout(1500);
+  } else {
+    console.log('não achei o rótulo:', r);
+  }
+}
+await browser.close();
+console.log('telas salvas em', SAIDA, fs.readdirSync(SAIDA));
