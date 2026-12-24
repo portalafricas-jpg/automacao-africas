@@ -1752,12 +1752,92 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Pesquisa de opinião institucional do CRAS de Santa Ernestina, de 2025; sem efeito direto e sem prazo útil."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "AGO 20 EDITAL DE HOMOLOGAÇÃO",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "AGO 07 EDITAL DE DIVULGAÇÃO DA LISTA DE CLASSIFICAÇÃO COM AS NOTAS DE TÍTULOS E NOTAS DAS PROVAS...",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "JUL 29 EDITAL DE CONVOCAÇÃO PARA A PROVA PRÁTICA",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "JUL 16 EDITAL DE DIVULGAÇÃO DA LISTA DE CLASSIFICAÇÃO COM A NOTA DE TÍTULOS",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Botafogo entra na disputa por lateral-direito do Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Fluminense/Botafogo): rumor de 'disputa' por lateral, interesse de outro clube e bastidor contratual. Não é fato confirmado; fica fora."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "SET 12 Prorrogado prazo de inscrição para projetos culturais – Edital nº 02/2025 Cultura",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital burocrático de projetos culturais (prorrogação de inscrição) de região; sem muitas vagas nem efeito direto no morador."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "AGO 20 EDITAL DE HOMOLOGAÇÃO DA LISTA DE CLASSIFICAÇÃO FINAL",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de homologação de lista de classificação: burocrático, regra fixa = nota 0."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "AGO 07 EDITAL DE DIVULGAÇÃO DAS NOTAS DAS PROVAS PRÁTICAS",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de divulgação de notas de provas práticas: resultado de processo seletivo, nota 0."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "JUL 29 EDITAL DE CONVOCAÇÃO PARA ENTREGA DE TÍTULOS PARA O CARGO DE COORDENADOR PEDAGÓGICO...",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de convocação para entrega de títulos: convocação/edital burocrático, nota 0."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "JUL 16 EDITAL DE DIVULGAÇÃO GERAL DE NOTAS",
+   "fonte": "Prefeitura de Santa Ernestina",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de divulgação geral de notas: resultado de processo seletivo, nota 0."
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 125,
-  "repetida": 52,
+  "nota baixa": 131,
+  "repetida": 56,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
