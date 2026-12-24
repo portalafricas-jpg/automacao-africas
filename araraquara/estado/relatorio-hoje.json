@@ -272,10 +272,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Borborema (cidade da região) sem efeito útil relevante; é previsão genérica de agregador nacional (G1), sem alerta, sem dado útil ao morador de Araraquara. Não entra pela régua"
+  },
+  {
+   "hora": "05:04",
+   "titulo": "Prefeitura de Araraquara oficializa construção de quadra na EMEF Olga Ferreira Campos",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "politica",
+   "destino": "na fila",
+   "detalhe": "nota 7: Prefeitura de Araraquara oficializa obra de quadra em escola municipal (EMEF Olga Ferreira Campos). Decisão da Prefeitura de Araraquara, entra sempre, com efeito direto na comunidade escolar. "
   }
  ],
  "resumo": {
-  "na fila": 2,
+  "na fila": 3,
   "nota baixa": 18,
   "repetida": 14
  }
