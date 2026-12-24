@@ -136,11 +136,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Fernando Prestes, cidade da região, sem alerta, serviço relevante ou dado útil: fica fora da linha editorial (clima só entra com alerta ou chuva forte)."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas ",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite co",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Gavião Peixoto, sem alerta ou evento; é conteúdo de baixo valor e não há fato útil relevante para o portal. Previsão do dia para cidade pequena da região não atende "
   }
  ],
  "resumo": {
   "na fila": 2,
-  "nota baixa": 10,
-  "repetida": 5
+  "nota baixa": 11,
+  "repetida": 6
  }
 }
