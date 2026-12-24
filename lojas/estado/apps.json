@@ -27,7 +27,9 @@
   }
  ],
  "google_usuarios": [],
- "erros": [],
+ "erros": [
+  "apple_versoes_an: 400 Client Error: Bad Request for url: https://api.appstoreconnect.apple.com/v1/apps/6476938050/builds?limit=5&sort=-uploadedDate"
+ ],
  "google_confere": {
   "br.com.africas.app": {
    "existe": false,
@@ -137,5 +139,12 @@
     }
    }
   }
- }
+ },
+ "apple_versoes_an": [
+  {
+   "id": "d903eef6-4ea8-460d-b452-8a6427ff5621",
+   "versao": "70.0.0",
+   "estado": "READY_FOR_SALE"
+  }
+ ]
 }
