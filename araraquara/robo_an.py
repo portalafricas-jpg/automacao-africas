@@ -973,7 +973,7 @@ def main():
             return False
 
     feitas = 0
-    reservado_tempo = agora_sp.hour == 18 and agora_sp.minute < 15  # a previsão do tempo sai no RSS de Cidade às 18h
+    reservado_tempo = agora_sp.hour == 19 and agora_sp.minute >= 30  # a previsão do tempo sai no RSS de Cidade às 19h30
     for categoria in CATEGORIAS:
         if reservado_tempo and categoria == "cotidiano":
             continue

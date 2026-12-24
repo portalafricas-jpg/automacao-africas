@@ -1,16 +1,22 @@
-# Previsão do tempo de Araraquara em carrossel (4 telas aprovadas), publicada no Instagram e no Facebook.
-import os, sys, subprocess
+# Previsão do tempo de Araraquara (4 telas aprovadas em 23/12/2026): grava a matéria no RSS do site.
+# O redes_an.py publica o carrossel nas redes quando a matéria entra no site (função do_post).
+import json, os, shutil, sys
 from datetime import datetime, timedelta, timezone
 from PIL import Image, ImageDraw, ImageOps
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, AQUI)
 import tempo as T
-import redes_an as R
 
 W, H = 1080, 1350
 VERMELHO = (200, 30, 40); AMARELO = (245, 197, 24); BRANCO = (255, 255, 255); CINZA = (225, 225, 225)
-REPO = "portalafricas-jpg/automacao-africas"
+RAW = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/"
+ARQ_FEITO = os.path.join(AQUI, "estado", "tempo-feito.json")
+MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+
+def data_curta(dia):
+    d = datetime.strptime(dia, "%Y-%m-%d")
+    return f"{d.day} {MESES[d.month - 1]}"
 
 def fundo(ara):
     p = ara["chuva_prob"]
@@ -68,55 +74,32 @@ def telas(ara, regiao, dia_extenso, pasta):
     for k, c in enumerate(regiao[:4]):
         y = 370 + k * 200
         d.rounded_rectangle([80, y, 1000, y + 160], radius=30, fill=(20, 20, 20))
-        nome = c["cidade"] if len(c["cidade"]) <= 14 else c["cidade"][:14]
-        d.text((120, y + 50), nome, font=T.fonte("Bold", 54), fill=BRANCO)
+        s = 54
+        while d.textlength(c["cidade"], font=T.fonte("Bold", s)) > 340: s -= 1      # nome longo não invade a coluna
+        d.text((120, y + 77), c["cidade"], font=T.fonte("Bold", s), fill=BRANCO, anchor="lm")
         d.text((480, y + 50), f"{c['min']}°", font=T.fonte("Bold", 54), fill=CINZA)
         d.text((650, y + 50), f"{c['max']}°", font=T.fonte("Bold", 54), fill=AMARELO)
         d.text((800, y + 50), f"{c['chuva_prob']}%", font=T.fonte("Bold", 54), fill=BRANCO)
     im.convert("RGB").save(os.path.join(pasta, "3.jpg"), quality=92)
-    # 4. fechamento do app
-    im = Image.new("RGB", (W, H), (120, 14, 24)); d = ImageDraw.Draw(im)
-    for y in range(H):
-        t = y / H; d.line([(0, y), (W, y)], fill=(int(200 * (1 - t) + 60 * t), int(16 * (1 - t) + 8 * t), int(46 * (1 - t) + 14 * t)))
-    centro(d, 330, "DIGITE APP", T.fonte("Bold", 120), AMARELO)
-    centro(d, 500, "e receba mais informações", T.fonte("Bold", 56))
-    centro(d, 580, "no direct", T.fonte("Bold", 56))
-    centro(d, 700, "notícias de Araraquara e região", T.fonte("Medium", 44), CINZA)
-    d.rounded_rectangle([140, 860, 500, 980], radius=24, fill=BRANCO); d.text((200, 890), "App Store", font=T.fonte("Bold", 50), fill=(20, 20, 20))
-    d.rounded_rectangle([580, 860, 940, 980], radius=24, fill=BRANCO); d.text((620, 890), "Google Play", font=T.fonte("Bold", 50), fill=(20, 20, 20))
-    im.convert("RGB").save(os.path.join(pasta, "4.jpg"), quality=92)
-
-def subir(pasta):
-    rel = os.path.relpath(pasta, RAIZ)
-    subprocess.run(["git", "config", "user.name", "robo-tempo"], cwd=RAIZ, check=True)
-    subprocess.run(["git", "config", "user.email", "robo-tempo@users.noreply.github.com"], cwd=RAIZ, check=True)
-    subprocess.run(["git", "add", "-f", rel], cwd=RAIZ, check=True)
-    subprocess.run(["git", "commit", "-m", f"tempo: telas do carrossel {os.path.basename(pasta)}"], cwd=RAIZ)
-    for _ in range(3):
-        if subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], cwd=RAIZ).returncode == 0 and subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=RAIZ).returncode == 0:
-            break
-    base = f"https://raw.githubusercontent.com/{REPO}/main/{rel}"
-    return [f"{base}/{i}.jpg" for i in range(1, 5)]
+    # 4. tela final padrão do Araraquara News (fundo preto), a mesma dos outros carrosséis
+    shutil.copy(os.path.join(AQUI, "assets", "tela-app-an.jpg"), os.path.join(pasta, "4.jpg"))
 
 def corpo_materia(ara, regiao, urls):
     partes = [
-        f"<p>Araraquara terá {ara['texto'].lower()} amanhã, com máxima de {ara['max']}° e mínima de {ara['min']}°. "
+        f"<p>A previsão para Araraquara nesta {T.data_extenso(ara['dia']).lower()}, é de {ara['texto'].lower()}, com máxima de {ara['max']}° e mínima de {ara['min']}°. "
         f"A chance de chuva é de {ara['chuva_prob']}%.</p>",
         f"<img src='{urls[1]}' alt='Previsão por período'>",
         "<p>Veja como fica ao longo do dia: a manhã, a tarde e a noite.</p>",
         f"<img src='{urls[2]}' alt='Previsão nas cidades da região'>",
-        "<p>Na região, as cidades seguem com temperaturas parecidas, com a mesma chance de chuva.</p>",
+        "<p>Na região: " + "; ".join(f"{c['cidade']}, de {c['min']}° a {c['max']}°, com {c['chuva_prob']}% de chance de chuva" for c in regiao) + ".</p>",
         f"<img src='{urls[3]}' alt='Digite APP e receba mais informações no direct'>",
-        "<p>Para receber mais informações, digite APP no direct do Araraquara News.</p>",
     ]
     return "\n".join(partes)
 
 def publicar_site(ara, regiao, urls, pasta):
     import robo_an
     dia = ara["dia"]
-    d = datetime.strptime(dia, "%Y-%m-%d")
-    meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
-    titulo = f"Previsão do tempo em Araraquara para {d.day} {meses[d.month - 1]}"
+    titulo = f"Previsão do tempo em Araraquara para {data_curta(dia)}"
     m = {"titulo": titulo, "linha_fina": f"Máxima de {ara['max']}° e chance de chuva de {ara['chuva_prob']}%",
          "corpo_html": corpo_materia(ara, regiao, urls), "categoria": "cotidiano",
          "link": f"https://www.araraquaranews.com.br/previsao-do-tempo/{dia}",
@@ -127,30 +110,25 @@ def publicar_site(ara, regiao, urls, pasta):
     pub = robo_an.robo.ler_json(robo_an.ARQ_PUBLICADAS, [])
     pub.append(m)
     robo_an.robo.salvar_json(robo_an.ARQ_PUBLICADAS, pub[-500:])
-    print("Site: previsão publicada no RSS de Cidade")
+    json.dump({"dia": dia, "titulo": titulo, "telas": urls, "publicado_em": m["publicado_em"]}, open(ARQ_FEITO, "w"), ensure_ascii=False)
+    print("Site: previsão publicada no RSS de Cidade:", titulo)
 
-def facebook_album(pag, tok, urls, legenda):
-    ids = [R.meta("POST", f"{pag}/photos", tok, {"url": u, "published": "false"})["id"] for u in urls]
-    dados = {"message": legenda}
-    for i, fid in enumerate(ids):
-        dados[f"attached_media[{i}]"] = '{"media_fbid":"%s"}' % fid
-    return R.meta("POST", f"{pag}/feed", tok, dados)["id"]
+def do_post(titulo):
+    """Telas do carrossel quando a matéria do site é a previsão do dia (usado pelo redes_an.py)."""
+    try:
+        f = json.load(open(ARQ_FEITO))
+        return f.get("telas") if titulo.strip() == f.get("titulo") else None
+    except Exception:
+        return None
 
 def main():
     ara = T.previsao("Araraquara")
     regiao = [T.previsao(c) for c in T.CIDADES_REGIAO][:4]
-    pasta = os.path.join(RAIZ, "tempo", "telas", ara["dia"])
-    telas(ara, regiao, T.data_extenso(ara["dia"]).upper(), pasta)
-    urls = subir(pasta)
-    publicar_site(ara, regiao, urls, pasta)
-    legenda = (f"Araraquara terá {ara['texto'].lower()} amanhã, com máxima de {ara['max']}° e mínima de {ara['min']}°. "
-               f"Chance de chuva de {ara['chuva_prob']}%. Digite APP e receba mais informações no direct.")
-    contas = R.contas()
-    ig, tok = contas["instagram"]
-    print("IG carrossel:", R.ig_carrossel(ig, tok, urls, legenda))
-    if "facebook" in contas:
-        pag, tok_fb = contas["facebook"]
-        print("FB álbum:", facebook_album(pag, tok_fb, urls, legenda))
+    pasta = os.path.join(AQUI, "previas", "tempo", ara["dia"])
+    dia = T.data_extenso(ara["dia"]).split(",")[0] + ", " + data_curta(ara["dia"])
+    telas(ara, regiao, dia.upper(), pasta)
+    rel = os.path.relpath(pasta, RAIZ)
+    publicar_site(ara, regiao, [f"{RAW}{rel}/{i}.jpg" for i in range(1, 5)], pasta)
 
 if __name__ == "__main__":
     main()

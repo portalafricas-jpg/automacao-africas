@@ -657,7 +657,8 @@ def telas_instagram(m, feed, motivo):
     nem em foto única nem em carrossel. A 1ª tela é a imagem original inteira, sem nada por cima (a própria
     imagem já traz as informações). A capa própria com faixa preta fica desligada (CAPA_PROPRIA_LIGADA)."""
     import vagas as pagina_vagas      # página de vagas: carrossel próprio, já montado (22/12/2026)
-    prontas = pagina_vagas.do_post(m["titulo"])
+    import tempo_carrossel            # previsão do tempo: as 4 telas aprovadas (24/12/2026)
+    prontas = pagina_vagas.do_post(m["titulo"]) or tempo_carrossel.do_post(m["titulo"])
     if prontas:
         return prontas[:10]
     telas = telas_carrossel(m, feed)
@@ -832,6 +833,9 @@ def main():
                         for l, f in mats.items() if f.get("redes") and not f.get("antiga") and f.get("visto_em", "") >= tres_dias]
         rep, antiga = mesmo_fato.repetida({"titulo": m["titulo"], "linha_fina": m["resumo"], "imagem": m["foto"],
                                            "link": m["link"]}, ja_nas_redes)
+        import tempo_carrossel
+        if tempo_carrossel.do_post(m["titulo"]):      # sai uma vez por dia; nunca é repetida
+            rep = False
         if rep:
             log(f"\n== Repetida (mesmo fato de \"{antiga.get('titulo', '')[:60]}\"), fora das redes: {m['titulo'][:70]}")
             mats[m["link"]] = {"titulo": m["titulo"], "visto_em": datetime.now(SP).isoformat(), "repetida_de": antiga.get("link", "")}

@@ -69,9 +69,9 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python araraquara/cinema_semana.py
-      - name: Previsão do tempo (todo dia às 18h, para o dia seguinte)
+      - name: Previsão do tempo (todo dia às 19h30, para o dia seguinte)
         continue-on-error: true
-        run: python araraquara/tempo.py automatico
+        run: python araraquara/tempo.py
       - name: Salvar os RSS do Araraquara News
         run: |
           git config user.name "robo-araraquara"
