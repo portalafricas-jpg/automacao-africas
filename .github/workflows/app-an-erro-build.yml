@@ -26,5 +26,5 @@ jobs:
           echo "--- ERRO ---"; head -c 3000 /tmp/err.txt || true
           python3 -c "import json;print(json.load(open('/tmp/b.json'))['logFileUrls'][0])" > /tmp/logurl.txt 2>/dev/null || python3 -c "import json;print(json.load(open('/tmp/b.json'))['logFileUrls'][0])" || true
           curl -s "$(cat /tmp/logurl.txt)" -o /tmp/log.txt || true
-          echo "--- LOG (fim) ---"; (gzip -dc /tmp/log.txt 2>/dev/null || cat /tmp/log.txt) | tail -c 5000 || true
+          echo "--- LOG (fim) ---"; file /tmp/log.txt; (gzip -dc /tmp/log.txt 2>/dev/null || cat /tmp/log.txt) | strings | grep -v "npm warn" | tail -n 40 | cut -c1-400 || true
           exit 0
