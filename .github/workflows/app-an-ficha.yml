@@ -1,0 +1,19 @@
+name: App AN - preencher ficha da versão 71.0.0 na App Store (sem enviar)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ficha:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pyjwt cryptography
+      - run: cd lojas && python3 ficha_apple.py
+        env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
