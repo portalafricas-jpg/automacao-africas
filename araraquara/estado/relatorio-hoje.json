@@ -384,13 +384,29 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Alerta máximo de calor em Ibaté até segunda-feira (28/12), com previsão de chuva no domingo e na segunda. Mesmo fato da notícia 1: duplicata."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Por que o Natal é em 25 de dezembro se a Bíblia não diz a data?",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Explicação histórica/religiosa sobre a data do Natal: conteúdo genérico, sem fato novo nem ligação factual com Araraquara e região. Notícia de dica/curiosidade, fora da linha editorial."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Cinema em Araraquara: Vingadores e Duna no Moviecom",
+   "fonte": "Moviecom (programação do site)",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Cinema em Araraquara: Vingadores e Duna no Moviecom"
   }
  ],
  "resumo": {
   "na fila": 4,
-  "nota baixa": 19,
+  "nota baixa": 20,
   "repetida": 22,
-  "publicada": 2,
+  "publicada": 3,
   "sem foto": 1
  }
 }
