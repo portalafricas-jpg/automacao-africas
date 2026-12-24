@@ -19,22 +19,36 @@ const foto = async (nome) => {
 };
 const tocar = async (x, y) => { await pagina.mouse.click(x, y); await pagina.waitForTimeout(1500); };
 
-// barra de baixo (Início, Cidade, Esporte, Favoritos, Mais), y ≈ 839
-await tocar(136, 839); await foto('cidade');
-await tocar(202, 839); await foto('esporte');
-await tocar(275, 839); await foto('favoritos');
-await tocar(348, 839); await foto('mais');
+// Toca pelo texto: na barra de baixo (y maior que 760) ou no menu Mais (y menor que 760).
+const tocarTexto = async (texto, deBaixo) => {
+  const todos = pagina.getByText(texto, { exact: true });
+  const n = await todos.count();
+  for (let i = 0; i < n; i++) {
+    const el = todos.nth(i);
+    const caixa = await el.boundingBox().catch(() => null);
+    if (!caixa) continue;
+    const embaixo = caixa.y > 760;
+    if (embaixo === deBaixo) { await el.click({ force: true }).catch(() => {}); await pagina.waitForTimeout(1500); return true; }
+  }
+  return false;
+};
+const voltarInicio = async () => { await tocarTexto('Início', true); await pagina.waitForTimeout(800); };
 
-// sino (alertas), no topo
-await tocar(0, 0);
-await tocar(404, 25); await foto('alertas');
-
-// itens do menu Mais, quando aparecem pelo nome
-for (const r of ['Política', 'Cultura', 'Agenda', 'Monte sua Home']) {
-  await tocar(348, 839);
-  const alvo = pagina.getByText(r, { exact: true }).first();
-  if (await alvo.isVisible().catch(() => false)) { await alvo.click().catch(() => {}); await foto(r.toLowerCase().replace(/\s+/g, '-').normalize('NFD').replace(/[\u0300-\u036f]/g, '')); }
-  else console.log('não achei no menu:', r);
+for (const [nome, rotulo] of [['cidade', 'Cidade'], ['esporte', 'Esporte'], ['favoritos', 'Favoritos']]) {
+  await voltarInicio();
+  if (await tocarTexto(rotulo, true)) await foto(nome); else console.log('não achei barra:', rotulo);
 }
+await voltarInicio();
+if (await tocarTexto('Mais', true)) {
+  await foto('mais');
+  for (const [nome, rotulo] of [['politica', 'Política'], ['cultura', 'Cultura'], ['agenda', 'Agenda'], ['monte-sua-home', 'Monte sua Home']]) {
+    if (await tocarTexto(rotulo, false)) await foto(nome); else console.log('não achei no menu:', rotulo);
+    await voltarInicio();
+    await tocarTexto('Mais', true);
+  }
+}
+await voltarInicio();
+const sino = pagina.locator('[aria-label*="otifica"], [aria-label*="lerta"]').first();
+if (await sino.isVisible().catch(() => false)) { await sino.click({ force: true }); await foto('alertas'); } else console.log('sino não achado');
 await browser.close();
 console.log('categorias salvas:', fs.readdirSync(SAIDA));
