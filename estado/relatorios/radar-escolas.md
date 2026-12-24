@@ -1,32 +1,34 @@
-# Radar das escolas de samba — 23/12/2026 11:07
+# Radar das escolas de samba — 24/12/2026 11:09
 
 Só leitura (consulta gratuita da Meta). Nada foi baixado, publicado ou enviado.
 
 - Escolas lidas: 31 de 31
-- Posts novos: 41
-- Bons para pauta: 22
+- Posts novos: 44
+- Bons para pauta: 24
 
 ## Bons para pauta
 
-- **Estação Primeira de Mangueira** (foto, 5520 curtidas, fantasia): O primeiro grito de Carnaval de 2027 vai ser na Mangueira! No dia 2 de janeiro, o Palácio do Samba vira um grande baile para receber o ano c — https://www.instagram.com/p/DhQqkpsNUJk/
-- **Acadêmicos do Grande Rio** (carrossel, 4179 curtidas, ensaio, rainha): Aquele presente especial da Rainha pra fechar o último ensaio do ano com chave de ouro! ♥️🇭🇺 📸 ep_ewerton — https://www.instagram.com/p/DhSX-rWG8o2/
-- **Unidos do Viradouro** (vídeo, 3549 curtidas, comunidade): Saudade de uma terça à noite com a nossa comunidade. Quadra lotada, aquela energia de sempre e muito amor pelo nosso pavilhão. Logo, logo a  — https://www.instagram.com/reel/DhRYe00NIN3/
-- **Beija-Flor de Nilópolis** (vídeo, 3331 curtidas, ensaio): Hoje foi dia de Soberana no Enredo e Samba do RJ1! 💙 O nosso querido miltoncunhaoficial contou um pouquinho sobre a história da Pajé Zeneida — https://www.instagram.com/reel/DhQb7RoRROp/
-- **Beija-Flor de Nilópolis** (carrossel, 2384 curtidas, bateria): Já imaginou passar os seus domingos de verão com a Beija-Flor? ☀️💙 Nos dias 10, 17, 24 e 31 de janeiro, vamos levar Nilópolis pra Zona Sul,  — https://www.instagram.com/p/DhQyMILG8c0/
-- **Beija-Flor de Nilópolis** (carrossel, 1343 curtidas, bateria): Ontem foi dia de confraternização da nossa bateria_soberana! 💙 Celebramos mais um ano de muito trabalho, dedicação e sucesso! Que 2027 seja  — https://www.instagram.com/p/DhRGt3tE9VP/
-- **Unidos de Vila Isabel** (vídeo, 1292 curtidas, comunidade): Fazer o bem com propósito, compaixão e paixão pela nossa comunidade! Poder retribuir todo o amor recebido com um gesto de carinho natalino e — https://www.instagram.com/reel/DhQ30t7sl1M/
-- **Unidos da Tijuca** (vídeo, 853 curtidas, ensaio, comunidade): Foi nesse clima e com toda essa energia que aconteceu a festança da família tijucana em mais um ensaio de quadra! Desejamos um Feliz Natal a — https://www.instagram.com/reel/DhRkWvohggf/
-- **Paraíso do Tuiuti** (vídeo, 793 curtidas, comunidade): 📺 É dia de Tuiuti na telinha! Nesta quarta-feira (23), a partir das 11h45, o quadro Enredo e Samba, da RJTV, na TV Globo, será dedicado ao P — https://www.instagram.com/reel/DhRizfVt0ZV/
-- **Unidos de Vila Maria** (vídeo, 614 curtidas, ensaio, comunidade): Ensaio bom é com muita alegria...e Sábado teve alegria, sim senhor!🥳🛕 Nosso primeiro Ensaio Técnico foi marcante. Digno da energia que a Com — https://www.instagram.com/reel/DhRS1UdtxbO/
-- **Paraíso do Tuiuti** (vídeo, 565 curtidas, ensaio, comunidade): A comunidade do Quilombo do Samba deu mais um show de força, alegria e paixão no nosso último ensaio de rua! E já estamos de olho em 2028! A — https://www.instagram.com/reel/DhQvt6cy9Vg/
-- **Mancha Verde** (vídeo, 392 curtidas, ensaio): Nosso Ensaio de Rua foi sensacional! E a boa notícia é que em janeiro tem outro! 💚 Mas o nosso primeiro encontro do ano já tem endereço: o S — https://www.instagram.com/reel/DhSlB_FTg4J/
-- **Unidos da Tijuca** (carrossel, 260 curtidas, ensaio): Já garantiu o presente de Natal daquele amigo que ama a Unidos da Tijuca? A Boutique do Pavão está recheada de opções para presentear quem c — https://www.instagram.com/p/DhQ4Yvwm5Sw/
-- **Acadêmicos do Tucuruvi** (vídeo, 201 curtidas, comunidade): 💙💛 O Natal Solidário do Tucuruvi foi um dia marcante para a nossa comunidade, especialmente para as crianças que viveram cada momento dessa  — https://www.instagram.com/reel/DhQcG0DxPPR/
-- **Acadêmicos do Tatuapé** (foto, 146 curtidas, ensaio, comunidade): Nosso tradicional Ensaio do Branco está chegando e queremos contar com a participação de toda a nossa comunidade para preparar uma mesa repl — https://www.instagram.com/p/DhQU0GnwkiH/
-- **Colorado do Brás** (carrossel, 118 curtidas, ensaio, comunidade): O último ensaio de 2026 foi daqueles para guardar na memória! ❤️🤍 A nossa comunidade marcou presença, cantou, sambou e mostrou mais uma vez  — https://www.instagram.com/p/DhRdnmCG2KL/
-- **Acadêmicos do Tatuapé** (foto, 74 curtidas, ensaio): Vai ter Holy Fest no nosso Ensaio do Branco! 🌈💙🤍 Prepare-se para uma noite de alegria, samba e uma verdadeira explosão de cores! 📅 Sábado, 2 — https://www.instagram.com/p/DhStq7aBG8k/
-- **X-9 Paulistana** (vídeo, 69 curtidas, ensaio): Choveu o dia inteiro, mas bastou a X-9 Paulistana pisar no Anhembi para o céu abrir! 🌧️➡️🌅 ​Na hora do nosso hino, o entardecer colorido deu — https://www.instagram.com/reel/DhSk_qTzCnw/
-- **Acadêmicos do Tatuapé** (foto, 64 curtidas, samba-enredo): Já salva nosso samba na playlist de Natal! 🎧💙🤍 Entre um panetone e outro, aperta o play em "Congo Kinshasa", o samba-enredo da Acadêmicos do — https://www.instagram.com/p/DhQnUHbBKlh/
-- **X-9 Paulistana** (vídeo, 61 curtidas, desfile): De 2003 para 2027, a emoção atravessa gerações! ❤️💚🤍 Na transmissão ao vivo da ligacarnavalsp, a nossa diretora das Baianas, Denize Julião,  — https://www.instagram.com/reel/DhQAM7UzjY4/
-- **Estrela do Terceiro Milênio** (foto, 16 curtidas, comunidade): O IMPOSSÍVEL SE TORNA REAL QUANDO A COMUNIDADE ACREDITA! É o amor pelo pavilhão que nos une e nos faz chegar cada vez mais longe! 🦉 MILÊNIO  — https://www.instagram.com/p/DhSxEpizVbC/
-- **Beija-Flor de Nilópolis** (vídeo, 4 curtidas, comunidade, bateria): Our story has a home, but our energy knows no boundaries! 💙 This January, we’re bringing a piece of Nilópolis to Rio’s South Zone. Four Sund — https://www.instagram.com/reel/DhQh1XVxMlN/
+- **Unidos de Vila Isabel** (foto, 7473 curtidas, comunidade): Gael é Vila Isabel desde o primeiro instante de vida, nutrido por um amor pintado de azul e branco. Filho da nossa querida Dandara Oliveira, — https://www.instagram.com/p/DhS1S0WxBnW/
+- **Acadêmicos do Grande Rio** (vídeo, 4489 curtidas, ensaio): Meu olhar marejou! Uma noite linda no nosso último ensaio de 2026! 🤍 🎥 ep_ewerton — https://www.instagram.com/reel/DhTQv9HxNjH/
+- **Mocidade Independente de Padre Miguel** (carrossel, 1726 curtidas, barracão): Meu barracão vai passar o Natal trajado SIM, SENHORES!!!!!!!! Depois da minha collab com a kenner, ninguém mais quis saber de outra coisa. É — https://www.instagram.com/p/DhUArQDkcAN/
+- **Acadêmicos do Tatuapé** (vídeo, 1579 curtidas, comunidade, samba-enredo): Nosso presente de Natal tem voz, ancestralidade, emoção e a força da mulher! 💙🤍 A Acadêmicos do Tatuapé presenteia a nossa comunidade e todo — https://www.instagram.com/reel/DhT7qtOCLXr/
+- **Unidos de Vila Isabel** (vídeo, 884 curtidas, fantasia, barracão): Às vésperas do Natal, nosso barracão recebeu uma visita muito especial! Martinho da Vila esteve conosco para conhecer de perto o projeto art — https://www.instagram.com/reel/DhTldo3R3W9/
+- **Unidos de Vila Maria** (foto, 452 curtidas, desfile): VENHA DESFILAR COM A UNIDOS DE VILA MARIA! 💚💙 Estão abertas as vendas da Ala dos Convidados para o Carnaval 2027! Viva a emoção de desfilar  — https://www.instagram.com/p/DhT6jefNL_-/
+- **Pérola Negra** (carrossel, 401 curtidas, ensaio): O último ensaio de rua do ano foi assim! ❤️💙 Uma noite de muita energia e amor pela nossa Joia Rara. Encerramos os ensaios de 2026 com a cer — https://www.instagram.com/p/DhThlW_nXHR/
+- **Acadêmicos do Salgueiro** (vídeo, 351 curtidas, barracão): Nossa parceira frigocopa marcou presença na tarde de hoje em nosso barracão, presenteando todos nossos colaboradores ✨🎁 Somos sempre gratos  — https://www.instagram.com/reel/DhT3YHLgnB0/
+- **Acadêmicos do Tucuruvi** (foto, 321 curtidas, ensaio, comunidade): 💙💛 Alô, comunidade! Encerramos os ensaios de 2026 com gratidão pelo que construímos juntos. Cada presença na quadra deu sentido ao trabalho  — https://www.instagram.com/p/DhTU30jRlOH/
+- **Dragões da Real** (vídeo, 302 curtidas, barracão, carnavalesco, desfile): Nossa equipe de barracão se reuniu para celebrar a confraternização de Natal. Na ocasião, nosso presidente e o carnavalesco Jorge Freitas ag — https://www.instagram.com/reel/DhTziVrouMQ/
+- **Imperatriz Leopoldinense** (vídeo, 267 curtidas, comunidade, rainha): Aquele clima de Natal que a gente ama✨ É um prazer imenso para a Imperatriz Leopoldinense e Instituto Imperatriz poder celebrar com a comuni — https://www.instagram.com/reel/DhVF1e_vqft/
+- **Mocidade Independente de Padre Miguel** (carrossel, 193 curtidas, barracão): Se tem uma coisa que a América Latina sabe fazer, é transformar tudo em um grande espetáculo! 🥳 Hoje, dia 23 de dezembro, a cidade de Oaxaca — https://www.instagram.com/p/DhTnT_llMP4/
+- **Unidos de Vila Maria** (foto, 180 curtidas, comunidade): 73 ANOS DE HISTÓRIA, SAMBA E PAIXÃO! 💚💙 A Unidos de Vila Maria convida toda a comunidade para celebrar seu aniversário em uma grande festa,  — https://www.instagram.com/p/DhT-ISENicL/
+- **Unidos de Vila Maria** (carrossel, 153 curtidas, ensaio): "É pura emoção...faz meu coração sonhar..."💚💙🤍 Sonhar e sorrir em nosso primeiro Ensaio Técnico! Confira algumas imagens e veja nos álbuns d — https://www.instagram.com/p/DhTFE4tpSca/
+- **Colorado do Brás** (carrossel, 152 curtidas, ensaio, comunidade, samba-enredo): Encerramos 2026 com um ensaio de energia incrível e da melhor forma possível! Nosso agradecimento à comunidade, aos componentes e a todos os — https://www.instagram.com/p/DhT6Yf8m6Yb/
+- **Acadêmicos do Tatuapé** (foto, 116 curtidas, ensaio): Pensamos melhor... Que tal uma linda mesa de frutas e espumante para celebrarmos juntos? 🍇🍍🍉🥂 E, pelo que ouvi dizer, vai ter DJ também, hei — https://www.instagram.com/p/DhTqs3Ihe0G/
+- **Império de Casa Verde** (vídeo, 110 curtidas, comunidade): Alô Nação Imperiana!!!!!! Confiram a mensagem de Natal do nosso Mestre Zoinho para a comunidade imperiana!!!!! 🎄🐯 — https://www.instagram.com/reel/DhVRRR6I6u7/
+- **Mancha Verde** (vídeo, 97 curtidas, comunidade): O Papai Noel passou pela Mancha e deixou um presente especial de Natal! 🎅🏻💚🤍 A nossa Escola de Samba Mancha Verde recebeu a Declaração de Ut — https://www.instagram.com/reel/DhVXgJXT3hu/
+- **X-9 Paulistana** (vídeo, 48 curtidas, ensaio, carnavalesco): AMAURI SANTOS PARTICIPA DO "VOZES DAS ESCOLAS" DA LIGA! 🎤✨ Essa novidade durante a transmissão do nosso ensaio técnico foi mais uma sacada n — https://www.instagram.com/reel/DhQ-AB5TVqE/
+- **Estrela do Terceiro Milênio** (foto, 42 curtidas, comunidade): ALÔ, PAPAI NOEL! A COMUNIDADE MILÊNIO TEM UM PEDIDO ESPECIAL! 🎄⭐ O Natal chegou, mas o nosso maior presente está reservado para o Carnaval 2 — https://www.instagram.com/p/DhVPh08zl5-/
+- **Unidos de Vila Maria** (foto, 29 curtidas, comunidade): Neste Natal, que o amor, a união, a esperança e a solidariedade estejam presentes em cada lar. A Unidos de Vila Maria deseja a toda a nossa  — https://www.instagram.com/p/DhVU4TwhdDk/
+- **Colorado do Brás** (vídeo, 27 curtidas, samba-enredo): Nada de roubar o Natal!🎄 O Grinch que nos desculpe, mas por aqui a missão da véspera é outra: fazer o samba-enredo da Colorado do Brás 2027  — https://www.instagram.com/reel/DhVWAZFNmb0/
+- **União de Maricá** (carrossel, 0 curtidas, ensaio, comunidade): 🤩 AINDA NÃO ACABOU, COMUNIDADE! Temos mais um encontro marcado! Na próxima segunda-feira (28), a partir das 20h, esperamos vocês em nossa qu — https://www.instagram.com/p/DhTZtKXpTk3/
+- **Tom Maior** (vídeo, 0 curtidas, ensaio, comunidade): Confira como foi o nosso último ensaio de rua do ano, que reuniu nada menos que 1.528 pessoas em uma grande demonstração de amor à Tom Maior — https://www.instagram.com/reel/DhS5pypBlbN/
