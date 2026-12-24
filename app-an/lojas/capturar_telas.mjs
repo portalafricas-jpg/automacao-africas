@@ -21,7 +21,13 @@ if (await pagina.getByText('Entrar no app', { exact: true }).first().isVisible()
   const chaves = pagina.locator('[role="switch"], input[type="checkbox"]');
   const total = await chaves.count();
   console.log('chaves encontradas:', total);
-  for (const idx of [0, 1, 2, 4]) {
+  const ligarPolitica = await pagina.getByText('Política', { exact: true }).first().boundingBox().catch(() => null);
+  if (ligarPolitica) {
+    const estaLigado = (await pagina.getByRole('switch').nth(4).getAttribute('aria-checked').catch(() => null)) === 'true';
+    if (!estaLigado) await pagina.mouse.click(369, ligarPolitica.y + ligarPolitica.height / 2);
+    await pagina.waitForTimeout(400);
+  }
+  for (const idx of [0, 1, 2]) {
     if (idx < total) {
       const c = chaves.nth(idx);
       const ligado = (await c.getAttribute('aria-checked')) === 'true' || (await c.isChecked().catch(() => false));
