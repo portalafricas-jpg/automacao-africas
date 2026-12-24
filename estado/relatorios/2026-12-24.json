@@ -1902,5 +1902,49 @@
   "nota": 8,
   "destino": "recusada pelo redator",
   "detalhe": "duas respostas inválidas seguidas"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Bonekinha Iraquiana fala de 2026 e estreia no Lollapalooza",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NTmtzbnlZRU1zdE9SOE5wWjR5Um0yaEE2NDNIMEowS3hKSC1xbU9oLVdVaFhtLS1jdjZrbmdjRlo3TTZDN2VCQUxCMmd3SF9TQVNSS2R5MEpOWDdsVjhQaE9PRTF4elhPc3lFb1U2YUE?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Mariah Carey",
+  "titulo": "Por que a playlist de Natal nunca muda? Não é só pela nostalgia",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2JJVS12YWxaazNQWVJ0Q0c2RnkwMWVxNGJoUXNHWTFOSWZCdmVBVE1PenVlYnlrNzhJLThyQWhDSGJxVm1aVU9Jc3lqVU1neW9RUnhhNWN6LTJyZHdKaWtDZW9xYWNRMWhZcTBlczItX2dNRExlNEFBcmpuMGhpMlM2VHZGaERF0gGOAUFVX3lxTFBodzhuSEVQMTEyYmdvb25TMWVoQXlEWHVlRWwzMXNsX1daSnRCcE5YY1FWMUNvWTB4UzduS1hLaWRGOWRrb3pFNlc0STNUTVFjdkh1X21YSzM5YklxV1Fnd3UtTnNhRkZvMmsxckVsQzhicGhmZjFlbUhXN3BUY1lYUTg2WEFDWVhtTkNkRXc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria de comportamento sobre playlists de Natal, sem relação com a temática racial; conteúdo de outro veículo sem fato da população negra."
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Borges",
+  "titulo": "“Crueldade sem memória”: polícias do Rato condenados a 16 e a oito anos de prisão",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kWnZBblgtdW9DY01xNlN4YjlxSzNLTTNpUnRZdWo1S1k1bUJ6a3hrZEpiSllMNy03dGUzakFWek50RjNVY0dwQnVTeDdiSk55Z2ZwNjJCSkFJVDlaNGFBempB?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Condenação de policiais por crueldade, caso de violência de Estado (Rato, Portugal), com fato concreto de decisão da Justiça; relação com a Agenda Preta é indireta, pois o texto não trata de recorte racial, por isso nota 8 e não 9."
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Borges",
+  "titulo": "“Crueldade sem memória”: polícias do Rato condenados a 16 e a oito anos de prisão",
+  "link": "https://www.publico.pt/primeira-hora/noticia/2198649",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada por falta de relação com a temática racial e com a Agenda Preta no sentido do filtro do portal, e por texto insuficiente para matéria honesta sobre recorte racial: o original não informa raça ou cor das vítimas nem dos agentes, e não traz dado racial. Além disso, a notícia é um caso judicial em Portugal (Tribunal Central Criminal de Lisboa) de violência policial contra vítimas em situação de vulnerabilidade, sem conexão declarada com população negra. Sem fonte de apoio para redigir com fidelidade o recorte racial. Descartada por falta de base no original."
  }
 ]
