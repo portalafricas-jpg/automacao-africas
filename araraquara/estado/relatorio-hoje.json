@@ -1240,11 +1240,19 @@
    "categoria": "cotidiano",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o texto original é uma mistura de vários assuntos não relacionados (instabilidade do Pix do Banestes, acidente com vítimas em rodovia, homicídio em Serra-ES, ônibus clandestino em Linhares, "
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Na véspera de Natal, a violência rouba mais uma vida em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em São Carlos, cidade fora da lista da região: só entra tragédia/crime. Homicídio é tragédia e cidade vizinha, então pela regra entraria em regiao com nota 7; porém a descrição é um texto lit"
   }
  ],
  "resumo": {
   "na fila": 18,
-  "nota baixa": 83,
+  "nota baixa": 84,
   "repetida": 34,
   "publicada": 7,
   "sem foto": 1,
