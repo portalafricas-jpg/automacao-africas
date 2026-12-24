@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Karol Conká e Rincon Sapiência na SIM SP",
-  "link": "https://www.africas.com.br/noticia/karol-conka-e-rincon-sapiencia-na-sim-sp",
-  "ig_media": "18651221710028085",
-  "ig_link": "https://www.instagram.com/p/DgXXo2RpRyR/",
-  "fb_post": "103917485738096_1147660478030615",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/11/karol-conka-e-rincon-sapiencia-na-sim-sp1796005212.jpg",
-  "categoria": "Cultura",
-  "publicado_em": "2026-11-30T12:08:36.522717+00:00",
-  "resumo": "A SIM São Paulo tem shows de Karol Conká e Rincon Sapiência em 1º de dezembro, com entrada gratuita até às 19h30 na Central 1926, na Bela Vista. Debates reúnem Leci Brandão, BK' e Simaria."
- },
- {
   "titulo": "Emicida abre Crunchyroll Show na CCXP26",
   "link": "https://www.africas.com.br/noticia/emicida-abre-crunchyroll-show-na-ccxp26",
   "ig_media": "18142878541635531",
@@ -4215,5 +4203,19 @@
   "ig_link": "https://www.instagram.com/p/DhTzAwDmtyQ/",
   "prioridade": "manual",
   "publicado_em": "2026-12-23T23:23:57.755905+00:00"
+ },
+ {
+  "titulo": "Famílias de desaparecidos cobram respostas no Natal",
+  "link": "https://www.africas.com.br/noticia/familias-de-desaparecidos-cobram-respostas-no-natal",
+  "ig_media": "18112662929629754",
+  "ig_link": "https://www.instagram.com/p/DhVKxLvQh53/",
+  "fb_post": "103917485738096_1173525425444120",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/familias-de-desaparecidos-cobram-respostas-no-natal1798106468.jpg",
+  "categoria": "Radar",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-24T12:09:11.560001+00:00",
+  "resumo": "No Natal, famílias de desaparecidos em São Paulo seguem sem respostas da polícia. Dados apontam que negros são 54,3% dos desaparecidos no Brasil, mas só 45,1% dos encontrados."
  }
 ]
