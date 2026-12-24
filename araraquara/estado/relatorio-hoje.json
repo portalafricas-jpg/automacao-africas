@@ -192,11 +192,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo de Itápolis (G1), cidade da região, mas é previsão genérica de fonte nacional sem serviço útil; não é aviso de temporal ou calor extremo. Fica abaixo da linha de entrada."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com pouca",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muit",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com pouca",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo genérica de Trabiju, sem alerta, estragos ou informação de serviço útil; não atende à régua de cidades da região (previsão comum não entra com nota alta)."
   }
  ],
  "resumo": {
   "na fila": 2,
-  "nota baixa": 14,
-  "repetida": 8
+  "nota baixa": 15,
+  "repetida": 10
  }
 }
