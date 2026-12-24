@@ -464,12 +464,36 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "9 vagas de emprego em Araraquara: Allied, Capgemini e Sicoob UniCentro"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Natal será de calor intenso e temperaturas elevadas no interior de SP; veja previsão para a região",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Concursos jurídicos: 34 seleções com provas em janeiro/2027",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concursos jurídicos de abrangência nacional, sem ligação direta com Araraquara e região. Notícia sem efeito direto na cidade."
+  },
+  {
+   "hora": "08:48",
+   "titulo": "Natal será de calor intenso e temperaturas elevadas no interior de SP; veja previsão para a região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão de calor intenso para o interior de SP, com previsão para a região. Serviço útil, porém já há matérias do portal sobre calor intenso e alerta vermelho em Araraquara nos últimos 3 dias (Defesa"
   }
  ],
  "resumo": {
   "na fila": 4,
-  "nota baixa": 23,
-  "repetida": 25,
+  "nota baixa": 24,
+  "repetida": 27,
   "publicada": 5,
   "sem foto": 1
  }
