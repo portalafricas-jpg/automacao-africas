@@ -24,10 +24,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Alerta de tempestade em 2.491 cidades: notícia nacional genérica, sem efeito direto específico em Araraquara; o portal já publicou alertas de tempo e Defesa Civil locais."
+  },
+  {
+   "hora": "00:33",
+   "titulo": "Prefeitura de Itajobi - SP anuncia seleção com cadastro reserva para professores de várias áreas",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital/processo seletivo de prefeitura de Itajobi com cadastro reserva: divulgação de seleção burocrática, sem informação útil relevante; cidade fora da lista de interesse direto. Nota 0."
+  },
+  {
+   "hora": "00:33",
+   "titulo": "Cotil Unicamp - SP abre vaga para professor de biologia em Limeira",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Vaga de professor de biologia em Limeira (Cotil Unicamp) é concurso/edital de outra cidade, sem efeito direto para o morador de Araraquara e região. Nota 0."
+  },
+  {
+   "hora": "00:33",
+   "titulo": "\"Rebelião\": jornal espanhol repercute crise no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: repercussão de jornal espanhol sobre crise financeira e bastidor/política interna do clube, sem fato confirmado de jogo, contratação ou saída. Nota 0 pela régua de clubes."
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 2
+  "nota baixa": 5
  }
 }
