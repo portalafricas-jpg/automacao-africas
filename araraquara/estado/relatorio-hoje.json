@@ -280,11 +280,27 @@
    "categoria": "politica",
    "destino": "na fila",
    "detalhe": "nota 7: Prefeitura de Araraquara oficializa obra de quadra em escola municipal (EMEF Olga Ferreira Campos). Decisão da Prefeitura de Araraquara, entra sempre, com efeito direto na comunidade escolar. "
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Américo Brasiliense em Grande Perigo por calor até segunda-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Alerta de calor extremo em Américo Brasiliense (região), mas é repetição do mesmo fato da notícia 2 e de alerta de calor já coberto no portal (Calor sufocante em Araraquara, Defesa Civil). Sem fato no"
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Calor Extremo Américo Brasiliense em Grande Perigo por calor até segunda-feira Américo Brasiliense tem calor extremo até",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Alerta de calor extremo em Américo Brasiliense até segunda-feira, com previsão de chuva no fim de semana. Serviço útil para a região de governo, mas o portal já publicou alertas de calor e pre"
   }
  ],
  "resumo": {
-  "na fila": 3,
+  "na fila": 4,
   "nota baixa": 18,
-  "repetida": 14
+  "repetida": 15
  }
 }
