@@ -1224,15 +1224,31 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Incêndio destrói carreta com encomendas na SP-310"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Pix do Banestes volta a apresentar instabilidade e clientes relatam problemas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Instabilidade do Pix do Banestes é serviço financeiro com clientes afetados, mas o Banestes é do Espírito Santo, sem ligação direta com Araraquara e região. Fato de alcance estadual/nacional s"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Pix do Banestes volta a apresentar instabilidade e clientes relatam problemas",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto original é uma mistura de vários assuntos não relacionados (instabilidade do Pix do Banestes, acidente com vítimas em rodovia, homicídio em Serra-ES, ônibus clandestino em Linhares, "
   }
  ],
  "resumo": {
-  "na fila": 17,
+  "na fila": 18,
   "nota baixa": 83,
   "repetida": 34,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
-  "recusada pelo redator": 8
+  "recusada pelo redator": 9
  }
 }
