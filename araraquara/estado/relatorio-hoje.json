@@ -512,13 +512,102 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "2: [SÓ FATOS] Fiscalização em ferros-velhos nas regiões Oeste, São José e Carmo: é ação de GCM, PM e vigilância, mas o título não traz cidade e o resumo não confirma que é em Araraquara. Já há matéria"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Previsão do tempo hoje para Saltinho (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão genérica de Trabiju sem efeito relevante; previsão de tempo local sem alerta não entra pela régua (o portal já publica previsões de Araraquara)."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "O Grupo Sinsef se despede do Sr. Genivaldo da Silva",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Comunicamos o falecimento do SR. MANOEL MEYER",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "O Grupo Sinsef se despede da Sra. Sandra Regina Grego Maduro",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Natal será de calor intenso e temperaturas elevadas no interior de SP; veja previsão para a região",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão de calor para o interior de SP, de veículo nacional/regional sem foco em Araraquara; efeito direto limitado e o portal já cobre alerta de calor local."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "América acerta contratação de atacante campeão brasileiro por Cruzeiro e Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] América não é dos quatro grandes de São Paulo; contratação de clube de Minas Gerais fora da régua."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Chuva forte com granizo causa estragos e destelha casas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Temporal com granizo com estragos e casas destelhadas em Araraquara: fato urgente na cidade, categoria cotidiano por ser clima e não crime."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "IPTU 2027: moradores de Araraquara já podem pedir revisão de valores",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil com prazo da Prefeitura de Araraquara (revisão do IPTU 2027); [SEMPRE] da prefeitura. Pode ser repetida de 'Prefeitura orienta contribuintes sobre divergências no IPTU 2027', mas "
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Chuva forte com granizo causa estragos e destelha casas em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "IPTU 2027: moradores de Araraquara já podem pedir revisão de valores",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "na fila": 4,
-  "nota baixa": 25,
-  "repetida": 29,
+  "na fila": 6,
+  "nota baixa": 31,
+  "repetida": 30,
   "publicada": 5,
-  "sem foto": 1
+  "sem foto": 1,
+  "não abriu": 2
  }
 }
