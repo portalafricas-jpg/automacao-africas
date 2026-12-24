@@ -436,7 +436,7 @@ function Abertura({ ctx }) {
   const fim = () => ctx.concluirAbertura();
   const pagina = (filho) => <ScrollView style={{ flex: 1, paddingHorizontal: 26 }} contentContainerStyle={{ paddingBottom: 170 }} showsVerticalScrollIndicator={false}>{filho}</ScrollView>;
   const Foto = ({ src, children, topo }) => (
-    <View style={{ marginHorizontal: -26, height: 330, marginBottom: 14 }}>
+    <View style={{ marginHorizontal: -26, height: 200, marginBottom: 6 }}>
       <Image source={src} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" />
       <LinearGradient colors={['rgba(0,0,0,0)', t.fundo]} locations={[0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
       {topo && <View style={{ position: 'absolute', right: 18, top: 62 }}>{topo}</View>}
