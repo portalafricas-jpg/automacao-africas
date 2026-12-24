@@ -928,11 +928,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Mensagem institucional de véspera de Natal, sem informação útil; campanha/data comemorativa."
+  },
+  {
+   "hora": "12:34",
+   "titulo": "Desportiva Ferroviária-ES oficializa SAF com apoio de ídolo do Flamengo",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Desportiva Ferroviária-ES é clube do Espírito Santo, sem ligação com Araraquara e região. Não é a Ferroviária de Araraquara (Grenás/Ferroviária paulista). Fora da linha editorial."
   }
  ],
  "resumo": {
   "na fila": 12,
-  "nota baixa": 56,
+  "nota baixa": 57,
   "repetida": 34,
   "publicada": 6,
   "sem foto": 1,
