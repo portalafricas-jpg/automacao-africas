@@ -1,5 +1,5 @@
 # Assessorias, e-mails e triagem
-Atualizado em 23/12/2026
+Atualizado em 24/12/2026
 
 ## Como está hoje
 - O cadastro de assessorias fica em `assessorias/cadastro.json`. A chave é o e-mail. Nada é apagado: quem sai da lista do Drive fica marcado.
@@ -9,6 +9,7 @@ Atualizado em 23/12/2026
 - A triagem automática está ligada desde 09/12/2026. Lê a caixa portalafricas@ (redacao@ em cópia).
 - Spam, e-mails do Araraquara News, newsletter e post pago são ignorados.
 - A cobrança das assessorias consulta as respostas no KV uma vez por hora, na primeira rodada. Nas outras rodadas, só consulta se alguma cobrança vence naquele momento.
+- A espera de fotos da triagem não relê pautas já recusadas. Só relê se chegarem fotos novas pela página.
 
 ## Como se faz
 **Arquivos**
@@ -17,7 +18,7 @@ Atualizado em 23/12/2026
 - `emails/aguardando-site/` (texto 1 esperando a matéria sair no RSS)
 - `emails/enviados/` (campo `enviado_em`), `emails/agendados/*.json` (campo `enviar_em`)
 - `estado/redes-segurar.json` (carrossel e story esperando material)
-- `estado/triagem/processados.json`, `estado/triagem/espera-fotos/`, `estado/triagem/forcar.json`
+- `estado/triagem/processados.json`, `estado/triagem/espera-fotos/` (campos `redes_vistas` e `nao_montada`), `estado/triagem/forcar.json`
 - `materias/prontas/` (matéria que entra sozinha em 30 min, com botão Pausar)
 
 **Robôs**
@@ -75,6 +76,7 @@ Atualizado em 23/12/2026
 - **22/12/2026, KV grátis:** a cobrança das assessorias consulta o KV só na 1ª rodada de cada hora, ou quando alguma cobrança vence.
 - **22/12/2026, data sem fuso:** e-mail com data sem fuso travava as cobranças. Agora a data recebe UTC.
 - **22/12/2026, prazo vencido:** cobrança vencida há mais de 2 dias é encerrada e não solta matéria nas redes. A matéria segue segurada.
+- **23/12/2026, KV grátis na espera de fotos:** pauta já recusada com as fotos que vieram não é lida de novo a cada 15 min. Só volta a ser lida se a assessoria mandar fotos novas pela página.
 - **Vale o mais novo:** a triagem diária de 08/12 foi substituída pela automação de 09/12.
 
 ## Falta

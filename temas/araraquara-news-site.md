@@ -1,66 +1,72 @@
 # Araraquara News: site, fontes e matérias
 
-Atualizado em 23/12/2026
+Atualizado em 24/12/2026
 
 ## Como está hoje
-- 23/12/2026: RSS do DAAE (daaeararaquara.com.br/feed/) e do site da Ferroviária (ferroviariasaf.com/feed/) entraram em araraquara/fontes.json, testados pelo robô (200). Washington confirmou os endereços.
-- 23/12/2026: fontes do Futebol Interior (Ferroviária, Corinthians, Santos, São Paulo e Palmeiras) validadas por Washington; filtro atualizado com os 4 grandes.
+- Fontes de esporte: Futebol Interior sem filtro de título (23/12). Vale sobre o filtro dos 4 grandes. Janela de 6 horas em Futebol Interior, Ferroviária e iG.
+- iG Esporte (página de notícias) entrou como fonte, com filtro de times que inclui a Ferroviária (23/12).
+- RSS do DAAE e do site da Ferroviária estão em araraquara/fontes.json (23/12, testados).
 - O site recebe matérias por RSS, por categoria. O robô araraquara.yml roda a cada 15 min pelo robo.yml. Feed geral: www.araraquaranews.com.br/noticias.xml.
-- Prefeitura de Araraquara e Matão entram pelo XML oficial (feed_completo.py), com texto e fotos. Começou em 22/12. No XML o robô se identifica como RoboAraraquaraNews/1.0 (robo.py, LIBERADOS_PELO_NOME); em 23/12, 17h49, Araraquara e Matão abriram assim. O Instagram de Matão segue como reserva.
-- O Instagram da Prefeitura de Araraquara foi DESLIGADO como fonte em 22/12 (o XML substitui). Notícia da Prefeitura vale por 24 horas na fila; as outras fontes, 3 horas.
-- Fontes policiais: @policiacivil_sp_deinter3 entrou em 22/12, só fatos. @agentesdetransitoararaquara ficou fora: a Meta recusa a leitura (conta provavelmente não é profissional).
-- Limites: 4 matérias por hora e 30 por dia (urgente fica fora do limite).
-- Foto: o robô olha a imagem antes de usar (olho.py, com o Haiku). Distingue cartaz de fotografia, mesmo com placa ou logo ao fundo. Se falhar, segue a regra antiga.
-- Vagas do Google (alerta diário): ligadas em 22/12, na primeira página e no carrossel. Matéria única; matéria separada só para empresa grande. Vaga sem empresa ou sem link confiável não entra.
-- Rodízio de clientes no fim da matéria: no ar desde 22/12. Hoje são 9 clientes. Entrar ou sair é só mudar o arquivo.
-- Fotos novas da assessoria vão para a pasta "Biblioteca Araraquara News" no Drive e para o carrossel. Hoje não entram na matéria do site.
-- Previsão do tempo: tempo.py, às 18h, pelo Open-Meteo.
-- Painel 3W Control: o robô NÃO entra sozinho (login tem código de verificação). Correções e exclusões só com login feito pelo Washington.
-- Comentários: Comente APP (comentarios_an.py) ligado. Respostas no Facebook do AN e do Portal Cidade ligadas (comentarios_fb_an.py). Sem direct, a resposta é "A matéria está em araraquaranews.com.br". Crítica não tem resposta do robô: vai por e-mail para a redação.
+- Prefeitura de Araraquara e Matão entram pelo XML oficial (feed_completo.py), com texto e fotos. Desde 23/12, 17h49, o robô entra como RoboAraraquaraNews/1.0. O Instagram de Matão segue como reserva.
+- Notícia da Prefeitura vale 24 horas na fila; as outras fontes, 3 horas.
+- Fontes policiais: @policiacivil_sp_deinter3 (só fatos). @agentesdetransitoararaquara fora: a Meta recusa a leitura.
+- Limites: 4 matérias por hora e 30 por dia (urgente fica fora).
+- Foto: o robô olha a imagem antes de usar (olho.py, com o Haiku).
+- Biblioteca: todas as fotos da matéria vão ao catálogo e ao Drive, pasta "Biblioteca Araraquara News" (23/12). Só repetidas ficam de fora.
+- Vagas do Google: alerta diário ligado desde 22/12, na primeira página e no carrossel. Matéria única. Robô do link da vaga (vagas.py) montado e desligado.
+- Rodízio de clientes no fim da matéria: no ar desde 22/12, 9 clientes.
+- Clique no WhatsApp do Galpão: aviso por e-mail a cada clique (cliques_an.py, a cada 5 min), validado 23/12.
+- Tempo: carrossel de 4 telas às 19h30, validado em 23/12. Título com data curta (ex.: "24 dez").
+- Painel 3W Control: o robô NÃO entra sozinho (login com código). Correções só com login do Washington.
+- Comentários: Comente APP ligado. Respostas no Facebook do AN e do Portal Cidade ligadas. Crítica vai por e-mail à redação.
 - dlvr.it desligado. O Portal Cidade no Facebook recebe tudo.
 
 ## Como se faz
-- Redes: redes_an.py e an-redes.yml. Publica só o que está no RSS geral, até 3 matérias por rodada, com 12 min entre posts (alerta pula a fila). Registro em araraquara/estado/redes-an.json.
-- Régua de notas (araraquara/linha-editorial.md), de 0 a 10. Entra nota 7 ou mais. Esporte nota 6 só com informação de jogo. Falecimento, edital burocrático, fofoca e Câmara dos Deputados: nota 0.
-- Categorias: crime vai para "policial", com a cidade no título. Acidente em rodovia vai para "regiao". Acidente em Araraquara vai para "cotidiano". Cidades da região vão para "regiao". Cidades vizinhas fora da lista só entram com tragédia, crime, rodovia ou caso de engajamento.
-- Texto: título até 60 caracteres; linha fina até 350; texto até 3.500; pirâmide invertida; serviço no fim, em parágrafo próprio; datas por extenso. Não citar o veículo de origem. Nunca inventar fato, número, nome ou aspas.
-- Frase quebrada: frase_quebrada.py tira anotação de rascunho do título, da linha fina e do corpo antes de publicar.
-- Respostas aos comentários: respostas_comentarios.py, em três tons. Não repetir as últimas. Só afirmar o que está na matéria. Não tomar lado sobre polícia, política ou suspeito. Nunca negar que são automáticas.
-- Legendas: legenda_interesse.py (legendas com interesse, ligadas no Áfricas e no AN). Telefone só entra se estiver na matéria.
-- Repetidas: mesmo_fato.py e anti_repeticao.py. Janela de 5 dias (DIAS_JANELA). Boletim, PAT e previsão só são repetidos no mesmo dia. Teste: Actions > "Testar legendas (não publica)" > repetidas.
-- Banco de fotos: limpar_banco.py, com o workflow an-limpar-banco.yml (manual, por temas). Guarda o catálogo em araraquara/biblioteca/catalogo.json.
-- Sesc: cita e marca @sescararaquara. Uniara: cita e marca @uniara, mais o @ do grupo citado.
-- Cultura, séries fixas: "Agenda cultural de Araraquara" (segunda), "Cinema em Araraquara" (quinta a quarta) e "Fim de semana em Araraquara" (sexta).
-- Fotos: toda foto da pauta entra no corpo, com legenda e crédito. A capa é a foto mais forte da própria matéria.
-- Jogo da Ferroviária com vídeo da De Bate e Pronto: capa com "Reprodução / De Bate e Pronto" e vídeo logo após o 1º parágrafo (aplicar_video_parceiro em robo_an.py).
-- Vídeos da TV Ferroviária (canal @tvferroviaria) e da Guerreiras TV (@GuerreirasTV): matéria de futebol da Ferroviária ou das Guerreiras puxa o vídeo novo do canal (4 dias), capa do vídeo com crédito do canal e vídeo logo após o 1º parágrafo. Validado por Washington em 23/12/2026 (aplicar_video_parceiro e video_de_canal em robo_an.py; estado em canal-tvferroviaria.json e canal-guerreirastv.json).
+- Redes: redes_an.py e an-redes.yml. Publica o que está no RSS geral, até 3 por rodada, com 12 min entre posts. Registro em araraquara/estado/redes-an.json.
+- Carrossel: texto amarelo (redes_an.py), para Áfricas e AN.
+- Régua de notas (araraquara/linha-editorial.md), de 0 a 10. Entra nota 7 ou mais. Esporte nota 6 só com informação de jogo.
+- Categorias: crime vai para "policial", com a cidade no título. Acidente em rodovia vai para "regiao". Acidente em Araraquara vai para "cotidiano". Cidades da região vão para "regiao".
+- Texto: título até 60 caracteres; linha fina até 350; texto até 3.500; pirâmide invertida; serviço no fim. Não citar o veículo de origem. Nunca inventar fato, número, nome ou aspas.
+- Frase quebrada: frase_quebrada.py limpa título, linha fina e corpo.
+- Respostas: respostas_comentarios.py, em três tons. Não tomar lado sobre polícia, política ou suspeito.
+- Legendas: legenda_interesse.py. Telefone só se estiver na matéria.
+- Repetidas: mesmo_fato.py e anti_repeticao.py. Janela de 5 dias.
+- Banco de fotos: limpar_banco.py (workflow an-limpar-banco.yml, manual). Catálogo em araraquara/biblioteca/catalogo.json.
+- Vídeos de parceiros: De Bate e Pronto, TV Ferroviária (@tvferroviaria) e Guerreiras TV (@GuerreirasTV) entram em jogos da Ferroviária ou das Guerreiras, com crédito do canal (aplicar_video_parceiro e video_de_canal em robo_an.py).
+- Leitura de arrobas da Ferroviária e Guerreiras: ferramentas/arrobas_ferroviaria.py (arrobas-ferroviaria.yml). Só lê.
+- Lojas: lojas/listar_apps.py confere também o app Araraquara News no Google Play.
 
 ## Regras e decisões do Washington (com a data)
 - 10/12: crime vai sempre para "policial"; acidente não é caso de polícia.
-- 10/12: séries fixas de cultura e fotos no corpo da matéria, aprovadas.
-- 10/12: fotos novas vão para a Biblioteca Araraquara News no Drive.
-- 16/12: carrossel com todas as fotos da matéria e a tela final do app. Foto única urgente, policial ou falecimento vira capa mais tela do app.
-- 16/12: falecimento e imagem com texto usam a foto original, nunca a arte do site.
-- 17/12: vídeo da De Bate e Pronto sempre entra nos jogos da Ferroviária.
-- 17/12: Edinho Silva, político de Araraquara, é sempre coberto.
-- 17/12: painel 3W Control sem login automático (não burlar).
-- 19/12: fim de semana, esporte e cultura úteis ganham mais espaço; fofoca continua fora.
+- 16/12: carrossel com todas as fotos e a tela final do app. Falecimento e imagem com texto usam a foto original.
+- 17/12: Edinho Silva é sempre coberto. Painel 3W sem login automático.
 - 19/12: esporte dos quatro grandes só com informação de jogo, resultado ou contratação confirmada.
-- 21/12: Polícia e Agentes de Trânsito só com ação, operação, prisão, crime ou crime esclarecido. Nada de palestra, curso, política ou campanha.
-- 22/12: YouTube fora por enquanto. Pedido à Meta fica por último.
-- 22/12: link de vaga: a empresa quando há página; senão busca do Google com cargo e empresa (vagas.py, todo dia às 8h10).
-- 22/12: campanha "Divulgue sua loja" NÃO publica agora (ele vai decidir depois).
-- 22/12: Memória de Araraquara fora dos quadros.
-- 22/12: ordem geral: 1) zerar as tarefas; 2) Araraquara News completo; 3) Áfricas; 4) apps nas lojas; 5) Hora Bus até 15/01/2027. Cada etapa fecha e não volta. YouTube só quando ele chamar.
+- 21/12: Polícia e Agentes de Trânsito só com ação, operação, prisão ou crime. Nada de palestra, curso ou campanha.
+- 22/12: YouTube fora. Pedido à Meta por último.
+- 22/12: link de vaga: a empresa quando há página; senão busca do Google. A página pública do alerta não serve (abre só a lista geral).
+- 22/12: campanha "Divulgue sua loja" NÃO publica agora. Memória de Araraquara fora.
+- 23/12: Futebol Interior sem filtro de título.
+- 23/12: carrossel com texto amarelo.
+- 23/12: todas as fotos da matéria vão à biblioteca.
+- 23/12: aviso por e-mail a cada clique do Galpão, para a caixa do Washington.
+- 24/12: ordem geral: zerar tarefas; AN completo; Áfricas; apps nas lojas; Hora Bus até 15/01/2027. Cada etapa fecha e não volta.
 
 ## Falta
-- Lista de ajustes do Washington para o AN e alarme para ação que passar de 2 minutos.
-- Peças de tempo e alerta: foto do céu combinando com a previsão, menos vermelho. Mostrar prévia antes.
-- Fontes: Daae e site da Ferroviária. Borborema e Taquaritinga: o suporte vai liberar o XML pelo nome RoboAraraquaraNews; hoje a Cloudflare bloqueia (403). Liberou: incluir em fontes.json e em FEEDS (feed_completo.py); desbloqueio da Prefeitura em andamento pelo suporte, em outra aba. Vídeo da GCM e fotos dos grupos de WhatsApp: já enviados por ele, em outra aba.
-- Adoção de animais: carrossel semanal (a página da Prefeitura segue bloqueada).
-- Matéria de Ibaté de 22/12 com linha fina quebrada: só pelo painel.
+- Vagas: o sim dele para o link da vaga e conferir se o site mantém o desenho dos botões.
+- Campanha "Divulgue sua loja": aval do Galpão, Unimed e Skinão, e print dos 10 milhões. Ele decide quando.
+- Venda "Divulgue seu Instagram" (cadastro, cobrança, relatório), banner comercial, artigos pagos (publicidade identificada) e campanhas 2027.
+- Reels: voz narrada, ganchos, palavras grandes. Testar voz do Washington (VoxCPM2). Documentário de 2 ou 3 casos.
+- Concorrentes: discutir menos posts e mais vídeo.
+- Carrossel da Câmara; quadros Na Tela, Sextou, Onde Ir, Informação útil.
+- TEMPO: nome longo (Américo Brasiliense) invade a coluna; música de fundo depende de vídeo; última tela no padrão do app (fundo preto).
+- Rosto na 1ª tela: avaliar capa própria no lugar da arte do site.
+- Adoção de animais: carrossel semanal (site da Prefeitura bloqueado).
+- Fotos do WhatsApp (SECOM e Notícias da Região), sem vítima, rosto ou placa.
+- Borborema e Taquaritinga: XML liberado pelo nome; incluir em fontes.json e FEEDS, se liberar.
 - Vereadores: lista do Drive, e-mail com o link, marcar e pedir collab.
-- Etapas de todo o AN, com o que já fechou: araraquara/PENDENCIAS.md, a partir de "LISTA ÚNICA".
+- Conversão e painel: palavras por assunto, segunda oportunidade, painel por assunto.
+- Lista de ajustes do Washington para o AN; alarme para ação que passar de 2 minutos.
+- Etapas completas: araraquara/PENDENCIAS.md, a partir de "LISTA ÚNICA".
 
 ## Onde abrir mais
 - araraquara/PENDENCIAS.md
@@ -72,5 +78,6 @@ Atualizado em 23/12/2026
 - araraquara/comente-app-an.json
 - araraquara/comentarios-fb-an.json
 - araraquara/estado/redes-an.json
+- araraquara/biblioteca/indice.json
 - estado/ESTADO.md
 - PADROES.md

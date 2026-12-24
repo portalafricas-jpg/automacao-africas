@@ -2,6 +2,13 @@
 
 Se um assunto novo se repetir aqui, criar o tema em temas.json.
 
+- 24/12/2026: tempo-fotos: sincronizar antes de enviar
+- 24/12/2026: tempo-fotos: forçar inclusão da pasta ignorada
+- 24/12/2026: tempo: robô para baixar fotos gratuitas de sol, chuva e nublado
+- 24/12/2026: Robô: baixa a foto do Coronel Prado do site da Câmara
+- 24/12/2026: Sondagem: nome próprio do robô
+- 24/12/2026: Arrobas: paginação completa e diagnóstico de legendas
+- 24/12/2026: Verificação de acesso: mostra as permissões (tarefas) de cada página
 - 23/12/2026: Temas: mais espaço de resposta; criar só o que falta
 - 23/12/2026: Teste: posts de fora do robô
 - 23/12/2026: Ferramenta: uso do KV por minuto (4h)

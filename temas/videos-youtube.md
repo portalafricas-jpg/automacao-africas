@@ -1,5 +1,5 @@
 # Vídeos, narração e YouTube
-Atualizado em 23/12/2026
+Atualizado em 24/12/2026
 
 ## Como está hoje
 - Vídeos saem no YouTube (canal @Africasplay) como Shorts e vídeos longos.
@@ -10,10 +10,11 @@ Atualizado em 23/12/2026
 - Calendário Afro está SUSPENSO desde 16/12/2026 (decisão do Washington).
 - A narração (VoxCPM2) está com torch 2.8.0 fixado nos workflows de voz (22/12/2026). Isso corrigiu a parada dos vídeos narrados.
 - Leitor de vídeos de referência (22/12/2026): mostra o formato de Reels públicos, só para estudo.
-- Narração livre feminina validada pelo Washington em 23/12/2026 (robô narracao-livre.yml, texto sob pedido, voz feminina). Padrão: respiro de 0,8 s no começo, chamada final soletrada "A P P", e música de fundo afrobeat-1 por baixo da fala (ducking, fade in e out, -14 LUFS).
+- Narração livre feminina validada pelo Washington em 23/12/2026. Gera a fala frase por frase, com tempos exatos. Padrão: respiro de 0,8 s no começo, pausa de 0,35 s entre frases, chamada final soletrada "A P P", e música de fundo afrobeat-1 por baixo da fala (ducking, fade in e out, -14 LUFS).
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 - Robôs: short_materia.py (workflow short-materia.yml), video.py (redes.yml), campanha.py, narracao.py (chave radar_narracao).
+- Narração livre: narracao-livre.yml (entrada "texto", sem siglas, números por extenso). Frases separadas por "|". Gera narracao-livre/gerar.py. Não publica nada. O resultado vai para o ramo narracao-livre-saida, na pasta saida-narracao/ (narracao-feminina.mp3 e tempos.json).
 - YouTube: youtube.py. Antes de enviar, confere no canal se um vídeo com o mesmo título subiu nas últimas 3 horas (desde 29/11/2026). Vídeo agendado usa publicar_em. Quem envia grava youtube.txt na pasta do episódio ou do aprovado.
 - Agendamento de episódio: yt-agendar-aprovado.yml, a partir de agendamentos/ARQUIVO.json.
 - Final de todo vídeo: tela final padrão do Radar (hyperframes_radar.py, tela "c-final"). No YouTube Shorts, o texto é "[assunto] no" + "APP" + "Áfricas Play". Link na descrição não é clicável. Por isso Reels e Short saem em arquivos diferentes.
@@ -22,7 +23,7 @@ Atualizado em 23/12/2026
 - Foto de vídeo: Wikipédia e Wikimedia Commons estão suspensos para vídeos (09/12/2026). Sem foto real do fato, o vídeo não sai. Travas: sem foto ilustrativa de banco e sem foto de pessoa tirada de outro site.
 - Modelos de efeito: video-hyperframes/teste_hyperframes.py, teste_efeitos_calendario.py, piloto_calendario.py e piloto_calendario_deitado.py.
 - Vozes padrão: vozes-padrao/masculina.mp3 e feminina.mp3. Calendário: calendario-fm.wav e calendario-historiador.wav.
-- Narração: VoxCPM2 (gratuito, roda no GitHub, workflow teste-voz.yml). Os workflows calendario-voz*.yml, calendario-montar.yml e formulario-audios.yml instalam torch==2.8.0 e torchaudio==2.8.0.
+- Narração: VoxCPM2 (gratuito, roda no GitHub, workflow teste-voz.yml). Os workflows calendario-voz*.yml, calendario-montar.yml, formulario-audios.yml e narracao-livre.yml instalam torch==2.8.0 e torchaudio==2.8.0.
 - Leitor de vídeos de referência: ler-videos.yml (campos perfis, quantos, link) → ferramentas/ler_videos.py. Usa a consulta oficial da Meta (business_discovery) e mostra visualizações, duração, cortes, volume e fala. Não usa a API do Claude. Quando a Meta não entrega o vídeo (música protegida ou download desligado), fica só a capa. O resultado (artifact "leitura") some em 3 dias.
 
 ## Regras e decisões do Washington (com a data)
@@ -40,11 +41,14 @@ Atualizado em 23/12/2026
 - 30/11/2026: se o robô do Short não rodou, o robô das redes aciona o short-materia.yml.
 - 16/12/2026: Calendário Afro SUSPENSO. Nada dele vai ao TikTok enquanto estiver suspenso.
 - 22/12/2026: leitor de Reels públicos é só para estudo pedido pelo Washington. Não publica e não guarda o vídeo. O vídeo é apagado no fim e nunca é republicado nem reaproveitado.
+- 23/12/2026: narração livre é só geração de áudio. Não publica nada.
 
 ## Falta
 - Decidir se o Calendário Afro volta, e quando.
 - Calendário Afro ainda usa Wikimedia Commons para heróis históricos (calendario_imagens.py). Aguarda decisão.
 - Voz clonada do Washington ainda não testada.
+- Washington avaliar os testes de efeitos do HyperFrames (título, número e zoom, e os quadros do catálogo). Ainda não há decisão.
+- Efeito "palavra atrás da cabeça" ainda não testado. Depende de máscara da pessoa.
 - Relatório antigo dizia que o VoxCPM2 não estava ligado aos robôs de vídeo. A nota mais nova diz que o Radar narrado já usa o motor. Confirmar.
 
 ## Onde abrir mais (só o nome dos arquivos)
@@ -54,4 +58,5 @@ Atualizado em 23/12/2026
 - vozes-padrao/LEIA-ME.md
 - musicas/LEIA-ME.md
 - ferramentas/ler_videos.py
+- narracao-livre/gerar.py
 - Histórico de conexões (conexoes)

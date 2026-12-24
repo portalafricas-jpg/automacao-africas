@@ -1,23 +1,30 @@
 # Aplicativo Araraquara News
 
-Atualizado em 23/12/2026
+Atualizado em 24/12/2026
 
 ## Como está hoje
 - App em Expo na pasta app-an/. Prévia web: https://app-araraquara.africasplay.workers.dev (com ?abertura, mostra a abertura de novo).
-- Fases 1 a 5 fechadas: abertura, Home, matérias, permissões no momento certo. O ônibus tinha fase própria, mas saiu do Araraquara News em 18/12.
+- Fases 1 a 5 fechadas: abertura, Home, matérias, permissões no momento certo. O ônibus saiu do Araraquara News: sem apresentação na abertura, sem bloco na Home e sem Ônibus no menu ou no rodapé.
 - Fase 6 (build, lojas, teste) em andamento. Fase 7 (publicidade e números) ainda não começou.
 - Android: APK de teste montado em 17/12 (versão 71.0.0). Em 18/12 saiu o APK 2 (versionCode 2) com margens seguras. O aviso de teste chegou ao celular do Washington.
-- Home por assuntos em blocos. Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
+- Abertura rolável, para que as vantagens não sejam cortadas.
+- Home por assuntos em blocos, separados por faixa cinza. Cada assunto fica dentro de um bloco cinza. Título da categoria branco com risquinho vermelho embaixo. Cabeçalho do Instagram menor. Data da agenda menor, no canto inferior.
+- Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
+- Telas reais para a loja: robôs tiram as telas da Home e de cada categoria da prévia web, nas medidas da loja. Salvas em app-an/lojas/telas-home e app-an/lojas/telas-categorias. Em teste: Esporte ainda em ajuste.
 
 ## Como se faz
 Arquivos:
 - app-an/PLANO.md (fases e histórico)
 - app-an/RECEITA-DOS-APPS.md (ler antes de qualquer aba de app)
+- app-an/App.js (telas e Home)
 - app-an/marca.js (roupa do Araraquara News)
 - app-an/servidor/worker.js (servidor do Cloudflare)
 - app-an/servidor/montar_filmes.py
+- app-an/lojas/capturar_home.mjs e capturar_categorias.mjs (telas da loja)
+- app-an/lojas/listar_apps.py (confere também o app Araraquara News no Google Play, gpu1790768)
 - app-an/app.json (projectId do EAS)
 - eas.json (perfil 'teste')
+- Atalho de prévia ?aba=esporte abre a categoria (temporário, só para as telas)
 
 Robôs (.github/workflows):
 - app-an-previa.yml: publica a prévia a cada envio em app-an/
@@ -26,6 +33,7 @@ Robôs (.github/workflows):
 - app-an-montar.yml: APK de teste
 - app-an-aviso-teste.yml: aviso de teste
 - app-an-firebase.yml e app-an-firebase-link.yml
+- app-an-lojas-telas.yml: telas da loja (manual; campo "so" aceita uma aba, vazio = todas)
 - vigia-alertas.yml: alertas das contas (silencioso)
 - admob-link.yml e admob-codigo.yml
 - araraquara.yml: passo cinema_semana.py (matérias de cinema)
@@ -50,7 +58,8 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
 
 ## Falta
-- ABERTURA NO ANDROID (pendente para a manhã de 23/12): o texto de cada passo é cortado pelo botão Continuar. Regra: todo o conteúdo de cada passo cabe no box, sem rolar. Pode-se encolher a foto do topo, ajustar espaços ou encurtar a lista. Referência: celular Vivo MG 35.
+- ABERTURA NO ANDROID: o texto de cada passo é cortado pelo botão Continuar. Regra: todo o conteúdo de cada passo cabe no box, sem rolar. Pode-se encolher a foto do topo, ajustar espaços ou encurtar a lista. Referência: celular Vivo MG 35.
+- Telas da loja: ajustar a captura de Esporte. Depois, tirar o atalho ?aba= do App.js.
 - Depois da abertura: vídeos, favoritos, lojas (imagens e textos), teste interno, publicação.
 - Google Play: pedir a troca da chave de envio pela nova (Play App Signing).
 - Lojas, feito pelo Washington no site: aceitar contratos e termos, declaração de comerciante no Google (até fev/2027) e questionários de privacidade e segurança de dados.
@@ -65,6 +74,7 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 ## Onde abrir mais
 - app-an/PLANO.md
 - app-an/RECEITA-DOS-APPS.md
+- app-an/lojas/capturar_categorias.mjs
 - bus/RELATORIO-ONIBUS.md
 - CONEXOES.md
 - lojas/estado/ultima-montagem.json

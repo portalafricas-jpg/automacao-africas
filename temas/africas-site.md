@@ -1,5 +1,5 @@
 # Portal Áfricas: site, fontes e matérias
-Atualizado em 23/12/2026
+Atualizado em 24/12/2026
 
 ## Como está hoje
 
@@ -9,6 +9,7 @@ Atualizado em 23/12/2026
 - Nada registrado sobre o total de sites de fonte funcionando: o teste de sites de 27/11 não tem linhas.
 - O teste de buscas de 27/11 deu OK nas 5 buscas (racismo, Quilombola, Angola, Emicida, igualdade racial), tanto no Bing por data quanto no Bing normal. O Bing por data trouxe mais notícias das últimas 48 horas.
 - Desde 28/11, o site às vezes devolve página HTML (erro 415) no lugar das fotos para os robôs do GitHub. Nada registrado sobre a solução.
+- 23/12: matéria sobre três ministras negras no governo Lula (Jack Rocha, Benedita da Silva e Margareth Menezes) no feeds/politica.xml. Capa com Benedita (Metrópoles, Ricardo Stuckert) e carrossel com as três.
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 

@@ -1,11 +1,12 @@
 # Hora Bus (aplicativo de ônibus)
 
-Atualizado em 23/12/2026
+Atualizado em 24/12/2026
 
 ## Como está hoje
 
 - O app Hora Bus existe nas duas lojas (Apple e Google Play). Fase 1 concluída em 18/12/2026, e os robôs já podem atualizá-lo.
 - O transporte público sai do Araraquara News e vai para o Hora Bus. Por ora, as telas de ônibus ainda estão no Araraquara News.
+- Desde 24/12/2026, o Araraquara News não mostra mais ônibus na abertura, na Home, no menu nem no rodapé. As telas continuam no código, mas sem entrada visível.
 - Já existem, no Araraquara News e validados em 17/12/2026: horários da NovoCard (36 linhas), aba Ônibus, página da linha com mapa, linha favorita e lembrete de partida.
 - O conceito da nova aba do Hora Bus ainda não foi aprovado. Nada novo é construído antes disso.
 
@@ -13,7 +14,7 @@ Atualizado em 23/12/2026
 
 - Dados de ônibus hoje: `app-an/servidor/montar_onibus.py` gera `public/onibus.json` (horários, siglas, itinerário) e `public/onibus-tracados.json` (traçados).
 - Robô atual: `.github/workflows/app-an-onibus-ler.yml` (toda segunda, 6h). Lê o site da NovoCard. Pela decisão de 9.2, deve ser substituído por um admin.
-- Telas no Araraquara News: funções `Onibus`, `PaginaLinha` e `MapaLinha` em `app-an/App.js`.
+- Telas no Araraquara News: funções `Onibus`, `PaginaLinha` e `MapaLinha` em `app-an/App.js`. Ficam no código, fora da navegação.
 - O servidor entrega tudo em `/api/home`.
 - Chaves de loja ficam nos Secrets do GitHub: `ASC_API_KEY_P8` (Apple) e `PLAY_SERVICE_ACCOUNT_JSON` (Google). Não escrever valores aqui.
 - Lojas: Apple, "HoraBus", id 1157490807. Google Play, "HoraBus", versão 748.0 em produção, assinatura pelo Play App Signing.
@@ -52,4 +53,5 @@ Atualizado em 23/12/2026
 - app-an/RECEITA-DOS-APPS.md
 - app-an/servidor/montar_onibus.py
 - app-an/App.js
+- app-an/marca.js
 - .github/workflows/app-an-onibus-ler.yml
