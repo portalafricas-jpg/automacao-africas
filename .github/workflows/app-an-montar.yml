@@ -31,6 +31,7 @@ jobs:
           # monta numa cópia fora do repositório: assim sobem só os arquivos do app (sem o repositório inteiro)
           # e o google-services.json, que não fica no repositório público
           rsync -a --exclude node_modules --exclude servidor --exclude estado --exclude public --exclude .claude app-an/ /tmp/app/
+          if [ "${{ github.event.inputs.plataforma }}" = "ios" ]; then python3 lojas/credenciais_ios.py /tmp/app; fi
           cd /tmp/app && npm ci --silent
           npx --yes eas-cli@latest build -p ${{ github.event.inputs.plataforma }} --profile ${{ github.event.inputs.perfil }} --non-interactive --json > /tmp/build.json
           python3 -c "import json;b=json.load(open('/tmp/build.json'))[0];print('Montagem', b['status'], b.get('artifacts',{}).get('buildUrl') or b.get('artifacts',{}).get('applicationArchiveUrl'))"

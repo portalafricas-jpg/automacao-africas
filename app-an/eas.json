@@ -15,7 +15,8 @@
       "distribution": "store",
       "autoIncrement": true,
       "ios": {
-        "image": "latest"
+        "image": "latest",
+        "credentialsSource": "local"
       },
       "android": {
         "buildType": "app-bundle"
