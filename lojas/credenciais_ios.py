@@ -29,8 +29,12 @@ cert_id = c.json()["data"]["id"]
 cert = x509.load_der_x509_certificate(base64.b64decode(c.json()["data"]["attributes"]["certificateContent"]))
 
 senha = secrets.token_urlsafe(16)
-p12 = pkcs12.serialize_key_and_certificates(b"dist", chave, cert, None,
-                                            serialization.BestAvailableEncryption(senha.encode()))
+from cryptography.hazmat.primitives.serialization import pkcs12 as _p12
+from cryptography.hazmat.primitives.serialization.pkcs12 import PBES
+from cryptography.hazmat.primitives.hashes import SHA1
+p12 = _p12.serialize_key_and_certificates(b"dist", chave, cert, None,
+    serialization.PrivateFormat.PKCS12.encryption_builder().kdf_rounds(2048)
+    .key_cert_algorithm(PBES.PBESv1SHA1And3KeyTripleDESCBC).hmac_hash(SHA1()).build(senha.encode()))
 open(os.path.join(pasta, "dist.p12"), "wb").write(p12)
 
 b = requests.get(A + "/bundleIds", headers=h, timeout=30, params={"filter[identifier]": BUNDLE})
