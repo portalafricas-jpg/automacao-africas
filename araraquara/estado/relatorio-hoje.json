@@ -48,10 +48,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Corinthians: repercussão de jornal espanhol sobre crise financeira e bastidor/política interna do clube, sem fato confirmado de jogo, contratação ou saída. Nota 0 pela régua de clubes."
+  },
+  {
+   "hora": "00:48",
+   "titulo": "Pajero e moto Tiger furtadas são recuperadas pela Polícia Militar em Matão",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Matão é cidade da região, mas recuperação de veículos furtados é ocorrência de crime: por regra, categoria policial com cidade no título. Notícia factual de recuperação de veículo com detenção por "
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 5
+  "nota baixa": 6
  }
 }
