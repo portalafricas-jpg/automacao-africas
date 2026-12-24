@@ -1780,5 +1780,49 @@
   "nota": 9,
   "destino": "na fila",
   "detalhe": "Ação do MP-BA pedindo R$ 14 milhões por racismo ambiental em Salvador, decisão de órgão de Justiça que atinge território e população negra; é denúncia com estrutura e não repete matéria recente do portal."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - Pabllo Vittar",
+  "titulo": "Réveillon 2027: mais de 50 festas e eventos para curtir a virada no Rio de Janeiro",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ3NKdDB3c2d3Ym11RHNxT210bk5abzVHamQxVnJ1WXZwSGNDUVdxTFFpVzA4ZkJnUUtJS2tXZ3FWalZJRUVjTzZkR0RYQy1zb1RFTVdQZFZMQ1RCdk1Jd0lkYmtqTnl3SThWLU5ZRldYRGp3ZjRnOVZqWDVXZEhiejlLQVRhN18xTjFTQUpjT0hFZ1N2RlJfRmhZWE1iZXhSRkZ6cWs1TTg1LVdVYm5ZV2M5WkxJODZYMWRrUUg0QjJoZFJhWDU5YmRYM3QtQQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Lista de festas de réveillon no Rio, sem relação com a temática racial nem fato relevante para a população negra; conteúdo de agenda genérica de outro veículo."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - samba",
+  "titulo": "Elba Ramalho e Geraldo Azevedo na Brava Arena; Alcione, Zeca Pagodinho e Jorge Aragão em Copacabana\ne mais shows no Rio de Janeiro",
+  "link": "https://oglobo.globo.com/rioshow/shows-e-concertos/guia/elba-ramalho-e-geraldo-azevedo-na-brava-arena-alcione-zeca-pagodinho-e-jorge-aragao-em-copacabana-e-mais-shows-no-rio-de-janeiro.ghtml",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusado: trata-se de uma agenda de shows (guia de programação) do jornal O Globo, sem fato noticioso próprio para o Áfricas, e o conteúdo é majoritariamente publicitário/listagem de ingressos e eventos sem relação direta com a temática racial. Além disso, o texto reúne dezenas de eventos sem informação suficiente para uma matéria honesta e única, e vários trechos são chamadas de venda de ingressos (conteúdo patrocinado/publicitário)."
+ },
+ {
+  "hora": "06:04",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Império da Zona Norte faz mutirão para reinaugurar quadra histórica da Avenida Sertório",
+  "link": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/imperio-da-zona-norte-faz-mutirao-para-reinaugurar-quadra-historica-da-avenida-sertorio-cmy07tvuk00ud017m2ml6vxjm.html",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "sem foto adequada",
+  "detalhe": "sem foto real da pessoa ou do fato: não publicada"
+ },
+ {
+  "hora": "06:04",
+  "fonte": "Busca - Racismo",
+  "titulo": "Empresa baiana é alvo do MP-BA em ação que pede R$ 14 milhões por racismo ambiental em Salvador",
+  "link": "https://www.bnews.com.br/noticias/crime-e-justica-bahia/empresa-baiana-entra-na-mira-do-mp-ba-em-acao-de-r-14-milhoes-por-racismo-ambiental-em-salvador.html",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por exclusividade: a matéria é do Bnews (por Antonio Dilson Neto) e apresenta informações do inquérito civil do MP-BA, estudos técnicos da CEAT e dados de apuração própria, com a própria reportagem do veículo como fonte principal. Não há fato oficial ou release que sustente a reescrita sem se apropriar do trabalho de apuração do Bnews. Também não há fato novo confirmado por vários veículos. Descartada conforme a regra de exclusividade."
  }
 ]
