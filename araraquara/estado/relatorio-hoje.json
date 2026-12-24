@@ -2752,10 +2752,18 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: PM faz operação contra rolezinhos na Zona Norte"
+  },
+  {
+   "hora": "23:33",
+   "titulo": "São Paulo abre negociação pelo zagueiro Kanu, do Bahia",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (São Paulo): contratação ainda em negociação, não é fato confirmado. Régua: negociação/rumor = nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 174,
+  "nota baixa": 175,
   "repetida": 89,
   "na fila": 47,
   "publicada": 20,
