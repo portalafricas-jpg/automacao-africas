@@ -101,7 +101,7 @@ def ler_rss():
         x = desembaralhar(r.content.decode("utf-8", "replace"))
         if "<item>" in x:
             break
-        log(f"RSS do site veio sem matérias (resposta {r.status_code}, {len(x)} letras).")
+        log(f"RSS do site veio sem matérias (resposta {r.status_code}, {len(x)} letras): {re.sub(chr(92)+"s+", " ", x)[:260]}")
         if vez < 2:
             time.sleep(25)
     itens = []
