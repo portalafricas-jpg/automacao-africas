@@ -185,6 +185,15 @@
   "clube": true
  },
  {
+  "nome": "iG Esporte - página de notícias",
+  "categoria": "esporte",
+  "tipo": "pagina",
+  "url": "https://esporte.ig.com.br/noticias/",
+  "padrao_link": "/",
+  "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras",
+  "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos"
+ },
+ {
   "nome": "Busca Prefeitura de Araraquara",
   "categoria": "cotidiano",
   "tipo": "busca",
