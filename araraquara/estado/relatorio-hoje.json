@@ -488,12 +488,36 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão de calor intenso para o interior de SP, com previsão para a região. Serviço útil, porém já há matérias do portal sobre calor intenso e alerta vermelho em Araraquara nos últimos 3 dias (Defesa"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "Agenda cultural: Bingo, O Cão Espetacular no Sesc",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:03",
+   "titulo": "9 vagas de emprego em Araraquara: Allied, Capgemini e Sicoob UniCentro",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Fiscalização em ferros-velhos é realizada nas regiões Oeste, São José e Carmo.",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: [SÓ FATOS] Fiscalização em ferros-velhos nas regiões Oeste, São José e Carmo: é ação de GCM, PM e vigilância, mas o título não traz cidade e o resumo não confirma que é em Araraquara. Já há matéria"
   }
  ],
  "resumo": {
   "na fila": 4,
-  "nota baixa": 24,
-  "repetida": 27,
+  "nota baixa": 25,
+  "repetida": 29,
   "publicada": 5,
   "sem foto": 1
  }
