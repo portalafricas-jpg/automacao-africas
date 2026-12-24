@@ -1241,5 +1241,38 @@
   "nota": 1,
   "destino": "nota baixa",
   "detalhe": "Evento de igrejas batistas sem relação com a temática racial."
+ },
+ {
+  "hora": "03:02",
+  "fonte": "Busca - Jau",
+  "titulo": "“No Seu Radinho”, de Rachel Reis, ganha edição em vinil pela Wakati",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45UWVxUW5OZ0xvZE00WU9vUGI0bHM0VVlWVzZwTm1MNkRRQmVsYlRPbWVtUEFTRmxaV3liUFMxT0pwQVdYOU1tMGNMVzFiM0txbW9VcHFwQUszVHE4U2lPUXNRYw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "03:02",
+  "fonte": "Busca - Ministério da Igualdade Racial",
+  "titulo": "Lula anuncia mais dez ministros para próximo governo; confira os nomes",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxZHN0bEU5MTVXMG80VFV0dHczN09UZjBKRUx1dWtHWFVZVVhfeldkUGhCXy01bGwzS0dKbTdlVFVjMG9YT2dDemVuUjR6d2VCUDZzLVpxNzA1TUd3SWR5bnE5OGllMGVNT3prWUFFTG1uUUdQV2ctUEdR?oc=5",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 5,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "03:03",
+  "fonte": "Busca semanal - Seu Jorge",
+  "titulo": "Ocorrência de violência doméstica mobiliza Guarda Municipal no bairro Universitário",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWxpcUxCSUQ1X3lMbEgxLWlTTVI3NzljTlo0TTM2d1VxR3RoOWdxdVhVZlI4NGlEbjkyVHRHZ2ZMTm0zTWdfWTRJV05RV3JKVTNEU2VybXRDbnhjaW1vOGFTYmpDVTAwX0p4MHBQbmdYQWZGYjdUOG1kUm5oOEZRejRZcVptZXlUV3NaSGxqZG5rZDhuRXlvS3U3ZVpQcXlZNFBmN29zb2NZd3B3OGJkZkZMUUlPbTNXN3c?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Ocorrência policial/doméstica sem recorte racial, sem fato relevante para a população negra nem ligação com a Agenda Preta; não é notícia para o portal."
  }
 ]
