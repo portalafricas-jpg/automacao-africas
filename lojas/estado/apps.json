@@ -96,13 +96,45 @@
     "defaultLanguage": "pt-BR",
     "contactWebsite": "http://araraquaranews.com.br",
     "contactEmail": "contato@araraquaranews.com.br",
-    "tracks": null,
+    "tracks": [
+     {
+      "track": "production",
+      "releases": [
+       {
+        "name": "700000 (70.0)",
+        "versionCodes": [
+         "700000"
+        ],
+        "releaseNotes": [
+         {
+          "language": "pt-BR",
+          "text": "Novo Layout, muito mais conteúdo pt-BR"
+         }
+        ],
+        "status": "completed"
+       }
+      ]
+     },
+     {
+      "track": "beta"
+     },
+     {
+      "track": "alpha"
+     },
+     {
+      "track": "internal"
+     }
+    ],
     "titulos": [
      [
       "pt-BR",
       "Araraquara News"
      ]
-    ]
+    ],
+    "assinatura_google": {
+     "status": 200,
+     "resposta": "{\n  \"generatedApks\": [\n    {\n      \"certificateSha256Hash\": \"29:F1:8F:F7:7B:91:F6:9B:1E:23:78:62:42:83:37:D2:CD:A0:BD:4F:54:6F:93:A2:CD:C2:EE:07:94:E1:16:2C\",\n      \"generatedSplitApks\": [\n        {\n "
+    }
    }
   }
  }
