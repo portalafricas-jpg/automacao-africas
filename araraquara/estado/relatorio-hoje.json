@@ -224,11 +224,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Motuca (cidade da região): clima do dia sem alerta, serviço genérico sem efeito relevante; não é previsão de chuva forte, temporal ou alerta. Fora da régua de utilidade para o "
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "fonte": "Busca Rincão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com pouc",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo do dia para Américo Brasiliense, cidade da região. Não é alerta nem fato relevante: é previsão genérica de rotina, sem efeito direto na vida do morador, e o portal já publica prev"
   }
  ],
  "resumo": {
   "na fila": 2,
-  "nota baixa": 16,
-  "repetida": 10
+  "nota baixa": 17,
+  "repetida": 11
  }
 }
