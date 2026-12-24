@@ -172,6 +172,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - app-an-eas-fcm.yml: App AN - ligar avisos (FCM) ao EAS (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, EXPO_TOKEN
 - app-an-firebase-link.yml: App AN - Firebase (link de autorização) (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, YT_CLIENT_ID
 - app-an-firebase.yml: App AN - Firebase (montar) (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET
+- app-an-lojas-telas.yml: App Araraquara News - telas para a loja (acionado sob demanda ou pelo cron-job.org)
 - app-an-montar.yml: App AN - montar app (Expo/EAS) (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, EXPO_TOKEN
 - app-an-onibus-ler.yml: App AN - ler horários da NovoCard (acionado sob demanda ou pelo cron-job.org)
 - app-an-politicos.yml: App AN - fotos dos políticos (Drive) (acionado sob demanda ou pelo cron-job.org)
