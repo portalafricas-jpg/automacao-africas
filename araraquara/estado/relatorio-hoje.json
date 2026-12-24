@@ -152,11 +152,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Gavião Peixoto, sem alerta ou evento; é conteúdo de baixo valor e não há fato útil relevante para o portal. Previsão do dia para cidade pequena da região não atende "
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com p",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Ibitinga (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Ibitinga, cidade da região, sem alerta, estragos ou serviço útil; previsão genérica de dia de sol, sem informação de utilidade para o morador. Nota baixa."
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Litoral de SP tem 54 praias impróprias para banho no feriado de Natal",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre praias impróprias no litoral de SP: sem ligação direta com Araraquara e região, notícia estadual sem efeito direto aqui."
   }
  ],
  "resumo": {
   "na fila": 2,
-  "nota baixa": 11,
-  "repetida": 6
+  "nota baixa": 13,
+  "repetida": 7
  }
 }
