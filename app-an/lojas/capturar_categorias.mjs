@@ -36,6 +36,7 @@ const tocarTexto = async (p, t) => {
 const foto = async (p, nome) => { await p.screenshot({ path: `${SAIDA}/${nome}.png` }); console.log('foto:', nome); };
 
 const trilhas = [
+  ['esporte', async (p) => tocarRodape(p, 'Esporte')],
   ['mais', async (p) => tocarRodape(p, 'Mais')],
   ['politica', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Política')],
   ['cultura', async (p) => (await tocarRodape(p, 'Mais')) && tocarTexto(p, 'Cultura')],
