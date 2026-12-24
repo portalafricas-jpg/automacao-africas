@@ -1,0 +1,19 @@
+name: App AN - certificado do iPhone (API da Apple)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  certificado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pyjwt cryptography
+      - run: python3 lojas/certificado_apple.py
+        env: { ASC_KEY: "${{ secrets.ASC_KEY }}" }
