@@ -23,7 +23,9 @@ jobs:
       - run: pip install requests pyjwt cryptography
       - name: chave da Apple para o EAS
         env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
-        run: python3 lojas/chave_apple_eas.py
+        run: |
+          python3 lojas/chave_apple_eas.py
+          openssl pkcs8 -nocrypt -in /tmp/AuthKey_TLWVT7GWDT.p8 -noout >/dev/null 2>&1 && echo "chave PKCS8 ok" || echo "chave com formato errado"
       - name: pacotes do app
         working-directory: app-an
         run: npm ci --silent
