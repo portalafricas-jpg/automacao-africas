@@ -17,7 +17,7 @@ await pagina.waitForTimeout(4000);
 
 // Se aparecer a abertura, pula com o botão de continuar (quantas vezes forem preciso).
 for (let i = 0; i < 6; i++) {
-  const btn = pagina.getByText(/^(Continuar|Pular|Começar|Entrar)$/).first();
+  const btn = pagina.getByText(/^(Continuar|Pular|Começar|Entrar no app|Entrar)$/).first();
   if (await btn.isVisible().catch(() => false)) { await btn.click(); await pagina.waitForTimeout(1200); } else break;
 }
 await pagina.waitForTimeout(1500);
