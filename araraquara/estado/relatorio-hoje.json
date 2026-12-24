@@ -864,12 +864,76 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube dos quatro grandes (Santos) com notícia de bastidor e rumor: interesse do Mirassol em atacante que não faz parte dos planos do técnico. Não é fato confirmado (sem contratação anunciada, saída"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DA SRA. MARIA NEUSA CARRASCOSSI BARSETTO.",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Victor Luis não renova com o Mirassol e fica livre no mercado",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor/situação contratual do Mirassol sem fato confirmado de próximo jogo, contratação ou título; não entra."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Mogi Basquete vence o União Corinthians fora de casa pelo NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mogi Basquete não é dos quatro grandes de São Paulo nem Ferroviária; fora da régua."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Gui Amorim: de joia do Corinthians a contrato milionário em 2026",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria de perfil/bastidor sobre jogador (Gui Amorim), sem fato confirmado novo; não entra."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Falecimento de Maria Neusa Carrascossi Barsetto, aos 86 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento; não entra pelo robô (funerárias cadastram direto)."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "São Paulo conta com venda de jogador para quitar dívidas",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre finanças do São Paulo, especulação de venda sem fato confirmado; bastidor e negociação não entram."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Vitória abre negociação para contratar Samuel Xavier, do Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Vitória (BA) não é dos quatro grandes; negociação de jogador de outro clube, sem fato confirmado do grande paulista."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "A Araraquara e a todos que carregam o coração grená, desejamos uma feliz véspera de Natal!",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mensagem institucional de véspera de Natal, sem informação útil; campanha/data comemorativa."
   }
  ],
  "resumo": {
   "na fila": 12,
-  "nota baixa": 49,
-  "repetida": 33,
+  "nota baixa": 56,
+  "repetida": 34,
   "publicada": 6,
   "sem foto": 1,
   "não abriu": 2,
