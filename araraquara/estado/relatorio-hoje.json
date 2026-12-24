@@ -1,5 +1,33 @@
 {
  "dia": "2026-12-24",
- "itens": [],
- "resumo": {}
+ "itens": [
+  {
+   "hora": "00:18",
+   "titulo": "Palmeiras acerta com meia campeão da Copinha pelo Cruzeiro para reforçar o Sub-20",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras: contratação confirmada (acerto de meia para o Sub-20). Fato confirmado, cabe na régua de clube (nota 6). Sem prioridade alta por não ser jogo da Ferroviária."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Dos 17 estados sob calor extremo, 2.257 cidades ficam em alerta vermelho até segunda (28)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Alerta de calor em 2.257 cidades de 17 estados: nacional, sem efeito direto específico em Araraquara. Já há matéria local sobre calor e alerta vermelho em Araraquara no portal."
+  },
+  {
+   "hora": "00:18",
+   "titulo": "Tempestade com granizo e ventos de até 60 km/h ronda 2.491 cidades em alerta amarelo até sábado (26)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Alerta de tempestade em 2.491 cidades: notícia nacional genérica, sem efeito direto específico em Araraquara; o portal já publicou alertas de tempo e Defesa Civil locais."
+  }
+ ],
+ "resumo": {
+  "na fila": 1,
+  "nota baixa": 2
+ }
 }
