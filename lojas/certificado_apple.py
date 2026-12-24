@@ -8,7 +8,8 @@ from chave_apple_eas import chave_apple_texto
 
 from cryptography.hazmat.primitives.serialization import load_pem_private_key
 bruta = os.environ["ASC_KEY"]
-candidatas = [chave_apple_texto(bruta), bruta.strip().replace("\\n", "\n"), bruta.strip()]
+from lojas_chave_listar import chave_listar
+candidatas = [chave_listar(bruta), chave_apple_texto(bruta), bruta.strip().replace("\\n", "\n"), bruta.strip()]
 chave_ok = None
 for i, cand in enumerate(candidatas):
     try:
