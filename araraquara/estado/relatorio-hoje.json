@@ -1600,12 +1600,84 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a notícia é de Fernando Prestes, cidade da região de governo de Araraquara, mas o texto original traz data inconsistente (sexta-feira, 4 de dezembro, quando a publicação é de 24/12/2026 e 4 "
+  },
+  {
+   "hora": "17:48",
+   "titulo": "08/05/2026 - 03ª Sessão Ordinária - 2026, a Realizar-se no dia 11/05/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "13/04/2026 - 02ª Sessão Ordinária - 2026, a Realizar-se no dia 20/04/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "07/04/2026 - 04ª Sessão Extraordinária - 2026, a Realizar-se no dia 16/04/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "25/03/2026 - 03ª Sessão Extraordinária - 2026, a Realizar-se no dia 02/04/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:48",
+   "titulo": "19/03/2026 - 02ª Sessão Extraordinária - 2026, a Realizar-se no dia 20/03/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:49",
+   "titulo": "11/05/2026 - 05ª Sessão Extraordinária - 2026, a Realizar-se no dia 18/05/2026.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Câmara de Camaraquara... Sessão extraordinária de maio de 2026, já passada; aviso de sessão sem pauta relevante e notícia velha. Câmara de outra cidade (REGIÃO-OFICIAL) sem efeito útil."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "30/04/2026 - 25/04/2025 - Audiência Pública - LDO 2027.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Audiência pública de abril/maio de 2026 (data de 2025 no título), notícia velha e sem informação útil atual; de prefeitura da região sem efeito direto agora."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "07/04/2026 - Câmara Municipal adia Sessão Ordinária para o dia 20 de abril.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Aviso de adiamento de sessão ordinária de abril de 2026, notícia velha, sem pauta relevante."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "09/03/2026 - Comunicado Oficial - Alteração da Sessão Ordinária.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Comunicado de alteração de sessão ordinária de março de 2026, notícia velha, sem pauta relevante."
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 112,
-  "repetida": 46,
+  "nota baixa": 116,
+  "repetida": 51,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
