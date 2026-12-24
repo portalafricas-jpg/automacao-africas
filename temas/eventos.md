@@ -9,6 +9,7 @@ Atualizado em 23/12/2026
 - Cada peça tem uma situação: falta material → em produção → prévia pronta → aprovada → publicada.
 - A Expo de 2, 3 e 4/12 foi publicada no padrão visual, com o "sim" do Washington.
 - Cobranças de evento foram corrigidas para só 3 e 4/12 (29/11).
+- Página de Salvador (aplicativo-africasplay, salvador/index.html): Lavagem do Bonfim no ar desde 24/12, âncora #lavagem-do-bonfim, some sozinha em 15/01. Pedidos da agência de anúncios: e-mail "Ajustes site", de 18/12; sem ingresso nem preço na página.
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 
