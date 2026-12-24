@@ -45,7 +45,9 @@ const trilhas = [
   ['alertas', async (p) => { await p.mouse.click(404, 25); await p.waitForTimeout(2500); return true; }],
 ];
 const falhas = [];
+const SO = process.env.SO || '';
 for (const [nome, acao] of trilhas) {
+  if (SO && nome !== SO) continue;
   const p = await abrir();
   const ok = await acao(p);
   if (!ok) { console.log('não achei a aba:', nome); falhas.push(nome); await p.close(); continue; }

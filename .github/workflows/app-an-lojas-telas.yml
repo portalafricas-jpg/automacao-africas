@@ -2,6 +2,11 @@ name: App Araraquara News - telas para a loja
 # Tira as telas reais da prévia web do app, nas medidas da loja, e salva em app-an/lojas/telas/.
 on:
   workflow_dispatch:
+    inputs:
+      so:
+        description: 'Uma aba só (ex.: esporte). Vazio = todas'
+        required: false
+        default: ''
 permissions: { contents: write }
 jobs:
   capturar:
@@ -13,6 +18,8 @@ jobs:
         with: { node-version: 22 }
       - run: npm init -y >/dev/null && npm install playwright@1 && npx playwright install --with-deps chromium
       - run: node capturar_categorias.mjs
+        env:
+          SO: ${{ github.event.inputs.so }}
       - name: Guardar as telas no repositório
         working-directory: .
         run: |
