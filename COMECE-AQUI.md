@@ -3,6 +3,13 @@
 Vale para tudo: Áfricas, Araraquara News, Portal Cidade, Acontece, Seicho-No-Ie, Hora Bus, apps e páginas pessoais do Washington.
 **Está tudo conectado.** Proibido responder "não tenho acesso", "não está conectado" ou "preciso de chave" sem ter lido esta página e tentado pelo robô.
 
+## Registro de acesso (24/12/2026, regra do Washington)
+- O Claude tem acesso de leitura e de escrita ao repositório `portalafricas-jpg/automacao-africas` (anexado com add_repo, access=push). Clonar em `/home/claude/automacao-africas` e gravar direto. Nada de "não consigo gravar".
+- Fontes de esporte do Araraquara News ficam em `araraquara/fontes.json`: RSS da Ferroviária (site oficial), Futebol Interior (Ferroviária e os quatro grandes), iG Esporte (RSS, filtro de times), página de notícias do iG Esporte (`https://esporte.ig.com.br/noticias/`, tipo página) e busca da Ferroviária.
+- Regra de times do esporte: Ferroviária, Guerreiras Grenás, Corinthians, Santos, São Paulo e Palmeiras, masculino e feminino. Esse filtro não descarta matéria da Ferroviária.
+- Quando algo falhar: consultar o robô e o registro da rodada antes de responder. Só dizer que não dá se o robô também falhar, e dizer qual erro apareceu.
+- Resultado, não justificativa: o Claude faz, grava, testa e entrega. Pergunta só o que depende de decisão do Washington.
+
 ## Por que parece que não tem acesso
 A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitHub e **só os robôs usam**. Para ler ou publicar em qualquer rede, a conversa manda o robô rodar e lê o resultado no registro da rodada:
 `gh api -X POST repos/portalafricas-jpg/automacao-africas/actions/workflows/ARQUIVO.yml/dispatches -f ref=main` e depois `gh api .../actions/runs/ID/logs`.
