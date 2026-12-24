@@ -23,7 +23,7 @@ const tocarTexto = async (p, t) => {
 const foto = async (p, nome) => { await p.screenshot({ path: `${SAIDA}/${nome}.png` }); console.log('foto:', nome); };
 
 const trilhas = [
-  ['esporte', async (p) => tocar(p, 202, 839)],
+  ['esporte', async (p) => { await tocar(p, 202, 839); return true; }],
   ['mais', async (p) => tocar(p, 348, 839)],
   ['politica', async (p) => { await tocar(p, 348, 839); return tocarTexto(p, 'Política'); }],
   ['cultura', async (p) => { await tocar(p, 348, 839); return tocarTexto(p, 'Cultura'); }],
