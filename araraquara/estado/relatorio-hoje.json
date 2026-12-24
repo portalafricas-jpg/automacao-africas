@@ -616,14 +616,31 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Especial da Série C sobre campeonato de outros estados (Maringá, Guarani). Não é Ferroviária nem quatro grandes de São Paulo, e não tem ligação direta com Araraquara. Fora da régua."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "ESPECIAL COPA DO BRASIL: Palmeiras leva R$ 96 milhões e conquista a primeira final única",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras (um dos quatro grandes): fato confirmado de premiação e final única da Copa do Brasil. Nota 6 pela régua de esporte dos quatro grandes (resultado/final de campeonato). Não é da Ferro"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "ESPECIAL COPA DO BRASIL: Palmeiras leva R$ 96 milhões e conquista a primeira final única",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato (Palmeiras campeão da Copa do Brasil em 6 de dezembro, em Brasília) não tem ligação com Araraquara e região. É notícia nacional de esporte sem efeito direto na cidade, e a régua de no"
   }
  ],
  "resumo": {
-  "na fila": 6,
+  "na fila": 7,
   "nota baixa": 33,
   "repetida": 30,
   "publicada": 5,
   "sem foto": 1,
-  "não abriu": 2
+  "não abriu": 2,
+  "recusada pelo redator": 1
  }
 }
