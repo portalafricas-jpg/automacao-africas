@@ -2600,11 +2600,59 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de falecimento de ex-dirigente do Corinthians: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Lotomania acumula e vai a R$ 8 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Dupla Sena acumula e vai a R$ 1,1 milhão; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "+Milionária acumula e vai a R$ 130 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria nacional sem ligação direta com Araraquara e região; sem efeito local, fica fora da régua."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Lotofácil: 9 apostas acertam o prêmio principal; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria nacional (Lotofácil) sem ligação direta com Araraquara e região; fora da régua."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Minas Storm vence Corinthians e segue com 100% de aproveitamento fora de casa no NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Jogo de basquete do Corinthians (NBB) não é um dos clubes da régua de esporte nem da Ferroviária; fora da régua de notas de clubes de São Paulo (Corinthians é grande de SP, mas a notícia é de resul"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Boto compara Flamengo a uma religião, elogia Leila e vê Palmeiras à frente",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Opinião e comparação de ex-diretor sobre Flamengo e Palmeiras: bastidor e opinião, sem fato confirmado; nota 0 pela régua de clubes."
   }
  ],
  "resumo": {
-  "nota baixa": 167,
-  "repetida": 85,
+  "nota baixa": 171,
+  "repetida": 87,
   "na fila": 42,
   "publicada": 20,
   "recusada pelo redator": 6,
