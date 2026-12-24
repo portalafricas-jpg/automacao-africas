@@ -320,12 +320,28 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (américo brasiliense, tema None)"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Previsão do tempo em Araraquara (SP) hoje: veja como fica o clima nesta quinta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "06:18",
+   "titulo": "Araraquara vai construir quadra coberta na EMEF Olga Ferreira Campos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "na fila": 4,
   "nota baixa": 18,
-  "repetida": 15,
+  "repetida": 17,
   "publicada": 2,
   "sem foto": 1
  }
