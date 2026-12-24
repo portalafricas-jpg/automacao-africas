@@ -623,7 +623,7 @@ function Inicio({ ctx }) {
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
-          {pecas}
+          {pecas.flatMap((p, i) => (i === 0 ? [p] : [<View key={`sep${i}`} style={{ height: 14, backgroundColor: 'rgba(128,128,128,0.22)' }} />, p]))}
           <PodcastFaixa ctx={ctx} />
           {!!ultimas.length && <View style={{ marginTop: 24 }}>
             <Cabecalho ctx={ctx} icone="time-outline" titulo="Últimas postagens" mais={() => ctx.ocultar('ultimas')} />
