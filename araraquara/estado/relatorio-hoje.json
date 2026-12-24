@@ -1152,13 +1152,85 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Mensagem de Natal do São Paulo, post de torcedor/clube sem fato confirmado; campanha e homenagem = nota 0."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Temporal de 59 mm e ventos de 70 km/h provocam estragos em Pirassununga",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Temporal com estragos em Pirassununga, cidade fora da região de governo de Araraquara e fora da lista de cidades vizinhas. Não há efeito direto para Araraquara; o critério de temporal com estragos "
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Mogi Basquete vence União Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Basquete do Mogi Basquete vs União Corinthians: não é Ferroviária nem um dos quatro grandes de São Paulo, e não há ligação com Araraquara."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Corinthians renova contrato de promessa Gui Amorim até 2028",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de promessa do Corinthians até 2028: é contrato de categoria de base/promessa, fora da régua de fato confirmado relevante; sem próximo jogo, sem título ou contratação de titular. Não entr"
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Ex-Corinthians renova com clube estrangeiro até 2030",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ex-Corinthians renova com clube estrangeiro: não é um dos quatro grandes como clube da notícia e não tem ligação com Araraquara; fora da régua."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Fortaleza anuncia Luciano Paciello, ex-Palmeiras, para o cargo de CEO",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fortaleza contrata executivo ex-Palmeiras para CEO: política interna e bastidor de clube que não é um dos quatro grandes; nota 0."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Palmeiras contrata meio-campo ucraniano Cauan Baptistella para Sub-20",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras contrata meio-campo para o Sub-20: categoria de base, sem contratação de time principal; fora da régua de fato relevante para o portal."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Carreta carregada com encomendas do mercado livre é destruída por incêndio na rodovia Washington Luís",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Incêndio que destruiu carreta na Rodovia Washington Luís (SP-310) em Matão: rodovia na região de Araraquara, acidente/ocorrência em rodovia vai para regiao. Sem vítima citada; fato útil para q"
+  },
+  {
+   "hora": "15:20",
+   "titulo": "São Paulo se despede de Artur, que também não deve ficar no Botafogo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e negociação do São Paulo com o Botafogo sobre o jogador Artur: rumor e negociação sem fato confirmado; nota 0."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Carreta carregada com encomendas do mercado livre é destruída por incêndio na rodovia Washington Luís",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Incêndio destrói carreta com encomendas na SP-310"
   }
  ],
  "resumo": {
-  "na fila": 16,
-  "nota baixa": 76,
+  "na fila": 17,
+  "nota baixa": 83,
   "repetida": 34,
-  "publicada": 6,
+  "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
   "recusada pelo redator": 8
