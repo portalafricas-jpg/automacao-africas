@@ -2680,15 +2680,87 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: PM faz operação contra rolezinhos na Zona Norte"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Minas vence Corinthians fora de casa e fica mais perto do mando na Super 8",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube (Minas, basquete) fora da lista dos quatro grandes de SP; resultado de jogo de clube de fora da régua. Corta-se por não ser Ferroviária nem um dos quatro grandes de SP; o Corinthians apa"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "NBB: Yago Mateus brilha, e Flamengo vence Pinheiros na Arena Niterói",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: NBB (basquete) entre Flamengo e Pinheiros: não é dos quatro grandes de SP nem Ferroviária, e não tem ligação com Araraquara."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Força Tática prende homem com moto adulterada e motor furtado",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caso factual de prisão e apreensão (moto adulterada, motor furtado) pela Força Tática. Falta cidade no título; é ocorrência em Araraquara, polícia na cidade."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Ex-Palmeiras e alvo do São Paulo, zagueiro deve permanecer na MLS",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor/'deve permanecer' sobre zagueiro que o São Paulo pode não contratar; não é fato confirmado."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Palmeiras acerta Cauan Baptistella, joia ex-Cruzeiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras acerta contratação (fato confirmado) de jogador ex-Cruzeiro; contratação anunciada de um dos quatro grandes."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Palmeiras acerta com 'novo Messi' da Tanzânia para período de avaliação",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras com 'novo Messi' da Tanzânia em período de avaliação: rumor/bastidor de categoria de base, sem fato confirmado de contratação."
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Minas vence Corinthians fora de casa e fica mais perto do mando na Super 8",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto é sobre basquete (Minas x Corinthians, NBB) em São Paulo (SP), fora de Araraquara e da região de governo. Não há ligação com Araraquara e região, e a linha editorial não cobre esport"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Palmeiras acerta Cauan Baptistella, joia ex-Cruzeiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Força Tática prende homem com moto adulterada e motor furtado",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: PM faz operação contra rolezinhos na Zona Norte"
   }
  ],
  "resumo": {
-  "nota baixa": 171,
-  "repetida": 88,
-  "na fila": 44,
+  "nota baixa": 174,
+  "repetida": 89,
+  "na fila": 47,
   "publicada": 20,
-  "recusada pelo redator": 7,
+  "recusada pelo redator": 8,
   "sem foto": 3,
-  "não abriu": 2
+  "não abriu": 3
  }
 }
