@@ -1440,12 +1440,68 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de 27/11, velha; celebração de aniversariantes sem utilidade."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "11/11/2026 - Câmara Municipal realiza 8ª Sessão Ordinária nesta quinta-feira, 12 de novembro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "28/10/2026 - Câmara Municipal realiza 9ª Sessão Extraordinária nesta quinta-feira, 29 de outubro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "09/10/2026 - Câmara Municipal realiza 7ª Sessão Ordinária nesta terça-feira, 13 de outubro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Mendes avalia 2026 da Ferroviária e projeta maior uso da base no ano que vem",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Balanço e projeção de 2026 da Ferroviária, sem jogo nem fato confirmado novo; pauta de análise, de baixo valor útil e sem urgência."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "27/11/2026 - Câmara Municipal realiza 9ª Sessão Ordinária nesta segunda-feira, 30 de novembro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Aviso de sessão ordinária de 30/11 já passada, sem pauta relevante; notícia velha."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "15/10/2026 - REFIS: Prefeitura abre prazo para regularização de débitos municipais",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de REFIS de 15/10/2026, prazo antigo e de prefeitura de outra cidade sem efeito atual; notícia velha."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "01/10/2026 - Câmara Municipal convida população para Audiência Pública da LOA 2027.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Audiência pública da LOA 2027 de 01/10/2026, notícia velha de meses atrás."
   }
  ],
  "resumo": {
   "na fila": 20,
-  "nota baixa": 101,
-  "repetida": 39,
+  "nota baixa": 105,
+  "repetida": 42,
   "publicada": 7,
   "sem foto": 1,
   "não abriu": 3,
