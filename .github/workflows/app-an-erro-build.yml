@@ -1,0 +1,24 @@
+name: App AN - motivo do erro do build (só leitura)
+
+on:
+  workflow_dispatch:
+    inputs:
+      build:
+        description: "id do build no EAS"
+        default: "274b2494-5ab7-4336-86d6-6db05cca8447"
+
+permissions:
+  contents: read
+
+jobs:
+  erro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EXPO_NO_TELEMETRY: 1 }
+        run: |
+          npx --yes eas-cli@latest build:view ${{ github.event.inputs.build }} --json > /tmp/b.json 2>/tmp/err.txt || true
+          python3 -c "import json;b=json.load(open('/tmp/b.json'));print('STATUS',b.get('status'));print('ERRO',b.get('error'));print('FASE',b.get('buildDetailsPageUrl'))" || cat /tmp/err.txt
+          tail -c 1500 /tmp/err.txt || true
