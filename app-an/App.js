@@ -174,9 +174,6 @@ export default function App() {
     (async () => {
       const forcar = Platform.OS === 'web' && typeof location !== 'undefined' && location.search.includes('abertura');
       setVisto(forcar ? false : await ler('visto', false));
-      // atalho para robôs e prints: ?aba=esporte abre direto a categoria (só na prévia web)
-      const atalho = Platform.OS === 'web' && typeof location !== 'undefined' && location.search.match(/[?&]aba=([a-z-]+)/);
-      if (atalho) setPilha([{ nome: 'inicio' }, { nome: 'categoria', id: atalho[1] }]);
       const bl = (await ler('blocos', MARCA.blocosPadrao)).filter((b) => b !== 'manchetes');
       setBlocos(bl);
       setOcultos(await ler('ocultos', []));
