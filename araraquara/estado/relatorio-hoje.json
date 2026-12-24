@@ -1104,15 +1104,47 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "CEETEPS - SP: ETEC Parque Belém abre vaga para auxiliar de docente na área da saúde",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Abertura de vaga de auxiliar de docente em ETEC (CEETEPS) de Araraquara: vaga de emprego com pouca informação útil no texto e sem efeito amplo; é processo seletivo/concurso de escola técnica estadu"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "FPF confirma palco da estreia do Santos no Campeonato Paulista",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Santos: confirmação de local e data do próximo jogo (estreia no Paulistão contra o Guarani no Martins Pereira, em São José dos Campos). É informação de próximo jogo (local/adversário), dentro "
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Santos oficializa a renovação de contrato do volante Arthur até 2028",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: renovação de contrato do volante Arthur é fato confirmado, mas a régua de quatro grandes aceita renovação anunciada. Porém, o texto cita 'intensifica planejamento', sem fato relevante extra"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "FPF confirma palco da estreia do Santos no Campeonato Paulista",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre o Santos (quatro grandes de São Paulo) e a escolha do estádio Martins Pereira, em São José dos Campos, para a estreia no Paulistão. Não há relação com Araraquara e região, e o conteúdo v"
   }
  ],
  "resumo": {
-  "na fila": 15,
-  "nota baixa": 72,
+  "na fila": 16,
+  "nota baixa": 74,
   "repetida": 34,
   "publicada": 6,
   "sem foto": 1,
   "não abriu": 3,
-  "recusada pelo redator": 7
+  "recusada pelo redator": 8
  }
 }
