@@ -164,8 +164,7 @@
   "categoria": "esporte",
   "tipo": "rss",
   "url": "https://www.futebolinterior.com.br/clube/ferroviaria-futebol-s-a/rss/",
-  "janela_horas": 6,
-  "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
+  "janela_horas": 6
  },
  {
   "nome": "Futebol Interior",
