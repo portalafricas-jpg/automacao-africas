@@ -20,7 +20,7 @@ jobs:
         with: { node-version: 22 }
       - env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}", EXPO_NO_TELEMETRY: 1 }
         run: |
-          cd app-an
+          cd app-an && npm ci --silent >/dev/null 2>&1 || npm install --silent >/dev/null 2>&1 || true
           npx --yes eas-cli@latest build:view ${{ github.event.inputs.build }} --json > /tmp/b.json 2> /tmp/err.txt || true
           echo "--- JSON ---"; head -c 3000 /tmp/b.json || true
           echo "--- ERRO ---"; head -c 3000 /tmp/err.txt || true
