@@ -177,7 +177,7 @@
   "quando": "2026-12-23T19:27-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-24 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-24 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 24/12 alerta do dia 23 (~600 gravações/listagens, antes da correção da espera de fotos da triagem fazer efeito); medido 24/12 às 17h24: 358 no dia (assessorias 222 listagens), projeção ~430/1000, abaixo de 50%; nada a mudar"
  },
  "0c9aa8170ae2": {
   "chave": "0c9aa8170ae2",
@@ -187,6 +187,6 @@
   "quando": "2026-12-23T21:26-03:00",
   "nivel": "amarelo",
   "trecho": "As operações do KV estão se aproximando do limite diário\r\n\r\nVer uso: https://dash.cloudflare.com/?account=/workers/kv/namespaces\r\n\r\nPortalafricas@gmail[.]com's Account – O limite diário é redefinido 2026-12-24 at 00:00:00 UTC.\r\n\r\n\r\nConta: Portalafricas@gmail[.]com's Account (https://dash.cloudflare.com/3fa5d8ee8420e117840e7d10e32f734e)\r\n\r\n\r\n\r\n\r\nO que está acontecendo\r\n\r\nSua conta usou 50% do limite diário do nível gratuito do Workers KV. As solicitações à API do Workers KV retornarão erros 429, e as operações dentro de um Worker falharão se o limite for excedido antes de 2026-12-24 at 00:00:00 UTC.\r\n\r\nComo garantir um serviço ininterrupto\r\n\r\nFaça upgrade para o plano Workers Paid antes de at",
-  "situacao": "novo"
+  "situacao": "resolvido: 24/12 alerta do dia 23 (~600 gravações/listagens, antes da correção da espera de fotos da triagem fazer efeito); medido 24/12 às 17h24: 358 no dia (assessorias 222 listagens), projeção ~430/1000, abaixo de 50%; nada a mudar"
  }
 }
