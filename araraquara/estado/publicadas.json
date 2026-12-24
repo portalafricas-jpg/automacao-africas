@@ -7506,5 +7506,20 @@
   "credito_imagem": "Arquivo Araraquara News",
   "veiculo": "Comando VP",
   "publicado_em": "2026-12-24T18:18:16.792463+00:00"
+ },
+ {
+  "titulo": "Previsão: sexta-feira de garoa fraca em Araraquara",
+  "linha_fina": "Máxima de 35 graus e mínima de 24 graus, com 41% de chance de chuva. Veja como fica o tempo nas cidades da região.",
+  "corpo_html": "<p>A previsão para Araraquara nesta sexta-feira, 25 de dezembro é de garoa fraca, com temperatura máxima de <strong>35 graus</strong> e mínima de <strong>24 graus</strong>. A chance de chuva é de 41%.</p><p>De manhã, os termômetros devem marcar 30 graus; à tarde, 35 graus; e à noite, 28 graus. A umidade do ar varia de 38% a 80%, e o vento pode chegar a 11 quilômetros por hora.</p><h2>Na região</h2><p><strong>Matão</strong>: mínima de 25 e máxima de 36 graus, 27% de chance de chuva; <strong>Américo Brasiliense</strong>: mínima de 23 e máxima de 34 graus, 45% de chance de chuva; <strong>São Carlos</strong>: mínima de 24 e máxima de 33 graus, 37% de chance de chuva; <strong>Ibaté</strong>: mínima de 23 e máxima de 32 graus, 37% de chance de chuva; <strong>Taquaritinga</strong>: mínima de 24 e máxima de 35 graus, 53% de chance de chuva; <strong>Ibitinga</strong>: mínima de 23 e máxima de 34 graus, 35% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2026-12-25",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-25/1.png",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão: sexta-feira de garoa fraca em Araraquara",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2026-12-24T21:03:40.670946+00:00",
+  "publicado_em": "2026-12-24T21:03:40.670959+00:00"
  }
 ]

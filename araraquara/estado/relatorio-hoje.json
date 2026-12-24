@@ -1672,11 +1672,51 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Comunicado de alteração de sessão ordinária de março de 2026, notícia velha, sem pauta relevante."
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Grêmio avança na contratação de atacante que atua na MLS",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: CLUBE: contratação com acordo verbal e detalhes pendentes, sem anúncio oficial confirmado. Régua exige fato confirmado; é rumor/negociação em andamento."
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Natal Encantado 2026 terá programação especial com atrações culturais, musicais e chegada do Papai Noel em Itápolis 04 D",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: REGIÃO-OFICIAL: texto de divulgação de programação de Natal de Itápolis publicado em dezembro, com data antiga e sem data/horário/local úteis no resumo; notícia velha (04/12) e de divulgação instit"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Jornal do Interior destaca Itápolis como referência em qualificação e fortalecimento da gestão pública 07 Dezembro 2026 ",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: REGIÃO-OFICIAL: matéria institucional de destaque da prefeitura de Itápolis, sem efeito direto ao morador; notícia de 07/12, velha."
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Polo Melodia Itápolis realiza Audição de Final de Semestre em celebração aos 20 anos de atividades no município 10 Dezem",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: REGIÃO-OFICIAL: audição de final de semestre, evento comemorativo de aniversário sem agenda útil ao público; notícia de 10/12, velha."
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Há alguns minutos DEZ 24 Matérias Institucionais A Câmara Municipal de Matão deseja a todos os matonenses um Feliz Natal",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: REGIÃO-OFICIAL: mensagem institucional de Natal da Câmara de Matão, sem informação útil."
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 116,
+  "nota baixa": 121,
   "repetida": 51,
   "publicada": 7,
   "sem foto": 1,
