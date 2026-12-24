@@ -600,11 +600,19 @@
    "categoria": "cotidiano",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:26",
+   "titulo": "ESPECIAL SÉRIE C: Maringá conquista título, interior paulista faz a festa e Guarani amarga eliminação",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Especial da Série C do Brasileiro envolvendo Guarani, Confiança e Itabaiana, clubes fora dos quatro grandes de São Paulo e sem jogo da Ferroviária. Esporte útil no fim de semana, mas sem ligação di"
   }
  ],
  "resumo": {
   "na fila": 6,
-  "nota baixa": 31,
+  "nota baixa": 32,
   "repetida": 30,
   "publicada": 5,
   "sem foto": 1,
