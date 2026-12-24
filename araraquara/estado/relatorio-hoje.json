@@ -416,13 +416,29 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Frederico de Marco: o médico que fez chover em Araraquara em 1940",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Matéria histórica e de engajamento sobre o médico que 'fez chover' em Araraquara em 1940. Não é notícia nova do dia, é conteúdo de memória local sem fato novo; a régua da linha editorial não prevê "
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Agenda cultural: Bingo, O Cão Espetacular no Sesc",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Agenda cultural: Bingo, O Cão Espetacular no Sesc"
   }
  ],
  "resumo": {
   "na fila": 4,
-  "nota baixa": 21,
+  "nota baixa": 22,
   "repetida": 23,
-  "publicada": 3,
+  "publicada": 4,
   "sem foto": 1
  }
 }

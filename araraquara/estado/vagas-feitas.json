@@ -1,6 +1,7 @@
 {
  "dias": [
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-24"
  ],
  "vagas": {
   "operador a do comercio padaria araraquara luiz tonin atacadista e supermercados s a": "2026-12-22",
@@ -14,7 +15,16 @@
   "eletricista transmissao grupo cpfl energia": "2026-12-22",
   "eletromecanico com foco em refrigeracao araraquara sp servtec": "2026-12-22",
   "professor de natacao idtr consultoria de solucoes integradas": "2026-12-22",
-  "operador de central araraquara sp sp inpev": "2026-12-22"
+  "operador de central araraquara sp sp inpev": "2026-12-22",
+  "gerente de loja de shopping allied": "2026-12-24",
+  "gerente de relacionamento pj sicoob unicentro br": "2026-12-24",
+  "montador soldador we can br recursos humanos": "2026-12-24",
+  "mecanico de refrigeracao araraquara empresa multinacional": "2026-12-24",
+  "ajudante de embalagem rheferencia rh": "2026-12-24",
+  "engenheiro a de ia senior clinica experts": "2026-12-24",
+  "assistente de service desk capgemini": "2026-12-24",
+  "estagio em ti ceproesc proeaja": "2026-12-24",
+  "tecnico de instalacao fibra optica weclix": "2026-12-24"
  },
  "posts": {
   "12 vagas de emprego em araraquara assai atacadista e cpfl energia": {
@@ -26,9 +36,19 @@
     "tela-4.jpg",
     "tela-5.jpg"
    ]
+  },
+  "9 vagas de emprego em araraquara allied capgemini e sicoob unicentro": {
+   "pasta": "araraquara/materias/vagas-2026-12-24",
+   "telas": [
+    "tela-1.jpg",
+    "tela-2.jpg",
+    "tela-3.jpg",
+    "tela-4.jpg",
+    "tela-5.jpg"
+   ]
   }
  },
  "tentativas": {
-  "2026-12-23": 3
+  "2026-12-24": 1
  }
 }
