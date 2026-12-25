@@ -147,6 +147,7 @@ def salvar_banners(pasta, fotos):
             with urllib.request.urlopen(req, timeout=40) as r:
                 dados_img = r.read()
             if len(dados_img) < 2000:
+                print(f"  Cinema: cartaz muito pequeno ({len(dados_img)} bytes): {url[-50:]}")
                 continue
             n += 1
             with open(os.path.join(pasta, f"foto-{n}.jpg"), "wb") as f:
@@ -179,6 +180,7 @@ def backfill_semana(pasta_nome="2026-12-24-moviecom-semana"):
     with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "robo-araraquara"}), timeout=60) as r:
         filmes = json.load(r).get("filmes") or []
     fotos = [(banner(x["cartaz"]), f"Cartaz de {x['nome']}") for x in filmes if x.get("cartaz")][:7]
+    print(f"  Cinema: {len(filmes)} filme(s) na API, {len(fotos)} cartaz(es) para salvar: {[u[-45:] for u, _ in fotos][:3]}")
     salvar_banners(pasta, fotos)
 
 
