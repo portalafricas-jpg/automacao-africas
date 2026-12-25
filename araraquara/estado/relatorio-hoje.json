@@ -1016,10 +1016,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube dos quatro grandes (Atlético-MG não está na lista; 'Galo' é Atlético-MG, fora dos quatro grandes de São Paulo). Além disso é análise de elenco e reapresentação, sem fato confirmado de jogo, c"
+  },
+  {
+   "hora": "17:20",
+   "titulo": "Fred faz preleção ao \"estilo Diniz\" em título no Sub-20 do Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Fluminense) fora dos quatro grandes de São Paulo; base e Sub-20 sem fato confirmado de interesse. Bastidor de treino/preleção: nota 0."
+  },
+  {
+   "hora": "17:20",
+   "titulo": "Luis Fabiano destaca importância de Lucas para o São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Declaração de ex-jogador/ídolo sobre importância de jogador e necessidade de renovação é opinião/bastidor, não fato confirmado. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 83,
+  "nota baixa": 85,
   "repetida": 17,
   "na fila": 13,
   "sem foto": 2,
