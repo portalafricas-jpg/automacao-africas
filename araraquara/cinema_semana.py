@@ -170,5 +170,20 @@ def cinema_do_sesc():
     return ("\n\nGUIA DO SESC ARARAQUARA (páginas com cinema):\n" + "\n\n".join(pg["texto"] for pg in pags))[:12000] if pags else ""
 
 
+def backfill_semana(pasta_nome="2026-12-24-moviecom-semana"):
+    """25/12/2026 (pedido do Washington): baixa os cartazes da semana já publicada, para o carrossel dela."""
+    pasta = os.path.join(t.PASTA, "materias", pasta_nome)
+    if not os.path.isdir(pasta):
+        print(f"  Cinema: pasta {pasta_nome} não existe; nada feito.")
+        return
+    with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "robo-araraquara"}), timeout=60) as r:
+        filmes = json.load(r).get("filmes") or []
+    fotos = [(banner(x["cartaz"]), f"Cartaz de {x['nome']}") for x in filmes if x.get("cartaz")][:7]
+    salvar_banners(pasta, fotos)
+
+
 if __name__ == "__main__":
-    main()
+    if "--backfill-semana" in sys.argv:
+        backfill_semana()
+    else:
+        main()

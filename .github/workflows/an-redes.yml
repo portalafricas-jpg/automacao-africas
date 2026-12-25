@@ -33,6 +33,17 @@ jobs:
       - run: |
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por ffmpeg >/dev/null
           pip install -q requests pillow numpy "opencv-contrib-python-headless<5"
+      - name: Cartazes da matéria de cinema (refazer)
+        if: github.event.inputs.refazer_ig != ''
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python araraquara/cinema_semana.py --backfill-semana
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add -f araraquara/materias/2026-12-24-moviecom-semana
+          git diff --cached --quiet || git commit -qm "Cinema: cartazes da matéria da semana (refazer)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: Redes do Araraquara News
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
