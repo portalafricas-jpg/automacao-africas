@@ -192,10 +192,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Nova Europa (SP) de um portal nacional (G1), sem informação útil ou fato novo; a régua manda nota 0 para notícia sem efeito direto e sem serviço, e a previsão de Arara"
+  },
+  {
+   "hora": "04:04",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo para Rincão, cidade da região de governo de Araraquara. Não é clima de Araraquara nem alerta de chuva forte com estragos; é previsão genérica de pancadas à noite, de baixa utilida"
   }
  ],
  "resumo": {
-  "nota baixa": 16,
+  "nota baixa": 17,
   "repetida": 8
  }
 }
