@@ -172,7 +172,7 @@ def cinema_do_sesc():
 
 def backfill_semana(pasta_nome="2026-12-24-moviecom-semana"):
     """25/12/2026 (pedido do Washington): baixa os cartazes da semana já publicada, para o carrossel dela."""
-    pasta = os.path.join(t.PASTA, "materias", pasta_nome)
+    pasta = os.path.join(t.PASTA, "araraquara", "materias", pasta_nome)
     if not os.path.isdir(pasta):
         print(f"  Cinema: pasta {pasta_nome} não existe; nada feito.")
         return
