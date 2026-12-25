@@ -400,12 +400,37 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "5: Palmeiras é um dos quatro grandes de SP, mas o resumo é de análise/especial sobre o título da Libertadores, sem fato de jogo do dia nem próximo jogo; pelo critério de clube é fato confirmado de fin"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Empresário troca escritório por roupa de Papai Noel e mantém tradição solidária há 20 anos no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia de Natal/solidariedade de empresário do interior de SP, sem ligação direta com Araraquara e região; não é útil ao morador local."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "O que Araraquara demoliu: do Teatro Municipal ao Cine Coral",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Matéria de memória urbana de Araraquara (demolições do Teatro Municipal e Cine Coral); tem ligação com a cidade e engajamento, mas não é serviço nem fato novo urgente. Nota moderada."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "O que Araraquara demoliu: do Teatro Municipal ao Cine Coral",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original é um especial de memória sobre demolições históricas do Centro de Araraquara. Está truncado no fim (o caso do Cine Coral termina no meio de uma frase sobre o projeto de lei 48), e as da"
   }
  ],
  "resumo": {
-  "nota baixa": 33,
+  "nota baixa": 34,
   "repetida": 13,
-  "na fila": 2,
-  "sem foto": 2
+  "na fila": 3,
+  "sem foto": 2,
+  "recusada pelo redator": 1
  }
 }
