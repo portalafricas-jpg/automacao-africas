@@ -1,0 +1,33 @@
+name: app-an-certificado-play
+on:
+  workflow_dispatch:
+jobs:
+  certificado:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: exporta o certificado público da chave de envio (sem a chave privada)
+        env: { CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}" }
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, subprocess, sys
+          sys.path.insert(0, "lojas")
+          import cloudflare_publicar as cf
+          cid = cf.conta()
+          ns = next(n["id"] for n in cf.api("GET", f"/accounts/{cid}/storage/kv/namespaces?per_page=100")["result"] if n["title"] == "segredos-robo")
+          k = json.loads(cf.api("GET", f"/accounts/{cid}/storage/kv/namespaces/{ns}/values/keystore-an", cru=True).decode())
+          open("/tmp/an.jks", "wb").write(base64.b64decode(k["jks"]))
+          os.makedirs("resultado", exist_ok=True)
+          subprocess.run(["keytool", "-export", "-rfc", "-alias", k["alias"], "-file", "resultado/upload_certificate.pem",
+                          "-keystore", "/tmp/an.jks", "-storepass", k["senha"]], check=True)
+          print(subprocess.run(["keytool", "-list", "-v", "-alias", k["alias"], "-keystore", "/tmp/an.jks", "-storepass", k["senha"]],
+                               capture_output=True, text=True).stdout.split("SHA1:")[1].split("\n")[0].strip())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: certificado-play-an
+          path: resultado/upload_certificate.pem
