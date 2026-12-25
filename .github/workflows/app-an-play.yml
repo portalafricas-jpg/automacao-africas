@@ -1,0 +1,23 @@
+name: app-an-play
+on:
+  workflow_dispatch:
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pyjwt cryptography
+      - name: baixa o build Android
+        run: |
+          URL=$(python3 -c "import json;print(json.load(open('lojas/estado/ultima-montagem.json'))['arquivo'])")
+          curl -sL -o /tmp/app.aab "$URL"
+          ls -la /tmp/app.aab
+      - name: sobe para a Google Play e manda para produção
+        env:
+          PLAY_SA: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          PKG: br.com.app.gpu1790768.gpua94bcb5dbc4a88328419089403ed4821
+          AAB: /tmp/app.aab
+        run: python3 lojas/play_publicar.py
