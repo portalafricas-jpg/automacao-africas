@@ -1072,10 +1072,26 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Falta de água em Ibaté revolta moradores no Natal"
+  },
+  {
+   "hora": "18:05",
+   "titulo": "Por que tanta gente fica triste no Natal, e onde buscar ajuda em Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Matéria de orientação e apoio emocional no Natal (campanha/conscientização). Pela régua, dica e orientação de campanha ficam com nota 0, mas há onde buscar ajuda em Araraquara (serviço útil). Nota "
+  },
+  {
+   "hora": "18:05",
+   "titulo": "Mais de 5 mil enfeites e 400 pilhas: casa vira atração de Natal no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Casa decorada com 5 mil enfeites no interior de SP, sem ligação clara com Araraquara e região. Não há localização informada na notícia; é conteúdo de engajamento fraco e sem efeito direto na região"
   }
  ],
  "resumo": {
-  "nota baixa": 88,
+  "nota baixa": 90,
   "repetida": 17,
   "na fila": 14,
   "sem foto": 2,
