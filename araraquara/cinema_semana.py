@@ -172,15 +172,18 @@ def cinema_do_sesc():
 
 
 def backfill_semana(pasta_nome="2026-12-24-moviecom-semana"):
-    """25/12/2026 (pedido do Washington): baixa os cartazes da semana já publicada, para o carrossel dela."""
+    """25/12/2026 (pedido do Washington): baixa os cartazes que a matéria da semana já traz (site do Moviecom),
+    para o carrossel dela. Não depende da API, que deixou de trazer os cartazes."""
+    import re as _re
     pasta = os.path.join(t.PASTA, "araraquara", "materias", pasta_nome)
-    if not os.path.isdir(pasta):
-        print(f"  Cinema: pasta {pasta_nome} não existe; nada feito.")
+    mj = os.path.join(pasta, "materia.json")
+    if not os.path.isfile(mj):
+        print(f"  Cinema: {pasta_nome}/materia.json não existe; nada feito.")
         return
-    with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "robo-araraquara"}), timeout=60) as r:
-        filmes = json.load(r).get("filmes") or []
-    fotos = [(banner(x["cartaz"]), f"Cartaz de {x['nome']}") for x in filmes if x.get("cartaz")][:7]
-    print(f"  Cinema: {len(filmes)} filme(s) na API, {len(fotos)} cartaz(es) para salvar: {[u[-45:] for u, _ in fotos][:3]}")
+    m = t.ler(mj, {})
+    urls = [u for u in _re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html", "")) if "moviecom.com.br" in u]
+    fotos = [(u, f"Cartaz {i + 1}") for i, u in enumerate(dict.fromkeys(urls))][:7]
+    print(f"  Cinema: {len(fotos)} cartaz(es) na matéria da semana.")
     salvar_banners(pasta, fotos)
 
 

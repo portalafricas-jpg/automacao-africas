@@ -747,10 +747,36 @@ def guardar_fotos_biblioteca(m):
     gravar(arq, bib)
 
 
+def materia_da_pasta(link):
+    """Monta a matéria para o refazer a partir da pasta salva (materias/*/materia.json), pelo endereço do site."""
+    import glob
+    base = os.path.dirname(os.path.abspath(__file__))
+    slug = link.rstrip("/").split("/")[-1]
+    for mj in glob.glob(os.path.join(base, "materias", "*", "materia.json")):
+        try:
+            d = json.load(open(mj, encoding="utf-8"))
+        except Exception:
+            continue
+        titulo = d.get("titulo") or ""
+        if slug and re.sub(r"[^a-z0-9]+", "-", titulo.lower()).strip("-") == slug:
+            corpo = d.get("corpo_html") or ""
+            texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", corpo)).strip()
+            return {"titulo": titulo, "link": link, "resumo": d.get("linha_fina") or texto[:300], "texto": texto,
+                    "categoria": d.get("categoria") or "cultura", "data": "", "foto": d.get("imagem") or "",
+                    "arte_post": "", "arte_story": "", "autor": "", "publicou": "",
+                    "credito": d.get("credito_imagem") or "Divulgação",
+                    "fotos": [d.get("imagem")] if d.get("imagem") else [], "tema_foto": d.get("tema_foto") or "nenhum",
+                    "cidade_do_fato": d.get("cidade_do_fato") or "", "imagem": d.get("imagem") or "",
+                    "credito_imagem": d.get("credito_imagem") or ""}
+    return None
+
+
 def refazer_instagram(link, itens, estado):
     """Republica só no feed do Instagram uma matéria (o post anterior foi apagado pelo Washington).
     Não mexe em story, Facebook nem Portal Cidade."""
     m = next((x for x in itens if x["link"] == link), None)
+    if not m:
+        m = materia_da_pasta(link)   # 25/12/2026: matéria que já saiu do RSS geral: monta a partir da pasta dela
     if not m:
         log("Matéria não está mais no RSS geral do site; nada feito.")
         return
