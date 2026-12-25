@@ -104,10 +104,58 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo de Dobrada (cidade da região). Não é alerta nem previsão de chuva forte com estragos; é previsão rotineira de dia comum, sem utilidade relevante. Fica abaixo do corte."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, ma",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Tambaú (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuven",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Chocotone fica 18,2% mais caro em São Carlos, aponta levantamento",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Levantamento de preço de chocotone em São Carlos: notícia de outra cidade sem efeito direto em Araraquara, fora da régua de São Carlos (só tragédias, problemas em estradas, casos de engajamento)."
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Previsão do tempo hoje para Descalvado (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas n",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica para Descalvado, cidade fora da região de governo e sem tragédia ou estrago; não tem utilidade para o público de Araraquara."
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica para Matão; previsão de chuva sem estragos não entra na régua de regiao, e o portal já tem previsão para Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 10,
-  "repetida": 3
+  "nota baixa": 13,
+  "repetida": 6
  }
 }
