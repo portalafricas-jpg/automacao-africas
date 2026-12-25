@@ -1152,10 +1152,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube grande: rumor de interesse de Barcelona e Manchester City, não é fato confirmado."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Dia d da saude acontece neste sabado ",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Dia D de saúde é campanha/mobilização institucional sem data, local ou informação de serviço concreta no resumo; a régua trata campanha e divulgação institucional como nota 0, e a notícia não traz "
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Transporte publico gratuito  novos horarios a partir de 5 de outubro",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título indica novos horários de transporte a partir de 5 de outubro, data já passada em relação a 25/12/2026, o que sugere notícia velha ou com informação desatualizada. Sem fato novo confirmado, f"
   }
  ],
  "resumo": {
-  "nota baixa": 97,
+  "nota baixa": 99,
   "repetida": 18,
   "na fila": 14,
   "sem foto": 2,
