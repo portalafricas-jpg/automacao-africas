@@ -294,6 +294,10 @@ def tratar_outro(c, post, vistos):
             log(f"{tipo.capitalize()}: @{autor} -> respondido: {resposta}")
         except RuntimeError as e:
             log(f"  resposta falhou ({e})")
+        # 25/12/2026: quem agradece ou elogia também recebe no direct os botões Ler a matéria / Baixar o app
+        if tipo == "elogio" and not post.get("venda") and not e_falecimento(post):
+            ok = mandar_direct(c["id"], *mensagem_direct(post))
+            log(f"  direct com botões para @{autor}: {'enviado' if ok else 'não aceito pelo Instagram'}")
     elif tipo == "critica":
         avisar(f"Crítica no Instagram: @{autor}",
                f"**Comentário:** {c.get('text', '')}\n\n**Post:** {post['titulo']}\n{link_post}\n\n"

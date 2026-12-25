@@ -118,6 +118,17 @@ def tratar(c, post, nome, token, vistos):
     log(f"{nome} · {tipo}: {autor}: {texto[:80]}")
     if tipo in ("elogio", "pergunta") and resposta:
         responder(c["id"], resposta, token, tipo)
+        # 25/12/2026: quem agradece ou elogia também recebe no direct os botões Ler a matéria / Baixar o app
+        if tipo == "elogio" and not post.get("venda") and not C.e_falecimento(post) and not SECO:
+            try:
+                msg, _ = C.mensagem_direct(post)
+                r = requests.post(API + "me/messages", params={"access_token": token},
+                                  json={"recipient": {"comment_id": c["id"]}, "message": msg}, timeout=40).json()
+                if "error" in r:
+                    raise RuntimeError(r["error"].get("message", "erro"))
+                log(f"  direct com botões para {autor} (Facebook): enviado")
+            except Exception as e:
+                log(f"  direct com botões para {autor} (Facebook) falhou ({str(e)[:120]})")
     elif tipo == "critica" and not SECO:
         C.avisar(f"Crítica no Facebook ({nome}): {autor}",
                  f"Comentário: {texto}\n\nPost: {post['titulo']}\n{post.get('ig_link', '')}\n\n"

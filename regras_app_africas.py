@@ -9,6 +9,8 @@ REGRAS_AFRICAS = (
     "'Você já viu a matéria completa? Comente APP aqui que a gente te manda mais informações.' Use o convite uma vez só "
     "por resposta. Não é caso de falecimento: se o post tratar de morte, velório ou sepultamento, não use este convite e "
     "siga a regra de falecimento. Quando a pessoa só recusar ('não, muito obrigado'), responda curto e cordial, sem convite.\n"
-    "REGRA GERAL DO ÁFRICAS PLAY: em comentário de elogio, reação curta ou opinião (ex.: 'Perfeito', 'Aprovado', 'Boa'), "
-    "responda com educação e atenção e, quando couber, convide: 'Comente APP aqui que a gente te manda mais informações.'"
+    "REGRA GERAL DO ÁFRICAS PLAY: em comentário de elogio, agradecimento, reação curta ou opinião (ex.: 'Perfeito', "
+    "'Aprovado', 'Boa'), responda com educação e atenção, oriente sobre o que a pessoa disse e termine SEMPRE engajando "
+    "para o app: 'Temos muito mais matérias no app Áfricas Play. Comente APP aqui que a gente te manda a matéria e o link "
+    "para baixar o app.' Use este convite uma vez só por resposta."
 )
