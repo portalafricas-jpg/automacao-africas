@@ -464,11 +464,43 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "7 vagas de emprego em Araraquara: Petcamp, Rumo e Bluefit",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Presente de natal! Fortaleza oficializa renovação com Vojvoda até o fim de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora dos quatro grandes de SP (Fortaleza). Renovação de técnico de outro clube não entra pela régua; não é Corinthians, Palmeiras, Santos ou São Paulo."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão genérica do tempo de Trabiju por portal de fora (redeutv). Não é notícia útil de serviço; a previsão local já é coberta pelas notas de clima do portal. Fica muito abaixo da régua de utilid"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Ex-dirigente do Palmeiras é anunciado em outro clube brasileiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ex-dirigente do Palmeiras anunciado em outro clube: bastidor e política interna do clube, sem fato de jogo, contratação do próprio time ou fato confirmado do clube da régua. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 36,
-  "repetida": 13,
+  "nota baixa": 39,
+  "repetida": 14,
   "na fila": 4,
   "sem foto": 2,
   "recusada pelo redator": 1,
