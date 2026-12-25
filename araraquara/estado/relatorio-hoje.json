@@ -2168,11 +2168,35 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nova sem conteúdo útil: apenas emojis de Natal, sem fato, local ou informação para o leitor."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Palmeiras acerta com ex-Cruzeiro e tenta tirar atacante do Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Palmeiras: rumor de contratação ('acerta', 'tenta tirar'), sem fato confirmado. Cortado."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Lotofácil: 1 aposta acerta o prêmio principal; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Resultado de loteria nacional (Lotofácil) sem ligação direta com Araraquara além da fonte; resultado de sorteio de baixo valor para a cidade. Release de números sem informação local útil."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Quina acumula e vai a R$ 6,3 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Resultado da Quina, loteria nacional, acumulado. Sem efeito direto na cidade; notícia de números sem informação útil local."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 166,
+  "nota baixa": 169,
   "repetida": 61,
   "publicada": 8,
   "sem foto": 1,
