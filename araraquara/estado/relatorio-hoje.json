@@ -552,10 +552,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Título sem sentido e sem conteúdo útil (release vazio, 'Documentos oficiais itr vtn dipam'). Não há fato, serviço ou informação para o leitor."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Otima oportunidade para regularizar seus debitos com a prefeitura",
+   "fonte": "Prefeitura de Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Chamada genérica de regularização de débitos (publicidade institucional sem informação útil e sem cidade identificada). Não entra."
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Contas prefeitura municipal   exercicio de 2023",
+   "fonte": "Câmara de Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Contas da prefeitura de exercício de 2023 é prestação de contas burocrática, notícia velha e sem efeito direto na vida do morador. Não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 44,
+  "nota baixa": 46,
   "repetida": 14,
   "na fila": 5,
   "sem foto": 2,
