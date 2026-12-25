@@ -200,10 +200,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo para Rincão, cidade da região de governo de Araraquara. Não é clima de Araraquara nem alerta de chuva forte com estragos; é previsão genérica de pancadas à noite, de baixa utilida"
+  },
+  {
+   "hora": "04:19",
+   "titulo": "Previsão do tempo hoje para Pirassununga (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Pirassununga, cidade fora da região de governo de Araraquara e sem ligação com Araraquara; não atende à régua (previsão genérica de cidade fora da lista)."
   }
  ],
  "resumo": {
-  "nota baixa": 17,
+  "nota baixa": 18,
   "repetida": 8
  }
 }
