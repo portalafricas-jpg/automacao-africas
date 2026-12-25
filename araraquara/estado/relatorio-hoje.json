@@ -264,10 +264,43 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Nota de pesar por falecimento (Câmara de Cândido Rodrigues). Notas de falecimento não entram: nota 0. Também é de 24/03/2026, notícia antiga."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Matão sob Grande Perigo por calor no Natal e tempestade no domingo",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão, região de Araraquara: alerta de calor extremo e tempestade no Natal, com efeito direto no morador e aviso de risco. Fato novo em relação ao resto da lista."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Ibaté sob aviso máximo de calor e chuva forte no Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ibaté (cidade da região) sob aviso máximo de calor e chuva forte no Natal. Serviço/alerta útil ao morador."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Calor Extremo Ibaté sob aviso máximo de calor e chuva forte no Natal Calor de 34°C no Natal e aviso de tempestade no dom",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 2 (Ibaté, aviso máximo de calor e chuva forte no Natal), outra fonte. Repetida; a matéria principal já cobre."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Alerta de calor extremo Matão sob Grande Perigo por calor no Natal e tempestade no domingo Calor de até 37°C e pancadas ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato do item 1 (Matão, calor de até 37°C e tempestade no domingo). Repetida; a matéria principal já cobre."
   }
  ],
  "resumo": {
   "nota baixa": 23,
-  "repetida": 10
+  "repetida": 12,
+  "na fila": 2
  }
 }
