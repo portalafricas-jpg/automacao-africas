@@ -360,10 +360,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia sobre protótipo da Embraer em Gavião Peixoto, sem serviço, obra ou fato útil ao morador; curiosidade tecnológica sem efeito direto. Não é informação de utilidade pública."
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de São Carlos: falecimentos entram com nota 0 pelo robô."
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Nota de falecimento: Eva Aparecida Rodrigues de Oliveira, aos 43 anos",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: regra de falecimentos, nota 0."
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Empresário troca escritório por roupa de Papai Noel e mantém tradição solidária há 20 anos no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Empresário de outro estado/cidade não identificada no interior de SP, sem ligação direta com Araraquara; caso de engajamento fraco, sem informação útil local."
   }
  ],
  "resumo": {
-  "nota baixa": 28,
+  "nota baixa": 31,
   "repetida": 13,
   "na fila": 2,
   "sem foto": 2
