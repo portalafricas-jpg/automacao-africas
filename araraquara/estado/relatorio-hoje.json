@@ -896,10 +896,50 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a matéria é sobre o Fortaleza (Ceará), sem qualquer ligação com Araraquara e região. Pela régua editorial, notícia de clube de outro estado sem efeito direto na cidade é nota 0 a 5 e fica fo"
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Incêndio atinge lanchonete durante a madrugada em Leme",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Incêndio em lanchonete de Leme, cidade fora da região de governo de Araraquara e fora da lista de tragédias aceitas (incêndio só entra para São Carlos e vizinhas fora da lista, e Leme não é contemp"
+  },
+  {
+   "hora": "15:20",
+   "titulo": "Mendes avalia 2026 da Ferroviária e projeta maior uso da base no ano que vem",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "3: Avaliação de temporada da Ferroviária e projeção da base para o ano que vem: não é fato novo nem informação útil de jogo. Opinião/bastidor de análise, sem urgência."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "San Antonio Spurs x New York Knicks hoje às 14h: onde assistir ao vivo à NBA no Natal",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: NBA (San Antonio Spurs x New York Knicks) não é um dos quatro grandes de São Paulo nem tem ligação com Araraquara; fora da linha editorial."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento da Sra. Inês Mendonça Brasilino.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária: não entra pelo robô, nota 0."
+  },
+  {
+   "hora": "15:20",
+   "titulo": "“Então é Natal”: música da Simone nasceu como protesto contra a guerra",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "2: Curiosidade sobre a música da Simone, sem agenda, evento ou ligação local. Conteúdo de cultura geral sem utilidade para o morador de Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 69,
+  "nota baixa": 74,
   "repetida": 16,
   "na fila": 13,
   "sem foto": 2,
