@@ -88,10 +88,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Cândido Rodrigues é de cidade da região, mas é previsão genérica de outra cidade, sem serviço ou alerta de estragos; por régua, notas de previsão de outras cidades não são cont"
+  },
+  {
+   "hora": "03:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de ch",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:04",
+   "titulo": "Previsão do tempo hoje para Dobrada (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo de Dobrada (cidade da região). Não é alerta nem previsão de chuva forte com estragos; é previsão rotineira de dia comum, sem utilidade relevante. Fica abaixo do corte."
   }
  ],
  "resumo": {
-  "nota baixa": 9,
-  "repetida": 2
+  "nota baixa": 10,
+  "repetida": 3
  }
 }
