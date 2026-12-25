@@ -16,9 +16,25 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Mensagem institucional de Natal do clube (felicitação genérica, sem informação útil), não entra."
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Onda de calor castiga 17 estados e 2.257 cidades entram em alerta vermelho até segunda (28)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Onda de calor em 17 estados, notícia nacional sem indicação de efeito direto em Araraquara e região; o alerta de calor local já foi coberto por outras matérias do portal."
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Granizo e rajadas de 60 km/h sacodem 18 estados, e alerta amarelo esconde quem sente o pior até segunda",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Alerta de granizo e rajadas em 18 estados, notícia nacional sem efeito direto comprovado na região de Araraquara; não é tempestade com estragos na região."
   }
  ],
  "resumo": {
-  "nota baixa": 2
+  "nota baixa": 4
  }
 }
