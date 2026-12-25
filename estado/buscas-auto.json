@@ -1702,5 +1702,13 @@
   "busca": "\"Samba de Jorge\"",
   "grupo": 0,
   "auto": "2026-12-25"
+ },
+ {
+  "nome": "Busca - Black Alien",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Black Alien\"",
+  "grupo": 2,
+  "auto": "2026-12-25"
  }
 ]
