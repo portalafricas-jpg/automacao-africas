@@ -304,11 +304,28 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Análise macroeconômica sobre emprego na indústria de transformação em São Paulo (estado). Sem ligação direta com Araraquara e região, texto genérico de interpretação de dados, sem utilidade local. "
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Matão sob Grande Perigo por calor no Natal e tempestade no domingo",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (matão, tema None)"
+  },
+  {
+   "hora": "06:05",
+   "titulo": "Ibaté sob aviso máximo de calor e chuva forte no Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
   }
  ],
  "resumo": {
   "nota baixa": 24,
   "repetida": 12,
-  "na fila": 2
+  "na fila": 2,
+  "sem foto": 2
  }
 }
