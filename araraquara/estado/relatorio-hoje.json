@@ -2160,11 +2160,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (Palmeiras): bastidor, interação em redes sociais e rumor sobre jogador livre; não é fato confirmado da linha editorial."
+  },
+  {
+   "hora": "21:04",
+   "titulo": "🎄🎁🎁 ⬆️",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nova sem conteúdo útil: apenas emojis de Natal, sem fato, local ou informação para o leitor."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 165,
+  "nota baixa": 166,
   "repetida": 61,
   "publicada": 8,
   "sem foto": 1,
