@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install trafilatura googlenewsdecoder pillow requests
+      - run: pip install trafilatura googlenewsdecoder pillow requests numpy opencv-python-headless
       - name: Rodar o robô do Araraquara News
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

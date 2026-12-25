@@ -651,6 +651,23 @@ def fb_foto(pagina, token, url, texto, link):
 
 
 # ---------------------------------------------------------------- principal
+def ig_filme(ig, token, arquivo, legenda, capa):
+    """Vídeo no Instagram (Reels que também aparece no feed), pelo envio oficial já usado nos Reels."""
+    sys.path.insert(0, os.path.dirname(PASTA))
+    import video
+    return video.publicar_instagram(arquivo, legenda[:2200], token, ig, capa_url=capa)[0]
+
+
+def fb_filme(pagina, token, arquivo, texto):
+    """Vídeo na página do Facebook."""
+    with open(arquivo, "rb") as f:
+        j = requests.post(API + f"{pagina}/videos", data={"access_token": token, "description": texto},
+                          files={"source": ("tempo.mp4", f, "video/mp4")}, timeout=300).json()
+    if "error" in j:
+        raise ErroMeta(j["error"].get("message", "erro")[:200])
+    return j["id"]
+
+
 def imagens_post(m):
     # Correção (17/12/2026, pedido do Washington): foto com texto escrito ou falecimento em FOTO ÚNICA vai
     # inteira, sem nada por cima (sem faixa preta, sem título, sem a arte do site), no Instagram, no Facebook e
@@ -798,6 +815,13 @@ def main():
         img.save(os.path.join(PASTA, "previas", "capa-previa.jpg"), "JPEG", quality=88)
         log(f"Prévia da capa gravada: {m['titulo']}")
         return
+    if "--previa-tempo" in sys.argv:      # teste: monta o vídeo do tempo e não publica
+        import tempo_video
+        sys.path.insert(0, os.path.dirname(PASTA))
+        import video
+        arq, capa = tempo_video.do_dia("/tmp/tempo.mp4")
+        log(f"Vídeo do tempo montado: {os.path.getsize(arq)} bytes; capa {requests.head(capa, timeout=30).status_code}; envio {video.publicar_instagram.__name__} pronto. Nada publicado.")
+        return
     if "--amostra" in sys.argv:
         log(bruto[:3000])
         for m in itens[:3]:
@@ -860,6 +884,15 @@ def main():
         log(f"   imagem: {motivo}\n   chamadas ({origem}): IG «{textos['instagram'][:90]}» | FB «{textos['facebook'][:90]}» | Portal Cidade «{textos['portal_cidade'][:90]}»")
         if not feed and not story:
             ficha["pendencia"] = "sem imagem utilizável: revisão humana"
+        filme = capa_filme = None
+        if tempo_carrossel.do_post(m["titulo"]):      # previsão do tempo sai em vídeo com música (24/12/2026)
+            try:
+                import tempfile
+                import tempo_video
+                filme, capa_filme = tempo_video.do_dia(os.path.join(tempfile.mkdtemp(), "tempo.mp4"))
+            except Exception as e:
+                filme = None
+                log(f"   vídeo do tempo não saiu ({str(e)[:120]}); vão as imagens")
         ja_saiu = do_site.get(norm(m["titulo"]))
         for rede in ("instagram", "stories", "facebook", "portal_cidade"):
             modo = modos[rede]
@@ -881,8 +914,16 @@ def main():
             try:
                 if rede == "instagram":
                     ig, tok = acesso["instagram"]
-                    telas = telas_instagram(m, img, motivo)
-                    pid = ig_carrossel(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, img, textos["instagram"])
+                    pid = telas = None
+                    if filme:
+                        try:
+                            pid = ig_filme(ig, tok, filme, textos["instagram"], capa_filme)
+                            log("   vídeo com música")
+                        except Exception as e:
+                            log(f"   o Instagram não aceitou o vídeo ({str(e)[:120]}); vão as imagens")
+                    if not pid:
+                        telas = telas_instagram(m, img, motivo)
+                        pid = ig_carrossel(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, img, textos["instagram"])
                     if telas:
                         log(f"   carrossel com {len(telas)} telas")
                     estado.setdefault("posts_ig", {})[pid] = m["link"]
@@ -892,7 +933,7 @@ def main():
                     pid = ig_story(ig, tok, img)
                 else:
                     pag, tok = acesso[rede]
-                    pid = fb_foto(pag, tok, img, textos[rede], m["link"])
+                    pid = fb_filme(pag, tok, filme, textos[rede]) if filme else fb_foto(pag, tok, img, textos[rede], m["link"])
                 ficha["redes"][rede] = pid
                 log(f"   {rede}: publicado ({pid})")
             except Exception as e:

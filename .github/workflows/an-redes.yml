@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       amostra:
-        description: "sim = só mostra a estrutura do RSS"
+        description: "sim = só mostra a estrutura do RSS; tempo = só monta o vídeo do tempo"
         required: false
         default: "nao"
       ultima:
@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por >/dev/null
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por ffmpeg >/dev/null
           pip install -q requests pillow numpy "opencv-contrib-python-headless<5"
       - name: Redes do Araraquara News
         env:
@@ -39,7 +39,7 @@ jobs:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REFAZER_IG: ${{ github.event.inputs.refazer_ig }}
-        run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || '' }} ${{ github.event.inputs.ultima == 'sim' && '--ultima' || '' }} ${REFAZER_IG:+--refazer-ig "$REFAZER_IG"}
+        run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || github.event.inputs.amostra == 'tempo' && '--previa-tempo' || '' }} ${{ github.event.inputs.ultima == 'sim' && '--ultima' || '' }} ${REFAZER_IG:+--refazer-ig "$REFAZER_IG"}
       - name: Guardar o registro
         run: |
           git config user.name "robo-africas"

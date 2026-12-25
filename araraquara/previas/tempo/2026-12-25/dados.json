@@ -30,16 +30,6 @@
   },
   "fonte": "Open-Meteo"
  },
- "climatempo": {
-  "ok": true,
-  "tamanho": 1132845,
-  "achou_data": true,
-  "trecho": "25/12): Natal com calor de até 41°C e temporais em áreas do país Calor Onda de calor provoca recorde de calor em São Paulo e em Curitiba e 42°C em Santa Catarina Ver mais notícias Consulte a previsão do tempo e clima para a agricultura e boletins especiais para Araraquara. Acesse Recomendados para você Índices Churrasco Tá valendo Mesmo que as condições de tempo não sejam ideais, dá pra aproveitar o churrasco. Mosquitos <img src=\"/dist/images/v2/svg/healthIcons/mosquit",
-  "temperaturas": [
-   "41",
-   "42"
-  ]
- },
  "regiao": [
   {
    "cidade": "Matão",
@@ -164,70 +154,7 @@
     }
    },
    "fonte": "Open-Meteo"
-  },
-  {
-   "cidade": "Taquaritinga",
-   "dia": "2026-12-25",
-   "max": 35,
-   "min": 24,
-   "chuva_prob": 53,
-   "chuva_mm": 0.0,
-   "vento": 10,
-   "umidade_min": 41,
-   "umidade_max": 87,
-   "codigo": 2,
-   "texto": "Parcialmente nublado",
-   "horas": {
-    "manha": {
-     "temp": 31,
-     "chuva": 0,
-     "codigo": 0
-    },
-    "tarde": {
-     "temp": 35,
-     "chuva": 14,
-     "codigo": 0
-    },
-    "noite": {
-     "temp": 28,
-     "chuva": 2,
-     "codigo": 0
-    }
-   },
-   "fonte": "Open-Meteo"
-  },
-  {
-   "cidade": "Ibitinga",
-   "dia": "2026-12-25",
-   "max": 34,
-   "min": 23,
-   "chuva_prob": 35,
-   "chuva_mm": 0.7,
-   "vento": 8,
-   "umidade_min": 52,
-   "umidade_max": 88,
-   "codigo": 51,
-   "texto": "Garoa fraca",
-   "horas": {
-    "manha": {
-     "temp": 30,
-     "chuva": 0,
-     "codigo": 0
-    },
-    "tarde": {
-     "temp": 34,
-     "chuva": 14,
-     "codigo": 51
-    },
-    "noite": {
-     "temp": 28,
-     "chuva": 4,
-     "codigo": 0
-    }
-   },
-   "fonte": "Open-Meteo"
   }
  ],
- "titulo": "Previsão: sexta-feira de garoa fraca em Araraquara",
- "linha_fina": "Máxima de 35 graus e mínima de 24 graus, com 41% de chance de chuva. Veja como fica o tempo nas cidades da região."
+ "dia": "SEXTA-FEIRA, 25 DEZ"
 }
