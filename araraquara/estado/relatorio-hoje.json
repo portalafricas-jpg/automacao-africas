@@ -384,10 +384,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Empresário de outro estado/cidade não identificada no interior de SP, sem ligação direta com Araraquara; caso de engajamento fraco, sem informação útil local."
+  },
+  {
+   "hora": "08:04",
+   "titulo": "Bibliotecas municipais atendem em novo horário durante as férias escolares",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Horário de bibliotecas municipais em férias: não consta cidade no título, é informação de serviço de baixo impacto e sem indicação de que seja de Araraquara; sem dados úteis suficientes para entrar"
+  },
+  {
+   "hora": "08:04",
+   "titulo": "ESPECIAL LIBERTADORES: Palmeiras conquista o tetra e Brasil amplia domínio sobre a América",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Palmeiras é um dos quatro grandes de SP, mas o resumo é de análise/especial sobre o título da Libertadores, sem fato de jogo do dia nem próximo jogo; pelo critério de clube é fato confirmado de fin"
   }
  ],
  "resumo": {
-  "nota baixa": 31,
+  "nota baixa": 33,
   "repetida": 13,
   "na fila": 2,
   "sem foto": 2
