@@ -632,14 +632,70 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Niterói (RJ), fora da região de Araraquara e sem efeito direto no morador local; não entra."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Unidades do Bom Prato na região oferecem almoço especial de Natal por R$ 1",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Almoço especial de Natal do Bom Prato por R$ 1 é serviço útil, mas a data (Natal) já passou em 25/12 às 12h e o fato é de véspera; oferta pontual, sem prazo futuro claro. Nota mediana."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Abel Ferreira realiza promessa após título do Palmeiras e estreia carro em Portugal; confira",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Promessa pessoal do técnico e carro novo: bastidor e fofoca, sem fato confirmado do jogo. Nota 0."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Fortaleza contrata ex-dirigente do Palmeiras antes de encarar o clube na estreia da Série A",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Contratação de ex-dirigente pelo Fortaleza, clube de fora dos quatro grandes; não atende à régua de quatro grandes de SP. Nota 0."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Dois títulos e 141 gols: o ano de destaque do Corinthians Sub-17",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Retrospectiva do Corinthians Sub-17: bastidor e balanço, sem fato confirmado de jogo ou contratação. Nota 0."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Palmeiras no Paulistão 2027: veja tabela, datas e onde assistir",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Tabela e datas do Palmeiras no Paulistão 2027 com onde assistir: informação de próximo jogo, enquadra-se na régua do nota 6."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Não foi a Coca-Cola que vestiu o Papai Noel de vermelho",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Curiosidade/texto de Natal sobre a origem da imagem do Papai Noel, sem informação útil nem fato local. Nota 0."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Palmeiras no Paulistão 2027: veja tabela, datas e onde assistir",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre o Palmeiras (time da capital paulista), sem ligação direta com Araraquara e região. A Ferroviária aparece apenas como um dos adversários na 5ª rodada, o que não basta para a c"
   }
  ],
  "resumo": {
-  "nota baixa": 52,
+  "nota baixa": 57,
   "repetida": 16,
-  "na fila": 5,
+  "na fila": 6,
   "sem foto": 2,
-  "recusada pelo redator": 2,
+  "recusada pelo redator": 3,
   "publicada": 1,
   "não abriu": 1
  }
