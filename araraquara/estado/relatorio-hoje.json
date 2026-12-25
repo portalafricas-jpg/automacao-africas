@@ -320,11 +320,35 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Previsão do tempo em Araraquara hoje: veja como fica o clima nesta sexta-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica de Araraquara para 25/12; já há várias previsões do mesmo tipo no portal (ex.: 'Previsão do tempo em Araraquara para 25 dez' duplicada). Sem fato novo relevante; fonte nacio"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Rota das Luzes terá mais três passeios em Sorocaba",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Rota das Luzes em Sorocaba: cidade fora da região de governo de Araraquara e fora da lista de exceções (só tragédia, estrada, engajamento). Notícia comum de outra cidade."
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Fiéis lotam Catedral de Sorocaba na missa de véspera de Natal",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Missa de Natal em Sorocaba: cidade fora da região de Araraquara, sem efeito direto no morador; conteúdo de cobertura local de outra cidade."
   }
  ],
  "resumo": {
-  "nota baixa": 24,
-  "repetida": 12,
+  "nota baixa": 26,
+  "repetida": 13,
   "na fila": 2,
   "sem foto": 2
  }
