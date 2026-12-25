@@ -1088,11 +1088,75 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Casa decorada com 5 mil enfeites no interior de SP, sem ligação clara com Araraquara e região. Não há localização informada na notícia; é conteúdo de engajamento fraco e sem efeito direto na região"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Falta de água em Ibaté revolta moradores no Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:20",
+   "titulo": "Tradição de Natal: idosa prepara almoço solidário há 32 anos no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia de interior de SP sem ligação com Araraquara e região; tema de Natal sem efeito direto para o morador."
+  },
+  {
+   "hora": "18:20",
+   "titulo": "Mulher é morta a facadas pelo namorado no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Crime em cidade não identificada no interior de SP, sem ligação clara com Araraquara e região; sem cidade no título para classificar como policial local."
+  },
+  {
+   "hora": "18:20",
+   "titulo": "Com pesar, nos despedimos da Sra. Sebastiana da Silva Oliveira.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento; funerárias cadastram direto no site, não entra pelo robô."
+  },
+  {
+   "hora": "18:20",
+   "titulo": "Palmeiras acerta reforço e toma decisão sobre oferta por Danilo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande: contratação/oferta por jogador, sem fato confirmado (rumor de oferta e negociação)."
+  },
+  {
+   "hora": "18:20",
+   "titulo": "Família pede ajuda para idosa de 81 anos que aguarda atendimento vascular e transferência para Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Caso de saúde de idosa de São Carlos aguardando atendimento e transferência para Araraquara; tem ligação com acesso à saúde regional, mas é caso pessoal sem decisão pública; mérito mediano."
+  },
+  {
+   "hora": "18:20",
+   "titulo": "Mais de 5 mil enfeites e 400 pilhas: casa vira atração de Natal no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "1: Decoração de casa em interior de SP sem cidade identificada, sem utilidade local."
+  },
+  {
+   "hora": "18:20",
+   "titulo": "Palmeiras disputa joia do Senegal com gigantes do futebol europeu",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande: rumor de interesse de Barcelona e Manchester City, não é fato confirmado."
   }
  ],
  "resumo": {
-  "nota baixa": 90,
-  "repetida": 17,
+  "nota baixa": 97,
+  "repetida": 18,
   "na fila": 14,
   "sem foto": 2,
   "recusada pelo redator": 8,
