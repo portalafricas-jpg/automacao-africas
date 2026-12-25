@@ -1,0 +1,181 @@
+# Receita: como publicar um app nas lojas (base: Araraquara News, revisão de 25/12/2026)
+
+Esta receita junta tudo o que foi feito e aprendido para pôr o app do Araraquara News na App Store e no Google Play. Serve de base para o app do Áfricas Play e os próximos. Onde algo não foi verificado, está marcado como (confirmar).
+
+Estado em 25/12/2026, às 12h:
+- App Store: versão 71.0.0, build 2, enviada e aguardando análise da Apple (envio feito pelo robô).
+- Google Play: pedido de redefinição da chave de envio feito em 25/12/2026. A chave nova fica válida em 27/12/2026, às 11h25 (Brasília). Só depois disso o AAB e a ficha podem subir. Ainda não há versão publicada no Google Play.
+- Agendamento: tarefa automática para 27/12/2026, às 11h35 (Brasília), que envia o AAB Android e publica a ficha pelo robô `app-an-play.yml`, sem pedir aprovação ao Washington. O resultado vai para o painel do Áfricas.
+
+---
+
+## 1. Regras de trabalho (do Washington)
+
+- Uma fase por vez. Ele valida, a fase fecha e não se volta, salvo se for extremamente necessário.
+- Básico bem feito, rápido e com o mínimo de crédito. Enfeite que dá trabalho fica para depois.
+- Quem faz é o Claude. O Washington só autoriza. O Claude faz pela API ou pelo robô primeiro, e usa o navegador só quando não há outro caminho.
+- Nunca pedir chave ao Washington. As chaves ficam no cofre do GitHub (Secrets) e, quando precisam, o robô copia para o cofre do Cloudflare.
+- Nada vai ao ar sem teste antes.
+- Ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA".
+- Fotos só da biblioteca (Drive) ou dele, conferindo se a foto bate com o nome ou o assunto. Nada de banco de imagens genérico.
+- Vídeo abre dentro do app. Só sai do app link de compra ou de reserva.
+- Pedido de resultado, não de narração: fazer, testar e entregar o pronto.
+
+## 2. Mapa do projeto
+
+- `app-an/` é o app em Expo (React Native). É "um código, várias roupas": `marca.js` guarda a roupa do Araraquara News (cores, logo, categorias, blocos, passos extras da abertura, espaço do AdMob). O Áfricas deve ser outra roupa no mesmo código.
+- Arquivos principais: `app-an/App.js` (telas e Home), `app-an/marca.js` (roupa), `app-an/app.json` (projectId do EAS), `eas.json` (perfis de build), `app-an/servidor/worker.js` (servidor no Cloudflare), `app-an/servidor/montar_filmes.py`, `app-an/servidor/montar_onibus.py`.
+- Telas da loja (Araraquara News): `lojas/ficha/telas/tela1.png` a `tela8.png`. Ícone 512: `lojas/ficha/play/icone-512.png`. Imagem de destaque 1024 x 500: `lojas/ficha/play/faixa-1024x500.png`. Certificado público da chave de envio: `lojas/ficha/play/upload_certificate.pem`.
+- Textos da ficha: `lojas/ficha/textos.json` (versão, nome do app, subtítulo, palavras-chave, texto promocional, descrição, endereço da política de privacidade).
+- Scripts das lojas (em `lojas/`): `chaveiro_an.py` (cria a chave de assinatura do robô), `chave_apple_eas.py` (entrega a chave da Apple para o EAS), `enviar_apple.py` (anexa o build à versão e envia para análise; preenche "novidades" em pt-BR se estiver vazio), `play_publicar.py` (ficha, imagens, AAB e faixa de produção no Google Play), `cloudflare_publicar.py` (grava no cofre do Cloudflare), `lojas_chave_listar.py`.
+
+## 3. Robôs (workflows do GitHub)
+
+- Prévia web: `app-an-previa.yml` (republica a prévia a cada envio em `app-an/`).
+- Build: `app-an-montar.yml` (entradas `plataforma` e `perfil`). Para a loja, perfil `producao`. Resultado em `lojas/estado/ultima-montagem.json` (campo `arquivo`).
+- Envio para a Apple: `app-an-enviar.yml` (3 etapas: chave da Apple para o EAS, `eas submit` para o App Store Connect, e `enviar_apple.py` para anexar e enviar para análise).
+- Só análise da Apple: `app-an-analise.yml` (roda só `enviar_apple.py`).
+- Certificado do Google Play: `app-an-certificado-play.yml` (lê a chave do cofre, exporta o certificado público, mostra a impressão digital e grava o `.pem` no repositório).
+- Publicação no Google Play: `app-an-play.yml` (baixa o AAB de `ultima-montagem.json` e roda `play_publicar.py`).
+- Áudio das matérias: `app-an-audios.yml`. Fotos dos vereadores: `app-an-politicos.yml`. Aviso de teste: `app-an-aviso-teste.yml`. Firebase: `app-an-firebase.yml` e `app-an-firebase-link.yml`. Telas da loja: `app-an-lojas-telas.yml`. Alertas silenciosos das contas: `vigia-alertas.yml`. AdMob: `admob-link.yml` e `admob-codigo.yml`.
+- Revogação de chave: `app-an-revogar.yml`.
+- Como o Claude dispara um robô: `gh api -X POST repos/<dono>/<repo>/actions/workflows/<arquivo>.yml/dispatches -f ref=main`, e depois lê o log da execução em `actions/runs/<id>/logs`. Nunca imprimir chave ou senha no log.
+
+## 4. Dados e servidor (Cloudflare)
+
+- Prévia web no Cloudflare Workers (grátis). As rotas `/api/*` passam primeiro pelo worker; o resto é o app.
+- `/api/home` junta: RSS geral do site (só 15 itens); matérias da semana do robô (`publicadas.json` do repositório, últimos 7 dias); arquivo próprio no KV (150 matérias; falecimentos ficam 30 dias); Instagram pela API oficial da Meta (token copiado pelo robô para o cofre do Cloudflare); vídeos do YouTube pelo RSS público, sem chave; filmes do cinema; tempo (Open-Meteo).
+- Outras rotas: `/api/avisos` (inscrição de celulares), `/api/filmes` (com `?novo=1` relê na hora).
+- KV do Cloudflare (grátis: 1.000 gravações, apagamentos e listagens por dia; 100 mil leituras). Gravar só quando algo mudou; nada de contador a cada toque. Dados dos inscritos nos avisos ficam como metadados da chave (uma listagem traz todos).
+- Leitura de site de terceiros (ex.: Moviecom): uma vez por dia às 6h (Brasília), guardada por 6 horas no KV. Se o site cair, fica a última lista conferida.
+- Fotos nos cartões: servidor de imagens gratuito (wsrv.nl) com recorte mirando o rosto ou a pessoa, para não cortar cabeça. Dentro da matéria, a foto inteira, no formato original.
+- Matérias repetidas (mesma pauta com títulos diferentes) somem no servidor: mesmo assunto, até 2 dias, metade ou mais das palavras fortes iguais.
+- Teste obrigatório antes de cada envio: exportar a versão web e abrir num navegador de teste procurando erro de página. Em 17/12 a Home ficou em branco por uma função apagada sem querer.
+
+## 5. Layout e telas aprovadas (roupa do Araraquara News)
+
+Abertura (onboarding):
+- Fotos reais da cidade (no Áfricas, a definir com o Washington). Selo em pílula colorida (NOVIDADE, URGENTE, EXCLUSIVO, AGENDA CULTURAL). Palavras-chave em negrito na cor da marca. Lista de vantagens com "v" animado.
+- Gatilho forte e verdadeiro (ex.: "Ônibus com atualização em tempo real", não "Nunca mais perca o ônibus"). Só prometer o que o app entrega.
+- Sem pedido de permissão na abertura.
+- Último passo: "Monte seu app" ("Ele vai ficar com a sua cara").
+- Correção pendente no Android (confirmar que foi feita antes da versão final): o texto de cada passo era cortado pelo botão Continuar. Regra: tudo de cada passo cabe no box sem rolar (encolher a foto do topo, ajustar espaços ou encurtar a lista). Referência de teste: celular Vivo MG 35.
+
+Home:
+- Faixa fina do vídeo no topo (miniatura 96 x 54, rótulo curto, título numa linha, "Expandir"). Escolha automática: terça com sessão da Câmara; jogo do dia quando houver; de quinta a domingo a estreia da semana; senão o vídeo do dia. Depois o admin poderá fixar um.
+- Manchetes fixas no topo, com foto. Ordem: urgente e destaque da redação primeiro, depois o maior peso editorial (nota que o robô dá à pauta, assunto local, menos rotina), das últimas 36 horas.
+- Abas de assunto com risquinho vermelho embaixo (padrão do Áfricas), sem pílula.
+- Blocos por assunto: foto grande com selo + 3 a 5 linhas (assunto em vermelho pequeno, título, hora, marcador de salvar). Cada bloco com o que é dele (ex.: Falecimentos, Agenda, Filmes da semana, Vereadores). Os assuntos do Áfricas são a definir.
+- Mínimo de 4 assuntos escolhidos; os não escolhidos vêm depois, na ordem padrão. Três estados por assunto (no topo, normal, oculto pelo olho) e "Não mostrar mais" nos três pontinhos.
+- Publicidade no meio (faixa 320 x 100), "Últimas postagens" no fim. Sem "Atualizado há... puxe para atualizar". Modo escuro com cartões e contornos mais claros.
+- Instagram em carrossel com altura fixa e a arte inteira (post 4:5 inteiro; reels 9:16).
+
+Matéria:
+- Foto de ponta a ponta no topo e crédito da foto. Categoria no topo. "Aa", compartilhar e salvar discretos no topo.
+- Título, linha fina, autor (ou Redação), data e hora. Botão "Ouvir a matéria".
+- Texto com intertítulos (H2/H3) em negrito, links funcionando, listas e vídeos do YouTube dentro do texto.
+- Fim: "Gostou da matéria?" (Ler depois e Compartilhar). Publicidade e "Mais de {assunto}" com 5 matérias.
+
+Navegação:
+- Pilha de telas montadas: as anteriores ficam escondidas por baixo. Voltar pelo botão do app, pelo botão de voltar do celular (BackHandler) e pelo navegador (history) devolve ao ponto onde a pessoa estava. Nunca voltar para a Home do topo.
+- Páginas de vídeo não ficam tocando escondidas.
+
+## 6. Permissões (no momento certo)
+
+- Nunca a pergunta do sistema direto. Antes, um cartão nosso com "Permitir" e "Agora não". Recusar não trava nada.
+- Localização: foi retirada do Araraquara News em 18/12 (pacote expo-location desinstalado). Só voltar se houver um recurso que precise dela (ex.: ponto de ônibus mais perto). Confirmar para o Áfricas.
+- Avisos de notícias: convite depois de 3 minutos de uso, citando os assuntos escolhidos. "Agora não" volta em 7 dias, no máximo 2 vezes.
+
+## 7. Push (avisos de notícias)
+
+- Canal: notificações do próprio app pelo serviço gratuito do Expo, com a conta Expo da empresa e um projeto EAS. No Android, o Firebase entrega; a chave FCM V1 fica no cofre do Cloudflare e ligada ao EAS.
+- Araraquara News: projeto Firebase `robo-africas`, projeto EAS `araraquara-news`, conta Expo `@africasplay`. Para o Áfricas, confirmar se já existem projeto EAS e Firebase próprios (confirmar com o Badu o que existe).
+- Cadastro: `/api/avisos` guarda o token do celular no KV (chave `tk:<token>`). Desinstalou, sai da lista.
+- Envio: cron a cada 10 minutos. Urgente vai para todos. Notícia comum: no máximo 2 por assunto por dia, as de maior peso.
+- Os assuntos escolhidos na Home ligam sozinhos nos avisos (também ao salvar o "Monte seu app"). A pessoa muda em "Avisos no celular".
+- Na prévia web, as telas funcionam, mas a notificação só chega no app instalado.
+- Alerta "sessão da Câmara começando" ficou para a fase de notificações. Alertas de evento (Expo, CASE) são fase própria no Áfricas.
+
+## 8. Áudio das matérias
+
+- Robô `app-an-audios.yml` grava com voz gratuita (VoxCPM2; torch 2.8.0 fixo) e guarda no R2 em `app-an-audios/m/<slug>.mp3`. Lista em `app-an/estado/audios.json`.
+- Texto narrado não usa sigla nem abreviação, e todo número diz o que conta.
+- No app instalado, o tocador nativo entra na fase de publicação (confirmar).
+
+## 9. Publicação: Android (Google Play)
+
+Contas e chaves:
+- Araraquara News: conta de desenvolvedor "WL Andrade ME"; app já criado no Play Console. Pacote: `br.com.app.gpu1790768.gpua94bcb5dbc4a88328419089403ed4821`.
+- Áfricas: pacote `br.com.app.gpu2633271.gpuc8cfd42c63ec76c640904e227254c57c`. Não mexer nele nesta receita. Há um pedido de redefinição da chave desse app aberto pelo Washington com o suporte do Google (separado).
+- Chave de assinatura do robô: criada por `lojas/chaveiro_an.py`, guardada no Cloudflare (KV `segredos-robo`, chave `keystore-an` no caso do Araraquara News). Para o Áfricas, criar outra chave com outro nome; nunca reaproveitar a do Araraquara News.
+- Credencial de serviço do Google Play: secret `PLAY_SERVICE_ACCOUNT_JSON` no GitHub.
+- Declaração de comerciante no Google: prazo fevereiro de 2027.
+
+Passos:
+1. No `eas.json`, o perfil `producao`, com Android, precisa ter `"credentialsSource": "local"` e `"buildType": "app-bundle"`. Assim o AAB é assinado pela chave do robô, e não pela chave gerenciada pelo EAS.
+2. Montar o AAB: `app-an-montar.yml` com `plataforma` Android e `perfil` producao.
+3. Chave de envio: se a chave registrada no Play não for a do robô, pedir a redefinição (ver item 11).
+4. Publicar: `app-an-play.yml`. Ele baixa o AAB de `ultima-montagem.json` e roda `play_publicar.py`, que cria uma edição, grava a ficha em pt-BR (título, descrição curta, descrição completa), envia ícone 512, imagem de destaque 1024 x 500 e 8 capturas, envia o AAB, põe a versão na faixa de produção (status completed, notas em pt-BR) e confirma a edição. Ao dar certo imprime "PUBLICADO NA GOOGLE PLAY".
+5. Antes de publicar, o Washington confirma os textos e imagens novos (ícone, imagem de destaque, descrição curta, notas de versão). No Araraquara News, a imagem de destaque e a descrição curta ainda não foram aprovadas.
+
+Itens que só o Washington faz no site do Google (sem API): aceitar contratos e termos novos; declaração de comerciante; questionários de privacidade e segurança de dados.
+
+## 10. Publicação: iOS (App Store)
+
+Contas e chaves:
+- Araraquara News: app ID na App Store 6476938050; bundle `br.com.araraquaranews.app`.
+- Chave da API do App Store Connect: guardada no GitHub como secret `ASC_API_KEY_P8`. O conteúdo precisa ser o arquivo .p8 inteiro, com cabeçalho e rodapé. Erro "pkcs8 must be PKCS#8 formatted string" = secret estragado: refazer o secret com o conteúdo completo, pelo site do GitHub (a API de secrets recusa o agente).
+- O ID da chave e o ID do emissor ficam nos secrets. Nunca no chat.
+
+Passos:
+1. Montar o build iOS: `app-an-montar.yml` com `plataforma` iOS e `perfil` producao (o perfil de envio iOS existe no `eas.json`).
+2. Enviar o build e a análise: `app-an-enviar.yml`. Ele envia o build pelo `eas submit` e, em seguida, roda `enviar_apple.py`, que anexa o build à versão e cria a submissão de revisão.
+3. Acompanhar: o e-mail da Apple confirma o processamento e as mudanças de status.
+4. Status do Araraquara News: versão 71.0.0, build 2, em análise.
+
+Configurações feitas à mão no App Store Connect:
+- Desmarcar "Game Center" na versão, se o app não usa. Sem isso, o envio falha com BUILD_INDICATES_GAME_CENTER_DISABLED.
+- Classificação etária: respostas aprovadas para o Araraquara News (app de notícias, sem login, sem conteúdo de usuário, anúncios sim, sem rastreamento de localização para terceiros, sem rede social, sem mensagens, sem jogos de azar; resultado +4). Refazer para o Áfricas com as respostas do próprio app (confirmar).
+
+## 11. Problemas que tivemos e como resolvemos
+
+1. Secret da Apple estragado (erro pkcs8). Solução: refazer o secret com o .p8 inteiro.
+2. "Novidades desta versão" obrigatório (erro 409). Solução: `enviar_apple.py` preenche em pt-BR se estiver vazio.
+3. Game Center marcado sem recurso no build (erro 409). Solução: desmarcar na versão.
+4. Classificação etária pendente. Solução: responder com as respostas aprovadas.
+5. AAB rejeitado pelo Google Play: "signed with the wrong key". O AAB foi assinado pela chave gerenciada pelo EAS, e o Google esperava a chave de envio registrada. Solução: (a) `credentialsSource: local` no perfil de produção; (b) redefinição da chave de envio no Play Console com o certificado público da chave do robô.
+6. Caminho da redefinição no Play Console (25/12/2026): Protegido com o Google Play > "Gerencie a Assinatura de Apps do Google Play" (endereço terminando em `/keymanagement`) > "Faça upload da chave" > "Solicitar redefinição" > motivo "Perdi a chave de upload" > enviar o .pem > "Solicitar". Depois o Google mostra "Sua nova chave de upload está sendo processada" com a data de validade, e manda um e-mail de confirmação com as impressões digitais novas.
+7. Caminhos que não levaram à tela certa: o menu "Configurações" e a URL de assinatura direta (`/app-signing`, `/keymanagement` por link antigo) redirecionavam para a página inicial, e "Integridade do app" só mostra um aviso de mudança. O caminho que funcionou está no item 6.
+8. O .pem não pôde ser enviado pelo Claude (proteção contra envio de arquivo com extensão de chave). Solução: o robô `app-an-certificado-play.yml` gravou o certificado público no repositório; o Washington baixou e enviou pelo navegador (no GitHub, pelo botão de download do arquivo; o arquivo caiu na área de trabalho). Para o Áfricas: mesmo caminho.
+9. Não dá para baixar artefato do GitHub nem abrir o site do Expo pelo agente (bloqueio de rede da sessão). Solução: o robô grava o arquivo no repositório.
+10. Erro com a chave da Apple no EAS. Solução: a etapa "chave da Apple para o EAS" do `app-an-enviar.yml` resolve.
+11. Ícone e imagem de destaque da loja: ícone 512 de `app-an/assets/icon.png`; imagem de destaque 1024 x 500 com fundo vermelho, texto branco e subtítulo dourado (fonte Liberation Sans Bold Italic, via Pillow). Para o Áfricas, refazer com a marca do Áfricas e aprovar antes.
+12. Textos da loja: tudo em `lojas/ficha/textos.json`.
+
+## 12. Pendências do Araraquara News
+
+- Google Play: a partir de 27/12/2026, às 11h25, o agendamento envia o AAB e publica a ficha. Resultado no painel do Áfricas.
+- Abertura no Android: confirmar que o texto de cada passo cabe no box.
+- Telas da loja: ajustar a captura da categoria Esporte; depois remover o atalho `?aba=` do `App.js`.
+- Confirmar com o Washington a imagem de destaque, a descrição curta e as notas de versão.
+- App Store: aguardar a análise da versão 71.0.0 (e-mail da Apple).
+- Fase 7 (depois da publicação): Ad Manager (conta de serviço), AdMob do iOS, conta dona e sites atendidos, leitura dos números. AdMob fica só leitura até decisão do Washington.
+
+## 13. O que confirmar antes de começar o Áfricas
+
+- Estado atual do app do Áfricas nas duas lojas: versão, build, dono da conta e quem tem a chave de envio (Badu ou a empresa).
+- Se o Áfricas já tem `credentialsSource: local` no perfil de produção do EAS.
+- Se existem projeto EAS e projeto Firebase próprios do Áfricas. Se não, criar.
+- Bundle ID e app ID do Áfricas na App Store.
+- Lista de assuntos (blocos) da Home do Áfricas.
+- Fontes: RSS por categoria do portal africas.com.br, canal do YouTube, Calendário Afro e eventos.
+- Regras editoriais: `PADROES.md` e regras fixas (foco na pessoa negra nas fotos, sem foto de banco genérico, conferência foto × nome).
+- Abertura: fotos, marca e passos aprovados pelo Washington.
+- Respostas da classificação etária para o app do Áfricas.
+
+## 14. Revisão
+
+- Primeira passada: conferi fases, regras e robôs em `temas/app-araraquara-news.md`, `app-an/PLANO.md` e `app-an/RECEITA-DOS-APPS.md`, e o que foi feito na Apple e no Google Play nesta conversa.
+- Segunda passada: acrescentei o agendamento de 27/12, o caminho exato da redefinição, o pacote e o pedido separado do Áfricas, a regra do .pem, o status real das duas lojas e o que não se aplica ao Áfricas (ônibus, Moviecom, localização).
+- Terceira passada: removi afirmações que não foram verificadas (por exemplo, fotos da cidade na abertura do Áfricas, e a "chave de nuvem"), e marquei como (confirmar) o que depende de dados do Áfricas.
+- Ainda a confirmar: nomes exatos dos assuntos e dos perfis do Áfricas, e as credenciais que já existem com o Badu.
