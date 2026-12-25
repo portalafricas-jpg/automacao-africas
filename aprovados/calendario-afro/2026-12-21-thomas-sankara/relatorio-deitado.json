@@ -1,0 +1,15 @@
+{
+ "episodio": "2026-12-21-thomas-sankara",
+ "formato": "deitado",
+ "arquivo": "thomas-sankara-deitado-youtube.mp4",
+ "duracao_imagem": 156.63,
+ "duracao_som": 156.7,
+ "foto_x_nome": "ok",
+ "recorte_pessoa": {
+  "c02-pessoa.png": {
+   "pessoa": 0.511,
+   "duvida": 0.051,
+   "razao": 0.1
+  }
+ }
+}

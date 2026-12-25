@@ -1,0 +1,25 @@
+{
+ "episodio": "2026-12-15-andre-reboucas",
+ "formato": "deitado",
+ "arquivo": "andre-reboucas-deitado-youtube.mp4",
+ "duracao_imagem": 181.37,
+ "duracao_som": 181.4,
+ "foto_x_nome": "ok",
+ "recorte_pessoa": {
+  "c02-pessoa.png": {
+   "pessoa": 0.429,
+   "duvida": 0.212,
+   "razao": 0.493
+  },
+  "c14-pessoa.png": {
+   "pessoa": 0.429,
+   "duvida": 0.212,
+   "razao": 0.493
+  },
+  "c22-pessoa.png": {
+   "pessoa": 0.815,
+   "duvida": 0.069,
+   "razao": 0.085
+  }
+ }
+}
