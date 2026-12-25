@@ -82,3 +82,7 @@ Cada tema tem o que está pronto, como se faz, as decisões do Washington e o qu
 - **Garantia:** o robô `temas.yml` renova a cópia CLAUDE.md a cada mudança deste arquivo e relê todo dia, às 5h20, o que as conversas mudaram e atualiza os temas que alguém esqueceu.
 - **Ao trocar de aba:** o texto de passagem tem só nome da aba, "leia COMECE-AQUI.md", o que ficou pronto e o próximo passo.
 - Repositório público: nada de chave, senha, e-mail pessoal, telefone ou conversa.
+
+## Natal (registrado em 25/12/2026, pedido do Washington)
+- Todo dia 25 de dezembro, às 06h (Brasília), o robô `natal-post.yml` publica o post de Feliz Natal no Instagram do Áfricas Play e do Araraquara News (`ferramentas/natal_post.py`, imagens em `natal-stories/`). Os stories de Natal não se repetem sozinhos (só o post).
+- Em 2026 o Facebook do Araraquara News ficou bloqueado pela Meta (erro 368); o post do Facebook fica para quando a limitação passar.
