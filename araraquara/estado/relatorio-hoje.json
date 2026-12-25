@@ -688,15 +688,47 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria de esporte sobre o Palmeiras (time da capital paulista), sem ligação direta com Araraquara e região. A Ferroviária aparece apenas como um dos adversários na 5ª rodada, o que não basta para a c"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras vence por um gol e soma cerca de R$ 193,9 milhões no tetra da Libertadores, com prêmios que começam antes da f",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube dos quatro grandes (Palmeiras). Notícia é pós-jogo/resultado de final de campeonato (tetra da Libertadores) confirmada; porém o foco são prêmios em dinheiro, que é bastidor financeiro. E"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia nacional sobre variante da Covid-19 sem efeito direto específico em Araraquara; não há informação útil local nem serviço ao morador."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Governo muda calendário do Bolsa Família e anuncia novas datas de pagamento",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional do Bolsa Família (governo federal), sem efeito local direto; além disso é clube-ligada apenas pela marcação [CLUBE] indevida, não se enquadra como clube dos quatro grandes. Fora da"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras vence por um gol e soma cerca de R$ 193,9 milhões no tetra da Libertadores, com prêmios que começam antes da f",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 57,
+  "nota baixa": 59,
   "repetida": 16,
-  "na fila": 6,
+  "na fila": 7,
   "sem foto": 2,
   "recusada pelo redator": 3,
   "publicada": 1,
-  "não abriu": 1
+  "não abriu": 2
  }
 }
