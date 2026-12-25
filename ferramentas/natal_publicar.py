@@ -5,7 +5,7 @@ sys.path[:0] = [RAIZ, os.path.join(RAIZ, "araraquara")]
 from PIL import Image
 import ao_vivo as A
 R = A.R
-ITENS = [("africas", "natal-stories/africas-story.png"), ("araraquara", "natal-stories/news-story.png")]
+ITENS = [("araraquara", "natal-stories/news-story.png")]  # o Áfricas já foi publicado nesta rodada
 for conta, arquivo in ITENS:
     tk, pag, ig, nome = A._conta_destino(conta)
     img = Image.open(os.path.join(RAIZ, arquivo)).convert("RGB")
