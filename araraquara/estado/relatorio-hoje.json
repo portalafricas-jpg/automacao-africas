@@ -624,10 +624,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Contratação de CEO do Fortaleza, clube fora dos quatro grandes de SP. Notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Réveillon em Niterói terá 42 horas de restrições no trânsito - Campos 24 Horas | Seu Jornal Online",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Niterói (RJ), fora da região de Araraquara e sem efeito direto no morador local; não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 51,
+  "nota baixa": 52,
   "repetida": 16,
   "na fila": 5,
   "sem foto": 2,
