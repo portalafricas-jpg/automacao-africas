@@ -2192,11 +2192,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "5: Resultado da Quina, loteria nacional, acumulado. Sem efeito direto na cidade; notícia de números sem informação útil local."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Brasil — Brasil: Eve, do grupo Embraer, conclui voo de transição de aeronave elétrica de decolagem vertical",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre a Eve (Embraer) sem efeito direto em Araraquara e região: fora da régua."
+  },
+  {
+   "hora": "21:33",
+   "titulo": "Feliz Natal, hoopers",
+   "fonte": "Instagram ABA Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mensagem de Natal de clube de basquete sem informação útil; release/institucional, sem fato."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 169,
+  "nota baixa": 171,
   "repetida": 61,
   "publicada": 8,
   "sem foto": 1,
