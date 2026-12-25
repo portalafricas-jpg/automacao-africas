@@ -9,7 +9,7 @@ Atualizado em 24/12/2026
 - O site recebe matérias por RSS, por categoria. O robô araraquara.yml roda a cada 15 min pelo robo.yml. Feed geral: www.araraquaranews.com.br/noticias.xml.
 - Prefeitura de Araraquara e Matão entram pelo XML oficial (feed_completo.py), com texto e fotos. Desde 23/12, 17h49, o robô entra como RoboAraraquaraNews/1.0. O Instagram de Matão segue como reserva.
 - Notícia da Prefeitura vale 24 horas na fila; as outras fontes, 3 horas.
-- Fontes policiais: @policiacivil_sp_deinter3 (só fatos). @agentesdetransitoararaquara fora: a Meta recusa a leitura.
+- Fontes policiais: @policiacivil_sp_deinter3 e @agentesdetransitoararaquara (só fatos; o de trânsito entrou em 24/12 e depende de leitura pela Meta, ver registro da rodada).
 - Limites: 4 matérias por hora e 30 por dia (urgente fica fora).
 - Foto: o robô olha a imagem antes de usar (olho.py, com o Haiku).
 - Biblioteca: todas as fotos da matéria vão ao catálogo e ao Drive, pasta "Biblioteca Araraquara News" (23/12). Só repetidas ficam de fora.

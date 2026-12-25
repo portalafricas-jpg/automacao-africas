@@ -122,6 +122,16 @@
   "incluida": "21/12/2026 (Washington): só ação e operação, prisão, crimes e crimes esclarecidos; nada de palestra, formatura, curso, aula, simpósio, comenda, política ou campanha"
  },
  {
+  "nome": "Instagram Agentes de Trânsito Araraquara",
+  "categoria": "policial",
+  "tipo": "instagram",
+  "usuario": "agentesdetransitoararaquara",
+  "so_fatos": true,
+  "credito": "Divulgação / Agentes de Trânsito de Araraquara",
+  "excluir": "campanha|conscientiza|palestra|homenage|parab[eé]ns|feliz|formatura|anivers|\\bdicas?\\b|preven[cç][aã]o|educativ|natal|ano novo|\\bcurso|\\baulas?\\b|simp[oó]sio|comenda|medalha|solenidade|posse|reuni[aã]o|pol[ií]tic|vereador|deputad|agradec|obrigado",
+  "incluida": "24/12/2026 (Washington): só casos factuais (acidentes, ocorrências, operações); nada de homenagem, campanha, palestra ou curso"
+ },
+ {
   "nome": "Câmara Municipal de Araraquara",
   "categoria": "politica",
   "tipo": "pagina",
