@@ -976,11 +976,43 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de jogo/retrospecto da Série A4 (Comercial x América-SP), que não é um dos quatro grandes de São Paulo nem da Ferroviária, sem ligação direta com Araraquara. Fora da régua editorial; nota 0"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Corinthians no Paulistão 2027: tabela, datas, horários e onde assistir",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Música transforma vidas e ajuda a atravessar momentos difíceis",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Texto genérico sem fato, data, local ou serviço; sem informação útil para o leitor."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Samuel Xavier se despede do Fluminense e acerta com novo clube",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube não é da lista dos quatro grandes de SP (Fluminense); fofoca/bastidor de contratação de jogador sem relação com Araraquara."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Mulher é morta a facadas pelo namorado no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Sem cidade no título nem no resumo, sem informação suficiente para publicar; cidade desconhecida, não há como verificar ligação com Araraquara e região. Fato sem localização definida."
   }
  ],
  "resumo": {
-  "nota baixa": 79,
-  "repetida": 16,
+  "nota baixa": 82,
+  "repetida": 17,
   "na fila": 13,
   "sem foto": 2,
   "recusada pelo redator": 8,
