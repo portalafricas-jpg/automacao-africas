@@ -536,10 +536,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Esporte feminino de clube de outro estado (Cruzeiro) e Libertadores Feminina sem ligação com Araraquara, Ferroviária ou os quatro grandes de SP. Não é notícia local; o único clube paulista citado ("
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Fortaleza contrata CEO ex-Palmeiras em meio a seis transfer bans",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube [CLUBE] de fora dos quatro grandes de São Paulo (Fortaleza). Notícia de bastidor/política interna de clube (contratação de CEO e transfer bans), sem fato confirmado de interesse e fora da rég"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Documentos oficiais itr vtn dipam",
+   "fonte": "Prefeitura de Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título sem sentido e sem conteúdo útil (release vazio, 'Documentos oficiais itr vtn dipam'). Não há fato, serviço ou informação para o leitor."
   }
  ],
  "resumo": {
-  "nota baixa": 42,
+  "nota baixa": 44,
   "repetida": 14,
   "na fila": 5,
   "sem foto": 2,
