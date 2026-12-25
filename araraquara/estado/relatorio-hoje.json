@@ -1040,15 +1040,47 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Demissão de funcionários do departamento de futebol do Corinthians é bastidor e política interna do clube, sem resultado, próximo jogo, contratação ou título. Regra [CLUBE]: nota 0."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "🏟️ O clássico da 2ª rodada do Paulistão 2027 entre Portuguesa x São Paulo, com mando da Lusa, será disputado na Arena In",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre mando de jogo da Portuguesa no Paulistão 2027 (local do jogo). Não é clube dos quatro grandes; a Portuguesa não entra na régua, sem ligação com Araraquara."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Falecimento de José Carlos Candido da Silva, aos 76 anos",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notificação de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "A falta de água em Ibaté na véspera de Natal, deixa moradores revoltados com a prefeitura",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Falta de água em Ibaté, serviço essencial interrompido em cidade da região (Ibaté entra como regiao). Serviço essencial com queixa de moradores; fato útil. Não há matéria anterior sobre o tema"
+  },
+  {
+   "hora": "17:49",
+   "titulo": "A falta de água em Ibaté na véspera de Natal, deixa moradores revoltados com a prefeitura",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Falta de água em Ibaté revolta moradores no Natal"
   }
  ],
  "resumo": {
-  "nota baixa": 86,
+  "nota baixa": 88,
   "repetida": 17,
-  "na fila": 13,
+  "na fila": 14,
   "sem foto": 2,
   "recusada pelo redator": 8,
-  "publicada": 1,
+  "publicada": 2,
   "não abriu": 3
  }
 }
