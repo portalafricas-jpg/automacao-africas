@@ -45,6 +45,8 @@ Atualizado em 23/12/2026
 - Convite do app (só na fase 2, quando o app estiver nas lojas): vai na próxima vez que a pessoa escrever APP, dentro das 24 h da Meta, uma vez por pessoa. Também vai nas publicações e stories do lançamento. Nada fora da janela.
 - 23/12: protocolo de tempo: nenhuma ação passa de 2 minutos. Criar alarme para quem passar disso.
 
+- Previsão do tempo: modelo DEFINITIVO, aprovado em 24/12/2026 (vídeo de 16 s com música). Não usar outro. Regras em PADROES.md.
+
 ## Reels do AN (modelo aprovado em 23/12/2026)
 Padrão a partir de 23/12/2026 (decisão do Washington): toda matéria do Araraquara News que chega por e-mail ou pela aba Enviar material vira este formato: vídeo inteiro de fundo, fotos da matéria entrando em quadros amarelos por cima do vídeo (uma depois da outra, sem tirar o vídeo), narração do título e das falas, capa com título na grade. O Áfricas tem outro caminho e não usa este modelo. Se a matéria já está no site, faz só o Reels, sem republicar a matéria.
 - Quadros de foto: borda amarela de 10 px, entram com leve escala e rotação, zoom suave dentro da foto (no rosto, quando for pessoa). Um quadro sai antes do próximo entrar, ou ficam os dois.
@@ -70,7 +72,7 @@ Padrão a partir de 23/12/2026 (decisão do Washington): toda matéria do Araraq
 - Pedir à Meta o Acesso Avançado de instagram_manage_messages, para voltar a exigir seguir. Só com o sim do Washington.
 - Decidir a capa própria do AN para rosto na 1ª tela.
 - Pegar o @ do Instagram e a página do Facebook de todos os vereadores e do prefeito de Araraquara, e dos prefeitos da região, para marcar nas postagens.
-- Peças de tempo e alerta (fase das redes): foto do céu combinando com a previsão, menos vermelho, carrossel e Reels. Mostrar prévia ao Washington antes de ligar.
+- Peças de ALERTA (Inmet e Defesa Civil): menos vermelho, foto do céu. Mostrar prévia antes de ligar. A previsão diária já está pronta.
 - Quando o app sair nas lojas: botões da App Store e do Google Play na tela final do carrossel, automático.
 - Reels do AN: modelo aprovado e publicado (ver a seção "Reels do AN"). Falta o Facebook, que a Meta limita (código 368), e medir o resultado.
 - Carrossel especial da Câmara: título, foto do vereador com frase, tela do APP.

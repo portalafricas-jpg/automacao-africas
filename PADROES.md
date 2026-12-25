@@ -81,3 +81,14 @@ Vale para site e redes, em todas as entradas (fontes, buscas, assessorias, Insta
 - `araraquara/clientes.json` tem a lista (ativo true/false). O robô lê o último post 5 vezes por dia; o site só mostra o pronto, um cliente por página aberta.
 - Só a palavra "Publicidade" em cima. Aparece em todas as matérias, inclusive falecimento (decisão dele, 22/12). Dois botões pequenos na mesma linha: "Ver no Instagram" e "Divulgue sua loja" (WhatsApp).
 - Cliente novo no rodízio (22/12/2026): ANTES de pôr no ar, conferir na biografia a cidade, o endereço ou o DDD 16 (o primeiro @ do Skinão era de São Gonçalo/RJ). Não rodar testes seguidos na Meta: a cota por hora é a mesma das respostas e dos posts.
+
+## Previsão do tempo do Araraquara News (DEFINITIVO, aprovado por Washington em 24/12/2026)
+Regra dele: este é o único modelo. Não criar outro, não trocar telas, cores nem música sem ele pedir.
+- Vídeo em pé (1080x1920), 16 segundos, uma vez por dia, a partir das 19h30, com a previsão do dia seguinte.
+- Telas, nesta ordem: capa (dia, grau e chance de chuva), manhã/tarde/noite, região (4 cidades), final preto "Escreva APP".
+- Fundo: foto do céu de acordo com a previsão. Os dados entram um de cada vez e saem antes da próxima tela, sem texto em cima de texto.
+- Data curta: "SEXTA-FEIRA, 25 DEZ". Nome longo de cidade em duas linhas.
+- Música: musicas/noticias-1.mp3, sem narração.
+- Site: capa como foto e as telas 2 e 3 no texto. A tela "Escreva APP" é só das redes, nunca na matéria.
+- Se o Instagram recusar o vídeo, vão as mesmas telas em carrossel.
+- Arquivos: araraquara/tempo.py, tempo_carrossel.py e tempo_video.py; publicação em redes_an.py.

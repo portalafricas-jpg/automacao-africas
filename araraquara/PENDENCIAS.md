@@ -66,7 +66,7 @@ Uma etapa por vez; ele valida, fecha e não volta. YouTube fora por enquanto. Pe
 - [ ] Concorrentes (medido em 22/12, últimos 50 posts): @araraquaraagora 67.442 seguidores, só vídeo, 26 por dia; @falaararaquara 30.158, 3 por dia, vídeo com mediana de 20 mil visualizações; @portalmorada 24.398, 2 por dia, vídeo com mediana de 8 mil. Nós: 15.862, 47 por dia, nenhum vídeo, mediana de 1 curtida na foto e 5 no carrossel (posts de menos de 2 dias). Discutir: menos posts e mais vídeo.
 - [ ] Carrossel especial da Câmara: título; foto do vereador com frase; tela do APP.
 - [ ] Quadros: Na Tela (quinta), Sextou (sexta), Onde Ir (sábado), Informação útil (na semana); guia diário da cidade. Memória de Araraquara: fora.
-- [x] TEMPO: validado por ele em 23/12 (19h40). Carrossel de 4 telas (capa com dia e grau, manhã/tarde/noite, região por cidade, fechamento do app) às 19h30 no Instagram; site recebe a 1ª capa e as outras no texto; Facebook espera o fim do limite da Meta. Pendências: nome longo (Américo Brasiliense) invade a coluna; música de fundo depende de vídeo; última tela no padrão do app (fundo preto); data curta "24 dez".
+- [x] TEMPO: DEFINITIVO, validado por ele em 24/12 (23h34). Vídeo com música às 19h30; regras em PADROES.md. Não voltar nesta etapa.
 - [ ] Falecimentos: foto original; resumo diário em carrossel ou Reels.
 - [ ] Stories com link; Canal de Transmissão, Notas e Destaques: ver o que dá para automatizar.
 - [ ] Rosto na 1ª tela: a arte com título é cortada pelo PRÓPRIO SITE, que não localiza rosto. O localizador (tratamento_foto.py) foi ligado nas nossas telas em 22/12; avaliar fazer a nossa capa no lugar da arte do site.
