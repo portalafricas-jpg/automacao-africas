@@ -2216,11 +2216,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de Registro, SP, cidade fora da região de governo de Araraquara e sem tragédia, problema de estrada ou caso de engajamento que atinja o morador de Araraquara. Decoração de ruas é conteúdo d"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Série Heranças: receitas que atravessam gerações",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Série de reportagem nacional (G1) sobre receitas de família, sem ligação com Araraquara e região; sem efeito direto na cidade."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Escalação do Corinthians fica em aberto com uma semana de treinos e mudanças no ataque",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: escalação em aberto e treinos sem fato confirmado (sem data, horário, adversário nem escalação definida). Dia a dia de treino e rumor = nota 0."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 172,
+  "nota baixa": 174,
   "repetida": 61,
   "publicada": 8,
   "sem foto": 1,
