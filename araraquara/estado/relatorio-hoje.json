@@ -296,10 +296,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato do item 1 (Matão, calor de até 37°C e tempestade no domingo). Repetida; a matéria principal já cobre."
+  },
+  {
+   "hora": "05:33",
+   "titulo": "Emprego na indústria de transformação em São Paulo: como interpretar os dados oficiais",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise macroeconômica sobre emprego na indústria de transformação em São Paulo (estado). Sem ligação direta com Araraquara e região, texto genérico de interpretação de dados, sem utilidade local. "
   }
  ],
  "resumo": {
-  "nota baixa": 23,
+  "nota baixa": 24,
   "repetida": 12,
   "na fila": 2
  }
