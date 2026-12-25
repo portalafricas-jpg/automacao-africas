@@ -1032,10 +1032,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Declaração de ex-jogador/ídolo sobre importância de jogador e necessidade de renovação é opinião/bastidor, não fato confirmado. Nota 0."
+  },
+  {
+   "hora": "17:34",
+   "titulo": "Corinthians faz a limpa e demite três funcionários do departamento de futebol",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Demissão de funcionários do departamento de futebol do Corinthians é bastidor e política interna do clube, sem resultado, próximo jogo, contratação ou título. Regra [CLUBE]: nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 85,
+  "nota baixa": 86,
   "repetida": 17,
   "na fila": 13,
   "sem foto": 2,
