@@ -1008,10 +1008,18 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Sem cidade no título nem no resumo, sem informação suficiente para publicar; cidade desconhecida, não há como verificar ligação com Araraquara e região. Fato sem localização definida."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Reapresentação do Galo: quem fica, sai ou é dúvida entre os emprestados",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes (Atlético-MG não está na lista; 'Galo' é Atlético-MG, fora dos quatro grandes de São Paulo). Além disso é análise de elenco e reapresentação, sem fato confirmado de jogo, c"
   }
  ],
  "resumo": {
-  "nota baixa": 82,
+  "nota baixa": 83,
   "repetida": 17,
   "na fila": 13,
   "sem foto": 2,
