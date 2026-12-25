@@ -728,10 +728,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Santos: matéria de bastidor/análise sobre jejum e reformas da Vila Belmiro, sem fato confirmado (resultado, próximo jogo com data/horário/adversário, contratação ou saída). Não atende à régua do cl"
+  },
+  {
+   "hora": "13:49",
+   "titulo": "“Era pra família”: vídeo mostra mato alto e abandono em praça do Santa Clara",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Reclamação de abandono em praça do Santa Clara com vídeo de morador; é fato de Araraquara mas sem informação oficial de providência, serviço ou fato grave. Entra apenas como denúncia de baixo peso,"
   }
  ],
  "resumo": {
-  "nota baixa": 60,
+  "nota baixa": 61,
   "repetida": 16,
   "na fila": 7,
   "sem foto": 2,
