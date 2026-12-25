@@ -344,10 +344,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Missa de Natal em Sorocaba: cidade fora da região de Araraquara, sem efeito direto no morador; conteúdo de cobertura local de outra cidade."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Com menos de 6 mil habitantes, cidade do interior de SC supera Brasília e São Paulo em qualidade de vida e só perde para",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Cidade de Santa Catarina sem ligação com Araraquara e região; notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "06:34",
+   "titulo": "Carro voador da Embraer chega a 157 km/h em Gavião Peixoto e passa do voo vertical para o horizontal sustentado apenas p",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre protótipo da Embraer em Gavião Peixoto, sem serviço, obra ou fato útil ao morador; curiosidade tecnológica sem efeito direto. Não é informação de utilidade pública."
   }
  ],
  "resumo": {
-  "nota baixa": 26,
+  "nota baixa": 28,
   "repetida": 13,
   "na fila": 2,
   "sem foto": 2
