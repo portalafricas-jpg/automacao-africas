@@ -204,7 +204,9 @@ Vindos da carta de outra aba e conferidos contra o que foi feito aqui. O que nã
 - FCM V1 (Android): chave no cofre do Cloudflare, ligada ao EAS.
 - Android: chave de assinatura do robô em `segredos-robo` / `keystore-an`. Perdida a chave de envio, o procedimento é a redefinição (item 9.6).
 - Conta de serviço do Google Play: secret `PLAY_SERVICE_ACCOUNT_JSON`.
-- Recuperação: a cópia da chave do Android precisa existir em lugar seguro fora do robô (confirmar onde o Washington guarda), porque a redefinição leva dias.
+- Onde fica a chave do Android: NÃO fica no GitHub. Fica só no Cloudflare, no KV `segredos-robo`, chave `keystore-an` (um JSON com o arquivo da chave em base64, a senha e o alias). Quem cria é `lojas/chaveiro_an.py`, e só cria se a chave ainda não existe. O GitHub guarda apenas as credenciais que os robôs usam; o workflow `app-an-certificado-play.yml` lê a chave do Cloudflare e grava só o certificado público no repositório.
+- Risco: hoje existe UMA cópia da chave (no Cloudflare). Se ela sumir, a redefinição leva dias e o app fica sem atualização enquanto isso.
+- Regra proposta para fechar o risco: uma cópia criptografada (arquivo cifrado com senha guardada como secret no GitHub) em `lojas/backup/`, gerada por um workflow. Pendência de decisão: o Washington cria o secret da senha no site do GitHub (ele é o único que pode criar secret por aqui). Até lá, a regra vale como risco aberto, registrado.
 
 ### 15.3 Atualização de app já publicado (caso do Áfricas)
 - Identificador não muda. O app do Áfricas já está nas lojas: o pacote e o bundle têm de ser exatamente os publicados (confirmar).
