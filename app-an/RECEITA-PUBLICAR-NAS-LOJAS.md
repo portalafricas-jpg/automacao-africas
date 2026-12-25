@@ -88,7 +88,7 @@ Navegação:
 
 ## 7. Push (avisos de notícias)
 
-- Canal: notificações do próprio app pelo serviço gratuito do Expo, com a conta Expo da empresa e um projeto EAS. No Android, o Firebase entrega; a chave FCM V1 fica no cofre do Cloudflare e ligada ao EAS.
+- Canal (regra definitiva, substitui qualquer referência antiga a OneSignal): notificações do próprio app pelo serviço gratuito do Expo, com a conta Expo da empresa e um projeto EAS. No Android, o Firebase entrega; a chave FCM V1 fica no cofre do Cloudflare e ligada ao EAS.
 - Araraquara News: projeto Firebase `robo-africas`, projeto EAS `araraquara-news`, conta Expo `@africasplay`. Para o Áfricas, confirmar se já existem projeto EAS e Firebase próprios (confirmar com o Badu o que existe).
 - Cadastro: `/api/avisos` guarda o token do celular no KV (chave `tk:<token>`). Desinstalou, sai da lista.
 - Envio: cron a cada 10 minutos. Urgente vai para todos. Notícia comum: no máximo 2 por assunto por dia, as de maior peso.
@@ -195,7 +195,7 @@ Vindos da carta de outra aba e conferidos contra o que foi feito aqui. O que nã
 - AdMob: conta da empresa; app Araraquara News; blocos já criados (só leitura).
 - Cloudflare: worker da prévia; KV `segredos-robo` (chaves do robô) e KV de dados do app; R2 `app-an-audios`.
 - Google Cloud: projeto das contas de serviço (confirmar nome).
-- OneSignal: não é usado no Araraquara News. As notificações são pelo Expo com Firebase. Não replicar OneSignal no Áfricas sem decisão.
+- OneSignal: NÃO USAR. Era o serviço antigo, pago. Foi substituído por uma solução gratuita e melhor: o envio de notificações agora é pelo serviço do Expo com Firebase (FCM V1), como está no Araraquara News. Se o Áfricas ainda usa OneSignal, a orientação é trocar pelo mesmo caminho do Araraquara News, sem disputar a decisão. Esta é a regra definitiva.
 
 ### 15.2 Chaves e certificados (nomes, nunca valores)
 - Apple: secret `ASC_API_KEY_P8` (chave da API do App Store Connect). Erro comum: secret colado sem o cabeçalho e rodapé do .p8.
