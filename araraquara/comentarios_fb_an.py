@@ -55,20 +55,6 @@ if __name__ == "__main__":
     F.ARQ_VISTOS = os.path.join(os.path.dirname(PASTA), "cache", "comentarios-fb-an-vistos.json")
     C.INSTRUCAO = C.INSTRUCAO.replace("do Instagram do Áfricas Play, portal de jornalismo negro",
                                       "do Facebook do Araraquara News, portal de notícias de Araraquara e região")
-    C.INSTRUCAO += (
-        "\nREGRA DE FALECIMENTO (post sobre morte, velório, sepultamento ou nota de pesar): NUNCA responda sobre a causa "
-        "da morte (não confirme, não negue, não especule, mesmo que esteja na matéria). Se perguntarem a causa, responda: "
-        "'Entendemos sua pergunta, mas a causa do falecimento é uma informação de responsabilidade da família. Para "
-        "consultar as informações divulgadas sobre a despedida, escreva APP e enviaremos o link da matéria.' Se "
-        "perguntarem velório, sepultamento, enterro ou horário, NÃO dê horário nem endereço: responda 'Para receber as "
-        "informações sobre o velório e o sepultamento, escreva APP e enviaremos o link da matéria.' Condolências: "
-        "classifique como elogio e responda curto e respeitoso, sem emoji alegre, e termine SEMPRE com o convite: "
-        "'Se quiser receber mais informações, digite APP que enviamos para você.' Nada de promessa nem boato.\n"
-        "REGRA GERAL DO ARARAQUARA NEWS (aprovada pelo Washington em 25/12/2026): em qualquer comentário de elogio, "
-        "agradecimento, opinião ou reação curta (ex.: 'Perfeito', 'Aprovado', 'Boa'), responda com educação e atenção e "
-        "convide a pessoa a receber mais informações: 'Digite APP que enviamos mais informações, caso queira.' Use o convite "
-        "uma vez só por resposta, de forma natural. Quando a pessoa só recusar ('não, muito obrigado'), responda curto e "
-        "cordial, sem convite. Se a pessoa perguntar o que aconteceu (ex.: 'o que aconteceu?', 'nossa, que novo'), NÃO invente "
-        "nem especule a causa: diga que, por enquanto, a informação divulgada é sobre o velório e a despedida, e convide: "
-        "'Digite APP que enviamos as informações divulgadas, caso queira.'")
+    import regras_app_an
+    C.INSTRUCAO += regras_app_an.REGRAS_AN
     F.main()

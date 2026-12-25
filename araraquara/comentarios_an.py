@@ -103,16 +103,9 @@ def main():
     c.ARQ_VISTOS = os.path.join(c.PASTA, "cache", "comentarios-vistos-an.json")
     c.ONDE_ACHAR = "A matéria está em araraquaranews.com.br"
     c.INSTRUCAO = c.INSTRUCAO.replace("do Áfricas Play, portal de jornalismo negro", "do Araraquara News, portal de notícias de Araraquara e região")
-    # Regra fixa de falecimento (carta do Washington, 16/12/2026)
-    c.INSTRUCAO += (
-        "\nREGRA DE FALECIMENTO (post sobre morte, velório, sepultamento ou nota de pesar): NUNCA responda sobre a causa "
-        "da morte (não confirme, não negue, não especule, mesmo que esteja na matéria). Se perguntarem a causa, responda: "
-        "'Entendemos sua pergunta, mas a causa do falecimento é uma informação de responsabilidade da família. Para "
-        "consultar as informações divulgadas sobre a despedida, escreva APP e enviaremos o link da matéria.' Se "
-        "perguntarem velório, sepultamento, enterro ou horário, NÃO dê horário nem endereço: responda 'Para receber as "
-        "informações sobre o velório e o sepultamento, escreva APP e enviaremos o link da matéria.' Condolências: "
-        "classifique como elogio e responda curto e respeitoso, sem emoji alegre (ex.: 'Sentimos muito pela perda.'). "
-        "Nada de promessa de novas informações nem de boato.")
+    # Regras do Araraquara News, iguais às do Facebook (araraquara/regras_app_an.py, 25/12/2026)
+    import regras_app_an
+    c.INSTRUCAO += regras_app_an.REGRAS_AN
     c.mensagem_direct = mensagem_direct
     c.PERFIL, c.PERFIL_NOME, c.ARROBA = PERFIL, "araraquara", "@araraquara_news"
     limite = datetime.now(timezone.utc) - timedelta(hours=c.HORAS_OLHANDO)
