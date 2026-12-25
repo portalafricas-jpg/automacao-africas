@@ -1,0 +1,9 @@
+{
+ "id": "alertas-semana-2026-12-25",
+ "tipo": "Relatório semanal dos alertas",
+ "fase": "info",
+ "aba": "hoje",
+ "quando": "2026-12-25T17:23:50-03:00",
+ "titulo": "Alertas da semana: 5 identificados, 5 resolvidos",
+ "texto": "Cloudflare: KV chegou a 50% do limite diário grátis (2 avisos, 21/12) — cobrança das assessorias travada desde 11/12 relia tudo a cada 15 min; erro corrigido, consulta 1x por hora e TikTok com 1 listagem por rodada.\nCloudflare: KV a 50% de novo (1 aviso, 22/12) — espera de fotos da triagem relia fotos de pautas já recusadas; agora só relê com fotos novas (~20 para ~4 listagens por hora).\nCloudflare: KV a 50% (2 avisos, 23/12) — ainda antes da correção fazer efeito; medido em 24/12: ~430 de 1000 no dia, abaixo do alerta. Nada a mudar."
+}
