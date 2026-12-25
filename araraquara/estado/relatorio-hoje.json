@@ -1208,15 +1208,63 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM prende homem por descumprir medida protetiva"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "GCM prende homem por descumprimento de medida protetiva em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "GCM prende homem por descumprir medida protetiva",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Raphinha quer superar recorde de Messi na La Liga e vencer tudo em 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: CLUBE: entrevista/bastidor sobre metas e recorde de Messi; não é fato confirmado de jogo, contratação ou renovação. Nota 0."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras: trio decide títulos, mas lesões freiam dupla em 2026",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: CLUBE: análise/opinião sobre trio e lesões em 2026; não há próximo jogo, resultado, contratação ou lesão confirmada nova. Nota 0."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Onda de calor deve levar máximas de até 39 °C a 14 municípios de São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Onda de calor com máximas de até 39 °C em 14 municípios de São Paulo; alerta de calor já coberto pelo portal (alerta vermelho em Araraquara). Efeito direto na região, mas o fato é estadual e p"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Onda de calor deve levar máximas de até 39 °C a 14 municípios de São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Onda de calor deve levar 36 °C a Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 102,
-  "repetida": 18,
-  "na fila": 15,
+  "nota baixa": 104,
+  "repetida": 20,
+  "na fila": 16,
   "sem foto": 2,
   "recusada pelo redator": 8,
-  "publicada": 3,
+  "publicada": 4,
   "não abriu": 3
  }
 }
