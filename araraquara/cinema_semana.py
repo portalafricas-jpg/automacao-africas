@@ -121,6 +121,8 @@ def main():
             continue
         pasta = f"araraquara/materias/{hoje:%Y-%m-%d}-moviecom-{tipo if tipo in ('semana', 'fds') else alvo['id']}"
         t.gravar(os.path.join(t.PASTA, pasta, "materia.json"), pronta)
+        if tipo in ("semana", "fds"):     # 25/12/2026: o RSS do site traz só a capa; os banners ficam na pasta da matéria
+            salvar_banners(os.path.join(t.PASTA, pasta), fotos)
         fila.append(pronta)
         saiu.add(tipo)
         print(f"  Cinema: matéria pronta na fila: {pronta['titulo']}")
@@ -133,6 +135,25 @@ def main():
         est["fds"] = dia
     est["tentativas"] = dict(list(tent.items())[-20:])
     t.gravar(ESTADO, est)
+
+
+def salvar_banners(pasta, fotos):
+    """Grava os cartazes na pasta da matéria (foto-1.jpg, foto-2.jpg...). O carrossel do Araraquara News lê essas fotos."""
+    os.makedirs(pasta, exist_ok=True)
+    n = 0
+    for url, _ in fotos:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "robo-araraquara"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                dados_img = r.read()
+            if len(dados_img) < 2000:
+                continue
+            n += 1
+            with open(os.path.join(pasta, f"foto-{n}.jpg"), "wb") as f:
+                f.write(dados_img)
+        except Exception as e:
+            print(f"  Cinema: cartaz não baixado ({type(e).__name__}): {url[-40:]}")
+    print(f"  Cinema: {n} cartaz(es) salvos na pasta da matéria.")
 
 
 def banner(url):

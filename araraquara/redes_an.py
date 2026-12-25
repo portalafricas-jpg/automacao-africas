@@ -705,7 +705,8 @@ def fotos_da_origem(m):
                if p.get("titulo") == m.get("titulo") and "instagram.com/p/" in p.get("link", "")), None)
     if not sc:
         # 23/12/2026: matéria de e-mail de assessoria: fotos na própria pasta materias/email-*, pelo título
-        for mj in glob.glob(os.path.join(base, "materias", "email-*", "materia.json")):
+        for mj in glob.glob(os.path.join(base, "materias", "email-*", "materia.json")) + \
+                glob.glob(os.path.join(base, "materias", "*-moviecom-*", "materia.json")):   # 25/12/2026: cartazes do cinema
             try:
                 if json.load(open(mj, encoding="utf-8")).get("titulo") == m.get("titulo"):
                     pastas = [os.path.dirname(mj)]
