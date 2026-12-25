@@ -520,10 +520,18 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria sobre a Copa Intercontinental de clubes (PSG x Mamelodi Sundowns) sem ligação com Araraquara e região. Notícia nacional/internacional sem efeito direto na cidade e sem serviço útil ao morador;"
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Prefeitura de Campinas oferece aulas gratuitas de natação para adultos",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Campinas, cidade fora da região de governo de Araraquara e sem ligação com o morador; serviço de natação não se aplica à régua de cobertura do portal."
   }
  ],
  "resumo": {
-  "nota baixa": 40,
+  "nota baixa": 41,
   "repetida": 14,
   "na fila": 5,
   "sem foto": 2,
