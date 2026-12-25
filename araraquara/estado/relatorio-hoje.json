@@ -576,11 +576,59 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Palmeiras: brincadeira e rebate de goleiro sobre suposta transferência de Yuri Alberto é bastidor, rumor e polêmica sem fato confirmado. Nota 0."
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Cruzeiro reage ao 3 a 0, empata com o Corinthians em 4 a 4 e leva a Libertadores Feminina",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Fortaleza contrata ex-diretor do Palmeiras antes do duelo na estreia do Brasileirão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Cruzeiro vence Corinthians nos pênaltis e conquista Libertadores Feminina",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de outro estado (Cruzeiro) e final de Libertadores Feminina entre Cruzeiro e Corinthians; não é um dos quatro grandes de SP como fato de interesse local... Corinthians é grande de SP, mas o f"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Fortaleza contrata ex-diretor do Palmeiras antes do duelo na estreia do Brasileirão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de dirigente do Fortaleza, clube fora dos quatro grandes de SP. Notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Lucas Moura e São Paulo têm encontro natalino por renovação contratual",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de Lucas Moura com o São Paulo ainda é negociação (encontro para tratar de extensão). Não é fato confirmado: é bastidor e expectativa de contrato, sem renovação anunciada."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Fortaleza anuncia Luciano Paciello, ex-Palmeiras, para o cargo de CEO",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de CEO do Fortaleza, clube fora dos quatro grandes de SP. Notícia nacional sem efeito direto em Araraquara."
   }
  ],
  "resumo": {
-  "nota baixa": 47,
-  "repetida": 14,
+  "nota baixa": 51,
+  "repetida": 16,
   "na fila": 5,
   "sem foto": 2,
   "recusada pelo redator": 2,
