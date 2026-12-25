@@ -424,13 +424,30 @@
    "categoria": "cotidiano",
    "destino": "recusada pelo redator",
    "detalhe": "Texto original é um especial de memória sobre demolições históricas do Centro de Araraquara. Está truncado no fim (o caso do Cine Coral termina no meio de uma frase sobre o projeto de lei 48), e as da"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Ibaté define prazo para novo vale-alimentação",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ibaté define prazo para novo vale-alimentação: tema de benefício municipal com utilidade para o morador, mas o título e o resumo são genéricos e não trazem o prazo nem o valor, e Ibaté entra só com"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "7 vagas de emprego em Araraquara: Petcamp, Rumo e Bluefit",
+   "fonte": "Vagas do Araraquara News",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "7 vagas de emprego em Araraquara: Petcamp, Rumo e Bluefit"
   }
  ],
  "resumo": {
-  "nota baixa": 34,
+  "nota baixa": 35,
   "repetida": 13,
   "na fila": 3,
   "sem foto": 2,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "publicada": 1
  }
 }
