@@ -2232,11 +2232,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube: escalação em aberto e treinos sem fato confirmado (sem data, horário, adversário nem escalação definida). Dia a dia de treino e rumor = nota 0."
+  },
+  {
+   "hora": "22:34",
+   "titulo": "Unesp Araçatuba - SP abre concurso para professor de Ciências Humanas e Sociais na Faculdade de Odontologia",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de concurso da Unesp Araçatuba, de outra cidade e sem relação com Araraquara e região; concurso universitário burocrático sem muitas vagas. Fora da régua."
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 174,
+  "nota baixa": 175,
   "repetida": 61,
   "publicada": 8,
   "sem foto": 1,
