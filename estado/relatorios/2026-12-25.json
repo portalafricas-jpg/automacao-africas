@@ -1131,5 +1131,60 @@
   "nota": 2,
   "destino": "nota baixa",
   "detalhe": "evento local pequeno: Emenda parlamentar para reforma de unidade de saúde; release de deputado sem fato relevante e sem recorte racial, apenas citação do nome quilombola."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - Gabriel Medina",
+  "titulo": "‘O mar que um dia me tirou uma oportunidade, me deu um título mundial’, diz surfista Gabriel Medina",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY29CdVI4bXFQd1hfSndmbFpUSUktUkxrZjFnVUx2c1h1TzdOWm50VmVDc3lmQ1o4eExPaWx2LVdqbEoxd2dxV3dwZm9PNk5DZTl6eXllN2pibVRCWnozcmhhZGFBMzVVS2RYTVphczRuY0JxWk5aQVQwamE2TXE2NnZnQmdBeG11WERRb3lyZXQzbERDa3hFU0JXRlZaSjNsUGY4RXdLZ0o3MklRRl9xYkx5LXhnMUxWQk1rc2tjbEo?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Gabriel Medina não é pessoa negra pela informação disponível; fala sobre o próprio surfe, sem relação com a temática racial. Fora do filtro."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW9qbldYQl9nY254RGd0QjAzYmhhZ1AwanlsZkY3VTFkb1BHQUVMSzl3YzBjX1NzSXdvUmNfNjZjVXBvcEcyYWpOcWRyXzdsb1h4dVJNRzlqeU5DbEtjYzhpR0Itam1VcEx6WXdpVWJDYjg3anVUN3poc1VEUEU3UWNKTEtOZDM5MGxVdFNFeENpbFpUS0ZrY1lMcEZ3eWxFV2tGdkRSQ0HSAa4BQVVfeXFMTlJRem5KRVFVV0l4d3NzeVpaa2hWUVp2OHdaaVlBN012emVvc3hEQnYtblBRVmJySldaeW9LWXZsZl9mTzBtNk9rV0xVUFFGdno5TzVRX1haR1J0R3IxWGpyZy1YY3RMaHMydDVGY0FrMnJkQ3RZbHBxMS1udl9zUjF1WkkxYnNIbm1VSHpPZEY3Tk0zeWZKTmw4dnJ3ZzFRX3FDRUpjX2pEbXl2TzlB?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Dica de investimento financeiro, sem relação com a temática racial nem com a Agenda Preta."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - Vini Jr.",
+  "titulo": "Na F1, Chandhok muda de favorito e aponta Verstappen como melhor de 2026",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2xXSGx6VFNMbmNTUnpmRnhiM0ZuQUdrNkVPenNsODgyblZVX0xnVjRkel9RX1hrd1dBVnlZZ2ZmZDdkMjRuT1Vhdk95MW9VQVAwUzJpclpTY2RnRGhlLWo0LUJ5NUpaZ2lLaW81OTcxS0NsaG5qclprWXdkS2p0QTZuS2w0aFprMk96TVZfYzBITFRGbEhael9Tem9qd0tpSU43UWNXZVBqOW55cjdDTzVZZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Análise esportiva de Fórmula 1, sem relação com a temática racial. Fora do filtro."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - samba",
+  "titulo": "Mulheres do Ano de 2026: Leci Brandão ganhou um Grammy após 50 anos dedicados ao samba",
+  "link": "https://revistamarieclaire.globo.com/cultura/noticia/2026/12/mulheres-do-ano-de-2026-leci-brandao-ganhou-um-grammy-apos-50-anos-dedicados-ao-samba.ghtml",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "sem foto adequada",
+  "detalhe": "sem foto real da pessoa ou do fato: não publicada"
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Dentista Maurílio Lustosa é condenado por injúria racial",
+  "link": "https://www.gp1.com.br/webstories/piaui/dentista-maurilio-lustosa-e-condenado-a-um-ano-de-prisao-por-chamar-homem-de-preto-macaco-639153.html",
+  "categoria": "politica",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "texto original curto ou bloqueado"
  }
 ]
