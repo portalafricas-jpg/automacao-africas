@@ -1,27 +1,5 @@
 [
  {
-  "tipo": "reels_youtube",
-  "titulo": "Radar do meio-dia 01/12 (só YouTube)",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Tiago Barbosa estreia no musical Black Legends em Paris",
-    "link": "https://www.africas.com.br/noticia/tiago-barbosa-estreia-no-musical-black-legends-em-paris"
-   },
-   {
-    "titulo": "Piu é eleito Atleta do Ano pela World Athletics",
-    "link": "https://www.africas.com.br/noticia/piu-e-eleito-atleta-do-ano-pela-world-athletics"
-   },
-   {
-    "titulo": "Choro na Rua comemora 10 anos e faz edição especial no Glorioso Cultural",
-    "link": "https://www.africas.com.br/noticia/choro-na-rua-comemora-10-anos-e-faz-edicao-especial-no-glorioso-cultural"
-   }
-  ],
-  "yt_video": "2PvaOtXM64M",
-  "prioridade": "reels",
-  "publicado_em": "2026-12-01T15:31:44.483032+00:00"
- },
- {
   "titulo": "BAKA lança “Conversa Boa” com Dustin DAB Bowie",
   "link": "https://www.africas.com.br/noticia/baka-lanca-conversa-boa-com-dustin-dab-bowie",
   "ig_media": "18475324036136379",
@@ -4241,5 +4219,19 @@
   "teste": "",
   "publicado_em": "2026-12-25T21:08:43.983366+00:00",
   "resumo": "Deputado federal Lucas Pavanato (PL-SP) usa a frase \"cada macaco no seu galho\" e faz referência à escravidão ao falar com o comediante negro Cassius Ogro em show de humor."
+ },
+ {
+  "titulo": "Exposição no Rio mostra ofícios quilombolas do PA e MA",
+  "link": "https://www.africas.com.br/noticia/exposicao-no-rio-mostra-oficios-quilombolas-do-pa-e-ma",
+  "ig_media": "17964513990012423",
+  "ig_link": "https://www.instagram.com/p/DhY0XkJhoh9/",
+  "fb_post": "103917485738096_1175069351956394",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/exposicao-no-rio-mostra-oficios-quilombolas-do-pa-e-ma1798236066.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-25T22:10:25.273690+00:00",
+  "resumo": "Mostra na Galeria Mestre Vitalino, no Museu do Folclore Edson Cordeiro, no Catete, reúne pesquisa sobre seis ofícios tradicionais em 47 comunidades quilombolas e expõe ameaças ao território."
  }
 ]
