@@ -192,4 +192,6 @@ def main():
 
 
 if __name__ == "__main__":
+    import regras_app_africas
+    C.INSTRUCAO += regras_app_africas.REGRAS_AFRICAS
     main()

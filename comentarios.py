@@ -388,4 +388,6 @@ def main():
 
 
 if __name__ == "__main__":
+    import regras_app_africas
+    INSTRUCAO += regras_app_africas.REGRAS_AFRICAS
     main()
