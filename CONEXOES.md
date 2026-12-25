@@ -226,7 +226,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - metricas.yml: Resultados das redes (agendado (UTC): 0 10 * * *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
 - narracao-livre.yml: Narração livre (texto sob pedido, só gera áudio) (acionado sob demanda ou pelo cron-job.org)
 - natal-fotos.yml: Buscar fotos de árvore de Natal (grátis) (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
-- natal-post.yml: Publicar post de Feliz Natal (feed) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
+- natal-post.yml: Publicar post de Feliz Natal (feed) (agendado (UTC): 0 9 25 12 *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - natal-publicar.yml: Publicar banners de Feliz Natal (stories) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - paginas-publicar.yml: Publicar páginas de privacidade e termos (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - painel-acoes.yml: Botões do painel (agendado (UTC): 7,37 * * * *). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
