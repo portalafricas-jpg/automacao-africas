@@ -68,5 +68,7 @@ if __name__ == "__main__":
         "agradecimento, opinião ou reação curta (ex.: 'Perfeito', 'Aprovado', 'Boa'), responda com educação e atenção e "
         "convide a pessoa a receber mais informações: 'Digite APP que enviamos mais informações, caso queira.' Use o convite "
         "uma vez só por resposta, de forma natural. Quando a pessoa só recusar ('não, muito obrigado'), responda curto e "
-        "cordial, sem convite.")
+        "cordial, sem convite. Se a pessoa perguntar o que aconteceu (ex.: 'o que aconteceu?', 'nossa, que novo'), NÃO invente "
+        "nem especule a causa: diga que, por enquanto, a informação divulgada é sobre o velório e a despedida, e convide: "
+        "'Digite APP que enviamos as informações divulgadas, caso queira.'")
     F.main()
