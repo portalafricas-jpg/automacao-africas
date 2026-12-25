@@ -1,11 +1,14 @@
 # Áfricas: redes sociais e respostas
-Atualizado em 23/12/2026
+Atualizado em 25/12/2026
 
 ## Como está hoje
 - Contas do Áfricas: Instagram @africasplay, Facebook (página Áfricas Play), Threads @africasplay, LinkedIn da página e TikTok @africasplay.
 - Comente APP no Instagram: quem comenta APP recebe a matéria no direct, em cartão com foto e botões. Quem aciona o robô é o cron-job.org.
+- Quem agradece ou elogia no Instagram e no Facebook também recebe no direct, em cartão com os botões "Ler a matéria" e "Baixar o app". Não entra em venda nem em falecimento. Desde 25/12/2026.
 - Comente APP em dois passos (seguir antes do link): desligado para o público. Só a conta do Washington passa pelo fluxo novo, em teste. A Meta não deixa conferir quem segue, porque falta o Acesso Avançado.
 - Respostas nos comentários: falas variadas, sem repetir as recentes. Se o direct não sair, a resposta manda procurar o app ou a matéria na bio.
+- Em elogio, agradecimento e reação curta, a resposta orienta sobre o que a pessoa disse e termina com o convite para o app. Desde 25/12/2026.
+- Quando o artista, a equipe ou a fonte agradece pela divulgação, a resposta agradece de volta e convida a comentar APP. Desde 25/12/2026.
 - Respostas no Facebook ligadas desde 16/12/2026. Respostas no Threads ligadas desde 16/12/2026.
 - LinkedIn da página: robô de respostas pronto e testado. As fontes não confirmam se está ligado.
 - TikTok em modo rascunho desde 16/12/2026: o vídeo vai para a caixa de entrada do app do TikTok e o Washington toca em Publicar no celular.
@@ -16,6 +19,7 @@ Atualizado em 23/12/2026
 ## Como se faz (arquivos, robôs e comandos)
 - Legenda do Instagram: `legenda_interesse.py`, usada pelos robôs.
 - Respostas nos comentários: `respostas_comentarios.py`. Ver como respondem, sem publicar: `ferramentas/teste_respostas.py`.
+- Regras de comentário do Áfricas Play: `regras_app_africas.py`. Entra em `comentarios.py` (Instagram) e `comentarios_fb.py` (Facebook). Mudou ali, muda nas duas redes.
 - Comente APP em dois passos: `comente_app_seguir.py`, configurado em `comente-app-seguir.json`.
 - Comentários de Facebook, LinkedIn e Threads: passos no `comentarios.yml` (`comentarios_fb.py`, `linkedin_comentarios.py`, `threads_comentarios.py`).
 - Ligar ou desligar as respostas: `comentarios-fb-config.json`, `linkedin-comentarios-config.json`, `threads-comentarios-config.json`.
@@ -31,7 +35,11 @@ Atualizado em 23/12/2026
 - Não rodar testes seguidos na Meta. A cota por hora é a mesma das respostas e dos posts.
 
 ## Regras e decisões do Washington
-- 23/12: matéria com mais de uma foto vira carrossel, uma foto por tela, com o amarelo do Áfricas nas telas com texto (no lugar do vermelho). Vale para Áfricas, Araraquara News e qualquer site novo. (com a data)
+- 25/12/2026, respostas do Áfricas: em elogio, agradecimento, opinião ou reação curta, responder com educação e convidar: "Temos muito mais matérias no app Áfricas Play. Comente APP aqui que a gente te manda a matéria e o link para baixar o app." Uma vez só por resposta. Sem emoji alegre em excesso.
+- 25/12/2026, reciprocidade: quando o artista, a equipe ou a fonte agradecer pela divulgação, agradecer de volta e convidar: "Você já viu a matéria completa? Comente APP aqui que a gente te manda mais informações." Uma vez só por resposta. Não usar esse convite em post de morte, velório ou sepultamento.
+- 25/12/2026, direct de elogio: quem agradece ou elogia recebe os botões "Ler a matéria" e "Baixar o app". Não em venda nem em falecimento.
+- 25/12/2026, respostas: quem só recusar ("não, muito obrigado") recebe resposta curta e cordial, sem convite.
+- 23/12: matéria com mais de uma foto vira carrossel, uma foto por tela, com o amarelo do Áfricas nas telas com texto (no lugar do vermelho). Vale para Áfricas, Araraquara News e qualquer site novo.
 - 23/12/2026, Comente APP: o cartão de um passo vale para todos. O fluxo de dois passos fica desligado para o público até o sim do Washington.
 - 23/12/2026, direct: cartão com foto e botões, sem emoji de celular. Até três botões por caixa. Falecimento: só o botão "Ler a matéria", sem pergunta.
 - 22/12/2026, legendas: um pedido só, "Quer saber ...? Digite APP e receba a matéria no direct." Sem data, preço, endereço, desfecho nem pergunta genérica ao público.
@@ -58,6 +66,7 @@ Atualizado em 23/12/2026
 
 ## Onde abrir mais (só o nome dos arquivos)
 - PADROES.md
+- regras_app_africas.py
 - estado/pendencias/2026-12-22-pedido-meta-mensagens.md
 - ajustes/tiktok-auditoria.md
 - comente-app-seguir.json

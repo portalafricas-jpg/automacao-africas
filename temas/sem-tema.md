@@ -2,6 +2,13 @@
 
 Se um assunto novo se repetir aqui, criar o tema em temas.json.
 
+- 25/12/2026: Cinema: registro do backfill dos cartazes (25/12/2026)
+- 25/12/2026: Cinema: caminho do backfill dos cartazes (25/12/2026)
+- 25/12/2026: Cinema: baixar os cartazes da matéria da semana para o refazer do carrossel (25/12/2026)
+- 25/12/2026: Natal: fotos gravadas no repositório pelo robô
+- 25/12/2026: Natal: buscar fotos gratuitas de árvore de Natal (artefato)
+- 25/12/2026: enviar_apple: preenche novidades da versão (campo obrigatório)
+- 25/12/2026: enviar_apple: mostra o erro completo da Apple
 - 24/12/2026: tempo-fotos: sincronizar antes de enviar
 - 24/12/2026: tempo-fotos: forçar inclusão da pasta ignorada
 - 24/12/2026: tempo: robô para baixar fotos gratuitas de sol, chuva e nublado
