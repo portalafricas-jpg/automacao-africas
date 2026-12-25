@@ -1,6 +1,9 @@
 name: app-an-certificado-play
 on:
   workflow_dispatch:
+
+permissions:
+  contents: write
 jobs:
   certificado:
     runs-on: ubuntu-latest
@@ -21,13 +24,15 @@ jobs:
           ns = next(n["id"] for n in cf.api("GET", f"/accounts/{cid}/storage/kv/namespaces?per_page=100")["result"] if n["title"] == "segredos-robo")
           k = json.loads(cf.api("GET", f"/accounts/{cid}/storage/kv/namespaces/{ns}/values/keystore-an", cru=True).decode())
           open("/tmp/an.jks", "wb").write(base64.b64decode(k["jks"]))
-          os.makedirs("resultado", exist_ok=True)
-          subprocess.run(["keytool", "-export", "-rfc", "-alias", k["alias"], "-file", "resultado/upload_certificate.pem",
+          os.makedirs("lojas/ficha/play", exist_ok=True)
+          subprocess.run(["keytool", "-export", "-rfc", "-alias", k["alias"], "-file", "lojas/ficha/play/upload_certificate.pem",
                           "-keystore", "/tmp/an.jks", "-storepass", k["senha"]], check=True)
           print(subprocess.run(["keytool", "-list", "-v", "-alias", k["alias"], "-keystore", "/tmp/an.jks", "-storepass", k["senha"]],
                                capture_output=True, text=True).stdout.split("SHA1:")[1].split("\n")[0].strip())
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: certificado-play-an
-          path: resultado/upload_certificate.pem
+      - name: guarda o certificado público no repositório
+        run: |
+          git config user.name "robo-an"; git config user.email "robo-an@users.noreply.github.com"
+          git add lojas/ficha/play/upload_certificate.pem
+          git commit -m "app AN: certificado público da chave de envio (redefinição Google Play)" || echo "sem mudança"
+          git push origin HEAD:main
