@@ -720,10 +720,18 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "13:34",
+   "titulo": "Sem Vila Belmiro, Santos irá desafiar duplo jejum no início de 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: matéria de bastidor/análise sobre jejum e reformas da Vila Belmiro, sem fato confirmado (resultado, próximo jogo com data/horário/adversário, contratação ou saída). Não atende à régua do cl"
   }
  ],
  "resumo": {
-  "nota baixa": 59,
+  "nota baixa": 60,
   "repetida": 16,
   "na fila": 7,
   "sem foto": 2,
