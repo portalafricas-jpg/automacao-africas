@@ -440,14 +440,39 @@
    "categoria": "cotidiano",
    "destino": "publicada",
    "detalhe": "7 vagas de emprego em Araraquara: Petcamp, Rumo e Bluefit"
+  },
+  {
+   "hora": "08:49",
+   "titulo": "Ferroviária adota plano astucioso e fala em ´classificação´ no retorno à elite estadual",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ferroviária: fala de planejamento e 'classificação' para o Paulistão 2027, sem jogo, resultado ou fato confirmado novo; é conteúdo de bastidor/entrevista. Nota mantida em 6 por ser da Ferroviá"
+  },
+  {
+   "hora": "08:49",
+   "titulo": "Noroeste contrata atacante Fabrício Daniel para o Campeonato Paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de atacante do Noroeste (Bauru), cidade fora da região de Araraquara e clube fora dos quatro grandes e da Ferroviária; sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "08:49",
+   "titulo": "Ferroviária adota plano astucioso e fala em ´classificação´ no retorno à elite estadual",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 35,
+  "nota baixa": 36,
   "repetida": 13,
-  "na fila": 3,
+  "na fila": 4,
   "sem foto": 2,
   "recusada pelo redator": 1,
-  "publicada": 1
+  "publicada": 1,
+  "não abriu": 1
  }
 }
