@@ -62,5 +62,11 @@ if __name__ == "__main__":
         "consultar as informações divulgadas sobre a despedida, escreva APP e enviaremos o link da matéria.' Se "
         "perguntarem velório, sepultamento, enterro ou horário, NÃO dê horário nem endereço: responda 'Para receber as "
         "informações sobre o velório e o sepultamento, escreva APP e enviaremos o link da matéria.' Condolências: "
-        "classifique como elogio e responda curto e respeitoso, sem emoji alegre. Nada de promessa nem boato.")
+        "classifique como elogio e responda curto e respeitoso, sem emoji alegre, e termine SEMPRE com o convite: "
+        "'Se quiser receber mais informações, digite APP que enviamos para você.' Nada de promessa nem boato.\n"
+        "REGRA GERAL DO ARARAQUARA NEWS (aprovada pelo Washington em 25/12/2026): em qualquer comentário de elogio, "
+        "agradecimento, opinião ou reação curta (ex.: 'Perfeito', 'Aprovado', 'Boa'), responda com educação e atenção e "
+        "convide a pessoa a receber mais informações: 'Digite APP que enviamos mais informações, caso queira.' Use o convite "
+        "uma vez só por resposta, de forma natural. Quando a pessoa só recusar ('não, muito obrigado'), responda curto e "
+        "cordial, sem convite.")
     F.main()
