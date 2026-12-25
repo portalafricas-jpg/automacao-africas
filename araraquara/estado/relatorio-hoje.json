@@ -744,15 +744,143 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Apresentação de ginástica da Fundesport no Lar Redenção e encerramento de atividades: release institucional sem informação útil para o morador e sem fato relevante; não entra."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Karl-Anthony Towns renova com os Knicks até 2031 por US$ 220 milhões",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube estrangeiro (Knicks, NBA), sem ligação com os quatro grandes de SP; fora da régua."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Botafogo anuncia Pezzolano e Amuzu, do Grêmio, é alvo de cinco clubes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Botafogo não está entre os quatro grandes de SP; rumor de alvo de clubes e contratação de treinador fora da régua. Nota baixa, sem ligação com a região."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Comércio fecha no Natal e reabre nesta sexta para a troca de presentes",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil: funcionamento do comércio no Natal e reabertura para trocas. Notícia de G1 sem cidade clara; relevância local moderada."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Lar dos Vicentinos prepara almoço especial de Natal em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Evento de Natal de instituição assistencial em Araraquara; sem data/horário úteis já passados, o almoço já ocorreu no Natal (25/12)."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Incêndio atinge sorveteria em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Incêndio em São Carlos (cidade fora da região, mas tragédia/incêndio permitido, nota 7, categoria regiao)."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Alerta para afogamentos: veja cuidados para evitar acidentes",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Dica genérica de segurança sobre afogamentos; orientação sem fato novo, sem cidade."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Calor marca feriado de Natal na região de São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Tempo de feriado em São Carlos; São Carlos fora da lista, sem tragédia, notícia do dia a dia."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "'Em Cena': Pagode do Noel reúne atrações musicais em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Pagode do Noel em Araraquara; evento de Natal, mas já passou/sem data clara no resumo. Cultura útil em fim de semana, nota moderada."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Idosa prepara almoço de Natal para pessoas em situação de vulnerabilidade em Leme",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Ação social de idosa em Leme, cidade fora da região de governo de Araraquara e sem caráter de serviço útil ao morador."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Casas de São Carlos e Araraquara levam decoração de Natal a todos os cômodos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Matéria de decoração de Natal de casas; conteúdo de entretenimento sem utilidade factual."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Promessa do basquete do Remo acerta transferência para o Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Basquete do Remo (Belém) com Palmeiras: transferência de promessa de clube fora da região, sem ligação com a Ferroviária; clube grande sem fato de jogo, mas é contratação de categoria de base de ou"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Comércio fecha no Natal e reabre nesta sexta para a troca de presentes",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Botafogo anuncia Pezzolano e Amuzu, do Grêmio, é alvo de cinco clubes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia nacional de mercado da bola (Botafogo, Grêmio, Palmeiras, São Paulo, Corinthians, Fluminense), sem ligação com Araraquara e região nem com a Ferroviária. Pela régua editorial (nota 0 a 5: notí"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "'Em Cena': Pagode do Noel reúne atrações musicais em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original sem informação suficiente (o quê, quem, onde, quando): é apenas uma chamada de vídeo com uma frase genérica sobre o Grupo Nosso Pagode e um evento sem data, horário, local ou endereço. "
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Incêndio atinge sorveteria em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original sem informação suficiente: não há endereço do estabelecimento, nome da sorveteria, horário exato nem detalhes do dano ou causa do incêndio. O conteúdo é apenas uma linha (\"Estabelecimen"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Lar dos Vicentinos prepara almoço especial de Natal em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original insuficiente: traz apenas a manchete e uma linha (\"Cardápio especial marca a celebração do dia 25 de dezembro na instituição\") e o restante é menu de navegação do site. Faltam o quê (de"
   }
  ],
  "resumo": {
-  "nota baixa": 62,
+  "nota baixa": 68,
   "repetida": 16,
-  "na fila": 7,
+  "na fila": 12,
   "sem foto": 2,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 7,
   "publicada": 1,
-  "não abriu": 2
+  "não abriu": 3
  }
 }
