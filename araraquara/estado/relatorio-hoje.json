@@ -40,9 +40,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Tabatinga (AM), cidade fora da região de governo de Araraquara e sem ligação com Araraquara e região. Nota 0 pela régua."
+  },
+  {
+   "hora": "02:03",
+   "titulo": "Centro da cidade recebe Feira Parque em Cena neste domingo (27)",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:04",
+   "titulo": "Previsão do tempo hoje para Taquaritinga do Norte (PE): Sol com muitas nuvens durante o dia e períodos de céu nublado; n",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Taquaritinga do Norte (PE), cidade fora da região de Araraquara e fora de Araraquara e região. Sem ligação com o público do portal."
   }
  ],
  "resumo": {
-  "nota baixa": 5
+  "nota baixa": 6,
+  "repetida": 1
  }
 }
