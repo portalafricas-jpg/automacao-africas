@@ -37,6 +37,7 @@ Atualizado em 24/12/2026
 - Lojas: lojas/listar_apps.py confere também o app Araraquara News no Google Play.
 
 ## Regras e decisões do Washington (com a data)
+- 25/12: cartaz de filme vem SEMPRE do site do Moviecom (as imagens da própria matéria do Moviecom). A API do app às vezes vem sem cartaz: não usar só ela. O cinema_semana.py salva os cartazes na pasta da matéria (foto-N.jpg) e o carrossel lê essa pasta. Refazer de matéria que já saiu do RSS: an-redes.yml com refazer_ig lê a pasta.
 - 10/12: crime vai sempre para "policial"; acidente não é caso de polícia.
 - 16/12: carrossel com todas as fotos e a tela final do app. Falecimento e imagem com texto usam a foto original.
 - 17/12: Edinho Silva é sempre coberto. Painel 3W sem login automático.
