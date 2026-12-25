@@ -736,10 +736,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "3: Reclamação de abandono em praça do Santa Clara com vídeo de morador; é fato de Araraquara mas sem informação oficial de providência, serviço ou fato grave. Entra apenas como denúncia de baixo peso,"
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Ginástica Artística Masculina da Fundesport realiza apresentação no Lar Redenção e encerra atividades de 2026",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Apresentação de ginástica da Fundesport no Lar Redenção e encerramento de atividades: release institucional sem informação útil para o morador e sem fato relevante; não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 61,
+  "nota baixa": 62,
   "repetida": 16,
   "na fila": 7,
   "sem foto": 2,
