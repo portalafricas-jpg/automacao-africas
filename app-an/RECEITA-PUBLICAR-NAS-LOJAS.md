@@ -271,3 +271,12 @@ Vindos da carta de outra aba e conferidos contra o que foi feito aqui. O que nã
 - Passada 1: conferi a carta de outra aba contra o relatório. Acrescentei o que faltava (painéis, APNs, textos de permissão, espaços de anúncio, canais, atualização de app publicado, rollback, erros pós-lançamento). Corrigi o que não bate com o Araraquara News (OneSignal não é usado aqui).
 - Passada 2: acrescentei as dores de hoje (itens 16.1 a 16.12) e o que deveria ter sido feito (item 17).
 - Passada 3: marquei como (confirmar) o que veio de conversa e não foi verificado no repositório: limite de certificados Apple, APNs, Firebase iOS, teste de anúncio, rollback do Expo, local da cópia da chave.
+
+---
+
+## 20. Registro: atualização OTA do Expo (25/12/2026, pedido do Washington)
+
+- Decisão registrada: a atualização OTA (Expo Updates) serve só para mudanças de JavaScript, ajustes de tela e lógica, e endpoints de API. Mudança nativa (dependência nativa ou código nativo) continua exigindo build e envio às lojas.
+- Ainda não foi ativada no Araraquara News. Só entra quando o app estiver nas duas lojas, na etapa de atualizações, com orientação passo a passo.
+- O e-mail da Expo sobre TestFlight não se aplica ao estado atual: o Araraquara News ainda não está no TestFlight, e a App Store está em análise.
+- Para o Áfricas: a mesma regra vale. Se a atualização OTA for usada, a orientação do Áfricas segue esta seção.
