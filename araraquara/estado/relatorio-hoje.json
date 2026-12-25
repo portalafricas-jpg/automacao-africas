@@ -152,10 +152,42 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica para Matão; previsão de chuva sem estragos não entra na régua de regiao, e o portal já tem previsão para Araraquara."
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chu",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:34",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas ",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:34",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de ",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Gavião Peixoto, cidade da região. Sem alerta, chuva comum; não é informação de alto valor e é fato de previsão genérica, nota 0 pela régua (previsão sem alerta fica fora do r"
+  },
+  {
+   "hora": "03:34",
+   "titulo": "ARARAQUARA: Ouvinte flagra motociclistas irregulares",
+   "fonte": "Portal Morada",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Ouvinte flagra motociclistas irregulares: conteúdo de rádio/enquete sobre infrações sem ação oficial nem fato de peso; não é ocorrência policial nem serviço útil. Matéria de baixo valor."
   }
  ],
  "resumo": {
-  "nota baixa": 13,
-  "repetida": 6
+  "nota baixa": 15,
+  "repetida": 8
  }
 }
