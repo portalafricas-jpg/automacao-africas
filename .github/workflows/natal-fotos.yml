@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   buscar:
@@ -18,7 +18,7 @@ jobs:
       - env:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: python ferramentas/natal_fotos.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: natal-fotos
-          path: natal-fotos/
+      - name: Gravar as fotos no repositório
+        run: |
+          git config user.name "robo" && git config user.email "robo@africasplay"
+          git add natal-fotos && git commit -q -m "Natal: fotos gratuitas" && git push -q origin HEAD:main || echo "nada novo"
