@@ -179,3 +179,93 @@ Configurações feitas à mão no App Store Connect:
 - Segunda passada: acrescentei o agendamento de 27/12, o caminho exato da redefinição, o pacote e o pedido separado do Áfricas, a regra do .pem, o status real das duas lojas e o que não se aplica ao Áfricas (ônibus, Moviecom, localização).
 - Terceira passada: removi afirmações que não foram verificadas (por exemplo, fotos da cidade na abertura do Áfricas, e a "chave de nuvem"), e marquei como (confirmar) o que depende de dados do Áfricas.
 - Ainda a confirmar: nomes exatos dos assuntos e dos perfis do Áfricas, e as credenciais que já existem com o Badu.
+
+---
+
+## 15. Itens acrescentados nesta revisão (25/12/2026, 12h)
+
+Vindos da carta de outra aba e conferidos contra o que foi feito aqui. O que não bate com o Araraquara News foi corrigido ou marcado.
+
+### 15.1 Painéis e contas (sem e-mail pessoal)
+- GitHub: repositório `automacao-africas`; Actions (workflows listados no item 3) e Secrets (só nomes).
+- Expo: conta da empresa (`@africasplay`), projeto `araraquara-news`, projectId em `app-an/app.json`.
+- Apple: conta de desenvolvedor da empresa; App Store Connect; app Araraquara News (app ID 6476938050; bundle `br.com.araraquaranews.app`).
+- Google Play Console: conta "WL Andrade ME"; app Araraquara News; pacote `br.com.app.gpu1790768...`.
+- Firebase: projeto `robo-africas`; apps Android e iOS dentro dele (confirmar se o iOS existe).
+- AdMob: conta da empresa; app Araraquara News; blocos já criados (só leitura).
+- Cloudflare: worker da prévia; KV `segredos-robo` (chaves do robô) e KV de dados do app; R2 `app-an-audios`.
+- Google Cloud: projeto das contas de serviço (confirmar nome).
+- OneSignal: não é usado no Araraquara News. As notificações são pelo Expo com Firebase. Não replicar OneSignal no Áfricas sem decisão.
+
+### 15.2 Chaves e certificados (nomes, nunca valores)
+- Apple: secret `ASC_API_KEY_P8` (chave da API do App Store Connect). Erro comum: secret colado sem o cabeçalho e rodapé do .p8.
+- Apple: certificado de distribuição e perfil de provisionamento são criados pelo EAS. Limite de certificados de distribuição por conta: a conversa citou três certificados (confirmar o limite exato no painel antes de criar outro).
+- APNs (notificação no iPhone): não foi criada nesta fase do Araraquara News. Para o Áfricas, criar a chave APNs e ligar ao Expo antes de testar notificação no iPhone (confirmar).
+- FCM V1 (Android): chave no cofre do Cloudflare, ligada ao EAS.
+- Android: chave de assinatura do robô em `segredos-robo` / `keystore-an`. Perdida a chave de envio, o procedimento é a redefinição (item 9.6).
+- Conta de serviço do Google Play: secret `PLAY_SERVICE_ACCOUNT_JSON`.
+- Recuperação: a cópia da chave do Android precisa existir em lugar seguro fora do robô (confirmar onde o Washington guarda), porque a redefinição leva dias.
+
+### 15.3 Atualização de app já publicado (caso do Áfricas)
+- Identificador não muda. O app do Áfricas já está nas lojas: o pacote e o bundle têm de ser exatamente os publicados (confirmar).
+- Versão nova: subir o número da versão e o build (iOS) e o `versionCode` (Android) acima do último publicado.
+- Mudança só de código, sem nova build nativa: pode ir pela atualização do Expo, se o app usar esse canal (confirmar). Mudança de bibliotecas nativas, ícone, nome do app ou permissões exige build nova.
+- Antes de enviar: conferir se o identificador bate com o publicado.
+- Volta atrás (rollback): na Play, parar a faixa de produção e publicar a versão anterior; na Apple, não há volta direta, então a correção é nova versão. Registrar isso como risco.
+- Erros depois do lançamento: olhar travamentos no Play Console (Android vitals) e no App Store Connect (falhas), e a cada publicação conferir notificações e anúncios.
+
+### 15.4 Textos de permissão (exigidos pela Apple)
+- Notificações: a Apple mostra o pedido do sistema. Antes, o cartão nosso ("Permitir" / "Agora não"). Recusar não trava nada.
+- Localização: retirada do Araraquara News em 18/12. Se voltar, o texto de permissão precisa dizer para quê.
+- Conferir os textos em `app.json` (campos de permissão) antes de cada envio.
+
+### 15.5 Espaços de anúncio
+- Faixa 320 x 100 no meio da Home; bloco "Bandeira" nos dois espaços da matéria (marca.js).
+- Só leitura no AdMob até a fase 7. Teste de anúncio antes de ligar de verdade (confirmar se foi feito).
+
+### 15.6 Canais e fontes que o app mostra
+- Ver item 4 (fontes), e no Araraquara News: YouTube De Bate e Pronto (jogos), TV Câmara (sessões), Instagram @araraquara_news, RSS do site.
+
+---
+
+## 16. Dores de hoje (25/12/2026), até as lojas
+
+1. Chave da Apple recusada pelo Expo por formato (pkcs8). Solução: refazer o secret com o .p8 inteiro, pelo site do GitHub (a API de secrets recusa o agente).
+2. Envio para a Apple recusou "novidades desta versão" vazio (409). Solução: preenchido pelo `enviar_apple.py`.
+3. Game Center marcado sem recurso no build (409). Solução: desmarcar na versão no App Store Connect.
+4. Classificação etária pendente. Solução: respostas aprovadas pelo Washington.
+5. Build Android assinado pela chave gerenciada pelo EAS, recusada pelo Google Play. Solução: `credentialsSource: local` e redefinição da chave de envio.
+6. Chave de envio do Android perdida (o Washington não tinha cópia). Solução: redefinição no Play Console, 25/12, com motivo "Perdi a chave de upload". Validade: 27/12/2026, 11h25 (Brasília).
+7. Caminho do Play Console mudou; menus "Configurações" e "Integridade do app" não levaram à tela. Solução: "Protegido com o Google Play" > "Gerencie a Assinatura de Apps do Google Play".
+8. Arquivo .pem não pôde ser enviado pelo Claude (proteção contra arquivo com extensão de chave). Solução: o robô gravou o certificado público no repositório; o Washington baixou e enviou.
+9. O Claude abriu a browser em nuvem por engano (não logada no Google) e não entrou com senha. Lição: o Chrome do Washington é o que tem as sessões; confirmar a aba certa antes de navegar.
+10. Chrome travava com o computador bloqueado. Solução: aprovar o pedido pelo celular quando aparecer.
+11. Aba do Chrome fica muda durante a chamada de voz: o som só volta se o Washington ativar na aba.
+12. Agendamento para 27/12, 11h35 (Brasília): envia o AAB e publica a ficha sem aprovação do Washington, com resultado no painel do Áfricas. Se a chave ainda não estiver válida, a tarefa registra e encerra.
+
+---
+
+## 17. O que deveria ter sido feito antes (e vale para o Áfricas)
+
+- Guardar cópia da chave de assinatura do Android em lugar seguro logo na criação. Sem ela, a redefinição levou dias.
+- Verificar antes de criar qualquer certificado o limite de certificados da conta Apple.
+- Gravar a lista de painéis, contas e nomes de segredos em um só lugar desde o início (esta receita é o começo disso).
+- Testar a abertura num aparelho Android real antes da primeira montagem (o texto cortado só apareceu no aparelho).
+- Anotar a classificação etária e as declarações de dados do Google Play com a resposta exata dada (para repetir no app novo, sem refazer tudo).
+- Registrar cada dor no momento em que aparece, e não só no fim.
+
+---
+
+## 18. Protocolo até as lojas abrirem (este relatório)
+
+- Cada problema novo que aparecer até o app entrar nas duas lojas entra no item 16 com data e solução.
+- Cada mudança de processo vira regra no item 17.
+- Quando o Google Play publicar e a App Store aprovar, faço a última revisão: passos de hoje até a publicação, o que deu certo, e o que faria diferente. Depois o relatório fecha.
+
+---
+
+## 19. Revisão desta rodada
+
+- Passada 1: conferi a carta de outra aba contra o relatório. Acrescentei o que faltava (painéis, APNs, textos de permissão, espaços de anúncio, canais, atualização de app publicado, rollback, erros pós-lançamento). Corrigi o que não bate com o Araraquara News (OneSignal não é usado aqui).
+- Passada 2: acrescentei as dores de hoje (itens 16.1 a 16.12) e o que deveria ter sido feito (item 17).
+- Passada 3: marquei como (confirmar) o que veio de conversa e não foi verificado no repositório: limite de certificados Apple, APNs, Firebase iOS, teste de anúncio, rollback do Expo, local da cópia da chave.
