@@ -72,10 +72,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo para Borborema, cidade da região. Não é notícia útil nem factual relevante: é previsão genérica de uma cidade pequena, sem alerta, sem efeito direto ao morador de Araraquara. Abai"
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Ibitinga (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+   "fonte": "Busca Ibitinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Cândido Rodrigues (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas ",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Cândido Rodrigues é de cidade da região, mas é previsão genérica de outra cidade, sem serviço ou alerta de estragos; por régua, notas de previsão de outras cidades não são cont"
   }
  ],
  "resumo": {
-  "nota baixa": 8,
-  "repetida": 1
+  "nota baixa": 9,
+  "repetida": 2
  }
 }
