@@ -968,10 +968,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de outro estado/interior sem ligação com Araraquara e região; conteúdo de engajamento genérico, sem fato local. Título truncado e sem dados úteis."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Comercial volta a enfrentar América-SP após 16 anos; veja retrospecto contra rivais da A4",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de jogo/retrospecto da Série A4 (Comercial x América-SP), que não é um dos quatro grandes de São Paulo nem da Ferroviária, sem ligação direta com Araraquara. Fora da régua editorial; nota 0"
   }
  ],
  "resumo": {
-  "nota baixa": 78,
+  "nota baixa": 79,
   "repetida": 16,
   "na fila": 13,
   "sem foto": 2,
