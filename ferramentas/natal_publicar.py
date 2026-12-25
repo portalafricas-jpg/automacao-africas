@@ -11,5 +11,9 @@ for conta, arquivo in ITENS:
     img = Image.open(os.path.join(RAIZ, arquivo)).convert("RGB")
     fbid, url = A.subir_foto_facebook(img, tk, pag)
     R.publicar_story(url, tk, ig)
-    R.meta("POST", f"{pag}/feed", tk, {"message": "Feliz Natal!", "attached_media": json.dumps([{"media_fbid": fbid}])})
-    print(nome, "story no Instagram e foto no Facebook: ok")
+    print(nome, "story no Instagram: ok")
+    try:
+        R.meta("POST", f"{pag}/feed", tk, {"message": "Feliz Natal!", "attached_media": json.dumps([{"media_fbid": fbid}])})
+        print(nome, "foto no Facebook: ok")
+    except Exception as e:
+        print(nome, "Facebook não publicou (limite da Meta):", str(e)[:200])
