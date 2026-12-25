@@ -48,6 +48,15 @@ pedir("PATCH", f"/appStoreVersions/{vid}/relationships/build",
       {"data": {"type": "builds", "id": bid}})
 print("build anexado")
 
+# novidades da versão (campo obrigatório na pt-BR)
+locs = pedir("GET", f"/appStoreVersions/{vid}/appStoreVersionLocalizations")["data"]
+for loc in locs:
+    if loc["attributes"]["locale"] == "pt-BR" and not loc["attributes"].get("whatsNew"):
+        pedir("PATCH", f"/appStoreVersionLocalizations/{loc['id']}",
+              {"data": {"type": "appStoreVersionLocalizations", "id": loc["id"],
+                        "attributes": {"whatsNew": "Nova versão do Araraquara News, com novo ícone e ajustes gerais."}}})
+        print("novidades pt-BR preenchidas")
+
 # envia para análise
 rs = pedir("POST", "/reviewSubmissions", {"data": {"type": "reviewSubmissions",
            "attributes": {"platform": "IOS"},
