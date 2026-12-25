@@ -2240,11 +2240,19 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Edital de concurso da Unesp Araçatuba, de outra cidade e sem relação com Araraquara e região; concurso universitário burocrático sem muitas vagas. Fora da régua."
+  },
+  {
+   "hora": "22:49",
+   "titulo": "Turista morre após ser espancado por grupo em Guarujá, SP",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Turista morto após espancamento em Guarujá, cidade fora da região de Araraquara e sem ligação direta com o morador. Crime grave, mas sem efeito direto na região; fica abaixo da linha de entrada por"
   }
  ],
  "resumo": {
   "na fila": 22,
-  "nota baixa": 175,
+  "nota baixa": 176,
   "repetida": 61,
   "publicada": 8,
   "sem foto": 1,
