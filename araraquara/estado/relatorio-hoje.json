@@ -944,10 +944,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Palmeiras: brincadeira de treinador sobre folga e kartcross é bastidor/divulgação sem fato confirmado relevante; cortado pela régua (nota 0)."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "O falecimento, aos 54 anos, de Sônia de Oliveira Rocetti - São Carlos em Rede",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site). São Carlos fora da lista, falecimento: nota 0."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Litoral de SP tem 54 impróprias para banho | Diário do Grande ABC - Notícias e informações",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Balneabilidade do litoral de SP não tem ligação com Araraquara e região; notícia estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Há 32 anos, idosa prepara almoço de Natal para pessoas em situação de vulnerabilidade no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de outro estado/interior sem ligação com Araraquara e região; conteúdo de engajamento genérico, sem fato local. Título truncado e sem dados úteis."
   }
  ],
  "resumo": {
-  "nota baixa": 75,
+  "nota baixa": 78,
   "repetida": 16,
   "na fila": 13,
   "sem foto": 2,
