@@ -17,7 +17,7 @@ H = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}
 def pedir(m, c, corpo=None):
     r = requests.request(m, A + c, headers=H, json=corpo, timeout=120)
     if r.status_code >= 300:
-        print("ERRO", m, c, r.status_code, r.text[:600])
+        print("ERRO", m, c, r.status_code, r.text[:6000].replace("\n"," "))
         sys.exit(1)
     return r.json() if r.text else {}
 
