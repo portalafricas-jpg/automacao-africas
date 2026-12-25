@@ -1,0 +1,24 @@
+name: Buscar fotos de árvore de Natal (grátis)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: python ferramentas/natal_fotos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: natal-fotos
+          path: natal-fotos/
