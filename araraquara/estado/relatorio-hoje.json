@@ -64,10 +64,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo genérica para Boa Esperança do Sul, cidade da região, sem serviço útil nem fato relevante; o portal já publica previsões de Araraquara. Nota baixa, fora da régua."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Previsão do tempo hoje para Borborema (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo para Borborema, cidade da região. Não é notícia útil nem factual relevante: é previsão genérica de uma cidade pequena, sem alerta, sem efeito direto ao morador de Araraquara. Abai"
   }
  ],
  "resumo": {
-  "nota baixa": 7,
+  "nota baixa": 8,
   "repetida": 1
  }
 }
