@@ -1168,10 +1168,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Título indica novos horários de transporte a partir de 5 de outubro, data já passada em relação a 25/12/2026, o que sugere notícia velha ou com informação desatualizada. Sem fato novo confirmado, f"
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Noroeste acerta o retorno do atacante Fabrício Daniel",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Noroeste é clube de Bauru, fora da linha editorial; não é um dos quatro grandes nem a Ferroviária. Esporte de outra cidade sem ligação com Araraquara: nota baixa."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Homem é morto e bebê de 1 ano e 6 meses é baleado três vezes em ataque durante ceia de Natal no AM",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Crime em Amazonas, notícia nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "18:48",
+   "titulo": "Cronograma dos servicos de zeladoria urbana",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Regiao-oficial: cronograma de zeladoria sem informação de cidade nem conteúdo útil claro, sem texto suficiente para avaliar; não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 99,
+  "nota baixa": 102,
   "repetida": 18,
   "na fila": 14,
   "sem foto": 2,
