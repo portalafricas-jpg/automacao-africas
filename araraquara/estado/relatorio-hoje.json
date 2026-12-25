@@ -248,10 +248,26 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Eleição da Mesa Diretora da Câmara de Araraquara para 2027 e 2028, mas a notícia é de 27 de novembro, já coberta antes; trata-se de fato velho e sem novidade. Não entra; a categoria seria politica cas"
+  },
+  {
+   "hora": "04:49",
+   "titulo": "01/12/2026 - Confira a programação de fim de ano em Cândido Rodrigues.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Programação de fim de ano em Cândido Rodrigues: a notícia é de 01/12/2026, portanto antiga em relação a hoje (25/12/2026), e sem informação útil nova. Notícia velha = nota 0."
+  },
+  {
+   "hora": "04:49",
+   "titulo": "24/03/2026 - Câmara Municipal de Cândido Rodrigues manifesta pesar pelo falecimento de Nelsinho Rozani e sua esposa Fáti",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de pesar por falecimento (Câmara de Cândido Rodrigues). Notas de falecimento não entram: nota 0. Também é de 24/03/2026, notícia antiga."
   }
  ],
  "resumo": {
-  "nota baixa": 21,
+  "nota baixa": 23,
   "repetida": 10
  }
 }
