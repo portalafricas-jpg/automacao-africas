@@ -13,7 +13,7 @@ IG_USUARIO = "araraquara_news"
 SITE = "https://www.araraquaranews.com.br"
 FEEDS = [SITE + "/noticias.xml", "https://araraquaranews.com.br/noticias.xml", SITE + "/rss", SITE + "/feed"]
 PERFIL = "https://www.instagram.com/araraquara_news/"
-CORTE = "2026-12-25T05:12"
+CORTE = "2026-12-25T05:09"
 
 
 def chave_da_conta():

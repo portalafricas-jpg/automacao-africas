@@ -45,6 +45,7 @@ Atualizado em 23/12/2026
 - Convite do app (só na fase 2, quando o app estiver nas lojas): vai na próxima vez que a pessoa escrever APP, dentro das 24 h da Meta, uma vez por pessoa. Também vai nas publicações e stories do lançamento. Nada fora da janela.
 - 23/12: protocolo de tempo: nenhuma ação passa de 2 minutos. Criar alarme para quem passar disso.
 
+- 25/12: comentário curto sobre a matéria (ex.: "Muito quente") também recebe resposta com o convite do APP, no Instagram e no Facebook. Sem resposta: só emoji, só marcação de amigo ou conversa entre seguidores. Regras em araraquara/regras_app_an.py; teste sem publicar: teste-legendas.yml, opção semresposta.
 - Previsão do tempo: modelo DEFINITIVO, aprovado em 24/12/2026 (vídeo de 16 s com música). Não usar outro. Regras em PADROES.md.
 
 ## Reels do AN (modelo aprovado em 23/12/2026)
