@@ -288,7 +288,7 @@ def tratar_outro(c, post, vistos):
     tipo, resposta = classificar(c, post)
     vistos[c["id"]] = {"tipo": tipo, "em": datetime.now(timezone.utc).isoformat()}
     link_post = post.get("ig_link") or ""
-    if tipo in ("elogio", "pergunta") and resposta:
+    if tipo in ("elogio", "pergunta", "outro") and resposta:      # "outro" só traz resposta no Araraquara News (25/12/2026)
         try:
             meta("POST", f"{c['id']}/replies", {"message": resposta})
             log(f"{tipo.capitalize()}: @{autor} -> respondido: {resposta}")

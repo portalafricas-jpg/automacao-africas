@@ -116,7 +116,7 @@ def tratar(c, post, nome, token, vistos):
     tipo, resposta = C.classificar({"username": autor, "text": texto}, post)
     vistos[c["id"]] = {"tipo": tipo, "em": datetime.now(timezone.utc).isoformat()}
     log(f"{nome} · {tipo}: {autor}: {texto[:80]}")
-    if tipo in ("elogio", "pergunta") and resposta:
+    if tipo in ("elogio", "pergunta", "outro") and resposta:      # "outro" só traz resposta no Araraquara News (25/12/2026)
         responder(c["id"], resposta, token, tipo)
         # 25/12/2026: quem agradece ou elogia também recebe no direct os botões Ler a matéria / Baixar o app
         if tipo == "elogio" and not post.get("venda") and not C.e_falecimento(post) and not SECO:

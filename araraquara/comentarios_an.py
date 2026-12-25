@@ -13,6 +13,7 @@ IG_USUARIO = "araraquara_news"
 SITE = "https://www.araraquaranews.com.br"
 FEEDS = [SITE + "/noticias.xml", "https://araraquaranews.com.br/noticias.xml", SITE + "/rss", SITE + "/feed"]
 PERFIL = "https://www.instagram.com/araraquara_news/"
+CORTE = "2026-12-25T05:12"
 
 
 def chave_da_conta():
@@ -151,6 +152,10 @@ def main():
         ligado = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "comente-app-an.json"))).get("ligado")
     except Exception:
         ligado = False
+    # comentário curto que ficou sem resposta antes da regra nova (25/12/2026, 2h às 2h30) volta para a fila uma vez
+    ler = c.ler_vistos
+    c.ler_vistos = lambda: {k: v for k, v in ler().items()
+                            if not (v.get("tipo") == "outro" and "2026-12-25T04:00" < v.get("em", "") < CORTE)}
     if not ligado:
         for p in posts[:8]:
             c.log(f"  {p['titulo'][:70]} -> {p['link']}")

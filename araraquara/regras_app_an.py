@@ -18,4 +18,9 @@ REGRAS_AN = (
     "PERGUNTA SOBRE O QUE ACONTECEU (ex.: 'o que aconteceu?', 'nossa, que novo', 'muita gente, o que foi?'): NÃO invente "
     "nem especule a causa. Diga que, por enquanto, a informação divulgada é sobre o velório e a despedida, e convide: "
     "'Digite APP que enviamos as informações divulgadas, caso queira.'"
+    "\nCOMENTÁRIO CURTO SOBRE O ASSUNTO DA MATÉRIA (ex.: 'Muito quente', 'que chuva', 'já estava na hora', 'eita'): o tipo é "
+    "'outro', mas AQUI A RESPOSTA NÃO FICA VAZIA. Responda simpático, ligado ao que a pessoa disse e ao que está na matéria, e "
+    "convide: 'Digite APP que enviamos mais informações, caso queira.' Em crime, polícia, política ou justiça, não concorde, "
+    "não opine e não julgue: agradeça a participação e convide. A resposta só fica vazia quando for apenas emoji, apenas "
+    "marcação de amigo (@fulano) ou conversa entre seguidores."
 )

@@ -18,3 +18,10 @@ for m in c.meta("GET", f"{c.IG}/media", {"fields": "id,caption,permalink,timesta
             if not resp:
                 print("   decisão:", c.classificar(k, {"titulo": t, "link": a.SITE}))
 print("Comentários sem resposta nos 60 últimos posts:", nos)
+for titulo, texto, coms in [
+        ("Previsão do tempo em Araraquara para 25 dez", "Máxima de 35 graus, mínima de 24, garoa fraca, 41% de chance de chuva.", ["Muito quente", "kkkk", "@maria", "🔥🔥", "Eita calor"]),
+        ("Homem é preso suspeito de furto em Araraquara", "Um homem foi preso suspeito de furto.", ["Tem que mofar na cadeia", "Mais um"]),
+        ("Nota de falecimento: José da Silva", "Velório divulgado pela família.", ["Meus sentimentos"])]:
+    c.texto_da_materia = lambda link, cache={}, t=texto: t
+    for com in coms:
+        print(titulo[:30], "|", com, "=>", c.classificar({"username": "leitor", "text": com}, {"titulo": titulo, "link": "x"}))
