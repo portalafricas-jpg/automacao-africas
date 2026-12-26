@@ -1696,12 +1696,28 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de transferência de jogador do Vasco para o Santos Laguna (México). Não tem ligação com Araraquara e região, é notícia nacional de esporte sem efeito direto na cidade, e o conteúdo é de negoci"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "FPF fecha parceria com Sportradar para dados e integridade",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Parceria institucional da FPF com a Sportradar (dados e integridade, 2027-2029). Não é fato do clube da régua, não tem efeito direto em Araraquara nem é útil ao morador; release institucional sem i"
+  },
+  {
+   "hora": "20:33",
+   "titulo": "GCM flagra venda de drogas e prende suspeito por tráfico",
+   "fonte": "Comando VP",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime (tráfico de drogas) em Araraquara, prisão pela GCM no Parque São Paulo, vai para policial. Marcada como repetida: mesmo fato da notícia 'Araraquara: GAT da GCM prende indivíduos por tráfico no P"
   }
  ],
  "resumo": {
   "na fila": 32,
-  "nota baixa": 95,
-  "repetida": 60,
+  "nota baixa": 96,
+  "repetida": 61,
   "sem foto": 3,
   "publicada": 8,
   "recusada pelo redator": 8,
