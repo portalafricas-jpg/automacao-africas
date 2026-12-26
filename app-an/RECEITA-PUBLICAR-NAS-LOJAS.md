@@ -343,3 +343,8 @@ Pasta: `lojas/ficha/telas-iphone` (32 arquivos no total).
 - iPad: FALTA. Nenhum arquivo.
 
 Para segunda-feira: subir na versão 71.0.1 os 8 arquivos de cada tamanho que a loja lista. Para o 6,9, primeiro gerar os 8 arquivos e conferir. Cada tamanho entra só depois do ok do Washington.
+
+### 24.2 Telas de iPad (26/12, geradas)
+- Pasta `lojas/ficha/telas-ipad`, 8 arquivos `tela1_ipad13.png` a `tela8_ipad13.png`, 2064 x 2752 (13 polegadas).
+- Como foram feitas: a tela de celular foi centralizada num fundo da mesma cor, porque as telas são de celular. Não são capturas de um iPad de verdade.
+- Antes de subir: o Washington confere se aceita esse formato ou se quer capturas reais do app rodando no iPad. Se o app não rodar no iPad, a alternativa é retirar o iPad da lista de aparelhos suportados.
