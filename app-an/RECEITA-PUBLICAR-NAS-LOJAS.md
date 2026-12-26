@@ -200,7 +200,7 @@ Vindos da carta de outra aba e conferidos contra o que foi feito aqui. O que nã
 ### 15.2 Chaves e certificados (nomes, nunca valores)
 - Apple: secret `ASC_API_KEY_P8` (chave da API do App Store Connect). Erro comum: secret colado sem o cabeçalho e rodapé do .p8.
 - Apple: certificado de distribuição e perfil de provisionamento são criados pelo EAS. Limite de certificados de distribuição por conta: a conversa citou três certificados (confirmar o limite exato no painel antes de criar outro).
-- APNs (notificação no iPhone): não foi criada nesta fase do Araraquara News. Para o Áfricas, criar a chave APNs e ligar ao Expo antes de testar notificação no iPhone (confirmar).
+- APNs (notificação no iPhone): NÃO foi criada. Verificado em 26/12: não existe chave APNs no repositório nem nos segredos do GitHub. O identificador do app na Apple já tem Push Notifications ligado (verificado pela API). Falta criar a chave e cadastrar no Expo. Para o Áfricas, fazer isso antes de testar push no iPhone.
 - FCM V1 (Android): chave no cofre do Cloudflare, ligada ao EAS.
 - Android: chave de assinatura do robô em `segredos-robo` / `keystore-an`. Perdida a chave de envio, o procedimento é a redefinição (item 9.6).
 - Conta de serviço do Google Play: secret `PLAY_SERVICE_ACCOUNT_JSON`.
@@ -312,3 +312,4 @@ Regra: nada é dado como enviado, pronto ou no ar sem prova na própria loja. Va
 - Em 26/12, com a permissão liberada no iPhone, o Expo recusou o envio: "Could not find APNs credentials for br.com.araraquaranews.app" (InvalidCredentials). O outro aparelho inscrito recebeu o recibo "ok".
 - Causa: falta a chave de notificação da Apple (APNs) cadastrada no Expo para o app iOS. Sem ela, nenhum push chega ao iPhone.
 - Para corrigir: criar a chave APNs na conta Apple e enviar ao Expo (exige login do Washington na conta Apple e ok dele). Só depois disso o aviso chega ao iPhone.
+- Passo a passo para o Áfricas (e para o Araraquara News): (1) na conta Apple, criar uma chave de notificação (APNs) e baixar o arquivo .p8, guardando o ID da chave e o ID da equipe; (2) no Expo, projeto do app, Credentials, iOS, Push Notifications, enviar essa chave; (3) confirmar com um envio de teste para o iPhone, lendo o recibo na rodada. A etapa (1) exige o login do Washington na conta Apple, porque o agente não consegue criar essa chave daqui.
