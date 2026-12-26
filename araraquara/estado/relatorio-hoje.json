@@ -192,11 +192,51 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica de Gavião Peixoto (sol com nuvens, névoa ao amanhecer) sem alerta nem efeito relevante. Já há previsões do tempo para Araraquara no portal nos últimos dias; release de clima"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol com algumas nuvens; não chove",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Rio Claro (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:18",
+   "titulo": "Previsão do tempo hoje para Ibaté (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:19",
+   "titulo": "Previsão do tempo hoje para Conchal (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Conchal, cidade fora da região de governo de Araraquara e sem tragédia, estrada ou efeito direto para o morador. Release de clima genérico sem informação útil."
+  },
+  {
+   "hora": "04:19",
+   "titulo": "Previsão do tempo hoje para São Carlos - SP (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para São Carlos, fora da lista e sem tragédia, estrada ou caso de engajamento. Notícia comum de São Carlos, não interessa. Já há previsão de Araraquara cobrindo o tempo local."
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 10,
-  "repetida": 13
+  "nota baixa": 12,
+  "repetida": 16
  }
 }
