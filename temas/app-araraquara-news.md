@@ -66,6 +66,8 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - 24/12: o iOS declara que não usa criptografia própria (app.json).
 - 24/12: só o certificado criado nas tentativas do dia foi revogado.
 - 24/12: atalho ?aba= foi criado para as telas e desfeito.
+- 26/12: matéria e pauta nunca entram sem foto, no app e no site do Araraquara News. Se o RSS não traz foto, usa a foto original da matéria passando pelo sistema leve (og:image). Não existe filtro que deixe a matéria de fora por falta de foto.
+- 26/12: Favoritos e Monte seu app sem ônibus (o ônibus fica só no Hora Bus).
 - Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
 
 ## Falta
