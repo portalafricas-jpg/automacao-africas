@@ -1640,11 +1640,27 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: notícia de transferência/saída de atletas do time feminino do Palmeiras, sem ligação com Araraquara e região. Pelas regras editoriais, esporte dos quatro grandes só entra quando for próximo "
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Campinas oferece aulas gratuitas de natação para adultos e idosos",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Campinas está fora da região de governo de Araraquara e não tem ligação com a cidade; aulas gratuitas de natação para adultos e idosos são de outra cidade, sem efeito direto aqui."
+  },
+  {
+   "hora": "19:49",
+   "titulo": "Atlético libera meia-atacante, mas mantém percentual sobre venda futura",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube fora da lista (Atlético-MG e CRB não são os quatro grandes de São Paulo); negociação de percentual sobre venda futura é bastidor de clube, nota 0."
   }
  ],
  "resumo": {
   "na fila": 30,
-  "nota baixa": 93,
+  "nota baixa": 95,
   "repetida": 59,
   "sem foto": 3,
   "publicada": 8,
