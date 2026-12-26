@@ -560,12 +560,60 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Alerta de tempestade em 33 municípios de São Paulo, sem cidade da região de Araraquara citada e sem efeito direto comprovado aqui; notícia estadual genérica, fora da régua (sem estragos nem tragédi"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Álbum de Araraquara de 1915 retrata cidade do café",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "9 vagas de emprego em Araraquara: Essencial Nutrição e Stefanini",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Antena 10 FM",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Título é só o nome da emissora de rádio, sem fato noticiável nem informação útil; release sem conteúdo."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Presente não serviu? A loja nem sempre é obrigada a trocar",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Orientação genérica de direito do consumidor, sem fato local nem prazo; é dica de conteúdo evergreen, não notícia factual da cidade."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "GCM atende ocorrência de violência doméstica em Araraquara; suspeito é liberado",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Caso factual de violência doméstica em Araraquara (atendimento da GCM). Porém é mesmo fato já coberto: o portal publicou sobre GCM e violência doméstica nas últimas 24h (prende dois por violência domé"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Lateral do São Paulo entra no radar de dois clubes argentinos",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor e 'interesse' de clubes argentinos por jogador do São Paulo que não está nos planos: é rumor/bastidor, cortado pela régua (nota 0)."
   }
  ],
  "resumo": {
   "na fila": 8,
-  "nota baixa": 26,
-  "repetida": 28,
+  "nota baixa": 29,
+  "repetida": 31,
   "sem foto": 2,
   "publicada": 6
  }
