@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T21:59+00:00",
+ "atualizado": "2026-12-26T20:58+00:00",
  "dias_no_topo": 3,
  "trailers": [
   {
@@ -7,26 +7,18 @@
    "titulo": "Oswald | Trailer Oficial Dublado | Disney+",
    "marca": "Disney+ Brasil",
    "tipo": "streaming",
+   "plataforma": "Disney+ Brasil",
    "publicado": "2026-12-25T16:53:27Z",
    "canal": "UCApaSzvP6jM9rfs8UbcqD1g",
    "nome": "Oswald",
    "topo_ate": "2026-12-28T16:53:27+00:00"
   },
   {
-   "id": "dXfoUTGi9Ow",
-   "titulo": "O Problema dos 3 Corpos: Temporada 2 | Trailer oficial | Netflix",
-   "marca": "Netflix Brasil",
-   "tipo": "streaming",
-   "publicado": "2026-12-23T15:00:03Z",
-   "canal": "UCc1l5mTmAv2GC_PXrBpqyKQ",
-   "nome": "O Problema dos 3 Corpos: Temporada 2",
-   "topo_ate": "2026-12-26T15:00:03+00:00"
-  },
-  {
    "id": "ZrnPy9VVtXQ",
    "titulo": "Disney Twisted-Wonderland | Temporada 2 | Trailer Oficial Legendado | Disney+",
    "marca": "Disney+ Brasil",
    "tipo": "streaming",
+   "plataforma": "Disney+ Brasil",
    "publicado": "2026-12-22T18:30:37Z",
    "canal": "UCApaSzvP6jM9rfs8UbcqD1g",
    "nome": "Disney Twisted-Wonderland",
@@ -37,6 +29,7 @@
    "titulo": "A Lenda de Zelda | Trailer Oficial | Legendado",
    "marca": "Sony Pictures Brasil",
    "tipo": "distribuidora",
+   "plataforma": "",
    "publicado": "2026-12-22T14:20:32Z",
    "canal": "UC9NXpIA01HVRhYgcEbs80Nw",
    "nome": "A Lenda de Zelda",
@@ -47,6 +40,7 @@
    "titulo": "TIGRE DE PAPEL | Trailer 2 Oficial Legendado",
    "marca": "Diamond Films Brasil",
    "tipo": "distribuidora",
+   "plataforma": "",
    "publicado": "2026-12-21T16:00:26Z",
    "canal": "UCSTx0Mxios9SL45btnJhSsQ",
    "nome": "TIGRE DE PAPEL",
@@ -57,6 +51,7 @@
    "titulo": "O SENHOR DAS ARMAS 2 | Trailer Oficial Legendado",
    "marca": "Diamond Films Brasil",
    "tipo": "distribuidora",
+   "plataforma": "",
    "publicado": "2026-12-18T16:00:32Z",
    "canal": "UCSTx0Mxios9SL45btnJhSsQ",
    "nome": "O SENHOR DAS ARMAS 2",
@@ -67,6 +62,7 @@
    "titulo": "RIVER - MORTE SEM ROSTO | Trailer 2 Oficial Legendado",
    "marca": "Diamond Films Brasil",
    "tipo": "distribuidora",
+   "plataforma": "Max Brasil",
    "publicado": "2026-12-16T18:22:12Z",
    "canal": "UCSTx0Mxios9SL45btnJhSsQ",
    "nome": "RIVER - MORTE SEM ROSTO",
