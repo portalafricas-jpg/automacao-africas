@@ -864,15 +864,145 @@
    "categoria": "regiao",
    "destino": "recusada",
    "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "GCM prende dois homens por violência doméstica em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Araraquara: Homem agride mulher, GCM age rápido e prende autor",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Crime (agressão contra mulher) em Araraquara com prisão pela GCM: violência contra a mulher, caso factual. Não há matéria igual nos últimos 3 dias; a GCM prendeu homem por descumprimento de me"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "SP tem rajadas de vento de até 117 km/h; veja cidades que tiveram estragos",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Temporal com rajadas de até 117 km/h e estragos em SP. Tema de estragos em cidades da região (Brotas e outras); porém é notícia estadual. Mesmo fato aparece em 4, 5 e 2. Mantido como cobertura princip"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Nova jornada desafia o comércio de Matão",
+   "fonte": "Busca Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Comércio de Matão, nova jornada de trabalho: release sem efeito direto claro, fora da linha de serviço útil; fonte não é das prefeituras oficiais."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Defesa Civil registra rajadas de vento de 117 km/h",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Rajadas de 117 km/h registradas pela Defesa Civil: temporal com estragos, mesmo fato das notícias 2 e 5. Repetida; manter apenas uma cobertura."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Temporais provocam quedas de árvores em Brotas e ventos chegam a 117 km/h em SP",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Quedas de árvores em Brotas (cidade fora da região de governo, sem ser Ibaté) com estragos de temporal. Tragédia/estrago por temporal entra nota 7, em regiao. Repetida das 2 e 4; manter a mais complet"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Palmeiras anuncia saída da meio-campista Ingryd Lima do time feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras feminino: saída de jogadora, sem fato confirmado de peso como contratação ou título; é política/bastidor de elenco. Repetida com a 11, que traz a mesma saída."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Botafogo acerta contratação de atacante do Bahia para a Série B",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Botafogo não é um dos quatro grandes de São Paulo; fora da régua de esporte."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Rumo tem sete vagas em Araraquara; uma recebe inscrição só até hoje",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Vagas de emprego em Araraquara com prazo (inscrição até hoje). Serviço útil com prazo. Fonte Araraquara Agora: fora de tudo, cortada. Atenção: fonte proibida, mas o conteúdo é vaga, e a regra "
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Ex-Corinthians revela que recebeu proposta para reassumir o clube",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ex-Corinthians (comandante, possível retorno ao clube): política interna e rumor sobre reassumir o clube. Nota 0."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Aston Villa vence o Leeds por 2 a 0 no Boxing Day da Premier League",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: Aston Villa x Leeds é campeonato inglês, sem relação com os quatro grandes de SP; nota de jogo de outro país, sem efeito local. Fim de semana permite esporte útil, mas não é clube da régua. No"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Ingryd Lima deixa o Palmeiras após 107 jogos e sete títulos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Saída da meio-campista Ingryd Lima do Palmeiras, mesmo fato da notícia 6; a fonte é de terceiros (懂球帝), e o conteúdo é de saída de elenco. Mantém a régua, mas trata-se de fato confirmado de saída de a"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Preston North End x Derby County ao Vivo – Onde Assistir Online e Grátis em HD (Championship) | All Football",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Transmissão de jogo do Campeonato Inglês (Preston x Derby), sem relação com os quatro grandes de SP e sem valor de notícia; é divulgação de onde assistir."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Rumo tem sete vagas em Araraquara; uma recebe inscrição só até hoje",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Aston Villa vence o Leeds por 2 a 0 no Boxing Day da Premier League",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Araraquara: Homem agride mulher, GCM age rápido e prende autor",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: GCM atende ocorrência de violência doméstica em Araraquara"
   }
  ],
  "resumo": {
-  "na fila": 15,
-  "nota baixa": 42,
-  "repetida": 39,
+  "na fila": 18,
+  "nota baixa": 47,
+  "repetida": 45,
   "sem foto": 2,
   "publicada": 7,
   "recusada pelo redator": 1,
-  "recusada": 2
+  "recusada": 2,
+  "fora": 1,
+  "não abriu": 1
  }
 }
