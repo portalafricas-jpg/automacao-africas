@@ -819,6 +819,8 @@ def publicar(mf, linha, agora, usadas):
                 outra = robo.foto_outra_cobertura(mf["titulo_original"], mf["link"])
             except Exception as e:
                 log(f"  Busca de foto em outra cobertura falhou: {e}")
+        if "portalmorada" in urlparse(mf["link"]).netloc.lower():  # Portal Morada: sem foto de outra cobertura, vai ao nosso banco (Washington, 26/12)
+            do_corpo, outra = None, None
         cidade = (r.get("cidade_do_fato") or "").strip().lower()
         if do_corpo:
             imagem, credito = do_corpo["url"], do_corpo["credito"]
