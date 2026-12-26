@@ -1312,15 +1312,95 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Ranking de valor de mercado dos clubes (estudo financeiro); não é resultado, próximo jogo, contratação ou fato confirmado do clube. Notícia de ranking financeiro, sem utilidade para o leitor local."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Onda de calor deve levar máximas a 41 °C em São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Fortaleza renova com Vojvoda e toda a comissão até o fim de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Fortaleza não é um dos quatro grandes de São Paulo; renovação de técnico de outro estado não entra na régua."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Chuva intensa acumula 35 mm em uma hora em São João da Boa Vista",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Chuva intensa em São João da Boa Vista, cidade fora da região de governo de Araraquara e sem tragédia, estragos ou impacto direto ao morador de Araraquara."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Lar dos Vicentinos oferece ceia especial de Natal para mais de 60 idosos em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Ceia de Natal de entidade social em Araraquara: notícia de dia a dia, sem serviço útil com prazo; conteúdo de fim de ano com pouca utilidade prática."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Homem suspeito de matar namorada é preso em Rio Claro pela GCM",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime (homicídio) com prisão em Rio Claro, cidade vizinha fora da lista: entra como ocorrência policial de caso grave, categoria policial. Título sem cor de pele e sem adjetivos desumanizantes"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Calor leva famílias à represa para aproveitar o Natal na represa do Broa",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Matéria de clima e lazer na represa do Broa, em Ibaté ou Brotas; sem serviço ou alerta, sem informação útil direta; fim de semana leve, mas nota baixa por ser conteúdo de bastidor de lazer."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Fortaleza renova com Vojvoda após arrancada que levou o clube de volta à Série A",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (renovação de Vojvoda com o Fortaleza), de outra fonte; não é clube dos quatro grandes."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Falecimento de Antonio Aparecido Figueiredo, aos 70 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "22:20",
+   "titulo": "Fortaleza renova com Vojvoda e toda a comissão até o fim de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre o Fortaleza (Ceará), clube de outro estado sem ligação direta com Araraquara e região. Não é Ferroviária nem um dos quatro grandes de São Paulo, e não há efeito local. Pela régua editori"
+  },
+  {
+   "hora": "22:20",
+   "titulo": "Homem suspeito de matar namorada é preso em Rio Claro pela GCM",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 106,
-  "repetida": 23,
-  "na fila": 17,
+  "nota baixa": 110,
+  "repetida": 25,
+  "na fila": 19,
   "sem foto": 2,
-  "recusada pelo redator": 9,
+  "recusada pelo redator": 10,
   "publicada": 4,
-  "não abriu": 3
+  "não abriu": 4
  }
 }
