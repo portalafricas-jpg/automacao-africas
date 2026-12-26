@@ -107,7 +107,8 @@ async function semana() {
   NOTAS.clear();
   lista.forEach((m) => m.titulo && NOTAS.set(slug(m.titulo), { nota: m.nota, prioridade: m.prioridade, credito: m.credito_imagem || '' }));
   const limite = Date.now() - 7 * 86400000;
-  return lista.filter((m) => m.titulo && m.publicado_em && new Date(m.publicado_em).getTime() > limite).map((m) => {
+  const agora = (m) => /araraquara\s*agora|araraquaraagora/i.test([m.link, m.veiculo, m.fonte_nome].join(' '));  // Araraquara Agora fora de tudo (26/12)
+  return lista.filter((m) => m.titulo && m.publicado_em && !agora(m) && new Date(m.publicado_em).getTime() > limite).map((m) => {
     const url = 'https://www.araraquaranews.com.br/noticia/' + slug(m.titulo);
     return { id: url, titulo: m.titulo, link: url, resumo: m.linha_fina || '', html: m.corpo_html || '', categoria: m.categoria || '',
       data: new Date(m.publicado_em).toUTCString(), autor: '', foto: m.imagem || '', credito: m.credito_imagem || '', urgente: false };
@@ -397,6 +398,7 @@ export default {
       let clima = null; try { clima = await tempo(); } catch (e) {}
       let lista = [], erro = null;
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }
+      const rssLista = lista.slice();  // só o que o site trouxe agora (sem a semana do robô)
       try {
         // o que veio do site tem prioridade; da semana do robô entra só o que o site já não trouxe (mesmo endereço ou mesmo título)
         const resumo = (n) => slug(n.resumo || '').slice(0, 60);
@@ -409,7 +411,13 @@ export default {
         }
         lista = [...lista, ...extras];
       } catch (e) {}
+      // Matéria apagada do site sai do app: dentro da janela do RSS do site, o que não está nele não aparece (26/12).
+      // Se o RSS falhar, não tira nada.
+      const sitio = new Set(rssLista.map((n) => slug(n.titulo)));
+      const datas = rssLista.map((n) => new Date(n.data).getTime()).filter((t) => !isNaN(t));
+      const menorData = datas.length ? Math.min(...datas) : 0;
       try { lista = await arquivo(env, lista); } catch (e) {}
+      if (datas.length && !erro) lista = lista.filter((n) => sitio.has(slug(n.titulo)) || !(new Date(n.data).getTime() >= menorData));
       lista = semRepetidas(lista);
       let audios = new Set();
       try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
