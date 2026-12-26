@@ -280,3 +280,16 @@ Vindos da carta de outra aba e conferidos contra o que foi feito aqui. O que nã
 - Ainda não foi ativada no Araraquara News. Só entra quando o app estiver nas duas lojas, na etapa de atualizações, com orientação passo a passo.
 - O e-mail da Expo sobre TestFlight não se aplica ao estado atual: o Araraquara News ainda não está no TestFlight, e a App Store está em análise.
 - Para o Áfricas: a mesma regra vale. Se a atualização OTA for usada, a orientação do Áfricas segue esta seção.
+
+---
+
+## 21. Protocolo de conferência (26/12/2026, pedido do Washington)
+
+Regra: nada é dado como enviado, pronto ou no ar sem prova na própria loja. Vale para o Araraquara News, o Áfricas e qualquer app novo.
+
+1. Antes de dizer "enviei": ler de volta pela API da loja e colar aqui o valor que a loja devolveu, campo por campo.
+2. Ao preencher um campo no computador do Washington: digitar, dizer "digitei, confere na tela e me dá um ok para continuar" e esperar o ok antes do próximo campo.
+3. Push: só dizer "entregue" com o recibo de entrega "ok" da rodada. Sem recibo, dizer "enviado, sem confirmação".
+4. Versão nova (ex.: 71.0.1): só vai para análise depois do ok do Washington sobre cada campo (capturas, subtítulo, Novidades, descrição, palavras-chave).
+5. Erro de loja: colar o texto exato do erro. Não resumir.
+6. O que não dá para fotografar daqui (a tela da App Store) é comprovado pela leitura da API, não por print.
