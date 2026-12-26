@@ -1525,7 +1525,7 @@ def main():
                     continue
                 ministerio = bool(a.get("ministerio"))
                 gente = bool(a.get("gente_musica"))
-                minima = NOTA_EXCECAO if (a.get("excecao_nota7") or gente) else NOTA_MINIMA
+                minima = NOTA_EXCECAO if (a.get("excecao_nota7") or gente or c.get("fonte_africa")) else NOTA_MINIMA
                 if a.get("evento_local_pequeno") and not ministerio:
                     log(f"Evento local pequeno, fora: {c['titulo'][:70]}")
                     registrar(dict(c, nota=nota, categoria=a.get("categoria", "")), "nota baixa", "evento local pequeno: " + a.get("motivo", ""))
@@ -1617,7 +1617,7 @@ def main():
             if not e_breaking and not horario_normal:
                 break  # madrugada: só breaking
             if (materia_fila.get("nota") or 0) < NOTA_MINIMA and not (
-                    e_breaking or materia_fila.get("ministerio") or materia_fila.get("excecao_nota7") or materia_fila.get("gente")):
+                    e_breaking or materia_fila.get("ministerio") or materia_fila.get("excecao_nota7") or materia_fila.get("gente") or materia_fila.get("fonte_africa")):
                 fila.remove(materia_fila)  # entrou na fila pela regra antiga (nota 7)
                 registrar(materia_fila, "nota baixa", "nota 7 deixou de entrar (regra de 23/11)")
                 continue
