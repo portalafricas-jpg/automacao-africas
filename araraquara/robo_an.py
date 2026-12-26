@@ -263,6 +263,7 @@ se o fato não aconteceu em Araraquara. Informe a cidade em cidade_do_fato.
 tema_foto: policia só para crime, prisão ou ação policial; acidente de trânsito, rodovia, estrada interditada = transito
 (serve para qualquer cidade); cidade, prefeitura,
 saude, educacao e emprego só para fatos em Araraquara; fato de outra cidade = nenhum.
+NUNCA copie frases nem trechos do texto original: reescreva tudo com as suas palavras, no formato do Araraquara News (pirâmide invertida, linguagem de jornal local, serviço no fim). Texto copiado na íntegra é recusado.
 NUNCA copie o rodapé do site de origem (privacidade, cookies, "site de origem", "leia mais em") nem ponha link para o site de origem: o leitor fica no Araraquara News.
 A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres) com a informação mais útil que não coube no título. Entregue com a ferramenta entregar_materia."""
 
@@ -275,6 +276,18 @@ def editor_chefe(linha, noticias, recentes):
               f"MATÉRIAS DO PORTAL NOS ÚLTIMOS 3 DIAS:\n{portal}")
     r = robo.enviar_claude(INSTRUCAO_EDITOR, pedido, FERRAMENTA_EDITOR, fixo=linha)
     return {a.get("id"): a for a in r.get("avaliacoes", []) if isinstance(a, dict)}
+
+
+def sobreposicao_copia(texto_novo, texto_original, n=8):
+    """Parte das sequências de n palavras do texto novo que já aparecem igual no original (0 a 1)."""
+    def palavras(t):
+        return re.findall(r"\w+", re.sub(r"<[^>]+>", " ", t or "").lower())
+    a, b = palavras(texto_novo), palavras(texto_original)
+    if len(a) < n or len(b) < n:
+        return 0.0
+    gramas_b = {tuple(b[i:i + n]) for i in range(len(b) - n + 1)}
+    iguais = sum(1 for i in range(len(a) - n + 1) if tuple(a[i:i + n]) in gramas_b)
+    return iguais / max(1, len(a) - n + 1)
 
 
 def redator(linha, noticia):
@@ -738,6 +751,10 @@ def publicar(mf, linha, agora, usadas):
             "araraquara" in (corpo + " " + (r.get("titulo") or "")).lower():
         registrar(mf, "recusada", "o texto reescrito pôs Araraquara num fato de outra cidade")
         log("  Recusada: a reescrita pôs Araraquara num fato de outra cidade.")
+        return None
+    if sobreposicao_copia(corpo, original["texto"]) > 0.15:  # Washington, 26/12: nada de copiar o texto da fonte
+        registrar(mf, "recusada", "texto copiado da fonte (não reescrito no formato do Araraquara News)")
+        log("  Recusada: o texto ficou parecido demais com o original.")
         return None
     titulo = robo.decodificar(r.get("titulo"))
     if not titulo or not corpo:
