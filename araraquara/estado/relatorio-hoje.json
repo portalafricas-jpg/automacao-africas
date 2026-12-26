@@ -1456,15 +1456,31 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Benfica com oferta para zagueiro do Grêmio é rumor/interesse de mercado de clube que não é dos quatro grandes de São Paulo nem fato confirmado; rumor e 'interesse' são nota 0."
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Jovem morre após ocorrência ferroviária em Ibaté",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ibaté é cidade da região de governo de Araraquara. Ocorrência ferroviária com morte de jovem é tragédia grave. Acidente em via férrea fora de Araraquara vai para regiao. Falecimento em si não "
+  },
+  {
+   "hora": "17:49",
+   "titulo": "Jovem morre após ocorrência ferroviária em Ibaté",
+   "fonte": "Busca Ferroviária",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de falecimento: pela linha editorial, notas de falecimento não entram pelo robô (nota 0). O fato é uma morte em ocorrência ferroviária em Ibaté, cidade da região, mas a matéria é centrada no f"
   }
  ],
  "resumo": {
-  "na fila": 25,
+  "na fila": 26,
   "nota baixa": 83,
   "repetida": 56,
   "sem foto": 2,
   "publicada": 8,
-  "recusada pelo redator": 3,
+  "recusada pelo redator": 4,
   "recusada": 3,
   "fora": 1,
   "não abriu": 1
