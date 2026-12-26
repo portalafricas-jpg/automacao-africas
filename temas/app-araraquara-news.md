@@ -12,7 +12,7 @@ Atualizado em 25/12/2026
 - Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
 - Ícone com bloco vermelho e nome Araraquara News.
 - Telas reais para a loja: robôs tiram as telas da Home e de cada categoria da prévia web, nas medidas da loja. Salvas em app-an/lojas/telas-home e app-an/lojas/telas-categorias. Esporte ainda em ajuste.
-- iOS: versão 71.0.0 (build 2) aprovada pela Apple e no ar (24/12/2026). Aviso de notícias no iPhone validado pelo Washington em 25/12 (ele recebeu o teste). Pendente: subtítulo, Novidades e capturas da loja só podem ser trocados numa versão nova (71.0.1), que a Apple exige para editar app no ar. Decisão do Washington (25/12): nada vai para análise sem ele ver cada campo na tela; a versão 71.0.1 fica para segunda-feira, uma etapa por vez.
+- iOS: versão 71.0.0 (build 2) aprovada pela Apple e no ar (24/12/2026). Aviso no iPhone NÃO chegou: em 26/12 o Expo recusou o envio para o iPhone (erro "Could not find APNs credentials", InvalidCredentials). Falta a chave de notificação da Apple (APNs) no Expo para o app br.com.araraquaranews.app. O teste de 25/12 não se sabe em qual aparelho chegou. Pendente: subtítulo, Novidades e capturas da loja só podem ser trocados numa versão nova (71.0.1), que a Apple exige para editar app no ar. Decisão do Washington (25/12): nada vai para análise sem ele ver cada campo na tela; a versão 71.0.1 fica para segunda-feira, uma etapa por vez.
 - Ficha da App Store (lida em 25/12 pelo robô app-an-ler-apple): descrição, texto promocional, palavras-chave, privacidade e suporte preenchidos; capturas de iPhone e iPad existem, mas são antigas (print do site). Subtítulo vazio. Novidades ainda é o texto curto antigo.
 
 ## Como se faz

@@ -303,3 +303,12 @@ Regra: nada é dado como enviado, pronto ou no ar sem prova na própria loja. Va
 3. Recusar a versão nova quando o Washington pediu para fazer, e parar para pedir aprovação de novo. Regra: pedido claro de execução se executa; só para na decisão que é do Washington.
 4. Mandar push de teste para todos os inscritos sem perguntar o destino. Regra: teste vai só para o celular do Washington, com o número dele conferido antes.
 5. Apple não permite mudar subtítulo, Novidades e capturas de uma versão no ar. Precisa de versão nova com novo build. Regra: planejar a versão nova antes de publicar a primeira.
+
+---
+
+## 23. Correção do push no iPhone (26/12/2026)
+
+- A seção 22, item 2, e o tema do app diziam que o push no iPhone estava validado. Isso estava errado.
+- Em 26/12, com a permissão liberada no iPhone, o Expo recusou o envio: "Could not find APNs credentials for br.com.araraquaranews.app" (InvalidCredentials). O outro aparelho inscrito recebeu o recibo "ok".
+- Causa: falta a chave de notificação da Apple (APNs) cadastrada no Expo para o app iOS. Sem ela, nenhum push chega ao iPhone.
+- Para corrigir: criar a chave APNs na conta Apple e enviar ao Expo (exige login do Washington na conta Apple e ok dele). Só depois disso o aviso chega ao iPhone.
