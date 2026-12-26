@@ -144,11 +144,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Previsão do tempo genérica para Santa Cruz das Palmeiras (cidade vizinha fora da lista); sem tragédia, estrago ou alerta. Não entra."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Sexta, 25 Dezembro 2026",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico sem fato nenhum (apenas data e nome de rádio/TV). Não há informação útil para o leitor; sem conteúdo para avaliar, descartado."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (PR): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Santa Lúcia, no Paraná (PR), outro estado. Não tem ligação com Araraquara e região (a Santa Lúcia da região de governo de Araraquara fica em SP); notícia sem efeito direto aqui"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 7,
+  "nota baixa": 9,
   "repetida": 10
  }
 }
