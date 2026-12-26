@@ -1408,11 +1408,43 @@
    "categoria": "cotidiano",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Ônibus de Araraquara terão horário de férias"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Liverpool empata com Hull City e pode ver vantagem no G4 diminuir",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube estrangeiro (Liverpool), fora dos quatro grandes de São Paulo. Sem ligação com Araraquara."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Mogi vence o União Corinthians por 103 a 78 e chega à quinta vitória seguida no NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Mogi das Cruzes e União Corinthians (basquete/NBB) não são os quatro grandes de São Paulo. Fora da régua."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Atacante cedido pelo Palmeiras ao Bragantino acerta últimos detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sobre Bragantino e Palmeiras por transferência de atacante: rumor/negociação em andamento, não é fato confirmado (contratação anunciada). Cortada."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Sylvinho conta que teve conversas para voltar ao Corinthians em 2026",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e conversa de ex-jogador sobre possível volta ao Corinthians. Fofoca/bastidor = nota 0."
   }
  ],
  "resumo": {
   "na fila": 25,
-  "nota baixa": 77,
+  "nota baixa": 81,
   "repetida": 56,
   "sem foto": 2,
   "publicada": 8,
