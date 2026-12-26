@@ -1096,7 +1096,7 @@ const FilmesDaSemana = ({ ctx }) => (
 // Lançamentos dos Streamings (canais oficiais do Brasil). Só o nome da obra; selo NOVO nos 3 primeiros dias.
 const marcaCurta = (m) => (m || '').replace(' Brasil', '').replace(' Pictures', '').toUpperCase();
 const TrailersStreaming = ({ ctx }) => (
-  <CarrosselCapas ctx={ctx} icone="tv-outline" titulo="Lançamentos dos Streamings" itens={(ctx.trailers || []).slice(0, 12).map((v) => ({ id: v.id, nome: v.plataforma ? marcaCurta(v.plataforma) : (v.nome || v.titulo), selo: v.topo_ate && new Date(v.topo_ate) > new Date() ? 'NOVO' : '', abrir: () => ctx.ir({ nome: 'trailer', v }) }))} />
+  <CarrosselCapas ctx={ctx} icone="tv-outline" titulo="Lançamentos dos Streamings" itens={(ctx.trailers || []).slice(0, 12).map((v) => ({ id: v.id, nome: v.plataforma || (v.nome || v.titulo), selo: v.topo_ate && new Date(v.topo_ate) > new Date() ? 'NOVO' : '', abrir: () => ctx.ir({ nome: 'trailer', v }) }))} />
 );
 const JogosAoVivo = ({ ctx }) => (
   <CarrosselCapas ctx={ctx} escuro icone="radio-outline" titulo={MARCA.canalJogos} itens={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, abrir: () => ctx.ir({ nome: 'jogo', j }) }))} />
