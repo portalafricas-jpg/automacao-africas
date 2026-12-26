@@ -496,12 +496,36 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo para Américo Brasiliense, cidade da região, mas é previsão genérica de portal nacional sem serviço útil nem alerta; sem efeito relevante para o morador."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Cinema em Araraquara: filmes do fim de semana no Moviecom",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Sábado cultural: teatro de bonecos e poesia para crianças no Sesc",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com pouc",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Américo Brasiliense, sem alerta, estragos ou informação útil relevante; não é notícia de Araraquara nem tem efeito direto na região além de previsão rotineira."
   }
  ],
  "resumo": {
   "na fila": 7,
-  "nota baixa": 23,
-  "repetida": 26,
+  "nota baixa": 24,
+  "repetida": 28,
   "sem foto": 2,
   "publicada": 4
  }

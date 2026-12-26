@@ -2,7 +2,8 @@
  "dias": [
   "2026-12-22",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "vagas": {
   "operador a do comercio padaria araraquara luiz tonin atacadista e supermercados s a": "2026-12-22",
@@ -32,7 +33,16 @@
   "auxiliar mecanico sp silcar pneus": "2026-12-25",
   "eletricista i rumo": "2026-12-25",
   "tecnico de enfermagem hospitalar pronto socorro adulto araraquara pagina de carreira": "2026-12-25",
-  "professor a de aulas coletivas unidade araraquara sp centro inauguracao de unidade bluefit": "2026-12-25"
+  "professor a de aulas coletivas unidade araraquara sp centro inauguracao de unidade bluefit": "2026-12-25",
+  "auxiliar de cozinha araraquara sp araraquara sp on site essencial nutricao": "2026-12-26",
+  "assistente de rh departamento pessoal neo negocios e carreira": "2026-12-26",
+  "analista testes sr stefanini group": "2026-12-26",
+  "group product manager contabil e fiscal com foco em reforma tributaria ia conta azul": "2026-12-26",
+  "ai enablement lead insi": "2026-12-26",
+  "consultor suporte senior workforce software epi use": "2026-12-26",
+  "araraquara assistente de recursos humanos recrutamento e selecao drogaven": "2026-12-26",
+  "auxiliar expedicao j log transportes": "2026-12-26",
+  "agente de fiscalizacao intermitente araraquara sp diarista zona azul": "2026-12-26"
  },
  "posts": {
   "12 vagas de emprego em araraquara assai atacadista e cpfl energia": {
@@ -63,9 +73,19 @@
     "tela-3.jpg",
     "tela-4.jpg"
    ]
+  },
+  "9 vagas de emprego em araraquara essencial nutricao e stefanini": {
+   "pasta": "araraquara/materias/vagas-2026-12-26",
+   "telas": [
+    "tela-1.jpg",
+    "tela-2.jpg",
+    "tela-3.jpg",
+    "tela-4.jpg",
+    "tela-5.jpg"
+   ]
   }
  },
  "tentativas": {
-  "2026-12-25": 1
+  "2026-12-26": 1
  }
 }
