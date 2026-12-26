@@ -58,6 +58,8 @@ Atualizado em 25/12/2026
 - 23/12: protocolo de tempo: nenhuma ação passa de 2 minutos. Criar alarme para quem passar disso.
 - 23/12: o protocolo de peça vale para carrossel, story, Reels e capa do AN e do Áfricas (ver abaixo).
 
+- Carrossel com números grandes (regra do Washington, 26/12/2026): matéria do Araraquara News com número forte no texto (porcentagem, dinheiro, mil ou milhão, quantidades de dois dígitos ou mais) e só uma foto ganha carrossel no nosso padrão: capa de fundo, 2 ou 3 telas de número e tela do APP. Datas, horas e anos não contam. Vale em todas as redes que usam carrossel (Instagram, Facebook, Threads, Portal Cidade). Código: araraquara/redes_an.py, telas_numeros e tem_numeros.
+
 ## Reels do AN (modelo aprovado em 23/12/2026)
 Padrão a partir de 23/12/2026 (decisão do Washington): toda matéria do Araraquara News que chega por e-mail ou pela aba Enviar material vira este formato: vídeo inteiro de fundo, fotos da matéria entrando em quadros amarelos por cima do vídeo, narração do título e das falas, capa com título na grade. O Áfricas tem outro caminho e não usa este modelo. Se a matéria já está no site, faz só o Reels, sem republicar a matéria.
 - Quadros de foto: borda amarela de 10 px, entram com leve escala e rotação, zoom suave dentro da foto (no rosto, quando for pessoa). Um quadro sai antes do próximo entrar, ou ficam os dois.
