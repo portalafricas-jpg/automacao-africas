@@ -1576,11 +1576,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras é um dos quatro grandes, mas a notícia é rumor de negociação ('deve receber', 'por cerca de'), sem fato confirmado: contratação não anunciada. Cortar como rumor/interesse, nota 0."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "PAT de Itápolis divulga novas oportunidades de emprego em diferentes áreas profissionais 11 Dezembro 2026 Saiba mais",
+   "fonte": "Prefeitura de Itápolis",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Região-oficial de Itápolis: divulgação de oportunidades de emprego no PAT é serviço útil, mas a notícia é genérica, sem vagas específicas, e tem data de 11 de dezembro (notícia antiga, com mais de "
   }
  ],
  "resumo": {
   "na fila": 28,
-  "nota baixa": 91,
+  "nota baixa": 92,
   "repetida": 57,
   "sem foto": 3,
   "publicada": 8,
