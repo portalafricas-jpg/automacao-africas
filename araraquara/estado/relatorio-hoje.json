@@ -1560,11 +1560,27 @@
    "categoria": "cotidiano",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "18:34",
+   "titulo": "O falecimento, aos 63 anos, de Anna Maria Benedita Betune - São Carlos em Rede",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (regra de falecimentos): nota 0. Também é de São Carlos, fora da lista da região, sem tragédia."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Palmeiras cede joia para contratar atacante do Red Bull Bragantino",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras é um dos quatro grandes, mas a notícia é rumor de negociação ('deve receber', 'por cerca de'), sem fato confirmado: contratação não anunciada. Cortar como rumor/interesse, nota 0."
   }
  ],
  "resumo": {
   "na fila": 28,
-  "nota baixa": 89,
+  "nota baixa": 91,
   "repetida": 57,
   "sem foto": 3,
   "publicada": 8,
