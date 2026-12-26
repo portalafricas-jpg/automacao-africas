@@ -1021,5 +1021,49 @@
   "nota": 9,
   "destino": "recusada pelo redator",
   "detalhe": "Recusada: o texto original não traz informação suficiente para uma matéria honesta. Há apenas o título (\"Moradores do bairro Cidade de Deus... protestam após morte de adolescente\"), a linha de apoio (\"Família afirma que tiro partiu de arma de PM\") e um amontoado de menus de navegação do site. Não há nome do adolescente, data do caso, detalhes da ação policial, falas de moradores ou posicionamento de órgãos públicos. Sem o quê, quem, quando e como, não é possível escrever uma matéria fiel sem inventar fatos."
+ },
+ {
+  "hora": "05:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Brasil: arte urbana de São Gonçalo chega a bairros, praças e parques com cerca de 20 obras em 2026",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUVWeUYyZENOTFBvMjYyRDJUYXF0NmlJR3g0X0RxQ1d1RGdjeVRXaGZ6UEpqUmx4ZV80Ni16OTNoanlwcHA3dXF5ZlBGSW9SdmdRQUlhYkpCckVTeHJLR2Z2SE5SbTM2aUxWZjI5YlpvRUxINXgyRnc0R0NBZVhMTWNhaFM1TVNiWnNUcmI3WHktaWVzTGdrME5jWTBBb3FjSk1VUXZ3SUZ3dmRqa0thS1BZZXpqd3B2clFldzE1WE5VWnhrVHlNNkJ1UXo0Q0VG?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "05:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "- Billboard Brasil",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9keFZTc1dqOHJOTmJXWDFzU2xES2FZZGd5VWNtak5sZXNscnh3SG9kSUhucUZSQUpEem1hMUd1blFuLW5jcjFhWTkySQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "05:33",
+  "fonte": "Busca - Borges",
+  "titulo": "MEIs: perdão de dívida incluirá dois tipos de débitos",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeERkLTBpeVNvTzJaaVFmS2tiWUtyeUJjMko0UEFMNTR1WFp5NDh0X2hEbFRIdmJUOS1pazhQWmJ5RkFJSU80ZjhWT2VsTHBua0ZZUUYtbklnYUxWS2dCZFp6Q2J6aTZTVk1UXzUyMm54eFFVU0wzeUhhcGRfVWlobW5FelpZdzZXeWYtWHowb2x3NmRuSXJ0c0lrQQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Perdão de dívida de MEIs é medida econômica geral, sem recorte racial no texto e sem conexão clara com a temática negra; fora da régua."
+ },
+ {
+  "hora": "05:33",
+  "fonte": "Busca - G.A",
+  "titulo": "A província de Lam Dong adiciona mais 11 pontos de piscicultura que receberam cadastro no sistema eCDT.",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3RDWHZnbTRwMjFUa2c4M1I5MFY0aWZjMjBkZWVjb2l3bV9BOS1IazVYYU15aW13d3hFSDZxbUZkdlRQWjVmNXptVVRVVGItSmlKcVBjdHhiZ0VIa2YtY2p4bnFiLVk0eUVKRFFaUHdRenhBd19MdmVLX2dZbXBuTktmNDRUX3NVZmJ3QVN0d0Y?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Piscicultura em província do Vietnã, sem relação com a temática racial, África ou diáspora."
  }
 ]
