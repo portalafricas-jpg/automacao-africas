@@ -7869,5 +7869,20 @@
   "credito_imagem": "Arquivo Araraquara News",
   "veiculo": "Portal Morada - Notícias de Araraquara e Região",
   "publicado_em": "2026-12-26T16:02:53.656702+00:00"
+ },
+ {
+  "titulo": "Previsão do tempo em Araraquara para 27 dez",
+  "linha_fina": "Máxima de 35° e chance de chuva de 35%",
+  "corpo_html": "<p>A previsão para Araraquara nesta domingo, 27 de dezembro, é de garoa, com máxima de 35° e mínima de 24°. A chance de chuva é de 35%.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-27/2.jpg' alt='Previsão por período'>\n<p>Veja como fica ao longo do dia: a manhã, a tarde e a noite.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-27/3.jpg' alt='Previsão nas cidades da região'>\n<p>Na região: Matão, de 25° a 38°, com 27% de chance de chuva; Américo Brasiliense, de 23° a 35°, com 39% de chance de chuva; São Carlos, de 24° a 35°, com 47% de chance de chuva; Ibaté, de 23° a 34°, com 47% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2026-12-27-araraquara",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-27/1.jpg",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão do tempo em Araraquara para 27 dez",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2026-12-26T22:35:17.249280+00:00",
+  "publicado_em": "2026-12-26T22:35:17.249289+00:00"
  }
 ]
