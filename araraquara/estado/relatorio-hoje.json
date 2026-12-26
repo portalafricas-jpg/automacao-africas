@@ -1256,11 +1256,19 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de estragos de vento em cidades de outras regiões (Piraju, Campinas, Garça, Brotas etc.). Só Matão e Boa Esperança do Sul são da região de governo de Araraquara, e aparecem apenas como citação"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Dupla do Palmeiras é indicada a Rei da América de 2026",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras): indicação a prêmio individual (Rei da América) não é resultado de jogo, contratação, título ou fato confirmado da régua. Premiação anunciada é divulgação/indicação, fora da régua"
   }
  ],
  "resumo": {
   "na fila": 23,
-  "nota baixa": 64,
+  "nota baixa": 65,
   "repetida": 52,
   "sem foto": 2,
   "publicada": 8,
