@@ -640,12 +640,36 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Caso factual de GCM de Araraquara (violência doméstica, atendimento pelo 153), mas é a mesma ocorrência já publicada no portal como 'GCM de Araraquara prende dois por violência doméstica em 24h' e 'GC"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "GCM prende dois indivíduos acusados de violência doméstica em menos de 24 horas",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Limão: uma história que começa muito antes de chegar ao supermercado",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria genérica da Globo sobre a cadeia do limão, sem ligação com Araraquara e região nem informação útil local; notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Há exatos 5 anos, o mundo do futebol se despedia da lenda Dorval. O ÍdoloEterno é o 6º maior artilheiro do Santos FC, co",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de aniversário/homenagem ao Dorval (Santos), sem fato confirmado novo: é homenagem e engajamento de perfil oficial, cortado pela régua do clube."
   }
  ],
  "resumo": {
   "na fila": 8,
-  "nota baixa": 32,
-  "repetida": 32,
+  "nota baixa": 34,
+  "repetida": 33,
   "sem foto": 2,
   "publicada": 6
  }
