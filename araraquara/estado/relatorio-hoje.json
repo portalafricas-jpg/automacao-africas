@@ -1488,17 +1488,89 @@
    "categoria": "cotidiano",
    "destino": "sem foto",
    "detalhe": "nenhuma foto do banco combina (tema regiao)"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Erick Belé acerta com o Bragantino, e Palmeiras fica a um exame do reforço",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Testemunhas relatam ciúmes excessivos de suspeito de matar namorada no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Caso de crime fora da região de governo de Araraquara (interior de SP, sem cidade no título), sem ligação direta com a cidade; não há cidade identificada nem efeito local. Fora da régua: notícia na"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Erick Belé acerta com o Bragantino, e Palmeiras fica a um exame do reforço",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Negociação de jogador entre clubes (acerto com Bragantino, exame pendente) é rumor/bastidor de transferência ainda não anunciada oficialmente pelo Palmeiras; não é fato confirmado de contra"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Futebol feminino: Palmeiras anuncia saída de dupla de meio-campistas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Saída de jogadoras do futebol feminino do Palmeiras é notícia de elenco de clube grande de SP, fonte Rádio Itatiaia, fora das fontes oficiais; saída confirmada aceita só pelo perfil oficial"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Arquitetura e saúde ambiental: por que compreender os espaços vai além da estética?",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Texto de conteúdo genérico/educativo sobre arquitetura e saúde ambiental, sem fato, sem serviço e sem notícia; é artigo de opinião/divulgação, não notícia útil."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Raízen tem 13 vagas em Araraquara e Ibaté; veja prazos e requisitos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil com prazo: 13 vagas de emprego em Araraquara e Ibaté com prazos e requisitos. Mesmo formato dos outros avisos de vagas do portal, mas não há repetição recente com a Raízen. Fonte "
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras pode negociar Emiliano Martínez e Felipe Anderson com contratos ainda em vigor",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Possível negociação de jogadores (Emiliano Martínez e Felipe Anderson) sem fato confirmado: é rumor de mercado, 'pode negociar', fonte brasileirao.com.br não oficial do clube."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Falecimento de Aparecida Ramos Fachineti, aos 91 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (nota 0). Fonte Araraquara Agora também está fora de todas as fontes."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Raízen tem 13 vagas em Araraquara e Ibaté; veja prazos e requisitos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "na fila": 27,
-  "nota baixa": 83,
-  "repetida": 56,
+  "na fila": 28,
+  "nota baixa": 89,
+  "repetida": 57,
   "sem foto": 3,
   "publicada": 8,
   "recusada pelo redator": 4,
   "recusada": 3,
-  "fora": 1,
+  "fora": 2,
   "não abriu": 1
  }
 }
