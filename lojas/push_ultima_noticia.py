@@ -7,13 +7,15 @@ import cloudflare_publicar as cf
 NS = "ee1d1aec13994bcdb9a7064608bb12b7"
 
 melhor = None
+if os.environ.get("INCLUIR_PREVISAO") == "1":
+    print("modo: inclui previsão do tempo")
 for f in glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "araraquara/feeds/*.xml")):
     for it in ET.parse(f).findall(".//item"):
         try:
             data = parsedate_to_datetime(it.findtext("pubDate"))
         except Exception:
             continue
-        if (it.findtext("title") or "").lower().startswith("previsão do tempo"):
+        if os.environ.get("INCLUIR_PREVISAO") != "1" and (it.findtext("title") or "").lower().startswith("previsão do tempo"):
             continue
         if melhor is None or data > melhor[0]:
             melhor = (data, it.findtext("title"), it.findtext("link"))
