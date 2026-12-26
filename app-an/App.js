@@ -301,7 +301,7 @@ export default function App() {
   };
 
   const ctx = {
-    t, escuro, modo, fonte, ...dados, favoritas, salvas, avisos, blocos, ocultos, erro, ir, voltar, inicio, rolou, carregar,
+    t, escuro, modo, fonte, ...dados, favoritas, salvas, avisos, blocos, ocultos, erro, ir, voltar, inicio, rolou, compacto, carregar,
     abrirMenu: () => setMenu(true),
     // os assuntos escolhidos para a Home já ficam ligados nos avisos (a pessoa pode mudar na tela Avisos no celular)
     salvarBlocos: (b, o) => { setBlocos(b); guardar('blocos', b); if (o) { setOcultos(o); guardar('ocultos', o); } const av = { ...avisos }; MARCA.categorias.forEach((c) => { av[c.id] = b.includes(c.id); }); setAvisos(av); guardar('avisos', av); },
@@ -619,7 +619,7 @@ function Inicio({ ctx }) {
           {ctx.tempo && <View accessibilityLabel={`${ctx.tempo.agora} graus, ${ctx.tempo.texto}`} style={{ flexDirection: 'row', alignItems: 'center', gap: 3, opacity: 0.95 }}><Ico n={ctx.tempo.icone} s={16} c="#fff" /><Text style={{ color: '#fff', fontSize: 14, fontWeight: '600' }}>{ctx.tempo.agora}°</Text></View>}
           <BotaoIcone n="notifications-outline" rotulo="Avisos" onPress={() => ir({ nome: 'avisos' })} />
         </View>} />
-      <VideoDoDia ctx={ctx} />
+      {!ctx.compacto && <VideoDoDia ctx={ctx} />}
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}
         refreshControl={<RefreshControl refreshing={puxando} onRefresh={atualizar} tintColor={COR} colors={[COR]} />}>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 8, paddingTop: 6, marginBottom: 10 }}>
