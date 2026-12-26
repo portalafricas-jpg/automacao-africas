@@ -1176,16 +1176,96 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Fonte Araraquara Agora: fora de tudo, tratada como inexistente. Além disso, orientação genérica sobre uso da água no calor, sem fato local útil. Nota baixa. Origem Defesa Civil de SP, conteúdo esta"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Erick Belé se acerta com o Bragantino e encaminha anúncio de Lucas Barbosa no Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Defesa Civil registra rajadas de vento de 117 km/h e quedas",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ventos de 117 km/h com quedas: mesmo fato da notícia 5 (e da previsão de temporal). Cobertura de estragos em cidade da região sem cidade identificada; manter apenas uma matéria. Repetida da notícia 5."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Pacientes com diabetes aguardam vaga para cirurgião vascular em Araraquara; casos em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Falta de vaga para cirurgião vascular é tema de saúde com efeito na região, mas o texto indica casos em Araraquara e São Carlos sem fato novo urgente; fica em nota baixa pela régua de serviço útil "
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Procura por cuidadores de animais cresce durante as festas de fim de ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Tendência de consumo nas festas de fim de ano, sem serviço ou fato local claro; não atende a régua de utilidade."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Onda de calor mantém temperaturas elevadas na região de São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Onda de calor em São Carlos: cidade fora da lista da região; não há tragédia nem estrago. Tema de calor já coberto pelo portal (onda de calor de até 39 °C no estado). Sem fato local útil; fora da régu"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Ventos de 117 km/h causam estragos no interior de SP",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Ventos de 117 km/h com estragos no interior de SP: fato com estragos, relevante para a região, porém sem cidade específica identificada; ganha nota por possível impacto na região de Araraquara"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Belé acerta com o Bragantino, e Palmeiras fica perto de anunciar Lucas Barbosa",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: negociação e possível contratação que não está confirmada (belé acerta, palmeiras fica perto de anunciar). Rumor e 'perto de anunciar' não são fato confirmado; cortado."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "IFSP oferece 85 vagas gratuitas para jovens e adultos em Araraquara e Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: IFSP com 85 vagas gratuitas em Araraquara e Matão: abertura de inscrições com muitas vagas e serviço útil com prazo, mas o texto é de instituto federal e não de concurso grande da cidade; nota"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "IFSP oferece 85 vagas gratuitas para jovens e adultos em Araraquara e Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "14:20",
+   "titulo": "Ventos de 117 km/h causam estragos no interior de SP",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de estragos de vento em cidades de outras regiões (Piraju, Campinas, Garça, Brotas etc.). Só Matão e Boa Esperança do Sul são da região de governo de Araraquara, e aparecem apenas como citação"
   }
  ],
  "resumo": {
-  "na fila": 21,
-  "nota baixa": 61,
-  "repetida": 49,
+  "na fila": 23,
+  "nota baixa": 64,
+  "repetida": 52,
   "sem foto": 2,
   "publicada": 8,
-  "recusada pelo redator": 2,
-  "recusada": 2,
+  "recusada pelo redator": 3,
+  "recusada": 3,
   "fora": 1,
   "não abriu": 1
  }
