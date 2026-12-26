@@ -293,3 +293,13 @@ Regra: nada é dado como enviado, pronto ou no ar sem prova na própria loja. Va
 4. Versão nova (ex.: 71.0.1): só vai para análise depois do ok do Washington sobre cada campo (capturas, subtítulo, Novidades, descrição, palavras-chave).
 5. Erro de loja: colar o texto exato do erro. Não resumir.
 6. O que não dá para fotografar daqui (a tela da App Store) é comprovado pela leitura da API, não por print.
+
+---
+
+## 22. Registro de falhas de 25 e 26/12 (para o Áfricas não repetir)
+
+1. Dizer "enviei o pacote todo" sem ler de volta na loja. Na prática: só o texto de Novidades foi enviado; capturas, subtítulo e descrição não foram conferidos. Regra: ver seção 21.
+2. Dizer que o push estava sem confirmação quando o recibo "ok" já existia no registro da rodada. Regra: ler o registro antes de responder.
+3. Recusar a versão nova quando o Washington pediu para fazer, e parar para pedir aprovação de novo. Regra: pedido claro de execução se executa; só para na decisão que é do Washington.
+4. Mandar push de teste para todos os inscritos sem perguntar o destino. Regra: teste vai só para o celular do Washington, com o número dele conferido antes.
+5. Apple não permite mudar subtítulo, Novidades e capturas de uma versão no ar. Precisa de versão nova com novo build. Regra: planejar a versão nova antes de publicar a primeira.
