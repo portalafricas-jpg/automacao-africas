@@ -1656,15 +1656,55 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube fora da lista (Atlético-MG e CRB não são os quatro grandes de São Paulo); negociação de percentual sobre venda futura é bastidor de clube, nota 0."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Previsão do tempo em Araraquara para 27 dez",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Palmeiras emplaca trio na final do Rei da América e anuncia saídas no feminino; veja o dia do Verdão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube grande de SP (Palmeiras): resultado/fato confirmado de final (trio na final do Rei da América) e saídas confirmadas no feminino. Fonte oficial do clube. Vale nota 6 pela régua de clube; "
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Vasco fecha venda de Nuno Moreira para o futebol mexicano",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Clube grande de SP (Vasco não está na lista dos quatro grandes: Corinthians, Palmeiras, Santos e São Paulo). Marcado como [CLUBE] mas o Vasco não é um dos quatro grandes paulistas; a venda é d"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Palmeiras emplaca trio na final do Rei da América e anuncia saídas no feminino; veja o dia do Verdão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria sobre o Palmeiras (clube da capital paulista), sem ligação com Araraquara e região. Pelas regras, os quatro grandes de São Paulo só entram como nota 6 para próximo jogo, resultado, final de ca"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Vasco fecha venda de Nuno Moreira para o futebol mexicano",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia de transferência de jogador do Vasco para o Santos Laguna (México). Não tem ligação com Araraquara e região, é notícia nacional de esporte sem efeito direto na cidade, e o conteúdo é de negoci"
   }
  ],
  "resumo": {
-  "na fila": 30,
+  "na fila": 32,
   "nota baixa": 95,
-  "repetida": 59,
+  "repetida": 60,
   "sem foto": 3,
   "publicada": 8,
-  "recusada pelo redator": 6,
+  "recusada pelo redator": 8,
   "recusada": 3,
   "fora": 2,
   "não abriu": 1
