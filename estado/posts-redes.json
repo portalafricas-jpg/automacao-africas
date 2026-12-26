@@ -1,38 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Resumo do dia 01/12",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Tiago Barbosa estreia no musical Black Legends em Paris",
-    "link": "https://www.africas.com.br/noticia/tiago-barbosa-estreia-no-musical-black-legends-em-paris"
-   },
-   {
-    "titulo": "Piu é eleito Atleta do Ano pela World Athletics",
-    "link": "https://www.africas.com.br/noticia/piu-e-eleito-atleta-do-ano-pela-world-athletics"
-   },
-   {
-    "titulo": "Dia Nacional do Samba tem Vigília em SP",
-    "link": "https://www.africas.com.br/noticia/dia-nacional-do-samba-tem-vigilia-em-sp"
-   },
-   {
-    "titulo": "Milton Nascimento recebe título da UFRJ",
-    "link": "https://www.africas.com.br/noticia/milton-nascimento-recebe-titulo-da-ufrj"
-   },
-   {
-    "titulo": "Novembro Negro 2026 reúne ministérios em agenda nacional",
-    "link": "https://www.africas.com.br/noticia/novembro-negro-2026-reune-ministerios-em-agenda-nacional"
-   }
-  ],
-  "ig_media": "18120833330008978",
-  "ig_link": "https://www.instagram.com/reel/DgbAJGGO2AG/",
-  "fb_post": "1022213513709268",
-  "yt_video": "mZw0SWLy1r4",
-  "prioridade": "reels",
-  "publicado_em": "2026-12-01T22:00:41.418815+00:00"
- },
- {
   "titulo": "Jéssica Areias e Lenna Bahule cantam em São Paulo",
   "link": "https://www.africas.com.br/noticia/jessica-areias-e-lenna-bahule-cantam-em-sao-paulo",
   "ig_media": "18253046656313296",
@@ -4243,5 +4210,19 @@
   "teste": "",
   "publicado_em": "2026-12-26T20:08:58.673046+00:00",
   "resumo": "A estudante Isabelle, de 13 anos, que mora no Quilombo São Cristóvão, em Viana, na Baixada Maranhense, conquistou medalha de ouro na Olimpíada Nacional de Ciências de 2026."
+ },
+ {
+  "titulo": "Artista de Ponta Grossa denuncia agressão racista",
+  "link": "https://www.africas.com.br/noticia/artista-de-ponta-grossa-denuncia-agressao-racista",
+  "ig_media": "18365459671217622",
+  "ig_link": "https://www.instagram.com/p/DhbQbN9JOn4/",
+  "fb_post": "103917485738096_1176024711860858",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/artista-de-ponta-grossa-denuncia-agressao-racista1798317611.jpg",
+  "categoria": "Radar",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-26T20:54:10.817070+00:00",
+  "resumo": "Augusto Taipeiro diz ter sido agredido após reagir a xingamentos racistas na saída de evento de samba em Ponta Grossa. Ele pretende levar o caso ao Ministério Público; ato contra o racismo é convocado para domingo."
  }
 ]
