@@ -12,6 +12,15 @@ const atributo = (it, tag) => { const m = it.match(new RegExp(`<${tag}[^>]*url=[
 const imgDoHtml = (h) => { const m = h.match(/<img[^>]+(?:data-src|data-lazy-src|src)=["']([^"']+)["']/i); return m ? m[1] : ''; };
 const limpa = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim();
 
+async function ogImagem(link) {
+  try {
+    const pg = await fetch(link, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 3600 } });
+    const h = (await pg.text()).slice(0, 200000);
+    const og = h.match(/<meta[^>]+property=["']og:image["'][^>]*content=["']([^"']+)["']/i) || h.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
+    return og ? og[1].replace(/&amp;/g, '&') : '';
+  } catch (e) { return ''; }
+}
+
 async function noticias() {
   const r = await fetch(RSS, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 120 } });
   if (!r.ok) throw new Error('rss ' + r.status);
@@ -36,12 +45,7 @@ async function noticias() {
   for (const n of lista) {
     if (n.foto || !n.link || buscas >= 8) continue;
     buscas++;
-    try {
-      const pg = await fetch(n.link, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 3600 } });
-      const h = (await pg.text()).slice(0, 200000);
-      const og = h.match(/<meta[^>]+property=["']og:image["'][^>]*content=["']([^"']+)["']/i) || h.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
-      if (og) n.foto = og[1].replace(/&amp;/g, '&');
-    } catch (e) {}
+    n.foto = await ogImagem(n.link);
   }
   return lista;
 }
@@ -72,6 +76,12 @@ async function arquivo(env, novas) {
   const mapa = new Map(arq.map((n) => [n.id, { ...n, urgente: false }]));
   const temNova = novas.some((n) => !mapa.has(n.id));
   novas.forEach((n) => mapa.set(n.id, n));
+  // matéria guardada sem foto (antes da correção): busca a imagem da própria matéria, até 6 por abertura
+  let preencheu = false, buscas = 0;
+  for (const n of mapa.values()) {
+    if (n.foto || !n.link || buscas >= 6) continue;
+    buscas++; n.foto = await ogImagem(n.link); if (n.foto) preencheu = true;
+  }
   const vistos = new Set();
   const lista = [...mapa.values()].sort((a, b) => new Date(b.data) - new Date(a.data)).filter((n) => {
     const r = slug(n.resumo || '').slice(0, 60); if (r && vistos.has(r)) return false; if (r) vistos.add(r); return true;
@@ -83,8 +93,8 @@ async function arquivo(env, novas) {
     .sort((a, b) => new Date(b.data) - new Date(a.data));
   // KV grátis = 1.000 gravações/dia: só grava se a lista guardada mudou de verdade.
   // (Antes, matéria repetida ou fora das 150 contava como "nova" a cada abertura e regravava sempre.)
-  const ids = (l) => l.map((n) => n.id).join('|');
-  if (temNova && ids(final) !== ids(arq)) await env.ARQ.put('materias', JSON.stringify(final));
+  const ids = (l) => l.map((n) => n.id + (n.foto ? '+' : '-')).join('|');
+  if ((temNova || preencheu) && ids(final) !== ids(arq)) await env.ARQ.put('materias', JSON.stringify(final));
   return final;
 }
 // Semana inteira: as matérias que o nosso robô publicou (repositório público), para os blocos não ficarem vazios.
