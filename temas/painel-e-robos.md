@@ -1,5 +1,5 @@
 # PAINEL, SAÚDE DOS ROBÔS E GASTOS
-Atualizado em 23/12/2026
+Atualizado em 26/12/2026
 
 ## Como está hoje
 - O painel é de verdade desde 09/12. Mostra números reais, gráficos e a fila de aprovação com foto.
@@ -37,7 +37,7 @@ Atualizado em 23/12/2026
 ## Falta
 - Simplificar o painel (pedido de 09/12). Nada registrado de que foi feito.
 - Números do TikTok: precisam do escopo user.info.stats, só depois da auditoria do Direct Post. Não mexer no app durante a análise.
-- Resumo semanal de alertas no painel às sextas: conferir se está rodando.
+- Resumo semanal de alertas no painel às sextas: rodou em 25/12 (`estado/painel/fila/alertas-semana-2026-12-25.json`). Falta confirmar que roda nas próximas sextas.
 
 ## Onde abrir mais
 - ESTADO.md (este hub)

@@ -2,6 +2,11 @@
 
 Se um assunto novo se repetir aqui, criar o tema em temas.json.
 
+- 26/12/2026: Cinema: registro do backfill dos cartazes (25/12/2026)
+- 26/12/2026: Cinema: caminho do backfill dos cartazes (25/12/2026)
+- 26/12/2026: Cinema: baixar os cartazes da matéria da semana para o refazer do carrossel (25/12/2026)
+- 26/12/2026: Natal: fotos gravadas no repositório pelo robô
+- 26/12/2026: Natal: buscar fotos gratuitas de árvore de Natal (artefato)
 - 25/12/2026: Cinema: registro do backfill dos cartazes (25/12/2026)
 - 25/12/2026: Cinema: caminho do backfill dos cartazes (25/12/2026)
 - 25/12/2026: Cinema: baixar os cartazes da matéria da semana para o refazer do carrossel (25/12/2026)
@@ -27,4 +32,3 @@ Se um assunto novo se repetir aqui, criar o tema em temas.json.
 - 23/12/2026: Banco de fotos: fora a foto de emprego com marca de outra empresa
 - 23/12/2026: Diagnóstico do direct (só contagens)
 - 23/12/2026: Teste da conferência de fotos
-- 23/12/2026: Sondagem mostra o motivo da recusa

@@ -1,49 +1,57 @@
 # Aplicativo Áfricas Play
-Atualizado em 25/12/2026
+Atualizado em 26/12/2026
 
 ## Como está hoje
 - O app do Áfricas Play ainda não tem roupa nova registrada. Nada foi registrado sobre o início da construção.
-- Lojas: o Áfricas Play está listado no Android (br.com.app.gpu2633271.gpuc8cfd42c63ec76c640904e227254c57c) e no iOS, versão 17.0.0. A conexão com as lojas foi feita em 16/12/2026.
-- Como o app já está publicado, o nome do pacote e o bundle precisam ser exatamente os já publicados (confirmar).
+- Lojas: o Áfricas Play está no Android (br.com.app.gpu2633271.gpuc8cfd42c63ec76c640904e227254c57c) e no iOS, versão 17.0.0. A conexão com as lojas foi feita em 16/12/2026.
+- Como o app já está publicado, o pacote e o bundle precisam ser exatamente os publicados (confirmar).
+- Push no iPhone: não validado. Em 26/12 o Expo recusou o envio por falta de chave APNs. Nada registrado sobre APNs do Áfricas.
 - Firebase: ligado só ao app do Araraquara News. Nada registrado para o Áfricas.
 - AdMob: não há registro de que o app do Áfricas esteja ligado.
-- Notificações: o caminho é o serviço do Expo com Firebase (FCM V1). Se o Áfricas ainda usa OneSignal, ele deve migrar para esse caminho.
+- Notificações: pelo Expo com Firebase (FCM V1). Se o Áfricas ainda usa OneSignal, deve migrar.
+- Atualização OTA: nada registrado sobre ativação no Áfricas.
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
-- Base: o mesmo código do Araraquara News, em app-an/ (Expo, React Native). A roupa de cada app fica em marca.js. O Áfricas Play terá uma roupa nova.
-- Reaproveitar: abertura, Home por blocos, matéria, áudio e o servidor do Cloudflare (app-an/servidor/worker.js e wrangler.toml).
-- Publicação da prévia web: robô .github/workflows/app-an-previa.yml, a cada envio para app-an/.
-- Áudio das matérias: robô app-an-audios.yml.
-- Firebase: robôs app-an-firebase-link.yml e app-an-firebase.yml (lojas/firebase_montar.py).
-- Chaves: ficam no cofre do GitHub, com os nomes EXPO_TOKEN, ASC_API_KEY_P8 e PLAY_SERVICE_ACCOUNT_JSON. Também no cofre do Cloudflare, KV 'segredos-robo'.
+- Base: `app-an/` (Expo, React Native), o mesmo código do Araraquara News. A roupa de cada app fica em `marca.js`. O Áfricas terá roupa nova.
+- Reaproveitar: abertura, Home por blocos, matéria, áudio e o servidor (`app-an/servidor/worker.js` e `wrangler.toml`).
+- Prévia web: `.github/workflows/app-an-previa.yml`, a cada envio para `app-an/`.
+- Áudio das matérias: `app-an-audios.yml`.
+- Firebase: `app-an-firebase-link.yml` e `app-an-firebase.yml` (`lojas/firebase_montar.py`).
+- Chaves do GitHub: `EXPO_TOKEN`, `ASC_API_KEY_P8`, `PLAY_SERVICE_ACCOUNT_JSON`. Também no cofre do Cloudflare, KV `segredos-robo`.
+- Chave Android: só no Cloudflare, KV `segredos-robo`, chave `keystore-an`. Criada por `lojas/chaveiro_an.py`. Lida pelo `app-an-certificado-play.yml`. Hoje há uma única cópia (risco aberto).
 - Versão nova de app publicado: subir o número da versão e o build (iOS) antes de enviar.
 - Teste obrigatório antes de cada envio: exportar a versão web e abrir num navegador de teste, procurando erro de página.
+- Passo a passo do APNs: (1) na conta Apple, criar a chave de notificação e baixar o .p8, guardando o ID da chave e o ID da equipe; (2) no Expo, projeto do app, Credentials, iOS, Push Notifications, enviar a chave; (3) testar com envio ao iPhone e ler o recibo na rodada. O passo 1 exige login do Washington.
 - Fontes a trocar: RSS por categoria do portal africas.com.br, canal do YouTube do Áfricas, Calendário Afro e eventos.
 
 ## Regras e decisões do Washington (com a data)
 - 17/12/2026: guardar a receita do Araraquara News para o Áfricas Play e outros apps.
-- Básico bem feito e com o mínimo de crédito. Uma fase de cada vez; a fase fecha quando ele valida.
+- Básico bem feito e com o mínimo de crédito. Uma fase por vez; a fase fecha quando ele valida.
 - O Claude constrói direto no app, testa antes de publicar e manda fotos das telas na conversa.
 - Ícones de traço numa cor só. Nada de emoji, nada de "Bom dia", nada com cara de feito por IA.
-- Fotos só da biblioteca (Drive) ou dele. Conferir se a foto bate com o nome ou o assunto. Sem banco de imagens genérico.
-- Foco na pessoa negra nas fotos.
+- Fotos só da biblioteca (Drive) ou dele. Conferir se a foto bate com o nome ou o assunto. Sem banco de imagens genérico. Foco na pessoa negra.
 - Vídeo abre dentro do app. Só sai do app link de compra ou de reserva.
 - Nunca pedir chave ao Washington.
 - Conversa grande: propor aba nova com nome e texto de passagem.
-- 18/12/2026: joinha (curtida) retirado. Fica o "Ler depois", salvo no aparelho.
+- 18/12/2026: joinha retirado. Fica o "Ler depois", salvo no aparelho.
 - 22/12/2026: vida pessoal de atleta ou de qualquer pessoa não interessa. A foto tem de mostrar o fato (competição, prêmio, trabalho).
-- 25/12/2026: OneSignal não se usa mais. Ele era o serviço antigo e pago. Notificações são pelo Expo com Firebase (FCM V1), como no Araraquara News. Regra definitiva.
-- 25/12/2026: a chave de assinatura do Android fica só no Cloudflare (KV 'segredos-robo', chave 'keystore-an'). Hoje existe uma única cópia. Backup criptografado em lojas/backup/ é proposta, ainda sem o secret da senha criado pelo Washington.
+- 25/12/2026: OneSignal não se usa mais. Notificações pelo Expo com Firebase (FCM V1). Regra definitiva.
+- 25/12/2026: a chave Android fica só no Cloudflare. Backup criptografado em `lojas/backup/` é proposta, ainda sem o secret da senha.
+- 25/12/2026: atualização OTA só para JavaScript, ajuste de tela, lógica e API. Mudança nativa exige build e envio às lojas.
+- 26/12/2026: nada é dado como enviado, pronto ou no ar sem prova na própria loja (valor lido de volta pela API, campo por campo).
+- 26/12/2026: push de teste vai só para o celular do Washington, com o número conferido antes.
+- 26/12/2026: Apple não troca subtítulo, Novidades nem capturas de versão no ar. Planejar a versão nova antes de publicar a primeira.
 
 ## Falta
 - Começar a roupa nova do Áfricas Play no mesmo código.
 - Trocar as fontes: RSS por categoria, canal do YouTube, Calendário Afro e eventos.
-- Fontes indicadas pelo Washington na lista do Áfricas: Jornal do Rap, Lista Preta e iG Carnaval.
+- Incluir as fontes indicadas pelo Washington na lista do Áfricas: Jornal do Rap, Lista Preta e iG Carnaval.
 - Conferir a relação foto x fato antes de publicar. Trocar a foto da matéria de 20/12 sobre o tricampeonato mundial de salto.
 - Apagar as fotos de vida pessoal da biblioteca. Mostrar a lista ao Washington antes de apagar.
 - Campanha no Instagram em janeiro, com vídeo, junto com o app novo.
-- Ligar Firebase e AdMob ao Áfricas Play, se o Washington autorizar. Nada registrado.
-- Migrar o Áfricas de OneSignal para Expo com Firebase, se ele ainda usa OneSignal (confirmar).
+- Criar a chave APNs e cadastrar no Expo para o Áfricas, antes de testar push no iPhone (confirmar se o bundle iOS tem Push Notifications ligado).
+- Ligar Firebase e AdMob ao Áfricas, se o Washington autorizar.
+- Migrar de OneSignal para Expo com Firebase, se o Áfricas ainda usa OneSignal (confirmar).
 
 ## Onde abrir mais
 - app-an/RECEITA-DOS-APPS.md

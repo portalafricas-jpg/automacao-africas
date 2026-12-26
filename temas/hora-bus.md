@@ -1,12 +1,12 @@
 # Hora Bus (aplicativo de ônibus)
 
-Atualizado em 24/12/2026
+Atualizado em 26/12/2026
 
 ## Como está hoje
 
 - O app Hora Bus existe nas duas lojas (Apple e Google Play). Fase 1 concluída em 18/12/2026, e os robôs já podem atualizá-lo.
 - O transporte público sai do Araraquara News e vai para o Hora Bus. Por ora, as telas de ônibus ainda estão no Araraquara News.
-- Desde 24/12/2026, o Araraquara News não mostra mais ônibus na abertura, na Home, no menu nem no rodapé. As telas continuam no código, mas sem entrada visível.
+- Desde 24/12/2026, o Araraquara News não mostra mais ônibus na abertura, na Home, no menu nem no rodapé. Também saiu de "Monte seu app" e dos assuntos de Favoritos. As telas continuam no código, mas sem entrada visível.
 - Já existem, no Araraquara News e validados em 17/12/2026: horários da NovoCard (36 linhas), aba Ônibus, página da linha com mapa, linha favorita e lembrete de partida.
 - O conceito da nova aba do Hora Bus ainda não foi aprovado. Nada novo é construído antes disso.
 
