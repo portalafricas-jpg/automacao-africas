@@ -1584,15 +1584,71 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "4: Região-oficial de Itápolis: divulgação de oportunidades de emprego no PAT é serviço útil, mas a notícia é genérica, sem vagas específicas, e tem data de 11 de dezembro (notícia antiga, com mais de "
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Palmeiras se acerta com \"Messi da Tanzânia\" e disputa atacante senegalês com Barcelona",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "Palmeiras acerta testes com ‘Messi da Tanzânia’ e mira joia de Senegal",
+   "fonte": "Futebol Interior",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras acerta com \"Messi da Tanzânia\" e mira joia de Senegal",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de contratação ainda não confirmada: 'acerta com' e 'mira' é rumor/interesse. Só entra fato confirmado (contratação anunciada). Cortado."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras anuncia saída de multicampeã após 107 jogos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Saída confirmada de jogadora de clube grande (Palmeiras anuncia saída após 107 jogos). Fato confirmado de saída, fim de semana com espaço para esporte: nota 6 (acima de 5)."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras anuncia saídas de Ingryd Lima e Joselyn Espinales do time feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Saída confirmada de duas jogadoras do time feminino do Palmeiras (Ingryd Lima e Joselyn Espinales). Fato confirmado, fim de semana: nota 6."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras anuncia saída de multicampeã após 107 jogos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: notícia de time feminino do Palmeiras (saída de jogadora) sem ligação com Araraquara e região, e sem fonte autorizada de esporte. A régua de esporte cobre os quatro grandes apenas dentro de "
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras anuncia saídas de Ingryd Lima e Joselyn Espinales do time feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: notícia de transferência/saída de atletas do time feminino do Palmeiras, sem ligação com Araraquara e região. Pelas regras editoriais, esporte dos quatro grandes só entra quando for próximo "
   }
  ],
  "resumo": {
-  "na fila": 28,
-  "nota baixa": 92,
-  "repetida": 57,
+  "na fila": 30,
+  "nota baixa": 93,
+  "repetida": 59,
   "sem foto": 3,
   "publicada": 8,
-  "recusada pelo redator": 4,
+  "recusada pelo redator": 6,
   "recusada": 3,
   "fora": 2,
   "não abriu": 1
