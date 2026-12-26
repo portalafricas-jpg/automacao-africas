@@ -170,6 +170,10 @@ def fotos_instagram(link, fotos):
     return urls
 
 
+# Araraquara Agora não é fonte nem entra por busca (Washington, 26/12/2026): fora de tudo, como se não existisse.
+VEICULO_EXCLUIDO = re.compile(r"araraquara\s*agora|araraquaraagora", re.I)
+
+
 def ler_fonte(fonte, rodada):
     if fonte.get("tipo") == "instagram":
         itens = ler_instagram(fonte)
@@ -183,6 +187,7 @@ def ler_fonte(fonte, rodada):
     if fonte.get("exigir"):
         r = re.compile(fonte["exigir"], re.I)
         itens = [i for i in itens if r.search(i["titulo"] + " " + i.get("descricao", ""))]
+    itens = [i for i in itens if not VEICULO_EXCLUIDO.search(json.dumps({k: v for k, v in i.items() if k != "descricao"}, ensure_ascii=False, default=str))]
     return itens
 
 
@@ -698,6 +703,9 @@ def publicar(mf, linha, agora, usadas):
         real = robo.link_real_google(mf["link"])
         if not real:
             registrar(mf, "não abriu", "link do Google Notícias")
+            return None
+        if VEICULO_EXCLUIDO.search(real):
+            registrar(mf, "fora", "veículo excluído (Araraquara Agora)")
             return None
         mf["link"] = real
     ig = mf.get("ig")

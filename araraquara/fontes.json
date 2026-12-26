@@ -511,22 +511,6 @@
   "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
  },
  {
-  "nome": "Araraquara Agora - Polícia",
-  "categoria": "policial",
-  "tipo": "pagina",
-  "url": "https://araraquaraagora.com/policia",
-  "padrao_link": "/noticia/",
-  "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
- },
- {
-  "nome": "Araraquara Agora - Região",
-  "categoria": "regiao",
-  "tipo": "pagina",
-  "url": "https://araraquaraagora.com/editoria/9/regiao",
-  "padrao_link": "/noticia/",
-  "excluir": "hist[oó]ria-de-araraquara|historia de araraquara"
- },
- {
   "nome": "Fala Matão - Polícia",
   "categoria": "policial",
   "tipo": "rss",
