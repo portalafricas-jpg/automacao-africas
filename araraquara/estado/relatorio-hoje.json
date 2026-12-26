@@ -1064,15 +1064,103 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Araraquara: GCM prende suspeito de tráfico no Parque São Paulo"
+  },
+  {
+   "hora": "13:18",
+   "titulo": "Araraquara: GCM prende suspeito de tráfico no Parque São Paulo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras avalia contratação do piauiense Hércules, volante do Fluminense, para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras): apenas avaliação de contratação/rumor de jogador de outro clube, sem fato confirmado. Cortado pela régua de CLUBE."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Dia da Troca: veja quais são os direitos de quem ganhou presente de Natal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Orientação genérica de direitos do consumidor sobre trocas de Natal. Nacional, sem efeito direto específico em Araraquara e sem prazo útil; é dica, não notícia local."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Pacientes com diabetes aguardam vaga para cirurgião vascular em Araraquara; casos em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Problema de saúde com fila para cirurgião vascular em Araraquara (serviço útil ao morador), com menção a São Carlos. Vale como cobertura de saúde local."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Tilápia ao forno: veja receita para preparar na ceia de Ano Novo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Receita de ceia de Ano Novo: conteúdo de dica genérica, sem informação local útil."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Araraquarense de 17 anos é contratado pela Cia Jovem Bolshoi",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Fato local positivo (jovem de Araraquara contratado pela Cia Jovem Bolshoi). Mesmo fato já coberto na matéria 'De aluno a bailarino profissional: jovem de Araraquara é contratado pelo Bolshoi para 202"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Karl-Anthony Towns renova com os Knicks até 2031 por US$ 220 milhões",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (NBA, Knicks): renovação de jogador de liga estrangeira, sem relação com os quatro grandes de São Paulo nem com a Ferroviária. Fora da régua."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Internacional acerta contratação de cinco reforços para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Internacional): não é dos quatro grandes de São Paulo; fora da régua de CLUBE. Contratações de outro clube não entram."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Jack Draper anuncia que não vai disputar o Aberto da Austrália",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Tênis internacional (Jack Draper, Aberto da Austrália): sem relação com Araraquara nem com os quatro grandes de São Paulo."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Falecimento de Antonio do Carmo Scalzoni, aos 84 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Pacientes com diabetes aguardam vaga para cirurgião vascular em Araraquara; casos em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato ocorre em São Carlos (fora da região de governo de Araraquara), e a regra só admite tragédias, estradas ou casos de engajamento. Este caso é de atendimento médico (vaga para cirurgião"
   }
  ],
  "resumo": {
-  "na fila": 20,
-  "nota baixa": 51,
-  "repetida": 47,
+  "na fila": 21,
+  "nota baixa": 58,
+  "repetida": 49,
   "sem foto": 2,
   "publicada": 8,
-  "recusada pelo redator": 1,
+  "recusada pelo redator": 2,
   "recusada": 2,
   "fora": 1,
   "não abriu": 1
