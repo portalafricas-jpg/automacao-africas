@@ -1002,7 +1002,7 @@ function BlocoAssunto({ ctx, c, itens, extra = 3 }) {
     </View>
   );
   return (
-    <View style={{ marginTop: 18, marginHorizontal: 10, backgroundColor: 'rgba(128,128,128,0.16)', borderRadius: 22, paddingTop: 16, paddingBottom: 14 }}>
+    <View style={{ marginTop: 28, marginHorizontal: 10, backgroundColor: 'rgba(128,128,128,0.16)', borderRadius: 22, paddingTop: 16, paddingBottom: 14 }}>
       <Cabecalho ctx={ctx} icone={c.icone} titulo={c.nome} verTodos={ver} mais={() => ctx.ocultar(c.id)} />
       {c.id === 'politica' && <FileiraPoliticos ctx={ctx} />}
       {c.id === 'cultura' ? ordemCultura.map((p) => p === 'noticias' ? pecaNoticias : p === 'agenda' ? <AgendaCultural key="agenda" ctx={ctx} /> : p === 'filmes' ? <FilmesDaSemana key="filmes" ctx={ctx} /> : <TrailersStreaming key="streaming" ctx={ctx} />) : pecaNoticias}
@@ -1073,7 +1073,7 @@ function CarrosselCapas({ ctx, icone, titulo, itens, escuro }) {
   const W = 250; const H = 141;
   const cor = escuro ? '#fff' : t.texto;
   return (
-    <View style={{ marginTop: 16, backgroundColor: escuro ? '#161616' : 'transparent', paddingVertical: escuro ? 16 : 0 }}>
+    <View style={{ marginTop: 16, marginBottom: 26, backgroundColor: escuro ? '#161616' : 'transparent', paddingVertical: escuro ? 16 : 0 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, marginBottom: 10 }}>
         <Ico n={icone} s={19} c={escuro ? '#fff' : COR} /><Text style={{ flex: 1, color: cor, fontSize: 18, fontWeight: '800' }}>{titulo}</Text>
       </View>
