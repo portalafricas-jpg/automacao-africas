@@ -577,7 +577,13 @@ function Inicio({ ctx }) {
   const resto = base.filter((n) => !n.urgente && !n.destaque);
   // Destaque só para matéria de nota 5 ou mais e fora de rotina (previsão, vagas, agenda). O resto vai para "Últimas".
   const ROTINA_DESTAQUE = /previs[ãa]o|vagas?|boletim|concurso|inscri[çc]|agenda|programa[çc][ãa]o|cursinho|hor[áa]rio especial|fecham em|funcionamento/i;
-  const manchetes = [...fixos, ...resto.filter((n) => recente(n) && n.foto && (n.peso || 0) >= 5 && !ROTINA_DESTAQUE.test(n.titulo || '')).sort(porPeso)].slice(0, 5);
+  // Regra por categoria (pedido do Washington, 26/12/2026): os destaques seguem a ordem que a pessoa escolheu.
+  // Urgente e destaque da redação vêm primeiro; depois, a principal matéria recente de cada um dos 5 primeiros assuntos escolhidos, na ordem dela.
+  const ESCOLHIDOS_FORA = ['ultimas', 'videos', 'onibus', 'manchetes'];
+  const escolhidos = blocos.filter((b) => !ESCOLHIDOS_FORA.includes(b) && !ocultos.includes(b)).slice(0, 5);
+  const principalDe = (cat) => resto.filter((n) => n.cat === cat && recente(n) && !ehLuto(n) && !ROTINA_DESTAQUE.test(n.titulo || '')).sort(porPeso)[0];
+  const porCategoria = escolhidos.map(principalDe).filter(Boolean);
+  const manchetes = [...fixos, ...porCategoria].slice(0, 5 + fixos.length);
   const usados = new Set(manchetes.map((n) => n.id));
   const atualizar = async () => { setPuxando(true); await ctx.carregar(); setPuxando(false); };
 
