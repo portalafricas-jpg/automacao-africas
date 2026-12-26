@@ -1288,11 +1288,19 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Palmeiras acerta contratação de Lucas Barbosa"
+  },
+  {
+   "hora": "15:05",
+   "titulo": "Vai viajar no fim do ano? Veja quais rodovias de SP já cobram pedágio por free flow",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional/estadual sobre pedágio free flow em rodovias de SP, sem informação específica para Araraquara e região; efeito direto aqui é limitado. Fica abaixo da régua de 6."
   }
  ],
  "resumo": {
   "na fila": 24,
-  "nota baixa": 66,
+  "nota baixa": 67,
   "repetida": 53,
   "sem foto": 2,
   "publicada": 8,
