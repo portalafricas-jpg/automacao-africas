@@ -573,7 +573,9 @@ function Inicio({ ctx }) {
   // Destaques do dia: urgente e destaque da redação primeiro; depois o maior peso editorial (nota do robô, assunto local, menos rotina) das últimas 36 h.
   const recente = (n) => Date.now() - new Date(n.data).getTime() < 36 * 3600000;
   const porPeso = (a, b) => (b.peso || 0) - (a.peso || 0);
-  const fixos = base.filter((n) => n.urgente || n.destaque);
+  // Urgente tem faixa própria no topo, por 12 horas (pedido do Washington, 26/12/2026); não entra nos destaques.
+  const urgentes = noticias.filter((n) => n.urgente && !ehLuto(n) && Date.now() - new Date(n.data).getTime() < 12 * 3600000);
+  const fixos = base.filter((n) => n.destaque && !n.urgente);
   const resto = base.filter((n) => !n.urgente && !n.destaque);
   // Destaque só para matéria de nota 5 ou mais e fora de rotina (previsão, vagas, agenda). O resto vai para "Últimas".
   const ROTINA_DESTAQUE = /previs[ãa]o|vagas?|boletim|concurso|inscri[çc]|agenda|programa[çc][ãa]o|cursinho|hor[áa]rio especial|fecham em|funcionamento/i;
@@ -584,6 +586,7 @@ function Inicio({ ctx }) {
   const principalDe = (cat) => resto.filter((n) => n.cat === cat && recente(n) && !ehLuto(n) && !ROTINA_DESTAQUE.test(n.titulo || '')).sort(porPeso)[0];
   const porCategoria = escolhidos.map(principalDe).filter(Boolean);
   const manchetes = [...fixos, ...porCategoria].slice(0, 5 + fixos.length);
+  const faixaUrgente = urgentes.sort((a, b) => new Date(b.data) - new Date(a.data))[0];
   const usados = new Set(manchetes.map((n) => n.id));
   const atualizar = async () => { setPuxando(true); await ctx.carregar(); setPuxando(false); };
 
@@ -630,6 +633,17 @@ function Inicio({ ctx }) {
         {!!erro && <Pressable onPress={ctx.carregar}><Text style={{ color: t.fraco, textAlign: 'center', margin: 10 }}>{erro}</Text></Pressable>}
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
+          {!!faixaUrgente && (
+            <Pressable onPress={() => ir({ nome: 'materia', n: faixaUrgente })} accessibilityRole="button" accessibilityLabel={`Urgente: ${faixaUrgente.titulo}`}
+              style={{ marginHorizontal: 14, marginBottom: 12, backgroundColor: COR, borderRadius: 18, padding: 14, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <Ico n="flash" s={22} c="#fff" />
+              <View style={{ flex: 1 }}>
+                <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12, letterSpacing: 1 }}>URGENTE</Text>
+                <Text style={{ color: '#fff', fontWeight: '700', fontSize: 16, marginTop: 2 }} numberOfLines={2}>{faixaUrgente.titulo}</Text>
+              </View>
+              <Ico n="chevron-forward" s={20} c="#fff" />
+            </Pressable>
+          )}
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
           {pecas}
           <PodcastFaixa ctx={ctx} />
