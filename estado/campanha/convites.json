@@ -3425,14 +3425,15 @@
    "email": "falacrioulo2019@gmail.com",
    "nome": "Lincoln Magalhçaes",
    "primeiro": "Lincoln",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Washington Andrade",
    "arquivo": "2026-12-13-convite-g3-falacrioulo2019-gmail-com.json",
    "enviado_em": "2026-12-13T09:02:40-03:00",
    "lembretes": [
     "2026-12-19T09:17:50-03:00",
     "2026-12-26T09:18:03-03:00"
-   ]
+   ],
+   "respondeu_em": "2026-12-26T13:18:07-03:00"
   },
   {
    "grupo": 3,
@@ -3921,7 +3922,8 @@
    "arquivo": "2026-12-13-convite-g3-douglasperfil-gmail-com.json",
    "enviado_em": "2026-12-13T13:17:41-03:00",
    "lembretes": [
-    "2026-12-19T13:33:00-03:00"
+    "2026-12-19T13:33:00-03:00",
+    "2026-12-26T13:18:07-03:00"
    ]
   },
   {
@@ -3934,7 +3936,8 @@
    "arquivo": "2026-12-13-convite-g3-atoshenriquefila-gmail-com.json",
    "enviado_em": "2026-12-13T13:17:41-03:00",
    "lembretes": [
-    "2026-12-19T13:47:53-03:00"
+    "2026-12-19T13:47:53-03:00",
+    "2026-12-26T13:18:07-03:00"
    ]
   },
   {
