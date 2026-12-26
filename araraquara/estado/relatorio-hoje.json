@@ -320,12 +320,61 @@
    "categoria": "regiao",
    "destino": "sem foto",
    "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Noroeste anuncia a contratação do lateral Eric Melo, ex-Cuiabá e Ceará",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de clube da Série B/Série A de outro estado (Noroeste, Bauru), sem ligação com os quatro grandes nem com a Ferroviária; fora da régua de clubes. Nota 0."
+  },
+  {
+   "hora": "06:19",
+   "titulo": "GCM de Araraquara prende dois por violência doméstica em 24h",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: [SÓ FATOS] GCM de Araraquara prendendo dois suspeitos por violência doméstica: caso factual de prisão na cidade, vai para policial. Fato novo, não repete a matéria de medida protetiva do Parqu"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Dia: 26 de dezembro de 2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de data (calendário/efeméride sem informação útil). Nota 0."
+  },
+  {
+   "hora": "06:19",
+   "titulo": "De aluno a bailarino profissional: jovem de Araraquara é contratado pelo Bolshoi para 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 8: Jovem de Araraquara contratado pelo Bolshoi para 2027: história local de destaque, de interesse do morador e com fim de semana favorável a cultura. Cultura da cidade, nota acima de 5. Fato nov"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "GCM de Araraquara prende dois por violência doméstica em 24h",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM de Araraquara prende dois por violência doméstica"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "De aluno a bailarino profissional: jovem de Araraquara é contratado pelo Bolshoi para 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Jovem de Araraquara é contratado pelo Bolshoi para 2027"
   }
  ],
  "resumo": {
-  "na fila": 3,
-  "nota baixa": 13,
+  "na fila": 5,
+  "nota baixa": 15,
   "repetida": 22,
-  "sem foto": 2
+  "sem foto": 2,
+  "publicada": 2
  }
 }
