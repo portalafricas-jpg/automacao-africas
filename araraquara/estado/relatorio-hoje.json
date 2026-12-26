@@ -752,13 +752,70 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Promoção de sócio-torcedor da Ferroviária (Sócio Locomotiva): promoção de clube não é notícia e não é divulgada de graça, conforme regra editorial."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Filho de Lugano, ex-São Paulo, acerta com clube brasileiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Filho de Lugano (ex-São Paulo) é notícia de clube sem relação com os quatro grandes como fato do clube; não é contratação de jogador dos quatro grandes nem fato confirmado do clube da régua"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "FECHOU! Palmeiras acerta com Lucas Barbosa, do Bragantino, para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 7: [CLUBE] Palmeiras acerta com Lucas Barbosa para 2027: contratação anunciada, fato confirmado da régua de esporte dos quatro grandes."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Cidade paulista registra ventos de 117 km/h durante fortes tempestades geradas pelo calor",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ventos de 117 km/h em cidade paulista: fato de fora da região, sem efeito direto em Araraquara. Mesmo fato das notícias 4 (repetida entre si). Pelo critério de cidades fora da lista, só temporal com e"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Defesa Civil registra rajadas de vento de 117 km/h e quedas de árvores provocadas por temporais em municípios paulistas",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Notícia do governo estadual sobre rajadas de vento em municípios paulistas: sem cidade específica da região de Araraquara, mesmo fato da notícia 3. Repetida e sem efeito direto."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Magnus é tricampeão da LNF 2026 com 4 gols de Lucas Gomes na final contra o Joinville",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Magnus não é um dos quatro grandes de São Paulo nem Ferroviária; é futsal (LNF) de outro clube. Resultado de final, mas fora da régua de clubes. Abaixo do corte para o portal."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "FECHOU! Palmeiras acerta com Lucas Barbosa, do Bragantino, para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Palmeiras acerta contratação de Lucas Barbosa"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Magnus é tricampeão da LNF 2026 com 4 gols de Lucas Gomes na final contra o Joinville",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: trata-se de futsal (LNF) de Sorocaba/Magnus, sem ligação com Araraquara e região, e a régua editorial só admite esporte dos quatro grandes de São Paulo, Ferroviária e esporte amador da cidad"
   }
  ],
  "resumo": {
-  "na fila": 10,
-  "nota baixa": 40,
-  "repetida": 35,
+  "na fila": 12,
+  "nota baixa": 41,
+  "repetida": 38,
   "sem foto": 2,
-  "publicada": 7
+  "publicada": 7,
+  "recusada pelo redator": 1
  }
 }
