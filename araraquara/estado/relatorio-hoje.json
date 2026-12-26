@@ -1712,16 +1712,56 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Crime (tráfico de drogas) em Araraquara, prisão pela GCM no Parque São Paulo, vai para policial. Marcada como repetida: mesmo fato da notícia 'Araraquara: GAT da GCM prende indivíduos por tráfico no P"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "URGENTE: Comerciante que estava desaparecido em Ibitinga é encontrado morto",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Ibitinga é cidade da região; caso de desaparecimento que terminou em morte (homicídio em apuração). Fato grave, aplicar nota 7 para região; sobe por ser crime grave e urgente."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Danilo não se anima com a Turquia. Palmeiras é prioridade para o volante",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube não confirmado: especulação sobre interesse, rumor de transferência e bastidor do Botafogo/Palmeiras. Fofoca e rumor = nota 0."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Nuno Moreira deixa o Vasco e vai para o México por R$ 11 milhões",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Venda de jogador do Vasco, clube fora dos quatro grandes de SP; sem ligação com Araraquara. Nacional sem efeito direto."
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Justiça mantém na cadeia homem que matou namorada no dia de Natal",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime em Rio Claro, cidade vizinha fora da região de governo; caso de feminicídio não entra sem tragédia de Araraquara ou região. Rio Claro não está na lista de cidades cobertas e a régua só aceita"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "URGENTE: Comerciante que estava desaparecido em Ibitinga é encontrado morto",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
   }
  ],
  "resumo": {
-  "na fila": 32,
-  "nota baixa": 96,
+  "na fila": 33,
+  "nota baixa": 99,
   "repetida": 61,
   "sem foto": 3,
   "publicada": 8,
   "recusada pelo redator": 8,
-  "recusada": 3,
+  "recusada": 4,
   "fora": 2,
   "não abriu": 1
  }
