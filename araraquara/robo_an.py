@@ -172,6 +172,7 @@ def fotos_instagram(link, fotos):
 
 # Araraquara Agora não é fonte nem entra por busca (Washington, 26/12/2026): fora de tudo, como se não existisse.
 VEICULO_EXCLUIDO = re.compile(r"araraquara\s*agora|araraquaraagora", re.I)
+ESPORTE_TEXTO = re.compile(r"sócio[- ]torcedor|s[oó]cio locomotiva|futebol|campeonato|paulist[aã]o|\bgol\b|partida|\bjogos?\b|atacante|zagueiro|goleiro", re.I)
 
 
 def ler_fonte(fonte, rodada):
@@ -187,6 +188,8 @@ def ler_fonte(fonte, rodada):
     if fonte.get("exigir"):
         r = re.compile(fonte["exigir"], re.I)
         itens = [i for i in itens if r.search(i["titulo"] + " " + i.get("descricao", ""))]
+    if fonte.get("categoria") != "esporte":  # esporte só das nossas fontes de esporte (Washington, 26/12/2026)
+        itens = [i for i in itens if not ESPORTE_TEXTO.search(i["titulo"] + " " + i.get("descricao", ""))]
     itens = [i for i in itens if not VEICULO_EXCLUIDO.search(json.dumps({k: v for k, v in i.items() if k != "descricao"}, ensure_ascii=False, default=str))]
     return itens
 

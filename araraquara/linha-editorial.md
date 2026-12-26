@@ -60,6 +60,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   Esporte mantém a categoria esporte.
 - Araraquara Agora: fora de tudo, em fonte nenhuma e em busca do Google Notícias (Washington, 26/12/2026). Como se não existisse. Pauta de prefeitura ou Câmara entra só pela fonte oficial.
 - Promoção de clube, como sócio-torcedor, não é notícia e não é divulgada de graça (Washington, 26/12/2026).
+- Do Portal Morada só entra caso policial ou tragédia. Esporte só das nossas fontes de esporte. Foto com crédito do Portal Morada ou de jornalista dele não é usada (Washington, 26/12/2026).
 - cotidiano: cidade, serviços, saúde, educação, trânsito, emprego, clima, prefeitura (quando não for política).
 - policial: crimes, prisões, ocorrências policiais, Guarda Municipal, Polícia Militar e Civil. Acidente não entra aqui (ver regra acima).
 - politica: Câmara Municipal, prefeito, vereadores, leis, orçamento, eleições e política que afeta o morador.

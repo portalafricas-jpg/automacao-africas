@@ -150,7 +150,9 @@
   "nome": "Portal Morada",
   "categoria": "cotidiano",
   "tipo": "rss",
-  "url": "https://portalmorada.com.br/feed/"
+  "url": "https://portalmorada.com.br/feed/",
+  "exigir": "polícia|policia|preso|prisão|prende|crime|roubo|furto|assalto|homicídio|assassin|balead|tiro|morre|morto|morte|mortes|tragédia|tragico|trágico|acidente|incêndio|afogad|vítima|facada|estupro|corpo encontrado|atropel",
+  "incluida": "26/12/2026 (Washington): do Portal Morada só entra caso policial ou tragédia; esporte e o resto não entram"
  },
  {
   "nome": "g1 São Carlos e Araraquara",
@@ -174,8 +176,19 @@
   "janela_horas": 6,
   "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras"
  },
- {"nome": "DAAE Araraquara", "categoria": "cotidiano", "tipo": "rss", "url": "https://daaeararaquara.com.br/feed/"},
- {"nome": "Ferroviária - site oficial", "categoria": "esporte", "tipo": "rss", "url": "https://ferroviariasaf.com/feed/", "janela_horas": 6},
+ {
+  "nome": "DAAE Araraquara",
+  "categoria": "cotidiano",
+  "tipo": "rss",
+  "url": "https://daaeararaquara.com.br/feed/"
+ },
+ {
+  "nome": "Ferroviária - site oficial",
+  "categoria": "esporte",
+  "tipo": "rss",
+  "url": "https://ferroviariasaf.com/feed/",
+  "janela_horas": 6
+ },
  {
   "nome": "iG Esporte",
   "categoria": "esporte",
