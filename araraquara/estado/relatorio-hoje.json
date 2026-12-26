@@ -608,11 +608,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Rumor e 'interesse' de clubes argentinos por jogador do São Paulo que não está nos planos: é rumor/bastidor, cortado pela régua (nota 0)."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Funerária Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária: não entra pelo robô (nota 0). Também é de São Carlos, fora da lista de cidades da região."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Atenção!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: REGIÃO-OFICIAL sem conteúdo informativo no resumo (apenas 'Atenção!' com símbolo de alerta). Não há fato identificável para filtrar como útil; sem informação suficiente para publicar."
   }
  ],
  "resumo": {
   "na fila": 8,
-  "nota baixa": 29,
+  "nota baixa": 31,
   "repetida": 31,
   "sem foto": 2,
   "publicada": 6
