@@ -680,5 +680,82 @@
   "nota": "",
   "destino": "repetida",
   "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Prévias de carnaval 'fervem' ruas de Olinda e Recife antes do Ano-Novo; veja roteiro",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdE40VVpFVXFtUDJwVkwza0xSRWc5UXByU2tYM2lkamZvMDBPU0VtaEE2UnhhanFZc0hOZk5DbDV5cFlTOFFTUzAyVnBoaExSd1gybkVKa1ZTdmYwSWZrMkZPaTQxWExRb3c1N19xelBEcHdYNXRWOGJmSWVCV0w1VEROQmpaZmFHeGdzNUtwVDVZRjRMVGxqWGJZcF9iZVNPV0U5N1dkQ1ZaM3UzcjBpS1FORWdJa0M3UHg0TEV0d2NEbWZXblRyWjFsSDZxWm12bWdqalRZaUIxNmRIUy1aMU9Sdm1ZVFJWQ05Z0gH6AUFVX3lxTFBTYjBhYkFyRkFITTJmQ2ttMjgzakZOTklCb3M1WWxBeWdaRWhDaFY5VUx2d0luLV9LZDVMdUJLdkhEejk5SDkwaHRzMlRCWXdaYlJCQmFzRGwxOEFBWlJJSlJ6TWpEUzFWTHZqbER4MzRoOVJmVkVsdkdRMndZaDF0QVZ3Yl8yTUR2YTRrZDRPSEE0a2hmdFRPa2Robzc2ZmJhZjVwR1lZQ1h3Ul9kUVlFSUpJaU1Ca2E1bklodGhia0U4UnZsQk44akZGMU9mMm9qcmFES25xMU9sN0p2MHRSSFk0bUNISzFJcm9kbjVnRTRVaUw5UGljZEE?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Vídeo mostra teto de lar de idosos em SC consumido pelo fogo",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHB2X3hmdS16MjJTZWdrT3ZybVRGcXVFdWlCZUM0N2t0dTdoSndEalNRZEJyWW1RZk5WcVdOS3NQNlI1bzUyVVdzdlA1VjBPSHg1TEpyOG1Rdk1aR1ZlTkRUY3lBd2lSUmtDTW9MeFVtR1pmdXVmYUlWQktjbl9GOWc2UXNUb3V0YU83eDJIaXRKQ3U2bFh3a1BPUjVOSjBKSUNmN3NXU3dpVk5IYzRUX0Vkb0tfVjVLT1ViSdIBywFBVV95cUxNRlJPU2lrclNwVi1udE83Vk0yWTlWdEJHbmhESFUtV015WVZvYWp5TmtKbFZzbEhGZ281T3lqdWpNWUpIb3p2OFJKTkNHSmREV01BQVlqM0g0OUJMREdjTlBmQ2FOZ3VYcVNWZTRKRlFkU3RpbG1wdmVfUkdLTTZvVzlfdGxNUzNiQjI0S2xaTXV0bDhzZUhxUXFOU2NadUg4WWtUcUozVUVyWmQ5MGFSZVpHOXd0Yl9qcDVpemFKRmlMYUhRZ29NZnhobw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Incêndio em lar de idosos em SC sem relação com a temática racial."
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - Teto",
+  "titulo": "A farra do Simples",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52S0ZYN0dNcll6Wnc2aF8yZVp4VlZvSmt6NmFsdldkRW5LU0JvWXJvNlJNSDJlWmJTUXJIeFpTejNDYk9rWThoLTFjOVozZE84VmVHODZPWXJETnpjOXB1cHFfREg?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Tema tributário geral (Simples), sem recorte racial e sem título que indique relação com a população negra."
+ },
+ {
+  "hora": "04:03",
+  "fonte": "O País (Angola)",
+  "titulo": "Hospitais registam mais de quatro mil atendimentos no dia de Natal",
+  "link": "https://opais.ao/ultima_hora/hospitais-registam-mais-de-quatro-mil-atendimentos-no-dia-de-natal/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Balanço de atendimentos de saúde em Natal em Angola; não é política, crise ou tema de interesse maior ao leitor brasileiro."
+ },
+ {
+  "hora": "04:03",
+  "fonte": "O País (Angola)",
+  "titulo": "INEMA regista 288 ocorrências durante o dia de Natal",
+  "link": "https://opais.ao/ultima_hora/inema-regista-288-ocorrencias-durante-o-dia-de-natal/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Balanço de ocorrências pré-hospitalares em Angola no Natal; dado operacional sem relevância para o leitor brasileiro."
+ },
+ {
+  "hora": "04:03",
+  "fonte": "Busca - Teto",
+  "titulo": "Vizinho tentou entrar em casa de repouso de Porto Belo durante incêndio, mas o teto desabou",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZU5lemkxLW9MOVVEU3o1eWZKbFhMbGg1OWZIVVFVbmkwakFwTkpiamJMa0Fsa3NGcmhkNTNwTVhzdFVxWG8xWVpDT2xhQ29lNFhTWEF4NVh3VUppamZFbmhNYzJXYnhReDF1S1RTR0k4M3ktSXF5dUdsOTl2WEM5eWsyZHBRb1Js?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Incêndio em casa de repouso em SC sem relação com a temática racial."
+ },
+ {
+  "hora": "04:03",
+  "fonte": "O País (Angola)",
+  "titulo": "Fornecimento de água começa a ser restabelecido gradualmente no Lobito",
+  "link": "https://opais.ao/ultima_hora/fornecimento-de-agua-comeca-a-ser-restabelecido-gradualmente-no-lobito/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Restabelecimento de água no Lobito, Angola; notícia operacional local sem ligação com o Brasil."
  }
 ]
