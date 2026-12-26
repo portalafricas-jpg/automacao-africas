@@ -1000,12 +1000,52 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional/internacional sem ligação direta com Araraquara e região (prisão de alemão em São Paulo por exportação de formigas). Fora da régua de interesse local; nota 0."
+  },
+  {
+   "hora": "12:48",
+   "titulo": "Sócio Locomotiva: últimos dias com preços de 2026",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Litoral de SP tem 54 pontos impróprios para banho de mar",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Litoral de SP, sem ligação com Araraquara e região. Notícia nacional/estadual sem efeito direto aqui."
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Ferroviária confirma seis reforços para o Paulistão 2027",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 9: Ferroviária confirma seis reforços para o Paulistão 2027: contratações confirmadas do clube da cidade, com fato novo. Esporte da Ferroviária, nota alta. Fonte de agência/Fluminense não é o per"
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Jovem de 24 anos morre após grave acidente de moto",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Sem local informado no título e fonte externa (Votunews); não há indicação de Araraquara ou região. Sem dados suficientes para entrar; se for da região, conferir antes de publicar."
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Ferroviária confirma seis reforços para o Paulistão 2027",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Ferroviária contrata o lateral Lucas Lovat para 2027"
   }
  ],
  "resumo": {
-  "na fila": 18,
-  "nota baixa": 48,
-  "repetida": 45,
+  "na fila": 19,
+  "nota baixa": 50,
+  "repetida": 47,
   "sem foto": 2,
   "publicada": 7,
   "recusada pelo redator": 1,
