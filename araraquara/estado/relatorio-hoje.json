@@ -304,11 +304,28 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Mesmo fato da notícia 2 (Matão sob aviso de Grande Perigo por calor e tempestade). Duplicata de conteúdo; manter apenas uma matéria."
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Matão sob aviso de Grande Perigo por calor e tempestade",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (matão, tema nenhum)"
+  },
+  {
+   "hora": "06:04",
+   "titulo": "Calor de 36°C em Ibaté e tempestade no domingo: o que esperar",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "sem foto",
+   "detalhe": "sem foto liberada e sem foto de banco adequada (ibaté, tema nenhum)"
   }
  ],
  "resumo": {
   "na fila": 3,
   "nota baixa": 13,
-  "repetida": 22
+  "repetida": 22,
+  "sem foto": 2
  }
 }
