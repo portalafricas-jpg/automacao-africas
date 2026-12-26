@@ -313,3 +313,22 @@ Regra: nada é dado como enviado, pronto ou no ar sem prova na própria loja. Va
 - Causa: falta a chave de notificação da Apple (APNs) cadastrada no Expo para o app iOS. Sem ela, nenhum push chega ao iPhone.
 - Para corrigir: criar a chave APNs na conta Apple e enviar ao Expo (exige login do Washington na conta Apple e ok dele). Só depois disso o aviso chega ao iPhone.
 - Passo a passo para o Áfricas (e para o Araraquara News): (1) na conta Apple, criar uma chave de notificação (APNs) e baixar o arquivo .p8, guardando o ID da chave e o ID da equipe; (2) no Expo, projeto do app, Credentials, iOS, Push Notifications, enviar essa chave; (3) confirmar com um envio de teste para o iPhone, lendo o recibo na rodada. A etapa (1) exige o login do Washington na conta Apple, porque o agente não consegue criar essa chave daqui.
+
+---
+
+## 24. Telas da App Store: o que está feito e o que falta (26/12/2026)
+
+Feito (gerado por redimensionamento das 8 telas de `lojas/ficha/telas`, sem revisão visual pelo agente):
+- iPhone 6,7 polegadas: 1290 x 2796 (8 arquivos em `lojas/ficha/telas-iphone`).
+- iPhone 6,5 polegadas: 1284 x 2778 (8 arquivos em `lojas/ficha/telas-iphone`).
+- iPhone 5,5 polegadas: 1242 x 2208 (8 arquivos em `lojas/ficha/telas-iphone`).
+
+Falta:
+- iPhone 6,9 polegadas: 1320 x 2868 (ou 2868 x 1320 na horizontal). Nenhum arquivo ainda.
+- iPad (todos os conjuntos que a loja lista para iPad): nenhum arquivo. As telas atuais são de celular, então precisam ser refeitas no tamanho do iPad.
+- Conferência visual: o Washington precisa abrir cada imagem e dizer se é a tela atual do app. O agente não consegue confirmar isso pela imagem.
+- Envio à App Store: só na versão 71.0.1, depois do ok do Washington em cada imagem. A versão 71.0.0 no ar não aceita troca de capturas.
+
+Estado da loja (lido pela API em 25/12): as capturas antigas estão na 71.0.0 (conjuntos iPhone 6,7 com 8, iPhone 6,5 com 10, iPhone 5,5 com 10, iPad com 10 cada).
+
+Ação para o Washington: o Áfricas precisa do mesmo tipo de conferência. Não aceitar "enviado" sem a leitura da loja.
