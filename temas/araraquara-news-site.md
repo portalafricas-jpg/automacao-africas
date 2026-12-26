@@ -58,6 +58,7 @@ Atualizado em 25/12/2026
 - 10/12: crime vai sempre para "policial"; acidente não é caso de polícia.
 
 ## Falta
+- Quando o suporte do site liberar a API: entrar pela API e tirar do ar os registros do Araraquara Agora já publicados (95 desde 10/12, em araraquara/estado/publicadas.json, pelo campo veiculo ou link). Até lá, deixar como está; não mexer nisso antes da API.
 - Vagas: o sim do Washington para o link da vaga; conferir se o site mantém o desenho dos botões.
 - Campanha "Divulgue sua loja": aval de Galpão, Unimed e Skinão, e print dos 10 milhões. Ele decide quando.
 - Venda "Divulgue seu Instagram" (cadastro, cobrança, relatório semanal). Banner comercial e carrossel de divulgação.
