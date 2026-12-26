@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Jéssica Areias e Lenna Bahule cantam em São Paulo",
-  "link": "https://www.africas.com.br/noticia/jessica-areias-e-lenna-bahule-cantam-em-sao-paulo",
-  "ig_media": "18253046656313296",
-  "ig_link": "https://www.instagram.com/p/DgbAaQiGlbv/",
-  "fb_post": "103917485738096_1149176021212394",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/12/jessica-areias-e-lenna-bahule-cantam-em-sao-paulo1796145612.jpg",
-  "categoria": "Mundo",
-  "publicado_em": "2026-12-01T22:02:36.076319+00:00",
-  "resumo": "Show \"Um Canto para Angola\", no Sesc Belenzinho, celebra os 51 anos da independência de Angola com participação da moçambicana Lenna Bahule e reúne música, ancestralidade e memória."
- },
- {
   "titulo": "Nigéria, Benin, Togo e Etiópia levam diplomacia à Expo África Brasil",
   "link": "https://www.africas.com.br/noticia/nigeria-benin-togo-e-etiopia-levam-diplomacia-a-expo-africa-brasil",
   "ig_media": "17914077714595050",
@@ -4224,5 +4212,34 @@
   "teste": "",
   "publicado_em": "2026-12-26T20:54:10.817070+00:00",
   "resumo": "Augusto Taipeiro diz ter sido agredido após reagir a xingamentos racistas na saída de evento de samba em Ponta Grossa. Ele pretende levar o caso ao Ministério Público; ato contra o racismo é convocado para domingo."
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo do dia 26/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Morre Walmir Lima, pioneiro do samba na Bahia",
+    "link": "https://www.africas.com.br/noticia/morre-walmir-lima-pioneiro-do-samba-na-bahia"
+   },
+   {
+    "titulo": "PM atira em confusão com mulheres na Augusta",
+    "link": "https://www.africas.com.br/noticia/pm-atira-em-confusao-com-mulheres-na-augusta"
+   },
+   {
+    "titulo": "Samba de Marquinhos Negritude é premiado no Palmares",
+    "link": "https://www.africas.com.br/noticia/samba-de-marquinhos-negritude-e-premiado-no-palmares"
+   },
+   {
+    "titulo": "Estudante quilombola do MA ganha ouro em olimpíada",
+    "link": "https://www.africas.com.br/noticia/estudante-quilombola-do-ma-ganha-ouro-em-olimpiada"
+   }
+  ],
+  "ig_media": "17922077496491392",
+  "ig_link": "https://www.instagram.com/reel/DhbYA2ogIqO/",
+  "fb_post": "2320959058824303",
+  "yt_video": "b723_Mctcg0",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-26T22:00:59.035121+00:00"
  }
 ]
