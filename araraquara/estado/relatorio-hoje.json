@@ -664,13 +664,85 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Post de aniversário/homenagem ao Dorval (Santos), sem fato confirmado novo: é homenagem e engajamento de perfil oficial, cortado pela régua do clube."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Palmeiras pode contratar promessa desejada por Barcelona, Manchester City e outros gigantes europeus; confira",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor de contratação com clubes europeus ('pode contratar', 'desejada por'). Fato não confirmado: cortado pela régua de clubes."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "GCM atende ocorrência de violência doméstica em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência de violência doméstica em Araraquara atendida pela GCM: caso factual (atendimento de emergência) e crime, vai para policial."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Palmeiras avança para renovar patrocínio de R$ 11 milhões ao ano",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Patrocínio do clube em negociação ('avança para renovar'): política comercial e informação sem fato confirmado, cortado pela régua de clubes."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Fortaleza anuncia ex-Palmeiras bicampeão brasileiro para liderar retomada à Série A em 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de ex-jogador de clube da Série B/Série A de outro estado (Fortaleza) não é dos quatro grandes de SP; sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "A Funerária Bom Jesus comunica o falecimento do Sr. PEDRO PEREIRA DA SILVA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento cadastrada por funerária: não entra pelo robô."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Araraquara: Homem agride mulher, GCM age rápido e prende autor",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Agressão de homem contra mulher em Araraquara com prisão pela GCM: crime, vai para policial. Mesmo fato do item 2? Não necessariamente, mas o portal já publicou casos semelhantes; fato separado e com "
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Últimos dias para torcedores garantirem Sócio Locomotiva com preços de 2026",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 5: Sócio Locomotiva é programa da Ferroviária: informação útil de prazo para o torcedor (últimos dias para preço de 2026), mas é divulgação comercial. Fim de semana permite nota 5."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Últimos dias para torcedores garantirem Sócio Locomotiva com preços de 2026",
+   "fonte": "Portal Morada",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Sócio Locomotiva: últimos dias com preços de 2026"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "GCM atende ocorrência de violência doméstica em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: GCM atende ocorrência de violência doméstica em Araraquara"
   }
  ],
  "resumo": {
-  "na fila": 8,
-  "nota baixa": 34,
-  "repetida": 33,
+  "na fila": 10,
+  "nota baixa": 38,
+  "repetida": 35,
   "sem foto": 2,
-  "publicada": 6
+  "publicada": 7
  }
 }
