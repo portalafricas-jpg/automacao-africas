@@ -1448,10 +1448,18 @@
    "categoria": "policial",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "23:50",
+   "titulo": "Temporal deixa 57 mil pontos sem energia elétrica em Campinas",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Temporal em Campinas, cidade fora da região de governo de Araraquara e fora da lista de cidades vizinhas que entram. Não tem efeito direto sobre o morador de Araraquara; notícia nacional/regional s"
   }
  ],
  "resumo": {
-  "nota baixa": 114,
+  "nota baixa": 115,
   "repetida": 26,
   "na fila": 20,
   "sem foto": 2,
