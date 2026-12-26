@@ -1033,9 +1033,11 @@ function AgendaCultural({ ctx }) {
   const nome = dia === 5 ? 'Sextou' : dia === 6 || dia === 0 ? 'Tá Rolando' : 'Agenda';
   // de sexta a domingo, só a programação até domingo; nos outros dias, tudo o que vem pela frente
   const limite = dia === 5 || dia === 6 || dia === 0 ? new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + ((7 - dia) % 7), 23, 59) : null;
-  const itens = noticias.filter((n) => n.cat === 'cultura' || (n.cat === 'regiao' && EVENTO.test(n.titulo)))
-    .map((n) => ({ n, d: dataEvento(n, hoje) })).filter((x) => x.d && (!limite || x.d <= limite))
-    .sort((a, b) => a.d - b.d).slice(0, 8);
+  let itens = noticias.filter((n) => n.cat === 'cultura' || (n.cat === 'regiao' && EVENTO.test(n.titulo)))
+    .map((n) => ({ n, d: dataEvento(n, hoje) })).filter((x) => x.d && x.n.foto && (!limite || x.d <= limite))
+    .sort((a, b) => a.d - b.d);
+  const vistos = new Set();
+  itens = itens.filter((x) => { const k = x.n.foto.split('?')[0] + '|' + x.d.toDateString(); if (vistos.has(k)) return false; vistos.add(k); return true; }).slice(0, 8);
   if (!itens.length) return null;
   const quando = (d) => { const dd = Math.round((d - hoje) / 86400000); return dd === 0 ? 'HOJE' : dd === 1 ? 'AMANHÃ' : DIAS[d.getDay()].toUpperCase(); };
   const W = 168; const H = 210;
@@ -1096,7 +1098,7 @@ const FilmesDaSemana = ({ ctx }) => (
 // Lançamentos dos Streamings (canais oficiais do Brasil). Só o nome da obra; selo NOVO nos 3 primeiros dias.
 const marcaCurta = (m) => (m || '').replace(' Brasil', '').replace(' Pictures', '').toUpperCase();
 const TrailersStreaming = ({ ctx }) => (
-  <CarrosselCapas ctx={ctx} icone="tv-outline" titulo="Lançamentos dos Streamings" itens={(ctx.trailers || []).slice(0, 12).map((v) => ({ id: v.id, nome: v.plataforma ? v.plataforma.replace(' Brasil', '') : (v.nome || v.titulo), selo: v.topo_ate && new Date(v.topo_ate) > new Date() ? 'NOVO' : '', abrir: () => ctx.ir({ nome: 'trailer', v }) }))} />
+  <CarrosselCapas ctx={ctx} icone="tv-outline" titulo="Lançamentos dos Streamings" itens={(ctx.trailers || []).slice(0, 12).map((v) => ({ id: v.id, nome: v.plataforma ? v.plataforma.replace(' Brasil', '') : (v.nome || v.titulo), selo: '', abrir: () => ctx.ir({ nome: 'trailer', v }) }))} />
 );
 const JogosAoVivo = ({ ctx }) => (
   <CarrosselCapas ctx={ctx} escuro icone="radio-outline" titulo={MARCA.canalJogos} itens={ctx.jogos.map((j) => ({ id: j.id, nome: j.titulo, abrir: () => ctx.ir({ nome: 'jogo', j }) }))} />
@@ -1511,8 +1513,8 @@ function FotoInteira({ uri, fundo }) {
 // ---------- Monte sua Home ----------
 function MonteHome({ ctx, embutido, aoSalvar }) {
   const { t } = ctx;
-  const todos = [...MARCA.blocosExtras, ...MARCA.categorias];
-  const [sel, setSel] = useState(ctx.blocos.filter((b) => b !== 'manchetes' && b !== 'ultimas'));
+  const todos = [...MARCA.blocosExtras, ...MARCA.categorias].filter((b) => b.id !== 'onibus');
+  const [sel, setSel] = useState(ctx.blocos.filter((b) => b !== 'manchetes' && b !== 'ultimas' && b !== 'onibus'));
   const [oc, setOc] = useState(ctx.ocultos || []);
   const [aviso, setAviso] = useState('');
   const fixo = (id) => id === 'ultimas'; // sempre no fim da Home: só tem o olho, não vai para o topo
