@@ -1307,7 +1307,8 @@ function RodizioClientes({ ctx }) {
   }, []);
   if (!c || erroImg) return null;
   const abrir = (url) => url && Linking.openURL(url);
-  const zap = c.whatsapp ? `https://wa.me/${String(c.whatsapp).replace(/\D/g, '')}` : '';
+  // Só o cliente com WhatsApp cadastrado (hoje, o Galpão) tem o botão; o clique passa pelo worker que grava e avisa, igual ao site.
+  const zap = c.whatsapp ? 'https://clique-an.africasplay.workers.dev/?w=' + encodeURIComponent(c.whatsapp) + '&c=' + encodeURIComponent(c.nome) + '&u=' + encodeURIComponent(c.usuario) + '&p=' + encodeURIComponent(c.link || '') + '&t=' + encodeURIComponent('Olá! Vi sua publicação no Araraquara News.') : '';
   return (
     <View style={{ marginHorizontal: 18, marginTop: 18, marginBottom: 6 }}>
       <Text style={{ color: t.fraco, fontSize: 11, letterSpacing: 0.5, textTransform: 'uppercase', marginBottom: 8 }}>Publicidade</Text>
