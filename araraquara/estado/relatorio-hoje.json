@@ -1040,14 +1040,38 @@
    "categoria": "esporte",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Ferroviária contrata o lateral Lucas Lovat para 2027"
+  },
+  {
+   "hora": "13:03",
+   "titulo": "São Paulo e Lucas Moura deixam decisão de renovação para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Notícia de bastidor e negociação de renovação ainda não concluída (acordo só deve ser assinado em janeiro). Fato confirmado de contratação/renovação não ocorreu; é rumor/bastidor, nota 0."
+  },
+  {
+   "hora": "13:03",
+   "titulo": "Araraquara: GAT da GCM prende indivíduos por tráfico no Parque São Paulo",
+   "fonte": "Portal Morada",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Caso factual de prisão por tráfico em Araraquara (GCM, Parque São Paulo), com flagrante e abordagem. Crime vai para policial, com a cidade no título. Fonte Portal Morada: só entra caso policia"
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Araraquara: GAT da GCM prende indivíduos por tráfico no Parque São Paulo",
+   "fonte": "Portal Morada",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Araraquara: GCM prende suspeito de tráfico no Parque São Paulo"
   }
  ],
  "resumo": {
-  "na fila": 19,
-  "nota baixa": 50,
+  "na fila": 20,
+  "nota baixa": 51,
   "repetida": 47,
   "sem foto": 2,
-  "publicada": 7,
+  "publicada": 8,
   "recusada pelo redator": 1,
   "recusada": 2,
   "fora": 1,
