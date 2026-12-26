@@ -232,11 +232,27 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo para São Carlos, fora da lista e sem tragédia, estrada ou caso de engajamento. Notícia comum de São Carlos, não interessa. Já há previsão de Araraquara cobrindo o tempo local."
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuven",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:34",
+   "titulo": "Previsão do tempo hoje para Borborema (SP): Sol com algumas nuvens; não chove",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Borborema (sol com algumas nuvens, não chove). Sem alerta, estrago ou efeito relevante; é o tipo de conteúdo de baixo valor editorial. Fica abaixo do corte, mesmo co"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 12,
-  "repetida": 16
+  "nota baixa": 13,
+  "repetida": 17
  }
 }
