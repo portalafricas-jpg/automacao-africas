@@ -8,9 +8,34 @@
    "categoria": "esporte",
    "destino": "na fila",
    "detalhe": "nota 5: Futebol feminino, debate nacional com repercussão no esporte; não é dos quatro grandes nem da Ferroviária, e não há ligação direta com Araraquara. Fica no limite do fim de semana, sem efeito l"
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Mulher é morta a facadas pelo namorado no Natal em Rio Claro; suspeito é preso",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Crime com vítima fatal em Rio Claro, cidade fora da lista da região: entra só por ser tragédia/crime. Categoria regiao pela regra de cidades fora da lista (crime vai para policial, mas a regra fixa"
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Philadelphia 76ers vence Los Angeles Lakers por 126 a 104 no Natal da NBA",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Jogo da NBA (Philadelphia x Lakers) não é um dos quatro grandes de São Paulo nem tem ligação com Araraquara; fica fora da linha editorial."
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Tempestade sob alerta amarelo atinge 3.340 cidades em 19 estados, e granizo pode vir junto até terça (29)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Alerta de tempestade em 19 estados brasileiros: notícia nacional sem efeito direto específico em Araraquara e região; somente previsão genérica, sem ligação direta com a região."
   }
  ],
  "resumo": {
-  "na fila": 1
+  "na fila": 1,
+  "nota baixa": 3
  }
 }
