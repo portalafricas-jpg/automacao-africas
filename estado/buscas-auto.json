@@ -1750,5 +1750,13 @@
   "busca": "\"MC Jvila\"",
   "grupo": 2,
   "auto": "2026-12-26"
+ },
+ {
+  "nome": "Busca - Torya",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Torya\"",
+  "grupo": 3,
+  "auto": "2026-12-26"
  }
 ]
