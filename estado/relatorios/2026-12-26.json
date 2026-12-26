@@ -1385,5 +1385,115 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Notícia sobre palco de réveillon em Copacabana, sem relação com a população negra nem com a temática racial; é divulgação de evento geral."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Ministério da Igualdade Racial",
+  "titulo": "Saiba quem assume vagas de deputados e senadores que irão para ministérios",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTdXYlZxLVlfVGNQSE9VYmRGNDdzREJBMnBWRlh5NlpuNXo0cDNLblY4Z2JkSmswU0VqRXF6bTFMXy1qWFBheS1BT1A2cDNqSjJfSFJPWVZjREN0cUtrRjBXNWZneVNMZ1FTajcxRWZJalJxY0FWYzNUMXVOWGw0Q3E3WHA5dmFwUVBPZ2FEb0ZwWkZRUlQyOVg4RGV5ZUFxaEdiMDUtaDlzdw?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Troca de parlamentares por ministérios, sem relação com a temática racial no texto."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Antonio Pitanga",
+  "titulo": "Por Você: Apaixonado, Aroldo obedece a Vanessa e comete crime no hospital",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjdGVFRzV1c2MVBhX1BaVVBNZHpvTEE0SWYzUGg1ZXdrUGFIMXEwR3kxUFpmMy1tNUlCUF9KT2RJMHVndWNmcG1nbHYzak9LVDM3ZmdaSnFHRFQ4S1JGejBPbmUzbzRkR0NDczhISldFMC1xcnBrZ1lVU2Q4eFZQOHVMMFJ3VmRKQzhMYXJ5c2ZHTktFY1VrVG9ucEpneXA1dWk5ZWZpS0VNcnA3UUNsWlhwd0ZlX3F3ZVlMamI1M3RfSG440gHTAUFVX3lxTE52WWFSWDRmOG9lS2x1XzdNN0ZlaVJNNEdYd01JNGZ0QjB6LTB2V2V5RWpKQVFmRzV2RzA4bFN6TUpHODRQWkluX1Z4dWZ4Q085TDlJcUFzSUQ2SzFpTlp0SVgyVnB3RjkwUUJpU2x0akY1eFRhaERDUEdWaWs1WTdNUmZZVzJlbVlzaEN0bWNDaElaM0diNzRuYmRpRkY3MHY2OGtnQ3BZQTFPdU9mQWpkRW9OTWN0S1hwS3p3VkR2bGNGb0FmTDl1OWg5NWF6c2k2aFk?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Resumo de novela, spoiler de capítulo; fica fora."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Antirracista",
+  "titulo": "Coincidências eleitorais, escolhas distintas",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVEtwcTNBd0lfMWdBaHVpNmRXQ2FXMFY0SGdXZVlMNVpiY0kxdXlZQ2lJazJlQ2IzMmRZMmQxbDdBbVlMa0ZhNW9vbGM5RDBlYzZ1NXNRdDQzV3ZhdHJHZ1l3UVNlZk9mdkk1eVpCWkRscGNEYUR3bjFic0xCMWJnRnROSWxBMHdzY1IzR1VNNlRzUTNCNDZj?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Análise eleitoral genérica, sem fato racial."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Duquesa",
+  "titulo": "A Trégua de Natal: O dia em que o futebol parou a Primeira Guerra Mundial",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGpZVmFrb2cxdGFxUnJaUTZQSDdPNHpJWXMwbVplbW90NG1nVF9mOXFaNVFBVHQyRWpQNDU0Q2p2dHUwVFpwY09MRjN0T2tYQ19aNE1BMW9TSGNzNnhVck1ycEJ2RERRWmVBV0hPY29rSk8ybGwxUkJlczgwak1fb0hwVXRBOHFQT2NtMmkybnhRUU80Q2ZMaWZjdHZPbTVVbW9OWW9LdWJpbEVxWVdPQVJ2UklnYzV6N2VfMFh1bXc?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "História da Trégua de Natal de 1914, sem recorte racial; não é data da memória negra."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - samba",
+  "titulo": "FOLIA À VISTA - Samba de Natal na Ponte anuncia Carnaval em Itaúna",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzdHcUdkSW02Q1Z1NDZnUlVnN1JRX2R2dXNZbzhrb3h1Y0RyU0VkQWhZcFMwcjNBbzQ5SFN0Uzc0YVJqRVJFVHl1NGdlTnlLNUVwS0djd2NPckVRVjlTV1RvNE5NY0RDSkE3aWtMQ085TGVNbTZURzdGaDQxWXdSVWFkS0ZhTV9SckxnS3ppd1N5U1REYjlOZWwwaWxNVWZX?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Samba de Natal com anúncio de Carnaval em Itaúna; cultura negra local, mas é anúncio de evento pequeno sem personagem."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Vini Jr.",
+  "titulo": "Vini Jr. chega ao mesmo destino escolhido por Virginia Fonseca para passar o Réveillon",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTnhUR29CNUZXSkhzZXdJeXNFM2FHa3VINWxJSk1PZ2Q3NF9NZ2QxVWJNa2piUHJ5N2RBazlrNDZWeDh4ZlpBRGdEVkR2OGZsQVQybUZSWWlzUldIN3JJZU16WDVMSFFzLXc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Viagem e Réveillon de famosos, vida pessoal; fofoca."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Zé Felipe",
+  "titulo": "Famosos brasileiros adquirem mansões luxuosas em 2026",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmhWRF9mc2VVMHJyd0dXWTM1UWplcFBVQVM3bFlKQnZvY2hkZlp6SllKRXRpbDJOODF5d0Raa3h4MzdRN2g0M3lrbmJ3ck1lQ3R1SjloUTFBSkc5dHpRRU1HT2ZGb3FMX1pfV3NuOFdOV0xfM09MWXBFUUE5cWw0Z0dWSkRTcTEwNXVfSk1SYw?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Compras de mansões por famosos; conteúdo de fofoca e sem relação com a temática racial."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - samba",
+  "titulo": "Qual é o melhor samba-enredo do Carnaval de São Paulo em 2027? Vote",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUE2eWgwMzVzVV9lZUQyMjJKd2pBaVFSaVgweEZyMm15Tkxremt3XzZLc0ZkYnp3eXZxYmk4UTBXVTlncEJyNmdqbmVQWHR5NWdibHh4dEdaZlluZ2RmUGxjZGxXd2hkcUNIY183SzVVam1nVi1YTUpLSW9qY3JkNHNzcWJ1VWdPTHRWaEJBMGFUa3ljVzB2NEhEZWtSeVA3X1BHVGYzZUhEZDlBcjF5QmFCTQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Enquete de votação de samba-enredo, sem fato relevante nem história."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Notícia Preta",
+  "titulo": "Férias escolares: como garantir alimentação para crianças durante o recesso?",
+  "link": "https://noticiapreta.com.br/ferias-escolares-como-garantir-alimentacao-para-criancas-durante-o-recesso/?utm_source=rss&utm_medium=rss&utm_campaign=ferias-escolares-como-garantir-alimentacao-para-criancas-durante-o-recesso",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Insegurança alimentar de crianças nas férias escolares, tema de dependência da população pobre, mas sem recorte racial e sem política específica. Fica como 6, abaixo do mínimo de 7 para políticas públicas."
+ },
+ {
+  "hora": "07:03",
+  "fonte": "Busca - Teto",
+  "titulo": "EDITORIAL | A farra do Simples – “Sob o argumento de que o teto do Simples está defasado, não é de hoje que os deputados tentam elevar os generosos limites para enquadramento do programa, bem maiores que o da maioria das economias desenvolvida",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYmtOVXdlR09GU3k0cXBORkNOUzRWWEExMlZsUFNiTFRTUXdOc05oeTJldl9WcjJERzdzQzBVd0hfWnduMkgxRUFBOUF5SE54UkE?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Editorial opinativo sobre tributação do Simples; opinião, sem recorte racial."
  }
 ]
