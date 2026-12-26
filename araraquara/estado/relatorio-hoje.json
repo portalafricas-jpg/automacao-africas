@@ -1416,10 +1416,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Suspensão de concurso da Câmara de Carapicuíba (SP): cidade fora da região, edital burocrático com apenas duas vagas. Não interessa."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Com pesar, nos despedimos do Sr. Antonio Aparecido Figueiredo.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Suspeito de matar homem no bairro Cidade Aracy é detido pela PM e arma é encontrada em seu poder",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Homicídio em São Carlos (bairro Cidade Aracy) fora da região de governo de Araraquara. Como é tragédia/crime, o critério permitiria nota 7 em 'regiao', mas o caso é de crime e a regra de categoria "
   }
  ],
  "resumo": {
-  "nota baixa": 112,
+  "nota baixa": 114,
   "repetida": 26,
   "na fila": 19,
   "sem foto": 2,
