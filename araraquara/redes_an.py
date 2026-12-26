@@ -289,13 +289,13 @@ Alterne fala e número quando der. Cada tela com conteúdo diferente. NUNCA inve
 só o que está escrito na matéria. Se a matéria não tiver material, devolva menos telas ou a lista vazia."""
 
 
-def textos_telas(m, quantas):
+def textos_telas(m, quantas, so_numeros=False):
     chave = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
     if not chave or quantas < 1:
         return []
     fonte = f"{m['titulo']}\n{m['resumo']}\n{m['texto'][:7000]}"
     corpo = {"model": MODELO, "max_tokens": 900, "system": INSTRUCAO_TELAS,
-             "messages": [{"role": "user", "content": f"Quero até {quantas} telas.\nTítulo: {m['titulo']}\n"
+             "messages": [{"role": "user", "content": f"Quero até {quantas} telas" + (" e todas do tipo numero" if so_numeros else "") + f".\nTítulo: {m['titulo']}\n"
                                                      f"Linha fina: {m['resumo']}\n\nTexto da matéria:\n{m['texto'][:7000]}"}],
              "tools": [FERRAMENTA_TELAS], "tool_choice": {"type": "tool", "name": "telas_fotos"}}
     try:
@@ -321,8 +321,39 @@ def textos_telas(m, quantas):
             apoio = re.sub(r"^(segundo|de acordo com|conforme)\s+(a\s+)?", "", apoio, flags=re.I).strip()
             if len(apoio) > 45:   # nome cortado no meio não sai: corta na última palavra inteira
                 apoio = apoio[:45].rsplit(" ", 1)[0].rstrip(",;- ")
+        if so_numeros and t.get("tipo") != "numero":
+            continue
         boas.append({"tipo": t.get("tipo"), "texto": texto, "apoio": apoio})
     return boas[:quantas]
+
+
+def tem_numeros(texto):
+    return bool(re.search(r"\d", texto or ""))
+
+
+def telas_numeros(m, capa):
+    """Carrossel com números grandes (Washington, 26/12): matéria com número e só uma foto usa a capa de fundo
+    e monta telas de número. Devolve os endereços das telas ou lista vazia."""
+    if not capa or not tem_numeros(m.get("texto", "") + " " + m.get("resumo", "")):
+        return []
+    itens = textos_telas(m, 3, so_numeros=True)
+    if len(itens) < 2:
+        return []
+    base = norm(m["titulo"]).replace(" ", "-")[:50]
+    pecas = []
+    for i, item in enumerate(itens):
+        try:
+            pecas.append((f"{base}-numero{i + 1}", desenhar_tela_texto(capa, item, m.get("credito", ""))))
+        except Exception as e:
+            log(f"  tela de número {i + 1} sem texto ({type(e).__name__})")
+    if len(pecas) < 2:
+        return []
+    try:
+        urls = hospedar(pecas)
+    except Exception as e:
+        log(f"  telas de número não guardadas ({type(e).__name__})")
+        return []
+    return [u for u in urls if u]
 
 
 def desenhar_tela_texto(foto_url, item, credito):
@@ -487,6 +518,10 @@ def telas_carrossel(m, capa):
         # matéria muito chamativa com uma foto só (urgente, crime, prisão, acidente, tragédia):
         # capa + tela do APP, para puxar o pedido do link (Washington, 16/12/2026). Falecimento também.
         # 22/12/2026 (relatório do Washington): a arte do site é sempre a 1ª tela; sem outra foto, a 2ª é a tela do APP.
+        numeros = telas_numeros(m, capa)
+        if numeros:
+            tela = url_tela_app()
+            return [capa] + numeros + ([tela] if tela else [])
         if chamativa(m) or (capa and capa == m.get("arte_post")):
             tela = url_tela_app()
             return [capa, tela] if tela else None
