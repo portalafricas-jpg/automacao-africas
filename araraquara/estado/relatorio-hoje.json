@@ -160,11 +160,19 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo de Santa Lúcia, no Paraná (PR), outro estado. Não tem ligação com Araraquara e região (a Santa Lúcia da região de governo de Araraquara fica em SP); notícia sem efeito direto aqui"
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuven",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Nova Europa, sem alerta nem efeito relevante; é o tipo de conteúdo de rotina que não entra. Previsão de calor e alerta já foram cobertos pelo portal."
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 9,
+  "nota baixa": 10,
   "repetida": 10
  }
 }
