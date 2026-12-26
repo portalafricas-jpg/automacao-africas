@@ -1432,15 +1432,31 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Homicídio em São Carlos (bairro Cidade Aracy) fora da região de governo de Araraquara. Como é tragédia/crime, o critério permitiria nota 7 em 'regiao', mas o caso é de crime e a regra de categoria "
+  },
+  {
+   "hora": "23:34",
+   "titulo": "Moto furtada é recuperada pela PM",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Moto com queixa de furto recuperada pela PM. Crime (furto) vai para policial. Título sem cidade; o texto cita Rua Geraldo dos Santos Triques, cidade não identificada no resumo, mas é caso fact"
+  },
+  {
+   "hora": "23:34",
+   "titulo": "Moto furtada é recuperada pela PM",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
   "nota baixa": 114,
   "repetida": 26,
-  "na fila": 19,
+  "na fila": 20,
   "sem foto": 2,
   "recusada pelo redator": 10,
   "publicada": 4,
-  "não abriu": 4
+  "não abriu": 5
  }
 }
