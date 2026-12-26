@@ -488,11 +488,19 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Cinema em Araraquara: filmes do fim de semana no Moviecom"
+  },
+  {
+   "hora": "08:04",
+   "titulo": "Previsão do tempo hoje para Américo Brasiliense (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com pouc",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo para Américo Brasiliense, cidade da região, mas é previsão genérica de portal nacional sem serviço útil nem alerta; sem efeito relevante para o morador."
   }
  ],
  "resumo": {
   "na fila": 7,
-  "nota baixa": 22,
+  "nota baixa": 23,
   "repetida": 26,
   "sem foto": 2,
   "publicada": 4
