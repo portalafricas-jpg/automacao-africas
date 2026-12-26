@@ -332,3 +332,14 @@ Falta:
 Estado da loja (lido pela API em 25/12): as capturas antigas estão na 71.0.0 (conjuntos iPhone 6,7 com 8, iPhone 6,5 com 10, iPhone 5,5 com 10, iPad com 10 cada).
 
 Ação para o Washington: o Áfricas precisa do mesmo tipo de conferência. Não aceitar "enviado" sem a leitura da loja.
+
+### 24.1 Onde está cada imagem (conferido em 26/12, contando arquivo por arquivo)
+
+Pasta: `lojas/ficha/telas-iphone` (24 arquivos no total).
+- 6,7 polegadas (1290 x 2796): `tela1_6.7.png` a `tela8_6.7.png` (8 arquivos).
+- 6,5 polegadas (1284 x 2778): `tela1_6.5.png` a `tela8_6.5.png` (8 arquivos).
+- 5,5 polegadas (1242 x 2208): `tela1_5.5.png` a `tela8_5.5.png` (8 arquivos).
+- 6,9 polegadas (1320 x 2868): FALTA. Seriam 8 arquivos, `tela1_6.9.png` a `tela8_6.9.png`, a gerar.
+- iPad: FALTA. Nenhum arquivo.
+
+Para segunda-feira: subir na versão 71.0.1 os 8 arquivos de cada tamanho que a loja lista. Para o 6,9, primeiro gerar os 8 arquivos e conferir. Cada tamanho entra só depois do ok do Washington.
