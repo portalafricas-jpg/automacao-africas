@@ -1296,10 +1296,26 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Segunda paciente procura ajuda do SCA neste Natal para conseguir transferência a atendimento vascular em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de São Carlos Agora sobre atendimento vascular para paciente; não é de Araraquara (SCA é de São Carlos), sem efeito direto na cidade e sem fato de tragédia ou serviço essencial interrompido"
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Flamengo é o clube mais valioso do Brasil. Veja o ranking !",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ranking de valor de mercado dos clubes (estudo financeiro); não é resultado, próximo jogo, contratação ou fato confirmado do clube. Notícia de ranking financeiro, sem utilidade para o leitor local."
   }
  ],
  "resumo": {
-  "nota baixa": 104,
+  "nota baixa": 106,
   "repetida": 23,
   "na fila": 17,
   "sem foto": 2,
