@@ -45,6 +45,8 @@ Atualizado em 25/12/2026
 - 23/12: aviso por e-mail a cada clique do Galpão, para a caixa do Washington.
 - 22/12: YouTube fora. Pedido à Meta por último.
 - 22/12: link de vaga: a empresa quando há página; senão busca do Google. Página pública do alerta não serve.
+- 26/12: matéria com conteúdo de pesquisa, memória ou reportagem exclusiva de outro veículo (ex.: Araraquara Agora, "Álbum de Araraquara de 1915") NÃO entra no site nem nas redes. Regra da linha editorial: exclusivo de outro veículo fica fora; só entra fato de fonte oficial ou noticiado por vários veículos. Casos já apagados nas redes e pausados no site em 26/12.
+- 26/12: texto do Araraquara News não usa a instituição ou o clube (CGM, Ferroviária) como sujeito nem para divulgar de graça (ex.: campanha de sócio-torcedor). Conta o caso, o cálculo e o que muda para o leitor, pensando no engajamento.
 - 22/12: campanha "Divulgue sua loja" NÃO publica agora. Memória de Araraquara fora.
 - 21/12: Polícia e Agentes de Trânsito só com ação, operação, prisão ou crime.
 - 19/12: esporte dos quatro grandes só com informação de jogo, resultado ou contratação confirmada.
