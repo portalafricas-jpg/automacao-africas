@@ -264,11 +264,51 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo de rotina para Ibitinga (sol com nuvens, não chove), sem alerta nem efeito relevante. Já há previsão para Araraquara e alerta de calor no portal nos últimos dias; não traz fato novo "
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Calor extremo e tempestades: Araraquara e região em alerta",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Alerta de calor extremo e tempestades para Araraquara e região: serviço útil com efeito direto, mas o mesmo alerta já foi coberto em 'Calor sufocante põe Araraquara em alerta vermelho até segunda (28)"
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Matão sob aviso de Grande Perigo por calor e tempestade",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão sob aviso de Grande Perigo (calor e tempestade): cidade da região, alerta meteorológico com efeito direto na vida do morador. Trata do aviso oficial para domingo, fato novo em relação às"
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Calor de 36°C em Ibaté e tempestade no domingo: o que esperar",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ibaté com calor de 36°C e aviso de tempestade no domingo, com chuva de até 50 mm e granizo possível: informação útil para a região, sem registro de matéria anterior sobre o aviso específico de"
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Calor Extremo Calor de 36°C em Ibaté e tempestade no domingo: o que esperar Ibaté tem aviso de Perigo Potencial para o d",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 3 (Ibaté, calor de 36°C e tempestade no domingo). Duplicata de conteúdo; manter apenas uma matéria."
+  },
+  {
+   "hora": "05:19",
+   "titulo": "Alerta Máximo Matão sob aviso de Grande Perigo por calor e tempestade Matão segue sob calor intenso enquanto tempestade ",
+   "fonte": "Araraquara Agora - Região",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 2 (Matão sob aviso de Grande Perigo por calor e tempestade). Duplicata de conteúdo; manter apenas uma matéria."
   }
  ],
  "resumo": {
-  "na fila": 1,
+  "na fila": 3,
   "nota baixa": 13,
-  "repetida": 19
+  "repetida": 22
  }
 }
