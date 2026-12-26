@@ -184,11 +184,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica para Brotas (SP), cidade fora da região de governo de Araraquara e sem efeito direto no morador; a notícia é de clima sem alerta, sem informação útil. Além disso, o portal j"
+  },
+  {
+   "hora": "03:34",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nu",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica de Gavião Peixoto (sol com nuvens, névoa ao amanhecer) sem alerta nem efeito relevante. Já há previsões do tempo para Araraquara no portal nos últimos dias; release de clima"
   }
  ],
  "resumo": {
   "na fila": 1,
   "nota baixa": 10,
-  "repetida": 12
+  "repetida": 13
  }
 }
