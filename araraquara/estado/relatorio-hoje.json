@@ -376,13 +376,85 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Notícia marcada [REGIÃO-OFICIAL] de 10/12, sessão extraordinária já realizada em 14/12 (data passada e notícia velha). Sessão ordinária/extraordinária sem pauta relevante descrita; fora da janela ú"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Jovem de Araraquara é contratado pelo Bolshoi para 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "GCM de Araraquara prende dois por violência doméstica",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Durante férias escolares, Prefeitura reduz horários do transporte coletivo em bairros de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara (sempre entra) e serviço útil de transporte coletivo com redução de horários nos bairros; informação útil ao morador."
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Funerária Almeida comunica o falecimento da SRA. MARIA ROSA CAMARA BELLON",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária: não entra pelo robô (nota 0)."
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Calor intenso em Ibaté, São Carlos e Araraquara neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Calor intenso em Ibaté, São Carlos e Araraquara no sábado: previsão de calor útil, mas já há matéria de alerta vermelho de calor publicada no portal (até segunda, 28); tema semelhante e de fon"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Reforços que não vieram: como foi o ano dos alvos do Corinthians?",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians) sem fato confirmado: é análise de reforços que não vieram, bastidor/retrospectiva de opinião; cortado (nota 0)."
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Durante férias escolares, Prefeitura reduz horários do transporte coletivo em bairros de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Ônibus de Araraquara terão horário de férias"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Sábado cultural: teatro de bonecos e poesia para crianças no Sesc",
+   "fonte": "Agenda cultural do Araraquara News",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Sábado cultural: teatro de bonecos e poesia para crianças no Sesc"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Calor intenso em Ibaté, São Carlos e Araraquara neste sábado",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Calor sufocante põe Araraquara em alerta vermelho"
   }
  ],
  "resumo": {
-  "na fila": 5,
-  "nota baixa": 16,
-  "repetida": 22,
+  "na fila": 7,
+  "nota baixa": 18,
+  "repetida": 26,
   "sem foto": 2,
-  "publicada": 2
+  "publicada": 3
  }
 }
