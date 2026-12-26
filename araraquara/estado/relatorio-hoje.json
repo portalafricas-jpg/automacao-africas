@@ -816,14 +816,63 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Fred é ídolo do Fluminense e a notícia é sobre a base do clube carioca, sem ligação com Araraquara. Não é fato de um dos quatro grandes de São Paulo nem da Ferroviária. Fica fora da régua ("
+  },
+  {
+   "hora": "12:05",
+   "titulo": "Homem é detido por violência doméstica",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Caso de violência doméstica em Araraquara (detenção de homem) é crime e vai para policial. Fato factual, com pedido de ajuda via WhatsApp. Não há matéria igual nos últimos 3 dias."
+  },
+  {
+   "hora": "12:05",
+   "titulo": "Alterado e agressivo: homem é preso ao ameaçar esposa e avançar contra GCM",
+   "fonte": "Portal Morada",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência policial em Ibaté (cidade da região): ameaça à esposa e agressão a GCM, prisão. Vale nota 7 pela regra de ocorrência policial na região. Crime em outra cidade vai para regiao confor"
+  },
+  {
+   "hora": "12:05",
+   "titulo": "Gislaine teve sua vida interrompida aos 37 anos: um Natal de dor, uma família destruída e mais uma mulher vítima da viol",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 9: Feminicídio de Gislaine Rodrigues dos Santos, 37 anos, caso grave de violência contra a mulher. Crime grave com urgência. Não há matéria igual nos últimos 3 dias. Matéria trata de vítima com n"
+  },
+  {
+   "hora": "12:06",
+   "titulo": "Gislaine teve sua vida interrompida aos 37 anos: um Natal de dor, uma família destruída e mais uma mulher vítima da viol",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "12:06",
+   "titulo": "Homem é detido por violência doméstica",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: GCM prende homem por descumprir medida protetiva"
+  },
+  {
+   "hora": "12:06",
+   "titulo": "Alterado e agressivo: homem é preso ao ameaçar esposa e avançar contra GCM",
+   "fonte": "Portal Morada",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
   }
  ],
  "resumo": {
-  "na fila": 12,
+  "na fila": 15,
   "nota baixa": 42,
-  "repetida": 38,
+  "repetida": 39,
   "sem foto": 2,
   "publicada": 7,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "recusada": 2
  }
 }
