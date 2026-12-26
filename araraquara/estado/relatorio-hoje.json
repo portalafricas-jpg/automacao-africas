@@ -1344,12 +1344,44 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Premiação individual (prêmio de melhor jogador/técnico do continente) de clube dos quatro grandes; não é resultado de jogo, contratação, título nem lesão de titular. Notícia de premiação/indicação "
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Falecimento de Inês Mendonça Brasilino, aos 92 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:18",
+   "titulo": "Falecimento de Lynn Sander Paiva, aos 49 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Entenda como diferentes ritmos musicais alteram os batimentos cardíacos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional de ciência/curiosidade sem ligação com Araraquara e região; sem efeito direto local (régua 0 a 5)."
+  },
+  {
+   "hora": "16:19",
+   "titulo": "Falecimento de Pedro Pereira da Silva, aos 89 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (funerárias cadastram direto no site), nota 0."
   }
  ],
  "resumo": {
   "na fila": 24,
-  "nota baixa": 73,
-  "repetida": 53,
+  "nota baixa": 75,
+  "repetida": 55,
   "sem foto": 2,
   "publicada": 8,
   "recusada pelo redator": 3,
