@@ -575,7 +575,9 @@ function Inicio({ ctx }) {
   const porPeso = (a, b) => (b.peso || 0) - (a.peso || 0);
   const fixos = base.filter((n) => n.urgente || n.destaque);
   const resto = base.filter((n) => !n.urgente && !n.destaque);
-  const manchetes = [...fixos, ...resto.filter((n) => recente(n) && n.foto).sort(porPeso), ...resto.filter((n) => !recente(n) || !n.foto)].slice(0, 5);
+  // Destaque só para matéria de nota 5 ou mais e fora de rotina (previsão, vagas, agenda). O resto vai para "Últimas".
+  const ROTINA_DESTAQUE = /previs[ãa]o|vagas?|boletim|concurso|inscri[çc]|agenda|programa[çc][ãa]o|cursinho|hor[áa]rio especial|fecham em|funcionamento/i;
+  const manchetes = [...fixos, ...resto.filter((n) => recente(n) && n.foto && (n.peso || 0) >= 5 && !ROTINA_DESTAQUE.test(n.titulo || '')).sort(porPeso)].slice(0, 5);
   const usados = new Set(manchetes.map((n) => n.id));
   const atualizar = async () => { setPuxando(true); await ctx.carregar(); setPuxando(false); };
 
