@@ -1601,14 +1601,88 @@
   ]
  },
  "regiao": {
-  "dia": "2026-12-10",
+  "dia": "2026-12-26",
   "fotos": [
-   "https://lh3.googleusercontent.com/d/1xPsDXe0asLOPRed0f_7k7vcKj_4WubJf",
-   "https://lh3.googleusercontent.com/d/1I4-O0niD37_jqirpwhDPGJH_0jzQKYrR",
-   "https://lh3.googleusercontent.com/d/1QH2_KJVCUB0W7ny5_ksyGi1uDQ3KVY7a",
-   "https://lh3.googleusercontent.com/d/10vaQzqVDKZ5Elcnyhse1Fh8G847uxnpW",
-   "https://lh3.googleusercontent.com/d/1xUzq5E0TfY3RTZ3p7Karz7oRGoWBW15E",
-   "https://lh3.googleusercontent.com/d/1xX1Xd4tEJ_J9lvDHt-9IhMxkMR33tKMP"
+   {
+    "url": "https://lh3.googleusercontent.com/d/1xPsDXe0asLOPRed0f_7k7vcKj_4WubJf",
+    "nome": "2015_9_2_11_47_4_5426.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1I4-O0niD37_jqirpwhDPGJH_0jzQKYrR",
+    "nome": "20nov2012---trafego-tranquilo-na-rodovia-dos-imigrantes-em-sao-paulo---sentido-litoral--no-km-18-1353447138615_1920x1080 (Copy).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1QH2_KJVCUB0W7ny5_ksyGi1uDQ3KVY7a",
+    "nome": "5913871_x720 (Copy).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/10vaQzqVDKZ5Elcnyhse1Fh8G847uxnpW",
+    "nome": "pedadiodebuenodeandrada.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1xUzq5E0TfY3RTZ3p7Karz7oRGoWBW15E",
+    "nome": "região.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1xX1Xd4tEJ_J9lvDHt-9IhMxkMR33tKMP",
+    "nome": "saúde.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1g3268AnUHl4fp6vaDm_pXV97Pij0hQoD",
+    "nome": "2015_9_2_11_47_4_5426.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Dade_gvOGCxNBQFndKuTbY4j9pkafuJ4",
+    "nome": "20nov2012---trafego-tranquilo-na-rodovia-dos-imigrantes-em-sao-paulo---sentido-litoral--no-km-18-1353447138615_1920x1080 (Copy).jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1yEduXyit7vm0uVLu3pqOedjTTHO2g71C",
+    "nome": "bloqueio-policia-rodoviaria-rodovia.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1AAw1mSBx6qq1eDe3TyVBmIT-Pwy-RWkB",
+    "nome": "policia-rodoviaria-2.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1uCaGlz0EuHYVS3TsENRRTpL2dOwsEwNQ",
+    "nome": "policia-rodoviaria-3.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1lNQKKfCh2tWUUgzToMgS-GmFW4TNp1vl",
+    "nome": "policia-rodoviaria-transito-4.jpeg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1ZANYA-2AKy_MS46ocM4smru7kPVdAq7I",
+    "nome": "prf-policia-rodoviaria-federal.webp"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1xPYmhOAexgjdJ5Ql9c6n184JNchrjbaf",
+    "nome": "regiao-ibate-ibate-abre-matriculas-para-12-cursos-gratuitos.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1AjPc-VJyrgikDPO7eOzSW6ryK9l2O2q3",
+    "nome": "regiao-ibitinga-chuva-e-calor-aumentam-risco-de-dengue-em-ibitinga.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1jggpygSIM_VgdywNG4Uyb2IyE3Jn6zYO",
+    "nome": "região.png"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1Zt0rNUyKw9adWRTqoZldYSHrupo_lnxd",
+    "nome": "rodovia-1.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1rw_SldmDm3uTV84J3dwYoX73wkZ2k89u",
+    "nome": "rodovia-caminhoes-trafego.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1tMb9iOy6GzEUSBxWDfMLbeTLYNaSaE6I",
+    "nome": "rodovia-motos-carros.jpg"
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/d/1pR9IgBl8RCv2U5eCsC0w0IW-GQnRow0M",
+    "nome": "samu-192-ambulancia.png"
+   }
   ]
  },
  "emprego": {

@@ -1472,13 +1472,29 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de falecimento: pela linha editorial, notas de falecimento não entram pelo robô (nota 0). O fato é uma morte em ocorrência ferroviária em Ibaté, cidade da região, mas a matéria é centrada no f"
+  },
+  {
+   "hora": "18:03",
+   "titulo": "Araraquara: Em dia de calor intenso população nada no Pinheirinho",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Matéria de calor e lazer em Araraquara (Pinheirinho), sem fato grave nem serviço interrompido. Fim de semana, utilidade moderada: nota 6 dentro da faixa 5+ de fim de semana para conteúdo útil "
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Araraquara: Em dia de calor intenso população nada no Pinheirinho",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cotidiano",
+   "destino": "sem foto",
+   "detalhe": "nenhuma foto do banco combina (tema regiao)"
   }
  ],
  "resumo": {
-  "na fila": 26,
+  "na fila": 27,
   "nota baixa": 83,
   "repetida": 56,
-  "sem foto": 2,
+  "sem foto": 3,
   "publicada": 8,
   "recusada pelo redator": 4,
   "recusada": 3,
