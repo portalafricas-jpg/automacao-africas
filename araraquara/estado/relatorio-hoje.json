@@ -1296,11 +1296,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Notícia nacional/estadual sobre pedágio free flow em rodovias de SP, sem informação específica para Araraquara e região; efeito direto aqui é limitado. Fica abaixo da régua de 6."
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Adversário do Corinthians no Paulistão contrata irmão de Raniele",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Notícia sobre contratação de irmão de atleta de outro clube/adversário, fonte tmc.com.br não é fonte oficial de clube nem busca de fato confirmado; além disso o tema é do Corinthians advers"
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Com um distrito que vive de coxinha e uma rua coberta por 300 árvores, esta cidade paulista é a 20ª melhor do Brasil par",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ranking nacional de qualidade de vida (Correio Braziliense), sem ligação direta com Araraquara e região; a cidade citada não é da região de governo de Araraquara nem há efeito direto aqui. Notícia "
   }
  ],
  "resumo": {
   "na fila": 24,
-  "nota baixa": 67,
+  "nota baixa": 69,
   "repetida": 53,
   "sem foto": 2,
   "publicada": 8,
