@@ -635,13 +635,15 @@ function Inicio({ ctx }) {
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!faixaUrgente && (
             <Pressable onPress={() => ir({ nome: 'materia', n: faixaUrgente })} accessibilityRole="button" accessibilityLabel={`Urgente: ${faixaUrgente.titulo}`}
-              style={{ marginHorizontal: 14, marginBottom: 12, backgroundColor: COR, borderRadius: 18, padding: 14, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-              <Ico n="flash" s={22} c="#fff" />
-              <View style={{ flex: 1 }}>
-                <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12, letterSpacing: 1 }}>URGENTE</Text>
-                <Text style={{ color: '#fff', fontWeight: '700', fontSize: 16, marginTop: 2 }} numberOfLines={2}>{faixaUrgente.titulo}</Text>
+              style={{ marginHorizontal: 14, marginBottom: 12, height: 170, backgroundColor: '#333', borderRadius: 22, overflow: 'hidden' }}>
+              {faixaUrgente.foto ? <Image source={{ uri: leve(faixaUrgente.foto, 900, 500) }} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
+              <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.35)', 'rgba(0,0,0,0.88)']} locations={[0.2, 0.5, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
+              <View style={{ position: 'absolute', left: 12, top: 12, backgroundColor: COR, borderRadius: 14, paddingHorizontal: 12, paddingVertical: 5, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                <Ico n="flash" s={14} c="#fff" /><Text style={{ color: '#fff', fontWeight: '800', fontSize: 12, letterSpacing: 1 }}>URGENTE</Text>
               </View>
-              <Ico n="chevron-forward" s={20} c="#fff" />
+              <View style={{ position: 'absolute', left: 16, right: 16, bottom: 14 }}>
+                <Text style={{ color: '#fff', fontWeight: '800', fontSize: 21, lineHeight: 26 }} numberOfLines={3}>{faixaUrgente.titulo}</Text>
+              </View>
             </Pressable>
           )}
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
