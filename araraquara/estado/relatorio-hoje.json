@@ -1160,11 +1160,19 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional/internacional de tecnologia automotiva (LG e Google), sem ligação direta com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "13:49",
+   "titulo": "Retrospectiva 2026: Neymar encerra ciclo na Seleção em ano de atritos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retrospectiva de ano do Neymar com atritos, bastidor, pôquer, bate-bocas e negócios: não é fato confirmado do próximo jogo, resultado, contratação, saída confirmada, título ou lesão grave. Conteúdo"
   }
  ],
  "resumo": {
   "na fila": 21,
-  "nota baixa": 59,
+  "nota baixa": 60,
   "repetida": 49,
   "sem foto": 2,
   "publicada": 8,
