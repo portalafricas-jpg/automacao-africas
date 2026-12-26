@@ -520,13 +520,45 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Américo Brasiliense, sem alerta, estragos ou informação útil relevante; não é notícia de Araraquara nem tem efeito direto na região além de previsão rotineira."
+  },
+  {
+   "hora": "08:34",
+   "titulo": "USP - IQSC São Carlos - SP abre concurso público para professor titular com salário de R$ 25.261,98",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de concurso público da USP (IQSC São Carlos) para professor titular: é edital burocrático de universidade, fora da linha editorial; além disso é de São Carlos, sem efeito direto para Araraqu"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Álbum de Araraquara de 1915: o livro que fotografou a cidade do café",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Fim de semana (26/12, sábado): conteúdo cultural local sobre o livro de 1915 que fotografou Araraquara, com história da cidade. Tem interesse cultural e local, mas não é agenda nem fato novo u"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "9 vagas de emprego em Araraquara: Essencial Nutrição e Stefanini",
+   "fonte": "Vagas do Araraquara News",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "9 vagas de emprego em Araraquara: Essencial Nutrição e Stefanini"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Álbum de Araraquara de 1915: o livro que fotografou a cidade do café",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Álbum de Araraquara de 1915 retrata cidade do café"
   }
  ],
  "resumo": {
-  "na fila": 7,
-  "nota baixa": 24,
+  "na fila": 8,
+  "nota baixa": 25,
   "repetida": 28,
   "sem foto": 2,
-  "publicada": 4
+  "publicada": 6
  }
 }
