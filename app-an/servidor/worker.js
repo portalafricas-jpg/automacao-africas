@@ -8,7 +8,8 @@ const campo = (it, tag) => {
   const m = it.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i'));
   return m ? m[1].replace(/^<!\[CDATA\[|\]\]>$/g, '').trim() : '';
 };
-const atributo = (it, tag) => { const m = it.match(new RegExp(`<${tag}[^>]*url="([^"]+)"`, 'i')); return m ? m[1] : ''; };
+const atributo = (it, tag) => { const m = it.match(new RegExp(`<${tag}[^>]*url=["']([^"']+)["']`, 'i')); return m ? m[1] : ''; };
+const imgDoHtml = (h) => { const m = h.match(/<img[^>]+(?:data-src|data-lazy-src|src)=["']([^"']+)["']/i); return m ? m[1] : ''; };
 const limpa = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim();
 
 async function noticias() {
@@ -16,7 +17,7 @@ async function noticias() {
   if (!r.ok) throw new Error('rss ' + r.status);
   const xml = await r.text();
   const itens = xml.split(/<item>/i).slice(1).map((b) => b.split(/<\/item>/i)[0]);
-  return itens.map((it) => {
+  const lista = itens.map((it) => {
     const html = campo(it, 'content:encoded');
     const img = html.match(/<img[^>]+src="([^"]+)"/i);
     const titulo = limpa(campo(it, 'title'));
@@ -26,10 +27,23 @@ async function noticias() {
       id: campo(it, 'guid') || campo(it, 'link'), titulo, link: campo(it, 'link'),
       resumo: limpa(campo(it, 'description')), html, categoria: limpa(campo(it, 'category')), data,
       autor: limpa(campo(it, 'dc:creator') || campo(it, 'author')),
-      foto: atributo(it, 'media:content') || atributo(it, 'enclosure') || (img ? img[1] : ''),
+      foto: atributo(it, 'media:content') || atributo(it, 'media:thumbnail') || atributo(it, 'enclosure') || imgDoHtml(html),
       urgente: URGENTE.test(titulo) && idade < HORAS_URGENTE,
     };
   });
+  // sem foto no RSS: pega a imagem principal (og:image) da própria matéria, até 8 por vez
+  let buscas = 0;
+  for (const n of lista) {
+    if (n.foto || !n.link || buscas >= 8) continue;
+    buscas++;
+    try {
+      const pg = await fetch(n.link, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 3600 } });
+      const h = (await pg.text()).slice(0, 200000);
+      const og = h.match(/<meta[^>]+property=["']og:image["'][^>]*content=["']([^"']+)["']/i) || h.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
+      if (og) n.foto = og[1].replace(/&amp;/g, '&');
+    } catch (e) {}
+  }
+  return lista;
 }
 
 const TEMPO = 'https://api.open-meteo.com/v1/forecast?latitude=-21.79&longitude=-48.18&current=temperature_2m,weather_code,is_day&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FSao_Paulo&forecast_days=1';

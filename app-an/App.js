@@ -1034,10 +1034,10 @@ function AgendaCultural({ ctx }) {
   // de sexta a domingo, só a programação até domingo; nos outros dias, tudo o que vem pela frente
   const limite = dia === 5 || dia === 6 || dia === 0 ? new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + ((7 - dia) % 7), 23, 59) : null;
   let itens = noticias.filter((n) => n.cat === 'cultura' || (n.cat === 'regiao' && EVENTO.test(n.titulo)))
-    .map((n) => ({ n, d: dataEvento(n, hoje) })).filter((x) => x.d && x.n.foto && (!limite || x.d <= limite))
+    .map((n) => ({ n, d: dataEvento(n, hoje) })).filter((x) => x.d && (!limite || x.d <= limite))
     .sort((a, b) => a.d - b.d);
   const vistos = new Set();
-  itens = itens.filter((x) => { const k = x.n.foto.split('?')[0] + '|' + x.d.toDateString(); if (vistos.has(k)) return false; vistos.add(k); return true; }).slice(0, 8);
+  itens = itens.filter((x) => { if (!x.n.foto) return true; const k = x.n.foto.split('?')[0] + '|' + x.d.toDateString(); if (vistos.has(k)) return false; vistos.add(k); return true; }).slice(0, 8);
   if (!itens.length) return null;
   const quando = (d) => { const dd = Math.round((d - hoje) / 86400000); return dd === 0 ? 'HOJE' : dd === 1 ? 'AMANHÃ' : DIAS[d.getDay()].toUpperCase(); };
   const W = 168; const H = 210;
