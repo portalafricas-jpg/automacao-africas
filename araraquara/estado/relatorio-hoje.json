@@ -624,12 +624,28 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: REGIÃO-OFICIAL sem conteúdo informativo no resumo (apenas 'Atenção!' com símbolo de alerta). Não há fato identificável para filtrar como útil; sem informação suficiente para publicar."
+  },
+  {
+   "hora": "09:49",
+   "titulo": "Miriam Athiê emplaca Kiko ‘Mão Leve’ no Corinthians de Janikian",
+   "fonte": "Busca Prefeitura de Matão",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e fofoca do Corinthians (Blog do Paulinho, 'emplaca' jogador em comissão técnica): não é fato confirmado de jogo, contratação oficial ou título. Régua manda nota 0."
+  },
+  {
+   "hora": "09:49",
+   "titulo": "GCM DE ARARAQUARA PRENDE DOIS INDIVÍDUOS EM MENOS DE 24 HORAS",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Caso factual de GCM de Araraquara (violência doméstica, atendimento pelo 153), mas é a mesma ocorrência já publicada no portal como 'GCM de Araraquara prende dois por violência doméstica em 24h' e 'GC"
   }
  ],
  "resumo": {
   "na fila": 8,
-  "nota baixa": 31,
-  "repetida": 31,
+  "nota baixa": 32,
+  "repetida": 32,
   "sem foto": 2,
   "publicada": 6
  }
