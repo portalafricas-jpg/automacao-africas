@@ -1407,10 +1407,11 @@ function OuvirMateria({ ctx, n }) {
   const ref = useRef(null);
   const [tocando, setTocando] = useState(false);
   const [pos, setPos] = useState(0); const [dur, setDur] = useState(0);
+  const [nativo, setNativo] = useState(false);
   useEffect(() => () => { try { ref.current?.pause(); } catch (e) {} }, []);
   const mmss = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, '0')}`;
   const alternar = () => {
-    if (Platform.OS !== 'web') { Linking.openURL(API + n.audio); return; }
+    if (Platform.OS !== 'web') { setNativo(!nativo); return; }
     if (!ref.current) {
       const a = new window.Audio(API + n.audio);
       a.ontimeupdate = () => setPos(a.currentTime); a.onloadedmetadata = () => setDur(a.duration); a.onended = () => setTocando(false);
@@ -1420,6 +1421,7 @@ function OuvirMateria({ ctx, n }) {
   };
   const pular = (s) => { if (ref.current) ref.current.currentTime = Math.max(0, ref.current.currentTime + s); };
   return (
+    <View>
     <View style={{ marginHorizontal: 18, marginTop: 4, flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: t.cartao, borderRadius: 16, padding: 10, borderWidth: 1, borderColor: t.linha }}>
       <Pressable onPress={alternar} accessibilityLabel={tocando ? 'Pausar' : 'Ouvir a matéria'} style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: COR, alignItems: 'center', justifyContent: 'center' }}>
         <Ico n={tocando ? 'pause' : 'play'} s={20} c="#fff" />
@@ -1431,6 +1433,13 @@ function OuvirMateria({ ctx, n }) {
       </View>
       {tocando && <Pressable onPress={() => pular(-15)} hitSlop={8}><Ico n="play-back-outline" s={20} c={t.texto} /></Pressable>}
       {tocando && <Pressable onPress={() => pular(15)} hitSlop={8}><Ico n="play-forward-outline" s={20} c={t.texto} /></Pressable>}
+    </View>
+    {Platform.OS !== 'web' && nativo && (
+      <View style={{ marginHorizontal: 18, marginTop: 8, height: 56, borderRadius: 14, overflow: 'hidden', backgroundColor: t.cartao }}>
+        <WebView originWhitelist={['*']} allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} style={{ backgroundColor: 'transparent' }}
+          source={{ html: `<html><body style="margin:0;background:transparent;display:flex;align-items:center;height:100vh"><audio controls autoplay src="${API + n.audio}" style="width:100%;height:48px"></audio></body></html>` }} />
+      </View>
+    )}
     </View>
   );
 }
