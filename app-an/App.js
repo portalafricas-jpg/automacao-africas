@@ -796,17 +796,15 @@ function VerNaTV({ id }) {
 }
 
 // Capa da manchete sem foto: cartão da marca, nunca cinza vazio.
-const CapaSemFoto = () => (
-  <LinearGradient colors={[COR, MARCA.corEscura]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }}>
-    <Image source={MARCA.logo} style={{ position: 'absolute', left: 16, top: 16, height: 22, width: 22 * MARCA.logoProporcao, opacity: 0.9 }} resizeMode="contain" />
-  </LinearGradient>
-);
+// Sem capa padrão: a foto da matéria é sempre a da própria matéria.
+const CapaSemFoto = () => null;
 
-// Foto da matéria: se a imagem não carregar (link quebrado ou proxy falhou), entra a capa padrão da marca, sem bloco cinza vazio.
+// Foto da matéria: tenta o redimensionamento e, se falhar, a imagem original. Nunca usa capa padrão.
 const ImagemNoticia = ({ url, w, h, style, resizeMode = 'cover' }) => {
-  const [falhou, setFalhou] = useState(false);
-  if (!url || falhou) return <View style={[style, { overflow: 'hidden' }]}><CapaSemFoto /></View>;
-  return <Image source={{ uri: leve(url, w, h) }} style={style} resizeMode={resizeMode} onError={() => setFalhou(true)} />;
+  const [fase, setFase] = useState(0);
+  if (!url || fase >= 2) return <View style={[style, { backgroundColor: '#3A3A3A' }]} />;
+  const uri = fase === 0 ? leve(url, w, h) : url;
+  return <Image source={{ uri }} style={style} resizeMode={resizeMode} onError={() => setFase(fase + 1)} />;
 };
 function Manchetes({ ctx, itens }) {
   const { t, ir } = ctx;
