@@ -736,11 +736,27 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: GCM atende ocorrência de violência doméstica em Araraquara"
+  },
+  {
+   "hora": "11:04",
+   "titulo": "Pedágio sem cabine: veja onde pagar na viagem de Ano Novo",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Pedágio sem cabine em Olímpia (Diário de Olímpia), notícia de outra cidade fora da região de governo de Araraquara, sem tragédia nem efeito direto no morador de Araraquara; informação de viagem gen"
+  },
+  {
+   "hora": "11:04",
+   "titulo": "2027 em campo. 2026 no valor da sua associação!",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Promoção de sócio-torcedor da Ferroviária (Sócio Locomotiva): promoção de clube não é notícia e não é divulgada de graça, conforme regra editorial."
   }
  ],
  "resumo": {
   "na fila": 10,
-  "nota baixa": 38,
+  "nota baixa": 40,
   "repetida": 35,
   "sem foto": 2,
   "publicada": 7
