@@ -448,11 +448,35 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Calor sufocante põe Araraquara em alerta vermelho"
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Tempestade de Natal em Campinas deixa 51 ocorrências e alagamentos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Tempestade em Campinas, fora da região de governo de Araraquara e sem efeito direto na cidade: notícia nacional/regional sem ligação com Araraquara."
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Feiras livres de Vitória terão mudanças na semana do Réveillon",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Feiras livres de Vitória (ES), fora de Araraquara e região: sem relevância para o leitor local."
+  },
+  {
+   "hora": "07:34",
+   "titulo": "USP - SP reúne sete concursos públicos para professor titular na EACH",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital/concurso da USP (EACH, São Paulo capital): edital burocrático de concurso para professor titular, sem vagas de interesse geral nem ligação com a região."
   }
  ],
  "resumo": {
   "na fila": 7,
-  "nota baixa": 18,
+  "nota baixa": 21,
   "repetida": 26,
   "sem foto": 2,
   "publicada": 3
