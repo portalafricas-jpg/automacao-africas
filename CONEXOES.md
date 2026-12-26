@@ -204,6 +204,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - concorrentes.yml: Concorrentes no Instagram (só leitura) (agendado (UTC): 47 6 * * *). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - conexoes.yml: Atualizar conexões (agendado (UTC): 17 11 * * 1)
 - conferir-arrobas.yml: Conferir @ das escolas de samba (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
+- conferir-fotos-agenda.yml: Conferir fotos da agenda (acionado sob demanda ou pelo cron-job.org)
 - diag-direct.yml: Diagnóstico do direct (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - diagnostico-bing.yml: Diagnóstico do Bing (acionado sob demanda ou pelo cron-job.org)
 - diagnostico-colunas.yml: Diagnóstico das colunas nas redes (só leitura) (acionado sob demanda ou pelo cron-job.org)
