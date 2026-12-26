@@ -176,11 +176,19 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo de rotina para Taquaritinga, sem alerta nem efeito relevante. Já há previsões do tempo para Araraquara e região no portal nos últimos dias, e o conteúdo é genérico (sol, nuvens, névo"
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Previsão do tempo hoje para Brotas (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Brotas (SP), cidade fora da região de governo de Araraquara e sem efeito direto no morador; a notícia é de clima sem alerta, sem informação útil. Além disso, o portal j"
   }
  ],
  "resumo": {
   "na fila": 1,
   "nota baixa": 10,
-  "repetida": 11
+  "repetida": 12
  }
 }
