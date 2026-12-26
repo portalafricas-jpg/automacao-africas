@@ -75,5 +75,104 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "evento local pequeno: Edital de concurso de fantasias de carnaval sem recorte racial nem personagem; apenas anúncio de premiação municipal sem relação direta com a população negra."
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix e Stella Artois brindam à despedida de Emily em Paris com uma parceria très chic →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-stella-artois-emily-in-paris-partnership",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca - DJ Tamy",
+  "titulo": "Zeca Pagodinho, Alcione e Jorge Aragão se reúnem em show gratuito de Natal em Copacabana neste sábado",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTW1raUtCYnIyMG1LVnQwdV9uMU1rNi1aVzFJOWVYcTMxbUQ1YmN5WlBnY0pHYmxtcXFqd0N2Um1PN0c0RHhkTzZaYUk0WkNuTEliaUE3Q0VPd3ZrWEFhcEVseXpKaW9zU19FQjhsdWl0VEdzdThKRVJ0OVoyc1NEdlNaTmNVanhGckxVTVRqazRpcDF3M2lISmR6Ql9QdXlxeVE4VmpYbTNyT2hGYTJfZ2s5alg4NjR5TjV1d0h5VnhWOVpZUTRjNUg1M2FfUm50X045RzJ3WDdvSUtXeEpuamVENm1GVE4yWVplQl9lVjd5NmhmZVF30gGGAkFVX3lxTE4yZ3NZa1JDM2JNb19BT3h6OFIwUjlYTzJfQ2VCTy1pQnk2V0FXUS1nVk1vdTItcmdWU3gwLVF1NnozVWNQVVllUUhuX1RQTTd2V09QTlVPZ3o3WlEzTVVGb0c5OGxjNEEyVFE3TE1YRTI0eG45cDN6TUItb3JsbUlEcGJYQkllaEpQR0ZHSE9GREhwYVk2SXdCZ3F3Qko0MUxhcWFabXA0MFFzdVFZSXFXMDFkLXJvenVWQW9Jd2VSalgzUC1FWUE0RWpzTnZ2ZGdRLWZXTWw1MnYtQXpkOU04WDJpN0gzT19iMW5sWlJwQ3pOUzY0dkxFaHZlaW1VQm1qNkZnTmc?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca semanal - Erika Hilton",
+  "titulo": "Erika Hilton sugere pirataria para assistir à série \"Harry Potter\" sem financiar autora",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFNzaW1nV0FRZDFLUkdaN3dmZkphNHJNNWk4b2lGZnNMdjdSRER6VGJYaDlxekdid0hlWUZLUlZSVjJtbGZHVDBfUHpHRi1HMW9md1dWSGFQdnF6RUN0dEcwRUgyakI4ZUU1ajdBZEZ2X3R1Uk1qV0ZzcDVPZXllcWtMV2c2QmZxTXhZZnB1c3ptMFJLR1JIRXl5NUlLaUJVZkN0UUtmTlZIejgxLUkzWHROTmhtblJ4dzEydW9KZFJmN3E1eHZjQ2lR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Polêmica com incentivo à pirataria envolvendo deputada e autora; sem relação com a temática racial, é polêmica de rede social."
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca semanal - Erika Hilton",
+  "titulo": "Érika Hilton parte para cima da nova série de Harry Potter A deputada federal Érika Hilton criticou a escritora J.K. Rowling, criadora de Harry Potter, no dia da estreia da nova série na HBO Max, nesta sexta-feira (25). Em postagem no X, ela afirmou que a auto",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Eclc4TWg3M2JRZzhBNy1mMUctd0ZHSTdlekp4Uk5XMC1KUGhxczFsWHRlZlNmVV9kcThhS2hjbGVaanpqNGNDbG03RXNFVEgxLWc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Polêmica de rede social sobre a série Harry Potter, sem relação com a temática racial."
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca - Mangueira",
+  "titulo": "EXCLUSIVO: vizinhos correm com balde e mangueira para tentar salvar idosos de asilo em Porto Belo",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2hnb2JzaWswR0psTmdZTkpTYVNVREN6OWN0TUxrLWNwSmxqTmV0RW9weUhpZWI0b3hINVFvYlZvcVpjNkc1SmF5aHBVRXUybmxFNFlGNTRtR1ptdFNTYXRBMVdXYXhkdE1SQ3VnckIwNU1hcWVmREc2Um5LSzNUMmNqQ1JNNDNTUExFZw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Caso de emergência em asilo sem relação com a temática racial; é notícia policial sem recorte racial."
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca - Ana Castela",
+  "titulo": "Veja os momentos que marcaram o mundo do sertanejo em 2026",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFgwSU9KT2IxUVhJMlVJeW5UaktiOFVvdWw3SnYzNFRMQk1EVTZreVhfU0ZWNjU5Y2FqZXc3dXkzaUVoQUg3alV0WG4tOXM3Yi1ZTUl0Sk5LSkFnZFg5dDR1bVlJSVExOGdiaWZkZng1MEZtcUpVQ25LbGRPTXp1UjV5WmNsMmI5c0VnRXlyWllDcGJKeEZpbTl1VG9jT2trT0FIaTkzRkZKUHhCNE41eQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Retrospectiva genérica do sertanejo, sem recorte racial nem fato relevante para a população negra."
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca - Thaís Ferreira",
+  "titulo": "Thaís Ferreira transforma paixão em dedicação à Beija-Flor",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVjVXRVJZbDZMdk1WUlRRRGJ6dW9UdS1HaXFXdFBMWTJSUWI4dGJqTFRJckVpY1pzXzlfQl9fMmIxbzdTTWd3ZXd3aExoa2UtX3BPemlPakpQX1cxNnc5bXpGdWpXaFhmX19Cc2ptMnE2QlRLZjNEOGxTYVBuQ19hVmhaRFE0a21sZnZEMmhubFpEbVZCYUk5V0NEMHV6Qlh2SzV1VjlQWGRRMnBxMzFXaXozdExlM1QyX0FHTWhvRWFuRVVfQ3M3S9IBzgFBVV95cUxOSDJ1RnhHd3JGamc4cXlBaE5CdThiSU43MlU2Nm9XRHJ2WVpOVzdOV0ZOdENMY0RPSnZVTE9EVDZwUTM5aTBYdDhURzg4Y1JkRXJaVVBPSFowcWZOT2FHY3hNQ3JWb2hvSUcxUUp6OEt4ZUFyZ0FYUFRjTV81ODIxX1lhMHJpM3V6R2tzckRSVjZjSi1taG9zVERGZnRxRGx3M2VsanRjWl9yVmI1enhnREsxejFIWGFYeWtjY0JNeWlwSlowcGFVUng0NVExZw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Carnaval/escola de samba com foco em trajetória pessoal; porém a cor/raça da pessoa não é informada no resumo e não há como confirmar a negritude, então não presumir. Nota reduzida por falta de informação suficiente."
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca - MC Lavinne",
+  "titulo": "Mãe do cantor MC Lavinne lembra relação de carinho com o filho e lamenta morte em acidente: 'Queria estar no lugar dele'",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS0g2UEJVUlhWVm95SzI3RFlOTUZGOEVDbjRtZThSR3p5MnhULWJONDZQY2tPZ1dobnhBOHBYTmJpQXlGdkl3YllhSTE1a1pKX1NRRk5halNUa18zZUJPMUF2UkFwV3laWGVCcGpyTVpwRXhxZWNMV0kzUS1BMTdjbmhRT2RGOW9pak9pd0JjMjFISk4xSVhMX1BvZ1dpQjNNOUxPUU5keXdmOWdIZGNoNURsZ3NZTWllYjlLb0hBMWdrc2pOYk94V1FwU1A0cTRI0gHfAUFVX3lxTE4xakhZM0NSek9QbjludUNweTJIM1pBd05sMmNuWmVGN0tsSEtmaEZSQWZQcVJtYWZ3QUZRcngxdW95MnNpNWtCT0dmRFNzcnVIZHBKdTBWLThKdVRfUXpPWkJvanlfanA2cWxuZ1ktUDdFV3dxSzdnNlhTRUQ1c1dJQ0VFUG9zWDI4TkQ2YnNmMXJWOEw2d0YzQ050ZjV3ZmM1d3pYdnVGVnNfMTVQWDlnQWlyNE1rM21rb0ZCRVlYZmhnZ1VYazdkeEJ4S0ZDb3Y1NjN5TjJrbEtoYTMySGs?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Luto de familiar de cantor em acidente; assunto pessoal e emocional, sem fato sobre racismo ou agenda pública. Ainda que o cantor seja pagodeiro baiano, a notícia trata da vida privada da família."
+ },
+ {
+  "hora": "00:18",
+  "fonte": "Busca - Neguinho da Beija-Flor",
+  "titulo": "Auto de Natal em Macaé termina neste domingo (27): últimas sessões grátis às 20h, com Libras",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVFUMGNyZjBCREt4a3JfWDloRFFNR1FsVmlYU1VabHlqVDRneEdPd0NUbkxuOFZmRnV3RXJLdC1GeTMxQ2ZwOG1ld3RxQlhQRG9hSFdPdWNsV3NkYmJyQ0l4SE16Z1JMUlk1TEx5VkhGMDNVNkNLRE04VFlObUxtSVNvOXBLSE8tb19zZGNKZlc3cTFZVWM5Z2p4U09XVkJz?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "evento local pequeno: Programação de peça de Natal em Macaé; evento local sem personagem ou fato relevante para a população negra."
  }
 ]
