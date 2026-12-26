@@ -1336,11 +1336,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras: premiação individual (Rei da América) sem fato confirmado de jogo, contratação ou título para o clube. Notícia de premiação/expectativa, sem efeito direto. Nota 0 pela régua de clubes."
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Rei da América: dupla do Palmeiras disputa prêmio com Messi e Paredes",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Premiação individual (prêmio de melhor jogador/técnico do continente) de clube dos quatro grandes; não é resultado de jogo, contratação, título nem lesão de titular. Notícia de premiação/indicação "
   }
  ],
  "resumo": {
   "na fila": 24,
-  "nota baixa": 72,
+  "nota baixa": 73,
   "repetida": 53,
   "sem foto": 2,
   "publicada": 8,
