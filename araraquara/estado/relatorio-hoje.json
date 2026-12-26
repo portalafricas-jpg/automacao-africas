@@ -472,13 +472,29 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Edital/concurso da USP (EACH, São Paulo capital): edital burocrático de concurso para professor titular, sem vagas de interesse geral nem ligação com a região."
+  },
+  {
+   "hora": "07:49",
+   "titulo": "Jogos do Botafogo na Série B 2027: datas, horários e locais da primeira fase",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Botafogo é um dos quatro grandes de São Paulo? Não: Botafogo é do Rio de Janeiro e não é um dos quatro grandes paulistas. Não tem ligação com Araraquara e região, é notícia nacional sem efeito dire"
+  },
+  {
+   "hora": "07:49",
+   "titulo": "Cinema em Araraquara: filmes do fim de semana no Moviecom",
+   "fonte": "Moviecom (programação do site)",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Cinema em Araraquara: filmes do fim de semana no Moviecom"
   }
  ],
  "resumo": {
   "na fila": 7,
-  "nota baixa": 21,
+  "nota baixa": 22,
   "repetida": 26,
   "sem foto": 2,
-  "publicada": 3
+  "publicada": 4
  }
 }
