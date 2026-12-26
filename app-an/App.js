@@ -1971,7 +1971,7 @@ function Categoria({ ctx, id }) {
 function Favoritos({ ctx }) {
   const { t, salvas, favoritas, onibus, blocos, ir } = ctx;
   const linhas = onibus.linhas.filter((l) => favoritas.includes(l.id));
-  const assuntos = [...MARCA.blocosExtras, ...MARCA.categorias].filter((b) => blocos.includes(b.id));
+  const assuntos = [...MARCA.blocosExtras, ...MARCA.categorias].filter((b) => blocos.includes(b.id) && b.id !== 'onibus');
   const Cab = ({ ic, txt, acao, onPress }) => (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginHorizontal: 14, marginTop: 18, marginBottom: 8 }}>
       <Ico n={ic} s={19} c={t.texto} /><Text style={{ flex: 1, color: t.texto, fontWeight: '800', fontSize: 18 }}>{txt}</Text>
@@ -1982,9 +1982,6 @@ function Favoritos({ ctx }) {
     <View style={{ flex: 1 }}>
       <Topo titulo="Favoritos" esquerda={<Voltar ctx={ctx} />} />
       <ScrollView onScroll={ctx.rolou} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
-        <Cab ic="bus-outline" txt="Minhas linhas" acao="Adicionar" onPress={() => ir({ nome: 'onibus' })} />
-        {linhas.map((l) => <CartaoLinha key={l.id} ctx={ctx} l={l} fav />)}
-        {!linhas.length && <Text style={{ color: t.fraco, marginHorizontal: 14 }}>Toque na estrela de uma linha para ela aparecer aqui.</Text>}
         <Cab ic="bookmark-outline" txt="Matérias salvas" />
         {salvas.map((n) => <Linha key={n.id} ctx={ctx} n={n} />)}
         {!salvas.length && <Text style={{ color: t.fraco, marginHorizontal: 14 }}>Na matéria, toque no marcador do alto para guardar e ler depois.</Text>}
