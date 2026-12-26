@@ -607,7 +607,6 @@ function Inicio({ ctx }) {
     itens.slice(0, 1 + extra).forEach((n) => usados.add(n.id));
     pecas.push(<BlocoAssunto key={b} ctx={ctx} c={c} itens={itens} extra={extra} />);
     nAssunto += 1;
-    if (nAssunto === 2) pecas.push(<CarrosselInstagram key="insta" ctx={ctx} />);
     if (nAssunto === 3) pecas.push(<Patrocinio key="patro" ctx={ctx} />);
   });
   const ultimas = ocultos.includes('ultimas') ? [] : noticias.filter((n) => !usados.has(n.id) && !ehLuto(n) && !ocultos.includes(n.cat)).slice(0, 10);
