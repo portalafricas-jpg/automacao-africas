@@ -552,11 +552,19 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Álbum de Araraquara de 1915 retrata cidade do café"
+  },
+  {
+   "hora": "08:49",
+   "titulo": "São Paulo tem alerta laranja de tempestade em 33 municípios no domingo (27)",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Alerta de tempestade em 33 municípios de São Paulo, sem cidade da região de Araraquara citada e sem efeito direto comprovado aqui; notícia estadual genérica, fora da régua (sem estragos nem tragédi"
   }
  ],
  "resumo": {
   "na fila": 8,
-  "nota baixa": 25,
+  "nota baixa": 26,
   "repetida": 28,
   "sem foto": 2,
   "publicada": 6
