@@ -13,6 +13,8 @@ for f in glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
             data = parsedate_to_datetime(it.findtext("pubDate"))
         except Exception:
             continue
+        if (it.findtext("title") or "").lower().startswith("previsão do tempo"):
+            continue
         if melhor is None or data > melhor[0]:
             melhor = (data, it.findtext("title"), it.findtext("link"))
 if not melhor:
