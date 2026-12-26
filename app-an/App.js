@@ -1283,6 +1283,61 @@ const Patrocinio = ({ ctx }) => (
 );
 
 // ---------- Matéria (leitura limpa) ----------
+// Rodízio de clientes no fim da matéria (como no site): um cliente por matéria aberta, na ordem, com o post mais recente do Instagram.
+const CLIENTES_URL = 'https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/clientes/clientes.json';
+function RodizioClientes({ ctx }) {
+  const { t } = ctx;
+  const [c, setC] = useState(null);
+  const [erroImg, setErroImg] = useState(false);
+  useEffect(() => {
+    let vivo = true;
+    (async () => {
+      try {
+        const r = await fetch(CLIENTES_URL);
+        const d = await r.json();
+        const lista = (d.clientes || []).filter((x) => x.ativo !== false && x.imagem);
+        if (!lista.length) return;
+        let prev = parseInt(await AsyncStorage.getItem('an-cliente'), 10);
+        const n = isNaN(prev) ? Math.floor(Math.random() * lista.length) : (prev + 1) % lista.length;
+        await AsyncStorage.setItem('an-cliente', String(n));
+        if (vivo) setC(lista[n]);
+      } catch (e) {}
+    })();
+    return () => { vivo = false; };
+  }, []);
+  if (!c || erroImg) return null;
+  const abrir = (url) => url && Linking.openURL(url);
+  const zap = c.whatsapp ? `https://wa.me/${String(c.whatsapp).replace(/\D/g, '')}` : '';
+  return (
+    <View style={{ marginHorizontal: 18, marginTop: 18, marginBottom: 6 }}>
+      <Text style={{ color: t.fraco, fontSize: 11, letterSpacing: 0.5, textTransform: 'uppercase', marginBottom: 8 }}>Publicidade</Text>
+      <View style={{ borderRadius: 16, overflow: 'hidden', backgroundColor: t.cartao, borderWidth: 1, borderColor: t.linha }}>
+        <Pressable onPress={() => abrir(c.link)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12 }}>
+          {!!c.logo && <Image source={{ uri: c.logo }} style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: t.linha }} />}
+          <View style={{ flex: 1 }}>
+            <Text style={{ color: t.texto, fontWeight: '700', fontSize: 16 }}>{c.nome}</Text>
+            <Text style={{ color: t.fraco, fontSize: 14 }}>@{c.usuario}</Text>
+          </View>
+        </Pressable>
+        <Pressable onPress={() => abrir(c.link)}>
+          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} style={{ width: '100%', height: 320, backgroundColor: t.linha }} resizeMode="contain" />
+        </Pressable>
+        <View style={{ padding: 14 }}>
+          {!!c.texto && <Text style={{ color: t.texto, fontSize: 15, lineHeight: 22, marginBottom: 12 }}>{c.texto}</Text>}
+          <View style={{ flexDirection: 'row', gap: 8 }}>
+            {!!zap ? (
+              <Pressable onPress={() => abrir(zap)} style={{ flex: 1, alignItems: 'center', paddingVertical: 10, borderRadius: 8, backgroundColor: '#01a340' }}><Text style={{ color: '#fff', fontWeight: '700', fontSize: 13 }}>Fale no WhatsApp</Text></Pressable>
+            ) : (
+              <Pressable onPress={() => abrir(c.link)} style={{ flex: 1, alignItems: 'center', paddingVertical: 10, borderRadius: 8, borderWidth: 1, borderColor: t.linha }}><Text style={{ color: t.texto, fontWeight: '700', fontSize: 13 }}>Ver no Instagram</Text></Pressable>
+            )}
+            <Pressable onPress={() => abrir('https://wa.me/5516997907987?text=' + encodeURIComponent('Olá! Vi o anúncio no Araraquara News e quero divulgar minha loja.'))} style={{ flex: 1, alignItems: 'center', paddingVertical: 10, borderRadius: 8, backgroundColor: '#dc1e26' }}><Text style={{ color: '#fff', fontWeight: '700', fontSize: 13 }}>Divulgue sua loja</Text></Pressable>
+          </View>
+        </View>
+      </View>
+    </View>
+  );
+}
+
 function Materia({ ctx, n }) {
   const { t, fonte, trocaFonte, trocaModo, escuro } = ctx;
   const [gaveta, setGaveta] = useState(false);
@@ -1348,6 +1403,7 @@ function Materia({ ctx, n }) {
             );
           })}
           <Reacoes ctx={ctx} n={n} compartilhar={compartilhar} />
+          <RodizioClientes ctx={ctx} />
           <Patrocinio ctx={ctx} />
         </View>
         {(() => {
