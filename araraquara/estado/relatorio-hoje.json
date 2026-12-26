@@ -248,11 +248,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Borborema (sol com algumas nuvens, não chove). Sem alerta, estrago ou efeito relevante; é o tipo de conteúdo de baixo valor editorial. Fica abaixo do corte, mesmo co"
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com algumas nuvens; não chove",
+   "fonte": "Busca Tabatinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "04:49",
+   "titulo": "Previsão do tempo hoje para Ibitinga (SP): Sol com algumas nuvens; não chove",
+   "fonte": "Busca Ibitinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de rotina para Ibitinga (sol com nuvens, não chove), sem alerta nem efeito relevante. Já há previsão para Araraquara e alerta de calor no portal nos últimos dias; não traz fato novo "
   }
  ],
  "resumo": {
   "na fila": 1,
   "nota baixa": 13,
-  "repetida": 17
+  "repetida": 19
  }
 }
