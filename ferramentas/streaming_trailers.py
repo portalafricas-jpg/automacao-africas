@@ -64,7 +64,7 @@ def main():
                 titulo = s.get("title") or ""
                 if not ENTRA.search(titulo) or SAI.search(titulo):
                     continue
-                candidatos.append({"id": s["resourceId"]["videoId"], "titulo": titulo, "marca": c["marca"], "tipo": c["tipo"],
+                candidatos.append({"id": s["resourceId"]["videoId"], "titulo": titulo, "marca": c["marca"], "tipo": c["tipo"], "plataforma": c["marca"] if c["tipo"] == "streaming" else "",
                                    "publicado": s.get("publishedAt"), "canal": cid})
     # duração e se pode tocar fora do YouTube (incorporável)
     ok = {}
