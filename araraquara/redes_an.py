@@ -327,8 +327,14 @@ def textos_telas(m, quantas, so_numeros=False):
     return boas[:quantas]
 
 
+NUMERO_FORTE = re.compile(
+    r"%|por cento|R\$\s?\d|\d[\d.,]*\s*(mil\b|milh|bilh)"
+    r"|(?<![\d/:.,])(?!(?:19|20)\d\d\b)\d{2,}(?![\d/:h]|[.,]\d)", re.I)
+
+
 def tem_numeros(texto):
-    return bool(re.search(r"\d", texto or ""))
+    """Só números fortes (Washington, 26/12): porcentagem, dinheiro, mil/milhão, ou quantidade de dois dígitos ou mais; sem datas, horas e anos."""
+    return bool(NUMERO_FORTE.search(texto or ""))
 
 
 def telas_numeros(m, capa):
