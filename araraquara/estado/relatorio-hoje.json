@@ -1312,11 +1312,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Ranking nacional de qualidade de vida (Correio Braziliense), sem ligação direta com Araraquara e região; a cidade citada não é da região de governo de Araraquara nem há efeito direto aqui. Notícia "
+  },
+  {
+   "hora": "15:34",
+   "titulo": "GM recupera veículo roubado e detém homem de 31 anos no Morumbi",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: São Paulo capital (Morumbi), sem ligação com Araraquara e região. Notícia de outra cidade fora da régua."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Retrospectiva 2026: relembre os fatos que marcaram o Vale do Paraíba e região bragantina ao longo do ano",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Retrospectiva do Vale do Paraíba e região bragantina, fora da região de governo de Araraquara. Sem efeito direto aqui."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Dois atletas do Palmeiras concorrem contra Messi no Rei da América",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: premiação individual (Rei da América) sem fato confirmado de jogo, contratação ou título para o clube. Notícia de premiação/expectativa, sem efeito direto. Nota 0 pela régua de clubes."
   }
  ],
  "resumo": {
   "na fila": 24,
-  "nota baixa": 69,
+  "nota baixa": 72,
   "repetida": 53,
   "sem foto": 2,
   "publicada": 8,
