@@ -1440,11 +1440,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor e conversa de ex-jogador sobre possível volta ao Corinthians. Fofoca/bastidor = nota 0."
+  },
+  {
+   "hora": "17:35",
+   "titulo": "Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de São Carlos Agora: notas de falecimento não entram pelo robô (nota 0) e notas de falecimento de qualquer cidade da região/vizinhança são nota 0."
+  },
+  {
+   "hora": "17:35",
+   "titulo": "Benfica prepara oferta para tirar zagueiro do Grêmio",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Benfica com oferta para zagueiro do Grêmio é rumor/interesse de mercado de clube que não é dos quatro grandes de São Paulo nem fato confirmado; rumor e 'interesse' são nota 0."
   }
  ],
  "resumo": {
   "na fila": 25,
-  "nota baixa": 81,
+  "nota baixa": 83,
   "repetida": 56,
   "sem foto": 2,
   "publicada": 8,
