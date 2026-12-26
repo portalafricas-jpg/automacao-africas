@@ -28,6 +28,16 @@ SAI = re.compile(r"bastidor|making.?of|entrevista|cena |cena:|clipe|clip |#short
 DIAS_NO_TOPO = 3
 
 
+# Trailer de estúdio não diz o canal do stream: procura o nome do serviço no título e na descrição do vídeo.
+SERVICOS = [("Netflix", "Netflix Brasil"), ("Disney+", "Disney+ Brasil"), ("Disney Plus", "Disney+ Brasil"), ("Prime Video", "Prime Video Brasil"),
+            ("Amazon Prime", "Prime Video Brasil"), ("Max", "Max Brasil"), ("Globoplay", "Globoplay"), ("Apple TV", "Apple TV Brasil"),
+            ("Paramount+", "Paramount+ Brasil")]
+def plataforma_do_texto(texto):
+    for chave, nome in SERVICOS:
+        if re.search(r"(?<![A-Za-zÀ-ú])" + re.escape(chave) + r"(?![A-Za-zÀ-ú])", texto, re.I):
+            return nome
+    return ""
+
 def chave(titulo):
     t = unicodedata.normalize("NFD", titulo.lower())
     t = "".join(ch for ch in t if not unicodedata.combining(ch))
@@ -64,7 +74,7 @@ def main():
                 titulo = s.get("title") or ""
                 if not ENTRA.search(titulo) or SAI.search(titulo):
                     continue
-                candidatos.append({"id": s["resourceId"]["videoId"], "titulo": titulo, "marca": c["marca"], "tipo": c["tipo"], "plataforma": c["marca"] if c["tipo"] == "streaming" else "",
+                candidatos.append({"id": s["resourceId"]["videoId"], "titulo": titulo, "marca": c["marca"], "tipo": c["tipo"], "plataforma": c["marca"] if c["tipo"] == "streaming" else plataforma_do_texto(titulo + " " + (s.get("description") or "")),
                                    "publicado": s.get("publishedAt"), "canal": cid})
     # duração e se pode tocar fora do YouTube (incorporável)
     ok = {}
