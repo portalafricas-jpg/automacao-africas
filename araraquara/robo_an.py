@@ -307,6 +307,8 @@ def foto_proibida(credito, link, imagem, categoria=""):
     c = credito or ""
     if categoria == "falecimento" and not CREDITO_PROPRIO_JORNAL.search(c):
         return ""  # nota de falecimento: a foto vem da família ou da funerária
+    if "portalmorada" in urlparse(link or "").netloc.lower() and not (CREDITO_LIBERADO.search(c) and not CREDITO_PROPRIO_JORNAL.search(re.sub(CREDITO_LIBERADO, "", c))):
+        return "foto de matéria do Portal Morada sem crédito de divulgação ou rede social (Washington, 26/12)"
     if CREDITO_ILUSTRATIVA.search(c):
         return f"foto ilustrativa ({c})"
     if CREDITO_LIBERADO.search(c) and not CREDITO_PROPRIO_JORNAL.search(re.sub(CREDITO_LIBERADO, "", c)):
