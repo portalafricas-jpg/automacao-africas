@@ -32,10 +32,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "4: Alerta de tempestade em 19 estados brasileiros: notícia nacional sem efeito direto específico em Araraquara e região; somente previsão genérica, sem ligação direta com a região."
+  },
+  {
+   "hora": "00:34",
+   "titulo": "VÍDEO: Temporal provoca alagamentos em Campinas (SP) e deixa ônibus com passageiros ilhado nesta sexta-feira (25)",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Temporal e alagamentos em Campinas, cidade fora da região de governo de Araraquara e sem ligação direta com o morador. Não é tragédia nem caso de engajamento local; fica fora pela régua."
+  },
+  {
+   "hora": "00:34",
+   "titulo": "Onda de calor de 5 graus acima do normal domina 2.257 cidades em alerta vermelho até segunda (28)",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Onda de calor em 2.257 cidades é nacional, com efeito indireto. Já há matéria do portal sobre calor sufocante e alerta vermelho em Araraquara até segunda (28), então o fato local já foi coberto; repet"
   }
  ],
  "resumo": {
   "na fila": 1,
-  "nota baixa": 3
+  "nota baixa": 4,
+  "repetida": 1
  }
 }
