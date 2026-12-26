@@ -368,11 +368,19 @@
    "categoria": "cultura",
    "destino": "publicada",
    "detalhe": "Jovem de Araraquara é contratado pelo Bolshoi para 2027"
+  },
+  {
+   "hora": "06:49",
+   "titulo": "10/12/2026 - Câmara Municipal realiza 10ª Sessão Extraordinária nesta segunda-feira, 14 de dezembro.",
+   "fonte": "Câmara de Cândido Rodrigues",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia marcada [REGIÃO-OFICIAL] de 10/12, sessão extraordinária já realizada em 14/12 (data passada e notícia velha). Sessão ordinária/extraordinária sem pauta relevante descrita; fora da janela ú"
   }
  ],
  "resumo": {
   "na fila": 5,
-  "nota baixa": 15,
+  "nota baixa": 16,
   "repetida": 22,
   "sem foto": 2,
   "publicada": 2
