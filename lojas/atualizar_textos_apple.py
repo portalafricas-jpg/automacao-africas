@@ -27,10 +27,6 @@ vs = pedir("GET", f"/apps/{APP}/appStoreVersions?limit=5")["data"]
 vid = next(x["id"] for x in vs if x["attributes"]["versionString"] == VERSAO)
 loc = next(x for x in pedir("GET", f"/appStoreVersions/{vid}/appStoreVersionLocalizations")["data"]
            if x["attributes"]["locale"] == "pt-BR")
-pedir("PATCH", f"/appStoreVersionLocalizations/{loc['id']}",
-      {"data": {"type": "appStoreVersionLocalizations", "id": loc["id"], "attributes": {"whatsNew": NOVIDADES}}})
-print("Novidades gravadas")
-
 info = pedir("GET", f"/apps/{APP}/appInfos")["data"][0]
 iloc = next(x for x in pedir("GET", f"/appInfos/{info['id']}/appInfoLocalizations")["data"]
             if x["attributes"]["locale"] == "pt-BR")
@@ -38,6 +34,9 @@ pedir("PATCH", f"/appInfoLocalizations/{iloc['id']}",
       {"data": {"type": "appInfoLocalizations", "id": iloc["id"], "attributes": {"subtitle": SUBTITULO}}})
 print("Subtítulo gravado")
 
+r = requests.patch(A + f"/appStoreVersionLocalizations/{loc['id']}", headers=H, timeout=120,
+                   json={"data": {"type": "appStoreVersionLocalizations", "id": loc["id"], "attributes": {"whatsNew": NOVIDADES}}})
+print("Novidades:", "gravadas" if r.status_code < 300 else f"NÃO gravadas, Apple respondeu {r.status_code}: {r.text[:300]}".replace("\n", " "))
 print("CONFERÊNCIA")
 print("whatsNew:", pedir("GET", f"/appStoreVersionLocalizations/{loc['id']}")["data"]["attributes"]["whatsNew"])
 print("subtitle:", pedir("GET", f"/appInfoLocalizations/{iloc['id']}")["data"]["attributes"]["subtitle"])
