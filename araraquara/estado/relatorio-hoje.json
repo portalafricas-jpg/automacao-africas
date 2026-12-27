@@ -544,14 +544,62 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Post de aniversário/efeméride do Santos (1961), sem fato confirmado novo: homenagem e conteúdo de perfil de clube, nota 0."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Palmeiras disputa contratação de joia senegalesa com o Barcelona",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Rumor de interesse/disputa por contratação ('Palmeiras disputa', 'Barcelona'), sem fato confirmado. Régua: rumor e 'interesse' = nota 0."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Falta de água deixa famílias sem banho e dificulta rotina no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Notícia genérica de falta de água em 'interior de SP' sem cidade identificada, sem ligação clara com Araraquara e região. Sem utilidade local comprovada."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Museu Ferroviário de Araraquara: a estação e a história dos trilhos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "4: Matéria de história/memória do Museu Ferroviário, sem fato novo, sem serviço ou agenda com data. Conteúdo de fundo, pouco útil para o dia."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Por que o ano começa em 1º de janeiro? Ele já começou em março",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Curiosidade histórica sobre calendário, sem fato novo nem utilidade de serviço. Enchimento."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Motocicleta furtada em Araraquara é recuperada pela PM após perseguição em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime (furto de moto) com recuperação pela PM em São Carlos; envolve Araraquara e a ocorrência de polícia. Crime vai para policial, com a cidade no título. Sem nome de suspeito. Nota 7 por ser"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Motocicleta furtada em Araraquara é recuperada pela PM após perseguição em São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Moto furtada em Araraquara é recuperada em São Carlos"
   }
  ],
  "resumo": {
-  "nota baixa": 41,
+  "nota baixa": 45,
   "repetida": 13,
-  "na fila": 7,
+  "na fila": 8,
   "fora": 5,
-  "publicada": 1,
+  "publicada": 2,
   "recusada": 1
  }
 }
