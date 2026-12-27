@@ -1112,10 +1112,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Convite do Corinthians a Cristian é rumor/bastidor (possível cargo nas categorias de base, ainda não confirmado). Cortado pela régua de clube: bastidor e rumor = nota 0."
+  },
+  {
+   "hora": "18:05",
+   "titulo": "Ídolo no São Paulo, Silas elogia contratação de Rafael Guanaes",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia [CLUBE] sobre comentário de ex-técnico elogiando contratação ainda não anunciada oficialmente: opinião e rumor de bastidor do São Paulo, sem fato confirmado. Nota 0 pela régua de clubes."
   }
  ],
  "resumo": {
-  "nota baixa": 84,
+  "nota baixa": 85,
   "repetida": 23,
   "na fila": 16,
   "fora": 6,
