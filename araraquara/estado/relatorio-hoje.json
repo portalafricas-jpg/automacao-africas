@@ -1240,11 +1240,35 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Concurso público para professor titular na USP de Ribeirão Preto: fora da região de governo de Araraquara, sem efeito direto para o morador daqui. Notícia de concurso/edital de universidade, sem in"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Microempresário é encontrado morto após ficar três dias desaparecido em Ibitinga",
+   "fonte": "Busca Ibitinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Morte de empresário em Ibitinga. Na lista está como 'encontrado morto', e o portal publicou 'Empresário de Ibitinga é encontrado morto em canavial na zona rural' nos últimos 3 dias, o mesmo fato. Crim"
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Ônibus com motor danificado após enchente em Campinas. Campinas está fora da região de governo de Araraquara e não é tragédia com impacto direto no morador de Araraquara. Fora da régua."
+  },
+  {
+   "hora": "19:48",
+   "titulo": "Antena 10 FM",
+   "fonte": "Busca Nova Europa",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico sem conteúdo (apenas o nome de uma rádio), sem fato nem informação útil. Release sem informação útil."
   }
  ],
  "resumo": {
-  "nota baixa": 94,
-  "repetida": 25,
+  "nota baixa": 96,
+  "repetida": 26,
   "na fila": 18,
   "fora": 7,
   "publicada": 6,
