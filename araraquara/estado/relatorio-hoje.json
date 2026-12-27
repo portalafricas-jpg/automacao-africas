@@ -384,11 +384,67 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita n",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Sol quente e calor intenso vão continuar em Araraquara e o frescor só chega dia 3 de janeiro",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão de calor intenso em Araraquara com data de fim do calor (3 de janeiro). Clima útil para a cidade, mas há várias previsões do tempo no portal nos últimos dias; fim de semana, nota baixa-méd"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "GM atende caso de violência doméstica em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Atendimento da GM em caso de violência doméstica em Araraquara é caso factual, mas é fonte de Jornal Primeira Página sem detalhes; o portal já cobre prisões de GCM por violência doméstica nos últim"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Comunicamos o Falecimento da Sra. AGUIDA FRANCISCA DE SOUZA",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Athletico-PR anuncia Luan Cândido, ex-Palmeiras e Grêmio, como reforço para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Athletico-PR não é um dos quatro grandes de São Paulo; contratação de clube fora da régua não entra."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do dia para Trabiju, cidade da região, sem alerta nem efeito relevante; release de previsão genérica com pouca informação útil."
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Previsão do tempo hoje para São João da Boa Vista (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; n",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do dia para São João da Boa Vista, cidade fora da região de governo de Araraquara e sem efeito relevante para o morador."
   }
  ],
  "resumo": {
-  "nota baixa": 25,
-  "repetida": 11,
+  "nota baixa": 31,
+  "repetida": 12,
   "na fila": 6,
   "fora": 4,
   "publicada": 1,
