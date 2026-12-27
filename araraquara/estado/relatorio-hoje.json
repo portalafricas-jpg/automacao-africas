@@ -8,9 +8,25 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Notícia institucional da Câmara de cidade da região (capacitação sobre LGPD, nota institucional sem efeito direto na vida do morador) e notícia de 11/12, com data antiga. Fora da régua de prefeitur"
+  },
+  {
+   "hora": "00:20",
+   "titulo": "Calor 5 °C acima da média atinge mais de 2 mil cidades de 17 estados sob alerta vermelho",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Alerta de calor em mais de 2 mil cidades de 17 estados: nacional, sem efeito direto específico em Araraquara e região. Não há ligação local clara."
+  },
+  {
+   "hora": "00:20",
+   "titulo": "Rajadas de 60 km/h e chuva de 30 mm por hora assombram quase 3 mil cidades sob alerta amarelo",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Alerta amarelo de rajadas e chuva forte em quase 3 mil cidades: panorama nacional, sem informação local. Previsão para Araraquara já é coberta por outras notícias do portal."
   }
  ],
  "resumo": {
-  "nota baixa": 1
+  "nota baixa": 3
  }
 }
