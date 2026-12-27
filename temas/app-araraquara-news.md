@@ -1,5 +1,5 @@
 # Aplicativo Araraquara News
-Atualizado em 26/12/2026
+Atualizado em 27/12/2026
 
 ## Como está hoje
 - App em Expo na pasta app-an/. Prévia web: https://app-araraquara.africasplay.workers.dev (com ?abertura, mostra a abertura de novo).
@@ -13,6 +13,7 @@ Atualizado em 26/12/2026
 - Abertura: foto do topo menor. Falta confirmar no Vivo MG 35.
 - Home por assuntos em blocos cinza, título branco com risco vermelho. Destaque só com nota 5 ou mais e fora de rotina.
 - Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
+- Matérias que saíram do site somem do app, dentro da janela do RSS. Araraquara Agora saiu da semana (26/12).
 - Ícone com bloco vermelho e nome Araraquara News.
 - Telas reais para a loja: robôs geram as telas da Home e das categorias em app-an/lojas/telas-home e app-an/lojas/telas-categorias. Esporte ainda em ajuste.
 
