@@ -496,10 +496,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Ocorrência em zona rural de São Carlos, cidade fora da região de governo de Araraquara. Só entram tragédias, problemas nas estradas, crimes e casos de engajamento; apreensão de pistolas por GCM de "
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Terezinha de Jesus informa nota de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento: não entra pelo robô (nota 0). Além disso, é de São Carlos, fora da região de governo de Araraquara, sem tragédia ou fato de engajamento."
+  },
+  {
+   "hora": "09:34",
+   "titulo": "Falta de água deixa famílias sem banho e dificulta rotina no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia sem cidade definida no título e sem informação útil de serviço ou fato concreto (interior de SP genérico). Falta de água em Ibaté já tem cobertura no portal; sem vínculo local comprovado, n"
   }
  ],
  "resumo": {
-  "nota baixa": 35,
+  "nota baixa": 37,
   "repetida": 13,
   "na fila": 7,
   "fora": 5,
