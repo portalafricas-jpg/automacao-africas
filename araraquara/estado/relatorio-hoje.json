@@ -152,10 +152,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Borborema sem alerta, estragos ou informação de impacto; release de rotina sem utilidade relevante para o leitor. Além disso, o título repete o texto e o resumo não tr"
+  },
+  {
+   "hora": "03:48",
+   "titulo": "Previsão do tempo hoje para Tabatinga (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, ",
+   "fonte": "Busca Tabatinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:49",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Nova Europa, sem efeito relevante (sem chuva forte, estragos ou alerta); conteúdo de baixo valor para o morador de Araraquara e não entra na régua de notas úteis da re"
   }
  ],
  "resumo": {
-  "nota baixa": 14,
-  "repetida": 5
+  "nota baixa": 15,
+  "repetida": 6
  }
 }
