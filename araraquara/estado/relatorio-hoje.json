@@ -1944,11 +1944,19 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] São Paulo: conversa avançada e rumor sobre empréstimo de Adson ainda não é fato confirmado (contratação não anunciada). Régua: rumor e 'avançadas conversas' = nota 0."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Belé acerta com o Bragantino, e Palmeiras fica perto de anunciar Lucas Barbosa",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de bastidor e rumor de transferência ('fica perto de anunciar', 'acerta') sem fato confirmado; não é próximo jogo, resultado nem contratação anunciada oficialmente. Regra da régua de clubes"
   }
  ],
  "resumo": {
   "na fila": 36,
-  "nota baixa": 117,
+  "nota baixa": 118,
   "repetida": 62,
   "sem foto": 3,
   "publicada": 8,
