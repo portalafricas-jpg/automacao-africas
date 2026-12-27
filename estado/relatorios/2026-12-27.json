@@ -2462,5 +2462,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Notícia de futebol sem relação com a população negra."
+ },
+ {
+  "hora": "08:57",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Chefe de Estado manifesta solidariedade ao povo da RDC",
+  "link": "https://www.giranoticias.com/politica/2026/12/33355-chefe-de-estado-manifesta-solidariedade-ao-povo-da-rdc.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Fonte africana sobre solidariedade de chefe de Estado ao povo da RDC; ato protocolar, sem fato relevante para o leitor brasileiro."
+ },
+ {
+  "hora": "08:57",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Ministra da Saúde avalia grau de prontidão nos hospitais de Luanda",
+  "link": "https://www.giranoticias.com/sociedade/2026/12/33356-ministra-da-saude-avalia-grau-de-prontidao-nos-hospitais-de-luanda.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Visita de ministra a hospitais de Luanda sobre prontidão; sem ligação com o Brasil nem fato relevante, fica abaixo do corte."
+ },
+ {
+  "hora": "08:57",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Ministério da Saúde substitui 134 candidatos por falta de entrega de documentos",
+  "link": "https://www.giranoticias.com/sociedade/2026/12/33357-ministerio-da-saude-substitui-134-candidatos-por-falta-de-entrega-de-documentos.html",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Ato administrativo burocrático de ministério angolano (substituição de candidatos por falta de documentos), sem interesse para o leitor brasileiro."
  }
 ]
