@@ -40,9 +40,17 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de mercado da bola (rumor de negociação com atacante senegalês, 'se acerta'/'disputa' sem fato confirmado), de fonte não oficial (portal de terceiros, não o perfil oficial do clube nem busc"
+  },
+  {
+   "hora": "02:03",
+   "titulo": "Previsão do tempo hoje para Taquaritinga do Norte (PE): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Taquaritinga do Norte (PE), cidade de Pernambuco sem ligação com Araraquara e região. Fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 5
+  "nota baixa": 6
  }
 }
