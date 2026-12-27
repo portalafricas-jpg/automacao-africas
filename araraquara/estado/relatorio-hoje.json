@@ -1936,11 +1936,19 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de São Carlos (fora da lista da região). Só entra tragédia, crime ou prisão, e aqui há crime (comerciante encontrado morto, caso de homicídio), então entraria como caso policial de São Carl"
+  },
+  {
+   "hora": "23:04",
+   "titulo": "São Paulo avança pela contratação de atacante do Vasco",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] São Paulo: conversa avançada e rumor sobre empréstimo de Adson ainda não é fato confirmado (contratação não anunciada). Régua: rumor e 'avançadas conversas' = nota 0."
   }
  ],
  "resumo": {
   "na fila": 36,
-  "nota baixa": 116,
+  "nota baixa": 117,
   "repetida": 62,
   "sem foto": 3,
   "publicada": 8,
