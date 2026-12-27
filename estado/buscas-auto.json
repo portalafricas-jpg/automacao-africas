@@ -1790,5 +1790,13 @@
   "busca": "\"Mariene de Castro\"",
   "grupo": 2,
   "auto": "2026-12-27"
+ },
+ {
+  "nome": "Busca - Pagode do Gil",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Pagode do Gil\"",
+  "grupo": 3,
+  "auto": "2026-12-27"
  }
 ]
