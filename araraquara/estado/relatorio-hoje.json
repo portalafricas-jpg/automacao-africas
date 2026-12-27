@@ -1088,10 +1088,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Post de bastidor/institucional do clube (mensagem de fim de semana, sem fato confirmado: não há resultado, próximo jogo, contratação ou saída). Régua: bastidor e divulgação institucional de clube ="
+  },
+  {
+   "hora": "17:19",
+   "titulo": "São Paulo acerta empréstimo de Adson, ex-Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de clube (São Paulo) sobre empréstimo de jogador, mas a fonte é Diário do Estado, que não é fonte oficial do clube nem busca de fato confirmado; além disso, a regra de [CLUBE] exige fato co"
   }
  ],
  "resumo": {
-  "nota baixa": 81,
+  "nota baixa": 82,
   "repetida": 23,
   "na fila": 16,
   "fora": 6,
