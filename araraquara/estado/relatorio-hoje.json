@@ -1928,11 +1928,19 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Notícia nacional da Justiça Federal de São Paulo sobre decreto da Presidência, sem ligação direta com Araraquara e região. Fora da régua (nota 0 a 5, notícia nacional sem efeito direto aqui). Não é"
+  },
+  {
+   "hora": "22:49",
+   "titulo": "Comerciante que estava desaparecido é encontrado morto - São Carlos em Rede",
+   "fonte": "Busca Ibitinga",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de São Carlos (fora da lista da região). Só entra tragédia, crime ou prisão, e aqui há crime (comerciante encontrado morto, caso de homicídio), então entraria como caso policial de São Carl"
   }
  ],
  "resumo": {
   "na fila": 36,
-  "nota baixa": 115,
+  "nota baixa": 116,
   "repetida": 62,
   "sem foto": 3,
   "publicada": 8,
