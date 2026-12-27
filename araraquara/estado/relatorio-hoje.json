@@ -280,12 +280,54 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube dos quatro grandes (Palmeiras): renovação de contrato é fato confirmado, mas a fonte é Diário do Estado, que não está entre as fontes autorizadas de esporte (somente perfil oficial do clube o"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Domingo será de calor intenso e risco de temporais em Ibaté, São Carlos e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alerta de calor intenso e risco de temporais no domingo em Ibaté, São Carlos e Araraquara. Previsão com efeito direto na cidade (Araraquara) e Ibaté é da região; temporal com risco é útil. Não"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "É hoje: Feira Parque em Cena tem roda de samba no Parque Infantil",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 6: Agenda de fim de semana: roda de samba gratuita no Parque Infantil, hoje (domingo 27/12). Evento gratuito com local, útil no fim de semana; nota 6 (fim de semana, cultura útil com nota 5 ou ma"
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Retrospectiva 2026: Fluminense termina ano com lições e desafios para 2027",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retrospectiva de ano de clube fora da régua: Fluminense não é um dos quatro grandes de São Paulo. Nota 0 e sem espaço para o clube carioca."
+  },
+  {
+   "hora": "07:18",
+   "titulo": "Domingo cultural: show, feira e samba em Araraquara",
+   "fonte": "Agenda cultural do Araraquara News",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Domingo cultural: show, feira e samba em Araraquara"
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Domingo será de calor intenso e risco de temporais em Ibaté, São Carlos e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
   }
  ],
  "resumo": {
-  "nota baixa": 23,
+  "nota baixa": 24,
   "repetida": 8,
-  "na fila": 2,
-  "fora": 2
+  "na fila": 4,
+  "fora": 2,
+  "publicada": 1,
+  "recusada": 1
  }
 }
