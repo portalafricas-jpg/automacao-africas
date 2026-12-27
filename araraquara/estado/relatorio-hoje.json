@@ -56,9 +56,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Santa Ernestina, sem alerta, temporal ou estragos; não é notícia útil para o morador de Araraquara."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Previsão do tempo hoje para Borborema (PB): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Borborema (PB), cidade fora da região e de outro estado. Não tem ligação com Araraquara."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Sábado, 26 Dezembro 2026",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Item sem conteúdo informativo (apenas data de página de rádio). Release vazio."
+  },
+  {
+   "hora": "02:34",
+   "titulo": "Previsão do tempo hoje para Santa Lúcia (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas ",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de Santa Lúcia, mesmo tipo de conteúdo já coberto pelas previsões de Araraquara do portal; sem informação de estragos ou alerta. Previsão genérica de rotina, sem utilidade extra."
   }
  ],
  "resumo": {
-  "nota baixa": 7
+  "nota baixa": 9,
+  "repetida": 1
  }
 }
