@@ -1816,15 +1816,63 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Orçamento aprovado em Matão em 8/12, notícia velha de 11/12; decisão de câmara de outra cidade sem efeito imediato relevante para o morador."
+  },
+  {
+   "hora": "21:34",
+   "titulo": "O falecimento, aos 71 anos, de Maria Helena de Lourdes Balbizan Batista - São Carlos em Rede",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site): nota 0. São Carlos fora da lista, falecimento."
+  },
+  {
+   "hora": "21:34",
+   "titulo": "Motoristas enfrentam congestionamento na saída de Camboinhas",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Congestionamento em Camboinhas, que é no Rio de Janeiro (RJ), sem ligação com Araraquara e região: nota 0."
+  },
+  {
+   "hora": "21:34",
+   "titulo": "FPF divulga campeões de 2026 e Palmeiras lidera lista",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Balanço de campeões de 2026 da FPF com a Ferroviária citada. Não é jogo nem final isolada; é resumo de temporada que menciona a Ferroviária como vice em títulos. Fim de semana, esporte útil co"
+  },
+  {
+   "hora": "21:34",
+   "titulo": "11 DEZ 2026 - 11h49 DEZ 11 Matérias Institucionais Legislativo participa de cerimônia que reconhece o atendimento rápido",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria institucional da Câmara de Matão sobre homenagem/certificação protocolar (AVC, Angels). Homenagem e nota institucional de outra cidade: nota 0 a 4."
+  },
+  {
+   "hora": "21:34",
+   "titulo": "11 DEZ 2026 - 11h47 DEZ 11 Matérias Institucionais Câmara debate serviços da Águas de Matão e aprova Moção de Repúdio co",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Câmara de Matão: moção de repúdio e debate sobre serviços de água. Decisão com efeito limitado para o morador e tema de isenção de entidades e igrejas; pauta de baixo peso para o portal. Nota 3 (ab"
+  },
+  {
+   "hora": "21:34",
+   "titulo": "FPF divulga campeões de 2026 e Palmeiras lidera lista",
+   "fonte": "Futebol Interior - Ferroviária",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria sobre a lista de campeões da FPF em 2026 (Palmeiras, Ferroviária, São Paulo etc.) não tem ligação direta com Araraquara e região; é notícia estadual sem efeito direto no morador. Pela régua ed"
   }
  ],
  "resumo": {
-  "na fila": 33,
-  "nota baixa": 107,
+  "na fila": 34,
+  "nota baixa": 111,
   "repetida": 61,
   "sem foto": 3,
   "publicada": 8,
-  "recusada pelo redator": 8,
+  "recusada pelo redator": 9,
   "recusada": 4,
   "fora": 2,
   "não abriu": 1
