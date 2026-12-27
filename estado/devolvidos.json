@@ -700,5 +700,11 @@
   "endereco": "suburbiansbyz@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b30a370.1292aa93.2bba73.548c.GMR@mx.google.com>": {
+  "em": "2026-12-27T02:48-03:00",
+  "endereco": "maemiliasilveira@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
