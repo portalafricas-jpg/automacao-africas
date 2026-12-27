@@ -1056,10 +1056,34 @@
    "categoria": "policial",
    "destino": "recusada",
    "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "16:49",
+   "titulo": "São Paulo se acerta com Vasco e encaminha a contratação de Adson",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor de contratação do São Paulo (negociação ainda não concluída, 'se acerta' e 'encaminha'); não é fato confirmado. Sem contratação anunciada oficialmente, cortado pela régua de clubes."
+  },
+  {
+   "hora": "16:49",
+   "titulo": "16 TROFÉUS!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem e post de bastidor/comemoração de jogador (Gustavo Gómez, 16 títulos), sem fato novo; conteúdo de perfil de clube, nota 0."
+  },
+  {
+   "hora": "16:49",
+   "titulo": "Vídeo! Jhon Arias assume protagonismo em ano histórico do Palmeiras",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Análise e vídeo de desempenho de jogador do Palmeiras com estatísticas do ano; não é fato confirmado da régua (sem jogo, contratação, título novo ou lesão). Conteúdo de divulgação/retrospectiva, no"
   }
  ],
  "resumo": {
-  "nota baixa": 77,
+  "nota baixa": 80,
   "repetida": 23,
   "na fila": 16,
   "fora": 6,
