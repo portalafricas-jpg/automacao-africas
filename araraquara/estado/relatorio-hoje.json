@@ -616,14 +616,87 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Fluminense não é um dos quatro grandes de São Paulo. Além disso, é negociação de folha salarial (bastidor/rumor de mercado, 'tenta negociar', 'não conseguiu encontrar interessados'), sem fa"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Moto furtada em Araraquara é recuperada em São Carlos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Com pesar, nos despedimos do Sr. Inesio Soriano Jardim",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (funerárias cadastram direto no site). Nota 0."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Palmeiras anuncia quarta saída do time feminino para 2027; veja quem já se despediu",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras feminino: saída de jogadoras anunciada para 2027 é movimentação de elenco sem fato confirmado de relevância para o morador; a régua de clube aceita contratação ou renovação, mas aqui é 'q"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Araraquara perde o trem de passageiros em 2001 e dá um novo destino à estação que já uniu duas ferrovias do interior pau",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 5: Matéria de Crusoé sobre a estação ferroviária de Araraquara e seu novo destino: tem ligação direta com a cidade e é conteúdo de patrimônio/história útil, mas é fonte externa e sem prazo ou ser"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Athletico-PR, clube fora dos quatro grandes de São Paulo: não entra. Contratação de outro clube fora da régua. Nota 0."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Palmeiras anuncia saídas de meio-campistas do time feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras feminino: anúncio de saídas de meio-campistas, mesmo caso da notícia 2 (movimentação de elenco sem jogo, título ou contratação confirmada). Repetida em tema com a 2. Nota 0."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "4 vagas de emprego em Araraquara: Maza Tarraf, Radix e Petme",
+   "fonte": "Vagas do Araraquara News",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "4 vagas de emprego em Araraquara: Maza Tarraf, Radix e Petme"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Araraquara perde o trem de passageiros em 2001 e dá um novo destino à estação que já uniu duas ferrovias do interior pau",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 47,
-  "repetida": 14,
-  "na fila": 8,
+  "nota baixa": 51,
+  "repetida": 16,
+  "na fila": 9,
   "fora": 5,
-  "publicada": 2,
-  "recusada": 1
+  "publicada": 3,
+  "recusada": 1,
+  "não abriu": 1
  }
 }
