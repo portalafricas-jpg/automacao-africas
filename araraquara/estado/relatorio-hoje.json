@@ -696,10 +696,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Resultado de loteria (Timemania) sem ligação direta com a cidade, notícia de serviço nacional e sem efeito local; release sem informação útil para o morador. Fica fora da linha editorial."
+  },
+  {
+   "hora": "12:03",
+   "titulo": "Atenção, FamíliaPalmeiras!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Venda de ingressos da Supercopa Rei (Palmeiras) é divulgação de produto/venda de ingressos, não fato confirmado de jogo nem informação de próximo jogo com data, horário, adversário e escala"
   }
  ],
  "resumo": {
-  "nota baixa": 52,
+  "nota baixa": 53,
   "repetida": 16,
   "na fila": 9,
   "fora": 5,
