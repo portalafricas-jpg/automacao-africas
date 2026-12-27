@@ -1175,5 +1175,93 @@
   "nota": 9,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - discriminação racial",
+  "titulo": "Processos por racismo no Brasil batem recorde em 2026, com média de 1,3 por hora",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWlRxSHpZV1FrUVpySzlGbVNyOXdNWFJ3RDFLOXVhSnY4N2hoR0lzZXZIX0hWSFNqUTJyb2VfNlBwVUFoOEdyNzBDUjlCTXdwSG53R2s5VVV1LWU3cFVoTUJqeGxZTGxrSFppb2ZKUnEzdnFpS0dXNGJnZXdtbGJwQjNzTzdpWVU3QUlZZ2g0OEg4YlplNmtlTUVVTnZIVm9DemVyS0VuREpoX1NnWHVEQ3Y3X1hXVjdQdFFzUHc1a3hUTlAyblgyV0U0TmtyZw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - samba",
+  "titulo": "Encontro de Natal: show gratuito reúne 500 mil pessoas em Copacabana e abre programação do Réveillon 2027",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdkhPTmxRNVBlTFNvRW9mcXBkR29RY0RWa2w0YlpIa211dzlVZzVFN1N1YloyR29Bbk1hVG10S1p6WWotMHlCb20yQ05CQm9aek1iWElUQnAyQWVvWHVLSjRSWk50NEh1T0RMOEQwekJ4eFdOb3F2Yjk2LUhEWFM1NThiZ0ZIMzNfTi1TaHVfbGNIS0R0R1RKUmZkclo2SWxyMDFCRTlWYWIzYWMwQ3prWDlkVlkza3QtaTRTdjE4bjhrejJhdE1GV0dRU0M1ZUl0SlA2UVl4OU02U2hwOGVHZmZB?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca semanal - Sheron Menezzes",
+  "titulo": "'Por Você': Bela enfrenta denúncia de erro médico, reage a provocações de Vanessa e acolhe a família na virada; veja o resumo de 28 de dezembro a 2 de janeiro",
+  "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWm9udGhLZGxGanFINEkzWWtrY2R6SnlrREdjVlJ4QTM2WXpFX2xFc3ZaU2pJc2VGejVEWVRNVVZrZGRobXdWdzl2OF9mQkNQZ1hFcVFVdTdxbUQzakE1RWZHZjdVR3M5S1JIbkdwQ0hSUWtIeVhjWEpfeHEzcmliUnl0TFNEaW16NV9WaldTZXBUdllnbWFIS2FVNVBiNFhiVk5NbTFqVHplQldNOEVQc0lHYTFqYURuM2JodDZqNEllMVdwUGhZN1JwRFBGY3ZSX3NUb0RaODh6X3VvOEo1dXBrejB1UkZxSllOMlYzMk1zb0h2bDVvaWw5TlpmLTZmVHQyd01pMm5jSV8xaDJCUDNLYmFCQWtqRjhLNi1zT1B1YkNQQ3ZFQ1cyb2s?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Resumo de novela com spoilers e vida pessoal de personagens; fofoca e não é notícia sobre temática racial."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca semanal - Sheron Menezzes",
+  "titulo": "Thiago Lacerda fala da importância do papel em Por Você em sua carreira: 'Homem comum'",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGE4akYzUENGNmpuTnkwWXI2LU9wMFBDV0tiSlJoMTNrSW5EQWExVjZ1N1ZOTkxSQ3laWm9uRExIczJzc3Y1SWI4VUFjTG5mWWFiVFdLNHVnWHNjUnVKbUVnby1xRHVQRjJPQ05OSGNheHpudjdCUk9Wby1iU0ZXaHNjdy05WWZwUllKNmlMenVmYU03c3pYNjR1Z21FQzZWLXVISDZJOGRoWi1raVVQVC1fdDZsWFlPcWxnX0hRQllNM3F4MjlKams4MlYzb1A2b0pxWdIB4wFBVV95cUxNNVdQa0NLMklZMDRVdkxQdGlnVmxaaWVnQW1jMnQ2MTJPRGVqVmJrYmNrMUtqc1pHV2JBNTV3dl8xVnZIOHR2YXF1a0JIemVEUWNldkV6bFgwVkRVVndId0s2aEg1MXhVMEljUmlFOE96M1kyVXM4ZWZJaS1oUFNqQk5hWDFwOE1FZnNValpYVXlZdVE4MDRpNkhPQWpzVjY2NEp1dlY5V040M044enBBZFBEZ2xlTVJqeDdhT0xFVXNEdElCZ1RkQkZwcTBRRjM5YTdSWnVlVnNYRUZzVFdKOWNLRQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Thiago Lacerda não é pessoa negra informada no texto; trata de papel em novela, sem recorte racial."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - Pabllo Vittar",
+  "titulo": "No topo das paradas: relembre o que fez sucesso na música em 2026",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb1JtR1Aza1hab0s4WXhUNDVnSGtUVDRWY1NBMFVPVzBUMmVFUEdVeDByeWNxQVpkNU9fcDVoZnRpRFRaOXhFeV9tTlJ6aWNmeU9RbWtFdEItWkpYdWZkWmFybzNtLUJ0aVR3TkdKclRzUjJBbDVYRUJsXzFrVVVSbGdFWjhDZ0F5b1NFZWRYejk2c3hGckltWjV2Sll1S3M0elZYZDF5S0doOHV0OGNISnJiQ1lkY1JHekprSHJaRHV2ZE1sb05KdWNaMks1NFhoOWM5XzdR0gHbAUFVX3lxTE92ZDUzUnhGSXFOa2YzYUtSWlFtVmJQVUFJU0VxSkxVTHlnV1lQZU96aXE5NUZXQTZEVkhnSmhkd2FFWXV1VV9vNE9IU2dfci1FdnpiZ19RR0xaTGN6ZDloczBGNjY3OEtWOHItVjlBUUhkM3o2ZzhfY2FpQTQwUVlvaDRFU3hnWFFhRnNmd1NRNVdjZEFxQTdZcjJHcEp6c3FlUDlJbk5rbTZtbU5VdHBDb0c4bW9EaUtqRHI1X19VeE9yN2wzeFRQLS1TUnhURkJzdG90Um9US3RlQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Retrospectiva geral das paradas musicais, sem recorte racial nem artista negro em destaque."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca semanal - Alcione",
+  "titulo": "“Encontro de Natal” veio para ficar, diz produtor de evento que reuniu Alcione, Zeca Pagodinho e Jorge Aragão",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUTByOVVIZlFDT1RhQnh6cERROG1YTXlVYXh3OU0tbV91NVZ6WWhnVFVIUDQwRE1qOEdFUGo2dWlWN2NXbzhvZkZfbzJYRGU2V2N3MndyVExnY3hSSVVZZ3AyeTJMSTdJZFBGdzIyUklnVzRSZUZQOXotdUZabHdxYVJHX3dIZHNUYkpuYTRDcnUyNnRKdTEtU21KZGVzYmRieEJSX1lYRXE3U25HRldjaGxrVkZkX3RoaElrQjMzaUpJNWlTbEY2V3VEdHlMblJoV3VIeVdtS25xTWI3R2g1eDFFRWNHcmNXcG1hT3ZZWFZuUUR2V2VIaGhBQXptcG8?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Evento com Alcione, Zeca Pagodinho e Jorge Aragão, artistas negros do samba; porém a matéria é sobre o produtor e o formato do evento, e o Áfricas cobriu o encontro de Natal. Tratada como repetida do mesmo evento no portal."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - Alison dos Santos",
+  "titulo": "Palmeiras domina Pesquisa Estadão com temporada multicampeã em 2026; veja escolhidos",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZk12aHRkWFB4c05zbng4Y3hkT1hNdm8xUDNqaWMzYVhfc3M3NnZBZ0ZMUnNUTHNKQW8tNTdFUHlhUjNlUTUyTUd0WENENXQ3SWVDS0U5UDd0TTlvU3lDOXdvQXFWZDBTYzMwVzE4SVpHczlxNFFtWWRRTjZwanR2THB0QVJZTUxMakgzZzdWY3NoeXVHUDY0N0F5OW5hS3d6UjlYYV9rb0xqbkFpS3JIX3k3RFhVSlk0cUc1bA?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Pesquisa esportiva sobre o Palmeiras, sem relação com a temática racial."
+ },
+ {
+  "hora": "06:03",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Processos por racismo no Brasil batem recorde em 2026, com média de 1,3 por hora",
+  "link": "https://www.estadao.com.br/politica/coluna-do-estadao/processos-por-racismo-no-brasil-batem-recorde-em-2026-com-media-de-13-por-hora/",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "sem foto adequada",
+  "detalhe": "sem foto real da pessoa ou do fato: não publicada"
  }
 ]
