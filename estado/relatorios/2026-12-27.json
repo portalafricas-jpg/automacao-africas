@@ -1428,5 +1428,60 @@
   "nota": 7,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Cultura negra",
+  "titulo": "Praias de Maricá: guia reúne lagoas, serras e história local",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRUzM2eFpyNmNXS1NsUWhJVURMd1VtODJ3eVpVOUl4RENwMXZNUUVLYWxoN05ST3dGbXBuLVFLRWJOckVaMGZfVW9NTFRLVks5djVWM1JJVXRDT0UzSkZhYWJwUTlsN2tSTkw2a1AwZw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Jiraya Uai lembra Verão Maior Paraná e Barretos em 2026",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QZFFXRUNHakR3cWpsem5WeWUxOXVRNzVlSDF6Q1VSeVZMSkJXcEZHbEZhRFY3X04zSXh2NkdCN0h4QktHQkp5RzJyZVRFLXpBVjhuMFJuQlU4MHRIZHZEakREcjh4MjR0emRVUEszaVN1bTdZY0UybA?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Ama - Billboard Brasil",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84WTNlRjFLRFFyUWxJWjNiWnB2bWFyZHhyXzd2LVpmWnZWTE0zeEloTlpnYm5QRC11M3ZkOE5uQ1c1bUFSRFE?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "06:33",
+  "fonte": "Busca - Maria Marçal",
+  "titulo": "Réveillon 2027 em Copacabana: shows, horários e como chegar",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Eb3ZpdXJsTjBoZUdpZDM1UUpSbnBWcXp1TUZucWNtcVB4clZuN2pkSHR6RGt4bGc0RlIzUWpZS0htTnZkLXBPNnEwb0p1S013TDVNcEFaZC0zbEVKQVdQMGxBVjFXZw?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Guia de réveillon sem relação com a temática racial; é conteúdo de serviço genérico."
+ },
+ {
+  "hora": "06:33",
+  "fonte": "O País (Angola)",
+  "titulo": "João Lourenço ausenta-se do país por até 15 dias",
+  "link": "https://opais.ao/politica/joao-lourenco-ausenta-se-do-pais-por-ate-15-dias/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Ausência protocolar do presidente de Angola por até 15 dias, sem ligação com a população negra brasileira nem fato relevante para a Agenda Preta."
  }
 ]
