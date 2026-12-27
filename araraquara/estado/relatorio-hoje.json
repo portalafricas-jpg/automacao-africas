@@ -376,11 +376,19 @@
    "categoria": "cultura",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Feira Parque em Cena acontece neste domingo, 27"
+  },
+  {
+   "hora": "08:03",
+   "titulo": "Domingo cultural: show, feira e samba em Araraquara",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
   }
  ],
  "resumo": {
   "nota baixa": 25,
-  "repetida": 10,
+  "repetida": 11,
   "na fila": 6,
   "fora": 4,
   "publicada": 1,
