@@ -1768,11 +1768,59 @@
    "categoria": "politica",
    "destino": "nota baixa",
    "detalhe": "0: Matéria institucional da Câmara de outra cidade, homenagem protocolar sem utilidade para o morador; o texto é de 11/12, notícia velha e sem fato útil."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Churrasco de fim de ano fica mais caro com alta no preço das carnes",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Alta de preço de carnes para churrasco de fim de ano: notícia nacional genérica, sem ligação direta e local com Araraquara."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Famílias revisitam casas que marcaram suas histórias e memórias",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria de interesse geral/feature sem informação útil nem ligação local com Araraquara e região."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Athletico-PR anuncia a contratação de Luan Cândido, ex-Palmeiras e Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube fora dos quatro grandes de São Paulo (Athletico-PR); contratação não se aplica à régua."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "Advogado que gravou vídeo incitando assassinato de Lula é preso pela PF",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "1: Caso de prisão federal de advogado em outro estado, notícia nacional sem efeito direto em Araraquara."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "11 DEZ 2026 - 11h54 DEZ 11 Matérias Institucionais Audiência pública vai discutir urbanização de área na Fazenda Santa M",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Audiência pública de 15/12 (data já passada, notícia de 11/12, velha); urbanização de área em Fazenda Santa Maria sem evidência de cidade da região de Araraquara e sem utilidade atual."
+  },
+  {
+   "hora": "21:19",
+   "titulo": "11 DEZ 2026 - 11h51 DEZ 11 Matérias Institucionais Câmara aprova orçamento municipal de R$ 516 milhões para 2027 e desti",
+   "fonte": "Câmara de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Orçamento aprovado em Matão em 8/12, notícia velha de 11/12; decisão de câmara de outra cidade sem efeito imediato relevante para o morador."
   }
  ],
  "resumo": {
   "na fila": 33,
-  "nota baixa": 101,
+  "nota baixa": 107,
   "repetida": 61,
   "sem foto": 3,
   "publicada": 8,
