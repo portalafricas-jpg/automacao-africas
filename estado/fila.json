@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdUx4SndSZVRsaUhKMHRUV0VseWdnalhCdXE4dkVncDRfVEpNRnhjeUdDTGpjaC1DNjZCN0k5elNXZVR0TzlKNDZkck9KYzVfakY1eVAwVTJZYUF0RmNvSGxlamVoUGJfS0FSUUZkNW0yVEdobGloQVJVRDVxcDNINEVhWklfaFdXcDI4b1YzOVRNaUZ0bDc5X3Z5NWItQXVCUG1MLWJ3UmdaZmZ1VkVMdkFqM1dEY0liYWN0dV9fTnp2NnJTa1d5YU9VWnI?oc=5",
-  "titulo_original": "Feito Pipa chega à Netflix em 4 de janeiro após prêmios em Berlim, Gramado e Havana",
-  "descricao": "Feito Pipa chega à Netflix em 4 de janeiro após prêmios em Berlim, Gramado e Havana    Portal Canaã",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Allan Deberton",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Lançamento de filme; a notícia não traz recorte negro explícito no resumo. Verificar se a direção ou elenco é negro. Nota dada por ser lançamento de obra. Repetida? Não consta nas matérias recentes.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": false,
-  "artista": "",
-  "pilar": "agenda",
-  "data_original": "2026-12-27T14:15:00+00:00",
-  "criado_em": "2026-12-27T14:47:42.655762+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://press.digi.ao/artigo/mama-cahanda-deixa-legado-de-resistencia-feminina-e-identidade-rastafari-no-reggae-angolano/",
   "titulo_original": "Mamã Cahanda deixa legado de resistência feminina e identidade Rastafari no reggae angolano",
   "descricao": "A comunidade Rastafari e os amantes do reggae em Angola despedem-se de Rosa Daniel Sola Piedade Baltazar, conhecida como Sister Rosa, reconhecida pela sua participação na cultura Nyabinghi, na música e na articulação entre o movimento Rasta e associações culturais femininas. O cenário reggae angolano está de luto pela morte de Rosa Daniel Sola Piedade […]",
@@ -85,6 +63,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-27T15:41:47+00:00",
   "criado_em": "2026-12-27T17:17:47.921527+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://opais.ao/ultima_hora/intoxicacoes-alcoolicas-e-alimentares-sobrecarregam-hospital-de-malanje/",
+  "titulo_original": "Intoxicações alcoólicas e alimentares sobrecarregam Hospital de Malanje",
+  "descricao": "O médico interno de Medicina Interna do Hospital Regional de Malanje, Francisco António, manifestou preocupação com o aumento de casos de intoxicação alimentar e alcoólica registados naquela unidade sanitária durante a quadra natalícia. O profissional de saúde alertou para os riscos associados ao consumo excessivo de bebidas alcoólicas e à ingestão de alimentos em condições […]",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "O País (Angola)",
+  "fonte_africa": true,
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Notícia de saúde pública em Angola (Hospital de Malanje) de interesse de sociedade e saúde nos países africanos de língua portuguesa.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "noticia_dura",
+  "data_original": "2026-12-27T17:43:38+00:00",
+  "criado_em": "2026-12-27T18:02:40.703023+00:00",
   "valido_ate": ""
  }
 ]
