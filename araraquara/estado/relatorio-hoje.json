@@ -264,10 +264,26 @@
    "categoria": "regiao",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Suspeito de agressão contra mulher acaba liberado após vítima não manifestar interesse em representação",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "4: Caso de agressão contra mulher em notícia de outra fonte, sem indicação de cidade no título. Fato sem cidade identificada e sem efeito claro para o morador; a fonte não é de Araraquara e o caso não"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Lucas Evangelista supera lesão e renova com Palmeiras até 2028",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes (Palmeiras): renovação de contrato é fato confirmado, mas a fonte é Diário do Estado, que não está entre as fontes autorizadas de esporte (somente perfil oficial do clube o"
   }
  ],
  "resumo": {
-  "nota baixa": 21,
+  "nota baixa": 23,
   "repetida": 8,
   "na fila": 2,
   "fora": 2
