@@ -792,10 +792,34 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Notícia de esporte sobre negociação frustrada de Sylvinho com o Corinthians, sem jogo, escalação, contratação ou fato confirmado. Conteúdo de bastidor e entrevista sobre o passado do treinador (políti"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Athletico-PR anuncia ex-Palmeiras e Grêmio como primeiro reforço para Libertadores",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Athletico-PR) fora dos quatro grandes de São Paulo; além disso, anúncio de reforço é contratação de clube não coberto, sem vínculo com Araraquara."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Operação Ano Novo: 629 mil veículos nas rodovias da região",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Operação Ano Novo em rodovias da região: balanço de tráfego com efeito para quem circula na região, mas genérico e de fonte externa; interesse útil moderado. Categoria regiao por ser fato de rodovi"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Arthur Melo renova com o Santos e fica até o fim de 2028",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de jogador do Santos: fonte de rumor/fonte não oficial (Tu Futbolero), e a regra de clubes aceita só fato confirmado de perfil oficial ou busca; renovação anunciada pode ser fato, mas a f"
   }
  ],
  "resumo": {
-  "nota baixa": 59,
+  "nota baixa": 62,
   "repetida": 19,
   "na fila": 10,
   "fora": 5,
