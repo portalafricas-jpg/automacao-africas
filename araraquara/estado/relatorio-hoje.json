@@ -32,9 +32,17 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de falecimento de São Carlos (cidade fora da lista): notas de falecimento não entram pelo robô, nota 0 pela regra editorial."
+  },
+  {
+   "hora": "01:18",
+   "titulo": "Palmeiras se acerta com “Messi da Tanzânia” e disputa atacante senegalês com Barcelona",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de mercado da bola (rumor de negociação com atacante senegalês, 'se acerta'/'disputa' sem fato confirmado), de fonte não oficial (portal de terceiros, não o perfil oficial do clube nem busc"
   }
  ],
  "resumo": {
-  "nota baixa": 4
+  "nota baixa": 5
  }
 }
