@@ -856,10 +856,34 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Contratação de jovem atacante para a base do Palmeiras, mas a fonte é Diário do Estado, que não é fonte oficial do clube nem busca de fato confirmado. Notícia de base, sem relevância para o público"
+  },
+  {
+   "hora": "14:49",
+   "titulo": "Microempresário é encontrado morto após ficar três dias desaparecido em Ibitinga",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Microempresário encontrado morto em Ibitinga (região). Falecimento/caso de morte na região: tragédia com desfecho de morte, mantém urgência; nota 7 para ocorrência na região, mas o título não indic"
+  },
+  {
+   "hora": "14:49",
+   "titulo": "São Paulo acerta contratação de atacante ex-Vasco, por empréstimo",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande (São Paulo) com contratação por empréstimo, fonte não oficial aparente e detalhe financeiro de bastidor; contratação confirmada seria aceitável, mas é notícia de fonte não verificada/r"
+  },
+  {
+   "hora": "14:49",
+   "titulo": "Réveillon: veja quais praias do litoral de SP estão impróprias para banho",
+   "fonte": "Busca Tabatinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Balneabilidade do litoral de SP: notícia sem ligação direta com Araraquara e região, nacional/estadual sem efeito local."
   }
  ],
  "resumo": {
-  "nota baixa": 67,
+  "nota baixa": 70,
   "repetida": 19,
   "na fila": 10,
   "fora": 5,
