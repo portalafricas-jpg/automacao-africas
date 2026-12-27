@@ -704,11 +704,75 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Venda de ingressos da Supercopa Rei (Palmeiras) é divulgação de produto/venda de ingressos, não fato confirmado de jogo nem informação de próximo jogo com data, horário, adversário e escala"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "4 vagas de emprego em Araraquara: Maza Tarraf, Radix e Petme",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "+Milionária 419 acumula e vai a R$ 131 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Dia de Sorte 1382 acumula e vai a R$ 2,4 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Palmeiras acerta com “Messi da Tanzânia” e disputa joia senegalesa com Barcelona",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: rumor/'acerta' sobre jovem de outro clube, sem fato confirmado de contratação oficial; notícia de mercado baseada em interesse. Cortar."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Lotofácil 3864: 3 apostas acertam o prêmio principal; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Lotofácil) de fonte Araraquara Agora, que é proibida; fora da linha editorial (resultado sem utilidade local)."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Quina 7196 acumula e vai a R$ 7,5 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Quina) de fonte Araraquara Agora, proibida; sem utilidade local."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Sesi-SP contrata fisioterapeuta do esporte em Araraquara por R$ 8,5 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Vaga de emprego de fonte Araraquara Agora, proibida; a notícia é de vaga de fisioterapeuta com salário, sem prazo de inscrição. Fonte vetada, cortar."
+  },
+  {
+   "hora": "12:19",
+   "titulo": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] São Paulo: contratação de Adson, mas fonte é ESPN Brasil, não o perfil oficial do clube nem busca de fato confirmado; notícia vinda de veículo externo, fora da régua de fontes permitidas pa"
   }
  ],
  "resumo": {
-  "nota baixa": 53,
-  "repetida": 16,
+  "nota baixa": 58,
+  "repetida": 19,
   "na fila": 9,
   "fora": 5,
   "publicada": 3,
