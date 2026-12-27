@@ -816,10 +816,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Renovação de jogador do Santos: fonte de rumor/fonte não oficial (Tu Futbolero), e a regra de clubes aceita só fato confirmado de perfil oficial ou busca; renovação anunciada pode ser fato, mas a f"
+  },
+  {
+   "hora": "13:33",
+   "titulo": "O falecimento, aos 89 anos, de Orlanda Barufe da Silva - São Carlos em Rede",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (funerárias cadastram direto no site). Nota 0."
+  },
+  {
+   "hora": "13:33",
+   "titulo": "SETEC Campinas - SP tem cronograma de concurso para Procurador pendente de confirmação",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Procurador da SETEC Campinas (SP), fora da região de Araraquara; cronograma pendente de confirmação. Edital/concurso sem efeito direto na região e sem informação útil. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 62,
+  "nota baixa": 64,
   "repetida": 19,
   "na fila": 10,
   "fora": 5,
