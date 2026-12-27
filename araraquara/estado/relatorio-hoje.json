@@ -232,10 +232,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Cândido Rodrigues (cidade da região), sem alerta, chuva forte ou estrago; não é informação útil de interesse do morador. Dia a dia de previsão sem efeito relevante: no"
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Calor de 37°C e alerta de Grande Perigo em Américo Brasiliense",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alerta de Grande Perigo com calor de 37°C em Américo Brasiliense (cidade da região de governo). Clima com efeito direto no morador da região; serviço útil de saúde e segurança."
+  },
+  {
+   "hora": "05:18",
+   "titulo": "Matão sob Grande Perigo: calor extremo e tempestade no domingo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Alerta de Grande Perigo com calor extremo e tempestade em Matão (cidade da região). Previsão de temporal com risco para a população; útil ao morador."
   }
  ],
  "resumo": {
   "nota baixa": 21,
-  "repetida": 8
+  "repetida": 8,
+  "na fila": 2
  }
 }
