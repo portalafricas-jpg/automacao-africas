@@ -1120,13 +1120,37 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia [CLUBE] sobre comentário de ex-técnico elogiando contratação ainda não anunciada oficialmente: opinião e rumor de bastidor do São Paulo, sem fato confirmado. Nota 0 pela régua de clubes."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Gigante da série A acerta a contratação de “Messi da Tanzânia”",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] de fonte não oficial (A TARDE) e rumor de contratação de jogador de outro clube, sem fato confirmado de clube dos quatro grandes de São Paulo. Notícia de 'acerta' de clube da série A sem li"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Andritz tem 21 vagas em Araraquara, com estágio e jovem aprendiz",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Serviço útil: 21 vagas de emprego em Araraquara com estágio e jovem aprendiz (emprego em Araraquara). Não é repetida, pois há apenas vagas de outras empresas na lista do portal (Petcamp, Rumo,"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Andritz tem 21 vagas em Araraquara, com estágio e jovem aprendiz",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "nota baixa": 85,
+  "nota baixa": 86,
   "repetida": 23,
-  "na fila": 16,
-  "fora": 6,
+  "na fila": 17,
+  "fora": 7,
   "publicada": 5,
   "recusada": 3,
   "não abriu": 1,
