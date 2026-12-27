@@ -1264,10 +1264,18 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Título genérico sem conteúdo (apenas o nome de uma rádio), sem fato nem informação útil. Release sem informação útil."
+  },
+  {
+   "hora": "20:04",
+   "titulo": "Antena 10 FM",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico sem conteúdo ('Antena 10 FM | Antena 10 FM Antena 10 FM'): não há fato, data, local nem informação útil para avaliar. Nota 0 pela régua de release sem informação útil."
   }
  ],
  "resumo": {
-  "nota baixa": 96,
+  "nota baixa": 97,
   "repetida": 26,
   "na fila": 18,
   "fora": 7,
