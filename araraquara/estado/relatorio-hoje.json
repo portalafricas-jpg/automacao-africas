@@ -368,11 +368,19 @@
    "categoria": "regiao",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "07:48",
+   "titulo": "É hoje: Feira Parque em Cena tem roda de samba no Parque Infantil",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Feira Parque em Cena acontece neste domingo, 27"
   }
  ],
  "resumo": {
   "nota baixa": 25,
-  "repetida": 9,
+  "repetida": 10,
   "na fila": 6,
   "fora": 4,
   "publicada": 1,
