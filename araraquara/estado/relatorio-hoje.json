@@ -1272,11 +1272,35 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Título genérico sem conteúdo ('Antena 10 FM | Antena 10 FM Antena 10 FM'): não há fato, data, local nem informação útil para avaliar. Nota 0 pela régua de release sem informação útil."
+  },
+  {
+   "hora": "20:18",
+   "titulo": "Previsão do tempo em Araraquara para 28 dez",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Flaco López, do Palmeiras, é homenageado em sua cidade natal",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Palmeiras): homenagem em cidade natal na Argentina é bastidor/homenagem, sem fato confirmado de jogo, contratação ou lesão. Nota 0 pela régua de clubes."
+  },
+  {
+   "hora": "20:19",
+   "titulo": "Diretora da Ferroviária projeta reapresentação em 11 de janeiro e vê mercado “super agressivo”",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Declaração de diretora da Ferroviária sobre projeção de reapresentação e mercado é bastidor/opinião, não fato confirmado de jogo ou contratação. Fonte é Jornal Opinião, fora das fontes de esporte c"
   }
  ],
  "resumo": {
-  "nota baixa": 97,
-  "repetida": 26,
+  "nota baixa": 99,
+  "repetida": 27,
   "na fila": 18,
   "fora": 7,
   "publicada": 6,
