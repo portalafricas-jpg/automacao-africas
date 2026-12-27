@@ -10636,5 +10636,71 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Lançamento de comédia romântica da Netflix com sambas de Jorge Aragão; o resumo está incompleto, mas é trabalho de artista negro. Repetida? Não há outra cobertura na lista."
+ },
+ {
+  "hora": "17:07",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "17:08",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix divulga trailer de Jão: Memórias Póstumas, documentário com acesso inédito ao cantor, que estreia em 3 de dezembro →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-releases-trailer-for-jao-tales-from-the-void",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "17:12",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix divulga trailer de Vicentina Pede Desculpas, com atuação emocionante de Rejane Faria →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-unveils-trailer-for-on-behalf-of-my-son-featuring-an-emotional-performance-by-rejane-faria",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Trailer de série da Netflix com atuação de Rejane Faria; o texto é promocional, sem fato de relevância para a população negra. Não é notícia de cultura negra nem lançamento de artista negro com trabalho relevante na régua; a chamada é publicidade de plataforma sem recorte racial."
+ },
+ {
+  "hora": "17:12",
+  "fonte": "Busca - Márcio Victor",
+  "titulo": "Mãe Ângela de Oxum é escolhida nova ialorixá do Gantois e recebe apoio de artistas",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUFPV0dHSEVnMkdwVzNpQ3doejBkMlhOTGpBcmJWWmxmYzhpTnBVeEVDM0R6UURsSDM4U3B3bGFGd0VXWkY0MEI0MTNZSmtKT0FLSTVoMi13X2Y4R0RuUXdXNFVyY2Zxc0pTamlDSHdzVDdaX3EydVk4LWlRc3pLbVFkdU1yTm1oSUZRV3hRVkVUYUUzVzRheFM1MUhmVmZwajg4MHlKWURVVGxGRkVPQnZHRklscmRlVUpMV2VDcUZObDJz?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
+ },
+ {
+  "hora": "17:12",
+  "fonte": "Busca - Milton Cunha",
+  "titulo": "Viviane Araujo relembra início no Carnaval junto com Milton Cunha: 'Coloca isso na cabeça e vai'",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNnVFQ1pRRF8wVWliQkpTeUN1aFp4RHYxUnYyLXFudzIxRWNJbG5uMjBIVWRqcUZNckgtR3hveUZYNVFSMmhrOExqLTlpbXpyWkZDMVBrNlJpOVNFYkpxWGZHcU0tNVQ2MnZRX1dzN1lxQ3gtRjJnUDQwakU4TC1oNG5waDBRTndpZENYSzVuNzRETlYtSW5zdzNZZk11YzB0MGk5V21Ickt2YUNBX0prWWlua29aYXJTdkZjQnc4cFZCOWpNUlYtdW9NcWtxWUNsTllvRWhGd3V0NndmbGtKQzBMeFBZdXJpdmE2adIB-wFBVV95cUxQWEFIbGlrOHUtenhOcFlWTFJzNEVWU1NJUjdVYnQtaFgyV05KXy1oV0dBc1l4amhwcWhCamxRVm9CVEh5b2ZhMnJDaHBORGMybXJ2Yk00eDBRN0hRLS1XMFRWNXJUZmx2bGozVUNOSjBKRkpMck9GcmdReEd0UmlWdlFoYnlEd3hqcGdsRkpaUjI1eTgwZ1dzVEtTY2RQV09RLVVDOUt3M29WVzdxbTREcXZWNnpybjNwc2YwbjRidUpOUnhsdEg1OHJmeDhxdjFZYTRxNlRvTm5BZ1k5X0U2NkxFR1Y0Y0FEWXA0SVNPNzRkWTRLVmM4eHlnOA?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
+ },
+ {
+  "hora": "17:12",
+  "fonte": "Busca semanal - Angola",
+  "titulo": "Presidente de Angola escolhe Brasil para passar 15 dias de férias e assistir à tomada de posse de Lula",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaVZDS180UEx0d1YwWkUyaVBmd2NjU0YtOW5aRUE2RE5fLUdsbDlsM2hhMkxNQXVWSjFBSV80YlplRVN4cUQ1d3dEYk0zd1N4REduclpjbkxKOWVCaVhpczFZYk5KSURsTWVWLUNwNGQ1NVhZRkZBQ3lwOVpIYmtWRl9vUnBubVpNYk9FOWNDOXV3S0REcnAxMkY1YTJRcmR2SEFNQ05ieVlNcVpJajE3SGg2a3F3elJ0Yk5JTzV5bEYxeGhQa0dnZTc0cEJSckRrZlVOQmVPd0hEM2VX?oc=5",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "não abriu o texto",
+  "detalhe": "link do Google Notícias não desembrulhou"
  }
 ]
