@@ -608,10 +608,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Cestas de Natal entregues pelo Fundo Social e Cras: divulgação institucional de ação de fim de ano, sem prazo nem serviço para o leitor. Notícia sem efeito útil e sem fato relevante; cesta de Natal"
+  },
+  {
+   "hora": "10:49",
+   "titulo": "Fluminense tenta negociar Soteldo e Lima para reduzir a folha",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Fluminense não é um dos quatro grandes de São Paulo. Além disso, é negociação de folha salarial (bastidor/rumor de mercado, 'tenta negociar', 'não conseguiu encontrar interessados'), sem fa"
   }
  ],
  "resumo": {
-  "nota baixa": 46,
+  "nota baixa": 47,
   "repetida": 14,
   "na fila": 8,
   "fora": 5,
