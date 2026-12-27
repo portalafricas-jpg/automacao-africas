@@ -440,13 +440,37 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do dia para São João da Boa Vista, cidade fora da região de governo de Araraquara e sem efeito relevante para o morador."
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Álbum de Araraquara de 1948: o livro que retratou a Cidade Jardim",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 5: Matéria histórica sobre álbum de Araraquara de 1948 (Cidade Jardim). Não é notícia nova no sentido de fato, é conteúdo de memória local; fim de semana permite nota 5 por cultura útil. Há matér"
+  },
+  {
+   "hora": "09:04",
+   "titulo": "O calendário de 2027 já espera por você. Uma nova temporada, novos encontros e a Ferroviária em campo.",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo publicitário do Sócio Locomotiva (promoção de sócio-torcedor, venda de planos). Regra: promoção de clube não é notícia e não é divulgada de graça. Nota 0."
+  },
+  {
+   "hora": "09:04",
+   "titulo": "Álbum de Araraquara de 1948: o livro que retratou a Cidade Jardim",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "nota baixa": 31,
+  "nota baixa": 32,
   "repetida": 12,
-  "na fila": 6,
-  "fora": 4,
+  "na fila": 7,
+  "fora": 5,
   "publicada": 1,
   "recusada": 1
  }
