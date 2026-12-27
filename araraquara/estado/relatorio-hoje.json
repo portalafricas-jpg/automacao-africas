@@ -224,10 +224,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Gavião Peixoto, sem alerta, temporal ou estragos. Não é notícia útil para o portal; sem informação de serviço relevante."
+  },
+  {
+   "hora": "04:48",
+   "titulo": "Previsão do tempo hoje para Cândido Rodrigues (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas ",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Cândido Rodrigues (cidade da região), sem alerta, chuva forte ou estrago; não é informação útil de interesse do morador. Dia a dia de previsão sem efeito relevante: no"
   }
  ],
  "resumo": {
-  "nota baixa": 20,
+  "nota baixa": 21,
   "repetida": 8
  }
 }
