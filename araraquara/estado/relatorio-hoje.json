@@ -688,10 +688,18 @@
    "categoria": "cultura",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "11:49",
+   "titulo": "Timemania 2486 acumula e vai a R$ 1,5 milhão; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Timemania) sem ligação direta com a cidade, notícia de serviço nacional e sem efeito local; release sem informação útil para o morador. Fica fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 51,
+  "nota baixa": 52,
   "repetida": 16,
   "na fila": 9,
   "fora": 5,
