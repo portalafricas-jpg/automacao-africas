@@ -912,14 +912,38 @@
    "categoria": "cotidiano",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "USP - SP abre concurso para Professor Titular na Faculdade de Saúde Pública",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de concurso de Professor Titular da USP (outra cidade, instituição não ligada ao filtro de Araraquara). Edital burocrático de universidade: nota 0."
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Empresário de Ibitinga é encontrado morto em canavial na zona rural",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Empresário de Ibitinga (cidade da região) encontrado morto após três dias desaparecido: tragédia/crime com morte. Por ser morte em outra cidade da região, a regra de CRIME vai para policial co"
+  },
+  {
+   "hora": "15:34",
+   "titulo": "Empresário de Ibitinga é encontrado morto em canavial na zona rural",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "Empresário de Ibitinga é encontrado morto em canavial"
   }
  ],
  "resumo": {
-  "nota baixa": 72,
+  "nota baixa": 73,
   "repetida": 19,
-  "na fila": 11,
+  "na fila": 12,
   "fora": 6,
-  "publicada": 3,
+  "publicada": 4,
   "recusada": 1,
   "não abriu": 1,
   "recusada pelo redator": 1
