@@ -248,11 +248,28 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: Alerta de Grande Perigo com calor extremo e tempestade em Matão (cidade da região). Previsão de temporal com risco para a população; útil ao morador."
+  },
+  {
+   "hora": "06:05",
+   "titulo": "Calor de 37°C e alerta de Grande Perigo em Américo Brasiliense",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "06:05",
+   "titulo": "Matão sob Grande Perigo: calor extremo e tempestade no domingo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
   "nota baixa": 21,
   "repetida": 8,
-  "na fila": 2
+  "na fila": 2,
+  "fora": 2
  }
 }
