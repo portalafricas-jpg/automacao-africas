@@ -168,10 +168,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica de Nova Europa, sem efeito relevante (sem chuva forte, estragos ou alerta); conteúdo de baixo valor para o morador de Araraquara e não entra na régua de notas úteis da re"
+  },
+  {
+   "hora": "04:04",
+   "titulo": "Previsão do tempo hoje para Dobrada (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, ma",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de Dobrada sem efeito relevante: sol com nuvens e sem chuva, não é clima com estragos ou alerta. Fora da linha de cobertura da região (previsão de rotina)."
   }
  ],
  "resumo": {
-  "nota baixa": 15,
+  "nota baixa": 16,
   "repetida": 6
  }
 }
