@@ -1752,11 +1752,27 @@
    "categoria": "regiao",
    "destino": "recusada",
    "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Família de dom Sérgio da Rocha comemora nomeação para arcebispo de SP",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre nomeação de arcebispo de São Paulo, sem efeito direto em Araraquara e região; sem ligação local."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "11 DEZ 2026 - 11h45 DEZ 11 Matérias Institucionais Rádio Educadora FM e servidores do trânsito recebem homenagem da Câma",
+   "fonte": "Câmara de Matão",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria institucional da Câmara de outra cidade, homenagem protocolar sem utilidade para o morador; o texto é de 11/12, notícia velha e sem fato útil."
   }
  ],
  "resumo": {
   "na fila": 33,
-  "nota baixa": 99,
+  "nota baixa": 101,
   "repetida": 61,
   "sem foto": 3,
   "publicada": 8,
