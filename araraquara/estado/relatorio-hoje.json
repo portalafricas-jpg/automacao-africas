@@ -1144,10 +1144,42 @@
    "categoria": "cotidiano",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Saab Brasil: história, fábricas e atuação no país",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo genérico sobre a marca Saab (história e fábricas), sem fato novo nem ligação com Araraquara e região; fora da régua."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Colisão entre carro e motocicleta deixa dois feridos na parte alta de Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Colisão em Maceió (AL), fora de Araraquara e da região; não tem ligação com o morador daqui."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Bidon comenta crise no Corinthians e lamenta saída de Yuri Alberto",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Comentário de jogador sobre a crise do Corinthians e saída de Yuri Alberto: bastidor e opinião, sem fato confirmado. Nota 0 pela régua."
+  },
+  {
+   "hora": "18:34",
+   "titulo": "Emerson retorna ao Pacaembu e agradece Zico: \"A gente larga tudo por ele\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Retorno de Emerson ao Pacaembu e agradecimento a Zico é homenagem e divulgação de jogo de exibição (Jogo das Estrelas), sem fato confirmado de placar, contratação ou escalação. Nota 0 pela "
   }
  ],
  "resumo": {
-  "nota baixa": 86,
+  "nota baixa": 90,
   "repetida": 23,
   "na fila": 17,
   "fora": 7,
