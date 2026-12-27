@@ -320,13 +320,61 @@
    "categoria": "regiao",
    "destino": "recusada",
    "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Ibaté segue em Grande Perigo por onda de calor no fim de semana",
+   "fonte": "Busca Ibaté",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Brasil registra cinco avanços na indústria de defesa em 2026, com Gripen nacional, submarino e mísseis de longo alcance",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional sobre indústria de defesa, sem efeito direto em Araraquara e região. Fora da régua (0 a 5)."
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Américo Brasiliense sob Grande Perigo por calor e chuva no fim de semana",
+   "fonte": "Busca Motuca",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 8: Alerta de Grande Perigo por calor e chuva em Américo Brasiliense (região), com efeito direto no fim de semana. Clima com risco, útil ao morador. Fonte Araraquara Agora: a fonte está proibida p"
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Calor extremo e tempestade no domingo: Araraquara e região em alerta",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Alerta de calor extremo e tempestade no domingo para Araraquara e região, serviço útil de clima com risco. Fonte Araraquara Agora: fora de tudo pela regra; a pauta é de clima e interesse públi"
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Calor extremo e tempestade no domingo: Araraquara e região em alerta",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "07:35",
+   "titulo": "Américo Brasiliense sob Grande Perigo por calor e chuva no fim de semana",
+   "fonte": "Busca Motuca",
+   "categoria": "regiao",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "nota baixa": 24,
-  "repetida": 8,
-  "na fila": 4,
-  "fora": 2,
+  "nota baixa": 25,
+  "repetida": 9,
+  "na fila": 6,
+  "fora": 4,
   "publicada": 1,
   "recusada": 1
  }
