@@ -1096,10 +1096,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de clube (São Paulo) sobre empréstimo de jogador, mas a fonte é Diário do Estado, que não é fonte oficial do clube nem busca de fato confirmado; além disso, a regra de [CLUBE] exige fato co"
+  },
+  {
+   "hora": "17:34",
+   "titulo": "São Paulo e Bahia chegam a um acordo por Kanu",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de transferência/negociação do São Paulo com Bahia sobre Kanu; não é fato confirmado (acordo ainda não anunciado como contratação) e traz tom de bastidor e histórico de 2021. Cortada pela r"
+  },
+  {
+   "hora": "17:34",
+   "titulo": "Cristian revela convite do Corinthians: \"Não tem como negar\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Convite do Corinthians a Cristian é rumor/bastidor (possível cargo nas categorias de base, ainda não confirmado). Cortado pela régua de clube: bastidor e rumor = nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 82,
+  "nota baixa": 84,
   "repetida": 23,
   "na fila": 16,
   "fora": 6,
