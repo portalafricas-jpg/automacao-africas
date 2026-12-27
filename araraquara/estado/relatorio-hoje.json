@@ -96,10 +96,58 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo rotineira de Taquaritinga, sem alerta de chuva forte nem estragos; sem efeito prático para o leitor de Araraquara."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com aumento de nuvens à tarde; muitas nuvens à noite, mas não",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Porto Ferreira (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muit",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Trabiju (SP): Dia de sol com muitas nuvens à tarde e à noite, mas sem chuva",
+   "fonte": "Busca Trabiju",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol com aumento de nuvens à tarde; muitas nuvens à noite, mas não chove",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de hoje para Araraquara. Já há previsões diárias no portal nos últimos 3 dias (25, 26 e 27 de dezembro), então é repetida e sem fato novo relevante."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para São João da Boa Vista (SP): Dia de sol, com nevoeiro ao amanhecer; muitas nuvens à tarde e à",
+   "fonte": "Busca Trabiju",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo de São João da Boa Vista, cidade fora da região de governo de Araraquara e sem efeito direto para o morador. Fora da régua."
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Com pesar, nos despedimos do Sr. Sebastião Spreafico",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento (nota de pesar). Notas de falecimento não entram pelo robô; são cadastradas direto pelas funerárias. Nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 11,
-  "repetida": 1
+  "nota baixa": 13,
+  "repetida": 5
  }
 }
