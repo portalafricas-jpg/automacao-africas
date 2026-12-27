@@ -592,11 +592,27 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Moto furtada em Araraquara é recuperada em São Carlos"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "PM recupera moto furtada e detém menor de idade",
+   "fonte": "Comando VP",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ocorrência policial em São Carlos (cidade fora da lista da região): entra como caso factual, mas é repetida: a mesma moto furtada em Araraquara e recuperada pela PM após perseguição em São Carlos já f"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "26/12/2026 - Fundo Social e Cras entregam cestas de Natal.",
+   "fonte": "Prefeitura de Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Cestas de Natal entregues pelo Fundo Social e Cras: divulgação institucional de ação de fim de ano, sem prazo nem serviço para o leitor. Notícia sem efeito útil e sem fato relevante; cesta de Natal"
   }
  ],
  "resumo": {
-  "nota baixa": 45,
-  "repetida": 13,
+  "nota baixa": 46,
+  "repetida": 14,
   "na fila": 8,
   "fora": 5,
   "publicada": 2,
