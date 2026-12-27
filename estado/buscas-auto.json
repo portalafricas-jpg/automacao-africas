@@ -1798,5 +1798,13 @@
   "busca": "\"Pagode do Gil\"",
   "grupo": 3,
   "auto": "2026-12-27"
+ },
+ {
+  "nome": "Busca - BIN",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"BIN\"",
+  "grupo": 1,
+  "auto": "2026-12-27"
  }
 ]
