@@ -880,13 +880,45 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Balneabilidade do litoral de SP: notícia sem ligação direta com Araraquara e região, nacional/estadual sem efeito local."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Futebol feminino: Palmeiras anuncia quarta saída para a temporada de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Anúncio de quarta saída de uniforme para a temporada de 2027 é produto/camisa, sem fato de jogo, contratação ou saída de atleta; cortado pela régua de clube. Fonte Rádio Itatiaia não é font"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Salário mínimo sobe para R$ 1.743 em 2027 com reajuste de 7,5%",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Reajuste do salário mínimo para 2027 (R$ 1.743, +7,5%) tem efeito direto na vida do morador de Araraquara e região: serviço útil e de impacto econômico amplo. Não é notícia nacional sem efeito"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Produtora rural comanda fazenda há 30 anos e tem colheitadeira rosa para representar mulheres no agro",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Reportagem de produtora rural com colheitadeira rosa: não tem ligação com Araraquara e região, sem fato local, sem serviço útil; conteúdo de interesse geral/publicidade-like, sem informação de cida"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Salário mínimo sobe para R$ 1.743 em 2027 com reajuste de 7,5%",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "nota baixa": 70,
+  "nota baixa": 72,
   "repetida": 19,
-  "na fila": 10,
-  "fora": 5,
+  "na fila": 11,
+  "fora": 6,
   "publicada": 3,
   "recusada": 1,
   "não abriu": 1,
