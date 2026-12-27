@@ -1920,11 +1920,19 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "22:35",
+   "titulo": "Juíza manda citar Lula por decreto que amplia atuação de Janja",
+   "fonte": "Comando VP",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional da Justiça Federal de São Paulo sobre decreto da Presidência, sem ligação direta com Araraquara e região. Fora da régua (nota 0 a 5, notícia nacional sem efeito direto aqui). Não é"
   }
  ],
  "resumo": {
   "na fila": 36,
-  "nota baixa": 114,
+  "nota baixa": 115,
   "repetida": 62,
   "sem foto": 3,
   "publicada": 8,
