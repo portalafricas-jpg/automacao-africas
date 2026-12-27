@@ -520,10 +520,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Notícia de Ibitinga (região) com morte; tragédia/crime envolvendo morte de empresário. Categoria regiao, pois fato de outra cidade. Título sem indicação de crime confirmado (encontrado morto), e o "
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Dívida por Savarino pode virar moeda de troca entre Botafogo e Fluminense",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de transferência/rumor sobre Savarino (moeda de troca, sondagens). Rumor e 'interesse' de clube são cortados: nota 0."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "Guarda de São Carlos apreende duas pistolas e 135 munições",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Apreensão em São Carlos, cidade fora da lista da região. Fonte Araraquara Agora, que está fora de tudo: nota 0."
+  },
+  {
+   "hora": "10:04",
+   "titulo": "O NOSSO PRIMEIRO BRASILEIRÃO!",
+   "fonte": "Instagram Santos",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Post de aniversário/efeméride do Santos (1961), sem fato confirmado novo: homenagem e conteúdo de perfil de clube, nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 38,
+  "nota baixa": 41,
   "repetida": 13,
   "na fila": 7,
   "fora": 5,
