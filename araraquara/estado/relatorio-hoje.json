@@ -1304,10 +1304,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube dos quatro grandes (Corinthians) sem fato confirmado: é brincadeira do goleiro sobre rumor de transferência de Yuri Alberto ao Palmeiras, bastidor e rumor. Cortado pela régua (nota 0)."
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Defesa Civil de Campinas registra 28 ocorrências após chuvas deste domingo",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Defesa Civil de Campinas: cidade fora da região de governo de Araraquara e fora da lista de cidades vizinhas com cobertura. Chuva em Campinas sem efeito direto em Araraquara; não é tragédia nem est"
+  },
+  {
+   "hora": "20:48",
+   "titulo": "Comunicado!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: [REGIÃO-OFICIAL] com título genérico 'Comunicado!' e sem conteúdo informativo no resumo. Sem fato útil identificável para o morador; não entra."
   }
  ],
  "resumo": {
-  "nota baixa": 100,
+  "nota baixa": 102,
   "repetida": 27,
   "na fila": 18,
   "fora": 7,
