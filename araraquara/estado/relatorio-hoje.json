@@ -464,11 +464,43 @@
    "categoria": "cultura",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "09:18",
+   "titulo": "Comunicamos o Falecimento da Sra. JOANA FRANCISCA GAMA",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Comunicamos o Falecimento da Sra. IZABEL DA SILVA RAMOS ( CONHECIDA COMO BEL )",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "Comunicamos o falecimento do Sr. SERGIO LUIZ DE ONOFRE",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "09:19",
+   "titulo": "GCM apreende duas pistolas e diversas munições após disparos em canavial na zona rural de São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ocorrência em zona rural de São Carlos, cidade fora da região de governo de Araraquara. Só entram tragédias, problemas nas estradas, crimes e casos de engajamento; apreensão de pistolas por GCM de "
   }
  ],
  "resumo": {
-  "nota baixa": 32,
-  "repetida": 12,
+  "nota baixa": 35,
+  "repetida": 13,
   "na fila": 7,
   "fora": 5,
   "publicada": 1,
