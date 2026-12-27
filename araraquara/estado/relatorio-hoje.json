@@ -144,10 +144,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de falecimento (nota de pesar). Notas de falecimento não entram pelo robô; são cadastradas direto pelas funerárias. Nota 0."
+  },
+  {
+   "hora": "03:33",
+   "titulo": "Previsão do tempo hoje para Borborema (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, ",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo genérica de Borborema sem alerta, estragos ou informação de impacto; release de rotina sem utilidade relevante para o leitor. Além disso, o título repete o texto e o resumo não tr"
   }
  ],
  "resumo": {
-  "nota baixa": 13,
+  "nota baixa": 14,
   "repetida": 5
  }
 }
