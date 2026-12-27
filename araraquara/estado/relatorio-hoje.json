@@ -24,9 +24,17 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Alerta amarelo de rajadas e chuva forte em quase 3 mil cidades: panorama nacional, sem informação local. Previsão para Araraquara já é coberta por outras notícias do portal."
+  },
+  {
+   "hora": "00:34",
+   "titulo": "O falecimento, aos 18 anos, de David dos Santos Ribeiro - São Carlos em Rede",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento de São Carlos (cidade fora da lista): notas de falecimento não entram pelo robô, nota 0 pela regra editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 3
+  "nota baixa": 4
  }
 }
