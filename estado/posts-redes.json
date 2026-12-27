@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Alicia Keys vai abrir o Super Bowl 2027",
-  "link": "https://www.africas.com.br/noticia/alicia-keys-vai-abrir-o-super-bowl-2027",
-  "ig_media": "18145990594731286",
-  "ig_link": "https://www.instagram.com/p/DgcZf75ARVT/",
-  "fb_post": "103917485738096_1149683451161651",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/12/alicia-keys-vai-abrir-o-super-bowl-20271796167212.jpg",
-  "categoria": "Protagonistas",
-  "publicado_em": "2026-12-02T11:01:02.396133+00:00",
-  "resumo": "A cantora norte-americana Alicia Keys foi confirmada como atração musical da cerimônia de abertura do Super Bowl LXI, em fevereiro de 2027, no SoFi Stadium, em Los Angeles."
- },
- {
   "titulo": "Mangueira celebra Santa Bárbara no Pelourinho",
   "link": "https://www.africas.com.br/noticia/mangueira-celebra-santa-barbara-no-pelourinho",
   "ig_media": "18040690466892705",
@@ -4247,5 +4235,38 @@
   "teste": "",
   "publicado_em": "2026-12-27T17:54:04.856627+00:00",
   "resumo": "Hip hop: duelo de rima acontece em praça pública no centro arcoverdense, neste domingo (27 de dezembro), às 19h, valendo vaga direta para representar Pernambuco na disputa entre os nove estados nordestinos @batalhadosbruxos @copanordestedemcs"
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo da semana 27/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "MC Lavinne morre após acidente de moto na Bahia",
+    "link": "https://www.africas.com.br/noticia/mc-lavinne-morre-apos-acidente-de-moto-na-bahia"
+   },
+   {
+    "titulo": "Morre Walmir Lima, pioneiro do samba na Bahia",
+    "link": "https://www.africas.com.br/noticia/morre-walmir-lima-pioneiro-do-samba-na-bahia"
+   },
+   {
+    "titulo": "PM atira em confusão com mulheres na Augusta",
+    "link": "https://www.africas.com.br/noticia/pm-atira-em-confusao-com-mulheres-na-augusta"
+   },
+   {
+    "titulo": "Coordenadoras do MLB são soltas após protesto no Rio",
+    "link": "https://www.africas.com.br/noticia/coordenadoras-do-mlb-sao-soltas-apos-protesto-no-rio"
+   },
+   {
+    "titulo": "Valéria Paiva canta Gal Costa no Theatro da Paz",
+    "link": "https://www.africas.com.br/noticia/valeria-paiva-canta-gal-costa-no-theatro-da-paz"
+   }
+  ],
+  "ig_media": "18135678718877348",
+  "ig_link": "https://www.instagram.com/reel/Dhd_kjbzlLS/",
+  "fb_post": "1568309808464543",
+  "yt_video": "yb_LC8qAV3Q",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-27T22:25:07.411761+00:00"
  }
 ]
