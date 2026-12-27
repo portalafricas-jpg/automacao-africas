@@ -768,10 +768,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] São Paulo: contratação de Adson, mas fonte é ESPN Brasil, não o perfil oficial do clube nem busca de fato confirmado; notícia vinda de veículo externo, fora da régua de fontes permitidas pa"
+  },
+  {
+   "hora": "12:49",
+   "titulo": "Câmeras ao vivo em São Paulo: veja o tempo agora",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Página genérica de câmeras e tempo em São Paulo capital, sem fato noticioso nem ligação direta com Araraquara e região; sem informação útil apurável. Fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 58,
+  "nota baixa": 59,
   "repetida": 19,
   "na fila": 9,
   "fora": 5,
