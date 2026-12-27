@@ -832,10 +832,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Concurso de Procurador da SETEC Campinas (SP), fora da região de Araraquara; cronograma pendente de confirmação. Edital/concurso sem efeito direto na região e sem informação útil. Nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Corinthians vence o União Corinthians de virada no Wlamir Marques pelo NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de jogo do Corinthians (clube dos quatro grandes), mas a fonte é o Surto Olímpico, que não está na lista de fontes permitidas para os quatro grandes. A régua exige fonte oficial do clube "
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Licença-paternidade dobra para 10 dias a partir de 2027",
+   "fonte": "Busca Araraquara",
+   "categoria": "politica",
+   "destino": "nota baixa",
+   "detalhe": "0: Licença-paternidade é tema nacional, sem efeito direto específico em Araraquara, e a fonte é Araraquara Agora, que está fora de tudo por regra editorial. Nota 0."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Palmeiras anuncia jovem atacante tanzaniano para base",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de jovem atacante para a base do Palmeiras, mas a fonte é Diário do Estado, que não é fonte oficial do clube nem busca de fato confirmado. Notícia de base, sem relevância para o público"
   }
  ],
  "resumo": {
-  "nota baixa": 64,
+  "nota baixa": 67,
   "repetida": 19,
   "na fila": 10,
   "fora": 5,
