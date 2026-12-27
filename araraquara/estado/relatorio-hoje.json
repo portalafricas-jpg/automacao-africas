@@ -1176,14 +1176,38 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Retorno de Emerson ao Pacaembu e agradecimento a Zico é homenagem e divulgação de jogo de exibição (Jogo das Estrelas), sem fato confirmado de placar, contratação ou escalação. Nota 0 pela "
+  },
+  {
+   "hora": "18:49",
+   "titulo": "GCM PRENDE INDIVÍDUO EM FLAGRANTE POR FURTO E INCÊNDIO NO CENTRO AFRO",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Caso factual em Araraquara: GCM prende em flagrante por furto e incêndio no Centro Afro. Crime vai para policial, com a cidade no título. Tema de cultura negra e cidade, com interesse local. N"
+  },
+  {
+   "hora": "18:49",
+   "titulo": "Neymar pai insiste, mas Coritiba recusa proposta do Santos por Jacy",
+   "fonte": "Futebol Interior",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de transferência do Santos, clube dos quatro grandes: rumor e 'interesse' sem fato confirmado (proposta recusada, sem contratação ou saída confirmada). Fica fora pela régua de clubes."
+  },
+  {
+   "hora": "18:49",
+   "titulo": "GCM PRENDE INDIVÍDUO EM FLAGRANTE POR FURTO E INCÊNDIO NO CENTRO AFRO",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "policial",
+   "destino": "publicada",
+   "detalhe": "GCM prende suspeito por furto e incêndio no Centro Afro"
   }
  ],
  "resumo": {
-  "nota baixa": 90,
+  "nota baixa": 91,
   "repetida": 23,
-  "na fila": 17,
+  "na fila": 18,
   "fora": 7,
-  "publicada": 5,
+  "publicada": 6,
   "recusada": 3,
   "não abriu": 1,
   "recusada pelo redator": 1
