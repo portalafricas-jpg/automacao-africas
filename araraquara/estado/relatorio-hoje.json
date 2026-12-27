@@ -1896,17 +1896,41 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (Flamengo, fora dos quatro grandes de SP): Zico e Jogo das Estrelas é bastidor e declaração sem fato confirmado de jogo, contratação ou resultado. Fora da régua de clubes de São Paulo; não é "
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Calor aumenta em São Carlos e região; veja a previsão para domingo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Calor e previsão em São Carlos e região. São Carlos fora da lista: só entra tragédia, problema de estrada ou caso de engajamento. Previsão de calor comum não se encaixa na regra de temporal co"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Homem mata ex-mulher a facadas, confessa crime à irmã e foge",
+   "fonte": "Comando VP",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Caso de Ribeirão Preto, fora da região de governo de Araraquara e sem ligação direta com a cidade. Crime fora da região não entra."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Calor aumenta em São Carlos e região; veja a previsão para domingo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "na fila": 35,
-  "nota baixa": 113,
+  "na fila": 36,
+  "nota baixa": 114,
   "repetida": 62,
   "sem foto": 3,
   "publicada": 8,
   "recusada pelo redator": 9,
   "recusada": 4,
   "fora": 2,
-  "não abriu": 1
+  "não abriu": 2
  }
 }
