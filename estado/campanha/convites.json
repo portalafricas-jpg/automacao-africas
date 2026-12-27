@@ -5324,14 +5324,15 @@
    "email": "kitemboliteratura@gmail.com",
    "nome": "Editora Kitembo",
    "primeiro": "Editora",
-   "status": "na fila de envio",
+   "status": "respondeu por e-mail",
    "assinatura": "Maria Andrade",
    "arquivo": "2026-12-14-convite-g4-kitemboliteratura-gmail-com.json",
    "enviado_em": "2026-12-14T16:26:12-03:00",
    "lembretes": [
     "2026-12-20T16:32:54-03:00",
     "2026-12-27T16:03:05-03:00"
-   ]
+   ],
+   "respondeu_em": "2026-12-27T16:18:04-03:00"
   },
   {
    "grupo": 4,
@@ -5371,7 +5372,8 @@
    "arquivo": "2026-12-14-convite-g4-afroflix-gmail-com.json",
    "enviado_em": "2026-12-14T16:32:44-03:00",
    "lembretes": [
-    "2026-12-20T17:21:48-03:00"
+    "2026-12-20T17:21:48-03:00",
+    "2026-12-27T16:18:04-03:00"
    ]
   },
   {
@@ -5384,7 +5386,8 @@
    "arquivo": "2026-12-14-convite-g4-info-kweli-tv.json",
    "enviado_em": "2026-12-14T16:47:45-03:00",
    "lembretes": [
-    "2026-12-20T17:21:48-03:00"
+    "2026-12-20T17:21:48-03:00",
+    "2026-12-27T16:18:04-03:00"
    ]
   },
   {
