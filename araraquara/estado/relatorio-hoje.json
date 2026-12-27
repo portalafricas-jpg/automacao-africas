@@ -1208,11 +1208,35 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Bastidor do clube (declarações sobre a diretoria, salários atrasados e saída de companheiros). Não é fato confirmado do próximo jogo, resultado, contratação ou saída confirmada; política interna do"
+  },
+  {
+   "hora": "19:18",
+   "titulo": "GCM prende suspeito por furto e incêndio no Centro Afro",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional sobre pesquisa acadêmica sem ligação direta com Araraquara e região; não atende à régua editorial."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Homem é preso suspeito de praticar furto e provocar incêndio no Centro Afro",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Crime (furto e incêndio) em Araraquara com prisão em flagrante por GCM; tema de interesse da comunidade negra local. Porém, o mesmo fato já aparece no portal como 'GCM PRENDE INDIVÍDUO EM FLAGRANTE PO"
   }
  ],
  "resumo": {
-  "nota baixa": 92,
-  "repetida": 23,
+  "nota baixa": 93,
+  "repetida": 25,
   "na fila": 18,
   "fora": 7,
   "publicada": 6,
