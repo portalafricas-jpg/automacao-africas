@@ -936,12 +936,28 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "Empresário de Ibitinga é encontrado morto em canavial"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "Empresário de Ibitinga é encontrado morto em canavial na zona rural",
+   "fonte": "Busca Ibitinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:48",
+   "titulo": "GCM recupera moto depenada furtada na véspera de Natal e prende homem no Pinheirinho",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Caso factual de recuperação de moto furtada e prisão por receptação; a cidade é Santa Ernestina (região), mas o título cita a GCM e o bairro Pinheirinho, que é de Araraquara. Crime vai para po"
   }
  ],
  "resumo": {
   "nota baixa": 73,
-  "repetida": 19,
-  "na fila": 12,
+  "repetida": 20,
+  "na fila": 13,
   "fora": 6,
   "publicada": 4,
   "recusada": 1,
