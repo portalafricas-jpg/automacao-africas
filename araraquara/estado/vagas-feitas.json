@@ -3,7 +3,8 @@
   "2026-12-22",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "vagas": {
   "operador a do comercio padaria araraquara luiz tonin atacadista e supermercados s a": "2026-12-22",
@@ -42,7 +43,11 @@
   "consultor suporte senior workforce software epi use": "2026-12-26",
   "araraquara assistente de recursos humanos recrutamento e selecao drogaven": "2026-12-26",
   "auxiliar expedicao j log transportes": "2026-12-26",
-  "agente de fiscalizacao intermitente araraquara sp diarista zona azul": "2026-12-26"
+  "agente de fiscalizacao intermitente araraquara sp diarista zona azul": "2026-12-26",
+  "vendedor interno de pneus escandinavia araraquara maza tarraf": "2026-12-27",
+  "profissional de business analyst pleno radix": "2026-12-27",
+  "operador de producao pessoa com deficiencia local recapadora maza tarraf": "2026-12-27",
+  "cuidador a de caes autonomo mei na petme araraquara petme": "2026-12-27"
  },
  "posts": {
   "12 vagas de emprego em araraquara assai atacadista e cpfl energia": {
@@ -83,9 +88,17 @@
     "tela-4.jpg",
     "tela-5.jpg"
    ]
+  },
+  "4 vagas de emprego em araraquara maza tarraf radix e petme": {
+   "pasta": "araraquara/materias/vagas-2026-12-27",
+   "telas": [
+    "tela-1.jpg",
+    "tela-2.jpg",
+    "tela-3.jpg"
+   ]
   }
  },
  "tentativas": {
-  "2026-12-26": 1
+  "2026-12-27": 1
  }
 }
