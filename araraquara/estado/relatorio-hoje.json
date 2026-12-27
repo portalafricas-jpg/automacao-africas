@@ -1200,10 +1200,18 @@
    "categoria": "policial",
    "destino": "publicada",
    "detalhe": "GCM prende suspeito por furto e incêndio no Centro Afro"
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Hugo Souza mostra confiança na diretoria do Corinthians após reunião",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor do clube (declarações sobre a diretoria, salários atrasados e saída de companheiros). Não é fato confirmado do próximo jogo, resultado, contratação ou saída confirmada; política interna do"
   }
  ],
  "resumo": {
-  "nota baixa": 91,
+  "nota baixa": 92,
   "repetida": 23,
   "na fila": 18,
   "fora": 7,
