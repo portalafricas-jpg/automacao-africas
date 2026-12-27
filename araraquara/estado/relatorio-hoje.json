@@ -1888,11 +1888,19 @@
    "categoria": "policial",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Homem é preso em São Carlos após ser levado no capô de carro"
+  },
+  {
+   "hora": "22:04",
+   "titulo": "Zico valoriza escolha do Pacaembu para o Jogo das Estrelas: \"Muito feliz\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Flamengo, fora dos quatro grandes de SP): Zico e Jogo das Estrelas é bastidor e declaração sem fato confirmado de jogo, contratação ou resultado. Fora da régua de clubes de São Paulo; não é "
   }
  ],
  "resumo": {
   "na fila": 35,
-  "nota baixa": 112,
+  "nota baixa": 113,
   "repetida": 62,
   "sem foto": 3,
   "publicada": 8,
