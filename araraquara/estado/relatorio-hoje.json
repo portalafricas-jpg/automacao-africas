@@ -984,15 +984,167 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "2: Explicação genérica sobre chances e prêmio da Mega da Virada, de fonte que não é de Araraquara (Araraquara Agora está fora de tudo pela regra editorial). Sem fato local, sem serviço direto. Nota ba"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "CONFIRA A PROGRAMAÇÃO MUSICAL DO SHOW DA VIRADA 2027!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "CONFIRA A PROGRAMAÇÃO MUSICAL DO SHOW DA VIRADA 2027!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:18",
+   "titulo": "Saúde nos Bairros atende no Jardim Paraíso em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Homem de 34 anos morre afogado no distrito de Cachoeira de Emas, em Pirassununga",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Afogamento em Pirassununga, cidade fora da região de governo de Araraquara e de São Carlos; sem ligação com Araraquara. Não entra."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Semana começa com pequena chance de chuva em São Carlos e região",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão genérica de chuva em São Carlos; a régua manda cortar notícia comum de São Carlos. Previsão de chuva forte para Araraquara seria outra coisa, mas esta é de pequena chance."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "'Me conte a sua história': veja relatos de quem acorda cedo para encarar um ônibus",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria de série de relatos sem informação útil nem fato novo."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Em busca de mais saúde: executivo e professora mudam de vida com exercícios físicos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria de comportamento e saúde genérica, sem fato útil para Araraquara."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "O Corinthians vence por 3 a 1 na ida, o Sport empata no agregado e a Copa do Brasil de 2008 se decide por um critério da",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retrospectiva de jogo antigo de 2008 (Copa do Brasil). Notícia velha, não é fato confirmado atual."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Bahia anuncia a contratação de Wagner Leonardo, ex-Vitória e Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação do Bahia, clube que não é dos quatro grandes de São Paulo. Fora da régua de clubes."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Bahia anuncia ex-capitão do maior rival",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação do Bahia, clube que não é dos quatro grandes de São Paulo. Fora da régua de clubes."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Copinha: Ferroviária prevê “experiência formativa” ao jogar longe de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 8: Ferroviária na Copinha (Guerreiras/categoria de base do clube). Notícia sobre a equipe da cidade, com informação sobre viagem e participação. Esporte da cidade, útil para o torcedor."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Serviços de zeladoria são intensificados em Matão",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Zeladoria de rotina em Matão, sem fato relevante nem útil de interrupção ou obra de impacto."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Retrospectiva 2026: Corinthians vai de título a crise e briga contra o Z4",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Retrospectiva de ano do Corinthians: balanço, sem fato confirmado novo. Não entra."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Grêmio anuncia substituto de Carlos Vinicius para a temporada",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Grêmio não é dos quatro grandes de São Paulo, portanto deveria ser 0 pela régua de clubes. Ajuste: nota 0."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Homem em bicicleta motorizada é morto a tiros por dupla em moto no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime (homicídio) em cidade sem identificação, sem título com a cidade e sem vínculo com Araraquara ou região; texto vazio. Não entra por falta de informação e de vínculo."
+  },
+  {
+   "hora": "11:19",
+   "titulo": "ACISC sorteia três motos elétricas nesta terça-feira em São Carlos*",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Sorteio da ACISC em São Carlos: evento de engajamento com prêmio e transmissão ao vivo. Não é trágico nem serviço de Araraquara; por régua de São Carlos, sorteio comum não entra. Ajuste recome"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Copinha: Ferroviária prevê “experiência formativa” ao jogar longe de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "Grêmio anuncia substituto de Carlos Vinicius para a temporada",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre contratação do Grêmio (Porto Alegre), sem relação com Araraquara e região. Esporte de clube dos quatro grandes ou Ferroviária não se aplica: o Grêmio não está na régua de esporte aprovad"
+  },
+  {
+   "hora": "11:19",
+   "titulo": "ACISC sorteia três motos elétricas nesta terça-feira em São Carlos*",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de São Carlos sobre sorteio promocional da ACISC (campanha de compras com prêmios). Pela régua editorial, notícia comum do dia a dia de São Carlos sem tragédia, crime, interdição ou problema d"
   }
  ],
  "resumo": {
-  "nota baixa": 57,
-  "repetida": 30,
-  "na fila": 19,
+  "nota baixa": 67,
+  "repetida": 33,
+  "na fila": 22,
   "fora": 5,
-  "recusada pelo redator": 6,
+  "recusada pelo redator": 8,
   "publicada": 3,
-  "recusada": 3
+  "recusada": 4
  }
 }
