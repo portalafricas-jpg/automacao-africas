@@ -1952,10 +1952,18 @@
    "categoria": "policial",
    "destino": "recusada",
    "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "15:27",
+   "titulo": "Alerta de grande perigo por onda de calor é prorrogado até terça-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Alerta de onda de calor prorrogado até terça: notícia nacional/estadual (G1) sem recorte local claro para Araraquara e região. Já houve matéria do portal sobre a onda de calor em SP (máximas de até"
   }
  ],
  "resumo": {
-  "nota baixa": 123,
+  "nota baixa": 124,
   "repetida": 47,
   "na fila": 38,
   "fora": 5,
