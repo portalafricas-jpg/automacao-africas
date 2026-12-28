@@ -17,4 +17,4 @@ jobs:
           git config user.email "robo@africasplay.local"
           git add araraquara/previas/arte-agenda-site.jpg 2>/dev/null || true
           git commit -m "teste: arte da agenda no site (só para conferir)" || echo "nada novo"
-          git push origin HEAD:main || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
