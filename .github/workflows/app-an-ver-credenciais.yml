@@ -14,6 +14,6 @@ jobs:
       - name: consulta só de leitura ao Expo
         env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}" }
         run: |
-          q='{ app { byFullName(fullName: "@africasplay/araraquara-news") { id iosAppCredentialsList { id appleAppIdentifier { bundleIdentifier } iosDistributionCertificate { id serialNumber validityNotAfter } } } } }'
+          q='{ __type(name: "App") { fields { name } } }'
           curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql -d "$(python3 -c 'import json,sys;print(json.dumps({"query":sys.argv[1]}))' "$q")" | head -c 3000
           echo
