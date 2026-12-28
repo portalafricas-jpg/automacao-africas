@@ -1424,11 +1424,27 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Afogamento em Pirassununga, cidade fora da região de governo de Araraquara e fora da lista de cidades vizinhas que interessam (só tragédias e estradas). Embora seja tragédia, Pirassununga não é cid"
+  },
+  {
+   "hora": "23:18",
+   "titulo": "Onda de calor deve levar máximas de até 41°C a 21 municípios de São Paulo",
+   "fonte": "Busca Matão",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Escalação do Atlético-MG no Mineiro tem disputa no gol após duas baixas para a estreia",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Escalação do Atlético-MG é notícia de clube dos quatro grandes de São Paulo? Não: o Atlético-MG não está entre os quatro grandes (Corinthians, Palmeiras, Santos e São Paulo). Além disso, a fonte é "
   }
  ],
  "resumo": {
-  "nota baixa": 111,
-  "repetida": 29,
+  "nota baixa": 112,
+  "repetida": 30,
   "na fila": 19,
   "fora": 7,
   "publicada": 6,
