@@ -1360,16 +1360,48 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Afogamento em Cosmópolis, cidade fora da região de governo e fora da lista de vizinhas; tragédia com morte pode entrar só se confirmada como morte, mas o texto indica desaparecimento sem fato de ef"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Corinthians acerta venda do volante André ao Napoli por 11 milhões de euros",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: CLUBE: venda de jogador (negociação/saída) vinda de fonte de site esportivo (懂球帝), não é fato confirmado pelo perfil oficial do clube; regra exige fato confirmado. Rumor/negócio não confirmado = no"
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Time de Zico vence Jogo das Estrelas sob chuva no Pacaembu",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Jogo das Estrelas (Pacaembu) é evento de exibição com Zico, não é jogo oficial da Ferroviária nem dos quatro grandes; não se enquadra na régua de clube. Fora da linha editorial."
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Tragédia dupla: duas vidas interrompidas, um menino de 7 anos e um adolescente de 17 morrem afogados",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 9: Tragédia grave: duas mortes por afogamento (criança de 7 anos e adolescente de 17) no rio Cubatão, na região da barragem. Cidade vizinha fora da lista (Cubatão/região de Santos ou similar não "
+  },
+  {
+   "hora": "22:18",
+   "titulo": "Tragédia dupla: duas vidas interrompidas, um menino de 7 anos e um adolescente de 17 morrem afogados",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu em Cubatão (Baixada Santista), fora da região de governo de Araraquara e sem ligação direta com Araraquara. Não é tragédia que atinja diretamente o morador de Araraquara, e a régua editor"
   }
  ],
  "resumo": {
-  "nota baixa": 106,
+  "nota baixa": 108,
   "repetida": 28,
-  "na fila": 18,
+  "na fila": 19,
   "fora": 7,
   "publicada": 6,
   "recusada": 3,
   "não abriu": 1,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 2
  }
 }
