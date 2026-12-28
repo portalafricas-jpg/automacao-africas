@@ -43,12 +43,15 @@ Atualizado em 26/12/2026
 - 28/12 (links dos gols da rodada): o Washington envia o link do YouTube; o robô não baixa vídeo, só incorpora a fonte. Depois das 21h ou 22h no domingo.
 - 28/12 sábado: a partir das 9h (nunca às 7h, as pessoas estão descansando). Cultura e cinema intercalados, um evento por horário, a partir das 9h, e nunca batendo com matéria de notícia (notícia tem prioridade). Esporte: jogos do sábado a partir das 10h, de manhã. Sábado tem a cara de cultura e esporte, e o streaming já saiu na sexta.
 - 28/12 domingo: mesma pegada do sábado, a partir das 9h, com a programação cultural de manhã e os jogos do dia. No fim do domingo, depois das 21h ou 22h, o resultado da rodada do futebol com os gols (link do YouTube incorporado da fonte; não há acesso a vídeo direto).
+- 28/12 (carrossel): toda agenda (cultural, esportiva, Sesc) vira carrossel nas redes. Sábado: pré-jogo de jogo do fim de semana pode usar a semana inteira de matérias e fotos do time, com a foto da biblioteca.
+- 28/12 (lançamento x continuação): antes de dizer "lançamento da semana" para cinema ou streaming, conferir o histórico. Filme que já estava na semana passada é continuação, não lançamento (ex.: Doutor Estranho).
+- 28/12 (biblioteca de fotos): tudo que entra de esporte, cultura e cinema é salvo na biblioteca de fotos para uso futuro.
 - 28/12 previsão do tempo: todos os dias. Redes sociais: publicação a cada 15 minutos.
-- 28/12 (dia do jogo, 15 min antes da transmissão): post só dos jogos transmitidos pelo nosso canal, dizendo "daqui 15 minutos, acompanhe no app do Araraquara News a transmissão ao vivo do jogo X". Só futebol.
+- 28/12 (dia do jogo, 15 min antes da transmissão): só um ALERTA no app ("falta 15 minutos para o jogo X"), sem matéria, sem post e sem nada nas redes. Só dos jogos que transmitimos, só futebol. Regra geral: 15 minutos antes de qualquer atividade é alerta, nunca matéria.
 - 28/12 (pós-jogo, noite do dia do jogo): matéria de pós-jogo de TODO jogo de futebol (não de outros esportes), feita a partir do conteúdo do Futebol Interior: resultado, o principal do jogo, lista de jogadores e o que mais interessar.
 - 28/12: cinema (semana de quinta e fim de semana de sábado) sai às 18h, no padrão aprovado, com cartazes do site do Moviecom.
 - 28/12 (pré-jogo, noite): um dia antes de cada jogo, à noite, matéria dizendo que amanhã tem o jogo; resumo de matérias já publicadas sobre o confronto (Futebol Interior e outras fontes de esporte), com valor do jogo; quando houver transmissão, "em breve" do vídeo e o vídeo incorporado. Protocolo na memória do esporte (agenda-esportiva).
-- 28/12 (dia do jogo): nada de manhã. 15 minutos antes da transmissão, post só dos jogos que vamos transmitir. Só futebol nesse post.
+- 28/12 (dia do jogo): nada de manhã. 15 minutos antes da transmissão, só alerta (ver regra acima).
 - 28/12: segunda: agendas da semana (cultura e esporte). Sexta: Sextou, que cobre o fim de semana.
 - 28/12 (janela noturna, de segunda a quinta): cultura, esporte, cinema e streaming entram das 20h à meia-noite, encaixados. Esporte geral às 21h30 e futebol às 22h, sempre com o evento do dia seguinte. O Sesc (um dia antes de cada show) também sai à noite, a partir das 20h.
 - 28/12: vagas de emprego continuam de manhã (a partir das 8h10), fora da janela noturna. Não é campanha da noite.
