@@ -592,5 +592,38 @@
   "nota": 2,
   "destino": "nota baixa",
   "detalhe": "Previsão do tempo e programação turística de réveillon em Maricá; sem relevância racial, e o tema já foi coberto pelo portal."
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Netflix revela teaser de Jão: Memórias Póstumas, documentário que acompanha o período mais íntimo da carreira do cantor →",
+  "link": "https://about.netflix.com/pt_br/news/netflix-releases-teaser-for-jao-tales-from-the-void-a-documentary-about-the-most-intimate-period-of-the-singers-career",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Kendrick Lamar",
+  "titulo": "Exposição de Es Devlin amplia visitação e passa a abrir às segundas-feiras, a partir de hoje",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTjlQaHRkZFBXbkdnMERXbUItc05Ib3ZYVWVpNEgwX3ZLQS1NWlZma2k0UzlMUkhnNmtQSGFHUUZycGtHdzI5Q2lXbXhoVUw5am1ZM2NOSnMyZ1NfYXF3ZUFsT0VmYUlpRkFDcmlHUlhZZ21zVGQtaVVlMXhDVG9GMEhhRDRVQWtmRlk0MC1ybUdIaHFKejNsZmtTRTRVMjBkVG16WWU3QUtUajVBclNyVXZZSFBEU0F3eTlwYjgwdXNGX0dfcF9RNkpaTlE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Exposição de Es Devlin sem relação com a temática racial; não há recorte negro na notícia."
+ },
+ {
+  "hora": "02:33",
+  "fonte": "Busca - Julliany Souza",
+  "titulo": "Réveillon de Cabo Frio começa amanhã (29) com Clamor Brasil na Praia do Forte; noite deve ser sem chuva e com 26 °C",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZHRQZ0NaeWlIcjFVdDJuVFltVXJIUW9hQUtmc0V2QlVKN2NfS25KZTVCVHZPc054dUlMb2l2dHNOdjVQSElpeUJhdjJlOVVDZlR2YUVUT3BlT3pIVG5DRmY1V01ZZEllclBRaGNMLWJiOFJrY3VoeHMwUWVZYVRNdGg0SmdsN3d0enN5MjdkMDFkN0gyblJnSlFXWGsyenNWeVVLemR1Y0NWem1VUnNVNWgwLWZyaW9IWGlz?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Réveillon de Cabo Frio com previsão do tempo e programação genérica; sem relação com a temática racial."
  }
 ]
