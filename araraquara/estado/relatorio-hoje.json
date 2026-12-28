@@ -2144,16 +2144,56 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a matéria trata de saída temporária de presos (decisão judicial e regras do sistema prisional), sem efeito direto e útil ao morador de Araraquara e região que justifique publicação. Além dis"
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Carro voador brasileiro passa no teste e Embraer vai montar seis aeronaves para liberar passageiros",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/tecnológica sem efeito direto em Araraquara e região. Fora da régua (0 a 5)."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Funcamp - SP abre processo seletivo para auxiliar de almoxarifado no Caism",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo da Funcamp no Caism (Unicamp), de outra cidade, sem muitas vagas. Edital/processo seletivo burocrático, fora da régua."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Rodinei comete gafe nas redes e vira alvo de companheiro do Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Santos): story, brincadeira e bastidor entre seguidores. Não é fato confirmado; nota 0 pela régua de clubes."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Ricardinho inicia trabalho como executivo e reúne staff do Timão",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Corinthians): novo cargo de ex-jogador nos bastidores. Não é fato de jogo, contratação de atleta nem saída confirmada; política interna/bastidor, nota 0."
+  },
+  {
+   "hora": "16:34",
+   "titulo": "Palmeiras renova com goleiro Bruno Bertinato até 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 136,
+  "nota baixa": 140,
   "repetida": 47,
   "na fila": 44,
   "fora": 5,
   "recusada pelo redator": 15,
   "publicada": 4,
   "recusada": 10,
-  "não abriu": 7
+  "não abriu": 8
  }
 }
