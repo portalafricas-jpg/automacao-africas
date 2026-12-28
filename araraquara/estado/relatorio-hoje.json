@@ -168,10 +168,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo para São João da Boa Vista, cidade fora da região de governo de Araraquara. Sem efeito direto na cidade nem caso de tragédia: não interessa."
+  },
+  {
+   "hora": "04:03",
+   "titulo": "Previsão do tempo hoje para Dobrada (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Dobrada",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Dobrada, sem alerta de temporal com estragos nem informação útil. Além disso, a previsão para Araraquara já foi publicada nos últimos dias, então é conteúdo repetido e "
   }
  ],
  "resumo": {
   "nota baixa": 10,
-  "repetida": 11
+  "repetida": 12
  }
 }
