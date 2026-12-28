@@ -312,13 +312,30 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: o fato aconteceu em São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias, problemas nas estradas e casos de engajamento. Este caso de apreensão de drog"
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Homem quebra vitrine de loja, leva R$ 2,2 mil em vestidos e acaba preso pela PM no Centro de São Carlos",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Furto com prisão em São Carlos, cidade fora da região de governo de Araraquara. Régua: só entram tragédias, crimes e casos de engajamento; crime vai para policial, mas a regra de cidade vizinha for"
+  },
+  {
+   "hora": "07:34",
+   "titulo": "Agenda cultural de Araraquara: Feira, samba e cinema no fim do ano",
+   "fonte": "Agenda cultural do Araraquara News",
+   "categoria": "cultura",
+   "destino": "publicada",
+   "detalhe": "Agenda cultural de Araraquara: Feira, samba e cinema no fim do ano"
   }
  ],
  "resumo": {
-  "nota baixa": 16,
+  "nota baixa": 17,
   "repetida": 16,
   "na fila": 4,
   "fora": 2,
-  "recusada pelo redator": 1
+  "recusada pelo redator": 1,
+  "publicada": 1
  }
 }
