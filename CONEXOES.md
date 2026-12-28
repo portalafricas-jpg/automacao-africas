@@ -223,6 +223,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - instagram-antigos.yml: Ligar posts antigos do Instagram às matérias (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN
 - kv-uso.yml: Medir uso do KV (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - legenda-teste.yml: Legenda (transcrever) (acionado sob demanda ou pelo cron-job.org)
+- ler-ficha-71-0-1.yml: ler-ficha-71-0-1 (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_API_KEY_P
 - ler-subtitulo-apple.yml: ler-subtitulo-apple (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_API_KEY_P
 - ler-videos.yml: Ler vídeos de referência (só estudo) (acionado sob demanda ou pelo cron-job.org). Chaves: IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - limpa-midia.yml: Limpar depósito de mídia (agendado (UTC): 0 6 * * *). Chaves: GITHUB_TOKEN
@@ -303,7 +304,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 
 ### Chaves guardadas nos Secrets do GitHub (só os nomes) e quem usa
 - ANTHROPIC_API_KEY: alarme-repetidas.yml, an-limpar-banco.yml, an-redes.yml, an-teste-foto.yml, araraquara.yml, campanha-convites.yml, comentarios.yml, grupos.yml, perguntas-entrevista.yml, pessoal-previa.yml, pessoal-reels.yml, previa-pilares.yml, previa-tratamento.yml, redes.yml, reels-agora.yml, repostar-liniker.yml, robo.yml, seicho-previa.yml, seicho.yml, short-materia.yml, temas.yml, teste-legendas.yml, teste-narracao-radar.yml, teste-radar-hyperframes.yml, teste-reels.yml, teste-repetidas.yml, teste-short-materia.yml, teste-youtube.yml, threads.yml, triagem.yml, video-assessoria.yml
-- ASC_API_KEY_P: app-an-analise.yml, app-an-certificado.yml, app-an-enviar.yml, app-an-ficha.yml, app-an-ler-apple.yml, app-an-ler-capacidades.yml, app-an-montar.yml, app-an-revogar.yml, app-an-textos-apple.yml, app-an-versao-apple.yml, app-an-versao.yml, ler-subtitulo-apple.yml, lojas-listar.yml
+- ASC_API_KEY_P: app-an-analise.yml, app-an-certificado.yml, app-an-enviar.yml, app-an-ficha.yml, app-an-ler-apple.yml, app-an-ler-capacidades.yml, app-an-montar.yml, app-an-revogar.yml, app-an-textos-apple.yml, app-an-versao-apple.yml, app-an-versao.yml, ler-ficha-71-0-1.yml, ler-subtitulo-apple.yml, lojas-listar.yml
 - CLOUDFLARE_API_TOKEN: admob-codigo.yml, an-clique-avisos.yml, an-clique-publicar.yml, an-drive-codigo.yml, an-ponte.yml, an-verificar.yml, ao-vivo.yml, app-an-audios.yml, app-an-aviso-teste.yml, app-an-certificado-play.yml, app-an-eas-fcm.yml, app-an-firebase.yml, app-an-montar.yml, app-an-previa.yml, app-an-push-ultima.yml, araraquara.yml, campanha-convites.yml, formulario-audios.yml, formulario-publicar.yml, kv-uso.yml, material-publicar.yml, paginas-publicar.yml, perguntas-entrevista.yml, robo.yml, tiktok.yml, triagem.yml, video-assessoria.yml, video-preparar-bruto.yml
 - EXPO_TOKEN: app-an-eas-fcm.yml, app-an-enviar.yml, app-an-erro-build.yml, app-an-montar.yml
 - FB_PAGE_ID: ao-vivo.yml, apagar-duplicados.yml, carrossel-an-publicar.yml, comentarios.yml, diag-direct.yml, espelho.yml, metricas.yml, natal-post.yml, natal-publicar.yml, painel-numeros.yml, redes.yml, reels-agora.yml, reels-an-publicar.yml, repostar-liniker.yml, teste-direct.yml, teste-meta.yml
