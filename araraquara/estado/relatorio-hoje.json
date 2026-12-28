@@ -1824,16 +1824,144 @@
    "categoria": "regiao",
    "destino": "recusada",
    "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Ex-Corinthians, Romero acerta com Cerro e voltará a jogar com irmão gêmeo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Ex-Corinthians, Ángel Romero acerta com clube que o revelou e volta a jogar com o irmão gêmeo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Mais de 600 presos recebem saída temporária em Itirapina e Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "INMET emite alerta vermelho de onda de calor para 15 estados e o DF na quarta-feira (30)",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Alerta nacional de onda de calor para 15 estados e DF; sem recorte de Araraquara e região. Notícia nacional sem efeito direto aqui. Já houve matéria sobre onda de calor em SP."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Saiba como proteger a bagagem e evitar prejuízos nas viagens de fim de ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Dica genérica de proteção de bagagem em viagens de fim de ano; orientação sem informação local útil."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Ex-Corinthians, Ángel Romero acerta com Cerro Porteño e reencontra irmão - aRede",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Ex-Corinthians acertando com clube paraguaio; não é fato do clube paulista nem informação de jogo. Notícia de ex-jogador fora da régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Grêmio anuncia a contratação do atacante João Klauss",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Grêmio não é dos quatro grandes de SP; contratação de clube fora da régua. Pela régua de clubes de SP, não entra."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Volante ex-Palmeiras, Patrick de Paula é anunciado como reforço do Goiás",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Patrick de Paula para o Goiás: clube fora dos quatro grandes de SP e ex-jogador de outro clube, fora da régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Grêmio contrata artilheiro do LA Galaxy até o fim de 2028; saiba quem é",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio fora dos quatro grandes de SP; fonte de agregador (Esporte News Mundo) fora das fontes permitidas."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "São Caetano anuncia o goleiro Koji, ex-Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: São Caetano e goleiro Koji: clube não listado e contratação de ex-Corinthians em clube fora da régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Blumenau contrata o ala Cauazinho, que estava no Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Basquete (Blumenau/LNF) e ala ex-Corinthians: fora dos quatro grandes de SP e fora da régua."
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Mais de 600 presos recebem saída temporária em Araraquara e Itirapina",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Saída temporária de mais de 600 presos em Araraquara e Itirapina: fato de interesse público local com efeito sobre a segurança da cidade. Categoria policial por envolver sistema prisional/segu"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Corinthians acerta venda de André ao Napoli; veja detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Venda de André do Corinthians ao Napoli: notícia de transferência fora dos critérios (contratação/saída confirmada só vale para os quatro grandes de SP; aqui é fonte tmc.com.br, não oficial). Não e"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Prefeitura esclarece local de furto e incêndio",
+   "fonte": "Jornal Imparcial - Polícia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Esclarecimento da Prefeitura sobre furto e incêndio no Centro Afro; já houve matéria sobre a GCM prendendo indivíduo por furto e incêndio no Centro Afro (fato repetido). Esclarecimento sem fato novo s"
+  },
+  {
+   "hora": "15:18",
+   "titulo": "Grêmio anuncia a contratação do atacante João Klauss",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de contratação de jogador do Grêmio (clube de Porto Alegre) sem ligação com Araraquara e região: notícia nacional de esporte sem efeito direto na cidade, fora da régua editorial (nota 0 a 5). "
+  },
+  {
+   "hora": "15:19",
+   "titulo": "Mais de 600 presos recebem saída temporária em Araraquara e Itirapina",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
   }
  ],
  "resumo": {
-  "nota baixa": 115,
-  "repetida": 43,
-  "na fila": 36,
+  "nota baixa": 123,
+  "repetida": 47,
+  "na fila": 38,
   "fora": 5,
-  "recusada pelo redator": 11,
+  "recusada pelo redator": 12,
   "publicada": 4,
-  "recusada": 9,
+  "recusada": 10,
   "não abriu": 5
  }
 }
