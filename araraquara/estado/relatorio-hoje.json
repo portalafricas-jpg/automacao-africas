@@ -1320,10 +1320,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: [REGIÃO-OFICIAL] com título genérico 'Comunicado!' e sem conteúdo informativo no resumo. Sem fato útil identificável para o morador; não entra."
+  },
+  {
+   "hora": "21:04",
+   "titulo": "Marcelinho Carioca detona Depay no Corinthians: \"Tem que baixar a bolinha\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Declaração polêmica de ex-jogador sobre condições de contrato e vestiário do Corinthians é bastidor/opinião/política interna do clube: nota 0 pela régua. Não é fato confirmado (resultado, p"
   }
  ],
  "resumo": {
-  "nota baixa": 102,
+  "nota baixa": 103,
   "repetida": 27,
   "na fila": 18,
   "fora": 7,
