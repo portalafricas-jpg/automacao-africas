@@ -285,7 +285,8 @@ INSTRUCAO_TELAS = """Você prepara textos curtos para as telas de foto de um car
 Para cada tela, escolha o que a matéria tem de mais forte:
 - "fala": uma frase dita por alguém na matéria (copie as palavras exatas do texto, até 110 caracteres) e o nome de quem disse;
 - "numero": um número marcante da matéria (dinheiro, quantidade, porcentagem, vagas, obras) e, em "apoio", o que ele conta.
-Alterne fala e número quando der. Cada tela com conteúdo diferente. NUNCA invente fala, nome ou número:
+Alterne fala e número quando der. Cada tela com conteúdo diferente. Número sempre em algarismo ("2", "12 milhões"),
+nunca por extenso ("dois"); em "apoio", o assunto que ele conta, uma palavra ou duas ("assassinatos", "presos"). NUNCA invente fala, nome ou número:
 só o que está escrito na matéria. Se a matéria não tiver material, devolva menos telas ou a lista vazia."""
 
 
@@ -340,8 +341,8 @@ def tem_numeros(texto):
 def telas_numeros(m, capa):
     """Carrossel com números grandes (Washington, 26/12): matéria com número e só uma foto usa a capa de fundo
     e monta telas de número. Devolve os endereços das telas ou lista vazia."""
-    if True or not capa or not tem_numeros(m.get("texto", "") + " " + m.get("resumo", "")):
-        return []  # desligado em 28/12/2026: nada escrito por cima de foto nas telas do carrossel
+    if not capa or not tem_numeros(m.get("texto", "") + " " + m.get("resumo", "")):
+        return []
     itens = textos_telas(m, 3, so_numeros=True)
     if len(itens) < 2:
         return []
@@ -404,11 +405,9 @@ def desenhar_tela_texto(foto_url, item, credito):
 
 
 def telas_com_texto(m, fotos):
-    """Devolve os endereços das fotos extras, SEM texto por cima (Washington, 28/12/2026: a partir da 2ª tela,
-    a imagem original limpa; texto sobreposto ao título é erro). A função de texto fica guardada, desligada."""
-    if True:
-        return fotos
-    itens = textos_telas(m, len(fotos))
+    """Telas a partir da 2ª foto (Washington, 28/12/2026): foto original; onde a matéria tem número, a tela de número
+    com o número em algarismo e o assunto embaixo. Sem número, a foto vai limpa. Nunca texto de fala por cima."""
+    itens = textos_telas(m, len(fotos), so_numeros=True)
     if not itens:
         return fotos
     pecas = []
@@ -737,9 +736,12 @@ def telas_instagram(m, feed, motivo):
             m = {**m, "fotos": originais}
             feed = originais[0]
         telas = telas_carrossel(m, feed)
+        tela_app = url_tela_app()     # agenda de duas imagens: sem a tela do app (Washington, 28/12/2026)
+        if telas and tela_app:
+            telas = [t for t in telas if t != tela_app]
         return telas[:10] if telas else telas
     telas = telas_carrossel(m, feed)
-    # 1ª tela = a arte que o site cria para o Instagram (Washington, 28/12/2026), limpa
+    # 1ª tela = a arte que o site cria para o Instagram (Washington, 28/12/2026), limpa, nos carrosséis do RSS
     if telas and m.get("arte_post"):
         telas[0] = m["arte_post"]
     if telas and CAPA_PROPRIA_LIGADA and "usa a foto original" in motivo:
