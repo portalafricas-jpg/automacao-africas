@@ -1,98 +1,81 @@
 # Aplicativo Araraquara News
-Atualizado em 27/12/2026
+Atualizado em 28/12/2026
 
 ## Como está hoje
 - App em Expo na pasta app-an/. Prévia web: https://app-araraquara.africasplay.workers.dev (com ?abertura, mostra a abertura de novo).
-- Fases 1 a 5 fechadas: abertura, Home, matérias, permissões no momento certo. O ônibus saiu do Araraquara News e vai para o app Bus.
-- Fase 6 (build, lojas, teste) em andamento. Fase 7 (publicidade e números) ainda não começou.
-- Android: APK de teste 2 (versionCode 2) com margens seguras. O aviso de teste chegou ao celular do Washington.
-- Android de produção: assinado pela chave própria, local (eas.json, credentialsSource "local"). A chave fica só no Cloudflare (KV segredos-robo). O pedido de redefinição da chave na Google Play foi feito em 25/12. A chave nova vale a partir de 27/12, às 11h25 (Brasília). Ainda não há versão publicada no Google Play.
-- iOS: a versão 71.0.0 (build 2) aparece como "no ar" desde 24/12 no tema. A receita de 25/12 diz "enviada, aguardando análise". Confirmar na App Store Connect.
-- Push no iPhone NÃO validado. Em 26/12 o Expo recusou o envio ("Could not find APNs credentials", InvalidCredentials). Falta a chave APNs na conta Apple e no Expo. Sem ela, o aviso não chega ao iPhone.
-- Ficha da App Store (lida em 25/12): textos principais preenchidos. Capturas são antigas. Subtítulo vazio. Novidades é o texto curto antigo.
+- Fases 1 a 5 fechadas. O ônibus saiu do Araraquara News e vai para o app Bus.
+- Fase 6 (build, lojas, teste) em andamento. Fase 7 (publicidade e números) não começou.
+- Android: APK de teste 2 (versionCode 2). O aviso de teste chegou ao celular do Washington.
+- Android de produção: chave própria, local (eas.json, credentialsSource "local"). A chave fica só no Cloudflare (KV segredos-robo). Redefinição pedida na Google Play em 25/12; chave nova vale a partir de 27/12, 11h25 (Brasília). Ainda não há versão publicada no Google Play.
+- iOS: 71.0.0 (build 2) aparece como "no ar" desde 24/12 no tema. A receita de 25/12 diz "enviada, aguardando análise". Confirmar na App Store Connect.
+- Push no iPhone NÃO validado. Em 26/12 o Expo recusou o envio ("Could not find APNs credentials"). Sem chave APNs, o aviso não chega ao iPhone.
+- Ficha da App Store (lida em 25/12): textos principais preenchidos. Subtítulo vazio. Novidades é o texto curto antigo. Há 5 capturas novas do iPhone 6.7 em lojas/ficha/telas, ainda não enviadas.
 - Abertura: foto do topo menor. Falta confirmar no Vivo MG 35.
 - Home por assuntos em blocos cinza, título branco com risco vermelho. Destaque só com nota 5 ou mais e fora de rotina.
 - Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
 - Matérias que saíram do site somem do app, dentro da janela do RSS. Araraquara Agora saiu da semana (26/12).
-- Ícone com bloco vermelho e nome Araraquara News.
-- Telas reais para a loja: robôs geram as telas da Home e das categorias em app-an/lojas/telas-home e app-an/lojas/telas-categorias. Esporte ainda em ajuste.
+- Ícone: versão preta sem o endereço (app-an/assets/icon.png).
+- Telas para a loja: robôs geram as telas em app-an/lojas/telas-home e telas-categorias. Esporte ainda em ajuste.
 
 ## Como se faz
 Arquivos:
-- app-an/PLANO.md (fases e histórico)
-- app-an/RECEITA-DOS-APPS.md (ler antes de qualquer aba de app)
-- app-an/RECEITA-PUBLICAR-NAS-LOJAS.md (publicação, chaves, protocolo de conferência)
-- app-an/App.js (telas e Home)
-- app-an/marca.js (roupa do Araraquara News)
-- app-an/servidor/worker.js (servidor do Cloudflare)
-- app-an/servidor/montar_filmes.py
+- app-an/PLANO.md (fases), RECEITA-DOS-APPS.md (ler antes de qualquer aba de app), RECEITA-PUBLICAR-NAS-LOJAS.md (publicação, chaves, conferência)
+- app-an/App.js (telas e Home), marca.js (roupa do Araraquara News), servidor/worker.js (servidor Cloudflare), servidor/montar_filmes.py
 - app-an/lojas/capturar_home.mjs e capturar_categorias.mjs (telas da loja)
-- app-an/app.json (projectId do EAS; criptografia declarada)
-- app-an/eas.json (perfis 'teste' e 'producao')
+- app-an/app.json (projectId EAS), app-an/eas.json (perfis 'teste' e 'producao')
 - lojas/chaveiro_an.py (cria a chave Android, só se não existir)
-- lojas/ler_apple.py, ler_capacidades_apple.py, atualizar_textos_apple.py, push_ultima_noticia.py
+- lojas/ler_apple.py, ler_capacidades_apple.py, atualizar_textos_apple.py, push_ultima_noticia.py, criar_versao_apple.py (cria a 71.0.1 sem build)
 - lojas/ficha/play/upload_certificate.pem (certificado público da chave de envio)
 
 Robôs (.github/workflows):
-- app-an-previa.yml: publica a prévia a cada envio em app-an/
-- app-an-audios.yml, app-an-politicos.yml, app-an-montar.yml (build de teste ou produção), app-an-erro-build.yml (só leitura)
-- app-an-certificado.yml (certificado do iPhone), app-an-revogar.yml
-- app-an-certificado-play.yml: exporta o certificado público da chave Android para o repositório
-- app-an-ler-apple.yml e app-an-ler-capacidades.yml: só leitura da ficha e das capacidades (Push)
-- app-an-textos-apple.yml: grava subtítulo e Novidades. O registro de 25/12 diz que só Novidades foi enviada, sem conferência.
-- app-an-versao.yml, app-an-ficha.yml, app-an-enviar.yml: sem execução registrada
-- app-an-play.yml: envia o AAB e a ficha à Google Play. Agendado para 27/12, às 11h35 (Brasília).
-- app-an-push-ultima.yml: aviso manual com a última notícia. Opção de incluir previsão do tempo (padrão não).
-- app-an-aviso-teste.yml, app-an-firebase.yml, app-an-firebase-link.yml
-- app-an-lojas-telas.yml (manual; campo "so" aceita uma aba)
-- vigia-alertas.yml (silencioso), admob-link.yml, admob-codigo.yml
-- araraquara.yml (passo cinema_semana.py)
+- app-an-previa.yml: prévia a cada envio em app-an/.
+- app-an-montar.yml (build de teste ou produção), app-an-erro-build.yml (só leitura), app-an-certificado.yml, app-an-revogar.yml.
+- app-an-certificado-play.yml: exporta o certificado público da chave Android.
+- app-an-ler-apple.yml e app-an-ler-capacidades.yml: só leitura.
+- app-an-textos-apple.yml: grava subtítulo e Novidades. Em 25/12 só Novidades foi enviada, sem conferência.
+- app-an-versao-apple.yml: cria a 71.0.1 na App Store pela API. Sem execução registrada.
+- app-an-play.yml: envia AAB e ficha à Google Play. Agendado para 27/12, 11h35.
+- app-an-push-ultima.yml: aviso manual com a última notícia (previsão do tempo só se marcar).
+- app-an-lojas-telas.yml (manual; campo "so" aceita uma aba).
+- app-an-versao.yml, app-an-ficha.yml, app-an-enviar.yml: sem execução registrada.
+- Outros: app-an-audios, app-an-politicos, app-an-aviso-teste, app-an-firebase, app-an-firebase-link, vigia-alertas (silencioso), admob-link, admob-codigo, araraquara.yml.
 
-Rotas do servidor: /api/home, /api/avisos, /api/filmes (com ?novo=1 relê na hora).
+Rotas: /api/home, /api/avisos, /api/filmes (com ?novo=1 relê na hora).
 Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 
 ## Regras e decisões do Washington (com a data)
-- [28/12/2026] Abertura do app e feed: o servidor refaz a cópia da Home sozinho a cada 1 minuto (cache do Cloudflare, sem gastar o limite do KV) e responde na hora. O app mostra o que já está guardado e, se a cópia tiver mais de 30 segundos, atualiza por trás. Falta subir o build para a abertura instantânea no app (parte do app). Aba Cidade passa a se chamar Cotidiano e segue a categoria cotidiano do site, com saúde, funerais, tempo e a notícia de Cuba. Washington pediu esta regra.
-- 28/12: alertas por categoria. Quem escolhe Esporte no app recebe alerta de esporte; quem escolhe Cultura recebe alerta de cultura. Todas as agendas e pré-jogos disparam alerta para a categoria certa (agenda cultural da semana, Sextou, Sábado e Domingo cultural, pré-jogo, agenda esportiva).
-- 28/12: alerta de jogo: só ao começar o jogo ou pouco antes (ex.: "daqui a pouco começa Corinthians e Palmeiras"), e só dos jogos que a gente transmite ou dos jogos de futebol principais. Pós-jogo NÃO manda alerta.
-- 28/12: alerta por categoria ainda não existe no app (hoje só há aviso manual com a última notícia). Antes de disparar, falta: segmentação por categoria no Expo e a chave APNs para iPhone.
-- 16/12: uma fase por vez. Validar, fechar e não voltar.
-- 16/12: abertura com boas-vindas. Sem pedido de permissão na abertura.
-- 16/12: a pessoa escolhe no mínimo 4 assuntos, sem máximo.
-- 17/12: Educação não vira assunto.
-- 17/12: nunca sair do app, salvo link de compra ou reserva. Vídeo abre dentro do app.
-- 17/12: nunca a pergunta do sistema direto. Antes, um cartão nosso.
-- 17/12: localização e "Perto de você" tirados.
-- 18/12: joinha retirado. Fica só "Ler depois".
-- 18/12: transporte público vai para o app Bus.
-- 18/12: AdMob fica só leitura. A fase 7 decide se libera edição.
-- 18/12: alertas das contas são resolvidos pelo Claude. Só o que pede decisão chega ao Washington.
-- 24/12: o iOS declara que não usa criptografia própria.
-- 25/12: OTA (Expo Updates) só para JavaScript, telas e API. Mudança nativa exige build e loja. Ainda não ativada.
-- 25/12: nada vai para análise sem o Washington ver cada campo. Versão 71.0.1 fica para segunda-feira, uma etapa por vez.
-- 25/12: notificações só por Expo com Firebase. OneSignal não se usa.
-- 26/12: matéria e pauta nunca entram sem foto. Se o RSS não traz, usa a foto original (og:image).
-- 26/12: Favoritos e Monte seu app sem ônibus.
-- 26/12: protocolo de conferência. Nada é dado como enviado sem ler de volta na loja. Push só é "entregue" com recibo "ok". Teste de push vai só para o celular do Washington.
+- [28/12] Abertura e feed: o servidor refaz a cópia da Home a cada 1 minuto (cache do Cloudflare, sem gastar o KV). O app mostra o guardado e, se tiver mais de 30 segundos, atualiza por trás. Aba Cidade vira Cotidiano, seguindo a categoria cotidiano do site.
+- [28/12] Alertas por categoria: quem escolhe Esporte recebe alerta de esporte; quem escolhe Cultura, de cultura. Agendas e pré-jogos disparam para a categoria certa.
+- [28/12] Alerta de jogo: só ao começar ou pouco antes, e só de jogos que a gente transmite ou futebol principal. Pós-jogo NÃO manda alerta.
+- [28/12] Alerta por categoria ainda não existe no app (hoje só aviso manual).
+- [26/12] Matéria e pauta nunca entram sem foto. Se o RSS não traz, usa a og:image.
+- [26/12] Favoritos e Monte seu app sem ônibus.
+- [26/12] Nada é dado como enviado sem ler de volta na loja. Push só é "entregue" com recibo "ok". Teste de push só para o celular do Washington.
+- [25/12] OTA só para JavaScript, telas e API. Mudança nativa exige build e loja. Ainda não ativada.
+- [25/12] Nada vai para análise sem o Washington ver cada campo. Versão 71.0.1 fica para depois, uma etapa por vez.
+- [25/12] Notificações só por Expo com Firebase. OneSignal não se usa.
+- [24/12] iOS declara que não usa criptografia própria.
+- [18/12] Joinha retirado; fica "Ler depois". Transporte vai para o app Bus. AdMob só leitura até a fase 7.
+- [17/12] Educação não vira assunto. Nunca sair do app, salvo compra ou reserva. Nunca a pergunta do sistema direto; antes, cartão nosso. Localização tirada.
+- [16/12] Uma fase por vez. Abertura sem pedido de permissão. Mínimo de 4 assuntos, sem máximo.
 - Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
 
 ## Falta
-- [28/12/2026] Depois que o build subir e o Washington aprovar: conferir na loja e no app se a Home abre com notícia, se a aba Cotidiano está certa e se a Cultura atualiza. Pode ser no dia seguinte, mas tem que ser feito.
-- LEMBRAR O WASHINGTON (28/12): antes da próxima subida de ajustes, incluir a programação de alerta por categoria (esporte e cultura), com os disparos de agendas, pré-jogos e aviso de jogo. Pós-jogo sem alerta. Falta a segmentação por categoria no Expo e a chave APNs para iPhone.
-- Push no iPhone: criar a chave APNs na conta Apple e ligar ao Expo. Exige login e ok do Washington.
+- [28/12] Com o build no ar e ok do Washington: ver na loja e no app se a Home abre com notícia, se Cotidiano está certa e se Cultura atualiza.
+- [28/12] Antes da próxima subida: programar alerta por categoria (esporte e cultura), com agendas, pré-jogos e aviso de jogo. Falta segmentação no Expo e chave APNs.
+- Push no iPhone: criar chave APNs na conta Apple e ligar ao Expo. Exige login e ok do Washington.
 - Confirmar o status da 71.0.0 na App Store Connect.
-- Google Play: a chave nova vale em 27/12 (11h25). Depois, o robô app-an-play.yml (11h35). Não há resultado registrado.
-- Risco da chave Android: existe uma única cópia (Cloudflare). Falta uma cópia cifrada em lojas/backup/. O Washington precisa criar o secret da senha no GitHub.
-- Abertura: confirmar no Vivo MG 35.
-- Telas da loja: ajustar a captura de Esporte.
+- Google Play: conferir o resultado do app-an-play.yml (27/12).
+- Risco da chave Android: só uma cópia (Cloudflare). Falta cópia cifrada em lojas/backup/ e o secret da senha no GitHub.
 - Versão 71.0.1 (subtítulo, Novidades, capturas): só com ok do Washington sobre cada campo.
-- Lojas, pelo Washington no site: contratos e termos, declaração de comerciante no Google (até fev/2027) e questionários de privacidade.
-- Fase 7: ligar o Ad Manager, cadastrar o iOS no AdMob, definir a conta dona e ler os números.
+- Telas da loja: ajustar a captura de Esporte.
+- Abertura: confirmar no Vivo MG 35.
+- Lojas, pelo Washington no site: contratos, declaração de comerciante no Google (até fev/2027), questionários de privacidade.
+- Fase 7: ligar Ad Manager, cadastrar iOS no AdMob, definir conta dona, ler números.
 - Depois da abertura: vídeos, favoritos, teste interno, publicação.
 - Alerta "sessão da Câmara começando": fica para a fase de notificações.
-- Fonte do podcast e canal do YouTube do Araraquara News.
-- Deputados: fotos e lista pendentes.
-- Moviecom: o Washington aprova o texto do e-mail semanal antes do primeiro envio.
+- Fonte do podcast e canal do YouTube. Deputados: fotos e lista pendentes.
+- Moviecom: Washington aprova o texto do e-mail semanal antes do primeiro envio.
 - Sesc: o site bloqueia leitura vinda do Cloudflare.
 
 ## Onde abrir mais

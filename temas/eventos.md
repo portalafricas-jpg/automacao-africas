@@ -1,6 +1,6 @@
 # Eventos e página Washington — Enviar material
 
-Atualizado em 23/12/2026
+Atualizado em 28/12/2026
 
 ## Como está hoje
 
@@ -23,6 +23,7 @@ Atualizado em 23/12/2026
 - A página grava rascunho "AFRICAS-ACAO" no Gmail. O painel_acoes.py (painel-acoes.yml) aplica a ação, inclusive "evento", e responde na etiqueta painel-status.
 - Vídeo final: tela final padrão do hyperframes_radar.py (tela "c-final").
 - Modelos aprovados: campanhas/expo/2026-12-02 (capa e stories) e campanhas/expo-abertura/2026-12-03 (abertura da Expo).
+- Carrossel de agenda do Araraquara News: araraquara/redes_an.py, com telas_agenda(). Os nomes e datas dos eventos vêm de araraquara/agenda_cultural.py e ficam em telas_titulos do materia.json.
 
 ## Regras e decisões do Washington (com a data)
 
@@ -41,6 +42,7 @@ Atualizado em 23/12/2026
   - Nada de data nem "hoje" dentro do vídeo.
   - Fotos e dados vêm da página: link do site, programação, fotos dos palestrantes com nome e cargo.
 - 09/12/2026: Wikipédia e Wikimedia Commons estão suspensas para fotos. Sem foto real do fato, a matéria não sai.
+- 28/12/2026: carrossel de agenda do Araraquara News. A tela 1 é a arte do site, limpa, sem texto por cima. Da tela 2 em diante, cada foto original do evento leva a data grande em cima e o nome embaixo. Foto sem nome na fonte não entra. Carrossel com menos de 2 telas não sai.
 
 ## Falta
 

@@ -1,5 +1,5 @@
 # Assessorias, e-mails e triagem
-Atualizado em 24/12/2026
+Atualizado em 28/12/2026
 
 ## Como está hoje
 - O cadastro de assessorias fica em `assessorias/cadastro.json`. A chave é o e-mail. Nada é apagado: quem sai da lista do Drive fica marcado.
@@ -10,6 +10,7 @@ Atualizado em 24/12/2026
 - Spam, e-mails do Araraquara News, newsletter e post pago são ignorados.
 - A cobrança das assessorias consulta as respostas no KV uma vez por hora, na primeira rodada. Nas outras rodadas, só consulta se alguma cobrança vence naquele momento.
 - A espera de fotos da triagem não relê pautas já recusadas. Só relê se chegarem fotos novas pela página.
+- Quando a assessoria manda material pela página, o celular recebe um alerta. Vale para envios a partir de 28/12/2026, 17h. Cada envio gera um alerta só.
 
 ## Como se faz
 **Arquivos**
@@ -23,7 +24,7 @@ Atualizado em 24/12/2026
 
 **Robôs**
 - `triagem.yml` roda `ferramentas/triagem_auto.py` a cada 15 min.
-- `ferramentas/cobranca_assessorias.py` cuida das cobranças. Lê o KV no máximo 1x por hora.
+- `ferramentas/cobranca_assessorias.py` cuida das cobranças. Lê o KV no máximo 1x por hora. Também manda o alerta de material pelo `ferramentas/alerta_celular.py`.
 - `ferramentas/liberar_quando_no_site.py` roda em :02, :17, :32 e :47 e confere o RSS geral (`https://www.africas.com.br/noticias.xml`).
 - `ferramentas/agendados.py` roda a cada rodada.
 - `formulario.js` tem o pedido "fotos" (página de fotos).
@@ -77,6 +78,7 @@ Atualizado em 24/12/2026
 - **22/12/2026, data sem fuso:** e-mail com data sem fuso travava as cobranças. Agora a data recebe UTC.
 - **22/12/2026, prazo vencido:** cobrança vencida há mais de 2 dias é encerrada e não solta matéria nas redes. A matéria segue segurada.
 - **23/12/2026, KV grátis na espera de fotos:** pauta já recusada com as fotos que vieram não é lida de novo a cada 15 min. Só volta a ser lida se a assessoria mandar fotos novas pela página.
+- **28/12/2026, alerta de material:** quando a assessoria manda material pela página, o celular recebe um aviso com a matéria, fotos, vídeos, collab e redes. Vale a partir de 28/12/2026, 17h.
 - **Vale o mais novo:** a triagem diária de 08/12 foi substituída pela automação de 09/12.
 
 ## Falta
@@ -93,3 +95,4 @@ Atualizado em 24/12/2026
 - `assessorias/arrobas.json`
 - `ferramentas/triagem_auto.py`
 - `ferramentas/cobranca_assessorias.py`
+- `ferramentas/alerta_celular.py`
