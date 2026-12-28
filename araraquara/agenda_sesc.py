@@ -3,7 +3,7 @@
 O guia (PDF) chega por e-mail; a triagem guarda o texto e as fotos em araraquara/guias/<guia>/ (triagem_an.py).
 Este robô roda junto do robô do Araraquara News (a cada 15 minutos) e só age nestes momentos:
   (as agendas da semana, Sextou, Sábado cultural e Domingo cultural ficam em agenda_cultural.py desde 19/12/2026)
-  - todo dia, a partir das 8h: matéria própria dos shows e espetáculos que acontecem daqui a 2 ou 3 dias (no máximo 2 por dia).
+  - de segunda a quinta, a partir das 8h: matéria própria dos shows e espetáculos que acontecem amanhã (um dia antes; no máximo 2 por dia). Sexta fica com o Sextou (28/12/2026).
 Cinema das terças do Sesc: com o link do trailer. Sempre @sescararaquara e o @ dos artistas, quando o guia trouxer.
 As matérias vão para araraquara/estado/fila-pronta-sesc.json; o robo_an.py publica.
 """
@@ -112,8 +112,9 @@ def main():
     hoje = agora.date()
     tarefas = []
     # 19/12/2026: a agenda da semana e a do fim de semana passaram para agenda_cultural.py (toda a cultura, não só o Sesc).
-    if agora.hour >= 8 and feitos.get("shows") != hoje.isoformat():
-        tarefas.append(("shows", hoje + timedelta(days=2), hoje + timedelta(days=3)))
+    # 28/12/2026 (Washington): um dia antes de cada show, de segunda a quinta; sexta já é o Sextou
+    if agora.hour >= 8 and agora.weekday() <= 3 and feitos.get("shows") != hoje.isoformat():
+        tarefas.append(("shows", hoje + timedelta(days=1), hoje + timedelta(days=1)))
     if not tarefas:
         return
     fila = TA.ler(ARQ_FILA, [])

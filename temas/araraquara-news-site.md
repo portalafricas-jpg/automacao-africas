@@ -38,6 +38,7 @@ Atualizado em 26/12/2026
 - Cartazes de cinema: refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
+- 28/12: Sesc: matéria de cada show um dia antes (shows de amanhã), de segunda a quinta, a partir das 8h; sexta fica com o Sextou (não tem post de Sesc na sexta). Substitui a regra de 2 a 3 dias.
 - 26/12: Araraquara Agora NÃO é fonte nem entra por busca. O robô descarta qualquer item dele (VEICULO_EXCLUIDO, robo_an.py). Não citar, como se não existisse.
 - 26/12: matéria com conteúdo de pesquisa, memória ou reportagem exclusiva de outro veículo NÃO entra. Só fato de fonte oficial ou noticiado por vários veículos. Casos já apagados nas redes e pausados no site em 26/12.
 - 26/12: matéria NUNCA copia o texto da fonte. Reescrever com as próprias palavras.
