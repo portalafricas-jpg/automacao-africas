@@ -1768,16 +1768,72 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Saída temporária de presos do semiaberto em Araraquara e Itirapina: fato de segurança pública com efeito local, mas é decisão judicial/administrativa de rotina, sem ocorrência factual. Não é crime "
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Furtos e vandalismo preocupam empresa em vicinal entre Taquaritinga e Santa Ernestina",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Furtos e vandalismo em vicinal entre Taquaritinga e Santa Ernestina: problema de estrada, mas de fonte local sem fato de alto impacto; é furto em estrada da região sem vítima ou efeito direto claro"
+  },
+  {
+   "hora": "15:04",
+   "titulo": "STJ terá sistema para calcular custas conforme novos critérios legais",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: STJ: notícia nacional, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Atos Oficiais 24.12",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Atos oficiais de Matão sem título de pauta; publicação burocrática, sem informação útil identificável."
+  },
+  {
+   "hora": "15:04",
+   "titulo": "ATENÇÃO!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Matão: prefeitura comunica novo local de atendimento da Secretaria de Educação e informações de transporte intermunicipal (carteirinhas). Serviço útil com endereço, mas o texto é um comunicado"
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Atenção para o expediente de atendimento da Educação Municipal!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão: novo local de atendimento da Secretaria de Educação e Cultura e informações de transporte intermunicipal (renovação de carteirinhas). Serviço útil com endereço e prazo para o morador. D"
+  },
+  {
+   "hora": "15:04",
+   "titulo": "Atenção para o expediente de atendimento da Educação Municipal!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "15:04",
+   "titulo": "ATENÇÃO!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
   }
  ],
  "resumo": {
-  "nota baixa": 112,
+  "nota baixa": 115,
   "repetida": 43,
-  "na fila": 34,
+  "na fila": 36,
   "fora": 5,
   "recusada pelo redator": 11,
   "publicada": 4,
-  "recusada": 7,
+  "recusada": 9,
   "não abriu": 5
  }
 }
