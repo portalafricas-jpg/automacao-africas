@@ -488,10 +488,42 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria de esporte sobre calendário do Palmeiras (quatro grandes de São Paulo) sem relação com Araraquara ou região. A régua do portal só aceita jogo dos quatro grandes com informação de próximo jogo,"
+  },
+  {
+   "hora": "08:42",
+   "titulo": "O falecimento, aos 83 anos, de Ilson Cardin - São Carlos em Rede",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô (funerárias cadastram direto no site). São Carlos fora da lista de cidades da região; falecimento = nota 0."
+  },
+  {
+   "hora": "08:42",
+   "titulo": "Homem é esfaqueado ao escapar de tiros após arma falhar",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de Alagoas (Alagoas 24 Horas), sem ligação com Araraquara e região. Fora da linha editorial."
+  },
+  {
+   "hora": "08:42",
+   "titulo": "Homem sofre ataque a tiros e a golpes de faca na Santa Lúcia; dois são suspeitos",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Título com 'Santa Lúcia' e 'TNH1' sugere ocorrência fora de Araraquara ou de outro estado (TNH1 é de Natal/RN). Sem ligação com Araraquara e região; sem local confirmado na região de governo."
+  },
+  {
+   "hora": "08:42",
+   "titulo": "Homem de 39 anos é morto a tiros e três são suspeitos, no Benedito Bentes",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Benedito Bentes é bairro de Maceió (AL), fonte TNH1. Sem ligação com Araraquara e região."
   }
  ],
  "resumo": {
-  "nota baixa": 26,
+  "nota baixa": 30,
   "repetida": 19,
   "na fila": 8,
   "fora": 4,
