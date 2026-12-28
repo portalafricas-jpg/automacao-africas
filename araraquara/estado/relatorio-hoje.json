@@ -1448,10 +1448,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "2: Clube (Internacional): contratação ainda não confirmada, apenas 'aproximação' e exames. Rumor e negociação não são fato confirmado. Nota 0 pela régua de CLUBE; ajustado para 2 por ser fato de clube"
+  },
+  {
+   "hora": "23:49",
+   "titulo": "VÍDEO: Corrente humana salva mulheres de enxurrada em Campinas",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Corrente humana salva mulheres de enxurrada em Campinas: fato de Campinas, fora da região de governo de Araraquara e sem ligação com a cidade. Notícia nacional/regional sem efeito direto aqui; não "
   }
  ],
  "resumo": {
-  "nota baixa": 113,
+  "nota baixa": 114,
   "repetida": 30,
   "na fila": 19,
   "fora": 7,
