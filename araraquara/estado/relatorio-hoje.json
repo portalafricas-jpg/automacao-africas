@@ -8,9 +8,17 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia do Corinthians sobre venda de jogador ao Napoli é rumor/negociação não confirmada (encaminhamento, desejo do presidente). Pela régua de clubes, só fato confirmado entra; bastidor e política"
+  },
+  {
+   "hora": "00:19",
+   "titulo": "Com pesar, nos despedimos da Sra. Isabel Cristina Sanches.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
   }
  ],
  "resumo": {
-  "nota baixa": 1
+  "nota baixa": 2
  }
 }
