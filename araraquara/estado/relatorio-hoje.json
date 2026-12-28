@@ -112,10 +112,66 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "5: Previsão do dia para Rincão, cidade da região. Previsão genérica do dia sem alerta; o portal já publica previsão de Araraquara diariamente, mas a de Rincão não tem informação de risco. Não é tragéd"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Rio Claro (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com mui",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Boa Esperança do Sul (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancad",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; ",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:18",
+   "titulo": "Previsão do tempo hoje para Santa Ernestina (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Previsão do tempo hoje para Corumbataí (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com mu",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para Corumbataí, cidade fora da lista da região (São Carlos e vizinhas). Sem tragédia, estrada ou temporal com estragos: não interessa. Também não é notícia útil para o morador de"
+  },
+  {
+   "hora": "03:19",
+   "titulo": "Previsão do tempo hoje para São João da Boa Vista (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita ",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Previsão do tempo para São João da Boa Vista, cidade fora da região de governo de Araraquara. Sem efeito direto na cidade nem caso de tragédia: não interessa."
   }
  ],
  "resumo": {
-  "nota baixa": 8,
-  "repetida": 6
+  "nota baixa": 10,
+  "repetida": 11
  }
 }
