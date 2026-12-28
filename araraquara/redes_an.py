@@ -476,19 +476,8 @@ def gerar_tela_app():
     log("Tela final do APP criada (entra no carrossel a partir da próxima rodada).")
 
 
-ARQ_TELA_FALEC = os.path.join(PASTA, "assets", "tela-falecimento-an.jpg")
-URL_TELA_FALEC = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/assets/tela-falecimento-an.jpg"
-
-
 def falecimento(m):
     return bool(FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]))
-
-
-def url_tela_falecimento():
-    """Tela 2 do falecimento (Washington, 28/12/2026): 'Maiores informações' / 'Digite APP.' Sem outros dados."""
-    if os.path.exists(ARQ_TELA_FALEC):
-        return URL_TELA_FALEC
-    return None
 
 
 def url_tela_app():
@@ -771,8 +760,9 @@ def telas_instagram(m, feed, motivo):
         return telas
     if falecimento(m):
         # Falecimento (Washington, 28/12/2026): tela 1 = foto original, sem nada por cima;
-        # tela 2 = "Maiores informações / Digite APP." Nada de outras fotos, números ou tela do app.
-        tela = url_tela_falecimento()
+        # tela 2 = a tela do app que já existe ("Quer ler a matéria completa? Escreva APP..."), sem alterações.
+        # Nada de outras fotos ou números.
+        tela = url_tela_app()
         return [feed, tela] if (feed and tela) else None
     telas = telas_carrossel(m, feed)
     # 1ª tela = a arte que o site cria para o Instagram (Washington, 28/12/2026), limpa, nos carrosséis do RSS
