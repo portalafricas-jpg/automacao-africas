@@ -38,6 +38,10 @@ Atualizado em 26/12/2026
 - Cartazes de cinema: refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
+- 28/12 (agenda de terça a quinta): à noite, uma matéria por evento cultural ou esportivo do dia seguinte. Fontes: Sesc, SESI, Prefeitura. Câmara Municipal só entra para política, nunca para cultura ou esporte.
+- 28/12 (esporte, terça a quinta): 9h30 a agenda de esporte geral do dia (judô, capoeira, basquete etc., sem futebol); 10h a agenda de futebol do dia, separada.
+- 28/12 (segunda à noite): prévia da semana do futebol (calendário do Campeonato Paulista e do Brasileiro), às 21h, só quando o calendário já tiver chegado.
+- 28/12: vagas de emprego saem todo dia, a partir das 8h10 (não só na quarta).
 - 28/12: segunda à noite: Agenda cultural às 20h; agenda esportiva dos jogos da semana às 21h (antes 7h e à noite, respectivamente). Conflito de horário: outra agenda que caia no mesmo horário sobe 15 minutos (20h, depois 20h15, 20h30 e assim por diante), para nunca bater. A agenda esportiva só sai se já houver o calendário de jogos da semana; sem calendário, não sai.
 - 28/12: Sesc: matéria de cada show um dia antes (shows de amanhã), de segunda a quinta, a partir das 8h; show de sexta ganha matéria na quinta; sexta não tem post de Sesc (fica com o Sextou). Substitui a regra de 2 a 3 dias.
 - 26/12: Araraquara Agora NÃO é fonte nem entra por busca. O robô descarta qualquer item dele (VEICULO_EXCLUIDO, robo_an.py). Não citar, como se não existisse.
