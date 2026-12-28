@@ -35,6 +35,8 @@ loc = next(x for x in locs if x["attributes"]["locale"] == "pt-BR")
 lid = loc["id"]
 sets = pedir("GET", f"/appStoreVersionLocalizations/{lid}/appScreenshotSets")["data"]
 
+if os.environ.get("SO_IPAD"):
+    CONJUNTOS = [c for c in CONJUNTOS if c[0] == "APP_IPAD_PRO_3GEN_129"]
 for tipo, pasta in CONJUNTOS:
     s = next((x for x in sets if x["attributes"]["screenshotDisplayType"] == tipo), None)
     if s is None:
