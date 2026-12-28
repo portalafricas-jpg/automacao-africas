@@ -1344,10 +1344,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Santos: negociação de empréstimo do atacante Gabigol é rumor/bastidor (\"Peixe tenta convencer\", \"Raposa segue com postura de vender\"), não é fato confirmado. Régua: rumor e 'interesse' = no"
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Saidinha em SP termina com 12 presos em flagrante e 420 violações de regras",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Saidinha em SP é notícia estadual, sem ligação direta com Araraquara e região; fonte de origem não local. Não entra."
+  },
+  {
+   "hora": "22:03",
+   "titulo": "Pai salva filha de afogamento, mas desaparece nas águas de represa",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Afogamento em Cosmópolis, cidade fora da região de governo e fora da lista de vizinhas; tragédia com morte pode entrar só se confirmada como morte, mas o texto indica desaparecimento sem fato de ef"
   }
  ],
  "resumo": {
-  "nota baixa": 104,
+  "nota baixa": 106,
   "repetida": 28,
   "na fila": 18,
   "fora": 7,
