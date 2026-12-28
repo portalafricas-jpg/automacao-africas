@@ -2408,13 +2408,37 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube dos quatro grandes com notícia de renovação em negociação, pedido de tempo e corte salarial estudado. Isso é bastidor e rumor, não fato confirmado. Cortado."
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Duplicação da SP-255 tem pausa em parte das obras no fim de ano",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Obra de duplicação da SP-255 com pausa no fim do ano: rodovia que afeta o trânsito de Araraquara e região, informação útil ao morador. Fato novo, não repetido no período."
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Patrick de Paula, ex-Palmeiras e Botafogo, é anunciado pelo Goiás",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora de Araraquara? Não: é notícia de contratação de jogador por Goiás, clube que não está entre os quatro grandes de São Paulo nem é a Ferroviária. Ex-Palmeiras e Botafogo, o jogador não "
+  },
+  {
+   "hora": "18:04",
+   "titulo": "Duplicação da SP-255 tem pausa em parte das obras no fim de ano",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "nota baixa": 151,
+  "nota baixa": 152,
   "repetida": 60,
-  "na fila": 46,
-  "fora": 5,
+  "na fila": 47,
+  "fora": 6,
   "recusada pelo redator": 16,
   "publicada": 5,
   "recusada": 10,
