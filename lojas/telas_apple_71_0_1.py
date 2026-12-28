@@ -35,6 +35,7 @@ loc = next(x for x in locs if x["attributes"]["locale"] == "pt-BR")
 lid = loc["id"]
 sets = pedir("GET", f"/appStoreVersionLocalizations/{lid}/appScreenshotSets")["data"]
 
+CONJUNTOS = [("APP_IPHONE_55", "lojas/ficha/telas55"), ("APP_IPAD_PRO_129", "lojas/ficha/telasipad")] if os.environ.get("SO_TIPOS") == "substituir_antigas" else CONJUNTOS
 if os.environ.get("SO_IPAD"):
     CONJUNTOS = [c for c in CONJUNTOS if c[0] == "APP_IPAD_PRO_3GEN_129"]
 for tipo, pasta in CONJUNTOS:
