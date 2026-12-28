@@ -400,11 +400,67 @@
    "categoria": "regiao",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "08:18",
+   "titulo": "Agenda cultural de Araraquara: Feira, samba e cinema no fim do ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Corinthians acerta venda de André ao Nápoles por 11M€",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Venda de jogador (André ao Nápoles) é rumor/negociação de mercado com fonte externa (diadejogo.pt), não é fonte oficial do clube nem busca de fato confirmado. Corte."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Trump anuncia ataque militar dos Estados Unidos contra Cuba; veja vídeo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia internacional (Trump e Cuba) sem efeito direto em Araraquara e região. Fonte externa (Portal CM7). Corte."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Orientação de combate à dengue com alerta de viagens e El Niño; é dica genérica de saúde, sem serviço concreto na cidade. Nota baixa, no limite da régua."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Palmeiras bate o martelo e anuncia 5 saídas para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras anuncia saídas para 2027: é mercado/bastidor de clube sem fato confirmado de próximo jogo, contratação ou saída confirmada pelo perfil oficial. Fonte externa (Portal Goleada). Corte."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Rajadas de vento no Natal afetaram toda a região",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Balanço de rajadas de vento no Natal de fonte externa (Novo Dia Notícias), sem dado útil ou serviço para o leitor; notícia de passado recente. Corte."
+  },
+  {
+   "hora": "08:19",
+   "titulo": "Há 4 anos, um temporal matou seis pessoas da mesma família em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "2: Matéria de 4 anos atrás (temporal) sem fato novo; é conteúdo de memória/engajamento sem utilidade factual atual e vem da Araraquara Agora, que está fora de tudo. Corte."
   }
  ],
  "resumo": {
-  "nota baixa": 19,
-  "repetida": 17,
+  "nota baixa": 25,
+  "repetida": 18,
   "na fila": 7,
   "fora": 4,
   "recusada pelo redator": 1,
