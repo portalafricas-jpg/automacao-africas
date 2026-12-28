@@ -176,10 +176,18 @@
    "categoria": "",
    "destino": "repetida",
    "detalhe": "Previsão do tempo genérica para Dobrada, sem alerta de temporal com estragos nem informação útil. Além disso, a previsão para Araraquara já foi publicada nos últimos dias, então é conteúdo repetido e "
+  },
+  {
+   "hora": "04:19",
+   "titulo": "Previsão do tempo hoje para Matão (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Previsão do tempo de Matão é notícia de cidade da região, mas sem alerta de temporal, estragos ou risco; é previsão genérica do dia, sem informação de efeito direto para o morador, e o portal já pu"
   }
  ],
  "resumo": {
-  "nota baixa": 10,
+  "nota baixa": 11,
   "repetida": 12
  }
 }
