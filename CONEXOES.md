@@ -191,6 +191,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - app-an-versao.yml: App AN - criar versão 71.0.0 na App Store (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_API_KEY_P
 - araraquara.yml: Robô Araraquara News (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_USER_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 - arrobas-ferroviaria.yml: Ler arrobas da Ferroviária e Guerreiras (não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP, META_USER_TOKEN
+- arte-agenda-teste.yml: Teste - arte da agenda no site (acionado sob demanda ou pelo cron-job.org)
 - assessorias-envio.yml: Assessorias - envio de e-mails (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
 - calendario-imagens.yml: Calendário Afro - pesquisar imagens (acionado sob demanda ou pelo cron-job.org)
 - calendario-montar.yml: Calendário Afro - montar episódios aprovados (só gera vídeo, não publica) (agendado (UTC): 0 5 * * 6, 0 5 * * 0). Chaves: GITHUB_TOKEN
