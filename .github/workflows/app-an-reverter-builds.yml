@@ -1,0 +1,19 @@
+name: App AN - devolve o build antigo à 71.0.0 e põe o novo na 71.0.1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reverter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pyjwt cryptography
+      - run: PYTHONPATH=lojas python3 lojas/reverter_builds_apple.py
+        env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
