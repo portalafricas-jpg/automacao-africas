@@ -1440,10 +1440,18 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Escalação do Atlético-MG é notícia de clube dos quatro grandes de São Paulo? Não: o Atlético-MG não está entre os quatro grandes (Corinthians, Palmeiras, Santos e São Paulo). Além disso, a fonte é "
+  },
+  {
+   "hora": "23:34",
+   "titulo": "Internacional se aproxima de acerto com zagueiro Pedrão, ex-Palmeiras",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "2: Clube (Internacional): contratação ainda não confirmada, apenas 'aproximação' e exames. Rumor e negociação não são fato confirmado. Nota 0 pela régua de CLUBE; ajustado para 2 por ser fato de clube"
   }
  ],
  "resumo": {
-  "nota baixa": 112,
+  "nota baixa": 113,
   "repetida": 30,
   "na fila": 19,
   "fora": 7,
