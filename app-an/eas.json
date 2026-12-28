@@ -16,7 +16,7 @@
       "autoIncrement": true,
       "ios": {
         "image": "latest",
-        "credentialsSource": "local"
+        "credentialsSource": "remote"
       },
       "android": {
         "buildType": "app-bundle",
