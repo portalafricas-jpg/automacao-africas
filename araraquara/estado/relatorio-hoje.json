@@ -272,10 +272,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Notícia de jogo do Palmeiras, mas a fonte (Jornal Impresso Brasil) não é das fontes oficiais de esporte do portal (perfil oficial do clube ou busca confirmada). Além disso, o título traz 'P"
+  },
+  {
+   "hora": "06:49",
+   "titulo": "Mistério e brutalidade: Empresário sai para cobrar dívida, desaparece e acaba encontrado morto com tiro na cabeça",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Fato sem ligação com Araraquara e região: a fonte é Jornal da Cidade Online e o título não indica cidade da região. Sem vínculo local comprovado, fica fora. Se for de cidade da região, seria crime "
+  },
+  {
+   "hora": "06:49",
+   "titulo": "Bombou no g1: Agente funerária viu bebê dado como morto se mexer em saco em hospital no interior de SP",
+   "fonte": "g1 São Carlos e Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Notícia nacional/estadual de interesse geral (bebê dado como morto em hospital do interior de SP), sem cidade da região nem efeito direto em Araraquara. Não interessa ao portal. Fonte: destaque do "
   }
  ],
  "resumo": {
-  "nota baixa": 13,
+  "nota baixa": 15,
   "repetida": 16,
   "na fila": 3,
   "fora": 2
