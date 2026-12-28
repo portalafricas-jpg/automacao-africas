@@ -1392,11 +1392,43 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Fato ocorreu em Cubatão (Baixada Santista), fora da região de governo de Araraquara e sem ligação direta com Araraquara. Não é tragédia que atinja diretamente o morador de Araraquara, e a régua editor"
+  },
+  {
+   "hora": "22:33",
+   "titulo": "Borborema (SP) abre concurso com 29 vagas e salários de até R$ 11.117,76",
+   "fonte": "Busca Borborema",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "22:34",
+   "titulo": "Prefeitura de Borborema SP abre concurso com 29 vagas",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Concurso de Borborema com 29 vagas: abertura de inscrições em prefeitura da região com muitas vagas, mas a fonte é agregadora (Qconcursos/Folha Dirigida) e não é fonte oficial da prefeitura; não há"
+  },
+  {
+   "hora": "22:34",
+   "titulo": "USP abre concursos para Professor Titular no IFSC e na Faculdade de Saúde Pública; R$ 25.261,98",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de concurso da USP para Professor Titular em outra cidade (IFSC/São Carlos e FSP) é processo seletivo burocrático sem ligação direta com Araraquara e região."
+  },
+  {
+   "hora": "22:34",
+   "titulo": "Herói até o último instante: homem salva criança da correnteza, mas morre afogado",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Afogamento em Pirassununga, cidade fora da região de governo de Araraquara e fora da lista de cidades vizinhas que interessam (só tragédias e estradas). Embora seja tragédia, Pirassununga não é cid"
   }
  ],
  "resumo": {
-  "nota baixa": 108,
-  "repetida": 28,
+  "nota baixa": 111,
+  "repetida": 29,
   "na fila": 19,
   "fora": 7,
   "publicada": 6,
