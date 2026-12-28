@@ -393,5 +393,25 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 17h48 (materias/2026-12-21-heloa-lanca-11-filmes-para-o-album-arida.json)",
   "em": "21/12/2026 17:18"
+ },
+ {
+  "id": "auto-olodum-abre-verao-com-bencao-e-40-anos-de-farao",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/olodum-abre-verao-com-bencao-e-40-anos-de-farao.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 10h18 (materias/2026-12-28-olodum-abre-verao-com-bencao-e-40-anos-de-farao.json)",
+  "em": "28/12/2026 09:48"
+ },
+ {
+  "id": "auto-unidos-da-tijuca-faz-pre-reveillon-com-samba-e-entrada",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/unidos-da-tijuca-faz-pre-reveillon-com-samba-e-entrada.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 10h18 (materias/2026-12-28-unidos-da-tijuca-faz-pre-reveillon-com-samba-e-entrada.json)",
+  "em": "28/12/2026 09:48"
  }
 ]
