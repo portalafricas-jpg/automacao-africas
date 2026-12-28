@@ -4,7 +4,8 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "vagas": {
   "operador a do comercio padaria araraquara luiz tonin atacadista e supermercados s a": "2026-12-22",
@@ -47,7 +48,11 @@
   "vendedor interno de pneus escandinavia araraquara maza tarraf": "2026-12-27",
   "profissional de business analyst pleno radix": "2026-12-27",
   "operador de producao pessoa com deficiencia local recapadora maza tarraf": "2026-12-27",
-  "cuidador a de caes autonomo mei na petme araraquara petme": "2026-12-27"
+  "cuidador a de caes autonomo mei na petme araraquara petme": "2026-12-27",
+  "fiscal de prevencao de perdas atacadao": "2026-12-28",
+  "analista testes senior administrador de redes": "2026-12-28",
+  "analista de dados vaga afirmativa para mulheres diversa bip brasil": "2026-12-28",
+  "especialista funcional salesforce field service pleno peers": "2026-12-28"
  },
  "posts": {
   "12 vagas de emprego em araraquara assai atacadista e cpfl energia": {
@@ -96,9 +101,17 @@
     "tela-2.jpg",
     "tela-3.jpg"
    ]
+  },
+  "4 vagas de emprego em araraquara atacadao diversa bip brasil e peers": {
+   "pasta": "araraquara/materias/vagas-2026-12-28",
+   "telas": [
+    "tela-1.jpg",
+    "tela-2.jpg",
+    "tela-3.jpg"
+   ]
   }
  },
  "tentativas": {
-  "2026-12-27": 1
+  "2026-12-28": 1
  }
 }
