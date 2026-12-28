@@ -731,7 +731,7 @@ def telas_instagram(m, feed, motivo):
     if m.get("serie_fixa"):
         # Agenda (Washington, 28/12/2026): todas as fotos originais dos eventos (Sesc, prefeitura etc.), limpas.
         # Nada da arte do site (que tem título por cima) e nenhuma foto de fora da agenda.
-        originais = [u for u in dict.fromkeys(re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")) if u.startswith("http")]
+        originais = [u for u in dict.fromkeys([m.get("imagem") or ""] + re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")) if u.startswith("http")]
         arte = arte_do_site(m["titulo"])
         if arte and originais:
             # tela 1 = a arte que o site cria para o Instagram; da tela 2 em diante, todas as originais dos eventos
