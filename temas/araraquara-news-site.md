@@ -38,6 +38,8 @@ Atualizado em 26/12/2026
 - Cartazes de cinema: refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
+- 28/12 (dia do jogo, 15 min antes da transmissão): post só dos jogos transmitidos pelo nosso canal, dizendo "daqui 15 minutos, acompanhe no app do Araraquara News a transmissão ao vivo do jogo X". Só futebol.
+- 28/12 (pós-jogo, noite do dia do jogo): matéria de pós-jogo de TODO jogo de futebol (não de outros esportes), feita a partir do conteúdo do Futebol Interior: resultado, o principal do jogo, lista de jogadores e o que mais interessar.
 - 28/12: cinema (semana de quinta e fim de semana de sábado) sai às 18h, no padrão aprovado, com cartazes do site do Moviecom.
 - 28/12 (pré-jogo, noite): um dia antes de cada jogo, à noite, matéria dizendo que amanhã tem o jogo; resumo de matérias já publicadas sobre o confronto (Futebol Interior e outras fontes de esporte), com valor do jogo; quando houver transmissão, "em breve" do vídeo e o vídeo incorporado. Protocolo na memória do esporte (agenda-esportiva).
 - 28/12 (dia do jogo): nada de manhã. 15 minutos antes da transmissão, post só dos jogos que vamos transmitir. Só futebol nesse post.
