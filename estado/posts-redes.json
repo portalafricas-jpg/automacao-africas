@@ -1,34 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Resumo do dia 02/12",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Livro reconstitui gravação do 1º disco de Cartola",
-    "link": "https://www.africas.com.br/noticia/livro-reconstitui-gravacao-do-1-disco-de-cartola"
-   },
-   {
-    "titulo": "Grupos femininos de samba enfrentam barreiras na Bahia",
-    "link": "https://www.africas.com.br/noticia/grupos-femininos-de-samba-enfrentam-barreiras-na-bahia"
-   },
-   {
-    "titulo": "Samba conquista espaços e Sorocaba vira casa de bambas",
-    "link": "https://www.africas.com.br/noticia/samba-conquista-espacos-e-sorocaba-vira-casa-de-bambas"
-   },
-   {
-    "titulo": "Turismo e aviação ligam Brasil e África na Expo",
-    "link": "https://www.africas.com.br/noticia/turismo-e-aviacao-ligam-brasil-e-africa-na-expo"
-   }
-  ],
-  "ig_media": "17965425905999509",
-  "ig_link": "https://www.instagram.com/reel/DgdlmcBBW5p/",
-  "fb_post": "1026674677154466",
-  "yt_video": "Zw_5Sh0lJRk",
-  "prioridade": "reels",
-  "publicado_em": "2026-12-02T22:06:28.555381+00:00"
- },
- {
   "titulo": "Ana Proença lança álbum de sambas inéditos de MG",
   "link": "https://www.africas.com.br/noticia/ana-proenca-lanca-album-de-sambas-ineditos-de-mg",
   "ig_media": "18135984163690016",
@@ -4284,5 +4255,19 @@
   "teste": "",
   "publicado_em": "2026-12-28T16:38:51.291441+00:00",
   "resumo": "O arquiteto baiano David Bastos, da DB Arquitetos, será responsável pela decoração do Camarote Brown no Carnaval de Salvador 2027, com margaridas suspensas e pilares inspirados no timbau."
+ },
+ {
+  "titulo": "Incra delimita quilombo Vovó Isabel em Nova Palma",
+  "link": "https://www.africas.com.br/noticia/incra-delimita-quilombo-vovo-isabel-em-nova-palma",
+  "ig_media": "18244744069319959",
+  "ig_link": "https://www.instagram.com/p/DhgI2qxBlJz/",
+  "fb_post": "103917485738096_1178140161649313",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/incra-delimita-quilombo-vovo-isabel-em-nova-palma1798482006.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-28T18:24:05.111157+00:00",
+  "resumo": "O Incra delimitou o território da comunidade quilombola Vovó Isabel/Rincão Santo Inácio, com 2.120,6 hectares, em Nova Palma, no Rio Grande do Sul. As 53 famílias aguardam o título da terra."
  }
 ]
