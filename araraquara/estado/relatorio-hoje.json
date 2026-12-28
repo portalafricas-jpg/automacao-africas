@@ -1544,16 +1544,168 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Ex-Corinthians, Romero acerta com Cerro e voltará a jogar com irmão gêmeo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:18",
+   "titulo": "Ex-atacante do Corinthians acerta retorno ao clube que o revelou e voltará a jogar com o irmão gêmeo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Falta de água em Brotas provoca prejuízos a moradores e comerciantes",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Falta de água em Brotas (cidade fora da região de governo de Araraquara e fora da lista). Não é tragédia nem problema de estrada; notícia de serviço local sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Enquete do Portal Fala Matão revela que 66,7% dos participantes avaliam negativamente os serviços de zeladoria urbana em",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Enquete de portal de Matão sobre zeladoria: não é fato útil, é opinião de enquete e release sem informação útil."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Calor e cheia do Rio Mogi atraem turistas a Cachoeira de Emas, em Pirassununga",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Turismo em Cachoeira de Emas, Pirassununga (fora da região de governo de Araraquara). Sem efeito direto no morador, conteúdo de engajamento leve."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Problemas mecânicos lideram os atendimentos nas rodovias da região",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Atendimentos em rodovias da região: informação útil para quem viaja pela região, ligada a rodovias que afetam o morador."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Médico orienta sobre como agir em casos de engasgo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "3: Orientação genérica de saúde (engasgo). Dica sem fato novo e sem vínculo local."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Personal organizer dá dicas para decorar a casa para a festa de Ano Novo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Dica de decoração para Ano Novo: conteúdo de lifestyle, sem utilidade local factual."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Romero, ídolo do Corinthians, acerta com clube que o revelou e volta a jogar com o irmão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: Romero, ex-Corinthians, acerto com clube fora dos quatro grandes como clube contratante; fonte não é das oficiais, e é notícia de jogador sem vínculo com a régua de fato confirmado do clube "
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Número de casamentos cresce quase 19% em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 7: Dado sobre casamentos em Araraquara: informação de cidade, de interesse do morador, com dado concreto."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Supercopa: Palmeiras anuncia venda exclusiva de ingressos para Sócios Avanti; veja datas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: venda exclusiva para sócios de Supercopa é divulgação de promoção de sócio-torcedor, cortada pela regra."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Villarreal oficializa a contratação de revelação do Campeonato Holandês",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: contratação de jogador de clube estrangeiro (Villarreal) por time fora dos quatro grandes; não é do Corinthians, Palmeiras, Santos ou São Paulo."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Athletico anuncia ex-Palmeiras e Grêmio como primeiro reforço para Libertadores 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: Athletico não está nos quatro grandes de São Paulo; contratação fora da régua."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Goiás anuncia a contratação do volante Patrick de Paula, revelado pelo Palmeiras e com passagem pelo Botafogo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube: Goiás não está nos quatro grandes; contratação fora da régua."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Confira o abre e fecha da Prefeitura de Araraquara no Ano-Novo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Serviço útil: expediente da Prefeitura de Araraquara no Ano-Novo, informação prática para o morador com prazo."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Férias seguras: Defesa Civil de Ibitinga orienta sobre os cuidados em rios e piscinas Segurança e... Com a chegada das f",
+   "fonte": "Prefeitura de Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Defesa Civil de Ibitinga: orientações gerais de segurança em rios e piscinas. É campanha de orientação, sem fato factual; a régua de região-oficial é filtrada e isto é dica genérica."
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Confira o abre e fecha da Prefeitura de Araraquara no Ano-Novo",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Natal e Ano Novo: o que abre e fecha em Araraquara"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Número de casamentos cresce quase 19% em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "14:19",
+   "titulo": "Problemas mecânicos lideram os atendimentos nas rodovias da região",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original sem informação suficiente para a matéria: é apenas o título e um conteúdo de navegação do site (menus, editorias, links de guia de compras). Não há dados sobre o atendimento nas rodovia"
   }
  ],
  "resumo": {
-  "nota baixa": 95,
-  "repetida": 39,
-  "na fila": 30,
+  "nota baixa": 106,
+  "repetida": 42,
+  "na fila": 33,
   "fora": 5,
-  "recusada pelo redator": 10,
+  "recusada pelo redator": 11,
   "publicada": 4,
   "recusada": 6,
-  "não abriu": 4
+  "não abriu": 5
  }
 }
