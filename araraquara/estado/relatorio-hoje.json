@@ -16,9 +16,17 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de falecimento: notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "00:49",
+   "titulo": "Umidade abaixo de 20% atinge mais de 2 mil cidades de 15 estados sob alerta amarelo",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Alerta de umidade baixa em 15 estados é nacional, sem efeito direto específico em Araraquara e região; não é caso de cidade da região. Sem fato local útil, abaixo da régua de entrada."
   }
  ],
  "resumo": {
-  "nota baixa": 2
+  "nota baixa": 3
  }
 }
