@@ -12,12 +12,12 @@
   "nome": "BIAGIONI (Via UPA Central)"
  },
  {
-  "id": "126",
-  "nome": "BUENO (Via Chácara Flora)"
+  "id": "174",
+  "nome": "BUENO (VIA CHÁCARA FLORA)"
  },
  {
-  "id": "136",
-  "nome": "CAMPUS VIA CAMPUS VILLE"
+  "id": "191",
+  "nome": "CAMPUS"
  },
  {
   "id": "130",
@@ -36,7 +36,7 @@
   "nome": "CORUJÃO SUL"
  },
  {
-  "id": "134",
+  "id": "192",
   "nome": "DISTRITO INDUSTRIAL III"
  },
  {
@@ -56,15 +56,15 @@
   "nome": "FUNDAÇÃO CASA / CR"
  },
  {
-  "id": "171",
-  "nome": "HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento)"
+  "id": "201",
+  "nome": "HORTÊNCIAS/ÁGUAS DO PAIOL (Via São Bento)"
  },
  {
-  "id": "202",
-  "nome": "IEDDA"
+  "id": "204",
+  "nome": "IEDA"
  },
  {
-  "id": "122",
+  "id": "167",
   "nome": "IGUATEMI / CECAP"
  },
  {
@@ -72,19 +72,19 @@
   "nome": "IMPERADOR"
  },
  {
-  "id": "145",
-  "nome": "Jardim Indaiá VIA MONTE CARLO"
+  "id": "143",
+  "nome": "INDAIÁ VIA MONTE CARLO"
  },
  {
   "id": "144",
   "nome": "Jardim Indaiá via Serra Azul"
  },
  {
-  "id": "147",
-  "nome": "MARIA LUIZA / VICTORIO DE SANTI"
+  "id": "200",
+  "nome": "MARIA LUIZA / VICTÓRIO DE SANTI"
  },
  {
-  "id": "148",
+  "id": "177",
   "nome": "MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)"
  },
  {
@@ -92,11 +92,11 @@
   "nome": "MORUMBI (Via Áster)/ GRAMADO"
  },
  {
-  "id": "150",
-  "nome": "PARQUE SÃO PAULO (Via Jatobás)"
+  "id": "181",
+  "nome": "PARQUE SÃO PAULO(VIA JATOBÁS)"
  },
  {
-  "id": "165",
+  "id": "183",
   "nome": "PINHEIRINHO / SHOPPING"
  },
  {
@@ -112,15 +112,15 @@
   "nome": "SACHS/ CERVEJARIA/ATACADÃO"
  },
  {
-  "id": "156",
-  "nome": "SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)"
+  "id": "198",
+  "nome": "SÃO JOSÉ( VIA CEDEFACE/HOSPITAL DOS OLHOS/UNIDADE DE RETAGUARDA DO MELHADO)/ SANTA ANGELINA (VIA CAMBUY)"
  },
  {
-  "id": "157",
+  "id": "184",
   "nome": "SELMIDEI"
  },
  {
-  "id": "159",
+  "id": "189",
   "nome": "UNIVERSAL / AMÉRICA"
  },
  {
@@ -128,19 +128,15 @@
   "nome": "VALE DO SOL (Via Damha)"
  },
  {
-  "id": "161",
-  "nome": "VALLE VERDE (Via Roxo)"
+  "id": "187",
+  "nome": "VALLE VERDE (VIA ROXO)"
  },
  {
-  "id": "158",
-  "nome": "VILA DOS IBIRÁS/ SELMIDEI"
+  "id": "199",
+  "nome": "VILA XAVIER SALTO GRANDE VIA SANTANA"
  },
  {
-  "id": "166",
-  "nome": "VILA XAVIER SALTO GRANDE via santana"
- },
- {
-  "id": "162",
+  "id": "188",
   "nome": "YOLANDA"
  }
 ]

@@ -80,8 +80,6 @@ gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW109
 
 
 
-
-
 <style>
     
 .modalDialog {
@@ -100,7 +98,8 @@ gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW109
   pointer-events: none;
 }
 
-.modalDialog:target {
+.modalDialog:target,
+.modalDialog.aberto {
   opacity:1;
   pointer-events: auto;
 }
@@ -135,10 +134,10 @@ gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW109
   -moz-border-radius: 12px;
   border-radius: 12px;
 }
-.close:hover { background: #7fc241; }
+.close:hover { background: #107832; }
 
 .minterno h1{
-    color: #7fc241;
+    color: #107832;
     font-weight: bold;
     font-size: 2.4em;
 }
@@ -159,7 +158,7 @@ a .aqui20, a .aqui21, a .aquicentro{
 }
 
 .aqui20{
-  background: #06631c;
+  background: #107832;
   width: 45%;
   margin: 20px 2.5%;
   float: left;
@@ -169,7 +168,7 @@ a .aqui20, a .aqui21, a .aquicentro{
 }
 
 .aqui21{
-  background: #06631c;
+  background: #107832;
   width: 45%;
   margin: 20px 2.5%;
   float: left;
@@ -179,7 +178,7 @@ a .aqui20, a .aqui21, a .aquicentro{
 }
 
 .aquicentro{
-  background: #6297cfff;
+  background: #107832;
   width: 90%;
   margin: 20px 5%;
   float: left;
@@ -191,7 +190,7 @@ a .aqui20, a .aqui21, a .aquicentro{
 }
 
 .minterno h2{
-    color: #6297cfff;
+    color: #107832;
     font-weight: 800;
     font-size: 2.4em;
 }
@@ -214,18 +213,41 @@ a .aqui20, a .aqui21, a .aquicentro{
 </style>
 
 
+<div id="openModal" class="modalDialog">
+    <div class="minterno">
+        <a href="#" title="Fechar" class="close" id="fecharPopup">X</a>
 
-       <!--
-        
-		<a href="fale_conosco.php"><div class="aquicentro">Central de Atendimento</div></a>
+       <h2>ATENÇÃO: <br>Nos dias 24 e 31/12 iremos operar com tabelas de sábados</h2>
 
+<p><b></b></p>
 
-       
-        
-        <a href="linha_extra_horario.php?extra=3"><div class="aquicentro">CLIQUE AQUI <BR>PARA ACESSAR OS HORÁRIOS</div></a>
+<!--
+<a href="linha_extra_horario.php?extra=3">
+    <div class="aquicentro">
+        <br>PARA ACESSAR OS HORÁRIOS
+    </div>
+</a> -->
+    </div>
+</div>
 
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', function () {
+    var popup = document.getElementById('openModal');
+    var fechar = document.getElementById('fecharPopup');
 
--->
+    if (popup) {
+        popup.classList.add('aberto');
+    }
+
+    if (fechar) {
+        fechar.addEventListener('click', function (event) {
+            event.preventDefault();
+            popup.classList.remove('aberto');
+        });
+    }
+});
+</script>
+
 
 <div class="banner">
     <script>
@@ -254,39 +276,38 @@ a .aqui20, a .aqui21, a .aquicentro{
                                                     <option value="123">ASSENTAMENTO BELA VISTA</option>
                                                     <option value="124">ATACADÃO</option>
                                                     <option value="125">BIAGIONI (Via UPA Central)</option>
-                                                    <option value="126">BUENO (Via Chácara Flora)</option>
-                                                    <option value="136">CAMPUS VIA CAMPUS VILLE</option>
+                                                    <option value="174">BUENO (VIA CHÁCARA FLORA)</option>
+                                                    <option value="191">CAMPUS</option>
                                                     <option value="130">CORUJÃO LESTE</option>
                                                     <option value="131">CORUJÃO NORTE</option>
                                                     <option value="132">CORUJÃO OESTE</option>
                                                     <option value="133">CORUJÃO SUL</option>
-                                                    <option value="134">DISTRITO INDUSTRIAL III</option>
+                                                    <option value="192">DISTRITO INDUSTRIAL III </option>
                                                     <option value="135">DUMONT </option>
                                                     <option value="137">FONTE / ALTOS DA VILA XAVIER</option>
                                                     <option value="138">FONTE / JD DAS ESTAÇÕES (Via SESI)</option>
                                                     <option value="139">FUNDAÇÃO CASA / CR</option>
-                                                    <option value="171">HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento)</option>
-                                                    <option value="202">IEDDA</option>
-                                                    <option value="122">IGUATEMI / CECAP</option>
+                                                    <option value="201">HORTÊNCIAS/ÁGUAS DO PAIOL (Via São Bento) </option>
+                                                    <option value="204">IEDA</option>
+                                                    <option value="167">IGUATEMI / CECAP</option>
                                                     <option value="142">IMPERADOR</option>
-                                                    <option value="145">Jardim Indaiá VIA MONTE CARLO</option>
+                                                    <option value="143">INDAIÁ VIA MONTE CARLO</option>
                                                     <option value="144">Jardim Indaiá via Serra Azul</option>
-                                                    <option value="147">MARIA LUIZA / VICTORIO DE SANTI</option>
-                                                    <option value="148">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
+                                                    <option value="200">MARIA LUIZA / VICTÓRIO DE SANTI </option>
+                                                    <option value="177">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
                                                     <option value="140">MORUMBI (Via Áster)/ GRAMADO</option>
-                                                    <option value="150">PARQUE SÃO PAULO (Via Jatobás)</option>
-                                                    <option value="165">PINHEIRINHO / SHOPPING</option>
+                                                    <option value="181">PARQUE SÃO PAULO(VIA JATOBÁS)</option>
+                                                    <option value="183">PINHEIRINHO / SHOPPING</option>
                                                     <option value="151">RAFAELA (Via Oitis)</option>
                                                     <option value="152">RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)</option>
                                                     <option value="154">SACHS/ CERVEJARIA/ATACADÃO</option>
-                                                    <option value="156">SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)</option>
-                                                    <option value="157">SELMIDEI</option>
-                                                    <option value="159">UNIVERSAL / AMÉRICA</option>
+                                                    <option value="198">SÃO JOSÉ( VIA CEDEFACE/HOSPITAL DOS OLHOS/UNIDADE DE RETAGUARDA DO MELHADO)/ SANTA ANGELINA (VIA CAMBUY)</option>
+                                                    <option value="184">SELMIDEI</option>
+                                                    <option value="189">UNIVERSAL / AMÉRICA </option>
                                                     <option value="160">VALE DO SOL (Via Damha)</option>
-                                                    <option value="161">VALLE VERDE (Via Roxo)</option>
-                                                    <option value="158">VILA DOS IBIRÁS/ SELMIDEI</option>
-                                                    <option value="166">VILA XAVIER SALTO GRANDE via santana</option>
-                                                    <option value="162">YOLANDA</option>
+                                                    <option value="187">VALLE VERDE (VIA ROXO)</option>
+                                                    <option value="199">VILA XAVIER SALTO GRANDE VIA SANTANA</option>
+                                                    <option value="188">YOLANDA</option>
                                             </select>
                     <input type="submit" class="procurar" name="procurar" value="Procurar">
                 </div>
@@ -304,39 +325,38 @@ a .aqui20, a .aqui21, a .aquicentro{
                                                     <option value="123">ASSENTAMENTO BELA VISTA</option>
                                                     <option value="124">ATACADÃO</option>
                                                     <option value="125">BIAGIONI (Via UPA Central)</option>
-                                                    <option value="126">BUENO (Via Chácara Flora)</option>
-                                                    <option value="136">CAMPUS VIA CAMPUS VILLE</option>
+                                                    <option value="174">BUENO (VIA CHÁCARA FLORA)</option>
+                                                    <option value="191">CAMPUS</option>
                                                     <option value="130">CORUJÃO LESTE</option>
                                                     <option value="131">CORUJÃO NORTE</option>
                                                     <option value="132">CORUJÃO OESTE</option>
                                                     <option value="133">CORUJÃO SUL</option>
-                                                    <option value="134">DISTRITO INDUSTRIAL III</option>
+                                                    <option value="192">DISTRITO INDUSTRIAL III </option>
                                                     <option value="135">DUMONT </option>
                                                     <option value="137">FONTE / ALTOS DA VILA XAVIER</option>
                                                     <option value="138">FONTE / JD DAS ESTAÇÕES (Via SESI)</option>
                                                     <option value="139">FUNDAÇÃO CASA / CR</option>
-                                                    <option value="171">HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento)</option>
-                                                    <option value="202">IEDDA</option>
-                                                    <option value="122">IGUATEMI / CECAP</option>
+                                                    <option value="201">HORTÊNCIAS/ÁGUAS DO PAIOL (Via São Bento) </option>
+                                                    <option value="204">IEDA</option>
+                                                    <option value="167">IGUATEMI / CECAP</option>
                                                     <option value="142">IMPERADOR</option>
-                                                    <option value="145">Jardim Indaiá VIA MONTE CARLO</option>
+                                                    <option value="143">INDAIÁ VIA MONTE CARLO</option>
                                                     <option value="144">Jardim Indaiá via Serra Azul</option>
-                                                    <option value="147">MARIA LUIZA / VICTORIO DE SANTI</option>
-                                                    <option value="148">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
+                                                    <option value="200">MARIA LUIZA / VICTÓRIO DE SANTI </option>
+                                                    <option value="177">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
                                                     <option value="140">MORUMBI (Via Áster)/ GRAMADO</option>
-                                                    <option value="150">PARQUE SÃO PAULO (Via Jatobás)</option>
-                                                    <option value="165">PINHEIRINHO / SHOPPING</option>
+                                                    <option value="181">PARQUE SÃO PAULO(VIA JATOBÁS)</option>
+                                                    <option value="183">PINHEIRINHO / SHOPPING</option>
                                                     <option value="151">RAFAELA (Via Oitis)</option>
                                                     <option value="152">RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)</option>
                                                     <option value="154">SACHS/ CERVEJARIA/ATACADÃO</option>
-                                                    <option value="156">SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)</option>
-                                                    <option value="157">SELMIDEI</option>
-                                                    <option value="159">UNIVERSAL / AMÉRICA</option>
+                                                    <option value="198">SÃO JOSÉ( VIA CEDEFACE/HOSPITAL DOS OLHOS/UNIDADE DE RETAGUARDA DO MELHADO)/ SANTA ANGELINA (VIA CAMBUY)</option>
+                                                    <option value="184">SELMIDEI</option>
+                                                    <option value="189">UNIVERSAL / AMÉRICA </option>
                                                     <option value="160">VALE DO SOL (Via Damha)</option>
-                                                    <option value="161">VALLE VERDE (Via Roxo)</option>
-                                                    <option value="158">VILA DOS IBIRÁS/ SELMIDEI</option>
-                                                    <option value="166">VILA XAVIER SALTO GRANDE via santana</option>
-                                                    <option value="162">YOLANDA</option>
+                                                    <option value="187">VALLE VERDE (VIA ROXO)</option>
+                                                    <option value="199">VILA XAVIER SALTO GRANDE VIA SANTANA</option>
+                                                    <option value="188">YOLANDA</option>
                                             </select>
                     <input type="submit" class="procurar" name="procurar" value="Procurar">
                 </div>
