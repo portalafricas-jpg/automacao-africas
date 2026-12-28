@@ -2576,10 +2576,18 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Notificação de falecimento: notas de falecimento não entram pelo robô (funerárias cadastram direto no site)."
+  },
+  {
+   "hora": "18:33",
+   "titulo": "Funcamp - SP abre processo seletivo para o cargo de auxiliar de serviços gerais em Campinas",
+   "fonte": "Busca Borborema",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo da Funcamp em Campinas: fora da região de Araraquara, sem fato de interesse para o morador. Edital/seleção de vaga comum, fora da linha editorial."
   }
  ],
  "resumo": {
-  "nota baixa": 164,
+  "nota baixa": 165,
   "repetida": 66,
   "na fila": 47,
   "fora": 6,
