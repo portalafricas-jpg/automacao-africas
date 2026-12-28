@@ -76,6 +76,7 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
 
 ## Falta
+- LEMBRAR O WASHINGTON (28/12): antes da próxima subida de ajustes, incluir a programação de alerta por categoria (esporte e cultura), com os disparos de agendas, pré-jogos e aviso de jogo. Pós-jogo sem alerta. Falta a segmentação por categoria no Expo e a chave APNs para iPhone.
 - Push no iPhone: criar a chave APNs na conta Apple e ligar ao Expo. Exige login e ok do Washington.
 - Confirmar o status da 71.0.0 na App Store Connect.
 - Google Play: a chave nova vale em 27/12 (11h25). Depois, o robô app-an-play.yml (11h35). Não há resultado registrado.
