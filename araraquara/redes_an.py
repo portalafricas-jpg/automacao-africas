@@ -732,7 +732,12 @@ def telas_instagram(m, feed, motivo):
         # Agenda (Washington, 28/12/2026): todas as fotos originais dos eventos (Sesc, prefeitura etc.), limpas.
         # Nada da arte do site (que tem título por cima) e nenhuma foto de fora da agenda.
         originais = [u for u in dict.fromkeys(re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")) if u.startswith("http")]
-        if originais:
+        arte = arte_do_site(m["titulo"])
+        if arte and originais:
+            # tela 1 = a arte que o site cria para o Instagram; da tela 2 em diante, todas as originais dos eventos
+            m = {**m, "fotos": originais}
+            feed = arte
+        elif originais:
             m = {**m, "fotos": originais}
             feed = originais[0]
         telas = telas_carrossel(m, feed)
@@ -752,6 +757,25 @@ def telas_instagram(m, feed, motivo):
 
 
 CAPA_PROPRIA_LIGADA = False
+
+
+def arte_do_site(titulo):
+    """Arte que o site cria para o Instagram (imagem do item no RSS do site, pelo título). None se não achar.
+    Pedido do Washington (28/12/2026): tela 1 do carrossel = esta arte, limpa."""
+    try:
+        xml = requests.get("https://www.araraquaranews.com.br/noticias.xml", timeout=60, headers=UA).text
+    except Exception:
+        return None
+    alvo = norm(titulo)
+    for it in re.split(r"<item>", xml, flags=re.I)[1:]:
+        t = re.search(r"<title[^>]*>(.*?)</title>", it, re.S)
+        tit = re.sub(r"^<!\[CDATA\[|\]\]>$", "", t.group(1).strip()) if t else ""
+        if norm(tit) != alvo:
+            continue
+        m = re.search(r"<media:content[^>]*url=[\"']([^\"']+)", it) or re.search(r"<enclosure[^>]*url=[\"']([^\"']+)", it) \
+            or re.search(r"<img[^>]+src=[\"']([^\"']+)", it)
+        return m.group(1).replace("&amp;", "&") if m else None
+    return None
 
 
 def fotos_da_origem(m):
