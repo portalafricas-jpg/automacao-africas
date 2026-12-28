@@ -30,9 +30,9 @@ loc = next(x for x in pedir("GET", f"/appStoreVersions/{vid}/appStoreVersionLoca
 info = pedir("GET", f"/apps/{APP}/appInfos")["data"][0]
 iloc = next(x for x in pedir("GET", f"/appInfos/{info['id']}/appInfoLocalizations")["data"]
             if x["attributes"]["locale"] == "pt-BR")
-pedir("PATCH", f"/appInfoLocalizations/{iloc['id']}",
-      {"data": {"type": "appInfoLocalizations", "id": iloc["id"], "attributes": {"subtitle": SUBTITULO}}})
-print("Subtítulo gravado")
+r0 = requests.patch(A + f"/appInfoLocalizations/{iloc['id']}", headers=H, timeout=120,
+                    json={"data": {"type": "appInfoLocalizations", "id": iloc["id"], "attributes": {"subtitle": SUBTITULO}}})
+print("Subtítulo:", "gravado" if r0.status_code < 300 else f"NÃO gravado, Apple respondeu {r0.status_code}: {r0.text[:300]}".replace("\n", " "))
 
 r = requests.patch(A + f"/appStoreVersionLocalizations/{loc['id']}", headers=H, timeout=120,
                    json={"data": {"type": "appStoreVersionLocalizations", "id": loc["id"], "attributes": {"whatsNew": NOVIDADES}}})
