@@ -2432,11 +2432,155 @@
    "categoria": "cotidiano",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Palmeiras renova com goleira Natascha e meio-campista Laís Estevam para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:18",
+   "titulo": "Palmeiras renova contrato do goleiro Bruno Bertinato até 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras anuncia renovação de contrato com Bruno Bertinato; veja detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de contrato de jogador do Palmeiras é política/bastidor de contrato sem fato relevante para Araraquara; fonte Gazeta Esportiva não é das nossas fontes de esporte. Nota 0 pela régua de clu"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras renova com atleta que nunca jogou, e torcedores reagem",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Matéria de opinião/reação de torcedores e fonte No Ataque; não é fato confirmado."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Ex-Corinthians deixa gigante argentino e acerta com time do Paraguai para jogar com irmão gêmeo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de ex-jogador do Corinthians em outro clube, rumor/bastidor de carreira sem fato de interesse local."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras anuncia renovação de goleiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (renovação de goleiro do Palmeiras, Bertinato); repetida e sem valor local."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Corinthians em 2027 tem uma prioridade que deixa os títulos bem atrás em enquete",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Enquete e opinião sobre prioridades do Corinthians; não é fato confirmado."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Ricardinho faz primeira reunião, e Corinthians anuncia mudanças na comissão técnica",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bastidor e política interna/comissão técnica do Corinthians; mudança de comissão não é fato de interesse para a régua de clubes."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Ricardinho se reúne com equipe do Corinthians, que anuncia sete saídas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 6 (primeira reunião de Ricardinho e saídas da comissão); repetida."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras anuncia acerto com ex-Grêmio para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Acerto com ex-Grêmio para 2027 é contratação anunciada do Palmeiras, mas fonte Portal Goleada não é das nossas fontes de esporte e o tema repete as renovações da lista; sem fato útil para Araraquar"
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras renova com goleiro até junho de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da notícia 1 (renovação de goleiro do Palmeiras até 2027); repetida."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Fundação CASA fecha 2026 com 149 municípios pactuados",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fundação CASA pactuação com municípios: balanço institucional genérico, sem efeito direto para o morador; fonte Portal ABC do ABC não é fonte do portal."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras renova com Natascha, goleira eleita craque do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de goleira do Palmeiras Feminino; contratação/renovação de clube grande, mas sem fato de interesse local e fonte fora das nossas fontes de esporte; repete o tema das renovações."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Presidente do Corinthians anuncia venda recorde de Duda Sampaio e busca de acordo por André Luiz",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Declaração de presidente do Corinthians sobre venda e acordo: política interna/bastidor do clube, fonte Meu Timão não é nossa fonte."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Laís Estevam renova com Palmeiras e mira retorno após um ano afastada por lesão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de atleta do Palmeiras Feminino após lesão; sem fato de interesse local, fonte fora das nossas fontes de esporte."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Palmeiras toma decisão sobre futuro de Bruno Bertinato e renova com goleiro até 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato das notícias 1 e 9 (Bertinato e renovação de goleiro do Palmeiras); repetida."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Corinthians mantém invencibilidade em casa contra xará e vence no NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Jogo de basquete NBB do Corinthians, não é o time de futebol grande de SP da régua; fonte Meu Timão não é nossa fonte. Sem fato de interesse local."
+  },
+  {
+   "hora": "18:19",
+   "titulo": "Falecimento de Victor Hugo Rocha dos Santos Grigolato, aos 27 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Notificação de falecimento: notas de falecimento não entram pelo robô (funerárias cadastram direto no site)."
   }
  ],
  "resumo": {
-  "nota baixa": 152,
-  "repetida": 60,
+  "nota baixa": 164,
+  "repetida": 66,
   "na fila": 47,
   "fora": 6,
   "recusada pelo redator": 16,
