@@ -913,7 +913,7 @@ def main():
         nome = fonte.get("nome", "")
         itens = ler_fonte(fonte, rodada)
         sem_data = [i for i in itens if not i["data"]]
-        if sem_data and nome not in primeira["fontes_iniciadas"]:
+        if sem_data and nome not in primeira["fontes_iniciadas"] and not fonte.get("primeira_leitura_publica"):
             forcados = 0
             for i in sem_data:
                 if FORCAR_PRIMEIRA_VEZ.search(i["titulo"]):

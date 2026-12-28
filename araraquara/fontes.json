@@ -216,6 +216,7 @@
   "url": "https://canaldopet.ig.com.br/",
   "janela_horas": 24,
   "padrao_link": "/",
+  "primeira_leitura_publica": true,
   "exigir": "pet|anima|cachorr|gato|c[aã]o|tutor|vacina|castra|ado[cç]|veterin"
  },
  {
