@@ -359,19 +359,6 @@ export default {
       } catch (e) {}
       return new Response('{"ok":false}', { status: 400, headers: cors });
     }
-    // teste de aviso: só para celulares inscritos hoje, com a chave do robô (META_TOKEN)
-    if (url.pathname === '/api/teste-aviso' && env.ARQ && env.META_TOKEN && url.searchParams.get('k') === env.META_TOKEN) {
-      const hoje = new Date().toISOString().slice(0, 10);
-      const msgs = [];
-      let cursor;
-      do {
-        const r = await env.ARQ.list({ prefix: 'tk:', cursor });
-        for (const k of r.keys) { const v = k.metadata; if (v && v.d === hoje) msgs.push({ to: v.token, title: 'Teste', body: 'Aviso de teste do Araraquara News.', data: { tipo: 'teste' }, sound: 'default', channelId: 'noticias' }); }
-        cursor = r.list_complete ? undefined : r.cursor;
-      } while (cursor);
-      await mandarExpo(env, msgs);
-      return new Response(JSON.stringify({ ok: true, enviados: msgs.length }), { headers: cors });
-    }
     // Áudio da matéria (R2), com avanço/retrocesso (pedaços por Range)
     if (url.pathname.startsWith('/api/audio/') && env.AUDIO) {
       const chave = 'm/' + url.pathname.slice(11).replace(/[^a-z0-9-]/g, '') + '.mp3';
