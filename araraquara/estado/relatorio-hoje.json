@@ -1360,16 +1360,128 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Clube (Bahia) é de fora dos quatro grandes de São Paulo e a notícia é de contratação de zagueiro com 'provocação' ao rival; conteúdo de meme/bastidor sem relação com Araraquara. Cortar."
+  },
+  {
+   "hora": "13:18",
+   "titulo": "4 vagas de emprego em Araraquara: Atacadão, Diversa Bip Brasil e Peers",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Homem em bicicleta motorizada é morto a tiros por dupla em moto no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Crime sem cidade no título, interior de SP sem ligação com Araraquara; fora da região de governo. Nota 0 por não haver vínculo com a região."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "De volta ao Tricolor: João Klauss é anunciado como novo atacante do Grêmio",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação do Grêmio, clube fora dos quatro grandes de São Paulo e sem ligação com Araraquara."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Ecovias Noroeste Paulista informa o cronograma, de 28/12/2026 a 3/1/2027 - São Carlos no Toque",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Cronograma de obras da Ecovias em rodovia de São Carlos/região; não é tragédia, nem interdição grave com efeito direto no morador de Araraquara. Notícia de rotina."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras acerta a renovação de contrato com a goleira Natascha",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de goleira do Palmeiras feminino: fato confirmado, mas é esporte dos quatro grandes sem vínculo com Araraquara; renovação anunciada entra na régua só como fato confirmado, porém o clube f"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Ladrões furtam torneiras e fiação elétrica em creche de Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Furto em creche de Matão. Crime deve ir para policial, mas por ser o mesmo fato da notícia 12 (creche do Jardim São José, Matão), vale apenas uma. Mantida como duplicata."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Unidade de Saúde é furtada e vandalizada em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Furto e vandalismo em UBS de Matão: mesmo fato da notícia 12 (UBS da Vila Pereira). Repetida."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Romero, ex-Corinthians, acerta com novo clube e terá companhia de irmão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de acerto de jogadora com novo clube: não é fato confirmado da Ferroviária nem dos quatro grandes; rumor/acerto de transferência sem fonte oficial, nota 0."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Palmeiras renova com Natascha, craque do Paulistão Feminino",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Renovação de Natascha com o Palmeiras: mesmo fato dos itens 4 e 9. Sem vínculo com Araraquara e fora da régua de esporte útil."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Natascha, melhor jogadora do Paulistão Feminino, renova com o Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Renovação de Natascha com o Palmeiras: mesmo fato dos itens 4 e 8. Sem vínculo com Araraquara."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Calor extremo faz CBAt cobrar mudança na largada da São Silvestre",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Pedido de antecipação da largada da São Silvestre por calor: é notícia de organização de prova em São Paulo, sem efeito direto em Araraquara e sem ser informação do próximo jogo de um dos quatro gr"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "SP tem alerta de onda de calor, tempestade e granizo nesta segunda; veja cidades",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Alerta de onda de calor e tempestade no estado de SP, sem cidade específica da região na notícia; sem efeito direto e não é previsão local para Araraquara. Notícia genérica nacional/estadual."
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Creche do Jardim São José é furtada e criminosos passam mais de duas horas dentro da unidade; UBS da Vila Pereira também",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Furto em creche e UBS de Matão (cidade da região): caso factual de crime com vítimas e serviço de saúde afetado. Crime deve ir para policial, mas a cidade é de fora de Araraquara; regra fixa m"
+  },
+  {
+   "hora": "13:19",
+   "titulo": "Creche do Jardim São José é furtada e criminosos passam mais de duas horas dentro da unidade; UBS da Vila Pereira também",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 82,
-  "repetida": 35,
-  "na fila": 27,
+  "nota baixa": 91,
+  "repetida": 38,
+  "na fila": 28,
   "fora": 5,
   "recusada pelo redator": 9,
   "publicada": 4,
   "recusada": 6,
-  "não abriu": 2
+  "não abriu": 3
  }
 }
