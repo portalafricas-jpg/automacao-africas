@@ -1320,10 +1320,34 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Mais de 190 cidades ingressam ou renovam cadastro no Mapa do Turismo Brasileiro em dezembro",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Cadastro no Mapa do Turismo sem ligação direta com Araraquara e região; notícia nacional/estadual sem efeito direto e sem informação útil para o morador."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Campanha leao amigo incentiva destinacao do imposto de renda para projetos voltados as criancas e adolescentes",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: [REGIÃO-OFICIAL] campanha de incentivo à destinação do imposto de renda: institucional, sem fato local útil nem prazo/serviço claro. Fora da régua de filtro para prefeituras da região."
+  },
+  {
+   "hora": "12:33",
+   "titulo": "Dezembro Vermelho: Prefeitura promove ação de prevenção e testagem rápida DE HIV, sífilis e hepatites B e C 28/12/2026 C",
+   "fonte": "Prefeitura de Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: [REGIÃO-OFICIAL] Dezembro Vermelho: campanha de conscientização sobre HIV/sífilis/hepatites com testagem. Campanha genérica, data comemorativa; não é caso factual nem serviço com prazo claro. Nota "
   }
  ],
  "resumo": {
-  "nota baixa": 77,
+  "nota baixa": 80,
   "repetida": 35,
   "na fila": 27,
   "fora": 5,
