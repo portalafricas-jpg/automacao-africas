@@ -13,6 +13,29 @@ Dados fixos do Araraquara News: App Store ID 6476938050, bundle br.com.araraquar
 
 ---
 
+## Acesso que já existe (não pedir ao Washington)
+Tudo abaixo já está ligado. Não pergunte ao Washington por chave, senha ou login. Ele só dá o "sim" nas ações que mexem na loja ou gastam crédito.
+
+| O que | Como acessar | Quem usa |
+|---|---|---|
+| Repositório | `portalafricas-jpg/automacao-africas` (anexado com access=push). Clone em `/home/claude/automacao-africas` | Claude, direto |
+| Robôs (GitHub Actions) | `gh api -X POST .../actions/workflows/NOME.yml/dispatches -f ref=main`. Ver resultado com `gh run view ID --log` | Claude, direto |
+| Chaves (App Store Connect, Expo, Cloudflare) | Ficam nos segredos do GitHub. Nenhuma conversa lê o valor. Só os robôs usam, dentro de um workflow | Só os robôs |
+| Apple App Store Connect | Só por workflow (ex.: `app-an-ver-versoes.yml`). Dados: app 6476938050, chave TLWVT7GWDT, emissor a7095f27-98a1-4d57-9d36-74e4e3d958ba | Robôs |
+| Expo / EAS (builds) | Só por workflow (`app-an-montar.yml`). Projeto `@africasplay/araraquara-news`. Páginas dos builds: https://expo.dev/accounts/africasplay/projects/araraquara-news/builds | Robôs |
+| Site da App Store Connect (visual, só se precisar) | https://appstoreconnect.apple.com | Washington, se for preciso |
+| Servidor do app (Cloudflare) | `app-an/servidor/wrangler.toml`; prévia do app: https://app-araraquara.africasplay.workers.dev | Robô `app-an-previa.yml` |
+| Telas e textos da loja | `lojas/ficha/` (telas), `lojas/` (scripts) | Claude, direto |
+| Modelo de iPad aprovado (Canva) | https://www.canva.com/design/DAF6FP73y-4/d9gY6HVsfnilB4Uept2t2g/edit (modelo do Seicho, usado só como referência) | Referência |
+
+Regras de acesso:
+- Leitura (ver versões, ver telas, ver logs): faça sem perguntar.
+- Escrita na loja, revogar certificado, enviar para análise, gastar crédito de build: só com o "sim" do Washington, dito na hora, dizendo o que vai acontecer.
+- Não tente ler segredo do GitHub: o valor nunca aparece. Listar nomes também é bloqueado pelo proxy daqui (403).
+- Não tente chamar a Apple ou o Expo direto da conversa. O caminho que funciona é o workflow.
+- Se um workflow falhar com 403 de proxy, leia `~/.ccr/README.md` antes de tentar outra coisa.
+
+
 ## Passo 1. Ver o estado atual
 1. Rode `app-an-ver-versoes.yml`.
 2. Leia o log. Cada linha `VERSAO` mostra versão, estado e build.
