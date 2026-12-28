@@ -88,10 +88,34 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "2: Previsão do tempo genérica para Cândido Rodrigues, cidade da região. Não há temporal, estrago ou alerta; é previsão de rotina sem informação útil relevante. Previsão de chuva forte entraria, mas aq"
+  },
+  {
+   "hora": "03:04",
+   "titulo": "Previsão do tempo hoje para Taquaritinga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de ch",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "03:04",
+   "titulo": "Onda de calor esquenta quase 2 mil cidades em 11 estados sob alerta vermelho até terça (29)",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Onda de calor nacional, cerca de 2 mil cidades em 11 estados. Sem efeito direto específico em Araraquara e região; notícia nacional sem efeito direto aqui."
+  },
+  {
+   "hora": "03:04",
+   "titulo": "Previsão do tempo hoje para Rincão (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+   "fonte": "Busca Rincão",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Previsão do dia para Rincão, cidade da região. Previsão genérica do dia sem alerta; o portal já publica previsão de Araraquara diariamente, mas a de Rincão não tem informação de risco. Não é tragéd"
   }
  ],
  "resumo": {
-  "nota baixa": 6,
-  "repetida": 5
+  "nota baixa": 8,
+  "repetida": 6
  }
 }
