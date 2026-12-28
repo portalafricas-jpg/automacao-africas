@@ -15,5 +15,5 @@ jobs:
         env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}" }
         run: |
           q='{ __type(name: "App") { fields { name } } }'
-          curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql -d "$(python3 -c 'import json,sys;print(json.dumps({"query":sys.argv[1]}))' "$q")" | head -c 3000
+          curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql -d "$(python3 -c 'import json,sys;print(json.dumps({"query":sys.argv[1]}))' "$q")" | python3 -c "import json,sys,re;d=json.load(sys.stdin);f=[x['name'] for x in d['data']['__type']['fields']];print('CAMPOS',[n for n in f if re.search('redential|ertif|ppleTeam|ign',n)])"
           echo
