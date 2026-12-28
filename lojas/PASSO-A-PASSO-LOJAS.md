@@ -36,6 +36,36 @@ Regras de acesso:
 - Se um workflow falhar com 403 de proxy, leia `~/.ccr/README.md` antes de tentar outra coisa.
 
 
+## Acesso para ler sites, ler fotos e postar (já existe)
+Fonte: a tabela "O que cada caminho faz" do `CLAUDE.md` do repositório. Antes de mexer em qualquer um, confira o arquivo.
+
+**Ler sites e notícias**
+- Pesquisa e leitura de página pública: ferramentas de busca e leitura (WebSearch e WebFetch). Use primeiro.
+- Fontes do Araraquara News (prefeituras, sites, Instagram, esporte): `araraquara/fontes.json`. Feeds RSS são gravados pelo `robo.yml` (Áfricas) e pelo `araraquara.yml` (Araraquara News).
+- Instagram profissional (ler posts e números): consulta oficial da Meta dentro de um robô. Exemplo: `ferramentas/teste_fotosclientes.py` com o workflow `teste-legendas.yml`. Nunca pelo navegador: sem login, a página do Instagram não mostra nada.
+- E-mails (africas, contato, redação e os do Araraquara News): conector Gmail. Triagem automática em `triagem.yml`.
+
+**Ler e buscar fotos**
+- Google Drive: Biblioteca Araraquara News e as pastas do Áfricas. Conector Google Drive (busca e leitura).
+- Banco de fotos dos robôs: usado pelos workflows de vídeo e carrossel.
+- Regra das fotos: foto com nome da pessoa, conferida pela pasta de origem. Foto sem relação com a matéria não entra.
+
+**Postar**
+- Site do Áfricas: gravar no RSS da categoria, em `feeds/`, pelo `robo.yml`. Nunca pelo painel do site.
+- Site do Araraquara News: gravar no RSS, em `araraquara/feeds/`, pelo `araraquara.yml`. Matéria avulsa: `an-publicar-materia.yml`. Nunca pelo painel (pede captcha).
+- Redes do Áfricas: `redes.yml` (Instagram e Facebook), `tiktok.yml` (TikTok, como rascunho até a auditoria), `linkedin.yml` e `linkedin-pagina.yml`, `threads.yml`, e os workflows `yt-*.yml` (YouTube).
+- Redes do Araraquara News e do Portal Cidade: `an-redes.yml`.
+- Seicho-No-Ie Araraquara: `seicho.yml`, pasta `seicho/`.
+- Páginas pessoais do Washington: `ao-vivo.yml`, com a conta pessoal.
+- Comentário APP (Instagram e Facebook, a cada 2 minutos): `comentarios.yml`.
+- Página de envio de material (fotos, vídeos e matéria da rua ou do WhatsApp): https://claude.ai/artifact/6jLYBJTzLgvwpZmQJ3ehc8. Não é caminho dos sites: os sites já são automáticos, pelo RSS e pela triagem de e-mail.
+
+**Regras de postagem**
+- Prévia antes de publicar, exceto matéria de assessoria, que entra direto no site pelo fluxo.
+- Ação que mexe em conta de rede ou na loja: só com o "sim" do Washington (ver a regra de acesso acima).
+
+---
+
 ## Passo 1. Ver o estado atual
 1. Rode `app-an-ver-versoes.yml`.
 2. Leia o log. Cada linha `VERSAO` mostra versão, estado e build.
