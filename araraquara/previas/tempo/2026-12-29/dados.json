@@ -1,0 +1,160 @@
+{
+ "araraquara": {
+  "cidade": "Araraquara",
+  "dia": "2026-12-29",
+  "max": 35,
+  "min": 24,
+  "chuva_prob": 16,
+  "chuva_mm": 0.0,
+  "vento": 15,
+  "umidade_min": 33,
+  "umidade_max": 82,
+  "codigo": 1,
+  "texto": "Poucas nuvens",
+  "horas": {
+   "manha": {
+    "temp": 29,
+    "chuva": 0,
+    "codigo": 0
+   },
+   "tarde": {
+    "temp": 35,
+    "chuva": 10,
+    "codigo": 1
+   },
+   "noite": {
+    "temp": 29,
+    "chuva": 2,
+    "codigo": 0
+   }
+  },
+  "fonte": "Open-Meteo"
+ },
+ "regiao": [
+  {
+   "cidade": "Matão",
+   "dia": "2026-12-29",
+   "max": 37,
+   "min": 25,
+   "chuva_prob": 6,
+   "chuva_mm": 0.0,
+   "vento": 15,
+   "umidade_min": 29,
+   "umidade_max": 75,
+   "codigo": 1,
+   "texto": "Poucas nuvens",
+   "horas": {
+    "manha": {
+     "temp": 31,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 37,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "noite": {
+     "temp": 30,
+     "chuva": 2,
+     "codigo": 0
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Américo Brasiliense",
+   "dia": "2026-12-29",
+   "max": 34,
+   "min": 23,
+   "chuva_prob": 16,
+   "chuva_mm": 1.2,
+   "vento": 13,
+   "umidade_min": 38,
+   "umidade_max": 84,
+   "codigo": 55,
+   "texto": "Garoa forte",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 34,
+     "chuva": 2,
+     "codigo": 1
+    },
+    "noite": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 0
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "São Carlos",
+   "dia": "2026-12-29",
+   "max": 35,
+   "min": 23,
+   "chuva_prob": 14,
+   "chuva_mm": 0.2,
+   "vento": 15,
+   "umidade_min": 34,
+   "umidade_max": 81,
+   "codigo": 51,
+   "texto": "Garoa fraca",
+   "horas": {
+    "manha": {
+     "temp": 29,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 35,
+     "chuva": 6,
+     "codigo": 0
+    },
+    "noite": {
+     "temp": 28,
+     "chuva": 2,
+     "codigo": 0
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibaté",
+   "dia": "2026-12-29",
+   "max": 33,
+   "min": 23,
+   "chuva_prob": 14,
+   "chuva_mm": 0.2,
+   "vento": 15,
+   "umidade_min": 40,
+   "umidade_max": 80,
+   "codigo": 51,
+   "texto": "Garoa fraca",
+   "horas": {
+    "manha": {
+     "temp": 28,
+     "chuva": 0,
+     "codigo": 0
+    },
+    "tarde": {
+     "temp": 33,
+     "chuva": 6,
+     "codigo": 0
+    },
+    "noite": {
+     "temp": 27,
+     "chuva": 2,
+     "codigo": 0
+    }
+   },
+   "fonte": "Open-Meteo"
+  }
+ ],
+ "dia": "TERÇA-FEIRA, 29 DEZ"
+}

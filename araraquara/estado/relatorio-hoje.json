@@ -2696,10 +2696,26 @@
    "categoria": "esporte",
    "destino": "publicada",
    "detalhe": "Palmeiras renova com o goleiro Bruno Bertinato"
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Flaco homenageia Palermo, maior ídolo do Boca Juniors",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem e vídeo especial do clube (Flaco/Palermo, Boca Juniors): bastidor, homenagem e conteúdo institucional sem fato confirmado do Palmeiras. Régua manda nota 0."
+  },
+  {
+   "hora": "19:33",
+   "titulo": "Torcedores detonam preço dos ingressos para a Supercopa do Brasil",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Reclamação de torcedores sobre preço de ingresso é opinião/repercussão, não fato confirmado. A Supercopa (Flamengo x Palmeiras) não é fato de Araraquara; sem informação de fato confirmado e sem lig"
   }
  ],
  "resumo": {
-  "nota baixa": 176,
+  "nota baixa": 178,
   "repetida": 67,
   "na fila": 48,
   "fora": 6,

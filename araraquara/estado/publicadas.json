@@ -8179,5 +8179,20 @@
   "credito_imagem": "Divulgação/Palmeiras",
   "veiculo": "Revista PLACAR",
   "publicado_em": "2026-12-28T22:18:04.288419+00:00"
+ },
+ {
+  "titulo": "Previsão do tempo em Araraquara para 29 dez",
+  "linha_fina": "Máxima de 35° e chance de chuva de 16%",
+  "corpo_html": "<p>A previsão para Araraquara nesta terça-feira, 29 de dezembro, é de poucas nuvens, com máxima de 35° e mínima de 24°. A chance de chuva é de 16%.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-29/2.jpg' alt='Previsão por período'>\n<p>Veja como fica ao longo do dia: a manhã, a tarde e a noite.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-29/3.jpg' alt='Previsão nas cidades da região'>\n<p>Na região: Matão, de 25° a 37°, com 6% de chance de chuva; Américo Brasiliense, de 23° a 34°, com 16% de chance de chuva; São Carlos, de 23° a 35°, com 14% de chance de chuva; Ibaté, de 23° a 33°, com 14% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2026-12-29-araraquara",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-29/1.jpg",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão do tempo em Araraquara para 29 dez",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2026-12-28T22:34:01.539032+00:00",
+  "publicado_em": "2026-12-28T22:34:01.539049+00:00"
  }
 ]
