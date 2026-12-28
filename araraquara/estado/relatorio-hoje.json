@@ -592,10 +592,18 @@
    "categoria": "esporte",
    "destino": "recusada pelo redator",
    "detalhe": "Post de Instagram do Palmeiras com caráter de memória/efemérides, sem fato novo, sem informação de próximo jogo, resultado atual ou notícia urgente. Pela régua de esporte dos quatro grandes (nota 6 ap"
+  },
+  {
+   "hora": "09:15",
+   "titulo": "Viagem Animal por Juliana Stephani",
+   "fonte": "Canal do Pet (iG)",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Título e resumo não trazem informação alguma sobre o fato (apenas 'Viagem Animal por Juliana Stephani'), sem data, local ou evento. Não há como classificar como útil; nota 0 por falta de conteúdo v"
   }
  ],
  "resumo": {
-  "nota baixa": 34,
+  "nota baixa": 35,
   "repetida": 20,
   "na fila": 10,
   "fora": 4,
