@@ -600,11 +600,51 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Título e resumo não trazem informação alguma sobre o fato (apenas 'Viagem Animal por Juliana Stephani'), sem data, local ou evento. Não há como classificar como útil; nota 0 por falta de conteúdo v"
+  },
+  {
+   "hora": "09:21",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DA SRA. LUCIA FINCATTI SILVEIRA",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "09:21",
+   "titulo": "Homem de 34 anos morre afogado em rio no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato sem local em Araraquara ou região de governo (interior de SP genérico); não há ligação com a região, nota 0."
+  },
+  {
+   "hora": "09:21",
+   "titulo": "De virada, Corinthians vence xará União Corinthians pelo NBB",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians vence União Corinthians pelo NBB: jogo de basquete de clube de Ribeirão Preto/Corinthians fora da régua; a fonte é Identidade Corinthiana (não é perfil oficial do clube nem busca de fat"
+  },
+  {
+   "hora": "09:21",
+   "titulo": "Falecimento de Lucia Fincatti Silveira, aos 81 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de falecimento: pela regra, notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "09:21",
+   "titulo": "Primeira mulher a comandar fazenda da família, produtora lidera 2,4 mil hectares e tem colheitadeira rosa",
+   "fonte": "Busca Boa Esperança do Sul",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de produtora rural de outro estado/região sem ligação com Araraquara e região; conteúdo de revista de agronegócio, sem efeito direto local, nota 0."
   }
  ],
  "resumo": {
-  "nota baixa": 35,
-  "repetida": 20,
+  "nota baixa": 39,
+  "repetida": 21,
   "na fila": 10,
   "fora": 4,
   "recusada pelo redator": 4,
