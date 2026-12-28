@@ -83,7 +83,29 @@ def respostas_pela_pagina():
             achado[t] = "recusou"
         elif (r.get("fotos") or 0) or (r.get("videos") or 0):
             achado.setdefault(t, "material")
+            alertar_material(t, r.get("fotos") or 0, r.get("videos") or 0, r)
     return achado
+
+
+CORTE_ALERTA = "2026-12-28T17:00"
+
+
+def alertar_material(token, fotos, videos, resposta):
+    """Alerta no celular quando a assessoria manda material pela página (uma vez por envio)."""
+    if str(resposta.get("quando", "")) < CORTE_ALERTA:  # envios anteriores a 28/12/2026 não geram alerta
+        return
+    try:
+        sys.path.insert(0, os.path.join(PASTA, "ferramentas"))
+        import alerta_celular as AL
+        materia = next((t for t, v in ler(ESPERA, {}).items() if v.get("token") == token), "") or "pauta sem título"
+        partes = [f"{fotos} foto(s)"] + ([f"{videos} vídeo(s)"] if videos else ["sem vídeo ainda"])
+        collab = ("collab: " + ", ".join(resposta.get("collabs") or [])) if resposta.get("collab") == "sim" else "sem collab"
+        redes = ", ".join(resposta.get("redes") or []) or "nenhuma rede"
+        AL.alerta(f"form-{token}-{resposta.get('quando', '')}",
+                  f"Material da assessoria chegou: {materia[:60]}",
+                  f"{resposta.get('email', '')} mandou pelo formulário: {', '.join(partes)}. {collab}. Redes: {redes}. Matéria: {materia}.")
+    except Exception as erro:
+        print("Alerta do material não enviado:", erro)
 
 
 def tem_material(msg):
