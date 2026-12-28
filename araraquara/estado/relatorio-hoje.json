@@ -224,11 +224,36 @@
    "categoria": "regiao",
    "destino": "na fila",
    "detalhe": "nota 7: Matão é cidade da região; alerta de calor extremo e ar seco até terça-feira é informação útil de saúde e clima. Categoria regiao por ser outra cidade."
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Calor de 37°C e alerta máximo do INMET para Araraquara e região",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Previsão: Araraquara pode chegar a 37°C nesta quarta"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Américo Brasiliense sob Grande Perigo por calor e chuva à noite",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "06:03",
+   "titulo": "Calor extremo e ar seco: Matão segue em alerta até terça-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
   "nota baixa": 11,
-  "repetida": 14,
-  "na fila": 3
+  "repetida": 15,
+  "na fila": 3,
+  "fora": 2
  }
 }
