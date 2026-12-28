@@ -5,7 +5,7 @@ on:
       qual:
         description: O que testar
         type: choice
-        options: [legendas, respostas, repetidas, prefeituras, vagas, seguidores, fotosclientes, semresposta]
+        options: [legendas, respostas, repetidas, prefeituras, vagas, seguidores, fotosclientes, semresposta, falaararaquara]
         default: legendas
 permissions:
   contents: read
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests pillow numpy "opencv-contrib-python-headless<5" cryptography
+      - run: pip install -q trafilatura googlenewsdecoder requests pillow numpy "opencv-contrib-python-headless<5" cryptography
       - env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
