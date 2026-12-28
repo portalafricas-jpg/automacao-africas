@@ -397,6 +397,7 @@ export default {
       try { const o = await (await env.ASSETS.fetch(new Request(url.origin + '/onibus.json'))).json(); if (o && o.linhas && o.linhas.length) extra.onibus = { avisos: [...(o.avisos || []), ...((extra.onibus || {}).avisos || []).filter(() => !(extra.onibus || {}).exemplo)], linhas: o.linhas, fonte: o.fonte }; } catch (e) {}
       let clima = null; try { clima = await tempo(); } catch (e) {}
       let lista = [], erro = null;
+      const extrasDaSemana = new Set();
       try { lista = await noticias(); } catch (e) { erro = String(e.message || e); }
       const rssLista = lista.slice();  // só o que o site trouxe agora (sem a semana do robô)
       try {
@@ -407,7 +408,7 @@ export default {
         for (const n of await semana()) {
           const chaves = [n.id, slug(n.titulo), resumo(n)].filter(Boolean);
           if (chaves.some((c) => vistos.has(c))) continue;
-          chaves.forEach((c) => vistos.add(c)); extras.push(n);
+          chaves.forEach((c) => vistos.add(c)); extras.push(n); extrasDaSemana.add(n.id);
         }
         lista = [...lista, ...extras];
       } catch (e) {}
@@ -417,7 +418,8 @@ export default {
       const datas = rssLista.map((n) => new Date(n.data).getTime()).filter((t) => !isNaN(t));
       const menorData = datas.length ? Math.min(...datas) : 0;
       try { lista = await arquivo(env, lista); } catch (e) {}
-      if (datas.length && !erro) lista = lista.filter((n) => sitio.has(slug(n.titulo)) || !(new Date(n.data).getTime() >= menorData));
+      // Sai do app o que não está mais no site e não veio da semana do robô (o arquivo guarda até 150; antes, a matéria antiga ficava para sempre).
+      if (datas.length && !erro) lista = lista.filter((n) => sitio.has(slug(n.titulo)) || extrasDaSemana.has(n.id));
       lista = semRepetidas(lista);
       let audios = new Set();
       try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
