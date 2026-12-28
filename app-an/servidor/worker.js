@@ -339,6 +339,13 @@ async function enviarAvisos(env) {
 export default {
   // 6h de Brasília: relê a programação do Moviecom para o dia (o app e o robô das matérias usam esta leitura)
   async scheduled(evento, env, ctx) {
+    // a cada minuto: refaz a cópia da Home (apaga a guardada e monta de novo, que fica no cache por 2 min)
+    if (evento.cron === '* * * * *') {
+      const chave = new Request('https://app-araraquara.africasplay.workers.dev/api/home');
+      await caches.default.delete(chave);
+      ctx.waitUntil(this.fetch(chave, env, ctx));
+      return;
+    }
     if (evento.cron === '*/10 * * * *') { ctx.waitUntil(enviarAvisos(env)); return; }
     if (env.ARQ) await env.ARQ.delete('moviecom');
     let base = {}; try { base = await (await env.ASSETS.fetch(new Request('https://app-araraquara.africasplay.workers.dev/filmes.json'))).json(); } catch (e) {}

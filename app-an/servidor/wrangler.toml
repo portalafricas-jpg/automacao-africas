@@ -24,4 +24,4 @@ bucket_name = "app-an-audios"
 
 # 6h de Brasília (9h UTC): leitura diária da programação do Moviecom; a cada 10 min: avisos no celular
 [triggers]
-crons = ["0 9 * * *", "*/10 * * * *"]
+crons = ["0 9 * * *", "*/10 * * * *", "* * * * *"]
