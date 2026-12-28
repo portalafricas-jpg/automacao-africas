@@ -72,10 +72,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Previsão do tempo genérica para Borborema, sem alerta, estrago ou informação de serviço útil; a régua não prevê previsão diária para cidades da região. Também não há fato novo relevante e a previsã"
+  },
+  {
+   "hora": "02:48",
+   "titulo": "Previsão do tempo hoje para Nova Europa (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Nova Europa",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "02:49",
+   "titulo": "Previsão do tempo hoje para Cândido Rodrigues (SP): Muitas nuvens o dia todo, com aberturas de sol",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Previsão do tempo genérica para Cândido Rodrigues, cidade da região. Não há temporal, estrago ou alerta; é previsão de rotina sem informação útil relevante. Previsão de chuva forte entraria, mas aq"
   }
  ],
  "resumo": {
-  "nota baixa": 5,
-  "repetida": 4
+  "nota baixa": 6,
+  "repetida": 5
  }
 }
