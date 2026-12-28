@@ -1,0 +1,20 @@
+name: Teste - arte da agenda no site
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  arte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 ferramentas/arte_agenda_teste.py
+      - run: |
+          git config user.name "claude-robo"
+          git config user.email "robo@africasplay.local"
+          git add araraquara/previas/arte-agenda-site.jpg 2>/dev/null || true
+          git commit -m "teste: arte da agenda no site (só para conferir)" || echo "nada novo"
+          git push origin HEAD:main || true
