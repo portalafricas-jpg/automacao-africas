@@ -263,7 +263,7 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
         r["titulo"] = f"{serie}: {r.get('titulo', '').split(':', 1)[-1].strip()}"
     links = links_do_site()
     tmp = tempfile.mkdtemp()
-    fotos, blocos, arrobas, vistas = [], [], set(), set()
+    fotos, blocos, arrobas, vistas, nomes_fotos = [], [], set(), set(), []
     for i, ev in enumerate(eventos[:10]):
         foto = foto_do_evento(ev, mats, guia, pasta_guia, tmp, i, posts)
         if foto:      # a mesma foto não aparece em dois eventos
@@ -277,6 +277,7 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
         partes = [f"<h2>{ev['nome']}</h2>"]
         if foto:
             fotos.append(foto)
+            nomes_fotos.append({"titulo": ev["nome"], "apoio": (ev.get("onde") or ev.get("quando") or "")[:45]})
             partes.append(f"@@FOTO{len(fotos) - 1}@@")
         info = " | ".join(x for x in [f"<strong>Quando:</strong> {ev['quando']}", f"<strong>Onde:</strong> {ev['onde']}",
                                        f"<strong>Entrada:</strong> {ev['preco']}" if ev.get("preco") and "não informado" not in ev["preco"] else ""] if x)
@@ -303,6 +304,8 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
     pronta = TA.montar(m, urls[:1], fotos[0][2], None, f"agenda-cultural-{tipo}-{ini:%Y-%m-%d}", TA.SITE)
     pronta["fonte_nome"], pronta["veiculo"] = "Agenda cultural do Araraquara News", "site"
     pronta["serie_fixa"] = True
+    # nome do evento de cada foto, para a tela do carrossel (Washington, 28/12/2026): o nome vem do próprio evento
+    pronta["telas_titulos"] = [{"foto": urls[k][0], **nomes_fotos[k]} for k in range(len(urls))]
     if not teste:
         TA.gravar(os.path.join(PASTA, pasta_rel, "materia.json"), pronta)
     return pronta, f"{len(eventos)} eventos, {len(fotos)} fotos"
