@@ -3,6 +3,7 @@
 Atualizado em 28/12/2026
 
 ## Como está hoje
+- Fala Araraquara: descartado como fonte por Washington em 28/12 (o site proíbe por escrito o uso por inteligência artificial). Não propor de novo. Fotos com crédito Fala Araraquara ou Flávio Fernandes seguem bloqueadas.
 - Araraquara Agora fora de tudo: não é fonte, não entra por RSS, página ou busca. O robô descarta os itens dele (26/12).
 - Portal Morada só com caso policial ou tragédia (26/12). Esporte só das fontes de esporte.
 - Canal do Pet (iG) é fonte de página, janela de 24 h, só com palavras de animais. Publica na primeira leitura (28/12).
