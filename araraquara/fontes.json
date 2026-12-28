@@ -210,6 +210,15 @@
   "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos"
  },
  {
+  "nome": "Canal do Pet (iG)",
+  "categoria": "cotidiano",
+  "tipo": "pagina",
+  "url": "https://canaldopet.ig.com.br/",
+  "janela_horas": 24,
+  "padrao_link": "/",
+  "exigir": "pet|anima|cachorr|gato|c[aã]o|tutor|vacina|castra|ado[cç]|veterin"
+ },
+ {
   "nome": "Busca Prefeitura de Araraquara",
   "categoria": "cotidiano",
   "tipo": "busca",
