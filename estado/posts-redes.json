@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Sonic, capoeirista de Guaratuba, leva bronze no Brasileiro",
-  "link": "https://www.africas.com.br/noticia/sonic-capoeirista-de-guaratuba-leva-bronze-no-brasileiro",
-  "ig_media": "18083310158752635",
-  "ig_link": "https://www.instagram.com/p/Dgdr2iwFKOD/",
-  "fb_post": "103917485738096_1150249531105043",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/12/sonic-capoeirista-de-guaratuba-leva-bronze-no-brasileiro1796221202.jpg",
-  "categoria": "Protagonistas",
-  "publicado_em": "2026-12-02T23:00:38.668336+00:00",
-  "resumo": "O capoeirista Joaquim de Andrade de Almeida, o Sonic, de 7 anos, conquistou o terceiro lugar no Campeonato Brasileiro de Capoeira, em Maricá (RJ), e já garantiu vaga no VMB 13, previsto para 2027."
- },
- {
   "titulo": "Ferrugem lança \"Legado\" com releituras de Alcione",
   "link": "https://www.africas.com.br/noticia/ferrugem-lanca-legado-com-releituras-de-alcione",
   "ig_media": "18127850782721368",
@@ -4271,5 +4259,38 @@
   "teste": "",
   "publicado_em": "2026-12-28T20:09:01.164388+00:00",
   "resumo": "Ministério da Igualdade Racial e CNPq abrem dois editais com R$ 5 milhões para estudos sobre desigualdades étnico-raciais. Inscrições vão até fevereiro e março de 2027."
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo do dia 28/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Morre Luiz Alves, baixista do Som Imaginário",
+    "link": "https://www.africas.com.br/noticia/morre-luiz-alves-baixista-do-som-imaginario"
+   },
+   {
+    "titulo": "Incra delimita quilombo Vovó Isabel em Nova Palma",
+    "link": "https://www.africas.com.br/noticia/incra-delimita-quilombo-vovo-isabel-em-nova-palma"
+   },
+   {
+    "titulo": "Editais de R$ 5 milhões para pesquisas sobre igualdade racial",
+    "link": "https://www.africas.com.br/noticia/editais-de-r-5-milhoes-para-pesquisas-sobre-igualdade-racial"
+   },
+   {
+    "titulo": "Coletivo Coletores abre exposição em Araras (SP)",
+    "link": "https://www.africas.com.br/noticia/coletivo-coletores-abre-exposicao-em-araras-sp"
+   },
+   {
+    "titulo": "Unidos da Tijuca faz Pré-Réveillon com samba e entrada grátis",
+    "link": "https://www.africas.com.br/noticia/unidos-da-tijuca-faz-pre-reveillon-com-samba-e-entrada-gratis"
+   }
+  ],
+  "ig_media": "18431665414157328",
+  "ig_link": "https://www.instagram.com/reel/DhghmrNurrk/",
+  "fb_post": "1633556851873252",
+  "yt_video": "glcC21hzV1I",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-28T22:01:01.551242+00:00"
  }
 ]
