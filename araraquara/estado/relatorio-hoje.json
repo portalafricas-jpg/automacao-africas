@@ -520,14 +520,46 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "0: Benedito Bentes é bairro de Maceió (AL), fonte TNH1. Sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "08:49",
+   "titulo": "Comerciante desaparecido é encontrado morto em Ibitinga",
+   "fonte": "Busca Ibitinga",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Ibitinga (região de governo). Mesmo fato já coberto no portal: 'Empresário de Ibitinga é encontrado morto em canavial na zona rural'. Não há fato novo. Crime em cidade da região vai para policial, mas"
+  },
+  {
+   "hora": "08:49",
+   "titulo": "Homem morre arrastado por enxurrada em SP; temporal causa alagamentos e estragos em várias cidades",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 6: Morte por enxurrada em SP, de cidade fora de Araraquara e região (fonte MT Hoje, fato sem ligação direta). Temporal com estragos e morte: tragédia. Não é de Araraquara; fica como regiao, nota "
+  },
+  {
+   "hora": "08:49",
+   "titulo": "Campinas fecha sete parques após temporal; veja locais e estragos da chuva",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "4: Fechamento de parques em Campinas após temporal. Campinas não está na lista de cidades da região nem é vizinha de Araraquara listada; não há efeito direto para o morador de Araraquara. Notícia de o"
+  },
+  {
+   "hora": "08:49",
+   "titulo": "Homem morre arrastado por enxurrada em SP; temporal causa alagamentos e estragos em várias cidades",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Fato ocorreu na cidade de São Paulo (Brasilândia) e em várias cidades do interior paulista, fora da região de governo de Araraquara. Não há ligação direta com Araraquara e região, e o texto é uma notí"
   }
  ],
  "resumo": {
-  "nota baixa": 30,
-  "repetida": 19,
-  "na fila": 8,
+  "nota baixa": 31,
+  "repetida": 20,
+  "na fila": 9,
   "fora": 4,
-  "recusada pelo redator": 2,
+  "recusada pelo redator": 3,
   "publicada": 1,
   "recusada": 1
  }
