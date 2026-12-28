@@ -60,6 +60,7 @@ Atualizado em 25/12/2026
 
 - Carrossel com números grandes (regra do Washington, 26/12/2026): matéria do Araraquara News com número forte no texto (porcentagem, dinheiro, mil ou milhão, quantidades de dois dígitos ou mais) e só uma foto ganha carrossel no nosso padrão: capa de fundo, 2 ou 3 telas de número e tela do APP. Datas, horas e anos não contam. Vale em todas as redes que usam carrossel (Instagram, Facebook, Threads, Portal Cidade). Código: araraquara/redes_an.py, telas_numeros e tem_numeros.
 
+- 28/12: carrossel de AGENDA do Araraquara News: todas as fotos originais dos eventos (Sesc e outros), limpas, na ordem da agenda; nunca a arte do site com título por cima.
 - 28/12: carrossel do Araraquara News. 1ª tela = a arte que o site cria para o Instagram, limpa. A partir da 2ª tela = foto original limpa, SEM texto por cima (nem fala, nem número, nem sobre o título). Texto sobre foto ficou desligado (redes_an.py: telas_com_texto e telas_numeros).
 
 ## Reels do AN (modelo aprovado em 23/12/2026)
