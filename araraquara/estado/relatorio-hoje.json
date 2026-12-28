@@ -1496,11 +1496,35 @@
    "categoria": "policial",
    "destino": "recusada pelo redator",
    "detalhe": "Recusada: a cidade do fato é Matão, fora da região de Araraquara? Não: Matão está na região de governo de Araraquara, então a regra permitiria. Porém o texto original tem contradições de data (domingo"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Santos encaminha saída de zagueiro para clube paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Santos encaminha saída de zagueiro para clube paulista",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: encaminhamento de saída de zagueiro para clube paulista é rumor/negociação sem fato confirmado. Política de clube e bastidor de transferência não entram; fonte não é do perfil oficial."
+  },
+  {
+   "hora": "13:48",
+   "titulo": "Palmeiras determina valor milionário para negociar Flaco López",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: valor de venda estipulado para o jogador é rumor/interesse de negociação, sem fato confirmado (contratação, renovação ou saída confirmada). Cortado pela régua de clube."
   }
  ],
  "resumo": {
-  "nota baixa": 92,
-  "repetida": 38,
+  "nota baixa": 94,
+  "repetida": 39,
   "na fila": 29,
   "fora": 5,
   "recusada pelo redator": 10,
