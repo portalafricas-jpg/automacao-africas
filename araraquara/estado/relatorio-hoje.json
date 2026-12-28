@@ -784,15 +784,135 @@
    "categoria": "cotidiano",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Confira o abre e fecha da Prefeitura de Araraquara no Ano-Novo",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Prefeitura de Araraquara [SEMPRE]: expediente de fim de ano com prazo e atendimento ao público. Serviço útil."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Homem de 34 anos morre afogado em rio no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Afogamento em rio no interior de SP sem vínculo com Araraquara e região; não se sabe a cidade."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Nápoles acerta negócio de 11 milhões por jogador apontado ao Benfica e há detalhe insólito",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Negócio do Nápoles com jogador ligado ao Benfica: não é clube dos quatro grandes de SP, rumor/negociação de outro clube."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Aumento no consumo e falha em equipamento provocam falta de água em Brotas",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Falta de água em Brotas, cidade fora da região de governo de Araraquara; serviço essencial interrompido, mas já há matéria recente de falta de água em Ibaté. Avaliar como repetida com cautela: Brotas "
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Homem é preso após furtar Centro Afro em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 8: Crime em Araraquara (furto ao Centro Afro com prisão): vai para policial, cidade no título. Notícia de caso factual com prisão."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Unidades do Sesi estão com inscrições abertas para o projeto 'Super Férias'",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Inscrições abertas no Sesi para projeto 'Super Férias': serviço útil com prazo, de unidades da região. Verificar se há unidade em Araraquara."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Viagens de fim de ano: veja a expectativa de movimento nas rodovias da região",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "5: Expectativa de movimento nas rodovias da região no fim de ano: informação útil, mas sem fato novo grave; fim de semana/feriado."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Ex-São Paulo acerta com novo clube na Coreia do Sul após 4 temporadas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Ex-São Paulo em clube sul-coreano: não é notícia do clube atual dos quatro grandes; fora da régua."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Palmeiras observa reforços estrangeiros, mesmo com diminuição",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Palmeiras observa reforços: rumor/interesse de mercado, sem fato confirmado."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Procon-AM renova contrato de R$ 3,8 milhões com a Sasi Comunicação usando dinheiro do fundo do consumidor; veja document",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Procon-AM e contrato em Manaus: fora de Araraquara e região, sem vínculo e marcado como [CLUBE] por engano."
+  },
+  {
+   "hora": "10:18",
+   "titulo": "Corinthians acerta venda de André ao futebol italiano; veja valores",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Corinthians acerta venda de André: contratação/saída confirmada de clube dos quatro grandes de SP."
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Confira o abre e fecha da Prefeitura de Araraquara no Ano-Novo",
+   "fonte": "RSS Prefeitura de Araraquara (ecrie20)",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Corinthians acerta venda de André ao futebol italiano; veja valores",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o texto original é sobre venda de jogador do Corinthians ao Napoli, sem ligação com Araraquara e região. Notícia de esporte de clube de São Paulo só entra como próximo jogo, resultado, pós-j"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Homem é preso após furtar Centro Afro em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: GCM prende suspeito por furto e incêndio no Centro Afro"
+  },
+  {
+   "hora": "10:19",
+   "titulo": "Unidades do Sesi estão com inscrições abertas para o projeto 'Super Férias'",
+   "fonte": "Busca Araraquara",
+   "categoria": "cultura",
+   "destino": "recusada pelo redator",
+   "detalhe": "Texto original insuficiente: é apenas o cabeçalho e o menu do site, com uma frase de chamada (\"Iniciativa oferece atividades culturais, esportivas e recreativas para as crianças\") e o título. Não há i"
   }
  ],
  "resumo": {
-  "nota baixa": 47,
-  "repetida": 24,
-  "na fila": 14,
+  "nota baixa": 53,
+  "repetida": 26,
+  "na fila": 18,
   "fora": 5,
-  "recusada pelo redator": 4,
+  "recusada pelo redator": 6,
   "publicada": 2,
-  "recusada": 2
+  "recusada": 3
  }
 }
