@@ -771,7 +771,7 @@ function Player({ id, parado }) {
   const w = Math.min(width, 520) - (parado ? 36 : 0); const h = Math.round((w * 9) / 16);
   const url = `https://www.youtube-nocookie.com/embed/${id}?autoplay=${parado ? 0 : 1}&playsinline=1&rel=0`;
   const video = Platform.OS === 'web' ? <iframe src={url} style={{ width: w, height: h, border: 0 }} allow="autoplay; encrypted-media; fullscreen" allowFullScreen />
-    : <View style={{ width: w, height: h }}><WebView source={{ uri: url }} allowsFullscreenVideo allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} /></View>;
+    : <View style={{ width: w, height: h }}><WebView source={{ html: `<!doctype html><html><body style="margin:0;background:#000"><iframe src="${url}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></body></html>`, baseUrl: 'https://www.africas.com.br/' }} allowsFullscreenVideo allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} /></View>;
   return <View>{video}<VerNaTV id={id} /></View>;
 }
 // Ver na Smart TV (pedido do Washington, 17/12/2026): abre o vídeo no app do YouTube, que tem o botão de transmitir para a TV
