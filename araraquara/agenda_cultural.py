@@ -321,7 +321,9 @@ def main():
         pronta, motivo = montar_agenda(tipo, serie, ini, dias, teste=True)
         print(json.dumps(pronta, ensure_ascii=False, indent=1)[:6000] if pronta else f"Não sairia: {motivo}")
         return
-    if agora.weekday() not in SERIES or agora.hour < 7:
+    # 28/12/2026 (Washington): a Agenda cultural de segunda sai às 20h; as outras séries continuam a partir das 7h
+    hora_minima = 20 if agora.weekday() == 0 else 7
+    if agora.weekday() not in SERIES or agora.hour < hora_minima:
         return
     tipo, serie, dias = SERIES[agora.weekday()]
     chave = f"{tipo}-{agora:%Y-%m-%d}"
