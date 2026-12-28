@@ -1328,11 +1328,27 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Declaração polêmica de ex-jogador sobre condições de contrato e vestiário do Corinthians é bastidor/opinião/política interna do clube: nota 0 pela régua. Não é fato confirmado (resultado, p"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "GCM prende homem por furto e incêndio no Centro Afro de Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Santos aceita pagar salário integral de Gabigol para renovar empréstimo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Santos: negociação de empréstimo do atacante Gabigol é rumor/bastidor (\"Peixe tenta convencer\", \"Raposa segue com postura de vender\"), não é fato confirmado. Régua: rumor e 'interesse' = no"
   }
  ],
  "resumo": {
-  "nota baixa": 103,
-  "repetida": 27,
+  "nota baixa": 104,
+  "repetida": 28,
   "na fila": 18,
   "fora": 7,
   "publicada": 6,
