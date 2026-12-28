@@ -911,5 +911,26 @@
     "Quais convidados especiais devem participar das Bênçãos de janeiro?"
    ]
   }
+ },
+ {
+  "token": "6lxukMIQRtvptA",
+  "dados": {
+   "nome": "Patrícia",
+   "assessoria": "Marrese Assessoria",
+   "email": "patricia@marreseassessoria.com.br",
+   "materia": "Coletivo Coletores abre exposição em Araras (SP)",
+   "artista": "o Coletivo Coletores",
+   "link": "https://www.africas.com.br/noticia/coletivo-coletores-abre-exposicao-em-araras-sp",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube"
+   ],
+   "pedido": "convite",
+   "evento": "a exposição \"Signos de Resistência, Bordas da Memória: De Maior\"",
+   "fala": "Em 16 de janeiro de 2027, o Coletivo Coletores abre no Centro Cultural de Araras, no interior de São Paulo, a exposição \"Signos de Resistência, Bordas da Memória: De Maior\", que celebra os 18 anos do coletivo. A entrada é gratuita e a mostra fica em cartaz até 14 de março de 2027. Antes, no dia 17 de janeiro, às 20h30, haverá um videomapping na Igreja Matriz da cidade. Mais informações no Áfricas Play.",
+   "perguntas": []
+  }
  }
 ]
