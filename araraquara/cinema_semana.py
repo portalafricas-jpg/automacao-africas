@@ -47,7 +47,7 @@ def main():
     tent = est.setdefault("tentativas", {})
     fds = hoje.weekday() == 5 and est.get("fds") != dia and tent.get("fds-" + dia, 0) < 6
     quinta_pendente = hoje.weekday() == 3 and est.get("semana") != f"{hoje:%G-%V}" and tent.get("semana-" + dia, 0) < 6
-    if hoje.hour < 7 or (est.get("dia") == dia and not fds and not quinta_pendente):
+    if hoje.hour < 18 or (est.get("dia") == dia and not fds and not quinta_pendente):   # 28/12: cinema às 18h (noite)
         return
     with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "robo-araraquara"}), timeout=60) as r:
         dados = json.load(r)

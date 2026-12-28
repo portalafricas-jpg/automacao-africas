@@ -38,6 +38,10 @@ Atualizado em 26/12/2026
 - Cartazes de cinema: refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
+- 28/12: cinema (semana de quinta e fim de semana de sábado) sai às 18h, no padrão aprovado, com cartazes do site do Moviecom.
+- 28/12 (pré-jogo, noite): um dia antes de cada jogo, à noite, matéria dizendo que amanhã tem o jogo; resumo de matérias já publicadas sobre o confronto (Futebol Interior e outras fontes de esporte), com valor do jogo; quando houver transmissão, "em breve" do vídeo e o vídeo incorporado. Protocolo na memória do esporte (agenda-esportiva).
+- 28/12 (dia do jogo): nada de manhã. 15 minutos antes da transmissão, post só dos jogos que vamos transmitir. Só futebol nesse post.
+- 28/12: segunda: agendas da semana (cultura e esporte). Sexta: Sextou, que cobre o fim de semana.
 - 28/12 (janela noturna, de segunda a quinta): cultura, esporte, cinema e streaming entram das 20h à meia-noite, encaixados. Esporte geral às 21h30 e futebol às 22h, sempre com o evento do dia seguinte. O Sesc (um dia antes de cada show) também sai à noite, a partir das 20h.
 - 28/12: vagas de emprego continuam de manhã (a partir das 8h10), fora da janela noturna. Não é campanha da noite.
 - 28/12 (agenda de terça a quinta): à noite, uma matéria por evento cultural ou esportivo do dia seguinte. Fontes: Sesc, SESI, Prefeitura. Câmara Municipal só entra para política, nunca para cultura ou esporte.
