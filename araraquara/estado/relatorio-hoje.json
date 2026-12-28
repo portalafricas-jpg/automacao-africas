@@ -2208,10 +2208,26 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Fundação CASA pactua apoio a jovens em Araraquara"
+  },
+  {
+   "hora": "17:04",
+   "titulo": "São Paulo tem alerta vermelho de onda de calor em 617 municípios na quarta-feira (30)",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Onda de calor em 617 municípios de São Paulo: notícia estadual sem ligação direta com Araraquara e região; já houve matéria recente sobre onda de calor na região (máximas de até 39 °C em 14 municíp"
+  },
+  {
+   "hora": "17:04",
+   "titulo": "Tic, tac... Restam apenas 3 dias para garantir sua associação à temporada 2027 pelos valores de 2026!",
+   "fonte": "Instagram Ferroviária",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Campanha de venda de associação ao Sócio Locomotiva (promoção de clube/produto, divulgação de sócio-torcedor): não é notícia e não é divulgada de graça."
   }
  ],
  "resumo": {
-  "nota baixa": 142,
+  "nota baixa": 144,
   "repetida": 47,
   "na fila": 44,
   "fora": 5,
