@@ -39,7 +39,8 @@ Atualizado em 26/12/2026
 
 ## Regras e decisões do Washington (com a data)
 - 28/12 (fim de semana, regra do Washington): sexta às 18h sai o Sextou, o pré-jogo de todos os esportes do fim de semana e o streaming (tudo de uma vez, à noite, para a pessoa ter a programação de casa). Streaming é sempre na sexta, mesmo se o filme estrear na quarta; não anunciar a estreia separadamente.
-- 28/12 cinema de fim de semana: sexta às 18h30.
+- 28/12 cinema de fim de semana: sexta às 18h30, e também no sábado de manhã, intercalado com a cultura (a partir das 9h, um evento por horário).
+- 28/12 (links dos gols da rodada): o Washington envia o link do YouTube; o robô não baixa vídeo, só incorpora a fonte. Depois das 21h ou 22h no domingo.
 - 28/12 sábado: a partir das 9h (nunca às 7h, as pessoas estão descansando). Cultura e cinema intercalados, um evento por horário, a partir das 9h, e nunca batendo com matéria de notícia (notícia tem prioridade). Esporte: jogos do sábado a partir das 10h, de manhã. Sábado tem a cara de cultura e esporte, e o streaming já saiu na sexta.
 - 28/12 domingo: mesma pegada do sábado, a partir das 9h, com a programação cultural de manhã e os jogos do dia. No fim do domingo, depois das 21h ou 22h, o resultado da rodada do futebol com os gols (link do YouTube incorporado da fonte; não há acesso a vídeo direto).
 - 28/12 previsão do tempo: todos os dias. Redes sociais: publicação a cada 15 minutos.
