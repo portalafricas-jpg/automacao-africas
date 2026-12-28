@@ -388,6 +388,13 @@ def desenhar_tela_texto(foto_url, item, credito):
             y += fa.size * 1.18
     else:
         texto = item["texto"] if item["tipo"] == "titulo" else f"“{item['texto']}”"
+        if item["tipo"] == "titulo" and item.get("data"):
+            # data do evento grande em cima, no padrão dos números (Washington, 28/12/2026)
+            fd, ld = R.caber(d, item["data"], "extra", 150, larg - 2 * m, 260, entrelinha=1.02)
+            yd = 110
+            for linha in ld:
+                d.text((m, yd), linha, font=fd, fill=R.COR_AMARELO, stroke_width=3, stroke_fill=(0, 0, 0))
+                yd += fd.size * 1.02
         f, linhas = R.caber(d, texto, "forte", 64, larg - 2 * m - 36, 420)
         passo = f.size * 1.18
         fa = R.fonte("media", 36)
@@ -415,7 +422,7 @@ def telas_agenda(m, capa, originais):
         t = titulos.get(foto)
         if not t or not t.get("titulo"):
             continue
-        item = {"tipo": "titulo", "texto": t["titulo"], "apoio": t.get("apoio", "")}
+        item = {"tipo": "titulo", "texto": t["titulo"], "apoio": t.get("apoio", ""), "data": t.get("data", "")}
         try:
             pecas.append((f"{norm(m['titulo']).replace(' ', '-')[:40]}-evento{len(pecas) + 1}",
                           desenhar_tela_texto(foto, item, m.get("credito", ""))))

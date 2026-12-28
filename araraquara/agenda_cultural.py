@@ -277,7 +277,7 @@ def montar_agenda(tipo, serie, ini, dias, teste=False):
         partes = [f"<h2>{ev['nome']}</h2>"]
         if foto:
             fotos.append(foto)
-            nomes_fotos.append({"titulo": ev["nome"], "apoio": (ev.get("onde") or ev.get("quando") or "")[:45]})
+            nomes_fotos.append({"titulo": ev["nome"], "apoio": (ev.get("onde") or "")[:45], "data": (ev.get("quando") or "")[:40]})
             partes.append(f"@@FOTO{len(fotos) - 1}@@")
         info = " | ".join(x for x in [f"<strong>Quando:</strong> {ev['quando']}", f"<strong>Onde:</strong> {ev['onde']}",
                                        f"<strong>Entrada:</strong> {ev['preco']}" if ev.get("preco") and "não informado" not in ev["preco"] else ""] if x)
