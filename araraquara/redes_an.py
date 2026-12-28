@@ -521,6 +521,18 @@ def url_tela_app():
     return None
 
 
+def ig_carrosseis(ig, token, urls, legenda):
+    """Instagram aceita até 10 telas por carrossel. Passando de 10, divide em partes iguais (nenhuma com uma tela só)
+    e publica um carrossel por parte, cada um com a mesma legenda. Devolve o id do primeiro."""
+    import math
+    n = math.ceil(len(urls) / 10)
+    tam = math.ceil(len(urls) / n)
+    pids = []
+    for i in range(0, len(urls), tam):
+        pids.append(ig_carrossel(ig, token, urls[i:i + tam], legenda))
+    return pids[0] if pids else None
+
+
 def ig_carrossel(ig, token, urls, legenda):
     filhos = [meta("POST", f"{ig}/media", token, {"image_url": u, "is_carousel_item": "true"})["id"] for u in urls]
     for f in filhos:
@@ -778,9 +790,10 @@ def telas_instagram(m, feed, motivo):
         tela_app = url_tela_app()
         if len([t for t in telas if t]) < 2:
             return None
+        # 28/12/2026 (Washington): sem limite de telas; passando de 10, vira mais de um carrossel (ig_carrosseis).
         telas = [t for t in telas if t and t != tela_app]
         if tela_app:
-            telas = telas[:9] + [tela_app]
+            telas = telas + [tela_app]
         return telas
     if falecimento(m):
         # Falecimento (Washington, 28/12/2026): tela 1 = foto original, sem nada por cima;
@@ -919,7 +932,7 @@ def refazer_instagram(link, itens, estado):
     textos, _ = chamadas(m)
     ig, tok = contas()["instagram"]
     telas = telas_instagram(m, feed, motivo)
-    pid = ig_carrossel(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, feed, textos["instagram"])
+    pid = ig_carrosseis(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, feed, textos["instagram"])
     log(f"   {'carrossel com ' + str(len(telas)) + ' telas' if telas else 'foto única'}: publicado ({pid})")
     guardar_fotos_biblioteca(m)
     estado.setdefault("posts_ig", {})[pid] = m["link"]
@@ -1075,7 +1088,7 @@ def main():
                             log(f"   o Instagram não aceitou o vídeo ({str(e)[:120]}); vão as imagens")
                     if not pid:
                         telas = telas_instagram(m, img, motivo)
-                        pid = ig_carrossel(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, img, textos["instagram"])
+                        pid = ig_carrosseis(ig, tok, telas, textos["instagram"]) if telas else ig_feed(ig, tok, img, textos["instagram"])
                     if telas:
                         log(f"   carrossel com {len(telas)} telas")
                     estado.setdefault("posts_ig", {})[pid] = m["link"]
