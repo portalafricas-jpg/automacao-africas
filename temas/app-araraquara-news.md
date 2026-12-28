@@ -87,3 +87,11 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - CONEXOES.md
 - lojas/estado/ultima-montagem.json
 - anuncios/estado/admob.json
+
+## Build iOS 71.0.1 travado no certificado (28/12/2026)
+- Telas: 5 telas novas COMPLETE nos tamanhos 6,7, 6,5, 5,5 e iPad 13 e 12,9 (lidas na loja). A versão 71.0.1 continua em preparação.
+- Build: o `app-an-montar.yml` (ios, producao) cria um certificado de distribuição novo a cada execução (`lojas/credenciais_ios.py`). A chave privada desse certificado só existe na pasta temporária da execução e não é guardada em lugar nenhum (nem no repositório, nem no Expo, nem nos segredos: o proxy não deixa listar os nomes dos segredos, e os valores nunca são lidos).
+- Por isso o build do dia 25 funcionou (certificado criado naquela execução), e os seguintes travam com 409: a conta Apple já tem o certificado de distribuição do limite.
+- Tentativas: (1) build com versão 71.0.0 por engano (corrigido para 71.0.1 no app.json); (2) assinatura remota do Expo (`credentialsSource: remote`): travou, o Expo não tem credencial iOS guardada; revertido.
+- Caminho para destravar: revogar um certificado de distribuição antigo na conta Apple (só com o "sim" do Washington), rodar o build, e guardar a chave do certificado novo como segredo do GitHub, para os próximos builds reusarem o mesmo certificado em vez de criar outro.
+- Consulta de leitura ao Expo: `app-an-ver-credenciais.yml` (já no repositório; o campo `iosAppCredentials` do projeto mostra se há credencial iOS guardada).
