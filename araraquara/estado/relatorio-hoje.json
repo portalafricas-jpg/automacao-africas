@@ -248,11 +248,35 @@
    "categoria": "regiao",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Previsão do tempo em Araraquara (SP) hoje: veja como fica o clima nesta segunda-feira",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo de Araraquara para 28/12 já foi publicada (ver 'Previsão do tempo em Araraquara para 28 dez'). Sem fato novo; é de agregador externo e não traz informação útil além da já publicada."
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Palmeiras acerta Lucas Barbosa antes de enfrentar o Boca Juniors",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Rumor/contratação via site de agregador (jadwallive). Contratação só entra se for fato confirmado pelo perfil oficial do clube ou busca confirmada; a fonte não é oficial e o título fala em "
+  },
+  {
+   "hora": "06:19",
+   "titulo": "Palmeiras/Lupo/Araraquara vence Americana no Paulista – Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Notícia de jogo do Palmeiras, mas a fonte (Jornal Impresso Brasil) não é das fontes oficiais de esporte do portal (perfil oficial do clube ou busca confirmada). Além disso, o título traz 'P"
   }
  ],
  "resumo": {
-  "nota baixa": 11,
-  "repetida": 15,
+  "nota baixa": 13,
+  "repetida": 16,
   "na fila": 3,
   "fora": 2
  }
