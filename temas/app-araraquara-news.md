@@ -95,3 +95,8 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - Tentativas: (1) build com versão 71.0.0 por engano (corrigido para 71.0.1 no app.json); (2) assinatura remota do Expo (`credentialsSource: remote`): travou, o Expo não tem credencial iOS guardada; revertido.
 - Caminho para destravar: revogar um certificado de distribuição antigo na conta Apple (só com o "sim" do Washington), rodar o build, e guardar a chave do certificado novo como segredo do GitHub, para os próximos builds reusarem o mesmo certificado em vez de criar outro.
 - Consulta de leitura ao Expo: `app-an-ver-credenciais.yml` (já no repositório; o campo `iosAppCredentials` do projeto mostra se há credencial iOS guardada).
+
+## Estado e erros de 28/12/2026 (resumo; detalhe em app-an/RECEITA-PUBLICAR-NAS-LOJAS.md, seção 16)
+- 71.0.1 (build 5f8aff70) enviada para análise da Apple às 19h56. Aguardando a revisão.
+- Erros: versão errada no app.json; certificado iOS novo a cada build (limite da Apple, 409); envio mandou a versão errada (corrigido: VERSAO nos workflows); build em processamento não aceita anexo.
+- Pendente: guardar a chave do certificado como segredo do GitHub (não dá daqui, pelo proxy); chave do Android.

@@ -35,7 +35,7 @@ jobs:
         working-directory: app-an
         run: set -o pipefail; npx --yes eas-cli@latest submit -p ios --id "${{ github.event.inputs.build_id }}" --non-interactive --verbose 2>&1 | tee /tmp/sub.txt
       - name: anexar e enviar para análise
-        env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }
+        env: { ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}", VERSAO: "71.0.1" }  # trocar a cada versão nova
         run: PYTHONPATH=lojas python3 lojas/enviar_apple.py
       - name: diagnostico do Expo
         if: failure()

@@ -13,4 +13,5 @@ jobs:
       - name: anexar e enviar para análise
         env:
           ASC_KEY: ${{ secrets.ASC_API_KEY_P8 }}
+        env: { VERSAO: "71.0.1", ASC_KEY: "${{ secrets.ASC_API_KEY_P8 }}" }  # trocar a cada versão nova
         run: PYTHONPATH=lojas python3 lojas/enviar_apple.py

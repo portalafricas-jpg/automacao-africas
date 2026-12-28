@@ -2,8 +2,11 @@
 
 Esta receita junta tudo o que foi feito e aprendido para pôr o app do Araraquara News na App Store e no Google Play. Serve de base para o app do Áfricas Play e os próximos. Onde algo não foi verificado, está marcado como (confirmar).
 
-Estado em 25/12/2026, às 12h:
-- App Store: versão 71.0.0, build 2, enviada e aguardando análise da Apple (envio feito pelo robô).
+Estado em 28/12/2026, às 20h25 (Brasília):
+- App Store: versão 71.0.0 no ar (build 2, de 24/12). Versão 71.0.1 (build 2, id 5f8aff70, válido) enviada para análise da Apple em 28/12/2026, às 19h56 (Brasília). Aguardando a revisão.
+- Telas: cinco por tamanho, para iPhone 6,7, 6,5 e 5,5 polegadas e iPad 13 e 12,9 polegadas, todas COMPLETE na loja.
+- Certificado iOS de distribuição: a conta Apple tinha três; dois foram revogados em 28/12 (com o sim do Washington); sobra um (vence em 28/12/2027). Ver a seção 16.
+- Estado em 25/12/2026, às 12h (histórico): versão 71.0.0, build 2, enviada para análise, que virou a versão no ar.
 - Google Play: pedido de redefinição da chave de envio feito em 25/12/2026. A chave nova fica válida em 27/12/2026, às 11h25 (Brasília). Só depois disso o AAB e a ficha podem subir. Ainda não há versão publicada no Google Play.
 - Agendamento: tarefa automática para 27/12/2026, às 11h35 (Brasília), que envia o AAB Android e publica a ficha pelo robô `app-an-play.yml`, sem pedir aprovação ao Washington. O resultado vai para o painel do Áfricas.
 
@@ -348,3 +351,14 @@ Para segunda-feira: subir na versão 71.0.1 os 8 arquivos de cada tamanho que a 
 - Pasta `lojas/ficha/telas-ipad`, 8 arquivos `tela1_ipad13.png` a `tela8_ipad13.png`, 2064 x 2752 (13 polegadas).
 - Como foram feitas: a tela de celular foi centralizada num fundo da mesma cor, porque as telas são de celular. Não são capturas de um iPad de verdade.
 - Antes de subir: o Washington confere se aceita esse formato ou se quer capturas reais do app rodando no iPad. Se o app não rodar no iPad, a alternativa é retirar o iPad da lista de aparelhos suportados.
+
+
+## 16. Erros de 28/12/2026 (build iOS e envio) e como evitar
+1. Versão errada no build: o `app.json` ficou em 71.0.0 e o build saiu com essa versão. Evitar: antes de cada build, conferir `version` em `app-an/app.json` (é a versão que vai para a loja).
+2. Certificado iOS a cada build: `lojas/credenciais_ios.py` cria um certificado de distribuição novo em toda execução, e a chave privada fica só na pasta temporária daquela execução. A conta Apple tem limite; com o limite atingido, o build dá 409 ("already have a current iOS Distribution certificate"). Evitar: guardar a chave do certificado como segredo do GitHub (ou reusar o certificado guardado), em vez de criar outro a cada build. Pendente.
+3. Assinatura remota do Expo (`credentialsSource: remote`) não funcionou: o Expo não tinha credencial iOS guardada para o app. Revertido para local.
+4. Envio para análise pegou a versão errada: `lojas/enviar_apple.py` tinha a versão 71.0.0 fixa e pegava o build mais recente, sem conferir a versão do build. Mandou a 71.0.0 (já no ar) para análise, mas a análise já tinha sido concluída, então nada novo foi revisado. Corrigido: agora a versão vem de VERSAO (nos workflows `app-an-enviar.yml` e `app-an-analise.yml`), só pega build cuja versão é igual a VERSAO e recusa enviar se a versão não estiver em PREPARE_FOR_SUBMISSION. Trocar VERSAO a cada versão nova.
+5. Build recém-enviado não aceita anexo: logo após o `eas submit`, o build fica em processamento e o anexo dá 409. Evitar: esperar o build ficar VALID (o `enviar_apple.py` já espera até ~25 min).
+6. Leitura da loja é só consulta: `app-an-ver-versoes.yml` mostra as versões, o estado e o build de cada uma. Usar antes de qualquer envio.
+
+Regra para qualquer app: nenhum envio para análise sem conferir (a) a versão que vai, (b) o build dela, (c) que a versão no ar não muda, e (d) o "sim" do Washington.

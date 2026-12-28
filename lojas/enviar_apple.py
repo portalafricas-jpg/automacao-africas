@@ -1,4 +1,5 @@
-"""Anexa o build iOS mais novo à versão 71.0.0 e envia para análise da App Store.
+"""Anexa o build iOS da versão indicada em VERSAO (variável de ambiente) e envia para análise da App Store.
+Pega só build cuja versão (preReleaseVersion) é igual a VERSAO. Nunca troca a versão que já está no ar.
 
 Só roda depois que o eas submit subiu o build para o App Store Connect.
 """
@@ -6,7 +7,9 @@ import os, time, sys, requests, jwt
 from lojas_chave_listar import chave_listar
 
 APP = "6476938050"
-VERSAO = "71.0.0"
+VERSAO = os.environ.get("VERSAO", "")
+if not VERSAO:
+    sys.exit("ERRO: defina VERSAO (ex.: 71.0.1); sem isso o envio é recusado")
 A = "https://api.appstoreconnect.apple.com/v1"
 tok = jwt.encode({"iss": "a7095f27-98a1-4d57-9d36-74e4e3d958ba", "iat": int(time.time()),
                   "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
@@ -23,15 +26,21 @@ def pedir(m, c, corpo=None):
 
 
 vs = pedir("GET", f"/apps/{APP}/appStoreVersions?limit=20")["data"]
-vid = next(x["id"] for x in vs if x["attributes"]["versionString"] == VERSAO)
+alvo = next(x for x in vs if x["attributes"]["versionString"] == VERSAO)
+vid = alvo["id"]
+if alvo["attributes"]["appStoreState"] not in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED"):
+    print("ERRO: a versão", VERSAO, "está em", alvo["attributes"]["appStoreState"], "- não envio")
+    sys.exit(1)
 
 # espera o build processar no App Store Connect (até ~25 min)
 bid = None
 for _ in range(50):
-    bs = pedir("GET", f"/builds?filter[app]={APP}&limit=10")["data"]
-    for b in bs:
+    bs = pedir("GET", f"/builds?filter[app]={APP}&limit=10&include=preReleaseVersion&sort=-uploadedDate")
+    pre = {p["id"]: p["attributes"]["version"] for p in bs.get("included", [])}
+    for b in bs["data"]:
         at = b["attributes"]
-        if at.get("version") == "2" and at.get("processingState") == "VALID":
+        versao_build = pre.get(b["relationships"]["preReleaseVersion"]["data"]["id"])
+        if versao_build == VERSAO and at.get("processingState") == "VALID":
             bid = b["id"]
             break
     if bid:
