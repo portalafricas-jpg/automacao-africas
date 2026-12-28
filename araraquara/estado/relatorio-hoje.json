@@ -904,10 +904,26 @@
    "categoria": "cultura",
    "destino": "recusada pelo redator",
    "detalhe": "Texto original insuficiente: é apenas o cabeçalho e o menu do site, com uma frase de chamada (\"Iniciativa oferece atividades culturais, esportivas e recreativas para as crianças\") e o título. Não há i"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Homem fica ferido após ser atingido por disparo na Santa Lúcia",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Título sem cidade clara no título (Santa Lúcia é da região, mas o fato é um disparo com homem ferido). Crime vai para policial, porém a notícia não traz a cidade no título nem informação completa d"
+  },
+  {
+   "hora": "10:34",
+   "titulo": "Bahia anuncia a contratação de Wagner Leonardo, ex-Vitória e Grêmio",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Bahia não é um dos quatro grandes de São Paulo. Contratação de clube fora da régua (Corinthians, Palmeiras, Santos, São Paulo) e fora da Ferroviária: nota 0. Também tem tom de provocação e música, "
   }
  ],
  "resumo": {
-  "nota baixa": 53,
+  "nota baixa": 55,
   "repetida": 26,
   "na fila": 18,
   "fora": 5,
