@@ -2592,10 +2592,26 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "2: Título genérico e sem local nem fato concreto: 'cidade do interior de SP' não diz onde nem o que aconteceu. Sem ligação identificável com Araraquara e região; formato de vídeo sem informação útil s"
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Presidente do Corinthians afirma que teria demitido Depay por clipe",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: política interna do clube (presidente, declarações sobre demissão de jogador por clipe) e bastidor, sem fato confirmado de jogo, contratação ou saída confirmada. Cortado pela régua."
+  },
+  {
+   "hora": "19:04",
+   "titulo": "Santos é cobrado por dívida milionária com o Novorizontino",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: pendência financeira com o Novorizontino sobre negociações de jogadores. Não é resultado, jogo, contratação ou saída confirmada; é disputa de bastidor/financeira fora da régua de clube. Cor"
   }
  ],
  "resumo": {
-  "nota baixa": 166,
+  "nota baixa": 168,
   "repetida": 66,
   "na fila": 47,
   "fora": 6,
