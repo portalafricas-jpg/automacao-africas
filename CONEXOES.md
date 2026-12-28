@@ -262,6 +262,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - temas.yml: Memória por tema (atualização diária) (agendado (UTC): 20 8 * * *). Chaves: ANTHROPIC_API_KEY
 - tempo-fotos.yml: tempo-fotos (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
 - testar-fontes.yml: Testar fontes (acionado sob demanda ou pelo cron-job.org)
+- teste-aviso.yml: teste-aviso (acionado sob demanda ou pelo cron-job.org). Chaves: META_TOKEN
 - teste-catalogo-quadros.yml: Quadros de efeitos do catálogo HyperFrames (só gera, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - teste-contas-meta.yml: Teste das contas da Meta (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: META_PAGE_TOKEN, META_USER_TOKEN
 - teste-direct.yml: Teste do direct com botões (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
@@ -313,6 +314,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - LINKEDIN_PAGINA_CLIENT_SECRET: linkedin-pagina.yml
 - MATERIAL_CHAVE: material-publicar.yml
 - META_PAGE_TOKEN: an-arrobas-sesc.yml, an-arrobas-teste.yml, ao-vivo.yml, apagar-duplicados.yml, carrossel-an-publicar.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, fb-apagar.yml, instagram-antigos.yml, ler-videos.yml, metricas.yml, natal-post.yml, natal-publicar.yml, painel-numeros.yml, radar-escolas.yml, redes.yml, reels-agora.yml, reels-an-publicar.yml, repostar-liniker.yml, teste-contas-meta.yml, teste-direct.yml, teste-meta.yml, ver-post-instagram.yml
+- META_TOKEN: teste-aviso.yml
 - META_USER_TOKEN: an-clientes.yml, an-forcar-ig.yml, an-redes.yml, an-verificar.yml, ao-vivo.yml, apagar-duplicados.yml, app-an-previa.yml, araraquara.yml, arrobas-ferroviaria.yml, carrossel-an-publicar.yml, comentarios.yml, concorrentes.yml, conferir-arrobas.yml, diag-direct.yml, espelho.yml, ler-videos.yml, natal-post.yml, natal-publicar.yml, painel-numeros.yml, pessoal-previa.yml, pessoal-reels.yml, radar-escolas.yml, redes.yml, reels-agora.yml, reels-an-publicar.yml, repostar-liniker.yml, seicho-apagar.yml, seicho-previa.yml, seicho-teste.yml, seicho.yml, teste-contas-meta.yml, teste-legendas.yml, teste-meta.yml, teste-redes-prefeituras.yml, ver-post-instagram.yml
 - PLAY_SERVICE_ACCOUNT_JSON: app-an-play.yml, lojas-listar.yml
 - UNSPLASH_ACCESS_KEY: an-transito.yml, natal-fotos.yml, robo.yml, tempo-fotos.yml
