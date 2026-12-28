@@ -2608,15 +2608,103 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Santos: pendência financeira com o Novorizontino sobre negociações de jogadores. Não é resultado, jogo, contratação ou saída confirmada; é disputa de bastidor/financeira fora da régua de clube. Cor"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "VÍDEO: água suja sai de torneiras e afeta rotina em cidade do interior de SP; entenda motivo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Cidade do interior de SP não identificada no título, sem ligação clara com Araraquara e região; problema de água sem vínculo confirmado com a região."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Obras para prolongamento da Rua Santo André avançam na Vila Assunção",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Obra na Rua Santo André, em Santo André (ABC paulista), fora da região de Araraquara e sem efeito direto no morador."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Ricardinho realiza reunião no Corinthians, e clube anuncia novos integrantes da comissão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: bastidor e política interna do clube (reunião e comissão técnica) não é fato confirmado de jogo, contratação ou saída de titular; nota 0."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Santo André investe R$ 4,4 mi em nova via na Vila Assunção",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Obra em Santo André (ABC), fora da região de Araraquara; sem efeito direto aqui."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras oficializa renovação de goleiro que ainda não estreou pelo clube",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: renovação de goleiro que ainda não estreou; fato confirmado de contrato, mas sem jogo, título ou titular. Considerado de menor valor e repetido pela notícia 6 (mesmo fato, 'Bruno Bertina"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras renova com o goleiro Bruno Bertinato até 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras renova com goleiro Bruno Bertinato até 2027: renovação anunciada, fato confirmado de contrato. Nota 6 pela régua de clube. Mesma renovação aparece nas notícias 5 e 6; esta é a fonte "
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Laís Estevam renova com o Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Renovação de Laís Estevam com o Palmeiras (futebol feminino): fato confirmado, mas tratado como renovação de contrato de clube sem jogo ou titular; cortado por não ter fato urgente e por repetir a ond"
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Prefeitura de Santo André avança em obra de mobilidade na Vila Assunção",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Obra de mobilidade em Santo André (ABC), fora da região de Araraquara."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Ingressos para a Supercopa e renovação de Natascha: o dia do Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: ingressos para Supercopa e renovação de Natascha é promoção de ingressos e bastidor; venda de ingresso e produto não é notícia."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras acerta com Lucas Barbosa e ainda depende de um passo para anunciar o reforço",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras acerta com Lucas Barbosa mas ainda não anunciou: rumor de negociação, não é fato confirmado (acerto sem anúncio oficial)."
+  },
+  {
+   "hora": "19:19",
+   "titulo": "Palmeiras renova com o goleiro Bruno Bertinato até 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "publicada",
+   "detalhe": "Palmeiras renova com o goleiro Bruno Bertinato"
   }
  ],
  "resumo": {
-  "nota baixa": 168,
-  "repetida": 66,
-  "na fila": 47,
+  "nota baixa": 176,
+  "repetida": 67,
+  "na fila": 48,
   "fora": 6,
   "recusada pelo redator": 16,
-  "publicada": 5,
+  "publicada": 6,
   "recusada": 10,
   "não abriu": 8
  }
