@@ -1984,10 +1984,50 @@
    "categoria": "cultura",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "28/12/2026",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Institucional do Conasems, sem título nem resumo útil, sem ligação com Araraquara e região."
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Ferroviária fecha a contratação de zagueiro do Santos",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de zagueiro do Santos pela Ferroviária não é do escopo de Araraquara e a fonte é 'Futebol Interior' (não é fonte oficial do clube nem de esporte autorizada); sem confirmação oficial, nã"
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Pacaembu completa sete anos sem receber um grande como mandante",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Matéria sobre estatística do Pacaembu, sem fato confirmado de jogo, contratação ou renovação: régua de clube não atendida."
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Fama de carrasco: veja os números de Adson contra o São Paulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Especulação sobre 'fama de carrasco' e números históricos de Adson; não é próximo jogo nem fato confirmado de contratação do São Paulo com fonte oficial; conteúdo de bastidor/análise."
+  },
+  {
+   "hora": "15:49",
+   "titulo": "Técnico deixa o Sub-17 do Corinthians para integrar a comissão de Seedorf",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: [CLUBE] Mudança de técnico de categoria de base do Corinthians para comissão de Seedorf: bastidor de comissão técnica, não é fato confirmado do clube nem notícia de jogo; régua não atendida."
   }
  ],
  "resumo": {
-  "nota baixa": 125,
+  "nota baixa": 130,
   "repetida": 47,
   "na fila": 39,
   "fora": 5,
