@@ -476,6 +476,21 @@ def gerar_tela_app():
     log("Tela final do APP criada (entra no carrossel a partir da próxima rodada).")
 
 
+ARQ_TELA_FALEC = os.path.join(PASTA, "assets", "tela-falecimento-an.jpg")
+URL_TELA_FALEC = "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/assets/tela-falecimento-an.jpg"
+
+
+def falecimento(m):
+    return bool(FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]))
+
+
+def url_tela_falecimento():
+    """Tela 2 do falecimento (Washington, 28/12/2026): 'Maiores informações' / 'Digite APP.' Sem outros dados."""
+    if os.path.exists(ARQ_TELA_FALEC):
+        return URL_TELA_FALEC
+    return None
+
+
 def url_tela_app():
     """Só usa a tela depois de guardada no repositório (o endereço público precisa existir)."""
     if os.path.exists(ARQ_TELA):
@@ -620,6 +635,11 @@ def chamadas(m):
             origem = f"Claude falhou ({type(e).__name__})"
     gerado = gerado or {}
     falec = bool(FALECIMENTO.search(m["titulo"] + " " + m["categoria"] + " " + m["texto"][:400]))
+    if falec:
+        # Falecimento (Washington, 28/12/2026): a legenda leva só a chamada para o site; detalhes ficam na matéria.
+        chamada_site = "Maiores informações no site. Digite APP e receba o link no direct."
+        return {"instagram": chamada_site, "facebook": CHAMADA_FACEBOOK.format(link=m["link"]),
+                "portal_cidade": CHAMADA_FACEBOOK.format(link=m["link"])}, origem
     corpo = interesse.corpo_final(gerado, cortar_legenda((gerado.get("legenda") or m["titulo"]).strip()),
                                   " ".join(str(m.get(k) or "") for k in ("titulo", "resumo", "texto")))
     tags = []
@@ -745,6 +765,11 @@ def telas_instagram(m, feed, motivo):
         if telas and tela_app:
             telas = [t for t in telas if t != tela_app]
         return telas[:10] if telas else telas
+    if falecimento(m):
+        # Falecimento (Washington, 28/12/2026): tela 1 = foto original, sem nada por cima;
+        # tela 2 = "Maiores informações / Digite APP." Nada de outras fotos, números ou tela do app.
+        tela = url_tela_falecimento()
+        return [feed, tela] if (feed and tela) else None
     telas = telas_carrossel(m, feed)
     # 1ª tela = a arte que o site cria para o Instagram (Washington, 28/12/2026), limpa, nos carrosséis do RSS
     if telas and m.get("arte_post"):

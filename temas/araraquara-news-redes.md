@@ -43,6 +43,7 @@ Atualizado em 25/12/2026
 - 16/12: só publica o que está no RSS geral do site (www.araraquaranews.com.br/noticias.xml). Nunca do banco do robô, nem das pastas de feed, nem de matéria recém-criada.
 - 16/12: até 3 matérias por rodada, com 12 min entre posts do feed. Matéria urgente pula a fila.
 - 16/12: número que não está na matéria é recusado pela checagem.
+- 28/12 (Washington): falecimento nas redes do Araraquara News. Tela 1 = só a foto original, sem nada por cima. Tela 2 = "Maiores informações / Digite APP." (`araraquara/assets/tela-falecimento-an.jpg`). Legenda = só a chamada para o site. Idade, velório, família e telefone de funerária ficam só na matéria do site.
 - 16/12: carrossel com as fotos da matéria mais a tela final do APP. Foto única urgente, policial ou de falecimento vira capa mais tela do APP.
 - 17/12: foto única vai inteira, sem tarja, título nem arte do site, no Instagram, no Facebook e no Portal Cidade.
 - 17/12 (18h): a 1ª tela do carrossel também é a foto original inteira. Nunca faixa preta com título em foto com texto nem em falecimento.
