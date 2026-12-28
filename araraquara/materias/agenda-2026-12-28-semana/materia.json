@@ -17,5 +17,12 @@
  "origem": "agenda-cultural-semana-2026-12-28",
  "criado_em": "2026-12-28T10:19:54.103287+00:00",
  "fonte_nome": "Agenda cultural do Araraquara News",
- "serie_fixa": true
+ "serie_fixa": true,
+ "telas_titulos": [
+  {
+   "foto": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/materias/agenda-2026-12-28-semana/foto-2.jpg",
+   "titulo": "Bingo, O Cão Espetacular",
+   "apoio": "Sesc Araraquara"
+  }
+ ]
 }

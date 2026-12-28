@@ -387,7 +387,8 @@ def desenhar_tela_texto(foto_url, item, credito):
             d.text((m, y), linha, font=fa, fill=R.COR_TEXTO)
             y += fa.size * 1.18
     else:
-        f, linhas = R.caber(d, f"“{item['texto']}”", "forte", 64, larg - 2 * m - 36, 420)
+        texto = item["texto"] if item["tipo"] == "titulo" else f"“{item['texto']}”"
+        f, linhas = R.caber(d, texto, "forte", 64, larg - 2 * m - 36, 420)
         passo = f.size * 1.18
         fa = R.fonte("media", 36)
         y0 = alt - 130 - len(linhas) * passo - 60
@@ -402,6 +403,28 @@ def desenhar_tela_texto(foto_url, item, credito):
         txt = f"Foto: {credito}"
         d.text((larg - m - d.textlength(txt, font=fc), alt - 60), txt, font=fc, fill=R.COR_CINZA)
     return img
+
+
+def telas_agenda(m, capa, originais):
+    """Agenda (Washington, 28/12/2026): tela 1 = arte do site, limpa; da tela 2 em diante, cada foto original
+    com o nome do evento por cima, no mesmo padrão de letra das telas de fala. Foto sem nome na fonte não entra."""
+    titulos = {t.get("foto"): t for t in m.get("telas_titulos", []) if t.get("foto")}
+    saida = []
+    pecas = []
+    for foto in originais:
+        t = titulos.get(foto)
+        if not t or not t.get("titulo"):
+            continue
+        item = {"tipo": "titulo", "texto": t["titulo"], "apoio": t.get("apoio", "")}
+        try:
+            pecas.append((f"{norm(m['titulo']).replace(' ', '-')[:40]}-evento{len(pecas) + 1}",
+                          desenhar_tela_texto(foto, item, m.get("credito", ""))))
+        except Exception as e:
+            log(f"  tela de evento sem texto ({type(e).__name__})")
+    if pecas:
+        urls = hospedar(pecas)
+        saida = [u for u in urls if u]
+    return ([capa] if capa else []) + saida
 
 
 def telas_com_texto(m, fotos):
@@ -742,14 +765,9 @@ def telas_instagram(m, feed, motivo):
         # Nada da arte do site (que tem título por cima) e nenhuma foto de fora da agenda.
         originais = [u for u in dict.fromkeys([m.get("imagem") or ""] + re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")) if u.startswith("http")]
         arte = arte_do_site(m["titulo"])
-        if arte and originais:
-            # tela 1 = a arte que o site cria para o Instagram; da tela 2 em diante, todas as originais dos eventos
-            m = {**m, "fotos": originais}
-            feed = arte
-        elif originais:
-            m = {**m, "fotos": originais}
-            feed = originais[0]
-        telas = telas_carrossel(m, feed)
+        telas = telas_agenda(m, arte, originais)
+        if len(telas) < 2:
+            telas = telas_carrossel({**m, "fotos": originais}, feed)
         # a última tela é sempre a de chamada para o app (Washington, 28/12/2026: não se tira).
         # Até 10 telas (limite do Instagram): a tela do app fica no fim e as fotos cortam antes dela.
         tela_app = url_tela_app()
