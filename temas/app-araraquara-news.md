@@ -52,6 +52,7 @@ Rotas do servidor: /api/home, /api/avisos, /api/filmes (com ?novo=1 relê na hor
 Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 
 ## Regras e decisões do Washington (com a data)
+- [28/12/2026] Abertura do app e feed: o servidor refaz a cópia da Home sozinho a cada 1 minuto (cache do Cloudflare, sem gastar o limite do KV) e responde na hora. O app mostra o que já está guardado e, se a cópia tiver mais de 30 segundos, atualiza por trás. Falta subir o build para a abertura instantânea no app (parte do app). Aba Cidade passa a se chamar Cotidiano e segue a categoria cotidiano do site, com saúde, funerais, tempo e a notícia de Cuba. Washington pediu esta regra.
 - 28/12: alertas por categoria. Quem escolhe Esporte no app recebe alerta de esporte; quem escolhe Cultura recebe alerta de cultura. Todas as agendas e pré-jogos disparam alerta para a categoria certa (agenda cultural da semana, Sextou, Sábado e Domingo cultural, pré-jogo, agenda esportiva).
 - 28/12: alerta de jogo: só ao começar o jogo ou pouco antes (ex.: "daqui a pouco começa Corinthians e Palmeiras"), e só dos jogos que a gente transmite ou dos jogos de futebol principais. Pós-jogo NÃO manda alerta.
 - 28/12: alerta por categoria ainda não existe no app (hoje só há aviso manual com a última notícia). Antes de disparar, falta: segmentação por categoria no Expo e a chave APNs para iPhone.
