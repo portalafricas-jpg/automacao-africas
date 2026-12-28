@@ -549,7 +549,7 @@ def telas_carrossel(m, capa):
             tela = url_tela_app()
             return [capa, tela] if tela else None
         return None
-    telas = [capa] + telas_com_texto(m, fotos[:8])
+    telas = [capa] + telas_com_texto(m, fotos[:14])
     tela = url_tela_app()
     if tela:
         telas.append(tela)
@@ -761,10 +761,14 @@ def telas_instagram(m, feed, motivo):
             m = {**m, "fotos": originais}
             feed = originais[0]
         telas = telas_carrossel(m, feed)
-        tela_app = url_tela_app()     # agenda de duas imagens: sem a tela do app (Washington, 28/12/2026)
-        if telas and tela_app:
+        # a última tela é sempre a de chamada para o app (Washington, 28/12/2026: não se tira).
+        # Até 10 telas (limite do Instagram): a tela do app fica no fim e as fotos cortam antes dela.
+        tela_app = url_tela_app()
+        if telas:
             telas = [t for t in telas if t != tela_app]
-        return telas[:10] if telas else telas
+            if tela_app:
+                telas = telas[:9] + [tela_app]
+        return telas
     if falecimento(m):
         # Falecimento (Washington, 28/12/2026): tela 1 = foto original, sem nada por cima;
         # tela 2 = "Maiores informações / Digite APP." Nada de outras fotos, números ou tela do app.
