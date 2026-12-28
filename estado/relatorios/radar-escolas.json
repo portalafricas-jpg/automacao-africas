@@ -1,10 +1,46 @@
 {
- "atualizado_em": "2026-12-27 10:43",
+ "atualizado_em": "2026-12-28 14:00",
  "escolas_lidas": 31,
  "escolas_com_falha": [],
- "posts_novos": 21,
- "bons_para_pauta": 8,
+ "posts_novos": 32,
+ "bons_para_pauta": 18,
  "bons": [
+  {
+   "escola": "Imperatriz Leopoldinense",
+   "instagram": "@imperatrizleopoldinenseoficial",
+   "tipo": "foto",
+   "temas": [
+    "ensaio"
+   ],
+   "permalink": "https://www.instagram.com/p/Dhfk5mJPlP2/",
+   "data": "2026-12-28T13:10:55+0000",
+   "curtidas": 1750,
+   "legenda": "06h da manhã de segunda-feira e nosso casal já se encontrava ensaiando na Sapucaí. Será que tão focados?! 💪🏾\n\nBora com tudo rumo a nota 10 💚✨"
+  },
+  {
+   "escola": "Unidos do Viradouro",
+   "instagram": "@unidosdoviradouro",
+   "tipo": "vídeo",
+   "temas": [
+    "comunidade"
+   ],
+   "permalink": "https://www.instagram.com/reel/DheLb1_hMps/",
+   "data": "2026-12-28T00:08:45+0000",
+   "curtidas": 4995,
+   "legenda": "Quem aí também tá com saudade de um domingo na Amaral? ❤️🤍\n\nLogo, logo a gente se encontra de novo, minha comunidade!"
+  },
+  {
+   "escola": "Estação Primeira de Mangueira",
+   "instagram": "@mangueira_oficial",
+   "tipo": "vídeo",
+   "temas": [
+    "ensaio"
+   ],
+   "permalink": "https://www.instagram.com/reel/DheKVzWxThB/",
+   "data": "2026-12-28T00:02:39+0000",
+   "curtidas": 11434,
+   "legenda": "Domingou com saudade do nosso ensaio de rua! 💚💖\n\nHoje seria mais um daqueles dias de curtir nossa rua tomada de verde e rosa, mas já pode começar a contagem regressiva porque semana que vem tem mais! "
+  },
   {
    "escola": "Unidos da Tijuca",
    "instagram": "@gresutijuca",
@@ -12,112 +48,212 @@
    "temas": [
     "desfile"
    ],
-   "permalink": "https://www.instagram.com/reel/Dhbfwv7OIOv/",
-   "data": "2026-12-26T23:10:03+0000",
-   "curtidas": 215,
-   "legenda": "#Tijuca95Anos | 95 anos, muitas histórias.\n\nUma escola de samba não é feita apenas de grandes desfiles, títulos e conquistas. É feita de pessoas.\n\nPessoas que dedicam seu tempo, seu trabalho e seu amo"
+   "permalink": "https://www.instagram.com/reel/DheAXMbOUrG/",
+   "data": "2026-12-27T22:32:55+0000",
+   "curtidas": 156,
+   "legenda": "#Tijuca95Anos | 95 anos, muitas histórias.\n\nHá 27 anos, Maria José, carinhosamente conhecida como Zezé, carrega o azul e o amarelo em sua trajetória como baiana da Unidos da Tijuca.\n\nUma das baianas m"
   },
   {
-   "escola": "Unidos de Vila Isabel",
-   "instagram": "@unidosdevilaisabel",
+   "escola": "Unidos da Tijuca",
+   "instagram": "@gresutijuca",
    "tipo": "foto",
    "temas": [
     "comunidade"
    ],
-   "permalink": "https://www.instagram.com/p/DhboYj4Rle2/",
-   "data": "2026-12-27T00:23:29+0000",
-   "curtidas": 2641,
-   "legenda": "Alô, minha comunidade querida! 🤍🩵\n\nPreparem o coração, afinem a voz e reservem as datas na agenda, porque janeiro promete ser intenso e repleto de encontros especiais!\n\nEstamos cada vez mais perto do "
+   "permalink": "https://www.instagram.com/p/DhdiiGfh3t1/",
+   "data": "2026-12-27T18:11:00+0000",
+   "curtidas": 129,
+   "legenda": "A Unidos da Tijuca parabeniza com carinho o querido Carlos Batata, presidente da Tijuquinha do Borel, por mais um ano de vida.\n\nSua dedicação, liderança e amor pelo samba fortalecem a cultura do nosso"
+  },
+  {
+   "escola": "Beija-Flor de Nilópolis",
+   "instagram": "@beijafloroficial",
+   "tipo": "vídeo",
+   "temas": [
+    "ensaio",
+    "bateria"
+   ],
+   "permalink": "https://www.instagram.com/reel/DhdMwlsBfWx/",
+   "data": "2026-12-27T15:00:05+0000",
+   "curtidas": 838,
+   "legenda": "FALTAM DUAS SEMANAS PARA OS ENSAIOS DE VERÃO! ☀️💙\n\nEm janeiro, vamos levar toda a energia da nossa Beija-Flor para a Zona Sul! Serão quatro domingos de muita roda de samba, convidados especiais, Bater"
+  },
+  {
+   "escola": "Unidos de Vila Isabel",
+   "instagram": "@unidosdevilaisabel",
+   "tipo": "carrossel",
+   "temas": [
+    "ensaio",
+    "comunidade"
+   ],
+   "permalink": "https://www.instagram.com/p/DheIAw9EYTr/",
+   "data": "2026-12-27T23:37:56+0000",
+   "curtidas": 1007,
+   "legenda": "Vai batendo uma saudade!\n\nNa contagem regressiva para o dia 6, resgatamos algumas fotos do último ensaio de rua para revigorar nossa luta pela terra, que atravessa gerações! \n\nQue 2027 seja o ano da r"
   },
   {
    "escola": "Paraíso do Tuiuti",
    "instagram": "@paraisodotuiutioficial",
-   "tipo": "vídeo",
+   "tipo": "carrossel",
    "temas": [
-    "comunidade",
-    "bateria",
-    "rainha"
+    "ensaio"
    ],
-   "permalink": "https://www.instagram.com/reel/DhaqnrgoEmC/",
-   "data": "2026-12-26T15:24:18+0000",
-   "curtidas": 29894,
-   "legenda": "🎁 O presente de Natal da nossa comunidade chegou! 🎁 \n\nsou_mayaralima segue à frente da bateria do Paraíso do Tuiuti para o Carnaval de 2028! Mais um capítulo dessa história de dedicação, talento e pai"
+   "permalink": "https://www.instagram.com/p/Dhd0imVEv-N/",
+   "data": "2026-12-27T20:47:47+0000",
+   "curtidas": 2528,
+   "legenda": "📅 JANEIRO TEM TUIUTI! JÁ SALVA NA AGENDA! 💙💛\n\nAnota aí: dia 4 de janeiro tem o nosso primeiro ensaio de rua do ano! Confira o calendário completo, marque os compromissos e não deixe nenhum evento pass"
   },
   {
    "escola": "Acadêmicos do Grande Rio",
    "instagram": "@granderio",
+   "tipo": "vídeo",
+   "temas": [
+    "ensaio",
+    "rainha"
+   ],
+   "permalink": "https://www.instagram.com/reel/DhdFCbIxgMt/",
+   "data": "2026-12-27T13:53:46+0000",
+   "curtidas": 42521,
+   "legenda": "A gente já tá com aquela saudade absurda de um ensaio de rua. Não tem jeito, né, Rainha?! 👑\n\n🎥 ep_ewerton"
+  },
+  {
+   "escola": "Portela",
+   "instagram": "@oficialportela",
+   "tipo": "foto",
+   "temas": [
+    "ensaio",
+    "comunidade"
+   ],
+   "permalink": "https://www.instagram.com/p/DhfxG52RK9U/",
+   "data": "2026-12-28T14:56:48+0000",
+   "curtidas": 524,
+   "legenda": "Minha comunidade, eu estou morrendo de saudade!🥹\n\nQuem aí também não vê a hora de voltar aos nossos ensaios?💙\n\nFoto: henrifps_"
+  },
+  {
+   "escola": "União de Maricá",
+   "instagram": "@uniaodemaricaoficial",
+   "tipo": "foto",
+   "temas": [
+    "ensaio",
+    "comunidade"
+   ],
+   "permalink": "https://www.instagram.com/p/Dhfu0CFx9Yj/",
+   "data": "2026-12-28T14:36:40+0000",
+   "curtidas": 314,
+   "legenda": "É HOJE, COMUNIDADE! ❤️💛\n\nNosso último encontro do ano está marcado! A partir das 20h, esperamos vocês em nossa quadra para o nosso ensaio geral. É hora de reunir a família União de Maricá e fortalecer"
+  },
+  {
+   "escola": "Mocidade Alegre",
+   "instagram": "@mocidadealegre",
+   "tipo": "vídeo",
+   "temas": [
+    "ensaio",
+    "comunidade"
+   ],
+   "permalink": "https://www.instagram.com/reel/Dhd9RaeyQE9/",
+   "data": "2026-12-27T22:05:20+0000",
+   "curtidas": 574,
+   "legenda": "Nem todo remédio vem em caixa… ❤️💚\n\nÀs vezes, vem em forma de samba, comunidade reunida, vozes que se encontram e uma quadra cheia de vida!\n\nE nesses dias de festas de fim de ano, o que mais aperta é "
+  },
+  {
+   "escola": "Estrela do Terceiro Milênio",
+   "instagram": "@terceiro_milenio",
+   "tipo": "foto",
+   "temas": [
+    "comunidade"
+   ],
+   "permalink": "https://www.instagram.com/p/DhdTT5MTW4x/",
+   "data": "2026-12-27T15:57:57+0000",
+   "curtidas": 285,
+   "legenda": "QUEM É MILÊNIO NÃO PARA DE SONHAR! 😂\n\nE aí, comunidade, quem também é assim?\n\nMILÊNIO É PRA QUEM ACREDITA! ⭐🦉"
+  },
+  {
+   "escola": "Colorado do Brás",
+   "instagram": "@coloradodobras_oficial",
    "tipo": "foto",
    "temas": [
     "ensaio",
     "desfile"
    ],
-   "permalink": "https://www.instagram.com/p/DhPRlpFxm3c/",
-   "data": "2026-12-26T16:50:05+0000",
-   "curtidas": 929,
-   "legenda": "A criançada tá pronta para desfilar com a Pimpolhos em 2027? 🇭🇺\n\nCrianças e adolescentes de 5 a 18 anos podem participar. Venha fazer parte do nosso Carnaval! 🥁\n\n🔗 PRÉ-INSCRIÇÃO\nO primeiro passo é pre"
+   "permalink": "https://www.instagram.com/p/DhflluVNKjw/",
+   "data": "2026-12-28T13:15:39+0000",
+   "curtidas": 96,
+   "legenda": "Faltam 40 dias para o nosso desfile! ❤️🤍\n\nUm ano inteiro de trabalho, dedicação, encontros e ensaios nos trouxe até aqui. Agora, está chegando a hora de mostrar na avenida tudo o que a Família Colorad"
   },
   {
-   "escola": "Acadêmicos do Tatuapé",
-   "instagram": "@academicosdotatuape",
+   "escola": "Colorado do Brás",
+   "instagram": "@coloradodobras_oficial",
    "tipo": "foto",
    "temas": [
     "ensaio"
    ],
-   "permalink": "https://www.instagram.com/p/DhbIFr3h0Ul/",
-   "data": "2026-12-26T19:40:54+0000",
-   "curtidas": 278,
-   "legenda": "Esperamos por vocês!💙🤍\n\n🎟️ Sócios 2027 – Entrada gratuita | Não sócios – R$ 10,00\n📍 Rua Melo Peixoto, 1513 – Tatuapé\n\n#AcadêmicosDoTatuapé #EnsaioDoBranco #HolyFest #DJDouglasGuerra #FamíliaAzulEBranc"
+   "permalink": "https://www.instagram.com/p/DheJpMytarD/",
+   "data": "2026-12-27T23:52:14+0000",
+   "curtidas": 290,
+   "legenda": "Coloque na sua agenda! ❤️🤍\n\nJá anote as datas dos nossos dois ensaios técnicos e programe-se para estar com a gente!\n\nÉ hora de testar tudo o que estamos preparando e viver a alegria e a emoção de pis"
   },
   {
-   "escola": "Dom Bosco de Itaquera",
-   "instagram": "@domboscodeitaqueraoficial",
+   "escola": "Tom Maior",
+   "instagram": "@grestommaior",
+   "tipo": "foto",
+   "temas": [
+    "ensaio"
+   ],
+   "permalink": "https://www.instagram.com/p/DhdE07mOh1U/",
+   "data": "2026-12-27T15:00:05+0000",
+   "curtidas": null,
+   "legenda": "Já que hoje seria dia de ensaio de rua, que tal matarmos um pouquinho da saudade relembrando os momentos que marcaram o nosso 2026? 🫶🏽 Foi um ano de grandes conquistas, muitas emoções e, acima de tudo"
+  },
+  {
+   "escola": "Águia de Ouro",
+   "instagram": "@aguiadeouro",
    "tipo": "vídeo",
    "temas": [
     "ensaio",
     "comunidade"
    ],
-   "permalink": "https://www.instagram.com/reel/DhawxiSSake/",
-   "data": "2026-12-26T16:22:21+0000",
-   "curtidas": 116,
-   "legenda": "💙💛 O ano vai chegando ao fim, mas ficam os registros do nosso último Ensaio Técnico de Rua! Uma noite incrível, de muita energia, samba, alegria e união da nossa comunidade. Foi lindo!\n\nE já temos dat"
-  },
-  {
-   "escola": "Vai-Vai",
-   "instagram": "@vaivaioficial",
-   "tipo": "vídeo",
-   "temas": [
-    "ensaio"
-   ],
-   "permalink": "https://www.instagram.com/reel/Dhc_AbNJy5e/",
-   "data": "2026-12-27T13:00:04+0000",
-   "curtidas": 512,
-   "legenda": "⚠️ ATENÇÃO! A cidade vai sacudir com o 1º ensaio de 2027 no próximo domingo, dia 3 de janeiro. Então aproveite o dia de hoje, descanse, porque semana que vem… Vai começar tudo de novo! \n\n#VaiVai #Carn"
+   "permalink": "https://www.instagram.com/reel/Dhdv9oTu63j/",
+   "data": "2026-12-27T20:10:20+0000",
+   "curtidas": 240,
+   "legenda": "Oxe, já bateu saudade dessa resenha, foi? 🥹💙🦅\n\nNosso último ensaio foi daquele jeito que a gente gosta: muito samba, alegria e a energia arretada da nossa comunidade!\n\nE pra matar um pouquinho da saud"
   },
   {
    "escola": "X-9 Paulistana",
    "instagram": "@x9paulistanaoficial",
-   "tipo": "foto",
+   "tipo": "vídeo",
    "temas": [
-    "ensaio"
+    "desfile"
    ],
-   "permalink": "https://www.instagram.com/p/DhRwfl_BGHn/",
-   "data": "2026-12-27T12:00:04+0000",
-   "curtidas": 61,
-   "legenda": "2027 já está logo ali! 💚❤️🤍\n\nJá se liga na nossa programação de retorno dos ensaios e em uma parte da nossa agenda de janeiro, porque o primeiro mês do ano é com a X!\n\nAnota aí, compartilha e avisa to"
+   "permalink": "https://www.instagram.com/reel/DhfdAjWzhWo/",
+   "data": "2026-12-28T12:00:12+0000",
+   "curtidas": 84,
+   "legenda": "Quem já está contando os dias para o Carnaval 2027? 🙋‍♂️🙋‍♀️\n\n​Passa no bandfolia para conferir a matéria especial do minidesfile da nossa X-9 Paulistana.\n\nO time deu o nome e o resultado não podia se"
   }
  ],
  "por_escola": {
   "Imperatriz Leopoldinense": {
-   "novos": 1,
-   "bons": 0
+   "novos": 3,
+   "bons": 1
   },
   "Unidos do Viradouro": {
-   "novos": 1,
-   "bons": 0
+   "novos": 2,
+   "bons": 1
+  },
+  "Estação Primeira de Mangueira": {
+   "novos": 2,
+   "bons": 1
   },
   "Unidos da Tijuca": {
    "novos": 3,
+   "bons": 2
+  },
+  "Beija-Flor de Nilópolis": {
+   "novos": 1,
    "bons": 1
+  },
+  "Acadêmicos do Salgueiro": {
+   "novos": 2,
+   "bons": 0
   },
   "Unidos de Vila Isabel": {
    "novos": 1,
@@ -137,29 +273,33 @@
   },
   "Portela": {
    "novos": 2,
-   "bons": 0
+   "bons": 1
   },
   "União de Maricá": {
-   "novos": 1,
-   "bons": 0
+   "novos": 2,
+   "bons": 1
   },
-  "Acadêmicos do Tatuapé": {
+  "Mocidade Alegre": {
    "novos": 1,
    "bons": 1
   },
-  "Acadêmicos do Tucuruvi": {
+  "Barroca Zona Sul": {
    "novos": 1,
    "bons": 0
+  },
+  "Estrela do Terceiro Milênio": {
+   "novos": 1,
+   "bons": 1
+  },
+  "Colorado do Brás": {
+   "novos": 2,
+   "bons": 2
   },
   "Tom Maior": {
    "novos": 1,
-   "bons": 0
-  },
-  "Dom Bosco de Itaquera": {
-   "novos": 1,
    "bons": 1
   },
-  "Vai-Vai": {
+  "Águia de Ouro": {
    "novos": 1,
    "bons": 1
   },
