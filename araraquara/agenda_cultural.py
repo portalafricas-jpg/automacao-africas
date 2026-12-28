@@ -323,7 +323,8 @@ def main():
         return
     # 28/12/2026 (Washington): a Agenda cultural de segunda sai às 20h; as outras séries continuam a partir das 7h
     hora_minima = {0: 20, 4: 18, 5: 9, 6: 9}.get(agora.weekday(), 7)   # 28/12: segunda 20h, sextou 18h, sábado e domingo a partir das 9h
-    if agora.weekday() not in SERIES or agora.hour < hora_minima:
+    # Washington (28/12/2026): sem agenda de segunda-feira; a semana começa a sair na terça. Sextou, sábado e domingo seguem.
+    if agora.weekday() == 0 or agora.weekday() not in SERIES or agora.hour < hora_minima:
         return
     tipo, serie, dias = SERIES[agora.weekday()]
     chave = f"{tipo}-{agora:%Y-%m-%d}"
