@@ -243,7 +243,7 @@ def hospedar(pecas, msg="Araraquara News: telas"):
     for rel in rels:
         url = f"{RAW_MIDIA}/{rel}"
         ok = False
-        for _ in range(12):   # espera o endereço público responder antes de entregar à Meta
+        for _ in range(40):   # espera o endereço público responder antes de entregar à Meta (o raw demora a aparecer)
             try:
                 if requests.head(url, timeout=20).status_code == 200:
                     ok = True
@@ -765,16 +765,15 @@ def telas_instagram(m, feed, motivo):
         # Nada da arte do site (que tem título por cima) e nenhuma foto de fora da agenda.
         originais = [u for u in dict.fromkeys([m.get("imagem") or ""] + re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")) if u.startswith("http")]
         arte = arte_do_site(m["titulo"])
-        telas = telas_agenda(m, arte, originais)
-        if len(telas) < 2:
-            telas = telas_carrossel({**m, "fotos": originais}, feed)
+        telas = telas_agenda(m, arte, originais)   # foto sem nome do evento não entra (sem telas sem título)
         # a última tela é sempre a de chamada para o app (Washington, 28/12/2026: não se tira).
         # Até 10 telas (limite do Instagram): a tela do app fica no fim e as fotos cortam antes dela.
         tela_app = url_tela_app()
-        if telas:
-            telas = [t for t in telas if t != tela_app]
-            if tela_app:
-                telas = telas[:9] + [tela_app]
+        if len([t for t in telas if t]) < 2:
+            return None
+        telas = [t for t in telas if t and t != tela_app]
+        if tela_app:
+            telas = telas[:9] + [tela_app]
         return telas
     if falecimento(m):
         # Falecimento (Washington, 28/12/2026): tela 1 = foto original, sem nada por cima;
