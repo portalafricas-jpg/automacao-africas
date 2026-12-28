@@ -2184,15 +2184,39 @@
    "categoria": "esporte",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Operação contra lavagem de dinheiro do tráfico prende quatro em Campinas, Sumaré e Nova Odessa; grupo pode ter movimenta",
+   "fonte": "Busca Nova Europa",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Operação em Campinas, Sumaré e Nova Odessa, fora da região de governo de Araraquara e sem ligação direta com a cidade; notícia de outra região sem efeito direto para o morador de Araraquara. Não é "
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Ocupação de galpões logísticos avança na região de Bauru",
+   "fonte": "Busca Ibitinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Ocupação de galpões logísticos na região de Bauru, fora da região de governo de Araraquara e sem efeito direto aqui; não é tragédia, crime nem notícia útil para o morador."
+  },
+  {
+   "hora": "16:48",
+   "titulo": "Fundação CASA pactua apoio a jovens em Araraquara",
+   "fonte": "E-mail",
+   "categoria": "regiao",
+   "destino": "publicada",
+   "detalhe": "Fundação CASA pactua apoio a jovens em Araraquara"
   }
  ],
  "resumo": {
-  "nota baixa": 140,
+  "nota baixa": 142,
   "repetida": 47,
   "na fila": 44,
   "fora": 5,
   "recusada pelo redator": 15,
-  "publicada": 4,
+  "publicada": 5,
   "recusada": 10,
   "não abriu": 8
  }
