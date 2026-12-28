@@ -52,6 +52,9 @@ Rotas do servidor: /api/home, /api/avisos, /api/filmes (com ?novo=1 relê na hor
 Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 
 ## Regras e decisões do Washington (com a data)
+- 28/12: alertas por categoria. Quem escolhe Esporte no app recebe alerta de esporte; quem escolhe Cultura recebe alerta de cultura. Todas as agendas e pré-jogos disparam alerta para a categoria certa (agenda cultural da semana, Sextou, Sábado e Domingo cultural, pré-jogo, agenda esportiva).
+- 28/12: alerta de jogo: só ao começar o jogo ou pouco antes (ex.: "daqui a pouco começa Corinthians e Palmeiras"), e só dos jogos que a gente transmite ou dos jogos de futebol principais. Pós-jogo NÃO manda alerta.
+- 28/12: alerta por categoria ainda não existe no app (hoje só há aviso manual com a última notícia). Antes de disparar, falta: segmentação por categoria no Expo e a chave APNs para iPhone.
 - 16/12: uma fase por vez. Validar, fechar e não voltar.
 - 16/12: abertura com boas-vindas. Sem pedido de permissão na abertura.
 - 16/12: a pessoa escolhe no mínimo 4 assuntos, sem máximo.
