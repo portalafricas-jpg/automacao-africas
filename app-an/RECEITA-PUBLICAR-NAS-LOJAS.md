@@ -362,3 +362,6 @@ Para segunda-feira: subir na versão 71.0.1 os 8 arquivos de cada tamanho que a 
 6. Leitura da loja é só consulta: `app-an-ver-versoes.yml` mostra as versões, o estado e o build de cada uma. Usar antes de qualquer envio.
 
 Regra para qualquer app: nenhum envio para análise sem conferir (a) a versão que vai, (b) o build dela, (c) que a versão no ar não muda, e (d) o "sim" do Washington.
+
+
+> Roteiro passo a passo, para seguir em qualquer app: `lojas/PASSO-A-PASSO-LOJAS.md`.
