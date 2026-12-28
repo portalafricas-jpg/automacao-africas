@@ -3,7 +3,7 @@ import os, time, sys, requests, jwt
 from lojas_chave_listar import chave_listar
 
 APP = "6476938050"
-VERSAO = "71.0.0"
+VERSAO = "71.0.1"
 SUBTITULO = "Notícias de Araraquara"
 NOVIDADES = ("Notícias da cidade, esporte da Ferroviária e Guerreiras Grenás, agenda cultural, cinema, "
              "previsão do tempo, Câmara e Prefeitura, com alertas na hora. Escolha os assuntos em "
