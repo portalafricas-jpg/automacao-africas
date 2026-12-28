@@ -3,7 +3,7 @@
 O guia (PDF) chega por e-mail; a triagem guarda o texto e as fotos em araraquara/guias/<guia>/ (triagem_an.py).
 Este robô roda junto do robô do Araraquara News (a cada 15 minutos) e só age nestes momentos:
   (as agendas da semana, Sextou, Sábado cultural e Domingo cultural ficam em agenda_cultural.py desde 19/12/2026)
-  - de segunda a quinta, a partir das 20h: matéria própria dos shows e espetáculos que acontecem amanhã (um dia antes; no máximo 2 por dia). Sexta fica com o Sextou (28/12/2026).
+  - de segunda a quinta, a partir das 20h: matéria própria dos shows e espetáculos que acontecem amanhã (um dia antes; todos os shows do dia seguinte, sem limite). Sexta fica com o Sextou (28/12/2026).
 Cinema das terças do Sesc: com o link do trailer. Sempre @sescararaquara e o @ dos artistas, quando o guia trouxer.
 As matérias vão para araraquara/estado/fila-pronta-sesc.json; o robo_an.py publica.
 """
@@ -44,7 +44,7 @@ PEDIDOS = {
     "fds": "Escreva UMA matéria: o fim de semana no Sesc Araraquara, de {ini} a {fim} (sexta a domingo), com shows, espetáculos, "
            "atividades para crianças e o que é grátis.",
     "shows": "Escreva uma matéria PRÓPRIA para cada show, espetáculo de teatro, dança ou circo, ou filme das terças, que acontece em "
-             "{ini} ou {fim}, no máximo 2 matérias (os maiores destaques). Não repita estes já feitos: {feitos}. Se não houver nenhum, "
+             "{ini} ou {fim}: uma matéria para CADA um, sem limite de quantidade. Não repita estes já feitos: {feitos}. Se não houver nenhum, "
              "devolva relevante = false.",
 }
 
@@ -70,12 +70,12 @@ def gerar(tipo, ini, fim, guia, pasta, feitos):
               + PEDIDOS[tipo].format(ini=ini.strftime("%d/%m (%A)"), fim=fim.strftime("%d/%m (%A)"), feitos=", ".join(feitos[-40:]) or "nenhum")
               + f"\n\nGUIA DO SESC ARARAQUARA ({guia['nome']}):\n{texto}")
     linha = open(TA.ARQ_LINHA, encoding="utf-8").read()
-    r = robo.enviar_claude(INSTRUCAO, pedido, TA.FERRAMENTA, max_tokens=8000, fixo=linha)
+    r = robo.enviar_claude(INSTRUCAO, pedido, TA.FERRAMENTA, max_tokens=16000, fixo=linha)
     if not r.get("relevante") or not r.get("materias"):
         return []
     import triagem_auto as TAU
     saida = []
-    for m in r["materias"][:2 if tipo == "shows" else 1]:
+    for m in r["materias"]:   # 28/12/2026 (Washington): todos os shows do dia seguinte, sem limite
         if not m.get("titulo") or not m.get("corpo_html"):
             continue
         m.update({"categoria": "cultura", "cidade_do_fato": "Araraquara", "tema_foto": "nenhum", "nota": 8,
