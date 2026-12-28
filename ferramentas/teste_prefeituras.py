@@ -16,3 +16,9 @@ for v in (u,u.replace("/m_","/g_"),u.replace("/m_","/")):
     try: t=Image.open(io.BytesIO(r.content)).size
     except Exception: pass
     print("@@@ FOTO",v[-60:],r.status_code,len(r.content),t)
+for casa, (url, nome) in f.FEEDS.items():      # as quatro prefeituras (28/12/2026)
+    ls = list(dict.fromkeys((i.findtext("link") or "").strip() for i in f._itens(url)))
+    print("@@@ ==", nome, "| itens", len(ls), "| links reconhecidos", sum(f.serve(l) for l in ls))
+    for l in ls[:5]:
+        m = f.materia(l) if f.serve(l) else None
+        print("@@@  ", l[:110], "|", "letras %d fotos %d %s" % (len(m["texto"]), bool(m["imagem"]) + len(m["fotos_corpo"]), m["credito_foto"]) if m else "sem leitura")

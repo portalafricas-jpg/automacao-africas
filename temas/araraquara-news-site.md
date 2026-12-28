@@ -10,7 +10,7 @@ Atualizado em 26/12/2026
 - Instagram de trânsito saiu de fontes.json (25/12): a Meta não lê a conta, que não é profissional.
 - Fontes policiais: só @policiacivil_sp_deinter3.
 - O site recebe matérias por RSS, por categoria. O robô araraquara.yml roda a cada 15 min pelo robo.yml. Feed geral: www.araraquaranews.com.br/noticias.xml.
-- Prefeitura de Araraquara e Matão entram pelo XML oficial (feed_completo.py), com texto e fotos. Matão segue como reserva no Instagram.
+- Prefeituras de Araraquara, Matão, Borborema e Taquaritinga entram pelo XML oficial (feed_completo.py), com texto e fotos; as quatro liberadas pelo suporte e testadas em 28/12. Matão segue como reserva no Instagram.
 - Notícia da Prefeitura vale 24 horas na fila; as outras fontes, 3 horas.
 - Limites: 4 matérias por hora e 30 por dia (urgente fica fora).
 - Foto: olho.py (Haiku) confere antes de usar. Todas as fotos da matéria vão à biblioteca. Só repetidas ficam de fora.

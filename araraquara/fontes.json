@@ -147,6 +147,22 @@
   "credito": "Divulgação / Prefeitura de Matão"
  },
  {
+  "nome": "RSS Prefeitura de Borborema (ecrie20)",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://ecrie20.com.br/borborema.sp.gov.br/feed.xml",
+  "regional": true,
+  "credito": "Divulgação / Prefeitura de Borborema"
+ },
+ {
+  "nome": "RSS Prefeitura de Taquaritinga (ecrie20)",
+  "categoria": "regiao",
+  "tipo": "rss",
+  "url": "https://ecrie20.com.br/taquaritinga.sp.gov.br/feed.xml",
+  "regional": true,
+  "credito": "Divulgação / Prefeitura de Taquaritinga"
+ },
+ {
   "nome": "Portal Morada",
   "categoria": "cotidiano",
   "tipo": "rss",
