@@ -7,7 +7,7 @@ jobs:
     steps:
       - name: Enviar aviso de teste ao celular inscrito hoje
         env:
-          META: ${{ secrets.META_TOKEN }}
+          META: ${{ secrets.META_USER_TOKEN }}
         run: |
           curl -s "https://app-araraquara.africasplay.workers.dev/api/teste-aviso?k=$META"
           echo
