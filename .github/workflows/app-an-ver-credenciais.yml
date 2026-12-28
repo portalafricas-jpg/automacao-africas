@@ -1,0 +1,19 @@
+name: App AN - ver credenciais iOS guardadas no Expo (só leitura)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: consulta só de leitura ao Expo
+        env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}" }
+        run: |
+          q='{ app { byFullName(fullName: "@africasplay/araraquara-news") { id iosAppCredentialsList { id appleAppIdentifier { bundleIdentifier } iosDistributionCertificate { id serialNumber validityNotAfter } } } } }'
+          curl -s -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" https://api.expo.dev/graphql -d "$(python3 -c 'import json,sys;print(json.dumps({"query":sys.argv[1]}))' "$q")" | head -c 3000
+          echo
