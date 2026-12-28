@@ -1200,15 +1200,136 @@
    "categoria": "regiao",
    "destino": "recusada",
    "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Corinthians acerta venda de André ao futebol italiano; veja valores",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: venda de André ao futebol italiano sem fonte confiável de fato confirmado (agregador 'Esporte News Mundo'); rumor de transferência sem confirmação oficial. Também repetido pelo item 3."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Posto de Saúde da Vila Pereira retoma atendimento após furto",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão (região de governo de Araraquara): posto de saúde retoma atendimento após furto. Serviço de saúde útil ao morador."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Napoli acerta compra De André ao Corinthians por 10 milhões",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Transferência De André ao Corinthians/Napoli sem fato confirmado por fonte oficial; mesmo assunto do item 1, rumor/negociação."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Matão deve registrar temperaturas de até 38°C durante a semana",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Matão: previsão de temperaturas de até 38°C na semana. Clima com impacto direto no morador da região (serviço útil)."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Grêmio anuncia contratação do substituto de Carlos Vinicius",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio é clube fora dos quatro grandes de SP e fora das fontes de esporte permitidas; sem ligação com a linha de esporte do portal."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Decisiva sob as traves em 2026, Natascha renova contrato com Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Palmeiras (um dos quatro grandes): renovação de contrato da goleira Natascha anunciada, fato confirmado pelo perfil oficial do clube. Pelo mesmo fato, itens 10 é repetido."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Cruzeiro renova contrato com lateral campeã da Libertadores",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Cruzeiro não é um dos quatro grandes de São Paulo; fora da régua de esporte do portal."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Mais de 600 presos recebem saída temporária em Araraquara e Itirapina",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Saída temporária de mais de 600 presos em Araraquara e Itirapina: fato de segurança pública com impacto direto na cidade. Categoria: como o fato envolve sistema prisional, mas é de Araraquara,"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Grêmio anuncia a contratação de João Klauss como segundo reforço",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Grêmio não é um dos quatro grandes; contratação fora da régua de esporte."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Palmeiras acerta a permanência da goleira Natascha para a temporada 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da renovação da goleira Natascha com o Palmeiras já avaliado no item 6; repetida."
+  },
+  {
+   "hora": "12:18",
+   "titulo": "4 vagas de emprego em Araraquara: Atacadão, Diversa Bip Brasil e Peers",
+   "fonte": "Vagas do Araraquara News",
+   "categoria": "cotidiano",
+   "destino": "publicada",
+   "detalhe": "4 vagas de emprego em Araraquara: Atacadão, Diversa Bip Brasil e Peers"
+  },
+  {
+   "hora": "12:18",
+   "titulo": "Decisiva sob as traves em 2026, Natascha renova contrato com Palmeiras",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: é promoção/notícia institucional de clube de São Paulo (Palmeiras), sem ligação direta com Araraquara e região. Pelas regras, esporte dos quatro grandes entra somente com informação do próxi"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Mais de 600 presos recebem saída temporária em Araraquara e Itirapina",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Posto de Saúde da Vila Pereira retoma atendimento após furto",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "12:19",
+   "titulo": "Matão deve registrar temperaturas de até 38°C durante a semana",
+   "fonte": "Busca Matão",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 73,
-  "repetida": 33,
-  "na fila": 23,
+  "nota baixa": 77,
+  "repetida": 35,
+  "na fila": 27,
   "fora": 5,
-  "recusada pelo redator": 8,
-  "publicada": 3,
-  "recusada": 5
+  "recusada pelo redator": 9,
+  "publicada": 4,
+  "recusada": 6,
+  "não abriu": 2
  }
 }
