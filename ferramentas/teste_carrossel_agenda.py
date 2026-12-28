@@ -21,7 +21,7 @@ if arte:
 import re
 originais = [u for u in dict.fromkeys([m.get("imagem") or ""] + re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")) if u.startswith("http")]
 print("ORIGINAIS NO REGISTRO:", len(originais))
-telas = R.telas_instagram(m, None, "teste") if False else None
+telas_ig = R.telas_instagram(m, None, "teste")
 m2 = {**m, "fotos": originais}
-telas = R.telas_carrossel(m2, arte or originais[0])
+telas = telas_ig
 print("TELAS:", json.dumps(telas or [], ensure_ascii=False))
