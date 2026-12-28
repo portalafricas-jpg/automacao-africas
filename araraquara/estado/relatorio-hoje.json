@@ -656,10 +656,42 @@
    "categoria": "regiao",
    "destino": "repetida",
    "detalhe": "mesmo fato já publicado: Estados Unidos atacam instalações militares em Havana, Cuba"
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Funerária Terezinha de Jesus informa notas de falecimento",
+   "fonte": "Busca Ibaté",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de funerária de São Carlos: falecimentos não entram pelo robô (nota 0) e notas de falecimento de qualquer cidade valem nota 0."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Homem é baleado na perna enquanto caminhava na rua",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato de Maceió (Alagoas), sem ligação com Araraquara e região: fora da linha editorial."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Suspeito de tráfico de drogas é preso após fuga e manobras perigosas com moto no Jacintinho",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fato de Jacintinho (Maceió, Alagoas), sem ligação com Araraquara e região: fora da linha editorial."
+  },
+  {
+   "hora": "09:33",
+   "titulo": "Embraer fará a montagem final dos 16 novos Gripen da FAB em Gavião Peixoto",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Fato nacional de defesa (montagem de caças Gripen em Gavião Peixoto). Gavião Peixoto é cidade da região, mas a notícia é de interesse nacional sem efeito direto no dia a dia do morador; não atende "
   }
  ],
  "resumo": {
-  "nota baixa": 39,
+  "nota baixa": 43,
   "repetida": 22,
   "na fila": 11,
   "fora": 4,
