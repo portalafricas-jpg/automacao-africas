@@ -288,12 +288,37 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "1: Notícia nacional/estadual de interesse geral (bebê dado como morto em hospital do interior de SP), sem cidade da região nem efeito direto em Araraquara. Não interessa ao portal. Fonte: destaque do "
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Bombou no g1: Agente funerária viu bebê dado como morto se mexer em saco em hospital no interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "3: Matéria de entretenimento/viral (Bombou no g1) sobre caso em hospital do interior de SP, sem ligação direta com Araraquara e região. Não é fato útil para o morador; fica abaixo da linha de corte."
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Adolescente é apreendido com crack e cocaína durante ação da PM no Jardim Hikare",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Ocorrência policial (apreensão de adolescente por ato análogo ao tráfico, com crack e cocaína) em São Carlos. Pela regra, ocorrência policial em cidade da região/vizinha vale nota 7 e o crime "
+  },
+  {
+   "hora": "07:19",
+   "titulo": "Adolescente é apreendido com crack e cocaína durante ação da PM no Jardim Hikare",
+   "fonte": "Comando VP",
+   "categoria": "regiao",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada: o fato aconteceu em São Carlos, cidade fora da região de governo de Araraquara. Pela régua, só entram tragédias, problemas nas estradas e casos de engajamento. Este caso de apreensão de drog"
   }
  ],
  "resumo": {
-  "nota baixa": 15,
+  "nota baixa": 16,
   "repetida": 16,
-  "na fila": 3,
-  "fora": 2
+  "na fila": 4,
+  "fora": 2,
+  "recusada pelo redator": 1
  }
 }
