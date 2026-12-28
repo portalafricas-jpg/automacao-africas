@@ -38,8 +38,10 @@ Atualizado em 26/12/2026
 - Cartazes de cinema: refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
+- 28/12 (janela noturna, de segunda a quinta): cultura, esporte, cinema e streaming entram das 20h à meia-noite, encaixados. Esporte geral às 21h30 e futebol às 22h, sempre com o evento do dia seguinte. O Sesc (um dia antes de cada show) também sai à noite, a partir das 20h.
+- 28/12: vagas de emprego continuam de manhã (a partir das 8h10), fora da janela noturna. Não é campanha da noite.
 - 28/12 (agenda de terça a quinta): à noite, uma matéria por evento cultural ou esportivo do dia seguinte. Fontes: Sesc, SESI, Prefeitura. Câmara Municipal só entra para política, nunca para cultura ou esporte.
-- 28/12 (esporte, terça a quinta): 9h30 a agenda de esporte geral do dia (judô, capoeira, basquete etc., sem futebol); 10h a agenda de futebol do dia, separada.
+- 28/12 (esporte, terça a quinta): 21h30 a agenda de esporte geral do dia seguinte (judô, capoeira, basquete etc., sem futebol); 22h a agenda de futebol, separada.
 - 28/12 (segunda à noite): prévia da semana do futebol (calendário do Campeonato Paulista e do Brasileiro), às 21h, só quando o calendário já tiver chegado.
 - 28/12: vagas de emprego saem todo dia, a partir das 8h10 (não só na quarta).
 - 28/12: segunda à noite: Agenda cultural às 20h; agenda esportiva dos jogos da semana às 21h (antes 7h e à noite, respectivamente). Conflito de horário: outra agenda que caia no mesmo horário sobe 15 minutos (20h, depois 20h15, 20h30 e assim por diante), para nunca bater. A agenda esportiva só sai se já houver o calendário de jogos da semana; sem calendário, não sai.
