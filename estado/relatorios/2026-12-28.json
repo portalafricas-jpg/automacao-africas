@@ -691,5 +691,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Debate político sem relação com a temática racial."
+ },
+ {
+  "hora": "03:33",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Seu Jorge lança versão inédita de “As Curvas da Estrada de Santos” no Natal",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQlpIbTJsLXpya2hxV1BOVzF5cndmZVBmM1d0VTRvdGtsZzBXRlFpdDNfUkNtVmhpUDRKT0RrTks1WGpvNHFaV0I3VGVsX1VEOVdfQmtZYnItNGxoMmZhYTFPWEwxRndSQ2pxcnFCbGdfcWFiU2Z1cV8tdDlmQWxYM0cyTE7SAYQBQVVfeXFMUEJaSG0ybC16cmtocVdQTlcxeXJ3ZmVQZjNXdFU0b3RrbGcwV0ZRaXQzX1JDbVZoaVA0Sk9Ea05LNVhqbzRxWldCN1RlbF9VRDlXX0JrWWJyLTRsaDJmYWExT1hMMUZ3UkNqcXJxQmxnX3FhYlNmdXFfLXQ5ZkFsWDNHMkxO?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "03:33",
+  "fonte": "Busca - Billboard Brasil",
+  "titulo": "Fiorella leva cultura paraguaia ao sertanejo e mira 2027",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KSDdmSUhDdVlpUF93LWVGU1V2RWlHTHFWZzVHQjN6cGJVZ0NfU1V1UFVhRmFNQndFcTJWVlJNSW5DOTdYVzFadGM5NGo0ZU9xVDlPWXlTN0FXenI0OHVXU2k5amVKa09ZLV9PblhFR2dZTmhEZVE?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "03:33",
+  "fonte": "Busca - Nattan",
+  "titulo": "Rafa Kalimann e Nattan aproveitam temporada de descanso em família após o Natal",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlB0alV3QWp3eHR2c2toSmpLLTZqbTFNOHRaNHNaRkJZeFdwZXZiQnY3UHZ4ajU1QjJNMmdkNEY3Q2J6Z0ZMaE9CQ3MzR1h6QjlpcGtTNS1CdXlsczJTR0NzZ1NaYlVaa3VCS3hRY2NJcWVQVG9ua0pEdkJaUGRUak5LcVU0d3c2bUZyRThqbTBDeDF6TXVjU2s5NGRpWEVQMUxLeEROakhKdTlGZk1xT0JkdHNycHpHdnEzdmUzRQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre vida privada de famosos (temporada de descanso em família). Sem relação com a temática racial nem trabalho artístico."
  }
 ]
