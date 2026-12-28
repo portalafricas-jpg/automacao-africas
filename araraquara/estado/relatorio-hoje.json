@@ -2880,10 +2880,18 @@
    "categoria": "cotidiano",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "20:49",
+   "titulo": "Luisão pode deixar o Santos e ser emprestado à Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor de empréstimo ('pode deixar', 'pode ser emprestado') sem fato confirmado; pelas regras do clube (Santos, um dos quatro grandes), coluna, rumor e 'interesse' são cortados. Fonte Araraquara Ago"
   }
  ],
  "resumo": {
-  "nota baixa": 189,
+  "nota baixa": 190,
   "repetida": 71,
   "na fila": 51,
   "fora": 7,
