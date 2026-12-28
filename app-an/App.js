@@ -190,13 +190,22 @@ export default function App() {
       uso.current = await ler('uso', 0);
       setPronto(true);
     })();
-    carregar();
+    // abertura rápida: mostra a última Home guardada na hora; se ela tem menos de 30 s, não busca de novo
+    (async () => {
+      const c = await ler('an-home', null);
+      if (c && c.d) { aplicar(c.d); if (Date.now() - c.t < 30000) return; }
+      carregar();
+    })();
   }, []);
 
+  function aplicar(d) {
+    setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria, n.titulo) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], trailers: d.trailers || [], jogos: d.jogos || [], camara: d.camara || [] });
+  }
   async function carregar() {
     try {
       const d = await (await fetch(`${Platform.OS === 'web' ? '/api' : MARCA.api}/home`)).json();
-      setDados({ ...d, noticias: (d.noticias || []).map((n) => ({ ...n, cat: categoriaDe(n.categoria, n.titulo) })), onibus: d.onibus || { linhas: [], avisos: [] }, videos: d.videos || [], instagram: d.instagram || [], podcast: d.podcast || [], filmes: (d.filmes && d.filmes.filmes) || [], trailers: d.trailers || [], jogos: d.jogos || [], camara: d.camara || [] });
+      aplicar(d);
+      guardar('an-home', { d, t: Date.now() });
       setErro('');
     } catch (e) { setErro('Sem conexão agora. Toque para tentar de novo.'); }
   }

@@ -266,7 +266,7 @@ async function tempo() {
 // mudança na tabela da NovoCard para quem favoritou a linha. Envio pelo serviço gratuito do Expo.
 // Categorias: manter igual ao marca.js (chaves) e ao App.js (CRIME, EMPREGO).
 const CATS = [['cidade', ['cidade', 'cotidiano', 'saude', 'educacao', 'meio ambiente', 'meio-ambiente', 'pet', 'falecimento', 'tempo', 'geral']], ['politica', ['politica']], ['policial', ['policial', 'policia', 'seguranca']], ['esporte', ['esporte', 'futebol', 'ferroviaria']], ['cultura', ['cultura', 'agenda', 'cinema', 'lazer']], ['regiao', ['regiao']], ['emprego', ['emprego', 'vagas']], ['brasil', ['brasil', 'mundo', 'economia', 'tecnologia', 'internacional']]];
-const NOME_CAT = { cidade: 'Cidade', politica: 'Política', policial: 'Policial', esporte: 'Esporte', cultura: 'Cultura', regiao: 'Região', emprego: 'Emprego', brasil: 'Brasil e Mundo' };
+const NOME_CAT = { cidade: 'Cotidiano', politica: 'Política', policial: 'Policial', esporte: 'Esporte', cultura: 'Cultura', regiao: 'Região', emprego: 'Emprego', brasil: 'Brasil e Mundo' };
 const sa = (t) => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const CRIME_AV = /\b(pres[oa]s?|prende[mu]?|pris[ãa]o|tr[áa]fico|traficante|assalt\w*|roub\w*|furt\w*|homic[íi]dio|assassin\w*|esfaque\w*|facada|baleado|apreendid\w*|flagrante|estupro|latroc[íi]nio)\b/i;
 const EMPREGO_AV = /\bvagas?\b|concurso|processo seletivo|est[áa]gio|jovem aprendiz/i;
