@@ -768,13 +768,29 @@
    "categoria": "regiao",
    "destino": "publicada",
    "detalhe": "Matão terá show da virada com DJs, sertanejo e banda"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Urgente: Santa Casa de Araraquara transfere pacientes após falta de energia",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 9: Serviço essencial interrompido em Araraquara (falta de energia na Santa Casa com transferência de pacientes). Fato grave acontecendo agora, com urgência. Fonte Araraquara Agora: a notícia entr"
+  },
+  {
+   "hora": "10:03",
+   "titulo": "Urgente: Santa Casa de Araraquara transfere pacientes após falta de energia",
+   "fonte": "Busca Américo Brasiliense",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
   "nota baixa": 47,
   "repetida": 24,
-  "na fila": 13,
-  "fora": 4,
+  "na fila": 14,
+  "fora": 5,
   "recusada pelo redator": 4,
   "publicada": 2,
   "recusada": 2
