@@ -1344,10 +1344,26 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: [REGIÃO-OFICIAL] Dezembro Vermelho: campanha de conscientização sobre HIV/sífilis/hepatites com testagem. Campanha genérica, data comemorativa; não é caso factual nem serviço com prazo claro. Nota "
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Harmonização com segurança: o que avaliar antes de um procedimento estético",
+   "fonte": "Busca Itápolis",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Conteúdo genérico de saúde/estética, sem ligação com Araraquara e região, release sem informação útil local. Nota 0 pela régua de 0 a 5 (não é notícia da cidade)."
+  },
+  {
+   "hora": "13:04",
+   "titulo": "Raça Negra: Bahia provoca Vitória com anúncio de zagueiro",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube (Bahia) é de fora dos quatro grandes de São Paulo e a notícia é de contratação de zagueiro com 'provocação' ao rival; conteúdo de meme/bastidor sem relação com Araraquara. Cortar."
   }
  ],
  "resumo": {
-  "nota baixa": 80,
+  "nota baixa": 82,
   "repetida": 35,
   "na fila": 27,
   "fora": 5,
