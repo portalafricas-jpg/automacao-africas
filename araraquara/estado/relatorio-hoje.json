@@ -1696,16 +1696,64 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Texto original sem informação suficiente para a matéria: é apenas o título e um conteúdo de navegação do site (menus, editorias, links de guia de compras). Não há dados sobre o atendimento nas rodovia"
+  },
+  {
+   "hora": "14:33",
+   "titulo": "O falecimento, aos 77 anos, de Salvador Alves - São Carlos em Rede",
+   "fonte": "Busca Ibaté",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento de São Carlos: as notas de falecimento não entram pelo robô (nota 0)."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Mapa do Turismo Brasileiro é atualizado com 191 cidades; confira a lista",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Mapa do Turismo Brasileiro é notícia nacional sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Velozes e Furiosos 6: A longa pista de pouso do final realmente existe?",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "cultura",
+   "destino": "nota baixa",
+   "detalhe": "0: Curiosidade de cinema nacional sem ligação com Araraquara e região; fora da linha editorial."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Super Tucano será montado em Portugal",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de aviação militar nacional (Portugal), sem efeito direto na região."
+  },
+  {
+   "hora": "14:33",
+   "titulo": "Furtos e vandalismo preocupam empresa em vicinal entre Taquaritinga e Santa Ernestina",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Vicinal entre Taquaritinga e Santa Ernestina, cidades da região de governo de Araraquara. Furtos e vandalismo são crime, então a categoria seria policial pela regra de crime; porém o fato é de"
+  },
+  {
+   "hora": "14:34",
+   "titulo": "Furtos e vandalismo preocupam empresa em vicinal entre Taquaritinga e Santa Ernestina",
+   "fonte": "Fala Matão - Polícia",
+   "categoria": "regiao",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
   }
  ],
  "resumo": {
-  "nota baixa": 106,
+  "nota baixa": 110,
   "repetida": 42,
-  "na fila": 33,
+  "na fila": 34,
   "fora": 5,
   "recusada pelo redator": 11,
   "publicada": 4,
-  "recusada": 6,
+  "recusada": 7,
   "não abriu": 5
  }
 }
