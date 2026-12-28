@@ -38,7 +38,7 @@ Atualizado em 26/12/2026
 - Cartazes de cinema: refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
-- 28/12: Agenda cultural de segunda sai às 20h (antes 7h). Conflito de horário: outra agenda que caia no mesmo horário sobe 15 minutos (20h, depois 20h15, 20h30 e assim por diante), para nunca bater. Vale para a agenda esportiva da segunda à noite quando o robô tiver a programação dela.
+- 28/12: segunda à noite: Agenda cultural às 20h; agenda esportiva dos jogos da semana às 21h (antes 7h e à noite, respectivamente). Conflito de horário: outra agenda que caia no mesmo horário sobe 15 minutos (20h, depois 20h15, 20h30 e assim por diante), para nunca bater. A agenda esportiva só sai se já houver o calendário de jogos da semana; sem calendário, não sai.
 - 28/12: Sesc: matéria de cada show um dia antes (shows de amanhã), de segunda a quinta, a partir das 8h; sexta fica com o Sextou (não tem post de Sesc na sexta). Substitui a regra de 2 a 3 dias.
 - 26/12: Araraquara Agora NÃO é fonte nem entra por busca. O robô descarta qualquer item dele (VEICULO_EXCLUIDO, robo_an.py). Não citar, como se não existisse.
 - 26/12: matéria com conteúdo de pesquisa, memória ou reportagem exclusiva de outro veículo NÃO entra. Só fato de fonte oficial ou noticiado por vários veículos. Casos já apagados nas redes e pausados no site em 26/12.
