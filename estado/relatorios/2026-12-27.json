@@ -14579,5 +14579,71 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Polêmica pessoal entre influenciadores sobre festa; fofoca."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Lupita Nyong'o",
+  "titulo": "Christopher Nolan desbancou Jurassic World e Deadpool com um épico de 3 horas",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdDdadzhvUVAtMzF4ZGU2dDlpSFhuVFpKeXBPQ3FxbzJrQ0s2aHhGT3hGVk13SlA0bHRFbTBJZG41TlhHOXNyLVAyM0RrUjBZRkc2VnZDRzVIaUVFVXhnb3NHRU5pNVEtN0VNUzZudXg5RWJwX3BxcGgtWjViTG1DY1ZKcjY0MG81X0dCVkktWjdyR3RJazIxLWxNMWJfSF9iV3RUUENjWXpBR0EwMnhxMGdBd00zbFBiQ3JleGtIRDdwT3J5eTFDUndFbnQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: deadpool sem personagem ou artista negro"
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Lulu Santos",
+  "titulo": "Assessoria de Duda Santos confirma namoro da atriz com Enzo Celulari",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2dvekN1Z3BabVRfcHVNRHpGSUZqNmtZdzQxbW81RGtZbVhHTnIwZHV3OVd4X09LbXRJWmM2UUVCY0V6eVlTNENkQ2NpUm1BYUk1TWhKV2xrakxyMVhaYzl2Ni1OUklhV1lZdUF6U0xKMWFRVlRlZEp4UDVVVlF0eWVLZTgzQ3lNcVR3UTFnNXZrZ01HS09wQXFjRTJTT2JncG0xaQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca: namoro de atriz. Vida privada, não entra."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Netto Brito",
+  "titulo": "Grande Vitória prepara megaoperação de Réveillon com 31 balsas, fogos de baixo ruído e festa antecipada",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWZ6NTRPSC1HY1FHU2c5cWY5ZTJTMDB1d1RKMTFYdTFDR2pvNXdOZzNvZmVUQXB3SndZTHZvNVRMOXB3alYwamVYQ1JhVFQ4WFEyMjdqMkxQRkFXNlBmM0xBSTNXa2FHbVYzQ1FENUhRc0JvOGZCN3FhS1pXejBmS2JNVFZEbWl1RXdOZUkxNjhFWUpqbUI0clVCaUZSbHJka3lKb0R0UWVsNUVIeC1rMDQ3MVlTVGVMN3pxVmNLWjdzM1dtbmttb0FKTQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Operação de segurança de Réveillon na Grande Vitória, sem relação com a temática racial."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Busca - Lulu Santos",
+  "titulo": "O sucesso dos Titãs que era um reggae antes de virar uma das maiores baladas do rock nacional",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX21rMFpxNEJydVhkR1haclpsMEdRWVRqZnVkR1c5aXZxSXBTT3RFNHZFallIbTdoQzR2YnA1OU1pSEoyNk9nOTVwM21uNjVBc2x2ZGlFVVVXU1hvRE1IQUU3RDZXMWNqdElNN0RxSWtqSTJsdUo3OS1LMjdrN3hDcHhBeUMzdG01N2hRVDBDdWM1NC1La0NJT1lSTmo0V1dzUkRrb3ZCX0ZDY2owMkZudldtakswdw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Curiosidade sobre música de banda branca de rock; sem relação com a temática racial e sem artista negro."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Jornal do Rap",
+  "titulo": "Resenha? “Ritmo dos Crias 1.0”: um mosaico de funk e rap sobre afetos, ostentação e madrugada",
+  "link": "https://www.jornaldorap.com.br/rap-nacional/resenha-ritmo-dos-crias-1-0-analise-funk-rap-madrugada-afetos/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Lançamento de álbum coletivo de funk e rap com artistas negros; é resenha de lançamento de artistas negros, nota mínima 7. Artista principal não identificado como negro com segurança, então campo artista deixado com o nome citado primeiro."
+ },
+ {
+  "hora": "22:33",
+  "fonte": "Jornal do Rap",
+  "titulo": "Resenha? “Ritmo dos Crias 1.0”: um mosaico de funk e rap sobre afetos, ostentação e madrugada",
+  "link": "https://www.jornaldorap.com.br/rap-nacional/resenha-ritmo-dos-crias-1-0-analise-funk-rap-madrugada-afetos/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusado: o texto original é uma resenha e análise opinativa de um compilado musical (funk e rap), sem fatos noticiados como lançamento, evento ou decisão. Trata-se de artigo de opinião/crítica do veículo de origem, não de notícia. Além disso, não há relação clara com a temática racial, e o conteúdo é de crítica cultural sobre letras, o que não atende ao filtro do portal."
  }
 ]
