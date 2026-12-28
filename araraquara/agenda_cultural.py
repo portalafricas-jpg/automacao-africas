@@ -322,7 +322,7 @@ def main():
         print(json.dumps(pronta, ensure_ascii=False, indent=1)[:6000] if pronta else f"Não sairia: {motivo}")
         return
     # 28/12/2026 (Washington): a Agenda cultural de segunda sai às 20h; as outras séries continuam a partir das 7h
-    hora_minima = 20 if agora.weekday() == 0 else 7
+    hora_minima = {0: 20, 4: 18}.get(agora.weekday(), 7)   # 28/12: segunda às 20h, sextou às 18h; sábado e domingo ainda às 7h
     if agora.weekday() not in SERIES or agora.hour < hora_minima:
         return
     tipo, serie, dias = SERIES[agora.weekday()]

@@ -45,9 +45,11 @@ def main():
     est.setdefault("novidades", [])
     dia = f"{hoje:%Y-%m-%d}"
     tent = est.setdefault("tentativas", {})
-    fds = hoje.weekday() == 5 and est.get("fds") != dia and tent.get("fds-" + dia, 0) < 6
+    fds = hoje.weekday() == 4 and est.get("fds") != dia and tent.get("fds-" + dia, 0) < 6   # 28/12: cinema de fim de semana sai na sexta, 18h30
     quinta_pendente = hoje.weekday() == 3 and est.get("semana") != f"{hoje:%G-%V}" and tent.get("semana-" + dia, 0) < 6
-    if hoje.hour < 18 or (est.get("dia") == dia and not fds and not quinta_pendente):   # 28/12: cinema às 18h (noite)
+    if fds and (hoje.hour, hoje.minute) < (18, 30):
+        return
+    if hoje.hour < 18 or (est.get("dia") == dia and not fds and not quinta_pendente):   # quinta às 18h (noite)
         return
     with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "robo-araraquara"}), timeout=60) as r:
         dados = json.load(r)

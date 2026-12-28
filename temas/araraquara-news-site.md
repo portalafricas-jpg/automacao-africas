@@ -38,6 +38,7 @@ Atualizado em 26/12/2026
 - Cartazes de cinema: refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
+- 28/12 (fim de semana): Sextou sai às 18h. Cinema de fim de semana sai às 18h30, na sexta (não mais no sábado). Esporte: jogos de sábado saem de manhã (agenda do sábado). Sábado e domingo cultural: horário ainda a confirmar (hoje 7h).
 - 28/12 (dia do jogo, 15 min antes da transmissão): post só dos jogos transmitidos pelo nosso canal, dizendo "daqui 15 minutos, acompanhe no app do Araraquara News a transmissão ao vivo do jogo X". Só futebol.
 - 28/12 (pós-jogo, noite do dia do jogo): matéria de pós-jogo de TODO jogo de futebol (não de outros esportes), feita a partir do conteúdo do Futebol Interior: resultado, o principal do jogo, lista de jogadores e o que mais interessar.
 - 28/12: cinema (semana de quinta e fim de semana de sábado) sai às 18h, no padrão aprovado, com cartazes do site do Moviecom.
