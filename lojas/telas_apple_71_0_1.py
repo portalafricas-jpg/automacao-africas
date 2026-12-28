@@ -1,10 +1,16 @@
-"""Envia só as telas do iPhone (6.7") para a versão 71.0.1 do Araraquara News, em preparação. Não mexe em textos."""
+"""Envia só as telas (6.7", 6.5" e iPad) para a versão 71.0.1 do Araraquara News, em preparação. Não mexe em textos."""
 import os, time, glob, hashlib, sys, requests, jwt
 from lojas_chave_listar import chave_listar
 
 APP = "6476938050"
 A = "https://api.appstoreconnect.apple.com/v1"
 VERSAO = "71.0.1"
+# (tipo de tela na Apple, pasta com as cinco telas)
+CONJUNTOS = [
+    ("APP_IPHONE_67", "lojas/ficha/telas"),
+    ("APP_IPHONE_65", "lojas/ficha/telas65"),
+    ("APP_IPAD_PRO_3GEN_129", "lojas/ficha/telasipad"),
+]
 tok = jwt.encode({"iss": "a7095f27-98a1-4d57-9d36-74e4e3d958ba", "iat": int(time.time()),
                   "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
                  chave_listar(os.environ["ASC_KEY"]), algorithm="ES256", headers={"kid": "TLWVT7GWDT"})
@@ -28,16 +34,20 @@ locs = pedir("GET", f"/appStoreVersions/{v['id']}/appStoreVersionLocalizations")
 loc = next(x for x in locs if x["attributes"]["locale"] == "pt-BR")
 lid = loc["id"]
 sets = pedir("GET", f"/appStoreVersionLocalizations/{lid}/appScreenshotSets")["data"]
-s = next((x for x in sets if x["attributes"]["screenshotDisplayType"] == "APP_IPHONE_67"), None)
-if s is None:
-    r = pedir("POST", "/appScreenshotSets", {"data": {"type": "appScreenshotSets",
-              "attributes": {"screenshotDisplayType": "APP_IPHONE_67"},
-              "relationships": {"appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": lid}}}}})
-    s = r["data"] if r else None
-if s:
+
+for tipo, pasta in CONJUNTOS:
+    s = next((x for x in sets if x["attributes"]["screenshotDisplayType"] == tipo), None)
+    if s is None:
+        r = pedir("POST", "/appScreenshotSets", {"data": {"type": "appScreenshotSets",
+                  "attributes": {"screenshotDisplayType": tipo},
+                  "relationships": {"appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": lid}}}}})
+        s = r["data"] if r else None
+    if not s:
+        continue
+    print("conjunto", tipo)
     for antiga in pedir("GET", f"/appScreenshotSets/{s['id']}/appScreenshots")["data"]:
         pedir("DELETE", f"/appScreenshots/{antiga['id']}")
-    for arq in sorted(glob.glob("lojas/ficha/telas/*.png")):
+    for arq in sorted(glob.glob(f"{pasta}/*.png")):
         dados = open(arq, "rb").read()
         r = pedir("POST", "/appScreenshots", {"data": {"type": "appScreenshots",
                   "attributes": {"fileName": os.path.basename(arq), "fileSize": len(dados)},
@@ -53,7 +63,7 @@ if s:
                 falhas.append(f"upload {arq}: {up.status_code}")
         pedir("PATCH", f"/appScreenshots/{sid}", {"data": {"type": "appScreenshots", "id": sid,
               "attributes": {"uploaded": True, "sourceFileChecksum": hashlib.md5(dados).hexdigest()}}})
-        print("tela enviada", os.path.basename(arq))
+        print("tela enviada", tipo, os.path.basename(arq))
 print("FALHAS:", len(falhas))
 for f in falhas:
     print(" -", f)
