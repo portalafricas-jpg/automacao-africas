@@ -1520,16 +1520,40 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Palmeiras: valor de venda estipulado para o jogador é rumor/interesse de negociação, sem fato confirmado (contratação, renovação ou saída confirmada). Cortado pela régua de clube."
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Notícias",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Título genérico da Secretaria da Educação do Estado de SP, sem fato útil identificável nem ligação clara com Araraquara e região. Sem conteúdo para publicar."
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Ecovias Noroeste Paulista informa cronograma de obras de 28/12/2026 a 3/1/2027",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Cronograma de obras da Ecovias Noroeste Paulista (rodovia) de 28/12/2026 a 3/1/2027: interdições em rodovia com efeito direto no trânsito de quem circula pela região, útil com prazo. Categoria"
+  },
+  {
+   "hora": "14:04",
+   "titulo": "Ecovias Noroeste Paulista informa cronograma de obras de 28/12/2026 a 3/1/2027",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 94,
+  "nota baixa": 95,
   "repetida": 39,
-  "na fila": 29,
+  "na fila": 30,
   "fora": 5,
   "recusada pelo redator": 10,
   "publicada": 4,
   "recusada": 6,
-  "não abriu": 3
+  "não abriu": 4
  }
 }
