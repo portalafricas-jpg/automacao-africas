@@ -1136,10 +1136,50 @@
    "categoria": "regiao",
    "destino": "recusada pelo redator",
    "detalhe": "Matéria de São Carlos sobre sorteio promocional da ACISC (campanha de compras com prêmios). Pela régua editorial, notícia comum do dia a dia de São Carlos sem tragédia, crime, interdição ou problema d"
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Funcamp - SP abre processo seletivo para técnico em informática em Santa Bárbara d'Oeste",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Processo seletivo de instituição em Santa Bárbara d'Oeste, fora da região de governo de Araraquara; edital/seleção burocrática sem ligação com Araraquara."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Embraer deverá produzir 31 dos 52 caças Gripen encomendados pela FAB",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Notícia nacional de defesa (Embraer e caças Gripen) sem efeito direto em Araraquara e região."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Seedorf encontrou Corinthians \"desconectado\" quando assumiu o time",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Entrevista/bastidor do Corinthians sobre recuperação do elenco e motivação pessoal; não é fato confirmado (resultado, contratação, saída, título)."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Novela sobre o futuro de Félix Torres no Corinthians ganha um novo capítulo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Novela de negociação do zagueiro: rumor e 'não deve assinar', não é fato confirmado."
+  },
+  {
+   "hora": "11:34",
+   "titulo": "Cruzeiro se reapresenta sem Gabigol, que negocia com Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Cruzeiro não é um dos quatro grandes de São Paulo; além disso, negociação em andamento sem fato confirmado."
   }
  ],
  "resumo": {
-  "nota baixa": 67,
+  "nota baixa": 72,
   "repetida": 33,
   "na fila": 22,
   "fora": 5,
