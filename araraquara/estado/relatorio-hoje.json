@@ -456,14 +456,46 @@
    "categoria": "policial",
    "destino": "nota baixa",
    "detalhe": "2: Matéria de 4 anos atrás (temporal) sem fato novo; é conteúdo de memória/engajamento sem utilidade factual atual e vem da Araraquara Agora, que está fora de tudo. Corte."
+  },
+  {
+   "hora": "08:33",
+   "titulo": "Homem é atingido por bala perdida ao ir entregar dinheiro à filha em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Palmeiras terá quatro competições em menos de dois meses",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: [CLUBE] Palmeiras: calendário de competições de 2027 é informação de próximo jogo/temporada, fato confirmado sobre agenda do clube. Nota 6 pela régua de esporte dos quatro grandes; não é fofoc"
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Homem é atingido por bala perdida enquanto ia entregar dinheiro à filha em Maceió",
+   "fonte": "Busca Santa Lúcia",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "1: Fato de Maceió (Alagoas), fora da região de Araraquara e sem efeito direto na cidade. Notícia nacional sem ligação com Araraquara: nota baixa. Não é caso policial local, portanto não entra."
+  },
+  {
+   "hora": "08:34",
+   "titulo": "Palmeiras terá quatro competições em menos de dois meses",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Matéria de esporte sobre calendário do Palmeiras (quatro grandes de São Paulo) sem relação com Araraquara ou região. A régua do portal só aceita jogo dos quatro grandes com informação de próximo jogo,"
   }
  ],
  "resumo": {
-  "nota baixa": 25,
-  "repetida": 18,
-  "na fila": 7,
+  "nota baixa": 26,
+  "repetida": 19,
+  "na fila": 8,
   "fora": 4,
-  "recusada pelo redator": 1,
+  "recusada pelo redator": 2,
   "publicada": 1,
   "recusada": 1
  }
