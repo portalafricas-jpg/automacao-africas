@@ -60,7 +60,7 @@ VALIDADE_PRONTA_DIAS = 3
 # Regra de fotos (Washington, 10/12/2026): pode usar foto de divulgação, rede social, colaboração ou de outra fonte.
 # Só não usa a foto que é do próprio jornal (crédito g1, São Carlos Agora, Portal Morada, Araraquara Agora,
 # "Arquivo Araraquara Agora" ou Willian Oliveira) nem foto ilustrativa de banco: nesses casos, foto do nosso Drive.
-CREDITO_PROPRIO_JORNAL = re.compile(r"\bg1\b|globo|s[aã]o carlos agora|portal morada|araraquara agora|willian oliveira|tv tem|eptv", re.I)
+CREDITO_PROPRIO_JORNAL = re.compile(r"\bg1\b|globo|s[aã]o carlos agora|portal morada|araraquara agora|willian oliveira|tv tem|eptv|fala araraquara|fl[aá]vio fernandes", re.I)
 CREDITO_ILUSTRATIVA = re.compile(r"ilustrativ|freepik|pixabay|shutterstock|adobe ?stock|istock|depositphotos|unsplash|pexels|canva|banco de imagens", re.I)
 CREDITO_LIBERADO = re.compile(r"divulga[cç][aã]o|reprodu[cç][aã]o|redes? socia|instagram|facebook|colabora|arquivo pessoal|prefeitura|c[aâ]mara|governo|pol[ií]cia|assessoria|leitor|whatsapp|fala mat[aã]o|comando ?vp|jornal imparcial", re.I)
 # Parceiros liberados (Washington, 17/12/2026): Fala Matão, Comando VP e Jornal Imparcial podem ter as fotos usadas,
@@ -320,6 +320,8 @@ def foto_proibida(credito, link, imagem, categoria=""):
         return ""
     if not c.strip() and "araraquaraagora.com" in urlparse(link).netloc:
         return "foto sem crédito do Araraquara Agora (é do próprio site)"
+    if not c.strip() and "falaararaquara.com" in (dominio + " " + urlparse(imagem).netloc.lower()):      # Washington, 28/12/2026
+        return "foto sem crédito do Fala Araraquara (pode ser do próprio site)"
     # 10/12/2026 (Washington, caso do acidente no Parque Delta): foto sem crédito hospedada no próprio jornal é do jornal
     # (São Carlos Agora, Portal Morada, Araraquara Agora, g1/Globo, EPTV): não usa e nunca vira "Divulgação"
     host_foto = urlparse(imagem).netloc.lower()

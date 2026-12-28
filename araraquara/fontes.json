@@ -574,6 +574,15 @@
   "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
  },
  {
+  "nome": "Fala Araraquara - Polícia",
+  "categoria": "policial",
+  "tipo": "pagina",
+  "url": "https://www.falaararaquara.com.br/noticias/noticias/policia",
+  "padrao_link": "/noticia/",
+  "pausada": true,
+  "motivo_pausa": "28/12/2026: o site proíbe por escrito (robots.txt) o uso do conteúdo por inteligência artificial, inclusive a nossa. Só ligar com autorização do Fala Araraquara. Nunca usar foto com crédito Fala Araraquara ou Flávio Fernandes."
+ },
+ {
   "nome": "Portal Morada - Polícia",
   "categoria": "policial",
   "tipo": "rss",

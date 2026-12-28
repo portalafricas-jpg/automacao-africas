@@ -498,6 +498,8 @@ def extrair_materia(link, titulo="", descricao=""):
         candidatos.append(decodificar(re.sub(r"<[^>]+>", " ", trecho)))
     for legenda in re.findall(r"<figcaption[^>]*>(.*?)</figcaption>", pagina, flags=re.S | re.I):
         candidatos.append(decodificar(re.sub(r"<[^>]+>", " ", legenda)))
+    for legenda in re.findall(r"<small[^>]*>\s*((?:Fotos?|Cr[ée]ditos?)\s*:.*?)</small>", pagina, flags=re.S | re.I):
+        candidatos.append(decodificar(re.sub(r"<[^>]+>", " ", legenda)))
     legendas = list(candidatos)  # só campos de crédito e legendas (não o texto corrido)
     candidatos.append(resultado["texto"])
     for c in candidatos:
