@@ -729,6 +729,15 @@ def telas_instagram(m, feed, motivo):
     prontas = pagina_vagas.do_post(m["titulo"]) or tempo_carrossel.do_post(m["titulo"])
     if prontas:
         return prontas[:10]
+    if m.get("serie_fixa"):
+        # Agenda (Washington, 28/12/2026): todas as fotos originais dos eventos (Sesc, prefeitura etc.), limpas.
+        # Nada da arte do site (que tem título por cima) e nenhuma foto de fora da agenda.
+        originais = [u for u in dict.fromkeys(re.findall(r'<img[^>]+src="([^"]+)"', m.get("corpo_html") or "")) if u.startswith("http")]
+        if originais:
+            m = {**m, "fotos": originais}
+            feed = originais[0]
+        telas = telas_carrossel(m, feed)
+        return telas[:10] if telas else telas
     telas = telas_carrossel(m, feed)
     # 1ª tela = a arte que o site cria para o Instagram (Washington, 28/12/2026), limpa
     if telas and m.get("arte_post"):
