@@ -2024,10 +2024,26 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: [CLUBE] Mudança de técnico de categoria de base do Corinthians para comissão de Seedorf: bastidor de comissão técnica, não é fato confirmado do clube nem notícia de jogo; régua não atendida."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Lei em SP prevê que quem soltar fogos barulhentos no Réveillon pode receber multa de R$ 5,7 mil e ter penalidade dobrada",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Lei estadual de São Paulo sobre fogos de Réveillon: não é notícia local de Araraquara e região, sem efeito direto aqui; notícia nacional/estadual sem ligação com a cidade. Fora da régua (0 a 5)."
+  },
+  {
+   "hora": "16:04",
+   "titulo": "Tem goleiro de contrato renovado!",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube dos quatro grandes (Corinthians/Palmeiras/Santos/São Paulo), renovação de contrato de goleiro com post de rede social sem fato confirmado de jogo, escalação ou contratação de peso; trata-se d"
   }
  ],
  "resumo": {
-  "nota baixa": 130,
+  "nota baixa": 132,
   "repetida": 47,
   "na fila": 39,
   "fora": 5,
