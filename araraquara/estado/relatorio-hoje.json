@@ -2224,14 +2224,174 @@
    "categoria": "cultura",
    "destino": "nota baixa",
    "detalhe": "0: Campanha de venda de associação ao Sócio Locomotiva (promoção de clube/produto, divulgação de sócio-torcedor): não é notícia e não é divulgada de graça."
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Palmeiras renova com atleta que nunca jogou, e torcedores reagem",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Corinthians contrata Rodrigo Bruns para coordenação de goleiros",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "titulo": "Fundação CASA pactua apoio a jovens em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Casamentos entre pessoas do mesmo sexo crescem 62% em cidade do interior de SP",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional/estadual sem ligação direta com Araraquara e região; não é útil ao morador local, cidade do interior não identificada."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Ricardinho comanda reunião no CT e Corinthians anuncia mudanças no departamento de futebol",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube grande: bastidor e política interna do clube (mudanças no departamento de futebol, reunião no CT) = nota 0."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Palmeiras anuncia renovação contratual de Bruno Bertinato; veja detalhes",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Contratação/renovação confirmada do Palmeiras, mas fato repetido em várias fontes (ids 5, 6, 10, 11); a matéria principal já cobre o fato."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação confirmada (Goiás anuncia Patrick de Paula para 2027), mas não é clube dos quatro grandes de SP; fora da régua de clubes, sem ligação direta com Araraquara."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Palmeiras renova com o goleiro Bruno Bertinato até o meio de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Renovação confirmada do Palmeiras (goleiro Bruno Bertinato até meio de 2027); repetida com ids 3, 6, 10 e 11. Fica uma única matéria."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Palmeiras renova contrato de goleiro e aguarda mais uma ampliação de vínculo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mesmo fato da renovação de Bruno Bertinato pelo Palmeiras; repetido."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DO SR. ADEMILSON GREGORIO.",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Nota de falecimento (funerária) não entra pelo robô."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Corinthians anuncia mudanças no futebol para 2027; saiba todas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corinthians: mudanças internas no departamento de futebol = política interna do clube, nota 0; repetida com ids 2 e 14."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 6: Alerta nacional da Anvisa sobre produto falsificado; tem utilidade ao consumidor mas efeito direto em Araraquara é limitado. Nota baixa, pauta de saúde de alcance nacional."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Palmeiras atende pedido de Abel e acerta renovação de titular",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Renovação de titular do Palmeiras, mesmo fato de Bruno Bertinato; repetido."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Palmeiras renova com atleta que não jogou em 2026 e com craque do Paulistão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Renovação de atleta do Palmeiras; mesmo fato repetido (Bertinato)."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Corinthians contrata profissional ex-Bragantino para preparação dos goleiros",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Contratação de preparador de goleiros do Corinthians: bastidor/departamento interno, sem fato de peso; repetido com id 15."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Falecimento de Ademilson Gregorio, aos 59 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Nota de falecimento: nota 0 pela regra; repetida com id 7."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Ricardinho se reúne com funcionários e inicia trabalho no Corinthians",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Bastidor e reunião interna no Corinthians (CT, funcionários, técnico): nota 0; repetida com id 2."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Goleiros do Corinthians: Timão contrata ex-Bragantino e muda departamento",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Mudança de departamento e contratação de preparador no Corinthians: bastidor interno; repetido com id 12."
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Anvisa proíbe bioestimulador de colágeno falsificado"
+  },
+  {
+   "hora": "17:19",
+   "titulo": "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Notícia sobre contratação do Goiás (clube de Goiânia, fora da região de Araraquara e fora das fontes de esporte do portal). Não tem ligação com Araraquara e região, é notícia nacional de esporte sem e"
   }
  ],
  "resumo": {
-  "nota baixa": 144,
-  "repetida": 47,
-  "na fila": 44,
+  "nota baixa": 148,
+  "repetida": 60,
+  "na fila": 46,
   "fora": 5,
-  "recusada pelo redator": 15,
+  "recusada pelo redator": 16,
   "publicada": 5,
   "recusada": 10,
   "não abriu": 8
