@@ -184,10 +184,18 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo de Matão é notícia de cidade da região, mas sem alerta de temporal, estragos ou risco; é previsão genérica do dia, sem informação de efeito direto para o morador, e o portal já pu"
+  },
+  {
+   "hora": "04:33",
+   "titulo": "Previsão do tempo hoje para Gavião Peixoto (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de ",
+   "fonte": "Busca Gavião Peixoto",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Previsão do tempo genérica para Gavião Peixoto, sem efeito direto relevante. Já há previsões de Araraquara para 26, 27 e 28 de dezembro publicadas nos últimos 3 dias, e a régua trata clima de região c"
   }
  ],
  "resumo": {
   "nota baixa": 11,
-  "repetida": 12
+  "repetida": 13
  }
 }
