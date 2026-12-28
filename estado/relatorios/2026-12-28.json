@@ -306,5 +306,27 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Título e resumo sem informação suficiente para matéria honesta; sem detalhes do projeto, então descartada."
+ },
+ {
+  "hora": "01:02",
+  "fonte": "Busca - Lincoln Senna",
+  "titulo": "Exposição ’70 Anos de Bel Borba’ será aberta em janeiro na Casa Pia dos Órfãos de São Joaquim",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNczQ3UmpueUlGaW0xME5hdlloaEh0Z1lXRnN6UU5hemZCZGdselFFLUwxRmNQdEd1d3NSR1R4Mmtuazlsdks1X3AyNGVvVkFuaXNCRXZhVkRORGRibWlLUEkzcTVERG5NUW9HVWk3TmlMT2hjd21yc0tmOUZZR3U1ZEx3Tk0yNWFyOUVnSXlDS1pfUGFsSG5BZzZXc01fRnpreEtsZUlrMUJOOTVUVVJoTjgxNW1EQ2dsZzlRUVVkTnpPcndyTFRmT2NB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Literatura negra",
+  "titulo": "104 Anos do Nascimento de Stan Lee",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54UHI0Vi1YWDZYOWdFNlFFNDNJbUtqS3hERnk1R3VfUVl0U1hzSy1UcGFXdGpRb0NqS1FPWUNfb1FTa0lUYXA1VWJ1LUJBbzJUVkdlZ0xXZlMwdHFkUnRMaERRRDU2NktLbGJ5RU51V1hXV2FQbWh6QzRaQ0Y?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Efeméride de Stan Lee, sem relação com a temática racial nem com a população negra; não é notícia do filtro do Áfricas."
  }
 ]
