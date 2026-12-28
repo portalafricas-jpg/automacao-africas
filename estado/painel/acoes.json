@@ -413,5 +413,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 10h18 (materias/2026-12-28-unidos-da-tijuca-faz-pre-reveillon-com-samba-e-entrada.json)",
   "em": "28/12/2026 09:48"
+ },
+ {
+  "id": "auto-coletivo-coletores-abre-exposicao-em-araras-sp",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/coletivo-coletores-abre-exposicao-em-araras-sp.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 10h38 (materias/2026-12-28-coletivo-coletores-abre-exposicao-em-araras-sp.json)",
+  "em": "28/12/2026 10:08"
  }
 ]
