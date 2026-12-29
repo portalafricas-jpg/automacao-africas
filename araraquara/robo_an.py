@@ -116,20 +116,37 @@ def ler_instagram(fonte):
     if not token or not ig:
         log(f"  Instagram {fonte.get('usuario')}: sem a chave da Meta neste robô.")
         return []
-    campos = (f"business_discovery.username({fonte['usuario']}){{media.limit(8){{caption,media_type,media_url,"
-              f"permalink,timestamp,children{{media_type,media_url}}}}}}")
-    url = f"https://graph.facebook.com/v21.0/{ig}?fields={urllib.parse.quote(campos)}&access_token={urllib.parse.quote(token)}"
-    try:
-        dados = json.loads(urllib.request.urlopen(url, timeout=60).read())
-    except Exception as e:
-        log(f"  Erro ao ler o Instagram @{fonte['usuario']}: {str(e)[:150]}")
+    def campos_de(com_capa):
+        extra = "thumbnail_url," if com_capa else ""
+        return (f"business_discovery.username({fonte['usuario']}){{media.limit(8){{caption,media_type,media_url,{extra}"
+                f"permalink,timestamp,children{{media_type,media_url}}}}}}")
+    dados = None
+    for com_capa in (True, False):   # 29/12/2026 (Washington): vídeo de fonte policial entra com a capa; se a Meta recusar o campo, lê como antes
+        url = f"https://graph.facebook.com/v21.0/{ig}?fields={urllib.parse.quote(campos_de(com_capa))}&access_token={urllib.parse.quote(token)}"
+        try:
+            dados = json.loads(urllib.request.urlopen(url, timeout=60).read())
+            break
+        except Exception as e:
+            log(f"  Erro ao ler o Instagram @{fonte['usuario']}{' (com capa)' if com_capa else ''}: {str(e)[:150]}")
+    if dados is None:
         return []
     itens = []
     for m in ((dados.get("business_discovery") or {}).get("media") or {}).get("data", []):
         legenda = (m.get("caption") or "").strip()
         if not legenda or not m.get("permalink"):
             continue
-        if m.get("media_type") == "VIDEO":   # regra do Washington (15/12/2026): vídeo não entra, nem a capa; só post de foto
+        if m.get("media_type") == "VIDEO":
+            # regra do Washington (15/12/2026): vídeo de fonte não entra. 29/12/2026 (Washington, fontes policiais):
+            # o texto do post é reescrito e a capa do vídeo vira a foto da matéria.
+            capa = m.get("thumbnail_url")
+            if fonte.get("categoria") == "policial" and capa:
+                itens.append({"titulo": re.sub(r"\s+", " ", re.sub(r"[^\w\s.,;:!?()'\"%/\-–—ºª°$]", "", legenda.split("\n")[0])).strip()[:160] or legenda[:120],
+                              "link": m["permalink"], "data": None, "imagem": capa, "descricao": legenda,
+                              "ig": {"legenda": legenda, "fotos": [capa], "credito": fonte.get("credito") or "Divulgação"}})
+                try:
+                    itens[-1]["data"] = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+                except Exception:
+                    pass
             continue
         linha1 = re.sub(r"[^\w\s.,;:!?()'\"%/\-–—ºª°$]", "", legenda.split("\n")[0]).strip()
         titulo = re.sub(r"\s+", " ", linha1)[:160] or legenda[:120]
@@ -184,9 +201,15 @@ def ler_fonte(fonte, rodada):
         itens = robo.ler_fonte(fonte, rodada)
     if fonte.get("excluir"):  # ex.: coluna "História de Araraquara" do Araraquara Agora não entra
         r = re.compile(fonte["excluir"], re.I)
+        for i in itens:
+            if r.search(i["titulo"] + " " + i["link"]):
+                registrar(dict(i, fonte_nome=fonte.get("nome", "")), "filtro da fonte", "palavra excluída pela fonte")
         itens = [i for i in itens if not r.search(i["titulo"] + " " + i["link"])]
     if fonte.get("exigir"):
         r = re.compile(fonte["exigir"], re.I)
+        for i in itens:
+            if not r.search(i["titulo"] + " " + i.get("descricao", "")):
+                registrar(dict(i, fonte_nome=fonte.get("nome", "")), "filtro da fonte", "sem palavra exigida pela fonte")
         itens = [i for i in itens if r.search(i["titulo"] + " " + i.get("descricao", ""))]
     if fonte.get("categoria") != "esporte":  # esporte só das nossas fontes de esporte (Washington, 26/12/2026)
         itens = [i for i in itens if not ESPORTE_TEXTO.search(i["titulo"] + " " + i.get("descricao", ""))]
@@ -933,6 +956,8 @@ def main():
             if not item["data"]:
                 item["data"] = datetime.fromisoformat(primeira["links"].setdefault(item["link"], agora.isoformat()))
             if agora - item["data"] > timedelta(hours=24 if semente else fonte.get("janela_horas", JANELA_HORAS)):
+                horas = round((agora - item["data"]).total_seconds() / 3600, 1)
+                registrar(dict(item, fonte_nome=nome), "velha", f"publicada há {horas} h; janela de {JANELA_HORAS} h (marcada como vista)")
                 marcar(item["link"])
                 continue
             if any(robo.mesmo_fato_palavras(item["titulo"], m.get("titulo_original") or "") for m in recentes) or \
@@ -1114,6 +1139,10 @@ def main():
     rel["itens"] = (rel["itens"] + RELATORIO)[-1500:]
     rel["resumo"] = dict(Counter(i["destino"] for i in rel["itens"]))
     robo.salvar_json(ARQ_RELATORIO, rel)
+    ARQ_DECISOES = os.path.join(PASTA_ESTADO, "decisoes.json")   # 29/12/2026: histórico por item (não zera por dia)
+    decisoes = robo.ler_json(ARQ_DECISOES, [])
+    decisoes = (decisoes + [dict(i, dia_rodada=hoje) for i in RELATORIO])[-2000:]
+    robo.salvar_json(ARQ_DECISOES, decisoes)
     log(f"Fim Araraquara News: {feitas} publicada(s) nesta rodada, {no_teto} hoje, {len(fila)} na fila. "
         f"Uso do Claude: {robo.USO['input_tokens']} entrada, {robo.USO['cache_read_input_tokens']} cache, {robo.USO['output_tokens']} saída.")
 
