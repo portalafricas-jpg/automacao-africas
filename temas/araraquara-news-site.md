@@ -59,7 +59,7 @@ Atualizado em 28/12/2026
 - 24/12 modelo do tempo DEFINITIVO. Não trocar telas, cores nem música sem ele pedir.
 - 22/12 link de vaga: a empresa, quando há página; senão, busca do Google. YouTube fora.
 - 21/12 Polícia e Agentes de Trânsito só com ação, operação, prisão ou crime.
-- 19/12 esporte dos quatro grandes só com informação de jogo, resultado ou contratação confirmada.
+- 19/12 esporte dos quatro grandes só com informação de jogo, resultado ou contratação confirmada. 29/12: negociação de contratação (operação, proposta, acerto) também entra.
 - 17/12 Edinho Silva é sempre coberto.
 - 10/12 crime vai sempre para "policial"; acidente não é caso de polícia.
 

@@ -261,7 +261,7 @@ câmaras das outras cidades: filtre pela seção "Prefeituras e câmaras da regi
 só entram se forem CASO FACTUAL: ocorrência, prisão, flagrante, apreensão, resgate, atendimento de emergência, operação.
 Campanha, conscientização, palestra, data comemorativa, homenagem, dica, orientação, divulgação institucional ou balanço
 genérico = nota 0. Notícias marcadas [CLUBE] são dos quatro grandes de São Paulo (perfil oficial do clube ou busca):
-só entra FATO CONFIRMADO: resultado, placar, próximo jogo (data, horário, adversário, escalação, onde assistir), contratação ou
+só entra FATO: resultado, placar, próximo jogo (data, horário, adversário, escalação, onde assistir), contratação, negociação de contratação (operação, proposta, acerto; 29/12/2026, Washington) ou
 renovação anunciada, saída confirmada, título, lesão grave de titular. Meme, propaganda, produto, camisa, aniversário, homenagem,
 campanha, sorteio, bastidor, rumor, "interesse", opinião e política interna do clube = nota 0. Use a ferramenta avaliar_noticias."""
 

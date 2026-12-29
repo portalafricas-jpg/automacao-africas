@@ -20,7 +20,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   mutirões, interdição de ruas, previsão de chuva forte, programação gratuita), cultura da cidade (SESI, Sesc, eventos, shows,
   cinema), notícias úteis das cidades da região.
 - 6: esporte dos quatro grandes de São Paulo (Corinthians, Palmeiras, Santos e São Paulo) somente quando for informação do próximo jogo (data, horário, adversário, escalação),
-  resultado de jogo, pós-jogo, final de campeonato, contratação ou notícia urgente. Dia a dia de treino, fofoca,
+  resultado de jogo, pós-jogo, final de campeonato, contratação, negociação de contratação (operação, proposta, acerto; 29/12/2026) ou notícia urgente. Dia a dia de treino, fofoca,
   bastidor e política interna do clube (presidente, eleição, licença, conselho): nota 0.
   Fontes dos quatro grandes (19/12/2026): Instagram oficial de cada clube (igual à Ferroviária) e uma busca só de fato
   confirmado; coluna, rumor, "interesse", meme, propaganda e produto são cortados antes de chegar ao robô.
