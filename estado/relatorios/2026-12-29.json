@@ -1440,5 +1440,71 @@
   "nota": 7,
   "destino": "sem foto adequada",
   "detalhe": "sem foto real da pessoa ou do fato: não publicada"
+ },
+ {
+  "hora": "06:54",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Cliente é condenada por injúria racial contra funcionária da Rodoviária de Belo Horizonte",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQUs2Z1RTc2thT0NtT3ZmQkY5OTZzTHItVklMcFFCNVl6TWJjZDFoSWNWbHI4OGstemh3U2FKcTNtVjA0VnRzN1U0YlQ3UVRqc08zaWlEZGp4ZXdqcU8yRlVTakVHSU5FQWRWRGJuLUtuVmZBTVZMZF9GYVNpb3J1U0Q3d1RldHpHd2o1d2c1TmR3bHFOUXBzczdvWmFqWUdLNHpqWm83Z29vSUpiWHFDYmtFb29UbGVXUG40R01pWS1tYTZGUHdYelpJeGFyU01yUl92ak5ZOU1NQURNemxKZWM2bzQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "06:54",
+  "fonte": "Busca - Melânia Gomes",
+  "titulo": "Depois do sucesso nos cinemas, Viana do Castelo inspira segundo filme de animação",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkh3LTdsTDV5VVZMUThyWFJtd3UzbjFTMWVLTkJBMEVDVnoxemhfNHZwX1YwNU5QVmFsMjM4UlBhbkRsUmoyd3BNRHA3T0EwZUtrRG5vRDF3LW5YTGtyT280R1FvLW1yeDVlYmdCbTJnOVBRSi1ra0V6OGNFZXdGZ2NNMnlIdS1DQTA0UjRCYzU3MHRSa0pXY2l1bk9mWE5G?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Sem relação com a temática racial; notícia sobre filme de animação de Viana do Castelo, Portugal."
+ },
+ {
+  "hora": "06:54",
+  "fonte": "Alma Preta",
+  "titulo": "Feriados nacionais de 2027: veja as datas e os dias da semana",
+  "link": "https://almapreta.com.br/sessao/cotidiano/feriados-nacionais-2027/",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Calendário de feriados de 2027, sem relação com a temática racial nem fato novo para a população negra."
+ },
+ {
+  "hora": "06:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Cerejeiras em flor no Japão em 2027: Tóquio em 19 de março, Quioto no dia 24 e 8 hotéis a partir de 116 €",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2ZUxUaENQaFFFVG5QTFo4RF96SUx2VzF0QmRsR0NYY3JQMnVLZ1ZibG8zRlRPRXhvT2N0R2paU2Z1U0VmVXZNTEN0ZDFlWC1HbllZOGJSUm5JOHFiWWF2ZHlYV1k3UURQOXRIV0FiMVJLa1Rrak9GaQ?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Turismo e hotelaria no Japão, conteúdo publicitário e sem relação com a temática racial."
+ },
+ {
+  "hora": "06:54",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Reinaugurados estúdios e centro emissor da RNA no Bié",
+  "link": "https://www.giranoticias.com/sociedade/2026/12/33387-reinaugurados-estudios-e-centro-emissor-da-rna-no-bie.html",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Fonte África: reinauguração de estúdios e centro emissor da Rádio Nacional de Angola no Bié, notícia de interesse da diáspora e de países de língua portuguesa, nota mínima."
+ },
+ {
+  "hora": "06:54",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Reinaugurados estúdios e centro emissor da RNA no Bié",
+  "link": "https://www.giranoticias.com/sociedade/2026/12/33387-reinaugurados-estudios-e-centro-emissor-da-rna-no-bie.html",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada: a notícia trata da reinauguração de estúdios e centro emissor da Rádio Nacional de Angola na província do Bié. Não tem relação com a temática racial, com a Agenda Preta, com os pilares do portal nem com a população negra de forma específica. Trata-se de obra de infraestrutura pública de comunicação, sem recorte que justifique a publicação no Áfricas. Também não há fato ligado à diáspora, à cultura negra ou à violência de Estado. Descartada."
  }
 ]
