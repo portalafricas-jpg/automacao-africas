@@ -46,17 +46,14 @@ pedir("PUT", f"{BASE}/edits/{edit}/listings/pt-BR",
       {"language": "pt-BR", "title": TXT["app_nome"], "shortDescription": curta, "fullDescription": desc})
 print("ficha pt-BR ok")
 
-# imagens: ícone, faixa e telas do celular
+# imagens: ícone e faixa
 pedir("DELETE", f"{BASE}/edits/{edit}/listings/pt-BR/icon", ok404=True)
 pedir("POST", f"{UP}/edits/{edit}/listings/pt-BR/icon?uploadType=media",
-      dados=open("lojas/ficha/play/icone-512.png", "rb").read(), tipo="image/png")
+      dados=open("lojas/ficha/play/previa/icone-512-vermelho-branco.png", "rb").read(), tipo="image/png")
 pedir("DELETE", f"{BASE}/edits/{edit}/listings/pt-BR/featureGraphic", ok404=True)
 pedir("POST", f"{UP}/edits/{edit}/listings/pt-BR/featureGraphic?uploadType=media",
       dados=open("lojas/ficha/play/faixa-1024x500.png", "rb").read(), tipo="image/png")
-pedir("DELETE", f"{BASE}/edits/{edit}/listings/pt-BR/phoneScreenshots", ok404=True)
-for i in range(1, 9):
-    pedir("POST", f"{UP}/edits/{edit}/listings/pt-BR/phoneScreenshots?uploadType=media",
-          dados=open(f"lojas/ficha/telas/tela{i}.png", "rb").read(), tipo="image/png")
+# capturas de tela: não mexe aqui (já trocadas pelo play-telas.yml, 10 telas validadas)
 print("imagens ok")
 
 # build
