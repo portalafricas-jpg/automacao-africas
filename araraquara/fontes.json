@@ -217,8 +217,9 @@
     "url": "https://esporte.ig.com.br/rss/",
     "janela_horas": 6,
     "exigir": "ferrovi|guerreira|gren[aá]|corinthians|palmeiras|santos|s[aã]o paulo|tim[aã]o|verd[aã]o|peixe|tricolor",
-    "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
-    "clube": true
+    "excluir": "/colunas/|rumor|especula|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
+    "clube": true,
+    "excluir_nota": "29/12/2026: 'sondagem' saiu da lista porque negociação dos quatro grandes agora entra"
   },
   {
     "nome": "iG Esporte - página de notícias",
@@ -228,7 +229,8 @@
     "janela_horas": 6,
     "padrao_link": "/",
     "exigir": "ferrovi|guerreira|gren[aá]|corinthians|santos|s[aã]o paulo|palmeiras",
-    "excluir": "/colunas/|rumor|especula|sonda|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos"
+    "excluir": "/colunas/|rumor|especula|interesse|na mira|bastidor|opini[aã]o|fiasco|vexame|em baixa|lista dos",
+    "excluir_nota": "29/12/2026: 'sondagem' saiu da lista porque negociação dos quatro grandes agora entra"
   },
   {
     "nome": "Canal do Pet (iG)",
