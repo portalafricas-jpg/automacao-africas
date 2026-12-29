@@ -1,0 +1,98 @@
+# Relatório de lojas: dificuldades, ajustes e acertos (Android e Apple)
+
+Vale para o Araraquara News, o Áfricas, o Hora Bus e qualquer app novo. Leia esta página antes de começar qualquer publicação. A cada etapa concluída, registre aqui as dificuldades, os ajustes e os acertos, no bloco do app (seção 2 ou 3). Atualizado em 29/12/2026.
+
+## 1. Situação do Araraquara News em 29/12/2026
+
+- Android, versão 71.0.1: a montagem (build) terminou com status FINISHED, id `963d6898-6500-4c7f-8350-9b0e7d24b088`, arquivo AAB no Expo. Ainda não foi enviada à Google Play.
+- Atenção: esse build saiu com o texto cortado na tela de abertura, porque a correção ainda não foi feita. Quando a correção for feita, será preciso montar outro build. Esse build já gastou crédito do Expo.
+- Pendente, nesta ordem: (1) corrigir o texto cortado na abertura, que é código; (2) conferir a ficha da loja com o Washington na tela (textos e imagens, sem build); (3) montar o build uma vez só, com sim do Washington; (4) publicar com `app-an-play.yml` e conferir "PUBLICADO NA GOOGLE PLAY"; (5) confirmar o requisito do Android 16 (API 36); (6) guardar cópia da chave de assinatura.
+- Já feito no código: bloqueio das permissões de localização em `app-an/app.json` (commit `d3a0bf7d5`). O aviso no console só some com o build novo.
+
+## 2. Android (Google Play): registro por etapa
+
+### Etapa A. Ler as tarefas da política (Play Console)
+- Acerto: a lista de tarefas foi lida na página de status da política antes de preencher qualquer coisa.
+
+### Etapa B e C. Declaração de apps de saúde
+- Dificuldade: o primeiro "Salvar" não gravou. Ao reabrir, todas as opções estavam desmarcadas.
+- Ajuste: marcar de novo "Meu app não tem recursos de saúde", clicar em Avançar e depois em Salvar. Depois, recarregar a página e conferir que a marcação permaneceu.
+- Acerto: validada pelo Washington em 29/12. A pendência caiu de 3 para 2.
+
+### Etapa D. Declaração de apps de notícias e revistas
+- Dificuldade: um comando de digitação rodou sem campo com foco, depois que a página rolou. Ele trocou a categoria "Comercial / particular" por "Comunitário / sem fins lucrativos".
+- Ajuste: clicar de novo em "Comercial / particular" e conferir pela leitura da página (checked = true). Também conferir o agregador "Sim" pela leitura.
+- Dificuldade: com o agregador em "Sim", a página esconde as perguntas de tópicos e de canal do YouTube. Elas só aparecem com "Não".
+- Decisão do Washington: manter "Sim". Por isso tópicos e canal do YouTube não foram preenchidos.
+- Acertos: contato no site `https://www.araraquaranews.com.br`; resposta "Você não precisa divulgar nenhuma credencial"; salva. Falta o ok do Washington para marcar como validada.
+
+### Etapa E. Permissões de localização ("Precisa de atenção")
+- Dificuldade: o app não usa localização em nenhum código, mas a permissão vinha de uma dependência.
+- Ajuste: `android.blockedPermissions` no `app.json` com ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION e ACCESS_BACKGROUND_LOCATION. Vale só com build novo.
+- Acerto: alteração feita e enviada ao repositório, sem build.
+
+### Etapa F. Build Android (AAB)
+- Dificuldade: a montagem foi autorizada antes de corrigir o código. Saiu com o texto cortado na abertura e gastou crédito do Expo.
+- Lição: antes de autorizar o build, perguntar se a correção de código já foi feita. Se não foi, corrigir e só depois montar.
+- Acerto: o build terminou com status FINISHED em 29/12, na versão 71.0.1.
+
+### Imagens da loja (Android)
+- Dificuldade: as telas da Apple (1290 × 2796) têm proporção de 2,17:1. A Google Play aceita no máximo 2:1, então as telas seriam recusadas.
+- Ajuste: redimensionar para 1080 × 1920, sem cortar nada, com faixa de fundo na cor vermelha da borda (#C62828). Feito para as 8 telas em `lojas/ficha/play-telas/`.
+- Acerto: ícone 512 × 512 e imagem de destaque 1024 × 500 já existem em `lojas/ficha/play/`.
+- Pendente (tablet, opcional): `lojas/ficha/telasipad/` tem 2048 × 2732, que a Google Play aceita pela proporção. Mas são telas de celular centralizadas, não capturas reais de tablet. O Washington confere antes de subir.
+
+## 3. Apple (App Store): registro de lições
+
+Detalhes completos em `app-an/RECEITA-PUBLICAR-NAS-LOJAS.md`, seções 11, 16, 17, 22 e 24. Resumo:
+
+- Secret da Apple quebrado (erro pkcs8): refazer o secret com o arquivo .p8 inteiro.
+- "Novidades desta versão" obrigatório (erro 409): `enviar_apple.py` preenche em pt-BR quando está vazio.
+- Game Center marcado sem recurso no build (erro 409): desmarcar na versão.
+- Assinatura remota do Expo não funcionou: voltou para local.
+- Certificado de distribuição criado a cada build: a conta tem limite e, ao estourar, o build dá 409. Pendente: guardar o certificado como segredo e reutilizar.
+- Versão fixa errada no envio: `enviar_apple.py` mandou a 71.0.0 para análise. Correção: a versão vem de VERSAO nos workflows, o envio só pega build com a mesma versão e recusa se a versão não estiver em PREPARE_FOR_SUBMISSION.
+- Build recém-enviado não aceita anexo (409): esperar o build ficar VALID (o script espera até cerca de 25 minutos).
+- Subtítulo, Novidades e capturas não mudam em uma versão que já está no ar: é preciso uma versão nova. Planejar a versão nova antes de publicar a primeira.
+- Telas de iPad: geradas por centralização de telas de celular em fundo. Não são capturas reais. Confirmar com o Washington antes de subir.
+- Dizer "enviado" sem ler de volta na loja foi falha. Regra: ler a loja antes de responder.
+
+## 4. Erros de processo (valem para qualquer app)
+
+- Digitação sem campo com foco: nunca digitar depois de rolar a página sem clicar antes no campo. Depois de cada marcação, ler o estado da página.
+- Pergunta de método não é aprovação de execução: "montar o build agora?" precisa de um sim para a execução, e a sequência precisa estar certa antes (código corrigido primeiro).
+- Respostas de voz: o que foi dito por voz e não confirmado no texto não é aprovação. Antes de gastar crédito, repetir a ação exata e esperar o sim.
+- Cópia da chave de assinatura Android: guardar logo na criação. Sem ela, a redefinição levou dias.
+- Registrar dor no momento em que ela aparece, e não só no fim.
+
+## 5. Checklist para o próximo app (Áfricas, Hora Bus, novos)
+
+1. Ler este relatório e a seção do app na `RECEITA-PUBLICAR-NAS-LOJAS.md`.
+2. Confirmar o package, a versão e o perfil de build no `app.json` e no `eas.json`.
+3. Corrigir o código e testar a abertura num aparelho real antes de qualquer build.
+4. Conferir a ficha da loja (textos e imagens) com o Washington na tela. Não precisa de build.
+5. Conferir a proporção das imagens: Google Play no máximo 2:1; Apple nos tamanhos da lista.
+6. Permissões que o app não usa: bloquear no código (`blockedPermissions` no Android; Info.plist no iOS).
+7. Declarações (saúde, notícias, dados): registrar a resposta exata dada, para repetir no app novo.
+8. Depois de cada envio, ler de volta na loja antes de dizer que foi enviado.
+9. Chave de assinatura: cópia guardada em lugar seguro na criação.
+10. Build uma vez só, com sim do Washington, depois de tudo conferido.
+
+## 6. Modelo de registro por etapa
+
+Copie este bloco para a seção do app a cada etapa concluída:
+
+```
+### Etapa (nome) — data
+- Dificuldade:
+- Ajuste:
+- Acerto:
+- Validada pelo Washington: sim/não
+```
+
+## 7. Arquivos de referência
+
+- `app-an/RELATORIO-ANDROID.md`: relatório de passos do Android (seção 8).
+- `app-an/RECEITA-PUBLICAR-NAS-LOJAS.md`: receita completa, com Android e Apple.
+- `lojas/PASSO-A-PASSO-LOJAS.md`: roteiro da Apple.
+- `temas/app-araraquara-news.md`: tema com o estado atual de cada item.

@@ -37,6 +37,7 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 | Rodízio de clientes no site do Araraquara News | `araraquara/clientes.json` e, no repositório aplicativo-africasplay, `an/clientes.js` |
 | Aviso por e-mail a cada clique no WhatsApp do rodízio (Galpão) | worker `cloudflare/clique.js` (clique-an) e `araraquara/cliques_an.py`, workflow `an-clique-avisos.yml` (a cada 5 min) |
 | Apps e lojas (Google Play, App Store, Expo, Firebase, AdMob) | conectados; `app-an/PLANO.md` e `app-an/RECEITA-DOS-APPS.md` |
+| Publicar app nas lojas (Android, Apple, app novo: Áfricas, Hora Bus) | ler antes `lojas/RELATORIO-LOJAS-LICOES.md`; registrar cada etapa nele (dificuldade, ajuste, acerto) |
 | Hora Bus | `bus/RELATORIO-ONIBUS.md` |
 | Páginas e formulários (Cloudflare e aplicativo.africas.com.br) | `formulario-publicar.yml`, `paginas-publicar.yml`, repositório aplicativo-africasplay |
 
