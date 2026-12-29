@@ -5,7 +5,8 @@
     "tipo": "instagram",
     "usuario": "prefeituradematao",
     "regional": true,
-    "credito": "Divulgação / Prefeitura de Matão"
+    "credito": "Divulgação / Prefeitura de Matão",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Ferroviária",
@@ -86,21 +87,24 @@
     "tipo": "instagram",
     "usuario": "moviecomcinemas",
     "credito": "Divulgação / Moviecom",
-    "exigir": "araraquara"
+    "exigir": "araraquara",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Sesc Araraquara",
     "categoria": "cultura",
     "tipo": "instagram",
     "usuario": "sescararaquara",
-    "credito": "Divulgação / Sesc Araraquara"
+    "credito": "Divulgação / Sesc Araraquara",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Sesi Araraquara",
     "categoria": "cultura",
     "tipo": "instagram",
     "usuario": "sesisp.araraquara",
-    "credito": "Divulgação / Sesi Araraquara"
+    "credito": "Divulgação / Sesi Araraquara",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Sesi Basquete Feminino",
@@ -138,7 +142,8 @@
     "tipo": "pagina",
     "url": "https://www.camara-arq.sp.gov.br/Noticia",
     "padrao_link": "/noticias/",
-    "sempre": true
+    "sempre": true,
+    "janela_horas": 24
   },
   {
     "nome": "RSS Prefeitura de Araraquara (ecrie20)",
@@ -155,7 +160,8 @@
     "tipo": "rss",
     "url": "https://ecrie20.com.br/matao.sp.gov.br/feed.xml",
     "regional": true,
-    "credito": "Divulgação / Prefeitura de Matão"
+    "credito": "Divulgação / Prefeitura de Matão",
+    "janela_horas": 24
   },
   {
     "nome": "RSS Prefeitura de Borborema (ecrie20)",
@@ -163,7 +169,8 @@
     "tipo": "rss",
     "url": "https://ecrie20.com.br/borborema.sp.gov.br/feed.xml",
     "regional": true,
-    "credito": "Divulgação / Prefeitura de Borborema"
+    "credito": "Divulgação / Prefeitura de Borborema",
+    "janela_horas": 24
   },
   {
     "nome": "RSS Prefeitura de Taquaritinga (ecrie20)",
@@ -171,7 +178,8 @@
     "tipo": "rss",
     "url": "https://ecrie20.com.br/taquaritinga.sp.gov.br/feed.xml",
     "regional": true,
-    "credito": "Divulgação / Prefeitura de Taquaritinga"
+    "credito": "Divulgação / Prefeitura de Taquaritinga",
+    "janela_horas": 24
   },
   {
     "nome": "Portal Morada",
@@ -179,14 +187,16 @@
     "tipo": "rss",
     "url": "https://portalmorada.com.br/feed/",
     "exigir": "polícia|policia|preso|prisão|prende|crime|roubo|furto|assalto|homicídio|assassin|balead|tiro|morre|morto|morte|mortes|tragédia|tragico|trágico|acidente|incêndio|afogad|vítima|facada|estupro|corpo encontrado|atropel",
-    "incluida": "26/12/2026 (Washington): do Portal Morada só entra caso policial ou tragédia; esporte e o resto não entram"
+    "incluida": "26/12/2026 (Washington): do Portal Morada só entra caso policial ou tragédia; esporte e o resto não entram",
+    "janela_horas": 24
   },
   {
     "nome": "g1 São Carlos e Araraquara",
     "categoria": "cotidiano",
     "tipo": "pagina",
     "url": "https://g1.globo.com/sp/sao-carlos-regiao/",
-    "padrao_link": "/sao-carlos-regiao/noticia/"
+    "padrao_link": "/sao-carlos-regiao/noticia/",
+    "janela_horas": 24
   },
   {
     "nome": "Futebol Interior - Ferroviária",
@@ -211,7 +221,8 @@
     "nome": "DAAE Araraquara",
     "categoria": "cotidiano",
     "tipo": "rss",
-    "url": "https://daaeararaquara.com.br/feed/"
+    "url": "https://daaeararaquara.com.br/feed/",
+    "janela_horas": 24
   },
   {
     "nome": "Ferroviária - site oficial",
@@ -257,21 +268,24 @@
     "categoria": "cotidiano",
     "tipo": "busca",
     "busca": "\"Prefeitura de Araraquara\"",
-    "grupo": 0
+    "grupo": 0,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Araraquara",
     "categoria": "cotidiano",
     "tipo": "busca",
     "busca": "Araraquara",
-    "grupo": 1
+    "grupo": 1,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Câmara de Araraquara",
     "categoria": "politica",
     "tipo": "busca",
     "busca": "\"Câmara de Araraquara\" OR \"vereador\" Araraquara",
-    "grupo": 2
+    "grupo": 2,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Ferroviária",
@@ -286,168 +300,192 @@
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Américo Brasiliense\" SP",
-    "grupo": 0
+    "grupo": 0,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Boa Esperança do Sul",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Boa Esperança do Sul\" SP",
-    "grupo": 1
+    "grupo": 1,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Borborema",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Borborema\" SP",
-    "grupo": 2
+    "grupo": 2,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Cândido Rodrigues",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Cândido Rodrigues\" SP",
-    "grupo": 3
+    "grupo": 3,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Dobrada",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Dobrada\" SP",
-    "grupo": 0
+    "grupo": 0,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Fernando Prestes",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Fernando Prestes\" SP",
-    "grupo": 1
+    "grupo": 1,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Gavião Peixoto",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Gavião Peixoto\" SP",
-    "grupo": 2
+    "grupo": 2,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Ibitinga",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Ibitinga\" SP",
-    "grupo": 3
+    "grupo": 3,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Itápolis",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Itápolis\" SP",
-    "grupo": 0
+    "grupo": 0,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Matão",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Matão\" SP",
-    "grupo": 1
+    "grupo": 1,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Motuca",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Motuca\" SP",
-    "grupo": 2
+    "grupo": 2,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Nova Europa",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Nova Europa\" SP",
-    "grupo": 3
+    "grupo": 3,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Rincão",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Rincão\" SP",
-    "grupo": 0
+    "grupo": 0,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Santa Ernestina",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Santa Ernestina\" SP",
-    "grupo": 1
+    "grupo": 1,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Santa Lúcia",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Santa Lúcia\" SP",
-    "grupo": 2
+    "grupo": 2,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Tabatinga",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Tabatinga\" SP",
-    "grupo": 3
+    "grupo": 3,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Taquaritinga",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Taquaritinga\" SP",
-    "grupo": 0
+    "grupo": 0,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Trabiju",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Trabiju\" SP",
-    "grupo": 1
+    "grupo": 1,
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Américo Brasiliense",
     "categoria": "regiao",
     "tipo": "rss",
     "url": "https://www.camaraamericobrasiliense.sp.gov.br/RSS",
-    "regional": true
+    "regional": true,
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Ibitinga",
     "categoria": "regiao",
     "tipo": "rss",
     "url": "https://www.ibitinga.sp.leg.br/RSS",
-    "regional": true
+    "regional": true,
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Taquaritinga",
     "categoria": "regiao",
     "tipo": "rss",
     "url": "https://www.camarataquaritinga.sp.gov.br/RSS",
-    "regional": true
+    "regional": true,
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Dobrada",
     "categoria": "regiao",
     "tipo": "rss",
     "url": "https://www.dobrada.sp.gov.br/index.php?format=feed&type=rss",
-    "regional": true
+    "regional": true,
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Trabiju",
     "categoria": "regiao",
     "tipo": "rss",
     "url": "https://trabiju.sp.gov.br/feed/",
-    "regional": true
+    "regional": true,
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Trabiju",
     "categoria": "regiao",
     "tipo": "rss",
     "url": "https://trabiju.sp.leg.br/feed/",
-    "regional": true
+    "regional": true,
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Cândido Rodrigues",
@@ -455,7 +493,8 @@
     "tipo": "pagina",
     "url": "https://www.candidorodrigues.sp.gov.br/noticias",
     "regional": true,
-    "padrao_link": "/noticias/"
+    "padrao_link": "/noticias/",
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Cândido Rodrigues",
@@ -463,7 +502,8 @@
     "tipo": "pagina",
     "url": "https://www.camaracandidorodrigues.sp.gov.br/noticias",
     "regional": true,
-    "padrao_link": "/noticias/"
+    "padrao_link": "/noticias/",
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Fernando Prestes",
@@ -471,7 +511,8 @@
     "tipo": "pagina",
     "url": "https://www.fernandoprestes.sp.gov.br/",
     "regional": true,
-    "padrao_link": "/portal/noticias/0/3/"
+    "padrao_link": "/portal/noticias/0/3/",
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Ibitinga",
@@ -479,7 +520,8 @@
     "tipo": "pagina",
     "url": "https://www.ibitinga.sp.gov.br/",
     "regional": true,
-    "padrao_link": "/portal/noticias/0/3/"
+    "padrao_link": "/portal/noticias/0/3/",
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Itápolis",
@@ -487,7 +529,8 @@
     "tipo": "pagina",
     "url": "https://www.itapolis.sp.gov.br/",
     "regional": true,
-    "padrao_link": "/portal/noticias/0/3/"
+    "padrao_link": "/portal/noticias/0/3/",
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Santa Ernestina",
@@ -495,7 +538,8 @@
     "tipo": "pagina",
     "url": "https://www.santaernestina.sp.gov.br/",
     "regional": true,
-    "padrao_link": "/portal/noticias/0/3/"
+    "padrao_link": "/portal/noticias/0/3/",
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Matão",
@@ -503,7 +547,8 @@
     "tipo": "pagina",
     "url": "https://www.camaramatao.sp.gov.br/portal/noticias",
     "regional": true,
-    "padrao_link": "/portal/noticias/0/"
+    "padrao_link": "/portal/noticias/0/",
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Motuca",
@@ -511,7 +556,8 @@
     "tipo": "pagina",
     "url": "https://www.camaramotuca.sp.gov.br/portal/noticias",
     "regional": true,
-    "padrao_link": "/portal/noticias/0/"
+    "padrao_link": "/portal/noticias/0/",
+    "janela_horas": 24
   },
   {
     "nome": "Prefeitura de Rincão",
@@ -519,7 +565,8 @@
     "tipo": "pagina",
     "url": "https://www.rincao.sp.gov.br/",
     "regional": true,
-    "padrao_link": "/noticia/"
+    "padrao_link": "/noticia/",
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Rincão",
@@ -527,7 +574,8 @@
     "tipo": "pagina",
     "url": "https://www.camararincao.sp.gov.br/",
     "regional": true,
-    "padrao_link": "/noticia/"
+    "padrao_link": "/noticia/",
+    "janela_horas": 24
   },
   {
     "nome": "Câmara de Ibaté",
@@ -535,21 +583,24 @@
     "tipo": "pagina",
     "url": "https://www.camaraibate.sp.gov.br/",
     "padrao_link": "/noticias/",
-    "regional": true
+    "regional": true,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Ibaté",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Ibaté\" SP",
-    "grupo": 2
+    "grupo": 2,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Prefeitura de Matão",
     "categoria": "regiao",
     "tipo": "busca",
     "busca": "\"Prefeitura de Matão\"",
-    "grupo": 3
+    "grupo": 3,
+    "janela_horas": 24
   },
   {
     "nome": "São Carlos Agora - Região",
@@ -557,7 +608,8 @@
     "tipo": "rss",
     "url": "https://www.saocarlosagora.com.br/regiao/feed",
     "pausada": true,
-    "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
+    "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito",
+    "janela_horas": 24
   },
   {
     "nome": "São Carlos Agora - Segurança",
