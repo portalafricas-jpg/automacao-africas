@@ -454,7 +454,7 @@ const Selo = ({ children }) => (
 
 function Abertura({ ctx }) {
   const { t } = ctx;
-  const { width } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
   const w = Math.min(width, 520);
   const ref = useRef(null);
   const [pag, setPag] = useState(0);
@@ -464,7 +464,7 @@ function Abertura({ ctx }) {
   const fim = () => ctx.concluirAbertura();
   const pagina = (filho) => <ScrollView style={{ flex: 1, paddingHorizontal: 26 }} contentContainerStyle={{ paddingBottom: 170 }} showsVerticalScrollIndicator={false}>{filho}</ScrollView>;
   const Foto = ({ src, children, topo }) => (
-    <View style={{ marginHorizontal: -26, height: 200, marginBottom: 6 }}>
+    <View style={{ marginHorizontal: -26, height: Math.round(height * 0.5), marginBottom: 6 }}>
       <Image source={src} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" />
       <LinearGradient colors={['rgba(0,0,0,0)', t.fundo]} locations={[0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />
       {topo && <View style={{ position: 'absolute', right: 18, top: 62 }}>{topo}</View>}
