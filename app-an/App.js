@@ -166,6 +166,7 @@ export default function App() {
   const [folha, setFolha] = useState(null);
   const uso = useRef(0);
   const dadosRef = useRef(null);
+  const pendente = useRef(null); const recarregou = useRef(false); const tratados = useRef(new Set()); const [toque, setToque] = useState(0);
   const nativo = Platform.OS !== 'web';
   const escuro = modo === 'auto' ? sistema === 'dark' : modo === 'escuro';
   const t = escuro ? TEMAS.escuro : TEMAS.claro;
@@ -233,14 +234,32 @@ export default function App() {
         Notifications.setNotificationChannelAsync('noticias', { name: 'Notícias', importance: Notifications.AndroidImportance.HIGH });
         Notifications.setNotificationChannelAsync('onibus', { name: 'Ônibus', importance: Notifications.AndroidImportance.HIGH });
       }
-      const sub = Notifications.addNotificationResponseReceivedListener((r) => {
-        const d = r.notification.request.content.data || {};
-        if (d.tipo === 'linha' && d.id) ir({ nome: 'linha', id: String(d.id) });
-        if (d.tipo === 'materia' && d.id) { const n = (dadosRef.current.noticias || []).find((x) => x.id === d.id); if (n) ir({ nome: 'materia', n }); }
-      });
+      // toque no aviso: guarda o pedido e abre quando o app estiver pronto (vale também com o app fechado)
+      const tocou = (r) => {
+        if (!r) return;
+        const idn = r.notification.request.identifier;
+        if (tratados.current.has(idn)) return;
+        tratados.current.add(idn);
+        pendente.current = r.notification.request.content.data || {}; recarregou.current = false;
+        setToque((x) => x + 1);
+      };
+      Notifications.getLastNotificationResponseAsync().then(tocou).catch(() => {});
+      const sub = Notifications.addNotificationResponseReceivedListener(tocou);
       return () => sub.remove();
     } catch (e) {}
   }, []);
+  // abre a matéria (ou a linha) do aviso tocado; se a matéria ainda não está na lista, busca a lista nova uma vez
+  useEffect(() => {
+    const d = pendente.current;
+    if (!d || !pronto || !visto) return;
+    if (d.tipo === 'linha' && d.id) { pendente.current = null; ir({ nome: 'linha', id: String(d.id) }); return; }
+    if (d.tipo === 'materia' && d.id) {
+      const n = ((dados && dados.noticias) || []).find((x) => String(x.id) === String(d.id));
+      if (n) { pendente.current = null; ir({ nome: 'materia', n }); return; }
+      if (!recarregou.current) { recarregou.current = true; carregar(); return; }
+    }
+    pendente.current = null;
+  }, [toque, dados, pronto, visto]);
   // inscrição no servidor: assuntos ligados e linhas favoritas (refeita quando mudam)
   useEffect(() => {
     if (!nativo || perm.estado !== 'sim') return;

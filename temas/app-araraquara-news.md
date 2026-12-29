@@ -61,6 +61,7 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
 
 ## Falta
+- [29/12] Toque no aviso não abria a matéria (abria a última tela usada). Corrigido no App.js: o app guarda o toque (também com o app fechado), espera abrir, procura a matéria e, se ela ainda não está na lista, baixa a lista nova uma vez e abre. Teste da montagem web ok. Falta: subir versão (71.0.2, versionCode e build acima dos publicados) e enviar às lojas, só com o ok do Washington.
 - [28/12] Com o build no ar e ok do Washington: ver na loja e no app se a Home abre com notícia, se Cotidiano está certa e se Cultura atualiza.
 - [28/12] Antes da próxima subida: programar alerta por categoria (esporte e cultura), com agendas, pré-jogos e aviso de jogo. Falta segmentação no Expo e chave APNs.
 - Push no iPhone: criar chave APNs na conta Apple e ligar ao Expo. Exige login e ok do Washington.
