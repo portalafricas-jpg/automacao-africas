@@ -86,3 +86,4 @@ Cada tema tem o que está pronto, como se faz, as decisões do Washington e o qu
 ## Natal (registrado em 25/12/2026, pedido do Washington)
 - Todo dia 25 de dezembro, às 06h (Brasília), o robô `natal-post.yml` publica o post de Feliz Natal no Instagram do Áfricas Play e do Araraquara News (`ferramentas/natal_post.py`, imagens em `natal-stories/`). Os stories de Natal não se repetem sozinhos (só o post).
 - Em 2026 o Facebook do Araraquara News ficou bloqueado pela Meta (erro 368); o post do Facebook fica para quando a limitação passar.
+- Android do Araraquara News (Google Play): `app-an/RELATORIO-ANDROID.md`.
