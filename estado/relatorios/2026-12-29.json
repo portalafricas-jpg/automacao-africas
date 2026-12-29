@@ -1385,5 +1385,60 @@
   "nota": 5,
   "destino": "recusada pelo redator",
   "detalhe": "Recusada. A notícia é uma comunicação administrativa do MinC sobre prestação de informações e relatórios da Política Aldir Blanc por estados e municípios. Não traz fato com recorte racial nem ligação com a Agenda Preta, e o texto não apresenta impacto direto e identificável sobre a população negra. O editor-chefe já avaliou a relevância, mas o material não permite uma matéria honesta com o recorte do portal sem inventar conexões. Também não há data de publicação compatível: o texto menciona \"nesta segunda-feira (21)\" e a data informada é 29/12/2026, o que gera inconsistência para a checagem de atualidade."
+ },
+ {
+  "hora": "06:39",
+  "fonte": "Busca - Ronaldinho Gaúcho",
+  "titulo": "Ídolo do Atlético, Ronaldinho surge em cenário estilo GTA 6 para divulgar bebida avaliada em até R$ 6 mil",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnNXUGhBc1hoSmRFVVg1akxLdy1fWV9nWHNhNzdLMUFmcUM3bzVmTDM3cjlETmY3NG9Pc0lvb0tzZ2JIOTNaN0U0VEhReGxZVU10cXkzRl9NMnJHOU5lYzlNS1JzMEthc0FFYmI5cnozSURvdjNud0pKTC1oczV4YUR3dndoV0NDYWdSc1M5el9MTjFvYkNlZ2FJVHlOOGx3aktianRBVXhNcUtUd0tETWRYWmFpbkVtWkQ5QUlmM3ptUWJtZ0c3Mk5mRnpseUlyZk5oQklWZlh0N0xuLU8tRjM4bUdTY2lBZUJGYXpPSWVfTG5lNmtB?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: gta sem personagem ou artista negro"
+ },
+ {
+  "hora": "06:39",
+  "fonte": "Busca - Julliany Souza",
+  "titulo": "Cabo Frio ativa 15 barreiras de revista para os shows de fim de ano",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZVMtYlA5WElnSmZtcllsZXc4YlJZVG5mRjhxNjhPTXZHazNsQkwzOGtrUC1wVlFMLVZ4c0R1MEJWVWJVd2ZSajdYcFdFLUpnejRTdElZZ1N3R3hJR1FydFlfY0hFeXFEVzJMMzYzc3Jha0p2SXhCOW1RSWJ3a3ZOWk9nZWtYVHRnNmdnSUxoa2hXNVN1M21Ccm0yUm94YTF4a0szMllR?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Segurança em shows de fim de ano em Cabo Frio, sem relação com a temática racial."
+ },
+ {
+  "hora": "06:39",
+  "fonte": "Busca - Léo Santana",
+  "titulo": "Léo Santana prepara repertório de verão e promete música inédita: “Cismei”",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0xrSkJSY2NTTlkxV1RmdTJjUDM4bk1VOVFhWmpjWnJmN0hTal9vR2tUWkZUdElpeE5wQmNsMktsMkN1UERRWnhudWlCX0ZkeFp5MVluczM5cGUwWS1IQkgzZHJaYzJvT0FGbWFnQ3ZDRllzUGE0Y0NHMmJ1empGSjVmQWdpVzdyeFBNcXlPSjNGXzI1ZHk0NUdrbHJFQnk2RlljdnNIV0pHTUQ2NnBYcEQtLXJ6ZW9T?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Léo Santana prepara repertório e promete música inédita, mas a notícia traz só anúncio sem fato consolidado e não há ligação com a temática racial; ainda que o artista seja negro, a notícia trata de repertório e não de lançamento concluído, e não há material suficiente para nota alta."
+ },
+ {
+  "hora": "06:39",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Projectada revitalização da produção de café e cacau em Angola",
+  "link": "https://www.giranoticias.com/economia/2026/12/33385-projectada-revitalizacao-da-producao-de-cafe-e-cacau-em-angola.html",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Fonte África sobre revitalização da produção de café e cacau em Angola, economia e emprego em país de língua portuguesa, de interesse do leitor brasileiro."
+ },
+ {
+  "hora": "06:39",
+  "fonte": "Giranotícias (Angola)",
+  "titulo": "Projectada revitalização da produção de café e cacau em Angola",
+  "link": "https://www.giranoticias.com/economia/2026/12/33385-projectada-revitalizacao-da-producao-de-cafe-e-cacau-em-angola.html",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "sem foto adequada",
+  "detalhe": "sem foto real da pessoa ou do fato: não publicada"
  }
 ]
