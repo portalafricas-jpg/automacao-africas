@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UMlI0SmstYmJ4M2Qzc1R5RHNpVFNJU1NKNjI5UHROQklXSFJPLWVxeERJVlVSQ3FTMVY1T3Y2TFNzTEVuVmZfWEtoOFkxbGtWVU5qMkozajBnaTU1STlYMWI2X1ltUW5SY0U0?oc=5",
-  "titulo_original": "Pagode ganha força nos charts da Billboard Brasil; veja representantes",
-  "descricao": "Pagode ganha força nos charts da Billboard Brasil; veja representantes    Billboard Brasil",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - pagode",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Pagode em destaque nos charts da Billboard Brasil, música e cultura negra; nota mínima 7, sem nome de artista específico no resumo.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "",
-  "pilar": "agenda",
-  "data_original": "2026-12-29T16:06:49+00:00",
-  "criado_em": "2026-12-29T16:23:46.447335+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUkNZbldBb0RRT0xwUExyU2JZb2hsMGVuVDZiS0p3VG9BOWllRTRyRFljRVVoazJvWXFmR0NFYkdWRFdZYzU0Ny1YOGplZUFWTGdNNzA0Y1BCNVhfU01mWGlwaXZZVHRKZlM1Q2E4cnNMam9jY0wta3lNN2NZWFh4ZHB6bFNsc2c3V0xSUjBISlI0eFBKY3Y1dm1BWUE2bWthdFZmM1JKbFJOOEVwUkFZOXo4N2Jmenc?oc=5",
   "titulo_original": "Zezé Motta canta clássicos de Caetano Veloso em teatro de Vitória",
   "descricao": "Zezé Motta canta clássicos de Caetano Veloso em teatro de Vitória    Folha Vitória",
@@ -195,6 +173,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-29T18:07:00+00:00",
   "criado_em": "2026-12-29T19:53:42.598132+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkZrQkZNdHRQcTZiYnV4MXlfY1BJQjNsQlM4NGRZMXFaRkxYNDl6YWQ1NFFNVDYwWk1tU3d2bkhfdVREQU1mZTlRekdMWGt1SVV5RXFGOEtQSUtQYjVrVF9QNk9UVUVubkh3TTR3VDB2amNnOTk2TEFhRWU0RGd1WVhDV0lOeENCS1NseGo2QmQ2dDNuWG5LZzllZUY2dWdjTG9fOENLQjdGb21HNkI4ajZ0dDIzY25JeGN3?oc=5",
+  "titulo_original": "Filme sobre Claudinho e Buchecha conquista maior bilheteria de 2023",
+  "descricao": "Filme sobre Claudinho e Buchecha conquista maior bilheteria de 2023    www.portalviu.com.br",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Antonio Pitanga",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Filme sobre Claudinho e Buchecha, artistas negros, com marco de bilheteria; porém a notícia aponta recorde de 2023, o que parece desatualizado e repetível. Nota mínima de Gente e Música para lançamento/marco de artista negro.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Claudinho e Buchecha",
+  "pilar": "agenda",
+  "data_original": "2026-12-29T19:37:33+00:00",
+  "criado_em": "2026-12-29T20:08:45.423016+00:00",
   "valido_ate": ""
  }
 ]
