@@ -65,7 +65,7 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - [28/12] Antes da próxima subida: programar alerta por categoria (esporte e cultura), com agendas, pré-jogos e aviso de jogo. Falta segmentação no Expo e chave APNs.
 - Push no iPhone: criar chave APNs na conta Apple e ligar ao Expo. Exige login e ok do Washington.
 - Confirmar o status da 71.0.0 na App Store Connect.
-- Google Play: conferir o resultado do app-an-play.yml (27/12).
+- Google Play: declaração de saúde feita e validada pelo Washington em 29/12 ("Meu app não tem recursos de saúde"; gravada e conferida). Faltam: declaração de notícias e revistas (atrasada desde 27/8/2025), permissões de localização, conferir Android 16 (API 36) e o build AAB (só com ok).
 - Risco da chave Android: só uma cópia (Cloudflare). Falta cópia cifrada em lojas/backup/ e o secret da senha no GitHub.
 - Versão 71.0.1 (subtítulo, Novidades, capturas): só com ok do Washington sobre cada campo.
 - Telas da loja: ajustar a captura de Esporte.
