@@ -265,28 +265,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOekRDbU5TT2ZHVlVOdlBFZE1VRkZ3SVJSN0tmam03WUEzT3JJa3JsM1c5UENaSHFubUUwbHczdC1sVW5QRHlZTWJjeTN2OHhoSVlTbXNnV0xUZDlreG9JV0JoUDFvYnlPM1ZZeGRXUlQxVEJPMEpLQkkxVXRWLXB3MXZaUVZQYnc3R3VqRXZWQW1zMmVWTDg1RzliV1hYVGdQd1dneG11SXFSaDc5YnRHN2JWemtZbFFYTl8tQmt5LUxmemM5?oc=5",
-  "titulo_original": "Quem era Joseane Borges, ativista LGBTQIA+ que morreu aos 42 anos no Piauí",
-  "descricao": "Quem era Joseane Borges, ativista LGBTQIA+ que morreu aos 42 anos no Piauí    Diário do Centro do Mundo",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Borges",
-  "fonte_africa": false,
-  "categoria": "protagonista",
-  "prioridade": "breaking",
-  "nota": 8,
-  "motivo_nota": "Morte de ativista de referência na luta de travestis e transexuais; tema de equidade, mas raça não informada no resumo.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "pilar": "gente_historia",
-  "data_original": "2026-12-29T22:51:11+00:00",
-  "criado_em": "2026-12-29T23:38:42.459415+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT3R0Mlg0WFdTcll2VFMxQ0wyS2YyOHQ0OFA4cUZiOHVKdzFzRnFCcHpQb3Nad1BpQ0NYelV5eFByb1p2Z3l0QzhiclQ4dDJnT3pMam5Pa3JJODZXUF9xX1A2V0FNYmtRS0FGQnBFcW5NZFpxRlNYMDEyRHotUlRfdXZxMjFVNDZkSjUyOExQR1VmT0V3OWpTcGRacGlOWUxlS3lHSUZYRW5wdW5tenY5OHhUNlRUTVRId2NacXBBT0FUS3Uxc3hEakd5dnN0QQ?oc=5",
   "titulo_original": "Lula determina exibição obrigatória de filmes nacionais nos cinemas em 2027; veja as regras",
   "descricao": "Lula determina exibição obrigatória de filmes nacionais nos cinemas em 2027; veja as regras    Portal N1N",
@@ -306,6 +284,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-29T23:35:55+00:00",
   "criado_em": "2026-12-29T23:38:42.459415+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LemxKTnM3Wnp5SHpuTl9KYUNPRjRYZk40NEFRazc2dWxNaFdzR3gxalZrWDRsdzlSUzFVaU1Cakw1TVQ0akIyNmp6bEZmaWN3VV9fMER6VmJLWGxrdzRHYktGbFNhU3J1c1BkdXJ0MVU1T2gyem9VUQ?oc=5",
+  "titulo_original": "Zeca Veloso regrava 'Todo o Sentimento', de Chico Buarque",
+  "descricao": "Zeca Veloso regrava 'Todo o Sentimento', de Chico Buarque    Billboard Brasil",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - Chico Buarque",
+  "fonte_africa": false,
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Single/regravação de artista negro (Zeca Veloso) é lançamento musical de artista negra? Pessoa negra não informada no texto e não é figura pública notoriamente reconhecida como negra; por isso a linha Gente e Música não se aplica com segurança.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": true,
+  "artista": "Zeca Veloso",
+  "pilar": "agenda",
+  "data_original": "2026-12-29T23:00:23+00:00",
+  "criado_em": "2026-12-29T23:53:39.745861+00:00",
   "valido_ate": ""
  }
 ]
