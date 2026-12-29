@@ -2,1104 +2,6 @@
  "dia": "2026-12-29",
  "itens": [
   {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRWpzTExPVzNibS1WXzlpUjVUcFQwX091aFZlRHIzZUMxQVN1NjdzTkw3Vy1fUDBRNFQtNldIMGdfWnZHRDNPMUxHNGVicElJY3dtOUk4UGxhc3Y2azVsZGN5WXYzblVBVEhxbm5iclVFaVcxelpkTnVNWTE5S2ZvZkc0Z2lnWkp5V242bENKeVRaazZJTzNsZ2MxVldvQjhSb3JhSE5KaTdlQzJwcUlNSTdrT0pGY3hNN2pYVDZfenlJWGJ5N0prdg?oc=5",
-   "titulo": "Flaco vive 'ano mágico' pelo Palmeiras e ganha destaque no mercado após Copa e Libertadores",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMldDTndzRHRSZWxCNVZvMFdlVDRnM1RZblltTm80QlRhY2NWMmRZaGw2NTlYV3hmY092b05QMTJGdXFDRUxEcUo4MXJISEdrVkluQ0RvT09lTkRNTlBQbjBvSDFuTGl2QmhxZWlrcDVVc0VyTVNXaW9IYVAzUmpmd3l5ZXFTNTVYa29JTHd4UXh3TVRfUDNDMFNqZ1Q1SVBzM3VHT3lkVE1KRTdaa1VIdUR5eU8xSFhlZFJhOUNCc0tMR01sQ1ZlR2QtWlJxN1k2amwta0dRenFRNng1aEllY05ZWXZ3V3Z5Qlp1UkhIal9lc192N3ViR25mSmszaFJVRTJfdQ?oc=5",
-   "titulo": "Corinthians conta com valor milionário do Vitória por Cacá; veja forma de pagamento",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMW9naHZ3MDJ6aUF0ZjlnUGpPbTZQSUdnOGlaSVluWFVSdWRBOVhSX0ZQUk15NFNacVFsdlF3Z05fbHV4NGRpOVE2eHVWVUdIaUFRYlY2SzVOWVhkU05zcllSSHZ4dDFTdTJ3WTNGTW5JQ2YyUkdKbWVNU2hadWZ4TjlCVjk2ZlVRWnl1emVmcUtmcWdtS2NxOHZIYWIxc29TOUtyazBXUlBZbmNfMm9MR0c5a0docFZJYXRLRW5zaE9WNDVRVkVnRUtFSUZ2a2JIRTVEWVY3ZTc1ME9Sa2gyTUJ1cTdjWk9GeUhSYlpaMWs0SGpQQVJEVGJEMjJ3X3BtRjdUWWdzVUFBQUxNSUpZ?oc=5",
-   "titulo": "Zagueiro do Palmeiras que \"vendia ar\" e dormiu no papelão em pequena cidade de 42 mil habitantes usou o primeiro salário",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1RwcXd1N2huTGQwWWRvVGcwMWt3TXZ3NGdibF9uQVJhUkJGTVJjWUFHTVhhODV5U01iWnRaSVJyZ2V4aDR4cGUtWFkxS3dHYXJKTThsNU9nNDBrOV9Yb2pwRFl2OG5NY1dWRE5UMzN1X3lkMk1qX0hNU3hNc3pFZjdlQmtyYXRnM2Qyb1pXWV8yQmZzQ2pCWjdaZDJFN2pD0gGmAUFVX3lxTE9VNVJfVU8xMHQ3SzJhVEduUEg4UFVaU3Rjd1Y1Q25CZk4taHFfa29xRGM5SmplNnktR2RReE5oQV9xWFl1LS1Rc3Vack44Z0xqaTVsbHdDYkJkLV9NandLakstUVlYa1JUSVZsdHhZLU1iWkxyRGFPVy11V3l2VVYyUU01Q3NtZ0piWW4temZZZTVucVhHalBPMlFkUVk3MEVJdS1vSWc?oc=5",
-   "titulo": "Corinthians chega a acordo com Napoli por André e aguarda assinatura",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVAwNGZBeHdDdDlWVWxMTnI1MXJIZF93NVlHQ1hrSzFXbnpoeHdPcnlyZXpIVlBCYzZXcGR0SWFxT0ExR1ZiVGZCZFZmMm05cnMyQ1hzc1NfTzg5cVdoY3BkenFzTmtPTzVsQU1OcjgwdFJRVkF5LTlOUzhrOUhOR0o4UHRRQjN0cV8xLXMzZUtfX2lMM1pkdndfTDlCb0xSM3pxQ19nWDllaExMdjJR?oc=5",
-   "titulo": "Arthur encerra temporada em alta no Palmeiras e entra no radar europeu",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVE0tYVJqUDBYNElHYmhWZWVJZDNOUXdzUm80TnJWT0ZQbU00THl3dk9BLTYtWTFmTFRCVnhKUHJ0WmVYeXd4cFpYWVpBY0w4WGpURzd3TWloVUN4S3ZxX1pvQ2JwVUwwbS1wX0hQczNQMzY2WEVlTllTU1Z6T0lYVXVRcGpSQ1JsNnVKenNLRjFuZGRGeUdSZm9GRmvSAaIBQVVfeXFMT0ZCNHlPaFNWdmhSeXRZd244NUZYcWM0cU1uLVpYekVkQ3U0U1ZpUWlaWjUzYmZJZW9lcV9lNU41b1pvdlBFNmQzcmdQUGI0YmVkSndXSmpXV2lURUZEMy10SzJzZGZzS1cwZXZFSmFjand4akNhSnI3RjVkVGlUVDd0eGtSRFJRc2tUUU84ck1DUlhWcTBwc05PRTR5VUhMUTNB?oc=5",
-   "titulo": "Corinthians vende atleta e quebra recorde no futebol brasileiro",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlhQZ05zWFJFZ3N3MUtmclQxNlE1NlBDdnRNQmZrRlZWU3VrZ3pZemY4eko3dlBMV1Z1eXNDZkVUSGFnWGlzYldsajNmVDNHVlZBZEZ5cUFpeWpTTk5uWTFQYnNBb3ExYmVzdzNKcElmUzlYSjZuck9ySWo1T2FRRUQ5MzNUa0xGaUxQSV9pbjFTbU90Z1NLMXYxVDUwXzE5UkVOOEROdGhZOTZqalNDdVViNA?oc=5",
-   "titulo": "Atacante do Corinthians, Gui Negão ainda interessa ao Novorizontino",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9FdmVjRURod1ZDUjNIenBzU3ZjVENteTAyYTg5Zy1MY1phdzhGSXNpN05Idl9feXNDY0VMMGd2aWYwMDZzWVZpSmM2b1UxalJyR2FSZkc4akp3RnZFcE5PQ2N3WDVlUmtXSTdONG9PMnpfREtEYjdPMVQ0eHlNQjFRemJSUUgwb0RrdHJhZVBVaG9fS1JnOGIzQnIzOXVfeFZsdnFMZGxCWFE0STlZTEdfRlNIT1lQUVk2MVRxWDYxZEIwUXYyag?oc=5",
-   "titulo": "Ex-Palmeiras e Santos, Zé Rafael vira decepção em Portugal",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnFkZmdhYzdoekR0V3JCcHJ5akQyZUJMNU9YYWZvdjQyTERseE1NNVFZcDJmWTdOSzFNdmprcHpUZW5yNGItVFByRlBUZEZEbFFXMlZGNHdyOUFSZzZnVlA0aDBHQ1llLTdJUTNlWlhIaWR5SmQ3aTY5OHBNN0VDWjc0X01wQXRXOFY5ajZIRnBWT3Q2MVNRUnBwMDJrenZHT0ttWTcwalJiVFBlVS1oSkM2cFFGUWszMHc?oc=5",
-   "titulo": "Ídolo do Palmeiras tem casa de praia com campo de society em pequena cidade de SC",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVXVHYkdYckM5U09sbFlLeDVJN1h1ei1XdjA2dHZYa0dtTjk5bkQtUWlRM3FwNnY1OWhVV091VG92UHFxM1RwcnJsUmtNLXZwbXBqQ2V6OENMcEVEZW5KQkstYnBWenlJQ1ItYmU3OTZmRUNoQ250S2xTMHM0NENxTw?oc=5",
-   "titulo": "Corinthians reformula comissão técnica e staff para temporada de 2027",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWx6M0lBdlgwcGh3YjNjOHhPT1lnZjFGR1VjenBSaUYzb0piOUN6S3NuWUdJVS1jOEp1LWJNOVZyYnh4eWxzU09HY2xnb2ltTUxYMEZHWUFBdXo4aW5DaHpDVm9EYV9zelpLQTFoTUlIYUJ5Zk9PdXJtOFlFQ0xKY2JmMktFMk5zY1NlSmtmNnhUOVBqeFhFY2d5YXpJakphaWR6cHE1NDk?oc=5",
-   "titulo": "Tainá Maranhão adia saída do Palmeiras até a Copa do Mundo",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVhvLWFmOWlhVnBKaVZmZjlyODJOY1FXeG41VUJjZFFyUlZ3THNqQzhMcE1WNVVVcnFqRGhOTVVUdDd6OTJrY1lKai1zeExkSEJTWmpxSTBvaHJMY1VfYTZqMlpBQmRVQTNhdW1wMER3NXRoNEx3Y1pSNDc5WC1ETFA0Q3hzUk81Y0tSSjVlLU5iZjdOUFNodjBLSG1adlljNVJLamthRm40MmRhRjU1WmktaE7SAbQBQVVfeXFMT2VYby1hZjlpYVZwSmlWZmY5cjgyTmNRV3huNVVCY2RRclJWd0xzakM4THBNVjVVVXJxakRoTk1VVHQ3ejkya2NZSmotc3hMZEhCU1pqcUkwb2hyTGNVX2E2ajJaQUJkVUEzYXVtcDBEdzV0aDRMd2NaUjQ3OVgtRExQNEN4c1JPNWNLUko1ZS1OYmY3TlBTaHYwS0htWnZZYzVSS2prYUZuNDJkYUY1NVppLWhO?oc=5",
-   "titulo": "Vitória apresenta o lateral esquerdo Sánchez para a disputa da Série C",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeld5cDhXb1dUZEtqYU01d2JVak81cElEMTRsZXB1U19na2pPV2RJSnByLWQ1cllvOGtLc1NKX1hBTm05bFBLZ2lLZjV1QlR4Zm5XTWZlb2pBLTBYMFhaRnZkNmM1M2ZjaU9KcHlod2xqa3dPYXlhTURjeWIyLU54T0RaSlFKQllaN3hsaEQ2MTkxeUZZR05YMnhQWWw4TkRxSWgwM3pNaEZiVUE3LW9XbGh1OE5tbWtVT3hpN1BQd19xM0lCcDFmWjNvRDNJZmc1TG5rdjBCUTRYSGctVWZSLTdRbFhaSHJ0VGVjcEtFWGNDeGxua1paQXJpdnRaUXNwendVZkVpNkpxejVLSmtUdWViMnpSdGNRRkJ3aVphRzZqZC1EWnFwOHNB?oc=5",
-   "titulo": "Com Flaco López, Sosa, Jhon Arias, Emiliano Martínez, Piquerez, Giay, Gustavo Gómez e Barboza, Palmeiras dribla limite d",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ0w3czJjSDl0QkRfcHFuMG1qZnRWUm5BVkI3Mk80WWZiUGh1REV3UVQxcVV2cXM1enY4TzIzcXpxcjdrQ3FIZldtcnFBYlhPbjU5N2dheFg2eU0yUnhuQVFjaG5TVktJT25PaFBsSThMaENUWmh1WGl3SG5ORTUyQmZIRkZsbFl2VmMyUHY2RVFnVUxkX2ZTQ1FFU2xLQjllLTdUcElFdnk?oc=5",
-   "titulo": "Lucas Barbosa vai ao Palmeiras por cerca de 7,5 milhões de dólares",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XTTBtTWlXcmNSX09tcTRnNFpwUDAwUTFhSGNJZHZWVHFlSW56RXZXSWhFdEdBSURsaXRz?oc=5",
-   "titulo": "Reviravolta sobre a saída de Gui Negão no Corinthians",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMlktMlZ4LXJodTNydW5nWlFfSTAyV1FaaGE5TnAyNjBRVlZOTDlVRlFyZEVKUHl4RjFLUjFVM1ZUdkQ2Z1lvZ0lDNEJZVUZRRDlXTW1LMGxLN29KOVMxaERQby1CRklNU204VHRvUmE4RE5DZlROdXdmNFFjdFEwVWRIMVgtZHdOM0VpSHZzUTNlY3gxOXlITFNwVUVkRnNoMkgxX1NPS1MwOW94MXZqUzIyMzFFNzJpNkZJMWJ5NFhfVE9vQVpXQUtqTUY3Rm5DREZv?oc=5",
-   "titulo": "Caminho livre para o Palmeiras: Santos desiste de Danilo e Abel apoia limite de oferta ao Botafogo",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0xJZVBqVFdJMmh3RkVES2Z5YnR4UmVIZ2ktOWFFSUM3a0FiaVRJSnk2MWNMNGtDOXctV3ZReXZDN1V4d3FZTm5UVURsYzdBekhsR0VfT0dlemdfZ21KQTdrUWdBRGFUNjN3d0lNbGs3N09MZEpRUTFMUERGYmUyZnB1Y2taa3VoeXFzLW1UdGpnTXBURmxqTW1BNS00OEZZcnNPeHVfQmNqQjVaUENKQVkzRWNiYk1UTnkwZUZpM1dRdV9EQWhxeDNsLUVqc0o4MG9xTXVNaTRHUQ?oc=5",
-   "titulo": "Breno Bidon, do Corinthians, fala pela primeira vez sobre fotos com camisa do Palmeiras: “Passei pela base”",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNDlUSGVpRUhORlVvLTVvWXRVUmR3VU96YzllcnpDRGNwLWdMaDN2UmxzR3QxMFRGMGFJR3RTRjBkeUtLYVJveHlZMVdZS0hmanFiOEV5XzVfUUEya1c5Z3J3NTdqY3dKMjhraVdrS3k1Q3Vpc01xU2ZNeThyZXE4cHNMUnVJT2l1TlFXTFJMNW9yY1U?oc=5",
-   "titulo": "Cauan Baptistella deve chegar ao Palmeiras por empréstimo",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFVvWDExYlNqZHdhbmxWaWtUVnoxSzhDeFkyZENGTnpyNk9PYkYtaEtEU1Q3Y2RDZFRWaFRJSUJmbUxsMXdmWG9teVlhY3pDSXhfaXdsbS1aX2xsd19Vb1I5NVlhV2NqVnBQcUJSMWR3RDQ1c1JoT0d5dU80SWNvTGFvcHI5RlBxZEd6anVhOEZpbUh5T1d3TVJTV3BUYzdNOUxkTEdmWTBUS3NZX2sza0YtLTlGVXFKSjlxbHdOdw?oc=5",
-   "titulo": "Palmeiras renova com peça decisiva para 2027 após lesão e destaque contra o São Paulo",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UeUVYSDFBaVYwQXk3eFRJbHIwNjFway04SWxZdmFOM2lwZ0xzcG9MZ3dqVXk5V3VRbm9wRnU5S3RLMWd5U1lkX2VlMDZVNmxnM1I3MUFTY2hXekE?oc=5",
-   "titulo": "Ex-Palmeiras, Gabriel Silva marca 2, e Braga vence Marítimo pelo Campeonato Português; VEJA",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXFNd1VXWkZiYnpWa0JnQnpzT2xBSXVoS2laR19WT2pMS1ktRDFTaFpka3NtSWlEV3FJVnktSXFJTDFUZkNNbkJpT3VIOU9iSlp4ZTBkTmZnbW9rbnpVOFBjWklDNG45M1VvQjlEUE0xM2J2d3ZJOTM5SVIwemtVYkN5TWZPUGhQSUxDNnViWlBQOUpsRjZsam4yX29kZElEY2E3b3d1U1rSAa4BQVVfeXFMT0t4eGtub2g2WU9vLXVqbnV2ZDdfSmJmRXRuZ0hPeEM1Qi1ERG16MlFaZHdEbTlULUNUMUJMUlV4RV9nenVZYjdoTmt0dVZYUGJJbnJDZFBYbl9OM1haSWRHWFh6OE84ZEczcjIzSVlHclF1b3NjdkJCRVN0bFV2QnpzWWlkOW5NcXlSTGs3Sl82dkNsUnptcnBIa1RTRFkyeEVvdDNDUVQtS3piNDl3?oc=5",
-   "titulo": "Elenco do Palmeiras se reapresenta na Academia de Futebol e Bertinato renova contrato",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkhtci1VaUJ0LXJhSW5WWXdITktHc2V3elhlYXN1TDdEOGFuNDIyTUZlZ1FfZi1jNkQ1Vzc0Q0IzeVpnNTNFRkhIRDhSNUx5eDRXdjJpcFkyd2hYV1VhanVvc25SVWItVXk1SEJTdDVIbzVvSjZfSzA4ajZpckRVaTN0Ti0yc28yTTVjcDR4YUlpbC0tTFFpYlhtLVFwLWo1cko3X0ROSFZlNHBmTmpJeGFaWDRQa2Vic24tQzdCUVFSYndJcl81ZURBX0U5SEdrcllN?oc=5",
-   "titulo": "Corinthians vence de virada, vai ao Super 8 e vê futsal projetar 2027",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1V6UkRCOExCSjNFd21nS3hqYzZxYXhtbTRqX19LSmxhNWFKTkFadEFvcW9OWVcwaURJUTB1Z3JwLTlEMmJPalQ5NzROOWhWR1RlS25MOUV0bVV2Z1ppejF4THRpVmtNczdSNWRBWmpVNkVMcGdMU1R0dXRodTh4WWF3cXNhcXRVQ19JOF9lWk8yc2lvTnoyQy1hQ1NqZzZKNm5EWXZTQXk1TEpaaDhv?oc=5",
-   "titulo": "Palmeiras antecipa volta aos treinos com cinco atletas e renova contrato de Bertinato",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaVU0NmRaeUpLRVdzdUZyUWtIU29jNXIxdk5VU3JCVjRaUEswRFhJMko5RkhuTEJhU21xWEFiOU50aW05dVVPSUEzVktCZ1U5RC1IQzc1Wnh1cXJaX05pS1M3Nk9hR0x2VjRTSFY1QkZ6VHZjQlZZV1NaNjl5SWR1VE9NSUd1VGZYVHlYTUhFMW16UFh4OVE?oc=5",
-   "titulo": "Palmeiras apresenta proposta por ex-Benfica",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://www.instagram.com/p/DhiM8-CFMKq/",
-   "titulo": "Vivendo ou sobrevivendo à Jumanji? Já pode encerrar os créditos de Dezembro, diretor!",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://www.instagram.com/p/Dhft9pVG7YJ/",
-   "titulo": "O balde colecionável de AngryBirds3 - O Filme vai pousar na Moviecom!",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://www.instagram.com/p/DheSVPzgcPJ/",
-   "titulo": "Já tá tudo combinado! Temos um date marcado no dia 17 de junho na Moviecom para a estreia de Homem-Aranha: Além do Aranh",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://www.instagram.com/p/DhdD7-OEhzg/",
-   "titulo": "Eles estão de volta! Junte-se ao Red e toda sua família para assistir a AngryBirds3 - O Filme, dia 1º de janeiro na Movi",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://www.instagram.com/p/DhVKYzDlqrE/",
-   "titulo": "GUARDAS CIVIS MUNICIPAIS E AGENTES DE TRÂNSITO PARTICIPAM DE PALESTRA DO DETRAN SOBRE TRANSPORTE ESCOLAR.",
-   "fonte": "Instagram GCM Araraquara",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/ferroviaria-se-destaca-em-lista-de-campeoes-da-federacao-paulista-de-futebol/",
-   "titulo": "Ferroviária se destaca em lista de campeões da Federação Paulista de Futebol",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/ferroviaria-encaminha-contratacao-de-zagueiro-que-pertence-ao-santos/",
-   "titulo": "Ferroviária encaminha contratação de zagueiro que pertence ao Santos",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/domingo-27-tem-pracamba-na-virada-na-praca-das-bandeiras/",
-   "titulo": "Domingo (27) tem “Praçambá na Virada” na Praça das Bandeiras",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/centro-da-cidade-recebe-feira-parque-em-cena-neste-domingo-27/",
-   "titulo": "Centro da cidade recebe Feira Parque em Cena neste domingo (27)",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/ginastica-artistica-masculina-da-fundesport-realiza-apresentacao-no-lar-redencao-e-encerra-atividades-de-2026/",
-   "titulo": "Ginástica Artística Masculina da Fundesport realiza apresentação no Lar Redenção e encerra atividades de 2026",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/ferroviaria-intensifica-preparacao-para-o-paulistao-com-jogos-treino-na-fonte-luminosa/",
-   "titulo": "Ferroviária intensifica preparação para o Paulistão com jogos-treino na Fonte Luminosa",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/araraquara-em-dia-de-calor-intenso-populacao-nada-no-pinheirinho/",
-   "titulo": "Araraquara: Em dia de calor intenso população nada no Pinheirinho",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://portalmorada.com.br/roupa-nova-anuncia-fim-da-banda-apos-quase-50-anos/",
-   "titulo": "Roupa Nova anuncia fim da banda após quase 50 anos",
-   "fonte": "Portal Morada",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rafaelbelattini/2026-12-29/nfl-power-ranking-semana-17.html",
-   "titulo": "NFL Power Ranking: 49ers têm o topo ameaçado e Chiefs reagem",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/luizademar/2026-12-29/greve-na-ponte-preta-ameaca-o-futuro-do-clube-no-paulistao-a2.html",
-   "titulo": "Greve na Ponte Preta ameaça o futuro do clube no Paulistão A2",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/migueldaluz/2026-12-29/minas-tenis-clube--gestao-e-competencia-fazem-a-diferenca-no-nbb.html",
-   "titulo": "Minas Tênis Clube: gestão e competência fazem a diferença no NBB",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/vini-jr-curte-ensaio-de-modelo-em-meio-a-rumores-de-affair-com-ex-bbb.html",
-   "titulo": "Vini Jr curte ensaio de modelo em meio a rumores de affair com ex-BBB",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/silvinho/2026-12-29/o-clube-esta-preparado-para-as-transformacoes-em-2027--.html",
-   "titulo": "O clube está preparado para as transformações em 2027?",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/luizademar/2026-12-29/cat-sorteia-fusca-76-para-fortalecer-caixa-visando-o-paulistao-a4.html",
-   "titulo": "CAT sorteia Fusca 76 para fortalecer caixa visando o Paulistão A4",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/renatocordani/2026-12-29/manoel-dos-santos-e-a-virada-errada-que-rendeu-um-recorde-mundial.html",
-   "titulo": "Manoel dos Santos e a virada errada que rendeu um recorde mundial",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-29/river-plate-intensifica-buscas-por-dupla-do-botafogo.html",
-   "titulo": "River Plate intensifica buscas por dupla do Botafogo",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-29/gabigol-seguira-no-santos-em-2027--entenda-acordo-com-o-cruzeiro.html",
-   "titulo": "Gabigol seguirá no Santos em 2027; entenda acordo com o Cruzeiro",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-29/tiquinho-soares-deixa-o-botafogo-e-entra-no-radar-da-serie-a.html",
-   "titulo": "Tiquinho Soares deixa o Botafogo e entra no radar da Série A",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/vitaoraiz/2026-12-29/tambem-no-esporte--cuba-merece-ser-reverenciada-por-quem-e-humano.html",
-   "titulo": "Também no esporte, Cuba merece ser reverenciada por quem é humano",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rafaelbelattini/2026-12-29/lions-vencem-giants-mnf-nfl.html",
-   "titulo": "Em noite de defesas, Lions vencem Giants e esquentam a NFC",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/palmeiras-prepara-nova-proposta-ao-botafogo-por-danilo.html",
-   "titulo": "Palmeiras prepara nova proposta ao Botafogo por Danilo",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/joaquin-papa-antecipa-agenda-e-assume-o-comando-do-flamengo.html",
-   "titulo": "Joaquín Papa antecipa agenda e assume o comando do Flamengo",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/vasco-depende-de-operacao-bancaria-para-fechar-com-cria-do-goias.html",
-   "titulo": "Vasco depende de operação bancária para fechar com cria do Goiás",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/internacional-expoe-crise-interna-na-reapresentacao-do-elenco.html",
-   "titulo": "Internacional expõe crise interna na reapresentação do elenco",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/inter-miami-rejeita-modelo-oferecido-pelo-vasco-por-segovia.html",
-   "titulo": "Inter Miami rejeita modelo oferecido pelo Vasco por Segovia",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/por-que-gustavo-scarpa-nao-se-reapresentou-ao-atletico-mg-.html",
-   "titulo": "Por que Gustavo Scarpa não se reapresentou ao Atlético-MG?",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/botafogo-consulta-cria-da-base-do-internacional.html",
-   "titulo": "Botafogo consulta cria da base do Internacional",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/corinthians-monta-planejamento-de-trabalho-com-ricardinho.html",
-   "titulo": "Corinthians monta planejamento de trabalho com Ricardinho",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/corinthians-ainda-nao-pode-inscrever-jogadores--entenda-o-motivo.html",
-   "titulo": "Corinthians ainda não pode inscrever jogadores, entenda o motivo",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/entenda-por-que-fabio-mahseredjian-deixou-o-internacional.html",
-   "titulo": "Entenda por que Fábio Mahseredjian deixou o Internacional",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "palavra excluída pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/zagueiro-do-vasco-e-observado-por-clube-europeu--mas-segue-nos-planos.html",
-   "titulo": "Zagueiro do Vasco é observado por clube europeu, mas segue nos planos",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/futebol/2026-12-29/milan-insiste-em-endrick--mas-mourinho-dificulta-negociacao.html",
-   "titulo": "Milan insiste em Endrick, mas Mourinho dificulta negociação",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/bap-detalha-reformulacao-do-flamengo-e-projeta-temporada-de-2027.html",
-   "titulo": "Bap detalha reformulação do Flamengo e projeta temporada de 2027",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/futebol/2026-12-29/mulher-de-atacante-da-selecao-mexicana-morre-aos-28-anos.html",
-   "titulo": "Mulher de atacante da seleção mexicana morre aos 28 anos",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/cruzeiro-se-despede-de-via--que-segue-fora-dos-planos-do-flamengo.html",
-   "titulo": "Cruzeiro se despede de Viña, que segue fora dos planos do Flamengo",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/apos-1437-dias-afastado--ex-barcelona-fica-perto-de-voltar-ao-futebol.html",
-   "titulo": "Após 1.437 dias afastado, ex-Barcelona fica perto de voltar ao futebol",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/fora-dos-treinos--bernabei-tem-futuro-incerto-no-internacional.html",
-   "titulo": "Fora dos treinos, Bernabei tem futuro incerto no Internacional",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/2026-12-29/quanto-ganham-os-vencedores-da-sao-silvestre--veja-a-premiacao.html",
-   "titulo": "Quanto ganham os vencedores da São Silvestre? Veja a premiação",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/casa-de-marquinhos--do-psg--e-alvo-de-tentativa-de-assalto-na-noite-de-natal.html",
-   "titulo": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto na noite de Natal",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/vasco-ganha-concorrencia-o-bragantino-por-joia-do-goias.html",
-   "titulo": "Vasco ganha concorrência o Bragantino por joia do Goiás",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/futebol/2026-12-29/botafogo-acerta-com-lateral-esquerdo-benedetti--do-estudiantes.html",
-   "titulo": "Botafogo acerta com lateral-esquerdo Benedetti, do Estudiantes",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/conheca-abdul-mendy--gigante-do-amazonas-que-e-mais-alto-que-carlos-miguel.html",
-   "titulo": "Conheça Abdul Mendy, gigante do Amazonas que é mais alto que Carlos Miguel",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/perto-do-gremio--melk-obtem-liminar-para-rescindir-com-o-ceara.html",
-   "titulo": "Perto do Grêmio, Melk obtém liminar para rescindir com o Ceará",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/internacional-anuncia-fabio-eiras-como-novo-preparador-fisico.html",
-   "titulo": "Internacional anuncia Fábio Eiras como novo preparador físico",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/em-ferias-em-alagoas--vini-jr-sai-de-festa-abracado-com-ex-bbb.html",
-   "titulo": "Em férias em Alagoas, Vini Jr sai de festa abraçado com ex-BBB",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/fora-do-botafogo--tiquinho-lamenta-saida---sempre-priorizei-o-clube-.html",
-   "titulo": "Fora do Botafogo, Tiquinho lamenta saída: \"Sempre priorizei o clube\"",
-   "fonte": "iG Esporte",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://canaldopet.ig.com.br/colunas/adestramento-comportamental/",
-   "titulo": "Adestramento Comportamental",
-   "fonte": "Canal do Pet (iG)",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNX0l1bDBRXzFzazMwdTh2aXpoNjRFQkFIZTRlNEpYMmpBaURXaG1uN3FSTmJ2bjdUdlRPdlR0aHhUMWE4OFJZM09lSmdTSXBBb29mWDlxamlEZEJzNVZwZ1B6OXZCaTdvbzkzVXFZV0p3MHRvMVpjbERHM1gySnRPd25uUWpNSEFGcnlpVk5Tb3oxczdTMDd6X3ExUXZYOXNHRm9BVENpMWswMm05ZmxwOHNJc2xrUnNTaEVrc2M2aDVMak5QS2RCaXhmTUpETmZ6VVZFWFdvUUdNVUhTeG5xZlJNZW8yZTBCdWNtR0RlZlNzeUlYNUxvQ1J0bEthMEdab05CbjFtcUU5UkZMSDg1Q2Rha3lfNzlWTGY3V1p2c9IBrgJBVV95cUxNbjk5SzV4cjJEY092XzNvRndVendCXzBZeG1VZ1FEeDg4OER4cUp4N1RhLU9PM0xJNy1naGNTd2FqN0wwbTg0QXJMb0t6bzZRR3AwZ0N1V1AxMFUxa1k0akJ2RnJjT2dhVVVrTk13M3UwcGVaLU9nVEpWU0QxRm80d1k1bWJsWGNZX2M3N1hySXNGM2VYSEUxXzQwb1cyRFZNa0hOakdDNjNzSjFCWnJYVnFhWnRFd01JSTlTbGN4ajJGak1uQlUxZUJUWm5KQk5qdWZyOGNnZmtObTZwa3U0d0ItekdkeXlkeUNPUVc3b055SkU4NVYxTG11MGJkZUpnbTdWYkcwRFBsaFZCajQ0QUZKSXIwRkpfeVhEZHFHVDdPV1lyZ0dSYkljN0hvZw?oc=5",
-   "titulo": "Previsão do tempo hoje para Araraquara (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-   "fonte": "Busca Araraquara",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZy1nZVNqakpENmw4TXVsNWJMVDdZR3F2VHBLNkFwU1FoRDl3b0hxQjhQbVNfMEVQb0IySmJYcHlOUkpaN1pkYnN2WWhpc3V6cVpMUmJtcmxabUU3T0xid211N3V5U1FncV9UM3dPalc0Q1RlNUtZOVJNSTU0TGx5U0lkTzQtaElVSmk5aGxJZUgyX09r?oc=5",
-   "titulo": "Justiça autoriza saída temporária de 268 presos em Araraquara",
-   "fonte": "Busca Araraquara",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTlVWS1QLVRtc1c4STg4V1dNYlh5dVRwVG9NNWljZU0xSDdUMGl6MFR6ZzNxc2JtQkRiZnRYeTZIQm9YT0lGOGd1M2dxRmFxQkdRb0J6UHBpX1AyX1c0enZVZUpZTlhGcEJCelNoVzJTZXFXczd0aXZlYlBZaE1YcnViLTZVQTltSVZXSFpJcjhrUjJlbUNGS1RkYS1hOWFLYVE?oc=5",
-   "titulo": "Savegnago abre nove vagas em Araraquara, de açougue a caixa",
-   "fonte": "Busca Araraquara",
-   "categoria": "",
-   "destino": "repetida",
-   "detalhe": "título quase igual"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWpseG5EN0tUVFdudXpsSzQtb3VuM1VjazhXSFR5UGZSbmt4VWRlNm1nT3NjUUpBOWNJWVQxNHhVT19MTXpxQi1fRzJ5OTVxZy1hZ0dFV0NYY0hVVEptdXFDMWtFNkNYNGN0V3JxUnVmN2FnS3hqaGsxUGQ1dksxWUN2QUZvYVgzYVczWGhVN29mUm5qSUJkNEVDRmRfSW8?oc=5",
-   "titulo": "Vagas no PAT de Araraquara: 10 oportunidades em 8 funções nesta terça-feira",
-   "fonte": "Busca Araraquara",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOHZTVXdZSHFlcnRWNTdHc3pVLXlVbUdlM1A3MVJMZlYzbEUyU0czZXFYaVRnOFRmU0stbldwVHVsVFZsaWUtY3lxR21lV0ZGVUtBMFVHQ0FadTROeHdJeXRwaWNGT0RPU19NRnNGRjRMcDdCMFFGelZWY3JtSHNLbGttWmo4eFVicGk0bENId2pnUEhvMnRrNzV1VFE?oc=5",
-   "titulo": "Vagas no PAT de Araraquara abrem a semana com 14 oportunidades",
-   "fonte": "Busca Araraquara",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWZXOWZFSnc0a1AtYzl3RGsySUtKMUt6aENOb3dLd1ZrYzZTN3piX0swcDFzNTlFaGJadjFneUlqTjh1R0ZKTWJFRDdYem5ILWJLMGx4SzJJUHJsU2xUOFdUTVBTMXNSYW5jT0o4dUZydTZqdkp2VGJQSl9kYlNYRjlzLXJNUXRldzVUaEFTWDJyMHptNVRvRlFmSTdIWWlG?oc=5",
-   "titulo": "Morre cabo da PM Sergio Dellapina, de 54 anos",
-   "fonte": "Busca Araraquara",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:18",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdGVNMFY4SWhndHpQeWhqcTlCU2xfamdQa0VsUGxHMEF6TXJaRXdxMU5ITlJYUHFyZmJmY29BUWc1ckpjSEZjanZQdlRhVDZrOHY2aVU3Y2ZFNGxfWXJuZHdYejRpbkpmZmVxMUp5UXY3QU9yMlpnMmk0MElXUEQ2QlByazRSbXdUelBKbU5FZVVIcWZCX1l3dnkxSmpkanlER3Y2bmdTWVZGWHRhUnpYZ29EY3Z5QUYxSExCQjlUR1RXYVJJaFdGcnJhbWlMZmZ3NDA2aThIT0szNzg0UUh2enUxam8tbW5Sc2RBbl9Jbml1SUlIclJFZVhRV2VwWWY1bmZka0xjSS1vZUExUGVwVGt0eDExcDE3UGJz0gGqAkFVX3lxTE4yV3NLNlJ6dlRwcnh4ZE5MQWhidWVmRHkxTUZ6MktZZmowb2FoREVsc3NDc05HTk9fekZXaG1VNllLVGt0OGVlcmU5ZkhuY0dZbTJGR3p2SElPa2FJRi16ZEFHbE9vTE5VMjNFNjF2Nm95a21sa0xkNmtSSTNKSzlYc3VPdkl5am1PS29HNFBlTzM1NERIMk5hNGtMeTgyem81bWdKSnVVOU5PX1ZzeWgtTWlwZE02MktibTJwYlJvS05hM2NyaldwbVc5MHNnMXJ2VTY3cmtBLTdRTzhtdnprblFvX2FxcmZha3FrZUI5SUtZU01RQlJTZXl4ZXZHaUxDRFRvVnZXZTZPcUlsNVNBVFNwZEFIUWJzemNOUGR0OE01cHFWanhlUlE?oc=5",
-   "titulo": "Previsão do tempo hoje para Trabiju (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-   "fonte": "Busca Trabiju",
-   "categoria": "",
-   "destino": "já visto",
-   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ENHZMLVhzU0NpQnZXTGI4YmJHT3A1Sng1QlBHOV9kQTJJS01oNW5RT1RGOUlnRDluaVRqYXg0c2NJSktVYmx1SUZiRXNmNGg5UlBlY1dVSGNPSnRReU9fMkk4b0lpZFBuZURSYkJ2N0QtZw?oc=5",
-   "titulo": "Corinthians anuncia mudanças no futebol para 2027; saiba todas",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "esporte",
-   "destino": "nota baixa",
-   "detalhe": "0: Corinthians: mudanças no futebol para 2027 é bastidor/política interna do clube, sem fato de jogo, contratação ou negociação confirmada. Fonte não oficial (portal ABC)."
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnBaekFncE9XeGRsNmNpOEo0ay1uOHg1aDNnelVQQXlQNmtPeWM5ZFlPSy1mZ19UUWlJbFJueE5kRVZpRWZKb3NHcWVSa1F4YVVyX2p6a0xrRjhqcV9jMTl5SkFidzd6dEotYm9QelFrN2NqeTdmM3ZEdHdqRHhmaGVZLWpXZHRNSlItYWpn?oc=5",
-   "titulo": "Palmeiras renova com Natascha, craque do Paulistão Feminino",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "esporte",
-   "destino": "na fila",
-   "detalhe": "nota 6: Palmeiras renova com Natascha (futebol feminino): renovação anunciada é fato da régua de clube, nota 6. Porém a fonte é agregadora (Jornal Opinião), não o perfil oficial; a régua pede fonte of"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEVYZlZGMTltM1ZFZTNXRE1JX1EtNlJvYWtHQUo3WUNxS1FnRTFIM1hXZ1kwWWxaNnFZRVluQkpTcFhHQ2tRQ3dVZDhpOGFDSW5VVm95ZC14U182cUc2NVB1RmFjTU1TLUFmeHBDWG0zb2dRTnlkU2xQMXF2Rk55WmoyR0VGdXN3Z2NjVU1mSjlTWmJEQW9oZU9iamRpRHZiYXVfUmhMTDI?oc=5",
-   "titulo": "Dia de Sorte 1383 acumula e vai a R$ 2,9 milhões; veja os números",
-   "fonte": "Busca Araraquara",
-   "categoria": "cotidiano",
-   "destino": "nota baixa",
-   "detalhe": "0: Resultado de sorteio Dia de Sorte: loteria sem ligação direta com a cidade, notícia de resultado de sorteio nacional. Fora da régua."
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON0pXcEV3a1lwVlNraG94cDlfRzVkR1h0bVNXOXAwaHE0UXByQ0Z0UUZ3Z2ZzWjdMM2ZvSkxlRjViXzJZNlA5VHFyV28zNGc4RTVGLUFCRlRwdk5lMHpTUGkzRG1tdHBiZEVfN1FMOHg3RWMySk5lcDI2U19tSzBHVS10RlVuNmVHX00wdmYydy3SAZYBQVVfeXFMT0tfcHdrRjd1LUljRGQtVHdlTTJDUUFuTzdDYjdrWWRMTkRSNUVIYmhFWmpjc1B2MGkyOTFMMGdYS3hmMkF2N2ZkVFMyZXRJa0pXYU5oUzBSYlR6bzZJUnJrMi1Bc1VQeDdMejNvZlNLVWphVkwxRFV4VElWcmhtekZNN1Z1WWFWbkt6NnEtcWduc0EzeGNR?oc=5",
-   "titulo": "Palmeiras anuncia a renovação de contrato com a zagueira Poliana",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "repetida",
-   "detalhe": "Renovação da zagueira Poliana pelo Palmeiras: fato anunciado, mas repete a mesma pauta de renovações do Palmeiras feminino já presentes na lista (item 2). Mesmo bloco de notícias sobre renovações; fat"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc1BZaUhHdFhlbEVyLUNCR1U2dFVZalZWYmpab1hvRnVRcE04c2dBQzlBZmYyNXRKY1JGcW5qcXBLQVpDSlJOS0YtdTdzRkVOVndqNUlSaWRLN1JJLWVmVVF1UDhqcm5TaVVlN0l5N3pVVjNaVzRsR1Rxa1EwRTJINS1QZ3JNZklCcUNxUTY1bkpNdURVOVIzLXFVeWs5M0thRno2bW9rYkEycXJRNWdV?oc=5",
-   "titulo": "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar",
-   "fonte": "Busca Araraquara",
-   "categoria": "cotidiano",
-   "destino": "nota baixa",
-   "detalhe": "5: Gabaritos da reaplicação do Enem: informação útil para estudantes, mas é fato nacional sem efeito direto específico em Araraquara; utilidade baixa, nota 5."
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT2hWeTVUbjFxYkJhRTFOUXNkZmdSaDFSeUxmLWZNV28wRURwSDBBVkQ5aVEyU2dydTFZLXlOb0Y3SS02UDNFMWN3ZHZkTC1qeTU5UkRVeEZMX2NQVjhza1huaVRxT0hiSE80MGtxcVY1YVhLd0ZnNW5tV09XbG5PdWZQNkNoQW5Wc0RBT2lsbkdxWlBGbDZHYm8tVi1vTWd5YUVkc1hOTmJFN2htS1htM3E3a3lkMHlQbUt4M3BzM1F2T284SDZWV2FZWGRtTGEwUEV2a3lOT0x1ZXhaRVNDZDA0ZlRKaDZMRFNyYWEzVGJQX1VtMDVvWg?oc=5",
-   "titulo": "Presidente do Corinthians anuncia venda recorde e revela busca por acordo",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "esporte",
-   "destino": "nota baixa",
-   "detalhe": "0: Presidente do Corinthians anuncia venda recorde e busca por acordo: é política interna do clube/fato de negociação sem operação confirmada, fonte Terra não oficial. Corta por ser declaração de diri"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlJyeENMb3JSZFUyTENQMzN1MDNLcGRELWh2UWw5azBpSnpXbjU0MTEwR3djc3ZfeFlLMWFQTHFVQ2s3U2poYjI2MGdCdlhOZVFRV0tfNUxkVEQ2WUJlWmtndWkyYjBXbFB6MzlkaHJZOFVGMTg3T3NHYjJTcWp3ZXIwSl82ZmhYUHFQZ2F0dHpqY0F4WU5B?oc=5",
-   "titulo": "Araraquara deve receber unidade do programa Cozinhalimento",
-   "fonte": "Busca Araraquara",
-   "categoria": "cotidiano",
-   "destino": "na fila",
-   "detalhe": "nota 7: Cozinhalimento em Araraquara é serviço útil de alimentação para a população. Fonte Araraquara Agora está fora de tudo pela regra editorial; a pauta, porém, é de programa de serviço para a cida"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWIzZWtJLS00azhMT3hpakdmdWxHbUxucGw2dW5HcVdmUzM4LWJTRUw3UkcxUm5pYVNFakJneE1Vb0o0dzFiQmxCYkw3N0k1eDNOLUJja29tR3A3N3ZXRGxLYTc1WW1qRlNuV0VsOHc5NGVZakE0eEdzb1JLdWVETGJIVy1DbjAzR1BtS2l0VE1BOE9RMURuN0VoWmgzcXg5NXc?oc=5",
-   "titulo": "Incêndio atinge fábrica desativada no Distrito Industrial de Ibaté",
-   "fonte": "Busca Araraquara",
-   "categoria": "regiao",
-   "destino": "na fila",
-   "detalhe": "nota 7: Incêndio em fábrica desativada em Ibaté: Ibaté está na região, incêndio é ocorrência de emergência. Mas o imóvel está desativado e não há vítima citada; atinge o interesse de cidade da região "
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSDlVcUdxNVpIVjQya2FCYWo5Z1dkTEFGWV9LZngwcTZqbjRVNXBmOUZic2hQZWRBTTBBTl9OREo3ZEh6RVEzbF9lNFlBcWRBQnBKR1hEMnZoMUE1SDdGZmxvUG1FYW5XM1NDZzJwM0FJUDJJbkNKX1pySHNPaWg0SkV4Q2JUTzhvdDhyR3gyNHVsLVN0c2FueUpjWC1YTlliUVFEbU5JaG9Ib0tsYXNmOQ?oc=5",
-   "titulo": "Denúncia aponta infestação de escorpiões na Vila Xavier, em Araraquara",
-   "fonte": "Busca Araraquara",
-   "categoria": "cotidiano",
-   "destino": "nota baixa",
-   "detalhe": "0: Denúncia de escorpiões na Vila Xavier: caso sem fato de serviço, sem resposta oficial; reclamação de moradores sem informação útil confirmada. Fonte Araraquara Agora está fora de tudo."
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2h3dVhocWlONGM4bnlzTTVuLVhqZ1NObzlJSGdCdzg1TVdSU0lpTXRySzZJUmtGR3dVQWI0SEctLXZ0LXRJODJOaTlSalc2cDB4YWhBQTVmOHJjTVFjLXFFMk5vODB4dDNJV29HQ1NFdFdEV2t6RzlOWDV6TWlZeGxpZXpoTWdvb1hwdlgwY3JIbHFJVWow?oc=5",
-   "titulo": "Savegnago abre nove vagas em Araraquara, de açougue a caixa",
-   "fonte": "Busca Araraquara",
-   "categoria": "cotidiano",
-   "destino": "nota baixa",
-   "detalhe": "0: Vagas de emprego da Savegnago: vaga de emprego é serviço útil, mas a fonte é Araraquara Agora, que está fora de tudo pela regra editorial. Nota 0 por fonte vetada."
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWTNFdGJjcXpQOTBNdndUVVhuRkdpQURRQ1N2bEVJV3RwTmoxS09QbUN3bmJ4VUsyd1NmZzRDeFFpQkhkaXNfYWFRS3BIX0UwTFlMU0l1bnM5Njg5QjhCX2tyZmJ0d0lPRDBSR200cEphdloyQ3NyTFZXZU9JWDNxMGI5WGRIVzFrMkNKQ3lFVFZzaG9TYnRqWktjRk9CWS1HVlplM2otSmNNMmkwWHpwWVJkV0h6Z2ZVN2NxN2pmNjVfdTM3OG9ndXhVaWZ6UVM3dW5OZS16MzBXUXJiMWpyYlBZWGw?oc=5",
-   "titulo": "Palmeiras renova contrato de goleiro por mais 6 meses e aguarda mais uma ampliação de vínculo",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "",
-   "destino": "repetida",
-   "detalhe": "Palmeiras renova contrato de goleiro por 6 meses: renovação anunciada é fato da régua de clube. Repete a pauta de renovações do Palmeiras já trazida nas notícias 2 e 4 e no resumo de Bruno Bertinato d"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/fluminense-encaminha-saida-de-joia-de-xerem-para-o-coritiba.html",
-   "titulo": "Fluminense encaminha saída de joia de Xerém para o Coritiba",
-   "fonte": "iG Esporte",
-   "categoria": "esporte",
-   "destino": "nota baixa",
-   "detalhe": "0: Fluminense: saída de joia para o Coritiba é de clube que não está entre os quatro grandes de São Paulo; fora da régua de esporte."
-  },
-  {
-   "hora": "13:19",
-   "link": "https://www.instagram.com/p/DhieBvLFsme/",
-   "titulo": "Presente de Natal: através de iniciativa voluntária sete cães do Canil de Matão encontram uma família e outros ganham di",
-   "fonte": "Instagram Prefeitura de Matão",
-   "categoria": "regiao",
-   "destino": "nota baixa",
-   "detalhe": "0: Matão: presente de Natal para cães do canil, é matéria de iniciativa voluntária sem serviço útil ou efeito direto. Festa e doação protocolar: nota 0 por enquadrar em campanha/homenagem. Fonte de pr"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://www.instagram.com/p/DhiesqJmuKu/",
-   "titulo": "Há 80 anos nascia Terto, atacante e ídolo tricolor.",
-   "fonte": "Instagram São Paulo",
-   "categoria": "esporte",
-   "destino": "nota baixa",
-   "detalhe": "0: Aniversário de 80 anos de Terto (ex-São Paulo): homenagem/aniversário, sem fato novo. Nota 0 pela régua de clube."
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlJyeENMb3JSZFUyTENQMzN1MDNLcGRELWh2UWw5azBpSnpXbjU0MTEwR3djc3ZfeFlLMWFQTHFVQ2s3U2poYjI2MGdCdlhOZVFRV0tfNUxkVEQ2WUJlWmtndWkyYjBXbFB6MzlkaHJZOFVGMTg3T3NHYjJTcWp3ZXIwSl82ZmhYUHFQZ2F0dHpqY0F4WU5B?oc=5",
-   "titulo": "Araraquara deve receber unidade do programa Cozinhalimento",
-   "fonte": "Busca Araraquara",
-   "categoria": "cotidiano",
-   "destino": "fora",
-   "detalhe": "veículo excluído (Araraquara Agora)"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://jornalopiniao.net/palmeiras-renova-com-natascha-craque-do-paulistao-feminino/",
-   "titulo": "Palmeiras renova com Natascha, craque do Paulistão Feminino",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "esporte",
-   "destino": "recusada",
-   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
-  },
-  {
-   "hora": "13:19",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWIzZWtJLS00azhMT3hpakdmdWxHbUxucGw2dW5HcVdmUzM4LWJTRUw3UkcxUm5pYVNFakJneE1Vb0o0dzFiQmxCYkw3N0k1eDNOLUJja29tR3A3N3ZXRGxLYTc1WW1qRlNuV0VsOHc5NGVZakE0eEdzb1JLdWVETGJIVy1DbjAzR1BtS2l0VE1BOE9RMURuN0VoWmgzcXg5NXc?oc=5",
-   "titulo": "Incêndio atinge fábrica desativada no Distrito Industrial de Ibaté",
-   "fonte": "Busca Araraquara",
-   "categoria": "regiao",
-   "destino": "fora",
-   "detalhe": "veículo excluído (Araraquara Agora)"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhgL50mn_QP/",
-   "titulo": "Novo executivo de futebol, Ricardinho se reuniu com comissão técnica e staff do Timão no CT Dr. Joaquim Grava nesta segu",
-   "fonte": "Instagram Corinthians",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/Dhfj0wRiPGa/",
-   "titulo": "É o Time do Povo!",
-   "fonte": "Instagram Corinthians",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhdAxbLhZXH/",
-   "titulo": "🖤🤍🙏🏽\n\n📸 José Manoel Idalgo / Corinthians\n\n#VaiCorinthians",
-   "fonte": "Instagram Corinthians",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhaaP58BL6r/",
-   "titulo": "𝒞𝑜𝓁𝑜𝓇𝒾𝒹𝑜 𝑒𝓂 𝓅𝓇𝑒𝓉𝑜 𝑒 𝒷𝓇𝒶𝓃𝒸𝑜, 𝓈𝑒𝓂 𝓅𝓇𝑒𝒸𝑜𝓃𝒸𝑒𝒾𝓉𝑜 𝒹𝑒 𝒸𝑜𝓇!",
-   "fonte": "Instagram Corinthians",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhX5oB6OglT/",
-   "titulo": "𝓢 𝓒 𝓒 𝓟",
-   "fonte": "Instagram Corinthians",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhVX8oBhLFm/",
-   "titulo": "FELIZ NATAL, FIEL!",
-   "fonte": "Instagram Corinthians",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhVNenahdDs/",
-   "titulo": "Com qual manto você vai passar o Natal, Fiel?",
-   "fonte": "Instagram Corinthians",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/Dhgi2I5CUGz/",
-   "titulo": "Tarde de atividades na Academia de Futebol para os atletas que atuarão nas rodadas iniciais do Paulista",
-   "fonte": "Instagram Palmeiras",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhgXG1GifWa/",
-   "titulo": "O 𝐏𝐚𝐥𝐦𝐞𝐢𝐫𝐚𝐬 não se explica, 𝖘𝖊 𝖘𝖊𝖓𝖙𝖊!",
-   "fonte": "Instagram Palmeiras",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhiWYnskV3b/",
-   "titulo": "Nascer, viver e no Santos morrer.",
-   "fonte": "Instagram Santos",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhiIpZUiO2f/",
-   "titulo": "4 anos sem a sua presença. 4 anos com a absoluta certeza de que você continua por aqui.",
-   "fonte": "Instagram Santos",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhgT4IhoEjI/",
-   "titulo": "New Fitness ao lado do Peixão na preparação dos MeninosDaVila para a CopinhaSIL2027!",
-   "fonte": "Instagram Santos",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhfkDIMRFmP/",
-   "titulo": "É um sentimento forte, não dá pra explicar. Só sei que eu te amo e sempre vou te amar!",
-   "fonte": "Instagram Santos",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhiWbd8ADQf/",
-   "titulo": "Feliz aniversário, Coronel!",
-   "fonte": "Instagram São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhgGLvxROQ5/",
-   "titulo": "2027 começa em casa!",
-   "fonte": "Instagram São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/Dhc_JQEGnQK/",
-   "titulo": "Feliz aniversário, Richarlyson! O volante completa 44 anos neste domingo!",
-   "fonte": "Instagram São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhV0AbTOv0s/",
-   "titulo": "𝐅𝐄𝐋𝐈𝐙 𝐍𝐀𝐓𝐀𝐋!",
-   "fonte": "Instagram São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhQzPp7msDo/",
-   "titulo": "O calendário do Tricolor na primeira fase do Paulistão 2027!",
-   "fonte": "Instagram São Paulo",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhiM8-CFMKq/",
-   "titulo": "Vivendo ou sobrevivendo à Jumanji? Já pode encerrar os créditos de Dezembro, diretor!",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/Dhft9pVG7YJ/",
-   "titulo": "O balde colecionável de AngryBirds3 - O Filme vai pousar na Moviecom!",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DheSVPzgcPJ/",
-   "titulo": "Já tá tudo combinado! Temos um date marcado no dia 17 de junho na Moviecom para a estreia de Homem-Aranha: Além do Aranh",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
-   "hora": "13:33",
-   "link": "https://www.instagram.com/p/DhdD7-OEhzg/",
-   "titulo": "Eles estão de volta! Junte-se ao Red e toda sua família para assistir a AngryBirds3 - O Filme, dia 1º de janeiro na Movi",
-   "fonte": "Instagram Moviecom Cinemas",
-   "categoria": "",
-   "destino": "filtro da fonte",
-   "detalhe": "sem palavra exigida pela fonte"
-  },
-  {
    "hora": "13:33",
    "link": "https://www.instagram.com/p/DhVKYzDlqrE/",
    "titulo": "GUARDAS CIVIS MUNICIPAIS E AGENTES DE TRÂNSITO PARTICIPAM DE PALESTRA DO DETRAN SOBRE TRANSPORTE ESCOLAR.",
@@ -13500,18 +12402,1116 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "3: Previsão do tempo de Dobrada é conteúdo automático de rotina, sem alerta de chuva forte ou estrago. Não atinge a régua de utilidade para a região."
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhgL50mn_QP/",
+   "titulo": "Novo executivo de futebol, Ricardinho se reuniu com comissão técnica e staff do Timão no CT Dr. Joaquim Grava nesta segu",
+   "fonte": "Instagram Corinthians",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/Dhfj0wRiPGa/",
+   "titulo": "É o Time do Povo!",
+   "fonte": "Instagram Corinthians",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhdAxbLhZXH/",
+   "titulo": "🖤🤍🙏🏽\n\n📸 José Manoel Idalgo / Corinthians\n\n#VaiCorinthians",
+   "fonte": "Instagram Corinthians",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhaaP58BL6r/",
+   "titulo": "𝒞𝑜𝓁𝑜𝓇𝒾𝒹𝑜 𝑒𝓂 𝓅𝓇𝑒𝓉𝑜 𝑒 𝒷𝓇𝒶𝓃𝒸𝑜, 𝓈𝑒𝓂 𝓅𝓇𝑒𝒸𝑜𝓃𝒸𝑒𝒾𝓉𝑜 𝒹𝑒 𝒸𝑜𝓇!",
+   "fonte": "Instagram Corinthians",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhX5oB6OglT/",
+   "titulo": "𝓢 𝓒 𝓒 𝓟",
+   "fonte": "Instagram Corinthians",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhVX8oBhLFm/",
+   "titulo": "FELIZ NATAL, FIEL!",
+   "fonte": "Instagram Corinthians",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhVNenahdDs/",
+   "titulo": "Com qual manto você vai passar o Natal, Fiel?",
+   "fonte": "Instagram Corinthians",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/Dhgi2I5CUGz/",
+   "titulo": "Tarde de atividades na Academia de Futebol para os atletas que atuarão nas rodadas iniciais do Paulista",
+   "fonte": "Instagram Palmeiras",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhigtsYxUl9/",
+   "titulo": "Pelé faleceu dias depois da Copa do Mundo de 2022. Durante aquela edição, homenagens e correntes positivas foram feitas ",
+   "fonte": "Instagram Santos",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhiWYnskV3b/",
+   "titulo": "Nascer, viver e no Santos morrer.",
+   "fonte": "Instagram Santos",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhiIpZUiO2f/",
+   "titulo": "4 anos sem a sua presença. 4 anos com a absoluta certeza de que você continua por aqui.",
+   "fonte": "Instagram Santos",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhgT4IhoEjI/",
+   "titulo": "New Fitness ao lado do Peixão na preparação dos MeninosDaVila para a CopinhaSIL2027!",
+   "fonte": "Instagram Santos",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhiWbd8ADQf/",
+   "titulo": "Feliz aniversário, Coronel!",
+   "fonte": "Instagram São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhgGLvxROQ5/",
+   "titulo": "2027 começa em casa!",
+   "fonte": "Instagram São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/Dhc_JQEGnQK/",
+   "titulo": "Feliz aniversário, Richarlyson! O volante completa 44 anos neste domingo!",
+   "fonte": "Instagram São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhV0AbTOv0s/",
+   "titulo": "𝐅𝐄𝐋𝐈𝐙 𝐍𝐀𝐓𝐀𝐋!",
+   "fonte": "Instagram São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhQzPp7msDo/",
+   "titulo": "O calendário do Tricolor na primeira fase do Paulistão 2027!",
+   "fonte": "Instagram São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUm91S2Q4WFhRbTByTkpDWUZzZGtFcDViSVotS1ZsU0Q4VTZqSnZfSWptTm5TWTg2a2UzbHFzeXVCNmIzR1YtY2lJYTJkZzNXYUVFcjhhQkhUWVZQbkJobHh3dFh4TTZOS183Nm5ibnp4RWFfdDMyalVBLUJGenBqSXFxX3Y1MDF0WW5OMVpTMDRZRUlJX2hCdlRFRUJJVmtYMGRWTnhxU1M1dnVTdTBMOFVRU3FnS2lZMUVBbzJUb2dsM0Y2VnpwaFRPMGM?oc=5",
+   "titulo": "Palmeiras se acerta com ‘Messi da Tanzânia’ e tem interesse em atacante senegalês",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTl85YmlfaGRhQW04bHVRTWRrVHgzdHluR19FTFBhTDhYMTBaOVRFUERnLXM2QXYtTmsxcU9va2d0NFN0WkNscU1tWExDSE1JUW1PY0JwMGZYRGhNbFBYMGpEeFVySXljUEZ6M1NpV3ZZakx5SmVJRHVDaHB1M0xSU2tWMFY1WnpuN1E?oc=5",
+   "titulo": "Contratações do Palmeiras 2027: reforços confirmados e jogadores na mira",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUxTdTRmS3Bxb2kyM21fSldzakhLbWZQSVdPQnVKVEZWTHRGNUtic1M3UUo3cnpvR2JuM2tkN0pELWMxSEJVU3JFTkNVREo2OUhxeXQ5cDJyTFB1czRjeTNwUUVRZDhPNzlWZlgtQW9hRVYxUk1GUEpsWWx3S0kwVTRPcExuNHI0YnBHZ21uSnNaeUktR3BuMVhQekJwQjd2MHNOUVFFRFZLbnNVQ2Ywc0dZUm1nNHNfUDFqcWtGdDRwSzFHQXJJSVNhY2hkT2JPbWtqS9IB4wFBVV95cUxObzhfSUJEYjZGYktVUEZFdDZzS013eHVSbUlhWFJYem1QdFZFTlZmZjNxTDI2RlFTWmE1ZVRsRlpCaFR3ZFE4Z0xkLUhTWFl2MmVpYW9QWnFYcUFQQ2NrTWJIeFZKekUzNEJ3TWZGaXllU1JxZkoyUUlVcUpSaUxnbXBCZHhfUGNhOWdrUUVQaUwtdGdOcW9TN05kRHgzV09qZ0t5d1JHX0VEQzNHTk80Mm1aVlVnV0dFTHl4aUJTMEE1emFHdmZFM1pRQlp0THBnMlQ2alRXTzdWeVphUTI4b1ZLbw?oc=5",
+   "titulo": "Ex-Palmeiras, goleiro de quase dois metros reforça o Maringá; conheça",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEt1d2tHaEJIRUZjYlJYMmFxNDE3SG9wNzIyV0Q2NEF0WDM0dFNVYUpKQzZyLUxrNHN1czFKcWc3b08zWXB2Q2luWjdrOVhSWmRqVHpuNVE1ODNCZTY3endPYjVtbDRsVGJEdVJ5ei1sNFdqdlZTd1JsemZXME42bEY5YklsR3NIczMwcGFUcmJ3Unl2eWRjTUF4NENBSlVDbFVILVNsSTB2M01hTGRKbFBVQQ?oc=5",
+   "titulo": "André deixa o Corinthians e assina com o Napoli por 11 milhões de euros",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRWpzTExPVzNibS1WXzlpUjVUcFQwX091aFZlRHIzZUMxQVN1NjdzTkw3Vy1fUDBRNFQtNldIMGdfWnZHRDNPMUxHNGVicElJY3dtOUk4UGxhc3Y2azVsZGN5WXYzblVBVEhxbm5iclVFaVcxelpkTnVNWTE5S2ZvZkc0Z2lnWkp5V242bENKeVRaazZJTzNsZ2MxVldvQjhSb3JhSE5KaTdlQzJwcUlNSTdrT0pGY3hNN2pYVDZfenlJWGJ5N0prdg?oc=5",
+   "titulo": "Flaco vive 'ano mágico' pelo Palmeiras e ganha destaque no mercado após Copa e Libertadores",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMW9naHZ3MDJ6aUF0ZjlnUGpPbTZQSUdnOGlaSVluWFVSdWRBOVhSX0ZQUk15NFNacVFsdlF3Z05fbHV4NGRpOVE2eHVWVUdIaUFRYlY2SzVOWVhkU05zcllSSHZ4dDFTdTJ3WTNGTW5JQ2YyUkdKbWVNU2hadWZ4TjlCVjk2ZlVRWnl1emVmcUtmcWdtS2NxOHZIYWIxc29TOUtyazBXUlBZbmNfMm9MR0c5a0docFZJYXRLRW5zaE9WNDVRVkVnRUtFSUZ2a2JIRTVEWVY3ZTc1ME9Sa2gyTUJ1cTdjWk9GeUhSYlpaMWs0SGpQQVJEVGJEMjJ3X3BtRjdUWWdzVUFBQUxNSUpZ?oc=5",
+   "titulo": "Zagueiro do Palmeiras que \"vendia ar\" e dormiu no papelão em pequena cidade de 42 mil habitantes usou o primeiro salário",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnNWWjRBWV9wdkVjcVVuV2E2bHdBWmVjLTU4M2wydDZ0NV9YbTBjaGgyNERkT3pSa3RJV0pMZ09ObEZXMGhmUm1WdFA2aUhTdUh3RUtlcDBjTFU4NnZWYVlBX2FuQkVOT0RacHR6SDB3d1J6SFZWRHVESjZKNzNBeE4xOEhCcWpjUUo5NjFNTzd2QTlpdzB0SUEwVGZteVpTODU3b1Mya1l3RXlYNVRRU0w1ajlqbDhwLURlZXMzb3lRbWs4T3FiRDRR?oc=5",
+   "titulo": "Seleção Brasileira conhece os primeiros adversários de amistosos para 2027: \"manter a filosofia\"",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMldDTndzRHRSZWxCNVZvMFdlVDRnM1RZblltTm80QlRhY2NWMmRZaGw2NTlYV3hmY092b05QMTJGdXFDRUxEcUo4MXJISEdrVkluQ0RvT09lTkRNTlBQbjBvSDFuTGl2QmhxZWlrcDVVc0VyTVNXaW9IYVAzUmpmd3l5ZXFTNTVYa29JTHd4UXh3TVRfUDNDMFNqZ1Q1SVBzM3VHT3lkVE1KRTdaa1VIdUR5eU8xSFhlZFJhOUNCc0tMR01sQ1ZlR2QtWlJxN1k2amwta0dRenFRNng1aEllY05ZWXZ3V3Z5Qlp1UkhIal9lc192N3ViR25mSmszaFJVRTJfdQ?oc=5",
+   "titulo": "Corinthians conta com valor milionário do Vitória por Cacá; veja forma de pagamento",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXljUFNPTDlqZk94cnhQOGFjOXlBUF9xdS10cEJiQm0xUzNlQ24tZFk0cG5OTFJsWl84ZWhuOEZJRWZ2T3I1RDZMU0xZV29OWnVJeG5fSUU2bDRqWVFVaG0tSEtYRlpsakE3enJ1WUdGb1J1ZVFkVlZVQTFuWFNkREV2bm51UW1CNXRGajRwRGY2LV91UkR4X1Y2ajhsMFhIYU45TjRSNVAzdlo5UncwQnM4LWJQMmM?oc=5",
+   "titulo": "Palmeiras prepara 'nova cartada' por Danilo e pressiona o Botafogo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVE0tYVJqUDBYNElHYmhWZWVJZDNOUXdzUm80TnJWT0ZQbU00THl3dk9BLTYtWTFmTFRCVnhKUHJ0WmVYeXd4cFpYWVpBY0w4WGpURzd3TWloVUN4S3ZxX1pvQ2JwVUwwbS1wX0hQczNQMzY2WEVlTllTU1Z6T0lYVXVRcGpSQ1JsNnVKenNLRjFuZGRGeUdSZm9GRmvSAaIBQVVfeXFMT0ZCNHlPaFNWdmhSeXRZd244NUZYcWM0cU1uLVpYekVkQ3U0U1ZpUWlaWjUzYmZJZW9lcV9lNU41b1pvdlBFNmQzcmdQUGI0YmVkSndXSmpXV2lURUZEMy10SzJzZGZzS1cwZXZFSmFjand4akNhSnI3RjVkVGlUVDd0eGtSRFJRc2tUUU84ck1DUlhWcTBwc05PRTR5VUhMUTNB?oc=5",
+   "titulo": "Corinthians vende atleta e quebra recorde no futebol brasileiro",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVAwNGZBeHdDdDlWVWxMTnI1MXJIZF93NVlHQ1hrSzFXbnpoeHdPcnlyZXpIVlBCYzZXcGR0SWFxT0ExR1ZiVGZCZFZmMm05cnMyQ1hzc1NfTzg5cVdoY3BkenFzTmtPTzVsQU1OcjgwdFJRVkF5LTlOUzhrOUhOR0o4UHRRQjN0cV8xLXMzZUtfX2lMM1pkdndfTDlCb0xSM3pxQ19nWDllaExMdjJR?oc=5",
+   "titulo": "Arthur encerra temporada em alta no Palmeiras e entra no radar europeu",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWx6M0lBdlgwcGh3YjNjOHhPT1lnZjFGR1VjenBSaUYzb0piOUN6S3NuWUdJVS1jOEp1LWJNOVZyYnh4eWxzU09HY2xnb2ltTUxYMEZHWUFBdXo4aW5DaHpDVm9EYV9zelpLQTFoTUlIYUJ5Zk9PdXJtOFlFQ0xKY2JmMktFMk5zY1NlSmtmNnhUOVBqeFhFY2d5YXpJakphaWR6cHE1NDk?oc=5",
+   "titulo": "Tainá Maranhão adia saída do Palmeiras até a Copa do Mundo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVXVHYkdYckM5U09sbFlLeDVJN1h1ei1XdjA2dHZYa0dtTjk5bkQtUWlRM3FwNnY1OWhVV091VG92UHFxM1RwcnJsUmtNLXZwbXBqQ2V6OENMcEVEZW5KQkstYnBWenlJQ1ItYmU3OTZmRUNoQ250S2xTMHM0NENxTw?oc=5",
+   "titulo": "Corinthians reformula comissão técnica e staff para temporada de 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnFkZmdhYzdoekR0V3JCcHJ5akQyZUJMNU9YYWZvdjQyTERseE1NNVFZcDJmWTdOSzFNdmprcHpUZW5yNGItVFByRlBUZEZEbFFXMlZGNHdyOUFSZzZnVlA0aDBHQ1llLTdJUTNlWlhIaWR5SmQ3aTY5OHBNN0VDWjc0X01wQXRXOFY5ajZIRnBWT3Q2MVNRUnBwMDJrenZHT0ttWTcwalJiVFBlVS1oSkM2cFFGUWszMHc?oc=5",
+   "titulo": "Ídolo do Palmeiras tem casa de praia com campo de society em pequena cidade de SC",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XTTBtTWlXcmNSX09tcTRnNFpwUDAwUTFhSGNJZHZWVHFlSW56RXZXSWhFdEdBSURsaXRz?oc=5",
+   "titulo": "Reviravolta sobre a saída de Gui Negão no Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMlktMlZ4LXJodTNydW5nWlFfSTAyV1FaaGE5TnAyNjBRVlZOTDlVRlFyZEVKUHl4RjFLUjFVM1ZUdkQ2Z1lvZ0lDNEJZVUZRRDlXTW1LMGxLN29KOVMxaERQby1CRklNU204VHRvUmE4RE5DZlROdXdmNFFjdFEwVWRIMVgtZHdOM0VpSHZzUTNlY3gxOXlITFNwVUVkRnNoMkgxX1NPS1MwOW94MXZqUzIyMzFFNzJpNkZJMWJ5NFhfVE9vQVpXQUtqTUY3Rm5DREZv?oc=5",
+   "titulo": "Caminho livre para o Palmeiras: Santos desiste de Danilo e Abel apoia limite de oferta ao Botafogo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0xJZVBqVFdJMmh3RkVES2Z5YnR4UmVIZ2ktOWFFSUM3a0FiaVRJSnk2MWNMNGtDOXctV3ZReXZDN1V4d3FZTm5UVURsYzdBekhsR0VfT0dlemdfZ21KQTdrUWdBRGFUNjN3d0lNbGs3N09MZEpRUTFMUERGYmUyZnB1Y2taa3VoeXFzLW1UdGpnTXBURmxqTW1BNS00OEZZcnNPeHVfQmNqQjVaUENKQVkzRWNiYk1UTnkwZUZpM1dRdV9EQWhxeDNsLUVqc0o4MG9xTXVNaTRHUQ?oc=5",
+   "titulo": "Breno Bidon, do Corinthians, fala pela primeira vez sobre fotos com camisa do Palmeiras: “Passei pela base”",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEQyaVh0VFlMWkR0TFFrVUtNemlibjVCbjJxV1o5S2oycGxabmlTZ3oxeGNqU3VDQWh3Y0wyZG50Y2hGUE5LU1h6MEJ1SElyYzlSeDNLWHJXZXRCRWZfbDJyYVhFVVRyVGxQZ2pjSWRDazFlVDZsaGlXNk5URzFiQ3NnT1A2eFdQbHc5b2R5TkEzU2ZoSGR1aG95NzNWZTTSAaQBQVVfeXFMTWVPOHI0ekI5aW15SEV4UmQtR25ncWJjaVdGRXRJODBzaE52dHgxTEdGeXlKUThhT3ZHLUVKcEVueXlyemdkX25LTkxTRG0xX3doQ094MUppM1NFSU9GMkFQUTlEbklCd3ZNaTJ2QWg4QnpIMG42bmV6ZVBpMG9QU3duZFpNSlBNZjNTcFB2VnNKb2xoVVdiaHllZFAyT2xoZURzaHA?oc=5",
+   "titulo": "Palmeiras prepara saídas e define destinos para jogadores fora dos planos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNDlUSGVpRUhORlVvLTVvWXRVUmR3VU96YzllcnpDRGNwLWdMaDN2UmxzR3QxMFRGMGFJR3RTRjBkeUtLYVJveHlZMVdZS0hmanFiOEV5XzVfUUEya1c5Z3J3NTdqY3dKMjhraVdrS3k1Q3Vpc01xU2ZNeThyZXE4cHNMUnVJT2l1TlFXTFJMNW9yY1U?oc=5",
+   "titulo": "Cauan Baptistella deve chegar ao Palmeiras por empréstimo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSWdrcERvQWxUQ1Q4RGo5QWdTTk1iSmRESTJab0RuM3UySmhaaGdfWlBuMkYyMlR5TmdRaVM3ejB0Sm5TOW1BUk1JWENXM21VYml0VV9pY1ctT3dQRDVQM2hKaU9xaURDMTBXaHFZWEdHdGprN245N0Ffc3FxYUVTMTY4ZUtCcjdSUDRObDNkUjBVdGZZVlpsU2Z4cWdibk0wbVY3SEFiLThRaEY2YldNUlZwaXcwRFJUSXhCSEt5alVpb1N4M0tXVHdhdXZsUGd3UjZSWGJYMU9xdngy?oc=5",
+   "titulo": "Corinthians negocia naming rights da arena com fabricante chinesa de carros elétricos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGdTTWFxQjdpZzJEanY2SXo3OXdTa3pJYzJGR1U3cnZpQWticXFfSEZqdGpuXzRrUkZwVVNZNkFHS2NiSUhIUUZieERtMmV1UEhLTWtZVmhyMzdtYmpDS2F5b1M3Y3Zua05CNlZkekRDLUVqMEI3RHhoai0xalVLVUhtSm1YQ3BJTEptb1Z0TVBjNXAxTkktdmlHMnBJZUcxcWFmZjJXR2Zpb2N2M1RHZVJtSks?oc=5",
+   "titulo": "Corinthians terá retorno de emprestados e monitora mercado por propostas",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMGZpNlk2QmxwM1hrOTBvamh4Rmo4ekRrRWsxODRnWU5XdVBfYVhWS09IUjZ6X3V4SERGLTY3V0ZQczFVMGRpN190MlZjMlNrQjdnVHNuUE41VnNRVTdWdW01UFJrUUNzOWdaQ1I1dXFIWG9ZUnVkaEhnOEs1clN2ZlZxTkFBVUQ2V0FhRDZyMk43M2o4LXlmOW9ZTU9SV3dnRFR4aEpoS0JNblpQd1NXa2JDQ0V0T1pjVGpoOUlsY2dGWEhzeEE?oc=5",
+   "titulo": "Goleiro deixa o Internacional e acerta com Inter Miami para jogar com Messi",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVlLQXpJYWVjenZEYkh5NkpHN1RwNDVjcG5RSFAwMWpiQ0tGa2tJQnFMa2tUc1pPTUpiMFRmRE91d2ItbWE5R1NLbmdUd1R5NXRqb0Q2Mi1pek5MMzd5cDhOZ3FBUGZhYTNqd3FsbzMyMG9SUkRlSWtKQTBTNGtKNTQ1elhmSUNsaEE?oc=5",
+   "titulo": "Goiás contrata Patrick de Paula, ex-Palmeiras e Botafogo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BQ203T09WWjlKbDByRTFkVGVaaElsOWVkUnFOWmd6bmxYVzEwZV9Yd2padGE2ZW0yX1VCRnBySHNkN2dVNDNpZ2ozZVE1bHFIeHVSTWt6OGVsNEVS?oc=5",
+   "titulo": "Comentário de Jefferson em 'Presidente do Corinthians anuncia venda...'",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEJxUGJfNk9VcG00NDF3aG1PZTBiNDY1M1BaLVB3OGpPc2NNZll2UHo3VjJNc2pOMjlLZnZvU2ZLTUdDbU01cmgtU29wMHlYWnNXZHY5UFZtbXZIV3hEdjV4WEUxbXZQZ3NMcnJHcnVpbHZwc2FTUlVPX0txZXpxZQ?oc=5",
+   "titulo": "Corinthians muda estratégia e negocia venda de Gui Negão por R$ 22,7 milhões a clube turco",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnpkaVFNREhjQWM3cnhrNEFGVDdqbzh2eFFoUGxWeTZwbnNmb2ZZaklYeGlQZVhVeVVoTXB3ZVlaZVVPWVV2UWRZVDRVZktCTl9qZk5PZU5FTW5JcWpPQlVfSTlETlBHM3N6dFJTOXk4WXpZRE83QVVkNkloc3VEalB2WF9fWkpUcGIyN2pJM2VzQQ?oc=5",
+   "titulo": "Palmeiras renova com o goleiro Bruno Bertinato",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhixHaLHEFQ/",
+   "titulo": "Tem sensação melhor do que essa? Aproveite as férias e vem curtir um cinema pipoquinha nas salas da Moviecom.",
+   "fonte": "Instagram Moviecom Cinemas",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhiM8-CFMKq/",
+   "titulo": "Vivendo ou sobrevivendo à Jumanji? Já pode encerrar os créditos de Dezembro, diretor!",
+   "fonte": "Instagram Moviecom Cinemas",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/Dhft9pVG7YJ/",
+   "titulo": "O balde colecionável de AngryBirds3 - O Filme vai pousar na Moviecom!",
+   "fonte": "Instagram Moviecom Cinemas",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DheSVPzgcPJ/",
+   "titulo": "Já tá tudo combinado! Temos um date marcado no dia 17 de junho na Moviecom para a estreia de Homem-Aranha: Além do Aranh",
+   "fonte": "Instagram Moviecom Cinemas",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhdD7-OEhzg/",
+   "titulo": "Eles estão de volta! Junte-se ao Red e toda sua família para assistir a AngryBirds3 - O Filme, dia 1º de janeiro na Movi",
+   "fonte": "Instagram Moviecom Cinemas",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://www.instagram.com/p/DhVKYzDlqrE/",
+   "titulo": "GUARDAS CIVIS MUNICIPAIS E AGENTES DE TRÂNSITO PARTICIPAM DE PALESTRA DO DETRAN SOBRE TRANSPORTE ESCOLAR.",
+   "fonte": "Instagram GCM Araraquara",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://matao.sp.gov.br/atencao-profissionais-liberais-e-autonomos",
+   "titulo": "ATENÇÃO, PROFISSIONAIS LIBERAIS E AUTÔNOMOS!",
+   "fonte": "RSS Prefeitura de Matão (ecrie20)",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/divida-ativa-negocia-araraquara-e-prorrogado-ate-fevereiro/",
+   "titulo": "Dívida ativa: Negocia Araraquara é prorrogado até fevereiro",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/ferroviaria-se-destaca-em-lista-de-campeoes-da-federacao-paulista-de-futebol/",
+   "titulo": "Ferroviária se destaca em lista de campeões da Federação Paulista de Futebol",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/ferroviaria-encaminha-contratacao-de-zagueiro-que-pertence-ao-santos/",
+   "titulo": "Ferroviária encaminha contratação de zagueiro que pertence ao Santos",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/domingo-27-tem-pracamba-na-virada-na-praca-das-bandeiras/",
+   "titulo": "Domingo (27) tem “Praçambá na Virada” na Praça das Bandeiras",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/centro-da-cidade-recebe-feira-parque-em-cena-neste-domingo-27/",
+   "titulo": "Centro da cidade recebe Feira Parque em Cena neste domingo (27)",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/ginastica-artistica-masculina-da-fundesport-realiza-apresentacao-no-lar-redencao-e-encerra-atividades-de-2026/",
+   "titulo": "Ginástica Artística Masculina da Fundesport realiza apresentação no Lar Redenção e encerra atividades de 2026",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/ferroviaria-intensifica-preparacao-para-o-paulistao-com-jogos-treino-na-fonte-luminosa/",
+   "titulo": "Ferroviária intensifica preparação para o Paulistão com jogos-treino na Fonte Luminosa",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/araraquara-em-dia-de-calor-intenso-populacao-nada-no-pinheirinho/",
+   "titulo": "Araraquara: Em dia de calor intenso população nada no Pinheirinho",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://portalmorada.com.br/roupa-nova-anuncia-fim-da-banda-apos-quase-50-anos/",
+   "titulo": "Roupa Nova anuncia fim da banda após quase 50 anos",
+   "fonte": "Portal Morada",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-29/gremio-pode-enfrentar-problemas-juridicos-ao-contratar-melk.html",
+   "titulo": "Grêmio pode enfrentar problemas jurídicos ao contratar Melk",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-29/reducao-salarial-trava-possivel-retorno-de-ganso-ao-santos.html",
+   "titulo": "Redução salarial trava possível retorno de Ganso ao Santos",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/rafaelbelattini/2026-12-29/nfl-power-ranking-semana-17.html",
+   "titulo": "NFL Power Ranking: 49ers têm o topo ameaçado e Chiefs reagem",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/luizademar/2026-12-29/greve-na-ponte-preta-ameaca-o-futuro-do-clube-no-paulistao-a2.html",
+   "titulo": "Greve na Ponte Preta ameaça o futuro do clube no Paulistão A2",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/migueldaluz/2026-12-29/minas-tenis-clube--gestao-e-competencia-fazem-a-diferenca-no-nbb.html",
+   "titulo": "Minas Tênis Clube: gestão e competência fazem a diferença no NBB",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/vini-jr-curte-ensaio-de-modelo-em-meio-a-rumores-de-affair-com-ex-bbb.html",
+   "titulo": "Vini Jr curte ensaio de modelo em meio a rumores de affair com ex-BBB",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/silvinho/2026-12-29/o-clube-esta-preparado-para-as-transformacoes-em-2027--.html",
+   "titulo": "O clube está preparado para as transformações em 2027?",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/luizademar/2026-12-29/cat-sorteia-fusca-76-para-fortalecer-caixa-visando-o-paulistao-a4.html",
+   "titulo": "CAT sorteia Fusca 76 para fortalecer caixa visando o Paulistão A4",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/renatocordani/2026-12-29/manoel-dos-santos-e-a-virada-errada-que-rendeu-um-recorde-mundial.html",
+   "titulo": "Manoel dos Santos e a virada errada que rendeu um recorde mundial",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-29/river-plate-intensifica-buscas-por-dupla-do-botafogo.html",
+   "titulo": "River Plate intensifica buscas por dupla do Botafogo",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-29/gabigol-seguira-no-santos-em-2027--entenda-acordo-com-o-cruzeiro.html",
+   "titulo": "Gabigol seguirá no Santos em 2027; entenda acordo com o Cruzeiro",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "palavra excluída pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/conmebol-aponta-queda-racismo-2026.html",
+   "titulo": "Conmebol aponta queda nos casos de racismo em 2026; relembre",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/internacional-notifica-quarteto-por-falta-em-reapresentacao---descontados-.html",
+   "titulo": "Internacional notifica quarteto por falta em reapresentação: \"Descontados\"",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/gremio-assina-termo-para-a-demolicao-do-estadio-olimpico-em-2027.html",
+   "titulo": "Grêmio assina termo para a demolição do estádio Olímpico em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/esporte-news-mundo/2026-12-29/conor-mcgregor-sobre-retorno-ao-ufc--vamos-ver-como-estou.html",
+   "titulo": "Conor McGregor sobre retorno ao UFC: 'Vamos ver como estou'",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/jogador-do-internacional-pode-ser-companheiro-de-messi-em-2027.html",
+   "titulo": "Jogador do Inter fica perto de ser companheiro de Messi em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/everson-recebe-homenagem-do-atletico-mg-apos-completar-400-jogos.html",
+   "titulo": "Everson recebe homenagem do Atlético-MG após completar 400 jogos",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/neymar-e-bruna-biancardi-celebram-nascimento-da-terceira-filha--mariah.html",
+   "titulo": "Neymar e Bruna Biancardi celebram nascimento da terceira filha, Mariah",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/clube-russo-prepara-investida-por-krovinovic--meia-do-gremio.html",
+   "titulo": "Clube russo prepara investida por Krovinovic, meia do Grêmio",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/veja-quais-europeus-a-selecao-poderia-ter-enfrentado.html",
+   "titulo": "Rivais fracos: veja quais europeus a Seleção poderia ter encarado",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/campeao-do-mundo-pela-italia-propoe-futebol-com-10-jogadores-por-time.html",
+   "titulo": "Campeão do mundo pela Itália propõe futebol com 10 jogadores por time",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/jornal-revela-detalhes-da-morte-de-mulher-de-jogador-da-selecao-mexicana.html",
+   "titulo": "Jornal revela detalhes da morte de mulher de jogador da seleção mexicana",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/cbf-anuncia-amistosos-da-selecao-contra-polonia-e-suecia.html",
+   "titulo": "CBF anuncia amistosos da Seleção contra Polônia e Suécia",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/brasil-anuncia-amistosos-contra-polonia-e-suecia-em-2027.html",
+   "titulo": "Brasil anuncia amistosos contra Polônia e Suécia em 2027",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/sem-acordo--meia-paraguaio-retorna-ao-fluminense-em-janeiro.html",
+   "titulo": "Sem acordo, meia paraguaio retorna ao Fluminense em janeiro",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/zagueiro-do-vasco-e-observado-por-clube-europeu--mas-segue-nos-planos.html",
+   "titulo": "Zagueiro do Vasco é observado por clube europeu, mas segue nos planos",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/milan-insiste-em-endrick--mas-mourinho-dificulta-negociacao.html",
+   "titulo": "Milan insiste em Endrick, mas Mourinho dificulta negociação",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/bap-detalha-reformulacao-do-flamengo-e-projeta-temporada-de-2027.html",
+   "titulo": "Bap detalha reformulação do Flamengo e projeta temporada de 2027",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/mulher-de-atacante-da-selecao-mexicana-morre-aos-28-anos.html",
+   "titulo": "Mulher de atacante da seleção mexicana morre aos 28 anos",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/cruzeiro-se-despede-de-via--que-segue-fora-dos-planos-do-flamengo.html",
+   "titulo": "Cruzeiro se despede de Viña, que segue fora dos planos do Flamengo",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/apos-1437-dias-afastado--ex-barcelona-fica-perto-de-voltar-ao-futebol.html",
+   "titulo": "Após 1.437 dias afastado, ex-Barcelona fica perto de voltar ao futebol",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/fora-dos-treinos--bernabei-tem-futuro-incerto-no-internacional.html",
+   "titulo": "Fora dos treinos, Bernabei tem futuro incerto no Internacional",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/2026-12-29/quanto-ganham-os-vencedores-da-sao-silvestre--veja-a-premiacao.html",
+   "titulo": "Quanto ganham os vencedores da São Silvestre? Veja a premiação",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/casa-de-marquinhos--do-psg--e-alvo-de-tentativa-de-assalto-na-noite-de-natal.html",
+   "titulo": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto na noite de Natal",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/vasco-ganha-concorrencia-o-bragantino-por-joia-do-goias.html",
+   "titulo": "Vasco ganha concorrência o Bragantino por joia do Goiás",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/botafogo-acerta-com-lateral-esquerdo-benedetti--do-estudiantes.html",
+   "titulo": "Botafogo acerta com lateral-esquerdo Benedetti, do Estudiantes",
+   "fonte": "iG Esporte",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://canaldopet.ig.com.br/colunas/adestramento-comportamental/",
+   "titulo": "Adestramento Comportamental",
+   "fonte": "Canal do Pet (iG)",
+   "categoria": "",
+   "destino": "filtro da fonte",
+   "detalhe": "sem palavra exigida pela fonte"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaU05OThVY3JIdExuQlppZWQ2YWN0ZmUxdmpfUlBVNVhwZzBiWW90Ul8yZTkxSnFGZmFRUG5iaHotMlJFdFJWUGlXVDRaWDdlQU1PSWVkSTdhQ2JzVWZfazVIa0xtLU5nV0NBWFZmRHpBMWFkMUkxU3FGNGNrc3hrRmRWakd4N2dEeWs3bG43NzdTYndUQVdsbmZtRGUydw?oc=5",
+   "titulo": "Piracanjuba abre vagas de empilhadeira e mecânico em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdm9EcGZOZzZNZm55dnJ3V2ZtQ2NvbnllMjMxOU0tMGhhY0dmUU5VdkdsYVV4Z0JyS2pfNVlxWUw2WThleTdIUThiOWV0WThfS2NlQ2pVOGZ0QTlPNzBUYzdUSmdmbHhQS2l4VXpvZWd3eThHazJIVUNZWDlHYVRuT3dRQmNXYUY5aUpXVzA2TUVrTmdnSTh6bVVvbnNzLTIxbXdnM3RmQUI?oc=5",
+   "titulo": "Piracanjuba abre vagas de empilhadeira e mecânico em Araraquara",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWxnZU9DajZYR1BIaTdHT3FFcGNCODl2QlAxUE9GQ2pKRDVWNW4tVDEwZWJKV0JhWjQ2dHI0VUtpVmZWTnVRRV9Kc2NiYS10a29CSWphVTdZV242eDZjUUpSLU5pNkR1TVQzeVkwU2RfM1VUOV9TU2ZsdXktUFFMQTM1Uk5aZXB5TUtXcHdET05IRWVNbzI4bVBCaTB0NDZGWEFJMHhIdjQwUDhz?oc=5",
+   "titulo": "Urgente: Santa Casa de Araraquara transfere pacientes após falta de energia",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNem9mLWdjTXhuU0NxZGNjWHVFZndqNWpPdHBKakVBSlc4Y2w5NTZEQU1SeVlFNjBOUm8xTUJ2aWliX25uZGdyemVycFFoTE4xRFNHLW5zWG5iYnVvSk9reHFURWtLb2lLb3VDRDQ4TG5uSk4yUlBUT3Q3c3NmMUNiLVpwejFDWHRxYVhYWDIyRHFjUDZJZHVTVVQySXlQSGZr?oc=5",
+   "titulo": "Concurso do Banco Central tem 150 vagas e salário de até R$ 20 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFJmMi1KSzdNbm5VOTRiRFZrUndsbElmM1JfM1FzXzJKS3lMaWxsTjBIZkZ5NnB3QURoaGE5RXFJSm1BOGlaQ0ZaMUF3RmRBNHJOUC0xZnNKbi1BX2dBY3o5YkhDOS1jTDJuVWRRTFpmTXVDN0lRbWh1ZUEwSTIzdjFnSzJhYVVFVV8xYkJSRWRTR3owQUhhcFlsWDVNdUtHRkQ0cE1uUQ?oc=5",
+   "titulo": "Concurso de Marchinhas de Araraquara abre inscrições gratuitas",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGhNQ2VWbmZHYVNLQ1RhSm5qOTg4Y3JaWVRVS1NpTV9fUXpGZFppZU1jVE9KWXREMUZjLXBIUkZVX2hsXzdzdXNSQVpWQUpXdlNCbGJXbnNDaGlNUmhKSjJ5cXVtTDJQV0dia1JMNGdoTEVtYm1jejIzOU9Hd2pLR002OVc3cjU5M2NXU2NPZ2MwRFM2c096R3hmQ2Q?oc=5",
+   "titulo": "Calor extremo deixa 751 municípios em alerta severo ou extremo",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU10S3JrdFhYbUtabXpIbXAycFRNemkxWEZfdjhjMjYtS193RHk4Z2RQNkhJOWFCUDJrSF9Ea1gxMjNvMVpvYmlsMngzekprOUFUVXZ6MUw0Ni1UTDJPUENuMGtkN0tBRlBNSnpSX2dfS0FuZFFXcng4UVpnaE1hcU5IY3I5UDAzM213cmZDUUZCaHN1T3RFelVzY3RsWTF4NG8xVVZGM3ExbkpEX1E?oc=5",
+   "titulo": "O GRUPO MICELLI COMUNICA O FALECIMENTO DO SR. RUBENS MANOEL DA SILVA.",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXNORkc2MzJEWjRLbkVQSWoxV3J3OHViQ1FjaXBRZmRyTm96RkFMS19yeEQyRGU4Nkx0MHQzUjVYMmFKU3lYaXpnU1VzWWNyNGV0MnJjaDFwMi1OTkpqRXBZU0ZzcDJsb29wR2VTSUJDaXB0UmlHWE9NZFpnN0tpc2QtNFBxNU12SWJENElCWTBKeVQxOXBicGkyUTRDVk15YlJQdGNOZEdEVVE?oc=5",
+   "titulo": "Concurso do Banco Central tem 150 vagas e salário de até R$ 20 mil",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:18",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5dWtuVXJCdHd6UmF1ajRaT0ZLVGNfeV81RFhjY2ZjWWZTV2J4TWxaLUp4N1lReEV3SGZfUGtZcVdDMDRTZzNTNWF2eVppOWpSM3hhYWR2eW5nejBkTzBoM3pZZzRtZlhta2VxSWozREY0d2haUElkTHM2bkw?oc=5",
+   "titulo": "VEJA VÍDEO: Loja de celulares é assaltada por dupla armada no setor Capuava, em Redenção",
+   "fonte": "Busca Santa Ernestina",
+   "categoria": "",
+   "destino": "já visto",
+   "detalhe": "estava marcada como vista numa rodada anterior, dentro da janela"
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYm5KTDBpR3JGWjlVVzI4S3RRREUzcGdJaWdTR0hIUllCdkdBemFJRUd6bUU4cTA4NGhXZmhWdms5MjNzWkgwUHNrUkJtVEZtTHE3MDJlb25mSHE5V0ttS1JJZkRhaHZpbVlaamFhbXQzbUp2dG5SdjJpS245YURLXzBUTm9ldDB1VXlyeTROWEhrcGRPSVdGN3dsVjZxTlEzdG4ydllRZnpaT3JsRE1WWE9sb2JGcFJRbkE?oc=5",
+   "titulo": "Palmeiras renova com goleira Natascha, craque do Paulistão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Renovação anunciada de goleira do Palmeiras (fato confirmado, renovação), mas a régua do clube aceita renovação anunciada com nota 6."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2ZmN2lReUZWUDlEVFBSRFRUNTlXVjRpakNaREhkenFMb0lUcVplcXJxMGZNcHZneVFydzZQVTJEZnVSaGU3V3hqUV9oZFc0YkY5c0pPOTZIWDAxcVJxSkktSHNiU19VbnVnUGpCVW45eWNmWnM5R09wV0hqT2dkczRtRGVXdHNrZHFr?oc=5",
+   "titulo": "Corinthians negocia venda de Gui Negão para clube turco",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Negociação de venda (operação/proposta) de jogador do Corinthians para clube turco; entra como negociação de contratação, nota 6."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNT192SHVuN2RyV0NOS2x5S3lzd0pxSXcxTWo2ano2STRwUHFzMmJEdVZZVUR1VU1VTlZLb3lIa0lWenhhQThBbEhaQ0p1MXBLY1lvSTRHSFFyUlJFRmV5S2ZpWVFzRlVmb2RIVVo4VDRKUzRkbG5acHdkWjdpTG43Q1p1RDJSRHZHY0QwZUd4dzVRSWp3SnJfSjROTFc1NGg2WUNPOWhDeENIN1k5QkszcEpqUkg1VUhhV3dnbTVkUzNMY3E3QkJkNFBQM1lWd3ZxcmNvQlZNN2FoNEViY0FCcVlEMzNpSHJYREFxSE5GLVItZG5IeW5DSXhrWjVUdW01?oc=5",
+   "titulo": "David Neres Pode Voltar ao Brasil? Palmeiras Faz Proposta Milionária ao Napoli",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Rumor e 'proposta' sem acerto, com manchete especulativa ('pode voltar?'); pela régua, rumor é cortado."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTGl3RldGRXBQd09fWXZ6Zkw1N0xNQ0JDUjNNWkRwOU42UGdtWDhiSFJQeWtQZFhNcVE2bXIxcHJZODJwajVVRWVISzJtaWFGbnRKSktNZk1UcDVMa0d0c240YlNtZlpxMjhKeDF2dTM2T1RNOExla1lpSWdVdmxUdUJJM04wV1ZwV0h0SjYyb2tWUER2T2p1bXhqamVMQzQtQkk2WmdTZDFfMWlGYU1JQ1dKOG83N240a2dtOHhTOHBCS1MwQmlSRGpZUEU?oc=5",
+   "titulo": "DAAE INVESTE EM VEÍCULOS E EQUIPAMENTOS PARA REFORÇAR ESTRUTURA DE ATENDIMENTO A EQUIPES OPERACIONAIS",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: DAAE Araraquara (autarquia municipal) investindo em veículos e equipamentos para equipes operacionais; serviço municipal, mas sem prazo nem benefício direto ao morador, nota 7 a 8 por ser da p"
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVZGUXAxRWpsVm91WTU1eU5pOU0xUzk1R0FxYkdKQThZUkRQZkhDY0NPWEowY2ZqeEFDZVVzTFFRV0pyN3hvbkFaNkMzU1hrY204YzFNSkFWRWdKeXR5UUE4bzlYSDhaYnc5ajM1RmN3YU9TMWNxLU9najdhQVpsUFlYbXNERHJhZko1ZXhlRFh2UEt2Rk9lOXQtZ2dJVURWLUtkMElLd0JILWpmc29r?oc=5",
+   "titulo": "Goleiros do Corinthians: Timão contrata ex-Bragantino e muda departamento",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Contratação de goleiro pelo Corinthians é fato confirmado (contratação), nota 6."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnFKaktZWXRweGJtYThZTmJySkpNUzNzUTJ2QUVmVlJ5SEMyLUktYjFVUUVlQ3k0ODFNeEpDMmRtX1BkRi04TnQtX3pDVVNPOG5FZ09lY1Awc1dSSTM4MDJqZHlBeVRsVzZUMndaS0hWdEJVT0lPSFk3Z2RRd0VxczVKdmhMYWRKTGdzZEtVVUZXOXhHRU15b0ZwSV8wMEd4SVFXME50bVJQcEJsT2tyMGdzYkVvUGxwM3FoZkpkR19GTlFBajZLbE9wYVJTNWZXTEHSAdcBQVVfeXFMTVpoenVaNWNMbk1TMGJFU0lhaWtGY0d5Z3JqX20tRDlQWHNLUkdkY25DZTBtaHZiNDZRTmZ2MzUxRUs2RHpwYnVMNTdkV2FCemkzdmR2NGgtdG1ZNWVWVUx5eFFqbFlSWGhlTDhudU1mOU5iY0o5UEN6bzNDZWp3b0V0RGg1VmJ5bGtxc1JValpCX0JRaTFndnBPODBIQ3FBcjJDa2FQZHVrSktOLU5zWmtENzRCZl9PdzFUbzZ4dFV3TnlBbEFtVjFsdGFuZVBiWVdHNEVvcUE?oc=5",
+   "titulo": "Corinthians negocia naming rights da arena com fabricante chinesa de carros elétricos",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Negociação de naming rights da arena: não é contratação de jogador nem fato de jogo; é tema comercial do clube, cortado."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkJudWh5ZHlhYzAtQ01IN1hWLVNHRHkxclBLdVZoUkotM0JqOEVJaDdkNndGd2w0aVFFZDhITTdYMzZWODNGNnd3X3p2ZE1SeEdHRmY3LXcxcFpKRFkxLVdrcXlPdXFHU2Q4RWNlOWtQeE5veUk1Rk95bE93QmNCcmwtXy00cjFQRkxTUUNHUUppTEVOaGNQQ014Ql93dS03azFKV2VwQ2JhMG5J?oc=5",
+   "titulo": "URGENTE: Colisão traseira entre caminhões interdita Rodovia Washington Luís",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "na fila",
+   "detalhe": "nota 8: Colisão entre caminhões interditando a Rodovia Washington Luís, que passa pela região; acidente em rodovia vai para regiao, não cotidiano. Congestionamento e interdição de rodovia: fato grave "
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbFZhbE4wdXFJRDVSSjNaTTBkeFhJQ2I2TVVKWjVxblJnSGEzZHBWM2RiSlFoUVNid2FCaldzQThLMEF6dm5xUThmYmJYaWxhd0ZwQktNNjZTTWE1N2ZjVGRCZENscnJ1MmdaUk1LNzlMTGZIV0hndWJLbXJGamRVY3JHc3J6LS1VODFzVk5wWmo1anNZenBvMXdhVVIwVTNEYV9Md1d1eXRaZ3JPUExEOGN1RFBveDhnbE5jQmZDeFlrYmhwOThfR0g2SG1RaVlNbk00REFyc0FseFZqZ1FoSl9LSEFSNFM4bjRHTDh2QVBKSDctZWJmTVpYYUI?oc=5",
+   "titulo": "Clube da Série A anuncia retorno de meio-campista emprestado ao Corinthians",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "na fila",
+   "detalhe": "nota 6: Anúncio de retorno de jogador emprestado ao Corinthians: fato de contratação/retorno; sem clube confirmado, mantido em nota 6."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-29/morte-de-pele-completa-quatro-anos--santos-faz-homenagens.html",
+   "titulo": "Morte de Pelé completa quatro anos; Santos faz homenagens",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Aniversário de morte de Pelé e homenagens do Santos: homenagem/bastidor, cortado."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://esporte.ig.com.br/futebol/2026-12-29/abel-ferreira-recebe-homenagem-especial-em-portugal.html",
+   "titulo": "Abel Ferreira recebe homenagem especial em Portugal",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Homenagem a treinador do Palmeiras (camisa personalizada): homenagem, nota 0."
+  },
+  {
+   "hora": "17:19",
+   "link": "https://www.instagram.com/p/Dhi6bwKlhGU/",
+   "titulo": "ATENÇÃO, PROFISSIONAIS LIBERAIS E AUTÔNOMOS!",
+   "fonte": "Instagram Prefeitura de Matão",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Orientação genérica sobre CNPJ Técnico para profissionais liberais; de outra prefeitura/órgão sem caráter de decisão local urgente, é conteúdo informativo sem prazo local; nota 0 por ser orientação"
+  },
+  {
+   "hora": "17:19",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkJudWh5ZHlhYzAtQ01IN1hWLVNHRHkxclBLdVZoUkotM0JqOEVJaDdkNndGd2w0aVFFZDhITTdYMzZWODNGNnd3X3p2ZE1SeEdHRmY3LXcxcFpKRFkxLVdrcXlPdXFHU2Q4RWNlOWtQeE5veUk1Rk95bE93QmNCcmwtXy00cjFQRkxTUUNHUUppTEVOaGNQQ014Ql93dS03azFKV2VwQ2JhMG5J?oc=5",
+   "titulo": "URGENTE: Colisão traseira entre caminhões interdita Rodovia Washington Luís",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "17:19",
+   "link": "https://daaeararaquara.com.br/daae-investe-em-veiculos-e-equipamentos-para-reforcar-estrutura-de-atendimento-a-equipes-operacionais/",
+   "titulo": "DAAE INVESTE EM VEÍCULOS E EQUIPAMENTOS PARA REFORÇAR ESTRUTURA DE ATENDIMENTO A EQUIPES OPERACIONAIS",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "17:19",
+   "link": "https://www.otempo.com.br/sports/futebol-feminino/2026/12/28/palmeiras-renova-com-goleira-natascha-craque-do-paulistao",
+   "titulo": "Palmeiras renova com goleira Natascha, craque do Paulistão",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada",
+   "detalhe": "texto copiado da fonte (não reescrito no formato do Araraquara News)"
+  },
+  {
+   "hora": "17:19",
+   "link": "https://tmc.com.br/esporte/corinthians-negocia-venda-de-gui-negao-para-clube-turco/",
+   "titulo": "Corinthians negocia venda de Gui Negão para clube turco",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "recusada pelo redator",
+   "detalhe": "Recusada pela régua editorial: notícia de negociação de contratação de clube dos quatro grandes (Corinthians) sem jogo, data de partida, escalação ou fato confirmado de contratação. É rumor/negociação"
+  },
+  {
+   "hora": "17:19",
+   "link": "https://abcdjornal.com.br/webstories/goleiros-do-corinthians-timao-contrata-ex-bragantino-e-muda-departamento/",
+   "titulo": "Goleiros do Corinthians: Timão contrata ex-Bragantino e muda departamento",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "17:19",
+   "link": "http://schemas.microsoft.com/office/2004/12/omml?an=16ebed638a",
+   "titulo": "Cinema em Araraquara: Vingadores e Duna no Moviecom",
+   "fonte": "E-mail",
+   "categoria": "cultura",
+   "destino": "repetida",
+   "detalhe": "mesmo fato já publicado: Vingadores: Doutor Destino tem sessões em Araraquara"
   }
  ],
  "resumo": {
-  "filtro da fonte": 1208,
-  "já visto": 155,
-  "repetida": 15,
-  "nota baixa": 73,
-  "na fila": 24,
-  "fora": 7,
-  "recusada": 6,
-  "recusada pelo redator": 7,
-  "não abriu": 3,
+  "filtro da fonte": 1204,
+  "já visto": 157,
+  "nota baixa": 69,
+  "na fila": 27,
+  "recusada pelo redator": 8,
+  "repetida": 16,
+  "recusada": 7,
+  "fora": 6,
+  "não abriu": 4,
   "publicada": 1,
   "sem foto": 1
  }
