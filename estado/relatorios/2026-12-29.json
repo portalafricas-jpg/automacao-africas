@@ -988,5 +988,49 @@
   "nota": 3,
   "destino": "nota baixa",
   "detalhe": "Coluna opinativa de ortoptista sobre saúde visual escolar; texto opinativo, não notícia."
+ },
+ {
+  "hora": "04:54",
+  "fonte": "Busca - Fagner",
+  "titulo": "Post de Pedro no fórum",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5VXJ5bEtXSk9JbmczUmRjN0lEWHBCQlF5T1NQTTZTOTkwOUk2XzhiNVNZc2k3Uk9PZ2swb19zWGF1RHFPVU90Ri02NWticzZHMXVLczFBcUx4QzZYRnZqWQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Post de fórum de clube de futebol, sem relação com a temática racial e sem conteúdo de notícia."
+ },
+ {
+  "hora": "04:54",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Justiça marca julgamento de empresário por injúria racial",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2haLU1oQ2c1Y3ZJZFBOTFBzcklfbmhFSU5IWmxDZU5JalQtakRhNkY4dTYwZ19nYlY2Zm1GdnRzOXZUZTZOalY4dzVyX3M4anVORks2blNyd2owV3FCU0wwaEtleGpfenY3MTRUb2hjRHBOQnVpQ0lYQVV6WlEzRFBIWXM4Y3VQOFp3QTRWaVQtTXE3bW9YVG9oYThFT2lrVEFYZkZXZy01a0RnSzgtdFFNc2VvUkxyZVF1Rmpya3F5T2RxUWc5VS12NTFiVDhPd2pFb0Jxd3ZzTGQ0Q1pWSnFkMFd3ZC1HYXA00gHrAUFVX3lxTFB3aFotTWhDZzVjdklkUE5MUHNySV9uaEVJTkhabENlTklqVC1qRGE2Rjh1NjBnX2diVjZmbUZ2dHM5dlRlNk5qVjh3NXJfczhqdU5GSzZuU3J3ajBXcUJTTDBoS2V4al96djcxNFRvaGNEcE5CdWlDSVhBVXpaUTNEUEhZczhjdVA4WndBNFZpVC1NcTdtb1hUb2hhOEVPaWtUQVhmRldnLTVrRGdLOC10UU1zZW9STHJlUXVGanJrcXlPZHFRZzlVLXY1MWJUOE93akVvQnF3dnNMZDRDWlZKcWQwV3dkLUdhcDQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Decisão da Justiça sobre caso de injúria racial; a questão racial é o centro, mas o texto resumido traz pouco fato e não há data de julgamento confirmada no resumo, então fica na faixa média."
+ },
+ {
+  "hora": "04:54",
+  "fonte": "Busca - Racismo",
+  "titulo": "Relatora da ONU cobra combate ao racismo para reduzir a pobreza, que atinge 38,8% dos baianos",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdk9oSGZvQW9VR1RMQllpWU42OXBQVjl0X05jUlQzY3NmWXBHeElpRjZORmFJQlNLRl8wNGZSemZFZThOaDJvYWkwbWFHUTR4VHhUVU1sU215M1l6R1R2Zm1oY2p1ckNfbXd6RW5CZkI2TDBiXzg0b0h5a2xyRkxHbTNSYl9JX0gxcU5ibEVPcDVKZnQzVnRB?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Relatora da ONU cobra combate ao racismo ligado à pobreza que atinge 38,8% dos baianos; dado social com recorte racial ligado à Agenda Preta."
+ },
+ {
+  "hora": "04:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Brasil e Alemanha firmam ajuste para projeto INDUZ de descarbonização do aço e do cimento, com até 25 milhões de euros",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjYxX0FyaTN3SGJSbW9lcU95LWc2Nk9mS2lteE9Bc3U0WjdPVXJEWmg2OFVBTi0wVkM0MVI0VmJGOHQzT0ZiTmxVV1pBaFpURm45UnQyT080eFBlZXhqQmJQVnphYUsxYVUyWFFLeERuMW5nTXd0WUJFMnZWMEt1ZVFxVWtseHB4X0MyVGRoNWQ0VmVnaktoVUF4STRlQQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Acordo de descarbonização do aço e cimento entre Brasil e Alemanha, sem relação com a temática racial."
  }
 ]
