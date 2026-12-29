@@ -23351,5 +23351,82 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Lançamento musical com artista negra em colaboração; o resumo não traz fato além da parceria, então fica abaixo do mínimo de 7 para Gente e Música."
+ },
+ {
+  "hora": "22:47",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Passarela do Samba de Cachoeira homenageará Maria de Lourdes Machado",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHlWdzluVkhCdVNkRDJfdUQ3SFplMjZiZjlvVkN0RjVkLXVTb21mSFVhQlZmMTRBT1dZd0FRV0M1T2w0MkFJMzgwanBrdUxDQ29VTzVSYzkyM3ZBTFNBNDFadUFlMXlmZ21rS2F6OXBpeVhyWXNGUDFILWpSdUtRT2lLUk94NVJMdW40WkpPcnAyTmFSRDR2MnlYYTVoY1dzaktZaWoxXzRqLWtxMHpOWTVpTQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "22:48",
+  "fonte": "Netflix Brasil - Imprensa",
+  "titulo": "Retiro dos Artistas e Netflix inauguram estúdio de dublagem no Rio de Janeiro →",
+  "link": "https://about.netflix.com/pt_br/news/retiro-dos-artistas-netflix-dubbing-studio-rio-de-janeiro",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "22:48",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGZoaDN0am9Xa3hyaGxRYUhvSldtWk5KNUFRemx1d2xhWVV4dXZlbjBwNDNhT1NOR1lXTHJ1UWNKYjM0dWlQUTlNdDY4NDhoT1AtcDRLQWdNLVVCbEtSSkRWdWJfY1BBX1lMZFZwejg5R2tzUjhPUDJGRDIybi1Bb0drTk5nMmpVV3BmWnBHeWhPSDA?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Réveillon em Copacabana sem relação com a temática racial; é divulgação de programação."
+ },
+ {
+  "hora": "22:48",
+  "fonte": "Busca - MC GP",
+  "titulo": "Quem é Samuel Naor, irmão de Magrão e o Biel da série RAULS",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LcmNmcXZLa3VLZXdjTjJYd2xkVlNGZGNVM1RhSnhiMldGN0ZyaF9hOTBCdVZYQjNJZmQ2MWFPYnVQLWstamkzWlFieE55YWw5azFwSlRRZzZiTkFmU19HRHFINVNDYlNac2dvaG9HLUV4ZWNo0gF0QVVfeXFMTUtyY2ZxdktrdUtld2NOMlh3bGRWU0ZkY1UzVGFKeGIyV0Y3RnJoX2E5MEJ1VlhCM0lmZDYxYU9idVAtay1qaTNaUWJ4TnlhbDlrMXBKVFFnNmJOQWZTX0dEcUg1U0NiU1pzZ29ob0ctRXhlY2g?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Apresentação de perfil de familiar de artistas sem fato de conquista; tende a ser conteúdo de curiosidade, sem relevância clara para a agenda racial."
+ },
+ {
+  "hora": "22:48",
+  "fonte": "Busca - Flor",
+  "titulo": "Hoje no streaming: Uma das melhores séries da última década tem 30 episódios e é assinada por um diretor absolutamente magistral",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZUU5pNTlITlFmVzNpcWxBc0oyaXhrejVKT0hTbm9PdjFfOThKRDVPVDVudVFGbkFaWHFvRmN2Vk5mZTB4NGxqUDhKdFEzOW5pMWxqTVFfYlpXU25GNHBqVEkxOVVQSS1NQXlwcXdhWUHSAXZBVV95cUxQdzA3TFc4MUlueXZibDFKbncxUTRDam5MUURYOGdBdlJSZGxVN3NlbTNMclJ2YkNvUlJhRWQ5cHVVTDFndlVCNVNEMVlJa3dJcWVuYU1rS2x5azVBakNpRllic1VOaUNTNFprOW1WbXZtWmlxdjJB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Recomendação de streaming sem relação com a temática racial e sem fato noticioso."
+ },
+ {
+  "hora": "22:48",
+  "fonte": "Busca - RAULS",
+  "titulo": "Rauls: elenco da 2ª temporada",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaU5mZURmbjVTS2RBeERreDFUT0xSX2ZpNllKQ2dTcC1YcjBCRE9USEZPaGVWZ1BLV0tNcWdZbjRvUUc4dkhiSk9IcTBsZktVUEF6Z1dOdU5nWV9HbV82UXM0bzdXSS0wSWw2eTI4TGhFdklUU0xjOHVIYndvTThGWW1fT3h6N0k?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Elenco de série sem informação sobre a temática racial e sem fato de conquista; apenas informação de produção."
+ },
+ {
+  "hora": "22:48",
+  "fonte": "Busca - Manu Bahtidão",
+  "titulo": "\"Resenha das Amigas 1.0\": Ludmilla, Luísa Sonza e Melody se reunirão em nova música com 18 cantoras",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSVlub3hFRmtma0FlYjBqS01CTWt1RzhVV3B1TFFyNnBhelhXSkUxWWZrcW1DR1FYd1JKSWFDcVNUMjRFSzZnalV6X1hxbEkxQzBfbVMtVVp5cDhBS2xrS05hT01hSFVYaXpkT0txbjd1cHBOR2JqRkc2T19mYzJfN01jQ0tndVJpQmN3S3Z2bTlpeE8xUzFEbnY2cDIzZG5oUWFsWHB5QnpuekVNSlVKNk5LSy1XSk1JT043LXRkRU84Um9iT1NkSmJWaW9uV1FKNDlpaTlId2lRVERX?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Música de artistas negras (Ludmilla, Melody, Luísa Sonza, sem confirmação de raça para as duas últimas); lançamento de faixa é notícia de Gente e Música. Ludmilla é artista negra."
  }
 ]
