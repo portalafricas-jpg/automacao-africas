@@ -14,7 +14,7 @@ concurrency:
 jobs:
   rodar:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25   # 29/12/2026: subiu de 12 por causa da espera de 6 min das redes
     steps:
       - name: Pegar os arquivos da pasta
         uses: actions/checkout@v4
