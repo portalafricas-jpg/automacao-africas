@@ -610,5 +610,13 @@
     "clube": true,
     "busca": "(\"Agência Corinthians\" OR \"Agência Palmeiras\" OR \"Agência Santos\" OR \"Agência São Paulo\" OR \"Agência SPFC\")",
     "incluida": "29/12/2026 (Washington): agências oficiais dos quatro grandes, pela busca de notícias"
+  },
+  {
+    "nome": "Agência Corinthians",
+    "categoria": "esporte",
+    "tipo": "pagina",
+    "url": "https://agencia.corinthians.com.br/",
+    "clube": true,
+    "incluida": "29/12/2026 (Washington): agência oficial do Corinthians; sem RSS, lê a página de notícias"
   }
 ]
