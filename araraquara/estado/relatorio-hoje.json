@@ -2888,16 +2888,40 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Rumor de empréstimo ('pode deixar', 'pode ser emprestado') sem fato confirmado; pelas regras do clube (Santos, um dos quatro grandes), coluna, rumor e 'interesse' são cortados. Fonte Araraquara Ago"
+  },
+  {
+   "hora": "21:03",
+   "titulo": "Notícias",
+   "fonte": "Busca Taquaritinga",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Página genérica de notícias da Secretaria da Educação do Estado de SP, sem fato identificável nem ligação concreta com Araraquara e região. Título e resumo não trazem informação útil."
+  },
+  {
+   "hora": "21:03",
+   "titulo": "São Silvestre antecipa largadas devido à previsão de calor extremo em SP",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "na fila",
+   "detalhe": "nota 7: Previsão de calor extremo em SP que altera a largada da São Silvestre: efeito direto no evento e no morador que acompanha pela cidade/região. Notícia útil de clima com informação de horário, m"
+  },
+  {
+   "hora": "21:03",
+   "titulo": "São Silvestre antecipa largadas devido à previsão de calor extremo em SP",
+   "fonte": "Busca Dobrada",
+   "categoria": "regiao",
+   "destino": "não abriu",
+   "detalhe": "texto original curto ou bloqueado"
   }
  ],
  "resumo": {
-  "nota baixa": 190,
+  "nota baixa": 191,
   "repetida": 71,
-  "na fila": 51,
+  "na fila": 52,
   "fora": 7,
   "recusada pelo redator": 17,
   "publicada": 6,
   "recusada": 10,
-  "não abriu": 9
+  "não abriu": 10
  }
 }
