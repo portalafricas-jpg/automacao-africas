@@ -49,3 +49,17 @@ Run 52123750949 de `app-an-play`: falhou no fim.
 - `lojas/PASSO-A-PASSO-LOJAS.md`, seção Android.
 - `temas/app-araraquara-news.md`.
 - `lojas/play_publicar.py`, `.github/workflows/app-an-play.yml`, `app-an-montar.yml`, `app-an-certificado-play.yml`.
+
+## 8. Passos exatos para a aba nova (ordem, com quem faz)
+Regra desta aba: o Claude faz o que é dele (abrir a página, ler, preencher, conferir); o Washington só troca de aba quando o Claude pedir e aperta "sim" no que for enviar. Nada de página aberta sem o Washington estar na aba certa, para não gastar crédito à toa.
+
+Estado observado em 29/12/2026, 9h20 (Brasília): Play Console aberto e logado na conta "WL Andrade ME" (portalafricas@gmail.com). Na página inicial há duas pendências extras que não bloqueiam a publicação do Araraquara News: "Declare seu status de comerciante" (prazo fevereiro de 2027) e "Tarefas da política" (4 apps).
+
+Passo A: Claude abre o app Araraquara News no Play Console (ícone "a" da barra da esquerda, ou o caminho do app). Lê a lista de tarefas de "Política do app".
+Passo B: Claude abre "Declaração de saúde" dentro de "Política do app". Lê as perguntas da tela e copia o texto exato de cada uma.
+Passo C: Claude responde: app de notícias e cultura, sem função de saúde, sem recurso médico. Confere a tela antes de enviar.
+Passo D: Washington diz "sim" para enviar a declaração. Claude envia e confere que a tarefa ficou concluída.
+Passo E: Washington diz "sim" para montar o AAB Android (gasta crédito do Expo). Claude dispara `app-an-montar.yml` com plataforma android e perfil producao, e lê o log até FINISHED.
+Passo F: Claude confere `lojas/estado/ultima-montagem.json` (plataforma ANDROID, versão 71.0.1).
+Passo G: Claude dispara `app-an-play.yml` e lê o log. Se sair "PUBLICADO NA GOOGLE PLAY", entrega. Se sair outro erro 403, corrige só esse ponto.
+Passo H: Claude manda o resultado ao painel do Áfricas e atualiza `temas/app-araraquara-news.md`.
