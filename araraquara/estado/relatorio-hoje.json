@@ -3160,13 +3160,61 @@
    "categoria": "cultura",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Quina 7197 acumula e vai a R$ 8,6 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Resultado de loteria (Quina) sem ligação direta com a cidade; é informação de jogo de azar de alcance nacional, sem efeito prático específico em Araraquara. Não é serviço útil nem notícia local."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Ex-Corinthians, Ángel Romero acerta volta ao Cerro ao lado de irmão gêmeo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Clube de fora da lista dos quatro grandes de São Paulo (Cerro Porteño, Paraguai) e notícia de contratação de ex-jogador, sem relação com Araraquara; marcado como CLUBE, mas não é fato de um dos qua"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Saída de fim de ano libera 649 presos de Araraquara e Itirapina",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Saída temporária de fim de ano de presos de Araraquara e Itirapina: caso factual de sistema prisional com impacto direto na cidade e na segurança, com número de presos envolvidos. Entra como o"
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Anvisa aprova registro de insulina de aplicação semanal",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "2: Aprovação de registro de insulina pela Anvisa é notícia nacional de saúde sem efeito direto e imediato sobre a população de Araraquara; não é serviço local."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Resultado da Super Sete hoje: concurso 939, 28/12/2026",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "5: Resultado de loteria (Super Sete) sem ligação com a cidade; mesma linha da Quina, sem informação útil local."
+  },
+  {
+   "hora": "23:19",
+   "titulo": "Saída de fim de ano libera 649 presos de Araraquara e Itirapina",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "nota baixa": 214,
+  "nota baixa": 218,
   "repetida": 75,
-  "na fila": 54,
-  "fora": 9,
+  "na fila": 55,
+  "fora": 10,
   "recusada pelo redator": 17,
   "publicada": 6,
   "recusada": 10,
