@@ -361,5 +361,49 @@
   "nota": 6,
   "destino": "nota baixa",
   "detalhe": "Festa cultural com verba da Lei Rouanet no Recife; sem informação suficiente sobre relação com a população negra e resumo vazio."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - Zé Felipe",
+  "titulo": "Virginia posta vídeo de César Ramos e brinca: ?Alguém tem o contato?",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3QyMnhXOUIxUUR3bFA2RG91ZWFGRldndEJYYmRCTy1OQTVLOUVnc1ZLTmdFYUdPWE92cVpyNEpWeUNPRlI4M05ZUFJUV1Q4aWV3d3RqOTZ4S1A4V2hPUzhDalZBZnZBNlo4czcyZkRRc3MtdlZTUkpUc2xRTmg1SEVma2wxMTkzYkJRR0I1NjdKYmdlX0gxYUJqeUtWdEMzbzVrRDh4R3JIOUVaeXlZMTRB?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre post de vídeo de famoso; não é notícia para a temática racial."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca semanal - Ludmilla",
+  "titulo": "Antena 10 FM",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLTJuS3N3czItMHNlUHdNc0xWblNtekR5ZHRWaW5ScU1ETGk1U0VxbWFLUDRBV2FOelNQeWpoRnFkbW1ZT214ZUlrZlhGSTFlRXBhdEIxMXFNMFJJdlNVOC0yVUlZRlVWQ2ljaWdmNnNiOHFlNGhDd0hTUGwzNFN5MU9FNWNQSXpxUkgtRVRzME1RQjBYdEp5c1V5X25UYWNXWnhncUJEaVZjcjAyUWh6c1dwVlFyejFfS3B0RXg2OURsNFZNQkVtSTF3VTRUY2F6Z0I4OU4wR1Y5UHJUUm1JR1Nob3NEWms?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título genérico de site de rádio, sem fato ou conteúdo que permita matéria honesta."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "George Louzada transforma bastidores em espetáculo e celebra 15 anos de sonhos realizados na Mocidade",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTnBFeGY2ZS1hNDJ1N0ZMNHBQN19WS24zQ0I4Ym1UdUIzM3lrSHQ3WU1HdmhYSFp3aWtobVhRLXp5dHRBOXNUX2VVN0hZSjVTbl9xUmtfZ3VXVFNsUG1CRGNtbG5mVWNRSnFxN1dNUVhaa1Jwc2huNWlXbEpVVmZkV1lOcDIzRFhrMHQxX0k1YmVHcHBpZWxKVFA2T1EweHdtTWlZMzhtTnBrTWhIemNiVklkb0lySjNCTjh5Ry1YQjFVa3FhLUZ6eVlR?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Carnaval da Mocidade com carnavalesco e 15 anos de trabalho; cultura negra e carnaval, nota mínima 7. Raça do carnavalesco não está informada no resumo, então a nota considera o carnaval como cultura negra."
+ },
+ {
+  "hora": "01:03",
+  "fonte": "Busca - samba",
+  "titulo": "Fundo de Quintal: 50 anos de uma revolução que começou na roda",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHZ2aVpBTWJLenpSWGxKNFF2RldQcjhUTmRfMWV4bUIyY05xV0dfMmZYOVdkbng0amJyM09DcjdwYnhHR3pZaTZoeS0zUFAydkNVMmlHZ0RMZll3NUdRNGhnekRGbjlaZGRQVHVKVVNHTnVBQ3FrcjBnVkQ0Q1BDbG9zaFhFRHJmbGhSX3FlUGU1dUdzQ1NKeFNB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Grupo de samba com 50 anos de trajetória e marco histórico do pagode; lançamento de artista negro e marco de carreira em Gente e Música."
  }
 ]
