@@ -3136,10 +3136,18 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Fonte Araraquara Agora está fora de tudo; orientação genérica sobre documento de viagem."
+  },
+  {
+   "hora": "22:48",
+   "titulo": "Ex-Corinthians, Ángel Romero acerta volta ao Cerro ao lado de irmão gêmeo",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia de clube argentino (Cerro Porteño/Cerro) sobre contratação de jogador sem ligação com os quatro grandes de São Paulo nem com Araraquara. Não é fato de Ferroviária nem de clube paulista; for"
   }
  ],
  "resumo": {
-  "nota baixa": 213,
+  "nota baixa": 214,
   "repetida": 75,
   "na fila": 53,
   "fora": 8,
