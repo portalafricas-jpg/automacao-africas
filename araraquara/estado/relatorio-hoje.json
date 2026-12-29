@@ -2952,10 +2952,18 @@
    "categoria": "policial",
    "destino": "fora",
    "detalhe": "veículo excluído (Araraquara Agora)"
+  },
+  {
+   "hora": "21:34",
+   "titulo": "Unesp abre concurso para Professor Titular em Economia Regional e Urbana, em Presidente Prudente",
+   "fonte": "Busca Borborema",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Edital de concurso da Unesp (Presidente Prudente, fora da região de governo de Araraquara) é burocrático e não tem efeito direto na cidade. Régua: resultados e editais burocráticos nota 0; a abertu"
   }
  ],
  "resumo": {
-  "nota baixa": 192,
+  "nota baixa": 193,
   "repetida": 73,
   "na fila": 53,
   "fora": 8,
