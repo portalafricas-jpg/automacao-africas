@@ -5,6 +5,7 @@
 - Modelo aprovado: `lojas/ficha/modelo-aprovado/modelo-titulo-no-topo-vermelho.png`. Fundo vermelho, título em branco com destaque em amarelo no topo, celular dentro de moldura. Foi feito no Canva pelo Washington.
 - As telas que estão na versão 71.0.1 (em análise na Apple, `lojas/ficha/telas`) têm fundo preto. Não seguem o modelo aprovado. Antes de subir qualquer tela nova, comparar com o modelo e pedir o ok do Washington.
 - Não gerar telas de Android a partir de telas antigas da Apple. Conferir o modelo primeiro. (Erro de 29/12/2026: as telas em `lojas/ficha/play-telas` foram feitas assim e estão erradas.)
+- Conjuntos da 71.0.1 (além do iPhone 6.7): iPhone 6.5 em `lojas/ficha/telas65` e iPad em `lojas/ficha/telasipad`. Os três têm fundo preto e não seguem o modelo aprovado.
 - Telas do Canva: o Washington manda o arquivo exportado; o robô não busca no Canva sozinho.
 
 
