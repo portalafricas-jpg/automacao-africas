@@ -772,5 +772,11 @@
   "endereco": "marlenefranciscoredacao@gmail.com",
   "acao": "atraso: o Gmail tenta de novo",
   "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
+ },
+ "<6b342698.e32f3650.3633d8.cd3a.GMR@mx.google.com>": {
+  "em": "2026-12-29T18:39-03:00",
+  "endereco": "suburbiansbyz@gmail.com",
+  "acao": "atraso: o Gmail tenta de novo",
+  "motivo": "smtp; 452-4.2.2 The recipient's inbox is out of storage space. Please direct the"
  }
 }
