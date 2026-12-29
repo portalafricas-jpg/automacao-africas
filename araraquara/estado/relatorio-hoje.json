@@ -2960,11 +2960,83 @@
    "categoria": "regiao",
    "destino": "nota baixa",
    "detalhe": "0: Edital de concurso da Unesp (Presidente Prudente, fora da região de governo de Araraquara) é burocrático e não tem efeito direto na cidade. Régua: resultados e editais burocráticos nota 0; a abertu"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Santos empresta zagueiro Luisão para a Ferroviária por um ano",
+   "fonte": "Busca Ferroviária",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Santos empresta zagueiro para time da Série A1 do Paulistão",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Empréstimo de zagueiro do Santos para time da Série A1 do Paulistão: não é Ferroviária nem Araraquara; fonte ABCD Jornal fora das fontes de esporte. Sem ligação com a cidade. Clube sem fato confirm"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Corrida de São Silvestre antecipa largada por causa do calor",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Corrida de São Silvestre antecipa largada por causa do calor: fonte Araraquara Agora, que está fora de tudo. Não é notícia de Araraquara nem da região."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Luisão pode deixar o Santos e ser emprestado à Ferroviária",
+   "fonte": "Busca Ferroviária",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Luisão pode deixar o Santos e ser emprestado à Ferroviária: fonte Araraquara Agora, que está fora de tudo. Rumor de negociação, sem fato confirmado."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Araraquara está entre 149 cidades que apoiam jovens após a Fundação CASA",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Araraquara entre 149 cidades que apoiam jovens após a Fundação CASA: fonte Araraquara Agora, fora de tudo. Já há matéria do portal sobre o mesmo tema (Fundação CASA pactua apoio a jovens em Araraqu"
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Grupo do Palmeiras se reapresenta, e Bertinato vibra: \"Voto de confiança\"",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Palmeiras: treino de grupo de reapresentação e voto de confiança do treinador. Dia a dia de treino e bastidor do clube: nota 0. A renovação do goleiro já foi publicada pelo portal."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Saiba as condições do novo empréstimo de Gabigol ao Santos",
+   "fonte": "iG Esporte",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Santos: condições de empréstimo de Gabigol com obrigação de compra por metas. É negociação em andamento, rumor e condição de negócio, não fato confirmado. Nota 0."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Lotofácil 3865: 2 apostas acertam o prêmio principal; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Lotofácil 3865) de fonte Araraquara Agora, fora de tudo. Resultado de sorteio sem informação útil local."
+  },
+  {
+   "hora": "21:48",
+   "titulo": "Dupla Sena 3049 acumula e vai a R$ 1,3 milhão; veja os números",
+   "fonte": "Busca Ferroviária",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria (Dupla Sena 3049) de fonte Araraquara Agora, fora de tudo. Sem informação útil local."
   }
  ],
  "resumo": {
-  "nota baixa": 193,
-  "repetida": 73,
+  "nota baixa": 201,
+  "repetida": 74,
   "na fila": 53,
   "fora": 8,
   "recusada pelo redator": 17,
