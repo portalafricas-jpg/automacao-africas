@@ -600,5 +600,13 @@
     "url": "https://www.palmeiras.com.br/",
     "clube": true,
     "incluida": "29/12/2026 (Washington): site oficial do Palmeiras; o feed dele está parado em 2009, então lê a página de notícias"
+  },
+  {
+    "nome": "Agências dos quatro grandes",
+    "categoria": "esporte",
+    "tipo": "busca",
+    "clube": true,
+    "busca": "(\"Agência Corinthians\" OR \"Agência Palmeiras\" OR \"Agência Santos\" OR \"Agência São Paulo\" OR \"Agência SPFC\")",
+    "incluida": "29/12/2026 (Washington): agências oficiais dos quatro grandes, pela busca de notícias"
   }
 ]
