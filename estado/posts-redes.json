@@ -1,14 +1,5 @@
 [
  {
-  "tipo": "reels_campanha",
-  "titulo": "Expo África Brasil: abertura",
-  "link": "https://app.africas.com.br",
-  "ig_media": "18123229015974894",
-  "ig_link": "https://www.instagram.com/reel/Dge_M4Zo9YQ/",
-  "direct": "Oi! 👋 Aqui está o Áfricas Play, app oficial da Expo África Brasil. Acompanhe toda a cobertura do evento.",
-  "publicado_em": "2026-12-03T11:09:34.874598+00:00"
- },
- {
   "titulo": "Expo África Brasil abre com cinco painéis em São Paulo",
   "link": "https://www.africas.com.br/noticia/expo-africa-brasil-abre-com-cinco-paineis-em-sao-paulo",
   "ig_media": "18014294958004903",
@@ -4300,5 +4291,19 @@
   "teste": "",
   "publicado_em": "2026-12-29T16:38:59.397080+00:00",
   "resumo": "Daniela Mercury realiza a 27ª edição do Pôr do Som no Farol da Barra, em Salvador, no dia 1º de janeiro de 2027, com entrada gratuita, e reverencia Iansã."
+ },
+ {
+  "titulo": "Homem é preso por injúria racial em Cabreúva",
+  "link": "https://www.africas.com.br/noticia/homem-e-preso-por-injuria-racial-em-cabreuva",
+  "ig_media": "18114961382354680",
+  "ig_link": "https://www.instagram.com/p/DhimxUbFhxw/",
+  "fb_post": "103917485738096_1179121931551136",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/homem-e-preso-por-injuria-racial-em-cabreuva1798563663.jpg",
+  "categoria": "Radar",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-29T17:24:02.022963+00:00",
+  "resumo": "Homem de 48 anos foi preso em flagrante por injúria racial contra vizinha de 35 anos em área rural de Cabreúva, interior de São Paulo, após ofensas racistas gravadas em áudio."
  }
 ]
