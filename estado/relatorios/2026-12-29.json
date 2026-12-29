@@ -647,5 +647,38 @@
   "nota": 8,
   "destino": "na fila",
   "detalhe": "Marco de carreira e apresentação de artista negro no Tiny Desk da NPR (aniversário de 15 anos do disco Nó na Orelha). Não há no portal matéria sobre o mesmo fato nos últimos 5 dias."
+ },
+ {
+  "hora": "03:08",
+  "fonte": "Busca - samba",
+  "titulo": "Diogo Nogueira estreia no Theatro Municipal do RJ com orquestra MPB Jazz em noite de samba e sinfonia",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWWFsOWphN2R0ODc5WnVoaS1WS0F5NTJIQ09ONWRVdEdKN0x4OTVSUVI5ZzY4SVRHMWdjMzZ0Rk1VZVdJYnNveEtKbi1ydkRSOTB3eFNaZl9lOE5KTzc2Z3JGOHhhRGtfWW1FUGgwbkxYZ2FQU3d3Q2NwTElidHhZOTdhMmI0M0Q0UmxOdjdZUGRkSHhQOHRFNElaOTNrLTdteEdHVjNhZm1QYlExeTlPTGJYWm1PSjRSRUJjZFdnRVJZbUV0UjdFUnpyVW9XSktzbjJ4QS01TXlQM19F?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "03:09",
+  "fonte": "O País (Angola)",
+  "titulo": "Editorial: Cultura estratégica",
+  "link": "https://opais.ao/editorial/editorial-cultura-estrategica/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Editorial de opinião sobre cultura estratégica da nação, sem relação com a temática racial nem com conexão Brasil-África; é artigo opinativo."
+ },
+ {
+  "hora": "03:09",
+  "fonte": "O País (Angola)",
+  "titulo": "PONTUAL: Janeiro não perdoa a quem ‘bate na parede’",
+  "link": "https://opais.ao/opiniao/pontual-janeiro-nao-perdoa-a-quem-bate-na-parede/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Texto opinativo do chefe de redação sobre a virada de ano, sem fato noticioso nem relação com a população negra."
  }
 ]
