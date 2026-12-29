@@ -584,5 +584,21 @@
     "tipo": "rss",
     "url": "https://portalmorada.com.br/noticias/policia/feed/",
     "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida"
+  },
+  {
+    "nome": "São Paulo FC - site oficial",
+    "categoria": "esporte",
+    "tipo": "rss",
+    "url": "https://www.saopaulofc.net/feed/",
+    "clube": true,
+    "incluida": "29/12/2026 (Washington): sites e Instagram oficiais dos quatro grandes; RSS do site oficial do São Paulo lê bem"
+  },
+  {
+    "nome": "Palmeiras - site oficial",
+    "categoria": "esporte",
+    "tipo": "pagina",
+    "url": "https://www.palmeiras.com.br/",
+    "clube": true,
+    "incluida": "29/12/2026 (Washington): site oficial do Palmeiras; o feed dele está parado em 2009, então lê a página de notícias"
   }
 ]
