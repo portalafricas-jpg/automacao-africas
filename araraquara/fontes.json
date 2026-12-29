@@ -76,10 +76,11 @@
     "grupo": 1,
     "clube": true,
     "exigir": "anuncia|contrat|renov|acert|refor[cç]o|venc|empat|derrota|escala[cç][aã]o|pr[oó]ximo jogo|onde assistir|campe[aã]o|t[ií]tulo|operaç|propost|negoc|sonda|acert",
-    "excluir": "rumor|especula|sonda|interesse|pode deixar|na mira|negocia[cç]|bastidor|opini[aã]o|coluna|fiasco|vexame",
+    "excluir": "rumor|especula|interesse|pode deixar|na mira|bastidor|opini[aã]o|coluna|fiasco|vexame",
     "incluida": "19/12/2026 (Washington): só fato confirmado (resultado, contratação, renovação, próximo jogo), sem fofoca",
     "incluida_nota": "29/12/2026 (Washington): negociação de contratação dos quatro grandes pode entrar",
-    "janela_horas": 24
+    "janela_horas": 24,
+    "excluir_nota": "29/12/2026: sondagem e negociação saíram da lista de exclusão, porque agora entram"
   },
   {
     "nome": "Instagram Moviecom Cinemas",
