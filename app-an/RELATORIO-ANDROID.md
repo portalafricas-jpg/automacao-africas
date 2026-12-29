@@ -32,7 +32,7 @@ Run 52123750949 de `app-an-play`: falhou no fim.
 6. Resultado vai para o painel do Áfricas (sem aviso no celular).
 
 ## 5. Pendências antes de publicar
-- Texto cortado no Android: o botão Continuar cobre o texto de cada passo da abertura. Regra: cada passo cabe sem rolar. Testar no celular Vivo MG 35 (confirmar que foi corrigido em `app-an/`).
+- [29/12] Texto cortado na abertura: CORRIGIDO e VALIDADO pelo Washington na prévia web (https://app-araraquara.africasplay.workers.dev?abertura). Fotos de boas-vindas em 50% da tela e de urgente, Jogo da Ferroviária e Agenda Cultural em 40%, para o último item caber sem ser cortado (commits 0ff966a84 e ad421a77e). Falta confirmar no aparelho Android real (Vivo MG 35) antes da próxima montagem.
 - Cópia da chave: guardar cópia cifrada em `lojas/backup/` e o secret da senha no GitHub (não feito). Sem a chave, a redefinição leva dias.
 - Testar o APK/AAB em aparelho real antes de liberar, para não repetir o texto cortado.
 

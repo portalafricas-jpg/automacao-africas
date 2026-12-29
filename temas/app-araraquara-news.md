@@ -10,7 +10,7 @@ Atualizado em 28/12/2026
 - iOS: 71.0.0 (build 2) aparece como "no ar" desde 24/12 no tema. A receita de 25/12 diz "enviada, aguardando análise". Confirmar na App Store Connect.
 - Push no iPhone NÃO validado. Em 26/12 o Expo recusou o envio ("Could not find APNs credentials"). Sem chave APNs, o aviso não chega ao iPhone.
 - Ficha da App Store (lida em 25/12): textos principais preenchidos. Subtítulo vazio. Novidades é o texto curto antigo. Há 5 capturas novas do iPhone 6.7 em lojas/ficha/telas, ainda não enviadas.
-- Abertura: foto do topo menor. Falta confirmar no Vivo MG 35.
+- [29/12] Abertura: fotos de boas-vindas em 50% e urgente, Ferroviária e Agenda em 40%; validado pelo Washington na prévia web. Falta confirmar no Vivo MG 35.
 - Home por assuntos em blocos cinza, título branco com risco vermelho. Destaque só com nota 5 ou mais e fora de rotina.
 - Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
 - Matérias que saíram do site somem do app, dentro da janela do RSS. Araraquara Agora saiu da semana (26/12).
@@ -70,7 +70,7 @@ Cron: leitura do Moviecom às 6h; avisos a cada 10 min.
 - Risco da chave Android: só uma cópia (Cloudflare). Falta cópia cifrada em lojas/backup/ e o secret da senha no GitHub.
 - Versão 71.0.1 (subtítulo, Novidades, capturas): só com ok do Washington sobre cada campo.
 - Telas da loja: ajustar a captura de Esporte.
-- Abertura: confirmar no Vivo MG 35.
+- Abertura: validada na prévia pelo Washington (29/12); falta só confirmar no Vivo MG 35.
 - Lojas, pelo Washington no site: contratos, declaração de comerciante no Google (até fev/2027), questionários de privacidade.
 - Fase 7: ligar Ad Manager, cadastrar iOS no AdMob, definir conta dona, ler números.
 - Depois da abertura: vídeos, favoritos, teste interno, publicação.
