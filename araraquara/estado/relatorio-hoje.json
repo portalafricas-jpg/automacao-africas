@@ -2912,13 +2912,53 @@
    "categoria": "regiao",
    "destino": "não abriu",
    "detalhe": "texto original curto ou bloqueado"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Goiás Anuncia A Contratação Do Volante Patrick De Paula, Ex-Palmeiras E Botafogo",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "título quase igual"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Elenco se reapresenta na Academia de Futebol e Bertinato renova contrato",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Dia a dia de treino/apresentação do elenco e renovação de contrato do Palmeiras já publicada no portal (Palmeiras renova com o goleiro Bruno Bertinato até 2027). Notícia repetida; treino e reapresenta"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, como reforço",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Contratação de clube que não é um dos quatro grandes de São Paulo nem a Ferroviária (Goiás). Fora da régua de esporte."
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Ladrão da bicicleta ignora carro e moto e leva cremes em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "na fila",
+   "detalhe": "nota 7: Crime (furto) em Matão, cidade da região de governo de Araraquara. Vai para policial com a cidade no título. Ocorrência policial em cidade da região vale nota 7. Não há cor de pele nem dado se"
+  },
+  {
+   "hora": "21:18",
+   "titulo": "Ladrão da bicicleta ignora carro e moto e leva cremes em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
-  "nota baixa": 191,
-  "repetida": 71,
-  "na fila": 52,
-  "fora": 7,
+  "nota baixa": 192,
+  "repetida": 73,
+  "na fila": 53,
+  "fora": 8,
   "recusada pelo redator": 17,
   "publicada": 6,
   "recusada": 10,
