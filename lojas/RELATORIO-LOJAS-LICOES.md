@@ -104,3 +104,11 @@ Copie este bloco para a seção do app a cada etapa concluída:
 - Envio: workflow `play-telas.yml` (script `lojas/play_telas.py`). Troca só as capturas da ficha pt-BR. Não mexe em versão, faixa nem build, e não publica nada.
 - Resultado: executado com sucesso, 5 de celular e 5 de tablet.
 - Para o Áfricas: usar o mesmo workflow, trocando o pacote (PKG) e a pasta de telas. Não usar `play_publicar.py` para só trocar telas, porque ele publica o build na produção.
+
+## Lição: toque no aviso tem de abrir a matéria (29/12/2026, Araraquara News)
+Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não repetir o erro:
+- Ler o aviso que abriu o app fechado (`Notifications.getLastNotificationResponseAsync()`), além de escutar os toques com o app aberto.
+- Guardar o toque como pedido pendente e só abrir a tela quando o app estiver pronto (dados carregados e abertura vista).
+- Procurar a matéria pelo id; se não estiver na lista do celular, baixar a lista nova uma vez antes de desistir.
+- Testar no celular nos três jeitos: app fechado, em segundo plano e aberto.
+- Detalhe: app-an/RELATORIO-AVISO-ABRE-MATERIA.md

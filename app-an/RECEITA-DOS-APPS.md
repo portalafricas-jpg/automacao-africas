@@ -79,3 +79,11 @@ Matéria
 - Trocar as fontes: RSS por categoria do portal africas.com.br, canal do YouTube do Áfricas, Calendário Afro, eventos.
 - Seguir as regras editoriais do Áfricas (PADROES.md e regras fixas): foco na pessoa negra nas fotos, nada de foto de
   banco genérico, conferência foto × nome.
+
+## Lição: toque no aviso tem de abrir a matéria (29/12/2026, Araraquara News)
+Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não repetir o erro:
+- Ler o aviso que abriu o app fechado (`Notifications.getLastNotificationResponseAsync()`), além de escutar os toques com o app aberto.
+- Guardar o toque como pedido pendente e só abrir a tela quando o app estiver pronto (dados carregados e abertura vista).
+- Procurar a matéria pelo id; se não estiver na lista do celular, baixar a lista nova uma vez antes de desistir.
+- Testar no celular nos três jeitos: app fechado, em segundo plano e aberto.
+- Detalhe: app-an/RELATORIO-AVISO-ABRE-MATERIA.md
