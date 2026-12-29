@@ -1,5 +1,5 @@
 # Assessorias, e-mails e triagem
-Atualizado em 28/12/2026
+Atualizado em 29/12/2026
 
 ## Como está hoje
 - O cadastro de assessorias fica em `assessorias/cadastro.json`. A chave é o e-mail. Nada é apagado: quem sai da lista do Drive fica marcado.
@@ -10,7 +10,7 @@ Atualizado em 28/12/2026
 - Spam, e-mails do Araraquara News, newsletter e post pago são ignorados.
 - A cobrança das assessorias consulta as respostas no KV uma vez por hora, na primeira rodada. Nas outras rodadas, só consulta se alguma cobrança vence naquele momento.
 - A espera de fotos da triagem não relê pautas já recusadas. Só relê se chegarem fotos novas pela página.
-- Quando a assessoria manda material pela página, o celular recebe um alerta. Vale para envios a partir de 28/12/2026, 17h. Cada envio gera um alerta só.
+- Quando a assessoria manda material pela página, o celular recebe um alerta com a matéria, fotos, vídeos, collab e redes. Vale para envios a partir de 28/12/2026, 17h. Cada envio gera um alerta só.
 
 ## Como se faz
 **Arquivos**

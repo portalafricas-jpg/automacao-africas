@@ -1,5 +1,5 @@
 # Aplicativo Áfricas Play
-Atualizado em 26/12/2026
+Atualizado em 29/12/2026
 
 ## Como está hoje
 - O app do Áfricas Play ainda não tem roupa nova registrada. Nada foi registrado sobre o início da construção.
@@ -10,16 +10,20 @@ Atualizado em 26/12/2026
 - AdMob: não há registro de que o app do Áfricas esteja ligado.
 - Notificações: pelo Expo com Firebase (FCM V1). Se o Áfricas ainda usa OneSignal, deve migrar.
 - Atualização OTA: nada registrado sobre ativação no Áfricas.
+- Toque no aviso: o problema de o aviso não abrir a matéria foi corrigido no código base (`app-an/App.js`) em 29/12. Nada registrado sobre o Áfricas já ter essa correção.
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 - Base: `app-an/` (Expo, React Native), o mesmo código do Araraquara News. A roupa de cada app fica em `marca.js`. O Áfricas terá roupa nova.
 - Reaproveitar: abertura, Home por blocos, matéria, áudio e o servidor (`app-an/servidor/worker.js` e `wrangler.toml`).
+- Dados fixos do Araraquara News (App Store ID, bundle, projeto Expo, chave Apple) não valem para o Áfricas. Trocar pelos do app dele antes de usar qualquer script.
+- Aviso: o app novo já nasce com a lição de toque no aviso (ver Regras). Código em `app-an/App.js`.
 - Prévia web: `.github/workflows/app-an-previa.yml`, a cada envio para `app-an/`.
 - Áudio das matérias: `app-an-audios.yml`.
 - Firebase: `app-an-firebase-link.yml` e `app-an-firebase.yml` (`lojas/firebase_montar.py`).
 - Chaves do GitHub: `EXPO_TOKEN`, `ASC_API_KEY_P8`, `PLAY_SERVICE_ACCOUNT_JSON`. Também no cofre do Cloudflare, KV `segredos-robo`.
 - Chave Android: só no Cloudflare, KV `segredos-robo`, chave `keystore-an`. Criada por `lojas/chaveiro_an.py`. Lida pelo `app-an-certificado-play.yml`. Hoje há uma única cópia (risco aberto).
-- Versão nova de app publicado: subir o número da versão e o build (iOS) antes de enviar.
+- Versão nova de app publicado: conferir `version` em `app-an/app.json` antes do build (é a versão que vai para a loja). Subir o número da versão e o build (iOS) antes de enviar.
+- Envio para análise: só a versão pedida, informada em VERSAO no workflow (`app-an-enviar.yml`). Esperar o build ficar VALID antes de anexar (o anexo dá 409 antes disso).
 - Teste obrigatório antes de cada envio: exportar a versão web e abrir num navegador de teste, procurando erro de página.
 - Passo a passo do APNs: (1) na conta Apple, criar a chave de notificação e baixar o .p8, guardando o ID da chave e o ID da equipe; (2) no Expo, projeto do app, Credentials, iOS, Push Notifications, enviar a chave; (3) testar com envio ao iPhone e ler o recibo na rodada. O passo 1 exige login do Washington.
 - Fontes a trocar: RSS por categoria do portal africas.com.br, canal do YouTube do Áfricas, Calendário Afro e eventos.
@@ -41,6 +45,7 @@ Atualizado em 26/12/2026
 - 26/12/2026: nada é dado como enviado, pronto ou no ar sem prova na própria loja (valor lido de volta pela API, campo por campo).
 - 26/12/2026: push de teste vai só para o celular do Washington, com o número conferido antes.
 - 26/12/2026: Apple não troca subtítulo, Novidades nem capturas de versão no ar. Planejar a versão nova antes de publicar a primeira.
+- 29/12/2026: todo app novo (Áfricas, Hora Bus e os próximos) nasce com o toque no aviso abrindo a matéria: ler o aviso que abriu o app fechado, guardar o toque como pedido pendente, abrir só com o app pronto, baixar a lista nova se a matéria não estiver no celular. Testar com app fechado, em segundo plano e aberto.
 
 ## Falta
 - Começar a roupa nova do Áfricas Play no mesmo código.
@@ -52,11 +57,15 @@ Atualizado em 26/12/2026
 - Criar a chave APNs e cadastrar no Expo para o Áfricas, antes de testar push no iPhone (confirmar se o bundle iOS tem Push Notifications ligado).
 - Ligar Firebase e AdMob ao Áfricas, se o Washington autorizar.
 - Migrar de OneSignal para Expo com Firebase, se o Áfricas ainda usa OneSignal (confirmar).
+- Testar o toque no aviso no Áfricas quando o app novo for montado.
 
 ## Onde abrir mais
 - app-an/RECEITA-DOS-APPS.md
 - app-an/RECEITA-PUBLICAR-NAS-LOJAS.md
+- app-an/RELATORIO-AVISO-ABRE-MATERIA.md
 - app-an/PLANO.md
+- lojas/PASSO-A-PASSO-LOJAS.md
+- lojas/RELATORIO-LOJAS-LICOES.md
 - estado/pendencias/africas-lista-22-12.md
 - PADROES.md
 - marca.js

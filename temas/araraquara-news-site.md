@@ -1,9 +1,9 @@
 # Araraquara News: site, fontes e matérias
 
-Atualizado em 28/12/2026
+Atualizado em 29/12/2026
 
 ## Como está hoje
-- Fala Araraquara: descartado como fonte por Washington em 28/12 (o site proíbe por escrito o uso por inteligência artificial). Não propor de novo. Fotos com crédito Fala Araraquara ou Flávio Fernandes seguem bloqueadas.
+- Fala Araraquara: descartado como fonte por Washington em 28/12 (o site proíbe por escrito o uso por inteligência artificial). Não propor de novo. Fotos com crédito Fala Araraquara ou Flávio Fernandes seguem bloqueadas. Foto sem crédito vinda do domínio dele também fica de fora (robo_an.py, 28/12).
 - Araraquara Agora fora de tudo: não é fonte, não entra por RSS, página ou busca. O robô descarta os itens dele (26/12).
 - Portal Morada só com caso policial ou tragédia (26/12). Esporte só das fontes de esporte.
 - Canal do Pet (iG) é fonte de página, janela de 24 h, só com palavras de animais. Publica na primeira leitura (28/12).
@@ -23,7 +23,7 @@ Atualizado em 28/12/2026
 
 ## Como se faz
 - Redes: redes_an.py e an-redes.yml. Publica o RSS geral, até 3 por rodada, com 12 min entre posts. Registro em araraquara/estado/redes-an.json.
-- Falecimento nas redes: tela 1 é a foto original, sem nada por cima. Tela 2 é a tela do app que já existe (url_tela_app). Legenda só com a chamada para o site.
+- Falecimento nas redes: tela 1 é a foto original, sem nada por cima. Tela 2 é a tela do app (url_tela_app). Legenda só com a chamada para o site.
 - Carrossel: texto amarelo. Telas de número (telas_numeros, redes_an.py) só com números fortes: %, dinheiro, mil ou milhão, ou dois dígitos ou mais. Datas, horas e anos não contam.
 - Régua de notas (linha-editorial.md), de 0 a 10. Entra nota 7 ou mais. Esporte nota 6 só com informação de jogo.
 - Categorias: crime vai para "policial", com a cidade no título. Acidente em rodovia vai para "regiao". Acidente em Araraquara vai para "cotidiano".
@@ -38,24 +38,24 @@ Atualizado em 28/12/2026
 - Cinema: cartazes do site do Moviecom (cinema_semana.py). Refazer com an-redes.yml e refazer_ig.
 
 ## Regras e decisões do Washington (com a data)
-- 28/12 Sesc: matéria de cada show um dia antes, de segunda a quinta, a partir das 20h. Todos os shows do dia seguinte, sem limite. Sexta fica com o Sextou. Substitui a regra das 8h e a de 2 a 3 dias.
-- 28/12 noite (segunda a quinta, 20h à meia-noite): cultura às 20h, esporte geral às 21h30, futebol às 22h, sempre do dia seguinte. Conflito de horário: sobe 15 min. Agenda de esporte só com calendário da semana.
+- 28/12 Sesc: matéria de cada show um dia antes, de segunda a quinta, a partir das 20h. Todos os shows do dia seguinte. Sexta fica com o Sextou.
+- 28/12 noite (segunda a quinta, 20h à meia-noite): cultura às 20h, esporte geral às 21h30, futebol às 22h, do dia seguinte. Conflito de horário: sobe 15 min. Agenda de esporte só com calendário da semana.
 - 28/12 agenda de terça a quinta: uma matéria por evento cultural ou esportivo do dia seguinte. Fontes: Sesc, SESI, Prefeitura. Câmara só para política.
 - 28/12 segunda à noite: prévia da semana do futebol às 21h, só com calendário já publicado.
-- 28/12 sexta às 18h: Sextou, pré-jogo do fim de semana e streaming, tudo de uma vez. Streaming sempre na sexta, sem anunciar estreia separada.
+- 28/12 sexta às 18h: Sextou, pré-jogo do fim de semana e streaming, tudo de uma vez. Streaming sempre na sexta.
 - 28/12 cinema de fim de semana: sexta às 18h30 e sábado de manhã, intercalado com cultura, a partir das 9h.
-- 28/12 sábado e domingo: a partir das 9h, nunca às 7h. Um evento por horário, sem bater com notícia. Jogos a partir das 10h. No domingo, depois das 21h ou 22h, resultado da rodada com gols (link do YouTube da fonte; o robô não baixa vídeo).
+- 28/12 sábado e domingo: a partir das 9h, nunca às 7h. Um evento por horário. Jogos a partir das 10h. No domingo, depois das 21h ou 22h, resultado da rodada com gols (link do YouTube da fonte; o robô não baixa vídeo).
 - 28/12 vagas: todo dia, a partir das 8h10, fora da janela noturna.
-- 28/12 dia do jogo: 15 min antes da transmissão, só ALERTA no app, sem matéria e sem post. Só futebol transmitido. Pós-jogo à noite: matéria de todo jogo de futebol, a partir do Futebol Interior. Pré-jogo: um dia antes, à noite.
+- 28/12 dia do jogo: 15 min antes da transmissão, só ALERTA no app, sem matéria e sem post. Só futebol transmitido. Pós-jogo à noite: matéria de todo jogo de futebol. Pré-jogo: um dia antes, à noite.
 - 28/12 carrossel: toda agenda vira carrossel. Tudo de esporte, cultura e cinema vai à biblioteca de fotos.
 - 28/12 lançamento: conferir o histórico. Filme que já estava na semana passada é continuação.
-- 28/12 falecimento: resumo da regra acima. Se perguntarem o que houve, não especular: dizer que a informação é sobre o velório e convidar APP (25/12).
+- 28/12 falecimento: se perguntarem o que houve, não especular: dizer que a informação é sobre o velório e convidar APP (25/12).
 - 26/12 matéria de pesquisa, memória ou reportagem exclusiva de outro veículo não entra. Só fato oficial ou noticiado por vários veículos.
 - 26/12 matéria nunca copia a fonte. Reescrever com as próprias palavras.
 - 26/12 foto do Portal Morada só com crédito de divulgação ou rede social.
 - 26/12 promoção de clube (sócio-torcedor) não é notícia. Texto não usa o clube como sujeito.
 - 25/12 cartaz de filme vem sempre do site do Moviecom.
-- 25/12 comentário de elogio ou reação recebe: "Digite APP que enviamos mais informações, caso queira." Uma vez. Quem só recusa não recebe.
+- 25/12 comentário de elogio ou reação recebe: "Digite APP que enviamos mais informações, caso queira." Uma vez.
 - 24/12 modelo do tempo DEFINITIVO. Não trocar telas, cores nem música sem ele pedir.
 - 22/12 link de vaga: a empresa, quando há página; senão, busca do Google. YouTube fora.
 - 21/12 Polícia e Agentes de Trânsito só com ação, operação, prisão ou crime.
