@@ -12,14 +12,16 @@
     "categoria": "esporte",
     "tipo": "instagram",
     "usuario": "ferroviariasaf",
-    "credito": "Divulgação / Ferroviária"
+    "credito": "Divulgação / Ferroviária",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram ABA Araraquara",
     "categoria": "esporte",
     "tipo": "instagram",
     "usuario": "abaararaquara",
-    "credito": "Divulgação / ABA Araraquara"
+    "credito": "Divulgação / ABA Araraquara",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Corinthians",
@@ -29,7 +31,8 @@
     "clube": true,
     "credito": "Divulgação / Corinthians",
     "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Palmeiras",
@@ -39,7 +42,8 @@
     "clube": true,
     "credito": "Divulgação / Palmeiras",
     "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Santos",
@@ -49,7 +53,8 @@
     "clube": true,
     "credito": "Divulgação / Santos FC",
     "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram São Paulo",
@@ -59,7 +64,8 @@
     "clube": true,
     "credito": "Divulgação / São Paulo FC",
     "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
-    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude"
+    "incluida": "19/12/2026 (Washington): oficial dos quatro grandes, igual à Ferroviária; filtro grátis antes do Claude",
+    "janela_horas": 24
   },
   {
     "nome": "Busca quatro grandes de São Paulo",
@@ -71,7 +77,8 @@
     "exigir": "anuncia|contrat|renov|acert|refor[cç]o|venc|empat|derrota|escala[cç][aã]o|pr[oó]ximo jogo|onde assistir|campe[aã]o|t[ií]tulo|operaç|propost|negoc|sonda|acert",
     "excluir": "rumor|especula|sonda|interesse|pode deixar|na mira|negocia[cç]|bastidor|opini[aã]o|coluna|fiasco|vexame",
     "incluida": "19/12/2026 (Washington): só fato confirmado (resultado, contratação, renovação, próximo jogo), sem fofoca",
-    "incluida_nota": "29/12/2026 (Washington): negociação de contratação dos quatro grandes pode entrar"
+    "incluida_nota": "29/12/2026 (Washington): negociação de contratação dos quatro grandes pode entrar",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Moviecom Cinemas",
@@ -100,7 +107,8 @@
     "categoria": "esporte",
     "tipo": "instagram",
     "usuario": "sesisp.araraquarabasquete",
-    "credito": "Divulgação / Sesi Araraquara"
+    "credito": "Divulgação / Sesi Araraquara",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram GCM Araraquara",
@@ -110,7 +118,8 @@
     "so_fatos": true,
     "credito": "Divulgação / GCM Araraquara",
     "excluir": "campanha|conscientiza|palestra|homenage|parab[eé]ns|feliz|formatura|anivers|\\bdicas?\\b|preven[cç][aã]o|educativ|natal|ano novo",
-    "incluida": "19/12/2026 (Washington): só casos factuais (ocorrências, prisões, apreensões, resgates), nunca campanhas"
+    "incluida": "19/12/2026 (Washington): só casos factuais (ocorrências, prisões, apreensões, resgates), nunca campanhas",
+    "janela_horas": 24
   },
   {
     "nome": "Instagram Polícia Civil (Deinter 3)",
@@ -120,7 +129,8 @@
     "so_fatos": true,
     "credito": "Divulgação / Polícia Civil (Deinter 3)",
     "excluir": "palestra|formatura|curso|\\baulas?\\b|simp[oó]sio|comenda|homenage|medalha|solenidade|posse|visita|reuni[aã]o|pol[ií]tic|vereador|deputad|campanha|conscientiza|preven[cç][aã]o|educativ|\\bdicas?\\b|parab[eé]ns|feliz|anivers|natal|ano novo|concurso",
-    "incluida": "21/12/2026 (Washington): só ação e operação, prisão, crimes e crimes esclarecidos; nada de palestra, formatura, curso, aula, simpósio, comenda, política ou campanha"
+    "incluida": "21/12/2026 (Washington): só ação e operação, prisão, crimes e crimes esclarecidos; nada de palestra, formatura, curso, aula, simpósio, comenda, política ou campanha",
+    "janela_horas": 24
   },
   {
     "nome": "Câmara Municipal de Araraquara",
@@ -268,7 +278,8 @@
     "categoria": "esporte",
     "tipo": "busca",
     "busca": "Ferroviária Araraquara OR \"Guerreiras Grenás\"",
-    "grupo": 3
+    "grupo": 3,
+    "janela_horas": 24
   },
   {
     "nome": "Busca Américo Brasiliense",
@@ -554,7 +565,8 @@
     "tipo": "rss",
     "url": "https://www.saocarlosagora.com.br/seguranca/feed",
     "pausada": true,
-    "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito"
+    "motivo_pausa": "10/12/2026 (Washington): foto do próprio São Carlos Agora saiu como Divulgação; suspensa até o robô acertar o crédito",
+    "janela_horas": 24
   },
   {
     "nome": "Fala Matão - Polícia",
@@ -562,7 +574,8 @@
     "tipo": "rss",
     "url": "https://falamatao.com.br/category/policia/feed/",
     "credito": "Fala Matão",
-    "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
+    "incluida": "17/12/2026 (Washington): fotos liberadas com crédito",
+    "janela_horas": 24
   },
   {
     "nome": "Comando VP",
@@ -570,7 +583,8 @@
     "tipo": "rss",
     "url": "https://comandovp190.com.br/feed/",
     "credito": "Comando VP",
-    "incluida": "17/12/2026 (Washington): o feed da seção Região parou em 2025; usa o feed geral. Fotos liberadas com crédito"
+    "incluida": "17/12/2026 (Washington): o feed da seção Região parou em 2025; usa o feed geral. Fotos liberadas com crédito",
+    "janela_horas": 24
   },
   {
     "nome": "Jornal Imparcial - Polícia",
@@ -578,14 +592,16 @@
     "tipo": "rss",
     "url": "https://jornalimparcial.com.br/category/policia/feed/",
     "credito": "Jornal Imparcial",
-    "incluida": "17/12/2026 (Washington): fotos liberadas com crédito"
+    "incluida": "17/12/2026 (Washington): fotos liberadas com crédito",
+    "janela_horas": 24
   },
   {
     "nome": "Portal Morada - Polícia",
     "categoria": "policial",
     "tipo": "rss",
     "url": "https://portalmorada.com.br/noticias/policia/feed/",
-    "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida"
+    "incluida": "17/12/2026 (Washington): fotos com crédito Fala Matão ou Comando VP liberadas; foto do próprio Portal Morada continua proibida",
+    "janela_horas": 24
   },
   {
     "nome": "São Paulo FC - site oficial",
@@ -593,7 +609,8 @@
     "tipo": "rss",
     "url": "https://www.saopaulofc.net/feed/",
     "clube": true,
-    "incluida": "29/12/2026 (Washington): sites e Instagram oficiais dos quatro grandes; RSS do site oficial do São Paulo lê bem"
+    "incluida": "29/12/2026 (Washington): sites e Instagram oficiais dos quatro grandes; RSS do site oficial do São Paulo lê bem",
+    "janela_horas": 24
   },
   {
     "nome": "Palmeiras - site oficial",
@@ -601,7 +618,8 @@
     "tipo": "pagina",
     "url": "https://www.palmeiras.com.br/",
     "clube": true,
-    "incluida": "29/12/2026 (Washington): site oficial do Palmeiras; o feed dele está parado em 2009, então lê a página de notícias"
+    "incluida": "29/12/2026 (Washington): site oficial do Palmeiras; o feed dele está parado em 2009, então lê a página de notícias",
+    "janela_horas": 24
   },
   {
     "nome": "Agências dos quatro grandes",
@@ -609,7 +627,8 @@
     "tipo": "busca",
     "clube": true,
     "busca": "(\"Agência Corinthians\" OR \"Agência Palmeiras\" OR \"Agência Santos\" OR \"Agência São Paulo\" OR \"Agência SPFC\")",
-    "incluida": "29/12/2026 (Washington): agências oficiais dos quatro grandes, pela busca de notícias"
+    "incluida": "29/12/2026 (Washington): agências oficiais dos quatro grandes, pela busca de notícias",
+    "janela_horas": 24
   },
   {
     "nome": "Agência Corinthians",
@@ -617,6 +636,7 @@
     "tipo": "pagina",
     "url": "https://agencia.corinthians.com.br/",
     "clube": true,
-    "incluida": "29/12/2026 (Washington): agência oficial do Corinthians; sem RSS, lê a página de notícias"
+    "incluida": "29/12/2026 (Washington): agência oficial do Corinthians; sem RSS, lê a página de notícias",
+    "janela_horas": 24
   }
 ]

@@ -74,7 +74,7 @@ RELATORIO = []
 
 
 def registrar(item, destino, detalhe=""):
-    RELATORIO.append({"hora": datetime.now(FUSO_SP).strftime("%H:%M"), "titulo": (item.get("titulo_original") or item.get("titulo") or "")[:120],
+    RELATORIO.append({"hora": datetime.now(FUSO_SP).strftime("%H:%M"), "link": item.get("link", ""), "titulo": (item.get("titulo_original") or item.get("titulo") or "")[:120],
                       "fonte": item.get("fonte_nome", ""), "categoria": item.get("categoria", ""), "destino": destino, "detalhe": detalhe[:200]})
 
 
@@ -932,6 +932,7 @@ def main():
 
     # A: buscar
     candidatas = []
+    LOGADOS = {x.get("link") for x in robo.ler_json(os.path.join(PASTA_ESTADO, "decisoes.json"), []) if x.get("link")}  # 29/12/2026: registra cada "já visto" só uma vez
     for fonte in fontes:
         if fonte.get("pausada"):
             continue
@@ -949,6 +950,10 @@ def main():
             log(f"Fonte nova sem data ({nome}): {len(sem_data) - forcados} antigas anotadas, {forcados} prioritária(s) mantida(s).")
         for item in itens:
             semente = fonte.get("categoria") in vazias
+            if item["link"] in vistos_set and not semente and item["link"] not in LOGADOS and item.get("data") \
+                    and agora - item["data"] <= timedelta(hours=fonte.get("janela_horas", JANELA_HORAS)):
+                registrar(dict(item, fonte_nome=nome), "já visto", "estava marcada como vista numa rodada anterior, dentro da janela")
+                LOGADOS.add(item["link"])
             if item["link"] in ja_publicados or (semente and item["link"] in revistos) or \
                     (item["link"] in vistos_set and not semente) or \
                     any(c["link"] == item["link"] for c in candidatas):
