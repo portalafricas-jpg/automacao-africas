@@ -1781,5 +1781,60 @@
   "nota": 2,
   "destino": "nota baixa",
   "detalhe": "Caso policial comum de desaparecimento sem relação com a temática racial."
+ },
+ {
+  "hora": "07:39",
+  "fonte": "Busca - Borges",
+  "titulo": "Noticiários RTP África de 29 dez 2026",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IcDVDRHR6anlwM0g5MWxqYzNCYlU4eTQ2RUxEOHZfN2kxUTh3bDRScEo4MDBRWG5yejN2dUtTN0kwRHNnbWNuTXl6eXlRdHJhX0N1OGhoaWZuME9jVDBUTDE0U3BaMjk0c0pYdA?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Título genérico de noticiário de TV, sem fato específico ligado à temática racial; não é notícia com conteúdo suficiente."
+ },
+ {
+  "hora": "07:39",
+  "fonte": "Busca - Borges",
+  "titulo": "Roberta Borges, campeã brasileira em 1985",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjNkZ2tJRnBsU0N2cGxGUXdXaVdQV3RpRjY0alpJZVlnTjVoQ19LUmRlUnc3MUdYUzhvUHI4Q1ZWbGdnY2VJNTZWaDI3cEhnejdWcmFYWHhJUGdHQ2Z2SUFFYXQxUFJwMTdPU3JIbjFTeTFVbnJQc0tEazFlOHFhT2ctNko1RmZpM202bV81cXNlZ3ljRURoN3NodU5JU2pZNDFjSlpB?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Matéria de memória esportiva sem recorte racial claro no resumo; sem fato atual relevante para a população negra."
+ },
+ {
+  "hora": "07:39",
+  "fonte": "Busca semanal - Luedji Luna",
+  "titulo": "Mais de 70 artistas confirmados na posse do Presidente Lula",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOEdINm9BZ0h1NmVKaU50TXpXN0tCUUZ6OXZVOXpNX0gwZzBNM2VaQUlBTndLVjRyUlBpNXFDMkJPc3Q4ZFZIRTZvZl9HandUa1RTTXZiWXBxMUt2R0ZYbTJKcV9SM2p6SjhqdGlGSmVYN3VNZlZIVE5fTzI2RXU5U0FYbUIzeHZGSFFpdGNKV2xBdi13dUNHVEtxeUwwNUVIZ0o5eGtR?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Lista de artistas para posse presidencial sem foco na população negra; é agenda geral, não tema racial."
+ },
+ {
+  "hora": "07:39",
+  "fonte": "O País (Angola)",
+  "titulo": "Acidente de viação mata 41 pessoas e deixa 71 feridos na Nigéria",
+  "link": "https://opais.ao/mundo/acidente-de-viacao-mata-41-pessoas-e-deixa-71-feridos-na-nigeria/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 4,
+  "destino": "nota baixa",
+  "detalhe": "Acidente rodoviário na Nigéria: crime comum/acidente sem ligação com Brasil nem relevância maior para o público do Áfricas."
+ },
+ {
+  "hora": "07:39",
+  "fonte": "O País (Angola)",
+  "titulo": "Reino Unido recusa apoiar ataque dos EUA contra Cuba e apela ao diálogo",
+  "link": "https://opais.ao/mundo/reino-unido-recusa-apoiar-ataque-dos-eua-contra-cuba-e-apela-ao-dialogo/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Decisão de governo internacional sobre ataque dos EUA a Cuba; interesse geral, sem ligação direta com Brasil–África nem diáspora, passa de nota 7 só se ligado ao leitor brasileiro africano."
  }
 ]
