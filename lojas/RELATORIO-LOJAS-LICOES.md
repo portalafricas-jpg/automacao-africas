@@ -96,3 +96,11 @@ Copie este bloco para a seção do app a cada etapa concluída:
 - `app-an/RECEITA-PUBLICAR-NAS-LOJAS.md`: receita completa, com Android e Apple.
 - `lojas/PASSO-A-PASSO-LOJAS.md`: roteiro da Apple.
 - `temas/app-araraquara-news.md`: tema com o estado atual de cada item.
+
+## 8. Telas da ficha do Araraquara News na Google Play (29/12/2026)
+
+- Origem: 12 telas da Apple enviadas pelo Washington (5 de iPhone, 7 de iPad). Adaptadas: celular 1080 × 1920 (com faixa preta acima e abaixo, sem cortar), tablet 2048 × 2732 (já cabia). Duplicatas de tablet removidas (4 e 5, 6 e 7 eram iguais).
+- Arquivos: `lojas/ficha/android-do-modelo/celular/` e `lojas/ficha/android-do-modelo/tablet/`.
+- Envio: workflow `play-telas.yml` (script `lojas/play_telas.py`). Troca só as capturas da ficha pt-BR. Não mexe em versão, faixa nem build, e não publica nada.
+- Resultado: executado com sucesso, 5 de celular e 5 de tablet.
+- Para o Áfricas: usar o mesmo workflow, trocando o pacote (PKG) e a pasta de telas. Não usar `play_publicar.py` para só trocar telas, porque ele publica o build na produção.
