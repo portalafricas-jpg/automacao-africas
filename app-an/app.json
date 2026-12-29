@@ -22,7 +22,7 @@
       },
       "package": "br.com.app.gpu1790768.gpua94bcb5dbc4a88328419089403ed4821",
       "googleServicesFile": "./google-services.json",
-      "versionCode": 2,
+      "versionCode": 4,
       "blockedPermissions": [
         "android.permission.ACCESS_FINE_LOCATION",
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -42,6 +42,15 @@
         "expo-notifications",
         {
           "color": "#FF0000"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "targetSdkVersion": 36,
+            "compileSdkVersion": 36
+          }
         }
       ]
     ],
