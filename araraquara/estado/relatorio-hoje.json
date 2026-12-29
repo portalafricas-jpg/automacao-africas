@@ -1,5 +1,16 @@
 {
  "dia": "2026-12-29",
- "itens": [],
- "resumo": {}
+ "itens": [
+  {
+   "hora": "00:49",
+   "titulo": "Onda de calor ameaça quase 2 mil cidades em 11 estados até hoje sob alerta vermelho",
+   "fonte": "Busca Cândido Rodrigues",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Notícia nacional sobre onda de calor em 11 estados, sem ligação direta com Araraquara e região. Não atende à régua de cobertura local (notícia nacional sem efeito direto aqui)."
+  }
+ ],
+ "resumo": {
+  "nota baixa": 1
+ }
 }
