@@ -1,32 +1,5 @@
 {
  "dia": "2026-12-29",
- "itens": [
-  {
-   "hora": "00:18",
-   "titulo": "Dia de Sorte 1383 acumula e vai a R$ 2,9 milhões; veja os números",
-   "fonte": "Busca Araraquara",
-   "categoria": "cotidiano",
-   "destino": "nota baixa",
-   "detalhe": "0: Resultado de loteria/sorteio: não é informação útil de cidade nem fato local; portal não divulga sorteios de loteria."
-  },
-  {
-   "hora": "00:18",
-   "titulo": "Corinthians anuncia seis contratações e sete saídas",
-   "fonte": "Busca quatro grandes de São Paulo",
-   "categoria": "esporte",
-   "destino": "nota baixa",
-   "detalhe": "0: [CLUBE] Corinthians: anúncio de seis contratações e sete saídas é fato confirmado, mas a notícia vem de fonte não oficial ('É o Time do Povo'), e a régua exige perfil oficial do clube ou busca de f"
-  },
-  {
-   "hora": "00:18",
-   "titulo": "Onda de calor ameaça quase 2 mil cidades em 11 estados até hoje sob alerta vermelho",
-   "fonte": "Busca Boa Esperança do Sul",
-   "categoria": "regiao",
-   "destino": "nota baixa",
-   "detalhe": "4: Onda de calor em 11 estados é nacional, sem efeito direto específico em Araraquara; a previsão local do tempo já cobre o clima da cidade. Abaixo da régua de entrada."
-  }
- ],
- "resumo": {
-  "nota baixa": 3
- }
+ "itens": [],
+ "resumo": {}
 }
