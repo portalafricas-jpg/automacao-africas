@@ -1854,5 +1854,21 @@
   "busca": "\"Zeca Veloso\"",
   "grupo": 3,
   "auto": "2026-12-29"
+ },
+ {
+  "nome": "Busca - BaianaSystem",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"BaianaSystem\"",
+  "grupo": 1,
+  "auto": "2026-12-29"
+ },
+ {
+  "nome": "Busca - Mauro Diniz",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Mauro Diniz\"",
+  "grupo": 2,
+  "auto": "2026-12-29"
  }
 ]
