@@ -29,7 +29,8 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/an-redes.yml/dispatches -f ref=main || true
+        # 29/12/2026: espera 6 min para as redes não gravarem no main junto com o robô do Araraquara
+        run: sleep 360 && gh api -X POST repos/${{ github.repository }}/actions/workflows/an-redes.yml/dispatches -f ref=main || true
 
       - name: Garantir os botões do painel (o agendador do GitHub atrasa)
         continue-on-error: true
