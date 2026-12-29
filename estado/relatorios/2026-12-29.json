@@ -6636,5 +6636,49 @@
   "nota": 7,
   "destino": "recusada pelo redator",
   "detalhe": "Recusa por exclusividade: trata-se de entrevista concedida à Billboard Brasil (\"em entrevista à Billboard Brasil\"), conteúdo exclusivo do veículo de origem. Além disso, o texto é um balanço de ano com planos futuros e não traz fato novo verificável de forma independente, e a parte de agenda/Réveillon é de baixa relevância para a temática racial. O Áfricas não se apropria de entrevista exclusiva de outro veículo."
+ },
+ {
+  "hora": "11:59",
+  "fonte": "O País (Angola)",
+  "titulo": "Reabertura do Miradouro da Lua prevista para Janeiro de 2027",
+  "link": "https://opais.ao/economia/reabertura-do-miradouro-da-lua-prevista-para-janeiro-de-2027/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Reabertura de ponto turístico em Luanda sem relação com a temática racial nem com a Agenda Preta; não é relevante para o leitor brasileiro."
+ },
+ {
+  "hora": "11:59",
+  "fonte": "O País (Angola)",
+  "titulo": "Ministro das Obras Públicas constata construção de infra-estruturas rodoviárias no Namibe",
+  "link": "https://opais.ao/ultima_hora/ministro-das-obras-publicas-constata-construcao-de-infra-estruturas-rodoviarias-no-namibe/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Visita de ministro angolano a obras rodoviárias no Namibe; ato burocrático sem ligação com o Brasil nem com população negra."
+ },
+ {
+  "hora": "11:59",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Publicado decreto que regulamenta a Cota de Tela para 2027",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/publicado-decreto-que-regulamenta-a-cota-de-tela-para-2027",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Decreto que regulamenta a Cota de Tela (política pública de audiovisual) vale para a diversidade no cinema; a notícia não traz detalhes raciais no texto, mas se conecta à política de cotas e à produção negra, com fato concreto de decisão governamental."
+ },
+ {
+  "hora": "11:59",
+  "fonte": "Ministério da Cultura",
+  "titulo": "Publicado decreto que regulamenta a Cota de Tela para 2027",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/publicado-decreto-que-regulamenta-a-cota-de-tela-para-2027",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada por falta de relação com a temática racial e com a Agenda Preta. O texto trata de regras gerais da Cota de Tela (exibição de filmes brasileiros nos cinemas) para 2027, sem recorte racial, sem menção à população negra e sem ligação com os pilares do portal. Não há conexão suficiente para a matéria ser publicada no Áfricas, mesmo como política pública de cultura."
  }
 ]
