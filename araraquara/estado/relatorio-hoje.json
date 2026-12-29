@@ -3032,11 +3032,115 @@
    "categoria": "cotidiano",
    "destino": "nota baixa",
    "detalhe": "0: Resultado de loteria (Dupla Sena 3049) de fonte Araraquara Agora, fora de tudo. Sem informação útil local."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Craque do Paulistão, Natascha renova contrato com o Palmeiras para 2027",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Renovação de contrato de jogadora do Palmeiras: política interna/renovação sem fato de jogo; pela régua, contratação ou renovação anunciada é fato confirmado, mas o time não é de Araraquara e a fon"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Palmeiras renova contrato e endurece por reforço milionário",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Fonte Futebol Interior não é perfil oficial nem busca de fato confirmado; título sensacionalista ('endurece') sem fato claro."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Araraquara está entre 149 cidades que apoiam jovens após a Fundação CASA",
+   "fonte": "Busca Araraquara",
+   "categoria": "",
+   "destino": "repetida",
+   "detalhe": "Tema da Fundação CASA já coberto pelo portal ('Fundação CASA pactua apoio a jovens em Araraquara'); a matéria geral de 149 cidades não é de interesse direto do morador, e a fonte Araraquara Agora está"
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Calor extremo deixa 751 municípios em alerta severo ou extremo",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "2: Calor extremo em nível nacional (751 municípios); sem efeito direto específico de Araraquara; fonte Araraquara Agora está fora de tudo."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Corrida de São Silvestre antecipa largada por causa do calor",
+   "fonte": "Busca Araraquara",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "5: Largada da São Silvestre antecipada por calor: evento nacional de esporte amador; útil apenas em parte. Fonte Araraquara Agora está fora de tudo, então não entra."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Duplicação da SP-255 tem pausa em parte das obras no fim de ano",
+   "fonte": "Busca Araraquara",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Fonte Araraquara Agora está fora de tudo. Obra de rodovia pode ser útil, mas a fonte é vetada."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Ladrão da bicicleta ignora carro e moto e leva cremes em Matão",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Fonte Araraquara Agora está fora de tudo. Furto em Matão sem relevância para a região além disso."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Corinthians inicia reformulação, anuncia sete saídas e promove mudanças no CT",
+   "fonte": "Busca quatro grandes de São Paulo",
+   "categoria": "esporte",
+   "destino": "nota baixa",
+   "detalhe": "0: Reformulação interna, saídas e mudanças no CT: política interna/bastidor do clube, fonte Futebol Interior não é oficial. Fica fora."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Saída de fim de ano libera 649 presos de Araraquara e Itirapina",
+   "fonte": "Busca Araraquara",
+   "categoria": "policial",
+   "destino": "nota baixa",
+   "detalhe": "0: Fonte Araraquara Agora está fora de tudo; a informação de saídas de presos é balanço/notícia sem caso factual local."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Lotomania 3016 acumula e vai a R$ 9,2 milhões; veja os números",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Resultado de loteria: fonte Araraquara Agora está fora de tudo; sem ligação local direta."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Obras provocam alterações no trânsito de veículos nas rodovias da Ecovias Noroeste Paulista no interior de São Paulo até",
+   "fonte": "Busca Fernando Prestes",
+   "categoria": "regiao",
+   "destino": "nota baixa",
+   "detalhe": "0: Obras em rodovias da Ecovias no interior de SP, fonte Diário do Transporte; não tem ligação clara com Araraquara e a fonte não está na lista de fontes permitidas."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Falecimento de Romario Arruda Vilas Boas, aos 88 anos",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Notas de falecimento não entram pelo robô."
+  },
+  {
+   "hora": "22:19",
+   "titulo": "Autorização de viagem para menores já pode ser feita online",
+   "fonte": "Busca Araraquara",
+   "categoria": "cotidiano",
+   "destino": "nota baixa",
+   "detalhe": "0: Fonte Araraquara Agora está fora de tudo; orientação genérica sobre documento de viagem."
   }
  ],
  "resumo": {
-  "nota baixa": 201,
-  "repetida": 74,
+  "nota baixa": 213,
+  "repetida": 75,
   "na fila": 53,
   "fora": 8,
   "recusada pelo redator": 17,
