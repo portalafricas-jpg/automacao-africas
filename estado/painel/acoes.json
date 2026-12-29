@@ -423,5 +423,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 10h38 (materias/2026-12-28-coletivo-coletores-abre-exposicao-em-araras-sp.json)",
   "em": "28/12/2026 10:08"
+ },
+ {
+  "id": "auto-campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em ancestralidade: vai ao ar no site por volta das 17h08 (materias/2026-12-29-campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana.json)",
+  "em": "29/12/2026 16:38"
  }
 ]

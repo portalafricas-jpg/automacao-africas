@@ -5,7 +5,7 @@
  "categoria": "ancestralidade",
  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana-1.jpg",
  "credito_imagem": "João Victor",
- "publicar_em": "",
+ "publicar_em": "2026-12-29T17:08:17-03:00",
  "fotos_extras": [
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana-2.jpg",
   "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana-3.jpg"
@@ -15,6 +15,9 @@
   "nome": "CEAP (Centro de Articulação de Populações Marginalizadas)",
   "empresa": "CEAP (Centro de Articulação de Populações Marginalizadas)"
  },
- "pendente": [],
- "origem": "triagem automática 29/12/2026 (assessoria conhecida, pauta por e-mail)"
+ "origem": "triagem automática 29/12/2026 (assessoria conhecida, pauta por e-mail)",
+ "aprovado": true,
+ "aprovado_em": "29/12/2026 16:38",
+ "aprovado_por": "automatico",
+ "link": "https://www.africas.com.br/artigo/campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana"
 }
