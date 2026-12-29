@@ -1208,5 +1208,94 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Opinião sobre caso de futebol (Prestianni), sem relação com a temática racial no resumo e com cara de coluna opinativa de outro veículo."
+ },
+ {
+  "hora": "06:12",
+  "fonte": "Busca - Gabriel Medina",
+  "titulo": "Guilherme Dorini: O que está por trás do símbolo misterioso que Medina usou no tetra?",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeXpHWXVjUjRBTnE3aHp4YlJhRVhYV0QyckpJeXkxNjdyMm9JSlh0SEljSjluLTVFM0xUTTlTOFBqc282a3IybmJsd2x5dlhud1FLczFEdEV3Z1dvc2FWUU9WSWdaVDVHT1k3b1MyOHBIdWE1TlhMYkJwb2MzYkRXM25VRmpnbXYxTllMQUhzdXptRURkcGxCekZWQ0xzanNXbzU2Tm5nQ09Uc2lqT2h6Z25uTW9GV2RfSkxJd0J4TU5NNnRhWENzY0hVcmgtQWJQZ3NF?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre símbolo usado por Medina no tetra; sem relação com a temática racial e de conteúdo opinativo/curiosidade esportiva."
+ },
+ {
+  "hora": "06:12",
+  "fonte": "Busca semanal - Djavan",
+  "titulo": "Réveillon 2027: Copacabana aposta em 2.027 drones, 12 minutos de fogos e superpalco",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVNzeGtzMTd5X1IzQ3VGQW9tczlsR1pNRHdlU3p4ODJrWXI2NnVjcDdmVE0tc2RjOGRGdUtzRWJBNnRycFBqeU9QejRzUmo4eWdyVjRoa2R5cG04TTFndC1ld0NXQ0ROYkxEN0FzN2hQaGtKRTZSYXQydWhCMkw4TGRWNnNSSFhuaDJ0Z1kwZkZlaGVrbUJpYV8yVlhUNUN5X050dV9yZmNoMy1oUW40RVFVZ1pTdFY5N2R0VHdyVjhPdGE3UGhB?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de estrutura do Réveillon de Copacabana sem relação com a população negra."
+ },
+ {
+  "hora": "06:12",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "BaianaSystem confirma Navio Pirata no Furdunço 2027 com Manu Chao, Alice Carvalho e Larissa Luz",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlN4TzdkTU1MUVdHYnlfSG1wZ0xaMTFTU0Nsb1JIbW9tUVJTRUVRNXFLcGQ2VE5YWTZQNExXQXMzUVVydmp2eEVrV3RzZEN1YVB3YmxnMXRWWFo2Qng1amozMVIzRllhMnQ2bEVCN0kxdXRYUEQtMHR4SFJZejFRM0x1OGQ5QklkT1U5Y2tkU0ZNVFVhZGRWVGJEQWU2RWlYUEZ2WXk1Y0QzNmduRnlibXVLc0hUVE5nSlJLWFNPOFh6YktSNmV0N1lrRmc2clNKTGdmWg?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Anúncio de atrações do Furdunço 2027 com artistas negros (Alice Carvalho, Larissa Luz); é programação de evento, sem fato além de anúncio. Nota 6 por ser anúncio de programação, sem conquista nem fato relevante."
+ },
+ {
+  "hora": "06:12",
+  "fonte": "Busca - Criolo",
+  "titulo": "Criolo leva os 15 anos de Nó na Orelha ao Tiny Desk da NPR; veja repertório e onde assistir",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDhsZm5XOFN1UnlxY2FNMGFMWmxnVW1fYWN1NGhHaVlzbW9maXpMaEc5ckNPRms3cUFFeGFIWlkzdUp0NkNldk5SdUU3ZE04SFhpdDl0aHRGdUJ3RTRuV2dKcTdvSHIxd1VPTHBUUlc4emQ1QXZ4MzBmbVpza0ZwTjFhUXBja3JYTEVRZy1OR0pNU0kycWgtbnhyZzRMM1lRWjMwRHRfelc1MURYQTVWY1ZqSDRvdw?oc=5",
+  "categoria": "cultura",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "repetida",
+  "detalhe": "mesmo fato já publicado: Criolo estreia no Tiny Desk Concerts da NPR"
+ },
+ {
+  "hora": "06:12",
+  "fonte": "Busca - Léo Santana",
+  "titulo": "Léo Santana é preferência dos foliões da Banda Bicha para o Carnaval 2027 em Guarulhos",
+  "link": "https://redecidadelive.com.br/leo-santana-e-preferencia-dos-folioes-da-banda-bicha-para-o-carnaval-2027-em-guarulhos/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "não abriu o texto",
+  "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "06:13",
+  "fonte": "Busca - Tony Salles",
+  "titulo": "\"Virada da Band\" reúne grandes nomes da música nacional em transmissão ao vivo direto de Salvador",
+  "link": "https://www.bastidoresdatv.com.br/televisao/virada-da-band-reune-grandes-nomes-da-musica-nacional-em-transmissao-ao-vivo-direto-de-salvador",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Matéria é um anúncio de programação de TV (cobertura de réveillon da Band) sem fato novo e sem recorte racial relevante; o texto é de divulgação de atrações, sem informação sobre a população negra ou a Agenda Preta. Além disso, parte da informação é publicitária (chamada de programação de emissora). Não atende ao filtro de relevância para o portal. Caso de conteúdo promocional e não notícia."
+ },
+ {
+  "hora": "06:13",
+  "fonte": "Busca - Ministério da Igualdade Racial",
+  "titulo": "Quatro pastas do Governo do Brasil lançam novos Planos de Ações Afirmativas com articulação do MIR",
+  "link": "https://www.gov.br/igualdaderacial/pt-br/assuntos/noticias/quatro-pastas-do-governo-do-brasil-lancam-novos-planos-de-acoes-afirmativas-com-articulacao-do-mir",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 9,
+  "destino": "publicada",
+  "detalhe": "Quatro ministérios lançam planos de ações afirmativas",
+  "foto": "Luara Baggi (ASCOM/MCTI)"
+ },
+ {
+  "hora": "06:13",
+  "fonte": "Busca - Alaíde Costa",
+  "titulo": "‘Eu tinha a tristeza de não ver o meu amor representado’, diz Lulu Santos",
+  "link": "https://www.estadao.com.br/cultura/musica/eu-tinha-a-tristeza-de-nao-ver-o-meu-amor-representado-diz-lulu-santos/",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa por exclusividade: o texto é uma entrevista concedida ao Estadão logo após coletiva de imprensa, com falas exclusivas do cantor (conteúdo próprio do veículo de origem). O Áfricas não se apropria desse trabalho. Além disso, o fato principal (anúncio dos shows de 2027) é um lançamento de show, e o conteúdo central é entrevista sem fato novo de interesse da agenda preta além da declaração pessoal do artista sobre representatividade LGBTQIA+, que não é recorte racial do texto."
  }
 ]
