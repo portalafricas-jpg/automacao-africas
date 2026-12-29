@@ -78,11 +78,11 @@ jobs:
           git config user.email "robo-africas@users.noreply.github.com"
           git add araraquara/feeds araraquara/estado araraquara/previas araraquara/biblioteca araraquara/materias
           git diff --cached --quiet || git commit -m "Robô Araraquara News: atualização dos RSS"
-          for i in 1 2 3 4 5; do
+          for i in 1 2 3 4 5 6 7 8 9 10; do   # 29/12/2026: mais tentativas, com espera variada, porque vários robôs gravam no main ao mesmo tempo
             git fetch -q origin main
             if git rebase -X theirs origin/main && git push origin HEAD:main; then exit 0; fi
             git rebase --abort 2>/dev/null || true
-            sleep $((i * 4))
+            sleep $(( (i * 3) + (RANDOM % 7) ))
           done
           exit 1
       - name: Chamar o rodízio de clientes (atualiza junto, a cada 15 min)
