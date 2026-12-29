@@ -3144,13 +3144,29 @@
    "categoria": "esporte",
    "destino": "nota baixa",
    "detalhe": "0: Notícia de clube argentino (Cerro Porteño/Cerro) sobre contratação de jogador sem ligação com os quatro grandes de São Paulo nem com Araraquara. Não é fato de Ferroviária nem de clube paulista; for"
+  },
+  {
+   "hora": "23:04",
+   "titulo": "Concurso de Marchinhas de Araraquara abre inscrições gratuitas",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "na fila",
+   "detalhe": "nota 7: Concurso de marchinhas de Araraquara com inscrições gratuitas é agenda cultural/evento gratuito na cidade, útil para o leitor. Fonte é o Araraquara Agora, que está fora de tudo pela regra edit"
+  },
+  {
+   "hora": "23:04",
+   "titulo": "Concurso de Marchinhas de Araraquara abre inscrições gratuitas",
+   "fonte": "Busca Prefeitura de Araraquara",
+   "categoria": "cultura",
+   "destino": "fora",
+   "detalhe": "veículo excluído (Araraquara Agora)"
   }
  ],
  "resumo": {
   "nota baixa": 214,
   "repetida": 75,
-  "na fila": 53,
-  "fora": 8,
+  "na fila": 54,
+  "fora": 9,
   "recusada pelo redator": 17,
   "publicada": 6,
   "recusada": 10,
