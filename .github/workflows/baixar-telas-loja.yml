@@ -23,4 +23,4 @@ jobs:
           git config user.email "claude@anthropic.com"
           git add lojas/ficha/loja-atual
           git diff --cached --quiet || git commit -m "Telas atuais da App Store (71.0.0 e 71.0.1), só leitura"
-          git push
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
