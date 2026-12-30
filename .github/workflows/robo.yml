@@ -44,7 +44,7 @@ jobs:
           python-version: "3.12"
 
       - name: Instalar o leitor de matérias
-        run: pip install trafilatura googlenewsdecoder
+        run: pip install trafilatura googlenewsdecoder pillow requests
 
       - name: Rodar o robô
         env:
