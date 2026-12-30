@@ -1418,7 +1418,7 @@ function Materia({ ctx, n }) {
               {(MARCA.autores || {})[autorM] ? <Image source={typeof (MARCA.autores || {})[autorM] === 'string' ? { uri: leve((MARCA.autores || {})[autorM], 120, 120) } : (MARCA.autores || {})[autorM]} style={{ width: 40, height: 40 }} /> : <Text style={{ fontSize: 22 }}>📰</Text>}
             </View>
             <View style={{ flex: 1 }}>
-              <Text style={{ color: t.texto, fontWeight: '800', fontSize: 15 }}>{`${autorM || 'Redação'} / ${MARCA.nome}`}</Text>
+              <Text style={{ color: t.texto, fontWeight: '800', fontSize: 15 }}>{autorM || 'Redação'}</Text>
               <Text style={{ color: t.fraco, fontSize: 13 }}>{quando}</Text>
             </View>
           </View>
