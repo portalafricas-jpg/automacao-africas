@@ -1,6 +1,6 @@
 name: App AN - baixar APK de referência (imagens e textos)
 
-# Baixa um APK gerado pelo Expo (EAS) e guarda as imagens e os textos dele como artefato,
+# Baixa um APK gerado pelo Expo (EAS) e guarda as imagens e os textos dele em referencia-apk/,
 # para o Claude ler as telas de referência. Não publica nada na loja nem no site.
 on:
   workflow_dispatch:
@@ -10,7 +10,7 @@ on:
         required: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   baixar:
@@ -25,15 +25,20 @@ jobs:
           ls -l /tmp/apk/app.apk
           unzip -q -o /tmp/apk/app.apk -d /tmp/apk/x
           # imagens do app (sem as de ícone do sistema), com o tamanho limitado
-          find /tmp/apk/x/res /tmp/apk/x/assets -type f \( -name "*.png" -o -name "*.jpg" -o -name "*.webp" \) -size +8k 2>/dev/null | head -400 > /tmp/ref/lista.txt
+          find /tmp/apk/x/res /tmp/apk/x/assets -type f \( -name "*.png" -o -name "*.jpg" -o -name "*.webp" \) -size +8k 2>/dev/null | head -150 > /tmp/ref/lista.txt
           wc -l < /tmp/ref/lista.txt
           while read f; do cp --parents "$f" /tmp/ref/ 2>/dev/null; done < /tmp/ref/lista.txt
           # textos de tela (strings) e nomes de telas
           find /tmp/apk/x -name "strings.xml" -exec cat {} + > /tmp/ref/textos.xml 2>/dev/null || true
           ls /tmp/apk/x/res | head -50 > /tmp/ref/pastas-res.txt
           strings -n 6 /tmp/apk/x/classes.dex 2>/dev/null | grep -i -E "abertura|home|urgen|cultura|categoria|Monte|Travessia|Calend" | head -300 > /tmp/ref/textos-dex.txt || true
-      - uses: actions/upload-artifact@v4
-        with:
-          name: apk-referencia
-          path: /tmp/ref
-          retention-days: 7
+      - name: guardar no repositório (para o Claude ler)
+        run: |
+          rm -rf referencia-apk && mkdir -p referencia-apk
+          cp -r /tmp/ref/. referencia-apk/ 2>/dev/null || true
+          find referencia-apk -name "*.png" -o -name "*.webp" -o -name "*.jpg" | head -2 >/dev/null
+          du -sh referencia-apk
+          git config user.name "robo-africas"; git config user.email "robo-africas@users.noreply.github.com"
+          git add referencia-apk
+          git commit -qm "Referência: imagens e textos do APK do Araraquara News" || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 4; done
