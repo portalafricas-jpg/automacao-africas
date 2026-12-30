@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 14:10",
+ "atualizado_em": "30/12/2026 15:24",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4301,6 +4301,16 @@
      "status": "a conferir",
      "url": "https://ne9.com.br/wp-content/uploads/2026/02/Carnaval-de-Salvador.-Foto_-Eliseu-Lins-1024x683.webp",
      "credito": "_ Eliseu Lins",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "BaianaSystem abre agenda de 2027 na Virada",
+     "titulo_original": "BaianaSystem abre agenda de shows de 2027 com apresentação gratuita no Festival Virada Salvador; saiba detalhes",
+     "link": "https://www.correio24horas.com.br/salvador/baianasystem-abre-agenda-de-shows-de-2027-com-apresentacao-gratuita-no-festival-virada-salvador-saiba-detalhes-1226",
+     "status": "a conferir",
+     "url": "https://midias.correio24horas.com.br/2026/12/30/baianasystem-abre-agenda-de-shows-de-2027-com-apresentacao-gratuita-no-festival-virada-salvador-saiba-detalhes-3511134.jpg",
+     "credito": "Cartaxo/Divulgação",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
     }
