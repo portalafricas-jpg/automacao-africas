@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 12:10",
+ "atualizado_em": "30/12/2026 12:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2447,6 +2447,16 @@
      "legenda": "Leci Brandão durante show",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "TV Brasil exibe shows do Trem do Samba na virada",
+     "titulo_original": "TV Brasil exibe shows do Trem do Samba na virada para 2027",
+     "link": "https://www.jornaldocomercio.com/cultura/2026/12/1275514-tv-brasil-exibe-shows-do-trem-do-samba-na-virada-para-2027.html",
+     "status": "a conferir",
+     "url": "https://www.jornaldocomercio.com/_midias/jpg/2026/12/28/600x800/1_trem_do_samba_leci_brandao_e_marquinhos_de_oswaldo_cruz_01_credito_divulgacao_tv_brasil-12186924.jpg",
+     "credito": "Reprodução/Jornal do Comércio",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },

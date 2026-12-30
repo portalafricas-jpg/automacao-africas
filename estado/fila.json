@@ -194,28 +194,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0R6bU81U05LOGpBSDRtTm9jUnZ2dDRKUkdRczZ3M3hMTm5Qa0ZtS0s4TkJHdkJqei14OVl4ZklBM0ZKMWcxRUpjX29CZFpMVEhzRnRTb3BMd3NsMnZwY1hmVzctbmk0V2QwekduMDY1TldXdDlHN2N1eE9YNmlzamtIejZYdFF1bE81YmNPWGlHRk9jY3R6MW1VdklDT1VhMGJkMkhOM3VjZ0s2TmxZdkNaTTNSTlBXRTRobQ?oc=5",
-  "titulo_original": "TV Brasil exibe shows do Trem do Samba na virada para 2027",
-  "descricao": "TV Brasil exibe shows do Trem do Samba na virada para 2027    Jornal do Comércio",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - samba",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Shows de samba (Trem do Samba) na TV pública; cultura preta por natureza. Sem artista individual identificado no resumo.",
-  "ministerio": false,
-  "excecao_nota7": true,
-  "gente": true,
-  "artista": "",
-  "pilar": "agenda",
-  "data_original": "2026-12-30T13:16:17+00:00",
-  "criado_em": "2026-12-30T14:08:45.855774+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://www.giranoticias.com/politica/2026/12/33428-lisboa-acolhe-abertura-oficial-do-registo-eleitoral.html",
   "titulo_original": "Lisboa acolhe abertura oficial do Registo Eleitoral",
   "descricao": "",
@@ -323,6 +301,28 @@
   "pilar": "justica",
   "data_original": "2026-12-30T13:55:00+00:00",
   "criado_em": "2026-12-30T15:08:44.504500+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://opais.ao/politica/indulto-presidencial-coloca-17-cidadaos-em-liberdade-em-luanda/",
+  "titulo_original": "Indulto presidencial coloca 17 cidadãos em liberdade em Luanda",
+  "descricao": "Um total de 26 reclusos dos estabelecimentos penitenciários de Luanda foi abrangido pelo indulto presidencial concedido no âmbito das celebrações do Natal e do Ano Novo, dos quais 17 foram colocados em liberdade durante o acto realizado nesta quarta-feira, 30 de Dezembro. Na ocasião, o director provincial do Serviço Penitenciário de Luanda, José Dias dos […]",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "O País (Angola)",
+  "fonte_africa": true,
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "motivo_nota": "Fonte África: indulto presidencial em Luanda com libertação de 17 pessoas; decisão de Estado em país de língua portuguesa, interesse do leitor brasileiro, nota 7.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "justica",
+  "data_original": "2026-12-30T15:27:18+00:00",
+  "criado_em": "2026-12-30T15:39:13.935063+00:00",
   "valido_ate": ""
  }
 ]
