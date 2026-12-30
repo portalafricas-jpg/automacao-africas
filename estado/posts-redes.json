@@ -1,14 +1,5 @@
 [
  {
-  "tipo": "reels_campanha",
-  "titulo": "Campanha expo",
-  "link": "https://app.africas.com.br",
-  "ig_media": "17928433182440305",
-  "ig_link": "https://www.instagram.com/reel/DgfhrELJpsK/",
-  "direct": "",
-  "publicado_em": "2026-12-03T16:10:39.500142+00:00"
- },
- {
   "titulo": "PF vai investigar Pavanato por vídeo sobre Zumbi",
   "link": "https://www.africas.com.br/noticia/pf-vai-investigar-pavanato-por-video-sobre-zumbi",
   "ig_media": "18189775933452693",
@@ -4328,5 +4319,19 @@
   "teste": "",
   "publicado_em": "2026-12-30T12:37:57.063684+00:00",
   "resumo": "Mãe, filho de 11 meses e babá da família morreram na terça-feira, 29 de dezembro. Bombeiros procuram o jogador de 25 anos na região da Praia dos Ossos."
+ },
+ {
+  "titulo": "Goleiro Diógenes é encontrado morto após acidente",
+  "link": "https://www.africas.com.br/noticia/goleiro-diogenes-e-encontrado-morto-apos-acidente",
+  "ig_media": "18118183538143058",
+  "ig_link": "https://www.instagram.com/p/DhkwJyQBAGE/",
+  "fb_post": "103917485738096_1179931781470151",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/goleiro-diogenes-e-encontrado-morto-apos-acidente1798636806.jpg",
+  "categoria": "Protagonistas",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-30T13:24:26.145933+00:00",
+  "resumo": "O corpo do goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, foi encontrado em Armação dos Búzios (RJ), após acidente com lanchas que também matou sua mãe, o filho de 11 meses e a babá."
  }
 ]
