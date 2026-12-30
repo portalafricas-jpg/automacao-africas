@@ -1353,7 +1353,7 @@ function RodizioClientes({ ctx }) {
           </View>
         </Pressable>
         <Pressable onPress={() => abrir(c.link)}>
-          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} style={{ width: '100%', height: 320, backgroundColor: t.linha }} resizeMode="contain" />
+          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} style={{ width: '100%', height: 320, backgroundColor: t.linha }} resizeMode="cover" />
         </Pressable>
         <View style={{ padding: 14 }}>
           {!!c.texto && <Text style={{ color: t.texto, fontSize: 15, lineHeight: 22, marginBottom: 12 }}>{c.texto}</Text>}
