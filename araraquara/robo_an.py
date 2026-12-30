@@ -1070,7 +1070,7 @@ def main():
         log("Fora da janela de publicação: publica na próxima rodada.")
 
     def ordem(m):
-        return (PRIORIDADES.index(m["prioridade"]), -(m.get("nota") or 0), m["data_original"])
+        return (not m.get("agora"), PRIORIDADES.index(m["prioridade"]) if m["prioridade"] in PRIORIDADES else len(PRIORIDADES), -(m.get("nota") or 0), m["data_original"])
 
     def recente_demais(cat):
         """Não sobrescreve matéria que entrou no RSS há menos de 20 minutos: o site precisa ler antes (caso Sesc, 10/12)."""
@@ -1093,7 +1093,7 @@ def main():
             break
         for mf in sorted([m for m in fila if m["categoria"] == categoria], key=ordem)[:3]:
             breaking = mf["prioridade"] == "breaking"
-            fora_teto = breaking or categoria in vazias  # RSS vazio ganha a primeira matéria logo
+            fora_teto = breaking or categoria in vazias or bool(mf.get("agora"))  # "agora": Washington mandou publicar já (30/12/2026) # RSS vazio ganha a primeira matéria logo
             if not fora_teto and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
                 break
             # Protocolo anti-repetição v2 (17/12/2026), trava 1: mesma pessoa, mesmo fato ou mesma foto nos últimos
