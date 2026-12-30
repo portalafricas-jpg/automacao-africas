@@ -4,10 +4,9 @@ Vale para o Araraquara News, o Áfricas, o Hora Bus e qualquer app novo. Leia es
 
 ## 1. Situação do Araraquara News em 29/12/2026
 
-- Android, versão 71.0.1: a montagem (build) terminou com status FINISHED, id `963d6898-6500-4c7f-8350-9b0e7d24b088`, arquivo AAB no Expo. Ainda não foi enviada à Google Play.
-- Atenção: esse build saiu com o texto cortado na tela de abertura, porque a correção ainda não foi feita. Quando a correção for feita, será preciso montar outro build. Esse build já gastou crédito do Expo.
-- Pendente, nesta ordem: (1) corrigir o texto cortado na abertura, que é código; (2) conferir a ficha da loja com o Washington na tela (textos e imagens, sem build); (3) montar o build uma vez só, com sim do Washington; (4) publicar com `app-an-play.yml` e conferir "PUBLICADO NA GOOGLE PLAY"; (5) confirmar o requisito do Android 16 (API 36); (6) guardar cópia da chave de assinatura.
-- Já feito no código: bloqueio das permissões de localização em `app-an/app.json` (commit `d3a0bf7d5`). O aviso no console só some com o build novo.
+- Android: publicado. Versão 5 em produção na Google Play, em revisão. Execução: https://github.com/portalafricas-jpg/automacao-africas/actions/runs/52627580112
+- Build que gerou o pacote: cbf3ffb7-827f-4597-9bf8-042c938e65f0 (FINISHED, versão 71.0.1). O build anterior c7d6aaa2 falhou por compileSdk 36; corrigido para compileSdk 37 e targetSdk 36 em `app-an/app.json`.
+- Pendente: conferir no Play Console se o aviso de política (Android 16) sumiu; testar a abertura no Vivo MG 35; guardar a cópia da chave de assinatura Android.
 
 ## 2. Android (Google Play): registro por etapa
 

@@ -87,3 +87,12 @@ Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não 
 - Procurar a matéria pelo id; se não estiver na lista do celular, baixar a lista nova uma vez antes de desistir.
 - Testar no celular nos três jeitos: app fechado, em segundo plano e aberto.
 - Detalhe: app-an/RELATORIO-AVISO-ABRE-MATERIA.md
+
+## Publicação nas lojas (Android, 29/12/2026)
+- Passo a passo completo e links: `lojas/RELATORIO-LOJAS-LICOES.md` (seções 1 a 6) e o relatório em PDF da aba de 29/12.
+- compileSdk e targetSdk: as bibliotecas do Expo exigem compileSdk 37 ou mais; a Google exige targetSdk 36. Em `app-an/app.json`, no `expo-build-properties`: compileSdkVersion 37, targetSdkVersion 36.
+- Antes de montar o build: corrigir o código, testar a abertura num celular real e conferir a ficha da loja. Só então montar, uma vez, com o sim do Washington.
+- Telas da Google Play: proporção máxima de 2:1 (ex.: 1080 × 1920). Enviar só as capturas com `play-telas.yml`, que não publica nada.
+- Declaração de notícias: com agregador "Sim", as perguntas de tópicos e canal do YouTube não aparecem.
+- Publicar só com o sim do Washington (workflow `app-an-play.yml`) e ler de volta o resultado na loja antes de dizer que foi enviado.
+- Pendente: chave de assinatura Android ainda sem cópia guardada.
