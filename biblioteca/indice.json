@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 02:40",
+ "atualizado_em": "30/12/2026 03:01",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -274,8 +274,9 @@
      "credito": "Divulgação",
      "origem": "Jéssica Areias e Lenna Bahule fazem show em SP",
      "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-celebra-os-51-anos-da-independencia-de-angola-com-show-de-jessica-areias-e-lenna-bahule-em-sao-paulo",
-     "status": "a conferir",
-     "falhas": 2
+     "status": "não abre",
+     "falhas": 3,
+     "conferida_em": "30/12/2026"
     }
    ]
   },
@@ -389,8 +390,9 @@
      "credito": "Divulgação",
      "origem": "Katinguelê lança álbum Lei do Retorno",
      "link": "https://www.folhape.com.br/cultura/katinguele-lanca-novo-album-lei-do-retorno-e-celebra-43-anos-de/526403/",
-     "status": "a conferir",
-     "falhas": 2
+     "status": "não abre",
+     "falhas": 3,
+     "conferida_em": "30/12/2026"
     }
    ]
   },
@@ -761,7 +763,9 @@
      "credito": "Reprodução",
      "origem": "Cantor de pagode Pedro Guimarães é baleado e morre em SP",
      "link": "https://www.bahianoticias.com.br/holofote/noticia/86381-cantor-de-pagode-pedro-guimaraes-morre-baleado-durante-tentativa-de-assalto-em-sao-paulo",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -774,23 +778,29 @@
      "credito": "Betto Jr./ Secom PMS",
      "origem": "Ilê Aiyê reabre Senzala do Barro Preto em Salvador",
      "link": "https://portalumbu.com.br/ile-aiye-celebra-reabertura-da-senzala-do-barro-preto-e-se-prepara-para-o-festival-de-musica-negra/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Salvador tem Ilê Aiyê, Sarajane e Jammil no fim de semana",
      "titulo_original": "Salvador tem Ilê Aiyê, Sarajane, Jammil e programação gratuita no fim de semana; confira agenda cultural",
      "link": "https://www.metro1.com.br/noticias/cultura/193319,salvador-tem-ile-aiye-sarajane-jammil-e-programacao-gratuita-no-fim-de-semana-confira-agenda-cultural",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://api.metro1.com.br/noticias/193319,salvador-tem-ile-aiye-sarajane-jammil-e-programacao-gratuita-no-fim-de-semana-confira-agenda-cultural-3.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Ilê Aiyê e Arany Santana são homenageados no Pelourinho",
      "titulo_original": "Ilê Aiyê e Arany Santana são homenageados em festa de Natal no Pelourinho",
      "link": "https://atarde.com.br/verao/ile-aiye-e-arany-santana-sao-homenageados-em-festa-de-natal-no-pelourinho-1413734",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/ile-aiye-e-arany-santana-sao-homenageados-em-festa0141373400202612241300.jpg?xid=7532780",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -803,7 +813,9 @@
      "credito": "Divulgação",
      "origem": "Ferrugem revela capa de projeto com Alcione",
      "link": "https://culturapreta.com/2026/11/28/ferrugem-revela-capa-de-legado-ferrugem-canta-alcione-que-chega-as-plataformas-em-2-de-dezembro/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -816,15 +828,18 @@
      "credito": "Kiko Sierich / Itaipu Parquetec",
      "origem": "Os Garotin agitam público no Festival Iguassu Inova",
      "link": "https://pretonobranco.com.br/noticia/14130/os-garotin-agitam-o-publico-no-festival-iguassu-inova",
-     "status": "a conferir"
+     "status": "a conferir",
+     "falhas": 1
     },
     {
      "origem": "Os Garotin falam de São Gonçalo e de 2027",
      "titulo_original": "'A gente tinha complexo de vira-lata': Os Garotin falam da origem em São Gonçalo, parcerias com ídolos e planos para 2027",
      "link": "https://oglobo.globo.com/rioshow/shows-e-concertos/guia/a-gente-tinha-complexo-de-vira-lata-os-garotin-falam-da-origem-em-sao-goncalo-parcerias-com-idolos-e-planos-para-2027.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://conexaopop.com.br/wp-content/uploads/2026/12/4gdkQrql-os-garotin-foto.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -837,7 +852,9 @@
      "credito": "Reprodução/Redes Sociais",
      "origem": "Léo Santana apresenta paGGodin em São Vicente",
      "link": "https://www.diariodolitoral.com.br/entretenimento/leo-santana-apresenta-o-projeto-paggodin-pela-primeira-vez-em-sao-vicente-neste-domingo-com-palco-360o-e-convidados-especiais/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Léo Santana reúne multidão no Farol da Barra",
@@ -845,7 +862,9 @@
      "link": "https://aloalobahia.com/noticias/2026/12/13/leo-santana-reune-multidao-no-farol-da-barra-e-celebra-ja-e-carnaval-na-cidade/",
      "status": "a conferir",
      "url": "https://midias.correio24horas.com.br/2026/12/07/leo-santana-igor-kannario-e-psirico-3495820.jpg",
-     "credito": "Aleff Oliveira e Divulgação"
+     "credito": "Aleff Oliveira e Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -858,7 +877,9 @@
      "credito": "Divulgação",
      "origem": "Celo Dut lança \"Rei das Ruas\" na Casa Rosa",
      "link": "https://espacodopovo.com.br/celo-dut-rei-das-ruas-show-salvador/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -871,7 +892,9 @@
      "credito": "Lucas Malkut e Paulo Coelho",
      "origem": "Espetáculo Erê celebra 36 anos do Bando",
      "link": "https://www.clickguarulhos.com.br/2026/11/29/sesc-espetaculo-ere-celebra-os-36-anos-do-bando-teatro-olodum-nas-unidades-de-guarulhos-e-vila-mariana/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   },
@@ -884,13 +907,17 @@
      "credito": "Divulgação/Pedro de Freitas",
      "origem": "Pitiko lança álbum acústico com MPB e samba rock",
      "link": "https://almapreta.com.br/sessao/cultura/pitiko-mistura-mpb-samba-rock-pop/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "url": "https://almapreta.com.br/images/2026/11/Pitiko-por-Pedro-de-Freitas-1024x768.webp",
      "credito": "Divulgação/Pedro de Freitas",
      "origem": "Pitiko lança álbum acústico com MPB e samba rock",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -903,14 +930,18 @@
      "credito": "Divulgação",
      "origem": "Alcione é tema de especial na TV Brasil",
      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "url": "https://imagens.ebc.com.br/TX2xniI2lvZUG3CfO7_CHSXuyAI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/15/alcione-2019-promo-ao-vivo-fotos-marcoshermes-4-1-1.jpg?itok=b_gPy6Qx",
      "credito": "Divulgação",
      "origem": "Alcione completa 79 anos com homenagem na TV",
      "link": "https://www.bra1.com.br/geral/id-735271/alcione_completa_79_anos_e_recebe_homenagem_especial_na_tv_brasil",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Alcione, Zeca Pagodinho e Jorge Aragão na Bahia",
@@ -918,7 +949,9 @@
      "link": "https://aloalobahia.com/noticias/2026/12/20/alcione-zeca-pagodinho-e-jorge-aragao-encerram-turne-nacional-com-show-em-salvador-veja-como-foi/",
      "status": "a conferir",
      "url": "https://veja.abril.com.br/wp-content/uploads/2026/12/951039851_1143567518569219_1039016426385992278_n.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Alcione abre Pré-Carnaval de Fortaleza 2027",
@@ -926,7 +959,9 @@
      "link": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/ana-beatriz-caldas/alcione-fara-show-de-abertura-do-pre-carnaval-de-fortaleza-2027-1.3813887",
      "status": "a conferir",
      "url": "https://s2-oglobo.glbimg.com/_cwMdT2wKdVNCldC3qY0zveNjVI=/5314x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/d/e/NAfDgXS8STNYaBtS5OPA/114585727-alcione-jorge-aragao-e-zeca-pagodinho.jpg",
-     "credito": "Beatriz Damy / Divulgação"
+     "credito": "Beatriz Damy / Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -939,7 +974,9 @@
      "credito": "Reprodução / redes sociais @araujovivianne",
      "origem": "Viviane Araújo é rainha do Camarote Atmosfera",
      "link": "https://www.bnews.com.br/noticias/entretenimento/viviane-araujo-assume-posto-de-rainha-do-camarote-atmosfera-em-2027.html",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Salgueiro recebe Vila Isabel com Viviane Araújo",
@@ -947,7 +984,9 @@
      "link": "https://www.portalin.com.br/happening/salgueiro-recebe-vila-isabel-viviane-araujo/",
      "status": "a conferir",
      "url": "https://www.portalin.com.br/wp-content/uploads/2026/12/salgueiro-convida-2026-12-19-01-viviane-araujo-capa.jpeg",
-     "credito": "Daniel Pinheiro / Brazil News"
+     "credito": "Daniel Pinheiro / Brazil News",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -960,7 +999,9 @@
      "credito": "Divulgação",
      "origem": "Margareth Menezes canta com Lazzo Matumbi em Salvador",
      "link": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -973,7 +1014,9 @@
      "credito": "Divulgação, Agatha Gameiro e William Rocha e s: Divulgação, Agatha Gameiro e William Rocha",
      "origem": "Dia do Samba é celebrado na Concha Acústica",
      "link": "https://www.ibahia.com/diversao/musica/ivete-sangalo-mariene-de-castro-xanddy-harmonia-e-nelson-rufino-celebram-o-dia-do-samba-na-concha-acustica-393917",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -986,7 +1029,9 @@
      "credito": "Divulgação",
      "origem": "Jau celebra 40 anos de carreira na Concha Acústica",
      "link": "https://newsba.com.br/2026/11/30/jau-celebra-40-anos-de-carreira-neste-domingo-com-show-na-concha-acustica-do-tca/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -999,7 +1044,9 @@
      "credito": "Divulgação/@lyzaoliv",
      "origem": "Liniker é anunciada como destaque da Mangueira",
      "link": "https://www.uol.com.br/carnaval/noticias/redacao/2026/11/30/liniker-e-anunciada-como-destaque-da-mangueira-para-o-carnaval-2027.ghtm",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Liniker e Duquesa ganham disco em vinil",
@@ -1007,7 +1054,9 @@
      "link": "https://aloalobahia.com/noticias/2026/12/10/gravacoes-de-liniker-e-duquesa-no-tiny-desk-brasil-vao-ganhar-versao-em-vinil-saiba-mais/",
      "status": "a conferir",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967570626b185646aeed5_1796757062_3x2_md.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Tiny Desk Brasil lança primeiro vinil com Liniker",
@@ -1015,23 +1064,29 @@
      "link": "https://almapreta.com.br/sessao/cultura/tiny-desk-brasil-vinil-duquesa-liniker/",
      "status": "a conferir",
      "url": "https://almapreta.com.br/images/2026/12/Tiny-Desk-Brasil-lanca-1o-vinil-do-projeto-com-Duquesa-e-Liniker.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Liniker encerra turnê de Caju na Arena Fonte Nova",
      "titulo_original": "Depois de ganhar o mundo com 'Caju', Liniker encerra era histórica em Salvador: 'Me tornou uma cantora do povo'",
      "link": "https://www.correio24horas.com.br/em-alta/depois-de-ganhar-o-mundo-com-caju-liniker-encerra-era-historica-em-salvador-me-tornou-uma-cantora-do-povo-1226",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://midias.correio24horas.com.br/2026/12/17/liniker-encerra-a-era-caju-em-salvador-cidade-que-se-tornou-parte-de-sua-identidade-artistica-e-afetiva-3503651.jpg",
-     "credito": "Bruno Fiorentino"
+     "credito": "Bruno Fiorentino",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Liniker e Duquesa ganham vinil do Tiny Desk",
      "titulo_original": "Liniker e Duquesa ganham edição especial em vinil do Tiny Desk Brasil",
      "link": "https://brasilforadacaverna.com.br/liniker-e-duquesa-ganham-edicao-especial-em-vinil-do-tiny-desk-brasil/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-redeglobo.glbimg.com/J17NdwlB_TWosXfjAT9ME5kazUw=/1170x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b58693ed41d04a39826739159bf600a0/internal_photos/bs/2026/1/i/Dq8ypeRv6ew50BbEpGYA/whatsapp-image-2026-12-18-at-13.33.38.jpeg",
-     "credito": "Reprodução/Instagram @lorenafadul"
+     "credito": "Reprodução/Instagram @lorenafadul",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -1044,7 +1099,9 @@
      "credito": "Fred Othero",
      "origem": "Musical sobre Gilberto Gil faz temporada no Rio",
      "link": "https://aloalobahia.com/noticias/2026/11/30/musical-sobre-gilberto-gil-confirma-temporada-em-salvador-apos-estreia-no-rio/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Flor Gil recebe Gilberto Gil em musical no Rio",
@@ -1052,7 +1109,9 @@
      "link": "https://br.paipee.com/2026/12/16/gilberto-gil-se-emociona-ao-ver-neta-em-apresentacao-de-musical-2/",
      "status": "a conferir",
      "url": "https://br.paipee.com/wp-content/uploads/2026/12/8621gilberto-gil-se-derrete-apresentacao-neta.png",
-     "credito": "Instagram"
+     "credito": "Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Gilberto Gil relembra racismo aos 11 anos",
