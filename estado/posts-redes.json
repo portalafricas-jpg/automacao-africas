@@ -1,34 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Resumo do dia 03/12",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Expo África Brasil abre com cinco painéis em São Paulo",
-    "link": "https://www.africas.com.br/noticia/expo-africa-brasil-abre-com-cinco-paineis-em-sao-paulo"
-   },
-   {
-    "titulo": "Festival de moda circular reúne expositores e palestras gratuitas em Joinville",
-    "link": "https://www.africas.com.br/noticia/palestras-gratuitas-e-mais-de-70-expositores-integram-a-programacao-do-garimpashion"
-   },
-   {
-    "titulo": "Exposição eu afeto reúne arte negra em porto alegre até dezembro",
-    "link": "https://www.africas.com.br/noticia/ultimos-dias-para-visitar-a-exposicao-eu-afeto-em-porto-alegre"
-   },
-   {
-    "titulo": "4ª Bienal Black abre segunda fase no Cais do Sertão em Recife",
-    "link": "https://www.africas.com.br/noticia/4-bienal-black-abre-segunda-fase-no-cais-do-sertao-em-recife"
-   }
-  ],
-  "ig_media": "18146772328719687",
-  "ig_link": "https://www.instagram.com/reel/DggLEVvRlX4/",
-  "fb_post": "1152307473824408",
-  "yt_video": "smxvlcUHavA",
-  "prioridade": "reels",
-  "publicado_em": "2026-12-03T22:12:31.797392+00:00"
- },
- {
   "titulo": "Karinah lança “As Damas do Samba” com Leci Brandão",
   "link": "https://www.africas.com.br/noticia/karinah-lanca-as-damas-do-samba-com-leci-brandao",
   "ig_media": "18608770360071769",
@@ -4343,5 +4314,30 @@
   "teste": "",
   "publicado_em": "2026-12-30T18:24:48.490406+00:00",
   "resumo": "Estudantes de pós-graduação da Unemat passaram cinco dias nas comunidades quilombolas de Mumbuca e Prata, no Jalapão, em atividade de pesquisa sobre saberes socioambientais."
+ },
+ {
+  "tipo": "reels",
+  "titulo": "Resumo do dia 30/12",
+  "link": "https://www.africas.com.br",
+  "links": [
+   {
+    "titulo": "Unemat registra saberes quilombolas no Tocantins",
+    "link": "https://www.africas.com.br/noticia/unemat-registra-saberes-quilombolas-no-tocantins"
+   },
+   {
+    "titulo": "Goleiro Diógenes, do Santos, desaparece após acidente em Búzios",
+    "link": "https://www.africas.com.br/noticia/goleiro-diogenes-do-santos-desaparece-apos-acidente-em-buzios"
+   },
+   {
+    "titulo": "Samba de Jorge lança EP autoral em Olinda",
+    "link": "https://www.africas.com.br/noticia/samba-de-jorge-lanca-ep-autoral-em-olinda"
+   }
+  ],
+  "ig_media": "18085118702401609",
+  "ig_link": "https://www.instagram.com/reel/DhlrMakKQpf/",
+  "fb_post": "2175264920020196",
+  "yt_video": "AVuoG5JJp4g",
+  "prioridade": "reels",
+  "publicado_em": "2026-12-30T22:00:55.455988+00:00"
  }
 ]
