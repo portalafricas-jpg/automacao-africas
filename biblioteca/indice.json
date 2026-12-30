@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09",
+ "atualizado_em": "30/12/2026 02:27",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -11,14 +11,18 @@
      "credito": "Arquivo pessoal Jorginho das Artes",
      "origem": "Morre Juninho Baú, fundador da Nossa Roda",
      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/25/morre-juninho-bau-fundador-do-grupo-nossa-roda-apaixonado-por-samba-e-feijao-tropeiro.ghtml",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "url": "https://midias.em.com.br/_midias/jpg/2026/11/25/1000x1000/1_juninho-bau-morre-em-bh-68300911.jpg",
      "credito": "Redes sociais / Reprodução",
      "origem": "Morre Juninho Baú, nome do samba de BH",
      "link": "https://www.em.com.br/gerais/2026/11/7544302-morre-juninho-bau-importante-nome-do-samba-de-bh.html",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -31,14 +35,18 @@
      "credito": "Diego Ruahn / Divulgação",
      "origem": "Coruja lança álbum que vai além do rap",
      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/25/coruja-parte-do-samba-de-filme-do-cinema-novo-para-ir-alem-do-rap-no-album-o-que-nao-digo-tambem-e-meu.ghtml",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "url": "https://culturapreta.com/wp-content/uploads/2026/11/©-Copyright-®-2026-@diegoruahn-15-e1795621610226.jpg",
      "credito": "@diegoruahn",
      "origem": "Coruja lança álbum \"O Que Não Digo Também É Meu\"",
      "link": "https://culturapreta.com/2026/11/25/coruja-lanca-o-album-o-que-nao-digo-tambem-e-meu/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -51,14 +59,18 @@
      "credito": "Reprodução",
      "origem": "Lauryn Hill e Wyclef Jean em show único em SP",
      "link": "https://pipocamoderna.com.br/2026/11/lauryn-hill-wyclef-jean-show-sp/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "url": "https://p2.trrsf.com/image/fget/cf/774/0/images.terra.com/2026/12/01/1041988176-1796143361452-ct226m.jpg",
      "credito": "Divulgação / The Music Journal",
      "origem": "Lauryn Hill e Wyclef Jean em SP: show de The Score",
      "link": "https://www.terra.com.br/diversao/musica/meu-sonora/rap-e-hip-hop/lauryn-hill-e-wyclef-jean-celebram-30-anos-de-the-score-em-sao-paulo,c2299afc63d9da1e7288534bbcfe7355gcfiuglg.html",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -71,7 +83,19 @@
      "credito": "Reprodução/Instagram",
      "origem": "Feito Pipa é inscrito em sete categorias do Globo de Ouro",
      "link": "https://veja.abril.com.br/cultura/feito-pipa-mira-globo-de-ouro-e-e-inscrito-em-sete-categorias-da-premiacao/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    },
+    {
+     "origem": "Lázaro Ramos celebra Feito pipa após fora do Oscar",
+     "titulo_original": "Lázaro Ramos diz ter orgulho de 'Feito pipa' após filme não ir para o Oscar",
+     "link": "https://www.em.com.br/cultura/2026/12/7555510-lazaro-ramos-diz-ter-orgulho-de-feito-pipa-apos-filme-nao-ir-para-o-oscar.html",
+     "status": "a conferir",
+     "url": "https://midias.em.com.br/_midias/jpg/2026/02/21/1000x1000/1_lazaro-ramos-64561590.jpg?20261216152725?20261216152725",
+     "credito": "Jamille Queiroz/Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -84,7 +108,8 @@
      "credito": "Divulgação",
      "origem": "Documentário sobre Janine Mathias estreia em Curitiba",
      "link": "https://www.plural.jor.br/cultura/documentario-sobre-a-trajetoria-de-janine-mathias-estreia-na-cinemateca/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "falhas": 1
     }
    ]
   },
@@ -97,21 +122,47 @@
      "credito": "Tereza Maciel / Divulgação",
      "origem": "Documentário sobre Dona Onete estreia em 26/11",
      "link": "https://claudia.abril.com.br/cultura/documentario-dona-onete-trajetoria/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "url": "https://s2-valor.glbimg.com/_yRGZ3Qdk13IFEM-fFjNDkfFMMc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/5/4/Xkr126TNOv648pXQBIIQ/dona-onete-meu-coracao-neste-pedacinho-aqui-07-credito-naiara-jinknss.jpg",
      "credito": "Naiara Jinknss/Divulgação",
      "origem": "Documentário mostra a trajetória de Dona Onete",
      "link": "https://www1.folha.uol.com.br/ilustrissima/2026/11/sou-atrevida-e-abusada-resume-dona-onete-tema-de-documentario.shtml",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "url": "https://f.i.uol.com.br/fotografia/2026/11/25/17956382696b0743fd0fa2f_1795638269_3x2_rt.jpg",
      "credito": "Divulgação",
      "origem": "Dona Onete recebe alta hospitalar em Belém",
      "link": "https://parawebnews.com/alta-hospitalar-de-dona-onete/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Documentário sobre Dona Onete chega aos cinemas",
+     "titulo_original": "Dira Paes divulga documentário sobre Dona Onete e convida público a conhecer trajetória da cantora",
+     "link": "https://estadodoparaonline.com/dira-paes-divulga-documentario-sobre-dona-onete-e-convida-publico-a-conhecer-trajetoria-da-cantora/",
+     "status": "conferida",
+     "url": "https://estadodoparaonline.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-12-at-19-36-17-corte-768x432.jpg",
+     "credito": "Divulgação/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Dona Onete recebe Prêmio Muiraquitã em Belém",
+     "titulo_original": "Dona Onete recebe homenagem das mãos de Fafá de Belém durante apresentação em Belém",
+     "link": "https://estadodoparaonline.com/dona-onete-recebe-homenagem-das-maos-de-fafa-de-belem-durante-apresentacao-em-belem/",
+     "status": "a conferir",
+     "url": "https://estadodoparaonline.com/wp-content/uploads/2026/12/imagens-epol-32-1024x576.png",
+     "credito": "Reprodução/Redes Sociais",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -124,7 +175,9 @@
      "credito": "Divulgação",
      "origem": "Banda Didá homenageia Formiga no Carnaval 2027",
      "link": "https://seliguebahia.com.br/entretenimento/as-negas-vao-virar-o-jogo-banda-dida-homenageara-ex-jogadora-formiga-no-carnaval-2027/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -137,20 +190,36 @@
      "credito": "Divulgação/Karol Conká via Instagram",
      "origem": "Karol Conká estreia bloco de rua em SP em 2027",
      "link": "https://tmc.com.br/entretenimento/karol-conka-bloko-conka-estreia-carnaval-2027-sp/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "url": "https://f.i.uol.com.br/fotografia/2025/07/29/175382491468893e92bffcd_1753824914_3x2_rt.jpg",
      "credito": "Divulgação",
      "origem": "Karol Conká e Rincon Sapiência na SIM SP",
      "link": "https://guia.folha.uol.com.br/shows/2026/11/karol-conka-e-rincon-sapiencia-fazem-shows-gratuitos-na-sim-sao-paulo.shtml",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "url": "https://f.i.uol.com.br/fotografia/2025/07/29/175382491468893e92bffcd_1753824914_3x2_md.jpg",
      "credito": "Divulgação",
      "origem": "Karol Conká e Rincon Sapiência na SIM SP",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Karol Conká apresenta faixa inédita \"Real Valor\"",
+     "titulo_original": "Karol Conká revela prévia de “Real Valor” e adianta novo álbum no Psica",
+     "link": "https://www.rapdab.com.br/2026/12/15/karol-conka-real-valor-festival-psica/",
+     "status": "conferida",
+     "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/karol-conka-previa-novo-album.webp",
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -163,7 +232,9 @@
      "credito": "Divulgação",
      "origem": "Wesley Nóog celebra 20 anos com show no Rio",
      "link": "https://cartaodevisita.r7.com/conteudo/63604/wesley-noog-celebra-20-anos-de-reinado-no-sambasoul",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -176,7 +247,19 @@
      "credito": "Divulgação",
      "origem": "MC Hariel debate funk e preconceito na SIM SP",
      "link": "https://billboard.com.br/mc-hariel-funk-preconceito-sim-sao-paulo-2026/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "MC Hariel integra lista Forbes Under 30 de 2026",
+     "titulo_original": "MC Hariel integra a lista Forbes Under 30 de 2026",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/mc-hariel-integra-a-lista-forbes-under-30-de-2026/",
+     "status": "conferida",
+     "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/mc-hariel-forbes.webp",
+     "credito": "Renan Miranda",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -189,7 +272,8 @@
      "credito": "Divulgação",
      "origem": "Jéssica Areias e Lenna Bahule fazem show em SP",
      "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-celebra-os-51-anos-da-independencia-de-angola-com-show-de-jessica-areias-e-lenna-bahule-em-sao-paulo",
-     "status": "a conferir"
+     "status": "a conferir",
+     "falhas": 1
     }
    ]
   },
@@ -202,7 +286,9 @@
      "credito": "Karina Zambrana",
      "origem": "Marcia Castro lança EP UDD71 e faz show em Salvador",
      "link": "https://www.correio24horas.com.br/entretenimento/marcia-castro-lanca-disco-na-sexta-27-e-faz-roda-de-samba-reggae-no-sabado-28-1126",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -215,14 +301,18 @@
      "credito": "Divulgação",
      "origem": "BK' faz show de 10 anos de Castelos & Ruínas em BH",
      "link": "https://culturalizabh.com.br/index.php/2026/11/26/bk-traz-turne-de-10-anos-de-castelos-ruinas-para-bh-neste-sabado-28-no-arena-hall/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     },
     {
      "url": "https://vejasp.abril.com.br/wp-content/uploads/2023/01/Design-sem-nome-26.png?quality=70&strip=info&resize=1200,630&crop=1",
      "credito": "Divulgação",
      "origem": "BK’ vai a Los Angeles gravar álbum com Interscope",
      "link": "https://portalrapmais.com/bk-los-angeles-gravar-novo-album-2027/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     },
     {
      "url": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/assets/materias/luedji-luna/bk.jpg",
@@ -242,7 +332,9 @@
      "credito": "Reprodução/YouTube",
      "origem": "Carol Santos lança livro com poesia e samba",
      "link": "https://regionalzao.com.br/acontece/carol-santos-lanca-migalhas-poeticas-de-uma-vida-2-em-noite-gratuita-de-poesia-e-samba-em-uberlandia/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -255,7 +347,9 @@
      "credito": "Stefano Gobira/ Divulgação",
      "origem": "Wall Cardozo lança single contra violência policial",
      "link": "https://portalsoteropreta.com.br/2026/11/26/rapper-wall-cardozo-transforma-violencia-policial-em-musica-e-denuncia/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -268,7 +362,19 @@
      "credito": "Divulgação",
      "origem": "Zezé Motta é homenageada no Festival Cinema Negro",
      "link": "https://agorars.com/cultura/zeze-motta-e-a-homenageada-da-setima-edicao-do-festival-cinema-negro-em-acao/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Zezé Motta é homenageada no Cinema Negro em Ação",
+     "titulo_original": "Zezé Motta celebra reconhecimento e defende mais espaço para artistas negros nas telas",
+     "link": "https://www.brasildefato.com.br/2026/12/14/zeze-motta-celebra-reconhecimento-e-defende-mais-espaco-para-artistas-negros-nas-telas/",
+     "status": "conferida",
+     "url": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-14-at-100827-9ca4dd72.webp",
+     "credito": "Jorge Leão",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -281,7 +387,8 @@
      "credito": "Divulgação",
      "origem": "Katinguelê lança álbum Lei do Retorno",
      "link": "https://www.folhape.com.br/cultura/katinguele-lanca-novo-album-lei-do-retorno-e-celebra-43-anos-de/526403/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "falhas": 1
     }
    ]
   },
@@ -294,14 +401,18 @@
      "credito": "@c_rangel",
      "origem": "Emicida se apresenta com a Brasil Jazz Sinfônica",
      "link": "https://www.trambicast.com.br/2026/11/emicida-brasil-jazz-sinfonica-sala-sao-paulo.html",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "url": "https://taroba.com.br/api/images/proxy?src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1685722807582_uel_aerea.jpg",
      "credito": "José Fernando Ogura",
      "origem": "UEL inclui álbum AmarElo, de Emicida, no vestibular",
      "link": "https://taroba.com.br/noticias/cidade/uel-inclui-album-amarelo-de-emicida-no-vestibular",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "url": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/jaz_sinfonica.jpg?quality=70&strip=info&resize=1200,630&crop=1",
@@ -309,6 +420,30 @@
      "origem": "Emicida abre Crunchyroll Show na CCXP26",
      "link": "https://espacodopovo.com.br/emicida-crunchyroll-show-ccxp26/",
      "status": "a conferir"
+    },
+    {
+     "origem": "Emicida é anunciado no Coolritiba 2027",
+     "titulo_original": "Festival Coolritiba anuncia Emicida em edição comemorativa de 10 anos",
+     "link": "https://www.tenhomaisdiscosqueamigos.com/2026/12/11/coolritiba-2027-emicida/",
+     "status": "a conferir",
+     "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/IMAGENS-PORTAL-ITATIAIA-36-2.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+     "credito": "Reprodução/CCXP"
+    },
+    {
+     "origem": "Emicida é atração do Festival Sensacional! 2027",
+     "titulo_original": "Emicida é a 2ª atração confirmada do Festival Sensacional! 2027",
+     "link": "https://www.otempo.com.br/entretenimento/2026/12/14/emicida-e-a-2-atracao-confirmada-do-festival-sensacional-2027",
+     "status": "a conferir",
+     "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/9/4/entretenimento-racionais-mcs-hip_hop-emicida-1788472648.jpg",
+     "credito": "Walter Firmo/Divulgação"
+    },
+    {
+     "origem": "Emicida toca com orquestra na TV Cultura",
+     "titulo_original": "Emicida na TV Cultura: concerto passa em 1º de janeiro",
+     "link": "https://rapmidia.com.br/emicida-tv-cultura-orquestra-rashid-projota/",
+     "status": "a conferir",
+     "url": "https://rapmidia.com.br/wp-content/uploads/2026/12/emicida-orquestra-sala-sao-paulo-tv-cultura.webp",
+     "credito": "Nadja Kouchi/Acervo TV Cultura"
     }
    ]
   },
@@ -335,6 +470,22 @@
      "origem": "Karinah lança As Damas do Samba com 16 clássicos",
      "link": "https://www.bra1.com.br/geral/id-733668/karinah_celebra_grandes_mulheres_do_samba_em_album_com_16_classicos",
      "status": "a conferir"
+    },
+    {
+     "origem": "Karinah celebra protagonismo feminino no WME Awards",
+     "titulo_original": "Karinah celebra a força das mulheres no WME Awards 2026",
+     "link": "https://billboard.com.br/karinah-wme-awards-2026/",
+     "status": "a conferir",
+     "url": "https://srzd.com/wp-content/uploads/2026/12/Karinah_ft_Cidmara_Formenton_2-1-scaled.jpg",
+     "credito": "Cidmara Formenton"
+    },
+    {
+     "origem": "Karinah lança álbum com damas do samba",
+     "titulo_original": "Admirada por Alcione e Zeca Pagodinho, Karinah lança ‘As damas do samba’",
+     "link": "https://oglobo.globo.com/cultura/musica/noticia/2026/12/24/admirada-por-alcione-e-zeca-pagodinho-karinah-lanca-as-damas-do-samba.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-oglobo.glbimg.com/lyNY3e5WgZH9AcPVuQARysWnvDg=/1868x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/D/MdRAWmTWmBAT93B3FPTQ/captura-de-tela-2026-12-23-as-21.19.12.png",
+     "credito": "Divulgação/Leo Aversa"
     }
    ]
   },
@@ -362,6 +513,55 @@
      "origem": "IZA: Erykah Badu compartilha arte de \"ZAZA\"",
      "link": "https://africanizeoficial.com.br/erykah-badu-compartilha-arte-inspirada-em-zaza-novo-album-de-iza-e-cantora-brasileira-reage",
      "status": "a conferir"
+    },
+    {
+     "origem": "IZA e Paolla Oliveira no ensaio da Imperatriz",
+     "titulo_original": "IZA e Paolla Oliveira caem no samba em ensaio de rua da Imperatriz Leopoldinense",
+     "link": "https://www.estrelando.com.br/foto/2026/12/14/iza-e-paolla-oliveira-caem-no-samba-em-ensaio-de-rua-da-imperatriz-leopoldinense-340283",
+     "status": "a conferir",
+     "url": "https://radiomixfm.com.br/wp-content/uploads/2026/11/iza-2.jpg",
+     "credito": "Reprodução/Instagram"
+    },
+    {
+     "origem": "IZA anuncia turnê Rádio ZAZA com show em SP",
+     "titulo_original": "IZA Anuncia Turnê \"Rádio ZAZA\" Com Show Em São Paulo Marcado Para Maio De 2027",
+     "link": "https://abcagora.com.br/2026/12/17/iza-turne-radio-zaza-show-sao-paulo/",
+     "status": "a conferir",
+     "url": "https://ebc.com.br/@@site-logo/logo-ebc.png",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Iza celebra samba-enredo da Imperatriz 2027",
+     "titulo_original": "Iza celebra samba-enredo da Imperatriz para o Carnaval 2027",
+     "link": "https://www.uol.com.br/splash/noticias/2026/12/20/iza-celebra-samba-enredo-da-imperatriz-para-o-carnaval-2027.ghtm",
+     "status": "a conferir",
+     "url": "https://conteudo.imguol.com.br/c/splash/9f/2026/12/20/iza-celebrou-o-samba-enredo-da-imperatriz-leopoldinense-para-o-carnaval-2027-1797801777744_v2_615x300.jpg",
+     "credito": "Reprodução/Instagram"
+    },
+    {
+     "origem": "Iza e Paolla Oliveira brilham na Imperatriz",
+     "titulo_original": "Iza e Paolla Oliveira brilham no último ensaio de rua do ano da Imperatriz Leopoldinense; FOTOS",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/21/iza-e-paolla-oliveira-ensaio-de-rua-imperatriz-leopoldinense.ghtml",
+     "status": "a conferir",
+     "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/15/design-sem-nome-2026-12-14t213452-227-1hbm1q3ji1ftu.png",
+     "credito": "Reprodução/Instagram"
+    },
+    {
+     "origem": "IZA estreia no especial de Roberto Carlos",
+     "titulo_original": "Roberto Carlos canta com Maria Bethânia e recebe IZA em especial da Globo",
+     "link": "https://oplanetatv.clickgratis.com.br/noticias/bastidores/roberto-carlos-canta-com-maria-bethania-e-recebe-iza-em-especial-da-globo.html",
+     "status": "a conferir",
+     "url": "https://oplanetatv.clickgratis.com.br/_upload/content/2026/12/22/roberto-carlos-canta-com-maria-bethania-e-recebe-iza-em-especial-da-globo-6b2a3d89ee946_social.jpg",
+     "credito": "Globo, Divulgação/Beatriz Damy"
+    },
+    {
+     "origem": "IZA estreia no especial de Roberto Carlos",
+     "titulo_original": "Roberto Carlos canta com Maria Bethânia e recebe IZA em especial da Globo",
+     "link": "https://oplanetatv.clickgratis.com.br/noticias/bastidores/roberto-carlos-canta-com-maria-bethania-e-recebe-iza-em-especial-da-globo.html",
+     "status": "a conferir",
+     "url": "https://oplanetatv.clickgratis.com.br/_upload/content/2026/12/22/roberto-carlos-canta-com-maria-bethania-e-recebe-iza-em-especial-da-globo-6b2a3d89ee946_home.webp",
+     "credito": "Globo, Divulgação/Beatriz Damy",
+     "legenda": "Iza canta com Roberto Carlos no especial da Globo"
     }
    ]
   },
@@ -375,6 +575,39 @@
      "origem": "Alaíde Costa lança disco e faz show em BH",
      "link": "https://www.hojeemdia.com.br/entretenimento/alaide-costa-reune-grandes-compositores-em-novo-disco-e-desembarca-em-bh-no-proximo-mes-para-show-1.1142355",
      "status": "a conferir"
+    },
+    {
+     "origem": "TV Brasil homenageia Alaíde Costa neste domingo",
+     "titulo_original": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/X5Y_uwXfX8MLm2JrTWhVoVuCmBE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/recordar-tv-alaide-costa-1981-agua-viva-04-credito-acervo-tve-rj.jpg?itok=j7134mft",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "TV Brasil celebra Alaíde Costa com especial",
+     "titulo_original": "TV Brasil exibe especial histórico com Alaíde Costa neste domingo",
+     "link": "https://agoralitoral.com.br/2026/12/13/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo/",
+     "status": "a conferir",
+     "url": "https://agoralitoral.com.br/wp-content/uploads/2026/12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo-1797205736.jpg",
+     "credito": "TV Brasil"
+    },
+    {
+     "origem": "Alaíde Costa lança novo disco aos 91 anos",
+     "titulo_original": "Aos 91, Alaíde Costa fecha trilogia com novo disco e celebra reconhecimento",
+     "link": "https://viva.com.br/cultura-e-lazer/aos-91-alaide-costa-fecha-trilogia-com-novo-disco-e-celebra-reconhecimento.html",
+     "status": "a conferir",
+     "url": "https://viva.com.br/media/_versions/2026/12/alaide-costa-divulgacao-fabioaudi_widelg.jpg",
+     "credito": "Divulgação/Fabio Audi"
+    },
+    {
+     "origem": "Alaíde Costa lança novo disco aos 91 anos",
+     "titulo_original": "Aos 91, Alaíde Costa fecha trilogia com novo disco e celebra reconhecimento",
+     "link": "https://viva.com.br/cultura-e-lazer/aos-91-alaide-costa-fecha-trilogia-com-novo-disco-e-celebra-reconhecimento.html",
+     "status": "a conferir",
+     "url": "https://viva.com.br/media/uploads/2026/12/alaide-costa-e-emicida-divulgacao-fabioaudi.jpg",
+     "credito": "Divulgação/Fabio Audi",
+     "legenda": "Alaíde Costa e o rapper Emicida, um dos idealizadores da trilogia de discos"
     }
    ]
   },
@@ -414,6 +647,22 @@
      "origem": "Martinho da Vila lança álbum 'Criações 88'",
      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/martinho-da-vila-canta-musicas-de-gilberto-gil-jorge-ben-jor-pedro-luis-e-xande-de-pilares-entre-os-sambas-autorais-do-album-criacoes-88.ghtml",
      "status": "a conferir"
+    },
+    {
+     "origem": "Martinho da Vila entra para O Maior Encontro do Samba",
+     "titulo_original": "Martinho da Vila entra para “O Maior Encontro do Samba” no show de despedida em São Paulo",
+     "link": "https://abcagora.com.br/2026/12/16/martinho-da-vila-maior-samba-sp/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/11190750/zeca.jpg",
+     "credito": "Reprodução"
+    },
+    {
+     "origem": "Martinho da Vila lança Criações 88, só de inéditas",
+     "titulo_original": "Martinho da Vila fala a VEJA sobre disco aos 88 anos: ‘Fiquei felizão’",
+     "link": "https://veja.abril.com.br/cultura/martinho-da-vila-fala-a-veja-sobre-disco-aos-88-anos-fiquei-felizao/",
+     "status": "a conferir",
+     "url": "https://veja.abril.com.br/wp-content/uploads/2023/05/Martinho_LeoAversa027.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+     "credito": "Divulgação"
     }
    ]
   },
@@ -466,6 +715,22 @@
      "origem": "Ilê Aiyê reabre Senzala do Barro Preto em Salvador",
      "link": "https://portalumbu.com.br/ile-aiye-celebra-reabertura-da-senzala-do-barro-preto-e-se-prepara-para-o-festival-de-musica-negra/",
      "status": "a conferir"
+    },
+    {
+     "origem": "Salvador tem Ilê Aiyê, Sarajane e Jammil no fim de semana",
+     "titulo_original": "Salvador tem Ilê Aiyê, Sarajane, Jammil e programação gratuita no fim de semana; confira agenda cultural",
+     "link": "https://www.metro1.com.br/noticias/cultura/193319,salvador-tem-ile-aiye-sarajane-jammil-e-programacao-gratuita-no-fim-de-semana-confira-agenda-cultural",
+     "status": "a conferir",
+     "url": "https://api.metro1.com.br/noticias/193319,salvador-tem-ile-aiye-sarajane-jammil-e-programacao-gratuita-no-fim-de-semana-confira-agenda-cultural-3.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Ilê Aiyê e Arany Santana são homenageados no Pelourinho",
+     "titulo_original": "Ilê Aiyê e Arany Santana são homenageados em festa de Natal no Pelourinho",
+     "link": "https://atarde.com.br/verao/ile-aiye-e-arany-santana-sao-homenageados-em-festa-de-natal-no-pelourinho-1413734",
+     "status": "a conferir",
+     "url": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/ile-aiye-e-arany-santana-sao-homenageados-em-festa0141373400202612241300.jpg?xid=7532780",
+     "credito": "Divulgação"
     }
    ]
   },
@@ -492,6 +757,14 @@
      "origem": "Os Garotin agitam público no Festival Iguassu Inova",
      "link": "https://pretonobranco.com.br/noticia/14130/os-garotin-agitam-o-publico-no-festival-iguassu-inova",
      "status": "a conferir"
+    },
+    {
+     "origem": "Os Garotin falam de São Gonçalo e de 2027",
+     "titulo_original": "'A gente tinha complexo de vira-lata': Os Garotin falam da origem em São Gonçalo, parcerias com ídolos e planos para 2027",
+     "link": "https://oglobo.globo.com/rioshow/shows-e-concertos/guia/a-gente-tinha-complexo-de-vira-lata-os-garotin-falam-da-origem-em-sao-goncalo-parcerias-com-idolos-e-planos-para-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://conexaopop.com.br/wp-content/uploads/2026/12/4gdkQrql-os-garotin-foto.webp",
+     "credito": "Divulgação"
     }
    ]
   },
@@ -505,6 +778,14 @@
      "origem": "Léo Santana apresenta paGGodin em São Vicente",
      "link": "https://www.diariodolitoral.com.br/entretenimento/leo-santana-apresenta-o-projeto-paggodin-pela-primeira-vez-em-sao-vicente-neste-domingo-com-palco-360o-e-convidados-especiais/",
      "status": "a conferir"
+    },
+    {
+     "origem": "Léo Santana reúne multidão no Farol da Barra",
+     "titulo_original": "Léo Santana reúne multidão no Farol da Barra e celebra: ‘Já é Carnaval na cidade’",
+     "link": "https://aloalobahia.com/noticias/2026/12/13/leo-santana-reune-multidao-no-farol-da-barra-e-celebra-ja-e-carnaval-na-cidade/",
+     "status": "a conferir",
+     "url": "https://midias.correio24horas.com.br/2026/12/07/leo-santana-igor-kannario-e-psirico-3495820.jpg",
+     "credito": "Aleff Oliveira e Divulgação"
     }
    ]
   },
@@ -570,6 +851,22 @@
      "origem": "Alcione completa 79 anos com homenagem na TV",
      "link": "https://www.bra1.com.br/geral/id-735271/alcione_completa_79_anos_e_recebe_homenagem_especial_na_tv_brasil",
      "status": "a conferir"
+    },
+    {
+     "origem": "Alcione, Zeca Pagodinho e Jorge Aragão na Bahia",
+     "titulo_original": "Alcione, Zeca Pagodinho e Jorge Aragão encerram turnê nacional com show em Salvador; veja como foi",
+     "link": "https://aloalobahia.com/noticias/2026/12/20/alcione-zeca-pagodinho-e-jorge-aragao-encerram-turne-nacional-com-show-em-salvador-veja-como-foi/",
+     "status": "a conferir",
+     "url": "https://veja.abril.com.br/wp-content/uploads/2026/12/951039851_1143567518569219_1039016426385992278_n.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+     "credito": "Reprodução/Instagram"
+    },
+    {
+     "origem": "Alcione abre Pré-Carnaval de Fortaleza 2027",
+     "titulo_original": "Alcione fará show de abertura do Pré-Carnaval de Fortaleza 2027",
+     "link": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/ana-beatriz-caldas/alcione-fara-show-de-abertura-do-pre-carnaval-de-fortaleza-2027-1.3813887",
+     "status": "a conferir",
+     "url": "https://s2-oglobo.glbimg.com/_cwMdT2wKdVNCldC3qY0zveNjVI=/5314x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/d/e/NAfDgXS8STNYaBtS5OPA/114585727-alcione-jorge-aragao-e-zeca-pagodinho.jpg",
+     "credito": "Beatriz Damy / Divulgação"
     }
    ]
   },
@@ -583,6 +880,14 @@
      "origem": "Viviane Araújo é rainha do Camarote Atmosfera",
      "link": "https://www.bnews.com.br/noticias/entretenimento/viviane-araujo-assume-posto-de-rainha-do-camarote-atmosfera-em-2027.html",
      "status": "a conferir"
+    },
+    {
+     "origem": "Salgueiro recebe Vila Isabel com Viviane Araújo",
+     "titulo_original": "Salgueiro recebe Vila Isabel em noite de samba com Viviane Araújo no Andaraí - Portal IN",
+     "link": "https://www.portalin.com.br/happening/salgueiro-recebe-vila-isabel-viviane-araujo/",
+     "status": "a conferir",
+     "url": "https://www.portalin.com.br/wp-content/uploads/2026/12/salgueiro-convida-2026-12-19-01-viviane-araujo-capa.jpeg",
+     "credito": "Daniel Pinheiro / Brazil News"
     }
    ]
   },
@@ -635,6 +940,38 @@
      "origem": "Liniker é anunciada como destaque da Mangueira",
      "link": "https://www.uol.com.br/carnaval/noticias/redacao/2026/11/30/liniker-e-anunciada-como-destaque-da-mangueira-para-o-carnaval-2027.ghtm",
      "status": "a conferir"
+    },
+    {
+     "origem": "Liniker e Duquesa ganham disco em vinil",
+     "titulo_original": "Gravações de Liniker e Duquesa no Tiny Desk Brasil vão ganhar versão em vinil; saiba mais",
+     "link": "https://aloalobahia.com/noticias/2026/12/10/gravacoes-de-liniker-e-duquesa-no-tiny-desk-brasil-vao-ganhar-versao-em-vinil-saiba-mais/",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967570626b185646aeed5_1796757062_3x2_md.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Tiny Desk Brasil lança primeiro vinil com Liniker",
+     "titulo_original": "Tiny Desk Brasil lança 1º vinil do projeto com Liniker e Duquesa",
+     "link": "https://almapreta.com.br/sessao/cultura/tiny-desk-brasil-vinil-duquesa-liniker/",
+     "status": "a conferir",
+     "url": "https://almapreta.com.br/images/2026/12/Tiny-Desk-Brasil-lanca-1o-vinil-do-projeto-com-Duquesa-e-Liniker.webp",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Liniker encerra turnê de Caju na Arena Fonte Nova",
+     "titulo_original": "Depois de ganhar o mundo com 'Caju', Liniker encerra era histórica em Salvador: 'Me tornou uma cantora do povo'",
+     "link": "https://www.correio24horas.com.br/em-alta/depois-de-ganhar-o-mundo-com-caju-liniker-encerra-era-historica-em-salvador-me-tornou-uma-cantora-do-povo-1226",
+     "status": "a conferir",
+     "url": "https://midias.correio24horas.com.br/2026/12/17/liniker-encerra-a-era-caju-em-salvador-cidade-que-se-tornou-parte-de-sua-identidade-artistica-e-afetiva-3503651.jpg",
+     "credito": "Bruno Fiorentino"
+    },
+    {
+     "origem": "Liniker e Duquesa ganham vinil do Tiny Desk",
+     "titulo_original": "Liniker e Duquesa ganham edição especial em vinil do Tiny Desk Brasil",
+     "link": "https://brasilforadacaverna.com.br/liniker-e-duquesa-ganham-edicao-especial-em-vinil-do-tiny-desk-brasil/",
+     "status": "a conferir",
+     "url": "https://s2-redeglobo.glbimg.com/J17NdwlB_TWosXfjAT9ME5kazUw=/1170x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b58693ed41d04a39826739159bf600a0/internal_photos/bs/2026/1/i/Dq8ypeRv6ew50BbEpGYA/whatsapp-image-2026-12-18-at-13.33.38.jpeg",
+     "credito": "Reprodução/Instagram @lorenafadul"
     }
    ]
   },
@@ -648,6 +985,30 @@
      "origem": "Musical sobre Gilberto Gil faz temporada no Rio",
      "link": "https://aloalobahia.com/noticias/2026/11/30/musical-sobre-gilberto-gil-confirma-temporada-em-salvador-apos-estreia-no-rio/",
      "status": "a conferir"
+    },
+    {
+     "origem": "Flor Gil recebe Gilberto Gil em musical no Rio",
+     "titulo_original": "Gilberto Gil se emociona ao ver neta em apresentação de musical",
+     "link": "https://br.paipee.com/2026/12/16/gilberto-gil-se-emociona-ao-ver-neta-em-apresentacao-de-musical-2/",
+     "status": "a conferir",
+     "url": "https://br.paipee.com/wp-content/uploads/2026/12/8621gilberto-gil-se-derrete-apresentacao-neta.png",
+     "credito": "Instagram"
+    },
+    {
+     "origem": "Gilberto Gil relembra racismo aos 11 anos",
+     "titulo_original": "Gilberto Gil relembra racismo sofrido aos 11 anos em colégio de Salvador",
+     "link": "https://aloalobahia.com/noticias/2026/12/19/gilberto-gil-relembra-racismo-sofrido-aos-11-anos-em-colegio-de-salvador/",
+     "status": "a conferir",
+     "url": "https://niteroi.rj.gov.br/wp-content/uploads/2026/11/Tatiana-Valenca-Gilberto-Gil.jpeg",
+     "credito": "Tatiana Valença"
+    },
+    {
+     "origem": "Gilberto Gil faz show gratuito em Niterói",
+     "titulo_original": "Gilberto Gil e Gilsons se apresentam neste domingo (20) em Niterói",
+     "link": "https://prensamercosur.org/2026/12/20/gilberto-gil-e-gilsons-se-apresentam-neste-domingo-20-em-niteroi/",
+     "status": "a conferir",
+     "url": "https://www.portalniteroi.com.br/wp-content/uploads/2026/12/gilberto-gil-icarai-niteroi-01.jpg",
+     "credito": "Ricardo Stuckert (Gilberto Gil) e Aline Araújo (Gilsons)"
     }
    ]
   },
@@ -674,6 +1035,23 @@
      "origem": "Piu é eleito Atleta do Ano pela World Athletics",
      "link": "https://www.terra.com.br/parceiros/woo-magazine/brasileiro-conquista-premio-inedito-de-melhor-atleta-do-mundo-e-faz-historia-no-atletismo,52125e228ab94f84bac5b0562cd6251ax8zdy0zs.html",
      "status": "a conferir"
+    },
+    {
+     "origem": "Alison dos Santos quebra recorde mundial e vence prêmio",
+     "titulo_original": "Alison dos Santos quebra recorde mundial e vive temporada perfeita em 2026",
+     "link": "https://www.lance.com.br/mais-esportes/alison-dos-santos-quebra-recorde-mundial-e-vive-temporada-perfeita-em-2026.html",
+     "status": "a conferir",
+     "url": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/alison-dos-santos-1-scaled-aspect-ratio-512-320.jpg",
+     "credito": "Dan Vernon/Wanda Diamond League"
+    },
+    {
+     "origem": "Alison dos Santos quebra recorde mundial e vence prêmio",
+     "titulo_original": "Alison dos Santos quebra recorde mundial e vive temporada perfeita em 2026",
+     "link": "https://www.lance.com.br/mais-esportes/alison-dos-santos-quebra-recorde-mundial-e-vive-temporada-perfeita-em-2026.html",
+     "status": "a conferir",
+     "url": "https://lncimg.lance.com.br/cdn-cgi/image/width=950,quality=60,fit=pad,format=webp/uploads/2026/08/alison-dos-santos-recorde-diamond-league.png",
+     "credito": "Dan Vernon/Wanda Diamond League",
+     "legenda": "Alison dos Santos registrou o melhor tempo do ano nos 400m com barreiras ("
     }
    ]
   },
@@ -739,6 +1117,79 @@
      "origem": "Anitta abre Prêmio Multishow 2026 com show",
      "link": "https://www.papelpop.com/2026/12/premio-multishow-2026-anitta-fara-show-de-abertura-com-era-equilibrivm-e-liniker-e-martnalia-como-convidadas/",
      "status": "a conferir"
+    },
+    {
+     "origem": "Anitta é única brasileira entre 50 melhores discos latinos",
+     "titulo_original": "Álbum de Anitta é o único brasileiro entre os 50 melhores discos latinos de 2026",
+     "link": "https://gazetadoparana.com.br/mais/album-de-anitta-e-o-unico-brasileiro-entre-os-50-melhores-discos-latinos-de-2026",
+     "status": "a conferir",
+     "url": "https://gazetadoparana.com.br/storage/media/resized/4dd775e9-6b79-4aa4-a0ee-acceee094570.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Ensaios de rua da Imperatriz e da Grande Rio",
+     "titulo_original": "Paolla Oliveira e Anitta brilham em ensaios de rua da Imperatriz e da Grande Rio para o Carnaval",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/14/paolla-oliveira-e-anitta-brilham-em-ensaios-de-rua-da-imperatriz-e-da-grande-rio-para-o-carnaval.ghtml",
+     "status": "a conferir",
+     "url": "https://odia.ig.com.br/_midias/jpg/2026/12/09/1200x1920/1_saveclip_app_952287139_18661292803001905_2542199428764557709_n-39831885.jpg?20261209205845",
+     "credito": "Reprodução / Instagram"
+    },
+    {
+     "origem": "Downtown, de Anitta e J Balvin, passa de 1 bi",
+     "titulo_original": "'Downtown': Anitta bate recorde bilionário em faixa com J Balvin",
+     "link": "https://www.itatiaia.com.br/entretenimento/downtown-anitta-bate-recorde-bilionario-em-faixa-com-j-balvin/",
+     "status": "a conferir",
+     "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/2017-11-19-foto-divulgacao-michael-perez.webp?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Léo Foguete e Anitta lançam Chameguinho",
+     "titulo_original": "Léo Foguete e Anitta lançam 'Chameguinho' para o Carnaval",
+     "link": "https://www.bra1.com.br/variedades/id-751565/leo_foguete_e_anitta_lancam_chameguinho_para_o_carnaval",
+     "status": "a conferir",
+     "url": "https://s2-gshow.glbimg.com/XG_AtTlfCEHI2f5TZdA0C65QqqA=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/q/y/wphvogQvq4jj2iNqBtDA/leo-foguete-mudanca-corporal.png",
+     "credito": "Reprodução: YouTube/Instagram"
+    },
+    {
+     "origem": "Baile da Rainha: Anitta reúne famosos na Grande Rio",
+     "titulo_original": "Baile da Rainha: Anitta recebe famosos e escolas de samba na quadra da Grande Rio",
+     "link": "https://www.tupi.fm/sentinelas/baile-da-rainha-anitta-recebe-famosos-e-escolas-de-samba-na-quadra-da-grande-rio/",
+     "status": "a conferir",
+     "url": "https://www.tupi.fm/wp-content/uploads/2026/12/anitta-baile-da-rainha-grande-rio-beija-flor-viradouro.jpg",
+     "credito": "Reprodução/Instagram e Mariana Goldfarb e Alane Dias. Foto: Reprodução/Instagram"
+    },
+    {
+     "origem": "Baile da Rainha: Anitta reúne famosos na Grande Rio",
+     "titulo_original": "Baile da Rainha: Anitta recebe famosos e escolas de samba na quadra da Grande Rio",
+     "link": "https://www.tupi.fm/sentinelas/baile-da-rainha-anitta-recebe-famosos-e-escolas-de-samba-na-quadra-da-grande-rio/",
+     "status": "a conferir",
+     "url": "https://www.tupi.fm/wp-content/uploads/2026/12/baile-da-rainha-grande-rio-1024x576.jpg",
+     "credito": "Mariana Goldfarb e Alane Dias. Foto: Reprodução/Instagram",
+     "legenda": "Anitta ao lado de Bruna Griphao durante o Baile da Rainha, na quadra da Grande Rio. Na segunda"
+    },
+    {
+     "origem": "Anitta lança \"El gato\" para trilha de filme",
+     "titulo_original": "Anitta lança música em espanhol para trilha sonora de filme mexicano",
+     "link": "https://imirante.com/entretenimento/sao-luis/2026/12/20/anitta-lanca-musica-espanhol-trilha-longa-2026",
+     "status": "a conferir",
+     "url": "https://s2-gshow.glbimg.com/YTfoq3yncdittzaJOgMlVWoGk5g=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/Z/E/ZPYjsmRJmZcUjFuYH8KQ/montagens-gshow-2026-12-13t220714.603.jpg",
+     "credito": "reprodução/Instagram"
+    },
+    {
+     "origem": "Anitta é indicada ao Grammy 2027 com EQUILIBRIVM",
+     "titulo_original": "Anitta é indicada ao Grammy 2027 com o álbum EQUILIBRIVM",
+     "link": "https://dgrj.com.br/cultura-entretenimento/anitta-e-indicada-ao-grammy-2027-com-o-album-equilibrivm",
+     "status": "a conferir",
+     "url": "https://s2-gshow.glbimg.com/mAzMXNwrerHL7ETcAtH5-iYwEAM=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/X/G/zCVHD0SoC7ZI7NbipSuA/grades-14-.jpg",
+     "credito": "Reprodução/Instagram"
+    },
+    {
+     "origem": "Anitta vence dois troféus no Prêmio F5 2026",
+     "titulo_original": "Anitta conquista dois troféus no Prêmio F5 2026; Menos É Mais se destaca",
+     "link": "https://virgula.me/musica/anitta-conquista-dois-trofeus-no-premio-f5-2026-menos-e-mais-se-destaca/",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/18/17976252506b2595a210deb_1797625250_3x2_xl.jpg",
+     "credito": "Reprodução"
     }
    ]
   },
@@ -765,6 +1216,14 @@
      "origem": "Livro reconstitui gravação do 1º disco de Cartola",
      "link": "https://oglobo.globo.com/google/amp/cultura/musica/noticia/2026/12/02/cartola-livro-registra-a-facanha-que-foi-o-processo-de-gravacao-do-primeiro-disco-do-sambista-aos-65-anos.ghtml",
      "status": "a conferir"
+    },
+    {
+     "origem": "Cartola ganha especial na TV Brasil no domingo",
+     "titulo_original": "Um dos principais nomes do samba, Cartola será homenageado com especial da TV Brasil neste domingo",
+     "link": "https://www.bemparana.com.br/televisao-gente/um-dos-principais-nomes-do-samba-cartola-sera-homenageado-com-especial-da-tv-brasil-neste-domingo/",
+     "status": "a conferir",
+     "url": "https://www.bemparana.com.br/wp-content/uploads/2026/12/cartola-tv-brasil.jpg?v=1798118342",
+     "credito": "Divulgação/Acervo/TV Brasil"
     }
    ]
   },
@@ -791,6 +1250,14 @@
      "origem": "Péricles homenageia Tim Maia com Os Gilsons e MV Bill",
      "link": "https://www.mthoje.com.br/cultura/id-736792/pericles_convida_os_gilsons_e_mv_bill_para_cantar_e_homenagear_tim_maia",
      "status": "a conferir"
+    },
+    {
+     "origem": "MV Bill lança single \"Novo Ano\" com clipe",
+     "titulo_original": "MV Bill lança “Novo Ano”, música sobre celebração e esperança",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/mv-bill-novo-ano-single-2026/",
+     "status": "a conferir",
+     "url": "https://www.jornaldorap.com.br/wp-content/uploads/2026/12/MV-Bill-Foto-Divulgacao.jpg",
+     "credito": "Divulgação"
     }
    ]
   },
@@ -1097,6 +1564,2469 @@
      "origem": "Afromayores (BriefCom, 08/12/2026)",
      "link": "",
      "status": "conferida"
+    }
+   ]
+  },
+  "kenya-sade": {
+   "nome": "Kenya Sade",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Kenya Sade será Xica da Silva no Salgueiro",
+     "titulo_original": "Kenya Sade é anunciada como Xica da Silva em desfile do Salgueiro para o Carnaval 2027",
+     "link": "https://revistaquem.globo.com/conteudo-de-marca/loreal/carnaval/noticia/2026/12/kenya-sade-e-anunciada-como-xica-da-silva-em-desfile-do-salgueiro-para-o-carnaval-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-quem.glbimg.com/Qghtpxzy0WSeSc879qgZjqo30xA=/6240x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/9/N/JrOorWTyqCBetfwJYwoQ/3-img-2070.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Kenya Sade será Xica da Silva no Salgueiro",
+     "titulo_original": "Kenya Sade é anunciada como Xica da Silva em desfile do Salgueiro para o Carnaval 2027",
+     "link": "https://revistaquem.globo.com/conteudo-de-marca/loreal/carnaval/noticia/2026/12/kenya-sade-e-anunciada-como-xica-da-silva-em-desfile-do-salgueiro-para-o-carnaval-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-quem.glbimg.com/AS-5np9ftjPVaYAwCbRTIRODEUs=/0x0:6240x4160/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/U/1/wec3DQSmK2emTGPyOc1w/5-img-2063.jpg",
+     "credito": "Divulgação",
+     "legenda": "Kenya Sade e Jorge Silveira"
+    },
+    {
+     "origem": "Kenya Sade será Xica da Silva no Salgueiro",
+     "titulo_original": "Kenya Sade é anunciada como Xica da Silva em desfile do Salgueiro para o Carnaval 2027",
+     "link": "https://revistaquem.globo.com/conteudo-de-marca/loreal/carnaval/noticia/2026/12/kenya-sade-e-anunciada-como-xica-da-silva-em-desfile-do-salgueiro-para-o-carnaval-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-quem.glbimg.com/_hSffIW5U3CW6BavmnhinhbG0No=/0x0:6206x4137/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/L/L/3r45hBSTKHQDZTpm85jw/1-img-2077.jpg",
+     "credito": "Divulgação",
+     "legenda": "Kenya Sade"
+    }
+   ]
+  },
+  "ze-felipe": {
+   "nome": "Zé Felipe",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Timbalada grava clipe com Zé Felipe em Salvador",
+     "titulo_original": "Zé Felipe grava clipe com Timbalada e Escandurras em Salvador e avisa: ‘O hit do Carnaval chegou’",
+     "link": "https://aloalobahia.com/noticias/2026/12/10/em-salvador-ze-felipe-grava-clipe-com-timbalada-e-escandurras-e-avisa-o-hit-do-carnaval-chegou/",
+     "status": "a conferir",
+     "url": "https://s2-oglobo.glbimg.com/mlBgnB9ynxE62RUcGvppSA54R9w=/1622x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/C/3/0J2Dr8RpqmrE2BY2HQyw/colagem-solar-de-verao-na-praia.png",
+     "credito": "Reprodução/Instagram"
+    }
+   ]
+  },
+  "olatunde": {
+   "nome": "Olatundê",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Olatundê: feira afro une samba e eletrônica",
+     "titulo_original": "Olatundê: entre o samba e a música eletrônica, projeto celebra ancestralidade e resistência afro-brasileira",
+     "link": "https://jornaldebrasilia.com.br/viva/eventos/olatunde-entre-o-samba-e-a-musica-eletronica-projeto-celebra-ancestralidade-e-resistencia-afro-brasileira/",
+     "status": "a conferir",
+     "url": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/10130514/Atracoes-Artisticas-Ase-Dudu.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "xande-de-pilares": {
+   "nome": "Xande de Pilares",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Xande de Pilares e Grupo Revelação no Recife",
+     "titulo_original": "Grupo Revelação e Xande de Pilares cantam sucessos em turnê de reencontro que chega ao Recife",
+     "link": "https://www.diariodepernambuco.com.br/viver/2026/12/11731244-grupo-revelacao-e-xande-de-pilares-cantam-sucessos-em-turne-de-reencontro-que-chega-ao-recife.html",
+     "status": "a conferir",
+     "url": "https://www.diariodepernambuco.com.br/_midias/jpg/2026/12/10/600x400/1_mar03121-1009994.jpg",
+     "credito": "Raphael Urjais"
+    },
+    {
+     "origem": "Xande de Pilares faz show no Réveillon de Copacabana",
+     "titulo_original": "Xande de Pilares faz 57 anos no Natal e leva o reencontro com o Revelação a Copacabana",
+     "link": "https://glp4.com/noticia/xande-de-pilares-faz-57-anos-no-natal-e-leva-o-reencontro-com-o-revelacao-a-copacabana",
+     "status": "a conferir",
+     "url": "https://glp4.com/imagem-social/posts/2026/12/16994_xande-de-pilares-faz-57-anos-no-natal-e-leva-o-reencontro-com-o-revelacao-a-copacabana-9411b8a4.jpg.jpg?v=og5-1798218457-l0",
+     "credito": "Fernando Young/Divulgação"
+    }
+   ]
+  },
+  "lauana-prado": {
+   "nome": "Lauana Prado",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Lauana Prado vence Grammy Latino com Raiz BH",
+     "titulo_original": "Lauana Prado celebra Grammy Latino de Melhor Álbum de Música Sertaneja",
+     "link": "https://www.cnnbrasil.com.br/pop/musica/lauana-prado-celebra-grammy-latino-de-melhor-album-de-musica-sertaneja/",
+     "status": "a conferir",
+     "url": "https://cms.mundodamusicamm.com.br/wp-content/uploads/2026/12/lauana-1024x770.jpeg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "silvia-sacur": {
+   "nome": "Sílvia Sacur",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Sílvia Sacur, primeira moçambicana no samba do Rio",
+     "titulo_original": "Sílvia Sacur faz história como a primeira moçambicana na escola de samba do Carnaval do Rio",
+     "link": "https://noticias.mmo.co.mz/2026/12/silvia-sacur-faz-historia-como-a-primeira-mocambicana-na-escola-de-samba-do-carnaval-do-rio.html",
+     "status": "a conferir",
+     "url": "https://media.noticias.mmo.co.mz/2026/12/11100539/Silvia-Sacur-brilha-no-Carnaval-do-Rio-como-a-primeira.jpg",
+     "credito": "MZNEWS"
+    }
+   ]
+  },
+  "belo": {
+   "nome": "Belo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Belo volta ao Pagode da Feira em dezembro",
+     "titulo_original": "Belo, O Rei Da Feira: cantor volta ao Pagode da Feira para celebrar os 10 anos do projeto",
+     "link": "https://cartaodevisita.r7.com/conteudo/63761/belo-o-rei-da-feira-cantor-volta-ao-pagode-da-feira-para-celebrar-os-10-anos-do-projeto",
+     "status": "a conferir",
+     "url": "https://veja.abril.com.br/wp-content/uploads/2026/12/beloroberto.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "neguinho-da-beija-flor": {
+   "nome": "Neguinho da Beija-Flor",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Neguinho da Beija-Flor: musical estreia em SP",
+     "titulo_original": "Mônica Bergamo: Neguinho da Beija-Flor vem a SP em janeiro para estreia de musical sobre sua vida",
+     "link": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/neguinho-da-beija-flor-vem-a-sp-em-janeiro-para-estreia-de-musical-sobre-sua-vida.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967523106b1843b691c55_1796752310_3x2_xl.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Neguinho da Beija-Flor: musical estreia em SP",
+     "titulo_original": "Mônica Bergamo: Neguinho da Beija-Flor vem a SP em janeiro para estreia de musical sobre sua vida",
+     "link": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/neguinho-da-beija-flor-vem-a-sp-em-janeiro-para-estreia-de-musical-sobre-sua-vida.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967523106b1843b691c55_1796752310_3x2_md.jpg",
+     "credito": "Divulgação",
+     "legenda": "Cena de 'O Neguinho da Beija-Flor  Musical', que estreia em SP em 2027 - Nil Caniné/"
+    }
+   ]
+  },
+  "ivete-sangalo": {
+   "nome": "Ivete Sangalo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ivete Sangalo lança \"Salvador City\" para o Carnaval",
+     "titulo_original": "Ivete Sangalo lança 'Salvador City', aposta para o Carnaval 2027",
+     "link": "https://billboard.com.br/ivete-sangalo-salvador-city-aposta-carnaval/",
+     "status": "a conferir",
+     "url": "https://api.metro1.com.br/noticias/192558,bruno-reis-confirma-desfile-de-ivete-sangalo-no-pre-carnaval-no-comercio-3.jpg",
+     "credito": "Alfredo Filho/Secom"
+    },
+    {
+     "origem": "Ivete Sangalo e Carlinhos Brown cantam em Salvador",
+     "titulo_original": "Ivete Sangalo canta com Carlinhos Brown e Nando Cordel em evento pela paz no Centro Histórico de Salvador",
+     "link": "https://aloalobahia.com/noticias/2026/12/19/ivete-sangalo-canta-com-carlinhos-brown-e-nando-cordel-em-evento-pela-paz-no-centro-historico-de-salvador/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/7H_roJsXZ32yckvBLQXjD03sjGM=/1700x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/M/GRdsbhSYSWMssyOstyAQ/tetooriginaolfoto2.jpg",
+     "credito": "Nino Franco / Divulgação"
+    },
+    {
+     "origem": "Circuito de Mainha: Ivete antecipa Carnaval",
+     "titulo_original": "Veja como vai funcionar o Circuito de Mainha, de Ivete Sangalo, que vai antecipar o Carnaval 2027",
+     "link": "https://www.correio24horas.com.br/em-alta/veja-como-vai-funcionar-o-circuito-de-mainha-de-ivete-sangalo-que-vai-antecipar-o-carnaval-2027-1226",
+     "status": "a conferir",
+     "url": "https://midias.correio24horas.com.br/2026/02/25/ivete-sangalo-no-carnaval-de-salvador-2026-3157453.png",
+     "credito": "Rafa Mattei/Reprodução/Instagram"
+    },
+    {
+     "origem": "Alexandre Pires anuncia Ivete em DVD Sampagode",
+     "titulo_original": "Alexandre Pires anuncia Ivete Sangalo em seu novo DVD, ‘Sampagode’",
+     "link": "https://billboard.com.br/alexandre-pires-anuncia-ivete-sangalo-sampagode/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/28101227/Alexandre-Pires-anuncia-Ivete-Sangalo-em-novo-DVD-Divulgacao-e-Rafa-Mattei.webp",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "teto": {
+   "nome": "Teto",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Teto grava álbum em Salvador com Anitta e Brown",
+     "titulo_original": "Teto grava álbum em Salvador com Anitta, Léo Santana e Carlinhos Brown",
+     "link": "https://rapmidia.com.br/teto-album-salvador-anitta-leo-santana-carlinhos-brown/",
+     "status": "a conferir",
+     "url": "https://mediaserver.almg.gov.br/acervo/693/400/2693400.jpg",
+     "credito": "Daniel Protzner"
+    },
+    {
+     "origem": "Teto lança álbum Original, gravado em Salvador",
+     "titulo_original": "Teto lança 'Original', álbum gravado em Salvador com Anitta, Carlinhos Brown e Léo Santana",
+     "link": "https://www.terra.com.br/diversao/musica/teto-lanca-original-album-gravado-em-salvador-com-anitta-carlinhos-brown-e-leo-santana,c9c371d43dbfec15b391aae3e90383efrk8rjv8o.html",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/15172708/1200px-x-630-px-1-34.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "gaby-amarantos": {
+   "nome": "Gaby Amarantos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Gaby Amarantos anuncia turnê europeia para 2027",
+     "titulo_original": "Gaby Amarantos anuncia turnê europeia de “Rock Doido” para 2027",
+     "link": "https://parawebnews.com/gaby-amarantos-anuncia-turne-europeia-de-rock-doido-para-2027/",
+     "status": "a conferir",
+     "url": "https://parawebnews.com/wp-content/uploads/2026/12/1900x1900-000000-80-0-0.jpg",
+     "credito": "Reprodução"
+    },
+    {
+     "origem": "Gaby Amarantos lança tecnobrega com Chico Buarque",
+     "titulo_original": "Gaby Amarantos lança versão tecnobrega de ‘O Que Será (À Flor da Pele)’ de Chico Buarque",
+     "link": "https://portalgurupi.com.br/gaby-amarantos-lanca-versao-tecnobrega-de-o-que-sera-a-flor-da-pele-de-chico-buarque/",
+     "status": "a conferir",
+     "url": "https://portalgurupi.com.br/wp-content/uploads/2026/12/capas-4-1024x682-1-3x2-1200x800-1.webp",
+     "credito": "Reprodução/Instagram"
+    }
+   ]
+  },
+  "clara-nunes": {
+   "nome": "Clara Nunes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Clara Nunes ganha peça com atriz travesti negra",
+     "titulo_original": "Clara Nunes será interpretada por atriz travesti negra no teatro",
+     "link": "https://gay.blog.br/cultura/teatro/clara-nunes-sera-interpretada-por-atriz-travesti-negra-no-teatro/",
+     "status": "a conferir",
+     "url": "https://gay.blog.br/wp-content/uploads/2026/12/clara-travesti-negra-CAPA.jpg",
+     "credito": "Guilherme Oliveira"
+    },
+    {
+     "origem": "Espetáculo \"Claras\" homenageia Clara Nunes em BH",
+     "titulo_original": "Espetáculo reúne quatro mulheres para celebrar a vida e a obra de Clara Nunes em BH",
+     "link": "https://www.otempo.com.br/entretenimento/2026/12/15/espetaculo-reune-quatro-mulheres-para-celebrar-a-vida-e-a-obra-de-clara-nunes-em-bh",
+     "status": "a conferir",
+     "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/15/entretenimento-clara_nunes-espetáculo-cultura-afro-mineira-1797358988.jpg",
+     "credito": "Guilherme Oliveira/divulgação"
+    },
+    {
+     "origem": "Clara Nunes ganha especial de Natal na TV Brasil",
+     "titulo_original": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/ILh1LR1L6cESbnOKYOU4kOdKPzk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-recordar-tv-clara-nunes-divulgacao-tv-brasil.jpg?itok=HbRgge0q",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Musical sobre Clara Nunes volta ao Teatro Rival",
+     "titulo_original": "Musical “Deixa Clarear”, sobre Clara Nunes, volta ao Teatro Rival no sábado (2/1)",
+     "link": "https://abihrj.com.br/noticias/deixa-clarear-musical-clara-nunes-teatro-rival-2-janeiro-2027",
+     "status": "a conferir",
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/12/deixa-clarear-musical-clara-nunes-teatro-rival-2-janeiro-2027.webp",
+     "credito": "divulgação"
+    }
+   ]
+  },
+  "racionais-mc-s": {
+   "nome": "Racionais MC's",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Racionais MC's anunciam EP inédito após 12 anos",
+     "titulo_original": "Racionais MC's lança teaser e anuncia EP de inéditas após 12 anos do último álbum; assista",
+     "link": "https://www.folhape.com.br/cultura/racionais-mcs-anunciam-novo-ep-de-ineditas-apos-hiato-de-12-anos-do/529288/",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967400286b1813bc6d653_1796740028_3x2_rt.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Racionais MC's divulgam teaser de EP inédito",
+     "titulo_original": "Racionais MC’s divulgam teaser de “Terra de Ninguém”; EP chega dia 15",
+     "link": "https://portalrapmais.com/racionais-mcs-teaser-terra-de-ninguem/",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967400286b1813bc6d653_1796740028_3x2_md.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Racionais MC's lançam EP terradeninguem.com",
+     "titulo_original": "Racionais MC's anunciam tracklist e participações em novo EP; confira",
+     "link": "https://www.terra.com.br/diversao/musica/racionais-mcs-anunciam-tracklist-e-participacoes-em-novo-ep-confira,2c94a860960253323aaa059f71d65476n87m5eir.html",
+     "status": "a conferir",
+     "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/13/1855246778-racionais-mcs-rap-edi-rock-ice-blue-mano-brown-kl-jay-foto-divulgacao.jpg",
+     "credito": "Divulgação / Rolling Stone Brasil"
+    },
+    {
+     "origem": "Racionais MC's lança EP Terradeninguém.com",
+     "titulo_original": "Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos feats do EP 'Terradeninguém.com'",
+     "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/grupo-racionais-mcs-reune-seu-jorge-max-de-castro-rashid-e-luccas-carlos-nos-feats-do-ep-terradeninguemcom.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/LWatFazd1p-9nnXuy8q40ZJQe8k=/1641x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/A/vnvywBR2WHHK73y4BfPw/racionaisfoto2.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Racionais MC's revelam detalhes do EP",
+     "titulo_original": "Racionais MC’s revelam detalhes do novo EP terradeninguem.com",
+     "link": "https://agoralitoral.com.br/2026/12/13/racionais-mcs-anunciam-tracklist-e-participacoes-em-novo-ep-confira/",
+     "status": "a conferir",
+     "url": "https://agoralitoral.com.br/wp-content/uploads/2026/12/racionais-mcs-anunciam-tracklist-e-participacoes-em-novo-ep-confira-1797203494.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Racionais lançam game com músicas inéditas",
+     "titulo_original": "Game dos Racionais traz primeiras músicas inéditas em 12 anos",
+     "link": "https://dropsdejogos.uai.com.br/noticias/game-dos-racionais-traz-primeiras-musicas-ineditas-em-12-anos/",
+     "status": "a conferir",
+     "url": "https://veja.abril.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-19-at-12.01.13-e1781901649899.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
+     "credito": "Divulgação/Divulgação"
+    },
+    {
+     "origem": "Raio X do Brasil completa 33 anos",
+     "titulo_original": "Raio X do Brasil: Racionais MC’s celebra 33 anos do álbum que mudou o rap nacional",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/raio-x-do-brasil-33-anos-racionais-mcs/",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/15/17973549466b2175c287672_1797354946_3x2_rt.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "rafael-pavarotti": {
+   "nome": "Rafael Pavarotti",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Rafael Pavarotti expõe em Paris no MAD",
+     "titulo_original": "Rafael Pavarotti, o paraense que mudou o olhar da moda",
+     "link": "https://neofeed.com.br/finde/rafael-pavarotti-o-paraense-que-mudou-o-olhar-da-moda/",
+     "status": "a conferir",
+     "url": "https://neofeed.com.br/wp-content/uploads/2026/12/rafael-pavarotti-fundo-rosa-horizontal.jpg",
+     "credito": "Rafael Pavarotti"
+    }
+   ]
+  },
+  "dilsinho": {
+   "nome": "Dilsinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Dilsinho lança álbum de pagode com Marvvila e Fabinho",
+     "titulo_original": "Dilsinho resgata suas raízes em novo projeto de pagode",
+     "link": "https://clube.fm/noticias/dilsinho-resgata-suas-raizes-em-novo-projeto-de-pagode",
+     "status": "a conferir",
+     "url": "https://clube.fm/api/media/file/images-42.webp",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "wilson-moreira": {
+   "nome": "Wilson Moreira",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Wilson Moreira faria 90 anos; relembre trajetória",
+     "titulo_original": "Quem foi Wilson Moreira, que colaborou com a Portela e a Mocidade Independente",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/quem-foi-wilson-moreira-que-colaborou-com-a-portela-e-a-mocidade-independente.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/10/17969439756b1b306752594_1796943975_3x2_rt.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Wilson Moreira faria 90 anos; relembre trajetória",
+     "titulo_original": "Quem foi Wilson Moreira, que colaborou com a Portela e a Mocidade Independente",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/quem-foi-wilson-moreira-que-colaborou-com-a-portela-e-a-mocidade-independente.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/10/17969439756b1b306752594_1796943975_3x2_md.jpg",
+     "credito": "Divulgação",
+     "legenda": "Retrato do músico Wilson Moreira"
+    }
+   ]
+  },
+  "lucas-pinheiro-braathen": {
+   "nome": "Lucas Pinheiro Braathen",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Lucas Pinheiro vence slalom gigante em Val d'Isère",
+     "titulo_original": "Lucas Pinheiro é campeão do Slalom Gigante na etapa de Val d’Isère da Copa do Mundo",
+     "link": "https://ge.globo.com/olimpiadas-de-inverno/noticia/2026/12/12/lucas-pinheiro-e-campeao-do-slalom-gigante-na-etapa-de-val-disere-da-copa-do-mundo.ghtml",
+     "status": "a conferir",
+     "url": "https://c--6adc87f7-d050-4f07-9f5f-9562aa43b264-prod.lovable.cloud/storage/v1/object/sign/media/2026/1797073005343-whatsapp-image-2026-12-12-at-07-56-12.jpeg?token=eyJraWQiOiJiMjFkODQ5OC1kZTI4LTQ0YzctYWU2ZC02ZDc0ZWEwNjdjOTgiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8yMDI2LzE3OTcwNzMwMDUzNDMtd2hhdHNhcHAtaW1hZ2UtMjAyNi0xMi0xMi1hdC0wNy01Ni0xMi5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NzA3MzAwNCwiZXhwIjoyMTEyNDMzMDA0fQ.5UxjJURvujyut8qOod40AraUlXOhTWFYdfFB4mizpA8",
+     "credito": "Reprodução/Instagram"
+    },
+    {
+     "origem": "Lucas Pinheiro Braathen vence gigante na Itália",
+     "titulo_original": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/WCht3Q7z6H-GU8AoiFxNuXVLfzU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/2026-12-20t140929z_2130110806_up1emck12nwny_rtrmadp_3_alpine-skiing-men.jpg?itok=eCXbUOU5",
+     "credito": "reprodução"
+    }
+   ]
+  },
+  "papatinho": {
+   "nome": "Papatinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Papatinho lança Papatunes & Friends com rap",
+     "titulo_original": "Papatinho lança “Papatunes & Friends”, projeto que celebra as conexões e a cultura do rap",
+     "link": "https://www.zonasuburbana.com.br/papatinho-lanca-papatunes-friends-projeto-que-celebra-as-conexoes-e-a-cultura-do-rap/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/TS6YUV_guoj44-ZiUHzZA-KxoEk=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/L/JBCGDmQru5JNtH1sBwxg/papatinhofriendscapa.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "zeca-pagodinho": {
+   "nome": "Zeca Pagodinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Posse de Lula terá Festival do Brasil com artistas",
+     "titulo_original": "Coordenação da Posse Presidencial anuncia novas atrações da programação cultural e divulga nome do festival da posse",
+     "link": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/coordenacao-da-posse-presidencial-anuncia-novas-atracoes-da-programacao-cultural-e-divulga-nome-do-festival-da-posse",
+     "status": "a conferir",
+     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/coordenacao-da-posse-presidencial-anuncia-novas-atracoes-da-programacao-cultural-e-divulga-nome-do-festival-da-posse/nota_imprensa.jpeg/@@images/19e1d4bd-d489-42fc-94b2-54725a0ca097.jpeg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Zeca Pagodinho e Tom Morello na posse de Lula",
+     "titulo_original": "Zeca Pagodinho, Tom Morello e mais 29 artistas são confirmados na posse de Lula",
+     "link": "https://www.enfoquems.com.br/zeca-pagodinho-tom-morello-e-mais-29-artistas-sao-confirmados-na-posse-de-lula/",
+     "status": "a conferir",
+     "url": "https://www.enfoquems.com.br/wp-content/uploads/2026/12/a-63.jpeg",
+     "credito": "Fernando Frazão/Agência Brasil"
+    },
+    {
+     "origem": "Zeca Pagodinho, Alcione e Jorge Aragão em show final",
+     "titulo_original": "Zeca Pagodinho, Alcione, Jorge Aragão e Martinho da Vila se reúnem para o último show de O Maior Encontro do Samba",
+     "link": "https://estacaonerd.com/zeca-pagodinho-alcione-jorge-aragao-e-martinho-da-vila-se-reunem-para-o-ultimo-show-de-o-maior-encontro-do-samba/",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/11/17970126086b1c3c807a0f4_1797012608_3x2_xl.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Copacabana terá show grátis de samba no Natal",
+     "titulo_original": "Copacabana terá show gratuito com Zeca, Alcione e Jorge Aragão no Natal",
+     "link": "https://www.cnnbrasil.com.br/pop/musica/copacabana-tera-show-gratuito-com-zeca-alcione-e-jorge-aragao-no-natal/",
+     "status": "a conferir",
+     "url": "https://s2-redeglobo.glbimg.com/kYKlaxLhQ76yMJh_4bzpk3NhTjI=/1008x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b58693ed41d04a39826739159bf600a0/internal_photos/bs/2026/o/d/NoIBElReyubqqyfAwmAQ/alcione-aragao-zeca-credito-guto-costa.avif",
+     "credito": "Guto Costa/Divulgação"
+    },
+    {
+     "origem": "Zeca Pagodinho leva brinquedos às crianças de Xerém",
+     "titulo_original": "Zeca Pagodinho distribui brinquedos no Natal em Xerém",
+     "link": "https://40graus.com.br/zeca-pagodinho-distribui-brinquedos-natal-xerem/",
+     "status": "a conferir",
+     "url": "https://40graus.com.br/wp-content/uploads/2026/12/zeca-pagodinho-distribui-brinquedos-natal-xerem.webp",
+     "credito": "Reprodução/Instagram/@zecapagodinho"
+    },
+    {
+     "origem": "Zeca, Alcione e Jorge Aragão reúnem 500 mil",
+     "titulo_original": "Zeca, Alcione e Jorge Aragão reúnem 500 mil em Copacabana",
+     "link": "https://billboard.com.br/zeca-alcione-aragao-500-mil-copacabana/",
+     "status": "a conferir",
+     "url": "https://billboard.com.br/wp-content/uploads/2026/12/encontro.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "bezerra-da-silva": {
+   "nome": "Bezerra da Silva",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Bezerra da Silva e a visão popular do Brasil",
+     "titulo_original": "Bezerra da Silva cantava visão popular sobre realidade brasileira",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/bezerra-da-silva-cantava-visao-popular-sobre-realidade-brasileira",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/UbgHWYiQ3rAVZW7H4nZp4yATO-o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/0g0a1800.jpg?itok=3_38XdaW",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "bro-mc-s": {
+   "nome": "Brô MC's",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Brô MC's se apresenta na Virada Indígena em SP",
+     "titulo_original": "Após show com Anitta, Brô MC’s representa MS na primeira Virada Indígena do Brasil",
+     "link": "https://acritica.net/cultura/bro-mcs-virada-indigena/",
+     "status": "a conferir",
+     "url": "https://uploads.acritica.net/2026/12/bros-mc-large.webp",
+     "credito": "Divulgação/Arquivo"
+    }
+   ]
+  },
+  "viviane-batidao": {
+   "nome": "Viviane Batidão",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Viviane Batidão lança 'Pega Geral' com MC Nito",
+     "titulo_original": "Viviane Batidão lança 'Pega Geral' com MC Nito e HITMAKER",
+     "link": "https://billboard.com.br/viviane-batidao-pega-geral-mc-nito-hitmaker/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/12142738/Alle-Peixoto.webp",
+     "credito": "Reprodução/Multishow"
+    },
+    {
+     "origem": "Viviane Batidão lança 'Pega Geral' com MC Nito",
+     "titulo_original": "Viviane Batidão lança 'Pega Geral' com MC Nito e HITMAKER",
+     "link": "https://billboard.com.br/viviane-batidao-pega-geral-mc-nito-hitmaker/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/11/11153310/Viviane-Batidao-e-Anitta-1024x538.webp",
+     "credito": "Reprodução/Multishow",
+     "legenda": "Viviane Batidão e Anitta"
+    }
+   ]
+  },
+  "xand-aviao": {
+   "nome": "Xand Avião",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Lá Ele: Psirico, Xand Avião e Escandurras",
+     "titulo_original": "Xand Avião, Psirico e Escandurras escolhem cartões-postais de Salvador para clipe de “Lá Ele”",
+     "link": "https://seliguebahia.com.br/entretenimento/xand-aviao-psirico-e-escandurras-escolhem-cartoes-postais-de-salvador-para-clipe-de-la-ele/",
+     "status": "a conferir",
+     "url": "https://seliguebahia.com.br/wp-content/uploads/2026/12/Dimensao-se-ligue-interna-2-2.png",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "leci-brandao": {
+   "nome": "Leci Brandão",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Leci Brandão cancela show no Rio por saúde",
+     "titulo_original": "Leci Brandão cancela show no Rio de Janeiro por problema de saúde",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/leci-brandao-cancela-show-no-rio-de-janeiro-por-problema-de-saude.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/12/17971177096b1dd70d93923_1797117709_3x2_xl.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Leci Brandão cancela show no Rio por saúde",
+     "titulo_original": "Leci Brandão cancela show no Rio de Janeiro por problema de saúde",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/leci-brandao-cancela-show-no-rio-de-janeiro-por-problema-de-saude.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/12/17971177096b1dd70d93923_1797117709_3x2_md.jpg",
+     "credito": "Divulgação",
+     "legenda": "Leci Brandão durante show"
+    }
+   ]
+  },
+  "ludmilla": {
+   "nome": "Ludmilla",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ludmilla lança Joga Água com Psirico e HITMAKER",
+     "titulo_original": "Ludmilla lança Joga Água com Psirico e Hitmaker",
+     "link": "https://purepop.com.br/ludmilla-joga-agua-psirico-hitmaker/",
+     "status": "a conferir",
+     "url": "https://media.purepop.com.br/2026/12/capa-4942479a.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Maricá divulga atrações do Réveillon 2027",
+     "titulo_original": "Maricá divulga primeiras atrações do Réveillon 2027 com Ludmilla",
+     "link": "https://lsmnoticias.com.br/entretenimento/marica-divulga-atracoes-reveillon-2027-ludmilla-alcione-jao/",
+     "status": "a conferir",
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/12/reveillon-marica-2027-shows-gratuitos-ludmilla-alcione-jao-programacao.webp",
+     "credito": "Divulgação/MARÉ e Prefeitura de Maricá"
+    },
+    {
+     "origem": "Virada Recife começa sábado com shows na Praia do Pina",
+     "titulo_original": "Virada Recife começa neste sábado com shows gratuitos de Claudia Leitte, Ludmilla e Raphaela Santos; confira horários e como chegar",
+     "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/26/virada-recife-comeca-neste-sabado-confira-horarios-e-como-chegar.ghtml",
+     "status": "a conferir",
+     "url": "https://recifemais.com.br/wp-content/uploads/2026/12/Reveillon_VIRADA_NA_PRAIA_2027_em_Recife-1024x1024.webp",
+     "credito": "Divulgação / RecifeIngressos"
+    }
+   ]
+  },
+  "alison-santos": {
+   "nome": "Alison Santos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Alison dos Santos é eleito melhor atleta do mundo",
+     "titulo_original": "Eleito o melhor atleta do mundo Alison Santos faz história no atletismo brasileiro",
+     "link": "https://portalaquivale.com.br/eleito-o-melhor-atleta-do-mundo-alison-santos-faz-historia-no-atletismo-brasileiro",
+     "status": "a conferir",
+     "url": "https://portalaquivale.com.br/assets/18984cdf-43a4-43a5-9ac1-239d5b85d60c?format=jpg",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "evelyn-bastos": {
+   "nome": "Evelyn Bastos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Rainhas de bateria ensaiam para o carnaval",
+     "titulo_original": "Evelyn Bastos, Anitta, Viviane Araújo e Bianca Monteiro: rainhas de bateria ensaiam na reta final de preparação para o carnaval",
+     "link": "https://www.alagoas24horas.com.br/1780446/evelyn-bastos-anitta-viviane-araujo-e-bianca-monteiro-rainhas-de-bateria-ensaiam-na-reta-final-de-preparacao-para-o-carnaval/",
+     "status": "a conferir",
+     "url": "https://www.alagoas24horas.com.br/wp-content/uploads/2026/12/Gabriel-David-Evelyn-Bastos-Anitta-e-Giovanna-Lancelotti.png",
+     "credito": "Reprodução/ Instagram"
+    },
+    {
+     "origem": "Evelyn Bastos recebe Medalha Chiquinha Gonzaga",
+     "titulo_original": "Cria da Mangueira, Evelyn Bastos receberá Medalha Chiquinha Gonzaga na Câmara do Rio",
+     "link": "https://vozdascomunidades.com.br/destaques/cria-da-mangueira-evelyn-bastos-recebera-medalha-chiquinha-gonzaga-na-camara-do-rio/",
+     "status": "a conferir",
+     "url": "https://img.vozdascomunidades.com.br/sistema/2026/12/SaveClip.App_958132283_18656119387014637_6166449439193709014_n-819x1024.jpg",
+     "credito": "J.M. Arruda"
+    }
+   ]
+  },
+  "djavan": {
+   "nome": "Djavan",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "TRIVIA lança audiovisual TRV Sessions",
+     "titulo_original": "TRIVIA, banda de filho e netos de Djavan, lança 1º vídeo",
+     "link": "https://billboard.com.br/trivia-djavan-trv-sessions-audiovisual-2026/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/13144353/WhatsApp-Image-2026-12-12-at-17.webp",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Djavan encerra turnê Djavanear em SP",
+     "titulo_original": "Djavan se despede de SP com shows da turnê 'Djavanear'",
+     "link": "https://billboard.com.br/djavan-shows-pacaembu-djavanear/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/n19LZqEfJJHYrClhhE_ILniaiKk=/1404x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/f/LlTfzuT1Gguo6DpQHayQ/djavanrio2.jpg",
+     "credito": "Divulgação / Produção Djavan"
+    },
+    {
+     "origem": "Djavan recebe Comenda Tavares Bastos em Alagoas",
+     "titulo_original": "Assembleia Legislativa homenageia Djavan com a Comenda Tavares Bastos",
+     "link": "https://tribunahoje.com/noticias/politica/2026/12/29/202002-assembleia-legislativa-homenageia-djavan-com-a-comenda-tavares-bastos",
+     "status": "a conferir",
+     "url": "https://img.tribunahoje.com/oxaHI-_VcArVXud51lT7Df9MWAY=/300x300/smart/s3.tribunahoje.com/uploads/imagens/djavan11.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "nath-rodrigues": {
+   "nome": "Nath Rodrigues",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Nath Rodrigues e Marcelo Dai cantam Os Afro-Sambas em BH",
+     "titulo_original": "Nath Rodrigues e Marcelo Dai interpretam Os Afro-Sambas, de Baden e Vinicius, no último show da Mostra de Intérpretes BH 2026",
+     "link": "https://noticiapreta.com.br/nath-rodrigues-e-marcelo-dai-interpretam-os-afro-sambas-de-baden-e-vinicius-no-ultimo-show-da-mostra-de-interpretes-bh-2026/",
+     "status": "a conferir",
+     "url": "https://noticiapreta.com.br/wp-content/uploads/2026/12/2026_MIBH_Marcelo-Dai-e-Nath-Rodrigues_0013_Foto-Elcio-Paraiso_Bendita-Conteudo-scaled.jpg",
+     "credito": "Élcio Paraiso/Bendita Conteúdo"
+    }
+   ]
+  },
+  "mestre-fafa": {
+   "nome": "Mestre Fafá",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Anitta homenageia Mestre Fafá em ensaio da Grande Rio",
+     "titulo_original": "Anitta presta homenagem a Mestre Fafá durante ensaio de rua da Grande Rio",
+     "link": "https://gshow.globo.com/carnaval/2027/noticia/anitta-presta-homenagem-ao-mestre-fafa-durante-ensaio-de-rua.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-gshow.glbimg.com/YTfoq3yncdittzaJOgMlVWoGk5g=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/Z/E/ZPYjsmRJmZcUjFuYH8KQ/montagens-gshow-2026-12-13t220714.603.jpg",
+     "credito": "reprodução/Instagram"
+    }
+   ]
+  },
+  "bruna-black": {
+   "nome": "Bruna Black",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Bruna Black lança EP e mira o pop",
+     "titulo_original": "Bruna Black lança EP e revela planos de explorar o pop na carreira",
+     "link": "https://odia.ig.com.br/diversao/celebridades/2026/12/7330751-bruna-black-lanca-ep-e-revela-planos-de-explorar-o-pop-na-carreira.html",
+     "status": "a conferir",
+     "url": "https://odia.ig.com.br/_midias/jpg/2026/12/11/1200x750/1_fca-39837297.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "wyclef-jean": {
+   "nome": "Wyclef Jean",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Wyclef Jean lança álbum de reggae One Night In Kingston",
+     "titulo_original": "Wyclef Jean aborda fraternidade, redenção e segundas chances em seu primeiro álbum de reggae, ‘One Night In Kingston’",
+     "link": "https://groovinmood.com.br/2026/12/14/wyclef-jean-primeiro-album-reggae-one-night-in-kingston/",
+     "status": "a conferir",
+     "url": "https://groovinmood.com.br/wp-content/uploads/2026/12/videoframe_118773.png",
+     "credito": "divulgação"
+    }
+   ]
+  },
+  "mel-muzzillo": {
+   "nome": "Mel Muzzillo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Mell Muzzillo vence Dança dos Famosos e fala de fé",
+     "titulo_original": "Mel Muzzillo fala de intolerância religiosa ao vencer ‘Dança dos Famosos’",
+     "link": "https://veja.abril.com.br/cultura/mel-muzzillo-fala-de-intolerancia-religiosa-ao-vencer-danca-dos-famosos/",
+     "status": "a conferir",
+     "url": "https://veja.abril.com.br/wp-content/uploads/2026/12/mell.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "joao-bosco": {
+   "nome": "João Bosco",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Feira das Yabás no CCBB Rio tem João Bosco",
+     "titulo_original": "Rio: Feira das Yabás no CCBB tem João Bosco e roda de samba grátis em 19 de dezembro",
+     "link": "https://abihrj.com.br/noticias/rio-feira-das-yabas-ccbb-joao-bosco-19-dezembro-2026",
+     "status": "a conferir",
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/12/rio-feira-das-yabas-ccbb-joao-bosco-19-dezembro-2026.webp",
+     "credito": "Divulgação / CCBB"
+    }
+   ]
+  },
+  "thiaguinho": {
+   "nome": "Thiaguinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Thiaguinho celebra 25 anos com álbum e show",
+     "titulo_original": "Thiaguinho celebra 25 anos de carreira com presença confirmada no Planeta Atlântida e novo álbum: \"Momento muito especial\"",
+     "link": "https://gauchazh.clicrbs.com.br/cultura-e-lazer/musica/noticia/2026/12/thiaguinho-celebra-25-anos-de-carreira-com-presenca-confirmada-no-planeta-atlantida-e-novo-album-momento-muito-especial-cmxnkzj4z007y01895dieqqsw.html",
+     "status": "a conferir",
+     "url": "https://www.rbsdirect.com.br/filestore/9/2/6/5/3/2/6_7197ff620882654/6235629_8e1e5362f0a99b7.jpg?w=1200&h=675&a=c&version=1575255600",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Thiaguinho lança álbum Tempo e corrida em Salvador",
+     "titulo_original": "Aos 25 anos de carreira, Thiaguinho fala sobre álbum inédito e novos desafios",
+     "link": "https://aloalobahia.com/noticias/2026/12/14/thiaguinho-revela-detalhes-de-novo-album-e-celebra-chegada-de-projeto-a-salvador-quero-uma-experiencia-bem-estruturada/",
+     "status": "a conferir",
+     "url": "https://img.band.com.br/image/2026/12/Design-sem-nome-2026-12-08T121835.956.webp",
+     "credito": "Divulgação/ Wadson Henrique"
+    },
+    {
+     "origem": "Thiaguinho lança single Gratidão e celebra 25 anos",
+     "titulo_original": "Thiaguinho lança single ‘Gratidão’ e comemora 25 anos de carreira",
+     "link": "https://www.jornaldorap.com.br/noticias/thiaguinho-lanca-single-gratidao-e-comemora-25-anos-de-carreira/",
+     "status": "a conferir",
+     "url": "https://s2-gshow.glbimg.com/vBP9vwLIwbTzrRikvekyQETiY-E=/2160x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/f/m/R61eLGTiOAz1aAM8dwZA/montagens-1-2026-12-16t082010.152.png",
+     "credito": "Reprodução/Instagram"
+    }
+   ]
+  },
+  "babi-cruz": {
+   "nome": "Babi Cruz",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Babi Cruz celebra 50 anos de desfiles",
+     "titulo_original": "Babi Cruz celebra 50 anos de avenida desfilando pela Mocidade e Viradouro em 2027",
+     "link": "https://gshow.globo.com/carnaval/2027/noticia/babi-cruz-celebra-50-anos-de-avenida-desfilando-pela-mocidade-e-viradouro-em-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-gshow.glbimg.com/2PIQTA-iy_GRWnD6zSz11D5wfa0=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/f/3/LplQ9XQy2snVBOJBlSAQ/babicruz10-1796166002-4042810015036408299-8936293297.jpg",
+     "credito": "Reprodução Instagram"
+    }
+   ]
+  },
+  "augusta-barna": {
+   "nome": "Augusta Barna",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Augusta Barna estreia show O Dia do Peso Pesado",
+     "titulo_original": "Augusta Barna estreia show de O Dia do Peso Pesado com música, dança e teatro",
+     "link": "https://culturalizabh.com.br/index.php/2026/12/15/augusta-barna-estreia-show-de-o-dia-do-peso-pesado-com-musica-danca-e-teatro/",
+     "status": "a conferir",
+     "url": "https://culturalizabh.com.br/wp-content/uploads/og/og-50258-50261.jpg",
+     "credito": "Gavioli3"
+    },
+    {
+     "origem": "Augusta Barna estreia show O Dia do Peso Pesado",
+     "titulo_original": "Augusta Barna estreia show de O Dia do Peso Pesado com música, dança e teatro",
+     "link": "https://culturalizabh.com.br/index.php/2026/12/15/augusta-barna-estreia-show-de-o-dia-do-peso-pesado-com-musica-danca-e-teatro/",
+     "status": "a conferir",
+     "url": "https://culturalizabh.com.br/wp-content/uploads/2026/12/AugustaBarna_Foto_Gavioli3-225x300.webp",
+     "credito": "Gavioli3",
+     "legenda": "Augusta Barna"
+    }
+   ]
+  },
+  "livia-andrade": {
+   "nome": "Lívia Andrade",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Lívia Andrade é anunciada madrinha de bateria em SP",
+     "titulo_original": "Lívia Andrade é anunciada madrinha de bateria em São Paulo",
+     "link": "https://srzd.com/blog/carnaval/sao-paulo/livia-andrade-e-anunciada-madrinha-de-bateria-em-sao-paulo/",
+     "status": "a conferir",
+     "url": "https://srzd.com/wp-content/uploads/2022/08/FaUgBZzXwAAtZzS.jpg",
+     "credito": "Reprodução de TV"
+    }
+   ]
+  },
+  "mc-taya": {
+   "nome": "MC Taya",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "MC Taya",
+     "titulo_original": "MC Taya manda recado a meninas negras no rock: “Esse espaço é nosso”",
+     "link": "https://capricho.abril.com.br/entretenimento/mc-taya-manda-recado-a-meninas-negras-no-rock-esse-espaco-e-nosso/",
+     "status": "a conferir",
+     "url": "https://capricho.abril.com.br/wp-content/uploads/2026/12/CMAT-6.png?quality=85&strip=info&resize=1200,630&crop=1",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "carlinhos-brown": {
+   "nome": "Carlinhos Brown",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Carlinhos Brown fará shows no Camarote Brown em 2027",
+     "titulo_original": "Carlinhos Brown fará shows exclusivos no Camarote Brown no Carnaval 2027",
+     "link": "https://bahiasocialvip.com.br/2026/12/carlinhos-brown-fara-shows-exclusivos-no-camarote-brown-no-carnaval-2027/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/FQZK-bPI6QSVOTyc3mlPSYPIf7M=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/3/p3P6fxT9Cn2gVLau9gfA/fotos-g1-1920-x-1080-px-12-.png",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Carlinhos Brown lança remix de “Salvador Rua Primeira”",
+     "titulo_original": "Carlinhos Brown lança remix de “Salvador Rua Primeira”, com atmosfera eletrônica",
+     "link": "https://anotabahia.com/carlinhos-brown-lanca-remix-de-salvador-rua-primeira-com-atmosfera-eletronica/",
+     "status": "a conferir",
+     "url": "https://anotabahia.com/wp-content/uploads/2026/12/anotabahia-fotos-timbalada-transforma-ensaio-no-candela-em-celebracao-da-musica-baiana-carlinhos-brown--scaled-e1797598000889.jpg",
+     "credito": "Renata Marques e Dodô Villar"
+    },
+    {
+     "origem": "Carlinhos Brown lança remix de “Salvador Rua Primeira”",
+     "titulo_original": "Carlinhos Brown lança remix de “Salvador Rua Primeira”, com atmosfera eletrônica",
+     "link": "https://anotabahia.com/carlinhos-brown-lanca-remix-de-salvador-rua-primeira-com-atmosfera-eletronica/",
+     "status": "a conferir",
+     "url": "https://anotabahia.com/wp-content/uploads/2026/12/anotabahia-fotos-timbalada-transforma-ensaio-no-candela-em-celebracao-da-musica-baiana-carlinhos-brown--scaled-e1797597981278-988x1200.jpg",
+     "credito": "Renata Marques",
+     "legenda": "Carlinhos Brown"
+    },
+    {
+     "origem": "Carlinhos Brown lança remix de “Salvador Rua Primeira”",
+     "titulo_original": "Carlinhos Brown lança remix de “Salvador Rua Primeira”, com atmosfera eletrônica",
+     "link": "https://anotabahia.com/carlinhos-brown-lanca-remix-de-salvador-rua-primeira-com-atmosfera-eletronica/",
+     "status": "a conferir",
+     "url": "https://anotabahia.com/wp-content/uploads/2026/11/anotabahia-carlinhos-brown-reverencia-salvador-como-a-primeira-capital-das-americas-em-um-single-triplo-capa-single-triplo-brown-1200x1200.jpeg",
+     "credito": "Dodô Villar",
+     "legenda": "Single “Salvador Rua Primeira”, de Carlinhos Brown"
+    },
+    {
+     "origem": "Sarau du Brown recebe Teto, Claudia Leitte e Tomate",
+     "titulo_original": "Carlinhos Brown revela novas participações para o próximo Sarau du Brown; confira",
+     "link": "https://anotabahia.com/carlinhos-brown-revela-novas-participacoes-para-o-proximo-sarau-du-brown-confira/",
+     "status": "a conferir",
+     "url": "https://anotabahia.com/wp-content/uploads/2026/01/anotabahia-rascunho-automatico-carlinhos-brown-fotos--leawry-10-e1770843085587.jpeg",
+     "credito": "Leawry, Dani Valverde e Victor Mascarenhas"
+    },
+    {
+     "origem": "Sarau du Brown recebe Teto, Claudia Leitte e Tomate",
+     "titulo_original": "Carlinhos Brown revela novas participações para o próximo Sarau du Brown; confira",
+     "link": "https://anotabahia.com/carlinhos-brown-revela-novas-participacoes-para-o-proximo-sarau-du-brown-confira/",
+     "status": "a conferir",
+     "url": "https://anotabahia.com/wp-content/uploads/2026/01/anotabahia-rascunho-automatico-carlinhos-brown-fotos--leawry-10-1200x800.jpeg",
+     "credito": "Leawry",
+     "legenda": "Carlinhos Brown"
+    }
+   ]
+  },
+  "marvvila": {
+   "nome": "Marvvila",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Finais da Corte do Carnaval têm shows grátis",
+     "titulo_original": "Finais do Concurso da Corte do Carnaval terão shows gratuitos de Marvvila e Dilsinho na Cidade do Samba",
+     "link": "https://diariodorio.com/agenda/2026/12/15/finais-do-concurso-da-corte-do-carnaval-terao-shows-gratuitos-de-marvvila-e-dilsinho-na-cidade-do-samba.html",
+     "status": "a conferir",
+     "url": "https://diariodorio.com/_midias/jpg/2026/12/15/1200x675/1_whatsapp_image_2026_12_15_at_15_29_37-626564.jpeg",
+     "credito": "Riotur/Divulgação"
+    }
+   ]
+  },
+  "beth-carvalho": {
+   "nome": "Beth Carvalho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Fundec celebra 10 anos de Polo com homenagem a Beth",
+     "titulo_original": "Fundec celebra 10 anos de Polo de Música com homenagem a Beth Carvalho",
+     "link": "https://odia.ig.com.br/duque-de-caxias/2026/12/7331926-fundec-celebra-10-anos-de-polo-de-musica-com-homenagem-a-beth-carvalho.html",
+     "status": "a conferir",
+     "url": "https://odia.ig.com.br/_midias/jpg/2026/12/15/1200x750/1_9e088993c98cc6d419a364a6610b9066-39854502.jpg",
+     "credito": "Divulgação/Prefeitura de Duque de Caxias"
+    }
+   ]
+  },
+  "priscilla": {
+   "nome": "Priscilla",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Priscilla lança vinil de “Eco”, seu primeiro álbum",
+     "titulo_original": "Priscilla lança edição em vinil de “ECO”, primeiro álbum independente",
+     "link": "https://www.papelpop.com/2026/12/priscilla-lanca-edicao-em-vinil-de-eco-primeiro-album-independente/",
+     "status": "a conferir",
+     "url": "https://assets.papelpop.com/wp-content/uploads/2026/12/priscilla.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Priscilla será Cinderela em Into the Woods em SP",
+     "titulo_original": "Priscilla viverá Cinderela em \"Into the Woods\", musical que conquistou a Broadway e chega ao Brasil em 2027 com temporada em São Paulo",
+     "link": "https://www.gazetasp.com.br/entretenimento/priscilla-vivera-cinderela-em-into-the-woods-musical-que-conquistou-a-broadway-e-chega-ao-brasil-em-2027-com-temporada-em-sao-paulo/",
+     "status": "a conferir",
+     "url": "https://conteudo.imguol.com.br/c/splash/f7/2026/12/28/priscilla-e-yudi-no-bom-dia--cia-1798456787982_v2_615x300.png",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "pericles": {
+   "nome": "Péricles",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Péricles grava \"Eu Te Amo\" em versão de samba",
+     "titulo_original": "Péricles grava clássico de Chico Buarque em versão de samba",
+     "link": "https://billboard.com.br/pericles-grava-chico-buarque-versao-samba/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/09/25141529/pericles-1-1.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Péricles grava \"Eu Te Amo\" em versão de samba",
+     "titulo_original": "Péricles grava clássico de Chico Buarque em versão de samba",
+     "link": "https://billboard.com.br/pericles-grava-chico-buarque-versao-samba/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/15181155/1200px-x-630-px-47-300x158.jpg",
+     "credito": "Divulgação",
+     "legenda": "Péricles"
+    },
+    {
+     "origem": "Péricles encerra \"Voz da Consciência\" com Arlindo Cruz",
+     "titulo_original": "Péricles encerra temporada de “Voz da Consciência” com homenagem a Arlindo Cruz",
+     "link": "https://www.jornalocandeeiro.com.br/noticia-55726-periclesencerratemporadade%E2%80%9Cvozdaconsciencia%E2%80%9Dcomhomenagemaarlindocruz",
+     "status": "a conferir",
+     "url": "painel/app/images/blogCapa/55726/Cantor Péricles, Arlindino e Amadeus.jpg",
+     "credito": "Caio Duran"
+    }
+   ]
+  },
+  "mumuzinho": {
+   "nome": "Mumuzinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "UEL grava música com Mumuzinho e Rodriguinho",
+     "titulo_original": "Com a bola toda: UEL grava com Mumuzinho produzido por Rodriguinho - Massa",
+     "link": "https://jornalmassa.com.br/colunas/quebradeira/com-a-bola-toda-uel-grava-com-mumuzinho-produzido-por-rodriguinho-1350753",
+     "status": "a conferir",
+     "url": "https://d1x4bjge7r9nas.cloudfront.net/wp-content/uploads/2026/12/09174256/UEL-grava-musica-com-Mumuzinho.png",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "tokiodk": {
+   "nome": "TOKIODK",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "TOKIODK recebe certificações de ouro da Warner",
+     "titulo_original": "TOKIODK recebe certificações de ouro da Warner Music durante o Festival Rap In Cena",
+     "link": "https://www.zonasuburbana.com.br/tokiodk-recebe-certificacoes-de-ouro-da-warner-music-durante-o-festival-rap-in-cena/",
+     "status": "a conferir",
+     "url": "https://rapmidia.com.br/wp-content/uploads/2026/12/tokiodk-discos-de-ouro-equipe-rap-in-cena.webp",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "zudizilla": {
+   "nome": "Zudizilla",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Zudizilla e Josiel Konrad em O Novo Sempre Vem",
+     "titulo_original": "Zudizilla e Josiel Konrad tocam em “O Novo Sempre Vem”, da TV Cultura",
+     "link": "https://www.rapdab.com.br/2026/12/16/zudizilla-josiel-konrad-o-novo-sempre-vem/",
+     "status": "a conferir",
+     "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/zudizilla-josiel-konrad-o-novo-sempre-vem.webp",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "usher": {
+   "nome": "Usher",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Usher lança single “On Me” após dois anos",
+     "titulo_original": "Usher quebra jejum de dois anos com o single “On Me”",
+     "link": "https://concertsinbrazil.com/2026/12/16/usher-quebra-jejum-de-dois-anos-com-o-single-on-me/",
+     "status": "a conferir",
+     "url": "https://radiomixfm.com.br/wp-content/uploads/2026/12/usher.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "claudia-leitte": {
+   "nome": "Claudia Leitte",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Claudia Leitte faz ensaio de verão em Salvador",
+     "titulo_original": "Claudia Leitte decide fazer ensaio de verão em Salvador; data e local são divulgados",
+     "link": "https://www.bnews.com.br/noticias/entretenimento/claudia-leitte-decide-fazer-ensaio-de-verao-em-salvador-data-e-local-sao-divulgados.html",
+     "status": "a conferir",
+     "url": "https://www.bnews.com.br/media/uploads/2026/12/claudia-leitte.jpeg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Claudia Leitte lança \"AdoraRei\" com Padre Fábio",
+     "titulo_original": "Claudia Leitte lança \"AdoraRei\" em parceria com Padre Fábio de Melo",
+     "link": "https://nn1.com.br/2026/12/17/claudia-leitte-lanca-adorarei-em-parceria-com-padre-fabio-de-melo",
+     "status": "a conferir",
+     "url": "https://nn1.com.br/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjU1NDI1LCJwdXIiOiJibG9iX2lkIn19--6cb8cb019fe9b7f1e6c3e757fd379d906ed937e5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbMTIwMCwxMjAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODAsImJhY2tncm91bmQiOlsyNTUsMjU1LDI1NV19fSwicHVyIjoidmFyaWF0aW9uIn19--cf12275196f465ac2a78caadc2f86645b6683a39/1620-entretenimento-claudia-leitte-adorarei.jpg",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "veigh": {
+   "nome": "Veigh",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Veigh ultrapassa 12 milhões de ouvintes no Spotify",
+     "titulo_original": "Veigh ultrapassa 12 milhões de ouvintes e lidera chart do rap nacional no Spotify",
+     "link": "https://www.rapdab.com.br/2026/12/16/veigh-12-milhoes-ouvintes-spotify/?amp=1",
+     "status": "a conferir",
+     "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/veigh-12-milhoes-ouvintes-rapper-mais-ouvido.webp",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "duda-almeida": {
+   "nome": "Duda Almeida",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Duda Almeida será destaque da Beija-Flor em 2027",
+     "titulo_original": "Duda Almeida, de 'Quem Ama Cuida', é anunciada como destaque da Beija-Flor para o Carnaval 2027",
+     "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/duda-almeida-de-quem-ama-cuida-e-anunciada-como-destaque-da-beija-flor-para-o-carnaval-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-quem.glbimg.com/k7kgk0zQAcVcNLw-OP6Q_63ei9A=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/u/o/MEnn2iSoa6utAS9L5MNQ/duda-2-.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Duda Almeida será destaque da Beija-Flor em 2027",
+     "titulo_original": "Duda Almeida, de 'Quem Ama Cuida', é anunciada como destaque da Beija-Flor para o Carnaval 2027",
+     "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/duda-almeida-de-quem-ama-cuida-e-anunciada-como-destaque-da-beija-flor-para-o-carnaval-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-quem.glbimg.com/YZVEbRrZUqlx2ZQQ0PTXA0qdkQo=/0x0:756x1194/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/l/Z/bN3s38S8a4mfiItrd5qA/captura-de-tela-2026-12-16-as-17.22.01.png",
+     "credito": "Divulgação",
+     "legenda": "Duda Almeida é anunciada na Beija-Flor"
+    },
+    {
+     "origem": "Duda Almeida será destaque da Beija-Flor em 2027",
+     "titulo_original": "Duda Almeida, de 'Quem Ama Cuida', é anunciada como destaque da Beija-Flor para o Carnaval 2027",
+     "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/duda-almeida-de-quem-ama-cuida-e-anunciada-como-destaque-da-beija-flor-para-o-carnaval-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-quem.glbimg.com/KEh5HAZsADXSSGmh_DTfxGBTtuQ=/0x0:760x1196/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/v/K/Wyis3GTUypkizdgD2HtQ/captura-de-tela-2026-12-16-as-17.21.54.png",
+     "credito": "Divulgação",
+     "legenda": "Duda Almeida é anunciada na Beija-Flor"
+    }
+   ]
+  },
+  "zeh-palito": {
+   "nome": "Zéh Palito",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Zéh Palito expõe obras gratuitas no Sesc Belenzinho",
+     "titulo_original": "Entre cores, afetos e ancestralidade negra: Zéh Palito apresenta exposição gratuita no Sesc Belenzinho",
+     "link": "https://espacodopovo.com.br/entre-cores-afetos-e-ancestralidade-negra-zeh-palito-apresenta-exposicao-gratuita-no-sesc-belenzinho/",
+     "status": "a conferir",
+     "url": "https://espacodopovo.com.br/wp-content/uploads/2026/12/zeh-palito-5-horizontal.jpg",
+     "credito": "Alexandre de Maio e s: Alexandre de Maio"
+    }
+   ]
+  },
+  "olodum": {
+   "nome": "Olodum",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Rio: Olodum e Serjão Loroza em shows grátis",
+     "titulo_original": "Rio: Olodum e Serjão Loroza fazem shows grátis na Pequena África em 18 e 19 de dezembro",
+     "link": "https://abihrj.com.br/noticias/rio-olodum-serjao-loroza-pequena-africa-ceap-18-19-dezembro-2026",
+     "status": "a conferir",
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/12/rio-serjao-loroza-mostra-ubuntu-carioca-pequena-africa-dezembro-2026.webp",
+     "credito": "Vitor Vieira/Divulgação"
+    },
+    {
+     "origem": "Timbalada e Olodum juntos no Festival de Verão",
+     "titulo_original": "Encontro inédito entre Timbalada e Olodum é destaque do Festival de Verão 2027",
+     "link": "https://www.correio24horas.com.br/em-alta/encontro-inedito-entre-timbalada-e-olodum-e-destaque-do-festival-de-verao-2027-1226",
+     "status": "a conferir",
+     "url": "https://midias.correio24horas.com.br/2026/12/16/timbalada-e-olodum-dividem-o-palco-do-festival-de-verao-no-domingo-3502631.jpeg",
+     "credito": "Sora Maia/CORREIO"
+    }
+   ]
+  },
+  "seu-jorge": {
+   "nome": "Seu Jorge",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Jota.pê divide palco com Seu Jorge em alto-mar",
+     "titulo_original": "Jota.pê realiza sonho ao dividir o palco com Seu Jorge em alto-mar",
+     "link": "https://soumaispop.com.br/2026/12/17/jota-pe-realiza-sonho-ao-dividir-o-palco-com-seu-jorge-em-alto-mar/",
+     "status": "a conferir",
+     "url": "https://revistafactual.com.br/wp-content/uploads/2026/12/dominguinho-foto-kaio-cesar-divulgacao.jpg",
+     "credito": "Kaio Cesar/divulgação"
+    },
+    {
+     "origem": "Seu Jorge lança versão inédita de As Curvas da Estrada de Santos",
+     "titulo_original": "Seu Jorge lança versão inédita de “As Curvas da Estrada de Santos” no Natal; gravação de 2013 homenageia Roberto Carlos",
+     "link": "https://www.jornaldorap.com.br/noticias/seu-jorge-lanca-versao-inedita-de-as-curvas-da-estrada-de-santos-no-natal-gravacao-de-2013-homenageia-roberto-carlos/",
+     "status": "a conferir",
+     "url": "https://www.jornaldorap.com.br/wp-content/uploads/2026/12/foto-destaque-seu-jorge.jpeg",
+     "credito": "Eduardo Ferreira / Créditos: Vinny Campos"
+    }
+   ]
+  },
+  "tais-araujo": {
+   "nome": "Taís Araújo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Taís Araújo estreia solo teatral \"Mudando de Pele\"",
+     "titulo_original": "Taís Araújo chega a Brasília com “Mudando de Pele” e reflete sobre a liberdade de ser quem se é",
+     "link": "https://jornaldebrasilia.com.br/viva/teatro-danca/tais-araujo-chega-a-brasilia-com-mudando-de-pele-e-reflete-sobre-a-liberdade-de-ser-quem-se-e/",
+     "status": "a conferir",
+     "url": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/17061648/040A9198-scaled.jpg",
+     "credito": "Pedro Napolinario"
+    },
+    {
+     "origem": "Taís Araújo leva \"Mudando de Pele\" a Salvador",
+     "titulo_original": "Taís Araújo traz espetáculo a Salvador em janeiro com ingressos a partir de R$ 15",
+     "link": "https://aloalobahia.com/noticias/2026/12/20/tais-araujo-traz-espetaculo-a-salvador-em-janeiro-com-ingressos-a-partir-de-r-15-2/",
+     "status": "a conferir",
+     "url": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/mudando-de-pele-3-c3f8331a.webp",
+     "credito": "Reprodução/CCBB"
+    }
+   ]
+  },
+  "luiz-gonzaga": {
+   "nome": "Luiz Gonzaga",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ocupação Luiz Gonzaga abre no Itaú Cultural",
+     "titulo_original": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/IKDeL9g5fMcn6yMUY6roz4U0LyY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/07.luizgonzaga_1950_fotoacervopaulovanderley.jpg?itok=MegnyG-N",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "meraki-nina": {
+   "nome": "Meraki Nina",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Meraki Nina lança especial de R&B com banda ao vivo",
+     "titulo_original": "Conheça Meraki Nina, artista que está impulsionando o R&B no Brasil",
+     "link": "https://rollingstone.com.br/musica/conheca-meraki-nina/",
+     "status": "a conferir",
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/meraki-nina-Gabriela-Fakih-rolling-stone.jpg",
+     "credito": "Gabriela Fakih"
+    },
+    {
+     "origem": "Meraki Nina lança especial de R&B com banda ao vivo",
+     "titulo_original": "Conheça Meraki Nina, artista que está impulsionando o R&B no Brasil",
+     "link": "https://rollingstone.com.br/musica/conheca-meraki-nina/",
+     "status": "a conferir",
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/meraki-nina-Gabriela-Fakih-rolling-stone-luccas.png",
+     "credito": "Gabriela Fakih",
+     "legenda": "Meraki Nina e Luccas Carlos ("
+    },
+    {
+     "origem": "Meraki Nina lança especial de R&B com banda ao vivo",
+     "titulo_original": "Conheça Meraki Nina, artista que está impulsionando o R&B no Brasil",
+     "link": "https://rollingstone.com.br/musica/conheca-meraki-nina/",
+     "status": "a conferir",
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/meraki-nina-Gabriela-Fakih-rolling-stone-maui.png",
+     "credito": "Gabriela Fakih",
+     "legenda": "Meraki Nina e Maui ("
+    }
+   ]
+  },
+  "budah": {
+   "nome": "BUDAH",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "BUDAH estreia no funk melody com Buchecha",
+     "titulo_original": "BUDAH estreia no funk melody com Buchecha em “Deusa Cintilante”",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/budah-buchecha-deusa-cintilante-funk-melody/",
+     "status": "a conferir",
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/budah-kadu-soares-rolling-stone.jpg",
+     "credito": "Kadu Soares"
+    }
+   ]
+  },
+  "psirico": {
+   "nome": "Psirico",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Psirico leva Ivete Sangalo ao Psi Gira em Salvador",
+     "titulo_original": "Psirico recebe Ivete Sangalo, Rachel Reis e mais artistas em ensaio nesta sexta (18) em Salvador",
+     "link": "https://aloalobahia.com/noticias/2026/12/17/psirico-recebe-ivete-sangalo-rachel-reis-e-mais-artistas-em-ensaio-nesta-sexta-18-em-salvador/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/utwOUwRMpOLJC2nVDJQlOXurOX8=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/g/AbCanaSE2R4ygkHKLmMg/acidente-aconteceu-em-trecho-da-ba-262-no-sudoeste-do-estado.-2026-12-11t180946.748.jpg",
+     "credito": "Reprodução/Redes Sociais"
+    },
+    {
+     "origem": "Psi Gira: Psirico reúne Ivete e Ed City no Pelourinho",
+     "titulo_original": "Psi Gira: Psirico reúne Ivete, Ed City, Rachel Reis e Escandurras em noite de casa cheia na capital baiana",
+     "link": "https://seliguebahia.com.br/entretenimento/psi-gira-psirico-reune-ivete-ed-city-rachel-reis-e-escandurras-em-noite-de-casa-cheia-na-capital-baiana/",
+     "status": "a conferir",
+     "url": "https://midias.correio24horas.com.br/2026/12/17/auto-upload-3503678.png",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "zaynara": {
+   "nome": "Zaynara",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Zaynara lança single com Melody Marcante e clipe",
+     "titulo_original": "Zaynara lança single inspirado no Melody Marcante; ouça",
+     "link": "https://dol.com.br/entretenimento/musica/971301/zaynara-lanca-single-inspirado-no-melody-marcante-ouca",
+     "status": "a conferir",
+     "url": "https://glp4.com/imagem-social/posts/2026/12/14588_zaynara-prepara-lancamento-de-invisivel-so-pra-ti-e-abre-novo-capitulo-em-sua-carreira-9a8fcb48.png.jpg?v=og4-1797425810-l0",
+     "credito": "Reprodução"
+    },
+    {
+     "origem": "Zaynara lança single e clipe gravado no Porto",
+     "titulo_original": "Zaynara presenteia fãs com single inédito e videoclipe gravado em Portugal",
+     "link": "https://www.papelpop.com/2026/12/zaynara-presenteia-fas-com-single-inedito-e-videoclipe-gravado-em-portugal/",
+     "status": "a conferir",
+     "url": "https://assets.papelpop.com/wp-content/uploads/2026/12/zaynara-portugal-650x386.jpg",
+     "credito": "Álvaro Bellini"
+    },
+    {
+     "origem": "Zaynara entra na lista Forbes Under 30",
+     "titulo_original": "Zaynara entra na lista Forbes Under 30 e ganha destaque nacional",
+     "link": "https://www.oliberal.com/cultura/zaynara-entra-na-lista-forbes-under-30-e-ganha-destaque-nacional-1.1206655",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/lbJrhX5MuDvs_GJ5FwT17DnXnbI=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/O/vluGx4RFWqIvRB4z85KA/zaynara-com-look-normando-para-grammy-latino-2026-credito-ita-mazzutti-00.jpg",
+     "credito": "Divulgação/Ita Mazzutti"
+    }
+   ]
+  },
+  "camaleoa": {
+   "nome": "Camaleoa",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Camaleoa vence WME Awards 2026 como Revelação",
+     "titulo_original": "Camaleoa vence o WME Awards 2026 como Revelação",
+     "link": "https://billboard.com.br/camaleoa-wme-revelacao-barrastar-fortaleza/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/11/11152223/camaleoa-4.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Camaleoa vence WME Awards 2026 como Revelação",
+     "titulo_original": "Camaleoa vence o WME Awards 2026 como Revelação",
+     "link": "https://billboard.com.br/camaleoa-wme-revelacao-barrastar-fortaleza/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/11/11152219/camaleoa-3.jpg",
+     "credito": "Divulgação",
+     "legenda": "Camaleoa (URIS/"
+    }
+   ]
+  },
+  "joyce-melo": {
+   "nome": "Joyce Melo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Joyce Melo vence WME Awards com Pagode Por Elas",
+     "titulo_original": "Joyce Melo vence WME Awards 2026 pelo Pagode Por Elas",
+     "link": "https://portalsoteropreta.com.br/2026/12/17/joyce-melo-vence-wme-awards-pagodao/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/qkEeghg50_O-4R4zTAn14fxK7Jo=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/q/Ra1h4sQWSCDxxBdweelQ/novo-projeto-2026-12-17t160902.022.jpg",
+     "credito": "Jorge Daux/Reprodução/Redes Sociais"
+    },
+    {
+     "origem": "Joyce Melo, do Pagode Por Elas, recebe prêmio",
+     "titulo_original": "Bahia no pódio: Fundadora da \"Pagode Por Elas\", ganha prêmio nacional - Massa",
+     "link": "https://jornalmassa.com.br/colunas/quebradeira/bahia-no-podio-fundadora-da-pagode-por-elas-ganha-premio-nacional-1350971",
+     "status": "a conferir",
+     "url": "https://www.faroldabahia.com.br/farol-arquivos-e-imagens/fotos/farol_noticias/248681/IMAGEM_NOTICIA_0.jpg?v=ed970d34bcb4ad136a260966a78d56f6",
+     "credito": "Reprodução/ Redes Sociais de Pitty e Joyce Melo"
+    }
+   ]
+  },
+  "g-a": {
+   "nome": "G.A",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "G.A chega a 10 milhões de ouvintes no Spotify",
+     "titulo_original": "G.A chega a 10 milhões de ouvintes no Spotify",
+     "link": "https://rapmidia.com.br/ga-rapper-10-milhoes-ouvintes-spotify/",
+     "status": "a conferir",
+     "url": "https://rapmidia.com.br/wp-content/uploads/2026/12/ga-rapper-supernova-carro.webp",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "dira-paes": {
+   "nome": "Dira Paes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Dira Paes é anunciada na comissão de frente da Beija-Flor",
+     "titulo_original": "Dira Paes é anunciada como destaque da Beija-Flor pro Carnaval 202",
+     "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/dira-paes-e-anunciada-como-destaque-da-beija-flor-pro-carnaval-202.ghtml",
+     "status": "a conferir",
+     "url": "https://imagem.natelinha.uol.com.br/original/dira-paes-atuacao-da-semana-la-na-minha-terra_3800.jpeg",
+     "credito": "Reprodução/Globo"
+    }
+   ]
+  },
+  "marcio-victor": {
+   "nome": "Márcio Victor",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Márcio Victor canta Chico Buarque no Chico 2.0",
+     "titulo_original": "Márcio Victor explica conexão com Chico Buarque em novo projeto: “Vi a minha história”",
+     "link": "https://www.bnews.com.br/noticias/entretenimento/marcio-victor-explica-conexao-com-chico-buarque-em-novo-projeto-vi-a-minha-historia.html",
+     "status": "a conferir",
+     "url": "https://www.bnews.com.br/media/uploads/2026/12/marcio-victor2.jpg",
+     "credito": "Vitor Pereira/AgNews e Divulgação"
+    },
+    {
+     "origem": "Cortejo Afro faz pré-Réveillon no Pelourinho",
+     "titulo_original": "Cortejo Afro recebe Márcio Victor em pré-Réveillon no Pelourinho nesta segunda-feira",
+     "link": "https://muitainformacao.com.br/cultura/cortejo-afro-recebe-marcio-victor-em-pre-reveillon-no-pelourinho-nesta-segunda-feira/",
+     "status": "a conferir",
+     "url": "https://uploads.muitainformacao.com.br/2026/12/Cortejo-Afro-recebe-Marcio-Victor-como-convidado-especial-em-Pre-Reveillon-no-Pelourinho.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "calcinha-preta": {
+   "nome": "Calcinha Preta",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Calcinha Preta lança versão de clássico de Natal",
+     "titulo_original": "Calcinha Preta grava versão em português de sucesso de Mariah Carey para o Natal",
+     "link": "https://vox90.com.br/2026/12/18/calcinha-preta-grava-versao-em-portugues-de-sucesso-de-mariah-carey-para-o-natal",
+     "status": "a conferir",
+     "url": "https://vox90.com.br/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjU2NTU5LCJwdXIiOiJibG9iX2lkIn19--35e1f4766513a3635c752515dc6d5840c760cc8f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbMTIwMCwxMjAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODAsImJhY2tncm91bmQiOlsyNTUsMjU1LDI1NV19fSwicHVyIjoidmFyaWF0aW9uIn19--cf12275196f465ac2a78caadc2f86645b6683a39/Screenshot_8.png",
+     "credito": "Reprodução/ Instagram"
+    }
+   ]
+  },
+  "anderson-shon": {
+   "nome": "Anderson Shon",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Anderson Shon ganha HQMIX pela terceira vez",
+     "titulo_original": "Anderson Shon ganha o Oscar dos Quadrinhos no Brasil pela terceira vez",
+     "link": "https://portalsoteropreta.com.br/2026/12/18/anderson-shon-ganha-o-oscar-dos-quadrinhos-no-brasil-pela-terceira-vez/",
+     "status": "a conferir",
+     "url": "https://portalsoteropreta.com.br/wp-content/uploads/2026/12/Anderson-Shon-e1797600837847-1000x600.png",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "edi-rock": {
+   "nome": "Edi Rock",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Edi Rock lança EP de 1999 no streaming",
+     "titulo_original": "Edi Rock, dos Racionais, lança EP de 1999 pela primeira vez no streaming; ouça",
+     "link": "https://www.terra.com.br/diversao/musica/edi-rock-dos-racionais-lanca-ep-de-1999-pela-primeira-vez-no-streaming-ouca,f7f8c98ca19c0a34c605e6f24b008bdbn6w5a04v.html",
+     "status": "a conferir",
+     "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/1891716737-edi-rock-em-apresentacao-foto-reproducao.png",
+     "credito": "Reprodução / Rolling Stone Brasil"
+    }
+   ]
+  },
+  "daniela-mercury": {
+   "nome": "Daniela Mercury",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Daniela Mercury lança “Oyá por Nós” para o Carnaval",
+     "titulo_original": "Daniela Mercury lança aposta para o Carnaval 2027 inspirada em samba da Mangueira; ouça ‘Oyá por nós’",
+     "link": "http://doistercos.com.br/daniela-mercury-lanca-aposta-para-o-carnaval-2027-inspirada-em-samba-da-mangueira-ouca-oya-por-nos/",
+     "status": "a conferir",
+     "url": "http://doistercos.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.07.11-570x600.jpeg",
+     "credito": "Jonas Santos"
+    },
+    {
+     "origem": "Pôr do Som 2027 celebra força feminina em Salvador",
+     "titulo_original": "Pôr do Som 2027: Daniela Mercury celebra a força das mulheres e reverencia Iansã na 27ª edição do espetáculo no Farol da Barra",
+     "link": "http://doistercos.com.br/por-do-som-2027-daniela-mercury-celebra-a-forca-das-mulheres-e-reverencia-iansa-na-27a-edicao-do-espetaculo-no-farol-da-barra/",
+     "status": "a conferir",
+     "url": "http://doistercos.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.23.48-570x600.jpeg",
+     "credito": "Jonas Santos"
+    }
+   ]
+  },
+  "pretovivo": {
+   "nome": "PretoVivo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "PretoVivo vence Slam BR e vai ao Aby Ayala",
+     "titulo_original": "PretoVivo conquista título nacional de Slam e vai representar o Brasil nas Américas",
+     "link": "https://portaldorapnacional.com.br/pretovivo-conquista-titulo-nacional-de-slam-e-vai-representar-o-brasil-nas-americas/",
+     "status": "a conferir",
+     "url": "https://portaldorapnacional.com.br/wp-content/uploads/2026/12/13d90091-37e3-4507-88e3-3f140d863b83.jpeg",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "adl": {
+   "nome": "ADL",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "ADL anuncia álbum Favela Vive 10 Anos",
+     "titulo_original": "ADL anuncia “Favela Vive 10 Anos”, álbum de encerramento da série com 10 faixas e 40 convidados",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/adl-anuncia-favela-vive-10-anos-encerramento-data/",
+     "status": "a conferir",
+     "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/adl-anuncia-favela-vive-10-anos-album.webp",
+     "credito": "favelaviveoficiall"
+    }
+   ]
+  },
+  "leticia-vitoria": {
+   "nome": "Letícia Vitória",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Letícia Vitória lança álbum de estreia com R&B",
+     "titulo_original": "Letícia Vitória lança álbum de estreia \"O Que Só Tem Em Mim\" com Lionel e Cly G",
+     "link": "https://portalrapmais.com/leticia-vitoria-o-que-so-tem-em-mim/",
+     "status": "a conferir",
+     "url": "https://midia26.b-cdn.net/2026/12/leticia-vitoria-o-que-so-tem-em-mim-capa.jpg?aspect_ratio=40:21&width=1200&format=jpeg&quality=85&upscaling=resampling",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "joao-gomes": {
+   "nome": "João Gomes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "João Gomes lança álbum e documentário ao vivo",
+     "titulo_original": "João Gomes lança álbum e documentário do show no Rock in Rio 2026",
+     "link": "https://conexao424.com.br/joao-gomes-documenta-em-album-e-filme-o-show-festivo-em-que-celebrou-a-musica-nordestina-no-rock-in-rio-2026/",
+     "status": "a conferir",
+     "url": "https://conexao424.com.br/wp-content/uploads/2026/12/joao-gomes-documenta-em-album-e-filme-o-show-festivo-em-que-celebrou-a-musica-nordestina-no-rock-in-rio-2026-1797670974.jpg",
+     "credito": "Reprodução/g1 Pop & Arte"
+    },
+    {
+     "origem": "João Gomes lança Frevo Mulher com Maestro Spok",
+     "titulo_original": "João Gomes – Frevo Mulher",
+     "link": "https://www2.trendyhiphop.com/songs/joao-gomes-frevo-mulher/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/IpxWDPZcPPtLQthPN_AlNaoPyuA=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/r/oL4JNiSICpw379VjMs7A/rafael-aroeira-102.jpg",
+     "credito": "Rafael Aroeira / Divulgação"
+    }
+   ]
+  },
+  "lineker-pereira": {
+   "nome": "Lineker Pereira",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Lineker Pereira lança EP Veludo Solar em Juazeiro",
+     "titulo_original": "Lineker Pereira lança Veludo Solar, EP que leva o calor do sertão e as águas do Velho Chico às plataformas",
+     "link": "https://www.redegn.com.br/?sessao=noticia&cod_noticia=226813",
+     "status": "a conferir",
+     "url": "https://www.redegn.com.br/ckfinder/userfiles/images/Lineker(1).jpg",
+     "credito": "Kira Duarte"
+    }
+   ]
+  },
+  "rebeca-andrade": {
+   "nome": "Rebeca Andrade",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Rebeca Andrade é tricampeã mundial do salto",
+     "titulo_original": "Como Rebeca Andrade conquistou o tri mundial do salto em Roterdã",
+     "link": "https://www.band.com.br/esportes/mais-esportes/como-rebeca-andrade-conquistou-o-tri-mundial-do-salto-em-roterda",
+     "status": "a conferir",
+     "url": "https://s2-oglobo.glbimg.com/bKSXkvUbYGX0PEItQ7tvg74NDRA=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/g/1/HrDjAzTG6lQpMYmEMcJg/montagem-1797448267069.jpg",
+     "credito": "Fotos de Reprodução/Instagram"
+    }
+   ]
+  },
+  "fabi-oliveira": {
+   "nome": "Fabi Oliveira",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Morre cantora Fabi Oliveira, da Banda Young, aos 48",
+     "titulo_original": "Fabi Oliveira (1978 - 2026) - Morre cantora Fabi Oliveira, ex-participante do The Voice, aos 48 anos",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-cantora-fabi-oliveira-ex-participante-do-the-voice-aos-48-anos.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/19/17976916876b269927a8d3d_1797691687_3x2_lg.jpg",
+     "credito": "Reprodução"
+    },
+    {
+     "origem": "Morre cantora Fabi Oliveira, da Banda Young, aos 48",
+     "titulo_original": "Fabi Oliveira (1978 - 2026) - Morre cantora Fabi Oliveira, ex-participante do The Voice, aos 48 anos",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-cantora-fabi-oliveira-ex-participante-do-the-voice-aos-48-anos.shtml",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/19/17976916876b269927a8d3d_1797691687_3x2_md.jpg",
+     "credito": "Reprodução",
+     "legenda": "Cantora Fabi Oliveira"
+    }
+   ]
+  },
+  "nauana-silva": {
+   "nome": "Nauana Silva",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Nauana Silva vence russa e leva ouro no World Masters",
+     "titulo_original": "Nauana Silva vence russa e conquista ouro no World Masters de Judô",
+     "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/nauana-silva-vence-russa-e-conquista-ouro-no-world-masters-de-judo/",
+     "status": "a conferir",
+     "url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Nauana-Silva-e1797692393121.jpg?w=917&h=517&crop=1",
+     "credito": "Reprodução/Instagram"
+    }
+   ]
+  },
+  "ana-clara": {
+   "nome": "Ana Clara",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ana Clara participa de Resenha do Brito",
+     "titulo_original": "Ana Clara participa de ‘Resenha do Brito’ com versões; veja aqui",
+     "link": "https://billboard.com.br/ana-clara-participa-resenha-do-brito-com-versoes/",
+     "status": "a conferir",
+     "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/FotoJet-4-5.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+     "credito": "Reprodução | Instagram"
+    }
+   ]
+  },
+  "gabriel-medina": {
+   "nome": "Gabriel Medina",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Gabriel Medina conquista o tetra mundial de surfe",
+     "titulo_original": "Gabriel Medina faz história no Havaí, conquista o tetra e se torna o maior campeão brasileiro do surfe mundial",
+     "link": "https://muitainformacao.com.br/esporte/gabriel-medina-tetracampeao-mundial-surfe-pipeline-wsl/",
+     "status": "a conferir",
+     "url": "https://uploads.muitainformacao.com.br/2026/12/Gabriel-Medina.jpg",
+     "credito": "Reprodução/Instagram: @wsl"
+    }
+   ]
+  },
+  "chico-buarque": {
+   "nome": "Chico Buarque",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "MD Chefe lança \"Jorge Maravilha 2.0\" com sample",
+     "titulo_original": "“Jorge Maravilha 2.0”: Chico Buarque com sample de “Negro Drama”",
+     "link": "https://rapmidia.com.br/md-chefe-jorge-maravilha-2-0-chico-buarque-negro-drama/",
+     "status": "a conferir",
+     "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/chico-2-rolling-stone.jpg",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Chico Buarque recebe Prêmio Camões em Sintra",
+     "titulo_original": "Chico Buarque recebe prêmio Camões em cerimônia com Lula e presidente de Portugal",
+     "link": "https://www.portalviu.com.br/cultura-entretenimento/chico-buarque-recebe-premio-camoes-em-cerimonia-com-lula-e-presidente-de-portugal",
+     "status": "a conferir",
+     "url": "https://neofeed.com.br/wp-content/uploads/2026/12/mario-prata-chico-divulgacao.jpeg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "z-africa-brasil": {
+   "nome": "Z'África Brasil",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Z’África Brasil lança single “O Rap Manda”",
+     "titulo_original": "Z’África Brasil lança “O Rap Manda” e anuncia retorno ao álbum após quase uma década",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/zafrica-brasil-o-rap-manda-retorno-album/",
+     "status": "a conferir",
+     "url": "https://www.jornaldorap.com.br/wp-content/uploads/2026/12/Capa-Zafrica.jpeg",
+     "credito": "Paola Vianna"
+    }
+   ]
+  },
+  "nara-leao": {
+   "nome": "Nara Leão",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "TV Brasil exibe tributo a Nara Leão",
+     "titulo_original": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/KdkcQRmT2qTv7kV3a3Hv9x3GxJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/recordar-tv-nara-leao-1983-chao-de-estrelas-03-credito-acervo-tve-rj-2.jpg?itok=1-iur46y",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "ana-luiza-carneiro": {
+   "nome": "Ana Luiza Carneiro",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ana Luiza Carneiro é primeira princesa do Carnaval-RJ",
+     "titulo_original": "Amazonense Ana Luiza Carneiro é eleita primeira princesa do Carnaval do Rio 2027",
+     "link": "https://ochefaodanoticia.com.br/cultura/amazonense-ana-luiza-carneiro-primeira-princesa-carnaval-rio-2027/",
+     "status": "a conferir",
+     "url": "https://ochefaodanoticia.com.br/wp-content/uploads/2026/12/portal-16x9-87.jpg",
+     "credito": "Divulgação/Riotur"
+    }
+   ]
+  },
+  "pabllo-vittar": {
+   "nome": "Pabllo Vittar",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Posse de Lula terá Pabllo Vittar, Liniker e mais",
+     "titulo_original": "Ney Matogrosso, Pabllo Vittar, Alceu Valença e outros artistas: veja novos nomes anunciados para posse de Lula",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/DPIT3LoaSM8a3jz7ZZD0YReuO4E=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/o/cyLmnMQhedgtVwNA5J7A/h1040-yt-live-lula-sabado-12122026-frame-114000.jpeg",
+     "credito": "Reprodução/Youtube"
+    }
+   ]
+  },
+  "manu-bahtidao": {
+   "nome": "Manu Bahtidão",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Manu Bahtidão sofre queimaduras em show no AM",
+     "titulo_original": "Manu Bahtidão sofre queimaduras durante show no Amazonas e relata susto com fogos de artifício",
+     "link": "https://fatoamazonico.com.br/manu-bahtidao-sofre-queimaduras-durante-show-no-amazonas-e-relata-susto-com-fogos-de-artificio/",
+     "status": "a conferir",
+     "url": "https://fatoamazonico.com.br/wp-content/uploads/2026/12/batiadao.jpg",
+     "credito": "reprodução"
+    }
+   ]
+  },
+  "arthur-espindola": {
+   "nome": "Arthur Espíndola",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Arthur Espíndola e Dudu Nobre fazem show grátis em Belém",
+     "titulo_original": "Arthur Espíndola e Dudu Nobre fazem show de samba gratuito no Natal em Belém",
+     "link": "https://diariodopara.com.br/entretenimento/voce/dudu-nobre-e-arthur-espindola-fazem-show-gratuito-de-natal-no-porto-futuro-em-belem-veja-a-programacao/",
+     "status": "a conferir",
+     "url": "https://www.marica.rj.gov.br/wp-content/uploads/2026/12/55667250414_8ff85d14af_o-scaled.jpg",
+     "credito": "Bernardo Gomes"
+    }
+   ]
+  },
+  "raissa-souza": {
+   "nome": "Raíssa Souza",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Barroca confirma Raíssa Souza como musa em 2027",
+     "titulo_original": "Barroca confirma Raíssa Souza em seu desfile no Carnaval 2027",
+     "link": "https://srzd.com/blog/carnaval/sao-paulo/barroca-confirma-raissa-souza-em-seu-desfile-no-carnaval-2027/",
+     "status": "a conferir",
+     "url": "https://srzd.com/wp-content/uploads/2026/12/SnapInsta-Ai_3917970471420804957-1-scaled.jpg",
+     "credito": "Reprodução/Instagram"
+    }
+   ]
+  },
+  "salgadinho": {
+   "nome": "Salgadinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Sexta do Samba 2027 em Presidente Prudente",
+     "titulo_original": "Salgadinho se apresenta durante programação do Sexta do Samba 2027 em Presidente Prudente; confira",
+     "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/20/salgadinho-se-apresenta-durante-programacao-do-sexta-do-samba-2027-em-presidente-prudente-confira.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/gtj2cRQEkMRLXqPkqyWxNZrXXQo=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/o/xo0ztMQdygDwVfWv9jGw/formato-padrao-imagens-g1-2026-06-02t155600.477.png",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "eduardo-taddeo": {
+   "nome": "Eduardo Taddeo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Eduardo Taddeo: 12 anos de A Fantástica Fábrica",
+     "titulo_original": "Há 12 anos, Eduardo Taddeo lançava “A Fantástica Fábrica de Cadáver”, seu primeiro disco solo",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/eduardo-taddeo-fantastica-fabrica-de-cadaver-12-anos/",
+     "status": "a conferir",
+     "url": "https://espacodopovo.com.br/wp-content/uploads/2026/12/face-da-morte-30-anos.jpg",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "natacha-horana": {
+   "nome": "Natacha Horana",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Natacha Horana é anunciada musa da Portela",
+     "titulo_original": "Natacha Horana é anunciada musa da Portela e vai desfilar no Rio e em São Paulo no Carnaval 2027",
+     "link": "https://gshow.globo.com/carnaval/2027/noticia/natacha-horana-e-anunciada-musa-da-portela-e-vai-desfilar-no-rio-e-em-sao-paulo-no-carnaval-2027.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-gshow.glbimg.com/or_sKpxIy_K2uFqF6KOqZbU3ClQ=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/8/W/Uk9R8SQAab2oo0FLunNw/montagens-gshow-2026-12-20t192640.027.png",
+     "credito": "Reprodução / Instagram"
+    }
+   ]
+  },
+  "mc-cabelinho": {
+   "nome": "MC Cabelinho",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "MC Cabelinho lança clipe de “Pontas no Cinzeiro”",
+     "titulo_original": "MC Cabelinho lança clipe de “Pontas no Cinzeiro”, faixa do álbum “ESCORPIÃO”",
+     "link": "https://www.jornaldorap.com.br/noticias/mc-cabelinho-clipe-pontas-no-cinzeiro-album-escorpiao/",
+     "status": "a conferir",
+     "url": "https://s2-quem.glbimg.com/6oyaZihPtySndi_7rTXNWiOBBms=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/I/t/Al2KyHQp6UhNFltjlYcA/design-sem-nome-16-.jpg",
+     "credito": "Reprodução/Instagram"
+    }
+   ]
+  },
+  "chris-lima": {
+   "nome": "Chris Lima",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Chris Lima lança single R&B \"Câmera Lenta\"",
+     "titulo_original": "Chris Lima apresenta seu R&B com referências vintage no single “Câmera Lenta”",
+     "link": "https://conexaomagazine.com.br/chris-lima-apresenta-seu-rb-com-referencias-vintage-no-single-camera-lenta/",
+     "status": "a conferir",
+     "url": "https://cadernopop.com.br/wp-content/uploads/2026/12/Chris-Lima-Credito_Bells-3_Easy-Resize.com_.jpg",
+     "credito": "Bells"
+    }
+   ]
+  },
+  "lil-wayne": {
+   "nome": "Lil Wayne",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Lil Wayne terá cinebiografia com Jonah Hill e A24",
+     "titulo_original": "Lil Wayne terá cinebiografia produzida por Jonah Hill e A24",
+     "link": "https://www.jornaldorap.com.br/rap-internacional/lil-wayne-tera-cinebiografia-produzida-por-jonah-hill-e-a24/",
+     "status": "a conferir",
+     "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/lil-wayne-cinebiografia-jonah-hill.webp",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "valeria-paiva": {
+   "nome": "Valéria Paiva",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Valéria Paiva canta Gal Costa no Theatro da Paz",
+     "titulo_original": "Valéria Paiva homenageia Gal Costa em espetáculo no Theatro da Paz",
+     "link": "https://estadodoparaonline.com/valeria-paiva-homenageia-gal-costa-em-espetaculo-no-theatro-da-paz/",
+     "status": "a conferir",
+     "url": "https://estadodoparaonline.com/wp-content/uploads/2026/12/2c0a5053-corte-1024x576.jpg",
+     "credito": "reprodução/ Divulgação"
+    }
+   ]
+  },
+  "ravena-hanniely": {
+   "nome": "Ravena Hanniely",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ravena Hanniely será musa da Porto da Pedra",
+     "titulo_original": "Ravena Hanniely chega à Porto da Pedra como Musa Embaixadora e aposta em produção inspirada na ancestralidade africana",
+     "link": "https://al1.com.br/noticias/noticias/215325-ravena-hanniely-chega-a-porto-da-pedra-como-musa-embaixadora-e-aposta-em-producao-inspirada-na-ancestralidade-africana",
+     "status": "a conferir",
+     "url": "https://img.dhost.cloud/XhFgAoW_TFVKLNpeGhHN3jmR4cc=/825x545/smart/https://cdn.correiodosmunicipios-al.com.br/uploads/imagens/whatsapp-image-2026-12-21-at-140952.jpeg",
+     "credito": "Ravena Hanniely"
+    }
+   ]
+  },
+  "tatau": {
+   "nome": "Tatau",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Tatau anuncia ensaio de verão em Salvador",
+     "titulo_original": "Tatau confirma novo ensaio de verão para janeiro em Salvador; veja como garantir ingressos",
+     "link": "https://muitainformacao.com.br/cultura/tatau-confirma-novo-ensaio-de-verao-para-janeiro-em-salvador-veja-como-garantir-ingressos/",
+     "status": "a conferir",
+     "url": "https://uploads.muitainformacao.com.br/2026/12/Tatau.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "mc-jvila": {
+   "nome": "MC Jvila",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "MC Jvila chama Henry Freitas para remix de funk",
+     "titulo_original": "MC Jvila chama Henry Freitas para levar o piseiro ao remix de Puxa o Lança",
+     "link": "https://portalrapmais.com/mc-jvila-henry-freitas-piseiro-remix-puxa-o-lanca/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/10185606/Henry-Freitas-na-gravacao-de-Terapia-de-Verao-4.0-Renata-Fer_Divulgacao.webp",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "bia-villa-chan": {
+   "nome": "Bia Villa-Chan",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Bia Villa-Chan lança ‘E Aí, Mané’ para o Carnaval",
+     "titulo_original": "Bia Villa-Chan lança ‘E Aí, Mané’ de olho no Carnaval 2027",
+     "link": "https://billboard.com.br/bia-villa-chan-e-ai-mane-carnaval-2027/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/08000331/1200px-x-630-px-11.jpg",
+     "credito": "Reprodução"
+    },
+    {
+     "origem": "Bia Villa-Chan lança ‘E Aí, Mané’ para o Carnaval",
+     "titulo_original": "Bia Villa-Chan lança ‘E Aí, Mané’ de olho no Carnaval 2027",
+     "link": "https://billboard.com.br/bia-villa-chan-e-ai-mane-carnaval-2027/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/08000336/1200px-x-630-px-2-4-300x158.jpg",
+     "credito": "Reprodução",
+     "legenda": "Bia Villa-Chan ( Instagram"
+    }
+   ]
+  },
+  "flora-matos": {
+   "nome": "Flora Matos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Flora Matos lança single e clipe de “Melhor Piloto”",
+     "titulo_original": "Flora Matos lança single e clipe de “Melhor Piloto do Mundo”",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/flora-matos-single-clipe-melhor-piloto-do-mundo/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/20165257/1200px-x-630-px-64.jpg",
+     "credito": "Reprodução/Instagram"
+    }
+   ]
+  },
+  "daniel-zarmanno": {
+   "nome": "Daniel Zarmanno",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Daniel Zarmanno assina figurinos da Corte do Carnaval",
+     "titulo_original": "Daniel Zarmanno assina figurino de vencedor da Corte LGBT e de candidata à Rainha do Carnaval 2027",
+     "link": "https://www.ultimahoraonline.com.br/noticia/daniel-zarmanno-assina-figurino-de-vencedor-da-corte-lgbt-e-de-candidata-a-rainha-do-carnaval-2027-",
+     "status": "a conferir",
+     "url": "https://www.ultimahoraonline.com.br/uploads/img/noticias/46104/thumb-600-412/0cec7dc8521a6ad8d4ac20c3c5f3043e.jpeg?v=261222110402",
+     "credito": "Divulgação / Gardel Assessoria"
+    }
+   ]
+  },
+  "paulo-rodrigo": {
+   "nome": "Paulo Rodrigo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Paulo Rodrigo lança clipe em Juazeiro do Norte",
+     "titulo_original": "Da Colina do Horto à Praça Padre Cícero: Paulo Rodrigo traduz a fé de Juazeiro do Norte em música - Portal IN",
+     "link": "https://www.portalin.com.br/cena/da-colina-do-horto-a-praca-padre-cicero-paulo-rodrigo-traduz-a-fe-de-juazeiro-do-norte-em-musica/",
+     "status": "a conferir",
+     "url": "https://portalterradaluz.com.br/wp-content/uploads/2026/12/paulo-rodrigo-juazeiro-corpo-1200x800-1-1024x683.jpg",
+     "credito": "Divulgação/Paulo Rodrigo"
+    }
+   ]
+  },
+  "lexa": {
+   "nome": "Lexa",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Bloco da Lexa terá Viviane Batidão e Pocah no Rio",
+     "titulo_original": "Lexa anuncia Viviane Batidão, Pocah e Puterrier como convidados do seu bloco no Rio",
+     "link": "https://radioglobo.globo.com/o-que-ta-bombando/noticia/2026/12/22/lexa-anuncia-viviane-batidao-pocah-e-puterrier-como-convidados-do-seu-bloco-no-rio.ghtml",
+     "status": "a conferir",
+     "url": "https://odia.ig.com.br/_midias/jpg/2026/12/16/1200x1920/1_img_9427-39859859.jpg",
+     "credito": "Reprodução Instagram"
+    },
+    {
+     "origem": "Lexa será rainha de bateria da Em Cima da Hora",
+     "titulo_original": "Rainha de bateria, Lexa ensaia na Sapucaí com a escola Em Cima da Hora",
+     "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/rainha-de-bateria-lexa-ensaia-na-sapucai-com-a-escola-em-cima-da-hora.ghtml",
+     "status": "a conferir",
+     "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1898023450-cha-alice-capa.jpg",
+     "credito": "Divulgação / Conexão Beat"
+    }
+   ]
+  },
+  "tony-salles": {
+   "nome": "Tony Salles",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Tony Salles e Mari Fernandez lançam \"Vai e Volta\"",
+     "titulo_original": "Tony Salles e Mari Fernandez lançam parceria inédita 'Vai e Volta', com clipe gravado em São Paulo",
+     "link": "https://www.olitoraneo.com.br/noticia/32474/rio-grande/entretenimento/tony-salles-e-mari-fernandez-lancam-parceria-inedita-quot-vai-e-volta-quot-com-clipe-gravado-em-sao-paulo.html",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/17/17975124576b23dd097f172_1797512457_3x2_xl.jpg",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "grazi-xavier": {
+   "nome": "Grazi Xavier",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Grazi Xavier será semidestaque da Vila Isabel",
+     "titulo_original": "Grazi Xavier será semidestaque da Unidos de Vila Isabel",
+     "link": "https://odia.ig.com.br/diversao/carnaval/2026/12/7334002-grazi-xavier-sera-semidestaque-da-unidos-de-vila-isabel.html",
+     "status": "a conferir",
+     "url": "https://odia.ig.com.br/_midias/jpg/2026/12/22/1200x1920/1_whatsapp_image_2026_12_22_at_13_39_24-39881909.jpeg?20261222140432",
+     "credito": "Divulgação/Wallace Ximenes"
+    }
+   ]
+  },
+  "rauls": {
+   "nome": "RAULS",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Netflix renova RAULS para 2ª temporada",
+     "titulo_original": "Netflix renova ‘RAULS’ para 2ª temporada e destaca sucesso internacional da série",
+     "link": "https://www.estadao.com.br/minha-serie/play/netflix-renova-rauls-para-2-temporada-e-destaca-sucesso-internacional-da-serie/",
+     "status": "a conferir",
+     "url": "https://www.estadao.com.br/resizer/v2/NO3UXTGOVFBFHGPQ3UHQBA6544.jpeg?quality=80&auth=982a6867bf8c1f45632bb820effbc161da8415b7c99bc6e04c395e0080464ac5&width=1200&height=630&smart=true",
+     "credito": "Netflix/Divulgação"
+    }
+   ]
+  },
+  "vini-jr": {
+   "nome": "Vini Jr.",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Vini Jr. desabafa sobre racismo e exalta ídolos negros",
+     "titulo_original": "Vini Jr. faz forte desabafo sobre episódios de racismo e exalta ídolos negros: “É difícil viver momentos com…",
+     "link": "https://www.bnews.com.br/noticias/esporte/vini-jr-faz-forte-desabafo-sobre-episodios-de-racismo-e-exalta-idolos-negros-e-dificil-viver-momentos-como-este.html",
+     "status": "a conferir",
+     "url": "https://www.bnews.com.br/media/_versions/2026/12/vini-jr_awdklukw_3i212525461_widexl.jpg",
+     "credito": "Reprodução / Instagram / @vinijr"
+    }
+   ]
+  },
+  "raca-negra": {
+   "nome": "Raça Negra",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Raça Negra celebra 40 anos em especial do SBT",
+     "titulo_original": "Raça Negra celebra 40 anos em especial de Natal do SBT",
+     "link": "https://billboard.com.br/raca-negra-40-anos-especial-natal-sbt/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/22211106/raca-negra.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "daniel-paixao": {
+   "nome": "Daniel Paixão",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Daniel Paixão lança single de pagode gospel",
+     "titulo_original": "Daniel Paixão lança ‘Seja Bem-Vindo’, pagode gospel premiado",
+     "link": "https://billboard.com.br/daniel-paixao-seja-bem-vindo-pagode-gospel/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/23151436/675-Seja-Bem-Vindo-_-Daniel-Pa-1.webp",
+     "credito": "Reprodução"
+    },
+    {
+     "origem": "Daniel Paixão lança single de pagode gospel",
+     "titulo_original": "Daniel Paixão lança ‘Seja Bem-Vindo’, pagode gospel premiado",
+     "link": "https://billboard.com.br/daniel-paixao-seja-bem-vindo-pagode-gospel/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/23151528/675-Seja-Bem-Vindo-_-Daniel-Pa-1024x538.webp",
+     "credito": "Reprodução",
+     "legenda": "Daniel Paixão lança ‘Seja Bem-Vindo’ pelo projeto Pagodah"
+    }
+   ]
+  },
+  "dj-kl-jay": {
+   "nome": "DJ KL Jay",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "DJ KL Jay é confirmado no Festival Muriqui",
+     "titulo_original": "Cofundador dos Racionais MC’s, DJ KL Jay é confirmado no Festival Muriqui em Sorocaba",
+     "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/cofundador-dos-racionais-mcs-dj-kl-jay-e-confirmado-no-festival-muriqui-em-sorocaba.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/UMueSYfXNfHp65Fwz9sz4G1Mzxs=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/V/UU7IzKRdCOz3WLG5tYBg/texto-do-seu-paragrafo-2026-12-22t130019.173.png",
+     "credito": "Reprodução/Arquivo pessoal"
+    }
+   ]
+  },
+  "teresa-cristina": {
+   "nome": "Teresa Cristina",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Teresa Cristina faz especial de Natal com Cartola",
+     "titulo_original": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/_AkVC4SYTIurw9mMafk15axsKsU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-e-radio-nacional-especial-de-natal-teresa-cristina-divulgacao-tv-brasil.jpg?itok=csAvwmTb",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Teresa Cristina lança álbum autoral e faz show em SP",
+     "titulo_original": "Teresa Cristina canta suas próprias histórias em novo show em SP",
+     "link": "https://www.chnews.com.br/teresa-cristina-canta-suas-proprias-historias-em-novo-show-em-sp/",
+     "status": "a conferir",
+     "url": "https://www.chnews.com.br/wp-content/uploads/2026/12/1500-1000-teresa-cristina-nana-moraes.jpg",
+     "credito": "Nana Moraes"
+    }
+   ]
+  },
+  "baianasystem": {
+   "nome": "BaianaSystem",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Prévias do Centro de Teresina terão Olodum e BaianaSystem",
+     "titulo_original": "Prévias do Centro: Boka Loka, BaianaSystem, Claudia Leitte e Olodum são confirmados em Teresina",
+     "link": "https://portalodia.com/noticias/cultura/previas-do-centro-boka-loka-baianasystem-claudia-leitte-e-olodum-sao-confirmados-em-teresina-600005170.html",
+     "status": "a conferir",
+     "url": "https://portalodia.com/storage/40652/conversions/page-social.jpg",
+     "credito": "Reprodução/redes sociais/google"
+    },
+    {
+     "origem": "Prévias do Centro de Teresina terão Olodum e BaianaSystem",
+     "titulo_original": "Prévias do Centro: Boka Loka, BaianaSystem, Claudia Leitte e Olodum são confirmados em Teresina",
+     "link": "https://portalodia.com/noticias/cultura/previas-do-centro-boka-loka-baianasystem-claudia-leitte-e-olodum-sao-confirmados-em-teresina-600005170.html",
+     "status": "a conferir",
+     "url": "https://portalodia.com/storage/40652/page.jpg",
+     "credito": "Reprodução/redes sociais/google",
+     "legenda": "Prévias do Centro: Boka Loka, BaianaSystem, Claudia Leitte e Olodum são confirmados em Teresina ("
+    },
+    {
+     "origem": "BaianaSystem confirma Navio Pirata no Furdunço",
+     "titulo_original": "BaianaSystem confirma presença no Furdunço com Mano Chao",
+     "link": "https://ne9.com.br/baianasystem-confirma-presenca-no-furdunco-com-mano-chao/",
+     "status": "a conferir",
+     "url": "https://ne9.com.br/wp-content/uploads/2026/02/Carnaval-de-Salvador.-Foto_-Eliseu-Lins-1024x683.webp",
+     "credito": "_ Eliseu Lins"
+    }
+   ]
+  },
+  "antonio-pitanga": {
+   "nome": "Antonio Pitanga",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Mostra Pitanga: retrospectiva com 37 filmes em SP",
+     "titulo_original": "Antonio Pitanga ganha retrospectiva histórica com 37 filmes e programação gratuita em São Paulo",
+     "link": "https://brasilforadacaverna.com.br/antonio-pitanga-ganha-retrospectiva-historica-com-37-filmes-e-programacao-gratuita-em-sao-paulo/",
+     "status": "a conferir",
+     "url": "https://glp4.com/imagem-social/posts/2026/12/15764_de-ganga-zumba-a-males-antonio-pitanga-ganha-mostra-gratuita-com-37-filmes-em-sp-12ebe03b.jpg.jpg?v=og5-1797939651-l0",
+     "credito": "Leandro Tumenas/Divulgação Mostra Pitanga"
+    }
+   ]
+  },
+  "banjo-novo": {
+   "nome": "Banjo Novo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Banjo Novo e Tiee fazem réveillon em Salvador",
+     "titulo_original": "Banjo Novo e Tiee comandam réveillon à beira-mar em Salvador - Massa",
+     "link": "https://jornalmassa.com.br/eventos/banjo-novo-e-tiee-comandam-reveillon-a-beira-mar-em-salvador-1351085",
+     "status": "a conferir",
+     "url": "https://ofuxico.com.br/wp-content/uploads/2022/12/Tiee-Alexandre-Pires-1200x630.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "black-alien": {
+   "nome": "Black Alien",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Black Alien e Barba Negra lançam EP novo",
+     "titulo_original": "Black Alien e Barba Negra lançam EP “Gizelda Records: O Novo Velho Gus”",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/black-alien-barba-negra-ep-gizelda-records-o-novo-velho-gus/",
+     "status": "a conferir",
+     "url": "https://www.jornaldorap.com.br/wp-content/uploads/2020/03/black_alien_tv_cultura.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "mc-lavinne": {
+   "nome": "MC Lavinne",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "MC Lavinne morre após acidente de moto na Bahia",
+     "titulo_original": "MC Lavinne, cantor de pagode baiano, morre após acidente de moto em Feira de Santana",
+     "link": "https://portalclubenews.com/2026/12/25/mc-lavinne-cantor-de-pagode-baiano-morre-apos-acidente-de-moto-em-feira-de-santana/",
+     "status": "a conferir",
+     "url": "https://portalclubenews.com/wp-content/uploads/2026/12/mc-.png",
+     "credito": "Reprodução/Redes Sociais"
+    }
+   ]
+  },
+  "xanddy-harmonia": {
+   "nome": "Xanddy Harmonia",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Melhor Segunda-Feira 2027 terá Xanddy e Tony Salles",
+     "titulo_original": "Xanddy Harmonia anuncia convidados da Melhor Segunda-Feira do Mundo 2027 em Salvador",
+     "link": "https://aloalobahia.com/noticias/2026/12/25/xanddy-harmonia-anuncia-convidados-da-melhor-segunda-feira-do-mundo-2027-em-salvador/",
+     "status": "a conferir",
+     "url": "https://www.faroldabahia.com.br/farol-arquivos-e-imagens/fotos/farol_noticias/248987/IMAGEM_NOTICIA_0.jpg?v=6b05851b2b2a4badf1072b61ca0725c8",
+     "credito": "Divulgação"
+    },
+    {
+     "origem": "Xanddy Harmonia faz maratona de shows na Bahia",
+     "titulo_original": "XANDDY HARMONIA EMBALA VIRADA DO ANO COM MARATONA DE SHOWS NA BAHIA",
+     "link": "https://bahiaeconomica.com.br/entretenimento/xanddy-harmonia-embala-virada-do-ano-com-maratona-de-shows-na-bahia-215207",
+     "status": "a conferir",
+     "url": "https://cdn.bahiaeconomica.com.br/img/inline/210000/inline002152075b487a46197c1ab19d820fac462ac4fb.jpg?xid=234542",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "edem-lis": {
+   "nome": "Edem Lis",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Edem Lis leva o Sankofa para a Grande Rio",
+     "titulo_original": "Brasileira e ganense, Edem Lis leva o Sankofa nas costas para a Grande Rio",
+     "link": "https://carnavalesco.com.br/brasileira-e-ganense-edem-lis-leva-o-sankofa-nas-costas-para-a-grande-rio/",
+     "status": "a conferir",
+     "url": "https://carnavalesco.com.br/wp-content/uploads/2026/12/edemgrio2.jpg",
+     "credito": "Arquivo Pessoal"
+    }
+   ]
+  },
+  "walmir-lima": {
+   "nome": "Walmir Lima",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Morre Walmir Lima, pioneiro do samba na Bahia",
+     "titulo_original": "Morre Walmir Lima, cantor pioneiro do samba na Bahia e autor de 'Ilha de Maré' - iBahia",
+     "link": "https://ibahia.com/diversao/musica/morre-walmir-lima-cantor-pioneiro-do-samba-na-bahia-e-autor-de-ilha-de-mare-394897",
+     "status": "a conferir",
+     "url": "https://cdn.ibahia.com/img/Artigo-Destaque/390000/morre-walmir-lima-cantor-pioneiro-do-samba-na-bahi0039489700202612260734.jpg?xid=2136761",
+     "credito": "Reprodução/TV Bahia e Reprodução/Redes Sociais"
+    }
+   ]
+  },
+  "lazzo-matumbi": {
+   "nome": "Lazzo Matumbi",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Lazzo Matumbi é confirmado no Pôr do Som",
+     "titulo_original": "Lazzo Matumbi é confirmado no Pôr do Som de Daniela Mercury em Salvador",
+     "link": "https://aloalobahia.com/noticias/2026/12/26/lazzo-matumbi-e-confirmado-no-por-do-som-de-daniela-mercury-em-salvador/",
+     "status": "a conferir",
+     "url": "https://www.bnews.com.br/media/uploads/2026/12/fadb022b-d118-41ee-8926-f624a8d677bb.jpg",
+     "credito": "Alfamor / Divulgação/ Reprodução X"
+    }
+   ]
+  },
+  "pagode-do-gil": {
+   "nome": "Pagode do Gil",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Pagode do Gil grava DVD em Cabedelo no dia 27",
+     "titulo_original": "Pagode do Gil anuncia gravação de DVD para o dia 27 de dezembro com direção artística de Jorge Farias, fundador do Menos é Mais",
+     "link": "https://www.opovopb.com.br/pagode-do-gil-anuncia-gravacao-de-dvd-para-o-dia-27-de-dezembro-com-direcao-artistica-de-jorge-farias-fundador-do-menos-e-mais/",
+     "status": "a conferir",
+     "url": "https://uploads.psnoticias.com.br/2026/12/WhatsApp-Image-2026-12-23-at-14.51.01.jpeg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "moacyr-luz": {
+   "nome": "Moacyr Luz",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Moacyr Luz encerra Samba do Trabalhador de 2026",
+     "titulo_original": "Moacyr Luz esquenta o último Samba do Trabalhador de 2026 no Renascença Clube nesta segunda (28)",
+     "link": "https://grandetijuca.com.br/noticia/10617/moacyr-luz-esquenta-o-ultimo-samba-do-trabalhador-de-2026-no-renascenca-clube-nesta-segunda-28.html",
+     "status": "a conferir",
+     "url": "https://grandetijuca.com.br/hf-conteudo/uploads/posts/2026/12/10617_moacyr-luz-esquenta-o-ultimo-samba-do-trabalhador-de-2026-no-renascenca-clube-nesta-segunda-28-d2d358df.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "flor": {
+   "nome": "Flor",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Flor, filha de Seu Jorge, faz show em Ilhabela",
+     "titulo_original": "Filha de Seu Jorge, cantora Flor faz show em Ilhabela neste domingo",
+     "link": "https://spriomais.com.br/2026/12/27/filha-de-seu-jorge-cantora-flor-faz-show-em-ilhabela-neste-domingo/",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/YsKKV7s3n2n_u6mQ1ZBfN0EgCB8=/1984x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/7/FWYJx6R5i8TjZAXbnyKA/38dbe871-54b3-4e9d-8c33-d06f2c173d77.jpeg",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "luiz-alves": {
+   "nome": "Luiz Alves",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Morre Luiz Alves, baixista do Som Imaginário",
+     "titulo_original": "Luiz Alves, baixista virtuoso do grupo Som Imaginário, deixa marca forte na MPB ao morrer no Rio aos 82 anos",
+     "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/28/luiz-alves-baixista-virtuoso-do-grupo-som-imaginario-deixa-marca-forte-na-mpb-ao-morrer-no-rio-aos-82-anos.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/FHUJ-vAwiFDqFbxibKrQSagebdg=/590x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/U/LRgkEjSVSXDj9N5fFIAg/luizalvesobituario.jpg",
+     "credito": "Reprodução / Instagram"
+    }
+   ]
+  },
+  "david-bastos": {
+   "nome": "David Bastos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "David Bastos assina decoração do Camarote Brown",
+     "titulo_original": "David Bastos assina a decoração do Camarote Brown no Carnaval 2027",
+     "link": "https://bahiasocialvip.com.br/2026/12/david-bastos-assina-a-decoracao-do-camarote-brown-no-carnaval-2027/",
+     "status": "a conferir",
+     "url": "https://bahiasocialvip.com.br/wp-content/uploads/2026/12/David-Bastos.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "criolo": {
+   "nome": "Criolo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Criolo estreia no Tiny Desk Concerts da NPR",
+     "titulo_original": "Tiny Desk Brasil com Criolo estreia hoje no canal da NPR Music",
+     "link": "https://www.jornaldorap.com.br/rap-nacional/tiny-desk-brasil-com-criolo-estreia-hoje-no-canal-da-npr-music/",
+     "status": "a conferir",
+     "url": "https://glp4.com/imagem-social/posts/2026/12/16330_criolo-nando-reis-e-nacao-zumbi-levam-novo-festival-a-beira-mar-entre-trancoso-e-caraiva-071b58b1.jpg.jpg?v=og5-1798056855-l0",
+     "credito": "Carol Siqueira/Divulgação via AEN (arquivo)"
+    }
+   ]
+  },
+  "frank-ocean": {
+   "nome": "Frank Ocean",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Frank Ocean lança música inédita no Instagram",
+     "titulo_original": "Frank Ocean lança música inédita de surpresa no Instagram, a primeira em cinco anos",
+     "link": "https://www.jornaldorap.com.br/rap-internacional/frank-ocean-lanca-musica-inedita-de-surpresa-no-instagram-a-primeira-em-cinco-anos/",
+     "status": "a conferir",
+     "url": "https://www.jornaldorap.com.br/wp-content/uploads/2025/07/Frank-Ocean-Foto-Divulgacao.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "yuri-marcal": {
+   "nome": "Yuri Marçal",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Yuri Marçal estreia “Macumbeiro” no Rio em janeiro",
+     "titulo_original": "Yuri Marçal estreia o stand-up “Macumbeiro” no Teatro Rival Petrobras em 4 e 11/1",
+     "link": "https://abihrj.com.br/noticias/yuri-marcal-macumbeiro-stand-up-teatro-rival-petrobras-4-11-janeiro-2027",
+     "status": "a conferir",
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/12/yuri-marcal-macumbeiro-stand-up-teatro-rival-petrobras-4-11-janeiro-2027.webp",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "doces-barbaros": {
+   "nome": "Doces Bárbaros",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Livro sobre Doces Bárbaros completa 50 anos",
+     "titulo_original": "Livro celebra os 50 anos da ‘utopia da liberdade’ dos Doces Bárbaros e revela vigilância da ditadura",
+     "link": "https://www.otempo.com.br/entretenimento/2026/12/28/livro-celebra-os-50-anos-da-utopia-da-liberdade-dos-doces-barbaros-e-revela-vigilancia-da-ditadura",
+     "status": "a conferir",
+     "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/28/entretenimento-doces_barbaros-ditadura_militar-50_anos-1798490331.jpg",
+     "credito": "Reprodução/Instagram @portaldocesbarbaros"
+    }
+   ]
+  },
+  "mariah-carey": {
+   "nome": "Mariah Carey",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Mariah Carey chega à 26ª semana no topo da Hot 100",
+     "titulo_original": "Mariah Carey chega à 26ª semana no topo do Hot 100",
+     "link": "https://billboard.com.br/mariah-carey-26-semana-hot-100/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/29114216/Mariah-Carey-a-rainha-do-Natal-Reproducao_Instagram.webp",
+     "credito": "Reprodução/Instagram"
+    },
+    {
+     "origem": "Mariah Carey chega à 26ª semana no topo da Hot 100",
+     "titulo_original": "Mariah Carey chega à 26ª semana no topo do Hot 100",
+     "link": "https://billboard.com.br/mariah-carey-26-semana-hot-100/",
+     "status": "a conferir",
+     "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/29114247/Mariah-Carey-a-rainha-do-Natal-Reproducao_Instagram-1.webp",
+     "credito": "Reprodução/Instagram",
+     "legenda": "Mariah Carey, a rainha do Natal"
+    }
+   ]
+  },
+  "gera": {
+   "nome": "Gera",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Gera relembra trajetória na Vila Isabel",
+     "titulo_original": "Gera relembra trajetória na Vila Isabel e compara mudanças no canto dos sambas-enredo",
+     "link": "https://carnavalesco.com.br/gera-relembra-trajetoria-na-vila-isabel-e-compara-mudancas-no-canto-dos-sambas-enredo/",
+     "status": "a conferir",
+     "url": "https://www.ba.gov.br/comunicacao/sites/site-comunicacao/files/styles/imagem_paginabasica_380_auto/public/2026-12/Foto%20Feij%C3%A3o%20AlmeidaGOVBA.jpg?itok=iG4E46_h",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "ney-matogrosso": {
+   "nome": "Ney Matogrosso",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ney Matogrosso celebra 50 anos com Imperatriz",
+     "titulo_original": "Ney Matogrosso celebra 50 anos de carreira em show especial com Imperatriz Leopoldinense e Iza no Vivo Rio",
+     "link": "https://dgrj.com.br/cultura-entretenimento/ney-matogrosso-celebra-50-anos-de-carreira-em-show-especial-com-imperatriz-leopoldinense-e-iza-no-vivo-rio",
+     "status": "a conferir",
+     "url": "https://f.i.uol.com.br/fotografia/2026/12/26/17983068606b2ffc2c1f49d_1798306860_3x2_lg.jpg",
+     "credito": "Reprodução"
+    }
+   ]
+  },
+  "manu-bahtidao-ludmilla-luisa-sonza": {
+   "nome": "Manu Bahtidão, Ludmilla, Luísa Sonza",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Resenha das Amigas reúne 18 cantoras em janeiro",
+     "titulo_original": "Manu Bahtidão se une a Ludmilla e Luísa Sonza em novo projeto",
+     "link": "https://parawebnews.com/manu-bahtidao-se-une-a-ludmilla-e-luisa-sonza-em-novo-projeto/",
+     "status": "a conferir",
+     "url": "https://parawebnews.com/wp-content/uploads/2026/12/pwn29-5.jpg",
+     "credito": "Divulgação/Resenha das Amigas 1.0"
+    }
+   ]
+  },
+  "thiago-soares": {
+   "nome": "Thiago Soares",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Pagod'art, Thiago Soares e Fabinho no Carnaval",
+     "titulo_original": "Pagod’art, Thiago Soares e Fabinho se apresentam no domingo de Carnaval em camarote de Salvador",
+     "link": "https://aratuon.com.br/carnaval/pagod-art-thiago-soares-e-fabinho-se-apresentam-no-domingo-de-carnaval-em-camarote-de-salvador/",
+     "status": "a conferir",
+     "url": "https://odia.ig.com.br/_midias/jpg/2026/12/16/1200x750/1_foto_lucas_viana_img_0192_editada-39857325.jpg",
+     "credito": "Divulgação"
+    }
+   ]
+  },
+  "igor-kannario": {
+   "nome": "Igor Kannário",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Olodum confirma Igor Kannário e Durval Lelys",
+     "titulo_original": "Olodum confirma Igor Kannário e Durval Lelys para segundo ensaio de verão em Salvador",
+     "link": "https://muitainformacao.com.br/cultura/olodum-confirma-igor-kannario-e-durval-lelys-para-segundo-ensaio-de-verao-em-salvador/",
+     "status": "a conferir",
+     "url": "https://uploads.muitainformacao.com.br/2026/12/Olodum.jpg",
+     "credito": "Reprodução/Instagram: @ceap.oficial e @olodum_oficial"
+    }
+   ]
+  },
+  "tia-surica": {
+   "nome": "Tia Surica",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Samba do Rena reúne Tia Surica e Ana Costa",
+     "titulo_original": "Tia Surica e Ana Costa esquentam o Samba do Rena com Marcelinho Moreira no Renascença Clube, nesta quarta (30)",
+     "link": "https://grandetijuca.com.br/noticia/10629/tia-surica-e-ana-costa-esquentam-o-samba-do-rena-com-marcelinho-moreira-no-renascenca-clube-nesta-qu.html",
+     "status": "a conferir",
+     "url": "https://grandetijuca.com.br/hf-conteudo/uploads/posts/2026/12/10629_tia-surica-e-ana-costa-esquentam-o-samba-do-rena-com-marcelinho-moreira-no-renascenca-clube-nesta-qu-9cfc77e1.jpg",
+     "credito": "Divulgação"
     }
    ]
   }
