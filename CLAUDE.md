@@ -23,6 +23,7 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 |---|---|
 | Publicar matéria no Áfricas | gravar no RSS da categoria, em `feeds/` (robô `robo.yml`). Nunca pelo painel |
 | Publicar matéria no Araraquara News | gravar no RSS, em `araraquara/feeds/` (`araraquara.yml`; matéria avulsa: `an-publicar-materia.yml`). Nunca pelo painel, que pede captcha |
+| Revisão das notícias recusadas (Áfricas e Araraquara News) | `ferramentas/revisao_recusadas.py`, dentro de `robo.yml` e `araraquara.yml`, das 6h às 23h59, a cada duas horas |
 | Fontes do Araraquara News | `araraquara/fontes.json` (sites, Instagram e XML das prefeituras, tudo no mesmo arquivo) |
 | Redes do Áfricas (Instagram, Facebook, TikTok, LinkedIn, Threads, YouTube) | `redes.yml`, `tiktok.yml`, `linkedin.yml`, `linkedin-pagina.yml`, `threads.yml`, robôs `yt-*.yml` |
 | Redes do Araraquara News e Portal Cidade | `an-redes.yml` |
