@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 15:24",
+ "atualizado_em": "30/12/2026 18:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4968,6 +4968,38 @@
      "credito": "Reprodução/Prefeitura de Guarujá",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "vinicius-junior": {
+   "nome": "Vinicius Junior",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Vini Jr. é o maior artilheiro da Seleção em 2026",
+     "titulo_original": "Retrospectiva 2026 do futebol: Vini Jr. é o maior artilheiro da Seleção Brasileira em um ano desde Neymar em 2014",
+     "link": "https://ajn1.com.br/retrospectiva-2026-do-futebol-vini-jr-e-o-maior-artilheiro-da-selecao-brasileira-em-um-ano-desde-neymar-em-2014/",
+     "status": "a conferir",
+     "url": "https://ajn1.com.br/wp-content/uploads/2026/12/brasil_x_escocia_miami_profissional_24062026_high_versao_mais_recente_22c94f1523.jpg",
+     "credito": "Rafael Ribeiro/CBF",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "isadora-bispo": {
+   "nome": "Isadora Bispo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Carta do Rio propõe afroturismo com 15 medidas",
+     "titulo_original": "Carta do Rio de Janeiro reúne 15 propostas para fortalecer a cooperação internacional em afroturismo",
+     "link": "https://www.gov.br/igualdaderacial/pt-br/assuntos/noticias/carta-do-rio-de-janeiro-reune-15-propostas-para-fortalecer-a-cooperacao-internacional-em-afroturismo-2",
+     "status": "a conferir",
+     "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/noticias/carta-do-rio-de-janeiro-reune-15-propostas-para-fortalecer-a-cooperacao-internacional-em-afroturismo-2/@@images/image-800-b47be26f4bd5523fbc0f0f840ca51716.jpeg",
+     "credito": "Tomaz Silva/Agência Brasil",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }
