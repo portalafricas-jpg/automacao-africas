@@ -9223,5 +9223,20 @@
   "credito_imagem": "Divulgação",
   "veiculo": "RCIA Araraquara",
   "publicado_em": "2026-12-30T17:33:49.185554+00:00"
+ },
+ {
+  "titulo": "Previsão do tempo em Araraquara para 31 dez",
+  "linha_fina": "Máxima de 36° e chance de chuva de 8%",
+  "corpo_html": "<p>A previsão para Araraquara nesta quinta-feira, 31 de dezembro, é de parcialmente nublado, com máxima de 36° e mínima de 25°. A chance de chuva é de 8%.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-31/2.jpg' alt='Previsão por período'>\n<p>Veja como fica ao longo do dia: a manhã, a tarde e a noite.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-31/3.jpg' alt='Previsão nas cidades da região'>\n<p>Na região: Matão, de 26° a 38°, com 6% de chance de chuva; Américo Brasiliense, de 23° a 34°, com 16% de chance de chuva; São Carlos, de 25° a 35°, com 27% de chance de chuva; Ibaté, de 23° a 34°, com 27% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2026-12-31-araraquara",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2026-12-31/1.jpg",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão do tempo em Araraquara para 31 dez",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2026-12-30T22:34:08.068274+00:00",
+  "publicado_em": "2026-12-30T22:34:08.068286+00:00"
  }
 ]
