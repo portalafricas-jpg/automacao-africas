@@ -32,6 +32,9 @@ jobs:
           # textos de tela (strings) e nomes de telas
           find /tmp/apk/x -name "strings.xml" -exec cat {} + > /tmp/ref/textos.xml 2>/dev/null || true
           ls /tmp/apk/x/res | head -50 > /tmp/ref/pastas-res.txt
+          # textos que o app mostra (estão no código JavaScript empacotado)
+          strings -n 3 /tmp/apk/x/assets/index.android.bundle 2>/dev/null | grep -E '[A-Za-zÀ-ú]{3}' | awk 'length($0)<400' > /tmp/ref/textos-app.txt || true
+          wc -l /tmp/ref/textos-app.txt
           strings -n 6 /tmp/apk/x/classes.dex 2>/dev/null | grep -i -E "abertura|home|urgen|cultura|categoria|Monte|Travessia|Calend" | head -300 > /tmp/ref/textos-dex.txt || true
       - name: guardar no repositório (para o Claude ler)
         run: |
