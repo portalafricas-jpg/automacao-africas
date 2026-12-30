@@ -24,7 +24,9 @@ def expo(url, corpo):
     return json.load(urllib.request.urlopen(req, timeout=30))
 LINK = os.environ.get("LINK_TESTE", "").strip()
 if LINK:
-    msgs = [{"to": t, "title": "Urgente", "body": "Teste do Urgente: toque aqui para abrir a matéria.", "sound": "default", "data": {"tipo": "materia", "id": LINK, "link": LINK}} for t in toks]
+    TIT = os.environ.get("TITULO_TESTE", "").strip() or "Teste do Urgente: toque aqui para abrir a matéria."
+    FOTO = os.environ.get("FOTO_TESTE", "").strip()
+    msgs = [dict({"to": t, "title": "Urgente", "body": TIT, "sound": "default", "data": {"tipo": "materia", "id": LINK, "link": LINK}}, **({"richContent": {"image": FOTO}} if FOTO else {})) for t in toks]
 else:
     msgs = [{"to": t, "title": "Araraquara News", "body": "Aviso de teste: os avisos do app estão funcionando.", "sound": "default"} for t in toks]
 r = expo("https://exp.host/--/api/v2/push/send", msgs)
