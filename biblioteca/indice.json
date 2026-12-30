@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 05:10",
+ "atualizado_em": "30/12/2026 06:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -749,6 +749,16 @@
      "origem": "Conceição Evaristo completa 80 anos; escritores celebram",
      "link": "https://www.estadao.com.br/amp/cultura/literatura/nos-80-anos-de-conceicao-evaristo-seus-herdeiros-leitores-contam-o-que-aprenderam-com-a-escritora/",
      "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Conceição Evaristo recebe título da UFRJ",
+     "titulo_original": "Conceição Evaristo recebe título de doutora honoris causa da UFRJ",
+     "link": "https://dgrj.com.br/cidades/conceicao-evaristo-recebe-titulo-de-doutora-honoris-causa-da-ufrj",
+     "status": "conferida",
+     "url": "https://dgrj.com.br/wp-content/uploads/2026/11/Copia-de-Site-portal-viu_Rebate-2026-11-06T192322.403.png",
+     "credito": "Reprodução/Diário da Guanabara",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
@@ -4638,6 +4648,70 @@
      "credito": "Divulgação",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "flavia-da-costa-viana": {
+   "nome": "Flavia da Costa Viana",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "STF lança guia contra racismo religioso em órgãos",
+     "titulo_original": "Após lideranças de terreiro de Salvador denunciarem racismo religioso, STF lança guia contra intolerância nos órgãos da Justiça",
+     "link": "https://www.correio24horas.com.br/salvador/apos-liderancas-de-terreiro-de-salvador-denunciarem-racismo-religioso-stf-lanca-guia-contra-intolerancia-nos-orgaos-da-justica-1226",
+     "status": "a conferir",
+     "url": "https://midias.correio24horas.com.br/2026/12/29/apos-liderancas-de-terreiro-de-salvador-denunciarem-racismo-religioso-stf-lanca-guia-contra-intolerancia-nos-orgaos-da-justica-3510560.jpg",
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "duda-juarez": {
+   "nome": "Duda Juarez",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Duda Juarez é a nova musa do Império Serrano",
+     "titulo_original": "Duda Juarez estreia como musa do Império Serrano no Carnaval 2027",
+     "link": "https://virgula.me/carnaval/duda-juarez-estreia-como-musa-do-imperio-serrano-no-carnaval-2027/",
+     "status": "conferida",
+     "url": "https://images.virgula.me/uploads/2026/12/llbw3x9lj.webp",
+     "credito": "Reprodução/Vírgula",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "bruno-rodriguez-parrilla": {
+   "nome": "Bruno Rodríguez Parrilla",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Cuba rompe relações diplomáticas com os EUA",
+     "titulo_original": "Cuba anuncia ruptura das relações diplomáticas com os Estados Unidos após ataque a Havana",
+     "link": "https://press.digi.ao/artigo/cuba-anuncia-ruptura-das-relacoes-diplomaticas-com-os-estados-unidos-apos-ataque-a-havana/",
+     "status": "a conferir",
+     "url": "https://admin.digi.ao/wp-content/uploads/2026/12/1_bandeiras_de_cuba_e_dos_estados_unidos_da_america-438356.jpeg",
+     "credito": "Reprodução/DigiPress",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "hamilton-tosta": {
+   "nome": "Hamilton Tosta",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Congresso de capoeira reúne mestres em Salvador",
+     "titulo_original": "Congresso internacional de capoeira reúne mestres de 6 países em Salvador",
+     "link": "https://almapreta.com.br/sessao/cultura/congresso-internacional-capoeira-salvador/",
+     "status": "a conferir",
+     "url": "https://almapreta.com.br/images/2026/12/Congresso-internacional-de-capoeira-reune-mestres-de-seis-paises-em-Itapua-em-Salvador.webp",
+     "credito": "Reprodução/AlmaPreta",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }
