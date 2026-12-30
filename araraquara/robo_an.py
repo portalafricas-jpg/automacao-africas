@@ -358,6 +358,8 @@ def foto_proibida(credito, link, imagem, categoria=""):
     if not imagem:
         return "sem foto"
     c = credito or ""
+    if VEICULO_EXCLUIDO.search(imagem + " " + (link or "") + " " + c):
+        return "foto do Araraquara Agora (fora de tudo)"
     if categoria == "falecimento" and not CREDITO_PROPRIO_JORNAL.search(c):
         return ""  # nota de falecimento: a foto vem da família ou da funerária
     if "portalmorada" in urlparse(link or "").netloc.lower() and not (CREDITO_LIBERADO.search(c) and not CREDITO_PROPRIO_JORNAL.search(re.sub(CREDITO_LIBERADO, "", c))):
@@ -901,6 +903,8 @@ def publicar(mf, linha, agora, usadas):
         if not do_corpo:
             try:
                 outra = robo.foto_outra_cobertura(mf["titulo_original"], mf["link"])
+                if outra and foto_proibida(outra[1], "", outra[0], mf["categoria"]):  # 30/12/2026: a regra de foto do Araraquara News vale aqui também
+                    outra = None
             except Exception as e:
                 log(f"  Busca de foto em outra cobertura falhou: {e}")
         if "portalmorada" in urlparse(mf["link"]).netloc.lower():  # Portal Morada: sem foto de outra cobertura, vai ao nosso banco (Washington, 26/12)
