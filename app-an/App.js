@@ -667,7 +667,7 @@ function Inicio({ ctx }) {
             <Pressable onPress={() => ir({ nome: 'materia', n: faixaUrgente })} accessibilityRole="button" accessibilityLabel={`Urgente: ${faixaUrgente.titulo}`}
               style={{ marginHorizontal: 12, marginBottom: 14 }}>
               <View style={{ alignSelf: 'flex-start', paddingTop: 4, paddingHorizontal: 2 }}>
-                <Text style={{ color: COR, fontWeight: '800', fontSize: 18 }}>Urgente</Text>
+                <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20 }}>Urgente</Text>
                 <View style={{ height: 2.5, borderRadius: 2, marginTop: 6, alignSelf: 'stretch', backgroundColor: COR }} />
               </View>
               <View style={{ height: 210, borderRadius: 16, overflow: 'hidden', backgroundColor: '#111', marginTop: 10 }}>
@@ -1360,7 +1360,7 @@ function RodizioClientes({ ctx }) {
           </View>
         </Pressable>
         <Pressable onPress={() => abrir(c.link)}>
-          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} style={{ width: '100%', aspectRatio: proporcao || 0.8, backgroundColor: t.linha }} resizeMode="contain" />
+          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} style={{ width: '100%', aspectRatio: proporcao || 0.5625, backgroundColor: t.linha }} resizeMode="contain" />
         </Pressable>
         <View style={{ padding: 14 }}>
           {!!c.texto && <Text style={{ color: t.texto, fontSize: 15, lineHeight: 22, marginBottom: 12 }}>{c.texto}</Text>}
