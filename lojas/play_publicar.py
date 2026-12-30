@@ -45,6 +45,11 @@ curta = "Notícias, agenda cultural, cinema e esporte da Ferroviária em Araraqu
 pedir("PUT", f"{BASE}/edits/{edit}/listings/pt-BR",
       {"language": "pt-BR", "title": TXT["app_nome"], "shortDescription": curta, "fullDescription": desc})
 print("ficha pt-BR ok")
+# detalhes de contato da loja (política de notícias: site e contato visíveis)
+pedir("PUT", f"{BASE}/edits/{edit}/details",
+      {"defaultLanguage": "pt-BR", "contactEmail": "contato@araraquaranews.com.br",
+       "contactWebsite": "https://www.araraquaranews.com.br", "contactPhone": "+5516997907987"})
+print("contato da loja ok")
 
 # imagens: ícone e faixa
 pedir("DELETE", f"{BASE}/edits/{edit}/listings/pt-BR/icon", ok404=True)

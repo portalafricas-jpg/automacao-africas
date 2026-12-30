@@ -353,6 +353,7 @@ export default function App() {
     else if (tl.nome === 'onibus') return <Onibus ctx={ctx} />;
     else if (tl.nome === 'linha') return <PaginaLinha key={tl.id} ctx={ctx} id={tl.id} />;
     else if (tl.nome === 'avisos') return <Avisos ctx={ctx} />;
+    else if (tl.nome === 'contato') return <Contato ctx={ctx} />;
     else if (tl.nome === 'categoria') return <Categoria ctx={ctx} id={tl.id} />;
     else if (tl.nome === 'videos') return <Videos ctx={ctx} id={tl.id} />;
     else if (tl.nome === 'filme') return <PaginaVideo ctx={ctx} titulo="Filme" id={tl.f.trailer} nome={tl.f.nome} texto={tl.f.texto} filme={tl.f} lista={ctx.filmes.map((f) => ({ id: f.trailer, nome: f.nome, dest: { nome: 'filme', f } }))} />;
@@ -1937,6 +1938,33 @@ function NovoLembrete({ ctx, f }) {
 }
 
 // ---------- Avisos ----------
+function Contato({ ctx }) {
+  const { t } = ctx;
+  const linha = (ic, titulo, texto, url) => (
+    <Pressable onPress={() => Linking.openURL(url)} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: t.cartao, borderRadius: 18, padding: 14, marginBottom: 8, gap: 12 }}>
+      <Ico n={ic} s={22} c={COR} />
+      <View style={{ flex: 1 }}><Text style={{ color: t.texto, fontWeight: '700', fontSize: 16 }}>{titulo}</Text><Text style={{ color: t.fraco }}>{texto}</Text></View>
+      <Ico n="chevron-forward" s={18} c={t.fraco} />
+    </Pressable>
+  );
+  return (
+    <View style={{ flex: 1 }}>
+      <Topo titulo="Fale conosco" esquerda={<Voltar ctx={ctx} />} />
+      <ScrollView contentContainerStyle={{ padding: 10, paddingBottom: 110 }}>
+        <Text style={{ color: t.texto, fontSize: 16, marginBottom: 12, paddingHorizontal: 4 }}>Fale com a redação do {MARCA.nome}. Sugestões, críticas, pautas e informações de contato:</Text>
+        {linha('mail-outline', 'E-mail', MARCA.contato.email, 'mailto:' + MARCA.contato.email)}
+        {linha('logo-whatsapp', 'WhatsApp', MARCA.contato.telefone, MARCA.contato.whatsapp)}
+        {linha('call-outline', 'Telefone', MARCA.contato.telefone, 'tel:+5516997907987')}
+        {linha('chatbubble-ellipses-outline', 'Formulário de contato no site', 'Assunto, nome, e-mail e mensagem', MARCA.contato.pagina)}
+        {linha('globe-outline', 'Site', MARCA.site.replace('https://', ''), MARCA.site)}
+        {linha('information-circle-outline', 'Sobre o jornal', 'Quem somos e a equipe', MARCA.contato.sobre)}
+        {linha('shield-checkmark-outline', 'Termos de uso e privacidade', 'Como usamos seus dados', MARCA.contato.termos)}
+        <Text style={{ color: t.fraco, fontSize: 13, marginTop: 14, paddingHorizontal: 4 }}>Atendimento: segunda a sexta, das 8h30 às 17h30.</Text>
+      </ScrollView>
+    </View>
+  );
+}
+
 function Avisos({ ctx }) {
   const { t, avisos, trocaAviso } = ctx;
   const itens = [...MARCA.categorias.map((c) => ({ id: c.id, nome: c.nome, icone: c.icone })), { id: 'onibus', nome: 'Mudança no meu ônibus', icone: 'bus-outline' }, { id: 'videos', nome: 'Vídeo do dia', icone: 'play-circle-outline' }];
@@ -2087,6 +2115,7 @@ function Menu({ ctx, fechar }) {
     ['play-circle-outline', 'Vídeos', () => ir({ nome: 'videos' })],
     ['notifications-outline', 'Avisos no celular', () => ir({ nome: 'avisos' })],
     ...MARCA.categorias.map((c) => [c.atalho?.icone || c.icone, c.atalho?.nome === 'Agenda' ? 'Cultura e agenda' : c.nome, () => ir({ nome: 'categoria', id: c.id })]),
+    ['mail-outline', 'Fale conosco', () => ir({ nome: 'contato' })],
     ['globe-outline', 'Abrir o site', () => Linking.openURL(MARCA.site)],
   ];
   const modos = [['auto', 'Automático'], ['claro', 'Claro'], ['escuro', 'Escuro']];

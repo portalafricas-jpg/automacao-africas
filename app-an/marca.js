@@ -4,6 +4,7 @@ export const MARCA = {
   logo: require('./assets/logo-branco.png'),
   logoProporcao: 943 / 302,
   site: 'https://www.araraquaranews.com.br',
+  contato: { email: 'contato@araraquaranews.com.br', telefone: '(16) 99790-7987', whatsapp: 'https://wa.me/5516997907987', pagina: 'https://www.araraquaranews.com.br/contato', sobre: 'https://www.araraquaranews.com.br/sobre', termos: 'https://www.araraquaranews.com.br/termos-de-uso-e-privacidade' },
   api: 'https://app-araraquara.africasplay.workers.dev/api',
   cor: '#FF0000',
   corEscura: '#B00000',
