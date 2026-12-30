@@ -14,6 +14,5 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - env: { CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}" }
-        env: { SUFIXO: "${{ inputs.sufixo }}" }
+      - env: { CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}", SUFIXO: "${{ inputs.sufixo }}" }
         run: python lojas/aviso_teste.py
