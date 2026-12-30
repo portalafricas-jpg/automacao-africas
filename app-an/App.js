@@ -678,7 +678,18 @@ function Inicio({ ctx }) {
               </View>
               <Text style={{ fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 10, color: '#fff' }} numberOfLines={3}>{faixaUrgente.titulo}</Text>
             </Pressable>
-          ) : <Linha ctx={ctx} n={faixaUrgente} />)}
+          ) : (
+            <View style={{ marginHorizontal: 12, marginBottom: 14, backgroundColor: t.cartao, borderRadius: 16, padding: 10 }}>
+              <View style={{ alignSelf: 'flex-start', paddingHorizontal: 4 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                  <Ico n="flash-outline" s={16} c={t.texto} />
+                  <Text style={{ color: t.texto, fontWeight: '700', fontSize: 16 }}>Urgente</Text>
+                </View>
+                <View style={{ width: 40, height: 3, borderRadius: 2, marginTop: 5, backgroundColor: COR }} />
+              </View>
+              <Linha ctx={ctx} n={faixaUrgente} />
+            </View>
+          ))}
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
           {pecas}
           <PodcastFaixa ctx={ctx} />
