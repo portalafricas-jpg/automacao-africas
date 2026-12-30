@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 07:24",
+ "atualizado_em": "30/12/2026 07:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4800,6 +4800,38 @@
      "status": "a conferir",
      "url": "https://i0.wp.com/bh24horas.com.br/wp-content/uploads/2026/12/cover-5583.jpg?fit=413%2C452&ssl=1",
      "credito": "Reprodução/BH 24 Horas",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "arlindo-cruz": {
+   "nome": "Arlindo Cruz",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "MAM recebe Samba de Lá Pra Cá em homenagem",
+     "titulo_original": "MAM recebe Samba de Lá Pra Cá com homenagem a Arlindo Cruz",
+     "link": "https://www.faroldabahia.com.br/noticia/mam-recebe-samba-de-la-pra-ca-com-homenagem-a-arlindo-cruz",
+     "status": "conferida",
+     "url": "https://www.faroldabahia.com.br/farol-arquivos-e-imagens/fotos/farol_noticias/249225/IMAGEM_NOTICIA_0.jpg?v=ec38c03c71171a8ff8d91d3e4de8a226",
+     "credito": "Foto: Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "zacimba-gaba": {
+   "nome": "Zacimba Gaba",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Mulheres negras recebem Comenda Zacimba Gaba",
+     "titulo_original": "Mulheres negras recebem Comenda Zacimba Gaba no Espírito Santo",
+     "link": "https://prensamercosur.org/2026/12/29/mulheres-negras-recebem-comenda-zacimba-gaba-no-espirito-santo/",
+     "status": "a conferir",
+     "url": "https://eshoje.com.br/wp-content/uploads/2026/12/ZACIMBA-GABA.jpeg",
+     "credito": "Reprodução/Prensa Mercosur",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
     }
