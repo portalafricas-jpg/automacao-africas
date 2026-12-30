@@ -111,3 +111,10 @@ Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não 
 - Procurar a matéria pelo id; se não estiver na lista do celular, baixar a lista nova uma vez antes de desistir.
 - Testar no celular nos três jeitos: app fechado, em segundo plano e aberto.
 - Detalhe: app-an/RELATORIO-AVISO-ABRE-MATERIA.md
+
+## Avisos (push) e build — lição de 30/12/2026
+- Antes de subir qualquer build, conferir o alerta no Android: o aviso chega, o toque abre a matéria certa (não a Home). Só depois, build.
+- Teste de aviso só para o celular que o Washington confirmou (os 4 últimos caracteres). O script `lojas/aviso_teste.py` não manda para todos sem esse final.
+- O aviso de urgente agora leva o link da matéria (servidor). Se a matéria não estiver na lista do app, o toque abre o link no navegador.
+- Erro meu: afirmei que não existia envio de alerta sem procurar onde ele estava (`app-an/servidor/worker.js`, cron de 10 minutos, Expo). Antes de dizer que algo não existe, procurar no servidor e no app.
+- Pendentes: autor errado no alerta do iPhone; dois alertas chegando juntos; chave APNs do iPhone.
