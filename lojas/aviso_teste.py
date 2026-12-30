@@ -22,7 +22,12 @@ if SUFIXO != "TODOS":
 def expo(url, corpo):
     req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "robo-africas"})
     return json.load(urllib.request.urlopen(req, timeout=30))
-r = expo("https://exp.host/--/api/v2/push/send", [{"to": t, "title": "Araraquara News", "body": "Aviso de teste: os avisos do app estão funcionando.", "sound": "default"} for t in toks])
+LINK = os.environ.get("LINK_TESTE", "").strip()
+if LINK:
+    msgs = [{"to": t, "title": "Urgente", "body": "Teste do Urgente: toque aqui para abrir a matéria.", "sound": "default", "data": {"tipo": "materia", "id": LINK, "link": LINK}} for t in toks]
+else:
+    msgs = [{"to": t, "title": "Araraquara News", "body": "Aviso de teste: os avisos do app estão funcionando.", "sound": "default"} for t in toks]
+r = expo("https://exp.host/--/api/v2/push/send", msgs)
 ids = []
 for t in r.get("data", []):
     print("Envio:", t.get("status"), t.get("message", ""), (t.get("details") or {}).get("error", ""))
