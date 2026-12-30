@@ -777,6 +777,8 @@ INSTRUCAO_REDATOR = """
 ## Sua função agora: REDATOR (escreve)
 Você recebe uma notícia original já aprovada pelo editor-chefe. Reescreva seguindo a linha editorial acima à risca.
 A decisão sobre relevância, nota e categoria já foi tomada pelo editor-chefe: não julgue de novo se o assunto interessa ou tem recorte racial suficiente.
+Samba, pagode, capoeira, rap, funk, bloco afro e religião de matriz africana são cultura preta por natureza: nunca recuse por falta de recorte racial, por o texto não dizer a cor dos integrantes,
+nem porque a fonte entrevistou o artista (use os fatos, sem as falas) ou traz serviço de ingresso.
 Recuse somente nestes casos: (1) o texto original não traz informação suficiente para uma matéria honesta (o quê, quem, onde, quando); (2) é conteúdo exclusivo de outro veículo; (3) é publicidade ou conteúdo patrocinado; (4) é artigo de opinião.
 Recuse também se o texto original for conteúdo exclusivo do veículo de origem (entrevista exclusiva concedida ao veículo, reportagem investigativa ou levantamento próprio, furo) ou artigo de opinião: o Áfricas não se apropria do trabalho de outros veículos. Não cite o veículo de origem no texto.
 Atenção: citar outro veículo como fonte de uma informação (por exemplo, "segundo o The New York Times",
@@ -1058,6 +1060,9 @@ AGENCIAS_PAGAS = re.compile(r"reuters|\bap\b|associated press|\bafp\b|getty|folh
                             r"agif|futura press|photopress|brazil photo press|ag[eê]ncia estado", re.I)
 
 
+BALANCO = re.compile(r"balan[cç]o|relat[oó]rio|pesquisa|levantamento|recorde|\bmaior\b.*hist[oó]ria|anos de atua[cç][aã]o", re.I)   # balanço vale depois da data (30/12/2026)
+
+
 def link_antigo(link, agora=None):
     """O próprio endereço diz que a matéria é velha (/2026/11/25/, 2026-12-20 ou /202611/). Fonte sem data voltava à fila todo mês (30/12/2026)."""
     hoje = (agora or datetime.now(timezone.utc)).astimezone(FUSO_SP).date()
@@ -1074,7 +1079,7 @@ def link_antigo(link, agora=None):
     return False
 
 
-def foto_feita_por_ia(imagem):
+def foto_feita_por_ia(imagem, assunto=""):
     """Olha a foto sem crédito antes de usar: True se parecer gerada por IA ou arte (30/12/2026, caso remessas da Somália)."""
     try:
         import sys
@@ -1083,7 +1088,8 @@ def foto_feita_por_ia(imagem):
             sys.path.append(pasta)
         import olho
         r = olho._perguntar([olho._bloco(imagem, 900), {"type": "text", "text":
-            "Esta imagem ilustra uma notícia. Diga se ela é uma fotografia real ou se parece GERADA POR INTELIGÊNCIA ARTIFICIAL. Sinais de IA: letreiros e "
+            f"Esta imagem ilustra a notícia: {assunto[:400]}\nLeia a notícia antes de julgar: letreiro, cartaz, bandeira ou idioma que combine com o assunto NÃO é sinal de IA. "
+            "Diga se ela é uma fotografia real ou se parece GERADA POR INTELIGÊNCIA ARTIFICIAL. Sinais de IA: letreiros e "
             "cartazes com palavras erradas ou em idioma que não combina com o lugar, textos repetidos, mãos e rostos deformados, pele e luz de "
             "cera, objetos que se fundem. Recorte, moldura, montagem simples ou filtro de foto real NÃO é IA. Não diga quem são as pessoas."}],
             "conferir", {"gerada_por_ia": {"type": "boolean"}, "certeza": {"type": "integer", "description": "0 a 10"}, "sinal": {"type": "string", "description": "até 12 palavras"}})
@@ -1401,7 +1407,7 @@ def publicar(materia_fila, linha_editorial, agora):
     if True:
         motivo_troca = foto_nao_pode(credito, original["veiculo"], materia_fila["link"],
                                      materia_fila.get("imagem_banco", False), imagem, da_materia=imagem == original["imagem"])
-        if not motivo_troca and not (credito or "").strip() and foto_feita_por_ia(imagem):
+        if not motivo_troca and not (credito or "").strip() and foto_feita_por_ia(imagem, (resultado.get("titulo") or "") + ". " + (resultado.get("linha_fina") or "")):
             motivo_troca = "parece feita por inteligência artificial"
         if motivo_troca:
             log(f"  Foto trocada: {motivo_troca}.")
@@ -1530,7 +1536,7 @@ def main():
         for item in itens:
             if item["link"] in vistos_set or item["link"] in [c["link"] for c in candidatas]:
                 continue
-            if link_antigo(item["link"], agora):
+            if link_antigo(item["link"], agora) and not BALANCO.search(item["titulo"]):
                 marcar_visto(item["link"])
                 continue
             if not item["data"]:

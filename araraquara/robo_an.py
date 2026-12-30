@@ -271,7 +271,7 @@ renovação anunciada, saída confirmada, título, lesão grave de titular. Meme
 campanha, sorteio, bastidor, rumor, "interesse", opinião e política interna do clube = nota 0.
 ESPORTE, REGRAS QUE NÃO PODEM FALHAR (30/12/2026, Washington): 1) esporte dos quatro grandes NÃO precisa ter ligação com Araraquara:
 nunca dê nota 0 por isso. 2) A fonte NÃO precisa ser o perfil oficial do clube: jornal ou site de esporte serve, desde que o título
-traga fato confirmado ("anuncia", "contrata", "renova", "acerta a venda", "vence", "empata"). 3) FERROVIÁRIA e Guerreiras Grenás: contratação,
+traga fato confirmado ("anuncia", "contrata", "renova", "recusa proposta", "acerta a venda", "vence", "empata"). 3) FERROVIÁRIA e Guerreiras Grenás: contratação,
 empréstimo, renovação, saída, jogo, resultado, convocação e tabela valem nota 8, venha de onde vier. 4) Futebol FEMININO dos quatro grandes vale igual
 ao masculino. 5) Só estes clubes entram: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo; ex-jogador deles em outro clube não entra.
 TRAGÉDIA COM JOGADOR, TÉCNICO OU ATLETA DE QUALQUER TIME OU ESPORTE, do Brasil ou de fora (morte, desaparecimento ou acidente grave dele ou da família; profissional, feminino, base ou ex-jogador conhecido):
@@ -317,7 +317,7 @@ A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres)
 
 # Notas que não dependem da opinião da IA (Washington, 30/12/2026): ela dava 0 a renovação do Palmeiras e nota boa a contratação do Grêmio.
 _CLUBES = r"(?:ferrovi[aá]ria|guerreiras gren[aá]s?|corinthians|palmeiras|santos|s[aã]o paulo)"
-_FATO = r"(?:anuncia|oficializa|contrata|renova|acerta|vende|empresta|vence|empata|perde|goleia|confirma)"
+_FATO = r"(?:anuncia|oficializa|contrata|renova|acerta|vende|empresta|vence|empata|perde|goleia|confirma|recusa)"
 _CLUBE_FAZ = re.compile(rf"^\W*(?:o\s+|a\s+)?{_CLUBES}(?:\s+fc)?\b.{{0,30}}?\b(?:{_FATO}|fecha a contrata[cç][aã]o)\b", re.I)
 _COM_CLUBE = re.compile(rf"\b(?:renova|acerta|assina)\b.{{0,25}}?\b(?:com|pelo)\s+(?:o\s+|a\s+)?{_CLUBES}\b", re.I)
 _MERCADO = re.compile(r"\b(?:anuncia|contrata|renova|acerta|oficializa|refor[cç]o)\b", re.I)

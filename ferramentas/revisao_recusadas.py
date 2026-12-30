@@ -40,6 +40,8 @@ INSTRUCAO = f"""
 O editor-chefe recusou as notícias abaixo. Procure SÓ as que caíram por ENGANO, comparando com a linha editorial acima.
 Na maioria das vezes ele acertou: devolva apenas os erros claros, e lista vazia se não houver nenhum.
 - "voltar": a notícia cumpre a linha editorial, o fato está confirmado e ainda não saiu no portal. Volta para a fila.
+- Data antiga só vale para balanço, relatório, pesquisa ou recorde; agenda e programa que já passaram, não.
+- Samba, pagode, capoeira, rap, funk, bloco afro e religião de matriz africana são cultura preta por natureza: recusa por "falta de recorte racial" nesses casos é ENGANO, devolva.
 - A nota segue a régua acima. Nota menor que a mínima do portal: não devolva.
 - "mostrar": é importante para o leitor, mas há dúvida real ou o problema é falta de foto ou página que não abre. Vai para o painel do Washington.
 Tragédia com atleta, artista ou pessoa pública (ou família) é o erro mais grave: nunca deixe passar.
@@ -77,7 +79,7 @@ def candidatas(desde, vistos):
     saida = {}
     for x in itens:
         destino, titulo, link = x.get("destino"), x.get("titulo") or "", x.get("link")
-        if not link or link in velhos or robo.link_antigo(link) or link in vistos or link in prontos or len(titulo) < 15 or f"{x['dia']} {x.get('hora', '')}" < desde.strftime("%Y-%m-%d %H:%M"):
+        if not link or ((link in velhos or robo.link_antigo(link)) and not robo.BALANCO.search(titulo)) or link in vistos or link in prontos or len(titulo) < 15 or f"{x['dia']} {x.get('hora', '')}" < desde.strftime("%Y-%m-%d %H:%M"):
             continue
         if AN and R.VEICULO_EXCLUIDO.search(json.dumps(x, ensure_ascii=False)):
             continue
