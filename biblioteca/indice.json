@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 04:25",
+ "atualizado_em": "30/12/2026 04:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2907,10 +2907,11 @@
      "origem": "Péricles encerra \"Voz da Consciência\" com Arlindo Cruz",
      "titulo_original": "Péricles encerra temporada de “Voz da Consciência” com homenagem a Arlindo Cruz",
      "link": "https://www.jornalocandeeiro.com.br/noticia-55726-periclesencerratemporadade%E2%80%9Cvozdaconsciencia%E2%80%9Dcomhomenagemaarlindocruz",
-     "status": "a conferir",
+     "status": "não abre",
      "url": "painel/app/images/blogCapa/55726/Cantor Péricles, Arlindino e Amadeus.jpg",
      "credito": "Caio Duran",
-     "falhas": 2
+     "falhas": 3,
+     "conferida_em": "30/12/2026"
     }
    ]
   },
@@ -3461,9 +3462,11 @@
      "origem": "Pôr do Som 2027 celebra força feminina em Salvador",
      "titulo_original": "Pôr do Som 2027: Daniela Mercury celebra a força das mulheres e reverencia Iansã na 27ª edição do espetáculo no Farol da Barra",
      "link": "http://doistercos.com.br/por-do-som-2027-daniela-mercury-celebra-a-forca-das-mulheres-e-reverencia-iansa-na-27a-edicao-do-espetaculo-no-farol-da-barra/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "http://doistercos.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.23.48-570x600.jpeg",
-     "credito": "Jonas Santos"
+     "credito": "Jonas Santos",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3475,9 +3478,11 @@
      "origem": "PretoVivo vence Slam BR e vai ao Aby Ayala",
      "titulo_original": "PretoVivo conquista título nacional de Slam e vai representar o Brasil nas Américas",
      "link": "https://portaldorapnacional.com.br/pretovivo-conquista-titulo-nacional-de-slam-e-vai-representar-o-brasil-nas-americas/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://portaldorapnacional.com.br/wp-content/uploads/2026/12/13d90091-37e3-4507-88e3-3f140d863b83.jpeg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3491,7 +3496,9 @@
      "link": "https://www.jornaldorap.com.br/rap-nacional/adl-anuncia-favela-vive-10-anos-encerramento-data/",
      "status": "a conferir",
      "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/adl-anuncia-favela-vive-10-anos-album.webp",
-     "credito": "favelaviveoficiall"
+     "credito": "favelaviveoficiall",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3503,9 +3510,11 @@
      "origem": "Letícia Vitória lança álbum de estreia com R&B",
      "titulo_original": "Letícia Vitória lança álbum de estreia \"O Que Só Tem Em Mim\" com Lionel e Cly G",
      "link": "https://portalrapmais.com/leticia-vitoria-o-que-so-tem-em-mim/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://midia26.b-cdn.net/2026/12/leticia-vitoria-o-que-so-tem-em-mim-capa.jpg?aspect_ratio=40:21&width=1200&format=jpeg&quality=85&upscaling=resampling",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3517,17 +3526,21 @@
      "origem": "João Gomes lança álbum e documentário ao vivo",
      "titulo_original": "João Gomes lança álbum e documentário do show no Rock in Rio 2026",
      "link": "https://conexao424.com.br/joao-gomes-documenta-em-album-e-filme-o-show-festivo-em-que-celebrou-a-musica-nordestina-no-rock-in-rio-2026/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://conexao424.com.br/wp-content/uploads/2026/12/joao-gomes-documenta-em-album-e-filme-o-show-festivo-em-que-celebrou-a-musica-nordestina-no-rock-in-rio-2026-1797670974.jpg",
-     "credito": "Reprodução/g1 Pop & Arte"
+     "credito": "Reprodução/g1 Pop & Arte",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "João Gomes lança Frevo Mulher com Maestro Spok",
      "titulo_original": "João Gomes – Frevo Mulher",
      "link": "https://www2.trendyhiphop.com/songs/joao-gomes-frevo-mulher/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-g1.glbimg.com/IpxWDPZcPPtLQthPN_AlNaoPyuA=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/r/oL4JNiSICpw379VjMs7A/rafael-aroeira-102.jpg",
-     "credito": "Rafael Aroeira / Divulgação"
+     "credito": "Rafael Aroeira / Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3541,7 +3554,9 @@
      "link": "https://www.redegn.com.br/?sessao=noticia&cod_noticia=226813",
      "status": "a conferir",
      "url": "https://www.redegn.com.br/ckfinder/userfiles/images/Lineker(1).jpg",
-     "credito": "Kira Duarte"
+     "credito": "Kira Duarte",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3555,7 +3570,9 @@
      "link": "https://www.band.com.br/esportes/mais-esportes/como-rebeca-andrade-conquistou-o-tri-mundial-do-salto-em-roterda",
      "status": "a conferir",
      "url": "https://s2-oglobo.glbimg.com/bKSXkvUbYGX0PEItQ7tvg74NDRA=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/g/1/HrDjAzTG6lQpMYmEMcJg/montagem-1797448267069.jpg",
-     "credito": "Fotos de Reprodução/Instagram"
+     "credito": "Fotos de Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3567,18 +3584,22 @@
      "origem": "Morre cantora Fabi Oliveira, da Banda Young, aos 48",
      "titulo_original": "Fabi Oliveira (1978 - 2026) - Morre cantora Fabi Oliveira, ex-participante do The Voice, aos 48 anos",
      "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-cantora-fabi-oliveira-ex-participante-do-the-voice-aos-48-anos.shtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/19/17976916876b269927a8d3d_1797691687_3x2_lg.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Morre cantora Fabi Oliveira, da Banda Young, aos 48",
      "titulo_original": "Fabi Oliveira (1978 - 2026) - Morre cantora Fabi Oliveira, ex-participante do The Voice, aos 48 anos",
      "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-cantora-fabi-oliveira-ex-participante-do-the-voice-aos-48-anos.shtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/19/17976916876b269927a8d3d_1797691687_3x2_md.jpg",
      "credito": "Reprodução",
-     "legenda": "Cantora Fabi Oliveira"
+     "legenda": "Cantora Fabi Oliveira",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3590,9 +3611,11 @@
      "origem": "Nauana Silva vence russa e leva ouro no World Masters",
      "titulo_original": "Nauana Silva vence russa e conquista ouro no World Masters de Judô",
      "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/nauana-silva-vence-russa-e-conquista-ouro-no-world-masters-de-judo/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Nauana-Silva-e1797692393121.jpg?w=917&h=517&crop=1",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3606,7 +3629,9 @@
      "link": "https://billboard.com.br/ana-clara-participa-resenha-do-brito-com-versoes/",
      "status": "a conferir",
      "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/FotoJet-4-5.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-     "credito": "Reprodução | Instagram"
+     "credito": "Reprodução | Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3620,7 +3645,9 @@
      "link": "https://muitainformacao.com.br/esporte/gabriel-medina-tetracampeao-mundial-surfe-pipeline-wsl/",
      "status": "a conferir",
      "url": "https://uploads.muitainformacao.com.br/2026/12/Gabriel-Medina.jpg",
-     "credito": "Reprodução/Instagram: @wsl"
+     "credito": "Reprodução/Instagram: @wsl",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3634,7 +3661,9 @@
      "link": "https://rapmidia.com.br/md-chefe-jorge-maravilha-2-0-chico-buarque-negro-drama/",
      "status": "a conferir",
      "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/chico-2-rolling-stone.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Chico Buarque recebe Prêmio Camões em Sintra",
@@ -3642,7 +3671,9 @@
      "link": "https://www.portalviu.com.br/cultura-entretenimento/chico-buarque-recebe-premio-camoes-em-cerimonia-com-lula-e-presidente-de-portugal",
      "status": "a conferir",
      "url": "https://neofeed.com.br/wp-content/uploads/2026/12/mario-prata-chico-divulgacao.jpeg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3656,7 +3687,9 @@
      "link": "https://www.jornaldorap.com.br/rap-nacional/zafrica-brasil-o-rap-manda-retorno-album/",
      "status": "a conferir",
      "url": "https://www.jornaldorap.com.br/wp-content/uploads/2026/12/Capa-Zafrica.jpeg",
-     "credito": "Paola Vianna"
+     "credito": "Paola Vianna",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   },
@@ -3668,9 +3701,11 @@
      "origem": "TV Brasil exibe tributo a Nara Leão",
      "titulo_original": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://imagens.ebc.com.br/KdkcQRmT2qTv7kV3a3Hv9x3GxJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/recordar-tv-nara-leao-1983-chao-de-estrelas-03-credito-acervo-tve-rj-2.jpg?itok=1-iur46y",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3684,7 +3719,9 @@
      "link": "https://ochefaodanoticia.com.br/cultura/amazonense-ana-luiza-carneiro-primeira-princesa-carnaval-rio-2027/",
      "status": "a conferir",
      "url": "https://ochefaodanoticia.com.br/wp-content/uploads/2026/12/portal-16x9-87.jpg",
-     "credito": "Divulgação/Riotur"
+     "credito": "Divulgação/Riotur",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3698,7 +3735,9 @@
      "link": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
      "status": "a conferir",
      "url": "https://s2-g1.glbimg.com/DPIT3LoaSM8a3jz7ZZD0YReuO4E=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/o/cyLmnMQhedgtVwNA5J7A/h1040-yt-live-lula-sabado-12122026-frame-114000.jpeg",
-     "credito": "Reprodução/Youtube"
+     "credito": "Reprodução/Youtube",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3712,7 +3751,9 @@
      "link": "https://fatoamazonico.com.br/manu-bahtidao-sofre-queimaduras-durante-show-no-amazonas-e-relata-susto-com-fogos-de-artificio/",
      "status": "a conferir",
      "url": "https://fatoamazonico.com.br/wp-content/uploads/2026/12/batiadao.jpg",
-     "credito": "reprodução"
+     "credito": "reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3724,9 +3765,11 @@
      "origem": "Arthur Espíndola e Dudu Nobre fazem show grátis em Belém",
      "titulo_original": "Arthur Espíndola e Dudu Nobre fazem show de samba gratuito no Natal em Belém",
      "link": "https://diariodopara.com.br/entretenimento/voce/dudu-nobre-e-arthur-espindola-fazem-show-gratuito-de-natal-no-porto-futuro-em-belem-veja-a-programacao/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.marica.rj.gov.br/wp-content/uploads/2026/12/55667250414_8ff85d14af_o-scaled.jpg",
-     "credito": "Bernardo Gomes"
+     "credito": "Bernardo Gomes",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3740,7 +3783,9 @@
      "link": "https://srzd.com/blog/carnaval/sao-paulo/barroca-confirma-raissa-souza-em-seu-desfile-no-carnaval-2027/",
      "status": "a conferir",
      "url": "https://srzd.com/wp-content/uploads/2026/12/SnapInsta-Ai_3917970471420804957-1-scaled.jpg",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3752,9 +3797,11 @@
      "origem": "Sexta do Samba 2027 em Presidente Prudente",
      "titulo_original": "Salgadinho se apresenta durante programação do Sexta do Samba 2027 em Presidente Prudente; confira",
      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/20/salgadinho-se-apresenta-durante-programacao-do-sexta-do-samba-2027-em-presidente-prudente-confira.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-g1.glbimg.com/gtj2cRQEkMRLXqPkqyWxNZrXXQo=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/o/xo0ztMQdygDwVfWv9jGw/formato-padrao-imagens-g1-2026-06-02t155600.477.png",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3768,7 +3815,9 @@
      "link": "https://www.jornaldorap.com.br/rap-nacional/eduardo-taddeo-fantastica-fabrica-de-cadaver-12-anos/",
      "status": "a conferir",
      "url": "https://espacodopovo.com.br/wp-content/uploads/2026/12/face-da-morte-30-anos.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3782,7 +3831,9 @@
      "link": "https://gshow.globo.com/carnaval/2027/noticia/natacha-horana-e-anunciada-musa-da-portela-e-vai-desfilar-no-rio-e-em-sao-paulo-no-carnaval-2027.ghtml",
      "status": "a conferir",
      "url": "https://s2-gshow.glbimg.com/or_sKpxIy_K2uFqF6KOqZbU3ClQ=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/8/W/Uk9R8SQAab2oo0FLunNw/montagens-gshow-2026-12-20t192640.027.png",
-     "credito": "Reprodução / Instagram"
+     "credito": "Reprodução / Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3796,7 +3847,9 @@
      "link": "https://www.jornaldorap.com.br/noticias/mc-cabelinho-clipe-pontas-no-cinzeiro-album-escorpiao/",
      "status": "a conferir",
      "url": "https://s2-quem.glbimg.com/6oyaZihPtySndi_7rTXNWiOBBms=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/I/t/Al2KyHQp6UhNFltjlYcA/design-sem-nome-16-.jpg",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3808,9 +3861,11 @@
      "origem": "Chris Lima lança single R&B \"Câmera Lenta\"",
      "titulo_original": "Chris Lima apresenta seu R&B com referências vintage no single “Câmera Lenta”",
      "link": "https://conexaomagazine.com.br/chris-lima-apresenta-seu-rb-com-referencias-vintage-no-single-camera-lenta/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://cadernopop.com.br/wp-content/uploads/2026/12/Chris-Lima-Credito_Bells-3_Easy-Resize.com_.jpg",
-     "credito": "Bells"
+     "credito": "Bells",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3824,7 +3879,9 @@
      "link": "https://www.jornaldorap.com.br/rap-internacional/lil-wayne-tera-cinebiografia-produzida-por-jonah-hill-e-a24/",
      "status": "a conferir",
      "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/lil-wayne-cinebiografia-jonah-hill.webp",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3838,7 +3895,9 @@
      "link": "https://estadodoparaonline.com/valeria-paiva-homenageia-gal-costa-em-espetaculo-no-theatro-da-paz/",
      "status": "a conferir",
      "url": "https://estadodoparaonline.com/wp-content/uploads/2026/12/2c0a5053-corte-1024x576.jpg",
-     "credito": "reprodução/ Divulgação"
+     "credito": "reprodução/ Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3850,9 +3909,11 @@
      "origem": "Ravena Hanniely será musa da Porto da Pedra",
      "titulo_original": "Ravena Hanniely chega à Porto da Pedra como Musa Embaixadora e aposta em produção inspirada na ancestralidade africana",
      "link": "https://al1.com.br/noticias/noticias/215325-ravena-hanniely-chega-a-porto-da-pedra-como-musa-embaixadora-e-aposta-em-producao-inspirada-na-ancestralidade-africana",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://img.dhost.cloud/XhFgAoW_TFVKLNpeGhHN3jmR4cc=/825x545/smart/https://cdn.correiodosmunicipios-al.com.br/uploads/imagens/whatsapp-image-2026-12-21-at-140952.jpeg",
-     "credito": "Ravena Hanniely"
+     "credito": "Ravena Hanniely",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
