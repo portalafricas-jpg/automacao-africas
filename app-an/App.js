@@ -1381,7 +1381,7 @@ function Materia({ ctx, n }) {
   const [prog, setProg] = useState(0);
   const bl = blocosTexto(n.html || `<p>${n.resumo || ''}</p>`);
   const credito = n.credito || ENT(((n.html || '').match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i) || [])[1] || '').replace(/<[^>]+>/g, '').trim();
-  const quando = (() => { const d = new Date(n.data); return isNaN(d) ? '' : `${d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}, ${d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }).replace(':', 'h')}`; })();
+  const quando = (() => { const d = new Date(n.data); if (isNaN(d)) return ''; const m = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][d.getMonth()]; return `${d.getDate()} ${m} ${d.getFullYear()} / ${d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }).replace(':', 'h')}`; })();
   const pedaco = (x, k, cor) => <Text key={k} onPress={x.href ? () => Linking.openURL(x.href) : undefined}
     style={{ fontWeight: x.b ? '800' : undefined, fontStyle: x.i ? 'italic' : undefined, color: x.href ? COR : cor, textDecorationLine: x.href ? 'underline' : 'none' }}>{x.txt}</Text>;
   let nPar = 0;
@@ -1415,9 +1415,11 @@ function Materia({ ctx, n }) {
           <Text style={{ color: t.texto, fontSize: fonte + 8, fontWeight: '800', lineHeight: (fonte + 8) * 1.22, marginVertical: 6 }}>{n.titulo}</Text>
           {!!n.resumo && <Text style={{ color: t.destaque, fontSize: fonte, lineHeight: fonte * 1.4 }}>{n.resumo}</Text>}
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 14, marginBottom: 12 }}>
-            <View style={{ width: 36, height: 36, borderRadius: 18, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center' }}><Ico n="person-outline" s={18} c={COR} /></View>
+            <View style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
+              {n.autorFoto ? <Image source={{ uri: leve(n.autorFoto, 120, 120) }} style={{ width: 40, height: 40 }} /> : <Image source={MARCA.logo} style={{ width: 24, height: 24 / MARCA.logoProporcao }} resizeMode="contain" />}
+            </View>
             <View style={{ flex: 1 }}>
-              <Text style={{ color: t.texto, fontWeight: '700' }}>Por {n.autor || `Redação ${MARCA.nome}`}</Text>
+              <Text style={{ color: t.texto, fontWeight: '800', fontSize: 15 }}>{n.autor ? `${n.autor} / ${MARCA.nome}` : `Redação / ${MARCA.nome}`}</Text>
               <Text style={{ color: t.fraco, fontSize: 13 }}>{quando}</Text>
             </View>
           </View>
