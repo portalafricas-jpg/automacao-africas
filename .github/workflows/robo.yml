@@ -98,5 +98,6 @@ jobs:
           git add feeds estado emails biblioteca
           git diff --cached --quiet || git commit -m "Robô: atualização dos RSS"
           # Se outro robô gravou ao mesmo tempo, espera e tenta de novo (até 5 vezes)
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -X theirs && git push && exit 0;   # 30/12/2026: em conflito vale a rodada, não perde o que publicou
+            git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
           exit 1
