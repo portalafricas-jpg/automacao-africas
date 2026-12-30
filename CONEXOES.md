@@ -168,6 +168,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - ao-vivo.yml: Postagem rápida (ao vivo) (agendado (UTC): */5 * * * *). Chaves: CLOUDFLARE_API_TOKEN, FB_PAGE_ID, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - apagar-duplicados.yml: Apagar cópias repetidas (uso único, 10/12/2026) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - app-an-analise.yml: app-an-analise (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_API_KEY_P
+- app-an-apk-referencia.yml: App AN - baixar APK de referência (imagens e textos) (acionado sob demanda ou pelo cron-job.org)
 - app-an-audios.yml: App AN - áudio das matérias (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - app-an-aviso-teste.yml: App AN - aviso de teste (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN
 - app-an-cancelar-envio.yml: App AN - cancela envio por engano para análise da Apple (acionado sob demanda ou pelo cron-job.org). Chaves: ASC_API_KEY_P
