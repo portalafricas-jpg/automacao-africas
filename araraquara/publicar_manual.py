@@ -10,7 +10,7 @@ m = json.load(open(os.path.join(pasta, "materia.json"), encoding="utf-8"))
 import re, time, subprocess
 from email.utils import parsedate_to_datetime
 arq_feed = os.path.join(robo_an.PASTA_FEEDS, f"{m['categoria']}.xml")
-for _ in range(40):
+for _ in range(0 if "--ja" in sys.argv else 40):  # --ja: o site já leu a anterior
     subprocess.run(["git", "pull", "-q", "--rebase"], check=False)
     txt = open(arq_feed, encoding="utf-8").read()
     d = re.search(r"<pubDate>(.*?)</pubDate>", txt.split("<item>", 1)[1]) if "<item>" in txt else None

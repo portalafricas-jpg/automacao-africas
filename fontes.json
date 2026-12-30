@@ -1360,6 +1360,14 @@
     "criada": "2026-11-25"
   },
   {
+    "nome": "Busca - tragédia com jogador",
+    "categoria": "protagonista",
+    "tipo": "busca",
+    "busca": "(goleiro OR atacante OR zagueiro OR lateral OR volante OR \"jogador do\") (morre OR desaparecido OR acidente OR tragédia)",
+    "grupo": 2,
+    "criada": "2026-11-25"
+  },
+  {
     "nome": "Busca - atleta negro",
     "categoria": "protagonista",
     "tipo": "busca",
