@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 07:40",
+ "atualizado_em": "30/12/2026 08:24",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2559,6 +2559,16 @@
      "status": "conferida",
      "url": "https://img.tribunahoje.com/oxaHI-_VcArVXud51lT7Df9MWAY=/300x300/smart/s3.tribunahoje.com/uploads/imagens/djavan11.jpg",
      "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Djavan é a primeira atração da Maratona Cultural",
+     "titulo_original": "Djavan é a primeira atração confirmada da Maratona Cultural de Florianópolis 2027",
+     "link": "https://informefloripa.com/djavan-e-a-primeira-atracao-confirmada-da-maratona-cultural-de-florianopolis-2027/",
+     "status": "conferida",
+     "url": "http://informefloripa.com/wp-content/uploads/2026/12/djavan-e1798584560203.jpg",
+     "credito": "Reprodução/Informe Floripa",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
