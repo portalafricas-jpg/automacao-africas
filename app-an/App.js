@@ -665,12 +665,9 @@ function Inicio({ ctx }) {
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!faixaUrgente && (Date.now() - new Date(faixaUrgente.data).getTime() < 3 * 3600000 ? (
             <Pressable onPress={() => ir({ nome: 'materia', n: faixaUrgente })} accessibilityRole="button" accessibilityLabel={`Urgente: ${faixaUrgente.titulo}`}
-              style={{ marginHorizontal: 12, marginBottom: 14, backgroundColor: t.cartao, borderRadius: 22, padding: 12, overflow: 'hidden' }}>
+              style={{ marginHorizontal: 12, marginBottom: 14 }}>
               <View style={{ alignSelf: 'flex-start', paddingTop: 4, paddingHorizontal: 2 }}>
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 7 }}>
-                  <Ico n="alert-circle-outline" s={20} c={t.texto} />
-                  <Text style={{ color: t.texto, fontWeight: '800', fontSize: 18 }}>Urgente</Text>
-                </View>
+                <Text style={{ color: COR, fontWeight: '800', fontSize: 18 }}>Urgente</Text>
                 <View style={{ height: 2.5, borderRadius: 2, marginTop: 6, alignSelf: 'stretch', backgroundColor: COR }} />
               </View>
               <View style={{ height: 210, borderRadius: 16, overflow: 'hidden', backgroundColor: '#111', marginTop: 10 }}>
@@ -1324,6 +1321,7 @@ function RodizioClientes({ ctx }) {
   const { t } = ctx;
   const [c, setC] = useState(null);
   const [erroImg, setErroImg] = useState(false);
+  const [proporcao, setProporcao] = useState(null);
   useEffect(() => {
     let vivo = true;
     (async () => {
@@ -1356,7 +1354,7 @@ function RodizioClientes({ ctx }) {
           </View>
         </Pressable>
         <Pressable onPress={() => abrir(c.link)}>
-          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} style={{ width: '100%', height: 320, backgroundColor: t.linha }} resizeMode="cover" />
+          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} onLoad={(e) => setProporcao(e.nativeEvent.source.width / e.nativeEvent.source.height)} style={{ width: '100%', aspectRatio: proporcao || 0.8, backgroundColor: t.linha }} resizeMode="contain" />
         </Pressable>
         <View style={{ padding: 14 }}>
           {!!c.texto && <Text style={{ color: t.texto, fontSize: 15, lineHeight: 22, marginBottom: 12 }}>{c.texto}</Text>}
