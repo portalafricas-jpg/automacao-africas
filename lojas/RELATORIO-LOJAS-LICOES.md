@@ -131,3 +131,10 @@ Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não 
 - Regra: o teste de abertura dentro do app tem que usar o id exatamente igual ao da lista (no RSS do site, o guid é igual ao link da matéria; conferir no noticias.xml antes de mandar).
 - Matérias de falecimento (luto) não entram no Urgente, então não servem para o teste.
 - Antes de mandar qualquer teste de toque: conferir no noticias.xml que a matéria está lá e que o guid bate com o link.
+
+## Padrão do alerta de Urgente (validado em 30/12/2026, para os próximos apps)
+- Aviso: título "Urgente" + título da matéria no corpo + foto da matéria (richContent image) + toque.
+- Toque: o data leva o código da matéria (guid do noticias.xml, que é igual ao link) como `id`, mais o `link`. O app abre a matéria dentro do app; se não achar, abre o site.
+- Teste: sempre com o código real da matéria, nunca só o link. Conferir o guid no noticias.xml antes.
+- Ícone pequeno: silhueta branca da logo (fonte: `assets/adaptive-icon.png`, fundo vermelho), com `color` vermelha no plugin expo-notifications. Não usar logo-branco.png (é a do Áfricas).
+- Mudança de ícone e de toque só aparece com APK novo instalado por cima.
