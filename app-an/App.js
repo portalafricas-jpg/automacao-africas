@@ -665,19 +665,15 @@ function Inicio({ ctx }) {
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!faixaUrgente && (
             <Pressable onPress={() => ir({ nome: 'materia', n: faixaUrgente })} accessibilityRole="button" accessibilityLabel={`Urgente: ${faixaUrgente.titulo}`}
-              style={{ marginHorizontal: 14, marginBottom: 12, backgroundColor: COR, borderRadius: 22, padding: 10, overflow: 'hidden' }}>
-              <View style={{ height: 150, borderRadius: 14, overflow: 'hidden', backgroundColor: '#111' }}>
-                {faixaUrgente.foto ? <ImagemNoticia url={faixaUrgente.foto} w={900} h={500} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
+              style={{ marginHorizontal: 14, marginBottom: 12, backgroundColor: t.cartao, borderRadius: 22, padding: 10, overflow: 'hidden' }}>
+              <View style={{ alignSelf: 'flex-start', paddingHorizontal: 8, paddingTop: 4 }}>
+                <Text style={{ color: t.texto, fontWeight: '800', fontSize: 16 }}>🚨 Urgente</Text>
+                <View style={{ height: 2.5, borderRadius: 2, marginTop: 6, alignSelf: 'stretch', backgroundColor: COR }} />
               </View>
-              <View style={{ paddingHorizontal: 8, paddingTop: 12, paddingBottom: 6 }}>
-                <View style={{ alignSelf: 'flex-start' }}>
-                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                    <Ico n="flash" s={16} c="#fff" /><Text style={{ color: '#fff', fontWeight: '800', fontSize: 16 }}>Urgente</Text>
-                  </View>
-                  <View style={{ height: 3, borderRadius: 2, marginTop: 4, backgroundColor: COR }} />
-                </View>
-                <Text style={{ color: '#fff', fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 6 }} numberOfLines={3}>{faixaUrgente.titulo}</Text>
+              <View style={{ height: 230, borderRadius: 14, overflow: 'hidden', backgroundColor: '#111', marginTop: 10 }}>
+                {faixaUrgente.foto ? <ImagemNoticia url={faixaUrgente.foto} w={900} h={700} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
               </View>
+              <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 10, paddingHorizontal: 8 }} numberOfLines={3}>{faixaUrgente.titulo}</Text>
             </Pressable>
           )}
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
