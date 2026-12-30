@@ -1338,6 +1338,12 @@ function RodizioClientes({ ctx }) {
     })();
     return () => { vivo = false; };
   }, []);
+  useEffect(() => {
+    if (!c?.imagem) return;
+    let vivo = true;
+    Image.getSize(c.imagem, (w, h) => { if (vivo && w && h) setProporcao(w / h); }, () => {});
+    return () => { vivo = false; };
+  }, [c]);
   if (!c || erroImg) return null;
   const abrir = (url) => url && Linking.openURL(url);
   // Só o cliente com WhatsApp cadastrado (hoje, o Galpão) tem o botão; o clique passa pelo worker que grava e avisa, igual ao site.
@@ -1354,7 +1360,7 @@ function RodizioClientes({ ctx }) {
           </View>
         </Pressable>
         <Pressable onPress={() => abrir(c.link)}>
-          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} onLoad={(e) => setProporcao(e.nativeEvent.source.width / e.nativeEvent.source.height)} style={{ width: '100%', aspectRatio: proporcao || 0.8, backgroundColor: t.linha }} resizeMode="contain" />
+          <Image source={{ uri: c.imagem }} onError={() => setErroImg(true)} style={{ width: '100%', aspectRatio: proporcao || 0.8, backgroundColor: t.linha }} resizeMode="contain" />
         </Pressable>
         <View style={{ padding: 14 }}>
           {!!c.texto && <Text style={{ color: t.texto, fontSize: 15, lineHeight: 22, marginBottom: 12 }}>{c.texto}</Text>}
