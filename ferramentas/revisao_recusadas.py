@@ -95,6 +95,8 @@ def main():
     except (KeyError, ValueError):
         desde = agora - timedelta(hours=8)
     desde = max(desde, agora - timedelta(hours=12))
+    if "--ontem" in sys.argv:
+        desde = (agora - timedelta(days=1)).replace(hour=0, minute=0)
     vistos = set(ctl.get("vistos", []))
     lista = candidatas(desde, vistos)
     voltam, mostrar = [], []

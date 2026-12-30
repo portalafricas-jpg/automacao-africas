@@ -1058,7 +1058,14 @@ AGENCIAS_PAGAS = re.compile(r"reuters|\bap\b|associated press|\bafp\b|getty|folh
                             r"agif|futura press|photopress|brazil photo press|ag[eê]ncia estado", re.I)
 
 
-def foto_nao_pode(credito, veiculo, link, exigir_credito, imagem):
+def foto_antiga(imagem):
+    """Endereço da foto com data de dois meses ou mais atrás: foto de arquivo do site, pode ser de outra pessoa ou de outro fato."""
+    d = re.search(r"/(20\d{2})/(\d{1,2})/", imagem or "")
+    hoje = datetime.now(FUSO_SP)
+    return bool(d) and (hoje.year * 12 + hoje.month) - (int(d.group(1)) * 12 + int(d.group(2))) >= 2
+
+
+def foto_nao_pode(credito, veiculo, link, exigir_credito, imagem, da_materia=False):
     """Diz se a foto original não pode ser usada (e por quê). Vazio = pode usar."""
     if not imagem:
         return "a matéria original não tem foto"
@@ -1071,6 +1078,8 @@ def foto_nao_pode(credito, veiculo, link, exigir_credito, imagem):
     c = credito or ""
     if any(dominio == g or dominio.endswith("." + g) for g in GRANDES_VEICULOS) and not CREDITO_LIVRE.search(c):
         return "foto de grande veículo (direito autoral)"
+    if not c.strip() and da_materia:   # 30/12/2026 (Washington): foto da própria matéria pode sem crédito, menos foto de arquivo
+        return "foto de arquivo sem crédito" if foto_antiga(imagem) else ""
     if not c.strip():
         return "foto sem crédito"  # regra de 24/11: sem crédito não usa, em qualquer fonte
     if AGENCIAS_PAGAS.search(c):
@@ -1343,13 +1352,13 @@ def publicar(materia_fila, linha_editorial, agora):
     # crédito do próprio veículo, agência paga ou sem crédito = não usa; qualquer outro crédito = usa.
     if True:
         motivo_troca = foto_nao_pode(credito, original["veiculo"], materia_fila["link"],
-                                     materia_fila.get("imagem_banco", False), imagem)
+                                     materia_fila.get("imagem_banco", False), imagem, da_materia=imagem == original["imagem"])
         if motivo_troca:
             log(f"  Foto trocada: {motivo_troca}.")
             do_corpo = next((f for f in original.get("fotos_corpo", [])
-                             if not foto_nao_pode(f["credito"], original["veiculo"], materia_fila["link"], True, f["url"])), None)
+                             if not foto_nao_pode(f["credito"], original["veiculo"], materia_fila["link"], True, f["url"], da_materia=bool(f.get("legenda")))), None)
             if do_corpo:
-                imagem, credito = do_corpo["url"], do_corpo["credito"]
+                imagem, credito = do_corpo["url"], do_corpo["credito"] or f"Reprodução/{original['veiculo']}"
                 original["fotos_corpo"] = [f for f in original["fotos_corpo"] if f is not do_corpo]
                 log(f"  Capa: foto do corpo da própria matéria ({credito}).")
             else:
@@ -1359,7 +1368,7 @@ def publicar(materia_fila, linha_editorial, agora):
                     registrar(materia_fila, "sem foto adequada", "sem foto real da pessoa ou do fato: não publicada")
                     return None
                 imagem, credito = achou
-    credito = credito or "Divulgação"
+    credito = credito or f"Reprodução/{original['veiculo'] or urlparse(materia_fila['link']).netloc}"
     fotos_extras = []
     for f in original.get("fotos_corpo", []):
         motivo = foto_nao_pode(f["credito"], original["veiculo"], materia_fila["link"], True, f["url"])
@@ -1566,7 +1575,7 @@ def main():
     # Etapa C: publicar (uma por categoria por rodada)
     hoje = agora_sp.date().isoformat()
     def conta_no_teto(m):
-        return m.get("prioridade") != "breaking" and not m.get("ministerio")
+        return m.get("prioridade") != "breaking" and not m.get("ministerio") and not m.get("fora_teto")
     do_dia = [m for m in publicadas
               if datetime.fromisoformat(m["publicado_em"]).astimezone(FUSO_SP).date().isoformat() == hoje]
     publicadas_hoje = sum(1 for m in do_dia if conta_no_teto(m))
@@ -1623,7 +1632,7 @@ def main():
                 fila.remove(materia_fila)  # entrou na fila pela regra antiga (nota 7)
                 registrar(materia_fila, "nota baixa", "nota 7 deixou de entrar (regra de 23/11)")
                 continue
-            fora_do_teto = e_breaking or materia_fila.get("ministerio")
+            fora_do_teto = e_breaking or materia_fila.get("ministerio") or materia_fila.get("fora_teto")  # fora_teto: recuperada a pedido do Washington
             if not fora_do_teto:
                 if publicadas_hoje >= TETO_DIA:
                     break  # teto diário atingido
@@ -1639,7 +1648,7 @@ def main():
                         continue  # vagas guardadas para Gente e Música até as 18h
                     if por_editoria[materia_fila["categoria"]] >= TETO_EDITORIA.get(materia_fila["categoria"], 3):
                         break  # teto da editoria atingido hoje
-            if materia_fila.get("fonte_africa") and not e_breaking:
+            if materia_fila.get("fonte_africa") and not e_breaking and not materia_fila.get("fora_teto"):
                 if len(africa_hoje) >= LIMITE_AFRICA_DIA:
                     continue  # limite diário de matérias da África atingido
                 if ultima_africa and agora - ultima_africa < timedelta(hours=INTERVALO_AFRICA_HORAS):
@@ -1687,6 +1696,8 @@ def main():
                 log(f"  Não publicada ({motivo[:90]}): {pronta.get('titulo', '')[:70]}")
                 registrar(materia_fila, "repetida", motivo)
                 continue
+            if materia_fila.get("fora_teto"):
+                pronta["fora_teto"] = True
             virada = anti_repeticao.ULTIMO_VEREDITO[0] == "DESDOBRAMENTO"
             # trava da foto (17/12/2026): a mesma foto não é capa de duas matérias em 24 horas
             um_dia = (agora - timedelta(hours=24)).isoformat()
