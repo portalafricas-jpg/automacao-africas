@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 04:55",
+ "atualizado_em": "30/12/2026 05:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4368,7 +4368,9 @@
      "link": "https://aloalobahia.com/noticias/2026/12/26/lazzo-matumbi-e-confirmado-no-por-do-som-de-daniela-mercury-em-salvador/",
      "status": "a conferir",
      "url": "https://www.bnews.com.br/media/uploads/2026/12/fadb022b-d118-41ee-8926-f624a8d677bb.jpg",
-     "credito": "Alfamor / Divulgação/ Reprodução X"
+     "credito": "Alfamor / Divulgação/ Reprodução X",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4382,7 +4384,9 @@
      "link": "https://www.opovopb.com.br/pagode-do-gil-anuncia-gravacao-de-dvd-para-o-dia-27-de-dezembro-com-direcao-artistica-de-jorge-farias-fundador-do-menos-e-mais/",
      "status": "a conferir",
      "url": "https://uploads.psnoticias.com.br/2026/12/WhatsApp-Image-2026-12-23-at-14.51.01.jpeg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4394,9 +4398,11 @@
      "origem": "Moacyr Luz encerra Samba do Trabalhador de 2026",
      "titulo_original": "Moacyr Luz esquenta o último Samba do Trabalhador de 2026 no Renascença Clube nesta segunda (28)",
      "link": "https://grandetijuca.com.br/noticia/10617/moacyr-luz-esquenta-o-ultimo-samba-do-trabalhador-de-2026-no-renascenca-clube-nesta-segunda-28.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://grandetijuca.com.br/hf-conteudo/uploads/posts/2026/12/10617_moacyr-luz-esquenta-o-ultimo-samba-do-trabalhador-de-2026-no-renascenca-clube-nesta-segunda-28-d2d358df.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4410,7 +4416,9 @@
      "link": "https://spriomais.com.br/2026/12/27/filha-de-seu-jorge-cantora-flor-faz-show-em-ilhabela-neste-domingo/",
      "status": "a conferir",
      "url": "https://s2-g1.glbimg.com/YsKKV7s3n2n_u6mQ1ZBfN0EgCB8=/1984x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/7/FWYJx6R5i8TjZAXbnyKA/38dbe871-54b3-4e9d-8c33-d06f2c173d77.jpeg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4422,9 +4430,11 @@
      "origem": "Morre Luiz Alves, baixista do Som Imaginário",
      "titulo_original": "Luiz Alves, baixista virtuoso do grupo Som Imaginário, deixa marca forte na MPB ao morrer no Rio aos 82 anos",
      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/28/luiz-alves-baixista-virtuoso-do-grupo-som-imaginario-deixa-marca-forte-na-mpb-ao-morrer-no-rio-aos-82-anos.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-g1.glbimg.com/FHUJ-vAwiFDqFbxibKrQSagebdg=/590x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/U/LRgkEjSVSXDj9N5fFIAg/luizalvesobituario.jpg",
-     "credito": "Reprodução / Instagram"
+     "credito": "Reprodução / Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4436,9 +4446,11 @@
      "origem": "David Bastos assina decoração do Camarote Brown",
      "titulo_original": "David Bastos assina a decoração do Camarote Brown no Carnaval 2027",
      "link": "https://bahiasocialvip.com.br/2026/12/david-bastos-assina-a-decoracao-do-camarote-brown-no-carnaval-2027/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://bahiasocialvip.com.br/wp-content/uploads/2026/12/David-Bastos.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4450,9 +4462,11 @@
      "origem": "Criolo estreia no Tiny Desk Concerts da NPR",
      "titulo_original": "Tiny Desk Brasil com Criolo estreia hoje no canal da NPR Music",
      "link": "https://www.jornaldorap.com.br/rap-nacional/tiny-desk-brasil-com-criolo-estreia-hoje-no-canal-da-npr-music/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://glp4.com/imagem-social/posts/2026/12/16330_criolo-nando-reis-e-nacao-zumbi-levam-novo-festival-a-beira-mar-entre-trancoso-e-caraiva-071b58b1.jpg.jpg?v=og5-1798056855-l0",
-     "credito": "Carol Siqueira/Divulgação via AEN (arquivo)"
+     "credito": "Carol Siqueira/Divulgação via AEN (arquivo)",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4466,7 +4480,9 @@
      "link": "https://www.jornaldorap.com.br/rap-internacional/frank-ocean-lanca-musica-inedita-de-surpresa-no-instagram-a-primeira-em-cinco-anos/",
      "status": "a conferir",
      "url": "https://www.jornaldorap.com.br/wp-content/uploads/2025/07/Frank-Ocean-Foto-Divulgacao.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4478,9 +4494,11 @@
      "origem": "Yuri Marçal estreia “Macumbeiro” no Rio em janeiro",
      "titulo_original": "Yuri Marçal estreia o stand-up “Macumbeiro” no Teatro Rival Petrobras em 4 e 11/1",
      "link": "https://abihrj.com.br/noticias/yuri-marcal-macumbeiro-stand-up-teatro-rival-petrobras-4-11-janeiro-2027",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://abihrj.com.br/wp-content/uploads/2026/12/yuri-marcal-macumbeiro-stand-up-teatro-rival-petrobras-4-11-janeiro-2027.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4494,7 +4512,9 @@
      "link": "https://www.otempo.com.br/entretenimento/2026/12/28/livro-celebra-os-50-anos-da-utopia-da-liberdade-dos-doces-barbaros-e-revela-vigilancia-da-ditadura",
      "status": "a conferir",
      "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/28/entretenimento-doces_barbaros-ditadura_militar-50_anos-1798490331.jpg",
-     "credito": "Reprodução/Instagram @portaldocesbarbaros"
+     "credito": "Reprodução/Instagram @portaldocesbarbaros",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4506,18 +4526,22 @@
      "origem": "Mariah Carey chega à 26ª semana no topo da Hot 100",
      "titulo_original": "Mariah Carey chega à 26ª semana no topo do Hot 100",
      "link": "https://billboard.com.br/mariah-carey-26-semana-hot-100/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/29114216/Mariah-Carey-a-rainha-do-Natal-Reproducao_Instagram.webp",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Mariah Carey chega à 26ª semana no topo da Hot 100",
      "titulo_original": "Mariah Carey chega à 26ª semana no topo do Hot 100",
      "link": "https://billboard.com.br/mariah-carey-26-semana-hot-100/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/29114247/Mariah-Carey-a-rainha-do-Natal-Reproducao_Instagram-1.webp",
      "credito": "Reprodução/Instagram",
-     "legenda": "Mariah Carey, a rainha do Natal"
+     "legenda": "Mariah Carey, a rainha do Natal",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4531,7 +4555,9 @@
      "link": "https://carnavalesco.com.br/gera-relembra-trajetoria-na-vila-isabel-e-compara-mudancas-no-canto-dos-sambas-enredo/",
      "status": "a conferir",
      "url": "https://www.ba.gov.br/comunicacao/sites/site-comunicacao/files/styles/imagem_paginabasica_380_auto/public/2026-12/Foto%20Feij%C3%A3o%20AlmeidaGOVBA.jpg?itok=iG4E46_h",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4543,9 +4569,11 @@
      "origem": "Ney Matogrosso celebra 50 anos com Imperatriz",
      "titulo_original": "Ney Matogrosso celebra 50 anos de carreira em show especial com Imperatriz Leopoldinense e Iza no Vivo Rio",
      "link": "https://dgrj.com.br/cultura-entretenimento/ney-matogrosso-celebra-50-anos-de-carreira-em-show-especial-com-imperatriz-leopoldinense-e-iza-no-vivo-rio",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/26/17983068606b2ffc2c1f49d_1798306860_3x2_lg.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4559,7 +4587,9 @@
      "link": "https://parawebnews.com/manu-bahtidao-se-une-a-ludmilla-e-luisa-sonza-em-novo-projeto/",
      "status": "a conferir",
      "url": "https://parawebnews.com/wp-content/uploads/2026/12/pwn29-5.jpg",
-     "credito": "Divulgação/Resenha das Amigas 1.0"
+     "credito": "Divulgação/Resenha das Amigas 1.0",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   },
@@ -4573,7 +4603,9 @@
      "link": "https://aratuon.com.br/carnaval/pagod-art-thiago-soares-e-fabinho-se-apresentam-no-domingo-de-carnaval-em-camarote-de-salvador/",
      "status": "a conferir",
      "url": "https://odia.ig.com.br/_midias/jpg/2026/12/16/1200x750/1_foto_lucas_viana_img_0192_editada-39857325.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4587,7 +4619,9 @@
      "link": "https://muitainformacao.com.br/cultura/olodum-confirma-igor-kannario-e-durval-lelys-para-segundo-ensaio-de-verao-em-salvador/",
      "status": "a conferir",
      "url": "https://uploads.muitainformacao.com.br/2026/12/Olodum.jpg",
-     "credito": "Reprodução/Instagram: @ceap.oficial e @olodum_oficial"
+     "credito": "Reprodução/Instagram: @ceap.oficial e @olodum_oficial",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4601,7 +4635,9 @@
      "link": "https://grandetijuca.com.br/noticia/10629/tia-surica-e-ana-costa-esquentam-o-samba-do-rena-com-marcelinho-moreira-no-renascenca-clube-nesta-qu.html",
      "status": "a conferir",
      "url": "https://grandetijuca.com.br/hf-conteudo/uploads/posts/2026/12/10629_tia-surica-e-ana-costa-esquentam-o-samba-do-rena-com-marcelinho-moreira-no-renascenca-clube-nesta-qu-9cfc77e1.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   }
