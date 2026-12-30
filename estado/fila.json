@@ -1,27 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEY1VoOExKN3U0TUZYMUNWQ0hIRUtoSGl1WU9BVVl5RnB6UUZ4VWJpaDlfdmdhbkRybmNoWHhxcmtOY1E5R2R5NFpnR1hjNjUzbkktNHJfLURPdkgzRUFlRUMwczNiVlYtU3FN?oc=5",
-  "titulo_original": "Don L entra na trilha de Avenida Brasil 2 com aFF Maria tocando no trailer",
-  "descricao": "Don L entra na trilha de Avenida Brasil 2 com aFF Maria tocando no trailer    Rap Mais",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - MC Cabelinho",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Artista negro entra em trilha de novela/série (trabalho de TV); nota mínima de Gente e Música.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Don L",
-  "pilar": "agenda",
-  "data_original": "2026-12-29T23:35:00+00:00",
-  "criado_em": "2026-12-30T00:23:45.682887+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQm10b1dSY2ppa0ZzYkdITUFRdGZ0RWY3dXJHU0QzMmhSdXVMOWFQdFlzWS05c0VsWkUwYy12WEI5dnllRlB1dmhuS1dudUV0SjFtS3BSdVRZRU94WkdDUm5rY1ZGeW8xRGZzSU4zczVVZ0xNaC1ydTJxc2dYSF91c0pMMUVBOXVkbEVCUEpHWjNNd3pwOUdPem8xZVAxdWREUWdjR2x3c2JrMHNaLUx6c2d3?oc=5",
   "titulo_original": "PRISCILLA é confirmada no elenco de “Into the Woods – Caminhos da Floresta”",
   "descricao": "PRISCILLA é confirmada no elenco de “Into the Woods – Caminhos da Floresta”    Bastidores da TV",
@@ -129,6 +107,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-30T02:21:34+00:00",
   "criado_em": "2026-12-30T02:53:38.209132+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas",
+  "titulo_original": "▶️ Anúncios No mês da Consciência Negra, governo amplia regularização fundiária e direitos a comunidades quilombolas. Assista",
+  "descricao": "",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Agência Gov - Igualdade racial",
+  "fonte_africa": false,
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Anúncio do governo federal sobre regularização fundiária e direitos quilombolas no Mês da Consciência Negra; fato relevante para o território quilombola. Conteúdo de vídeo sem detalhes suficientes para matéria completa, mas o tema é central à Agenda Preta.",
+  "ministerio": true,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "justica",
+  "data_original": "2026-12-30T03:38:44.559201+00:00",
+  "criado_em": "2026-12-30T03:38:44.559201+00:00",
   "valido_ate": ""
  }
 ]
