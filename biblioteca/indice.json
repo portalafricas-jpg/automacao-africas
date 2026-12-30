@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 03:56",
+ "atualizado_em": "30/12/2026 04:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -1995,10 +1995,11 @@
      "origem": "Teto grava álbum em Salvador com Anitta e Brown",
      "titulo_original": "Teto grava álbum em Salvador com Anitta, Léo Santana e Carlinhos Brown",
      "link": "https://rapmidia.com.br/teto-album-salvador-anitta-leo-santana-carlinhos-brown/",
-     "status": "a conferir",
+     "status": "não abre",
      "url": "https://mediaserver.almg.gov.br/acervo/693/400/2693400.jpg",
      "credito": "Daniel Protzner",
-     "falhas": 2
+     "falhas": 3,
+     "conferida_em": "30/12/2026"
     },
     {
      "origem": "Teto lança álbum Original, gravado em Salvador",
@@ -2669,7 +2670,9 @@
      "link": "https://www.jornaldorap.com.br/noticias/thiaguinho-lanca-single-gratidao-e-comemora-25-anos-de-carreira/",
      "status": "a conferir",
      "url": "https://s2-gshow.glbimg.com/vBP9vwLIwbTzrRikvekyQETiY-E=/2160x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/f/m/R61eLGTiOAz1aAM8dwZA/montagens-1-2026-12-16t082010.152.png",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2681,9 +2684,11 @@
      "origem": "Babi Cruz celebra 50 anos de desfiles",
      "titulo_original": "Babi Cruz celebra 50 anos de avenida desfilando pela Mocidade e Viradouro em 2027",
      "link": "https://gshow.globo.com/carnaval/2027/noticia/babi-cruz-celebra-50-anos-de-avenida-desfilando-pela-mocidade-e-viradouro-em-2027.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-gshow.glbimg.com/2PIQTA-iy_GRWnD6zSz11D5wfa0=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/f/3/LplQ9XQy2snVBOJBlSAQ/babicruz10-1796166002-4042810015036408299-8936293297.jpg",
-     "credito": "Reprodução Instagram"
+     "credito": "Reprodução Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2695,18 +2700,22 @@
      "origem": "Augusta Barna estreia show O Dia do Peso Pesado",
      "titulo_original": "Augusta Barna estreia show de O Dia do Peso Pesado com música, dança e teatro",
      "link": "https://culturalizabh.com.br/index.php/2026/12/15/augusta-barna-estreia-show-de-o-dia-do-peso-pesado-com-musica-danca-e-teatro/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://culturalizabh.com.br/wp-content/uploads/og/og-50258-50261.jpg",
-     "credito": "Gavioli3"
+     "credito": "Gavioli3",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Augusta Barna estreia show O Dia do Peso Pesado",
      "titulo_original": "Augusta Barna estreia show de O Dia do Peso Pesado com música, dança e teatro",
      "link": "https://culturalizabh.com.br/index.php/2026/12/15/augusta-barna-estreia-show-de-o-dia-do-peso-pesado-com-musica-danca-e-teatro/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://culturalizabh.com.br/wp-content/uploads/2026/12/AugustaBarna_Foto_Gavioli3-225x300.webp",
      "credito": "Gavioli3",
-     "legenda": "Augusta Barna"
+     "legenda": "Augusta Barna",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2718,9 +2727,11 @@
      "origem": "Lívia Andrade é anunciada madrinha de bateria em SP",
      "titulo_original": "Lívia Andrade é anunciada madrinha de bateria em São Paulo",
      "link": "https://srzd.com/blog/carnaval/sao-paulo/livia-andrade-e-anunciada-madrinha-de-bateria-em-sao-paulo/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://srzd.com/wp-content/uploads/2022/08/FaUgBZzXwAAtZzS.jpg",
-     "credito": "Reprodução de TV"
+     "credito": "Reprodução de TV",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2732,9 +2743,11 @@
      "origem": "MC Taya",
      "titulo_original": "MC Taya manda recado a meninas negras no rock: “Esse espaço é nosso”",
      "link": "https://capricho.abril.com.br/entretenimento/mc-taya-manda-recado-a-meninas-negras-no-rock-esse-espaco-e-nosso/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://capricho.abril.com.br/wp-content/uploads/2026/12/CMAT-6.png?quality=85&strip=info&resize=1200,630&crop=1",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2748,24 +2761,30 @@
      "link": "https://bahiasocialvip.com.br/2026/12/carlinhos-brown-fara-shows-exclusivos-no-camarote-brown-no-carnaval-2027/",
      "status": "a conferir",
      "url": "https://s2-g1.glbimg.com/FQZK-bPI6QSVOTyc3mlPSYPIf7M=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/3/p3P6fxT9Cn2gVLau9gfA/fotos-g1-1920-x-1080-px-12-.png",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Carlinhos Brown lança remix de “Salvador Rua Primeira”",
      "titulo_original": "Carlinhos Brown lança remix de “Salvador Rua Primeira”, com atmosfera eletrônica",
      "link": "https://anotabahia.com/carlinhos-brown-lanca-remix-de-salvador-rua-primeira-com-atmosfera-eletronica/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://anotabahia.com/wp-content/uploads/2026/12/anotabahia-fotos-timbalada-transforma-ensaio-no-candela-em-celebracao-da-musica-baiana-carlinhos-brown--scaled-e1797598000889.jpg",
-     "credito": "Renata Marques e Dodô Villar"
+     "credito": "Renata Marques e Dodô Villar",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Carlinhos Brown lança remix de “Salvador Rua Primeira”",
      "titulo_original": "Carlinhos Brown lança remix de “Salvador Rua Primeira”, com atmosfera eletrônica",
      "link": "https://anotabahia.com/carlinhos-brown-lanca-remix-de-salvador-rua-primeira-com-atmosfera-eletronica/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://anotabahia.com/wp-content/uploads/2026/12/anotabahia-fotos-timbalada-transforma-ensaio-no-candela-em-celebracao-da-musica-baiana-carlinhos-brown--scaled-e1797597981278-988x1200.jpg",
      "credito": "Renata Marques",
-     "legenda": "Carlinhos Brown"
+     "legenda": "Carlinhos Brown",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Carlinhos Brown lança remix de “Salvador Rua Primeira”",
@@ -2774,24 +2793,30 @@
      "status": "a conferir",
      "url": "https://anotabahia.com/wp-content/uploads/2026/11/anotabahia-carlinhos-brown-reverencia-salvador-como-a-primeira-capital-das-americas-em-um-single-triplo-capa-single-triplo-brown-1200x1200.jpeg",
      "credito": "Dodô Villar",
-     "legenda": "Single “Salvador Rua Primeira”, de Carlinhos Brown"
+     "legenda": "Single “Salvador Rua Primeira”, de Carlinhos Brown",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Sarau du Brown recebe Teto, Claudia Leitte e Tomate",
      "titulo_original": "Carlinhos Brown revela novas participações para o próximo Sarau du Brown; confira",
      "link": "https://anotabahia.com/carlinhos-brown-revela-novas-participacoes-para-o-proximo-sarau-du-brown-confira/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://anotabahia.com/wp-content/uploads/2026/01/anotabahia-rascunho-automatico-carlinhos-brown-fotos--leawry-10-e1770843085587.jpeg",
-     "credito": "Leawry, Dani Valverde e Victor Mascarenhas"
+     "credito": "Leawry, Dani Valverde e Victor Mascarenhas",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Sarau du Brown recebe Teto, Claudia Leitte e Tomate",
      "titulo_original": "Carlinhos Brown revela novas participações para o próximo Sarau du Brown; confira",
      "link": "https://anotabahia.com/carlinhos-brown-revela-novas-participacoes-para-o-proximo-sarau-du-brown-confira/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://anotabahia.com/wp-content/uploads/2026/01/anotabahia-rascunho-automatico-carlinhos-brown-fotos--leawry-10-1200x800.jpeg",
      "credito": "Leawry",
-     "legenda": "Carlinhos Brown"
+     "legenda": "Carlinhos Brown",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2805,7 +2830,9 @@
      "link": "https://diariodorio.com/agenda/2026/12/15/finais-do-concurso-da-corte-do-carnaval-terao-shows-gratuitos-de-marvvila-e-dilsinho-na-cidade-do-samba.html",
      "status": "a conferir",
      "url": "https://diariodorio.com/_midias/jpg/2026/12/15/1200x675/1_whatsapp_image_2026_12_15_at_15_29_37-626564.jpeg",
-     "credito": "Riotur/Divulgação"
+     "credito": "Riotur/Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2819,7 +2846,9 @@
      "link": "https://odia.ig.com.br/duque-de-caxias/2026/12/7331926-fundec-celebra-10-anos-de-polo-de-musica-com-homenagem-a-beth-carvalho.html",
      "status": "a conferir",
      "url": "https://odia.ig.com.br/_midias/jpg/2026/12/15/1200x750/1_9e088993c98cc6d419a364a6610b9066-39854502.jpg",
-     "credito": "Divulgação/Prefeitura de Duque de Caxias"
+     "credito": "Divulgação/Prefeitura de Duque de Caxias",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2833,7 +2862,9 @@
      "link": "https://www.papelpop.com/2026/12/priscilla-lanca-edicao-em-vinil-de-eco-primeiro-album-independente/",
      "status": "a conferir",
      "url": "https://assets.papelpop.com/wp-content/uploads/2026/12/priscilla.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Priscilla será Cinderela em Into the Woods em SP",
@@ -2841,7 +2872,9 @@
      "link": "https://www.gazetasp.com.br/entretenimento/priscilla-vivera-cinderela-em-into-the-woods-musical-que-conquistou-a-broadway-e-chega-ao-brasil-em-2027-com-temporada-em-sao-paulo/",
      "status": "a conferir",
      "url": "https://conteudo.imguol.com.br/c/splash/f7/2026/12/28/priscilla-e-yudi-no-bom-dia--cia-1798456787982_v2_615x300.png",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2853,18 +2886,22 @@
      "origem": "Péricles grava \"Eu Te Amo\" em versão de samba",
      "titulo_original": "Péricles grava clássico de Chico Buarque em versão de samba",
      "link": "https://billboard.com.br/pericles-grava-chico-buarque-versao-samba/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/09/25141529/pericles-1-1.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Péricles grava \"Eu Te Amo\" em versão de samba",
      "titulo_original": "Péricles grava clássico de Chico Buarque em versão de samba",
      "link": "https://billboard.com.br/pericles-grava-chico-buarque-versao-samba/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/15181155/1200px-x-630-px-47-300x158.jpg",
      "credito": "Divulgação",
-     "legenda": "Péricles"
+     "legenda": "Péricles",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Péricles encerra \"Voz da Consciência\" com Arlindo Cruz",
@@ -2872,7 +2909,8 @@
      "link": "https://www.jornalocandeeiro.com.br/noticia-55726-periclesencerratemporadade%E2%80%9Cvozdaconsciencia%E2%80%9Dcomhomenagemaarlindocruz",
      "status": "a conferir",
      "url": "painel/app/images/blogCapa/55726/Cantor Péricles, Arlindino e Amadeus.jpg",
-     "credito": "Caio Duran"
+     "credito": "Caio Duran",
+     "falhas": 1
     }
    ]
   },
@@ -2886,7 +2924,9 @@
      "link": "https://jornalmassa.com.br/colunas/quebradeira/com-a-bola-toda-uel-grava-com-mumuzinho-produzido-por-rodriguinho-1350753",
      "status": "a conferir",
      "url": "https://d1x4bjge7r9nas.cloudfront.net/wp-content/uploads/2026/12/09174256/UEL-grava-musica-com-Mumuzinho.png",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2900,7 +2940,9 @@
      "link": "https://www.zonasuburbana.com.br/tokiodk-recebe-certificacoes-de-ouro-da-warner-music-durante-o-festival-rap-in-cena/",
      "status": "a conferir",
      "url": "https://rapmidia.com.br/wp-content/uploads/2026/12/tokiodk-discos-de-ouro-equipe-rap-in-cena.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2914,7 +2956,9 @@
      "link": "https://www.rapdab.com.br/2026/12/16/zudizilla-josiel-konrad-o-novo-sempre-vem/",
      "status": "a conferir",
      "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/zudizilla-josiel-konrad-o-novo-sempre-vem.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2926,9 +2970,11 @@
      "origem": "Usher lança single “On Me” após dois anos",
      "titulo_original": "Usher quebra jejum de dois anos com o single “On Me”",
      "link": "https://concertsinbrazil.com/2026/12/16/usher-quebra-jejum-de-dois-anos-com-o-single-on-me/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://radiomixfm.com.br/wp-content/uploads/2026/12/usher.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2940,9 +2986,11 @@
      "origem": "Claudia Leitte faz ensaio de verão em Salvador",
      "titulo_original": "Claudia Leitte decide fazer ensaio de verão em Salvador; data e local são divulgados",
      "link": "https://www.bnews.com.br/noticias/entretenimento/claudia-leitte-decide-fazer-ensaio-de-verao-em-salvador-data-e-local-sao-divulgados.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.bnews.com.br/media/uploads/2026/12/claudia-leitte.jpeg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Claudia Leitte lança \"AdoraRei\" com Padre Fábio",
@@ -2950,7 +2998,9 @@
      "link": "https://nn1.com.br/2026/12/17/claudia-leitte-lanca-adorarei-em-parceria-com-padre-fabio-de-melo",
      "status": "a conferir",
      "url": "https://nn1.com.br/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjU1NDI1LCJwdXIiOiJibG9iX2lkIn19--6cb8cb019fe9b7f1e6c3e757fd379d906ed937e5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbMTIwMCwxMjAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODAsImJhY2tncm91bmQiOlsyNTUsMjU1LDI1NV19fSwicHVyIjoidmFyaWF0aW9uIn19--cf12275196f465ac2a78caadc2f86645b6683a39/1620-entretenimento-claudia-leitte-adorarei.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2962,9 +3012,11 @@
      "origem": "Veigh ultrapassa 12 milhões de ouvintes no Spotify",
      "titulo_original": "Veigh ultrapassa 12 milhões de ouvintes e lidera chart do rap nacional no Spotify",
      "link": "https://www.rapdab.com.br/2026/12/16/veigh-12-milhoes-ouvintes-spotify/?amp=1",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.rapdab.com.br/wp-content/uploads/2026/12/veigh-12-milhoes-ouvintes-rapper-mais-ouvido.webp",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2978,25 +3030,31 @@
      "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/duda-almeida-de-quem-ama-cuida-e-anunciada-como-destaque-da-beija-flor-para-o-carnaval-2027.ghtml",
      "status": "a conferir",
      "url": "https://s2-quem.glbimg.com/k7kgk0zQAcVcNLw-OP6Q_63ei9A=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/u/o/MEnn2iSoa6utAS9L5MNQ/duda-2-.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Duda Almeida será destaque da Beija-Flor em 2027",
      "titulo_original": "Duda Almeida, de 'Quem Ama Cuida', é anunciada como destaque da Beija-Flor para o Carnaval 2027",
      "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/duda-almeida-de-quem-ama-cuida-e-anunciada-como-destaque-da-beija-flor-para-o-carnaval-2027.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-quem.glbimg.com/YZVEbRrZUqlx2ZQQ0PTXA0qdkQo=/0x0:756x1194/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/l/Z/bN3s38S8a4mfiItrd5qA/captura-de-tela-2026-12-16-as-17.22.01.png",
      "credito": "Divulgação",
-     "legenda": "Duda Almeida é anunciada na Beija-Flor"
+     "legenda": "Duda Almeida é anunciada na Beija-Flor",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Duda Almeida será destaque da Beija-Flor em 2027",
      "titulo_original": "Duda Almeida, de 'Quem Ama Cuida', é anunciada como destaque da Beija-Flor para o Carnaval 2027",
      "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/duda-almeida-de-quem-ama-cuida-e-anunciada-como-destaque-da-beija-flor-para-o-carnaval-2027.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-quem.glbimg.com/KEh5HAZsADXSSGmh_DTfxGBTtuQ=/0x0:760x1196/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/v/K/Wyis3GTUypkizdgD2HtQ/captura-de-tela-2026-12-16-as-17.21.54.png",
      "credito": "Divulgação",
-     "legenda": "Duda Almeida é anunciada na Beija-Flor"
+     "legenda": "Duda Almeida é anunciada na Beija-Flor",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
