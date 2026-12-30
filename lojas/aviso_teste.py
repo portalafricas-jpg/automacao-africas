@@ -13,6 +13,11 @@ for k in chaves:
     m = k.get("metadata") or {}
     print(" -", "…" + k["name"][-5:-1], "| assuntos:", ",".join(m.get("temas", []) or []) or "-", "| linhas:", len(m.get("linhas", []) or []))
 if not toks: sys.exit("Nenhum celular inscrito: o app não entregou o endereço de avisos.")
+# Segurança: o teste nunca vai para todos. Sem o final do celular escolhido, só lista.
+SUFIXO = os.environ.get("SUFIXO", "").strip()
+if not SUFIXO: sys.exit("Só listei os celulares. Para mandar o teste, informe os 4 últimos caracteres do celular escolhido.")
+toks = [t for t in toks if t.endswith(SUFIXO)]
+if len(toks) != 1: sys.exit(f"Encontrei {len(toks)} celular(es) com esse final. Preciso de exatamente 1.")
 def expo(url, corpo):
     req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "robo-africas"})
     return json.load(urllib.request.urlopen(req, timeout=30))
