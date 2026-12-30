@@ -1,19 +1,5 @@
 [
  {
-  "link": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-30/diogenes-teria-pulado-no-mar-para-salvar-o-filho--aponta-investigacao.html",
-  "titulo_original": "Diógenes teria pulado no mar para salvar o filho, aponta investigação",
-  "descricao": "Miguel Vinícius, filho do goleiro do Santos, caiu na água no acidente com lancha. Mulher do jogador recebeu alta após ficar em estado de choque",
-  "imagem_rss": "",
-  "fonte_nome": "iG Esporte",
-  "categoria": "esporte",
-  "ig": null,
-  "prioridade": "breaking",
-  "nota": 9,
-  "data_original": "2026-12-30T15:33:59+00:00",
-  "criado_em": "2026-12-30T15:48:10.897155+00:00",
-  "semente": false
- },
- {
   "link": "https://www.palmeiras.com.br/pt-br/noticias/elogiado-por-abel-benedetti-avalia-evolucao-e-projeta-2027-hora-de-colher-frutos/",
   "titulo_original": "'Hora de colher frutos' Elogiado por Abel, Benedetti avalia evolução e projeta 2027",
   "descricao": "",
@@ -25,6 +11,8 @@
   "nota": 8,
   "data_original": "2026-12-30T15:48:10.897155+00:00",
   "criado_em": "2026-12-30T15:48:10.897155+00:00",
-  "semente": false
+  "semente": false,
+  "sem_foto": 1,
+  "foto_depois": "2026-12-30T16:58:02.147114+00:00"
  }
 ]
