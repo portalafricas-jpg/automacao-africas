@@ -69,8 +69,8 @@ VERSAO_ENSAIO = 3              # mudou a versão: o ensaio refaz as matérias da
 
 # ---------------- Regras da publicação (aprovadas em 22/11/2026) ----------------
 API_META = "https://graph.facebook.com/v26.0/"
-FEED_MAXIMO_DIA = 14          # carrosséis no feed por dia
-FEED_MINIMO_DIA = 10          # abaixo disso, a nota 7 entra para completar o dia
+FEED_MAXIMO_DIA = 15          # carrosséis no feed por dia (30/12/2026: Washington aprovou 13 a 15)
+FEED_MINIMO_DIA = 13          # abaixo disso, a nota 7 entra para completar o dia
 # Teste de 7 dias da foto única (aprovado pelo Washington em 12/12/2026): matéria sem fotos extras boas
 # sai como FOTO ÚNICA (no lugar do carrossel fraco); no mínimo 4 por dia; conteúdo forte (parceiro e
 # breaking) sobe mesmo com o limite do dia cheio. Liga/desliga e datas em formato-config.json.
@@ -109,12 +109,12 @@ RADAR_MEIO_DIA_SO_YOUTUBE = True  # e ficou só no YouTube, narrado (média de 1
 # (estado/regra-conteudo.json), o feed segue a linha equilibrada por pilar (COTAS_PILAR), assessoria na frente,
 # sem completar o dia com sobra, janelas puxadas para a noite e legenda terminando com pergunta.
 ARQ_REGRA_CONTEUDO = os.path.join(PASTA_ESTADO, "regra-conteudo.json")
-# 10/12/2026: LINHA EQUILIBRADA (aprovada por Washington). Cota por dia de cada pilar no feed (14 no total).
+# 10/12/2026: LINHA EQUILIBRADA (aprovada por Washington). Cota por dia de cada pilar no feed (15 no total, 30/12/2026).
 # Assessoria, equipe e coluna contam como "base" e vão sempre na frente. Agenda (show, turnê, lançamento) e
 # notícia dura sem rosto não vão para o feed (ficam no site e nos stories); breaking entra sempre.
-COTAS_PILAR = {"base": 4, "fe_ancestralidade": 3, "gente_historia": 2, "justica": 2, "pop_leve": 2}
+COTAS_PILAR = {"base": 5, "fe_ancestralidade": 3, "gente_historia": 3, "justica": 2, "pop_leve": 2}
 FE_VAGAS_FIXAS = 2  # vagas garantidas por dia para fé e ancestralidade, mesmo em dia cheio de assessoria
-JANELAS_FEED_REGRA = [((9, 0), (12, 0), 3), ((12, 0), (15, 0), 3), ((15, 0), (18, 0), 2), ((18, 0), (23, 0), 6)]
+JANELAS_FEED_REGRA = [((9, 0), (12, 0), 3), ((12, 0), (15, 0), 3), ((15, 0), (18, 0), 2), ((18, 0), (23, 0), 7)]
 
 
 def regra_conteudo_ligada():
