@@ -274,8 +274,9 @@ nunca dê nota 0 por isso. 2) A fonte NÃO precisa ser o perfil oficial do clube
 traga fato confirmado ("anuncia", "contrata", "renova", "acerta a venda", "vence", "empata"). 3) FERROVIÁRIA e Guerreiras Grenás: contratação,
 empréstimo, renovação, saída, jogo, resultado, convocação e tabela valem nota 8, venha de onde vier. 4) Futebol FEMININO dos quatro grandes vale igual
 ao masculino. 5) Só estes clubes entram: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo; ex-jogador deles em outro clube não entra.
-TRAGÉDIA COM JOGADOR OU TÉCNICO da Ferroviária, Corinthians, Palmeiras, Santos ou São Paulo (morte, desaparecimento, acidente grave, dele ou da família; profissional, feminino ou base):
+TRAGÉDIA COM JOGADOR, TÉCNICO OU ATLETA DE QUALQUER TIME OU ESPORTE, do Brasil ou de fora (morte, desaparecimento ou acidente grave dele ou da família; profissional, feminino, base ou ex-jogador conhecido):
 nota 9, prioridade breaking, categoria esporte, aconteça onde acontecer (caso Diógenes, do Santos, 29/12/2026). Não é bastidor nem vida pessoal. TRAGÉDIA FURA QUALQUER REGRA de clube ou de cidade.
+Com cuidado: só fato confirmado por polícia, bombeiros, hospital, clube ou família; "morte" em sentido figurado, briga, lesão comum e aniversário de morte não são tragédia.
 Fato novo do mesmo caso (jogador encontrado, prisão, velório) entra de novo; reação de famoso e repercussão, não.
 POLÍCIA, REGRA QUE NÃO PODE FALHAR: prisão, apreensão, furto, roubo, agressão, arma, droga ou morte violenta em Araraquara vale no mínimo 8; em cidade da
 região de governo, no mínimo 7. Não baixe a nota por ser caso pequeno. Atenção a cidades de mesmo nome em outro estado (Santa Lúcia em Alagoas): essas são nota 0.
@@ -312,6 +313,37 @@ saude, educacao e emprego só para fatos em Araraquara; fato de outra cidade = n
 NUNCA copie frases nem trechos do texto original: reescreva tudo com as suas palavras, no formato do Araraquara News (pirâmide invertida, linguagem de jornal local, serviço no fim). Texto copiado na íntegra é recusado.
 NUNCA copie o rodapé do site de origem (privacidade, cookies, "site de origem", "leia mais em") nem ponha link para o site de origem: o leitor fica no Araraquara News.
 A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres) com a informação mais útil que não coube no título. Entregue com a ferramenta entregar_materia."""
+
+
+# Notas que não dependem da opinião da IA (Washington, 30/12/2026): ela dava 0 a renovação do Palmeiras e nota boa a contratação do Grêmio.
+_CLUBES = r"(?:ferrovi[aá]ria|guerreiras gren[aá]s?|corinthians|palmeiras|santos|s[aã]o paulo)"
+_FATO = r"(?:anuncia|oficializa|contrata|renova|acerta|vende|empresta|vence|empata|perde|goleia|confirma)"
+_CLUBE_FAZ = re.compile(rf"^\W*(?:o\s+|a\s+)?{_CLUBES}(?:\s+fc)?\b.{{0,30}}?\b(?:{_FATO}|fecha a contrata[cç][aã]o)\b", re.I)
+_COM_CLUBE = re.compile(rf"\b(?:renova|acerta|assina)\b.{{0,25}}?\b(?:com|pelo)\s+(?:o\s+|a\s+)?{_CLUBES}\b", re.I)
+_MERCADO = re.compile(r"\b(?:anuncia|contrata|renova|acerta|oficializa|refor[cç]o)\b", re.I)
+_CLUBE_ATUAL = re.compile(rf"(?<!ex-)(?<!ex )\b{_CLUBES}\b", re.I)
+_NAO_ESPORTE_FATO = re.compile(r"ingresso|s[oó]cio|avanti|retrospectiva|basquete|nbb|nbl|futsal|camis|patroc|elei[cç][aã]o|presidente|dire[cç]|departament|"
+                               r"comiss[aã]o|superintendente|preparador|mudan[cç]as|enquete|opini|2008|prefeitura|governo|estado de|\bpm\b|pol[ií]cia|xar[aá]", re.I)
+_CIDADE_CRIME = re.compile(r"am[eé]rico brasiliense|boa esperan[cç]a do sul|borborema|dobrada|gavi[aã]o peixoto|ibitinga|it[aá]polis|mat[aã]o|motuca|"
+                           r"nova europa|rinc[aã]o|tabatinga|taquaritinga|trabiju|ibat[eé]", re.I)
+_NAO_CRIME = re.compile(r"campanha|palestra|balan[cç]o|sa[ií]da (?:tempor[aá]ria|de fim)|autoriza|loteria|nota de|\bSC\b|\bAL\b|\bPA\b", re.I)
+
+
+def nota_certa(titulo, categoria, nota):
+    """Devolve (nota, categoria, motivo) com o piso das regras fixas; motivo vazio = ficou a nota do editor."""
+    t = titulo or ""
+    if categoria == "esporte" and not TRAGEDIA.search(t) and not _NAO_ESPORTE_FATO.search(t):
+        if _CLUBE_FAZ.search(t) or _COM_CLUBE.search(t):
+            piso = 8 if re.search(r"ferrovi|guerreira", t, re.I) else 6
+            if nota < piso:
+                return piso, categoria, "fato confirmado de clube nosso"
+        elif _MERCADO.search(t) and not _CLUBE_ATUAL.search(t) and nota and not re.search(r"araraquara|\baba\b|sesi|uniara", t, re.I):
+            return 0, categoria, "mercado de clube que não é nosso"
+    if CRIME.search(t) and not _NAO_CRIME.search(t):
+        piso = 8 if re.search(r"araraquara", t, re.I) else 7 if _CIDADE_CRIME.search(t) else 0
+        if nota < piso:
+            return piso, "policial", "crime em Araraquara ou na região"
+    return nota, categoria, ""
 
 
 def editor_chefe(linha, noticias, recentes):
@@ -819,9 +851,9 @@ def publicar(mf, linha, agora, usadas):
         registrar(mf, "recusada pelo redator", r.get("motivo", ""))
         return None
     # 30/12/2026 (Washington, Negocia Araraquara e Cozinhalimento): texto parecido com a fonte não derruba mais a matéria;
-    # o robô diz ao redator quais frases repetiram e pede de novo, até 2 vezes, e fica com a versão mais diferente.
+    # o robô diz ao redator quais frases repetiram e pede de novo, até 4 vezes, e fica com a versão mais diferente.
     copia = sobreposicao_copia(sem_aspas(r.get("corpo_html")), original["texto"])
-    for _ in range(2):
+    for _ in range(4):
         if copia <= 0.15:
             break
         log(f"  Texto {copia:.0%} parecido com a fonte: pedindo para reescrever.")
@@ -852,9 +884,10 @@ def publicar(mf, linha, agora, usadas):
         return None
     oficial = re.search(r"\.(?:gov|leg)\.br$", urlparse(mf["link"]).netloc.lower()) or ig      # nota de órgão público: divulgação
     if copia > (0.35 if oficial else 0.15):  # Washington, 26/12: nada de copiar o texto da fonte
-        registrar(mf, "recusada", f"{copia:.0%} depois de reescrever: texto copiado da fonte (não reescrito no formato do Araraquara News)")
-        log("  Recusada: o texto ficou parecido demais com o original.")
-        return None
+        # 30/12/2026 (Washington): não joga matéria fora; fica na fila e tenta de novo na próxima rodada
+        registrar(mf, "reescrever de novo", f"{copia:.0%} parecido com a fonte: continua na fila para nova reescrita")
+        log("  Ainda parecido com o original: continua na fila para nova reescrita.")
+        return "reescrever"
     titulo = robo.decodificar(r.get("titulo"))
     if not titulo or not corpo:
         return "tentar_de_novo"
@@ -925,7 +958,7 @@ def publicar(mf, linha, agora, usadas):
         elif (da_bib := foto_da_biblioteca(r.get("tema_foto"), cidade, usadas, titulo)):
             imagem, credito = da_bib
             log("  Foto da biblioteca do Araraquara News (mesmo tema e mesma cidade).")
-        elif r.get("tema_foto") == "transito" or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
+        elif r.get("tema_foto") in ("transito", "policia") or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
             imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora, cidade, titulo), "Arquivo Araraquara News"
             if not imagem:   # nenhuma foto do banco combina: melhor não publicar do que sair com foto errada
                 registrar(mf, "sem foto", f"nenhuma foto do banco combina (tema {r.get('tema_foto')})")
@@ -1067,6 +1100,10 @@ def main():
             nota = a.get("nota") or 0
             if c["sempre"]:
                 nota = max(nota, 7)
+            if not a.get("repetida"):
+                nota, a["categoria"], fixo = nota_certa(c["titulo"], a.get("categoria"), nota)
+                if fixo:
+                    a["motivo"] = f"regra fixa: {fixo}"
             if a.get("repetida") and not c["sempre"]:
                 registrar(c, "repetida", a.get("motivo", ""))
                 continue
@@ -1144,6 +1181,8 @@ def main():
                 break
             if pronta == "esperar_foto":
                 continue  # fica na fila até o banco de fotos abrir (ou vencer em 6 horas)
+            if pronta == "reescrever":
+                continue  # 30/12/2026: nunca descartada por texto parecido; sai na próxima rodada
             if pronta == "tentar_de_novo":
                 mf["tentativas"] = mf.get("tentativas", 0) + 1
                 if mf["tentativas"] >= 2:

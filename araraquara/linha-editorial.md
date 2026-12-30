@@ -23,6 +23,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   resultado de jogo, pós-jogo, final de campeonato, contratação, negociação de contratação (operação, proposta, acerto; 29/12/2026) ou notícia urgente. Dia a dia de treino, fofoca,
   bastidor e política interna do clube (presidente, eleição, licença, conselho): nota 0.
   Esporte dos quatro grandes e da Ferroviária não precisa ter ligação com Araraquara nem vir do perfil oficial: basta ser fato confirmado (30/12/2026).
+  Tragédia com jogador, técnico ou atleta de qualquer time, ou com a família (morte, desaparecimento, acidente grave confirmado): nota 9, urgente, fura qualquer regra (Washington, 30/12/2026).
   Fontes dos quatro grandes (19/12/2026): Instagram oficial de cada clube (igual à Ferroviária) e uma busca só de fato
   confirmado; coluna, rumor, "interesse", meme, propaganda e produto são cortados antes de chegar ao robô.
 - Fim de semana (19/12/2026): sábado e domingo o site e o app ficam mais leves, com mais espaço para esporte, cultura,

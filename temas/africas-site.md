@@ -68,3 +68,4 @@ Atualizado em 24/12/2026
 - calendario_imagens.py
 - estado/tiktok-materias.json
 - cloudflare/tiktok.js
+- Tragédia (30/12/2026): morte, desaparecimento ou acidente grave com atleta (qualquer time), artista ou figura pública negra, ou família: nota 9, urgente, mesmo sem recorte racial no texto.
