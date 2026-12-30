@@ -67,11 +67,17 @@ def candidatas(desde, vistos):
             dia = d.strftime("%Y-%m-%d")
             if not any(i["dia"] == dia for i in itens):
                 itens += [dict(x, dia=dia) for x in robo.ler_json(os.path.join(ESTADO, "relatorios", dia + ".json"), [])]
+    # notícia velha não volta: endereço com data antiga ou link que já aparecia nos relatórios há mais de um dia (30/12/2026, caso Novembro Negro)
+    velhos = set()
+    if not AN:
+        for n in range(2, 12):
+            dia = (datetime.now(SP) - timedelta(days=n)).strftime("%Y-%m-%d")
+            velhos |= {y.get("link") for y in robo.ler_json(os.path.join(ESTADO, "relatorios", dia + ".json"), [])}
     prontos = {m.get("link") for a in (FILA, PUBLICADAS) for m in robo.ler_json(a, [])}
     saida = {}
     for x in itens:
         destino, titulo, link = x.get("destino"), x.get("titulo") or "", x.get("link")
-        if not link or link in vistos or link in prontos or len(titulo) < 15 or f"{x['dia']} {x.get('hora', '')}" < desde.strftime("%Y-%m-%d %H:%M"):
+        if not link or link in velhos or robo.link_antigo(link) or link in vistos or link in prontos or len(titulo) < 15 or f"{x['dia']} {x.get('hora', '')}" < desde.strftime("%Y-%m-%d %H:%M"):
             continue
         if AN and R.VEICULO_EXCLUIDO.search(json.dumps(x, ensure_ascii=False)):
             continue

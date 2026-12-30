@@ -1058,6 +1058,43 @@ AGENCIAS_PAGAS = re.compile(r"reuters|\bap\b|associated press|\bafp\b|getty|folh
                             r"agif|futura press|photopress|brazil photo press|ag[eê]ncia estado", re.I)
 
 
+def link_antigo(link, agora=None):
+    """O próprio endereço diz que a matéria é velha (/2026/11/25/, 2026-12-20 ou /202611/). Fonte sem data voltava à fila todo mês (30/12/2026)."""
+    hoje = (agora or datetime.now(timezone.utc)).astimezone(FUSO_SP).date()
+    m = re.search(r"(?<!\d)(20\d{2})[/-](\d{1,2})[/-](\d{1,2})(?!\d)", link or "")
+    try:
+        if m:
+            return (hoje - datetime(int(m.group(1)), int(m.group(2)), int(m.group(3))).date()).days > 3
+        m = re.search(r"/(20\d{2})/?(0[1-9]|1[0-2])/", link or "")
+        if m:
+            fim = datetime(int(m.group(1)) + (int(m.group(2)) == 12), int(m.group(2)) % 12 + 1, 1).date()   # primeiro dia do mês seguinte
+            return (hoje - fim).days >= 3
+    except ValueError:
+        pass
+    return False
+
+
+def foto_feita_por_ia(imagem):
+    """Olha a foto sem crédito antes de usar: True se parecer gerada por IA ou arte (30/12/2026, caso remessas da Somália)."""
+    try:
+        import sys
+        pasta = os.path.join(PASTA, "araraquara")
+        if pasta not in sys.path:
+            sys.path.append(pasta)
+        import olho
+        r = olho._perguntar([olho._bloco(imagem, 900), {"type": "text", "text":
+            "Esta imagem ilustra uma notícia. Diga se ela é uma fotografia real ou se parece GERADA POR INTELIGÊNCIA ARTIFICIAL. Sinais de IA: letreiros e "
+            "cartazes com palavras erradas ou em idioma que não combina com o lugar, textos repetidos, mãos e rostos deformados, pele e luz de "
+            "cera, objetos que se fundem. Recorte, moldura, montagem simples ou filtro de foto real NÃO é IA. Não diga quem são as pessoas."}],
+            "conferir", {"gerada_por_ia": {"type": "boolean"}, "certeza": {"type": "integer", "description": "0 a 10"}, "sinal": {"type": "string", "description": "até 12 palavras"}})
+        if r:
+            log(f"  Olho: foto sem crédito, IA={r['gerada_por_ia']} (certeza {r['certeza']}): {r['sinal'][:90]}")
+        return bool(r and r["gerada_por_ia"] and r["certeza"] >= 7)
+    except Exception as e:
+        log(f"  (conferência de IA não rodou: {type(e).__name__})")
+        return False
+
+
 def foto_antiga(imagem):
     """Endereço da foto com data de dois meses ou mais atrás: foto de arquivo do site, pode ser de outra pessoa ou de outro fato."""
     d = re.search(r"/(20\d{2})/(\d{1,2})/", imagem or "")
@@ -1364,6 +1401,8 @@ def publicar(materia_fila, linha_editorial, agora):
     if True:
         motivo_troca = foto_nao_pode(credito, original["veiculo"], materia_fila["link"],
                                      materia_fila.get("imagem_banco", False), imagem, da_materia=imagem == original["imagem"])
+        if not motivo_troca and not (credito or "").strip() and foto_feita_por_ia(imagem):
+            motivo_troca = "parece feita por inteligência artificial"
         if motivo_troca:
             log(f"  Foto trocada: {motivo_troca}.")
             do_corpo = next((f for f in original.get("fotos_corpo", [])
@@ -1490,6 +1529,9 @@ def main():
             itens = [i for i in itens if i["data"]]
         for item in itens:
             if item["link"] in vistos_set or item["link"] in [c["link"] for c in candidatas]:
+                continue
+            if link_antigo(item["link"], agora):
+                marcar_visto(item["link"])
                 continue
             if not item["data"]:
                 # sem data: vale o momento em que o robô viu a matéria pela primeira vez
