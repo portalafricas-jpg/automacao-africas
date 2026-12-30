@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 04:10",
+ "atualizado_em": "30/12/2026 04:25",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2910,7 +2910,7 @@
      "status": "a conferir",
      "url": "painel/app/images/blogCapa/55726/Cantor Péricles, Arlindino e Amadeus.jpg",
      "credito": "Caio Duran",
-     "falhas": 1
+     "falhas": 2
     }
    ]
   },
@@ -3068,7 +3068,9 @@
      "link": "https://espacodopovo.com.br/entre-cores-afetos-e-ancestralidade-negra-zeh-palito-apresenta-exposicao-gratuita-no-sesc-belenzinho/",
      "status": "a conferir",
      "url": "https://espacodopovo.com.br/wp-content/uploads/2026/12/zeh-palito-5-horizontal.jpg",
-     "credito": "Alexandre de Maio e s: Alexandre de Maio"
+     "credito": "Alexandre de Maio e s: Alexandre de Maio",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3080,17 +3082,21 @@
      "origem": "Rio: Olodum e Serjão Loroza em shows grátis",
      "titulo_original": "Rio: Olodum e Serjão Loroza fazem shows grátis na Pequena África em 18 e 19 de dezembro",
      "link": "https://abihrj.com.br/noticias/rio-olodum-serjao-loroza-pequena-africa-ceap-18-19-dezembro-2026",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://abihrj.com.br/wp-content/uploads/2026/12/rio-serjao-loroza-mostra-ubuntu-carioca-pequena-africa-dezembro-2026.webp",
-     "credito": "Vitor Vieira/Divulgação"
+     "credito": "Vitor Vieira/Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Timbalada e Olodum juntos no Festival de Verão",
      "titulo_original": "Encontro inédito entre Timbalada e Olodum é destaque do Festival de Verão 2027",
      "link": "https://www.correio24horas.com.br/em-alta/encontro-inedito-entre-timbalada-e-olodum-e-destaque-do-festival-de-verao-2027-1226",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://midias.correio24horas.com.br/2026/12/16/timbalada-e-olodum-dividem-o-palco-do-festival-de-verao-no-domingo-3502631.jpeg",
-     "credito": "Sora Maia/CORREIO"
+     "credito": "Sora Maia/CORREIO",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3104,7 +3110,9 @@
      "link": "https://soumaispop.com.br/2026/12/17/jota-pe-realiza-sonho-ao-dividir-o-palco-com-seu-jorge-em-alto-mar/",
      "status": "a conferir",
      "url": "https://revistafactual.com.br/wp-content/uploads/2026/12/dominguinho-foto-kaio-cesar-divulgacao.jpg",
-     "credito": "Kaio Cesar/divulgação"
+     "credito": "Kaio Cesar/divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Seu Jorge lança versão inédita de As Curvas da Estrada de Santos",
@@ -3112,7 +3120,9 @@
      "link": "https://www.jornaldorap.com.br/noticias/seu-jorge-lanca-versao-inedita-de-as-curvas-da-estrada-de-santos-no-natal-gravacao-de-2013-homenageia-roberto-carlos/",
      "status": "a conferir",
      "url": "https://www.jornaldorap.com.br/wp-content/uploads/2026/12/foto-destaque-seu-jorge.jpeg",
-     "credito": "Eduardo Ferreira / Créditos: Vinny Campos"
+     "credito": "Eduardo Ferreira / Créditos: Vinny Campos",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3124,17 +3134,21 @@
      "origem": "Taís Araújo estreia solo teatral \"Mudando de Pele\"",
      "titulo_original": "Taís Araújo chega a Brasília com “Mudando de Pele” e reflete sobre a liberdade de ser quem se é",
      "link": "https://jornaldebrasilia.com.br/viva/teatro-danca/tais-araujo-chega-a-brasilia-com-mudando-de-pele-e-reflete-sobre-a-liberdade-de-ser-quem-se-e/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/17061648/040A9198-scaled.jpg",
-     "credito": "Pedro Napolinario"
+     "credito": "Pedro Napolinario",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Taís Araújo leva \"Mudando de Pele\" a Salvador",
      "titulo_original": "Taís Araújo traz espetáculo a Salvador em janeiro com ingressos a partir de R$ 15",
      "link": "https://aloalobahia.com/noticias/2026/12/20/tais-araujo-traz-espetaculo-a-salvador-em-janeiro-com-ingressos-a-partir-de-r-15-2/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/mudando-de-pele-3-c3f8331a.webp",
-     "credito": "Reprodução/CCBB"
+     "credito": "Reprodução/CCBB",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3148,7 +3162,9 @@
      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
      "status": "a conferir",
      "url": "https://imagens.ebc.com.br/IKDeL9g5fMcn6yMUY6roz4U0LyY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/07.luizgonzaga_1950_fotoacervopaulovanderley.jpg?itok=MegnyG-N",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3160,9 +3176,11 @@
      "origem": "Meraki Nina lança especial de R&B com banda ao vivo",
      "titulo_original": "Conheça Meraki Nina, artista que está impulsionando o R&B no Brasil",
      "link": "https://rollingstone.com.br/musica/conheca-meraki-nina/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/meraki-nina-Gabriela-Fakih-rolling-stone.jpg",
-     "credito": "Gabriela Fakih"
+     "credito": "Gabriela Fakih",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Meraki Nina lança especial de R&B com banda ao vivo",
@@ -3171,7 +3189,9 @@
      "status": "a conferir",
      "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/meraki-nina-Gabriela-Fakih-rolling-stone-luccas.png",
      "credito": "Gabriela Fakih",
-     "legenda": "Meraki Nina e Luccas Carlos ("
+     "legenda": "Meraki Nina e Luccas Carlos (",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Meraki Nina lança especial de R&B com banda ao vivo",
@@ -3180,7 +3200,9 @@
      "status": "a conferir",
      "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/meraki-nina-Gabriela-Fakih-rolling-stone-maui.png",
      "credito": "Gabriela Fakih",
-     "legenda": "Meraki Nina e Maui ("
+     "legenda": "Meraki Nina e Maui (",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3192,9 +3214,11 @@
      "origem": "BUDAH estreia no funk melody com Buchecha",
      "titulo_original": "BUDAH estreia no funk melody com Buchecha em “Deusa Cintilante”",
      "link": "https://www.jornaldorap.com.br/rap-nacional/budah-buchecha-deusa-cintilante-funk-melody/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://rollingstone.com.br/wp-content/uploads/2026/12/budah-kadu-soares-rolling-stone.jpg",
-     "credito": "Kadu Soares"
+     "credito": "Kadu Soares",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3208,15 +3232,19 @@
      "link": "https://aloalobahia.com/noticias/2026/12/17/psirico-recebe-ivete-sangalo-rachel-reis-e-mais-artistas-em-ensaio-nesta-sexta-18-em-salvador/",
      "status": "a conferir",
      "url": "https://s2-g1.glbimg.com/utwOUwRMpOLJC2nVDJQlOXurOX8=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/g/AbCanaSE2R4ygkHKLmMg/acidente-aconteceu-em-trecho-da-ba-262-no-sudoeste-do-estado.-2026-12-11t180946.748.jpg",
-     "credito": "Reprodução/Redes Sociais"
+     "credito": "Reprodução/Redes Sociais",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Psi Gira: Psirico reúne Ivete e Ed City no Pelourinho",
      "titulo_original": "Psi Gira: Psirico reúne Ivete, Ed City, Rachel Reis e Escandurras em noite de casa cheia na capital baiana",
      "link": "https://seliguebahia.com.br/entretenimento/psi-gira-psirico-reune-ivete-ed-city-rachel-reis-e-escandurras-em-noite-de-casa-cheia-na-capital-baiana/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://midias.correio24horas.com.br/2026/12/17/auto-upload-3503678.png",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3228,25 +3256,31 @@
      "origem": "Zaynara lança single com Melody Marcante e clipe",
      "titulo_original": "Zaynara lança single inspirado no Melody Marcante; ouça",
      "link": "https://dol.com.br/entretenimento/musica/971301/zaynara-lanca-single-inspirado-no-melody-marcante-ouca",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://glp4.com/imagem-social/posts/2026/12/14588_zaynara-prepara-lancamento-de-invisivel-so-pra-ti-e-abre-novo-capitulo-em-sua-carreira-9a8fcb48.png.jpg?v=og4-1797425810-l0",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Zaynara lança single e clipe gravado no Porto",
      "titulo_original": "Zaynara presenteia fãs com single inédito e videoclipe gravado em Portugal",
      "link": "https://www.papelpop.com/2026/12/zaynara-presenteia-fas-com-single-inedito-e-videoclipe-gravado-em-portugal/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://assets.papelpop.com/wp-content/uploads/2026/12/zaynara-portugal-650x386.jpg",
-     "credito": "Álvaro Bellini"
+     "credito": "Álvaro Bellini",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Zaynara entra na lista Forbes Under 30",
      "titulo_original": "Zaynara entra na lista Forbes Under 30 e ganha destaque nacional",
      "link": "https://www.oliberal.com/cultura/zaynara-entra-na-lista-forbes-under-30-e-ganha-destaque-nacional-1.1206655",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-g1.glbimg.com/lbJrhX5MuDvs_GJ5FwT17DnXnbI=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/O/vluGx4RFWqIvRB4z85KA/zaynara-com-look-normando-para-grammy-latino-2026-credito-ita-mazzutti-00.jpg",
-     "credito": "Divulgação/Ita Mazzutti"
+     "credito": "Divulgação/Ita Mazzutti",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3258,18 +3292,22 @@
      "origem": "Camaleoa vence WME Awards 2026 como Revelação",
      "titulo_original": "Camaleoa vence o WME Awards 2026 como Revelação",
      "link": "https://billboard.com.br/camaleoa-wme-revelacao-barrastar-fortaleza/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/11/11152223/camaleoa-4.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Camaleoa vence WME Awards 2026 como Revelação",
      "titulo_original": "Camaleoa vence o WME Awards 2026 como Revelação",
      "link": "https://billboard.com.br/camaleoa-wme-revelacao-barrastar-fortaleza/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/11/11152219/camaleoa-3.jpg",
      "credito": "Divulgação",
-     "legenda": "Camaleoa (URIS/"
+     "legenda": "Camaleoa (URIS/",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3283,7 +3321,9 @@
      "link": "https://portalsoteropreta.com.br/2026/12/17/joyce-melo-vence-wme-awards-pagodao/",
      "status": "a conferir",
      "url": "https://s2-g1.glbimg.com/qkEeghg50_O-4R4zTAn14fxK7Jo=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/q/Ra1h4sQWSCDxxBdweelQ/novo-projeto-2026-12-17t160902.022.jpg",
-     "credito": "Jorge Daux/Reprodução/Redes Sociais"
+     "credito": "Jorge Daux/Reprodução/Redes Sociais",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Joyce Melo, do Pagode Por Elas, recebe prêmio",
@@ -3291,7 +3331,9 @@
      "link": "https://jornalmassa.com.br/colunas/quebradeira/bahia-no-podio-fundadora-da-pagode-por-elas-ganha-premio-nacional-1350971",
      "status": "a conferir",
      "url": "https://www.faroldabahia.com.br/farol-arquivos-e-imagens/fotos/farol_noticias/248681/IMAGEM_NOTICIA_0.jpg?v=ed970d34bcb4ad136a260966a78d56f6",
-     "credito": "Reprodução/ Redes Sociais de Pitty e Joyce Melo"
+     "credito": "Reprodução/ Redes Sociais de Pitty e Joyce Melo",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3305,7 +3347,9 @@
      "link": "https://rapmidia.com.br/ga-rapper-10-milhoes-ouvintes-spotify/",
      "status": "a conferir",
      "url": "https://rapmidia.com.br/wp-content/uploads/2026/12/ga-rapper-supernova-carro.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3319,7 +3363,9 @@
      "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/dira-paes-e-anunciada-como-destaque-da-beija-flor-pro-carnaval-202.ghtml",
      "status": "a conferir",
      "url": "https://imagem.natelinha.uol.com.br/original/dira-paes-atuacao-da-semana-la-na-minha-terra_3800.jpeg",
-     "credito": "Reprodução/Globo"
+     "credito": "Reprodução/Globo",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3331,17 +3377,21 @@
      "origem": "Márcio Victor canta Chico Buarque no Chico 2.0",
      "titulo_original": "Márcio Victor explica conexão com Chico Buarque em novo projeto: “Vi a minha história”",
      "link": "https://www.bnews.com.br/noticias/entretenimento/marcio-victor-explica-conexao-com-chico-buarque-em-novo-projeto-vi-a-minha-historia.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.bnews.com.br/media/uploads/2026/12/marcio-victor2.jpg",
-     "credito": "Vitor Pereira/AgNews e Divulgação"
+     "credito": "Vitor Pereira/AgNews e Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Cortejo Afro faz pré-Réveillon no Pelourinho",
      "titulo_original": "Cortejo Afro recebe Márcio Victor em pré-Réveillon no Pelourinho nesta segunda-feira",
      "link": "https://muitainformacao.com.br/cultura/cortejo-afro-recebe-marcio-victor-em-pre-reveillon-no-pelourinho-nesta-segunda-feira/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://uploads.muitainformacao.com.br/2026/12/Cortejo-Afro-recebe-Marcio-Victor-como-convidado-especial-em-Pre-Reveillon-no-Pelourinho.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3355,7 +3405,9 @@
      "link": "https://vox90.com.br/2026/12/18/calcinha-preta-grava-versao-em-portugues-de-sucesso-de-mariah-carey-para-o-natal",
      "status": "a conferir",
      "url": "https://vox90.com.br/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjU2NTU5LCJwdXIiOiJibG9iX2lkIn19--35e1f4766513a3635c752515dc6d5840c760cc8f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbMTIwMCwxMjAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODAsImJhY2tncm91bmQiOlsyNTUsMjU1LDI1NV19fSwicHVyIjoidmFyaWF0aW9uIn19--cf12275196f465ac2a78caadc2f86645b6683a39/Screenshot_8.png",
-     "credito": "Reprodução/ Instagram"
+     "credito": "Reprodução/ Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3367,9 +3419,11 @@
      "origem": "Anderson Shon ganha HQMIX pela terceira vez",
      "titulo_original": "Anderson Shon ganha o Oscar dos Quadrinhos no Brasil pela terceira vez",
      "link": "https://portalsoteropreta.com.br/2026/12/18/anderson-shon-ganha-o-oscar-dos-quadrinhos-no-brasil-pela-terceira-vez/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://portalsoteropreta.com.br/wp-content/uploads/2026/12/Anderson-Shon-e1797600837847-1000x600.png",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3381,9 +3435,11 @@
      "origem": "Edi Rock lança EP de 1999 no streaming",
      "titulo_original": "Edi Rock, dos Racionais, lança EP de 1999 pela primeira vez no streaming; ouça",
      "link": "https://www.terra.com.br/diversao/musica/edi-rock-dos-racionais-lanca-ep-de-1999-pela-primeira-vez-no-streaming-ouca,f7f8c98ca19c0a34c605e6f24b008bdbn6w5a04v.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/1891716737-edi-rock-em-apresentacao-foto-reproducao.png",
-     "credito": "Reprodução / Rolling Stone Brasil"
+     "credito": "Reprodução / Rolling Stone Brasil",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3397,7 +3453,9 @@
      "link": "http://doistercos.com.br/daniela-mercury-lanca-aposta-para-o-carnaval-2027-inspirada-em-samba-da-mangueira-ouca-oya-por-nos/",
      "status": "a conferir",
      "url": "http://doistercos.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.07.11-570x600.jpeg",
-     "credito": "Jonas Santos"
+     "credito": "Jonas Santos",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Pôr do Som 2027 celebra força feminina em Salvador",
