@@ -17,7 +17,7 @@ if not toks: sys.exit("Nenhum celular inscrito: o app não entregou o endereço 
 SUFIXO = os.environ.get("SUFIXO", "").strip()
 if not SUFIXO: sys.exit("Só listei os celulares. Para mandar o teste, informe os 4 últimos caracteres do celular escolhido.")
 if SUFIXO != "TODOS":
-    toks = [t for t in toks if t.endswith(SUFIXO)]
+    toks = [t for t in toks if t[-5:-1] == SUFIXO]
     if len(toks) != 1: sys.exit(f"Encontrei {len(toks)} celular(es) com esse final. Preciso de exatamente 1.")
 def expo(url, corpo):
     req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "robo-africas"})
