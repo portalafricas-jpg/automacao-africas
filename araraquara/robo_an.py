@@ -316,10 +316,28 @@ def sobreposicao_copia(texto_novo, texto_original, n=8):
     return iguais / max(1, len(a) - n + 1)
 
 
-def redator(linha, noticia):
+def sem_aspas(t):
+    """Fala entre aspas e nome próprio de programa têm de sair iguais: não contam como cópia (30/12/2026)."""
+    return re.sub(r"[\"“][^\"”]{0,600}[\"”]", " ", html.unescape(re.sub(r"<[^>]+>", " ", t or "")))
+
+
+def trechos_copiados(texto_novo, texto_original, n=8):
+    """Frases do texto novo que repetem a fonte, para o redator saber o que refazer."""
+    fora = []
+    for f in re.split(r"(?<=[.!?])\s+|\n+", sem_aspas(texto_novo)):
+        if sobreposicao_copia(f, texto_original, n) > 0:
+            fora.append(re.sub(r"\s+", " ", f).strip()[:300])
+    return fora[:12]
+
+
+def redator(linha, noticia, refazer=None):
     pedido = (f"Veículo de origem: {noticia['veiculo']}\nLink: {noticia['link']}\nData: {noticia['data_texto']}\n"
               f"Título original: {noticia['titulo']}\nLinks úteis: {json.dumps(noticia['links_uteis'], ensure_ascii=False)}\n\n"
               f"Texto original:\n{noticia['texto'][:10000]}")
+    if refazer:
+        pedido += ("\n\nSUA VERSÃO ANTERIOR FOI RECUSADA porque estas frases repetem a fonte quase palavra por palavra:\n- " + "\n- ".join(refazer) +
+                   "\nEscreva a matéria de novo, inteira: mude a construção das frases e a ordem das informações. Mantenha todos os fatos, "
+                   "nomes, datas, horários, endereços e valores exatos. Fala de pessoa entre aspas fica igual.")
     return robo.enviar_claude(INSTRUCAO_REDATOR, pedido, FERRAMENTA_REDATOR, fixo=linha)
 
 
@@ -776,14 +794,31 @@ def publicar(mf, linha, agora, usadas):
     if not r.get("aprovada"):
         registrar(mf, "recusada pelo redator", r.get("motivo", ""))
         return None
+    # 30/12/2026 (Washington, Negocia Araraquara e Cozinhalimento): texto parecido com a fonte não derruba mais a matéria;
+    # o robô diz ao redator quais frases repetiram e pede de novo, até 2 vezes, e fica com a versão mais diferente.
+    copia = sobreposicao_copia(sem_aspas(r.get("corpo_html")), original["texto"])
+    for _ in range(2):
+        if copia <= 0.15:
+            break
+        log(f"  Texto {copia:.0%} parecido com a fonte: pedindo para reescrever.")
+        try:
+            r2 = redator(linha, noticia, trechos_copiados(r.get("corpo_html"), original["texto"]))
+        except robo.ErroAPI:
+            raise
+        except Exception:
+            break
+        c2 = sobreposicao_copia(sem_aspas(r2.get("corpo_html")), original["texto"])
+        if r2.get("aprovada") and r2.get("corpo_html") and c2 < copia:
+            r, copia = r2, c2
     corpo = robo.limpar_html(re.sub(r"(?i)\s*<br\s*/?>\s*", "</p><p>", r.get("corpo_html") or ""), [l["url"] for l in original["links_uteis"]])
     if "araraquara" not in original["texto"].lower() and "araraquara" not in mf["titulo_original"].lower() and \
             "araraquara" in (corpo + " " + (r.get("titulo") or "")).lower():
         registrar(mf, "recusada", "o texto reescrito pôs Araraquara num fato de outra cidade")
         log("  Recusada: a reescrita pôs Araraquara num fato de outra cidade.")
         return None
-    if sobreposicao_copia(corpo, original["texto"]) > 0.15:  # Washington, 26/12: nada de copiar o texto da fonte
-        registrar(mf, "recusada", "texto copiado da fonte (não reescrito no formato do Araraquara News)")
+    oficial = re.search(r"\.(?:gov|leg)\.br$", urlparse(mf["link"]).netloc.lower()) or ig      # nota de órgão público: divulgação
+    if copia > (0.35 if oficial else 0.15):  # Washington, 26/12: nada de copiar o texto da fonte
+        registrar(mf, "recusada", f"{copia:.0%} depois de reescrever: texto copiado da fonte (não reescrito no formato do Araraquara News)")
         log("  Recusada: o texto ficou parecido demais com o original.")
         return None
     titulo = robo.decodificar(r.get("titulo"))
@@ -903,7 +938,7 @@ def main():
 
     limite = (agora - timedelta(hours=VALIDADE_HORAS)).isoformat()
     limite_24 = (agora - timedelta(hours=24)).isoformat()
-    fila = [m for m in fila if m.get("data_original", "") >= limite or (m.get("semente") and m.get("data_original", "") >= limite_24)]
+    fila = [m for m in fila if m.get("data_original", "") >= limite or m.get("recuperada") or (m.get("semente") and m.get("data_original", "") >= limite_24)]
     recentes = [m for m in fila + publicadas if m.get("data_original", "") >= (agora - timedelta(days=3)).isoformat()]
 
     feitas_prontas = robo.ler_json(ARQ_PRONTAS_FEITAS, [])
