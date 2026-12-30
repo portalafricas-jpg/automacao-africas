@@ -192,7 +192,12 @@ VEICULO_EXCLUIDO = re.compile(r"araraquara\s*agora|araraquaraagora", re.I)
 ESPORTE_TEXTO = re.compile(r"sócio[- ]torcedor|s[oó]cio locomotiva|futebol|campeonato|paulist[aã]o|\bgol\b|partida|\bjogos?\b|atacante|zagueiro|goleiro", re.I)
 
 
+# Tragédia fura qualquer filtro nas fontes de esporte (Washington, 30/12/2026, caso Diógenes)
+TRAGEDIA = re.compile(r"\bmorr[ei]|\bmort[eoa]s?\b|desaparec|trag[eé]dia|acidente|naufr[aá]g|sobreviv|sepultad|vel[oó]rio|lancha", re.I)
+
+
 def ler_fonte(fonte, rodada):
+    livre = (lambda i: bool(TRAGEDIA.search(i["titulo"]))) if fonte.get("categoria") == "esporte" else (lambda i: False)
     if fonte.get("tipo") == "instagram":
         itens = ler_instagram(fonte)
     elif fonte.get("tipo") == "pagina":
@@ -202,15 +207,15 @@ def ler_fonte(fonte, rodada):
     if fonte.get("excluir"):  # ex.: coluna "História de Araraquara" do Araraquara Agora não entra
         r = re.compile(fonte["excluir"], re.I)
         for i in itens:
-            if r.search(i["titulo"] + " " + i["link"]):
+            if r.search(i["titulo"] + " " + i["link"]) and not livre(i):
                 registrar(dict(i, fonte_nome=fonte.get("nome", "")), "filtro da fonte", "palavra excluída pela fonte")
-        itens = [i for i in itens if not r.search(i["titulo"] + " " + i["link"])]
+        itens = [i for i in itens if livre(i) or not r.search(i["titulo"] + " " + i["link"])]
     if fonte.get("exigir"):
         r = re.compile(fonte["exigir"], re.I)
         for i in itens:
-            if not r.search(i["titulo"] + " " + i.get("descricao", "")):
+            if not livre(i) and not r.search(i["titulo"] + " " + i.get("descricao", "")):
                 registrar(dict(i, fonte_nome=fonte.get("nome", "")), "filtro da fonte", "sem palavra exigida pela fonte")
-        itens = [i for i in itens if r.search(i["titulo"] + " " + i.get("descricao", ""))]
+        itens = [i for i in itens if livre(i) or r.search(i["titulo"] + " " + i.get("descricao", ""))]
     if fonte.get("categoria") != "esporte":  # esporte só das nossas fontes de esporte (Washington, 26/12/2026)
         itens = [i for i in itens if not ESPORTE_TEXTO.search(i["titulo"] + " " + i.get("descricao", ""))]
     itens = [i for i in itens if not VEICULO_EXCLUIDO.search(json.dumps({k: v for k, v in i.items() if k != "descricao"}, ensure_ascii=False, default=str))]
@@ -269,8 +274,9 @@ nunca dê nota 0 por isso. 2) A fonte NÃO precisa ser o perfil oficial do clube
 traga fato confirmado ("anuncia", "contrata", "renova", "acerta a venda", "vence", "empata"). 3) FERROVIÁRIA e Guerreiras Grenás: contratação,
 empréstimo, renovação, saída, jogo, resultado, convocação e tabela valem nota 8, venha de onde vier. 4) Futebol FEMININO dos quatro grandes vale igual
 ao masculino. 5) Só estes clubes entram: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo; ex-jogador deles em outro clube não entra.
-TRAGÉDIA COM JOGADOR OU TÉCNICO da Ferroviária, Corinthians, Palmeiras, Santos ou São Paulo (morte, desaparecimento, acidente grave, dele ou da família):
-nota 9, prioridade breaking, categoria esporte, aconteça onde acontecer (caso Diógenes, do Santos, 29/12/2026). Não é bastidor nem vida pessoal.
+TRAGÉDIA COM JOGADOR OU TÉCNICO da Ferroviária, Corinthians, Palmeiras, Santos ou São Paulo (morte, desaparecimento, acidente grave, dele ou da família; profissional, feminino ou base):
+nota 9, prioridade breaking, categoria esporte, aconteça onde acontecer (caso Diógenes, do Santos, 29/12/2026). Não é bastidor nem vida pessoal. TRAGÉDIA FURA QUALQUER REGRA de clube ou de cidade.
+Fato novo do mesmo caso (jogador encontrado, prisão, velório) entra de novo; reação de famoso e repercussão, não.
 POLÍCIA, REGRA QUE NÃO PODE FALHAR: prisão, apreensão, furto, roubo, agressão, arma, droga ou morte violenta em Araraquara vale no mínimo 8; em cidade da
 região de governo, no mínimo 7. Não baixe a nota por ser caso pequeno. Atenção a cidades de mesmo nome em outro estado (Santa Lúcia em Alagoas): essas são nota 0.
 6) Se várias notícias da lista contam o mesmo fato, UMA tem de entrar (a de título mais completo) e só as outras são repetidas. Use a ferramenta avaliar_noticias."""
