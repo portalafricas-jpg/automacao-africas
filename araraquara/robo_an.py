@@ -398,6 +398,8 @@ def foto_proibida(credito, link, imagem, categoria=""):
     if not imagem:
         return "sem foto"
     c = credito or ""
+    if robo.PALAVRAS_IA.search(c):
+        return "foto feita ou mexida por inteligência artificial"
     if VEICULO_EXCLUIDO.search(imagem + " " + (link or "") + " " + c):
         return "foto do Araraquara Agora (fora de tudo)"
     if categoria == "falecimento" and not CREDITO_PROPRIO_JORNAL.search(c):

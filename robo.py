@@ -1042,7 +1042,7 @@ def foto_banco(busca, usadas):
 
 
 COMUNS_DOMINIO = {"www", "com", "br", "org", "net", "gov", "ao", "inf", "pt", "fr", "uol", "abril", "blog", "news", "noticias"}
-PALAVRAS_IA = re.compile(r"gerad[ao] (?:por|com) (?:ia|intelig[eê]ncia artificial)|intelig[eê]ncia artificial|\bia\b|midjourney|dall-?e|ai generated|\bai\b", re.I)
+PALAVRAS_IA = re.compile(r"gerad[ao] (?:por|com) (?:ia|intelig[eê]ncia artificial)|intelig[eê]ncia artificial|\bi\.?\s?a\b|midjourney|dall-?e|ai generated|\bai\b", re.I)
 
 
 # Grandes veículos: foto com direito autoral. Citar a fonte não autoriza o uso.
