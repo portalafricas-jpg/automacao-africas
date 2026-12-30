@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Pegar os arquivos da pasta
         uses: actions/checkout@v4
+        with:
+          ref: main   # pega sempre a versão mais nova, mesmo quando a rodada esperou na fila
 
       - name: Acionar o robô do Araraquara News (roda em paralelo, não atrasa o Áfricas)
         continue-on-error: true
