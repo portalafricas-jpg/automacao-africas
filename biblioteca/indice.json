@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 02:27",
+ "atualizado_em": "30/12/2026 02:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -108,8 +108,10 @@
      "credito": "Divulgação",
      "origem": "Documentário sobre Janine Mathias estreia em Curitiba",
      "link": "https://www.plural.jor.br/cultura/documentario-sobre-a-trajetoria-de-janine-mathias-estreia-na-cinemateca/",
-     "status": "a conferir",
-     "falhas": 1
+     "status": "conferida",
+     "falhas": 1,
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -273,7 +275,7 @@
      "origem": "Jéssica Areias e Lenna Bahule fazem show em SP",
      "link": "https://www.gov.br/palmares/pt-br/assuntos/noticias/fundacao-cultural-palmares-celebra-os-51-anos-da-independencia-de-angola-com-show-de-jessica-areias-e-lenna-bahule-em-sao-paulo",
      "status": "a conferir",
-     "falhas": 1
+     "falhas": 2
     }
    ]
   },
@@ -388,7 +390,7 @@
      "origem": "Katinguelê lança álbum Lei do Retorno",
      "link": "https://www.folhape.com.br/cultura/katinguele-lanca-novo-album-lei-do-retorno-e-celebra-43-anos-de/526403/",
      "status": "a conferir",
-     "falhas": 1
+     "falhas": 2
     }
    ]
   },
@@ -419,31 +421,39 @@
      "credito": "Divulgação",
      "origem": "Emicida abre Crunchyroll Show na CCXP26",
      "link": "https://espacodopovo.com.br/emicida-crunchyroll-show-ccxp26/",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Emicida é anunciado no Coolritiba 2027",
      "titulo_original": "Festival Coolritiba anuncia Emicida em edição comemorativa de 10 anos",
      "link": "https://www.tenhomaisdiscosqueamigos.com/2026/12/11/coolritiba-2027-emicida/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/IMAGENS-PORTAL-ITATIAIA-36-2.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-     "credito": "Reprodução/CCXP"
+     "credito": "Reprodução/CCXP",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Emicida é atração do Festival Sensacional! 2027",
      "titulo_original": "Emicida é a 2ª atração confirmada do Festival Sensacional! 2027",
      "link": "https://www.otempo.com.br/entretenimento/2026/12/14/emicida-e-a-2-atracao-confirmada-do-festival-sensacional-2027",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/9/4/entretenimento-racionais-mcs-hip_hop-emicida-1788472648.jpg",
-     "credito": "Walter Firmo/Divulgação"
+     "credito": "Walter Firmo/Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Emicida toca com orquestra na TV Cultura",
      "titulo_original": "Emicida na TV Cultura: concerto passa em 1º de janeiro",
      "link": "https://rapmidia.com.br/emicida-tv-cultura-orquestra-rashid-projota/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://rapmidia.com.br/wp-content/uploads/2026/12/emicida-orquestra-sala-sao-paulo-tv-cultura.webp",
-     "credito": "Nadja Kouchi/Acervo TV Cultura"
+     "credito": "Nadja Kouchi/Acervo TV Cultura",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -456,7 +466,9 @@
      "credito": "Divulgação",
      "origem": "Marcos Southo celebra 27 anos com show no TAM",
      "link": "https://papocultura.com.br/marcos-southo-celebra-27-anos-de-carreira-com-show-no-tam/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -469,15 +481,19 @@
      "credito": "Leo Aversa",
      "origem": "Karinah lança As Damas do Samba com 16 clássicos",
      "link": "https://www.bra1.com.br/geral/id-733668/karinah_celebra_grandes_mulheres_do_samba_em_album_com_16_classicos",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Karinah celebra protagonismo feminino no WME Awards",
      "titulo_original": "Karinah celebra a força das mulheres no WME Awards 2026",
      "link": "https://billboard.com.br/karinah-wme-awards-2026/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://srzd.com/wp-content/uploads/2026/12/Karinah_ft_Cidmara_Formenton_2-1-scaled.jpg",
-     "credito": "Cidmara Formenton"
+     "credito": "Cidmara Formenton",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Karinah lança álbum com damas do samba",
@@ -485,7 +501,9 @@
      "link": "https://oglobo.globo.com/cultura/musica/noticia/2026/12/24/admirada-por-alcione-e-zeca-pagodinho-karinah-lanca-as-damas-do-samba.ghtml",
      "status": "a conferir",
      "url": "https://s2-oglobo.glbimg.com/lyNY3e5WgZH9AcPVuQARysWnvDg=/1868x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/D/MdRAWmTWmBAT93B3FPTQ/captura-de-tela-2026-12-23-as-21.19.12.png",
-     "credito": "Divulgação/Leo Aversa"
+     "credito": "Divulgação/Leo Aversa",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -498,21 +516,27 @@
      "credito": "Divulgação",
      "origem": "Minidesfiles na Cidade do Samba têm entrada gratuita",
      "link": "https://oglobo.globo.com/rio/carnaval/noticia/2026/11/26/as-rainhas-sabrina-paolla-e-iza-instrumento-novo-na-imperatriz-e-show-do-menos-e-mais-veja-as-atracoes-do-minidesfile-na-cidade-do-samba.ghtml",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     },
     {
      "url": "https://s2-extra.glbimg.com/ic6Y1CUK-9IoHoAXVQ977RNzUtk=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_1f551ea7087a47f39ead75f64041559a/internal_photos/bs/2026/9/T/GAuyaHQ7CDavHdQAwFVg/whatsapp-image-2026-11-25-at-17.21.32-1-.jpeg",
      "credito": "Paulo Nicacio/ Divulgação",
      "origem": "Imperatriz leva ala de agbês só de mulheres negras",
      "link": "https://oglobo.globo.com/rio/carnaval/noticia/2026/11/28/imperatriz-de-paolla-oliveira-e-iza-faz-minidesfile-na-cidade-do-samba-neste-sabado.ghtml",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     },
     {
      "url": "https://wp.africanizeoficial.com.br/wp-content/uploads/2026/11/Erykah-Badu-compartilha-arte-inspirada-em-ZAZA-novo-album-de-IZA-e-cantora-brasileira-reage.webp",
      "credito": "@deaniechen",
      "origem": "IZA: Erykah Badu compartilha arte de \"ZAZA\"",
      "link": "https://africanizeoficial.com.br/erykah-badu-compartilha-arte-inspirada-em-zaza-novo-album-de-iza-e-cantora-brasileira-reage",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "IZA e Paolla Oliveira no ensaio da Imperatriz",
@@ -520,7 +544,9 @@
      "link": "https://www.estrelando.com.br/foto/2026/12/14/iza-e-paolla-oliveira-caem-no-samba-em-ensaio-de-rua-da-imperatriz-leopoldinense-340283",
      "status": "a conferir",
      "url": "https://radiomixfm.com.br/wp-content/uploads/2026/11/iza-2.jpg",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "IZA anuncia turnê Rádio ZAZA com show em SP",
@@ -528,7 +554,9 @@
      "link": "https://abcagora.com.br/2026/12/17/iza-turne-radio-zaza-show-sao-paulo/",
      "status": "a conferir",
      "url": "https://ebc.com.br/@@site-logo/logo-ebc.png",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Iza celebra samba-enredo da Imperatriz 2027",
@@ -536,15 +564,19 @@
      "link": "https://www.uol.com.br/splash/noticias/2026/12/20/iza-celebra-samba-enredo-da-imperatriz-para-o-carnaval-2027.ghtm",
      "status": "a conferir",
      "url": "https://conteudo.imguol.com.br/c/splash/9f/2026/12/20/iza-celebrou-o-samba-enredo-da-imperatriz-leopoldinense-para-o-carnaval-2027-1797801777744_v2_615x300.jpg",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Iza e Paolla Oliveira brilham na Imperatriz",
      "titulo_original": "Iza e Paolla Oliveira brilham no último ensaio de rua do ano da Imperatriz Leopoldinense; FOTOS",
      "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/21/iza-e-paolla-oliveira-ensaio-de-rua-imperatriz-leopoldinense.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/15/design-sem-nome-2026-12-14t213452-227-1hbm1q3ji1ftu.png",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "IZA estreia no especial de Roberto Carlos",
@@ -552,7 +584,9 @@
      "link": "https://oplanetatv.clickgratis.com.br/noticias/bastidores/roberto-carlos-canta-com-maria-bethania-e-recebe-iza-em-especial-da-globo.html",
      "status": "a conferir",
      "url": "https://oplanetatv.clickgratis.com.br/_upload/content/2026/12/22/roberto-carlos-canta-com-maria-bethania-e-recebe-iza-em-especial-da-globo-6b2a3d89ee946_social.jpg",
-     "credito": "Globo, Divulgação/Beatriz Damy"
+     "credito": "Globo, Divulgação/Beatriz Damy",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "IZA estreia no especial de Roberto Carlos",
@@ -561,7 +595,9 @@
      "status": "a conferir",
      "url": "https://oplanetatv.clickgratis.com.br/_upload/content/2026/12/22/roberto-carlos-canta-com-maria-bethania-e-recebe-iza-em-especial-da-globo-6b2a3d89ee946_home.webp",
      "credito": "Globo, Divulgação/Beatriz Damy",
-     "legenda": "Iza canta com Roberto Carlos no especial da Globo"
+     "legenda": "Iza canta com Roberto Carlos no especial da Globo",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -574,31 +610,39 @@
      "credito": "Fábio Audi / Divulgação",
      "origem": "Alaíde Costa lança disco e faz show em BH",
      "link": "https://www.hojeemdia.com.br/entretenimento/alaide-costa-reune-grandes-compositores-em-novo-disco-e-desembarca-em-bh-no-proximo-mes-para-show-1.1142355",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "TV Brasil homenageia Alaíde Costa neste domingo",
      "titulo_original": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://imagens.ebc.com.br/X5Y_uwXfX8MLm2JrTWhVoVuCmBE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/recordar-tv-alaide-costa-1981-agua-viva-04-credito-acervo-tve-rj.jpg?itok=j7134mft",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "TV Brasil celebra Alaíde Costa com especial",
      "titulo_original": "TV Brasil exibe especial histórico com Alaíde Costa neste domingo",
      "link": "https://agoralitoral.com.br/2026/12/13/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://agoralitoral.com.br/wp-content/uploads/2026/12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo-1797205736.jpg",
-     "credito": "TV Brasil"
+     "credito": "TV Brasil",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Alaíde Costa lança novo disco aos 91 anos",
      "titulo_original": "Aos 91, Alaíde Costa fecha trilogia com novo disco e celebra reconhecimento",
      "link": "https://viva.com.br/cultura-e-lazer/aos-91-alaide-costa-fecha-trilogia-com-novo-disco-e-celebra-reconhecimento.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://viva.com.br/media/_versions/2026/12/alaide-costa-divulgacao-fabioaudi_widelg.jpg",
-     "credito": "Divulgação/Fabio Audi"
+     "credito": "Divulgação/Fabio Audi",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Alaíde Costa lança novo disco aos 91 anos",
@@ -607,7 +651,9 @@
      "status": "a conferir",
      "url": "https://viva.com.br/media/uploads/2026/12/alaide-costa-e-emicida-divulgacao-fabioaudi.jpg",
      "credito": "Divulgação/Fabio Audi",
-     "legenda": "Alaíde Costa e o rapper Emicida, um dos idealizadores da trilogia de discos"
+     "legenda": "Alaíde Costa e o rapper Emicida, um dos idealizadores da trilogia de discos",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -620,7 +666,9 @@
      "credito": "Ênio César",
      "origem": "Rashid, Emicida e Projota lançam clipe de Ouro, Mirra",
      "link": "https://www.mthoje.com.br/cultura/id-733892/rashid__emicida_e_projota_lancam_clipe_emocionante_da_musica_e_39ouro__mirra_e_incensoe_39",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -633,7 +681,9 @@
      "credito": "Divulgação",
      "origem": "Camilly Victória lança EP \"Fique Mais um Pouco\"",
      "link": "https://www.faroldabahia.com.br/noticia/cheia-de-estilo-camilly-victoria-une-r-and-b-samba-e-pagode-em-seu-primeiro-ep-fique-mais-um-pouco",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -646,7 +696,9 @@
      "credito": "Divulgação",
      "origem": "Martinho da Vila lança álbum 'Criações 88'",
      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/martinho-da-vila-canta-musicas-de-gilberto-gil-jorge-ben-jor-pedro-luis-e-xande-de-pilares-entre-os-sambas-autorais-do-album-criacoes-88.ghtml",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Martinho da Vila entra para O Maior Encontro do Samba",
@@ -654,15 +706,19 @@
      "link": "https://abcagora.com.br/2026/12/16/martinho-da-vila-maior-samba-sp/",
      "status": "a conferir",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/11190750/zeca.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Martinho da Vila lança Criações 88, só de inéditas",
      "titulo_original": "Martinho da Vila fala a VEJA sobre disco aos 88 anos: ‘Fiquei felizão’",
      "link": "https://veja.abril.com.br/cultura/martinho-da-vila-fala-a-veja-sobre-disco-aos-88-anos-fiquei-felizao/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://veja.abril.com.br/wp-content/uploads/2023/05/Martinho_LeoAversa027.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -675,7 +731,9 @@
      "credito": "Rede social",
      "origem": "Jajá, referência do samba de Goiânia, morre aos 75",
      "link": "https://www.podergoias.com.br/materia/28089/jaja-referencia-do-samba-e-da-boemia-de-goiania-morre-aos-75-anos",
-     "status": "a conferir"
+     "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -688,7 +746,9 @@
      "credito": "Divulgação",
      "origem": "Conceição Evaristo completa 80 anos; escritores celebram",
      "link": "https://www.estadao.com.br/amp/cultura/literatura/nos-80-anos-de-conceicao-evaristo-seus-herdeiros-leitores-contam-o-que-aprenderam-com-a-escritora/",
-     "status": "a conferir"
+     "status": "conferida",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
