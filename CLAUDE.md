@@ -36,6 +36,7 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 | Links prontos para os grupos do Facebook | `grupos.yml` (dias úteis, 8h) |
 | Narração grátis (voz masculina e feminina aprovadas) | `narracao.py`, `teste-voz.yml` |
 | Fotos | Drive (Biblioteca Araraquara News e pastas do Áfricas) e banco de fotos dos robôs |
+| Biblioteca de fotos de pessoas do Áfricas (guarda e confere sozinha) | `biblioteca/indice.json`, `ferramentas/biblioteca_pessoas.py`, dentro de `robo.yml` |
 | Rodízio de clientes no site do Araraquara News | `araraquara/clientes.json` e, no repositório aplicativo-africasplay, `an/clientes.js` |
 | Aviso por e-mail a cada clique no WhatsApp do rodízio (Galpão) | worker `cloudflare/clique.js` (clique-an) e `araraquara/cliques_an.py`, workflow `an-clique-avisos.yml` (a cada 5 min) |
 | Apps e lojas (Google Play, App Store, Expo, Firebase, AdMob) | conectados; `app-an/PLANO.md` e `app-an/RECEITA-DOS-APPS.md` |
