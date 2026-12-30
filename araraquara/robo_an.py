@@ -269,6 +269,8 @@ nunca dê nota 0 por isso. 2) A fonte NÃO precisa ser o perfil oficial do clube
 traga fato confirmado ("anuncia", "contrata", "renova", "acerta a venda", "vence", "empata"). 3) FERROVIÁRIA e Guerreiras Grenás: contratação,
 empréstimo, renovação, saída, jogo, resultado, convocação e tabela valem nota 8, venha de onde vier. 4) Futebol FEMININO dos quatro grandes vale igual
 ao masculino. 5) Só estes clubes entram: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo; ex-jogador deles em outro clube não entra.
+TRAGÉDIA COM JOGADOR OU TÉCNICO da Ferroviária, Corinthians, Palmeiras, Santos ou São Paulo (morte, desaparecimento, acidente grave, dele ou da família):
+nota 9, prioridade breaking, categoria esporte, aconteça onde acontecer (caso Diógenes, do Santos, 29/12/2026). Não é bastidor nem vida pessoal.
 POLÍCIA, REGRA QUE NÃO PODE FALHAR: prisão, apreensão, furto, roubo, agressão, arma, droga ou morte violenta em Araraquara vale no mínimo 8; em cidade da
 região de governo, no mínimo 7. Não baixe a nota por ser caso pequeno. Atenção a cidades de mesmo nome em outro estado (Santa Lúcia em Alagoas): essas são nota 0.
 6) Se várias notícias da lista contam o mesmo fato, UMA tem de entrar (a de título mais completo) e só as outras são repetidas. Use a ferramenta avaliar_noticias."""
