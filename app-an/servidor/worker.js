@@ -322,7 +322,7 @@ async function enviarAvisos(env) {
     const msgs = [];
     for (const p of pessoas) {
       for (const e of enviar) {
-        if (e.todos || (p.temas || []).includes(e.cat)) msgs.push({ to: p.token, title: e.todos ? 'Urgente' : NOME_CAT[e.cat], body: e.n.titulo, data: { tipo: 'materia', id: e.n.id, link: e.n.link || '' }, sound: 'default', channelId: 'noticias' });
+        if (e.todos || (p.temas || []).includes(e.cat)) msgs.push({ to: p.token, title: e.todos ? 'Urgente' : NOME_CAT[e.cat], body: e.n.titulo, data: { tipo: 'materia', id: e.n.id, link: e.n.link || '' }, sound: 'default', channelId: 'noticias', ...(e.n.foto ? { richContent: { image: e.n.foto } } : {}) });
       }
       for (const id of mudouLinha) {
         const l = (on.linhas || []).find((x) => x.id === id);
