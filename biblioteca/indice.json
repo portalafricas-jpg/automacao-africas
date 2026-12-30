@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 10:10",
+ "atualizado_em": "30/12/2026 10:54",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -3052,6 +3052,16 @@
      "credito": "Reprodução/glp4.com",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Claudia Leitte lança álbum ao vivo Reimaginário FM",
+     "titulo_original": "Cláudia Leitte lança o álbum 'Reimaginário FM' - Folha de Londrina",
+     "link": "https://www.folhadelondrina.com.br/folha-2/claudia-leitte-lanca-o-album-reimaginario-fm-3330776e.html",
+     "status": "conferida",
+     "url": "https://www.folhadelondrina.com.br/img/Chamada-Home/3330000/claudia-leitte-lanca-o-album-reimaginario-fm0333077600202612291703.jpg?xid=6423428",
+     "credito": "Reprodução/Folha de Londrina",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
