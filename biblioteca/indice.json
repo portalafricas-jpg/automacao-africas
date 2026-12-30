@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 06:25",
+ "atualizado_em": "30/12/2026 06:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4742,6 +4742,38 @@
      "status": "a conferir",
      "url": "https://agenciagov.ebc.com.br/noticias/202611/fundacao-cultural-palmares-realiza-o-maior-novembro-negro-de-sua-historia-com-programacao-em-cinco-estados/@@download/image/27042023-pzzb0502.webp",
      "credito": "Reprodução/Agência Gov",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "ryan-borges-dos-santos": {
+   "nome": "Ryan Borges dos Santos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Estudante quilombola de Penedo vai ao México",
+     "titulo_original": "Estudante quilombola da Ufal Penedo levará pesquisa sobre comunidades afrodescendentes ao México",
+     "link": "https://www.tribunadosertao.com.br/alagoas/2026/12/29/1055271-estudante-quilombola-da-ufal-penedo-levara-pesquisa-sobre-comunidades-afrodescendentes-ao-mexico",
+     "status": "conferida",
+     "url": "https://img.dhost.cloud/s9hfataIfeHmlVvWIRXYrlx21iU=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/43071/937a1f8ee96101ab9457b6e8b7c2d7a5ead.webp?name=ryan-dos-santos-vai-realizar-estudo-comparativo-dos-impactos-das-acoes-humanas-em-comunidades-afrodescendentes-das-cidades-de-penedo-e-do-mexico.webp",
+     "credito": "Reprodução/tribunadosertao.com.br",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "john-mahama": {
+   "nome": "John Mahama",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Gana assume presidência da União Africana em 2027",
+     "titulo_original": "Ghana prepara-se para assumir a presidência da União Africana em 2027",
+     "link": "https://www.giranoticias.com/africa/2026/12/33409-ghana-prepara-se-para-assumir-a-presidencia-da-uniao-africana-em-2027.html",
+     "status": "a conferir",
+     "url": "https://www.giranoticias.com/_midias/jpg/2026/12/29/800x600/1_ghana_presidencia2027-438455.jpg?20261229152003?20261229152003",
+     "credito": "Reprodução/GiraNoticias",
      "conferida_em": "30/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
