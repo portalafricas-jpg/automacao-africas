@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 09:24",
+ "atualizado_em": "30/12/2026 10:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4878,6 +4878,16 @@
      "status": "a conferir",
      "url": "https://s2-ge.glbimg.com/Su9r0WwZlVvHEnCCWoBafkTwFZs=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/27/15/15371527",
      "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    },
+    {
+     "origem": "Goleiro Diógenes é encontrado morto após acidente",
+     "titulo_original": "Goleiro Diógenes é encontrado morto após acidente que matou filho e mãe",
+     "link": "https://www.uai.com.br/app/entretenimento/famosos/2026/12/30/not-famosos,397072/goleiro-diogenes-e-encontrado-morto-apos-acidente-que-matou-filho-e-mae.shtml",
+     "status": "a conferir",
+     "url": "https://i.uai.com.br/Dn37wvhIRsZhgil_5O04zcjLTwo=/1200x680/smart/imgsapp2.uai.com.br/app/noticia_133890394703/2026/12/30/397072/diogenes-vinicius_1_88540.jpg",
+     "credito": "Reprodução/Portal Uai Entretenimento",
      "conferida_em": "30/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
