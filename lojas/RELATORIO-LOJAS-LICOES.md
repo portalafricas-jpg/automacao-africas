@@ -118,3 +118,10 @@ Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não 
 - O aviso de urgente agora leva o link da matéria (servidor). Se a matéria não estiver na lista do app, o toque abre o link no navegador.
 - Erro meu: afirmei que não existia envio de alerta sem procurar onde ele estava (`app-an/servidor/worker.js`, cron de 10 minutos, Expo). Antes de dizer que algo não existe, procurar no servidor e no app.
 - Pendentes: autor errado no alerta do iPhone; dois alertas chegando juntos; chave APNs do iPhone.
+
+## 30/12/2026 - Alerta não aparecia no Android: permissão de notificação desligada
+- Sintoma: o Google confirmou a entrega ("Envio: ok", "Recibo: ok"), mas nada apareceu no celular.
+- Causa: a notificação do app estava desativada nas Configurações do Android (Apps > app > Notificações).
+- Correção obrigatória na próxima versão (Áfricas e Araraquara News): o app pede a permissão de notificação na primeira abertura, com aviso claro, e mostra um aviso se ela estiver desligada.
+- Antes de publicar qualquer build: testar o alerta no celular, com a permissão ligada, e só então subir.
+- Teste de alerta: só para o celular que o Washington confirmar (`lojas/aviso_teste.py` com `SUFIXO`).
