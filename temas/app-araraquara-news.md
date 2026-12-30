@@ -1,51 +1,59 @@
 # Aplicativo Araraquara News
-Atualizado em 29/12/2026
+Atualizado em 30/12/2026
 
 ## Como está hoje
 - App em Expo na pasta app-an/. Prévia web: https://app-araraquara.africasplay.workers.dev (com ?abertura, mostra a abertura de novo).
-- Fases 1 a 5 fechadas. O ônibus saiu do app e vai para o app Bus. Fase 6 (build, lojas, teste) em andamento. Fase 7 (publicidade e números) não começou.
-- iOS: 71.0.0 (build 2) no ar, como READY_FOR_SALE. A 71.0.1 (build 5f8aff70) foi enviada para análise da Apple em 28/12, às 19h56. Aguarda revisão.
-- Telas iOS: cinco por tamanho (6,7; 6,5; 5,5; iPad 13 e 12,9), todas COMPLETE.
-- Certificado iOS de distribuição: a conta tem um. Dois foram revogados em 28/12, com o ok do Washington. Vence em 28/12/2027.
-- Push no iPhone NÃO validado. Sem chave APNs, o aviso não chega ao iPhone (o Expo recusou o envio em 26/12).
-- Android: APK de teste 2 (versionCode 2). O aviso de teste chegou ao celular do Washington. Ainda não há versão publicada no Google Play.
-- Android de produção: chave própria, local (eas.json, credentialsSource "local"). A chave fica só no Cloudflare (KV segredos-robo). Vale desde 27/12, 11h25 (Brasília).
-- Abertura: fotos de boas-vindas em 50% e urgente, Ferroviária e Agenda em 40%. Validada na prévia web.
-- Home por assuntos em blocos cinza, título branco com risco vermelho. Destaque só com nota 5 ou mais e fora de rotina.
-- Matéria com foto de ponta a ponta, áudio e "Mais de {assunto}". Avisos de notícias funcionando.
-- Aba Cidade virou Cotidiano. O servidor refaz a Home a cada 1 minuto.
+- Fases 1 a 5 fechadas. O ônibus saiu do app e vai para o app Bus. Fase 6 em andamento. Fase 7 (publicidade e números) não começou.
+- iOS: 71.0.0 (build 2) no ar. A 71.0.1 (build 5f8aff70) foi enviada à Apple em 28/12 e aguarda revisão.
+- Telas iOS: cinco tamanhos, todas COMPLETE.
+- Certificado iOS de distribuição: um ativo, vence em 28/12/2027. Dois foram revogados em 28/12, com ok do Washington.
+- Push no iPhone NÃO validado. Sem chave APNs, o aviso não chega (o Expo recusou o envio em 26/12).
+- Android: publicado na Google Play. Versão 5 em produção, em revisão (29/12).
+- Android de produção: chave própria e local (eas.json, credentialsSource "local"). A chave fica só no Cloudflare (KV segredos-robo). Vale desde 27/12.
+- Android 16: targetSdk 36 e compileSdk 37 em app-an/app.json.
+- Permissões de localização bloqueadas no código. O aviso no console só some com build novo.
+- Abertura: fotos de boas-vindas em 50%; urgente, Ferroviária e Agenda em 40%. Validada pelo Washington na prévia web (29/12).
+- Urgente no topo: 0 a 3 horas, cartão grande; 3 a 5 horas, compacto; depois sai. Prefere a matéria do próprio Araraquara News.
+- Toque no aviso abre a matéria, também com o app fechado. Se a matéria não estiver na lista, abre o link do site.
+- Matéria: foto de ponta a ponta, áudio, "Mais de {assunto}" e linha de autor (nome e foto por categoria) com data curta.
+- Home por assuntos em blocos cinza. Destaque só com nota 5 ou mais e fora de rotina. Aba Cidade virou Cotidiano. O servidor refaz a Home a cada 1 minuto.
+- Fale conosco no app (contatos, site, termos). Contato e site também na ficha da Play.
 - Matérias que saíram do site somem do app, dentro da janela do RSS. Araraquara Agora saiu da semana (26/12).
 - Ícone: versão preta sem o endereço (app-an/assets/icon.png).
 
 ## Como se faz
 Arquivos:
-- app-an/PLANO.md (fases), RECEITA-DOS-APPS.md (ler antes de qualquer aba de app), RECEITA-PUBLICAR-NAS-LOJAS.md (publicação, chaves, conferência), RELATORIO-ANDROID.md (Google Play), RELATORIO-AVISO-ABRE-MATERIA.md
+- app-an/PLANO.md (fases), RECEITA-DOS-APPS.md (ler antes de qualquer aba de app), RECEITA-PUBLICAR-NAS-LOJAS.md, RELATORIO-ANDROID.md, RELATORIO-AVISO-ABRE-MATERIA.md, PADRAO-URGENTE.md
 - lojas/PASSO-A-PASSO-LOJAS.md (roteiro de publicação)
 - app-an/App.js (telas e Home), marca.js, servidor/worker.js (servidor Cloudflare)
 - app-an/app.json (projectId EAS e version), app-an/eas.json (perfis 'teste' e 'producao')
+- lojas/play_publicar.py (ficha da Play, contato da loja)
 - lojas/chaveiro_an.py (cria a chave Android, só se não existir)
-- lojas/ficha/play/upload_certificate.pem (certificado público da chave de envio)
 
 Robôs (.github/workflows), com o nome exato:
 - app-an-previa.yml: prévia a cada envio em app-an/.
 - app-an-montar.yml (build de teste ou produção). Para iOS de produção, confira antes o `version` em app-an/app.json.
-- app-an-enviar-71-0-1.yml: anexa o build 5f8aff70 à 71.0.1 e envia para análise (já executado).
-- app-an-ver-versoes.yml, app-an-ver-credenciais.yml, app-an-ler-apple.yml, app-an-ler-capacidades.yml, app-an-erro-build.yml: só leitura.
+- app-an-play.yml: publica na Google Play. Só com ok do Washington e leitura de volta.
+- play-telas.yml: envia só as capturas da Play (proporção máxima 2:1). Não publica nada.
+- app-an-enviar-71-0-1.yml e app-an-versao-apple.yml: já executados.
+- app-an-ver-versoes, app-an-ver-credenciais, app-an-ler-apple, app-an-ler-capacidades, app-an-erro-build: só leitura.
 - app-an-telas-71.yml e ler-telas-71.yml: telas da App Store.
-- app-an-revogar-certificado.yml, app-an-cancelar-envio.yml, app-an-reverter-builds.yml: ações na Apple, só com ok do Washington.
-- app-an-textos-apple.yml (subtítulo e Novidades), app-an-versao-apple.yml (cria 71.0.1, já executado).
-- app-an-certificado-play.yml, app-an-play.yml (AAB e ficha à Google Play; a rodada de 27/12 falhou).
+- app-an-revogar-certificado, app-an-cancelar-envio, app-an-reverter-builds: ações na Apple, só com ok do Washington.
+- app-an-textos-apple.yml (subtítulo e Novidades).
+- app-an-certificado-play.yml.
 - app-an-push-ultima.yml: aviso manual com a última notícia.
 - Outros: app-an-audios, app-an-politicos, app-an-aviso-teste, app-an-firebase, vigia-alertas, admob-link, admob-codigo, araraquara.yml.
 
 Rotas: /api/home, /api/avisos, /api/filmes (com ?novo=1 relê na hora). Cron: Moviecom às 6h; avisos a cada 10 min.
 
-Erros de 28/12 para evitar: versão errada no app.json; envio que pega versão errada (agora a versão vem de VERSAO); anexar build antes de ficar VALID.
+Antes de montar: corrigir o código, testar a abertura num celular real e conferir a ficha da loja. Conferir `version` no app.json. Anexar build só depois de VALID.
 
 ## Regras e decisões do Washington (com a data)
-- [29/12] Declaração de saúde da Google Play: "Meu app não tem recursos de saúde". Validada e gravada.
+- [30/12] Padrão do Urgente aprovado: cartão grande, depois compacto, depois sai. Ícone de linha, sem emoji, tamanhos do cabeçalho da categoria. Serve de modelo para o Áfricas.
+- [30/12] Toque no aviso de urgente abre a matéria; sem ela na lista, abre o link do site.
+- [29/12] Declaração de saúde da Google Play: "Meu app não tem recursos de saúde".
 - [28/12] Alertas por categoria: quem escolhe Esporte recebe alerta de esporte; quem escolhe Cultura, de cultura.
-- [28/12] Alerta de jogo: só ao começar ou pouco antes, e só de jogos que a gente transmite ou futebol principal. Pós-jogo NÃO manda alerta.
+- [28/12] Alerta de jogo só ao começar ou pouco antes, e só de jogos que a gente transmite ou futebol principal. Pós-jogo NÃO manda alerta.
 - [26/12] Matéria e pauta nunca entram sem foto. Se o RSS não traz, usa a og:image.
 - [26/12] Nada é dado como enviado sem ler de volta na loja. Push só é "entregue" com recibo "ok". Teste de push só para o celular do Washington.
 - [25/12] OTA só para JavaScript, telas e API. Mudança nativa exige build e loja.
@@ -58,15 +66,15 @@ Erros de 28/12 para evitar: versão errada no app.json; envio que pega versão e
 - Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
 
 ## Falta
-- [29/12] Aviso que abria a última tela, não a matéria: corrigido no App.js (guarda o toque, baixa a lista se preciso). Falta subir a 71.0.2 (versionCode e build acima dos publicados) e enviar às lojas, só com ok do Washington.
-- [28/12] Com o build no ar: ver na loja e no app se a Home abre com notícia, se Cotidiano está certa e se Cultura atualiza.
-- [28/12] Antes da próxima subida: alerta por categoria (esporte e cultura), com agendas, pré-jogos e aviso de jogo. Falta segmentação no Expo e chave APNs. Hoje existe só aviso manual.
-- Push no iPhone: criar chave APNs na conta Apple e ligar ao Expo. Exige login e ok do Washington.
+- [30/12] Subir a 71.0.2 (versionCode e build acima dos já publicados), com o toque no aviso corrigido. Enviar às lojas só com ok do Washington.
+- [29/12] Conferir no Play Console se o aviso de política (Android 16) sumiu.
+- Testar a abertura no celular Vivo MG 35.
+- Chave Android: só uma cópia (Cloudflare). Falta cópia cifrada em lojas/backup/ e o segredo da senha no GitHub.
+- Google Play: falta declaração de notícias e revistas (atrasada desde 27/8/2025). Ajustar a captura de Esporte nas telas da loja.
 - Chave do certificado iOS: guardar como segredo do GitHub. Sem isso, o próximo build pode criar certificado novo e dar 409.
-- Risco da chave Android: só uma cópia (Cloudflare). Falta cópia cifrada em lojas/backup/ e o secret da senha no GitHub.
-- Google Play: faltam declaração de notícias e revistas (atrasada desde 27/8/2025), permissões de localização, conferir Android 16 (API 36) e o build AAB (só com ok). A publicação de 27/12 parou na declaração de saúde.
-- Telas da loja: ajustar a captura de Esporte.
-- Abertura: confirmar no Vivo MG 35.
+- Push no iPhone: criar chave APNs na conta Apple e ligar ao Expo. Exige login e ok do Washington.
+- Antes da próxima subida: alerta por categoria, com agendas, pré-jogos e aviso de jogo. Falta segmentação no Expo e chave APNs. Hoje existe só aviso manual.
+- Com o build iOS no ar: ver se a Home abre com notícia, se Cotidiano está certa e se Cultura atualiza.
 - Lojas, pelo Washington no site: contratos, declaração de comerciante no Google (até fev/2027), questionários de privacidade.
 - Fase 7: ligar Ad Manager, cadastrar iOS no AdMob, definir conta dona, ler números.
 - Depois da abertura: vídeos, favoritos, teste interno, publicação.
@@ -81,6 +89,8 @@ Erros de 28/12 para evitar: versão errada no app.json; envio que pega versão e
 - app-an/RECEITA-PUBLICAR-NAS-LOJAS.md
 - app-an/RELATORIO-ANDROID.md
 - app-an/RELATORIO-AVISO-ABRE-MATERIA.md
+- app-an/PADRAO-URGENTE.md
 - lojas/PASSO-A-PASSO-LOJAS.md
+- lojas/RELATORIO-LOJAS-LICOES.md
 - lojas/estado/ultima-montagem.json
 - CONEXOES.md

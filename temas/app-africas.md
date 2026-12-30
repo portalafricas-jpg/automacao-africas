@@ -1,5 +1,5 @@
 # Aplicativo Áfricas Play
-Atualizado em 29/12/2026
+Atualizado em 30/12/2026
 
 ## Como está hoje
 - O app do Áfricas Play ainda não tem roupa nova registrada. Nada foi registrado sobre o início da construção.
@@ -17,6 +17,9 @@ Atualizado em 29/12/2026
 - Reaproveitar: abertura, Home por blocos, matéria, áudio e o servidor (`app-an/servidor/worker.js` e `wrangler.toml`).
 - Dados fixos do Araraquara News (App Store ID, bundle, projeto Expo, chave Apple) não valem para o Áfricas. Trocar pelos do app dele antes de usar qualquer script.
 - Aviso: o app novo já nasce com a lição de toque no aviso (ver Regras). Código em `app-an/App.js`.
+- Build Android da base: em `app-an/app.json`, no `expo-build-properties`, compileSdkVersion 37 e targetSdkVersion 36 (as bibliotecas do Expo exigem 37 ou mais; a Google exige 36).
+- Telas da Google Play: proporção máxima de 2:1 (ex.: 1080 × 1920). Enviar capturas só com `play-telas.yml`, que não publica nada.
+- Declaração de notícias: com agregador "Sim", as perguntas de tópicos e canal do YouTube não aparecem.
 - Prévia web: `.github/workflows/app-an-previa.yml`, a cada envio para `app-an/`.
 - Áudio das matérias: `app-an-audios.yml`.
 - Firebase: `app-an-firebase-link.yml` e `app-an-firebase.yml` (`lojas/firebase_montar.py`).
@@ -46,6 +49,7 @@ Atualizado em 29/12/2026
 - 26/12/2026: push de teste vai só para o celular do Washington, com o número conferido antes.
 - 26/12/2026: Apple não troca subtítulo, Novidades nem capturas de versão no ar. Planejar a versão nova antes de publicar a primeira.
 - 29/12/2026: todo app novo (Áfricas, Hora Bus e os próximos) nasce com o toque no aviso abrindo a matéria: ler o aviso que abriu o app fechado, guardar o toque como pedido pendente, abrir só com o app pronto, baixar a lista nova se a matéria não estiver no celular. Testar com app fechado, em segundo plano e aberto.
+- 29/12/2026: publicar só com o sim do Washington (workflow `app-an-play.yml`) e ler de volta o resultado na loja antes de dizer que foi enviado.
 
 ## Falta
 - Começar a roupa nova do Áfricas Play no mesmo código.
@@ -58,6 +62,7 @@ Atualizado em 29/12/2026
 - Ligar Firebase e AdMob ao Áfricas, se o Washington autorizar.
 - Migrar de OneSignal para Expo com Firebase, se o Áfricas ainda usa OneSignal (confirmar).
 - Testar o toque no aviso no Áfricas quando o app novo for montado.
+- Guardar cópia da chave de assinatura Android (pendência da base app-an).
 
 ## Onde abrir mais
 - app-an/RECEITA-DOS-APPS.md
