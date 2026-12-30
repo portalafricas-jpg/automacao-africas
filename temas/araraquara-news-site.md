@@ -89,3 +89,4 @@ Atualizado em 29/12/2026
 - araraquara/biblioteca/indice.json
 - estado/ESTADO.md
 - PADROES.md
+- Esporte (30/12/2026): Ferroviária, Corinthians, Palmeiras, Santos e São Paulo, masculino e feminino, entram com fato confirmado de qualquer fonte de esporte das buscas; não precisam ter ligação com Araraquara. Texto parecido com a fonte é reescrito, não descartado.

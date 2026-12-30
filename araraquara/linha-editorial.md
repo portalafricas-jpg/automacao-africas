@@ -22,6 +22,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
 - 6: esporte dos quatro grandes de São Paulo (Corinthians, Palmeiras, Santos e São Paulo) somente quando for informação do próximo jogo (data, horário, adversário, escalação),
   resultado de jogo, pós-jogo, final de campeonato, contratação, negociação de contratação (operação, proposta, acerto; 29/12/2026) ou notícia urgente. Dia a dia de treino, fofoca,
   bastidor e política interna do clube (presidente, eleição, licença, conselho): nota 0.
+  Esporte dos quatro grandes e da Ferroviária não precisa ter ligação com Araraquara nem vir do perfil oficial: basta ser fato confirmado (30/12/2026).
   Fontes dos quatro grandes (19/12/2026): Instagram oficial de cada clube (igual à Ferroviária) e uma busca só de fato
   confirmado; coluna, rumor, "interesse", meme, propaganda e produto são cortados antes de chegar ao robô.
 - Fim de semana (19/12/2026): sábado e domingo o site e o app ficam mais leves, com mais espaço para esporte, cultura,
@@ -60,7 +61,7 @@ onde, quando, quem é afetado e o que o leitor precisa fazer. Nada de enrolaçã
   Esporte mantém a categoria esporte.
 - Araraquara Agora: fora de tudo, em fonte nenhuma e em busca do Google Notícias (Washington, 26/12/2026). Como se não existisse. Pauta de prefeitura ou Câmara entra só pela fonte oficial.
 - Promoção de clube, como sócio-torcedor, não é notícia e não é divulgada de graça (Washington, 26/12/2026).
-- Do Portal Morada só entra caso policial ou tragédia. Esporte só das nossas fontes de esporte. Foto com crédito do Portal Morada ou de jornalista dele não é usada (Washington, 26/12/2026).
+- Do Portal Morada só entra caso policial ou tragédia. Do Portal Morada não entra esporte (as outras fontes de esporte valem todas). Foto com crédito do Portal Morada ou de jornalista dele não é usada (Washington, 26/12/2026).
 - cotidiano: cidade, serviços, saúde, educação, trânsito, emprego, clima, prefeitura (quando não for política).
 - policial: crimes, prisões, ocorrências policiais, Guarda Municipal, Polícia Militar e Civil. Acidente não entra aqui (ver regra acima).
 - politica: Câmara Municipal, prefeito, vereadores, leis, orçamento, eleições e política que afeta o morador.

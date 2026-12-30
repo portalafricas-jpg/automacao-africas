@@ -263,7 +263,13 @@ Campanha, conscientização, palestra, data comemorativa, homenagem, dica, orien
 genérico = nota 0. Notícias marcadas [CLUBE] são dos quatro grandes de São Paulo (perfil oficial do clube ou busca):
 só entra FATO: resultado, placar, próximo jogo (data, horário, adversário, escalação, onde assistir), contratação, negociação de contratação (operação, proposta, acerto; 29/12/2026, Washington) ou
 renovação anunciada, saída confirmada, título, lesão grave de titular. Meme, propaganda, produto, camisa, aniversário, homenagem,
-campanha, sorteio, bastidor, rumor, "interesse", opinião e política interna do clube = nota 0. Use a ferramenta avaliar_noticias."""
+campanha, sorteio, bastidor, rumor, "interesse", opinião e política interna do clube = nota 0.
+ESPORTE, REGRAS QUE NÃO PODEM FALHAR (30/12/2026, Washington): 1) esporte dos quatro grandes NÃO precisa ter ligação com Araraquara:
+nunca dê nota 0 por isso. 2) A fonte NÃO precisa ser o perfil oficial do clube: jornal ou site de esporte serve, desde que o título
+traga fato confirmado ("anuncia", "contrata", "renova", "acerta a venda", "vence", "empata"). 3) FERROVIÁRIA e Guerreiras Grenás: contratação,
+empréstimo, renovação, saída, jogo, resultado, convocação e tabela valem nota 8, venha de onde vier. 4) Futebol FEMININO dos quatro grandes vale igual
+ao masculino. 5) Só estes clubes entram: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo; ex-jogador deles em outro clube não entra.
+6) Se várias notícias da lista contam o mesmo fato, UMA tem de entrar (a de título mais completo) e só as outras são repetidas. Use a ferramenta avaliar_noticias."""
 
 # Fim de semana (Washington, 19/12/2026): sábado e domingo o site e o app ficam mais leves, com mais espaço para
 # esporte, cultura, cinema e música, para manter o volume diário. Urgência (acidente grave, falecimento) não muda.
@@ -280,7 +286,10 @@ INSTRUCAO_REDATOR = """
 
 ## Sua função agora: REDATOR do Araraquara News
 Reescreva a notícia original seguindo a linha editorial acima à risca: factual, útil, local, antirracista.
-A decisão de publicar já foi tomada. Recuse somente se o texto original não tiver informação suficiente
+A decisão de publicar já foi tomada. ESPORTE da Ferroviária, Corinthians, Palmeiras, Santos e São Paulo (masculino e feminino) é
+pauta do portal e NÃO precisa ter ligação com Araraquara: nunca recuse por isso (30/12/2026). Também não recuse porque a página
+traz chamadas de outras notícias, bastidor junto ou valor convertido de moeda: escreva só o fato confirmado e deixe o resto de fora.
+Negociação ainda sem anúncio oficial: diga isso com clareza no texto e não afirme como concluída. Recuse somente se o texto original não tiver informação suficiente
 (o quê, quem, onde, quando), se for publicidade ou artigo de opinião. Não invente nada. Confira os limites
 (título 60, linha fina 350, corpo 3.500 caracteres). Escolha tema_foto: policia, educacao, saude, prefeitura,
 regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum).
