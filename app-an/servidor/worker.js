@@ -2,7 +2,7 @@
 // /api/home -> notícias do RSS geral do site + vídeo do dia + ônibus (conteudo.json). O resto são os arquivos do app (prévia web).
 const RSS = 'https://www.araraquaranews.com.br/noticias.xml';
 const URGENTE = /urgente|agora:|ao vivo|interditad|inc[êe]ndio|acidente grave|morre|morte/i;
-const HORAS_URGENTE = 4;
+const HORAS_URGENTE = 12; // faixa Urgente: 12 horas (pedido do Washington, 26/12/2026)
 
 const campo = (it, tag) => {
   const m = it.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i'));
