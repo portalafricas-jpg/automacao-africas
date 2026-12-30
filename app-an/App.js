@@ -1372,6 +1372,7 @@ function RodizioClientes({ ctx }) {
 
 function Materia({ ctx, n }) {
   const { t, fonte, trocaFonte, trocaModo, escuro } = ctx;
+  const { height: alturaTela } = useWindowDimensions();
   const [gaveta, setGaveta] = useState(false);
   const [prog, setProg] = useState(0);
   const bl = blocosTexto(n.html || `<p>${n.resumo || ''}</p>`);
@@ -1404,7 +1405,7 @@ function Materia({ ctx, n }) {
       </View>
       <View style={{ height: 3, backgroundColor: t.linha }}><View style={{ height: 3, width: `${prog * 100}%`, backgroundColor: COR }} /></View>
       <ScrollView onScroll={rolar} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
-        {!!n.foto && <FotoInteira uri={leve(n.foto, 1200)} fundo={t.linha} />}
+        {!!n.foto && <View style={{ width: '100%', height: Math.round(alturaTela * 0.4), backgroundColor: t.linha }}><Image source={{ uri: leve(n.foto, 1200, Math.round(alturaTela * 0.4)) }} style={{ width: '100%', height: '100%' }} resizeMode="cover" /></View>}
         {!!n.foto && <Text style={{ color: t.fraco, fontSize: 11, marginHorizontal: 18, marginTop: 5 }}>Foto: {credito || 'Divulgação'}</Text>}
         <View style={{ paddingHorizontal: 18, paddingTop: 12 }}>
           <Text style={{ color: t.texto, fontSize: fonte + 8, fontWeight: '800', lineHeight: (fonte + 8) * 1.22, marginVertical: 6 }}>{n.titulo}</Text>
