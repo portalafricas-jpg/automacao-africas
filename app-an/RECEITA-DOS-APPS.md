@@ -96,3 +96,10 @@ Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não 
 - Declaração de notícias: com agregador "Sim", as perguntas de tópicos e canal do YouTube não aparecem.
 - Publicar só com o sim do Washington (workflow `app-an-play.yml`) e ler de volta o resultado na loja antes de dizer que foi enviado.
 - Pendente: chave de assinatura Android ainda sem cópia guardada.
+
+## Regra de adaptação (30/12/2026, pedido do Washington)
+- O Áfricas é a mesma receita do Araraquara News, com roupa própria no mesmo código (`app-an/`).
+- Copiar tudo do Araraquara News: abertura, Home, categorias, avisos de alerta, botões de atualização e a lógica de cada tela. Só trocar o que é do Áfricas: RSS, fotos, textos, cor, logo e passos extras da abertura.
+- Não inventar. Se a lógica está no código ou na receita, usar como está. Não perguntar ao Washington o que está no código ou no protocolo.
+- A faixa Urgente fica (é a mesma do Araraquara News).
+- Home do Áfricas: curada à mão pelo Claude (destaques e autor de cada matéria), como decidido em 30/12.
