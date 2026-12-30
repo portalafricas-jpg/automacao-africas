@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 03:25",
+ "atualizado_em": "30/12/2026 03:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -1818,7 +1818,9 @@
      "link": "https://aloalobahia.com/noticias/2026/12/10/em-salvador-ze-felipe-grava-clipe-com-timbalada-e-escandurras-e-avisa-o-hit-do-carnaval-chegou/",
      "status": "a conferir",
      "url": "https://s2-oglobo.glbimg.com/mlBgnB9ynxE62RUcGvppSA54R9w=/1622x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/C/3/0J2Dr8RpqmrE2BY2HQyw/colagem-solar-de-verao-na-praia.png",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -1832,7 +1834,9 @@
      "link": "https://jornaldebrasilia.com.br/viva/eventos/olatunde-entre-o-samba-e-a-musica-eletronica-projeto-celebra-ancestralidade-e-resistencia-afro-brasileira/",
      "status": "a conferir",
      "url": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/10130514/Atracoes-Artisticas-Ase-Dudu.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -1846,7 +1850,9 @@
      "link": "https://www.diariodepernambuco.com.br/viver/2026/12/11731244-grupo-revelacao-e-xande-de-pilares-cantam-sucessos-em-turne-de-reencontro-que-chega-ao-recife.html",
      "status": "a conferir",
      "url": "https://www.diariodepernambuco.com.br/_midias/jpg/2026/12/10/600x400/1_mar03121-1009994.jpg",
-     "credito": "Raphael Urjais"
+     "credito": "Raphael Urjais",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Xande de Pilares faz show no Réveillon de Copacabana",
@@ -1854,7 +1860,9 @@
      "link": "https://glp4.com/noticia/xande-de-pilares-faz-57-anos-no-natal-e-leva-o-reencontro-com-o-revelacao-a-copacabana",
      "status": "a conferir",
      "url": "https://glp4.com/imagem-social/posts/2026/12/16994_xande-de-pilares-faz-57-anos-no-natal-e-leva-o-reencontro-com-o-revelacao-a-copacabana-9411b8a4.jpg.jpg?v=og5-1798218457-l0",
-     "credito": "Fernando Young/Divulgação"
+     "credito": "Fernando Young/Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -1868,7 +1876,9 @@
      "link": "https://www.cnnbrasil.com.br/pop/musica/lauana-prado-celebra-grammy-latino-de-melhor-album-de-musica-sertaneja/",
      "status": "a conferir",
      "url": "https://cms.mundodamusicamm.com.br/wp-content/uploads/2026/12/lauana-1024x770.jpeg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -1880,9 +1890,11 @@
      "origem": "Sílvia Sacur, primeira moçambicana no samba do Rio",
      "titulo_original": "Sílvia Sacur faz história como a primeira moçambicana na escola de samba do Carnaval do Rio",
      "link": "https://noticias.mmo.co.mz/2026/12/silvia-sacur-faz-historia-como-a-primeira-mocambicana-na-escola-de-samba-do-carnaval-do-rio.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://media.noticias.mmo.co.mz/2026/12/11100539/Silvia-Sacur-brilha-no-Carnaval-do-Rio-como-a-primeira.jpg",
-     "credito": "MZNEWS"
+     "credito": "MZNEWS",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -1896,7 +1908,9 @@
      "link": "https://cartaodevisita.r7.com/conteudo/63761/belo-o-rei-da-feira-cantor-volta-ao-pagode-da-feira-para-celebrar-os-10-anos-do-projeto",
      "status": "a conferir",
      "url": "https://veja.abril.com.br/wp-content/uploads/2026/12/beloroberto.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -1910,7 +1924,9 @@
      "link": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/neguinho-da-beija-flor-vem-a-sp-em-janeiro-para-estreia-de-musical-sobre-sua-vida.shtml",
      "status": "a conferir",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967523106b1843b691c55_1796752310_3x2_xl.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Neguinho da Beija-Flor: musical estreia em SP",
@@ -1919,7 +1935,9 @@
      "status": "a conferir",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967523106b1843b691c55_1796752310_3x2_md.jpg",
      "credito": "Divulgação",
-     "legenda": "Cena de 'O Neguinho da Beija-Flor  Musical', que estreia em SP em 2027 - Nil Caniné/"
+     "legenda": "Cena de 'O Neguinho da Beija-Flor  Musical', que estreia em SP em 2027 - Nil Caniné/",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -1931,25 +1949,31 @@
      "origem": "Ivete Sangalo lança \"Salvador City\" para o Carnaval",
      "titulo_original": "Ivete Sangalo lança 'Salvador City', aposta para o Carnaval 2027",
      "link": "https://billboard.com.br/ivete-sangalo-salvador-city-aposta-carnaval/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://api.metro1.com.br/noticias/192558,bruno-reis-confirma-desfile-de-ivete-sangalo-no-pre-carnaval-no-comercio-3.jpg",
-     "credito": "Alfredo Filho/Secom"
+     "credito": "Alfredo Filho/Secom",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Ivete Sangalo e Carlinhos Brown cantam em Salvador",
      "titulo_original": "Ivete Sangalo canta com Carlinhos Brown e Nando Cordel em evento pela paz no Centro Histórico de Salvador",
      "link": "https://aloalobahia.com/noticias/2026/12/19/ivete-sangalo-canta-com-carlinhos-brown-e-nando-cordel-em-evento-pela-paz-no-centro-historico-de-salvador/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-g1.glbimg.com/7H_roJsXZ32yckvBLQXjD03sjGM=/1700x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/M/GRdsbhSYSWMssyOstyAQ/tetooriginaolfoto2.jpg",
-     "credito": "Nino Franco / Divulgação"
+     "credito": "Nino Franco / Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Circuito de Mainha: Ivete antecipa Carnaval",
      "titulo_original": "Veja como vai funcionar o Circuito de Mainha, de Ivete Sangalo, que vai antecipar o Carnaval 2027",
      "link": "https://www.correio24horas.com.br/em-alta/veja-como-vai-funcionar-o-circuito-de-mainha-de-ivete-sangalo-que-vai-antecipar-o-carnaval-2027-1226",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://midias.correio24horas.com.br/2026/02/25/ivete-sangalo-no-carnaval-de-salvador-2026-3157453.png",
-     "credito": "Rafa Mattei/Reprodução/Instagram"
+     "credito": "Rafa Mattei/Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Alexandre Pires anuncia Ivete em DVD Sampagode",
@@ -1957,7 +1981,9 @@
      "link": "https://billboard.com.br/alexandre-pires-anuncia-ivete-sangalo-sampagode/",
      "status": "a conferir",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/28101227/Alexandre-Pires-anuncia-Ivete-Sangalo-em-novo-DVD-Divulgacao-e-Rafa-Mattei.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -1971,15 +1997,18 @@
      "link": "https://rapmidia.com.br/teto-album-salvador-anitta-leo-santana-carlinhos-brown/",
      "status": "a conferir",
      "url": "https://mediaserver.almg.gov.br/acervo/693/400/2693400.jpg",
-     "credito": "Daniel Protzner"
+     "credito": "Daniel Protzner",
+     "falhas": 1
     },
     {
      "origem": "Teto lança álbum Original, gravado em Salvador",
      "titulo_original": "Teto lança 'Original', álbum gravado em Salvador com Anitta, Carlinhos Brown e Léo Santana",
      "link": "https://www.terra.com.br/diversao/musica/teto-lanca-original-album-gravado-em-salvador-com-anitta-carlinhos-brown-e-leo-santana,c9c371d43dbfec15b391aae3e90383efrk8rjv8o.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/15172708/1200px-x-630-px-1-34.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -1991,9 +2020,11 @@
      "origem": "Gaby Amarantos anuncia turnê europeia para 2027",
      "titulo_original": "Gaby Amarantos anuncia turnê europeia de “Rock Doido” para 2027",
      "link": "https://parawebnews.com/gaby-amarantos-anuncia-turne-europeia-de-rock-doido-para-2027/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://parawebnews.com/wp-content/uploads/2026/12/1900x1900-000000-80-0-0.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Gaby Amarantos lança tecnobrega com Chico Buarque",
@@ -2001,7 +2032,9 @@
      "link": "https://portalgurupi.com.br/gaby-amarantos-lanca-versao-tecnobrega-de-o-que-sera-a-flor-da-pele-de-chico-buarque/",
      "status": "a conferir",
      "url": "https://portalgurupi.com.br/wp-content/uploads/2026/12/capas-4-1024x682-1-3x2-1200x800-1.webp",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -2013,9 +2046,11 @@
      "origem": "Clara Nunes ganha peça com atriz travesti negra",
      "titulo_original": "Clara Nunes será interpretada por atriz travesti negra no teatro",
      "link": "https://gay.blog.br/cultura/teatro/clara-nunes-sera-interpretada-por-atriz-travesti-negra-no-teatro/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://gay.blog.br/wp-content/uploads/2026/12/clara-travesti-negra-CAPA.jpg",
-     "credito": "Guilherme Oliveira"
+     "credito": "Guilherme Oliveira",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Espetáculo \"Claras\" homenageia Clara Nunes em BH",
@@ -2023,23 +2058,29 @@
      "link": "https://www.otempo.com.br/entretenimento/2026/12/15/espetaculo-reune-quatro-mulheres-para-celebrar-a-vida-e-a-obra-de-clara-nunes-em-bh",
      "status": "a conferir",
      "url": "https://www.otempo.com.br/content/dam/otempo/editorias/entretenimento/2026/12/15/entretenimento-clara_nunes-espetáculo-cultura-afro-mineira-1797358988.jpg",
-     "credito": "Guilherme Oliveira/divulgação"
+     "credito": "Guilherme Oliveira/divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Clara Nunes ganha especial de Natal na TV Brasil",
      "titulo_original": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://imagens.ebc.com.br/ILh1LR1L6cESbnOKYOU4kOdKPzk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-recordar-tv-clara-nunes-divulgacao-tv-brasil.jpg?itok=HbRgge0q",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Musical sobre Clara Nunes volta ao Teatro Rival",
      "titulo_original": "Musical “Deixa Clarear”, sobre Clara Nunes, volta ao Teatro Rival no sábado (2/1)",
      "link": "https://abihrj.com.br/noticias/deixa-clarear-musical-clara-nunes-teatro-rival-2-janeiro-2027",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://abihrj.com.br/wp-content/uploads/2026/12/deixa-clarear-musical-clara-nunes-teatro-rival-2-janeiro-2027.webp",
-     "credito": "divulgação"
+     "credito": "divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2053,7 +2094,9 @@
      "link": "https://www.folhape.com.br/cultura/racionais-mcs-anunciam-novo-ep-de-ineditas-apos-hiato-de-12-anos-do/529288/",
      "status": "a conferir",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967400286b1813bc6d653_1796740028_3x2_rt.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Racionais MC's divulgam teaser de EP inédito",
@@ -2061,7 +2104,9 @@
      "link": "https://portalrapmais.com/racionais-mcs-teaser-terra-de-ninguem/",
      "status": "a conferir",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/08/17967400286b1813bc6d653_1796740028_3x2_md.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Racionais MC's lançam EP terradeninguem.com",
@@ -2069,7 +2114,9 @@
      "link": "https://www.terra.com.br/diversao/musica/racionais-mcs-anunciam-tracklist-e-participacoes-em-novo-ep-confira,2c94a860960253323aaa059f71d65476n87m5eir.html",
      "status": "a conferir",
      "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/13/1855246778-racionais-mcs-rap-edi-rock-ice-blue-mano-brown-kl-jay-foto-divulgacao.jpg",
-     "credito": "Divulgação / Rolling Stone Brasil"
+     "credito": "Divulgação / Rolling Stone Brasil",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Racionais MC's lança EP Terradeninguém.com",
@@ -2077,7 +2124,9 @@
      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/grupo-racionais-mcs-reune-seu-jorge-max-de-castro-rashid-e-luccas-carlos-nos-feats-do-ep-terradeninguemcom.ghtml",
      "status": "a conferir",
      "url": "https://s2-g1.glbimg.com/LWatFazd1p-9nnXuy8q40ZJQe8k=/1641x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/A/vnvywBR2WHHK73y4BfPw/racionaisfoto2.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Racionais MC's revelam detalhes do EP",
@@ -2085,7 +2134,9 @@
      "link": "https://agoralitoral.com.br/2026/12/13/racionais-mcs-anunciam-tracklist-e-participacoes-em-novo-ep-confira/",
      "status": "a conferir",
      "url": "https://agoralitoral.com.br/wp-content/uploads/2026/12/racionais-mcs-anunciam-tracklist-e-participacoes-em-novo-ep-confira-1797203494.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Racionais lançam game com músicas inéditas",
@@ -2093,7 +2144,9 @@
      "link": "https://dropsdejogos.uai.com.br/noticias/game-dos-racionais-traz-primeiras-musicas-ineditas-em-12-anos/",
      "status": "a conferir",
      "url": "https://veja.abril.com.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-19-at-12.01.13-e1781901649899.jpeg?quality=70&strip=info&resize=1200,630&crop=1",
-     "credito": "Divulgação/Divulgação"
+     "credito": "Divulgação/Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     },
     {
      "origem": "Raio X do Brasil completa 33 anos",
@@ -2101,7 +2154,9 @@
      "link": "https://www.jornaldorap.com.br/rap-nacional/raio-x-do-brasil-33-anos-racionais-mcs/",
      "status": "a conferir",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/15/17973549466b2175c287672_1797354946_3x2_rt.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   },
@@ -2113,9 +2168,11 @@
      "origem": "Rafael Pavarotti expõe em Paris no MAD",
      "titulo_original": "Rafael Pavarotti, o paraense que mudou o olhar da moda",
      "link": "https://neofeed.com.br/finde/rafael-pavarotti-o-paraense-que-mudou-o-olhar-da-moda/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://neofeed.com.br/wp-content/uploads/2026/12/rafael-pavarotti-fundo-rosa-horizontal.jpg",
-     "credito": "Rafael Pavarotti"
+     "credito": "Rafael Pavarotti",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2127,9 +2184,11 @@
      "origem": "Dilsinho lança álbum de pagode com Marvvila e Fabinho",
      "titulo_original": "Dilsinho resgata suas raízes em novo projeto de pagode",
      "link": "https://clube.fm/noticias/dilsinho-resgata-suas-raizes-em-novo-projeto-de-pagode",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://clube.fm/api/media/file/images-42.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -2141,18 +2200,22 @@
      "origem": "Wilson Moreira faria 90 anos; relembre trajetória",
      "titulo_original": "Quem foi Wilson Moreira, que colaborou com a Portela e a Mocidade Independente",
      "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/quem-foi-wilson-moreira-que-colaborou-com-a-portela-e-a-mocidade-independente.shtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/10/17969439756b1b306752594_1796943975_3x2_rt.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Wilson Moreira faria 90 anos; relembre trajetória",
      "titulo_original": "Quem foi Wilson Moreira, que colaborou com a Portela e a Mocidade Independente",
      "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/quem-foi-wilson-moreira-que-colaborou-com-a-portela-e-a-mocidade-independente.shtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/10/17969439756b1b306752594_1796943975_3x2_md.jpg",
      "credito": "Divulgação",
-     "legenda": "Retrato do músico Wilson Moreira"
+     "legenda": "Retrato do músico Wilson Moreira",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
