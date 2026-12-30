@@ -142,7 +142,23 @@ def pilar_de(f):
     if not pilar:
         cat = (f.get("categoria_robo") or f.get("categoria") or "").lower()
         pilar = "fe_ancestralidade" if cat.startswith("ancestral") else ("agenda" if f.get("gente") else "noticia_dura")
+    if pilar_samba_preto(f):
+        pilar = "pop_leve"  # 30/12/2026 (Washington): samba e música preta entram no feed em lançamento, homenagem e marco de carreira
     return pilar if pilar in COTAS_PILAR else "fora_feed"
+
+
+PRETO_GENEROS = ("samba", "pagode", "funk", "rap", "hip hop", "hip-hop", "soul", "black music", "música preta", "musica preta",
+                 "blues", "jazz", "reggae", "afrobeat", "axé", "axe", "maracatu", "partido alto", "charme")
+MOMENTO_FEED = ("lançamento", "lancamento", "lança", "novo single", "novo álbum", "novo album", "novo disco", "clipe",
+                "homenagem", "homenageia", "tributo", "marco", "carreira", "anos de carreira", "prêmio", "premio")
+
+
+def pilar_samba_preto(f):
+    """Samba e música preta: entram no feed quando o fato é lançamento, homenagem ou marco de carreira."""
+    texto = f"{f.get('titulo', '')} {f.get('resumo', '')}".lower()
+    tem_genero = any(re.search(r"\b" + re.escape(g) + r"\b", texto) for g in PRETO_GENEROS)
+    tem_momento = any(re.search(r"\b" + re.escape(m) + r"\b", texto) for m in MOMENTO_FEED)
+    return tem_genero and tem_momento
 
 
 def ordem_regra(f, feitos):
