@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 06:10",
+ "atualizado_em": "30/12/2026 06:25",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4710,6 +4710,38 @@
      "status": "a conferir",
      "url": "https://almapreta.com.br/images/2026/12/Congresso-internacional-de-capoeira-reune-mestres-de-seis-paises-em-Itapua-em-Salvador.webp",
      "credito": "Reprodução/AlmaPreta",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "didier-drogba": {
+   "nome": "Didier Drogba",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Didier Drogba recebe Prêmio Carreira em Dubai",
+     "titulo_original": "Futebol: Didier Drogba distinguido com Prémio Carreira",
+     "link": "https://www.giranoticias.com/desporto/2026/12/33396-futebol-didier-drogba-distinguido-com-premio-carreira.html",
+     "status": "conferida",
+     "url": "https://www.giranoticias.com/_midias/jpg/2026/12/29/800x600/1_didier_drogba_foi_distinguido__no_dubai__emirados_arabes_unidos__com_o_premio_carreira__nos_globe_soccer_awards-438371.jpeg?20261229081623?20261229081623",
+     "credito": "Reprodução/GiraNoticias",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "joao-jorge-rodrigues": {
+   "nome": "João Jorge Rodrigues",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Palmares faz maior Novembro Negro da sua história",
+     "titulo_original": "consciência negra Fundação Cultural Palmares realiza o maior Novembro Negro de sua história, com programação em cinco estados",
+     "link": "https://agenciagov.ebc.com.br/noticias/202611/fundacao-cultural-palmares-realiza-o-maior-novembro-negro-de-sua-historia-com-programacao-em-cinco-estados",
+     "status": "a conferir",
+     "url": "https://agenciagov.ebc.com.br/noticias/202611/fundacao-cultural-palmares-realiza-o-maior-novembro-negro-de-sua-historia-com-programacao-em-cinco-estados/@@download/image/27042023-pzzb0502.webp",
+     "credito": "Reprodução/Agência Gov",
      "conferida_em": "30/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
