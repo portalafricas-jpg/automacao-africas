@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 08:40",
+ "atualizado_em": "30/12/2026 09:05",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4870,6 +4870,22 @@
      "credito": "Reprodução/Instagram",
      "conferida_em": "30/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "samba-de-jorge": {
+   "nome": "Samba de Jorge",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Samba de Jorge lança EP autoral em Olinda",
+     "titulo_original": "Samba de Jorge lança primeiro EP autoral A Vida Pede Samba em Olinda",
+     "link": "https://www.folhape.com.br/radio-folha/samba-de-jorge-lanca-primeiro-ep-autoral/532107/",
+     "status": "a conferir",
+     "url": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/12/samba.png",
+     "credito": "Reprodução/folhape.com.br",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   }
