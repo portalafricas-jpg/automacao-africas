@@ -89,7 +89,8 @@
   "criado_em": "2026-12-30T03:53:13.243844+00:00",
   "semente": false,
   "recuperada": true,
-  "agora": true
+  "agora": true,
+  "observacao": "use só os fatos do empréstimo do Luisão (clubes, prazo, competições, salários, vínculo, carreira) e diga que falta o anúncio oficial. Ignore a lista de reforços do fim do texto e outras notícias da página."
  },
  {
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQREhNSG1pV1VrUzk4eHJaNGN4dEJFdWRUcVROMkp0b3ZFR1ZSRXZNT2pLZ3NxYm9feEJzcTNQTTNqU0I5TEZNTjkwZUs3Y0ZFRTh4SnBtWVBvLVB5cHNrUFA3a1JCeXJUYmJLSFI2Z2JRandqTS1WWGtsOHJLbGtVZUdxRnlGbThGOFZpWjE2b25sM2YzRGtSQXp4QnFJSUxnMTdBTQ?oc=5",
@@ -129,22 +130,6 @@
   "descricao": "",
   "imagem_rss": "",
   "fonte_nome": "Fala Matão - Polícia",
-  "categoria": "policial",
-  "ig": null,
-  "prioridade": "alta",
-  "nota": 7,
-  "data_original": "2026-12-29T18:00:00+00:00",
-  "criado_em": "2026-12-30T03:53:13.243844+00:00",
-  "semente": false,
-  "recuperada": true,
-  "agora": true
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVEyZXVxN2YtbkJaVmllZkpBX0tQWWZteEhrQTRTdWw3Nzk1TDFPZ0hrVEY5alo1cnZPYTlJeTQtOE5wUDgxU1ptOUZyU1FyTG1NMFJHZDRaVjlWb0xDdTZWbkJhbEFjVjVsUkVPYm9ValpwbTQ4aEVrbnFyMnN6Q09keHBDT0E1TUVGeTB1S1pCNGY3WC1kaDBuUHlLWGM?oc=5",
-  "titulo_original": "Ladrões levam módulos de ônibus da Paraty em Américo Brasiliense",
-  "descricao": "",
-  "imagem_rss": "",
-  "fonte_nome": "Busca Américo Brasiliense",
   "categoria": "policial",
   "ig": null,
   "prioridade": "alta",
