@@ -121,12 +121,19 @@ def regra_conteudo_ligada():
     return bool(ler_json(ARQ_REGRA_CONTEUDO, {}).get("ligada"))
 
 
+def mandou_no_feed(f):
+    """Títulos em estado/redes-feed-ja.json: o Washington mandou para o feed; passam por cima da regra dos pilares (30/12/2026)."""
+    return f.get("titulo", "") in ler_json(os.path.join(PASTA_ESTADO, "redes-feed-ja.json"), [])
+
+
 def pilar_de(f):
     """Pilar da matéria na linha equilibrada. Matéria antiga, sem pilar marcado pelo editor, usa a categoria."""
     if f.get("breaking") or f.get("prioridade") == "breaking":
         return "breaking"
     if f.get("prioridade") == "coluna":
         return "coluna"
+    if mandou_no_feed(f):
+        return "parceiro"
     if f.get("origem") != "robô":
         return "parceiro"
     if f.get("prioridade") not in ("alta",):
@@ -143,6 +150,8 @@ def ordem_regra(f, feitos):
     p = pilar_de(f)
     if p in ("breaking", "coluna"):
         grupo, atraso = 0, 0
+    elif mandou_no_feed(f):
+        grupo, atraso = 0, 1
     elif p == "fe_ancestralidade" and feitos.get(p, 0) < FE_VAGAS_FIXAS:
         grupo, atraso = 1, -1  # vaga fixa: passa até na frente da assessoria
     elif p == "parceiro":
