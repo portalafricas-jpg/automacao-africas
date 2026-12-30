@@ -32,6 +32,8 @@ Atualizado em 30/12/2026
 - Fontes a trocar: RSS por categoria do portal africas.com.br, canal do YouTube do Áfricas, Calendário Afro e eventos.
 
 ## Regras e decisões do Washington (com a data)
+- 30/12/2026: a Home do Áfricas é igual à do Araraquara News (faixa de vídeo no topo, urgência, blocos por assunto), com as categorias do Áfricas, que podem ser ampliadas um pouco. A curadoria é manual: quem escolhe os destaques, os assuntos e o autor de cada matéria é o Claude, e a Home não recebe o RSS do site como fonte. Frequência de atualização ainda a definir com o Washington.
+- 30/12/2026: página Grande Travessia (abertura de cadastro pelo app, 2.000 pessoas negras de graça de navio para Luanda): prévia pronta, privada. Falta foto real (Washington manda na segunda, 4/1/2027 conforme dele) e a parte de cadastro, para depois.
 - 17/12/2026: guardar a receita do Araraquara News para o Áfricas Play e outros apps.
 - Básico bem feito e com o mínimo de crédito. Uma fase por vez; a fase fecha quando ele valida.
 - O Claude constrói direto no app, testa antes de publicar e manda fotos das telas na conversa.
@@ -52,7 +54,8 @@ Atualizado em 30/12/2026
 - 29/12/2026: publicar só com o sim do Washington (workflow `app-an-play.yml`) e ler de volta o resultado na loja antes de dizer que foi enviado.
 
 ## Falta
-- Começar a roupa nova do Áfricas Play no mesmo código.
+- Começar a roupa nova do Áfricas Play no mesmo código (abertura: 4 passos, sem futebol; Grande Travessia no lugar do futebol).
+- Home do Áfricas com curadoria manual (ver decisão de 30/12): definir frequência e como o app recebe a lista escolhida.
 - Trocar as fontes: RSS por categoria, canal do YouTube, Calendário Afro e eventos.
 - Incluir as fontes indicadas pelo Washington na lista do Áfricas: Jornal do Rap, Lista Preta e iG Carnaval.
 - Conferir a relação foto x fato antes de publicar. Trocar a foto da matéria de 20/12 sobre o tricampeonato mundial de salto.
