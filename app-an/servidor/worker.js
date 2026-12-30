@@ -105,7 +105,7 @@ async function semana() {
   if (!r.ok) return [];
   const lista = await r.json();
   NOTAS.clear();
-  lista.forEach((m) => m.titulo && NOTAS.set(slug(m.titulo), { nota: m.nota, prioridade: m.prioridade, credito: m.credito_imagem || '', fonte: m.veiculo || m.fonte_nome || '', fonteLink: m.link || '' }));
+  lista.forEach((m) => m.titulo && NOTAS.set(slug(m.titulo), { nota: m.nota, prioridade: m.prioridade, credito: m.credito_imagem || '' }));
   const limite = Date.now() - 7 * 86400000;
   const agora = (m) => /araraquara\s*agora|araraquaraagora/i.test([m.link, m.veiculo, m.fonte_nome].join(' '));  // Araraquara Agora fora de tudo (26/12)
   return lista.filter((m) => m.titulo && m.publicado_em && !agora(m) && new Date(m.publicado_em).getTime() > limite).map((m) => {
@@ -430,7 +430,7 @@ export default {
       lista = semRepetidas(lista);
       let audios = new Set();
       try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
-      lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', fonte: n.fonte || (NOTAS.get(slug(n.titulo)) || {}).fonte || '', fonteLink: n.fonteLink || (NOTAS.get(slug(n.titulo)) || {}).fonteLink || '', peso: peso(n), chave: slug(n.titulo), audio: audios.has(slug(n.titulo)) ? '/api/audio/' + slug(n.titulo) : '' }));
+      lista = lista.map((n) => ({ ...n, credito: n.credito || (NOTAS.get(slug(n.titulo)) || {}).credito || '', peso: peso(n), chave: slug(n.titulo), audio: audios.has(slug(n.titulo)) ? '/api/audio/' + slug(n.titulo) : '' }));
       let filmes = {}; try { filmes = await (await env.ASSETS.fetch(new Request(url.origin + '/filmes.json'))).json(); } catch (e) {}
       try { filmes = await filmesDoDia(env, filmes); } catch (e) {}
       let trailers = []; try { trailers = ((await (await env.ASSETS.fetch(new Request(url.origin + '/trailers.json'))).json()).trailers) || []; } catch (e) {}
