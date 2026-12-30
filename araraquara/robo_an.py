@@ -784,6 +784,8 @@ def publicar(mf, linha, agora, usadas):
     data = datetime.fromisoformat(mf["data_original"])
     noticia = {"titulo": mf["titulo_original"], "link": mf["link"], "veiculo": original["veiculo"], "texto": original["texto"],
                "links_uteis": original["links_uteis"], "data_texto": data.astimezone(FUSO_SP).strftime("%d/%m/%Y %H:%M")}
+    if mf.get("observacao"):
+        noticia["texto"] += "\n\n[Observação da redação, siga: " + mf["observacao"] + "]"
     try:
         r = redator(linha, noticia)
     except robo.ErroAPI:
@@ -938,7 +940,7 @@ def main():
 
     limite = (agora - timedelta(hours=VALIDADE_HORAS)).isoformat()
     limite_24 = (agora - timedelta(hours=24)).isoformat()
-    fila = [m for m in fila if m.get("data_original", "") >= limite or m.get("recuperada") or (m.get("semente") and m.get("data_original", "") >= limite_24)]
+    fila = [m for m in fila if m.get("data_original", "") >= limite or (m.get("recuperada") and m.get("criado_em", "") >= limite_24) or (m.get("semente") and m.get("data_original", "") >= limite_24)]
     recentes = [m for m in fila + publicadas if m.get("data_original", "") >= (agora - timedelta(days=3)).isoformat()]
 
     feitas_prontas = robo.ler_json(ARQ_PRONTAS_FEITAS, [])
