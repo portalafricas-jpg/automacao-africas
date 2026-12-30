@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 09:05",
+ "atualizado_em": "30/12/2026 09:24",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2847,6 +2847,16 @@
      "legenda": "Carlinhos Brown",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Olodum recebe Carlinhos Brown e É o Tchan",
+     "titulo_original": "Olodum recebe Carlinhos Brown e É o Tchan em tradicional Terça da Bênção no Pelourinho",
+     "link": "https://aloalobahia.com/noticias/2026/12/30/olodum-recebe-carlinhos-brown-e-e-o-tchan-em-tradicional-terca-da-bencao-no-pelourinho/",
+     "status": "a conferir",
+     "url": "https://aloalobahia.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-09.10.13.jpg",
+     "credito": "Reprodução/Alô Alô Bahia",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
