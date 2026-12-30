@@ -1,22 +1,20 @@
-# Radar das escolas de samba — 29/12/2026 12:16
+# Radar das escolas de samba — 30/12/2026 11:34
 
 Só leitura (consulta gratuita da Meta). Nada foi baixado, publicado ou enviado.
 
 - Escolas lidas: 31 de 31
-- Posts novos: 25
-- Bons para pauta: 12
+- Posts novos: 31
+- Bons para pauta: 10
 
 ## Bons para pauta
 
-- **Beija-Flor de Nilópolis** (vídeo, 6314 curtidas, samba-enredo): Festas de fim de ano pedem muito samba-enredo no último volume! Bora encerrar 2026 bem incorporados? Quero todo mundo ouvindo o nosso samba  — https://www.instagram.com/reel/DhgVkpOK0dh/
-- **Portela** (foto, 3498 curtidas, ensaio, comunidade): Neste domingo, dia 03, temos um encontro marcado, comunidade!💙 Dessa vez, nosso ensaio de rua será na Estrada do Portela. É hora de reunir a — https://www.instagram.com/p/Dhgiai-pchR/
-- **Acadêmicos do Salgueiro** (vídeo, 1708 curtidas, samba-enredo): Já ouviram falar em um compositor chamado Maury José Batista? ✍🏾 E se a gente te contar que ele é um dos autores de Gaia, samba-enredo Estan — https://www.instagram.com/reel/DhiB0QhgNja/
-- **Paraíso do Tuiuti** (vídeo, 1182 curtidas, ensaio): Pra matar a saudade do nosso ensaio de rua… A nossa Comissão de Frente e a viralizada comissaodetras resolveram trocar de coreografia. E aí, — https://www.instagram.com/reel/Dhgt1DroMZA/
-- **Unidos da Tijuca** (foto, 743 curtidas, ensaio): Vai passar o Réveillon no Rio? Então já inclui o samba na sua programação! Nesta terça-feira (29), a Unidos da Tijuca abre as portas da sua  — https://www.instagram.com/p/DhgaHU_hJCu/
-- **União de Maricá** (carrossel, 181 curtidas, comunidade): AGORA SIM: nos vemos em 2027, comunidade!❤️💛 Realizamos nosso último encontro do ano com a energia lá em cima e a certeza de que ainda temos — https://www.instagram.com/p/DhiGQKQjvie/
-- **Colorado do Brás** (foto, 170 curtidas, ensaio, comunidade, bateria): Confira o cronograma e programe-se para estar com a gente nesse momento tão importante da preparação para o Carnaval 2027. 📅 9 de janeiro de — https://www.instagram.com/p/DhgZH2yN0bi/
-- **Mocidade Alegre** (foto, 157 curtidas, barracão, comunidade): ❤️💚 É hora de unir forças pela nossa comunidade! As fortes chuvas que atingiram a região do Limão e proximidades deixaram diversas famílias  — https://www.instagram.com/p/DhiHe5Nycn8/
-- **Beija-Flor de Nilópolis** (vídeo, 84 curtidas, bateria): Experience the magic of Beija-Flor this summer in Rio! 💙☀️ Join us for four unforgettable Sundays filled with live samba, the powerful rhyth — https://www.instagram.com/reel/DhgDDAzKdfU/
-- **X-9 Paulistana** (carrossel, 47 curtidas, fantasia): Não espere o ano virar! Garanta já a sua fantasia e venha brilhar em nossas alegorias no próximo Carnaval! 💚❤️🤍 ➡️ Arraste para o lado e ent — https://www.instagram.com/p/DhiBwQ-nWow/
-- **Mocidade Alegre** (vídeo, 0 curtidas, barracão, comunidade): Nosso Mestre Sombra tem um recado especial para toda a família Morada! ❤️💚 É hora de transformar a força da nossa comunidade em uma grande c — https://www.instagram.com/reel/Dhg_vUjyxXA/
-- **Tom Maior** (foto, 0 curtidas, comunidade): 🎶 Será que a nossa comunidade está com o samba de 2027 na ponta da língua? Queremos ver quem sabe de cor! Complete o verso nos comentários e — https://www.instagram.com/p/DhiUsjMu0SR/
+- **Beija-Flor de Nilópolis** (foto, 2750 curtidas, desfile): O Carnaval perdeu um grande profissional e apaixonado pela nossa festa. Lamentamos o falecimento de Mário Jorge, maestro e diretor musical q — https://www.instagram.com/p/DhjDpeaqxLB/
+- **Mocidade Alegre** (vídeo, 955 curtidas, barracão, comunidade, bateria, rainha): Nossa rainha de bateria, Aline Oliveira, também abraça essa corrente de solidariedade e convida toda a família Morada a ajudar! ❤️💚 Vamos ju — https://www.instagram.com/reel/Dhi_lF7yOYs/
+- **Colorado do Brás** (foto, 449 curtidas, desfile): Tem o sonho de desfilar em um carro alegórico? Então, chegou a sua hora! Ainda temos vagas disponíveis para desfilar no Abre-Alas, Carro 1 e — https://www.instagram.com/p/DhjGx9xtKRU/
+- **Unidos da Tijuca** (carrossel, 443 curtidas, ensaio, comunidade): É HOJE! O Rio já está em clima de festa e o nosso pré-Réveillon tem endereço certo! Se você está na cidade para celebrar a chegada de 2027,  — https://www.instagram.com/p/Dhib5H0G3OU/
+- **Unidos da Tijuca** (foto, 433 curtidas, samba-enredo): ‘Hei de lembrar então do baluarte que já nos deixou A ele vou erguer meu pavilhão, amarelo ouro e azul pavão’ Nos despedimos do produtor mus — https://www.instagram.com/p/Dhjbp2RBd9Y/
+- **Barroca Zona Sul** (foto, 325 curtidas, comunidade): 🖤 NOTA DE PESAR É com profundo pesar que a Barroca Zona Sul se despede de José Augusto Faustino, que fez parte da história da nossa escola,  — https://www.instagram.com/p/DhkpWtHJUbk/
+- **Paraíso do Tuiuti** (carrossel, 294 curtidas, comunidade): jorgeamarelloh está renovado e permanece na direção artística da nossa escola para o Carnaval de 2028. Um profissional que conhece a nossa h — https://www.instagram.com/p/DhjDk7oJBdz/
+- **Dom Bosco de Itaquera** (carrossel, 130 curtidas, ensaio, desfile): 🐂💙💛 FALTAM 40 DIAS PARA O NOSSO DESFILE! A contagem regressiva começou! Estamos cada vez mais próximos de viver mais uma grande emoção no An — https://www.instagram.com/p/DhjED78ErjW/
+- **X-9 Paulistana** (vídeo, 107 curtidas, samba-enredo): DECORE O NOSSO SAMBA 2027! 🎶 Aproveite o período de descanso das festas para aprender e decorar o nosso samba-enredo 2027! Queremos todos co — https://www.instagram.com/reel/Dhi_l3czsDE/
+- **União de Maricá** (vídeo, 0 curtidas, carnavalesco): 📚 Toda grande história tem um começo. E a nossa passa por Darcy Ribeiro! No primeiro episódio da nossa série especial, Mauro Cordeiro, enred — https://www.instagram.com/reel/DhjGdQxn8Ru/
