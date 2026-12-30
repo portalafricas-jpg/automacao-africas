@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 18:10",
+ "atualizado_em": "30/12/2026 19:13",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4878,6 +4878,16 @@
      "credito": "Foto: Divulgação",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Último adeus a Arlindo Cruz: cortejo e samba",
+     "titulo_original": "Último adeus a Arlindo Cruz: cortejo, samba e emoção no Rio",
+     "link": "https://dgrj.com.br/cultura-entretenimento/ultimo-adeus-a-arlindo-cruz-cortejo-samba-e-emocao-no-rio",
+     "status": "a conferir",
+     "url": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/salvador-tera-encontro-de-samba-com-homenagem-a-ar0141415100202612281702.jpg?xid=7537228",
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
