@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 10:54",
+ "atualizado_em": "30/12/2026 12:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4916,6 +4916,22 @@
      "credito": "Reprodução/folhape.com.br",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "olavo-gomes": {
+   "nome": "Olavo Gomes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Solo \"Mainhas\", de Olavo Gomes, chega a Salvador",
+     "titulo_original": "Solo “Mainhas”, de Olavo Gomes, chega a Salvador em fevereiro",
+     "link": "https://bahiasocialvip.com.br/2026/12/mainhas-solo-olavo-gomes-salvador-teatro-sesc-casa-do-comercio/",
+     "status": "conferida",
+     "url": "https://bahiasocialvip.com.br/wp-content/uploads/2026/12/07091833_Ator_Olavo1.jpg",
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   }
