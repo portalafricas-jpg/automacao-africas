@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Yasmin Sensação é a artista feminina mais descoberta",
-  "link": "https://www.africas.com.br/noticia/yasmin-sensacao-e-a-artista-feminina-mais-descoberta",
-  "ig_media": "18167885269501053",
-  "ig_link": "https://www.instagram.com/p/Dgft-G9H247/",
-  "fb_post": "103917485738096_1151100761019920",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/12/yasmin-sensacao-e-a-artista-feminina-mais-descoberta1796308808.jpg",
-  "categoria": "Protagonistas",
-  "publicado_em": "2026-12-03T17:57:34.823048+00:00",
-  "resumo": "A cantora sergipana Yasmin Sensação lidera o ranking de artistas femininas mais descobertas no Spotify em 2026, à frente de Marília Mendonça, Anitta e outros nomes da música nacional."
- },
- {
   "titulo": "Exposição eu afeto reúne arte negra em porto alegre até dezembro",
   "link": "https://www.africas.com.br/noticia/ultimos-dias-para-visitar-a-exposicao-eu-afeto-em-porto-alegre",
   "ig_media": "18360128584171774",
@@ -4337,5 +4325,19 @@
   "teste": "",
   "publicado_em": "2026-12-30T15:10:36.905252+00:00",
   "resumo": "Secult do Piauí divulga programação das Prévias de Carnaval no Centro de Teresina, com shows gratuitos a partir de 8 de janeiro de 2027, na Praça do Liceu e na Praça do Povo."
+ },
+ {
+  "titulo": "Samba de Jorge lança EP autoral em Olinda",
+  "link": "https://www.africas.com.br/noticia/samba-de-jorge-lanca-ep-autoral-em-olinda",
+  "ig_media": "17927212104459712",
+  "ig_link": "https://www.instagram.com/p/DhlBQoXBSMR/",
+  "fb_post": "103917485738096_1180067428123253",
+  "prioridade": "parceiro",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/samba-de-jorge-lanca-ep-autoral-em-olinda1798633207.jpg",
+  "categoria": "Cultura",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-30T15:53:54.116411+00:00",
+  "resumo": "O grupo pernambucano Samba de Jorge lança o primeiro EP autoral, A Vida Pede Samba, nesta quarta-feira (30), no Bar do Amparo, em Olinda, com entrada solidária em 1 kg de alimento não perecível."
  }
 ]
