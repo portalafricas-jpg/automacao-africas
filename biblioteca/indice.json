@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 04:40",
+ "atualizado_em": "30/12/2026 04:55",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -3927,7 +3927,9 @@
      "link": "https://muitainformacao.com.br/cultura/tatau-confirma-novo-ensaio-de-verao-para-janeiro-em-salvador-veja-como-garantir-ingressos/",
      "status": "a conferir",
      "url": "https://uploads.muitainformacao.com.br/2026/12/Tatau.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3939,9 +3941,11 @@
      "origem": "MC Jvila chama Henry Freitas para remix de funk",
      "titulo_original": "MC Jvila chama Henry Freitas para levar o piseiro ao remix de Puxa o Lança",
      "link": "https://portalrapmais.com/mc-jvila-henry-freitas-piseiro-remix-puxa-o-lanca/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/10185606/Henry-Freitas-na-gravacao-de-Terapia-de-Verao-4.0-Renata-Fer_Divulgacao.webp",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3953,18 +3957,22 @@
      "origem": "Bia Villa-Chan lança ‘E Aí, Mané’ para o Carnaval",
      "titulo_original": "Bia Villa-Chan lança ‘E Aí, Mané’ de olho no Carnaval 2027",
      "link": "https://billboard.com.br/bia-villa-chan-e-ai-mane-carnaval-2027/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/08000331/1200px-x-630-px-11.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Bia Villa-Chan lança ‘E Aí, Mané’ para o Carnaval",
      "titulo_original": "Bia Villa-Chan lança ‘E Aí, Mané’ de olho no Carnaval 2027",
      "link": "https://billboard.com.br/bia-villa-chan-e-ai-mane-carnaval-2027/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/08000336/1200px-x-630-px-2-4-300x158.jpg",
      "credito": "Reprodução",
-     "legenda": "Bia Villa-Chan ( Instagram"
+     "legenda": "Bia Villa-Chan ( Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -3978,7 +3986,9 @@
      "link": "https://www.jornaldorap.com.br/rap-nacional/flora-matos-single-clipe-melhor-piloto-do-mundo/",
      "status": "a conferir",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/20165257/1200px-x-630-px-64.jpg",
-     "credito": "Reprodução/Instagram"
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -3992,7 +4002,9 @@
      "link": "https://www.ultimahoraonline.com.br/noticia/daniel-zarmanno-assina-figurino-de-vencedor-da-corte-lgbt-e-de-candidata-a-rainha-do-carnaval-2027-",
      "status": "a conferir",
      "url": "https://www.ultimahoraonline.com.br/uploads/img/noticias/46104/thumb-600-412/0cec7dc8521a6ad8d4ac20c3c5f3043e.jpeg?v=261222110402",
-     "credito": "Divulgação / Gardel Assessoria"
+     "credito": "Divulgação / Gardel Assessoria",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4004,9 +4016,11 @@
      "origem": "Paulo Rodrigo lança clipe em Juazeiro do Norte",
      "titulo_original": "Da Colina do Horto à Praça Padre Cícero: Paulo Rodrigo traduz a fé de Juazeiro do Norte em música - Portal IN",
      "link": "https://www.portalin.com.br/cena/da-colina-do-horto-a-praca-padre-cicero-paulo-rodrigo-traduz-a-fe-de-juazeiro-do-norte-em-musica/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://portalterradaluz.com.br/wp-content/uploads/2026/12/paulo-rodrigo-juazeiro-corpo-1200x800-1-1024x683.jpg",
-     "credito": "Divulgação/Paulo Rodrigo"
+     "credito": "Divulgação/Paulo Rodrigo",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4018,17 +4032,21 @@
      "origem": "Bloco da Lexa terá Viviane Batidão e Pocah no Rio",
      "titulo_original": "Lexa anuncia Viviane Batidão, Pocah e Puterrier como convidados do seu bloco no Rio",
      "link": "https://radioglobo.globo.com/o-que-ta-bombando/noticia/2026/12/22/lexa-anuncia-viviane-batidao-pocah-e-puterrier-como-convidados-do-seu-bloco-no-rio.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://odia.ig.com.br/_midias/jpg/2026/12/16/1200x1920/1_img_9427-39859859.jpg",
-     "credito": "Reprodução Instagram"
+     "credito": "Reprodução Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Lexa será rainha de bateria da Em Cima da Hora",
      "titulo_original": "Rainha de bateria, Lexa ensaia na Sapucaí com a escola Em Cima da Hora",
      "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/rainha-de-bateria-lexa-ensaia-na-sapucai-com-a-escola-em-cima-da-hora.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1898023450-cha-alice-capa.jpg",
-     "credito": "Divulgação / Conexão Beat"
+     "credito": "Divulgação / Conexão Beat",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4042,7 +4060,9 @@
      "link": "https://www.olitoraneo.com.br/noticia/32474/rio-grande/entretenimento/tony-salles-e-mari-fernandez-lancam-parceria-inedita-quot-vai-e-volta-quot-com-clipe-gravado-em-sao-paulo.html",
      "status": "a conferir",
      "url": "https://f.i.uol.com.br/fotografia/2026/12/17/17975124576b23dd097f172_1797512457_3x2_xl.jpg",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4054,9 +4074,11 @@
      "origem": "Grazi Xavier será semidestaque da Vila Isabel",
      "titulo_original": "Grazi Xavier será semidestaque da Unidos de Vila Isabel",
      "link": "https://odia.ig.com.br/diversao/carnaval/2026/12/7334002-grazi-xavier-sera-semidestaque-da-unidos-de-vila-isabel.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://odia.ig.com.br/_midias/jpg/2026/12/22/1200x1920/1_whatsapp_image_2026_12_22_at_13_39_24-39881909.jpeg?20261222140432",
-     "credito": "Divulgação/Wallace Ximenes"
+     "credito": "Divulgação/Wallace Ximenes",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4070,7 +4092,9 @@
      "link": "https://www.estadao.com.br/minha-serie/play/netflix-renova-rauls-para-2-temporada-e-destaca-sucesso-internacional-da-serie/",
      "status": "a conferir",
      "url": "https://www.estadao.com.br/resizer/v2/NO3UXTGOVFBFHGPQ3UHQBA6544.jpeg?quality=80&auth=982a6867bf8c1f45632bb820effbc161da8415b7c99bc6e04c395e0080464ac5&width=1200&height=630&smart=true",
-     "credito": "Netflix/Divulgação"
+     "credito": "Netflix/Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4082,9 +4106,11 @@
      "origem": "Vini Jr. desabafa sobre racismo e exalta ídolos negros",
      "titulo_original": "Vini Jr. faz forte desabafo sobre episódios de racismo e exalta ídolos negros: “É difícil viver momentos com…",
      "link": "https://www.bnews.com.br/noticias/esporte/vini-jr-faz-forte-desabafo-sobre-episodios-de-racismo-e-exalta-idolos-negros-e-dificil-viver-momentos-como-este.html",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.bnews.com.br/media/_versions/2026/12/vini-jr_awdklukw_3i212525461_widexl.jpg",
-     "credito": "Reprodução / Instagram / @vinijr"
+     "credito": "Reprodução / Instagram / @vinijr",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4096,9 +4122,11 @@
      "origem": "Raça Negra celebra 40 anos em especial do SBT",
      "titulo_original": "Raça Negra celebra 40 anos em especial de Natal do SBT",
      "link": "https://billboard.com.br/raca-negra-40-anos-especial-natal-sbt/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/22211106/raca-negra.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4112,16 +4140,20 @@
      "link": "https://billboard.com.br/daniel-paixao-seja-bem-vindo-pagode-gospel/",
      "status": "a conferir",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/23151436/675-Seja-Bem-Vindo-_-Daniel-Pa-1.webp",
-     "credito": "Reprodução"
+     "credito": "Reprodução",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Daniel Paixão lança single de pagode gospel",
      "titulo_original": "Daniel Paixão lança ‘Seja Bem-Vindo’, pagode gospel premiado",
      "link": "https://billboard.com.br/daniel-paixao-seja-bem-vindo-pagode-gospel/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/12/23151528/675-Seja-Bem-Vindo-_-Daniel-Pa-1024x538.webp",
      "credito": "Reprodução",
-     "legenda": "Daniel Paixão lança ‘Seja Bem-Vindo’ pelo projeto Pagodah"
+     "legenda": "Daniel Paixão lança ‘Seja Bem-Vindo’ pelo projeto Pagodah",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4133,9 +4165,11 @@
      "origem": "DJ KL Jay é confirmado no Festival Muriqui",
      "titulo_original": "Cofundador dos Racionais MC’s, DJ KL Jay é confirmado no Festival Muriqui em Sorocaba",
      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/cofundador-dos-racionais-mcs-dj-kl-jay-e-confirmado-no-festival-muriqui-em-sorocaba.ghtml",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://s2-g1.glbimg.com/UMueSYfXNfHp65Fwz9sz4G1Mzxs=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/V/UU7IzKRdCOz3WLG5tYBg/texto-do-seu-paragrafo-2026-12-22t130019.173.png",
-     "credito": "Reprodução/Arquivo pessoal"
+     "credito": "Reprodução/Arquivo pessoal",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4147,17 +4181,21 @@
      "origem": "Teresa Cristina faz especial de Natal com Cartola",
      "titulo_original": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://imagens.ebc.com.br/_AkVC4SYTIurw9mMafk15axsKsU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-e-radio-nacional-especial-de-natal-teresa-cristina-divulgacao-tv-brasil.jpg?itok=csAvwmTb",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     },
     {
      "origem": "Teresa Cristina lança álbum autoral e faz show em SP",
      "titulo_original": "Teresa Cristina canta suas próprias histórias em novo show em SP",
      "link": "https://www.chnews.com.br/teresa-cristina-canta-suas-proprias-historias-em-novo-show-em-sp/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.chnews.com.br/wp-content/uploads/2026/12/1500-1000-teresa-cristina-nana-moraes.jpg",
-     "credito": "Nana Moraes"
+     "credito": "Nana Moraes",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4171,7 +4209,9 @@
      "link": "https://portalodia.com/noticias/cultura/previas-do-centro-boka-loka-baianasystem-claudia-leitte-e-olodum-sao-confirmados-em-teresina-600005170.html",
      "status": "a conferir",
      "url": "https://portalodia.com/storage/40652/conversions/page-social.jpg",
-     "credito": "Reprodução/redes sociais/google"
+     "credito": "Reprodução/redes sociais/google",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Prévias do Centro de Teresina terão Olodum e BaianaSystem",
@@ -4180,7 +4220,9 @@
      "status": "a conferir",
      "url": "https://portalodia.com/storage/40652/page.jpg",
      "credito": "Reprodução/redes sociais/google",
-     "legenda": "Prévias do Centro: Boka Loka, BaianaSystem, Claudia Leitte e Olodum são confirmados em Teresina ("
+     "legenda": "Prévias do Centro: Boka Loka, BaianaSystem, Claudia Leitte e Olodum são confirmados em Teresina (",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "BaianaSystem confirma Navio Pirata no Furdunço",
@@ -4188,7 +4230,9 @@
      "link": "https://ne9.com.br/baianasystem-confirma-presenca-no-furdunco-com-mano-chao/",
      "status": "a conferir",
      "url": "https://ne9.com.br/wp-content/uploads/2026/02/Carnaval-de-Salvador.-Foto_-Eliseu-Lins-1024x683.webp",
-     "credito": "_ Eliseu Lins"
+     "credito": "_ Eliseu Lins",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4200,9 +4244,11 @@
      "origem": "Mostra Pitanga: retrospectiva com 37 filmes em SP",
      "titulo_original": "Antonio Pitanga ganha retrospectiva histórica com 37 filmes e programação gratuita em São Paulo",
      "link": "https://brasilforadacaverna.com.br/antonio-pitanga-ganha-retrospectiva-historica-com-37-filmes-e-programacao-gratuita-em-sao-paulo/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://glp4.com/imagem-social/posts/2026/12/15764_de-ganga-zumba-a-males-antonio-pitanga-ganha-mostra-gratuita-com-37-filmes-em-sp-12ebe03b.jpg.jpg?v=og5-1797939651-l0",
-     "credito": "Leandro Tumenas/Divulgação Mostra Pitanga"
+     "credito": "Leandro Tumenas/Divulgação Mostra Pitanga",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4216,7 +4262,9 @@
      "link": "https://jornalmassa.com.br/eventos/banjo-novo-e-tiee-comandam-reveillon-a-beira-mar-em-salvador-1351085",
      "status": "a conferir",
      "url": "https://ofuxico.com.br/wp-content/uploads/2022/12/Tiee-Alexandre-Pires-1200x630.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4228,9 +4276,11 @@
      "origem": "Black Alien e Barba Negra lançam EP novo",
      "titulo_original": "Black Alien e Barba Negra lançam EP “Gizelda Records: O Novo Velho Gus”",
      "link": "https://www.jornaldorap.com.br/rap-nacional/black-alien-barba-negra-ep-gizelda-records-o-novo-velho-gus/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://www.jornaldorap.com.br/wp-content/uploads/2020/03/black_alien_tv_cultura.jpg",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4242,9 +4292,11 @@
      "origem": "MC Lavinne morre após acidente de moto na Bahia",
      "titulo_original": "MC Lavinne, cantor de pagode baiano, morre após acidente de moto em Feira de Santana",
      "link": "https://portalclubenews.com/2026/12/25/mc-lavinne-cantor-de-pagode-baiano-morre-apos-acidente-de-moto-em-feira-de-santana/",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://portalclubenews.com/wp-content/uploads/2026/12/mc-.png",
-     "credito": "Reprodução/Redes Sociais"
+     "credito": "Reprodução/Redes Sociais",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4258,15 +4310,19 @@
      "link": "https://aloalobahia.com/noticias/2026/12/25/xanddy-harmonia-anuncia-convidados-da-melhor-segunda-feira-do-mundo-2027-em-salvador/",
      "status": "a conferir",
      "url": "https://www.faroldabahia.com.br/farol-arquivos-e-imagens/fotos/farol_noticias/248987/IMAGEM_NOTICIA_0.jpg?v=6b05851b2b2a4badf1072b61ca0725c8",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     },
     {
      "origem": "Xanddy Harmonia faz maratona de shows na Bahia",
      "titulo_original": "XANDDY HARMONIA EMBALA VIRADA DO ANO COM MARATONA DE SHOWS NA BAHIA",
      "link": "https://bahiaeconomica.com.br/entretenimento/xanddy-harmonia-embala-virada-do-ano-com-maratona-de-shows-na-bahia-215207",
-     "status": "a conferir",
+     "status": "conferida",
      "url": "https://cdn.bahiaeconomica.com.br/img/inline/210000/inline002152075b487a46197c1ab19d820fac462ac4fb.jpg?xid=234542",
-     "credito": "Divulgação"
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -4280,7 +4336,9 @@
      "link": "https://carnavalesco.com.br/brasileira-e-ganense-edem-lis-leva-o-sankofa-nas-costas-para-a-grande-rio/",
      "status": "a conferir",
      "url": "https://carnavalesco.com.br/wp-content/uploads/2026/12/edemgrio2.jpg",
-     "credito": "Arquivo Pessoal"
+     "credito": "Arquivo Pessoal",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4294,7 +4352,9 @@
      "link": "https://ibahia.com/diversao/musica/morre-walmir-lima-cantor-pioneiro-do-samba-na-bahia-e-autor-de-ilha-de-mare-394897",
      "status": "a conferir",
      "url": "https://cdn.ibahia.com/img/Artigo-Destaque/390000/morre-walmir-lima-cantor-pioneiro-do-samba-na-bahi0039489700202612260734.jpg?xid=2136761",
-     "credito": "Reprodução/TV Bahia e Reprodução/Redes Sociais"
+     "credito": "Reprodução/TV Bahia e Reprodução/Redes Sociais",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
