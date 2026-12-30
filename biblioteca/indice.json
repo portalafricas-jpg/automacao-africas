@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 08:24",
+ "atualizado_em": "30/12/2026 08:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -3032,6 +3032,16 @@
      "credito": "Reprodução",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Prévias de Carnaval em Teresina terão shows grátis",
+     "titulo_original": "Carnaval 2027 em Teresina: Claudia Leitte, BaianaSystem e Olodum terão shows gratuitos; veja as datas",
+     "link": "https://glp4.com/noticia/carnaval-2027-em-teresina-claudia-leitte-baianasystem-e-olodum-terao-shows-gratuitos-veja-as-datas",
+     "status": "a conferir",
+     "url": "https://glp4.com/imagem-social/posts/2026/12/17897_carnaval-2027-em-teresina-claudia-leitte-baianasystem-e-olodum-terao-shows-gratuitos-veja-as-datas-f4590a5f.jpg.jpg?v=og5-1798621285-l0",
+     "credito": "Reprodução/glp4.com",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -4844,6 +4854,22 @@
      "credito": "Reprodução/Prensa Mercosur",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "diogenes-vinicius-da-silva": {
+   "nome": "Diógenes Vinicius da Silva",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Mãe e filho de goleiro do Santos morrem em Búzios",
+     "titulo_original": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios",
+     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/mae-do-goleiro-diogenes-filho-de-11-meses-do-jogador-e-baba-morrem-em-acidente-com-lancha-em-buzios.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-ge.glbimg.com/Su9r0WwZlVvHEnCCWoBafkTwFZs=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/27/15/15371527",
+     "credito": "Reprodução/Instagram",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }
