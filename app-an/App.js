@@ -9,7 +9,10 @@ import * as Notifications from 'expo-notifications';
 import Constants from 'expo-constants';
 import { BlurView } from 'expo-blur';
 import { Ionicons } from '@expo/vector-icons';
-import { MARCA } from './marca';
+import { MARCA as MARCA_ARAR } from './marca';
+import { MARCA as MARCA_AFRICAS } from './marca-africas';
+// Escolha da roupa no build: EXPO_PUBLIC_ROUPA=africas usa a roupa do Áfricas; sem isso, fica o Araraquara News.
+const MARCA = process.env.EXPO_PUBLIC_ROUPA === 'africas' ? MARCA_AFRICAS : MARCA_ARAR;
 
 const COR = MARCA.cor;
 const TEMAS = {
