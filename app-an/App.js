@@ -1414,6 +1414,11 @@ function Materia({ ctx, n }) {
             <View style={{ flex: 1 }}>
               <Text style={{ color: t.texto, fontWeight: '700' }}>Por {n.autor || `Redação ${MARCA.nome}`}</Text>
               <Text style={{ color: t.fraco, fontSize: 13 }}>{quando}</Text>
+              {!!n.fonte && !/araraquara news/i.test(n.fonte) && (
+                <Pressable onPress={() => n.fonteLink && Linking.openURL(n.fonteLink)} disabled={!n.fonteLink}>
+                  <Text style={{ color: t.fraco, fontSize: 13 }}>Fonte original: {n.fonte}{n.fonteLink ? ' (ver a notícia)' : ''}</Text>
+                </Pressable>
+              )}
             </View>
           </View>
         </View>
