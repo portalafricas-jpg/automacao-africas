@@ -56,6 +56,7 @@ Atualizado em 25/12/2026
 - 16/12/2026, Calendário Afro suspenso: nada dele vai ao TikTok enquanto estiver suspenso.
 
 ## Falta
+- Lista de trabalho atual: `ajustes/AJUSTES-30-DEZEMBRO.md` (regra do feed, volume, vídeos, crescimento).
 - Pedido à Meta para o Acesso Avançado às mensagens do Instagram (`instagram_manage_messages`): preparado, não enviado. Só envia com o sim do Washington. Antes, conferir a verificação da empresa. Sem ele, o Comente APP em dois passos não liga.
 - Medir de 23 a 29/12 contra 16 a 22/12: comentários APP, envios, alcance e seguidores novos.
 - TikTok: a auditoria do Direct Post foi enviada em 16/12, com prazo de 2 a 4 semanas. Quando aprovar, trocar o modo para "direto", com o sim do Washington. Depois, apagar o vídeo de demonstração.
