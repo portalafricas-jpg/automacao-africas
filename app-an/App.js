@@ -602,8 +602,8 @@ function Inicio({ ctx }) {
   // Destaques do dia: urgente e destaque da redação primeiro; depois o maior peso editorial (nota do robô, assunto local, menos rotina) das últimas 36 h.
   const recente = (n) => Date.now() - new Date(n.data).getTime() < 36 * 3600000;
   const porPeso = (a, b) => (b.peso || 0) - (a.peso || 0);
-  // Urgente tem faixa própria no topo, por 12 horas (pedido do Washington, 26/12/2026); não entra nos destaques.
-  const urgentes = noticias.filter((n) => n.urgente && !ehLuto(n) && Date.now() - new Date(n.data).getTime() < 12 * 3600000);
+  // Urgente fica no topo por 5 horas: 3 horas em cartão grande e 2 horas em linha (pedido do Washington, 30/12/2026); não entra nos destaques.
+  const urgentes = noticias.filter((n) => n.urgente && !ehLuto(n) && Date.now() - new Date(n.data).getTime() < 5 * 3600000);
   const fixos = base.filter((n) => n.destaque && !n.urgente);
   const resto = base.filter((n) => !n.urgente && !n.destaque);
   // Destaque só para matéria de nota 5 ou mais e fora de rotina (previsão, vagas, agenda). O resto vai para "Últimas".
@@ -663,7 +663,7 @@ function Inicio({ ctx }) {
         {!!erro && <Pressable onPress={ctx.carregar}><Text style={{ color: t.fraco, textAlign: 'center', margin: 10 }}>{erro}</Text></Pressable>}
         {!noticias.length && !erro && <Text style={{ color: t.fraco, textAlign: 'center', margin: 30 }}>Carregando as notícias…</Text>}
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
-          {!!faixaUrgente && (
+          {!!faixaUrgente && (Date.now() - new Date(faixaUrgente.data).getTime() < 3 * 3600000 ? (
             <Pressable onPress={() => ir({ nome: 'materia', n: faixaUrgente })} accessibilityRole="button" accessibilityLabel={`Urgente: ${faixaUrgente.titulo}`}
               style={{ marginHorizontal: 12, marginBottom: 14 }}>
               <View style={{ alignSelf: 'flex-start', paddingTop: 6 }}>
@@ -675,7 +675,7 @@ function Inicio({ ctx }) {
               </View>
               <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 10 }} numberOfLines={3}>{faixaUrgente.titulo}</Text>
             </Pressable>
-          )}
+          ) : <Linha ctx={ctx} n={faixaUrgente} />)}
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
           {pecas}
           <PodcastFaixa ctx={ctx} />
