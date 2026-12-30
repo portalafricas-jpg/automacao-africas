@@ -1902,5 +1902,13 @@
   "busca": "\"Diógenes\"",
   "grupo": 2,
   "auto": "2026-12-30"
+ },
+ {
+  "nome": "Busca - MC Carol",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"MC Carol\"",
+  "grupo": 1,
+  "auto": "2026-12-30"
  }
 ]
