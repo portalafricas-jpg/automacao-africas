@@ -668,10 +668,10 @@ function Inicio({ ctx }) {
               style={{ marginHorizontal: 12, marginBottom: 14, backgroundColor: COR, borderRadius: 22, padding: 12, overflow: 'hidden' }}>
               <View style={{ alignSelf: 'flex-start', paddingTop: 4, paddingHorizontal: 2 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-                  <Ico n="flash-outline" s={22} c="#fff" />
-                  <Text style={{ color: '#fff', fontWeight: '800', fontSize: 20 }}>Urgente</Text>
+                  <Ico n="flash-outline" s={26} c="#fff" />
+                  <Text style={{ color: '#fff', fontWeight: '800', fontSize: 28 }}>Urgente</Text>
                 </View>
-                <View style={{ height: 2.5, borderRadius: 2, marginTop: 6, alignSelf: 'stretch', backgroundColor: '#fff' }} />
+                <View style={{ width: 56, height: 4, borderRadius: 2, marginTop: 6, backgroundColor: '#fff' }} />
               </View>
               <View style={{ height: 210, borderRadius: 16, overflow: 'hidden', backgroundColor: '#111', marginTop: 10 }}>
                 {faixaUrgente.foto ? <ImagemNoticia url={faixaUrgente.foto} w={900} h={700} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
