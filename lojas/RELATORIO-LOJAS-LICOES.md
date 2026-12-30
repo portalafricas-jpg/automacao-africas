@@ -125,3 +125,9 @@ Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não 
 - Correção obrigatória na próxima versão (Áfricas e Araraquara News): o app pede a permissão de notificação na primeira abertura, com aviso claro, e mostra um aviso se ela estiver desligada.
 - Antes de publicar qualquer build: testar o alerta no celular, com a permissão ligada, e só então subir.
 - Teste de alerta: só para o celular que o Washington confirmar (`lojas/aviso_teste.py` com `SUFIXO`).
+
+## 30/12/2026 - Teste de Urgente com link errado (erro meu, três vezes)
+- Erro: o teste mandava o link da matéria no lugar do código (id) que a lista do app usa. Por isso o app não achava a matéria e abria o site.
+- Regra: o teste de abertura dentro do app tem que usar o id exatamente igual ao da lista (no RSS do site, o guid é igual ao link da matéria; conferir no noticias.xml antes de mandar).
+- Matérias de falecimento (luto) não entram no Urgente, então não servem para o teste.
+- Antes de mandar qualquer teste de toque: conferir no noticias.xml que a matéria está lá e que o guid bate com o link.
