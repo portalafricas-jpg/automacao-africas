@@ -3,7 +3,6 @@ export const MARCA = {
   nome: 'Araraquara News',
   // fotos dos autores (as mesmas do site do Araraquara News)
   autores: {
-    'Washington Andrade': require('./assets/autores/washington.png'),
     'Thays Andrade': 'https://www.araraquaranews.com.br/uploads/images/cache/thays-dos-santos-araraquara-araraquara-2656a-720-2e371a29.webp',
     'Larissa Mariano': 'https://www.araraquaranews.com.br/uploads/images/cache/larissa-mariano-mariano-851d3-720-e31d850a.webp',
     'Maria José Trintin Andrade': 'https://www.araraquaranews.com.br/uploads/images/cache/maria-jose-trintin-andrade-720-26e5acdf.webp',
