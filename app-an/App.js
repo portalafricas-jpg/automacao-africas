@@ -257,6 +257,7 @@ export default function App() {
       const n = ((dados && dados.noticias) || []).find((x) => String(x.id) === String(d.id));
       if (n) { pendente.current = null; ir({ nome: 'materia', n }); return; }
       if (!recarregou.current) { recarregou.current = true; carregar(); return; }
+      if (d.link) { pendente.current = null; Linking.openURL(d.link).catch(() => {}); return; }
     }
     pendente.current = null;
   }, [toque, dados, pronto, visto]);
