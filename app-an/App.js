@@ -665,15 +665,15 @@ function Inicio({ ctx }) {
         {!noticias.length ? null : filtro !== 'ultimas' ? <FeedAssunto ctx={ctx} id={filtro} /> : <>
           {!!faixaUrgente && (Date.now() - new Date(faixaUrgente.data).getTime() < 3 * 3600000 ? (
             <Pressable onPress={() => ir({ nome: 'materia', n: faixaUrgente })} accessibilityRole="button" accessibilityLabel={`Urgente: ${faixaUrgente.titulo}`}
-              style={{ marginHorizontal: 12, marginBottom: 14 }}>
+              style={{ marginHorizontal: 12, marginBottom: 14, backgroundColor: COR, borderRadius: 22, padding: 12, overflow: 'hidden' }}>
               <View style={{ alignSelf: 'flex-start', paddingTop: 4, paddingHorizontal: 2 }}>
-                <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20 }}>Urgente</Text>
-                <View style={{ height: 2.5, borderRadius: 2, marginTop: 6, alignSelf: 'stretch', backgroundColor: COR }} />
+                <Text style={{ color: '#fff', fontWeight: '800', fontSize: 20 }}>🚨 Urgente</Text>
+                <View style={{ height: 2.5, borderRadius: 2, marginTop: 6, alignSelf: 'stretch', backgroundColor: '#fff' }} />
               </View>
               <View style={{ height: 210, borderRadius: 16, overflow: 'hidden', backgroundColor: '#111', marginTop: 10 }}>
                 {faixaUrgente.foto ? <ImagemNoticia url={faixaUrgente.foto} w={900} h={700} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
               </View>
-              <Text style={{ color: t.texto, fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 10 }} numberOfLines={3}>{faixaUrgente.titulo}</Text>
+              <Text style={{ fontWeight: '800', fontSize: 20, lineHeight: 25, marginTop: 10, color: '#fff' }} numberOfLines={3}>{faixaUrgente.titulo}</Text>
             </Pressable>
           ) : <Linha ctx={ctx} n={faixaUrgente} />)}
           {!!manchetes.length && <Manchetes ctx={ctx} itens={manchetes} />}
