@@ -147,28 +147,6 @@
   "valido_ate": ""
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1k4dXAzTDlqamFISEk5RHp2dFN4aXpmdmdmb3B5QS1zQ2JsZVZqZE1PTURoY0xQb29GVmlGRm5LYTVTM1k1N2laZTdqR2pKLWJ0NjJqNnFGbWVNZXdoTlJnNGlnVlk4eWljcEQ4YkYtZmQ5SDB6Q2VTMGw5SnFhWVJ0UW5ZdFdpcV9WQ0pzNjl0TWg1dmZKcmlzRFlxXzl0X1RFVE95WE11Z0ctYXU4LQ?oc=5",
-  "titulo_original": "CadÚnico terá novo teto de renda de R$ 871,50 por pessoa em 2027",
-  "descricao": "CadÚnico terá novo teto de renda de R$ 871,50 por pessoa em 2027    Dourados Agora",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Teto",
-  "fonte_africa": false,
-  "categoria": "politica",
-  "prioridade": "media",
-  "nota": 7,
-  "motivo_nota": "Política de renda (CadÚnico) que atinge diretamente a população negra, maioria entre os mais pobres; falta confirmar ministério, mas o teto é decisão pública de renda e assistência.",
-  "ministerio": true,
-  "excecao_nota7": false,
-  "gente": false,
-  "artista": "",
-  "pilar": "justica",
-  "data_original": "2026-12-30T13:55:00+00:00",
-  "criado_em": "2026-12-30T15:08:44.504500+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYml5M21rbTNTYWxnUHpwUmhrcVhodEpXNTVGQzJVX01ncGd5UFNIWnNIUG56OU1vT3JzdTRzdzlNczk5YS16Rzd2ZzUtaXc4aFA3UUQ1bjhQc2ZFUWZfSjQ0WjBzRzZDOEp3dHJrcEZkN3Vkc3dMVVhGSzJRQnBHWEJlcXB3Rngxa2QxOS1FMG5ORjZfWUt0RVc4a25hR0JTOE0zeGI2SXpndGJXenNtbmN6M0dhU2J1NE9wNS1SMDZTTjFmUmxRazdGTTRiV1U?oc=5",
   "titulo_original": "Acadêmicos da Pedreira abre o calendário do Carnaval 2027 de Belém com Arrastão Show dia 1º",
   "descricao": "Acadêmicos da Pedreira abre o calendário do Carnaval 2027 de Belém com Arrastão Show dia 1º    O Liberal",
@@ -521,6 +499,28 @@
   "pilar": "agenda",
   "data_original": "2026-12-30T17:39:00+00:00",
   "criado_em": "2026-12-30T17:53:41.392773+00:00",
+  "valido_ate": ""
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQnVpUktWcm9sdmZaXzdsR2xsZ2FiLXZ4am0xaHVQdl9BS0dRUFEzZC1GR0RtTU1LY3RNakZIYTgzcU5lV3VLanVrVzNIQVA3aFRlUHRxRGs0REtVay1ERWRjNERfT3o3bFB1UGFCWTVTNkgtZ0lZeUtJUFpGNUZSNHdiU2Z6MW9pTHE0TW9tS0lHem_SAZMBQVVfeXFMT0J1aVJLVnJvbHZmWl83bEdsbGdhYi12eGptMWh1UHZfQUtHUVBRM2QtRkdEbU1NS2N0TWpGSGE4M3FOZVd1S2p1a1czSEFQN2hUZVB0cURrNERLVWstREVkYzREX096N2xQdVBhQlk1UzZILWdJWXlLSVBaRjVGUjR3YlNmejFvaUxxNE1vbUtJR3pv?oc=5",
+  "titulo_original": "Pelotas registra 74 casos na Casa da Igualdade Racial",
+  "descricao": "Pelotas registra 74 casos na Casa da Igualdade Racial    Real News",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - discriminação racial",
+  "fonte_africa": false,
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "motivo_nota": "Dados de atendimento da Casa da Igualdade Racial em Pelotas, política pública de combate ao racismo com números concretos.",
+  "ministerio": false,
+  "excecao_nota7": false,
+  "gente": false,
+  "artista": "",
+  "pilar": "justica",
+  "data_original": "2026-12-30T17:55:28+00:00",
+  "criado_em": "2026-12-30T18:08:44.123127+00:00",
   "valido_ate": ""
  }
 ]
