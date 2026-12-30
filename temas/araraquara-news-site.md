@@ -93,3 +93,5 @@ Atualizado em 29/12/2026
 - Tragédia (30/12/2026): jogador, técnico ou atleta de QUALQUER time, ou família, com fato confirmado: nota 9, urgente, a qualquer hora. Se a pessoa for negra, entra também no Áfricas.
 - Texto parecido com a fonte nunca é jogado fora: o robô reescreve até 4 vezes e, se ainda faltar, fica na fila.
 - Nota fixa em código (30/12/2026, função nota_certa): fato confirmado da Ferroviária vale 8, dos quatro grandes 6; crime em Araraquara 8, na região 7; contratação de clube que não é nosso, 0. A IA não derruba mais por opinião.
+- Revisão das recusadas (30/12/2026): das 6h às 23h59, a cada duas horas, dentro do próprio robô (`ferramentas/revisao_recusadas.py`). O que caiu por engano volta para a fila; o que o robô não resolve aparece no painel, aba Hoje, sem alerta no celular.
+- Matéria sem foto (30/12/2026): o título escolhe o tema no nosso banco (acidente, polícia, saúde, escola, região); sem foto, tenta de novo de hora em hora até 4 vezes e depois vai para a revisão.

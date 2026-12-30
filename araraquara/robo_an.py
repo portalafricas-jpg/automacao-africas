@@ -540,6 +540,21 @@ def foto_da_biblioteca(tema, cidade, usadas, titulo=""):
     return (livres[0]["url"], livres[0].get("credito") or "Arquivo Araraquara News") if livres else None
 
 
+def tema_pelo_titulo(titulo, tema, categoria):
+    """O redator às vezes devolve "nenhum" numa matéria que tem foto no banco (carreta em chamas, esfaqueado): o título decide (30/12/2026)."""
+    if tema not in ("nenhum", None, "") or categoria in ("esporte", "cultura"):
+        return tema
+    if re.search(r"acidente|colis|carreta|caminh|capot|atropel|rodovia|SP-\d|BR-\d|interdit|tr[aâ]nsito", titulo or "", re.I):
+        return "transito"
+    if CRIME.search(titulo or "") or categoria == "policial":
+        return "policia"
+    if re.search(r"sa[uú]de|hospital|vacin|dengue|UPA\b", titulo or "", re.I):
+        return "saude"
+    if re.search(r"escola|aluno|matr[ií]cula|creche", titulo or "", re.I):
+        return "educacao"
+    return "regiao" if categoria == "regiao" else "cidade"
+
+
 def foto_reserva(tema, usadas, agora, cidade="", titulo=""):
     """Escolhe a foto do banco: nunca uma com nome de outra cidade; prefere a que tem palavras do título no nome."""
     if tema not in TEMAS_FOTO or tema == "nenhum":
@@ -946,11 +961,16 @@ def publicar(mf, linha, agora, usadas):
                 outra = robo.foto_outra_cobertura(mf["titulo_original"], mf["link"])
                 if outra and foto_proibida(outra[1], "", outra[0], mf["categoria"]):  # 30/12/2026: a regra de foto do Araraquara News vale aqui também
                     outra = None
+                if not outra and titulo != mf["titulo_original"]:   # segunda busca, com o nosso título
+                    outra = robo.foto_outra_cobertura(titulo, mf["link"])
+                    if outra and foto_proibida(outra[1], "", outra[0], mf["categoria"]):
+                        outra = None
             except Exception as e:
                 log(f"  Busca de foto em outra cobertura falhou: {e}")
         if "portalmorada" in urlparse(mf["link"]).netloc.lower():  # Portal Morada: sem foto de outra cobertura, vai ao nosso banco (Washington, 26/12)
             do_corpo, outra = None, None
         cidade = (r.get("cidade_do_fato") or "").strip().lower()
+        r["tema_foto"] = tema_pelo_titulo(titulo, r.get("tema_foto"), mf["categoria"])
         if do_corpo:
             imagem, credito = do_corpo["url"], do_corpo["credito"]
         elif outra:
@@ -958,14 +978,14 @@ def publicar(mf, linha, agora, usadas):
         elif (da_bib := foto_da_biblioteca(r.get("tema_foto"), cidade, usadas, titulo)):
             imagem, credito = da_bib
             log("  Foto da biblioteca do Araraquara News (mesmo tema e mesma cidade).")
-        elif r.get("tema_foto") in ("transito", "policia") or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
+        elif r.get("tema_foto") in ("transito", "policia", "regiao") or ("araraquara" in cidade and r.get("tema_foto") not in ("nenhum", None, "")):
             imagem, credito = foto_reserva(r.get("tema_foto"), usadas, agora, cidade, titulo), "Arquivo Araraquara News"
             if not imagem:   # nenhuma foto do banco combina: melhor não publicar do que sair com foto errada
-                registrar(mf, "sem foto", f"nenhuma foto do banco combina (tema {r.get('tema_foto')})")
-                return None
+                registrar(mf, "sem foto", f"nenhuma foto do banco combina (tema {r.get('tema_foto')}); continua na fila")
+                return "sem_foto"
         else:
-            registrar(mf, "sem foto", f"sem foto liberada e sem foto de banco adequada ({cidade or 'cidade?'}, tema {r.get('tema_foto')})")
-            return None
+            registrar(mf, "sem foto", f"sem foto liberada e sem foto de banco adequada ({cidade or 'cidade?'}, tema {r.get('tema_foto')}); continua na fila")
+            return "sem_foto"   # 30/12/2026: tenta de novo nas próximas rodadas, enquanto a matéria valer
             if not imagem:
                 mf["rascunho"] = {"titulo": titulo, "linha_fina": robo.cortar_linha_fina(robo.decodificar(r.get("linha_fina"))),
                                   "corpo_html": corpo, "tema_foto": r.get("tema_foto", "cidade"), "veiculo": original["veiculo"]}
@@ -1153,7 +1173,7 @@ def main():
             continue
         if not pode:
             break
-        for mf in sorted([m for m in fila if m["categoria"] == categoria], key=ordem)[:3]:
+        for mf in sorted([m for m in fila if m["categoria"] == categoria and m.get("foto_depois", "") <= agora.isoformat()], key=ordem)[:3]:
             breaking = mf["prioridade"] == "breaking"
             fora_teto = breaking or categoria in vazias or bool(mf.get("agora"))  # "agora": Washington mandou publicar já (30/12/2026) # RSS vazio ganha a primeira matéria logo
             if not fora_teto and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
@@ -1179,6 +1199,13 @@ def main():
                 log(f"Claude indisponível ({e}); a matéria continua na fila.")
                 pode = False
                 break
+            if pronta == "sem_foto":   # 30/12/2026: procura foto de novo de hora em hora, até 4 vezes; depois vai para a revisão e o painel
+                mf["sem_foto"] = mf.get("sem_foto", 0) + 1
+                mf["foto_depois"] = (agora + timedelta(minutes=55)).isoformat()
+                if mf["sem_foto"] >= 4:
+                    fila.remove(mf)
+                    registrar(mf, "sem foto", "quatro tentativas sem foto que possa ser usada")
+                continue
             if pronta == "esperar_foto":
                 continue  # fica na fila até o banco de fotos abrir (ou vencer em 6 horas)
             if pronta == "reescrever":

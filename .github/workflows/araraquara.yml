@@ -30,6 +30,11 @@ jobs:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python araraquara/robo_an.py
+      - name: Revisão das recusadas (6h às 23h59, a cada duas horas)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python ferramentas/revisao_recusadas.py araraquara
       - name: Agendas culturais (segunda Agenda cultural, sexta Sextou, sábado e domingo cultural; toda a cultura)
         continue-on-error: true
         env:
@@ -77,6 +82,7 @@ jobs:
           git config user.name "robo-araraquara"
           git config user.email "robo-africas@users.noreply.github.com"
           git add araraquara/feeds araraquara/estado araraquara/previas araraquara/biblioteca araraquara/materias
+          git add estado/painel/fila/revisao-araraquara.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Robô Araraquara News: atualização dos RSS"
           for i in 1 2 3 4 5 6 7 8 9 10; do   # 29/12/2026: mais tentativas, com espera variada, porque vários robôs gravam no main ao mesmo tempo
             git fetch -q origin main

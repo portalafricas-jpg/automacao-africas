@@ -52,6 +52,12 @@ jobs:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: python robo.py
 
+      - name: Revisão das recusadas (6h às 23h59, a cada duas horas)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python ferramentas/revisao_recusadas.py africas
+
       - name: Matérias da redação (manuais, na hora marcada)
         env:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
