@@ -615,7 +615,9 @@ function Inicio({ ctx }) {
   const principalDe = (cat) => resto.filter((n) => n.cat === cat && recente(n) && !ehLuto(n) && !ROTINA_DESTAQUE.test(n.titulo || '')).sort(porPeso)[0];
   const porCategoria = escolhidos.map(principalDe).filter(Boolean);
   const manchetes = [...fixos, ...porCategoria].slice(0, 5 + fixos.length);
-  const faixaUrgente = urgentes.sort((a, b) => new Date(b.data) - new Date(a.data))[0];
+  // Na faixa, a notícia do próprio Araraquara News vem antes da de fora (pedido do Washington, 30/12/2026); depois, a mais recente.
+  const daCasa = (n) => /araraquaranews\.com\.br/.test(n.link || '') ? 1 : 0;
+  const faixaUrgente = urgentes.sort((a, b) => (daCasa(b) - daCasa(a)) || (new Date(b.data) - new Date(a.data)))[0];
   const usados = new Set(manchetes.map((n) => n.id));
   const atualizar = async () => { setPuxando(true); await ctx.carregar(); setPuxando(false); };
 
