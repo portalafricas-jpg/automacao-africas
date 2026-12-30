@@ -269,6 +269,8 @@ nunca dê nota 0 por isso. 2) A fonte NÃO precisa ser o perfil oficial do clube
 traga fato confirmado ("anuncia", "contrata", "renova", "acerta a venda", "vence", "empata"). 3) FERROVIÁRIA e Guerreiras Grenás: contratação,
 empréstimo, renovação, saída, jogo, resultado, convocação e tabela valem nota 8, venha de onde vier. 4) Futebol FEMININO dos quatro grandes vale igual
 ao masculino. 5) Só estes clubes entram: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo; ex-jogador deles em outro clube não entra.
+POLÍCIA, REGRA QUE NÃO PODE FALHAR: prisão, apreensão, furto, roubo, agressão, arma, droga ou morte violenta em Araraquara vale no mínimo 8; em cidade da
+região de governo, no mínimo 7. Não baixe a nota por ser caso pequeno. Atenção a cidades de mesmo nome em outro estado (Santa Lúcia em Alagoas): essas são nota 0.
 6) Se várias notícias da lista contam o mesmo fato, UMA tem de entrar (a de título mais completo) e só as outras são repetidas. Use a ferramenta avaliar_noticias."""
 
 # Fim de semana (Washington, 19/12/2026): sábado e domingo o site e o app ficam mais leves, com mais espaço para
@@ -289,7 +291,8 @@ Reescreva a notícia original seguindo a linha editorial acima à risca: factual
 A decisão de publicar já foi tomada. ESPORTE da Ferroviária, Corinthians, Palmeiras, Santos e São Paulo (masculino e feminino) é
 pauta do portal e NÃO precisa ter ligação com Araraquara: nunca recuse por isso (30/12/2026). Também não recuse porque a página
 traz chamadas de outras notícias, bastidor junto ou valor convertido de moeda: escreva só o fato confirmado e deixe o resto de fora.
-Negociação ainda sem anúncio oficial: diga isso com clareza no texto e não afirme como concluída. Recuse somente se o texto original não tiver informação suficiente
+Negociação, acerto ou empréstimo ainda sem anúncio oficial TAMBÉM É PUBLICADO (regra do Washington, 29/12/2026): não recuse; diga no título
+ou na linha fina que falta o anúncio oficial e não afirme como concluído. Recuse somente se o texto original não tiver informação suficiente
 (o quê, quem, onde, quando), se for publicidade ou artigo de opinião. Não invente nada. Confira os limites
 (título 60, linha fina 350, corpo 3.500 caracteres). Escolha tema_foto: policia, educacao, saude, prefeitura,
 regiao, emprego, cidade ou nenhum (esporte e cultura = nenhum).
@@ -822,8 +825,18 @@ def publicar(mf, linha, agora, usadas):
         if r2.get("aprovada") and r2.get("corpo_html") and c2 < copia:
             r, copia = r2, c2
     corpo = robo.limpar_html(re.sub(r"(?i)\s*<br\s*/?>\s*", "</p><p>", r.get("corpo_html") or ""), [l["url"] for l in original["links_uteis"]])
-    if "araraquara" not in original["texto"].lower() and "araraquara" not in mf["titulo_original"].lower() and \
-            "araraquara" in (corpo + " " + (r.get("titulo") or "")).lower():
+    def pos_araraquara():
+        novo = re.sub(r"(?i)araraquara\s+news", "", corpo + " " + (r.get("titulo") or "") + " " + (r.get("linha_fina") or ""))
+        return ("araraquara" not in original["texto"].lower() and "araraquara" not in mf["titulo_original"].lower()
+                and "ferrovi" not in mf["titulo_original"].lower() and "araraquara" in novo.lower())
+    if pos_araraquara():  # 30/12/2026: reescreve sem a cidade em vez de descartar
+        noticia["texto"] += "\n\n[Observação da redação, siga: o fato não é de Araraquara. Não escreva a palavra Araraquara em lugar nenhum da matéria.]"
+        r2 = redator(linha, noticia)
+        c2 = sobreposicao_copia(sem_aspas(r2.get("corpo_html")), original["texto"])
+        if r2.get("aprovada") and r2.get("corpo_html") and c2 <= max(copia, 0.15):
+            r, copia = r2, c2
+            corpo = robo.limpar_html(re.sub(r"(?i)\s*<br\s*/?>\s*", "</p><p>", r.get("corpo_html") or ""), [l["url"] for l in original["links_uteis"]])
+    if pos_araraquara():
         registrar(mf, "recusada", "o texto reescrito pôs Araraquara num fato de outra cidade")
         log("  Recusada: a reescrita pôs Araraquara num fato de outra cidade.")
         return None
