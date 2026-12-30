@@ -52,6 +52,12 @@ jobs:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: python robo.py
 
+      - name: Biblioteca de fotos de pessoas (guarda e confere sozinha)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: pip install -q pillow requests && python ferramentas/biblioteca_pessoas.py 30
+
       - name: Revisão das recusadas (6h às 23h59, a cada duas horas)
         continue-on-error: true
         env:
@@ -87,7 +93,7 @@ jobs:
         run: |
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
-          git add feeds estado emails
+          git add feeds estado emails biblioteca
           git diff --cached --quiet || git commit -m "Robô: atualização dos RSS"
           # Se outro robô gravou ao mesmo tempo, espera e tenta de novo (até 5 vezes)
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done

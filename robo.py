@@ -1102,6 +1102,7 @@ def foto_nao_pode(credito, veiculo, link, exigir_credito, imagem, da_materia=Fal
 
 
 FOTOS_USADAS = set()
+FOTOS_RECENTES = set()   # capas dos últimos 3 dias: só estas a biblioteca não repete (30/12/2026)
 
 
 def foto_outra_cobertura(consulta, link_original, pessoa=""):
@@ -1155,6 +1156,15 @@ def foto_outra_cobertura(consulta, link_original, pessoa=""):
     return None
 
 
+def foto_abre(url):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status == 200 and "image" in (r.headers.get("Content-Type") or "")
+    except Exception:
+        return False
+
+
 def foto_biblioteca(pessoa):
     """Foto conferida (foto x nome) da pessoa na biblioteca/indice.json, ainda não usada. (17/12/2026)"""
     nome = normalizar(pessoa)
@@ -1168,12 +1178,13 @@ def foto_biblioteca(pessoa):
     for v in itens.values():
         if normalizar(v.get("nome", "")) != nome:
             continue
-        for foto in v.get("fotos", []):
+        # primeiro a que nunca foi capa; se todas já foram, repete a que não saiu nos últimos 3 dias (30/12/2026, caso Conceição Evaristo)
+        for foto in sorted(v.get("fotos", []), key=lambda f: (f.get("url") or "") in FOTOS_USADAS):
             url = foto.get("url") or ""
             cred = (foto.get("credito") or "").strip()
             if not cred or "confirmar" in cred.lower():
                 continue  # crédito em aberto: não vai para o site
-            if foto.get("status") == "conferida" and url and url not in FOTOS_USADAS:
+            if foto.get("status") == "conferida" and url and url not in FOTOS_RECENTES and foto_abre(url):
                 log(f"  Foto conferida da biblioteca: {v.get('nome')} ({foto.get('credito') or 'Divulgação'})")
                 return url, foto.get("credito") or "Divulgação"
     return None
@@ -1405,6 +1416,7 @@ def publicar(materia_fila, linha_editorial, agora):
         "autor": original["autor"],
         "palavras_chave": resultado.get("palavras_chave") or [],
         "hashtags": [h if h.startswith("#") else "#" + h for h in (resultado.get("hashtags") or [])],
+        "pessoa_principal": (resultado.get("pessoa_principal") or "").strip(),   # alimenta a biblioteca de fotos
         "publicado_em": agora.isoformat(),
     }), log)
 
@@ -1423,6 +1435,8 @@ def main():
     vistos = ler_json(ARQ_VISTOS, [])
     publicadas = ler_json(ARQ_PUBLICADAS, [])
     FOTOS_USADAS.update(m.get("imagem", "") for m in publicadas[-200:])
+    tres = (agora - timedelta(days=3)).isoformat()
+    FOTOS_RECENTES.update(m.get("imagem", "") for m in publicadas if (m.get("publicado_em") or "") >= tres)
     vistos_set = set(vistos)
 
     def marcar_visto(link):
