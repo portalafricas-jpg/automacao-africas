@@ -6,7 +6,8 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "vagas": {
   "operador a do comercio padaria araraquara luiz tonin atacadista e supermercados s a": "2026-12-22",
@@ -59,7 +60,15 @@
   "meio oficial de manutencao servtec": "2026-12-29",
   "soldador a andritz ag": "2026-12-29",
   "auxiliar operacional logistica e estoque cli extrema empre recursos humanos": "2026-12-29",
-  "desenvolvedor a net pleno bemobi": "2026-12-29"
+  "desenvolvedor a net pleno bemobi": "2026-12-29",
+  "agente stone executivo a de contas externo 6 horas araraquara sp stone": "2026-12-30",
+  "aprendiz repositor de mercadorias savegnago": "2026-12-30",
+  "analista de custos latam big dutchman": "2026-12-30",
+  "desenvolvedor a de ia e automacao pleno al consultoria tech": "2026-12-30",
+  "analista de automacao senior greylogix": "2026-12-30",
+  "oracle partner executive pleno skyone": "2026-12-30",
+  "head customer success telavita": "2026-12-30",
+  "auxiliar manutencao civil bioenergetica aroeira s a": "2026-12-30"
  },
  "posts": {
   "12 vagas de emprego em araraquara assai atacadista e cpfl energia": {
@@ -126,9 +135,19 @@
     "tela-4.jpg",
     "tela-5.jpg"
    ]
+  },
+  "8 vagas de emprego em araraquara stone savegnago e big dutchman": {
+   "pasta": "araraquara/materias/vagas-2026-12-30",
+   "telas": [
+    "tela-1.jpg",
+    "tela-2.jpg",
+    "tela-3.jpg",
+    "tela-4.jpg",
+    "tela-5.jpg"
+   ]
   }
  },
  "tentativas": {
-  "2026-12-29": 1
+  "2026-12-30": 1
  }
 }
