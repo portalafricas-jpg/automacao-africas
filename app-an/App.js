@@ -1415,7 +1415,7 @@ function Materia({ ctx, n }) {
           {!!n.resumo && <Text style={{ color: t.destaque, fontSize: fonte, lineHeight: fonte * 1.4 }}>{n.resumo}</Text>}
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 14, marginBottom: 12 }}>
             <View style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: t.suave, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
-              {(MARCA.autores || {})[autorM] ? <Image source={{ uri: leve((MARCA.autores || {})[autorM], 120, 120) }} style={{ width: 40, height: 40 }} /> : <Text style={{ fontSize: 22 }}>📰</Text>}
+              {(MARCA.autores || {})[autorM] ? <Image source={typeof (MARCA.autores || {})[autorM] === 'string' ? { uri: leve((MARCA.autores || {})[autorM], 120, 120) } : (MARCA.autores || {})[autorM]} style={{ width: 40, height: 40 }} /> : <Text style={{ fontSize: 22 }}>📰</Text>}
             </View>
             <View style={{ flex: 1 }}>
               <Text style={{ color: t.texto, fontWeight: '800', fontSize: 15 }}>{`${autorM || 'Redação'} / ${MARCA.nome}`}</Text>
