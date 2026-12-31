@@ -1,15 +1,6 @@
 [
  {
   "tipo": "reels_campanha",
-  "titulo": "Campanha afro-cubo-day",
-  "link": "https://app.africas.com.br",
-  "ig_media": "18136532614704706",
-  "ig_link": "https://www.instagram.com/reel/Dggb39yvjSI/",
-  "direct": "",
-  "publicado_em": "2026-12-04T00:39:17.587189+00:00"
- },
- {
-  "tipo": "reels_campanha",
   "titulo": "Expo África Brasil: primeiro dia",
   "link": "https://app.africas.com.br",
   "ig_media": "18126802099940910",
@@ -4345,5 +4336,19 @@
   "teste": "",
   "publicado_em": "2026-12-31T12:09:14.715653+00:00",
   "resumo": "Evento gratuito na Prainha, às margens do Lago Paranoá, reúne samba, rodas de candomblé e umbanda e a descida dos balaios de Iemanjá e Oxum entre 30 de dezembro e 1º de janeiro."
+ },
+ {
+  "titulo": "Ialorixá lamenta fim de tradições no réveillon",
+  "link": "https://www.africas.com.br/noticia/ialorixa-lamenta-fim-de-tradicoes-no-reveillon",
+  "ig_media": "17874023793678314",
+  "ig_link": "https://www.instagram.com/p/DhnRg24FaOE/",
+  "fb_post": "103917485738096_1180961071367222",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/ialorixa-lamenta-fim-de-tradicoes-no-reveillon1798708822.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-31T12:54:19.280166+00:00",
+  "resumo": "A ialorixá Wanda Araújo, do Ilê Asè Egi Omim, em Santa Teresa, lamenta a perda de espaço das tradições de matriz africana na festa de réveillon de Copacabana, no Rio de Janeiro."
  }
 ]
