@@ -68,6 +68,9 @@ def bloco_titulo(titulo, tag):
 
 def tempo_palavras(fala):
     """Tempo de cada palavra da fala (proporcional ao tamanho da palavra)."""
+    if fala.get("palavras"):
+        # tempos medidos no áudio (início e fim de cada palavra)
+        return [(w, i, f) for (w, i, f) in fala["palavras"]]
     palavras = fala["texto"].split()
     if not palavras:
         return []
@@ -83,7 +86,7 @@ def tempo_palavras(fala):
     return out
 
 
-def legenda_bloco(falas, tamanho=96, linhas_max=4, y_topo=1200):
+def legenda_bloco(falas, tamanho=120, linhas_max=4, centro=1500):
     """Legenda em bloco de até 4 linhas, como o título: o bloco aparece inteiro e a palavra falada fica amarela."""
     f = fonte(tamanho)
     lh = int(tamanho * 1.15)
@@ -113,6 +116,7 @@ def legenda_bloco(falas, tamanho=96, linhas_max=4, y_topo=1200):
     for bl in blocos:
         ig = bl[0][0][1]
         fg = bl[-1][-1][2]
+        y_topo = centro - (lh * len(bl)) // 2  # bloco centralizado na área preta
         base = Image.new("RGBA", (1000, lh * len(bl)), (0, 0, 0, 0))
         db = ImageDraw.Draw(base)
         pos = []  # (palavra, x, y, ini, fim)
@@ -232,9 +236,9 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         t_sw = pal[k][1] if k is not None else falas[-1]["inicio"]
         partes = falas[:-1]
         if k:
-            partes = partes + [dict(texto=" ".join(w for w, _, _ in pal[:k]), inicio=falas[-1]["inicio"], fim=t_sw)]
+            partes = partes + [dict(texto=" ".join(w for w, _, _ in pal[:k]), inicio=falas[-1]["inicio"], fim=t_sw, palavras=pal[:k])]
         partes = [dict(f, inicio=max(f["inicio"], TITULO_S), fim=max(f["fim"], TITULO_S + 0.01)) for f in partes]
-        legs = legenda_bloco(partes, tamanho=96, y_topo=1200)
+        legs = legenda_bloco(partes, tamanho=120, centro=1500)
         ts, te = t_sw, falas[-1]["fim"]
     camadas = camadas_final(FINAL, os.environ.get("TMP_LEG", "/tmp/leg"), ts, te)
 
@@ -263,14 +267,21 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         atual = "[bgp]"
     filtro.append(f"{atual}[tit]overlay={t_pos[0]}:{t_pos[1]}:enable='lt(t,{TITULO_S})'[v0]")
     atual = "[v0]"
+    # a base da legenda (branca) entra uma vez por bloco; o destaque amarelo vem depois dela,
+    # senão cada base nova cobre o amarelo da palavra anterior
+    bases = {}
     for i, (b, yv, ig, fg, ws, we, yl) in enumerate(legs):
-        cmd += ["-i", b, "-i", yv]
-        idx_b = 3 + len(camadas) + (1 if pan else 0) + 2 * i
-        idx_y = idx_b + 1
-        filtro.append(f"[{idx_b}:v]format=rgba[lb{i}]")
+        cmd += ["-i", yv]
+        idx_y = 3 + len(camadas) + (1 if pan else 0) + len(bases) + i
         filtro.append(f"[{idx_y}:v]format=rgba[ly{i}]")
-        filtro.append(f"{atual}[lb{i}]overlay=0:{yl}:enable='between(t,{ig:.2f},{fg:.2f})'[a{i}]")
-        filtro.append(f"[a{i}][ly{i}]overlay=0:{yl}:enable='between(t,{ws:.2f},{we:.2f})'[c{i}]")
+        if b not in bases:
+            cmd += ["-i", b]
+            idx_b = idx_y + 1
+            bases[b] = idx_b
+            filtro.append(f"[{idx_b}:v]format=rgba[lb{i}]")
+            filtro.append(f"{atual}[lb{i}]overlay=0:{yl}:enable='between(t,{ig:.2f},{fg:.2f})'[a{i}]")
+            atual = f"[a{i}]"
+        filtro.append(f"{atual}[ly{i}]overlay=0:{yl}:enable='between(t,{ws:.2f},{we:.2f})'[c{i}]")
         atual = f"[c{i}]"
     for k, c in enumerate(camadas):
         filtro.append(f"[{idx_cam + k}:v]format=rgba[cam{k}]")
