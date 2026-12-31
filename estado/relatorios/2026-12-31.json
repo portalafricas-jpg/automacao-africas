@@ -10776,5 +10776,137 @@
   "destino": "publicada",
   "detalhe": "Menina cigana de 9 anos é morta a tiros na Hungria",
   "foto": "Reprodução/Fato Amazônico"
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "ONS prepara novas medidas para controlar excedente de energia",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Furto em supermercado: homem tenta levar 192 cervejas",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2FBemkyajBxMnNoNlRhLXV2N3RyM3pwLWhNVGg5TWR3aHphTXM2UjdnVkJPR1diS3VmcjV4T1NweWlQVlJ6enlwYWJQcmF0SVVlUXo4RUQxU0hpTTBCV0c3czAxV3U0ekpfd3Zfbnd3QW9yb3lIN3VFcVg3MEZ0OEpkLU1oeEN1d1E?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Furto comum em supermercado, sem relação com a temática racial."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - Caetano Veloso",
+  "titulo": "Caetano Veloso publica texto com melhores do ano e destaca Anitta e Xuxa",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZVRtQkZwZzdYTVhsOS1Cckh6RGRYaE0zRmE1cVNGcVRlLWVJZmN0LUtNbEM2SHdNRklHLWJBUW0ydXhCUk42Tko2UmxzanpaUzRZY0FEaEU0Szd2R01NbDRQX1NQVUVSUno1T2FxX0FSLXNZcFBET1BkeG1zYnZqU3dNWmdMS3plQWRhRy1GdnBJaGZwc3VMalZGQ2RmTXg1N1lhRWoyN2pGWFVuSUlMeE41MWpycmNHTlJnZldJWkY?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Texto pessoal de Caetano Veloso com listas de melhores do ano; opinião e sem fato racial central, sem conexão com a Agenda Preta."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Jovem de 26 anos é morto a tiros após sair para comprar cigarros em Belo Horizonte",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGpYUmR3ZDBPX29KN1NWdmI4U3JheU0ySkJUVUp6dmd4ZDRQc3F3US1oTTdZcW1hcDRKeUhseWhJeHlOZGpzY3VaOWlJd2tVeXdDLXYxcUVtN2xwaVFSQjBwTlBOYUNYa3FBOXRpVTE5SnZ1MEoxRWZtOWtobEVXTGh3ZTh1NVRMZDltSEl6UXZDQzE0aUJ4ZlBFNTU0aTU1SVVSQjBSeXItYkw3U29QcnFfSl9yMFpiSzVpMWtR?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Crime comum sem relevância racial mencionada; não há recorte no resumo."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Uma vila italiana de 300 habitantes votou pelos direitos das abelhas, e o resultado foi unânime: o que muda na prática por lá",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTVzUnNYRUlremJnVG83MERXb1dJeldQdVNuRDFPNkM3akUwNXc1TWhueHRjbmdsVm80Ul9yLXZhNk95VXBqRlhUWUtzTDdkWmxYaWdYRVNTSTU5UmFfd3I3U3ZNaWxHZmNpTDhDUmxuaTQxZF95RXlkMV9KRjZ4MXN1czhsYUFDRlc1VmlGV1pWLU5Bc3pPcUVKbFc5RldhLU01TENjSTR0V2tL?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sobre abelhas na Itália, sem relação com a temática racial."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca semanal - Bella Campos",
+  "titulo": "O que chega à Netflix em janeiro: 12 filmes e 11 séries para começar 2027",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDVkWFM1UDV0dTVjd203Zk5ueWVWaVN2NDZNSlZRaGIyOUxISDBPdV9Vb1NnZlM2LTJZQWUzNzBMT0N4dkNlQTk1ZHJLd2o3a2h0MEdpWDFULTY5YnJGYklIMFhVUzRYN1ZFUDJzaTFKdnZmdGYwazBQeldDMXBaV0U3M3VrUE40WWo5RVl0dUQtMVFhNllrdkhYc2hYSlpzLUJEbVM4VVcweUZkM2VCMWhiY1poTVE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Lista de lançamentos da Netflix, sem relação com a temática racial e conteúdo de catálogo."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - MC GP",
+  "titulo": "Rauls | Bruno Gagliasso e Thais Lago contam se recebem (e se já caíram) em golpes no celular",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55bkdLcUhWeVZUbFg5SnhlYWExc3VtRGJhX01GLUE0X2daUnNWRkRlaGoyTm1wMDUtc2xrd0pYS0xaalpzcklhcUdHbUE3a0xOSU95aVkxM0k1eHo4Q2IzMktHWU9YbFAxam1nT0NjeE5fTTBfX29sY0duVjY?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Assunto pessoal de famosos sobre golpes no celular; sem relação com a temática racial."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - escola de samba",
+  "titulo": "Musa do Carnaval posa com pó de ouro no corpo e revela superstições para a virada",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15MVVPc2dyVzhIUW9JY2xUUXJMeWU4UlF5U3lmaTBPSWs0eXRhdHJjTTRrUXhVbGJ6dWZ0UXdkSnlGYmItWVp2TEFn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Musa de Carnaval posando com pó de ouro; pessoa não confirmada como negra no material, ensaio de imagem e superstições sem fato relevante. Nota máxima 6 por regra de musas sem certeza de raça."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Perdão automático de dívidas de MEIs com a Previdência: política pública de trabalho e renda que atinge diretamente a população negra, maioria entre os trabalhadores de menor renda. Fato relevante e em vigor, mas o resumo não traz detalhes de valores e alcance."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Uma pedra guardada em museu desde o fim do século XIX passou por raio-X, e dentro dela havia uma flor de 100 milhões de anos",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVFZJZWdfbHp2WmNMYXNGNXdDajNOUTFmZTFjOFpKVmp2SnJocW1HeU94bDNKY0FZeVJWai1NWDk3S1pnWUo1ZDRXd2s0dm1jSUFUeE1obHVEN0JnTi0wVGdPTWV2R2EtaXFGZWE5MXUwMjRaX0ZuYnNnYTRTai1oSA?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Achado paleontológico sem relação com a temática racial."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - Tatau",
+  "titulo": "Dois homens armados assaltam vítima no Jardim Carioca, em Campos - Portal OZK - JORNALISMO DE VERDADE!!!",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPemgxRHNtNnFyZDA5OTVKUEgwalpQUXQ4enR3V2toN05zbVVza3FoLTA5bTNqM3hwQkkyWGtkSUZsbjRuZWRYZkJCLV9BUmM2eEIwZFMxY1U5aUt0QTFPd0JaVnpxYy14UmFnQWhqSTNUcUJPTmFzb2thOUlGT0RvcURhZl93Ym5XbWdRYTF3ODJjQWZDeXJEZ2M5Mzd5TzEtYzU5SzdobEEtSTVvRDUxdXEzWDZqeElH?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Assalto comum sem relação com a temática racial."
+ },
+ {
+  "hora": "14:54",
+  "fonte": "Busca - injúria racial",
+  "titulo": "TJMG mantém condenação por injúria racial entre pessoas negras",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1lEem5Bdl91NGRfNTFVQ05wWjNObU9MRzdBVHNma281LWFnUTZKcWRSYldKdUJCWHU5NGx2TTloYXkycEVZMl9GLVlUQ0F2S0R3NUZmaGNwSV9Oa0pmTGU5SUVLYm1FcnRBSjhyakdaMEhDYUdXM2pPLXRjMU1XNy1YWkVJQkYwVVdPSW1QMzhUTDFhenUzdURSaUVwMGRnSjVrX0pCTFV4NTQ?oc=5",
+  "categoria": "politica",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Decisão da Justiça mantendo condenação por injúria racial, fato concreto ligado ao combate ao racismo e à falha do judiciário; não é repetida no portal recente."
  }
 ]
