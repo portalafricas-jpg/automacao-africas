@@ -27,6 +27,7 @@ A conversa não enxerga as chaves, e isso é normal: elas ficam no cofre do GitH
 | Fontes do Araraquara News | `araraquara/fontes.json` (sites, Instagram e XML das prefeituras, tudo no mesmo arquivo) |
 | Redes do Áfricas (Instagram, Facebook, TikTok, LinkedIn, Threads, YouTube) | `redes.yml`, `tiktok.yml`, `linkedin.yml`, `linkedin-pagina.yml`, `threads.yml`, robôs `yt-*.yml` |
 | Redes do Araraquara News e Portal Cidade | `an-redes.yml` |
+| Esporte do Araraquara News no Instagram @narradordiegosouza (Story e Reels, mesmo texto do AN, sem feed) | `araraquara/narrador_esporte.py` dentro do `an-redes.yml`; liga e desliga em `araraquara/narrador-esporte-config.json` (31/12/2026) |
 | Seicho-No-Ie Araraquara (copia o perfil oficial) | `seicho.yml`, pasta `seicho/` |
 | Ler posts e números de qualquer Instagram profissional | consulta oficial da Meta dentro de um robô (exemplo: `ferramentas/teste_fotosclientes.py` com `teste-legendas.yml`) |
 | Comente APP e respostas | `comentarios.yml` (Instagram e Facebook, a cada 2 minutos) |
