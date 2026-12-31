@@ -2,6 +2,20 @@
 
 Se um assunto novo se repetir aqui, criar o tema em temas.json.
 
+- 31/12/2026: Robô de referência: guardar os textos do app
+- 31/12/2026: Robô de referência: checkout antes de guardar
+- 31/12/2026: Robô de referência: guarda imagens e textos no repositório
+- 31/12/2026: Robô para baixar APK de referência (imagens e textos) como artefato
+- 31/12/2026: Registro: padrão do alerta de Urgente (título, foto, toque por código, ícone)
+- 31/12/2026: Teste de Urgente: leva título e foto da matéria
+- 31/12/2026: Registro: teste de toque precisa do id exato da matéria (guid do noticias.xml)
+- 31/12/2026: Lição: app precisa pedir permissão de notificação na primeira abertura
+- 31/12/2026: Teste de aviso: confere o final certo do celular e aceita link de Urgente
+- 31/12/2026: Teste de aviso: opção de enviar um Urgente de teste com link da matéria
+- 31/12/2026: Teste de aviso: modo TODOS, só quando o Washington pedir para os dois celulares
+- 31/12/2026: Registra as lições dos avisos e do build (alerta antes de build, teste só no celular confirmado)
+- 31/12/2026: Corrige o teste de aviso (um único bloco env)
+- 31/12/2026: Teste de aviso: só vai para um celular informado; sem informar, só lista
 - 30/12/2026: Lição: app precisa pedir permissão de notificação na primeira abertura
 - 30/12/2026: Teste de aviso: confere o final certo do celular e aceita link de Urgente
 - 30/12/2026: Teste de aviso: opção de enviar um Urgente de teste com link da matéria
@@ -18,17 +32,3 @@ Se um assunto novo se repetir aqui, criar o tema em temas.json.
 - 30/12/2026: Publicação Play: ícone novo (vermelho com logo branco) e sem trocar as capturas, que já estão validadas
 - 29/12/2026: Publicação Play: ícone novo (vermelho com logo branco) e sem trocar as capturas, que já estão validadas
 - 29/12/2026: Correção: app-an-analise.yml com env repetido (falhava a cada push)
-- 29/12/2026: Roteiro: acessos para ler sites, fotos e postar
-- 29/12/2026: Roteiro das lojas: seção de acessos já existentes, links e caminhos
-- 29/12/2026: Roteiro das lojas reescrito em passos com comandos e pedidos ao Washington
-- 29/12/2026: Telas da 71.0.1: 6.7, 6.5 e iPad (mesmas cinco telas, adaptadas)
-- 29/12/2026: Leitura das telas da 71.0.0 (só leitura)
-- 29/12/2026: Leitura das telas da 71.0.1 (só leitura)
-- 29/12/2026: Telas do iPhone na versão 71.0.1 (só telas, sem mexer em textos)
-- 29/12/2026: Workflow para ler ficha da 71.0.1
-- 29/12/2026: Ler ficha da 71.0.1
-- 29/12/2026: Workflow para ler subtítulo
-- 29/12/2026: Ler subtítulo em todas as informações do app
-- 29/12/2026: Textos: subtítulo não derruba a gravação das Novidades
-- 29/12/2026: Textos: gravar Novidades na versão 71.0.1
-- 29/12/2026: Ficha: subtítulo e Novidades 71.0.1 aprovados por voz

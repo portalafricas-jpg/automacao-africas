@@ -1,6 +1,6 @@
 # Araraquara News: site, fontes e matérias
 
-Atualizado em 30/12/2026
+Atualizado em 31/12/2026
 
 ## Como está hoje
 - Texto parecido com a fonte não derruba mais a matéria. O robô aponta as frases repetidas e pede reescrita até 4 vezes. Fala entre aspas não conta. Limite: 15%, ou 35% em nota de órgão público (.gov.br, .leg.br). Se ainda faltar, fica na fila.
@@ -14,15 +14,14 @@ Atualizado em 30/12/2026
 - RSS do DAAE e da Ferroviária em fontes.json. Instagram de trânsito fora (a Meta não lê a conta).
 - Fonte policial: só @policiacivil_sp_deinter3.
 - Prefeituras de Araraquara, Matão, Borborema e Taquaritinga pelo XML oficial (feed_completo.py), com texto e fotos. Matão segue de reserva no Instagram.
-- Notícia da Prefeitura vale 24 h na fila; as outras fontes, 3 h. Limite de 4 por hora e 40 por dia (subiu de 30 em 30/12). Urgente fica fora. Cidade de Araraquara sai antes do resto da região; serviço local da região (IPTU, concurso, inscrição, prefeitura, coleta) não entra.
+- Notícia da Prefeitura vale 24 h na fila; as outras fontes, 3 h. Limite de 4 por hora e 40 por dia. Urgente fica fora. Cidade de Araraquara sai antes do resto da região. Serviço local da região (IPTU, concurso, inscrição, prefeitura, coleta) não entra. Concurso da GCM com vagas entra.
 - Robô araraquara.yml roda a cada 15 min pelo robo.yml. Feed geral: www.araraquaranews.com.br/noticias.xml.
 - Foto: olho.py (Haiku) confere antes de usar. Todas vão à biblioteca; só as repetidas ficam de fora.
-- Vagas: alerta diário no ar desde 22/12. vagas.py montado e desligado.
-- Rodízio de clientes no fim da matéria: no ar, 9 clientes.
-- Diógenes (goleiro do Santos): publicado nos dois sites em 30/12 como urgente.
+- Redator: sem rodapé de "mais informações" nem chamada para outro site ("site oficial", "leia mais no site", "para saber mais, acesse"). Fonte e link só no texto, quando indispensável (inscrição, ingresso, documento).
 
 ## Como se faz
-- Robô: robo_an.py (nota_certa, tema_pelo_titulo, pos_araraquara, trechos_copiados). Agendado por robo.yml e araraquara.yml.
+- Robô: robo_an.py (nota_certa, tema_pelo_titulo, pos_araraquara, trechos_copiados, cidade_araraquara, servico_regiao). Agendado por robo.yml e araraquara.yml.
+- Redator: robo_an.py, ferramentas/triagem_auto.py e robo.py (regra do corpo_html).
 - Revisão: ferramentas/revisao_recusadas.py.
 - Reescrita: teste-legendas.yml, opção reescrita.
 - Esporte e tragédia: fontes.json (busca "tragédia com jogador") e robo_an.py (TRAGEDIA, livre).
@@ -38,6 +37,8 @@ Atualizado em 30/12/2026
 - Cinema: cinema_semana.py, cartazes do Moviecom. Agenda Sesc: agenda_sesc.py.
 
 ## Regras e decisões do Washington (com a data)
+- 30/12 concurso da GCM com vagas entra na lista. Não é filtrado como vaga.
+- 30/12 matéria não termina com rodapé nem chamada para outro site. Fonte e link só no texto, quando indispensável.
 - 30/12 teto diário subiu para 40. Ordem: urgente, cidade de Araraquara, depois região (polícia, cultura, tragédia). IPTU e serviço local de cidade da região não entram.
 - 30/12 esporte: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo (masc. e fem.) entram com fato confirmado de qualquer fonte de esporte. Não precisa ter ligação com Araraquara nem vir do perfil oficial.
 - 30/12 tragédia: morte, desaparecimento ou acidente grave de jogador, técnico ou atleta de qualquer time, ou da família: nota 9, urgente, a qualquer hora, furando qualquer filtro. Se for pessoa pública negra, entra também no Áfricas. Só fato confirmado. Fato novo do caso entra; reação, não.
@@ -56,23 +57,14 @@ Atualizado em 30/12/2026
 - 28/12 falecimento: não especular sobre a causa; convidar para o APP.
 - 26/12 matéria de pesquisa, memória ou reportagem exclusiva de outro veículo não entra. Matéria nunca copia a fonte.
 - 26/12 promoção de clube (sócio-torcedor) não é notícia.
-- 25/12 comentário de elogio recebe: "Digite APP que enviamos mais informações, caso queira." Uma vez.
-- 24/12 modelo do tempo DEFINITIVO. Não trocar telas, cores nem música sem ele pedir.
-- 22/12 link de vaga: a empresa, quando há página; senão, busca do Google. YouTube fora.
 - 21/12 Polícia e Agentes de Trânsito só com ação, operação, prisão ou crime.
 - 17/12 Edinho Silva é sempre coberto.
 - 10/12 crime vai para "policial"; acidente não é caso de polícia.
 
 ## Falta
 - Quando o suporte liberar a API: tirar do ar os 95 registros do Araraquara Agora (araraquara/estado/publicadas.json). Até lá, não mexer.
-- Vagas: o sim do Washington para o link; conferir se o site mantém o desenho dos botões.
-- Artigos pagos: publicidade identificada (discutir).
-- Carrossel da Câmara: título, foto do vereador com frase, tela do APP.
-- Falecimentos: resumo diário em carrossel ou Reels.
-- Rosto na 1ª tela: avaliar capa própria no lugar da arte do site.
-- Adoção de animais: carrossel semanal (site da Prefeitura bloqueado).
-- Fotos do WhatsApp (SECOM e Notícias da Região), sem vítima, rosto ou placa.
-- Conversão e painel: palavra por assunto; segunda oportunidade; painel por assunto; botão para tirar do ar e corrigir; threads; alarme para ação acima de 2 minutos.
+- Adoção de animais: carrossel semanal com os novos e Reels narrado (site da Prefeitura bloqueado).
+- Fotos do WhatsApp (grupos SECOM e Notícias da Região), sem vítima, rosto ou placa. Desbloqueio de Prefeitura e Matão com o suporte.
 
 ## Onde abrir mais
 - araraquara/PENDENCIAS.md
@@ -83,7 +75,6 @@ Atualizado em 30/12/2026
 - araraquara/redes_an.py
 - araraquara/agenda_sesc.py
 - araraquara/fontes.json
-- araraquara/vagas-config.json
 - araraquara/estado/fila.json
 - araraquara/estado/publicadas.json
 - araraquara/estado/redes-an.json

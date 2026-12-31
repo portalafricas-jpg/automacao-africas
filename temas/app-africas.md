@@ -1,5 +1,5 @@
 # Aplicativo Áfricas Play
-Atualizado em 30/12/2026
+Atualizado em 31/12/2026
 
 ## Como está hoje
 - O app do Áfricas Play ainda não tem roupa nova registrada. Nada foi registrado sobre o início da construção.
@@ -32,7 +32,7 @@ Atualizado em 30/12/2026
 - Fontes a trocar: RSS por categoria do portal africas.com.br, canal do YouTube do Áfricas, Calendário Afro e eventos.
 
 ## Regras e decisões do Washington (com a data)
-- 30/12/2026: Áfricas é adaptação do Araraquara News, no mesmo código e com roupa própria. Copiar a lógica de tudo (abertura, Home, categorias, avisos, botões); trocar só RSS, fotos, textos, cor e logo. Não inventar e não perguntar o que está no código. Regra gravada em app-an/RECEITA-DOS-APPS.md.
+- 30/12/2026: Áfricas é adaptação do Araraquara News, no mesmo código (`app-an/`) e com roupa própria. Copiar tudo: abertura, Home, categorias, avisos de alerta, botões de atualização e a lógica de cada tela. Trocar só RSS, fotos, textos, cor, logo e passos extras da abertura. A faixa Urgente fica. Não inventar: se a lógica está no código ou na receita, usar como está. Não perguntar ao Washington o que está no código ou no protocolo. Regra gravada em `app-an/RECEITA-DOS-APPS.md`.
 - 30/12/2026: a Home do Áfricas é igual à do Araraquara News (faixa de vídeo no topo, urgência, blocos por assunto), com as categorias do Áfricas, que podem ser ampliadas um pouco. A curadoria é manual: quem escolhe os destaques, os assuntos e o autor de cada matéria é o Claude, e a Home não recebe o RSS do site como fonte. Frequência de atualização ainda a definir com o Washington.
 - 30/12/2026: página Grande Travessia (abertura de cadastro pelo app, 2.000 pessoas negras de graça de navio para Luanda): prévia pronta, privada. Falta foto real (Washington manda na segunda, 4/1/2027 conforme dele) e a parte de cadastro, para depois.
 - 17/12/2026: guardar a receita do Araraquara News para o Áfricas Play e outros apps.

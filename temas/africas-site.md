@@ -1,5 +1,5 @@
 # Portal Áfricas: site, fontes e matérias
-Atualizado em 30/12/2026
+Atualizado em 31/12/2026
 
 ## Como está hoje
 
@@ -8,10 +8,7 @@ Atualizado em 30/12/2026
 - Fonte nova em 30/12: iG Gente - Carnaval (gente.ig.com.br/carnaval/), categoria cultura.
 - 30/12: matéria sobre o goleiro Diógenes (desaparecido após acidente em Búzios) no feeds/cotidiano.xml.
 - Matérias de carrossel ou foto única também vão ao TikTok (@africasplay), até 5 por dia, com 90 min entre elas. Breaking pula o intervalo, não o limite.
-- Nada registrado sobre o total de sites de fonte funcionando.
-- O teste de buscas de 27/11 deu OK nas 5 buscas, no Bing por data e no Bing normal. O Bing por data trouxe mais notícias das últimas 48 horas.
 - Desde 28/11, o site às vezes devolve página HTML (erro 415) no lugar das fotos para os robôs do GitHub. Nada registrado sobre a solução.
-- 23/12: matéria sobre três ministras negras no governo Lula no feeds/politica.xml. Capa com Benedita (Metrópoles, Ricardo Stuckert) e carrossel com as três.
 
 ## Como se faz (arquivos, robôs e comandos, com o nome exato)
 
@@ -43,6 +40,7 @@ Atualizado em 30/12/2026
 - 30/12: balanço, relatório, pesquisa e recorde de instituição entram mesmo semanas depois, com o período claro. Agenda e programa que já passaram continuam fora.
 - 30/12: em musas, rainhas e celebridades de Carnaval, o destaque é das mulheres negras. Se a pessoa não for negra, ou se não houver certeza, nota no máximo 6. Escola, enredo e comunidade entram normalmente.
 - 30/12: as travas do robô de foto e de revisão valem para todas as matérias.
+- 31/12: o redator (robo.py) não termina a matéria com rodapé nem chamada para outro site ("Quer mais informações?", "site oficial", "leia mais no site", "para saber mais, acesse"). Fonte e link só no texto, quando indispensáveis (inscrição, ingresso, documento).
 - 25/11: Gente e Música é prioridade. Entretenimento negro sem fofoca, nota mínima 7.
 - 25/11: Expo África Brasil vale nota mínima 8. Não conta no limite diário das fontes África.
 - Limite: no máximo 5 matérias por dia de fontes africanas (breaking não conta).

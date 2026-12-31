@@ -1,5 +1,5 @@
 # Aplicativo Araraquara News
-Atualizado em 30/12/2026
+Atualizado em 31/12/2026
 
 ## Como está hoje
 - App em Expo na pasta app-an/. Prévia web: https://app-araraquara.africasplay.workers.dev (com ?abertura, mostra a abertura de novo).
@@ -13,20 +13,23 @@ Atualizado em 30/12/2026
 - Android 16: targetSdk 36 e compileSdk 37 em app-an/app.json.
 - Permissões de localização bloqueadas no código. O aviso no console só some com build novo.
 - Abertura: fotos de boas-vindas em 50%; urgente, Ferroviária e Agenda em 40%. Validada pelo Washington na prévia web (29/12).
-- Urgente no topo: 0 a 3 horas, cartão grande; 3 a 5 horas, compacto; depois sai. Prefere a matéria do próprio Araraquara News.
-- Toque no aviso abre a matéria, também com o app fechado. Se a matéria não estiver na lista, abre o link do site.
-- Matéria: foto de ponta a ponta, áudio, "Mais de {assunto}" e linha de autor (nome e foto por categoria) com data curta.
-- Home por assuntos em blocos cinza. Destaque só com nota 5 ou mais e fora de rotina. Aba Cidade virou Cotidiano. O servidor refaz a Home a cada 1 minuto.
+- Urgente no topo, padrão aprovado em 30/12 (ver PADRAO-URGENTE.md): 0 a 3 horas, cartão grande vermelho; 3 a 5 horas, compacto cinza; depois sai. Ícone de linha, sem emoji. Prefere a matéria do próprio Araraquara News.
+- Toque no aviso abre a matéria, também com o app fechado. Se a matéria não estiver na lista, abre o link do site. O aviso de Urgente leva a foto da matéria.
+- Matéria: foto de ponta a ponta, áudio, "Mais de {assunto}", vídeo do YouTube quando o trailer vem solto no texto, e linha de autor com foto e data curta.
+- Autor por categoria: Cotidiano, Thays; Esporte e Policial, Washington Andrade; Cultura, Larissa; Política, Maria José. Só o nome, sem "Araraquara News". Ricardo Martins também tem foto cadastrada.
+- Home por assuntos em blocos cinza, com uma categoria grande e três pequenas. Últimas notícias com até 15 matérias no fim. Destaque só com nota 5 ou mais e fora de rotina. Aba Cidade virou Cotidiano. O servidor refaz a Home a cada 1 minuto.
+- Anúncio do cliente ocupa a largura do cartão e mede a imagem real (sem corte).
 - Fale conosco no app (contatos, site, termos). Contato e site também na ficha da Play.
 - Matérias que saíram do site somem do app, dentro da janela do RSS. Araraquara Agora saiu da semana (26/12).
-- Ícone: versão preta sem o endereço (app-an/assets/icon.png).
+- Ícone do app: versão preta sem o endereço (app-an/assets/icon.png). Ícone de notificação: logo branca (app-an/assets/notif-icon.png).
 
 ## Como se faz
 Arquivos:
 - app-an/PLANO.md (fases), RECEITA-DOS-APPS.md (ler antes de qualquer aba de app), RECEITA-PUBLICAR-NAS-LOJAS.md, RELATORIO-ANDROID.md, RELATORIO-AVISO-ABRE-MATERIA.md, PADRAO-URGENTE.md
 - lojas/PASSO-A-PASSO-LOJAS.md (roteiro de publicação)
-- app-an/App.js (telas e Home), marca.js, servidor/worker.js (servidor Cloudflare)
-- app-an/app.json (projectId EAS e version), app-an/eas.json (perfis 'teste' e 'producao')
+- app-an/App.js (telas e Home), marca.js (roupa do Araraquara News), servidor/worker.js (servidor Cloudflare)
+- app-an/assets/autores/ (fotos da linha de autor)
+- app-an/app.json (projectId EAS, version, ícone de notificação), app-an/eas.json (perfis 'teste' e 'producao')
 - lojas/play_publicar.py (ficha da Play, contato da loja)
 - lojas/chaveiro_an.py (cria a chave Android, só se não existir)
 
@@ -49,8 +52,9 @@ Rotas: /api/home, /api/avisos, /api/filmes (com ?novo=1 relê na hora). Cron: Mo
 Antes de montar: corrigir o código, testar a abertura num celular real e conferir a ficha da loja. Conferir `version` no app.json. Anexar build só depois de VALID.
 
 ## Regras e decisões do Washington (com a data)
-- [30/12] Padrão do Urgente aprovado: cartão grande, depois compacto, depois sai. Ícone de linha, sem emoji, tamanhos do cabeçalho da categoria. Serve de modelo para o Áfricas.
+- [30/12] Padrão do Urgente aprovado: cartão grande, depois compacto, depois sai. Ícone de linha, sem emoji. Serve de modelo para o Áfricas.
 - [30/12] Toque no aviso de urgente abre a matéria; sem ela na lista, abre o link do site.
+- [30/12] Áfricas é adaptação do Araraquara News: mesma receita e mesmo código, só trocando RSS, fotos, textos, cor, logo e passos extras.
 - [29/12] Declaração de saúde da Google Play: "Meu app não tem recursos de saúde".
 - [28/12] Alertas por categoria: quem escolhe Esporte recebe alerta de esporte; quem escolhe Cultura, de cultura.
 - [28/12] Alerta de jogo só ao começar ou pouco antes, e só de jogos que a gente transmite ou futebol principal. Pós-jogo NÃO manda alerta.
