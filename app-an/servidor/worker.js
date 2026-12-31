@@ -26,6 +26,7 @@ async function noticias() {
   if (!r.ok) throw new Error('rss ' + r.status);
   const xml = await r.text();
   const itens = xml.split(/<item>/i).slice(1).map((b) => b.split(/<\/item>/i)[0]);
+  const semPYT = (h) => (h || "").replace(/<p[^>]*>\s*(<iframe[^>]*youtu[^>]*><\/iframe>)\s*<\/p>/gi, "<figure>$1</figure>");
   const lista = itens.map((it) => {
     const html = campo(it, 'content:encoded').replace(/(<h[1-6][^>]*>\s*Trailer\s*:?\s*<\/h[1-6]>|<p[^>]*>\s*<strong>\s*Trailer\s*:?\s*<\/strong>\s*<\/p>|<p[^>]*>\s*Trailer\s*:?\s*<\/p>)\s*<p[^>]*>\s*([A-Za-z0-9_-]{11})\s*<\/p>/gi, '$1<figure><iframe src="https://www.youtube-nocookie.com/embed/$2"></iframe></figure>');
     const img = html.match(/<img[^>]+src="([^"]+)"/i);
