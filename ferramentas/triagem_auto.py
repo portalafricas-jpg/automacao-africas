@@ -369,7 +369,7 @@ INSTRUCAO_MATERIA = """
 Você recebe um release que uma assessoria de imprensa mandou para o Áfricas (é material cedido para publicar: não recuse por exclusividade).
 Escreva a matéria seguindo a linha editorial acima, em português do Brasil, formato de jornal (pirâmide invertida), sem inventar nenhum dado:
 use só o que está no release. Se houver link de ingresso, inscrição ou compra, ele vai SEMPRE no corpo, como <a href>.
-Não cite a assessoria no texto. Datas por extenso no corpo ("15 de maio"), sem "hoje", "amanhã" ou "nesta quinta".
+Não cite a assessoria no texto. Não termine a matéria com rodapé ou chamada tipo "Quer mais informações? Acesse o site da Câmara", "site oficial", "leia mais no site" ou "para saber mais, acesse". Fonte e link só dentro do texto, quando for indispensável (ex.: link de inscrição, ingresso ou documento). Nunca mande o leitor para outro site no fim da matéria; o texto precisa estar completo sem isso. Datas por extenso no corpo ("15 de maio"), sem "hoje", "amanhã" ou "nesta quinta".
 Recuse (aprovada = false) só se o release não tiver informação suficiente (o quê, quem, onde, quando) ou for publicidade de produto.
 Entregue pela ferramenta entregar_materia_assessoria."""
 

@@ -244,7 +244,7 @@ FERRAMENTA_REDATOR = {
         "motivo": {"type": "string"},
         "titulo": {"type": "string", "description": "até 60 caracteres"},
         "linha_fina": {"type": "string", "description": "até 350 caracteres"},
-        "corpo_html": {"type": "string", "description": "HTML só com h2, p, strong e a href dos links úteis; sem crédito ao site de origem"},
+        "corpo_html": {"type": "string", "description": "HTML só com h2, p, strong e a href dos links úteis; sem crédito ao site de origem; sem chamada \"mais informações\" para outro site"},
         "tema_foto": {"type": "string", "enum": TEMAS_FOTO, "description": "tema da foto de reserva, caso a foto original não possa ser usada"},
         "cidade_do_fato": {"type": "string", "description": "cidade onde o fato aconteceu, exatamente como no texto original (ex.: São Carlos, Araraquara, Corumbataí)"},
     }, "required": ["aprovada", "motivo"]},
@@ -311,6 +311,7 @@ tema_foto: policia só para crime, prisão ou ação policial; acidente de trân
 (serve para qualquer cidade); cidade, prefeitura,
 saude, educacao e emprego só para fatos em Araraquara; fato de outra cidade = nenhum.
 NUNCA copie frases nem trechos do texto original: reescreva tudo com as suas palavras, no formato do Araraquara News (pirâmide invertida, linguagem de jornal local, serviço no fim). Texto copiado na íntegra é recusado.
+Não termine a matéria com rodapé ou chamada tipo "Quer mais informações? Acesse o site da Câmara", "site oficial", "leia mais no site" ou "para saber mais, acesse". Fonte e link só dentro do texto, quando for indispensável (ex.: link de inscrição, ingresso ou documento). Nunca mande o leitor para outro site no fim da matéria; o texto precisa estar completo sem isso.
 NUNCA copie o rodapé do site de origem (privacidade, cookies, "site de origem", "leia mais em") nem ponha link para o site de origem: o leitor fica no Araraquara News.
 A linha fina é obrigatória: uma ou duas frases completas (80 a 350 caracteres) com a informação mais útil que não coube no título. Entregue com a ferramenta entregar_materia."""
 

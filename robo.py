@@ -721,7 +721,7 @@ FERRAMENTA_REDATOR = {
             "motivo": {"type": "string"},
             "titulo": {"type": "string", "description": "até 60 caracteres, contando espaços"},
             "linha_fina": {"type": "string", "description": "até 350 caracteres"},
-            "corpo_html": {"type": "string", "description": "HTML só com h2, p, strong e, se houver, a href dos links úteis; formato de matéria jornalística, sem perguntas e respostas e sem intertítulo em forma de pergunta; sem parágrafo de crédito ao site de origem"},
+            "corpo_html": {"type": "string", "description": "HTML só com h2, p, strong e, se houver, a href dos links úteis; formato de matéria jornalística, sem perguntas e respostas e sem intertítulo em forma de pergunta; sem parágrafo de crédito ao site de origem; sem rodapé de \"mais informações\" nem chamada para outro site"},
             "palavras_chave": {"type": "array", "items": {"type": "string"}, "description": "3 a 5 assuntos curtos (1 a 3 palavras, até 4 se for nome próprio), do tipo que vira tag, tirados do próprio corpo e escritos exatamente como aparecem nele"},
             "hashtags": {"type": "array", "items": {"type": "string"}, "description": "3 a 6, sem espaços, começando com #"},
             "pessoa_principal": {"type": "string", "description": "nome completo da pessoa de quem a matéria trata, se for sobre uma pessoa específica; senão, vazio"},
@@ -789,7 +789,7 @@ Antes de entregar, confira os limites: título até 60 caracteres, linha fina at
 Formato de jornal: pirâmide invertida, sem bloco de perguntas e respostas e sem intertítulo em forma de pergunta; intertítulos curtos e afirmativos só em matérias longas.
 Se o pedido vier marcado com [FONTE ÁFRICA], siga a seção "Notícias da África e do mundo" da linha editorial: não recuse por falta de recorte racial.
 As palavras-chave precisam estar escritas no corpo exatamente como na lista.
-Entregue o resultado usando a ferramenta entregar_materia. O corpo_html não leva parágrafo de crédito ao site de origem.
+Entregue o resultado usando a ferramenta entregar_materia. O corpo_html não leva parágrafo de crédito ao site de origem. Não termine a matéria com rodapé ou chamada tipo "Quer mais informações? Acesse o site da Câmara", "site oficial", "leia mais no site" ou "para saber mais, acesse". Fonte e link só dentro do texto, quando for indispensável (ex.: link de inscrição, ingresso ou documento). Nunca mande o leitor para outro site no fim da matéria; o texto precisa estar completo sem isso.
 Se "aprovada" for false, os demais campos podem ficar vazios.
 """
 
