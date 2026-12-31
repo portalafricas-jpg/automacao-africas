@@ -922,5 +922,49 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Artigo de opinião/coluna sobre gestão empresarial, não é notícia."
+ },
+ {
+  "hora": "03:24",
+  "fonte": "Busca - Cátia Damasceno",
+  "titulo": "“Explode”: o impacto do famoso bordão de Janones na campanha eleitoral",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWaUFaZDU0THBUWUlEcDFfNmR0V0ROcmpsOVZMQjVOMWtZY2pCSlc2OFJTZ2JQRmtOMEZtQkdqcG4yV0hGTFhiOXBYM3FMQ0ZVRE1haEYzSlpkOEdxT2JUd0I5MG5DTEtuZjgwWWZvUmdEUGc?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Bordão de político em campanha eleitoral; sem relação com a temática racial."
+ },
+ {
+  "hora": "03:24",
+  "fonte": "O País (Angola)",
+  "titulo": "ONU condena ataque dos EUA a Cuba",
+  "link": "https://opais.ao/mundo/onu-condena-ataque-dos-eua-a-cuba/",
+  "categoria": "mundo",
+  "prioridade": "alta",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Notícia internacional de interesse do leitor que acompanha a África e a diáspora; condenação da ONU a ataque dos EUA a Cuba, sem ligação direta com o Brasil."
+ },
+ {
+  "hora": "03:24",
+  "fonte": "O País (Angola)",
+  "titulo": "Ataques atingem dois petroleiros no estreito de Ormuz",
+  "link": "https://opais.ao/mundo/ataques-atingem-dois-petroleiros-no-estreito-de-ormuz/",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Ataques a petroleiros no Golfo, sem relação com a África negra, a diáspora ou a temática racial; fica abaixo do limiar."
+ },
+ {
+  "hora": "03:24",
+  "fonte": "O País (Angola)",
+  "titulo": "OGE 2027: 37,34 biliões de kwanzas à prova das necessidades dos angolanos",
+  "link": "https://opais.ao/economia/oge-2027-3734-bilioes-de-kwanzas-a-prova-das-necessidades-dos-angolanos/",
+  "categoria": "mundo",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Orçamento Geral do Estado de Angola (país de língua portuguesa) com impacto sobre educação, saúde e emprego da população."
  }
 ]
