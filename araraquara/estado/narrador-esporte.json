@@ -40,7 +40,7 @@
       "legenda": null,
       "redes": {
         "stories": "18113487665353071",
-        "reels": "erro: legenda do Claude indisponível (Claude falhou (StopIteration))"
+        "reels": "erro: open() got an unexpected keyword argument 'metadata_errors'"
       }
     }
   },
