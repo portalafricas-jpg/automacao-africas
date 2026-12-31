@@ -482,5 +482,38 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Doação de empresário com ação de influenciadora, sem relação com a temática racial."
+ },
+ {
+  "hora": "01:42",
+  "fonte": "Busca - Diógenes",
+  "titulo": "Diógenes será sepultado no mesmo cemitério que Pelé; acidente ocorreu na data da morte do Rei",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY2VWaE51bW5MZVpiTEVhVGNKQWZxYjRHVGRjY3BIbVJzc1p1akZVTXJhX09lWTg3UUZQa0F4UG0tSVZyclFDcFpZRkxVZ0pxLXFVYkN3aVBSV2NrWlZaa1RwemthUndvRkJ1ZGl3eXRNUGdVVUZncDlERE1SNTJyWG1tdzB5MDhXNklUNXJhNFhWbGpQZmJUWXg3WGRsVGRCckRFYUlDUnkxTnAyMXAwVHZvSWhBOG5Ib1ZWdmktbUFDdWphMm5lTVJJY3dDTG5wbmpRSzJiQ09tcE1ScFZ4aTFIRlJ0V2hKXzJz0gH6AUFVX3lxTE9QQXplQzBuaHRtNGwzNkJfUkVNQUhrd1FIQ05DUVFadHprdDlsMXBZMll3MUs3VnpRa01KcHp3NkNZX1pQTEgzYzhNOFAzeWJZbXRmc2lRdnZGeTBHZEExSHJoakpGYjN5OWtIOUs3QldWcE9WX0FTYlI2dGV4SlVyRWEyV2ZDZjFSM3FVUUotSUl4Mk1ZaUdWMzlDbUhGXzl6azRoRFFrMC1iUU9ZdTFyUHNkN0ZOME93SlRYcEtfa2NtYkh5ZGFFZ0hNenBiNHJtXzdycXc2c3N1ZGstczZPWW5ScFJSSlRtQXJ1NC1VMkF1amxoeVU5QUE?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "breaking",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Morte de goleiro negro do Santos (figura pública sabidamente negra, conforme caso urgente), acidente grave com atleta; a notícia é sobre o sepultamento e a data do acidente, mas trata do desdobramento da tragédia. Conferir: é matéria de desdobramento do acidente que já é cobertura do portal (Diógenes encontrado morto e mãe/filho em Búzios), então tratar como repetida em relação ao fato principal."
+ },
+ {
+  "hora": "01:42",
+  "fonte": "Busca - Milton Cunha",
+  "titulo": "Haroldo Enéas, o homem que transformou a festa em solidariedade",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1pJYkNTdFJnSG5zWFFuSk8xbEY1R3d4SHBWUk11a1JBR2k5QUJDZUlUVEl0SlFqbmZ5aS1Tb1FvczJzR25KNlhwdVZWa2lVOFJXNWpuR0I2WGlOU0dkWmhVZ19qT08zTzMydmV6TUJPUExySmNCbTNxX28yNV9GZXg0WlZfR3MzTkpYMWFNZERzOWFRVk1sbXZ5UzRLdHBpeTR4clNnQ29hNTM4eGpBOVQ2R3rSAboBQVVfeXFMTmZmWW9NTXFMQmZTQzhHNWtsZWJJSG9TR2NUdVhKLS12UXlyc0tWa0pCcFVzT05FWnJPTUc0N0hMUUMxUElBWVNTak9LMEp2RnQ3bGZkTzU5LTVnNW8zUUQ1c25FcS1Bbmp2RGQ1RmZQSDRTcVBPdXFTanJsNGZ3VHc2S2Y2bDlwcmltRDR3bFFfcnU2V3J6OUZuWktNMmg3R3RsXzc5Mll0SmotS19lSkJGYjdFSGxHS3Fn?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Texto opinativo/perfil de homenagem sem fato novo claro sobre a população negra; fora do filtro de notícia e sem fato relevante para a Agenda Preta."
+ },
+ {
+  "hora": "01:43",
+  "fonte": "Busca - Diógenes",
+  "titulo": "Diógenes será sepultado no mesmo cemitério que Pelé; acidente ocorreu na data da morte do Rei",
+  "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/31/diogenes-sera-sepultado-no-mesmo-cemiterio-que-pele-acidente-ocorreu-na-data-da-morte-do-rei.ghtml",
+  "categoria": "protagonista",
+  "prioridade": "breaking",
+  "nota": 9,
+  "destino": "repetida",
+  "detalhe": "mesmo fato já publicado: Goleiro Diógenes é encontrado morto após acidente"
  }
 ]
