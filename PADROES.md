@@ -121,7 +121,7 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 **Matéria com várias fotos (Washington, 31/12/2026):** usa todas as fotos. Cada foto ocupa uma tela. A foto de capa (tela 1) pode voltar na tela 2, e assim por diante, porque a capa dura só um instante. A narração e o texto ficam mais longos para dar tempo de passar todas as fotos.
 
 **Um formato por conteúdo (Washington, 31/12/2026):** cada matéria ou agenda sai em um só formato: Reels ou carrossel. Os formatos atuais são carrossel, Reels e stories. Não sai carrossel e Reels da mesma coisa.
-- **Reels narrado (por enquanto):** só matéria de alerta, e toda agenda (agenda cultural, agenda esportiva, cinema). Matéria principal que não é alerta não vira Reels por enquanto. A agenda vira um vídeo com cinco ou seis itens, uma foto ou cartaz por item e uma frase curta por evento.
+- **Reels narrado:** matéria de alerta, urgente, polícia, acidente, esporte, serviço e cultura, com fato e foto boa, e toda agenda (agenda cultural, agenda esportiva, cinema). Falecimento e matérias da prefeitura ficam em carrossel. A agenda vira um vídeo com cinco ou seis itens, uma foto ou cartaz por item e uma frase curta por evento.
 - **Carrossel:** continua para o que já sai em carrossel hoje (velório, cartaz de filme e as peças de foto e app). Carrossel não tem envelope.
 - **Demais matérias:** carrossel (sem post simples: post não é formato).
 - **Stories:** continuam como estão.
@@ -135,4 +135,4 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 - **Feminina:** cultura, entretenimento e política.
 - **Masculina:** acidente, esporte e polícia.
 
-**Teste de uma semana (Washington, 31/12/2026):** o critério de alerta fica como está (título com urgente, "agora:", ao vivo, interditado, incêndio, acidente grave, morre ou morte). Durante a semana de teste, de 31/12/2026 a 7/1/2027, as matérias de cultura também viram Reels, além de alerta e agenda. Depois da semana, o Washington decide se fica.
+**Critério de Reels (Washington, 31/12/2026):** vira Reels a matéria de alerta, urgente, polícia, acidente, esporte, serviço e cultura, com fato e foto boa, mais toda agenda. Continua em carrossel, como antes: falecimento, matérias da prefeitura com banner, post inteiro ou texto. Esse critério vale como está, sem o marcador de palavras do título.
