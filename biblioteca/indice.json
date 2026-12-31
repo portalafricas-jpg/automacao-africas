@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 11:10",
+ "atualizado_em": "31/12/2026 11:43",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4464,6 +4464,16 @@
      "credito": "Divulgação",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Xanddy anuncia agenda de verão e Carnaval 2027",
+     "titulo_original": "Xanddy relembra 2026 com bodas de prata, casamento do filho e conquistas na carreira",
+     "link": "https://aloalobahia.com/noticias/2026/12/31/xanddy-relembra-2026-com-bodas-de-prata-casamento-do-filho-e-conquistas-na-carreira/",
+     "status": "a conferir",
+     "url": "https://aloalobahia.com/wp-content/uploads/2026/12/SaveClip.App_814754704_18627966250024769_7420762632639088535_n-2.jpg",
+     "credito": "Reprodução/Alô Alô Bahia",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   },
