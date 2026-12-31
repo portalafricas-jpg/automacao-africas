@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 08:09",
+ "atualizado_em": "31/12/2026 08:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2024,6 +2024,16 @@
      "credito": "Divulgação",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Ivete Sangalo comanda contagem na Virada",
+     "titulo_original": "Ivete Sangalo lidera contagem regressiva no Festival Virada",
+     "link": "https://n1n.com.br/cultura-e-lazer/124217/salvador-ivete-sangalo-lidera-contagem-regressiva-festival-virada/",
+     "status": "conferida",
+     "url": "https://n1n.com.br/wp-content/uploads/2026/12/ivete-sangalo-lidera-contagem-regressiva-no-festival-vir-1798715989115.webp",
+     "credito": "Bruno Concha/Secom PMS",
+     "conferida_em": "31/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
