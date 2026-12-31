@@ -16,7 +16,7 @@ Modelo aprovado: campanhas/expo/2026-12-02 (capa c1.jpg e stories).
 Vale para TODO vídeo do Áfricas Play (Reels, Short, campanha, evento, vídeo enviado pelo Washington), feito por robô ou por conversa do Claude.
 
 1. O final usa SEMPRE a tela final padrão do Radar (hyperframes_radar.py, tela "c-final"): fundo #0e0e0e, faixa amarela #ffcc00 no alto (14 px), logo AP_500_140_negativo.png (esquerda, 420 px de largura, a 300 px do topo), letra Poppins, botões Google Play e App Store em preto com borda #c8c8c8.
-2. Instagram e Facebook: "[pergunta do assunto]" + "Comente" + "APP" (amarelo, gigante) + "Receba os links no direct."
+2. Tela final do Áfricas (validada pelo Washington em 31/12/2026): fundo preto, logo africasPLAY no alto à esquerda, "Quer saber mais?" + "Comente" + "APP" (amarelo, gigante) + "O link chega no seu direct.", e os botões DISPONÍVEL NO Google Play e BAIXAR NA App Store fixos embaixo, em linha. Araraquara News: mesmo modelo, com o logo do jornal e o APP em vermelho. Nunca "Escreva APP". Só troca o logo e a cor do APP.
 3. YouTube Shorts (link na descrição não é clicável): "[assunto] no" + "APP" (amarelo, 330 px) + "Áfricas Play". Por isso Reels e Short saem em DOIS arquivos diferentes.
 4. Vídeo com "Comente APP" precisa entrar no robô Comente APP. Vídeos de campanha entram sozinhos desde 03/12/2026 (campanha.py grava tipo "reels_campanha"; o direct manda "Baixar o app" e "Seguir o Áfricas", com o texto do campo "direct" do plano.json).
 5. Vinheta de abertura (curta, para abrir outros vídeos): termina só com o logo no fundo padrão, sem chamada.
