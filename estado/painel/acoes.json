@@ -433,5 +433,15 @@
   "situacao": "ok",
   "detalhe": "automático: aprovada em ancestralidade: vai ao ar no site por volta das 17h08 (materias/2026-12-29-campanha-pela-memoria-de-tata-tancredo-chega-a-copacabana.json)",
   "em": "29/12/2026 16:38"
+ },
+ {
+  "id": "auto-kaline-rabelo-e-lincoln-senna-lancam-clipe-de-movimento-do",
+  "acao": "aprovar",
+  "alvo": {
+   "arquivo": "materias/prontas/kaline-rabelo-e-lincoln-senna-lancam-clipe-de-movimento-do.json"
+  },
+  "situacao": "ok",
+  "detalhe": "automático: aprovada em cultura: vai ao ar no site por volta das 13h23 (materias/2026-12-31-kaline-rabelo-e-lincoln-senna-lancam-clipe-de-movimento-do.json)",
+  "em": "31/12/2026 12:53"
  }
 ]
