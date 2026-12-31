@@ -1,6 +1,6 @@
 {
- "vez": "2026-12-31 18",
- "ultima": "2026-12-31T19:49:18.986885-03:00",
+ "vez": "2026-12-31 20",
+ "ultima": "2026-12-31T20:04:16.274568-03:00",
  "vistos": [
   "https://www.lance.com.br/palmeiras/irmao-de-goleiro-do-santos-jovem-da-base-do-palmeiras-sobrevive-a-acidente-de-lancha-em-buzios.html",
   "https://www.otempo.com.br/tempo/2026/12/30/onda-de-calor-pressiona-quase-2-mil-cidades-em-15-estados-sob-alerta-vermelho-ate-segunda-4",
@@ -378,7 +378,9 @@
   "https://esporte.ig.com.br/parceiros/jogada10/2026-12-31/ganso-se-despede-do-fluminense-com-declaracao-de-amor-ao-tricolor.html",
   "https://esporte.ig.com.br/futebol/2026-12-31/ganso-publica-video-de-despedida-e-agradece-ao-fluminense.html",
   "https://esporte.ig.com.br/parceiros/jogada10/2026-12-31/gui-negao-quer-deixar-o-corinthians--mas-descarta-acionar-clube-na-justica.html",
-  "https://esporte.ig.com.br/parceiros/jogada10/2026-12-31/marinheiro-alertou-sobre-mar-agitado-antes-de-tragedia---sentenca-de-morte-.html"
+  "https://esporte.ig.com.br/parceiros/jogada10/2026-12-31/marinheiro-alertou-sobre-mar-agitado-antes-de-tragedia---sentenca-de-morte-.html",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZTl1SGYxRjdoV2RmMnlfRFR4MTRPVkpNNDlmM0hYMmZtcTEtSnZNMi1pWDF6NzBWSUM1b3Q3OFRFTk9PaC1UdlNGVUNYSlpGUlJfNzJfU3VHbEM1ak5QVFpGMEp0NGVibk5nUTVoWUg4Mkk2SzVrekd6UTZZXzFycGJNWjB5SUoyUGlmX2JPcUlRVnFBb3c3TW9xZWxDX0xzNVBrZVdNbw?oc=5",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUEzMjdwOWJsMFE1WjNSLU1hZ2VzclJEcHdtNzZqQ2RHS1hiTHUtQ2VKNHBXS2dKME1xVlQ2OENoNzdUS2YyQmFsV05uZ2VJMVpsNDMta19oTWZFNzlBd0hBRnBqZWFXbHN3MTR3QTJZcmFNU09nT0E1WXVuVVZGT0w2Q3JGYl90QWtvR284Yk1PT1NFSWdjSVoyMUgwdTjSAaQBQVVfeXFMUDQ5ajU4WVRUMnRQXzZLODhqb0VLYWduNDRuQ1NFbllDZElWT25vSzBkd2VIOVl0UXZscXMweGVRcDlSdTlqZExQc1NzM29IT1M0YzE5bkowNk9GckxNVTc5Z3JFTklZS0pxbDFCOVZhbjRNTGF4cF82SkpvaW8ta2tmZ0FPODJqTDZIMDRTRm5EMFNkbkhFWWVxeTlNTDFBY0hLRG4?oc=5"
  ],
  "painel": [
   {
@@ -585,6 +587,18 @@
     "cache_creation_input_tokens": 5491,
     "cache_read_input_tokens": 0,
     "output_tokens": 188
+   }
+  },
+  {
+   "em": "2026-12-31T20:04-03:00",
+   "revistas": 2,
+   "voltaram": [],
+   "painel": 0,
+   "uso": {
+    "input_tokens": 2848,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5491,
+    "output_tokens": 183
    }
   }
  ]
