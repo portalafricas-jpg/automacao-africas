@@ -246,6 +246,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - material-evento.yml: Material de evento - baixar do Drive e gerar prévias (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - material-publicar.yml: Enviar material - publicar Worker (acionado sob demanda ou pelo cron-job.org). Chaves: CLOUDFLARE_API_TOKEN, MATERIAL_CHAVE
 - metricas.yml: Resultados das redes (agendado (UTC): 0 10 * * *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
+- narracao-15s.yml: Narração 15s (só gera áudio) (acionado sob demanda ou pelo cron-job.org)
 - narracao-livre.yml: Narração livre (texto sob pedido, só gera áudio) (acionado sob demanda ou pelo cron-job.org)
 - natal-fotos.yml: Buscar fotos de árvore de Natal (grátis) (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
 - natal-post.yml: Publicar post de Feliz Natal (feed) (agendado (UTC): 0 9 25 12 *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
