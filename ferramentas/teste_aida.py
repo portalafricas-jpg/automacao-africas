@@ -140,7 +140,9 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         frente = img.resize((larg, alt), Image.LANCZOS)
         # foto horizontal sempre na metade de cima (encostada na linha do meio); texto na metade de baixo
         y0 = max(0, H // 2 - alt)
-        blur.paste(frente, (0, y0))
+        alt_c = alt
+        if modelo != "C":
+            blur.paste(frente, (0, y0))
         blur.save(base)
         t_pos = (60, H // 2 + 20)
         leg_y = 1560
@@ -158,6 +160,10 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
     idx_cam = 3  # entradas: base, titulo, audio, camadas da tela final, legendas
     for c in camadas:
         cmd += ["-loop", "1", "-t", str(duracao), "-i", c[0]]
+    pan = modelo == "C"
+    if pan:
+        cmd += ["-loop", "1", "-t", str(duracao), "-i", foto]
+    idx_foto = 3 + len(camadas)
     filtro = []
     # zoom lento na foto (modelo A) e na composição (modelo B)
     zoom = "min(zoom+0.0006,1.10)" if modelo == "A" else "min(zoom+0.0003,1.05)"
@@ -165,11 +171,18 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
                   f"format=rgba[bg]")
     filtro.append("[1:v]format=rgba[tit]")
     atual = "[bg]"
+    if pan:
+        T0, T1 = 3.0, max(4.0, ts)
+        filtro.append(f"[{idx_foto}:v]zoompan=z='1.35':d=1:"
+                      f"x='(iw-iw/zoom)*clip((on/{FPS}-{T0})/({T1:.2f}-{T0}),0,1)':"
+                      f"y='(ih-ih/zoom)/2':s={W}x{alt_c}:fps={FPS},format=rgba[ph]")
+        filtro.append(f"{atual}[ph]overlay=0:{y0}[bgp]")
+        atual = "[bgp]"
     filtro.append(f"{atual}[tit]overlay={t_pos[0]}:{t_pos[1]}:enable='lt(t,{TITULO_S})'[v0]")
     atual = "[v0]"
     for i, (b, yv, ig, fg, ws, we) in enumerate(legs):
         cmd += ["-i", b, "-i", yv]
-        idx_b = 3 + len(camadas) + 2 * i
+        idx_b = 3 + len(camadas) + (1 if pan else 0) + 2 * i
         idx_y = idx_b + 1
         filtro.append(f"[{idx_b}:v]format=rgba[lb{i}]")
         filtro.append(f"[{idx_y}:v]format=rgba[ly{i}]")
@@ -242,7 +255,7 @@ def main():
     duracao = round(dur_narr + 1.5, 2)
     audio_ret = os.path.join(a.saida, "narracao-direto.mp3")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(RESPIRO), "-i", a.audio, "-t", str(duracao), audio_ret], check=True)
-    for modelo, nome in (("A", "reels-A-vertical-preenchido"), ("B", "reels-B-foto-horizontal")):
+    for modelo, nome in (("A", "reels-A-vertical-preenchido"), ("B", "reels-B-foto-horizontal"), ("C", "reels-C-foto-horizontal-camera")):
         for quadro, rotulo in ((1.5, "1-capa"), (8.0, "2-narracao"), (round(duracao - 1.5, 2), "3-final")):
             arq = f"{nome}-{rotulo}.png"
             video(modelo, a.foto, audio_ret, falas, a.titulo, a.tag, os.path.join(a.saida, arq), duracao, quadro)
