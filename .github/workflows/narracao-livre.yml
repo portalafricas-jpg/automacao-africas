@@ -5,6 +5,10 @@ on:
       texto:
         description: "Texto a narrar (sem siglas, números por extenso)"
         required: true
+      voz:
+        description: "feminina ou masculina"
+        required: false
+        default: "feminina"
 permissions:
   contents: write
 jobs:
@@ -24,9 +28,12 @@ jobs:
       - name: Gravar o texto recebido
         env:
           TEXTO: ${{ inputs.texto }}
+          VOZ: ${{ inputs.voz }}
         run: printf '%s' "$TEXTO" > narracao-livre/texto.txt
       - name: Gerar a narração
         run: python narracao-livre/gerar.py
+        env:
+          VOZ: ${{ inputs.voz }}
       - name: Guardar o áudio num ramo separado (narracao-livre-saida)
         run: |
           git config user.name "Robô Áfricas"; git config user.email "robo@africas.com.br"

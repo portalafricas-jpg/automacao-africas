@@ -8,7 +8,9 @@ bruto = open("narracao-livre/texto.txt", encoding="utf-8").read().strip()
 frases = [f.strip() for f in bruto.split("|") if f.strip()]
 if not frases:
     sys.exit("PARADO: texto vazio.")
-descricao = "Mulher brasileira adulta, voz clara e confiante de apresentadora de telejornal, sotaque do Brasil"
+DESC_F = "Mulher brasileira adulta, voz clara e confiante de apresentadora de telejornal, sotaque do Brasil"
+DESC_M = "Homem brasileiro adulto, voz grave e calorosa de locutor de rádio, sotaque do Brasil, ritmo firme"
+descricao = DESC_M if os.environ.get("VOZ", "feminina") == "masculina" else DESC_F
 
 from voxcpm import VoxCPM
 modelo = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
