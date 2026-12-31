@@ -134,17 +134,17 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
             blur = Image.blend(cover(img, W, H), Image.new("RGB", (W, H), (0, 0, 0)), 0.6)
         else:
             blur = cover(img, W, H).filter(ImageFilter.GaussianBlur(14))
-            blur = Image.blend(blur, Image.new("RGB", (W, H), (0, 0, 0)), 0.25)
+            blur = Image.blend(blur, Image.new("RGB", (W, H), (0, 0, 0)), 0.10)
         larg = W
         alt = int(img.height * larg / img.width)
         frente = img.resize((larg, alt), Image.LANCZOS)
-        # foto horizontal sempre na metade de cima (encostada na linha do meio); texto na metade de baixo
-        y0 = max(0, H // 2 - alt)
+        # foto horizontal centralizada na tela; título no alto; legenda embaixo
+        y0 = max(0, (H - alt) // 2)
         alt_c = alt
         if modelo != "C":
             blur.paste(frente, (0, y0))
         blur.save(base)
-        t_pos = (60, H // 2 + 20)
+        t_pos = (60, 170)
         leg_y = 1560
     tit = bloco_titulo(titulo, tag)
     tit_arq = os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), f"tit_{modelo}.png")
@@ -162,20 +162,23 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         cmd += ["-loop", "1", "-t", str(duracao), "-i", c[0]]
     pan = modelo == "C"
     if pan:
-        cmd += ["-loop", "1", "-t", str(duracao), "-i", foto]
+        cmd += ["-loop", "1", "-t", str(duracao), "-i", foto]  # foto original, para ampliar com nitidez
     idx_foto = 3 + len(camadas)
     filtro = []
     # zoom lento na foto (modelo A) e na composição (modelo B)
-    zoom = "min(zoom+0.0006,1.10)" if modelo == "A" else "min(zoom+0.0003,1.05)"
+    zoom = f"1+0.12*min(on/{FPS}/{duracao:.2f},1)" if modelo == "A" else "min(zoom+0.0003,1.05)"
     filtro.append(f"[0:v]zoompan=z='{zoom}':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS},"
                   f"format=rgba[bg]")
     filtro.append("[1:v]format=rgba[tit]")
     atual = "[bg]"
     if pan:
         T0, T1 = 3.0, max(4.0, ts)
-        zmax = 2.0 if Image.open(foto).width >= 1600 else 1.5
-        filtro.append(f"[{idx_foto}:v]zoompan=z='{zmax}':d=1:"
-                      f"x='(iw-iw/zoom)*clip((on/{FPS}-{T0})/({T1:.2f}-{T0}),0,1)':"
+        # zoom máximo = quanto a foto aguenta sem estourar a nitidez (largura original / largura da tela)
+        zmax = min(2.0, max(1.03, img.width / W))
+        p = f"clip((on/{FPS}-{T0})/({T1:.2f}-{T0}),0,1)"
+        zexp = f"1+0.03*clip(on/{FPS}/{T0},0,1)+({zmax:.3f}-1.03)*{p}"
+        filtro.append(f"[{idx_foto}:v]zoompan=z='{zexp}':d=1:"
+                      f"x='(iw-iw/zoom)*{p}':"
                       f"y='(ih-ih/zoom)/2':s={W}x{alt_c}:fps={FPS},format=rgba[ph]")
         filtro.append(f"{atual}[ph]overlay=0:{y0}[bgp]")
         atual = "[bgp]"
