@@ -138,10 +138,12 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         larg = W
         alt = int(img.height * larg / img.width)
         frente = img.resize((larg, alt), Image.LANCZOS)
-        blur.paste(frente, (0, 300))
+        # foto horizontal sempre na metade de cima (encostada na linha do meio); texto na metade de baixo
+        y0 = max(0, H // 2 - alt)
+        blur.paste(frente, (0, y0))
         blur.save(base)
-        t_pos = (60, 300 + alt + 40)
-        leg_y = 300 + alt + 520
+        t_pos = (60, H // 2 + 20)
+        leg_y = 1560
     tit = bloco_titulo(titulo, tag)
     tit_arq = os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), f"tit_{modelo}.png")
     tit.save(tit_arq)
