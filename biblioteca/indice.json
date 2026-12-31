@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 07:12",
+ "atualizado_em": "31/12/2026 07:54",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5147,6 +5147,22 @@
      "credito": "Reprodução/X @tzdacoronel",
      "conferida_em": "31/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "jotta-r": {
+   "nome": "JOTTA R",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "JOTTA R faz show de Réveillon em Maricá",
+     "titulo_original": "JOTTA R encerra 2026 nos palcos e aposta no afrobeat para 2027",
+     "link": "https://www.agitossp.com.br/jotta-r-encerra-2026-nos-palcos-e-aposta-no-afrobeat-para-2027/",
+     "status": "conferida",
+     "url": "https://i0.wp.com/www.agitossp.com.br/wp-content/uploads/2026/12/image_editor_output_image-1091925394-1798665526814-scaled.jpg",
+     "credito": "Reprodução/AGITOSSP",
+     "conferida_em": "31/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   }
