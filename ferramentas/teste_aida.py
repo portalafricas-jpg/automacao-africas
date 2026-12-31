@@ -193,9 +193,11 @@ def camadas_final(tela, pasta, ts, te):
     base = os.path.join(pasta, "final-base.png")
     fundo.save(base)
     # blocos da tela (recortes da arte aprovada): logo, pergunta, Comente, APP, link, lojas
-    blocos = [("logo", (60, 110, 520, 270)), ("pergunta", (60, 340, 1020, 430)),
-              ("comente", (60, 430, 900, 590)), ("app", (60, 590, 900, 840)),
-              ("link", (60, 850, 1020, 920)), ("lojas", (60, 990, 1020, 1140))]
+    blocos = [("logo", (60, 110, 540, 300)), ("pergunta", (60, 300, 1020, 510)),
+              ("comente", (60, 510, 1020, 740)), ("app", (60, 740, 1020, 1070)),
+              ("link", (60, 1070, 1020, 1170)), ("lojas", (60, 1170, 1020, 1340))]
+    frases = ["logo", "pergunta", "comente", "app", "link", "lojas"]
+    pesos = [0.5, 1.6, 1.4, 1.6, 2.0, 1.2]
     # momentos: proporcional ao número de caracteres da fala de fechamento
     frases = ["logo", "pergunta", "comente", "app", "link", "lojas"]
     pesos = [0.5, 1.6, 1.4, 1.6, 2.0, 1.2]
