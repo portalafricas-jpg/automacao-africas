@@ -4,6 +4,7 @@
 import argparse
 import json
 import os
+import re
 import sys
 import urllib.request
 
@@ -30,25 +31,36 @@ def salvar_estado(estado):
     json.dump(estado, open(ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 
+def _campo(it, *nomes):
+    """Mesmo jeito do robô das redes (araraquara/redes_an.py): regex, sem XML estrito."""
+    import html
+    for n in nomes:
+        m = re.search(rf"<{n}[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{n}>", it, re.S)
+        if m and m.group(1).strip():
+            return html.unescape(m.group(1).strip())
+    return ""
+
+
+def _atributo(it, tag, attr="url"):
+    import html
+    m = re.search(rf"<{tag}[^>]*\b{attr}=\"([^\"]+)\"", it)
+    return html.unescape(m.group(1)) if m else ""
+
+
 def itens_do_site():
     """Lê o RSS geral do site (o mesmo que o robô das redes usa)."""
-    import xml.etree.ElementTree as ET
     dados = urllib.request.urlopen(urllib.request.Request(RSS, headers={"User-Agent": "Mozilla/5.0"}), timeout=40).read()
-    arvore = ET.fromstring(dados)
+    x = dados.decode("utf-8", "replace")
     itens = []
-    for it in arvore.iter("item"):
-        titulo = (it.findtext("title") or "").strip()
-        link = (it.findtext("link") or "").strip()
-        cat = (it.findtext("category") or "").strip().lower()
-        resumo = (it.findtext("description") or "").strip()
-        foto = ""
-        for el in it:
-            if el.tag.endswith("content") and el.get("url"):
-                foto = el.get("url")
-                break
-            if el.tag == "enclosure" and el.get("url"):
-                foto = el.get("url")
-        itens.append({"titulo": titulo, "link": link, "categoria": cat, "resumo": resumo, "foto": foto})
+    for it in re.findall(r"<item>(.*?)</item>", x, re.S):
+        conteudo = _campo(it, "content:encoded")
+        imgs = re.findall(r"<img[^>]+src=\"([^\"]+)\"", conteudo)
+        itens.append({
+            "titulo": _campo(it, "title"), "link": _campo(it, "link"),
+            "categoria": _campo(it, "category").lower(),
+            "resumo": re.sub(r"<[^>]+>", " ", _campo(it, "description")).strip(),
+            "foto": _atributo(it, "media:content") or _atributo(it, "enclosure") or (imgs[0] if imgs else ""),
+        })
     return itens
 
 
