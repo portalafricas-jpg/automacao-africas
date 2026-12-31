@@ -280,6 +280,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - temas.yml: Memória por tema (atualização diária) (agendado (UTC): 20 8 * * *). Chaves: ANTHROPIC_API_KEY
 - tempo-fotos.yml: tempo-fotos (acionado sob demanda ou pelo cron-job.org). Chaves: UNSPLASH_ACCESS_KEY
 - testar-fontes.yml: Testar fontes (acionado sob demanda ou pelo cron-job.org)
+- teste-aida.yml: Teste AIDA (Reels em dois modelos, não publica) (acionado sob demanda ou pelo cron-job.org)
 - teste-catalogo-quadros.yml: Quadros de efeitos do catálogo HyperFrames (só gera, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
 - teste-contas-meta.yml: Teste das contas da Meta (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: META_PAGE_TOKEN, META_USER_TOKEN
 - teste-direct.yml: Teste do direct com botões (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN
