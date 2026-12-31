@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 17:39",
+ "atualizado_em": "31/12/2026 17:54",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5327,10 +5327,11 @@
      "origem": "Queensbridge homenageia Tragedy Khadafi",
      "titulo_original": "Queensbridge homenageia Tragedy Khadafi e streaming sobe 75% após morte",
      "link": "https://www.jornaldorap.com.br/rap-internacional/queensbridge-homenagem-tragedy-khadafi-streaming/",
-     "status": "a conferir",
+     "status": "não abre",
      "url": "https://www.jornaldorap.com.br/wp-content/uploads/2026/12/Queensbridge-scaled.jpeg",
      "credito": "Divulgação",
-     "falhas": 2
+     "falhas": 3,
+     "conferida_em": "31/12/2026"
     }
    ]
   }
