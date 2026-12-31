@@ -91,3 +91,7 @@ Cada tema tem o que está pronto, como se faz, as decisões do Washington e o qu
 - Todo dia 25 de dezembro, às 06h (Brasília), o robô `natal-post.yml` publica o post de Feliz Natal no Instagram do Áfricas Play e do Araraquara News (`ferramentas/natal_post.py`, imagens em `natal-stories/`). Os stories de Natal não se repetem sozinhos (só o post).
 - Em 2026 o Facebook do Araraquara News ficou bloqueado pela Meta (erro 368); o post do Facebook fica para quando a limitação passar.
 - Android do Araraquara News (Google Play): `app-an/RELATORIO-ANDROID.md`.
+
+## Regras de texto (registrado em 31/12/2026, pedido do Washington)
+- Toda matéria: sem rodapé de "mais informações", "site oficial" ou "leia mais" no fim; fonte só no texto, quando indispensável (link de inscrição ou ingresso). Regra completa em `PADROES.md` (seção "Matéria sem rodapé"). Aplicada em `robo.py`, `araraquara/robo_an.py` e `ferramentas/triagem_auto.py`.
+- Memória do Claude: a regra também está em `/topics/redacao-regras.md` (arquivo mais recente). `/preferences.md` está lotado e não aceita mais linhas.
