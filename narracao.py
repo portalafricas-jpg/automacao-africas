@@ -12,6 +12,8 @@ import time
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
 VOZ_MODELO = os.path.join(PASTA, "vozes-padrao", "masculina.wav")
+VOZ_FEMININA = os.path.join(PASTA, "vozes-padrao", "feminina.wav")
+VOZES = {"masculina": VOZ_MODELO, "feminina": VOZ_FEMININA}
 TEXTO_MODELO = ("As escolas de samba do Grupo Especial do Rio de Janeiro apresentam minidesfiles na Cidade do Samba, "
                 "na Zona Portuária. A entrada é solidária: basta levar um quilo de alimento não perecível. "
                 "É a festa do samba, patrimônio da cultura negra brasileira, aberta para todo mundo.")
@@ -37,7 +39,7 @@ def duracao(arq):
                                 capture_output=True, text=True, check=True).stdout.strip())
 
 
-def _gravar(falas, pasta):
+def _gravar(falas, pasta, falas_voz=None):
     """Roda dentro do processo separado: grava cada fala com a voz copiada do modelo."""
     import soundfile as sf
     from voxcpm import VoxCPM
@@ -52,14 +54,17 @@ def _gravar(falas, pasta):
             except Exception:
                 pass
     if "prompt_wav_path" in codigo and "prompt_text" in codigo:
-        ref = {"prompt_wav_path": VOZ_MODELO, "prompt_text": TEXTO_MODELO}
+        ref_base = {"prompt_text": TEXTO_MODELO}
+        chave_voz = "prompt_wav_path"
     elif "reference_wav_path" in codigo:
-        ref = {"reference_wav_path": VOZ_MODELO}
+        ref_base = {}
+        chave_voz = "reference_wav_path"
     else:
         sys.exit("PARADO: o motor não tem como copiar a voz do modelo.")
-    if "reference_wav_path" in codigo:
-        ref["reference_wav_path"] = VOZ_MODELO
     for i, texto in enumerate(falas):
+        # cada fala pode trazer a voz: "masculina" (padrão) ou "feminina" (cultura e política)
+        voz = falas_voz[i] if falas_voz else "masculina"
+        ref = dict(ref_base, **{chave_voz: VOZES.get(voz, VOZ_MODELO)})
         wav = modelo.generate(text=texto, cfg_value=2.0, inference_timesteps=10, **ref)
         bruto = os.path.join(pasta, f"fala{i}-bruta.wav")
         sf.write(bruto, wav, taxa)
@@ -93,11 +98,11 @@ def avisar(motivo):
         log(f"Narração: aviso por e-mail não foi enviado ({e})")
 
 
-def gravar(falas, pasta, limite=LIMITE_VOZ):
+def gravar(falas, pasta, limite=LIMITE_VOZ, vozes=None):
     """Grava as falas num processo separado. Devolve a lista de arquivos ou None se falhar ou passar do limite."""
     os.makedirs(pasta, exist_ok=True)
     arq = os.path.join(pasta, "falas.json")
-    json.dump(falas, open(arq, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"falas": falas, "vozes": vozes} if vozes else falas, open(arq, "w", encoding="utf-8"), ensure_ascii=False)
     t0 = time.time()
     try:
         subprocess.run([sys.executable, os.path.abspath(__file__), "gravar", arq, pasta], check=True, timeout=limite)
@@ -194,4 +199,8 @@ def preparar(escolhidas, pasta, t_gancho, t_materia, t_final, atraso):
 
 
 if __name__ == "__main__" and len(sys.argv) == 4 and sys.argv[1] == "gravar":
-    _gravar(json.load(open(sys.argv[2], encoding="utf-8")), sys.argv[3])
+    _dados = json.load(open(sys.argv[2], encoding="utf-8"))
+    if isinstance(_dados, dict):
+        _gravar(_dados["falas"], sys.argv[3], _dados.get("vozes"))
+    else:
+        _gravar(_dados, sys.argv[3])
