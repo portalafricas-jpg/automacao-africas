@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 09:25",
+ "atualizado_em": "31/12/2026 09:55",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5216,6 +5216,22 @@
      "credito": "Reprodução/Diário do Nordeste",
      "conferida_em": "31/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "karoline-reboucas": {
+   "nome": "Karoline Rebouças",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Tocantins cria protocolo contra racismo em escolas",
+     "titulo_original": "Racismo nas escolas: Tocantins estabelece regras para acolher vítimas e encaminhar denúncias",
+     "link": "https://gazetadocerrado.com.br/educacao/racismo-nas-escolas-tocantins-estabelece-regras-para-acolher-vitimas-e-encaminhar-denuncias/",
+     "status": "a conferir",
+     "url": "https://uploads.gazetadocerrado.com.br/2026/12/Professores-em-aula-alunos-Escola-Bom-Jesus-Gurupi-TO-Fotos-Marcio-Vieira-318-1536x1024.jpg",
+     "credito": "Marcio Vieira/Governo do Tocantins",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }
