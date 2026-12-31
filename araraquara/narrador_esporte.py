@@ -67,31 +67,34 @@ def texto_da_narracao(m):
     return base + ". " + (m["resumo"][:200].rstrip(".") + "." if m["resumo"] else "")
 
 
-def publicar_item(m, legenda, story_url, ig, tok):
-    """Story (imagem) e Reels (vídeo narrado) da mesma matéria. Cada envio é independente."""
-    ficha = {}
-    if story_url:
-        try:
-            ficha["stories"] = R.ig_story(ig, tok, story_url)
-            log(f"   stories: publicado ({ficha['stories']})")
-        except Exception as e:
-            ficha["stories"] = f"erro: {str(e)[:150]}"
-            log(f"   stories: ERRO {e}")
-    else:
-        ficha["stories"] = "pendente: sem imagem"
-    if m["foto"]:
-        try:
-            pasta = tempfile.mkdtemp()
-            foto = baixar(m["foto"], os.path.join(pasta, "foto.jpg"))
-            video = gerar_auto.montar(m["titulo"], foto, texto_da_narracao(m), VOZ, TAG, os.path.join(pasta, "saida"))
-            ficha["reels"] = R.ig_filme(ig, tok, video, legenda, None)
-            log(f"   reels: publicado ({ficha['reels']})")
-        except Exception as e:
-            ficha["reels"] = f"erro: {str(e)[:150]}"
-            log(f"   reels: ERRO {e}")
-    else:
-        ficha["reels"] = "pendente: sem foto"
-    return ficha
+def legenda_da(m):
+    """Mesma legenda do Instagram do Araraquara News. Se o Claude falhar, tenta uma vez mais."""
+    textos, origem = R.chamadas(m)
+    if origem.startswith("Claude falhou"):
+        textos, origem = R.chamadas(m)
+    if origem.startswith("Claude falhou"):
+        return None, origem
+    return textos["instagram"], origem
+
+
+def reels(m, legenda, ig, tok):
+    """Reels com narração (voz masculina, tag ESPORTE). Devolve o id da mídia ou levanta erro."""
+    pasta = tempfile.mkdtemp()
+    foto = baixar(m["foto"], os.path.join(pasta, "foto.jpg"))
+    video = gerar_auto.montar(m["titulo"], foto, texto_da_narracao(m), VOZ, TAG, os.path.join(pasta, "saida"))
+    return R.ig_filme(ig, tok, video, legenda, None)
+
+
+def story(story_url, ig, tok):
+    if not story_url:
+        return "pendente: sem imagem"
+    try:
+        sid = R.ig_story(ig, tok, story_url)
+        log(f"   stories: publicado ({sid})")
+        return sid
+    except Exception as e:
+        log(f"   stories: ERRO {e}")
+        return f"erro: {str(e)[:150]}"
 
 
 def main():
@@ -103,6 +106,7 @@ def main():
         log("Narrador do esporte desligado (araraquara/narrador-esporte-config.json).")
         return
     itens, _ = R.ler_rss()
+    por_link = {m["link"]: m for m in itens}
     esportes = [m for m in reversed(itens) if m["link"] and (m["categoria"] or "").lower() == CATEGORIA]
     if not estado.get("inicio"):
         # primeira rodada: o que já está no RSS é antigo e não vai para o narrador
@@ -112,24 +116,57 @@ def main():
         gravar(ESTADO, estado)
         log(f"Primeira rodada: {len(esportes)} matérias de esporte marcadas como antigas.")
         return
-    novas = [m for m in esportes if m["link"] not in feitas]
-    log(f"Esporte no RSS: {len(esportes)}; novas para o narrador: {len(novas)}.")
-    if not novas:
-        return
     acesso = conta_narrador()
     if not acesso:
         log("A conta @narradordiegosouza não apareceu na chave da Meta; tenta na próxima rodada.")
         return
     ig, tok = acesso
+    limite = (datetime.now(SP) - timedelta(hours=6)).isoformat()
+
+    # 1) Reels que falhou nas últimas 6 horas: tenta de novo só o Reels (o Story já saiu e não repete)
+    for link, ficha in feitas.items():
+        r = ficha.get("redes", {})
+        if ficha.get("antiga") or not str(r.get("reels", "")).startswith("erro") or ficha.get("visto_em", "") < limite:
+            continue
+        m = por_link.get(link)
+        if not m:
+            continue
+        legenda, origem = (ficha.get("legenda"), "guardada") if ficha.get("legenda") else legenda_da(m)
+        log(f"\n== Tentativa do Reels: {m['titulo']}")
+        if not legenda:
+            r["reels"] = f"erro: legenda do Claude indisponível ({origem})"
+        else:
+            try:
+                r["reels"] = reels(m, legenda, ig, tok)
+                ficha["legenda"] = legenda
+                log(f"   reels: publicado ({r['reels']})")
+            except Exception as e:
+                r["reels"] = f"erro: {str(e)[:150]}"
+                log(f"   reels: ERRO {e}")
+        gravar(ESTADO, estado)
+        break   # uma tentativa por rodada
+
+    # 2) Matérias novas: Story e Reels, mesmo texto da legenda do AN
+    novas = [m for m in esportes if m["link"] not in feitas]
+    log(f"Esporte no RSS: {len(esportes)}; novas para o narrador: {len(novas)}.")
     for m in novas[:POR_RODADA]:
         log(f"\n== {m['titulo']}\n   {m['link']}")
-        textos, origem = R.chamadas(m)
-        legenda = textos["instagram"]
-        feed, story, motivo = R.imagens_post(m)
-        log(f"   imagem: {motivo}; legenda ({origem}): {legenda[:90]}")
-        ficha = {"titulo": m["titulo"], "link": m["link"], "visto_em": datetime.now(SP).isoformat(),
-                 "imagem": motivo, "redes": publicar_item(m, legenda, story or m["foto"], ig, tok)}
-        feitas[m["link"]] = ficha
+        feed, story_img, motivo = R.imagens_post(m)
+        legenda, origem = legenda_da(m)
+        log(f"   imagem: {motivo}; legenda: {origem}")
+        if legenda:
+            try:
+                reels_id = reels(m, legenda, ig, tok)
+                log(f"   reels: publicado ({reels_id})")
+            except Exception as e:
+                reels_id = f"erro: {str(e)[:150]}"
+                log(f"   reels: ERRO {e}")
+        else:
+            reels_id = f"erro: legenda do Claude indisponível ({origem})"
+            log("   reels: não sai sem a legenda do AN")
+        feitas[m["link"]] = {"titulo": m["titulo"], "link": m["link"], "visto_em": datetime.now(SP).isoformat(),
+                             "imagem": motivo, "legenda": legenda,
+                             "redes": {"stories": story(story_img or m["foto"], ig, tok), "reels": reels_id}}
         gravar(ESTADO, estado)      # grava a cada matéria: se a rodada cair, não repete o que já saiu
     log("Narrador do esporte: rodada concluída.")
 

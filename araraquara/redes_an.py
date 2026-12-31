@@ -657,6 +657,8 @@ def chamadas(m):
         try:
             r = requests.post("https://api.anthropic.com/v1/messages", json=corpo, timeout=90,
                               headers={"x-api-key": chave, "anthropic-version": "2023-06-01"}).json()
+            if not any(b.get("type") == "tool_use" for b in r.get("content", [])):
+                log(f"  Claude sem texto ({str(r)[:300]})")
             gerado = next(b["input"] for b in r.get("content", []) if b.get("type") == "tool_use")
             for k in ("legenda", "gancho_portal_cidade"):
                 if numeros_inventados(gerado.get(k, ""), fonte):
