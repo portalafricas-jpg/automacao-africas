@@ -21,7 +21,7 @@ W, H = 1080, 1920
 AMARELO = (255, 204, 0)
 BRANCO = (255, 255, 255)
 FPS = 30
-TITULO_S = 3.0       # gancho na tela (capa) nos 3 primeiros segundos, junto da primeira frase
+TITULO_S = 0.5       # título piscando por meio segundo; a narração só começa depois que ele sai
 FINAL_S = 3.0        # tela final
 
 
@@ -66,10 +66,82 @@ def bloco_titulo(titulo, tag):
     return camada
 
 
-def legenda_palavras(falas):
+def tempo_palavras(fala):
+    """Tempo de cada palavra da fala (proporcional ao tamanho da palavra)."""
+    palavras = fala["texto"].split()
+    if not palavras:
+        return []
+    pesos = [max(len(p), 2) for p in palavras]
+    total = sum(pesos)
+    dur = fala["fim"] - fala["inicio"]
+    t = fala["inicio"]
+    out = []
+    for p, pz in zip(palavras, pesos):
+        d = dur * pz / total
+        out.append((p, t, t + d))
+        t += d
+    return out
+
+
+def legenda_bloco(falas, tamanho=96, linhas_max=4, y_topo=1200):
+    """Legenda em bloco de até 4 linhas, como o título: o bloco aparece inteiro e a palavra falada fica amarela."""
+    f = fonte(tamanho)
+    lh = int(tamanho * 1.15)
+    todas = []
+    for fala in falas:
+        todas += tempo_palavras(fala)
+    blocos, bloco = [], [[]]
+    for w, ini, fim in todas:
+        if not bloco[-1]:
+            bloco[-1].append((w, ini, fim))
+            continue
+        cand = " ".join(x[0] for x in bloco[-1]) + " " + w
+        if f.getlength(cand) <= 960:
+            bloco[-1].append((w, ini, fim))
+            continue
+        if len(bloco) < linhas_max:
+            bloco.append([(w, ini, fim)])
+        else:
+            blocos.append(bloco)
+            bloco = [[(w, ini, fim)]]
+    if any(bloco):
+        blocos.append(bloco)
+    dir_tmp = os.environ.get("TMP_LEG", "/tmp/leg")
+    os.makedirs(dir_tmp, exist_ok=True)
+    itens = []
+    n = 0
+    for bl in blocos:
+        ig = bl[0][0][1]
+        fg = bl[-1][-1][2]
+        base = Image.new("RGBA", (1000, lh * len(bl)), (0, 0, 0, 0))
+        db = ImageDraw.Draw(base)
+        pos = []  # (palavra, x, y, ini, fim)
+        for li, linha in enumerate(bl):
+            texto = " ".join(x[0] for x in linha)
+            x0 = (1000 - int(f.getlength(texto))) // 2
+            for k, (w, ini, fim) in enumerate(linha):
+                pre = " ".join(x[0] for x in linha[:k]) + (" " if k else "")
+                px = x0 + int(f.getlength(pre))
+                py = li * lh
+                db.text((px, py), w, font=f, fill=BRANCO + (255,), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+                pos.append((w, px, py, ini, fim))
+        arq_b = os.path.join(dir_tmp, f"bb{n}.png")
+        base.save(arq_b)
+        for k, (w, px, py, ini, fim) in enumerate(pos):
+            fr = Image.new("RGBA", (1000, lh * len(bl)), (0, 0, 0, 0))
+            ImageDraw.Draw(fr).text((px, py), w, font=f, fill=AMARELO + (255,), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+            arq_y = os.path.join(dir_tmp, f"by{n}_{k}.png")
+            fr.save(arq_y)
+            itens.append((arq_b, arq_y, ig, fg, ini, fim, y_topo))
+        n += 1
+    return itens
+
+
+def legenda_palavras(falas, tamanho=78):
     """Gera, para cada grupo de até 3 palavras, uma faixa branca e uma faixa amarela por palavra.
     Devolve lista de (arquivo_branco, arquivo_amarelo, inicio, fim, x, y) por palavra."""
-    f = fonte(78)
+    f = fonte(tamanho)
+    altura = int(tamanho * 1.7)
     itens = []
     n = 0
     dir_tmp = os.environ.get("TMP_LEG", "/tmp/leg")
@@ -97,7 +169,7 @@ def legenda_palavras(falas):
             g = g0
             linha = " ".join(grupo)
             lw = int(f.getlength(linha))
-            base = Image.new("RGBA", (1000, 130), (0, 0, 0, 0))
+            base = Image.new("RGBA", (1000, altura), (0, 0, 0, 0))
             d = ImageDraw.Draw(base)
             x0 = (1000 - lw) // 2
             d.text((x0, 20), linha, font=f, fill=BRANCO + (255,), stroke_width=4, stroke_fill=(0, 0, 0, 255))
@@ -108,7 +180,7 @@ def legenda_palavras(falas):
             for k, palavra in enumerate(grupo):
                 pre = " ".join(grupo[:k]) + (" " if k else "")
                 px = x0 + int(f.getlength(pre))
-                fr = Image.new("RGBA", (1000, 130), (0, 0, 0, 0))
+                fr = Image.new("RGBA", (1000, altura), (0, 0, 0, 0))
                 ImageDraw.Draw(fr).text((px, 20), palavra, font=f, fill=AMARELO + (255,),
                                         stroke_width=4, stroke_fill=(0, 0, 0, 255))
                 arq_y = os.path.join(dir_tmp, f"y{n}_{k}.png")
@@ -129,28 +201,41 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         t_pos = (60, 960)
         leg_y = 1560
     else:
-        if os.environ.get("BG_MODO") == "escuro":
-            # mesma foto no fundo, sem desfoque, só escurecida para não atrapalhar a leitura
-            blur = Image.blend(cover(img, W, H), Image.new("RGB", (W, H), (0, 0, 0)), 0.6)
-        else:
-            blur = cover(img, W, H).filter(ImageFilter.GaussianBlur(14))
-            blur = Image.blend(blur, Image.new("RGB", (W, H), (0, 0, 0)), 0.10)
-        larg = W
-        alt = int(img.height * larg / img.width)
-        frente = img.resize((larg, alt), Image.LANCZOS)
-        # foto horizontal centralizada na tela; título no alto; legenda embaixo
-        y0 = max(0, (H - alt) // 2)
-        alt_c = alt
+        # janela quadrada encostada no topo, foto preenchendo; barra de baixo preta e fixa com o título
+        JAN = W
+        alt_c = JAN
+        y0 = 0
+        base_img = Image.new("RGB", (W, H), (14, 14, 14))
         if modelo != "C":
-            blur.paste(frente, (0, y0))
-        blur.save(base)
-        t_pos = (60, 170)
-        leg_y = 1560
+            base_img.paste(cover(img, JAN, JAN), (0, y0))
+        base_img.save(base)
+        t_pos = (60, JAN + 60)
+        leg_y = 1400
+        if modelo == "C":
+            # câmera: começa numa ponta da foto e vai até a outra (sem zoom de quadro, só a foto se mexe)
+            # foto um pouco maior que a janela (folga para o zoom lento de 6% na capa e para a ida e volta)
+            ALTO = JAN
+            escala = max(ALTO / img.height, ALTO / img.width if False else JAN / img.width)
+            pw, ph = round(img.width * escala), round(img.height * escala)
+            grande = img.resize((pw, ph), Image.LANCZOS)
+            grande.save(os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), "pan_C.png"))
     tit = bloco_titulo(titulo, tag)
     tit_arq = os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), f"tit_{modelo}.png")
     tit.save(tit_arq)
-    legs = legenda_palavras(falas[1:2])  # a tela final monta sozinha no fechamento, sem legenda  # a legenda começa na frase depois do gancho (manual de estilo, 29/11)
-    ts, te = falas[-1]["inicio"], falas[-1]["fim"]
+    if modelo == "A":
+        legs = [(b, y, ig, fg, ws, we, 1560) for (b, y, ig, fg, ws, we) in legenda_palavras(falas[1:2])]
+        ts, te = falas[-1]["inicio"], falas[-1]["fim"]
+    else:
+        # o app entra quando começa a palavra "Comente": a imagem vai até ali
+        pal = tempo_palavras(falas[-1])
+        k = next((i for i, (w, _, _) in enumerate(pal) if w.lower().startswith("comente")), None)
+        t_sw = pal[k][1] if k is not None else falas[-1]["inicio"]
+        partes = falas[:-1]
+        if k:
+            partes = partes + [dict(texto=" ".join(w for w, _, _ in pal[:k]), inicio=falas[-1]["inicio"], fim=t_sw)]
+        partes = [dict(f, inicio=max(f["inicio"], TITULO_S), fim=max(f["fim"], TITULO_S + 0.01)) for f in partes]
+        legs = legenda_bloco(partes, tamanho=96, y_topo=1200)
+        ts, te = t_sw, falas[-1]["fim"]
     camadas = camadas_final(FINAL, os.environ.get("TMP_LEG", "/tmp/leg"), ts, te)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
@@ -162,7 +247,7 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         cmd += ["-loop", "1", "-t", str(duracao), "-i", c[0]]
     pan = modelo == "C"
     if pan:
-        cmd += ["-loop", "1", "-t", str(duracao), "-i", foto]  # foto original, para ampliar com nitidez
+        cmd += ["-loop", "1", "-t", str(duracao), "-i", os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), "pan_C.png")]
     idx_foto = 3 + len(camadas)
     filtro = []
     # zoom lento na foto (modelo A) e na composição (modelo B)
@@ -172,26 +257,20 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
     filtro.append("[1:v]format=rgba[tit]")
     atual = "[bg]"
     if pan:
-        T0, T1 = 3.0, max(4.0, ts)
-        # zoom máximo = quanto a foto aguenta sem estourar a nitidez (largura original / largura da tela)
-        zmax = min(2.0, max(1.03, img.width / W))
-        p = f"clip((on/{FPS}-{T0})/({T1:.2f}-{T0}),0,1)"
-        zexp = f"1+0.03*clip(on/{FPS}/{T0},0,1)+({zmax:.3f}-1.03)*{p}"
-        filtro.append(f"[{idx_foto}:v]zoompan=z='{zexp}':d=1:"
-                      f"x='(iw-iw/zoom)*{p}':"
-                      f"y='(ih-ih/zoom)/2':s={W}x{alt_c}:fps={FPS},format=rgba[ph]")
+        T1 = max(4.0, ts)  # uma ida e uma volta suave durante a narração do fato, até começar a tela final
+        filtro.append(f"[{idx_foto}:v]crop={JAN}:{JAN}:x='(iw-{JAN})*0.6*(0.5-0.5*cos(2*PI*clip(t/{T1:.2f},0,1)))':y='(ih-{JAN})/2',format=rgba[ph]")
         filtro.append(f"{atual}[ph]overlay=0:{y0}[bgp]")
         atual = "[bgp]"
     filtro.append(f"{atual}[tit]overlay={t_pos[0]}:{t_pos[1]}:enable='lt(t,{TITULO_S})'[v0]")
     atual = "[v0]"
-    for i, (b, yv, ig, fg, ws, we) in enumerate(legs):
+    for i, (b, yv, ig, fg, ws, we, yl) in enumerate(legs):
         cmd += ["-i", b, "-i", yv]
         idx_b = 3 + len(camadas) + (1 if pan else 0) + 2 * i
         idx_y = idx_b + 1
         filtro.append(f"[{idx_b}:v]format=rgba[lb{i}]")
         filtro.append(f"[{idx_y}:v]format=rgba[ly{i}]")
-        filtro.append(f"{atual}[lb{i}]overlay=0:{leg_y}:enable='between(t,{ig:.2f},{fg:.2f})'[a{i}]")
-        filtro.append(f"[a{i}][ly{i}]overlay=0:{leg_y}:enable='between(t,{ws:.2f},{we:.2f})'[c{i}]")
+        filtro.append(f"{atual}[lb{i}]overlay=0:{yl}:enable='between(t,{ig:.2f},{fg:.2f})'[a{i}]")
+        filtro.append(f"[a{i}][ly{i}]overlay=0:{yl}:enable='between(t,{ws:.2f},{we:.2f})'[c{i}]")
         atual = f"[c{i}]"
     for k, c in enumerate(camadas):
         filtro.append(f"[{idx_cam + k}:v]format=rgba[cam{k}]")
@@ -254,11 +333,13 @@ def main():
     os.makedirs(os.environ["TMP_LEG"], exist_ok=True)
     # narração direto no gancho: tira o respiro de 0,8 s do começo
     RESPIRO = 0.8
-    falas = [dict(f, inicio=max(0.0, f["inicio"] - RESPIRO), fim=f["fim"] - RESPIRO) for f in json.load(open(a.tempos, encoding="utf-8"))]
+    # a narração entra depois do título (meio segundo de silêncio no começo)
+    LEAD = TITULO_S
+    falas = [dict(f, inicio=max(0.0, f["inicio"] - RESPIRO) + LEAD, fim=f["fim"] - RESPIRO + LEAD) for f in json.load(open(a.tempos, encoding="utf-8"))]
     dur_narr = max(f["fim"] for f in falas)
     duracao = round(dur_narr + 1.5, 2)
     audio_ret = os.path.join(a.saida, "narracao-direto.mp3")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(RESPIRO), "-i", a.audio, "-t", str(duracao), audio_ret], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(RESPIRO), "-i", a.audio, "-af", f"adelay={int(LEAD*1000)}:all=1", "-t", str(duracao), audio_ret], check=True)
     if os.environ.get("GERAR_VIDEO"):
         for modelo in ("A", "C"):
             video(modelo, a.foto, audio_ret, falas, a.titulo, a.tag, os.path.join(a.saida, f"video-{modelo}.mp4"), duracao)
