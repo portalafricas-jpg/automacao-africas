@@ -629,7 +629,7 @@ function Inicio({ ctx }) {
 
   // Blocos: escolhidos na ordem da pessoa, depois os outros assuntos visíveis; ocultos não aparecem.
   // Com poucos assuntos visíveis, cada bloco mostra mais matérias para a Home não ficar curta.
-  const extra = visiveis.length <= 4 ? 5 : 3;
+  const extra = 3;
   const ordem = [...blocos, ...outras.map((c) => c.id)].filter((b) => !ocultos.includes(b) && b !== 'ultimas' && b !== 'videos');
   const pecas = [];
   let nAssunto = 0;
@@ -646,7 +646,7 @@ function Inicio({ ctx }) {
     nAssunto += 1;
     if (nAssunto === 3) pecas.push(<Patrocinio key="patro" ctx={ctx} />);
   });
-  const ultimas = ocultos.includes('ultimas') ? [] : noticias.filter((n) => !usados.has(n.id) && !ehLuto(n) && !ocultos.includes(n.cat)).slice(0, 10);
+  const ultimas = ocultos.includes('ultimas') ? [] : noticias.filter((n) => !ehLuto(n) && !ocultos.includes(n.cat)).slice(0, 15);
 
   return (
     <View style={{ flex: 1 }}>
