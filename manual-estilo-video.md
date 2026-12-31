@@ -21,6 +21,7 @@ Aprovado por Washington em 28/11/2026. Vale para todo vídeo do robô (Reels, Sh
 ## 3. Som
 - Volume final em -14 LUFS, o padrão do Instagram e do YouTube.
 - Trilha de fundo bem baixinha, ligada ao tema.
+- Enquadramento da foto (regra do Washington, 31/12/2026): o robô escolhe o modelo pela foto. Preenche a tela (modelo A) quando a foto já é vertical, ou quando dá para cortar no formato vertical sem perder ninguém: objeto único grande (carro, prédio), uma pessoa, ou duas pessoas juntas no centro. Vai a foto inteira com fundo desfocado (modelo B) quando é grupo, fila, multidão, faixa com texto, duas pessoas nas pontas, ou foto pequena que estica e borra. Na dúvida, vai a foto inteira, porque cortar errado é pior que sobrar borda.
 - Vozes (regra do Washington, 31/12/2026): voz feminina para cultura, entretenimento e política; voz masculina para polícia, acidente e esporte. O robô escolhe a voz pela pauta; as vozes já estão escolhidas no GitHub, ninguém grava de novo. Locutor de FM e historiador continuam no Calendário Afro e nas colunas.
 
 ## 4. Legenda
