@@ -1,0 +1,32 @@
+name: Teste do gerador automático de Reels (não publica)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: |
+          pip install "torch==2.8.0" "torchaudio==2.8.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install "voxcpm>=2.0.3" soundfile faster-whisper pillow requests numpy
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Gerar Reels de teste (voz feminina)
+        run: |
+          mkdir -p /tmp/teste
+          python -c "from PIL import Image; Image.new('RGB',(1200,800),(60,90,140)).save('/tmp/teste/foto.jpg')"
+          python araraquara/reels/gerar_auto.py --titulo "Teste de narração feminina" --foto /tmp/teste/foto.jpg --texto "Um homem foi detido na noite de ontem por furto de placas de bronze no cemitério São Bento, em Araraquara." --voz feminina --tag POLICIAL --saida /tmp/teste/saida
+          ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of csv=p=0 /tmp/teste/saida/reels.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reels-teste
+          path: /tmp/teste/saida/reels.mp4
