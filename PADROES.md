@@ -130,3 +130,7 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 - **Uma foto:** a câmera vai e volta durante a narração.
 - **Duas fotos:** ida e volta contínua; a câmera vai da esquerda para a direita na primeira foto e volta da direita para a esquerda na segunda.
 - **Três ou mais:** sem ida e volta, só zoom lento, uma foto entrando e a outra afastando. Assim não dá sensação de correria.
+
+**Voz da narração por assunto (Washington, 31/12/2026):**
+- **Feminina:** cultura, entretenimento e política.
+- **Masculina:** acidente, esporte e polícia.
