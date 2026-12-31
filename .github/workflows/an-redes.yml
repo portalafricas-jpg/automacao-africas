@@ -27,7 +27,7 @@ concurrency:
 jobs:
   redes:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -51,11 +51,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REFAZER_IG: ${{ github.event.inputs.refazer_ig }}
         run: python araraquara/redes_an.py ${{ github.event.inputs.amostra == 'sim' && '--amostra' || github.event.inputs.amostra == 'tempo' && '--previa-tempo' || '' }} ${{ github.event.inputs.ultima == 'sim' && '--ultima' || '' }} ${REFAZER_IG:+--refazer-ig "$REFAZER_IG"}
+      - name: "Narrador Diego Souza - Stories e Reels do esporte (31/12/2026)"
+        if: github.event.inputs.amostra != 'sim' && github.event.inputs.amostra != 'tempo' && github.event.inputs.refazer_ig == ''
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python araraquara/narrador_esporte.py
       - name: Guardar o registro
         run: |
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
-          for f in araraquara/biblioteca/indice.json araraquara/estado/redes-an.json araraquara/previas/redes-an-ensaio.json araraquara/assets/tela-app-an.jpg; do [ -f "$f" ] && git add "$f"; done
+          for f in araraquara/biblioteca/indice.json araraquara/estado/redes-an.json araraquara/estado/narrador-esporte.json araraquara/previas/redes-an-ensaio.json araraquara/assets/tela-app-an.jpg; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -qm "Araraquara News: registro das redes"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
