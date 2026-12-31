@@ -27,13 +27,15 @@ jobs:
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Montar os dois modelos
         run: |
-          python3 ferramentas/teste_aida.py --foto /tmp/foto.jpg --audio saida-narracao/narracao-feminina.mp3 --tempos saida-narracao/tempos.json --titulo "PM faz operação com helicóptero Águia contra rolezinhos em Araraquara" --tag POLICIAL --saida /tmp/saida
+          for modo in desfoque escuro; do
+            BG_MODO=$modo python3 ferramentas/teste_aida.py --foto /tmp/foto.jpg --audio saida-narracao/narracao-feminina.mp3 --tempos saida-narracao/tempos.json --titulo "PM faz operação com helicóptero Águia contra rolezinhos em Araraquara" --tag POLICIAL --saida /tmp/saida-$modo
+          done
       - name: Gravar as imagens num branch para conferência (não publica)
         run: |
           git config user.name "robo-africas"
           git config user.email "robo-africas@users.noreply.github.com"
           git checkout --orphan previa-imagens-aida
           git rm -rf -q . || true
-          mkdir -p previa && cp /tmp/saida/*.png previa/
+          mkdir -p previa/desfoque previa/escuro && cp /tmp/saida-desfoque/*.png previa/desfoque/ && cp /tmp/saida-escuro/*.png previa/escuro/
           git add previa && git commit -qm "Prévia AIDA: imagens dos dois modelos (não publica)"
           git push -q -f origin HEAD:refs/heads/previa-imagens-aida

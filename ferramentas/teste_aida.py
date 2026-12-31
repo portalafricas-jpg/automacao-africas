@@ -129,8 +129,12 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         t_pos = (60, 960)
         leg_y = 1560
     else:
-        blur = cover(img, W, H).filter(ImageFilter.GaussianBlur(14))
-        blur = Image.blend(blur, Image.new("RGB", (W, H), (0, 0, 0)), 0.25)
+        if os.environ.get("BG_MODO") == "escuro":
+            # mesma foto no fundo, sem desfoque, só escurecida para não atrapalhar a leitura
+            blur = Image.blend(cover(img, W, H), Image.new("RGB", (W, H), (0, 0, 0)), 0.6)
+        else:
+            blur = cover(img, W, H).filter(ImageFilter.GaussianBlur(14))
+            blur = Image.blend(blur, Image.new("RGB", (W, H), (0, 0, 0)), 0.25)
         larg = W
         alt = int(img.height * larg / img.width)
         frente = img.resize((larg, alt), Image.LANCZOS)
@@ -209,6 +213,9 @@ def camadas_final(tela, pasta, ts, te):
         caixa = dict(blocos)[nome]
         cam.paste(full.crop(caixa), (caixa[0], caixa[1]))
         cam.save(arq)
+        if nome == "lojas":   # selos das lojas entram inteiros, de uma vez, no fim da narração
+            cams.append((arq, te))
+            continue
         cams.append((arq, t))
         t += durac * p / total
     return cams
