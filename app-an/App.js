@@ -83,7 +83,9 @@ function trechos(h) {
 const RODAPE = /privacidade|cookies|site de origem|termos de uso|leia (mais|tamb[ée]m) (em|no)|publicado originalmente/i;
 function blocosTexto(html) {
   const h = (html || '').replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, (p) => (RODAPE.test(p) ? '' : p)).replace(/<figure[\s\S]*?<\/figure>/gi, (f) => { const y = f.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return y ? `<yt>${y[1]}</yt>` : ''; })
-    .replace(/<iframe[^>]+youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})[^>]*>\s*<\/iframe>/gi, '<yt>$1</yt>').replace(/<img[^>]*>/gi, '');
+    .replace(/<iframe[^>]+youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})[^>]*>\s*<\/iframe>/gi, '<yt>$1</yt>')
+    .replace(/(<h[1-6][^>]*>\s*Trailer\s*:?\s*<\/h[1-6]>|<p[^>]*>\s*<strong>\s*Trailer\s*:?\s*<\/strong>\s*<\/p>|<p[^>]*>\s*Trailer\s*:?\s*<\/p>)\s*<p[^>]*>\s*([A-Za-z0-9_-]{11})\s*<\/p>/gi, '$1<yt>$2</yt>')
+    .replace(/<img[^>]*>/gi, '');
   const out = [];
   const re = /<(h2|h3|h4|p|li|blockquote|yt)\b[^>]*>([\s\S]*?)<\/\1>/gi;
   let m;
