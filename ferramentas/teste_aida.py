@@ -21,7 +21,7 @@ W, H = 1080, 1920
 AMARELO = (255, 204, 0)
 BRANCO = (255, 255, 255)
 FPS = 30
-CAPA = 4.0           # segundos de capa com título
+TITULO_S = 3.0       # gancho na tela (capa) nos 3 primeiros segundos, junto da primeira frase
 FINAL_S = 3.0        # tela final
 
 
@@ -141,7 +141,7 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
     tit = bloco_titulo(titulo, tag)
     tit_arq = os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), f"tit_{modelo}.png")
     tit.save(tit_arq)
-    legs = legenda_palavras(falas)
+    legs = legenda_palavras(falas[1:])  # a legenda começa na frase depois do gancho (manual de estilo, 29/11)
     fin = Image.new("RGB", (W, H), (0, 0, 0))
     fin_img = Image.open(FINAL).convert("RGB")
     fin.paste(fin_img, (0, (H - fin_img.height) // 2))
@@ -160,7 +160,7 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
                   f"format=rgba[bg]")
     filtro.append("[1:v]format=rgba[tit]")
     atual = "[bg]"
-    filtro.append(f"{atual}[tit]overlay={t_pos[0]}:{t_pos[1]}:enable='gte(t,0)'[v0]")
+    filtro.append(f"{atual}[tit]overlay={t_pos[0]}:{t_pos[1]}:enable='lt(t,{TITULO_S})'[v0]")
     atual = "[v0]"
     for i, (b, yv, ig, fg, ws, we) in enumerate(legs):
         cmd += ["-i", b, "-i", yv]
@@ -197,13 +197,17 @@ def main():
     os.makedirs(a.saida, exist_ok=True)
     os.environ.setdefault("TMP_LEG", os.path.join(a.saida, "tmp"))
     os.makedirs(os.environ["TMP_LEG"], exist_ok=True)
-    falas = json.load(open(a.tempos, encoding="utf-8"))
+    # narração direto no gancho: tira o respiro de 0,8 s do começo
+    RESPIRO = 0.8
+    falas = [dict(f, inicio=max(0.0, f["inicio"] - RESPIRO), fim=f["fim"] - RESPIRO) for f in json.load(open(a.tempos, encoding="utf-8"))]
     dur_narr = max(f["fim"] for f in falas)
     duracao = round(dur_narr + FINAL_S + 0.5, 2)
+    audio_ret = os.path.join(a.saida, "narracao-direto.mp3")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(RESPIRO), "-i", a.audio, "-t", str(duracao), audio_ret], check=True)
     for modelo, nome in (("A", "reels-A-vertical-preenchido"), ("B", "reels-B-foto-horizontal")):
-        for quadro, rotulo in ((2.5, "1-capa"), (12.0, "2-narracao"), (25.2, "3-final")):
+        for quadro, rotulo in ((1.5, "1-capa"), (8.0, "2-narracao"), (round(duracao - 1.5, 2), "3-final")):
             arq = f"{nome}-{rotulo}.png"
-            video(modelo, a.foto, a.audio, falas, a.titulo, a.tag, os.path.join(a.saida, arq), duracao, quadro)
+            video(modelo, a.foto, audio_ret, falas, a.titulo, a.tag, os.path.join(a.saida, arq), duracao, quadro)
             print("ok", arq)
 
 
