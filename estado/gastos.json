@@ -176,5 +176,13 @@
   "principal_mb": 759.5,
   "api_dia_usd": 0.44,
   "rodadas_7d": 6953
+ },
+ {
+  "data": "2026-12-31",
+  "repo_mb": 1503.5,
+  "gaveta_mb": 703.5,
+  "principal_mb": 800.0,
+  "api_dia_usd": 0.39,
+  "rodadas_7d": 6942
  }
 ]
