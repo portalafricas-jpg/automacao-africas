@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 07:54",
+ "atualizado_em": "31/12/2026 08:09",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5161,6 +5161,33 @@
      "status": "conferida",
      "url": "https://i0.wp.com/www.agitossp.com.br/wp-content/uploads/2026/12/image_editor_output_image-1091925394-1798665526814-scaled.jpg",
      "credito": "Reprodução/AGITOSSP",
+     "conferida_em": "31/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "cardi-b": {
+   "nome": "Cardi B",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Cardi B lidera rádios rítmicas dos EUA com Don't Chart",
+     "titulo_original": "Cardi B leva Don’t Chart ao topo das rádios rítmicas dos Estados Unidos",
+     "link": "https://portalrapmais.com/cardi-b-dont-chart-radios-ritmicas/",
+     "status": "conferida",
+     "url": "https://midia26.b-cdn.net/2026/12/lib_cardi-b-musicas-turne-2027-capa.jpg?aspect_ratio=40:21&width=1200&format=jpeg&quality=85&upscaling=resampling",
+     "credito": "Divulgação",
+     "conferida_em": "31/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Cardi B lidera rádios rítmicas dos EUA com Don't Chart",
+     "titulo_original": "Cardi B leva Don’t Chart ao topo das rádios rítmicas dos Estados Unidos",
+     "link": "https://portalrapmais.com/cardi-b-dont-chart-radios-ritmicas/",
+     "status": "conferida",
+     "url": "https://midia26.b-cdn.net/2026/12/cardi-b-corpo.jpg",
+     "credito": "Divulgação",
+     "legenda": "Cardi B (",
      "conferida_em": "31/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
