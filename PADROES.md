@@ -103,7 +103,7 @@ Regra dele: este é o único modelo. Não criar outro, não trocar telas, cores 
 
 Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da tela final.
 
-**Quando vale:** matéria de alerta, urgente, polícia, acidente, esporte, serviço e cultura com fato e foto boa. Sem limite de quantidade. Se a matéria vira Reels, não sai post dela: é um ou outro. Stories continuam como estão.
+**Quando vale:** matéria de alerta, urgente, polícia, acidente, esporte, serviço e cultura com fato e foto boa. Sem limite de quantidade. Se a matéria vira Reels, não sai carrossel nem post dela: entram o Reels e o story (Washington, 31/12/2026). Carrossel fica só para os casos que não são Reels.
 **Site:** matéria do Araraquara News segue os critérios acima sem perguntar. O Áfricas fica para depois (sem pergunta por enquanto).
 **Não entra como Reels:** velório, cartaz de filme, campanha da prefeitura, vacina e horário de abre e fecha.
 **Áfricas:** o noticiário das 20h já tem formato próprio e não muda.
