@@ -28,7 +28,7 @@ jobs:
       - name: Montar os dois modelos
         run: |
           for modo in desfoque escuro; do
-            BG_MODO=$modo python3 ferramentas/teste_aida.py --foto /tmp/foto.jpg --audio saida-narracao/narracao-feminina.mp3 --tempos saida-narracao/tempos.json --titulo "PM faz operação com helicóptero Águia contra rolezinhos em Araraquara" --tag POLICIAL --saida /tmp/saida-$modo
+            GERAR_VIDEO=$([ "$modo" = desfoque ] && echo 1) BG_MODO=$modo python3 ferramentas/teste_aida.py --foto /tmp/foto.jpg --audio saida-narracao/narracao-feminina.mp3 --tempos saida-narracao/tempos.json --titulo "PM faz operação com helicóptero Águia contra rolezinhos em Araraquara" --tag POLICIAL --saida /tmp/saida-$modo
           done
       - name: Gravar as imagens num branch para conferência (não publica)
         run: |
@@ -36,6 +36,6 @@ jobs:
           git config user.email "robo-africas@users.noreply.github.com"
           git checkout --orphan previa-imagens-aida
           git rm -rf -q . || true
-          mkdir -p previa/desfoque previa/escuro && cp /tmp/saida-desfoque/*.png previa/desfoque/ && cp /tmp/saida-escuro/*.png previa/escuro/
+          mkdir -p previa/desfoque previa/escuro && cp /tmp/saida-desfoque/*.png previa/desfoque/ && cp /tmp/saida-escuro/*.png previa/escuro/ && mkdir -p previa/videos && cp /tmp/saida-desfoque/*.mp4 previa/videos/ || true
           git add previa && git commit -qm "Prévia AIDA: imagens dos dois modelos (não publica)"
           git push -q -f origin HEAD:refs/heads/previa-imagens-aida

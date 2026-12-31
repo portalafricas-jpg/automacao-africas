@@ -173,7 +173,8 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
     atual = "[bg]"
     if pan:
         T0, T1 = 3.0, max(4.0, ts)
-        filtro.append(f"[{idx_foto}:v]zoompan=z='1.35':d=1:"
+        zmax = 2.0 if Image.open(foto).width >= 1600 else 1.5
+        filtro.append(f"[{idx_foto}:v]zoompan=z='{zmax}':d=1:"
                       f"x='(iw-iw/zoom)*clip((on/{FPS}-{T0})/({T1:.2f}-{T0}),0,1)':"
                       f"y='(ih-ih/zoom)/2':s={W}x{alt_c}:fps={FPS},format=rgba[ph]")
         filtro.append(f"{atual}[ph]overlay=0:{y0}[bgp]")
@@ -255,6 +256,10 @@ def main():
     duracao = round(dur_narr + 1.5, 2)
     audio_ret = os.path.join(a.saida, "narracao-direto.mp3")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(RESPIRO), "-i", a.audio, "-t", str(duracao), audio_ret], check=True)
+    if os.environ.get("GERAR_VIDEO"):
+        for modelo in ("A", "C"):
+            video(modelo, a.foto, audio_ret, falas, a.titulo, a.tag, os.path.join(a.saida, f"video-{modelo}.mp4"), duracao)
+            print("ok video", modelo)
     for modelo, nome in (("A", "reels-A-vertical-preenchido"), ("B", "reels-B-foto-horizontal"), ("C", "reels-C-foto-horizontal-camera")):
         for quadro, rotulo in ((1.5, "1-capa"), (8.0, "2-narracao"), (round(duracao - 1.5, 2), "3-final")):
             arq = f"{nome}-{rotulo}.png"
