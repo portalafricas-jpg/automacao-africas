@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 12:55",
+ "atualizado_em": "31/12/2026 17:09",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2631,6 +2631,27 @@
      "url": "http://informefloripa.com/wp-content/uploads/2026/12/djavan-e1798584560203.jpg",
      "credito": "Reprodução/Informe Floripa",
      "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Réveillon de Copacabana tem shows em 3 palcos",
+     "titulo_original": "Djavan canta às 20h no Réveillon de Copacabana; veja a ordem e os horários de todos os shows",
+     "link": "https://www.tupi.fm/rio/djavan-canta-as-20h-no-reveillon-de-copacabana-veja-a-ordem-e-os-horarios-de-todos-os-shows/",
+     "status": "a conferir",
+     "url": "https://www.tupi.fm/wp-content/uploads/2026/12/djavan-canta-as-20h-no-reveillon-de-copacabana-veja-a-ordem-e-os-horarios-de-tod.jpg",
+     "credito": "Divulgação/TIM, Reprodução/Instagram e Washington Possato/Divulgação",
+     "conferida_em": "31/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Réveillon de Copacabana tem shows em 3 palcos",
+     "titulo_original": "Djavan canta às 20h no Réveillon de Copacabana; veja a ordem e os horários de todos os shows",
+     "link": "https://www.tupi.fm/rio/djavan-canta-as-20h-no-reveillon-de-copacabana-veja-a-ordem-e-os-horarios-de-todos-os-shows/",
+     "status": "conferida",
+     "url": "https://www.tupi.fm/wp-content/uploads/2026/12/djavan-canta-as-20h-no-reveillon-de-copacabana-veja-a-ordem-e-os-horarios-de-tod-galeria-1-1024x576.jpg",
+     "credito": "Divulgação/TIM",
+     "legenda": "Djavan faz sua estreia na virada de Copacabana",
+     "conferida_em": "31/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
