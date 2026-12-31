@@ -117,3 +117,5 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 6. A narração do fato termina antes de "Comente". Texto da narração sempre igual ao roteiro aprovado. Palavras reconhecidas erradas são corrigidas no texto da legenda, mantendo os tempos.
 
 **Implementação:** ferramentas/teste_aida.py (função video, modelo C). A base da legenda entra uma vez por bloco; o amarelo entra por cima.
+
+**Matéria com várias fotos (Washington, 31/12/2026):** usa todas as fotos. Cada foto ocupa uma tela. A foto de capa (tela 1) pode voltar na tela 2, e assim por diante, porque a capa dura só um instante. A narração e o texto ficam mais longos para dar tempo de passar todas as fotos.
