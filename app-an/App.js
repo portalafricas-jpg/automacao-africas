@@ -261,6 +261,7 @@ export default function App() {
     if (d.tipo === 'materia' && d.id) {
       const n = ((dados && dados.noticias) || []).find((x) => String(x.id) === String(d.id));
       if (n) { pendente.current = null; ir({ nome: 'materia', n }); return; }
+      if (d.n && d.n.titulo) { pendente.current = null; ir({ nome: 'materia', n: { ...d.n, cat: categoriaDe(d.n.categoria, d.n.titulo) } }); if (!recarregou.current) { recarregou.current = true; carregar(); } return; }
       if (!recarregou.current) { recarregou.current = true; carregar(); return; }
       if (d.link) { pendente.current = null; Linking.openURL(d.link).catch(() => {}); return; }
     }
