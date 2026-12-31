@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 06:10",
+ "atualizado_em": "31/12/2026 06:24",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -1033,6 +1033,16 @@
      "url": "https://aloalobahia.com/wp-content/uploads/2026/12/SaveClip.App_934328916_18657932728041479_8475872373139085039_n.jpg",
      "credito": "Reprodução/Alô Alô Bahia",
      "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Margareth Menezes fica no Ministério da Cultura",
+     "titulo_original": "Entre críticas de artistas e apoio de Caetano e Gil, Margareth Menezes fica na Cultura",
+     "link": "https://jovempan.com.br/politica/entre-criticas-de-artistas-e-apoio-de-caetano-e-gil-margareth-menezes-fica-na-cultura/",
+     "status": "a conferir",
+     "url": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/03/fo3w0_ewaaetrmt.jpg?w=1200&h=630&crop=1",
+     "credito": "Reprodução/Twitter/@CulturaGovBr",
+     "conferida_em": "31/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
