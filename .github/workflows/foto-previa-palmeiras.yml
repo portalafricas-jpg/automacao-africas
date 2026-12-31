@@ -1,0 +1,21 @@
+name: Baixar foto da prévia (Palmeiras, só para prévia)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar a foto e guardar numa branch separada
+        run: |
+          mkdir -p previa
+          curl -sSfL -A "Mozilla/5.0" -o previa/foto.webp "https://i0.wp.com/portaldopalestra.com.br/wp-content/uploads/2026/12/pablo-comemora-gol-palmeiras-sub-20-ibrachina-jogo-treino-copinha-2027.webp?resize=1200%2C675&ssl=1"
+          ls -la previa
+          git config user.name "Robô Áfricas"; git config user.email "robo@africas.com.br"
+          git checkout --orphan previa-palmeiras
+          git rm -rq --cached . || true
+          git add previa
+          git commit -qm "Foto da prévia do Palmeiras"
+          git push -f origin previa-palmeiras
