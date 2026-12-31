@@ -1,0 +1,50 @@
+name: Reels automático do Araraquara News
+
+on:
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: "Publicar de verdade (vazio = só prévia)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reels-auto
+  cancel-in-progress: false
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: |
+          pip install "torch==2.8.0" "torchaudio==2.8.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install "voxcpm>=2.0.3" soundfile faster-whisper pillow requests numpy
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Gerar e publicar o próximo Reels
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          if [ -n "${{ github.event.inputs.publicar }}" ]; then
+            python araraquara/reels/reels_auto.py --publicar
+          else
+            python araraquara/reels/reels_auto.py
+          fi
+      - name: Guardar o registro
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo@africas.local"
+          git add araraquara/estado/reels-auto.json || true
+          git commit -m "Registro do Reels automático" || true
+          git push || true
