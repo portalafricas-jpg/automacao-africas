@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 09:55",
+ "atualizado_em": "31/12/2026 10:41",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5230,6 +5230,22 @@
      "status": "a conferir",
      "url": "https://uploads.gazetadocerrado.com.br/2026/12/Professores-em-aula-alunos-Escola-Bom-Jesus-Gurupi-TO-Fotos-Marcio-Vieira-318-1536x1024.jpg",
      "credito": "Marcio Vieira/Governo do Tocantins",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "nubia-de-oliveira-silva": {
+   "nome": "Núbia de Oliveira Silva",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Núbia de Oliveira fica em 3º na São Silvestre",
+     "titulo_original": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/fA_t07ZZtRw8FVUov3nxuxZdBSo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/_int3448.jpg?itok=ZzhF9Atd",
+     "credito": "Reprodução/Agência Brasil",
      "conferida_em": "31/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
