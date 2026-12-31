@@ -9652,5 +9652,159 @@
   "destino": "publicada",
   "detalhe": "Quilombolas de Goiás unem saberes e educação financeira",
   "foto": "Reprodução/Fato Paulista"
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Racismo",
+  "titulo": "Deputada estadual é alvo de racismo e ameaças de morte em MG",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR191b1dYQ2t2NGo5bzRjdkY0NzBkOWFyQlFjemdmdWtqUTEzWXoxLVliV1ljbXpVaWZuREw5aU1EVl8zT0pIZG5tMnRfRTdGQkI1R2tjdWliWXZJY3FCTXFnRWxxMkQ2RkJBYWt1UzhFTTZqS2pUc0pYaGpJdGU1T1RFX2stc0t4TmdNRmJlbFpFNjREV200?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Agência Brasil - Últimas notícias",
+  "titulo": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Bruna Griphao mostra registros de viagem à Tailândia com Anitta e Bela Gil",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcWFpaWtZU3NjVWtrbm5Fb0lsWE5wVHhfeUhXNDlfQ0ZwQWRtYl93d2xnNnpmMHlEVk1NV3c3bnRYakJ1cGhUdTFvb3F5RHdDYS00Y0lzYy1qOEc0UGl5WDlUTVU1bmw0ME0xcFBOYWtuQWpCN0tLMW1nU05qeE04dndiS2ZHdG4zTXdPR0xZa0M?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca semanal - Bella Campos",
+  "titulo": "A Estranha na Cama: o livro por trás do filme da Netflix",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUThHeGo0dFBQajlYVVludEliZ1RRM1c1Y2NoRU5xeVZtMUtGN0MzVUVIa05oTmdORkluYTgxTVE5d29YdEhocVJDODFaX2xuejYxcVBudW1NN3ExQnItaWo5U1RnMzdQQWdoNkx1U2F6YVo2RTlTT2ZzUmJtSTRnNlFHU1VZeEdRdlZIdEE1S1dZamtDRmVxQWN4Y1V4el9JOVpWTUR1U1FiUVVpT3BYbW5IUmduSDRwTTJqMkhjdEtzdF9haVE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Matéria sobre livro que deu origem a filme; sem relação clara com a temática racial e sem recorte negro no resumo."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Ícone do Carnaval carioca, Neguinho da Beija-Flor ganha musical que retrata sua trajetória de superação e cinco décadas no samba",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa2xyaUZzM1JCcHFIaG5DemVITFJtWG1YZkEyUTVOUGJLYUFoSFU3RjBIU2dyVmpSSjlIdUdUOGQ1WE1ndkNjOG9odk5JTnBhOHVDZTBrYTlEd2xmblZBcnJheldhSXZ1VldabVE3NDNuaGlmRklYLXlNam1BS3pkRnFRQ1haMUdKRDVsVC1oZ2JxdGVrVDVYZkEyN0hWVVd6aWsycHN3RTRMVzJNemtFNXY1dDBqamc4T2hLa2FyclFYbHVhM3NLQjc3VU45WjVFTEEyS0lXczFOVFhJTDUwZGcxQ29uTWs?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Musical sobre trajetória de Neguinho da Beija-Flor, ícone do samba; lançamento ligado a carnaval e samba, com história de superação."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Bruna Griphao Exibe Momentos De Viagem Com Anitta E Bela Gil Na Tailândia",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGExcXd1UmFVaVllelZoUGswYlZSblV0U3hVazJNbU5pMVVSUVR3MDZKRnR6U0dRT2g2UDJkUkYzbG9NVHMtWU9mZ0E1ekFfTkltMms0dzhoY2U1M0pUZDl5LTUxSEVEbFBnNHhpVkdKVE5SWTRydDg4dHE5YXRpVFJXcG9jZXJ1?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Fofoca sobre viagem de famosas; não é notícia."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Racismo",
+  "titulo": "Homem mata menina cigana de nove anos na Hungria",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaFdUNTlGS1Zfb3lqRGdXZUY1cmlJZnN4SGZCOWxLSml4RVBkWFJrMXBlcHRpQTF2LWlqazViM1VqZzl6bWl2QkdmSm5BV1dGaHdZNm5faFAwZnJJYk9DVWQ4MVRnSGRGVDItUWRoVzN2TkhGREJSQWVwMkpvSFZRYUNfcmhjVHBWSGY4akNZalpoZFRaVDVyWVBuWEZRZmZLZ2FkNm1WckRzTUo1eWp4cE15aVZvNTU1UEhXOTlYRDBnb0U?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Crime de ódio contra criança cigana na Hungria; tema de racismo e discriminação, mas fora do interesse direto do leitor brasileiro e sem ligação com o Brasil."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Quilombola",
+  "titulo": "Quilombolas Compartilham Sabedoria Financeira e Cultural",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWVqVjJpdzNFcGdzNXVKSUlRS3M4ay1HRkFOSjhUc0RFNC1RMzNOM3F1Y1A1Wmo3TjduTXY2UnMtVFpNSF9WX2hTMHpibjNXbDZlN0huWXR3bkQzbWhRUndFcW82b3dfRWFnNVJLbk5IQldVMmpZeTBhTmZ4eXpXbmFIQW4yRmN4aDZr?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "repetida",
+  "detalhe": "Mesmo assunto da matéria publicada sobre quilombolas e saberes financeiros nos últimos 5 dias."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Racismo",
+  "titulo": "Deputada Andréia de Jesus denuncia racismo e ameaças de morte em Minas",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEhyU1J6cU5tZVZYWHdIU3p0d0l5X3Z0MEVPRWFqU1BVZHFuVGVhVlRLbkw4Ymg5ZUd1WjlzZnNDQXVUX3NNTXQ4eTFhSnFuekZzdVBEWDE1dGF2eXdvd3VrV2xvbnRxejNrcVlZbHdGWm4zdlg1MTJvN2hkVGVhQ2NCYk1HRGlmTURFS1RxZHhoUzByX0RraE1iZHZoQ3hXdXNTYWI2TTd2NnMtUG5IZA?oc=5",
+  "categoria": "politica",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Deputada denuncia racismo e ameaças de morte; denúncia de racismo com personagem concreta, ligada ao combate ao racismo."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Flor",
+  "titulo": "Matéo, de 22 anos, colhe sal na França e ganha 1.500 euros por mês: \"Não tenho a impressão de estar trabalhando\"",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JZ1JISDVaNGVXODh4cnJZQXJuNXdxMldldHZFaGFPdS1Pb1dwUUlDTzc5UjNfUnk2U0JldXc4SkpfeVhFMDQ3b0dWSkkwRGRtSWFfa0pKSFNsS0MySW5weGwwS2dTbWoxSDd6aWlKYXJacDBZTTJZ?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 2,
+  "destino": "nota baixa",
+  "detalhe": "Trabalho na França sem recorte racial nem relação com a temática negra."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Caetano Veloso",
+  "titulo": "Gil do Vigor é elogiado por Caetano Veloso após participação em programa de TV",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnBjbG5LNEp2NFBBWnNLTXM2RkVPdjJrcWlRTElqVVJCZjcyWGJnaFZUQXkxT2o3azJpUFRZZ1RNWXBwYlRISG1Ienoxc05vT3Q2M3owUzBXbnl5ZXlyTzd3T3NtOEgyWUhfTzZMYnBraWQ5ZEY2OWVMX3pDM3JUNmlkRlBWSnNOYVpyZ2ZvRlgta3BKLS0zNk9yRl9MaUZmY0tHWjRudklIQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Matéria de bastidor e elogio de TV, sem fato relevante e sem clareza de pessoa negra; descartar."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - injúria racial",
+  "titulo": "Irmão e sobrinha xingam aposentado de \"bicha velha\" e levam multa de R$ 20 mil",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBEa1dyd2NfektSUzd4ZlphTEV0VFhrS2tWNW1BQlBCaEpvMUI2bHdEQVpaZDNtcDNUUU1iVl90SE92SFNmRzdqbGlLTDhWcWp4SEVnOTlIX1lDWjdyUGNibG1vaHFURUVUcHdLU0NQR0hQeGNjRUVPMzN6OV82U1FkbUlVYndLMmZIdFkyMVNCY0JIVUs2Qjd2OEpBYVpxUV9aMmtlMzRiSEU?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 5,
+  "destino": "nota baixa",
+  "detalhe": "Caso de homofobia com multa; não é tema racial central e não há recorte racial informado."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Busca - Simone Mendes",
+  "titulo": "Djavan canta às 20h no Réveillon de Copacabana; veja a ordem e os horários de todos os shows",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa09ObTVzM3lzbE5VTmJYVlRRMVBJRFVRVUZ4cEFjbWI5LW1jSTdyaW9WVE4yMC1vbzF1SUxUcTkxX25OdlZyd2hBaHh1R0lZN2VRUDBrNG8ybjRIZVhFekRHWFVOUFZ6ZVR1aVhnYUVZVGRoX1czYlBUSXZQdERZTm5qUGtSY3E5c1RnT2ZabGxXYzlMMDh5QWpuaXRhbmFHblB3a3hEb3dCTUpQYVVja29yWURiekE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Show de Djavan no Réveillon de Copacabana, cantor negro com apresentação pública; agenda de música."
+ },
+ {
+  "hora": "13:54",
+  "fonte": "Africanize",
+  "titulo": "Esportes Fifa abre venda de pacotes para a Copa Feminina de 2027 a partir de R$ 30 por jogo; veja como comprar 01/12/2026",
+  "link": "https://africanizeoficial.com.br/fifa-abre-venda-de-pacotes-para-a-copa-feminina-de-2027-a-partir-de-r-30-por-jogo-veja-como-comprar",
+  "categoria": "esporte",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Venda de pacotes da Copa Feminina da Fifa; sem relação com a temática racial. Também tem data antiga (01/12/2026)."
  }
 ]
