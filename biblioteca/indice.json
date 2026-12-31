@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 23:25",
+ "atualizado_em": "31/12/2026 06:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5063,6 +5063,54 @@
      "legenda": "Daya Moraes",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "miguel-timoteo-pontes-lutonda": {
+   "nome": "Miguel Timóteo Pontes Lutonda",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Miguel Lutonda: cinco Afrobasket por Angola",
+     "titulo_original": "Miguel Lutonda conquistou o Afrobasket em cinco ocasiões",
+     "link": "https://www.giranoticias.com/blogs/personalidade-da-semana/2026/12/33365-miguel-lutonda-conquistou-o-afrobasket-em-cinco-ocasioes.html",
+     "status": "a conferir",
+     "url": "https://www.giranoticias.com/_midias/jpg/2026/12/27/800x600/1_miguel-438199.jpg?20261227094318?20261227094318",
+     "credito": "Reprodução/GiraNoticias",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "junior-escafura": {
+   "nome": "Júnior Escafura",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Portela retoma ensaios de rua neste domingo",
+     "titulo_original": "Portela retoma ensaios de rua neste domingo e terá sete ensaios em janeiro",
+     "link": "https://diariodorio.com/carnaval/2026/12/30/portela-retoma-ensaios-de-rua-neste-domingo-e-tera-sete-ensaios-em-janeiro.html",
+     "status": "a conferir",
+     "url": "https://diariodorio.com/_midias/jpg/2026/12/30/1200x675/1_co__pia_de__respiracidade_685-636329.jpeg",
+     "credito": "Divulgação",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "wanda-araujo": {
+   "nome": "Wanda Araújo",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Ialorixá lamenta fim de tradições no réveillon",
+     "titulo_original": "‘Sinto falta da água de alfazema’: ialorixá lamenta fim de tradições de matriz africana no réveillon do Rio",
+     "link": "https://almapreta.com.br/sessao/cultura/ialorixa-fim-de-tradicoes-matriz-africana-reveillon-copacabana/",
+     "status": "a conferir",
+     "url": "https://almapreta.com.br/images/2026/12/WhatsApp-Image-2026-12-23-at-15.06.04.webp",
+     "credito": "@historiaesquecida/Instagram/Reprodução",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }
