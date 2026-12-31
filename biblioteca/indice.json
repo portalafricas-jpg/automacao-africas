@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 11:43",
+ "atualizado_em": "31/12/2026 12:55",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5279,6 +5279,22 @@
      "credito": "Reprodução/Agência Brasil",
      "conferida_em": "31/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "dennis": {
+   "nome": "DENNIS",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "DENNIS fala de novo EP e projetos para o verão",
+     "titulo_original": "Atração do Festival da Virada, cantor DENNIS detalha processo criativo e novos projetos para o verão",
+     "link": "https://www.bahianoticias.com.br/holofote/noticia/86681-atracao-do-festival-da-virada-cantor-dennis-detalha-processo-criativo-e-novos-projetos-para-o-verao",
+     "status": "conferida",
+     "url": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86681/IMAGEM_NOTICIA_9.jpg?checksum=1798679841",
+     "credito": "Divulgação",
+     "conferida_em": "31/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   }
