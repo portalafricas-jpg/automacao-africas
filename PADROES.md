@@ -98,3 +98,22 @@ Regra dele: este é o único modelo. Não criar outro, não trocar telas, cores 
 - A fonte aparece só dentro do texto, quando for indispensável para o leitor (ex.: link de inscrição, ingresso ou documento necessário).
 - O texto tem de ficar completo sem o rodapé: se a informação faltar, escreve-se a informação, não se manda o leitor para outro lugar.
 - Regra aplicada nos redatores: robo.py (Áfricas), araraquara/robo_an.py (Araraquara News), ferramentas/triagem_auto.py (assessorias). Qualquer redator novo segue esta regra.
+
+## Padrão Reels: vídeo vertical de matéria (Washington, 31/12/2026) — Araraquara News agora; Áfricas a partir de janeiro de 2027
+
+Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da tela final.
+
+**Quando vale:** matéria de alerta, urgente, polícia, acidente, esporte, serviço e cultura com fato e foto boa. Sem limite de quantidade. Se a matéria vira Reels, não sai post dela: é um ou outro. Stories continuam como estão.
+**Perguntar antes:** quando uma matéria puder virar Reels, perguntar ao Washington se é do Áfricas ou do Araraquara News.
+**Não entra como Reels:** velório, cartaz de filme, campanha da prefeitura, vacina e horário de abre e fecha.
+**Áfricas:** o noticiário das 20h já tem formato próprio e não muda.
+
+**Passo a passo (vídeo de 15 segundos, a partir da prévia aprovada em 31/12/2026):**
+1. Título: aparece como um piscar de olhos (0,5 s) e sai. A narração só começa depois que ele sai. O título é o primeiro quadro, usado como capa.
+2. Foto horizontal: preenche uma janela quadrada no topo da tela (1080 x 1080), cortada para cobrir, sem barra e sem fundo borrado. A barra preta fica embaixo, toda chapada.
+3. Câmera: a foto desliza devagar da esquerda para a direita e volta, uma ida e uma volta, em sincronia com a narração do fato. Para quando entra "Comente".
+4. Legenda: bloco de até 4 linhas (3 ou 2 se precisar), centralizado na área preta, tamanho 120 pt, sempre com o texto inteiro visível. A palavra falada acende em amarelo e apaga quando passa. Os tempos são medidos no áudio, palavra por palavra, nunca estimados.
+5. Tela final (a partir de "Comente"): logo, "Quer saber mais?", "Comente APP", "O link chega no seu direct." e os selos das lojas (Google Play e App Store). Os selos não são clicáveis. Só o logo muda entre Áfricas e Araraquara News.
+6. A narração do fato termina antes de "Comente". Texto da narração sempre igual ao roteiro aprovado. Palavras reconhecidas erradas são corrigidas no texto da legenda, mantendo os tempos.
+
+**Implementação:** ferramentas/teste_aida.py (função video, modelo C). A base da legenda entra uma vez por bloco; o amarelo entra por cima.
