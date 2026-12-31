@@ -1,6 +1,8 @@
 name: Reels automático do Araraquara News
 
 on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       publicar:
@@ -36,7 +38,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
-          if [ -n "${{ github.event.inputs.publicar }}" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ -n "${{ github.event.inputs.publicar }}" ]; then
             python araraquara/reels/reels_auto.py --publicar
           else
             python araraquara/reels/reels_auto.py
