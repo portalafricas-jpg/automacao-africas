@@ -271,7 +271,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - reels-agora.yml: Publicar Reels agora (teste) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - reels-an-publicar.yml: Publicar Reels do Araraquara News (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - reels-auto-teste.yml: Teste do gerador automático de Reels (não publica) (acionado sob demanda ou pelo cron-job.org)
-- reels-auto.yml: Reels automático do Araraquara News (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
+- reels-auto.yml: Reels automático do Araraquara News (agendado (UTC): 7,22,37,52 * * * *). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - repostar-liniker.yml: Repostar Liniker (uso único, 18/12/2026) (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, FB_PAGE_ID, GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - robo.yml: Robô Áfricas (acionado sob demanda ou pelo cron-job.org). Chaves: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, GITHUB_TOKEN, GMAIL_CONTA, GMAIL_SENHA_APP, UNSPLASH_ACCESS_KEY
 - seicho-apagar.yml: Seicho-No-Ie - apagar um post replicado no Facebook (acionado sob demanda ou pelo cron-job.org). Chaves: META_USER_TOKEN
