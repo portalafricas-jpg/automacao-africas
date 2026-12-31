@@ -32,7 +32,7 @@ TEMAS_FOTO = ["policia", "transito", "educacao", "saude", "prefeitura", "regiao"
 NOTA_MINIMA = 6
 JANELA_HORAS = 6            # 29/12/2026: era 3 h; com rodadas atrasadas, matéria boa estava sendo descartada como velha
 VALIDADE_HORAS = 6          # na fila, vale até 6 horas
-TETO_DIA = 30               # no máximo 30 matérias por dia (breaking fora do teto)
+TETO_DIA = 40               # no máximo 40 matérias por dia (breaking fora do teto; 30/12/2026: subiu de 30 para 40)
 TETO_HORA = 4
 HORA_INICIO = 6
 MINUTO_PARTIDA = 2          # o robô do Áfricas parte em :02, :17, :32, :47 e aciona este junto
@@ -1153,8 +1153,18 @@ def main():
     if not pode:
         log("Fora da janela de publicação: publica na próxima rodada.")
 
+    def cidade_araraquara(m):
+        """Matéria da cidade: Araraquara aparece no título ou no resumo (30/12/2026)."""
+        return "araraquara" in (str(m.get("titulo_original", "")) + " " + str(m.get("descricao", ""))).lower()
+
+    def servico_regiao(m):
+        """Serviço local de cidade da região (IPTU, concurso, prefeitura, coleta etc.) não entra (30/12/2026)."""
+        texto = str(m.get("titulo_original", "")) + " " + str(m.get("descricao", ""))[:400]
+        return bool(re.search(r"iptu|ipva|tributo|\\btaxa|concurso|inscri|refis|matr[ií]cula|atendimento|prefeitura|c[aâ]mara|vereador|licita|agendamento|coleta|descarte|poda", texto, re.I))
+
     def ordem(m):
-        return (not m.get("agora"), PRIORIDADES.index(m["prioridade"]) if m["prioridade"] in PRIORIDADES else len(PRIORIDADES), -(m.get("nota") or 0), m["data_original"])
+        # 30/12/2026: urgência primeiro, depois a cidade de Araraquara, depois o resto da região (polícia, cultura, tragédia)
+        return (not m.get("agora"), PRIORIDADES.index(m["prioridade"]) if m["prioridade"] in PRIORIDADES else len(PRIORIDADES), not cidade_araraquara(m), -(m.get("nota") or 0), m["data_original"])
 
     def recente_demais(cat):
         """Não sobrescreve matéria que entrou no RSS há menos de 20 minutos: o site precisa ler antes (caso Sesc, 10/12)."""
@@ -1177,6 +1187,10 @@ def main():
             break
         for mf in sorted([m for m in fila if m["categoria"] == categoria and m.get("foto_depois", "") <= agora.isoformat()], key=ordem)[:3]:
             breaking = mf["prioridade"] == "breaking"
+            if not breaking and not mf.get("agora") and not cidade_araraquara(mf) and servico_regiao(mf):
+                registrar(mf, "nota baixa", "serviço local de cidade da região: fora do escopo")
+                fila.remove(mf)
+                continue
             fora_teto = breaking or categoria in vazias or bool(mf.get("agora"))  # "agora": Washington mandou publicar já (30/12/2026) # RSS vazio ganha a primeira matéria logo
             if not fora_teto and (agora_sp.hour < HORA_INICIO or no_teto >= TETO_DIA or ultima_hora >= TETO_HORA):
                 break
