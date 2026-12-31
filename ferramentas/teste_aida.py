@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTE = os.path.join(RAIZ, "araraquara", "reels", "poppins-bold.ttf")
-FINAL = os.path.join(RAIZ, "araraquara", "assets", "tela-app-an.jpg")
+FINAL = os.environ.get("FINAL_TELA") or os.path.join(RAIZ, "araraquara", "assets", "tela-app-an.jpg")
 W, H = 1080, 1920
 AMARELO = (255, 204, 0)
 BRANCO = (255, 255, 255)
@@ -129,8 +129,8 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
         t_pos = (60, 960)
         leg_y = 1560
     else:
-        blur = cover(img, W, H).filter(ImageFilter.GaussianBlur(40))
-        blur = Image.blend(blur, Image.new("RGB", (W, H), (0, 0, 0)), 0.45)
+        blur = cover(img, W, H).filter(ImageFilter.GaussianBlur(14))
+        blur = Image.blend(blur, Image.new("RGB", (W, H), (0, 0, 0)), 0.25)
         larg = W
         alt = int(img.height * larg / img.width)
         frente = img.resize((larg, alt), Image.LANCZOS)
@@ -141,18 +141,17 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
     tit = bloco_titulo(titulo, tag)
     tit_arq = os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), f"tit_{modelo}.png")
     tit.save(tit_arq)
-    legs = legenda_palavras(falas[1:])  # a legenda começa na frase depois do gancho (manual de estilo, 29/11)
-    fin = Image.new("RGB", (W, H), (0, 0, 0))
-    fin_img = Image.open(FINAL).convert("RGB")
-    fin.paste(fin_img, (0, (H - fin_img.height) // 2))
-    fin_arq = os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), "final.png")
-    fin.save(fin_arq)
+    legs = legenda_palavras(falas[1:2])  # a tela final monta sozinha no fechamento, sem legenda  # a legenda começa na frase depois do gancho (manual de estilo, 29/11)
+    ts, te = falas[-1]["inicio"], falas[-1]["fim"]
+    camadas = camadas_final(FINAL, os.environ.get("TMP_LEG", "/tmp/leg"), ts, te)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-loop", "1", "-t", str(duracao), "-i", base,
            "-loop", "1", "-t", str(duracao), "-i", tit_arq,
-           "-loop", "1", "-t", str(duracao), "-i", fin_arq,
            "-i", audio]
+    idx_cam = 3  # entradas: base, titulo, audio, camadas da tela final, legendas
+    for c in camadas:
+        cmd += ["-loop", "1", "-t", str(duracao), "-i", c[0]]
     filtro = []
     # zoom lento na foto (modelo A) e na composição (modelo B)
     zoom = "min(zoom+0.0006,1.10)" if modelo == "A" else "min(zoom+0.0003,1.05)"
@@ -164,25 +163,53 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
     atual = "[v0]"
     for i, (b, yv, ig, fg, ws, we) in enumerate(legs):
         cmd += ["-i", b, "-i", yv]
-        idx_b = 4 + 2 * i
+        idx_b = 3 + len(camadas) + 2 * i
         idx_y = idx_b + 1
         filtro.append(f"[{idx_b}:v]format=rgba[lb{i}]")
         filtro.append(f"[{idx_y}:v]format=rgba[ly{i}]")
         filtro.append(f"{atual}[lb{i}]overlay=0:{leg_y}:enable='between(t,{ig:.2f},{fg:.2f})'[a{i}]")
         filtro.append(f"[a{i}][ly{i}]overlay=0:{leg_y}:enable='between(t,{ws:.2f},{we:.2f})'[c{i}]")
         atual = f"[c{i}]"
-    idx_fin = 4 + 2 * len(legs)
-    filtro.append(f"[2:v]format=rgba[fin]")
-    filtro.append(f"{atual}[fin]overlay=0:0:enable='gte(t,{duracao - FINAL_S:.2f})'[vout]")
+    for k, c in enumerate(camadas):
+        filtro.append(f"[{idx_cam + k}:v]format=rgba[cam{k}]")
+        filtro.append(f"{atual}[cam{k}]overlay=0:0:enable='gte(t,{c[1]:.2f})'[camv{k}]")
+        atual = f"[camv{k}]"
+    filtro.append(f"{atual}null[vout]")
     if saida.endswith(".png"):
         # quadro único no instante "quadro" (segundos): só imagem, sem áudio
         cmd += ["-filter_complex", ";".join(filtro), "-map", "[vout]", "-ss", str(quadro),
                 "-frames:v", "1", "-an", saida]
     else:
-        cmd += ["-filter_complex", ";".join(filtro), "-map", "[vout]", "-map", "3:a",
+        cmd += ["-filter_complex", ";".join(filtro), "-map", "[vout]", "-map", "2:a",
                 "-t", str(duracao), "-r", str(FPS), "-c:v", "libx264", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "128k", saida]
     subprocess.run(cmd, check=True)
+
+
+def camadas_final(tela, pasta, ts, te):
+    """Tela final que monta conforme a narração lê: cada bloco aparece na palavra certa."""
+    full = Image.open(tela).convert("RGB")
+    fundo = Image.new("RGB", (W, H), (14, 14, 14))
+    base = os.path.join(pasta, "final-base.png")
+    fundo.save(base)
+    # blocos da tela (recortes da arte aprovada): logo, pergunta, Comente, APP, link, lojas
+    blocos = [("logo", (60, 110, 520, 270)), ("pergunta", (60, 340, 1020, 430)),
+              ("comente", (60, 430, 900, 590)), ("app", (60, 590, 900, 840)),
+              ("link", (60, 850, 1020, 920)), ("lojas", (60, 990, 1020, 1140))]
+    # momentos: proporcional ao número de caracteres da fala de fechamento
+    frases = ["logo", "pergunta", "comente", "app", "link", "lojas"]
+    pesos = [0.5, 1.6, 1.4, 1.6, 2.0, 1.2]
+    total = sum(pesos); durac = max(0.5, te - ts - 0.2)
+    t = ts; cams = [(base, ts)]
+    for nome, p in zip(frases, pesos):
+        arq = os.path.join(pasta, f"final-{nome}.png")
+        cam = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        caixa = dict(blocos)[nome]
+        cam.paste(full.crop(caixa), (caixa[0], caixa[1]))
+        cam.save(arq)
+        cams.append((arq, t))
+        t += durac * p / total
+    return cams
 
 
 def main():
@@ -201,7 +228,7 @@ def main():
     RESPIRO = 0.8
     falas = [dict(f, inicio=max(0.0, f["inicio"] - RESPIRO), fim=f["fim"] - RESPIRO) for f in json.load(open(a.tempos, encoding="utf-8"))]
     dur_narr = max(f["fim"] for f in falas)
-    duracao = round(dur_narr + FINAL_S + 0.5, 2)
+    duracao = round(dur_narr + 1.5, 2)
     audio_ret = os.path.join(a.saida, "narracao-direto.mp3")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(RESPIRO), "-i", a.audio, "-t", str(duracao), audio_ret], check=True)
     for modelo, nome in (("A", "reels-A-vertical-preenchido"), ("B", "reels-B-foto-horizontal")):
