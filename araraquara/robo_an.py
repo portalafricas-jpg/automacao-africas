@@ -1160,6 +1160,8 @@ def main():
     def servico_regiao(m):
         """Serviço local de cidade da região (IPTU, concurso, prefeitura, coleta etc.) não entra (30/12/2026)."""
         texto = str(m.get("titulo_original", "")) + " " + str(m.get("descricao", ""))[:400]
+        if re.search(r"guarda|gcm", texto, re.I) and re.search(r"vaga", texto, re.I):
+            return False  # concurso da GCM com vagas entra (30/12/2026, Washington)
         return bool(re.search(r"iptu|ipva|tributo|\\btaxa|concurso|inscri|refis|matr[ií]cula|atendimento|prefeitura|c[aâ]mara|vereador|licita|agendamento|coleta|descarte|poda", texto, re.I))
 
     def ordem(m):
