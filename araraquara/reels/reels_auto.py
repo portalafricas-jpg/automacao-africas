@@ -52,10 +52,20 @@ def itens_do_site():
     return itens
 
 
+def ja_nas_redes():
+    """Matérias que já saíram nas redes pelo fluxo de carrossel: não viram Reels depois."""
+    arq = os.path.join(RAIZ, "araraquara", "estado", "redes-an.json")
+    if not os.path.exists(arq):
+        return set()
+    d = json.load(open(arq, encoding="utf-8"))
+    return {l for l, f in d.get("materias", {}).items() if f.get("redes")}
+
+
 def escolher(itens, estado):
-    """Primeira matéria do critério, com foto e ainda sem Reels, dentro do teste."""
+    """Primeira matéria do critério, com foto, ainda sem Reels e ainda não publicada nas redes."""
+    feitas_redes = ja_nas_redes()
     for m in itens:
-        if m["link"] in estado["feitas"] or not m["foto"]:
+        if m["link"] in estado["feitas"] or m["link"] in feitas_redes or not m["foto"]:
             continue
         reels, voz, tag = criterio.classificar(m["categoria"], m["titulo"])
         if reels:
