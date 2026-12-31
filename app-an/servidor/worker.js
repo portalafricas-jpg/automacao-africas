@@ -28,7 +28,7 @@ async function noticias() {
   const itens = xml.split(/<item>/i).slice(1).map((b) => b.split(/<\/item>/i)[0]);
   const semPYT = (h) => (h || "").replace(/<p[^>]*>\s*(<iframe[^>]*youtu[^>]*><\/iframe>)\s*<\/p>/gi, "<figure>$1</figure>");
   const lista = itens.map((it) => {
-    const html = campo(it, 'content:encoded').replace(/(<h[1-6][^>]*>\s*Trailer\s*:?\s*<\/h[1-6]>|<p[^>]*>\s*<strong>\s*Trailer\s*:?\s*<\/strong>\s*<\/p>|<p[^>]*>\s*Trailer\s*:?\s*<\/p>)\s*<p[^>]*>\s*([A-Za-z0-9_-]{11})\s*<\/p>/gi, '$1<figure><iframe src="https://www.youtube-nocookie.com/embed/$2"></iframe></figure>');
+    const html = semPYT(campo(it, 'content:encoded')).replace(/(<h[1-6][^>]*>\s*Trailer\s*:?\s*<\/h[1-6]>|<p[^>]*>\s*<strong>\s*Trailer\s*:?\s*<\/strong>\s*<\/p>|<p[^>]*>\s*Trailer\s*:?\s*<\/p>)\s*<p[^>]*>\s*([A-Za-z0-9_-]{11})\s*<\/p>/gi, '$1<figure><iframe src="https://www.youtube-nocookie.com/embed/$2"></iframe></figure>');
     const img = html.match(/<img[^>]+src="([^"]+)"/i);
     const titulo = limpa(campo(it, 'title'));
     const data = campo(it, 'pubDate');
@@ -111,7 +111,7 @@ async function semana() {
   const agora = (m) => /araraquara\s*agora|araraquaraagora/i.test([m.link, m.veiculo, m.fonte_nome].join(' '));  // Araraquara Agora fora de tudo (26/12)
   return lista.filter((m) => m.titulo && m.publicado_em && !agora(m) && new Date(m.publicado_em).getTime() > limite).map((m) => {
     const url = 'https://www.araraquaranews.com.br/noticia/' + slug(m.titulo);
-    return { id: url, titulo: m.titulo, link: url, resumo: m.linha_fina || '', html: m.corpo_html || '', categoria: m.categoria || '',
+    return { id: url, titulo: m.titulo, link: url, resumo: m.linha_fina || '', html: semPYT(m.corpo_html || ''), categoria: m.categoria || '',
       data: new Date(m.publicado_em).toUTCString(), autor: '', foto: m.imagem || '', credito: m.credito_imagem || '', urgente: false };
   });
 }
