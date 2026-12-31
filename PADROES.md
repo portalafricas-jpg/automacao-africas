@@ -136,3 +136,5 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 - **Masculina:** acidente, esporte e polícia.
 
 **Critério de Reels (Washington, 31/12/2026):** vira Reels a matéria de alerta, urgente, polícia, acidente, esporte, serviço e cultura, com fato e foto boa, mais toda agenda. Continua em carrossel, como antes: falecimento, matérias da prefeitura com banner, post inteiro ou texto. Esse critério vale como está, sem o marcador de palavras do título.
+
+**Teste de uma semana (Washington, 31/12/2026):** de 31/12/2026 a 7/1/2027, o critério de Reels acima vale como teste. Depois da semana, o Washington decide se fica.
