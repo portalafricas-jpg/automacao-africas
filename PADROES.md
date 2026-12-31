@@ -134,3 +134,5 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 **Voz da narração por assunto (Washington, 31/12/2026):**
 - **Feminina:** cultura, entretenimento e política.
 - **Masculina:** acidente, esporte e polícia.
+
+**Teste de uma semana (Washington, 31/12/2026):** o critério de alerta fica como está (título com urgente, "agora:", ao vivo, interditado, incêndio, acidente grave, morre ou morte). Durante a semana de teste, de 31/12/2026 a 7/1/2027, as matérias de cultura também viram Reels, além de alerta e agenda. Depois da semana, o Washington decide se fica.
