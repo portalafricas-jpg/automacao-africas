@@ -125,3 +125,8 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 - **Carrossel:** continua para o que já sai em carrossel hoje (velório, cartaz de filme e as peças de foto e app). Carrossel não tem envelope.
 - **Demais matérias:** carrossel (sem post simples: post não é formato).
 - **Stories:** continuam como estão.
+
+**Câmera conforme o número de fotos (Washington, 31/12/2026):**
+- **Uma foto:** a câmera vai e volta durante a narração.
+- **Duas fotos:** ida e volta contínua; a câmera vai da esquerda para a direita na primeira foto e volta da direita para a esquerda na segunda.
+- **Três ou mais:** sem ida e volta, só zoom lento, uma foto entrando e a outra afastando. Assim não dá sensação de correria.
