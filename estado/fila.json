@@ -200,28 +200,6 @@
   "recuperada": true
  },
  {
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmdacWxVQ0ZkUEJGY3dSdzB0UlhzaV90UUdKcTRQYmV3ZC1mWjlaMmNKMV9FQW5qRmRwNjFpRGVZYVR0Qmh0azBrUUxCTGxxZkU2WXByNTBMMjluYlhhZmJkWlNEdVlBdEdhc1BCSDJyTVZydnpKMmh1QXZ2cmlHeGtHREpvbGJLMWV1MmxqV1hvVVdMQ2xsQksxTjBuSG9SYnJOLXJLS1E5LVlRSFlMeA?oc=5",
-  "titulo_original": "Olodum recebe Carlinhos Brown e É o Tchan em janeiro para celebrar os 40 anos de Faraó",
-  "descricao": "Olodum recebe Carlinhos Brown e É o Tchan em janeiro para celebrar os 40 anos de Faraó    Site GLP4",
-  "imagem_rss": "",
-  "imagem_banco": false,
-  "imagem_trocar": false,
-  "fonte_nome": "Busca - Olodum",
-  "fonte_africa": false,
-  "categoria": "cultura",
-  "prioridade": "media",
-  "nota": 8,
-  "motivo_nota": "Olodum com Carlinhos Brown e É o Tchan celebrando 40 anos do Faraó, marco de carreira de grupo de cultura preta; fato notável de memória cultural negra.",
-  "ministerio": false,
-  "excecao_nota7": false,
-  "gente": true,
-  "artista": "Carlinhos Brown",
-  "pilar": "fe_ancestralidade",
-  "data_original": "2026-12-30T21:33:03+00:00",
-  "criado_em": "2026-12-30T22:08:48.312181+00:00",
-  "valido_ate": ""
- },
- {
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXhicTJTX2JvSVlPX2VocWVlWkZXUHpxM2lsZ3EzeGZjN04tUVRzcE4zOUJvNndPMlRheDBnX2I4dXBweGhQYV9iOUFwQk5Pckk4VmRXNXpsZnctZmY4eXJnZHFackRXVUFHaTJBQTFkWjhJNnliNWVzblAtZk1mNTMzenVFZ0xYd0Vsb0YzUkRzNUFOQW9URFl3RFRvZFp5d2NXdU5TOUZuX0hKa3FrSTZsaTJDdw?oc=5",
   "titulo_original": "Saulo abre Réveillon da Costa do Sauípe nesta quarta e Olodum recebe 2027 com samba-reggae",
   "descricao": "Saulo abre Réveillon da Costa do Sauípe nesta quarta e Olodum recebe 2027 com samba-reggae    Site GLP4",
@@ -681,5 +659,27 @@
   "valido_ate": "2026-12-31T09:09:56.956068+00:00",
   "semente": false,
   "recuperada": true
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQjZqR0ZQWGJCT1BnVTFQSXBnTzU0UGw1ZDM0UFlHR0J5dG9PUlQ3WUdBcmM3V3YzU0VDd1NqZktKcEpVSHNPSmFITHFPU3VXNzVYODZoMWdCb04weWJPSk9Vam5fV2lFNmlsMA?oc=5",
+  "titulo_original": "Daya Moraes leva dois troféus no Prêmio Açorianos e coloca mulher no topo do rap gaúcho",
+  "descricao": "Daya Moraes leva dois troféus no Prêmio Açorianos e coloca mulher no topo do rap gaúcho    Rap Mais",
+  "imagem_rss": "",
+  "imagem_banco": false,
+  "imagem_trocar": false,
+  "fonte_nome": "Busca - rap nacional",
+  "fonte_africa": false,
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "motivo_nota": "Rapper negra conquista dois troféus no Prêmio Açorianos; conquista de artista negra com destaque no rap gaúcho.",
+  "ministerio": false,
+  "excecao_nota7": true,
+  "gente": true,
+  "artista": "Daya Moraes",
+  "pilar": "agenda",
+  "data_original": "2026-12-30T23:00:00+00:00",
+  "criado_em": "2026-12-31T01:38:42.118518+00:00",
+  "valido_ate": ""
  }
 ]
