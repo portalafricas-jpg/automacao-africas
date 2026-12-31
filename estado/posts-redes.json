@@ -1,14 +1,5 @@
 [
  {
-  "tipo": "reels_campanha",
-  "titulo": "Expo África Brasil: primeiro dia",
-  "link": "https://app.africas.com.br",
-  "ig_media": "18126802099940910",
-  "ig_link": "https://www.instagram.com/reel/DggeDn7gh7F/",
-  "direct": "",
-  "publicado_em": "2026-12-04T00:58:23.324335+00:00"
- },
- {
   "titulo": "Banda Afrodizia denuncia suspensão do Instagram",
   "link": "https://www.africas.com.br/noticia/banda-afrodizia-denuncia-suspensao-do-instagram",
   "ig_media": "18122404940054186",
@@ -4350,5 +4341,19 @@
   "teste": "",
   "publicado_em": "2026-12-31T12:54:19.280166+00:00",
   "resumo": "A ialorixá Wanda Araújo, do Ilê Asè Egi Omim, em Santa Teresa, lamenta a perda de espaço das tradições de matriz africana na festa de réveillon de Copacabana, no Rio de Janeiro."
+ },
+ {
+  "titulo": "Daya Moraes vence dois troféus no Açorianos",
+  "link": "https://www.africas.com.br/noticia/daya-moraes-vence-dois-trofeus-no-acorianos",
+  "ig_media": "18117434027614137",
+  "ig_link": "https://www.instagram.com/p/DhnWqwDnhdX/",
+  "fb_post": "103917485738096_1181002604696402",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/daya-moraes-vence-dois-trofeus-no-acorianos1798684811.jpg",
+  "categoria": "Protagonistas",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2026-12-31T13:39:37.047243+00:00",
+  "resumo": "A rapper gaúcha venceu Melhor Compositora e Melhor Álbum ou EP de Rap no Prêmio Açorianos de Música 2026, entregue em Porto Alegre, com o disco Dama do Jogo."
  }
 ]
