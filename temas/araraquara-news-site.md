@@ -14,7 +14,7 @@ Atualizado em 30/12/2026
 - RSS do DAAE e da Ferroviária em fontes.json. Instagram de trânsito fora (a Meta não lê a conta).
 - Fonte policial: só @policiacivil_sp_deinter3.
 - Prefeituras de Araraquara, Matão, Borborema e Taquaritinga pelo XML oficial (feed_completo.py), com texto e fotos. Matão segue de reserva no Instagram.
-- Notícia da Prefeitura vale 24 h na fila; as outras fontes, 3 h. Limite de 4 por hora e 30 por dia. Urgente fica fora.
+- Notícia da Prefeitura vale 24 h na fila; as outras fontes, 3 h. Limite de 4 por hora e 40 por dia (subiu de 30 em 30/12). Urgente fica fora. Cidade de Araraquara sai antes do resto da região; serviço local da região (IPTU, concurso, inscrição, prefeitura, coleta) não entra.
 - Robô araraquara.yml roda a cada 15 min pelo robo.yml. Feed geral: www.araraquaranews.com.br/noticias.xml.
 - Foto: olho.py (Haiku) confere antes de usar. Todas vão à biblioteca; só as repetidas ficam de fora.
 - Vagas: alerta diário no ar desde 22/12. vagas.py montado e desligado.
@@ -38,6 +38,7 @@ Atualizado em 30/12/2026
 - Cinema: cinema_semana.py, cartazes do Moviecom. Agenda Sesc: agenda_sesc.py.
 
 ## Regras e decisões do Washington (com a data)
+- 30/12 teto diário subiu para 40. Ordem: urgente, cidade de Araraquara, depois região (polícia, cultura, tragédia). IPTU e serviço local de cidade da região não entram.
 - 30/12 esporte: Ferroviária, Corinthians, Palmeiras, Santos e São Paulo (masc. e fem.) entram com fato confirmado de qualquer fonte de esporte. Não precisa ter ligação com Araraquara nem vir do perfil oficial.
 - 30/12 tragédia: morte, desaparecimento ou acidente grave de jogador, técnico ou atleta de qualquer time, ou da família: nota 9, urgente, a qualquer hora, furando qualquer filtro. Se for pessoa pública negra, entra também no Áfricas. Só fato confirmado. Fato novo do caso entra; reação, não.
 - 30/12 polícia: prisão, furto, roubo, agressão, arma, droga ou morte violenta em Araraquara, no mínimo 8; na região, 7. Santa Lúcia (AL) é nota 0.
