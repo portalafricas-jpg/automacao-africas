@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 08:40",
+ "atualizado_em": "31/12/2026 09:25",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5200,6 +5200,22 @@
      "legenda": "Cardi B (",
      "conferida_em": "31/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "gloria-groove": {
+   "nome": "Glória Groove",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Glória Groove e Psirico no Carnaval de Fortaleza",
+     "titulo_original": "Glória Groove e Psirico são confirmados no Ciclo do Carnaval de Fortaleza 2027",
+     "link": "https://diariodonordeste.verdesmares.com.br/entretenimento/e-hit/gloria-groove-e-psirico-sao-confirmados-no-ciclo-do-carnaval-de-fortaleza-2027-1.3815144",
+     "status": "a conferir",
+     "url": "https://diariodonordeste.verdesmares.com.br/image/contentid/policy:1.3815146:1798717932/WhatsApp%20Image%202026-12-31%20at%2008.51.55.webp?f=16x9&h=720&w=1280&$p$f$h$w=86b1966",
+     "credito": "Reprodução/Diário do Nordeste",
+     "conferida_em": "31/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   }
