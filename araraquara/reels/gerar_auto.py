@@ -55,6 +55,25 @@ def montar(titulo, foto, texto, voz, tag, saida, gravar_voz=True, audio_teste=No
     return destino
 
 
+def publicar(arquivo, legenda, dry_run=True):
+    """Publica o Reels no Instagram e no Facebook do Araraquara News (conta 'araraquara').
+    dry_run=True só mostra o que faria. Sem teste no GitHub, nada é publicado."""
+    if dry_run:
+        print("PRÉVIA (nada publicado): ", arquivo, "| legenda:", legenda[:80])
+        return None
+    sys.path.insert(0, RAIZ)
+    import ao_vivo
+    import video
+    tk, pag, ig, nome = ao_vivo._conta_destino("araraquara")
+    midia, link = video.publicar_instagram(arquivo, legenda, tk, ig)
+    try:
+        video.publicar_facebook(arquivo, legenda, tk, pag)
+    except Exception as e:
+        print("Facebook não saiu:", str(e)[:160])
+    print(nome + ": Reels publicado", link)
+    return link
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--titulo", required=True)
@@ -64,5 +83,9 @@ if __name__ == "__main__":
     p.add_argument("--tag", default="POLICIAL")
     p.add_argument("--saida", required=True)
     p.add_argument("--audio_teste", default=None, help="só para teste local: áudio pronto no lugar da voz")
+    p.add_argument("--publicar", action="store_true", help="publica de verdade (sem isso, só mostra a prévia)")
+    p.add_argument("--legenda", default="")
     a = p.parse_args()
-    print(montar(a.titulo, a.foto, a.texto, a.voz, a.tag, a.saida, audio_teste=a.audio_teste))
+    video_pronto = montar(a.titulo, a.foto, a.texto, a.voz, a.tag, a.saida, audio_teste=a.audio_teste)
+    print(video_pronto)
+    publicar(video_pronto, a.legenda or a.titulo, dry_run=not a.publicar)
