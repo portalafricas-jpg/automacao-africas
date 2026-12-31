@@ -120,7 +120,8 @@ Nome: **Padrão Reels**. Um só formato para os dois sites. Só troca o logo da 
 
 **Matéria com várias fotos (Washington, 31/12/2026):** usa todas as fotos. Cada foto ocupa uma tela. A foto de capa (tela 1) pode voltar na tela 2, e assim por diante, porque a capa dura só um instante. A narração e o texto ficam mais longos para dar tempo de passar todas as fotos.
 
-**Um formato por conteúdo (Washington, 31/12/2026):** cada matéria ou agenda sai em um só formato: Reels, ou post simples. Não sai post e Reels da mesma coisa.
+**Um formato por conteúdo (Washington, 31/12/2026):** cada matéria ou agenda sai em um só formato: Reels, carrossel ou post simples. Não sai post e Reels da mesma coisa.
 - **Reels narrado:** matéria principal que segue o critério do Padrão Reels, e toda agenda (agenda cultural, agenda esportiva, cinema). A agenda vira um vídeo com cinco ou seis itens, uma foto ou cartaz por item e uma frase curta por evento.
-- **Post simples:** todas as outras matérias.
+- **Carrossel:** continua para o que já sai em carrossel hoje (velório, cartaz de filme e as peças de foto e app). Carrossel não tem envelope.
+- **Post simples:** as outras matérias que não viram Reels nem carrossel.
 - **Stories:** continuam como estão.
