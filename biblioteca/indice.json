@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 22:24",
+ "atualizado_em": "30/12/2026 23:25",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5036,6 +5036,33 @@
      "credito": "Reprodução/SEPROMI - Secretaria de Promoção da Igualdade Racial e dos povos e comunidades tradicionais",
      "conferida_em": "30/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "daya-moraes": {
+   "nome": "Daya Moraes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Daya Moraes vence dois troféus no Açorianos",
+     "titulo_original": "Daya Moraes leva dois troféus no Prêmio Açorianos e coloca mulher no topo do rap gaúcho",
+     "link": "https://portalrapmais.com/daya-moraes-premio-acorianos-2026/",
+     "status": "conferida",
+     "url": "https://midia26.b-cdn.net/2026/12/daya-moraes-premio-acorianos-capa.jpg?aspect_ratio=40:21&width=1200&format=jpeg&quality=85&upscaling=resampling",
+     "credito": "Divulgação",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Daya Moraes vence dois troféus no Açorianos",
+     "titulo_original": "Daya Moraes leva dois troféus no Prêmio Açorianos e coloca mulher no topo do rap gaúcho",
+     "link": "https://portalrapmais.com/daya-moraes-premio-acorianos-2026/",
+     "status": "conferida",
+     "url": "https://midia26.b-cdn.net/2026/12/daya-moraes-corpo.jpg",
+     "credito": "Divulgação",
+     "legenda": "Daya Moraes",
+     "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   }
