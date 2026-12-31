@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 06:24",
+ "atualizado_em": "31/12/2026 07:12",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -2998,6 +2998,16 @@
      "credito": "Divulgação",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Grupo de samba de Campinas recebe Mumuzinho",
+     "titulo_original": "'Momento grandioso’: grupo de samba de Campinas recebe visita de Mumuzinho após vídeos viralizarem",
+     "link": "https://www.radioviramundo.com/news-momento-grandioso-grupo-de-samba-de-campinas-recebe-visita-de-mumuzinho-apos-videos-viralizarem",
+     "status": "a conferir",
+     "url": "https://s2-g1.glbimg.com/LuVn0-rXR0QYxwMN_mvRyd_ScpY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/G/yKfmXNSHqWEfq6uLxtWA/design-sem-nome-2026-12-30t164843.110.jpg",
+     "credito": "Reprodução",
+     "conferida_em": "31/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
@@ -5119,6 +5129,22 @@
      "status": "a conferir",
      "url": "https://almapreta.com.br/images/2026/12/WhatsApp-Image-2026-12-23-at-15.06.04.webp",
      "credito": "@historiaesquecida/Instagram/Reprodução",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "matheus-de-araujo-santos": {
+   "nome": "Matheus de Araújo Santos",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "TZ da Coronel pagou R$ 50 para gravar; hoje tem 5,7 mi de ouvintes",
+     "titulo_original": "TZ da Coronel pagou R$ 50 para gravar pela primeira vez e hoje tem 5,7 milhões de ouvintes",
+     "link": "https://portalrapmais.com/tz-da-coronel-historia/",
+     "status": "a conferir",
+     "url": "https://midia26.b-cdn.net/2026/12/tz-da-coronel-primeira-gravacao-capa.jpg?aspect_ratio=40:21&width=1200&format=jpeg&quality=85&upscaling=resampling",
+     "credito": "Reprodução/X @tzdacoronel",
      "conferida_em": "31/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
