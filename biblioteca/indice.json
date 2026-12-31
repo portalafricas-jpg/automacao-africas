@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 10:41",
+ "atualizado_em": "31/12/2026 11:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -1978,6 +1978,27 @@
      "legenda": "Cena de 'O Neguinho da Beija-Flor  Musical', que estreia em SP em 2027 - Nil Caniné/",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Musical sobre Neguinho da Beija-Flor estreia em SP",
+     "titulo_original": "Musical sobre Neguinho da Beija-Flor, ícone do Carnaval carioca, chega a São Paulo",
+     "link": "https://guia.folha.uol.com.br/teatro/2026/12/musical-sobre-neguinho-da-beija-flor-icone-do-carnaval-carioca-chega-a-sao-paulo.shtml",
+     "status": "conferida",
+     "url": "https://f.i.uol.com.br/fotografia/2025/11/26/1764184822692752f664d4a_1764184822_3x2_rt.jpg",
+     "credito": "Divulgação/Globo",
+     "conferida_em": "31/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Musical sobre Neguinho da Beija-Flor estreia em SP",
+     "titulo_original": "Musical sobre Neguinho da Beija-Flor, ícone do Carnaval carioca, chega a São Paulo",
+     "link": "https://guia.folha.uol.com.br/teatro/2026/12/musical-sobre-neguinho-da-beija-flor-icone-do-carnaval-carioca-chega-a-sao-paulo.shtml",
+     "status": "conferida",
+     "url": "https://f.i.uol.com.br/fotografia/2025/11/26/1764184822692752f664d4a_1764184822_3x2_md.jpg",
+     "credito": "Divulgação/Globo",
+     "legenda": "Neguinho da Beija-Flor - Carolina Oliveira /",
+     "conferida_em": "31/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
