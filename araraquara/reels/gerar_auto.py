@@ -38,10 +38,18 @@ def montar(titulo, foto, texto, voz, tag, saida, gravar_voz=True, audio_teste=No
             lista.append((p, t, t + d))
             t += d
     else:
-        lista = narracao.tempos_palavras([arquivo], [texto])[0]
-        palavras = [w for (w, _, _) in lista] if lista and isinstance(lista[0], tuple) and len(lista[0]) == 3 else texto.split()
-        lista = [(p, a, b) for p, (a, b) in zip(texto.split(), lista)]
         dur = narracao.duracao(arquivo)
+        try:
+            lista = narracao.tempos_palavras([arquivo], [texto])[0]
+            lista = [(p, a, b) for p, (a, b) in zip(texto.split(), lista)]
+        except Exception as e:      # 31/12/2026: se o cronometrista de palavras falhar, a legenda segue com tempo proporcional
+            print("Tempo por palavra indisponível, usa tempo proporcional:", str(e)[:120])
+            pesos = [max(len(p), 2) for p in texto.split()]
+            t, lista = 0.0, []
+            for p, w in zip(texto.split(), pesos):
+                d = dur * w / sum(pesos)
+                lista.append((p, t, t + d))
+                t += d
     falas = [{"texto": texto, "inicio": 0.0, "fim": dur, "palavras": lista}]
     tempos = os.path.join(saida, "tempos.json")
     json.dump(falas, open(tempos, "w", encoding="utf-8"), ensure_ascii=False)
