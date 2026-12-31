@@ -92,3 +92,9 @@ Regra dele: este é o único modelo. Não criar outro, não trocar telas, cores 
 - Site: capa como foto e as telas 2 e 3 no texto. A tela "Escreva APP" é só das redes, nunca na matéria.
 - Se o Instagram recusar o vídeo, vão as mesmas telas em carrossel.
 - Arquivos: araraquara/tempo.py, tempo_carrossel.py e tempo_video.py; publicação em redes_an.py.
+
+## Matéria sem rodapé de "mais informações" (Washington, 31/12/2026) — Áfricas, Araraquara News e assessorias
+- Nunca terminar a matéria com "Quer mais informações? Acesse o site da Câmara", "site oficial", "leia mais no site", "para saber mais, acesse" ou qualquer chamada para outro site.
+- A fonte aparece só dentro do texto, quando for indispensável para o leitor (ex.: link de inscrição, ingresso ou documento necessário).
+- O texto tem de ficar completo sem o rodapé: se a informação faltar, escreve-se a informação, não se manda o leitor para outro lugar.
+- Regra aplicada nos redatores: robo.py (Áfricas), araraquara/robo_an.py (Araraquara News), ferramentas/triagem_auto.py (assessorias). Qualquer redator novo segue esta regra.
