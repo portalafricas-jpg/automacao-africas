@@ -28,16 +28,7 @@ jobs:
       - name: Montar os dois modelos
         run: |
           python3 ferramentas/teste_aida.py --foto /tmp/foto.jpg --audio saida-narracao/narracao-feminina.mp3 --tempos saida-narracao/tempos.json --titulo "PM faz operação com helicóptero Águia contra rolezinhos em Araraquara" --tag POLICIAL --saida /tmp/saida
-      - name: Tirar as imagens de prévia (capa, meio e final) dos dois modelos
-        run: |
-          mkdir -p /tmp/imagens
-          for m in reels-A-vertical-preenchido reels-B-foto-horizontal; do
-            ffmpeg -loglevel error -y -ss 2.5 -i /tmp/saida/$m.mp4 -frames:v 1 /tmp/imagens/$m-1-capa.png
-            ffmpeg -loglevel error -y -ss 12 -i /tmp/saida/$m.mp4 -frames:v 1 /tmp/imagens/$m-2-narracao.png
-            ffmpeg -loglevel error -y -ss 25.2 -i /tmp/saida/$m.mp4 -frames:v 1 /tmp/imagens/$m-3-final.png
-          done
-          ls /tmp/imagens
       - uses: actions/upload-artifact@v4
         with:
           name: previa-imagens
-          path: /tmp/imagens/*.png
+          path: /tmp/saida/*.png

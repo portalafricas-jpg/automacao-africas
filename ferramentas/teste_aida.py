@@ -119,7 +119,7 @@ def legenda_palavras(falas):
     return itens
 
 
-def video(modelo, foto, audio, falas, titulo, tag, saida, duracao):
+def video(modelo, foto, audio, falas, titulo, tag, saida, duracao, quadro=0.0):
     img = Image.open(foto).convert("RGB")
     base = os.path.join(os.environ.get("TMP_LEG", "/tmp/leg"), f"base_{modelo}.png")
     if modelo == "A":
@@ -174,9 +174,14 @@ def video(modelo, foto, audio, falas, titulo, tag, saida, duracao):
     idx_fin = 4 + 2 * len(legs)
     filtro.append(f"[2:v]format=rgba[fin]")
     filtro.append(f"{atual}[fin]overlay=0:0:enable='gte(t,{duracao - FINAL_S:.2f})'[vout]")
-    cmd += ["-filter_complex", ";".join(filtro), "-map", "[vout]", "-map", "3:a",
-            "-t", str(duracao), "-r", str(FPS), "-c:v", "libx264", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "128k", saida]
+    if saida.endswith(".png"):
+        # quadro único no instante "quadro" (segundos): só imagem, sem áudio
+        cmd += ["-filter_complex", ";".join(filtro), "-map", "[vout]", "-ss", str(quadro),
+                "-frames:v", "1", "-an", saida]
+    else:
+        cmd += ["-filter_complex", ";".join(filtro), "-map", "[vout]", "-map", "3:a",
+                "-t", str(duracao), "-r", str(FPS), "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                "-c:a", "aac", "-b:a", "128k", saida]
     subprocess.run(cmd, check=True)
 
 
@@ -195,9 +200,11 @@ def main():
     falas = json.load(open(a.tempos, encoding="utf-8"))
     dur_narr = max(f["fim"] for f in falas)
     duracao = round(dur_narr + FINAL_S + 0.5, 2)
-    for modelo, nome in (("A", "reels-A-vertical-preenchido.mp4"), ("B", "reels-B-foto-horizontal.mp4")):
-        video(modelo, a.foto, a.audio, falas, a.titulo, a.tag, os.path.join(a.saida, nome), duracao)
-        print("ok", nome)
+    for modelo, nome in (("A", "reels-A-vertical-preenchido"), ("B", "reels-B-foto-horizontal")):
+        for quadro, rotulo in ((2.5, "1-capa"), (12.0, "2-narracao"), (25.2, "3-final")):
+            arq = f"{nome}-{rotulo}.png"
+            video(modelo, a.foto, a.audio, falas, a.titulo, a.tag, os.path.join(a.saida, arq), duracao, quadro)
+            print("ok", arq)
 
 
 if __name__ == "__main__":
