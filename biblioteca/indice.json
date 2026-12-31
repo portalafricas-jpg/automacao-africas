@@ -1,5 +1,5 @@
 {
- "atualizado_em": "30/12/2026 19:13",
+ "atualizado_em": "30/12/2026 22:24",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -1022,6 +1022,16 @@
      "origem": "Margareth Menezes canta com Lazzo Matumbi em Salvador",
      "link": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
      "status": "a conferir",
+     "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Margareth Menezes recebe Lazzo Matumbi em Salvador",
+     "titulo_original": "Margareth Menezes recebe Lazzo Matumbi em show que celebra seus 40 anos de carreira",
+     "link": "https://aloalobahia.com/noticias/2026/12/30/margareth-menezes-recebe-lazzo-matumbi-em-show-que-celebra-seus-40-anos-de-carreira/",
+     "status": "a conferir",
+     "url": "https://aloalobahia.com/wp-content/uploads/2026/12/SaveClip.App_934328916_18657932728041479_8475872373139085039_n.jpg",
+     "credito": "Reprodução/Alô Alô Bahia",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
     }
@@ -5008,6 +5018,22 @@
      "status": "a conferir",
      "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/noticias/carta-do-rio-de-janeiro-reune-15-propostas-para-fortalecer-a-cooperacao-internacional-em-afroturismo-2/@@images/image-800-b47be26f4bd5523fbc0f0f840ca51716.jpeg",
      "credito": "Tomaz Silva/Agência Brasil",
+     "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "angela-guimaraes": {
+   "nome": "Ângela Guimarães",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Feira Afro Bahia abre inscrições em Salvador",
+     "titulo_original": "Sepromi abre inscrições para a Feira Afro Bahia na Nova Rodoviária de Salvador",
+     "link": "https://www.ba.gov.br/sepromi/noticias/2026-12/5278/sepromi-abre-inscricoes-para-feira-afro-bahia-na-nova-rodoviaria-de-salvador",
+     "status": "a conferir",
+     "url": "https://www.ba.gov.br/sepromi/sites/site-sepromi/files/styles/imagem_paginabasica_380_auto/public/2026-12/55665086857_665568399c_k.jpg?itok=WgN3E3mO",
+     "credito": "Reprodução/SEPROMI - Secretaria de Promoção da Igualdade Racial e dos povos e comunidades tradicionais",
      "conferida_em": "30/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
