@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 16:54",
+ "atualizado_em": "01/01/2027 17:54",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5538,6 +5538,22 @@
      "credito": "Divulgação",
      "conferida_em": "01/01/2027",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "mario-jorge-bruno": {
+   "nome": "Mário Jorge Bruno",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Mário Jorge Bruno, engenheiro de som do samba, morre",
+     "titulo_original": "Mário Jorge Bruno, mestre na captação do som ouvido em discos de samba e de MPB, morre no Rio aos 72 anos",
+     "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/mario-jorge-bruno-mestre-na-captacao-do-som-ouvido-em-discos-de-samba-e-de-mpb-morre-no-rio-aos-72-anos.ghtml",
+     "status": "conferida",
+     "url": "https://s2-g1.glbimg.com/IOYDpaRG3iiTTsuimuhYSJNJD7c=/640x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/5/Z/J5D7ubTKaOlWtCLU548w/mariojorgebruno.jpg",
+     "credito": "Reprodução / Instagram Cia",
+     "conferida_em": "01/01/2027",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   }
