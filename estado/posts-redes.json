@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Morre Alex Carvalho, diretor do Acadêmicos do Salgueiro",
-  "link": "https://www.africas.com.br/noticia/morre-alex-carvalho-diretor-do-academicos-do-salgueiro",
-  "ig_media": "17912099793333815",
-  "ig_link": "https://www.instagram.com/p/DgionqNjacY/",
-  "fb_post": "103917485738096_1152323330897663",
-  "prioridade": "breaking",
-  "foto": "https://www.africas.com.br/uploads/images/2026/12/morre-alex-carvalho-diretor-do-academicos-do-salgueiro1796418146.jpg",
-  "categoria": "Protagonistas",
-  "publicado_em": "2026-12-04T21:08:35.884627+00:00",
-  "resumo": "Alex Carvalho, diretor de captação de projetos e membro do conselho da escola de samba da Tijuca, morreu nesta sexta-feira (4). A causa não foi divulgada. A escola se prepara para o Carnaval 2027, com enredo em homenagem a Xica da Silva."
- },
- {
   "tipo": "reels",
   "titulo": "Resumo do dia 04/12",
   "link": "https://www.africas.com.br",
@@ -4378,5 +4366,19 @@
   "teste": "",
   "publicado_em": "2027-01-01T13:24:09.412501+00:00",
   "resumo": "Duas das mais tradicionais escolas de samba de São Paulo, Nenê de Vila Matilde e Vai-Vai, completam aniversário em 1º de janeiro. Juntas somam 26 títulos do carnaval paulistano."
+ },
+ {
+  "titulo": "Excesso de mortalidade indígena chega a 34% em 2020",
+  "link": "https://www.africas.com.br/noticia/excesso-de-mortalidade-indigena-chega-a-34-em-2020",
+  "ig_media": "17980421385183283",
+  "ig_link": "https://www.instagram.com/p/Dhp-1TBQvxx/",
+  "fb_post": "103917485738096_1182263234570339",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2027/01/excesso-de-mortalidade-indigena-chega-a-34-em-20201798812094.jpg",
+  "categoria": "Radar",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2027-01-01T14:09:00.134805+00:00",
+  "resumo": "Estudo da UFMG com registros do Ministério da Saúde aponta que indígenas tiveram excesso de mortalidade de 34% em 2020, primeiro ano da pandemia de covid-19, contra 19,7% entre não indígenas."
  }
 ]
