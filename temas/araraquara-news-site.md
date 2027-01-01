@@ -11,7 +11,7 @@ Atualizado em 31/12/2026
 - Portal Morada: só caso policial ou tragédia, sem esporte.
 - Canal do Pet (iG): fonte de página, janela de 24 h, só com palavras de animais.
 - Futebol Interior sem filtro de título. iG Esporte com filtro de times. Janela de 6 h nelas.
-- RSS do DAAE e da Ferroviária em fontes.json. Instagram de trânsito (@agentesdetransitoararaquara) entrou em 31/12 como fonte policial, só com fatos; fotos liberadas pelo Washington (órgão público, crédito "Divulgação / Agentes de Trânsito Araraquara"). Risco: a Meta só lê conta profissional; se não vier nada, a conta precisa virar profissional.
+- RSS do DAAE e da Ferroviária em fontes.json. Instagram de trânsito (@agentesdetransitoararaquara) entrou em 31/12 como fonte policial, só com fatos; fotos liberadas pelo Washington (órgão público, crédito "Agentes de Trânsito"). Risco: a Meta só lê conta profissional; se não vier nada, a conta precisa virar profissional.
 - Fonte policial: só @policiacivil_sp_deinter3.
 - Prefeituras de Araraquara, Matão, Borborema e Taquaritinga pelo XML oficial (feed_completo.py), com texto e fotos. Matão segue de reserva no Instagram.
 - Notícia da Prefeitura vale 24 h na fila; as outras fontes, 3 h. Limite de 4 por hora e 40 por dia. Urgente fica fora. Cidade de Araraquara sai antes do resto da região. Serviço local da região (IPTU, concurso, inscrição, prefeitura, coleta) não entra. Concurso da GCM com vagas entra.
@@ -82,4 +82,4 @@ Atualizado em 31/12/2026
 - ferramentas/revisao_recusadas.py
 - estado/ESTADO.md
 - PADROES.md
-- 31/12 Fotos do Instagram de trânsito (@agentesdetransitoararaquara) liberadas pelo Washington: órgão público, crédito de divulgação do órgão.
+- 31/12 Fotos do Instagram de trânsito (@agentesdetransitoararaquara) liberadas pelo Washington: órgão público, crédito "Agentes de Trânsito" (31/12, pedido do Washington).
