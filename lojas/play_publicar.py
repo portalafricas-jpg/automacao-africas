@@ -76,5 +76,5 @@ pedir("PUT", f"{BASE}/edits/{edit}/tracks/production",
         "releaseNotes": [{"language": "pt-BR", "text": "Nova versão do Araraquara News, com novo ícone e ajustes gerais."}]}]})
 print("faixa de produção ok")
 
-pedir("POST", f"{BASE}/edits/{edit}:commit")
+pedir("POST", f"{BASE}/edits/{edit}:commit?changesNotSentForReview=true")
 print("PUBLICADO NA GOOGLE PLAY: versão", codigo, "em produção (revisão do Google)")
