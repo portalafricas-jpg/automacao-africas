@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 08:24",
+ "atualizado_em": "01/01/2027 10:25",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -4430,6 +4430,16 @@
      "url": "https://glp4.com/imagem-social/posts/2026/12/15764_de-ganga-zumba-a-males-antonio-pitanga-ganha-mostra-gratuita-com-37-filmes-em-sp-12ebe03b.jpg.jpg?v=og5-1797939651-l0",
      "credito": "Leandro Tumenas/Divulgação Mostra Pitanga",
      "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Mostra Pitanga reúne 37 filmes no CCBB de SP",
+     "titulo_original": "Mostra em SP reúne 37 obras da carreira de Antônio Pitanga",
+     "link": "https://almapreta.com.br/sessao/cultura/mostra-antonio-pitanga-ccbb-janeiro/",
+     "status": "conferida",
+     "url": "https://almapreta.com.br/images/2026/12/Mostra-reune-37-da-carreira-de-Antonio-Pitanga-em-SP.webp",
+     "credito": "Reprodução/AlmaPreta",
+     "conferida_em": "01/01/2027",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
