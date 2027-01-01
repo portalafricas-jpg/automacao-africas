@@ -1942,5 +1942,13 @@
   "busca": "\"Jorginho Du Pan\"",
   "grupo": 0,
   "auto": "2026-12-31"
+ },
+ {
+  "nome": "Busca - Marquinhos Negritude",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Marquinhos Negritude\"",
+  "grupo": 2,
+  "auto": "2027-01-01"
  }
 ]
