@@ -714,6 +714,8 @@ def contas():
         if (ig.get("username") or "").lower() == "araraquara_news":
             out["facebook"] = (p["id"], p["access_token"])
             out["instagram"] = (ig["id"], p["access_token"])
+        if p.get("id") == "100901431618151":      # 2ª página "AraraquaraNews" (~900 seguidores), enquanto a principal está travada pela Meta (01/01/2027)
+            out["facebook_2"] = (p["id"], p["access_token"])
         if norm(p.get("name")).startswith("portal cidade"):
             out["portal_cidade"] = (p["id"], p["access_token"])
     return out
@@ -958,7 +960,7 @@ def posts_do_site(acesso):
 
 def main():
     cfg = ler(ARQ_CONFIG, {})
-    modos = {r: cfg.get(r, "desligado") for r in ("instagram", "stories", "facebook", "portal_cidade")}
+    modos = {r: cfg.get(r, "desligado") for r in ("instagram", "stories", "facebook", "portal_cidade", "facebook_2")}
     log(f"Modos: {modos}")
     if all(v == "desligado" for v in modos.values()):
         log("Tudo desligado (araraquara/redes-an-config.json).")
@@ -1061,7 +1063,7 @@ def main():
                 filme = None
                 log(f"   vídeo do tempo não saiu ({str(e)[:120]}); vão as imagens")
         ja_saiu = do_site.get(norm(m["titulo"]))
-        for rede in ("instagram", "stories", "facebook", "portal_cidade"):
+        for rede in ("instagram", "stories", "facebook", "portal_cidade", "facebook_2"):
             modo = modos[rede]
             if ja_saiu and rede in ("instagram", "facebook"):      # o site já postou nessas duas: não repete
                 ficha["redes"][rede] = "já postado pelo compartilhamento do site"
@@ -1100,7 +1102,8 @@ def main():
                     pid = ig_story(ig, tok, img)
                 else:
                     pag, tok = acesso[rede]
-                    pid = fb_filme(pag, tok, filme, textos[rede]) if filme else fb_foto(pag, tok, img, textos[rede], m["link"])
+                    txt = textos["facebook"] if rede == "facebook_2" else textos[rede]
+                    pid = fb_filme(pag, tok, filme, txt) if filme else fb_foto(pag, tok, img, txt, m["link"])
                 ficha["redes"][rede] = pid
                 log(f"   {rede}: publicado ({pid})")
             except Exception as e:
