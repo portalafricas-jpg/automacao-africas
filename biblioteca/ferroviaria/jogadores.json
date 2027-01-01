@@ -13,7 +13,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/fábio-rampi/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 13: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Igor",
@@ -21,8 +21,9 @@
    "posicao": "Goleiro",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/igor/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/igor-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/igor-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2006/07/54473711629_6f691967cc_c-e1745943739616-270x370.jpg"
   },
   {
    "nome": "Dênis Júnior",
@@ -31,7 +32,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/dênis-júnior/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xea' in position 13: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Gustavo Jundi",
@@ -39,8 +40,9 @@
    "posicao": "Goleiro",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gustavo-jundi/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gustavo-jundi-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/gustavo-jundi-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2004/04/gsutav-jundi-270x370.jpg"
   },
   {
    "nome": "Rhuan",
@@ -48,8 +50,9 @@
    "posicao": "Lateral",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/rhuan/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/rhuan-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/rhuan-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/09/rhuan-270x370.jpg"
   },
   {
    "nome": "Vinícius Kauê",
@@ -58,7 +61,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/vinícius-kauê/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xed' in position 15: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Nicolas",
@@ -66,8 +69,9 @@
    "posicao": "Lateral",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/nicolas/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/nicolas-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/nicolas-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2018/04/nicolas-270x370.jpg"
   },
   {
    "nome": "Felipe Rodrigues",
@@ -75,8 +79,9 @@
    "posicao": "Lateral",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/felipe-rodrigues/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/felipe-rodrigues-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/felipe-rodrigues-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/felipe-rodrigues-270x370.jpg"
   },
   {
    "nome": "Eduardo",
@@ -84,8 +89,9 @@
    "posicao": "Lateral",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/eduardo/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/eduardo-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/eduardo-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2007/04/eduardo-270x370.jpg"
   },
   {
    "nome": "Lucas Rodrigues",
@@ -93,8 +99,9 @@
    "posicao": "Lateral",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/lucas-rodrigues/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/lucas-rodrigues-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/lucas-rodrigues-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/1999/07/lucas-rodrigues-270x370.jpg"
   },
   {
    "nome": "Zé Vitor",
@@ -103,7 +110,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/zé-vitor/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe9' in position 13: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Carlão",
@@ -112,7 +119,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/carlão/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe3' in position 16: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Gadu",
@@ -120,8 +127,9 @@
    "posicao": "Zagueiro",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gadu/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gadu-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/gadu-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2005/01/54472671717_147eb66d1a_k-e1745944978920-270x370.jpg"
   },
   {
    "nome": "Ticianelli",
@@ -129,8 +137,9 @@
    "posicao": "Zagueiro",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/ticianelli/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/ticianelli-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/ticianelli-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/ticianelli-270x370.jpg"
   },
   {
    "nome": "Gustavo Ferreira",
@@ -138,8 +147,9 @@
    "posicao": "Zagueiro",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gustavo-ferreira/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gustavo-ferreira-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/gustavo-ferreira-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/gustavo-ferreira-270x370.jpg"
   },
   {
    "nome": "Erik Nascimento",
@@ -147,8 +157,9 @@
    "posicao": "Zagueiro",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/erik-nascimento/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/erik-nascimento-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/erik-nascimento-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2005/04/erik-270x370.jpg"
   },
   {
    "nome": "Gustavo Medina",
@@ -156,8 +167,9 @@
    "posicao": "Zagueiro",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gustavo-medina/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gustavo-medina-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/gustavo-medina-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2001/07/gustavo-medina-270x370.jpg"
   },
   {
    "nome": "Alencar",
@@ -165,8 +177,9 @@
    "posicao": "Volante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/alencar/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/alencar-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/alencar-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2002/08/aelncar-270x370.jpg"
   },
   {
    "nome": "Fernandinho",
@@ -174,8 +187,9 @@
    "posicao": "Volante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/fernandinho/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/fernandinho-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/fernandinho-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/09/fernandinho-270x370.jpg"
   },
   {
    "nome": "Rafael Carrilho",
@@ -183,8 +197,9 @@
    "posicao": "Volante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/rafael-carrilho/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/rafael-carrilho-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/rafael-carrilho-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/09/rafaelcarrilho-270x370.jpg"
   },
   {
    "nome": "Schilling",
@@ -192,8 +207,9 @@
    "posicao": "Volante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/schilling/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/schilling-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/schilling-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2005/11/54473872920_d7c129a7f0_c-e1745948765632-270x370.jpg"
   },
   {
    "nome": "Vinícius Meireles",
@@ -202,7 +218,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/vinícius-meireles/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xed' in position 15: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Raoni",
@@ -210,8 +226,9 @@
    "posicao": "Volante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/raoni/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/raoni-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/raoni-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2005/06/raoni-1-270x370.jpg"
   },
   {
    "nome": "Ricardinho",
@@ -219,8 +236,9 @@
    "posicao": "Volante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/ricardinho/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/ricardinho-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/ricardinho-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2024/05/ricardinho-270x370.jpg"
   },
   {
    "nome": "Abner",
@@ -228,8 +246,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/abner/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/abner-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/abner-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/abner-270x370.jpg"
   },
   {
    "nome": "Alan Stence",
@@ -237,8 +256,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/alan-stence/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/alan-stence-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/alan-stence-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/09/alan-stence-270x370.jpg"
   },
   {
    "nome": "David Souza",
@@ -246,8 +266,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/david-souza/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/david-souza-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/david-souza-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/david-souza-270x370.jpg"
   },
   {
    "nome": "Albano",
@@ -255,8 +276,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/albano/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/albano-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/albano-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/1997/06/albano-270x370.jpg"
   },
   {
    "nome": "Jhonatan Garcia",
@@ -264,8 +286,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/jhonatan-garcia/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/jhonatan-garcia-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/jhonatan-garcia-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2004/02/jhonatan-270x370.jpg"
   },
   {
    "nome": "Maranhão",
@@ -274,7 +297,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/maranhão/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe3' in position 18: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Douglas Skilo",
@@ -282,8 +305,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/douglas-skilo/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/douglas-skilo-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/douglas-skilo-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/09/douglas-skilo-270x370.jpg"
   },
   {
    "nome": "Filipi",
@@ -291,8 +315,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/filipi/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/filipi-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/filipi-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/filipi-270x370.jpg"
   },
   {
    "nome": "Denilson Silva",
@@ -300,8 +325,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/denilson-silva/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/denilson-silva-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/denilson-silva-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/denilson-silva-270x370.jpg"
   },
   {
    "nome": "Pedro Estevam",
@@ -309,8 +335,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/pedro-estevam/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/pedro-estevam-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/pedro-estevam-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2005/01/54472670972_5657f0d586_c-e1745949628566-270x370.jpg"
   },
   {
    "nome": "Denilson",
@@ -318,8 +345,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/denilson/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/denilson-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/denilson-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2024/05/denilson-270x370.jpg"
   },
   {
    "nome": "Coutinho",
@@ -327,8 +355,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/coutinho/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/coutinho-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/coutinho-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2007/05/54473872610_3af3ae1ced_c-e1745949834136-270x370.jpg"
   },
   {
    "nome": "Thiago",
@@ -336,8 +365,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/thiago/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/thiago-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/thiago-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2005/01/54472670547_f57a44a126_c-e1745948991482-270x370.jpg"
   },
   {
    "nome": "Fau",
@@ -345,8 +375,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/fau/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/fau-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/fau-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2004/12/fau-1-270x370.jpg"
   },
   {
    "nome": "Cantarelli",
@@ -354,8 +385,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/cantarelli/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/cantarelli-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/cantarelli-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2026/03/cantarelli-270x370.jpg"
   },
   {
    "nome": "Vitor Barreto",
@@ -363,8 +395,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/vitor-barreto/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/vitor-barreto-ferroviaria-masculino.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/vitor-barreto-ferroviaria-masculino.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2000/04/vitor-barreto-270x370.jpg"
   },
   {
    "nome": "Luciana",
@@ -372,8 +405,9 @@
    "posicao": "Goleira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/luciana/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/luciana-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/luciana-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Amanda Coimbra",
@@ -381,8 +415,9 @@
    "posicao": "Goleira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/amanda-coimbra/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/amanda-coimbra-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/amanda-coimbra-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Isa Faichel",
@@ -390,8 +425,9 @@
    "posicao": "Goleira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/isa-faichel/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/isa-faichel-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/isa-faichel-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Kati",
@@ -399,8 +435,9 @@
    "posicao": "Lateral-direita",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/kati/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/kati-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/kati-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Sissi",
@@ -408,8 +445,9 @@
    "posicao": "Lateral-direita",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/sissi/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/sissi-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/sissi-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Fátima Dutra",
@@ -418,7 +456,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/fátima-dutra/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 13: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Sarah",
@@ -426,8 +464,9 @@
    "posicao": "Lateral-esquerda",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/sarah/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/sarah-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/sarah-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Monique",
@@ -435,8 +474,9 @@
    "posicao": "Zagueira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/monique/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/monique-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/monique-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Luana",
@@ -444,8 +484,9 @@
    "posicao": "Zagueira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/luana/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/luana-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/luana-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Andressa",
@@ -453,8 +494,9 @@
    "posicao": "Zagueira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/andressa/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/andressa-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/andressa-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Camila",
@@ -462,8 +504,9 @@
    "posicao": "Zagueira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/camila/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/camila-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/camila-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Kédima",
@@ -472,7 +515,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/kédima/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe9' in position 13: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Grazy",
@@ -480,8 +523,9 @@
    "posicao": "Zagueira",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/grazy/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/grazy-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/grazy-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Fogaça",
@@ -490,7 +534,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/fogaça/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe7' in position 16: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Maressa",
@@ -498,8 +542,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/maressa/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/maressa-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/maressa-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Kaylaine",
@@ -507,8 +552,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/kaylaine/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/kaylaine-guerreiras-grenas.jpg')"
+   "foto": "biblioteca/ferroviaria/fotos/kaylaine-guerreiras-grenas.jpg",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/uploads/2004/06/KAYLAINE.jpg"
   },
   {
    "nome": "Nicoly",
@@ -516,8 +562,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/nicoly/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/nicoly-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/nicoly-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Brenda Pinheiro",
@@ -525,8 +572,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/brenda-pinheiro/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/brenda-pinheiro-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/brenda-pinheiro-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Fernanda",
@@ -552,8 +600,9 @@
    "posicao": "Meio-campo",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/micaelly/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/micaelly-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/micaelly-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Thayslane",
@@ -561,8 +610,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/thayslane/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/thayslane-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/thayslane-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Seteco",
@@ -570,8 +620,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/seteco/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/seteco-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/seteco-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/ang.png"
   },
   {
    "nome": "Mariana Santos",
@@ -579,8 +630,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/mariana-santos/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/mariana-santos-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/mariana-santos-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Julia Beatriz",
@@ -588,8 +640,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/julia-beatriz/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/julia-beatriz-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/julia-beatriz-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Dos Santos",
@@ -597,8 +650,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/dos-santos/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/dos-santos-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/dos-santos-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Dudinha",
@@ -615,8 +669,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/rhaissa/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/rhaissa-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/rhaissa-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Pyetra",
@@ -624,8 +679,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/pyetra/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/pyetra-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/pyetra-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Naná",
@@ -634,7 +690,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/naná/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 15: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Vendito",
@@ -642,8 +698,9 @@
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/vendito/",
-   "foto": null,
-   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/vendito-guerreiras-grenas.png')"
+   "foto": "biblioteca/ferroviaria/fotos/vendito-guerreiras-grenas.png",
+   "status": "conferido (nome na página)",
+   "foto_origem": "https://ferroviariasaf.com/wp-content/plugins/sportspress/assets/images/flags/bra.png"
   },
   {
    "nome": "Tainá",
@@ -652,7 +709,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/tainá/",
    "foto": null,
-   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 16: ordinal not in range(128))"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   }
  ]
 }
