@@ -1,0 +1,657 @@
+{
+ "regras": [
+  "Foto de jogador só entra com o nome conferido na fonte do perfil.",
+  "Nome de jogador novo que aparecer em matéria entra nesta lista, com status pendente até a foto ser conferida.",
+  "Ordem de busca de foto: perfil do site da torcida, depois Instagram oficial do clube."
+ ],
+ "itens": [
+  {
+   "nome": "Fábio Rampi",
+   "time": "Ferroviária masculino",
+   "posicao": "Goleiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/fábio-rampi/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Igor",
+   "time": "Ferroviária masculino",
+   "posicao": "Goleiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/igor/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Dênis Júnior",
+   "time": "Ferroviária masculino",
+   "posicao": "Goleiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/dênis-júnior/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Gustavo Jundi",
+   "time": "Ferroviária masculino",
+   "posicao": "Goleiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/gustavo-jundi/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Rhuan",
+   "time": "Ferroviária masculino",
+   "posicao": "Lateral",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/rhuan/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Vinícius Kauê",
+   "time": "Ferroviária masculino",
+   "posicao": "Lateral",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/vinícius-kauê/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Nicolas",
+   "time": "Ferroviária masculino",
+   "posicao": "Lateral",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/nicolas/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Felipe Rodrigues",
+   "time": "Ferroviária masculino",
+   "posicao": "Lateral",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/felipe-rodrigues/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Eduardo",
+   "time": "Ferroviária masculino",
+   "posicao": "Lateral",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/eduardo/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Lucas Rodrigues",
+   "time": "Ferroviária masculino",
+   "posicao": "Lateral",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/lucas-rodrigues/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Zé Vitor",
+   "time": "Ferroviária masculino",
+   "posicao": "Zagueiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/zé-vitor/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Carlão",
+   "time": "Ferroviária masculino",
+   "posicao": "Zagueiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/carlão/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Gadu",
+   "time": "Ferroviária masculino",
+   "posicao": "Zagueiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/gadu/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Ticianelli",
+   "time": "Ferroviária masculino",
+   "posicao": "Zagueiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/ticianelli/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Gustavo Ferreira",
+   "time": "Ferroviária masculino",
+   "posicao": "Zagueiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/gustavo-ferreira/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Erik Nascimento",
+   "time": "Ferroviária masculino",
+   "posicao": "Zagueiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/erik-nascimento/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Gustavo Medina",
+   "time": "Ferroviária masculino",
+   "posicao": "Zagueiro",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/gustavo-medina/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Alencar",
+   "time": "Ferroviária masculino",
+   "posicao": "Volante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/alencar/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Fernandinho",
+   "time": "Ferroviária masculino",
+   "posicao": "Volante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/fernandinho/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Rafael Carrilho",
+   "time": "Ferroviária masculino",
+   "posicao": "Volante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/rafael-carrilho/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Schilling",
+   "time": "Ferroviária masculino",
+   "posicao": "Volante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/schilling/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Vinícius Meireles",
+   "time": "Ferroviária masculino",
+   "posicao": "Volante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/vinícius-meireles/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Raoni",
+   "time": "Ferroviária masculino",
+   "posicao": "Volante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/raoni/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Ricardinho",
+   "time": "Ferroviária masculino",
+   "posicao": "Volante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/ricardinho/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Abner",
+   "time": "Ferroviária masculino",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/abner/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Alan Stence",
+   "time": "Ferroviária masculino",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/alan-stence/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "David Souza",
+   "time": "Ferroviária masculino",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/david-souza/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Albano",
+   "time": "Ferroviária masculino",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/albano/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Jhonatan Garcia",
+   "time": "Ferroviária masculino",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/jhonatan-garcia/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Maranhão",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/maranhão/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Douglas Skilo",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/douglas-skilo/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Filipi",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/filipi/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Denilson Silva",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/denilson-silva/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Pedro Estevam",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/pedro-estevam/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Denilson",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/denilson/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Coutinho",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/coutinho/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Thiago",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/thiago/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Fau",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/fau/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Cantarelli",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/cantarelli/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Vitor Barreto",
+   "time": "Ferroviária masculino",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
+   "perfil": "https://ferroviariasaf.com/player/vitor-barreto/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Luciana",
+   "time": "Guerreiras Grenás",
+   "posicao": "Goleira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/luciana/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Amanda Coimbra",
+   "time": "Guerreiras Grenás",
+   "posicao": "Goleira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/amanda-coimbra/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Isa Faichel",
+   "time": "Guerreiras Grenás",
+   "posicao": "Goleira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/isa-faichel/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Kati",
+   "time": "Guerreiras Grenás",
+   "posicao": "Lateral-direita",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/kati/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Sissi",
+   "time": "Guerreiras Grenás",
+   "posicao": "Lateral-direita",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/sissi/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Fátima Dutra",
+   "time": "Guerreiras Grenás",
+   "posicao": "Lateral-esquerda",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/fátima-dutra/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Sarah",
+   "time": "Guerreiras Grenás",
+   "posicao": "Lateral-esquerda",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/sarah/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Monique",
+   "time": "Guerreiras Grenás",
+   "posicao": "Zagueira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/monique/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Luana",
+   "time": "Guerreiras Grenás",
+   "posicao": "Zagueira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/luana/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Andressa",
+   "time": "Guerreiras Grenás",
+   "posicao": "Zagueira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/andressa/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Camila",
+   "time": "Guerreiras Grenás",
+   "posicao": "Zagueira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/camila/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Kédima",
+   "time": "Guerreiras Grenás",
+   "posicao": "Zagueira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/kédima/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Grazy",
+   "time": "Guerreiras Grenás",
+   "posicao": "Zagueira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/grazy/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Fogaça",
+   "time": "Guerreiras Grenás",
+   "posicao": "Zagueira",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/fogaça/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Maressa",
+   "time": "Guerreiras Grenás",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/maressa/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Kaylaine",
+   "time": "Guerreiras Grenás",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/kaylaine/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Nicoly",
+   "time": "Guerreiras Grenás",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/nicoly/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Brenda Pinheiro",
+   "time": "Guerreiras Grenás",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/brenda-pinheiro/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Fernanda",
+   "time": "Guerreiras Grenás",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/fernanda/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Ana Hansen",
+   "time": "Guerreiras Grenás",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/ana-hansen/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Micaelly",
+   "time": "Guerreiras Grenás",
+   "posicao": "Meio-campo",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/micaelly/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Thayslane",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/thayslane/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Seteco",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/seteco/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Mariana Santos",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/mariana-santos/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Julia Beatriz",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/julia-beatriz/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Dos Santos",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/dos-santos/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Dudinha",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/dudinha/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Rhaissa",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/rhaissa/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Pyetra",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/pyetra/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Naná",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/naná/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Vendito",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/vendito/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  },
+  {
+   "nome": "Tainá",
+   "time": "Guerreiras Grenás",
+   "posicao": "Atacante",
+   "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
+   "perfil": "https://ferroviariasaf.com/player/tainá/",
+   "foto": null,
+   "status": "pendente: foto do perfil não conferida"
+  }
+ ]
+}
