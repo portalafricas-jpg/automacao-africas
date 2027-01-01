@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 06:12",
+ "atualizado_em": "01/01/2027 06:25",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5364,6 +5364,22 @@
      "credito": "Fernando Maia/Divulgação, via Sopa Cultural",
      "conferida_em": "01/01/2027",
      "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "lukas-gabriel-augusto-pereira": {
+   "nome": "Lukas Gabriel Augusto Pereira",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Pesquisa sobre racismo ambiental rende prêmio",
+     "titulo_original": "Racismo ambiental rende prêmio a aluno de Ituiutaba que olhou para a rua que alaga",
+     "link": "https://regionalzao.com.br/educacao/racismo-ambiental-aluno-ituiutaba-premio/",
+     "status": "a conferir",
+     "url": "https://regionalzao.com.br/wp-content/uploads/2027/01/pesquisadores-negros-encontro-geografia.jpg",
+     "credito": "Arquivo pessoal/Comunica UFU",
+     "conferida_em": "01/01/2027",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }

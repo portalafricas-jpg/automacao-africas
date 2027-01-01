@@ -2023,5 +2023,83 @@
   "nota": 7,
   "destino": "não abriu o texto",
   "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "06:24",
+  "fonte": "Busca - Mangueira",
+  "titulo": "Sábado das Campeãs leva vencedoras do Carnaval 2026 à Marquês de Sapucaí",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWF5SXlTQzlBN093LUFhRzc5TWEwd0dOb2hSVTBmUUpxc3hfNWZCNEpiZGlJdXZ2MkZWWGNsVUx0NFZQQUF0SWh0cEJYX1MtWklnOW9pMzhLRS1meGVId2dOTExqZ3pnYXJiM2JGdnZTVU1GX2NZbUFFZFNKSGRZYWlRX1o5NS1rTmQ1NzBTRHJ5QXk3RldyZXR5dnZSNV8yMHc?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "na fila",
+  "detalhe": "Carnaval e escola de samba: evento das campeãs do Carnaval 2026 na Sapucaí; cultura negra, nota mínima 7."
+ },
+ {
+  "hora": "06:24",
+  "fonte": "Busca - Dira Paes",
+  "titulo": "Lá Na Minha Terra: Damaso se revolta com descoberta, desrespeita Rosenda e acaba levando tapa na cara",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSWlpS3dFdmNxQTZyQkE1N0E3X3ZiTlpqZnItR3QwYnV3T0V3UFhQVnJvWVlFN2NRUDMzYjRSdFRkS2I5Qy1FMG5tM1JfWDBieHROS2R2MGx3clgxUm1UU1lNQm8xc0UzVC1UTnFqYkJNcEd6aTNzaTNhVlUxSDRoeUF3SzJheXo4ZzdERXhXY2FYZFNDQXBDY3BfTFJIY3EzLUlRT0lmNzExekNfaUFqXzNxSHVfOHI5NTY5TDhiRzNoUFN2b2RmYmotNXpCTHkzU1owNlh4ejZhQXRBSUNVMDdDTU1mYkZya2t3d2xQSUhWQTNYUFHSAYQCQVVfeXFMTzBaVXV4bGZNSUYySDhXVjlKOXkwU1NVS3R2Q0JtX0w5VzFKU2hWUTFpcVhuTkJrU2tSXzREZ2NyZHVyWUdiaEIyR2hvbVlaRVhyc3dXbFdZSFBJMDZTNjJ4aFJMamRkbzU0TnNkSDB2cURhNm9VQjVvQUR1dm14cXdZdmxqQ25PRVNRcTYzTXdSXzJaRkpsRzBGbmY1TGRIQTFzaXB6UEppaXVmLTRXTXJFWEEzaGY0MFFyRGZpOVBDQXp1Zl9IZ284VWlNdTVtZjNjbnRMT2xkUDdBNWhKQXNyazVIVnlxZktxM3ZFTjNyUmdSM1FZc3ZaOVdmNlVaVEpiWk0?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Spoiler/resumo de novela (Lá Na Minha Terra) e briga de personagens: fofoca e spoiler ficam fora."
+ },
+ {
+  "hora": "06:24",
+  "fonte": "RFI - África",
+  "titulo": "Paulo Oliveira, único representante moçambicano no Rali Dakar",
+  "link": "https://www.rfi.fr/pt/programas/desporto/20270101-paulo-oliveira-%C3%BAnico-representante-mo%C3%A7ambicano-no-rali-dakar",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Notícia sobre Rali Dakar com moçambicano, sem ligação clara com população negra nem tema racial; esporte africano de seleções fica fora e o texto não traz fato de relevância suficiente para a diáspora."
+ },
+ {
+  "hora": "06:24",
+  "fonte": "Busca - Mangueira",
+  "titulo": "Sábado das Campeãs leva vencedoras do Carnaval 2026 à Marquês de Sapucaí",
+  "link": "https://dgrj.com.br/cidades/sabado-das-campeas-leva-vencedoras-do-carnaval-2026-a-marques-de-sapucai",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusada: matéria publicada em 01/01/2027 sobre o Desfile das Campeãs de 21/02/2026, com data do evento (21 de fevereiro de 2026) já passada há meses. Agenda que já passou fica fora. O texto também traz informações internamente inconsistentes (data de publicação de 2027 com evento de 2026 e 'neste sábado (21)'), o que impede uma matéria honesta sobre o fato atual. Não há fato novo do período. Além disso, o conteúdo é do Diário da Guanabara e o texto é largamente reprodução de release/informações oficiais da Liesa sem recorte para a população negra além do carnaval genérico."
+ },
+ {
+  "hora": "06:24",
+  "fonte": "Busca - samba",
+  "titulo": "Apuração das notas do Grupo Especial do Carnaval 2026 começa nesta quarta na Cidade do Samba",
+  "link": "https://dgrj.com.br/cidades/apuracao-das-notas-do-grupo-especial-do-carnaval-2026-comeca-nesta-quarta-na-cidade-do-samba",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 7,
+  "destino": "recusada pelo redator",
+  "detalhe": "Notícia sobre a apuração de notas do Carnaval 2026 publicada em 01/01/2027, com o fato ocorrendo em 18 (quarta-feira) de fevereiro de 2026. Fora do prazo de 48 horas do filtro, sem atualização relevante. Além disso, o texto não traz recorte racial nem conquista de pessoa negra específica, e o conteúdo é uma explicação de regras de julgamento sem fato novo para o portal. Descartada."
+ },
+ {
+  "hora": "06:24",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Do Afropira ao Vila África: veja os blocos escolhidos para o Carnaval de Piracicaba",
+  "link": "https://www.piranot.com.br/2026/12/31/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/carnaval-2027-piracicaba-veja-blocos-selecionados/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Matéria sobre seleção de blocos de Carnaval de Piracicaba, com notícia de 01/01/2027 baseada em resultado divulgado em 28/12. Embora seja cultura, o texto original não traz dados de recorte racial nem nome de blocos negros explicitados, e a lista mistura blocos sem identificação de matriz cultural negra. A informação disponível é apenas uma lista de nomes e o próximo passo administrativo (reunião de planejamento), sem conteúdo suficiente para matéria honesta sobre cultura negra. Além disso, é uma agenda administrativa local de baixa relevância para a temática racial. Descartada por falta de relação clara com a pauta."
+ },
+ {
+  "hora": "06:24",
+  "fonte": "Busca - Racismo",
+  "titulo": "Racismo ambiental rende prêmio a aluno de Ituiutaba que olhou para a rua que alaga",
+  "link": "https://regionalzao.com.br/educacao/racismo-ambiental-aluno-ituiutaba-premio/",
+  "categoria": "protagonista",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "publicada",
+  "detalhe": "Pesquisa sobre racismo ambiental rende prêmio",
+  "foto": "Arquivo pessoal/Comunica UFU"
  }
 ]
