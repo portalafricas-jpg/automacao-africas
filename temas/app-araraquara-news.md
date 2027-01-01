@@ -1,5 +1,5 @@
 # Aplicativo Araraquara News
-Atualizado em 31/12/2026
+Atualizado em 01/01/2027
 
 ## Como está hoje
 - App em Expo na pasta app-an/. Prévia web: https://app-araraquara.africasplay.workers.dev (com ?abertura, mostra a abertura de novo).
@@ -8,20 +8,20 @@ Atualizado em 31/12/2026
 - Telas iOS: cinco tamanhos, todas COMPLETE.
 - Certificado iOS de distribuição: um ativo, vence em 28/12/2027. Dois foram revogados em 28/12, com ok do Washington.
 - Push no iPhone NÃO validado. Sem chave APNs, o aviso não chega (o Expo recusou o envio em 26/12).
-- Android: publicado na Google Play. Versão 5 em produção, em revisão (29/12).
+- Android: publicado na Google Play. Versão 5 em produção, em revisão (29/12). Próximo versionCode: 6 (app.json).
 - Android de produção: chave própria e local (eas.json, credentialsSource "local"). A chave fica só no Cloudflare (KV segredos-robo). Vale desde 27/12.
 - Android 16: targetSdk 36 e compileSdk 37 em app-an/app.json.
 - Permissões de localização bloqueadas no código. O aviso no console só some com build novo.
 - Abertura: fotos de boas-vindas em 50%; urgente, Ferroviária e Agenda em 40%. Validada pelo Washington na prévia web (29/12).
-- Urgente no topo, padrão aprovado em 30/12 (ver PADRAO-URGENTE.md): 0 a 3 horas, cartão grande vermelho; 3 a 5 horas, compacto cinza; depois sai. Ícone de linha, sem emoji. Prefere a matéria do próprio Araraquara News.
+- Urgente no topo, padrão aprovado em 30/12 (PADRAO-URGENTE.md): 0 a 3 horas, cartão grande vermelho; 3 a 5 horas, compacto cinza; depois sai. Ícone de linha, sem emoji.
 - Toque no aviso abre a matéria, também com o app fechado. Se a matéria não estiver na lista, abre o link do site. O aviso de Urgente leva a foto da matéria.
 - Matéria: foto de ponta a ponta, áudio, "Mais de {assunto}", vídeo do YouTube quando o trailer vem solto no texto, e linha de autor com foto e data curta.
-- Autor por categoria: Cotidiano, Thays; Esporte e Policial, Washington Andrade; Cultura, Larissa; Política, Maria José. Só o nome, sem "Araraquara News". Ricardo Martins também tem foto cadastrada.
+- Autor por categoria: Cotidiano, Thays; Esporte e Policial, Washington Andrade; Cultura, Larissa; Política, Maria José. Só o nome.
 - Home por assuntos em blocos cinza, com uma categoria grande e três pequenas. Últimas notícias com até 15 matérias no fim. Destaque só com nota 5 ou mais e fora de rotina. Aba Cidade virou Cotidiano. O servidor refaz a Home a cada 1 minuto.
 - Anúncio do cliente ocupa a largura do cartão e mede a imagem real (sem corte).
 - Fale conosco no app (contatos, site, termos). Contato e site também na ficha da Play.
 - Matérias que saíram do site somem do app, dentro da janela do RSS. Araraquara Agora saiu da semana (26/12).
-- Ícone do app: versão preta sem o endereço (app-an/assets/icon.png). Ícone de notificação: logo branca (app-an/assets/notif-icon.png).
+- Ícone do app: app-an/assets/icon.png (versão preta, sem o endereço). Ícone de notificação: app-an/assets/notif-icon.png (logo branca).
 
 ## Como se faz
 Arquivos:
@@ -29,7 +29,7 @@ Arquivos:
 - lojas/PASSO-A-PASSO-LOJAS.md (roteiro de publicação)
 - app-an/App.js (telas e Home), marca.js (roupa do Araraquara News), servidor/worker.js (servidor Cloudflare)
 - app-an/assets/autores/ (fotos da linha de autor)
-- app-an/app.json (projectId EAS, version, ícone de notificação), app-an/eas.json (perfis 'teste' e 'producao')
+- app-an/app.json (projectId EAS, version, versionCode, ícone de notificação), app-an/eas.json (perfis 'teste' e 'producao')
 - lojas/play_publicar.py (ficha da Play, contato da loja)
 - lojas/chaveiro_an.py (cria a chave Android, só se não existir)
 
@@ -70,7 +70,7 @@ Antes de montar: corrigir o código, testar a abertura num celular real e confer
 - Sempre: ícones de traço numa cor só. Sem emoji, sem "Bom dia", sem cara de "feito por IA". Fotos só da biblioteca ou dele.
 
 ## Falta
-- [30/12] Subir a 71.0.2 (versionCode e build acima dos já publicados), com o toque no aviso corrigido. Enviar às lojas só com ok do Washington.
+- [30/12] Subir a 71.0.2 com o toque no aviso corrigido. O versionCode 6 já está no app.json (o 5 já foi usado na Play); o build iOS também precisa ficar acima dos publicados. Enviar às lojas só com ok do Washington.
 - [29/12] Conferir no Play Console se o aviso de política (Android 16) sumiu.
 - Testar a abertura no celular Vivo MG 35.
 - Chave Android: só uma cópia (Cloudflare). Falta cópia cifrada em lojas/backup/ e o segredo da senha no GitHub.

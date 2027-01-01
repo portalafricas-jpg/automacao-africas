@@ -1,6 +1,6 @@
 # Araraquara News: site, fontes e matérias
 
-Atualizado em 31/12/2026
+Atualizado em 01/01/2027
 
 ## Como está hoje
 - Texto parecido com a fonte não derruba mais a matéria. O robô aponta as frases repetidas e pede reescrita até 4 vezes. Fala entre aspas não conta. Limite: 15%, ou 35% em nota de órgão público (.gov.br, .leg.br). Se ainda faltar, fica na fila.
@@ -11,7 +11,8 @@ Atualizado em 31/12/2026
 - Portal Morada: só caso policial ou tragédia, sem esporte.
 - Canal do Pet (iG): fonte de página, janela de 24 h, só com palavras de animais.
 - Futebol Interior sem filtro de título. iG Esporte com filtro de times. Janela de 6 h nelas.
-- RSS do DAAE e da Ferroviária em fontes.json. Instagram de trânsito (@agentesdetransitoararaquara) entrou em 31/12 como fonte policial, só com fatos; fotos liberadas pelo Washington (órgão público, crédito "Agentes de Trânsito"). Risco: a Meta só lê conta profissional; se não vier nada, a conta precisa virar profissional.
+- RSS do DAAE e da Ferroviária em fontes.json.
+- Instagram de trânsito (@agentesdetransitoararaquara) é fonte policial desde 31/12, só com fatos de trânsito (ocorrências, operações, fiscalizações de ação). Filtro de palavras bloqueia palestra, curso, campanha, conscientização, dicas e parabéns. Fotos liberadas, crédito "Agentes de Trânsito".
 - Fonte policial: só @policiacivil_sp_deinter3.
 - Prefeituras de Araraquara, Matão, Borborema e Taquaritinga pelo XML oficial (feed_completo.py), com texto e fotos. Matão segue de reserva no Instagram.
 - Notícia da Prefeitura vale 24 h na fila; as outras fontes, 3 h. Limite de 4 por hora e 40 por dia. Urgente fica fora. Cidade de Araraquara sai antes do resto da região. Serviço local da região (IPTU, concurso, inscrição, prefeitura, coleta) não entra. Concurso da GCM com vagas entra.
@@ -21,6 +22,7 @@ Atualizado em 31/12/2026
 
 ## Como se faz
 - Robô: robo_an.py (nota_certa, tema_pelo_titulo, pos_araraquara, trechos_copiados, cidade_araraquara, servico_regiao). Agendado por robo.yml e araraquara.yml.
+- Fontes: araraquara/fontes.json (RSS, Instagram, busca, página).
 - Redator: robo_an.py, ferramentas/triagem_auto.py e robo.py (regra do corpo_html).
 - Revisão: ferramentas/revisao_recusadas.py.
 - Reescrita: teste-legendas.yml, opção reescrita.
@@ -37,6 +39,7 @@ Atualizado em 31/12/2026
 - Cinema: cinema_semana.py, cartazes do Moviecom. Agenda Sesc: agenda_sesc.py.
 
 ## Regras e decisões do Washington (com a data)
+- 31/12 fotos do Instagram de trânsito liberadas, com crédito "Agentes de Trânsito" (órgão público). Só casos factuais, nada de campanha ou conscientização.
 - 30/12 concurso da GCM com vagas entra na lista. Não é filtrado como vaga.
 - 30/12 matéria não termina com rodapé nem chamada para outro site. Fonte e link só no texto, quando indispensável.
 - 30/12 teto diário subiu para 40. Ordem: urgente, cidade de Araraquara, depois região (polícia, cultura, tragédia). IPTU e serviço local de cidade da região não entram.
@@ -63,8 +66,14 @@ Atualizado em 31/12/2026
 
 ## Falta
 - Quando o suporte liberar a API: tirar do ar os 95 registros do Araraquara Agora (araraquara/estado/publicadas.json). Até lá, não mexer.
+- Vagas: ligar o robô araraquara/vagas.py (vagas-config.json) só com o sim do Washington. Conferir se o site mantém o desenho dos botões.
+- Conta de trânsito: se não vier nada, ela precisa virar conta profissional (a Meta só lê conta profissional).
 - Adoção de animais: carrossel semanal com os novos e Reels narrado (site da Prefeitura bloqueado).
 - Fotos do WhatsApp (grupos SECOM e Notícias da Região), sem vítima, rosto ou placa. Desbloqueio de Prefeitura e Matão com o suporte.
+- Botão para tirar do ar, corrigir e publicar direto no site o que não tem RSS: depende do login do site no cofre.
+- Banner comercial entre as matérias e carrossel de divulgação do projeto.
+- Artigos pagos: responder, cobrar antes e publicar. Ponto em discussão: publicidade precisa estar identificada.
+- Capa própria no lugar da arte do site, que corta o rosto: o site não localiza rosto na 1ª tela.
 
 ## Onde abrir mais
 - araraquara/PENDENCIAS.md
@@ -82,4 +91,3 @@ Atualizado em 31/12/2026
 - ferramentas/revisao_recusadas.py
 - estado/ESTADO.md
 - PADROES.md
-- 31/12 Fotos do Instagram de trânsito (@agentesdetransitoararaquara) liberadas pelo Washington: órgão público, crédito "Agentes de Trânsito" (31/12, pedido do Washington).
