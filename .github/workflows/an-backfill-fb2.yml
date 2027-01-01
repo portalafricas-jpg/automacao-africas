@@ -1,0 +1,34 @@
+name: Araraquara News - página de 900 seguidores (o que saiu ontem e hoje)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: an-redes
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por ffmpeg >/dev/null
+          pip install -q requests pillow numpy "opencv-contrib-python-headless<5"
+      - name: Enviar para a página de 900 seguidores
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python araraquara/backfill_fb2.py
+      - name: Guardar o registro
+        run: |
+          git config user.name "robo-africas"
+          git config user.email "robo-africas@users.noreply.github.com"
+          git add araraquara/estado/redes-an.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Araraquara News: registro do envio para a página de 900 seguidores"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
