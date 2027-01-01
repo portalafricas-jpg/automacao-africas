@@ -69,6 +69,17 @@
     "janela_horas": 24
   },
   {
+    "nome": "Instagram Guerreiras Grenás",
+    "categoria": "esporte",
+    "tipo": "instagram",
+    "usuario": "grenasguerreiras",
+    "clube": true,
+    "credito": "Divulgação / Guerreiras Grenás",
+    "exigir": "oficial|contrat|refor[cç]o|renov|bem-vind|chegou|anuncia|acerto|deixa o|se despede|vit[oó]ria|venc|empat|derrota|fim de jogo|placar|pr[oó]ximo jogo|escala[cç][aã]o|estreia|campe[aã]o|t[ií]tulo|decis[aã]o|classifica",
+    "incluida": "01/01/2027 (Washington): Instagram oficial das Guerreiras Grenás, mesmo filtro dos quatro grandes",
+    "janela_horas": 24
+  },
+  {
     "nome": "Busca quatro grandes de São Paulo",
     "categoria": "esporte",
     "tipo": "busca",
