@@ -22,3 +22,6 @@
 
 ## Voz do Esporte
 - Segurada pelo Washington em 01/01/2027. Não usar áudios, player nem publicar jogos dela.
+
+## Validado em 01/01/2027
+- Dudinha (matéria corrigida, com foto oficial do Palmeiras): validada pelo Washington. Já está no site, no Instagram, nos stories e no Portal Cidade. Facebook da página principal continua bloqueado pela Meta. Não vai para a página de 900 seguidores.
