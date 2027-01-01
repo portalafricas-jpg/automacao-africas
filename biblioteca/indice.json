@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 06:40",
+ "atualizado_em": "01/01/2027 08:24",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -3259,6 +3259,16 @@
      "url": "https://midias.correio24horas.com.br/2026/12/16/timbalada-e-olodum-dividem-o-palco-do-festival-de-verao-no-domingo-3502631.jpeg",
      "credito": "Sora Maia/CORREIO",
      "conferida_em": "30/12/2026",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Virada Salvador 2027 tem Olodum e Timbalada",
+     "titulo_original": "Festival Virada Salvador tem Olodum, Timbalada e Nattan nesta sexta-feira; confira programação",
+     "link": "https://muitainformacao.com.br/cidades/festival-virada-salvador-tem-olodum-timbalada-e-nattan-nesta-sexta-feira-confira-programacao/",
+     "status": "conferida",
+     "url": "https://uploads.muitainformacao.com.br/2026/12/olodum_mateuspereira_govba.jpg",
+     "credito": "Reprodução/Muita Informação com Osvaldo Lyra",
+     "conferida_em": "01/01/2027",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
