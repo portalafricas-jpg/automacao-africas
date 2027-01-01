@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 21:39",
+ "atualizado_em": "01/01/2027 06:12",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5348,6 +5348,22 @@
      "credito": "Reprodução/Instagram @maariaclaracoutinho",
      "conferida_em": "31/12/2026",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "pretinho-da-serrinha": {
+   "nome": "Pretinho da Serrinha",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Pretinho da Serrinha canta de graça na Lagoa",
+     "titulo_original": "Pretinho da Serrinha é amanhã (2) na Árvore do Rio, na Lagoa: show grátis às 20h30 e acendimento às 19h",
+     "link": "https://abihrj.com.br/noticias/arvore-do-rio-lagoa-pretinho-da-serrinha-amanha-2-janeiro-2027-20h30-show-gratis-horarios",
+     "status": "a conferir",
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/12/arvore-da-lagoa-pretinho-da-serrinha-2-janeiro-2027.webp",
+     "credito": "Fernando Maia/Divulgação, via Sopa Cultural",
+     "conferida_em": "01/01/2027",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   }
