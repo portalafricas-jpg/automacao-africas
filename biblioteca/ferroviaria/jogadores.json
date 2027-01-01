@@ -2,7 +2,8 @@
  "regras": [
   "Foto de jogador só entra com o nome conferido na fonte do perfil.",
   "Nome de jogador novo que aparecer em matéria entra nesta lista, com status pendente até a foto ser conferida.",
-  "Ordem de busca de foto: perfil do site da torcida, depois Instagram oficial do clube."
+  "Ordem de busca de foto: perfil do site da torcida, depois Instagram oficial do clube.",
+  "Jogadora que sai do clube continua na lista com o novo clube no status; nunca apagar."
  ],
  "itens": [
   {
@@ -601,12 +602,12 @@
   },
   {
    "nome": "Dudinha",
-   "time": "Guerreiras Grenás",
+   "time": "Guerreiras Grenás (ex-clube)",
    "posicao": "Atacante",
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
-   "perfil": "https://ferroviariasaf.com/player/dudinha/",
+   "perfil": null,
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "transferida: renovou com o Palmeiras para 2027 (01/01/2027). Foto já no banco do Palmeiras."
   },
   {
    "nome": "Rhaissa",
