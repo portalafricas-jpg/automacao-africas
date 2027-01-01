@@ -1,0 +1,78 @@
+{
+ "regras": [
+  "Técnico entra com nome e foto conferidos no site oficial do clube.",
+  "Status 'a confirmar' até ter fonte oficial."
+ ],
+ "itens": [
+  {
+   "clube": "Ferroviária masculino",
+   "nome": "Alexandre Lopes",
+   "status": "a confirmar: notícia diz que foi efetivado, data não confirmada",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "Guerreiras Grenás",
+   "nome": "Jéssica de Lima",
+   "status": "a confirmar: contrato anunciado até 2026, técnica atual de 2027 não confirmada",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "Palmeiras masculino",
+   "nome": "Abel Ferreira",
+   "status": "confirmado: contrato até o fim de 2027",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "Corinthians masculino",
+   "nome": "Seedorf ou Dorival Júnior",
+   "status": "a confirmar: fontes divergem (Seedorf na lista de 2027; Dorival com contrato até dez/2026)",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "Santos masculino",
+   "nome": "Cuca",
+   "status": "confirmado em lista de técnicos 2027",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "São Paulo masculino",
+   "nome": "Rafael Guanaes",
+   "status": "confirmado em lista de técnicos 2027",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "Corinthians feminino",
+   "nome": "Lucas Piccinato",
+   "status": "a confirmar: demitido em data não identificada",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "Palmeiras feminino",
+   "nome": "?",
+   "status": "pendente de pesquisa",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "Santos feminino",
+   "nome": "?",
+   "status": "pendente de pesquisa",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "clube": "São Paulo feminino",
+   "nome": "?",
+   "status": "pendente de pesquisa",
+   "foto": null,
+   "instagram": null
+  }
+ ]
+}
