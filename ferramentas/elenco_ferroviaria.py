@@ -1,10 +1,11 @@
 # Baixa as fotos dos perfis de jogadores (Ferroviária e Guerreiras Grenás) e confere o nome na página.
-import json, re, os, urllib.request, unicodedata
+import json, re, os, urllib.request, urllib.parse, unicodedata
 BASE = "biblioteca/ferroviaria"
 ARQ = f"{BASE}/jogadores.json"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; automacao-africas)"}
 
 def get(url):
+    url = urllib.parse.quote(url, safe=":/?=&%#@+,;")
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
@@ -27,6 +28,7 @@ def foto_do_perfil(html):
     return None
 
 def main():
+    os.makedirs(f"{BASE}/fotos", exist_ok=True)
     doc = json.load(open(ARQ, encoding="utf-8"))
     baixadas = conferidas = 0
     for it in doc["itens"]:
