@@ -1,6 +1,6 @@
 {
- "vez": "2027-01-01 18",
- "ultima": "2027-01-01T18:04:03.427515-03:00",
+ "vez": "2027-01-01 20",
+ "ultima": "2027-01-01T20:06:26.694118-03:00",
  "vistos": [
   "https://www.lance.com.br/palmeiras/irmao-de-goleiro-do-santos-jovem-da-base-do-palmeiras-sobrevive-a-acidente-de-lancha-em-buzios.html",
   "https://www.otempo.com.br/tempo/2026/12/30/onda-de-calor-pressiona-quase-2-mil-cidades-em-15-estados-sob-alerta-vermelho-ate-segunda-4",
@@ -527,18 +527,28 @@
   "https://esporte.ig.com.br/futebol/2027-01-01/tecnicos-mais-jovens-sao-paulo-seculo.html",
   "https://esporte.ig.com.br/parceiros/jogada10/2027-01-01/justica-mantem-preso-piloto-de-lancha-da-tragedia-que-matou-diogenes.html",
   "https://www.candidorodrigues.sp.gov.br/noticias/candido-rodrigues-recebe-nova-pa-carregadeira",
-  "https://www.candidorodrigues.sp.gov.br/noticias/saude-de-candido-rodrigues-estabelece-prazo-para-agendamento-de-viagens"
+  "https://www.candidorodrigues.sp.gov.br/noticias/saude-de-candido-rodrigues-estabelece-prazo-para-agendamento-de-viagens",
+  "https://www.gazetaesportiva.com/videos/palmeiras-encerra-serie-de-tres-empates-consecutivos-e-vence-o-atletico-mg/?amp",
+  "https://www.gazetaesportiva.com/videos/corinthians-vence-mais-uma-e-se-aproxima-da-ponta/?amp",
+  "https://esporte.ig.com.br/parceiros/jogada10/2027-01-01/impasse-com-o-vasco-por-salarios-faz-sao-paulo-desistir-de-adson.html",
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd0JqMVFBOUZVQktEZ3AyWnZhZWIyOGwxZEoyMEduY3hoT3NXTWZiTTdTT3V5NjhjUWNubnVEUGJZREJNeWZIZURGLWptV0gtVlNNbUZ0Y2Z5VTdWZzlfXzJzTmRVUmx3STg3YU9OWmkyRlZBRGJyQ2ZBcHl3R0FIMDRLN21oaC01R25qNV9Jclg2eEJEQUk0eDR4VEdRMEZnRzBiSGVLVVcta2hVOHhqV1BYaDh4cW9WVGxmMEpLTDVMVzdqNlRhdERJakMzeDdYZWtTVm5BaTNxZWwtaWc?oc=5",
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcF8tR2NwX3pXckNBZTNNbHU0V1dSNzhydGY0VzduWkFwWTFLQXdFQmx5YnRXT3BYNGM5dVBaanF5MVFIT3dTOUNra0xvVkVJU3MzWTk0dWppNE1GX0dTR2N4UldQaFNZaXFFbG9HWEF3eEdwYUk0R29TM0RQZTA5VVJ0YlBtWm1yMmExX0hCYW5Ta2tSYThJMldWZThrM1FObFlVcy1TY1NvWjFQaGRnQWFDeTdBQU50UkZ1WUVCa2IxZnRWS29PNENtcjM4T01SNmVLaGxZZUlZM3FMV2FBT1pnM05fajdHYUxNRXN5NDBoUlhPdGfSAYQCQVVfeXFMTzh0YnBlSEpZU1RMb2d3alQxOVhOczBCSUEwN0d2d1ZoZkRyWUxWQ1F6QWlQT2tQWDRHeTBTUENlNm55VW5uWjB2RGhnT0ZpWUhDbk1CbjBYT3RXOFN6TW5wTkk2WmlBTHZ4N29jbFJaTHZQbG10ZUsyTlI4UjI5eTFSRTl1VjhqcS1KbF9vNW9naW16VHpWb3dkbjZGQVF5aWt6b3Nib3RXU193ekxXT2RhWlFQTUNhNlpfbE1DQl9KV19CWk1lS0RPcWtqTUZHb3NIeld4NklXQUEzdWRHQkFaN01JZjFfUXVBaVZxSy02YWU3SzExUW9pby1PcThiZnNlV0U?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3RNdmlOVnppbGJNanNpSTBlTUVEeTBkd2U3dXNpb0VaVGEwTnZMbTNHQW5oaE1ZV2gxcGhKSUFKR3N6cy1HcF9RSEpua2NaWWZYWmFkSFMzeExlOTFHbEQ4QnYzd2libG8zX0g0Sk9FV1lpVFcxMTRkOEdadUlOV0tpUHlsS1VVeTByckstWHUtWEdLU3ZPcjJnd1FYcjhDeVMyd1BweUJFS2oycExEaXVValM?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlpfOFVfdjh0VDMxSVU3SlF4MlZ1WUVmaVN2MTVZMlZ6WklBZVUzSU13cXhWWG5xMGY3SjlCUEhYR1VYYlc2QklTZUp2czh2X3NKNFN4VzNtcDRONnA1YmsweFdDcGV0THpWNmJBTHlVQkl3S2pNQ1A4bVRxUmZ2QnBkYVVUWVN1ZWYyWVBnOFNvOGJnM0F6MnJwMi1CSXN0UkI5dl93?oc=5",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1waFhmMmdKZ3dGcXppMEJCbWI0WHJtNFFnM3FtODdvWEJyVnJ4ODJwRHo0N05sSVdsVUlleVl6R2VwcFlhVE1XaXRZLWhlb2NrLW9YRUUza2otVWs4cGNFYmlSNzN0RTktaW9tRHpYWFZESVlB?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY1VxRUY5UGQxVjc5bjdzcmh5bS1KRlRkTU56OC1QMEtISGoxc3h6cG52WjdkNHNLZEhERnhqT2pyV0hQUzlLMXZ5bDJwQXRlODV0T25jQ0FlUDhrR1l0ZUFVaVJmWkRIbkhESUkxaEl6Ym9WYi1qN0s2dmFjNmM5SGV0dE1Da21jZGxOb1Z5Zl90TngwUTZjcFhkQ1h1WHZTNHFiald1cXltYVMxMUdBMHc0X0FvZTE3bm9udW5iMTF3REE4amhF?oc=5",
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT3JCSFhmLVZvcUt0VEZWcHViQ2MzZFR0bU5nc0ZSc0pkNS1xUlo1cVRhallwcXhma2dvSnloZHBacWRQR0JkbzNvMUpxNnU5MzEyLWJuSWZ0aXJ3ZXh0Wjl6UzNOb3Y1bFNyOHdmcWpla0sta1g5VnVMamlSamRMV0o0ZDFfZ2E1WjJXMTRQZnV4dGlLQWVhOGROUFhFYkRZaHk2RHdYTXlfQ2xmNmRQbU9ENzYtQUk3U0JRQ1QwN29VZUJJdnZoNWNodTY1MXEzVWJyUDVjTHRjRDRvU0lRbUJvX3FzM1puWnc?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSGZxcFhHX3F5VGlyX0FtNTlHbU9sMTBoaVFRZ3JneGhwNlFwNkZha2lpRkkzeGpJTGk0cWFrTXBzb1BLMWlxTDhkRWZyRGxmNTdHVXVsUGF6LU81UkQwaFAwYXJTei1TTnZQbnM2TEsxQzNtM3NuM0pXQXpzTHoxdkswdXVvakplaG83U2ptRlZuNWJnNHBTbW1EeFRiOGlSc21CU1FvQlZTUmRfSEx4QXEtb3FHUzVJYThsSFdVV1NJSUw1R1VTetIByAFBVV95cUxNSGZxcFhHX3F5VGlyX0FtNTlHbU9sMTBoaVFRZ3JneGhwNlFwNkZha2lpRkkzeGpJTGk0cWFrTXBzb1BLMWlxTDhkRWZyRGxmNTdHVXVsUGF6LU81UkQwaFAwYXJTei1TTnZQbnM2TEsxQzNtM3NuM0pXQXpzTHoxdkswdXVvakplaG83U2ptRlZuNWJnNHBTbW1EeFRiOGlSc21CU1FvQlZTUmRfSEx4QXEtb3FHUzVJYThsSFdVV1NJSUw1R1VTeg?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQW45aTRsdGNQZEpYTWZVb1BBTGhVT3FYMFJXNGNsczhRUWt5OWRmVkhyWE1IMjl5czBwQ0p0YlJ5S2pPc3hFQXpVRmZqLUU2eWkxVWxvX044ZjBiZzZMcll2RTV6LUdQLW53ME9tZXpnUE9ZNnhYX29uOFAyYU1VQTlDZUJjZVNKWHBJS0drOThUSDg0dVQwbTNlUDN4clFsYktGZXBR?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa2RKQUdOQWY5TDFhZlNKTktmZnhicW1FRW1vODJzdGxVR3pDZUFpMGVzZlVJV1FtWGxDNTlXV19yTW4xSnB6MkNyNDVZTzNPOTUyUmdId3B4Y2VQd2pQa25FaVFPODB5aXpRaDhQdFVyYTljdFZ6NnEtS09TRW0tbDNoYkhJdGhLcnk1U1dDNlpXb1BrVGJlc1A0Y21ObGFJNTJBQWFMSEV0TkRheWFUWHVIbVljSHdiOU5UTE55SHlnLWc1aHJocmdVOXZaaDNRRDhsSkg2QQ?oc=5",
+  "https://portalmorada.com.br/jogador-brasileiro-do-mamelodi-sundowns-morre-apos-acidente-em-treino/",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybHVnQ0pJUEpINE83OUYwTWI4cTRKTU1jRFJIVDVpVXNpZG1DUk80NXUwNEtWZVhpaDltNFFTSlRvU3JVN19wcmFMdUdoWkNsY2dpcmZpM1MyS0JiQ2NFVEUxOThid05mczRv0gFwQVVfeXFMT1BHRzJtejNHbm5IN082d0FjNnRXaFZ2WHV4X2dFZUM1LTRsWVcyQUx6STl0UTlmWEx2SXJMaDQwQ0htbEdnZy1JdF9qeVVMUDNGNW9yMWZBSTJNcERBelJiZlF0dDVpbmpKWHRnRFMteA?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY0JVb0tKV2thWjh0aFNDNkl0TkcwV3BVczRtWXFBQkNBcVcyYm40X01kd0hDSDVwT1Q2OU9mbWV4V04tZWJ0alotcFVLdGJIcHJBMVNsNjJ3UHQzS19Gd0FBNUwtbnNaWm5HYklrT19XdGhVTTJnanlKWFkwX0w5eUIzcmw2UThDbThIeGlXVldQdTAyaEx6NE1VaVBhYWd3ZGt2LWlKejhIYWFDZlFGdEozRFY2Z9IBtgFBVV95cUxQY0JVb0tKV2thWjh0aFNDNkl0TkcwV3BVczRtWXFBQkNBcVcyYm40X01kd0hDSDVwT1Q2OU9mbWV4V04tZWJ0alotcFVLdGJIcHJBMVNsNjJ3UHQzS19Gd0FBNUwtbnNaWm5HYklrT19XdGhVTTJnanlKWFkwX0w5eUIzcmw2UThDbThIeGlXVldQdTAyaEx6NE1VaVBhYWd3ZGt2LWlKejhIYWFDZlFGdEozRFY2Zw?oc=5",
+  "https://www.terra.com.br/esportes/palmeiras/palmeiras-anuncia-retorno-de-idolo-ao-elenco,c4fe6106337275f131468145584ade6fdq6cwn6d.html",
+  "https://esporte.ig.com.br/parceiros/jogada10/2027-01-01/vasco-presta-homenagem-apos-morte-precoce-de-arthur-sales.html",
+  "https://esporte.ig.com.br/parceiros/jogada10/2027-01-01/pedido-por-abel--lucas-barbosa-canta-hino-do-palmeiras-em-festa.html"
  ],
- "painel": [
-  {
-   "hora": "31/12 19h49",
-   "titulo": "Paulistão: Ferroviária supera o Capivariano em último teste de 2027",
-   "fonte": "Busca Ferroviária",
-   "motivo": "Texto original curto ou bloqueado; verificar se o jogo amistoso é fato confirmado.",
-   "link": "https://www.futebolinterior.com.br/ferroviaria-supera-o-capivariano-teste/",
-   "em": "2026-12-31T19:49:18.986885-03:00"
-  }
- ],
+ "painel": [],
  "historico": [
   {
    "em": "2026-12-30T06:05-03:00",
@@ -842,6 +852,18 @@
     "cache_creation_input_tokens": 5491,
     "cache_read_input_tokens": 0,
     "output_tokens": 195
+   }
+  },
+  {
+   "em": "2027-01-01T20:06-03:00",
+   "revistas": 19,
+   "voltaram": [],
+   "painel": 0,
+   "uso": {
+    "input_tokens": 4861,
+    "cache_creation_input_tokens": 5491,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 117
    }
   }
  ]
