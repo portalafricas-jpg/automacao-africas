@@ -1,5 +1,5 @@
-# Araraquara News na Google Play: rodada de 01/01/2027
+# Araraquara News na Google Play: rodada de 01/01/2027 (segunda tentativa)
 
-Resumo: montagem Android de produção feita com sucesso (arquivo .aab, código de versão 5). Não subi na Google Play. Motivos: liberação no painel não confirmada, código 5 igual ao da versão em revisão, e teste do alerta no celular ainda pendente.
+Resumo: não subi. A faixa de produção já mostra a versão 71.0.1 (código 5, status "completed"), e a liberação do Google não ficou confirmada. O código 5 não pode ser enviado de novo. Nova montagem (código 6) aguarda decisão do Washington.
 
-Próximo passo: o Washington decide os três pontos listados em `lojas/RELATORIO-LOJAS-LICOES.md` (seção de 01/01/2027).
+Próximo passo: o Washington decide os três pontos listados em `lojas/RELATORIO-LOJAS-LICOES.md` (seção de 01/01/2027, segunda tentativa).

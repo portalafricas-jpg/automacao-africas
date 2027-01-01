@@ -148,3 +148,12 @@ Pedido do Washington (30/12): montar a versão de loja e subir na Google Play s�
 - Etapa 4, subir na produção: não feita. Motivos: (a) a liberação não foi confirmada; (b) o código 5 coincide com o da versão em revisão, e a Play costuma recusar código repetido; (c) a lição de 30/12 pede teste do alerta num celular Android antes de qualquer build, e esse teste não foi feito.
 - Para destravar, o Washington decide: (1) se a versão 5 em revisão já foi aprovada ou rejeitada no painel da Play; (2) se pode subir o código 6 (ajuste em `app-an/app.json` e nova montagem); (3) se o teste do alerta no celular Android foi feito.
 - Validada pelo Washington: não.
+
+## 01/01/2027 - Segunda tentativa (rodada agendada, Araraquara News)
+- Situação ao começar: a primeira rodada montou o arquivo de versão 5 (71.0.1) e não subiu na Google Play. Então a segunda tentativa seguiu os passos.
+- Etapa 1, conferência: ok. O ícone de notificação e a foto no alerta estão no main.
+- Etapa 2, nova montagem: não refeita. Já existe uma montagem pronta (FINISHED, arquivo .aab, código 5) em `lojas/estado/ultima-montagem.json`. Nova montagem geraria o código 6, que depende de decisão do Washington (ver abaixo). Crédito do Expo não gasto de novo.
+- Etapa 3, conferir liberação no painel da Play: leitura feita com a consulta de listagem (`lojas-listar`, somente leitura). A faixa de produção mostra a versão 71.0.1, código 5, com status "completed". A consulta não mostra se o Google já aprovou essa versão. Então a liberação não ficou confirmada.
+- Etapa 4, subir na Google Play: não feita. Motivos: (a) liberação não confirmada; (b) o código 5 já está na faixa de produção, e a Play recusa código repetido; (c) o teste do alerta no celular Android ainda não foi feito, e a lição de 30/12 pede esse teste antes de qualquer build.
+- Para destravar, o Washington decide: (1) se a versão 5 já foi aprovada ou rejeitada pelo Google (no painel da Play, aba de versões); (2) se pode subir o código 6 (ajuste em `app-an/app.json` e nova montagem); (3) se o teste do alerta no celular Android foi feito.
+- Validada pelo Washington: não.
