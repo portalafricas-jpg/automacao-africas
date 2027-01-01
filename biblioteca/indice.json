@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 16:39",
+ "atualizado_em": "01/01/2027 16:54",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5520,6 +5520,22 @@
      "status": "a conferir",
      "url": "https://cdn.gazetasp.com.br/uploads/2026/12/Copia-de-Template-Gazeta-de-SP-2026-12-29T222855.143.png",
      "credito": "Reprodução/Gazeta de São Paulo",
+     "conferida_em": "01/01/2027",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "mestre-sabia": {
+   "nome": "Mestre Sabiá",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Filhos de Maiandeua lançam EP Carimbó Praiano",
+     "titulo_original": "Filhos de Maiandeua lançam EP ‘Carimbó Praiano’ e celebram 20 anos de carimbó no Pará",
+     "link": "https://portalcanaa.com.br/entretenimento/celebridade/filhos-de-maiandeua-lancam-ep-carimbo-praiano-e-celebram-20-anos-de-carimbo-no-para/",
+     "status": "a conferir",
+     "url": "https://portalcanaa.com.br/wp-content/uploads/2027/01/filhos-maiandeua.webp",
+     "credito": "Divulgação",
      "conferida_em": "01/01/2027",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
