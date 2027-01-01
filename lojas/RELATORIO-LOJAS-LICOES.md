@@ -138,3 +138,13 @@ Todo app novo (Áfricas, Hora Bus e os próximos) já nasce com isto, para não 
 - Teste: sempre com o código real da matéria, nunca só o link. Conferir o guid no noticias.xml antes.
 - Ícone pequeno: silhueta branca da logo (fonte: `assets/adaptive-icon.png`, fundo vermelho), com `color` vermelha no plugin expo-notifications. Não usar logo-branco.png (é a do Áfricas).
 - Mudança de ícone e de toque só aparece com APK novo instalado por cima.
+
+## 01/01/2027 - Rodada agendada: montagem Android de produção (Araraquara News)
+Pedido do Washington (30/12): montar a versão de loja e subir na Google Play só se o painel mostrar envio liberado.
+- Etapa 1, conferência: ok. O ícone de notificação (`app-an/assets/notif-icon.png`) e a foto no alerta (`richContent` em `app-an/servidor/worker.js`) estão no main.
+- Etapa 2, montagem Android de produção: ok. Terminou como FINISHED, arquivo .aab, código de versão 5. Arquivo: https://expo.dev/artifacts/eas/5ufsSrxaqyKUXprm0BLSDhwfL_FoJS_0SC090NBXERA.aab
+- Dificuldade: a montagem aumentou o código de versão de 4 para 5 sozinha (`app-an/app.json` ainda diz 4). O número 5 já é o da versão que está em revisão desde 29/12. Ajuste: nenhum nesta rodada.
+- Etapa 3, conferir liberação no painel da Play: não confirmada. Esta rodada não consegue abrir o painel da Play. A última leitura registrada (29/12) mostra a versão 5 em produção, em revisão do Google.
+- Etapa 4, subir na produção: não feita. Motivos: (a) a liberação não foi confirmada; (b) o código 5 coincide com o da versão em revisão, e a Play costuma recusar código repetido; (c) a lição de 30/12 pede teste do alerta num celular Android antes de qualquer build, e esse teste não foi feito.
+- Para destravar, o Washington decide: (1) se a versão 5 em revisão já foi aprovada ou rejeitada no painel da Play; (2) se pode subir o código 6 (ajuste em `app-an/app.json` e nova montagem); (3) se o teste do alerta no celular Android foi feito.
+- Validada pelo Washington: não.
