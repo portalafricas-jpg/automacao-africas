@@ -1,38 +1,5 @@
 [
  {
-  "tipo": "reels",
-  "titulo": "Resumo do dia 04/12",
-  "link": "https://www.africas.com.br",
-  "links": [
-   {
-    "titulo": "Repórter da VTV SBT é alvo de ataques racistas",
-    "link": "https://www.africas.com.br/noticia/reporter-da-vtv-sbt-e-alvo-de-ataques-racistas"
-   },
-   {
-    "titulo": "França faz homenagem a vítimas de ataque racista",
-    "link": "https://www.africas.com.br/noticia/franca-faz-homenagem-a-vitimas-de-ataque-racista"
-   },
-   {
-    "titulo": "Paulinho lança pagode romântico gravado nos Lençóis",
-    "link": "https://www.africas.com.br/noticia/paulinho-lanca-pagode-romantico-gravado-nos-lencois"
-   },
-   {
-    "titulo": "Rebeca Andrade revela motivação para seguir",
-    "link": "https://www.africas.com.br/noticia/rebeca-andrade-revela-motivacao-para-seguir"
-   },
-   {
-    "titulo": "BK: Castelos & Ruínas completa 10 anos",
-    "link": "https://www.africas.com.br/noticia/bk-castelos-ruinas-completa-10-anos"
-   }
-  ],
-  "ig_media": "18123654931966542",
-  "ig_link": "https://www.instagram.com/reel/DgiwXN3KNxH/",
-  "fb_post": "2684858122030998",
-  "yt_video": "RzfKVIlhZZ4",
-  "prioridade": "reels",
-  "publicado_em": "2026-12-04T22:17:00.134441+00:00"
- },
- {
   "titulo": "Don Toliver lança álbum NITROUS com Kanye West",
   "link": "https://www.africas.com.br/noticia/don-toliver-lanca-album-nitrous-com-kanye-west",
   "ig_media": "17958901014036935",
@@ -4380,5 +4347,19 @@
   "teste": "",
   "publicado_em": "2027-01-01T14:09:00.134805+00:00",
   "resumo": "Estudo da UFMG com registros do Ministério da Saúde aponta que indígenas tiveram excesso de mortalidade de 34% em 2020, primeiro ano da pandemia de covid-19, contra 19,7% entre não indígenas."
+ },
+ {
+  "titulo": "Mobilização busca ministra negra no STF",
+  "link": "https://www.africas.com.br/noticia/mobilizacao-busca-ministra-negra-no-stf",
+  "ig_media": "17973919482232829",
+  "ig_link": "https://www.instagram.com/p/DhqF1EAuQh7/",
+  "fb_post": "103917485738096_1182318004564862",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2027/01/mobilizacao-busca-ministra-negra-no-stf1798815711.jpg",
+  "categoria": "Radar",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2027-01-01T15:10:04.499032+00:00",
+  "resumo": "Em quase 136 anos de história, o Supremo Tribunal Federal nunca teve uma mulher negra entre seus ministros. Organizações enviaram carta à Presidência defendendo que as próximas indicações sejam de mulheres, começando por uma mulher negra."
  }
 ]
