@@ -10225,5 +10225,20 @@
   "credito_imagem": "DanteCan/Wikimedia Commons (CC BY-SA 4.0)",
   "veiculo": "TV Sim Brasil",
   "publicado_em": "2027-01-01T21:33:32.256437+00:00"
+ },
+ {
+  "titulo": "Previsão do tempo em Araraquara para 2 jan",
+  "linha_fina": "Máxima de 35° e chance de chuva de 65%",
+  "corpo_html": "<p>A previsão para Araraquara nesta sábado, 2 de janeiro, é de tempestade, com máxima de 35° e mínima de 22°. A chance de chuva é de 65%.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2027-01-02/2.jpg' alt='Previsão por período'>\n<p>Veja como fica ao longo do dia: a manhã, a tarde e a noite.</p>\n<img src='https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2027-01-02/3.jpg' alt='Previsão nas cidades da região'>\n<p>Na região: Matão, de 23° a 36°, com 41% de chance de chuva; Américo Brasiliense, de 22° a 34°, com 57% de chance de chuva; São Carlos, de 21° a 34°, com 71% de chance de chuva; Ibaté, de 22° a 32°, com 71% de chance de chuva.</p>",
+  "categoria": "cotidiano",
+  "link": "https://www.araraquaranews.com.br/previsao-do-tempo/2027-01-02-araraquara",
+  "imagem": "https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/previas/tempo/2027-01-02/1.jpg",
+  "credito_imagem": "Arte Araraquara News",
+  "titulo_original": "Previsão do tempo em Araraquara para 2 jan",
+  "fonte_nome": "Previsão do tempo",
+  "prioridade": "alta",
+  "nota": 8,
+  "data_original": "2027-01-01T22:34:37.790084+00:00",
+  "publicado_em": "2027-01-01T22:34:37.790096+00:00"
  }
 ]

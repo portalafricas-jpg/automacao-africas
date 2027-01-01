@@ -1,0 +1,160 @@
+{
+ "araraquara": {
+  "cidade": "Araraquara",
+  "dia": "2027-01-02",
+  "max": 35,
+  "min": 22,
+  "chuva_prob": 65,
+  "chuva_mm": 3.8,
+  "vento": 18,
+  "umidade_min": 34,
+  "umidade_max": 88,
+  "codigo": 95,
+  "texto": "Tempestade",
+  "horas": {
+   "manha": {
+    "temp": 28,
+    "chuva": 0,
+    "codigo": 3
+   },
+   "tarde": {
+    "temp": 34,
+    "chuva": 14,
+    "codigo": 3
+   },
+   "noite": {
+    "temp": 23,
+    "chuva": 53,
+    "codigo": 51
+   }
+  },
+  "fonte": "Open-Meteo"
+ },
+ "regiao": [
+  {
+   "cidade": "Matão",
+   "dia": "2027-01-02",
+   "max": 36,
+   "min": 23,
+   "chuva_prob": 41,
+   "chuva_mm": 2.4,
+   "vento": 19,
+   "umidade_min": 31,
+   "umidade_max": 86,
+   "codigo": 80,
+   "texto": "Pancadas de chuva",
+   "horas": {
+    "manha": {
+     "temp": 30,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 36,
+     "chuva": 8,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 25,
+     "chuva": 41,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Américo Brasiliense",
+   "dia": "2027-01-02",
+   "max": 34,
+   "min": 22,
+   "chuva_prob": 57,
+   "chuva_mm": 12.1,
+   "vento": 17,
+   "umidade_min": 37,
+   "umidade_max": 94,
+   "codigo": 95,
+   "texto": "Tempestade",
+   "horas": {
+    "manha": {
+     "temp": 28,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 34,
+     "chuva": 24,
+     "codigo": 51
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 49,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "São Carlos",
+   "dia": "2027-01-02",
+   "max": 34,
+   "min": 21,
+   "chuva_prob": 71,
+   "chuva_mm": 13.6,
+   "vento": 20,
+   "umidade_min": 33,
+   "umidade_max": 99,
+   "codigo": 82,
+   "texto": "Pancadas fortes de chuva",
+   "horas": {
+    "manha": {
+     "temp": 28,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 27,
+     "chuva": 25,
+     "codigo": 81
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 55,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  },
+  {
+   "cidade": "Ibaté",
+   "dia": "2027-01-02",
+   "max": 32,
+   "min": 22,
+   "chuva_prob": 71,
+   "chuva_mm": 2.6,
+   "vento": 22,
+   "umidade_min": 40,
+   "umidade_max": 89,
+   "codigo": 80,
+   "texto": "Pancadas de chuva",
+   "horas": {
+    "manha": {
+     "temp": 27,
+     "chuva": 0,
+     "codigo": 3
+    },
+    "tarde": {
+     "temp": 30,
+     "chuva": 25,
+     "codigo": 3
+    },
+    "noite": {
+     "temp": 22,
+     "chuva": 55,
+     "codigo": 3
+    }
+   },
+   "fonte": "Open-Meteo"
+  }
+ ],
+ "dia": "SÁBADO, 2 JAN"
+}
