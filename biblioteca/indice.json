@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 15:55",
+ "atualizado_em": "01/01/2027 16:39",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5506,6 +5506,22 @@
      "credito": "Reprodução/Gazeta do Cerrado",
      "conferida_em": "01/01/2027",
      "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "luiz-alberto-da-silva": {
+   "nome": "Luiz Alberto da Silva",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Chic Show celebra bailes black no Sesc Santana",
+     "titulo_original": "Chic Show celebra a história dos bailes black em programação especial no Sesc Santana com soul, funk e clássicos da música negra",
+     "link": "https://www.gazetasp.com.br/entretenimento/chic-show-celebra-a-historia-dos-bailes-black-em-programacao-especial-no-sesc-santana-com-soul-funk-e-classicos-da-musica-negra/",
+     "status": "a conferir",
+     "url": "https://cdn.gazetasp.com.br/uploads/2026/12/Copia-de-Template-Gazeta-de-SP-2026-12-29T222855.143.png",
+     "credito": "Reprodução/Gazeta de São Paulo",
+     "conferida_em": "01/01/2027",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }
