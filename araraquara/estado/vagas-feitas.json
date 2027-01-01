@@ -7,7 +7,8 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2027-01-01"
  ],
  "vagas": {
   "operador a do comercio padaria araraquara luiz tonin atacadista e supermercados s a": "2026-12-22",
@@ -68,7 +69,16 @@
   "analista de automacao senior greylogix": "2026-12-30",
   "oracle partner executive pleno skyone": "2026-12-30",
   "head customer success telavita": "2026-12-30",
-  "auxiliar manutencao civil bioenergetica aroeira s a": "2026-12-30"
+  "auxiliar manutencao civil bioenergetica aroeira s a": "2026-12-30",
+  "repositor promotor de merchandising de farmacia nestle nestle": "2027-01-01",
+  "consultor de vendas externo santander araraquara sanb grupo santander": "2027-01-01",
+  "promotor de merchandising farma araraquara sp hypera pharma": "2027-01-01",
+  "consultora de vendas moda luxo shopping flamboyant martha medeiros": "2027-01-01",
+  "mecanico i araraquara sp grupo piracanjuba": "2027-01-01",
+  "farmaceutico substituto jr bairro centro filial 393 drogal farmaceutica ltda": "2027-01-01",
+  "medico ginecologista telemedicina centro medico dom pedro": "2027-01-01",
+  "supervisor a de operacoes de ti noc capgemini": "2027-01-01",
+  "administrador em seguranca da informacao senior lanlink informatica": "2027-01-01"
  },
  "posts": {
   "12 vagas de emprego em araraquara assai atacadista e cpfl energia": {
@@ -145,9 +155,19 @@
     "tela-4.jpg",
     "tela-5.jpg"
    ]
+  },
+  "9 vagas de emprego em araraquara santander piracanjuba e capgemini": {
+   "pasta": "araraquara/materias/vagas-2027-01-01",
+   "telas": [
+    "tela-1.jpg",
+    "tela-2.jpg",
+    "tela-3.jpg",
+    "tela-4.jpg",
+    "tela-5.jpg"
+   ]
   }
  },
  "tentativas": {
-  "2026-12-31": 3
+  "2027-01-01": 1
  }
 }
