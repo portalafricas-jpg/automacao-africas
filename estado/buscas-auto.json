@@ -1958,5 +1958,13 @@
   "busca": "\"Monarco\"",
   "grupo": 3,
   "auto": "2027-01-01"
+ },
+ {
+  "nome": "Busca - Arthur Sales",
+  "categoria": "protagonista",
+  "tipo": "busca",
+  "busca": "\"Arthur Sales\"",
+  "grupo": 2,
+  "auto": "2027-01-01"
  }
 ]
