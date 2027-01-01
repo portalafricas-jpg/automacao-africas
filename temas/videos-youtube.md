@@ -69,3 +69,9 @@ Atualizado em 24/12/2026
 - São Paulo: São Paulo FC (SãoPauloFCTV).
 - Santos: Santos TV.
 - Os nomes acima vieram de busca na web. Conferir o endereço de cada canal antes de usar.
+
+## Transmissões da Copinha (registrado em 01/01/2027, pedido do Washington)
+- Página de transmissões (aba Ao vivo) do canal do Paulistão: https://www.youtube.com/@paulistao/streams. Não é a home do canal: a lista de jogos fica nesta aba.
+- Uso: ao montar a agenda da semana e antes de cada matéria, conferir nesta aba se há jogo da Copinha dos times acompanhados (Ferroviária, Guerreiras Grenás, Corinthians, Santos, São Paulo e Palmeiras), para destacar que o jogo será transmitido.
+- Matéria com transmissão: a capa é sempre a capa da matéria, e o vídeo vai embutido dentro dela, com o crédito do canal.
+- Quando o site tiver a API: um campo recebe o link do vídeo, e a capa e o vídeo são preenchidos automaticamente. Até lá, fazer à mão como descrito acima.
