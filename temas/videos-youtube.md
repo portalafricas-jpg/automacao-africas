@@ -81,3 +81,9 @@ Atualizado em 24/12/2026
 - Fontes de vídeo, por enquanto: os três links que o Washington indicou (Diego: Copinha e GE, gols da rodada e jogos em breve) e vídeos do Instagram que ele anexar (Reels, entrevistas que saíram só no Instagram).
 - Transmissão da Copinha: conferir a aba Ao vivo do canal do Paulistão antes de cada matéria.
 - Depois que o site tiver a API: campo próprio para o vídeo, que substitui a foto de capa. Até lá, o básico: vídeo embutido.
+
+## Fontes de vídeo indicadas pelo Washington (01/01/2027)
+- Copinha (Paulistão): https://youtube.com/@paulistao (aba Ao vivo: https://www.youtube.com/@paulistao/streams).
+- De Bate e Pronto: https://youtube.com/@debateepronto (parceiro do esporte).
+- GE: https://youtube.com/@getv (gols da rodada no pós-jogo e jogos em breve).
+- Uso: gols e pós-jogo para matéria com vídeo embutido; jogos em breve para destacar transmissão. Vídeos do Instagram anexados pelo Washington também entram.
