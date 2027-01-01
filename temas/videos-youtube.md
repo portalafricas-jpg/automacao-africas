@@ -60,3 +60,12 @@ Atualizado em 24/12/2026
 - ferramentas/ler_videos.py
 - narracao-livre/gerar.py
 - Histórico de conexões (conexoes)
+
+## Canais do YouTube dos clubes (registrado em 01/01/2027, pedido do Washington)
+- Ferroviária: entrevistas do pós-jogo. O Washington já passou essas entrevistas. Canal oficial ainda não confirmado: pedir o link exato antes de ligar no robô.
+- Série feminina da Ferroviária: sai no canal do Paulistão (FPF), um episódio por semana (busca de 01/01/2027).
+- Palmeiras: TV Palmeiras/FAM (canal oficial).
+- Corinthians: Corinthians TV.
+- São Paulo: São Paulo FC (SãoPauloFCTV).
+- Santos: Santos TV.
+- Os nomes acima vieram de busca na web. Conferir o endereço de cada canal antes de usar.
