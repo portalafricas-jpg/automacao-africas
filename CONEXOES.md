@@ -222,6 +222,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - diag-direct.yml: Diagnóstico do direct (só leitura) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - diagnostico-bing.yml: Diagnóstico do Bing (acionado sob demanda ou pelo cron-job.org)
 - diagnostico-colunas.yml: Diagnóstico das colunas nas redes (só leitura) (acionado sob demanda ou pelo cron-job.org)
+- diagnostico-feed-site.yml: diagnostico-feed-site (acionado sob demanda ou pelo cron-job.org)
 - diagnostico-site.yml: Diagnóstico do site (fotos para os robôs) (acionado sob demanda ou pelo cron-job.org)
 - elenco-ferroviaria.yml: elenco-ferroviaria (agendado (UTC): 0 6 * * *)
 - enviar-email.yml: E-mail aprovado - enviar pelo redacao@ (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
