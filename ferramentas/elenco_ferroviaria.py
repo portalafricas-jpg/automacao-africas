@@ -55,6 +55,8 @@ def main():
         baixadas += 1
         conferidas += int(nome_ok)
     json.dump(doc, open(ARQ, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    import collections
+    print(collections.Counter(i["status"][:50] for i in doc["itens"]))
     print(f"Fotos baixadas: {baixadas} | conferidas pelo nome: {conferidas}")
 
 if __name__ == "__main__":
