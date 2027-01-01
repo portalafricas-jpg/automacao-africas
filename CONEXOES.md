@@ -223,6 +223,7 @@ A parte entre as marcas AUTOMATICO é refeita sozinha pelo robô conexoes.yml se
 - diagnostico-bing.yml: Diagnóstico do Bing (acionado sob demanda ou pelo cron-job.org)
 - diagnostico-colunas.yml: Diagnóstico das colunas nas redes (só leitura) (acionado sob demanda ou pelo cron-job.org)
 - diagnostico-site.yml: Diagnóstico do site (fotos para os robôs) (acionado sob demanda ou pelo cron-job.org)
+- elenco-ferroviaria.yml: elenco-ferroviaria (acionado sob demanda ou pelo cron-job.org)
 - enviar-email.yml: E-mail aprovado - enviar pelo redacao@ (acionado sob demanda ou pelo cron-job.org). Chaves: GMAIL_CONTA, GMAIL_SENHA_APP
 - espelho.yml: Espelho do Facebook (Pensar Africanamente) (acionado sob demanda ou pelo cron-job.org). Chaves: FB_PAGE_ID, GMAIL_SENHA_APP, IG_USER_ID, META_PAGE_TOKEN, META_USER_TOKEN
 - expo-reels.yml: Expo - Reels no padrão HyperFrames (só gera, não publica) (acionado sob demanda ou pelo cron-job.org). Chaves: GITHUB_TOKEN
