@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Rebeca Andrade é eleita melhor atleta do ano",
-  "link": "https://www.africas.com.br/noticia/rebeca-andrade-e-eleita-melhor-atleta-do-ano",
-  "ig_media": "17903034933610110",
-  "ig_link": "https://www.instagram.com/p/DgiLaoCmIKZ/",
-  "fb_post": "103917485738096_1152141830915813",
-  "prioridade": "alta",
-  "foto": "https://www.africas.com.br/uploads/images/2026/12/rebeca-andrade-e-eleita-melhor-atleta-do-ano1796376013.jpg",
-  "categoria": "Protagonistas",
-  "publicado_em": "2026-12-04T16:53:21.487365+00:00",
-  "resumo": "Rebeca Andrade e Lucas Pinheiro Braathen são eleitos os melhores atletas do ano de 2026 no Prêmio Brasil Olímpico (COB), após temporada de conquistas históricas."
- },
- {
   "titulo": "Sorriso Maroto homenageia gigantes do samba em Brasília",
   "link": "https://www.africas.com.br/noticia/sorriso-maroto-homenageia-gigantes-do-samba-em-brasilia",
   "ig_media": "18121053599040755",
@@ -4372,5 +4360,19 @@
   "teste": "",
   "publicado_em": "2027-01-01T00:23:41.361762+00:00",
   "resumo": "O Renascença Clube, no Andaraí, recebe nesta sexta-feira (01/01), a partir das 15h, a roda de samba do projeto Terreiro de Crioulo, com o evento \"Abrindo os caminhos\". Ingresso custa R$ 25,00."
+ },
+ {
+  "titulo": "Santos mantém salários de Diógenes até 2028",
+  "link": "https://www.africas.com.br/noticia/santos-mantem-salarios-de-diogenes-ate-2028",
+  "ig_media": "18142808569638639",
+  "ig_link": "https://www.instagram.com/p/DholmTEhan0/",
+  "fb_post": "103917485738096_1181620881301241",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2026/12/santos-mantem-salarios-de-diogenes-ate-20281798765351.jpg",
+  "categoria": "Protagonistas",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2027-01-01T01:09:13.482879+00:00",
+  "resumo": "O Santos decidiu manter os salários do goleiro Diógenes Vinicius até dezembro de 2028 para a esposa, que sobreviveu ao acidente de lancha em Armação dos Búzios, no Rio de Janeiro."
  }
 ]
