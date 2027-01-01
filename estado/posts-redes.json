@@ -1,17 +1,5 @@
 [
  {
-  "titulo": "Secretário de Belém denuncia racismo e vai à Justiça",
-  "link": "https://www.africas.com.br/noticia/secretario-de-belem-denuncia-racismo-e-vai-a-justica",
-  "ig_media": "17902240143399438",
-  "ig_link": "https://www.instagram.com/p/Dgi9LGxDX1O/",
-  "fb_post": "103917485738096_1152431247553538",
-  "prioridade": "breaking",
-  "foto": "https://www.africas.com.br/uploads/images/2026/12/secretario-de-belem-denuncia-racismo-e-vai-a-justica1796428947.jpg",
-  "categoria": "Radar",
-  "publicado_em": "2026-12-05T00:08:10.076858+00:00",
-  "resumo": "O secretário executivo de Ordem Pública e Defesa Civil de Belém, João Vitor dos Santos Magalhães, denuncia ter sido alvo de comentário racista nas redes sociais após divulgar alerta sobre chuvas na capital paraense."
- },
- {
   "tipo": "reels_campanha",
   "titulo": "Expo África Brasil: pequenas empresas na rota da África",
   "link": "https://app.africas.com.br",
@@ -4367,5 +4355,19 @@
   "teste": "",
   "publicado_em": "2027-01-01T21:09:26.022181+00:00",
   "resumo": "Mário Jorge Bruno, engenheiro de som e produtor que trabalhou em discos de samba e MPB e na sonorização da Marquês de Sapucaí, morreu no Rio de Janeiro aos 72 anos."
+ },
+ {
+  "titulo": "Praia da Caçandoca, em Ubatuba, guarda história quilombola",
+  "link": "https://www.africas.com.br/noticia/praia-da-cacandoca-em-ubatuba-guarda-historia-quilombola",
+  "ig_media": "17985642717137638",
+  "ig_link": "https://www.instagram.com/p/Dhq0MOVFNxZ/",
+  "fb_post": "103917485738096_1182608207869175",
+  "prioridade": "alta",
+  "foto": "https://www.africas.com.br/uploads/images/2027/01/praia-da-cacandoca-em-ubatuba-guarda-historia-quilombola1798839614.jpg",
+  "categoria": "Ancestralidade",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2027-01-01T21:55:12.439981+00:00",
+  "resumo": "Na praia da Caçandoca, em Ubatuba, no litoral norte de São Paulo, famílias quilombolas vivem desde o fim da escravidão e lutam pela permanência no território. Decreto de desapropriação foi conquistado em 2003."
  }
 ]
