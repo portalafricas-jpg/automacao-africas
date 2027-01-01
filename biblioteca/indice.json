@@ -1,5 +1,5 @@
 {
- "atualizado_em": "31/12/2026 17:54",
+ "atualizado_em": "31/12/2026 21:39",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5332,6 +5332,22 @@
      "credito": "Divulgação",
      "falhas": 3,
      "conferida_em": "31/12/2026"
+    }
+   ]
+  },
+  "diogenes-vinicius": {
+   "nome": "Diógenes Vinicius",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Santos mantém salários de Diógenes até 2028",
+     "titulo_original": "Santos decide manter salários de Diógenes até 2028 e garante apoio financeiro à esposa após tragédia em Búzios",
+     "link": "https://ndmais.com.br/futebol/santos-decide-manter-salarios-de-diogenes-ate-2028-tragedia/",
+     "status": "a conferir",
+     "url": "https://static.ndmais.com.br/2026/12/o-santos-manter-pagamento-dos-salarios-de-diogenes-1200x675.jpg",
+     "credito": "Reprodução/Instagram @maariaclaracoutinho",
+     "conferida_em": "31/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
   }
