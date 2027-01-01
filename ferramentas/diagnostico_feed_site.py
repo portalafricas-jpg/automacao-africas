@@ -1,6 +1,6 @@
 # Lê o feed público do site Araraquara News e mostra o que ele está listando.
 import re, urllib.request, urllib.error
-URLS = ["https://www.araraquaranews.com.br/noticias.xml", "https://www.araraquaranews.com.br/noticias-esporte.xml"]
+URLS = ["https://www.araraquaranews.com.br/noticias.xml"]
 for u in URLS:
     print("==", u)
     try:
@@ -15,8 +15,9 @@ for u in URLS:
                 d = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
                 print(" -", (d.group(1) if d else "?"), "|", (t.group(1)[:90] if t else "?"))
             for n,it in enumerate(items,1):
-                if "Rogério" in it or "teste-video-ferroviaria" in it:
-                    print("TESTE encontrado na posição", n)
+                if "Rogério" in it or "teste-video-ferroviaria" in it or "Dudinha" in it:
+                    print("ACHEI na posição", n, re.search(r"<title>(.*?)</title>", it, re.S).group(1)[:80], re.search(r"<pubDate>(.*?)</pubDate>", it, re.S).group(1))
+            print("ultimo pubDate", re.findall(r"<pubDate>(.*?)</pubDate>", xml)[-1:])
             last = re.findall(r"<lastBuildDate>(.*?)</lastBuildDate>", xml)
             print("lastBuildDate", last[:1])
     except urllib.error.HTTPError as e:
