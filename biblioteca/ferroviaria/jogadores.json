@@ -13,7 +13,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/fábio-rampi/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 13: ordinal not in range(128))"
   },
   {
    "nome": "Igor",
@@ -22,7 +22,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/igor/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/igor-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Dênis Júnior",
@@ -31,7 +31,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/dênis-júnior/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xea' in position 13: ordinal not in range(128))"
   },
   {
    "nome": "Gustavo Jundi",
@@ -40,7 +40,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gustavo-jundi/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gustavo-jundi-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Rhuan",
@@ -49,7 +49,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/rhuan/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/rhuan-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Vinícius Kauê",
@@ -58,7 +58,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/vinícius-kauê/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xed' in position 15: ordinal not in range(128))"
   },
   {
    "nome": "Nicolas",
@@ -67,7 +67,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/nicolas/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/nicolas-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Felipe Rodrigues",
@@ -76,7 +76,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/felipe-rodrigues/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/felipe-rodrigues-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Eduardo",
@@ -85,7 +85,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/eduardo/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/eduardo-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Lucas Rodrigues",
@@ -94,7 +94,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/lucas-rodrigues/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/lucas-rodrigues-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Zé Vitor",
@@ -103,7 +103,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/zé-vitor/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe9' in position 13: ordinal not in range(128))"
   },
   {
    "nome": "Carlão",
@@ -112,7 +112,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/carlão/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe3' in position 16: ordinal not in range(128))"
   },
   {
    "nome": "Gadu",
@@ -121,7 +121,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gadu/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gadu-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Ticianelli",
@@ -130,7 +130,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/ticianelli/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/ticianelli-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Gustavo Ferreira",
@@ -139,7 +139,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gustavo-ferreira/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gustavo-ferreira-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Erik Nascimento",
@@ -148,7 +148,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/erik-nascimento/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/erik-nascimento-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Gustavo Medina",
@@ -157,7 +157,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/gustavo-medina/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/gustavo-medina-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Alencar",
@@ -166,7 +166,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/alencar/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/alencar-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Fernandinho",
@@ -175,7 +175,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/fernandinho/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/fernandinho-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Rafael Carrilho",
@@ -184,7 +184,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/rafael-carrilho/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/rafael-carrilho-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Schilling",
@@ -193,7 +193,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/schilling/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/schilling-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Vinícius Meireles",
@@ -202,7 +202,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/vinícius-meireles/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xed' in position 15: ordinal not in range(128))"
   },
   {
    "nome": "Raoni",
@@ -211,7 +211,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/raoni/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/raoni-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Ricardinho",
@@ -220,7 +220,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/ricardinho/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/ricardinho-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Abner",
@@ -229,7 +229,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/abner/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/abner-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Alan Stence",
@@ -238,7 +238,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/alan-stence/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/alan-stence-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "David Souza",
@@ -247,7 +247,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/david-souza/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/david-souza-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Albano",
@@ -256,7 +256,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/albano/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/albano-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Jhonatan Garcia",
@@ -265,7 +265,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/jhonatan-garcia/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/jhonatan-garcia-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Maranhão",
@@ -274,7 +274,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/maranhão/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe3' in position 18: ordinal not in range(128))"
   },
   {
    "nome": "Douglas Skilo",
@@ -283,7 +283,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/douglas-skilo/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/douglas-skilo-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Filipi",
@@ -292,7 +292,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/filipi/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/filipi-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Denilson Silva",
@@ -301,7 +301,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/denilson-silva/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/denilson-silva-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Pedro Estevam",
@@ -310,7 +310,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/pedro-estevam/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/pedro-estevam-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Denilson",
@@ -319,7 +319,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/denilson/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/denilson-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Coutinho",
@@ -328,7 +328,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/coutinho/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/coutinho-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Thiago",
@@ -337,7 +337,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/thiago/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/thiago-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Fau",
@@ -346,7 +346,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/fau/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/fau-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Cantarelli",
@@ -355,7 +355,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/cantarelli/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/cantarelli-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Vitor Barreto",
@@ -364,7 +364,7 @@
    "lista": "https://ferroviariasaf.com/list/ferroviaria-pro/",
    "perfil": "https://ferroviariasaf.com/player/vitor-barreto/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/vitor-barreto-ferroviaria-masculino.jpg')"
   },
   {
    "nome": "Luciana",
@@ -373,7 +373,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/luciana/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/luciana-guerreiras-grenas.png')"
   },
   {
    "nome": "Amanda Coimbra",
@@ -382,7 +382,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/amanda-coimbra/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/amanda-coimbra-guerreiras-grenas.png')"
   },
   {
    "nome": "Isa Faichel",
@@ -391,7 +391,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/isa-faichel/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/isa-faichel-guerreiras-grenas.png')"
   },
   {
    "nome": "Kati",
@@ -400,7 +400,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/kati/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/kati-guerreiras-grenas.png')"
   },
   {
    "nome": "Sissi",
@@ -409,7 +409,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/sissi/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/sissi-guerreiras-grenas.png')"
   },
   {
    "nome": "Fátima Dutra",
@@ -418,7 +418,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/fátima-dutra/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 13: ordinal not in range(128))"
   },
   {
    "nome": "Sarah",
@@ -427,7 +427,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/sarah/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/sarah-guerreiras-grenas.png')"
   },
   {
    "nome": "Monique",
@@ -436,7 +436,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/monique/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/monique-guerreiras-grenas.png')"
   },
   {
    "nome": "Luana",
@@ -445,7 +445,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/luana/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/luana-guerreiras-grenas.png')"
   },
   {
    "nome": "Andressa",
@@ -454,7 +454,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/andressa/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/andressa-guerreiras-grenas.png')"
   },
   {
    "nome": "Camila",
@@ -463,7 +463,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/camila/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/camila-guerreiras-grenas.png')"
   },
   {
    "nome": "Kédima",
@@ -472,7 +472,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/kédima/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe9' in position 13: ordinal not in range(128))"
   },
   {
    "nome": "Grazy",
@@ -481,7 +481,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/grazy/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/grazy-guerreiras-grenas.png')"
   },
   {
    "nome": "Fogaça",
@@ -490,7 +490,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/fogaça/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe7' in position 16: ordinal not in range(128))"
   },
   {
    "nome": "Maressa",
@@ -499,7 +499,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/maressa/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/maressa-guerreiras-grenas.png')"
   },
   {
    "nome": "Kaylaine",
@@ -508,7 +508,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/kaylaine/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/kaylaine-guerreiras-grenas.jpg')"
   },
   {
    "nome": "Nicoly",
@@ -517,7 +517,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/nicoly/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/nicoly-guerreiras-grenas.png')"
   },
   {
    "nome": "Brenda Pinheiro",
@@ -526,7 +526,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/brenda-pinheiro/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/brenda-pinheiro-guerreiras-grenas.png')"
   },
   {
    "nome": "Fernanda",
@@ -535,7 +535,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/fernanda/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Ana Hansen",
@@ -544,7 +544,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/ana-hansen/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu (HTTP Error 404: Not Found)"
   },
   {
    "nome": "Micaelly",
@@ -553,7 +553,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/micaelly/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/micaelly-guerreiras-grenas.png')"
   },
   {
    "nome": "Thayslane",
@@ -562,7 +562,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/thayslane/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/thayslane-guerreiras-grenas.png')"
   },
   {
    "nome": "Seteco",
@@ -571,7 +571,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/seteco/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/seteco-guerreiras-grenas.png')"
   },
   {
    "nome": "Mariana Santos",
@@ -580,7 +580,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/mariana-santos/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/mariana-santos-guerreiras-grenas.png')"
   },
   {
    "nome": "Julia Beatriz",
@@ -589,7 +589,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/julia-beatriz/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/julia-beatriz-guerreiras-grenas.png')"
   },
   {
    "nome": "Dos Santos",
@@ -598,7 +598,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/dos-santos/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/dos-santos-guerreiras-grenas.png')"
   },
   {
    "nome": "Dudinha",
@@ -616,7 +616,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/rhaissa/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/rhaissa-guerreiras-grenas.png')"
   },
   {
    "nome": "Pyetra",
@@ -625,7 +625,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/pyetra/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/pyetra-guerreiras-grenas.png')"
   },
   {
    "nome": "Naná",
@@ -634,7 +634,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/naná/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 15: ordinal not in range(128))"
   },
   {
    "nome": "Vendito",
@@ -643,7 +643,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/vendito/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: foto não baixou ([Errno 2] No such file or directory: 'biblioteca/ferroviaria/fotos/vendito-guerreiras-grenas.png')"
   },
   {
    "nome": "Tainá",
@@ -652,7 +652,7 @@
    "lista": "https://ferroviariasaf.com/list/guerreiras-grenas/",
    "perfil": "https://ferroviariasaf.com/player/tainá/",
    "foto": null,
-   "status": "pendente: foto do perfil não conferida"
+   "status": "pendente: perfil não abriu ('ascii' codec can't encode character '\\xe1' in position 16: ordinal not in range(128))"
   }
  ]
 }
