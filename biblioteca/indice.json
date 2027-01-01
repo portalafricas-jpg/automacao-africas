@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 14:55",
+ "atualizado_em": "01/01/2027 15:55",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5490,6 +5490,22 @@
      "credito": "Reprodução/Portal Piauí Hoje",
      "conferida_em": "01/01/2027",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "vicentinho-junior": {
+   "nome": "Vicentinho Júnior",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Vicentinho Júnior anuncia quilombola na Igualdade Racial",
+     "titulo_original": "Vicentinho Júnior amplia protagonismo quilombola no governo e anuncia líder da Barra da Aroeira para reforçar Igualdade Racial",
+     "link": "https://gazetadocerrado.com.br/tocantins/vicentinho-junior-amplia-protagonismo-quilombola-no-governo-e-anuncia-lider-da-barra-da-aroeira-para-reforcar-igualdade-racial/",
+     "status": "a conferir",
+     "url": "https://uploads.gazetadocerrado.com.br/2027/01/IMG_2228-1536x1024.jpeg",
+     "credito": "Reprodução/Gazeta do Cerrado",
+     "conferida_em": "01/01/2027",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   }
