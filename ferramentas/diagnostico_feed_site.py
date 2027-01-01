@@ -14,6 +14,9 @@ for u in URLS:
                 t = re.search(r"<title>(.*?)</title>", it, re.S)
                 d = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
                 print(" -", (d.group(1) if d else "?"), "|", (t.group(1)[:90] if t else "?"))
+            for n,it in enumerate(items,1):
+                if "Rogério" in it or "teste-video-ferroviaria" in it:
+                    print("TESTE encontrado na posição", n)
             last = re.findall(r"<lastBuildDate>(.*?)</lastBuildDate>", xml)
             print("lastBuildDate", last[:1])
     except urllib.error.HTTPError as e:
