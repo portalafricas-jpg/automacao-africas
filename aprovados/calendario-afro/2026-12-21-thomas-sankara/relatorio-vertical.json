@@ -1,0 +1,22 @@
+{
+ "episodio": "2026-12-21-thomas-sankara",
+ "formato": "vertical",
+ "foto_x_nome": "ok",
+ "reels": {
+  "arquivo": "thomas-sankara-vertical-reels.mp4",
+  "duracao_imagem": 58.07,
+  "duracao_som": 58.1
+ },
+ "shorts": {
+  "arquivo": "thomas-sankara-vertical-shorts.mp4",
+  "duracao_imagem": 58.07,
+  "duracao_som": 58.1
+ },
+ "recorte_pessoa": {
+  "c02-pessoa.png": {
+   "pessoa": 0.591,
+   "duvida": 0.067,
+   "razao": 0.114
+  }
+ }
+}

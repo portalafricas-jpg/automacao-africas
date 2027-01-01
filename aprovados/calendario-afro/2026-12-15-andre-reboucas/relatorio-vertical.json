@@ -1,0 +1,27 @@
+{
+ "episodio": "2026-12-15-andre-reboucas",
+ "formato": "vertical",
+ "foto_x_nome": "ok",
+ "reels": {
+  "arquivo": "andre-reboucas-vertical-reels.mp4",
+  "duracao_imagem": 59.63,
+  "duracao_som": 59.7
+ },
+ "shorts": {
+  "arquivo": "andre-reboucas-vertical-shorts.mp4",
+  "duracao_imagem": 59.63,
+  "duracao_som": 59.7
+ },
+ "recorte_pessoa": {
+  "c02-pessoa.png": {
+   "pessoa": 0.483,
+   "duvida": 0.188,
+   "razao": 0.39
+  },
+  "c06-pessoa.png": {
+   "pessoa": 0.453,
+   "duvida": 0.184,
+   "razao": 0.405
+  }
+ }
+}

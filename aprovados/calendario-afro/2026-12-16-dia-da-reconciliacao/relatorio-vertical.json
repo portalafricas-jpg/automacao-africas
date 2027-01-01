@@ -1,0 +1,22 @@
+{
+ "episodio": "2026-12-16-dia-da-reconciliacao",
+ "formato": "vertical",
+ "foto_x_nome": "ok",
+ "reels": {
+  "arquivo": "dia-da-reconciliacao-vertical-reels.mp4",
+  "duracao_imagem": 58.47,
+  "duracao_som": 58.5
+ },
+ "shorts": {
+  "arquivo": "dia-da-reconciliacao-vertical-shorts.mp4",
+  "duracao_imagem": 58.47,
+  "duracao_som": 58.5
+ },
+ "recorte_pessoa": {
+  "c07-pessoa.png": {
+   "pessoa": 0.669,
+   "duvida": 0.018,
+   "razao": 0.027
+  }
+ }
+}
