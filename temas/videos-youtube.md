@@ -75,3 +75,9 @@ Atualizado em 24/12/2026
 - Uso: ao montar a agenda da semana e antes de cada matéria, conferir nesta aba se há jogo da Copinha dos times acompanhados (Ferroviária, Guerreiras Grenás, Corinthians, Santos, São Paulo e Palmeiras), para destacar que o jogo será transmitido.
 - Matéria com transmissão: a capa é sempre a capa da matéria, e o vídeo vai embutido dentro dela, com o crédito do canal.
 - Quando o site tiver a API: um campo recebe o link do vídeo, e a capa e o vídeo são preenchidos automaticamente. Até lá, fazer à mão como descrito acima.
+
+## Vídeo nas matérias de esporte (registrado em 01/01/2027, pedido do Washington)
+- Sempre que a matéria tiver vídeo, o vídeo entra embutido na matéria, logo depois do título.
+- Fontes de vídeo, por enquanto: os três links que o Washington indicou (Diego: Copinha e GE, gols da rodada e jogos em breve) e vídeos do Instagram que ele anexar (Reels, entrevistas que saíram só no Instagram).
+- Transmissão da Copinha: conferir a aba Ao vivo do canal do Paulistão antes de cada matéria.
+- Depois que o site tiver a API: campo próprio para o vídeo, que substitui a foto de capa. Até lá, o básico: vídeo embutido.
