@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 06:25",
+ "atualizado_em": "01/01/2027 06:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -1903,6 +1903,16 @@
      "credito": "Fernando Young/Divulgação",
      "conferida_em": "30/12/2026",
      "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Rio: Xande de Pilares e Ferrugem abrem 2027",
+     "titulo_original": "Rio: Xande de Pilares e Ferrugem abrem 2027 após contagem regressiva com show drones",
+     "link": "https://entretenimento.r7.com/musica/feed-tv-arquivo-de-musica/rio-xande-de-pilares-e-ferrugem-abrem-2027-apos-contagem-regressiva-com-show-drones-01012027/",
+     "status": "conferida",
+     "url": "https://imagem.natelinha.uol.com.br/original/globo-junta-djavan-simone-mendes-pedro-sampaio-xande-de-pilares-grupo-revelacao-e-ferrugem-no-show-da-virada_8985.jpeg",
+     "credito": "Natan Costa/Divulgação",
+     "conferida_em": "01/01/2027",
+     "motivo": "automática: nome na matéria de origem e uma pessoa só"
     }
    ]
   },
@@ -5378,6 +5388,22 @@
      "status": "a conferir",
      "url": "https://regionalzao.com.br/wp-content/uploads/2027/01/pesquisadores-negros-encontro-geografia.jpg",
      "credito": "Arquivo pessoal/Comunica UFU",
+     "conferida_em": "01/01/2027",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "felipe-brito": {
+   "nome": "Felipe Brito",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Orixá regente não é signo, diz diretor do Jeholu",
+     "titulo_original": "É raso falar em orixá regente como se fosse signo do zodíaco, afirma diretor da Ocupação Cultural Jeholu",
+     "link": "https://almapreta.com.br/sessao/cultura/orixa-regente-signo-do-zodiaco-ocupacao-jeholu/",
+     "status": "a conferir",
+     "url": "https://almapreta.com.br/images/2026/12/AFP__20260202__94U7298__v1__HighRes__BrazilReligionIemanja.webp",
+     "credito": "Reprodução/AlmaPreta",
      "conferida_em": "01/01/2027",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
