@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 10:25",
+ "atualizado_em": "01/01/2027 12:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5426,6 +5426,22 @@
      "credito": "Reprodução/AlmaPreta",
      "conferida_em": "01/01/2027",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    }
+   ]
+  },
+  "so-pra-relembrar": {
+   "nome": "Só Pra Relembrar",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Pagode grátis no Festival Pôr do Sol em Niterói",
+     "titulo_original": "Piratininga amanhã (2): Só Pra Relembrar faz pagode grátis às 14h no Festival Pôr do Sol, em Niterói",
+     "link": "https://abihrj.com.br/noticias/piratininga-niteroi-amanha-2-janeiro-2027-so-pra-relembrar-14h-festival-por-do-sol-pagode-gratis",
+     "status": "a conferir",
+     "url": "https://abihrj.com.br/wp-content/uploads/2026/12/niteroi-festival-por-do-sol-piratininga-reveillon-2027.webp",
+     "credito": "Divulgação/Prefeitura de Niterói",
+     "conferida_em": "01/01/2027",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   }
