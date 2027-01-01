@@ -1950,5 +1950,13 @@
   "busca": "\"Marquinhos Negritude\"",
   "grupo": 2,
   "auto": "2027-01-01"
+ },
+ {
+  "nome": "Busca - Monarco",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Monarco\"",
+  "grupo": 3,
+  "auto": "2027-01-01"
  }
 ]
