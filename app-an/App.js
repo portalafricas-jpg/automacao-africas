@@ -348,7 +348,18 @@ export default function App() {
     trocaFavorita: (id) => { vibrar(); const novo = !favoritas.includes(id); const n = novo ? [...favoritas, id] : favoritas.filter((x) => x !== id); setFavoritas(n); guardar('favoritas', n); if (novo && perm.estado !== 'sim' && perm.vezes < 2) setFolha({ tipo: 'linha', id }); if (novo && !avisos.onibus) { const av = { ...avisos, onibus: true }; setAvisos(av); guardar('avisos', av); } },
     trocaSalva: (m) => { vibrar(); const ja = salvas.some((x) => x.id === m.id); const n = ja ? salvas.filter((x) => x.id !== m.id) : [{ ...m, html: m.html }, ...salvas].slice(0, 60); setSalvas(n); guardar('salvas', n); },
     trocaAviso: (id) => { const n = { ...avisos, [id]: !avisos[id] }; setAvisos(n); guardar('avisos', n); },
-    concluirAbertura: () => { setVisto(true); guardar('visto', true); },
+    concluirAbertura: async () => {
+      // primeira abertura: o celular pergunta se pode mandar avisos ANTES de entrar no app
+      if (nativo) {
+        try {
+          const r = await Notifications.requestPermissionsAsync();
+          const ok = r.granted || r.status === 'granted';
+          const p = ok ? { estado: 'sim', quando: Date.now(), vezes: perm.vezes } : { estado: 'negado', quando: Date.now(), vezes: perm.vezes + 1 };
+          setPerm(p); guardar('perm', p);
+        } catch (e) {}
+      }
+      setVisto(true); guardar('visto', true);
+    },
   };
 
   if (!pronto) return <View style={{ flex: 1, backgroundColor: COR }} />;
