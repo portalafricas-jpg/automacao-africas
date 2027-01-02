@@ -1974,5 +1974,13 @@
   "busca": "\"Pretinho da Serrinha\"",
   "grupo": 2,
   "auto": "2027-01-01"
+ },
+ {
+  "nome": "Busca - Cezzinha",
+  "categoria": "cultura",
+  "tipo": "busca",
+  "busca": "\"Cezzinha\"",
+  "grupo": 0,
+  "auto": "2027-01-01"
  }
 ]
