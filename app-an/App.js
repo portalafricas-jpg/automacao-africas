@@ -85,7 +85,7 @@ const RODAPE = /privacidade|cookies|site de origem|termos de uso|leia (mais|tamb
 function idVideo(n) { const m = ((n && n.html) || '').match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return m ? m[1] : null; }
 const BotaoVideo = () => (
   <View pointerEvents="none" style={{ position: 'absolute', top: 10, right: 10, width: 44, height: 44, borderRadius: 22, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', elevation: 4 }}>
-    <Ico n="play" s={20} c="#FF0000" />
+    <Ico n="play" s={20} c="#1A1A1A" />
   </View>
 );
 function blocosTexto(html) {
