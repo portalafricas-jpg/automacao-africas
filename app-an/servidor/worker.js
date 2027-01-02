@@ -307,7 +307,8 @@ async function enviarAvisos(env) {
   if (!env.ARQ) return;
   const hoje = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
   let est = {}; let antes = '{}'; try { antes = (await env.ARQ.get('av:estado')) || '{}'; est = JSON.parse(antes); } catch (e) {}
-  if (est.dia !== hoje) est = { dia: hoje, por: {}, ids: (est.ids || []).slice(-300), onibus: est.onibus };
+  // a virada do dia guarda 'comecou' (senão a 1ª rodada de cada dia marcava tudo como visto e não mandava nada)
+  if (est.dia !== hoje) est = { dia: hoje, por: {}, ids: (est.ids || []).slice(-300), onibus: est.onibus, comecou: est.comecou };
   const enviar = [];
   // notícias novas (últimas 3 horas, ainda não avisadas)
   let ns = []; try { ns = await noticias(); } catch (e) {}
