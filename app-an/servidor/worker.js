@@ -331,7 +331,7 @@ async function enviarAvisos(env) {
     const msgs = [];
     for (const p of pessoas) {
       for (const e of enviar) {
-        if (e.todos || (p.temas || []).includes(e.cat)) msgs.push({ to: p.token, title: e.todos ? 'Urgente' : NOME_CAT[e.cat], body: e.n.titulo, data: { tipo: 'materia', id: e.n.id, link: e.n.link || '', n: { id: e.n.id, titulo: e.n.titulo || '', foto: e.n.foto || '', link: e.n.link || '', categoria: e.n.categoria || '', data: e.n.data || '', resumo: e.n.resumo || '' } }, sound: 'default', channelId: 'noticias', ...(e.n.foto ? { richContent: { image: e.n.foto } } : {}) });
+        if (e.todos || (p.temas || []).includes(e.cat)) msgs.push({ to: p.token, title: e.todos ? 'Urgente' : NOME_CAT[e.cat], body: e.n.titulo, data: { tipo: 'materia', id: e.n.id, link: e.n.link || '', n: { id: e.n.id, titulo: e.n.titulo || '', foto: e.n.foto || '', link: e.n.link || '', categoria: e.n.categoria || '', data: e.n.data || '', resumo: e.n.resumo || '' } }, sound: 'default', channelId: 'noticias', ...(e.n.foto ? { richContent: { image: 'https://app-araraquara.africasplay.workers.dev/img?u=' + encodeURIComponent(e.n.foto) } } : {}) });
       }
       for (const id of mudouLinha) {
         const l = (on.linhas || []).find((x) => x.id === id);
@@ -401,6 +401,16 @@ export default {
         return new Response(JSON.stringify({ s1: r1.status, loc1: r1.headers.get('location'), ck, s2: r2.status, loc2: r2.headers.get('location'), tam: tx.length, achou: i, trecho: tx.slice(Math.max(0, i - 1500), i + 1500) || tx.slice(0, 1500) }, null, 1), { headers: cors });
       }
       return new Response(JSON.stringify(await filmesDoDia(env, base), null, 1), { headers: cors });
+    }
+    // foto do alerta: o celular pega pelo próprio site do app (o endereço original de algumas fontes não abre no celular)
+    if (url.pathname === '/img') {
+      const alvo = url.searchParams.get('u') || '';
+      if (!/^https:\/\//.test(alvo)) return new Response('', { status: 400 });
+      const r = await fetch(alvo, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 86400, cacheEverything: true } }).catch(() => null);
+      if (!r || !r.ok) return new Response('', { status: 404 });
+      const tipo = r.headers.get('content-type') || '';
+      if (!tipo.startsWith('image/')) return new Response('', { status: 415 });
+      return new Response(r.body, { headers: { 'Content-Type': tipo, 'Cache-Control': 'public, max-age=86400' } });
     }
     if (url.pathname === '/api/home') {
       const cache = caches.default;
