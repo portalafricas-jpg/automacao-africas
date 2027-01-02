@@ -106,7 +106,8 @@ async function arquivo(env, novas) {
 }
 // Semana inteira: as matérias que o nosso robô publicou (repositório público), para os blocos não ficarem vazios.
 const PUBLICADAS = 'https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/estado/publicadas.json';
-const slug = (t) => t.replace(/[ºª]/g, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// o prefixo "Urgente:" não muda a matéria (senão a mesma notícia aparecia duas vezes)
+const slug = (t) => t.replace(/^\s*urgente:?\s*/i, '').replace(/[ºª]/g, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 async function semana() {
   const r = await fetch(PUBLICADAS, { cf: { cacheTtl: 1800 } });
   if (!r.ok) return [];
