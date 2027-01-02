@@ -139,6 +139,58 @@
      "resposta": "{\n  \"generatedApks\": [\n    {\n      \"certificateSha256Hash\": \"29:F1:8F:F7:7B:91:F6:9B:1E:23:78:62:42:83:37:D2:CD:A0:BD:4F:54:6F:93:A2:CD:C2:EE:07:94:E1:16:2C\",\n      \"generatedSplitApks\": [\n        {\n "
     }
    }
+  },
+  "br.com.app.gpu2633271.gpuc8cfd42c63ec76c640904e227254c57c": {
+   "existe": true,
+   "detalhes": {
+    "defaultLanguage": "pt-BR",
+    "contactWebsite": "https://www.africas.com.br/",
+    "contactEmail": "portalafricas@gmail.com",
+    "contactPhone": "+5516997907987",
+    "tracks": [
+     {
+      "track": "production",
+      "releases": [
+       {
+        "name": "380024 (16.0.0)",
+        "versionCodes": [
+         "380024"
+        ],
+        "status": "completed"
+       }
+      ]
+     },
+     {
+      "track": "beta",
+      "releases": [
+       {
+        "status": "draft"
+       }
+      ]
+     },
+     {
+      "track": "alpha"
+     },
+     {
+      "track": "internal",
+      "releases": [
+       {
+        "status": "draft"
+       }
+      ]
+     }
+    ],
+    "titulos": [
+     [
+      "pt-BR",
+      "Áfricas Play"
+     ]
+    ],
+    "assinatura_google": {
+     "status": 200,
+     "resposta": "{\n  \"generatedApks\": [\n    {\n      \"certificateSha256Hash\": \"D5:65:2B:01:03:08:95:75:B0:25:0B:65:DB:47:AB:2F:71:62:41:FF:8A:E6:44:75:B8:78:D3:80:CB:A8:A8:47\",\n      \"generatedSplitApks\": [\n        {\n "
+    }
+   }
   }
  },
  "apple_versoes_an": [
