@@ -1,15 +1,6 @@
 [
  {
   "tipo": "reels_campanha",
-  "titulo": "Expo África Brasil: pequenas empresas na rota da África",
-  "link": "https://app.africas.com.br",
-  "ig_media": "18463640479125370",
-  "ig_link": "https://www.instagram.com/reel/Dgi-3zbKofQ/",
-  "direct": "",
-  "publicado_em": "2026-12-05T00:23:37.306649+00:00"
- },
- {
-  "tipo": "reels_campanha",
   "titulo": "Áfricas Play no Afro Cubo Day",
   "link": "https://app.africas.com.br",
   "ig_media": "18081843416771389",
@@ -4369,5 +4360,19 @@
   "teste": "",
   "publicado_em": "2027-01-01T21:55:12.439981+00:00",
   "resumo": "Na praia da Caçandoca, em Ubatuba, no litoral norte de São Paulo, famílias quilombolas vivem desde o fim da escravidão e lutam pela permanência no território. Decreto de desapropriação foi conquistado em 2003."
+ },
+ {
+  "titulo": "Piloto de lancha que matou goleiro vai preso",
+  "link": "https://www.africas.com.br/noticia/piloto-de-lancha-que-matou-goleiro-vai-preso",
+  "ig_media": "17959023192349539",
+  "ig_link": "https://www.instagram.com/p/DhrKhfRFT9C/",
+  "fb_post": "103917485738096_1182733347856661",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2027/01/piloto-de-lancha-que-matou-goleiro-vai-preso1798851751.jpg",
+  "categoria": "Radar",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2027-01-02T01:10:19.087182+00:00",
+  "resumo": "A Justiça do Rio converteu em preventiva a prisão em flagrante de Elialdo Paes da Silva, piloto da lancha que matou o goleiro do Santos Diógenes Vinícius da Silva, o filho de 11 meses e a mãe, em Búzios."
  }
 ]
