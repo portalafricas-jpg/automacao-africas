@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 22:24",
+ "atualizado_em": "02/01/2027 04:39",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5589,6 +5589,22 @@
      "url": "https://www.portaldolitoralpb.com.br/wp-content/uploads/2027/01/Micanga-Festival-12.jpeg",
      "credito": "Reprodução/Portal do Litoral PB",
      "conferida_em": "01/01/2027",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    }
+   ]
+  },
+  "diogenes": {
+   "nome": "Diógenes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Santos vai incluir Diógenes em Ídolos Eternos",
+     "titulo_original": "Santos vai incluir Diógenes entre \"Ídolos Eternos\" e pagar auxílio à família após o fim do contrato",
+     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/02/santos-vai-incluir-diogenes-entre-idolos-eternos-e-pagar-auxilio-a-familia-apos-o-fim-do-contrato.ghtml",
+     "status": "a conferir",
+     "url": "https://imagens.ebc.com.br/d0B8giLNPpAd_bxaoWlcGFlWjbg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/2027-01-01t141436z_1903696463_up1en1113kaz0_rtrmadp_3_soccer-brazil-san-goalkeeper.jpg?itok=PSGMmw1Z",
+     "credito": "reprodução",
+     "conferida_em": "02/01/2027",
      "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
