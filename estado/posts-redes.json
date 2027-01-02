@@ -1,14 +1,5 @@
 [
  {
-  "tipo": "reels_campanha",
-  "titulo": "Áfricas Play no Afro Cubo Day",
-  "link": "https://app.africas.com.br",
-  "ig_media": "18081843416771389",
-  "ig_link": "https://www.instagram.com/reel/DgjJQmexqbF/",
-  "direct": "",
-  "publicado_em": "2026-12-05T01:54:25.662104+00:00"
- },
- {
   "titulo": "Áfricas Play faz pitch a investidores no Afro Cubo Day",
   "link": "https://www.africas.com.br/noticia/africas-play-faz-pitch-a-investidores-no-afro-cubo-day",
   "ig_media": "18105239255548161",
@@ -4374,5 +4365,19 @@
   "teste": "",
   "publicado_em": "2027-01-02T01:10:19.087182+00:00",
   "resumo": "A Justiça do Rio converteu em preventiva a prisão em flagrante de Elialdo Paes da Silva, piloto da lancha que matou o goleiro do Santos Diógenes Vinícius da Silva, o filho de 11 meses e a mãe, em Búzios."
+ },
+ {
+  "titulo": "Santos vai incluir Diógenes em Ídolos Eternos",
+  "link": "https://www.africas.com.br/noticia/santos-vai-incluir-diogenes-em-idolos-eternos",
+  "ig_media": "18135291787846581",
+  "ig_link": "https://www.instagram.com/p/Dhr8K4PhTtL/",
+  "fb_post": "103917485738096_1183012407828755",
+  "prioridade": "breaking",
+  "foto": "https://www.africas.com.br/uploads/images/2027/01/santos-vai-incluir-diogenes-em-idolos-eternos1798876924.jpg",
+  "categoria": "Protagonistas",
+  "formato": "carrossel",
+  "teste": "",
+  "publicado_em": "2027-01-02T08:24:06.773298+00:00",
+  "resumo": "O Santos prometeu incluir o goleiro Diógenes no projeto Ídolos Eternos e manter o pagamento de ajuda de custo à família após o fim do contrato, em 2028."
  }
 ]
