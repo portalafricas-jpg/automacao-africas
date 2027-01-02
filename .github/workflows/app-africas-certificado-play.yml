@@ -1,0 +1,50 @@
+name: app-africas-certificado-play
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+jobs:
+  certificado:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: cria (se ainda não existe) a chave de envio do Áfricas no cofre e exporta só o certificado público
+        env: { CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}" }
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, secrets, subprocess, sys
+          sys.path.insert(0, "lojas")
+          import cloudflare_publicar as cf
+          cid = cf.conta()
+          ns = next(n["id"] for n in cf.api("GET", f"/accounts/{cid}/storage/kv/namespaces?per_page=100")["result"] if n["title"] == "segredos-robo")
+          def get(k):
+              try: return cf.api("GET", f"/accounts/{cid}/storage/kv/namespaces/{ns}/values/{k}", cru=True).decode()
+              except Exception: return None
+          def put(k, v): cf.api("PUT", f"/accounts/{cid}/storage/kv/namespaces/{ns}/values/{k}", v.encode(), {"Content-Type": "text/plain"})
+          ks = get("keystore-africas")
+          if not ks:
+              senha = secrets.token_urlsafe(24)
+              subprocess.run(["keytool", "-genkeypair", "-v", "-storetype", "JKS", "-keystore", "/tmp/africas.jks", "-alias", "africas-play",
+                              "-keyalg", "RSA", "-keysize", "2048", "-validity", "10000", "-storepass", senha, "-keypass", senha,
+                              "-dname", "CN=Africas Play, O=WL Andrade ME, L=Araraquara, ST=SP, C=BR"], check=True, capture_output=True)
+              ks = json.dumps({"jks": base64.b64encode(open("/tmp/africas.jks", "rb").read()).decode(), "senha": senha, "alias": "africas-play"})
+              put("keystore-africas", ks); os.remove("/tmp/africas.jks")
+              print("Chave de envio do Áfricas criada e guardada no cofre.")
+          k = json.loads(ks)
+          open("/tmp/africas.jks", "wb").write(base64.b64decode(k["jks"]))
+          os.makedirs("lojas/ficha/play", exist_ok=True)
+          subprocess.run(["keytool", "-export", "-rfc", "-alias", k["alias"], "-file", "lojas/ficha/play/africas_upload_certificate.pem",
+                          "-keystore", "/tmp/africas.jks", "-storepass", k["senha"]], check=True)
+          os.remove("/tmp/africas.jks")
+          PY
+      - name: guarda o certificado público no repositório
+        run: |
+          git config user.name "robo-africas"; git config user.email "robo-africas@users.noreply.github.com"
+          git add lojas/ficha/play/africas_upload_certificate.pem
+          git commit -m "Áfricas: certificado público da chave de envio (redefinição Google Play)" || echo "sem mudança"
+          git push origin HEAD:main
