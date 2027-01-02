@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 22:10",
+ "atualizado_em": "01/01/2027 22:24",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5574,6 +5574,22 @@
      "credito": "Reprodução / Instagram Cia",
      "conferida_em": "01/01/2027",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    }
+   ]
+  },
+  "edson-gomes": {
+   "nome": "Edson Gomes",
+   "tipo": "pessoa",
+   "fotos": [
+    {
+     "origem": "Edson Gomes e BaianaSystem em João Pessoa",
+     "titulo_original": "Miçanga Festival reúne Edson Gomes e BaianaSystem no dia 8 de janeiro, em João Pessoa",
+     "link": "https://www.portaldolitoralpb.com.br/micanga-festival-reune-edson-gomes-e-baianasystem-no-dia-8-de-janeiro-em-joao-pessoa/",
+     "status": "a conferir",
+     "url": "https://www.portaldolitoralpb.com.br/wp-content/uploads/2027/01/Micanga-Festival-12.jpeg",
+     "credito": "Reprodução/Portal do Litoral PB",
+     "conferida_em": "01/01/2027",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   }
