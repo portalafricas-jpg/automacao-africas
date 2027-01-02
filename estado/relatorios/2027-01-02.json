@@ -1926,5 +1926,137 @@
   "destino": "publicada",
   "detalhe": "Resenha Gangster reúne rap do DF em projeto inédito",
   "foto": "Divulgação"
+ },
+ {
+  "hora": "07:08",
+  "fonte": "Busca - samba",
+  "titulo": "Chegou 2027",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVlHODhrRlB1TG5pb2g1RVFSbHhfREF4MmdqRjdReXlkWU9VVEFDcDhwWkFNRWxkREw3VDVOek9BU1o0YkxiOFRkZ2JqNDdfbkJYNnZnUkkzNEVHWUxBc2J5eUczYWVhMUZLOVVVVUYwZ2NRd25qZm9VczdBQ0pseXZyQ3JzTjdG?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - Vini Jr.",
+  "titulo": "Mourinho sobre JJ Gabriel: «Se for melhor que Vinícius ou Diomande, jogará»",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMEtRTTJjRnpySUF0X3g4TGowRGt3OVIwWU95TkxnR1ZVdkVtSU80TVNBMUZEeFVRZTdSMzJ4SlE0YXpOT0Riek9Ib21PQ2RQdzQ3UDM0QVZJSlhfRUYwVmlLTDYxaC1fdmRFN3RuRU5sMmFyOGhHUlljR2NWNHgxdjExV053LXUzT2dUZUpZU0dXd0xQRzQ2V3U4UWZCQ1ZZamxMZXZSUzROY29Kb2ZrQmVnM2tRZWNXS05r?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - Thais Sousa",
+  "titulo": "Dupla Gre-Nal começa campanha na Copa São Paulo de Futebol Júnior",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1ZIek9DZ3Y0Ukxqb1RyMG52dDhFcmRMTXNmbV92ZGM3U3J6NDFON25kbnhGVlNQdkxOZHZoWkd5LWowNkpNeWhXYWpKRVZnTkZ4MUNaRnhPb0lkakJNWUFxZzJ3bXR3RU1oTzh5cEFuVTg4VzU2NEs3VVhwSmpLdkMzbTNxNDNZTUJkUVplNlRFUF9Jd19aY2NKeWVvQQ?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Futebol de clube sem relação com a temática racial."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - Antonio Pitanga",
+  "titulo": "Por Você: Peixe descobre quem matou Juli e toma decisão sobre futuro com Dalila",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUW1DSE9KRElyRUl3cTQwZ1czeldHbXhPaVdaTlV3UVlERF9LTXY4VkRxcTNNR2FqenAtVlhkdXNwdWplRVlsS0xQaEpvN2lQWVlVX0xMd3g4TTgxQ1BpeUpjaHRYd0haX1lDOWRHTlMxV1RiNC03MVoxU0R4dlNoVW5JeHhJVVJGOVMwSTlIZHFndkIxWno2bTZpNEFqbEl4WG1vWi1Ub3c4TmJPZ0ZDTC1rTWFxVHZuQm1aSnFJTGpPYW83bXBicUlycFp2Z9IB3AFBVV95cUxQWmN6VVlYRFBYSVJ3bGw3Vi1vLU9zQU1JV0NiWjFyS3laRGFDZ2cxRzF3RVFFUjNRY0x5MmVCd3RVb1JBQ1M1QXFOV1k5XzlQRXZyWk5NVlV4TV9UN2NoUlltTFRkcjlEaUhnMWk1MUZTNmlIcDdhX1dYVURBOEJHaERvRFJqS2NjN1c3dGlwUnpLbl9UdlE1SENnMGtZcEtYYWgzdWNBRkFLZWFGaDUwTGtGYXk0emNkMkZNWnFwVWlJNE9xM09EV0YzLWhndlhwODVnNmd0aElqVElH?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 1,
+  "destino": "nota baixa",
+  "detalhe": "Resumo de capítulo de novela (spoiler), fora da linha."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - samba",
+  "titulo": "Olodum abre 2027 com samba-reggae em Salvador e apresenta aposta para o Carnaval",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUDJMd2hpU043OGZjZEV5SlpkSUZRQ2VURFlTVkgtTG1IT3NNamRLSU1PcUFrZk0yT3R0Tk9sR01udUUxbFRUN01henZmT2NCYndPOVNUa0h4S29GQWh5ekp0OHF5R3VaWHZEd0dKWUtyTzJhUzgxanNFeWc4ZVFMZnZtRWJMUy1SWXl1YVZuR0RtN0FyenhqRGs5OVlrX3VxRFlwTl9iU04?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Cultura preta (samba-reggae) e carnaval do Olodum, com aposta para o Carnaval; não é repetida no portal."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - samba",
+  "titulo": "Salvador tem edital de R$ 400 mil para preservar o samba junino; inscrições seguem até 18 de janeiro",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTJpMDhpY0ZUQW00Rmh2NUJJYzhmQ2wxTGRfMEplR2J2SlBwWlNwSFNwOGpjVko5dFFNMV9lV1RoWHEtUlN3Q0hwNVJtWjFhbVF6NXljZTlCN05Yb1NHQmZfZG12bzZfbkpING5mbmIxX2hKWS1jVFBSRTlENWtZVVh6XzBTbTA4MUdxWTltS29Sd1phVTVIRjBkNExkS2Zua0NJNjdqcmNRYjhGc216R1lmMk1zdEQ5TklZQmFnOXNSQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 7,
+  "destino": "nota baixa",
+  "detalhe": "Edital para preservar o samba junino em Salvador, cultura negra com ação de política cultural."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - Vini Jr.",
+  "titulo": "Mourinho sobre JJ Gabriel: «Se for melhor que Vinícius ou Diomande, jogará»",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnNHNDVkbUdMQkIwcTl4aFJFSXFYeFVndDJ6MDVxSzRoQUhkeXA5NFlvS1pGX1FnN3Zma09ZdkJJZXVmbzdrVHZxb0xGbGw2WU1mdVlZYXNvSF90T0hNTksybUtmVG5UVmhhU1d5U0dfbTE1QWZNTHdURTJocHBkVGNNd2FDalotbVExc0hXU0F3TnpLS1VvWi1lMkpPZjQ5bmt2NHFFWEJuTGJ2eXNDLTlsSG1uc2trWWt6dm5B?oc=5",
+  "categoria": "cotidiano",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Futebol, sem relação com a temática racial."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Notícia Preta",
+  "titulo": "Copa do Mundo Feminina de 2027 terá Brasil no Grupo A; veja os adversários e as seleções classificadas",
+  "link": "https://noticiapreta.com.br/copa-do-mundo-feminina-de-2027-tera-brasil-no-grupo-a-veja-os-adversarios-e-as-selecoes-classificadas/?utm_source=rss&utm_medium=rss&utm_campaign=copa-do-mundo-feminina-de-2027-tera-brasil-no-grupo-a-veja-os-adversarios-e-as-selecoes-classificadas",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Esporte sem relação com a temática racial."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - samba",
+  "titulo": "O que esperar dos sambas do Carnaval 2027: somente um tem força para levantar Sapucaí",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMGJjaFRUYmZzR3Z0ZmRFTlZBOGI3ZWhwMF9nWTRkNkZsVzNzNHZqcEZhd1BpTmx3M1lIZ1hZLXgydDhtc215QmZpdTBwZU9QOFZ4SzJkVHBERzNIMlNkd19KQzBoSS1oOGxhRExWdFVmMUQySHV0M0hxNjJ1bk1NMHQyRl9TYmN3WHdLaFRuUmR3TG5nSk9TX0p5cHlCclR3RjI4eG9zN2Q5MnNIREtJRGlnZ2xiUnVpNDE0?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 6,
+  "destino": "nota baixa",
+  "detalhe": "Carnaval 2027 visto de forma geral, sem pessoa negra específica nem história humana; é agenda de sambas, sem fato de grande relevância."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - samba",
+  "titulo": "Olodum abre 2027 com samba-reggae em Salvador e apresenta aposta para o Carnaval",
+  "link": "https://glp4.com/noticia/olodum-abre-2027-com-samba-reggae-em-salvador-e-apresenta-aposta-para-o-carnaval",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "O texto original enviado é uma página de listagem de notícias variadas do glp4.com (Bernie Taupin, Zé Vaqueiro, Nattan, Verão Maior Paraná, A Margem do Rio, Tigre de Papel). Não há nenhuma informação sobre o Olodum, o samba-reggae em Salvador ou a apresentação de aposta para o Carnaval. O título pede uma matéria sobre o Olodum, mas o corpo não traz os fatos (o quê, quem, onde, quando) desse assunto. Sem informação suficiente para uma matéria honesta, a notícia deve ser descartada."
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "Carnaval 2027: veja a ordem dos desfiles da Série Ouro do Rio",
+  "link": "https://www.msn.com/pt-br/noticias/noticias/carnaval-2027-veja-a-ordem-dos-desfiles-da-s%C3%A9rie-ouro-do-rio/ar-AA2kIBza",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "não abriu o texto",
+  "detalhe": "texto original curto ou bloqueado"
+ },
+ {
+  "hora": "07:09",
+  "fonte": "Busca - rap nacional",
+  "titulo": "Baco Exu do Blues em São Paulo no Espaço Unimed",
+  "link": "https://ingressomais.com.br/baco-exu-blues-sao-paulo-ingressos/",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "recusada pelo redator",
+  "detalhe": "Recusa: conteúdo é publicidade/serviço de venda de ingressos (página de venda do Ingresso Mais, com preços, lotes e links de compra). Não há fato jornalístico novo nem notícia sobre a população negra além de divulgação de show. Mesmo que cultura preta (rap) entre como regra, o texto é divulgação comercial de evento com informações de venda, o que a linha editorial classifica como conteúdo publicitário."
  }
 ]
