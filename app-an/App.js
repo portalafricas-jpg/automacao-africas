@@ -84,8 +84,8 @@ const RODAPE = /privacidade|cookies|site de origem|termos de uso|leia (mais|tamb
 // vídeo da matéria (primeiro vídeo do YouTube no texto), para o botão na Home e o vídeo no topo da matéria
 function idVideo(n) { const m = ((n && n.html) || '').match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return m ? m[1] : null; }
 const BotaoVideo = () => (
-  <View pointerEvents="none" style={{ position: 'absolute', top: 10, right: 10, width: 44, height: 44, borderRadius: 22, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', elevation: 4 }}>
-    <Ico n="play" s={20} c="#1A1A1A" />
+  <View pointerEvents="none" style={{ position: 'absolute', top: '50%', left: '50%', marginTop: -34, marginLeft: -34, width: 68, height: 68, borderRadius: 34, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', elevation: 4 }}>
+    <Ico n="play" s={28} c="#1A1A1A" />
   </View>
 );
 function blocosTexto(html) {
