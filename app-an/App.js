@@ -85,9 +85,9 @@ const RODAPE = /privacidade|cookies|site de origem|termos de uso|leia (mais|tamb
 function idVideo(n) { const m = ((n && n.html) || '').match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return m ? m[1] : null; }
 const BotaoVideo = ({ pequeno }) => (
   <View pointerEvents="none" style={pequeno
-    ? { position: 'absolute', left: 6, bottom: 6, width: 30, height: 30, borderRadius: 15, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }
+    ? { position: 'absolute', left: 6, bottom: 6, width: 40, height: 40, borderRadius: 20, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }
     : { position: 'absolute', left: '8%', bottom: '14%', width: 84, height: 84, borderRadius: 42, backgroundColor: 'rgba(0,0,0,0.45)', alignItems: 'center', justifyContent: 'center' }}>
-    <Ico n="play" s={pequeno ? 14 : 34} c="#fff" />
+    <Ico n="play" s={pequeno ? 18 : 34} c="#fff" />
   </View>
 );
 function blocosTexto(html) {
