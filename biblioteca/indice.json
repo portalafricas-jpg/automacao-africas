@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 21:40",
+ "atualizado_em": "01/01/2027 22:10",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -886,6 +886,16 @@
      "url": "https://midias.correio24horas.com.br/2026/12/07/leo-santana-igor-kannario-e-psirico-3495820.jpg",
      "credito": "Aleff Oliveira e Divulgação",
      "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Léo Santana é atração do Carnaval de Aracati 2027",
+     "titulo_original": "Léo Santana é anunciado como segunda atração do Carnaval de Aracati 2027",
+     "link": "https://www.opovo.com.br/noticias/ceara/aracati/2027/01/01/leo-santana-e-anunciado-como-2-atracao-do-carnaval-de-aracati-2027.html",
+     "status": "a conferir",
+     "url": "https://www.juazeiro.ba.gov.br/wp-content/uploads/2026/12/Claudia-Leitte-Leo-Santana-Timbalada-e-Robyssao-sao-anunciados-como-novas-atracoes-do-Carnaval-de-Juazeiro-2027-2.jpeg",
+     "credito": "Reprodução/opovo.com.br",
+     "conferida_em": "01/01/2027",
      "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
