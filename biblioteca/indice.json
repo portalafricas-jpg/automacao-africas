@@ -1,5 +1,5 @@
 {
- "atualizado_em": "02/01/2027 06:39",
+ "atualizado_em": "02/01/2027 08:09",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -3659,6 +3659,16 @@
      "credito": "Jonas Santos",
      "conferida_em": "30/12/2026",
      "motivo": "automática: nome na matéria de origem e uma pessoa só"
+    },
+    {
+     "origem": "Daniela Mercury leva 250 mil ao Farol da Barra",
+     "titulo_original": "Daniela Mercury reúne artistas, canta samba da Mangueira e leva 250 mil pessoas ao Farol da Barra no 1º dia do ano",
+     "link": "https://www.acordacidade.com.br/bahia/daniela-mercury-reune-artistas-canta-samba-da-mangueira-e-leva-250-mil-pessoas-ao-farol-da-barra-no-1o-dia-do-ano/",
+     "status": "a conferir",
+     "url": "https://uploads.acordacidade.com.br/2027/01/Por-do-som-.webp",
+     "credito": "Reprodução/Redes Sociais e Lais Machado/GOVBA",
+     "conferida_em": "02/01/2027",
+     "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
   },
