@@ -443,6 +443,8 @@ export default {
       if (datas.length && !erro) lista = lista.filter((n) => { const t = new Date(n.data).getTime(); return sitio.has(slug(n.titulo)) || extrasDaSemana.has(n.id) || isNaN(t) || t < menorData; });
       // matérias que a redação mandou tirar do app (conteudo.json > ocultar)
       if (Array.isArray(extra.ocultar) && extra.ocultar.length) { const ocultas = new Set(extra.ocultar.map((t) => slug(t))); lista = lista.filter((n) => !ocultas.has(slug(n.titulo))); }
+      // internacional: no app vai para Brasil e Mundo; no site continua em Cotidiano (conteudo.json > internacional)
+      if (Array.isArray(extra.internacional) && extra.internacional.length) { const intl = new Set(extra.internacional.map((t) => slug(t))); lista = lista.map((n) => (intl.has(slug(n.titulo)) ? { ...n, categoria: 'mundo' } : n)); }
       lista = semRepetidas(lista);
       let audios = new Set();
       try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
