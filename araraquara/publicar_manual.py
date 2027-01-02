@@ -22,8 +22,12 @@ corpo = m["corpo_html"]
 for f in m.get("fotos_extras", []):
     corpo += f'<p><img src="{f["url"]}" alt="{f["legenda"]}"></p><p><em>{f["legenda"]} (Foto: {f["credito"]})</em></p>'
 agora = datetime.now(timezone.utc).isoformat()
-m.update({"corpo_html": corpo, "titulo_original": m["titulo"], "prioridade": "alta", "nota": 8,
+urgente = bool(m.get("urgente") or m.get("agora") or m.get("prioridade") == "breaking")
+m.update({"corpo_html": corpo, "titulo_original": m["titulo"], "prioridade": "breaking" if urgente else "alta", "nota": 8,
           "data_original": agora, "publicado_em": agora})
+# urgente sai sozinho: o app só mostra no bloco Urgente o que tem "Urgente" no título (ou morte, ao vivo etc.)
+if urgente and not m["titulo"].lower().startswith("urgente"):
+    m["titulo"] = "Urgente: " + m["titulo"]
 open(os.path.join(robo_an.PASTA_FEEDS, f"{m['categoria']}.xml"), "w", encoding="utf-8").write(robo_an.montar_rss(m))
 pub = robo_an.robo.ler_json(robo_an.ARQ_PUBLICADAS, [])
 pub.append(m)
