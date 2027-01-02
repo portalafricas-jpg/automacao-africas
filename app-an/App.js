@@ -81,6 +81,13 @@ function trechos(h) {
 }
 // Rodapé do site de origem (privacidade, cookies, "site de origem") nunca aparece no texto.
 const RODAPE = /privacidade|cookies|site de origem|termos de uso|leia (mais|tamb[ée]m) (em|no)|publicado originalmente/i;
+// vídeo da matéria (primeiro vídeo do YouTube no texto), para o botão na Home e o vídeo no topo da matéria
+function idVideo(n) { const m = ((n && n.html) || '').match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return m ? m[1] : null; }
+const BotaoVideo = () => (
+  <View pointerEvents="none" style={{ position: 'absolute', top: 10, right: 10, width: 44, height: 44, borderRadius: 22, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', elevation: 4 }}>
+    <Ico n="play" s={20} c="#FF0000" />
+  </View>
+);
 function blocosTexto(html) {
   const h = (html || '').replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, (p) => (RODAPE.test(p) ? '' : p)).replace(/<figure[\s\S]*?<\/figure>/gi, (f) => { const y = f.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return y ? `<yt>${y[1]}</yt>` : ''; })
     .replace(/<iframe[^>]+youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})[^>]*>\s*<\/iframe>/gi, '<yt>$1</yt>')
@@ -888,6 +895,7 @@ function Manchetes({ ctx, itens }) {
         {itens.map((n) => (
           <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: w, height: 330, marginRight: 10, backgroundColor: '#333', borderRadius: 24, overflow: 'hidden' }}>
             {n.foto ? <ImagemNoticia url={n.foto} w={900} h={660} style={{ position: 'absolute', width: '100%', height: '100%' }} resizeMode="cover" /> : <CapaSemFoto />}
+            {!!idVideo(n) && <BotaoVideo />}
             {!!n.foto && <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.25)', 'rgba(0,0,0,0.85)']} locations={[0.3, 0.55, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} />}
             {n.urgente && (
               <View style={{ position: 'absolute', left: 12, top: 12, backgroundColor: '#fff', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 4, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
@@ -962,6 +970,7 @@ function Secao({ ctx, c, itens, formato, icone, titulo, verTodos }) {
           {g.map((n) => (
             <Pressable key={n.id} onPress={() => ir({ nome: 'materia', n })} style={{ width: '48%', flexGrow: 1, backgroundColor: t.cartao, borderRadius: 18, overflow: 'hidden' }}>
               {n.foto ? <ImagemNoticia url={n.foto} w={500} h={240} style={{ width: '100%', height: 110 }} /> : <View style={{ height: 110 }}><CapaSemFoto /></View>}
+              {!!idVideo(n) && <BotaoVideo />}
               <View style={{ padding: 10 }}>
                 <Text style={{ color: t.texto, fontWeight: '700', fontSize: 14, lineHeight: 18 }} numberOfLines={4}>{n.titulo}</Text>
                 <Text style={{ color: t.fraco, fontSize: 12, marginTop: 4 }}>{haQuanto(n.data)}</Text>
@@ -1447,7 +1456,7 @@ function Materia({ ctx, n }) {
       </View>
       <View style={{ height: 3, backgroundColor: t.linha }}><View style={{ height: 3, width: `${prog * 100}%`, backgroundColor: COR }} /></View>
       <ScrollView onScroll={rolar} scrollEventThrottle={32} contentContainerStyle={{ paddingBottom: 110 }}>
-        {!!n.foto && <FotoInteira uri={leve(n.foto, 1200)} fundo={t.linha} />}
+        {!!idVideo(n) ? <View style={{ marginHorizontal: -18 }}><Player id={idVideo(n)} /></View> : (!!n.foto && <FotoInteira uri={leve(n.foto, 1200)} fundo={t.linha} />)}
         {!!n.foto && <Text style={{ color: t.fraco, fontSize: 11, marginHorizontal: 18, marginTop: 5 }}>Foto: {credito || 'Divulgação'}</Text>}
         <View style={{ paddingHorizontal: 18, paddingTop: 12 }}>
           <Text style={{ color: t.texto, fontSize: fonte + 8, fontWeight: '800', lineHeight: (fonte + 8) * 1.22, marginVertical: 6 }}>{n.titulo}</Text>
@@ -1465,6 +1474,7 @@ function Materia({ ctx, n }) {
         {!!n.audio && <OuvirMateria ctx={ctx} n={n} />}
         <View style={{ paddingHorizontal: 18, paddingTop: 14 }}>
           {bl.map((x, i) => {
+            if (x.tipo === 'video' && x.id === idVideo(n)) return null; // já está no topo
             if (x.tipo === 'video') return <View key={i} style={{ marginBottom: 18, borderRadius: 14, overflow: 'hidden', alignItems: 'center', backgroundColor: '#000' }}><Player id={x.id} parado /></View>;
             const pecas = x.partes.map((y, k) => pedaco(y, k, t.texto));
             const anuncio = x.tipo === 'p' && ++nPar === 2;
