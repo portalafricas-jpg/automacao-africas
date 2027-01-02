@@ -1,5 +1,5 @@
 {
- "atualizado_em": "02/01/2027 04:39",
+ "atualizado_em": "02/01/2027 06:39",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -515,6 +515,16 @@
      "url": "https://s2-oglobo.glbimg.com/lyNY3e5WgZH9AcPVuQARysWnvDg=/1868x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/D/MdRAWmTWmBAT93B3FPTQ/captura-de-tela-2026-12-23-as-21.19.12.png",
      "credito": "Divulgação/Leo Aversa",
      "conferida_em": "30/12/2026",
+     "motivo": "grupo, cartaz ou rosto não visível"
+    },
+    {
+     "origem": "Karinah lança disco que homenageia damas do samba",
+     "titulo_original": "Disco da cantora Karinah homenageia oito damas do samba",
+     "link": "https://www.em.com.br/cultura/2027/01/7562121-disco-da-cantora-karinah-homenageia-oito-damas-do-samba.html",
+     "status": "a conferir",
+     "url": "https://midias.em.com.br/_midias/jpg/2027/01/01/1000x1000/1_wmc7karinah-68536369.jpg?20270101181416?20270101181416",
+     "credito": "Leo Aversa/divulgação",
+     "conferida_em": "02/01/2027",
      "motivo": "grupo, cartaz ou rosto não visível"
     }
    ]
