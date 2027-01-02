@@ -83,9 +83,11 @@ function trechos(h) {
 const RODAPE = /privacidade|cookies|site de origem|termos de uso|leia (mais|tamb[ée]m) (em|no)|publicado originalmente/i;
 // vídeo da matéria (primeiro vídeo do YouTube no texto), para o botão na Home e o vídeo no topo da matéria
 function idVideo(n) { const m = ((n && n.html) || '').match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/); return m ? m[1] : null; }
-const BotaoVideo = () => (
-  <View pointerEvents="none" style={{ position: 'absolute', left: '8%', bottom: '14%', width: 84, height: 84, borderRadius: 42, backgroundColor: 'rgba(0,0,0,0.45)', alignItems: 'center', justifyContent: 'center' }}>
-    <Ico n="play" s={34} c="#fff" />
+const BotaoVideo = ({ pequeno }) => (
+  <View pointerEvents="none" style={pequeno
+    ? { position: 'absolute', left: 6, bottom: 6, width: 30, height: 30, borderRadius: 15, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' }
+    : { position: 'absolute', left: '8%', bottom: '14%', width: 84, height: 84, borderRadius: 42, backgroundColor: 'rgba(0,0,0,0.45)', alignItems: 'center', justifyContent: 'center' }}>
+    <Ico n="play" s={pequeno ? 14 : 34} c="#fff" />
   </View>
 );
 function blocosTexto(html) {
@@ -1025,6 +1027,7 @@ function Linha({ ctx, n }) {
   return (
     <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 12, paddingVertical: 10, borderTopWidth: 1, borderTopColor: t.linha }}>
       {n.foto ? <ImagemNoticia url={n.foto} w={240} h={240} style={{ width: 92, height: 92, borderRadius: 12, backgroundColor: t.linha }} /> : <View style={{ width: 92, height: 92, borderRadius: 12, overflow: 'hidden' }}><CapaSemFoto /></View>}
+{!!idVideo(n) && <BotaoVideo pequeno />}
       <View style={{ flex: 1 }}>
         <Text style={{ color: COR, fontWeight: '700', fontSize: 11, letterSpacing: 0.3, textTransform: 'uppercase' }}>{nomeCat(n.cat)}</Text>
         <Text style={{ color: t.texto, fontWeight: '700', fontSize: 15, lineHeight: 20, marginTop: 2 }} numberOfLines={3}>{n.titulo}</Text>
