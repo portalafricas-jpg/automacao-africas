@@ -570,5 +570,60 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Previsão amorosa de famosa: fofoca e vida privada, conteúdo que não é notícia."
+ },
+ {
+  "hora": "01:23",
+  "fonte": "Busca - liberdade religiosa",
+  "titulo": "Guia do STF sobre liberdade religiosa trata só de religiões de matriz africana",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmV2SGdjUkFoZjNHQXo2d3RaMXl5TVVpTkJtTFpiZllZNG9tWVhUaEdXXzk4S3NPcm1wN1F3OGxIclBXWlo2VjNZZ1Y1eU1XU1dnRmlJZW5GUkZmcnJhR0M5NXNYdjI5NEhtUjFUdlQ0VEdEV3h1aFIzUDlRazJQUm5lT29pZXk1SWlfRWtkYWFCbWFDVGViSnlSUHhlVWYwVHdWU0Q2TWt0UDE1b3c?oc=5",
+  "categoria": "ancestralidade",
+  "prioridade": "alta",
+  "nota": 8,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:24",
+  "fonte": "Busca - pagode",
+  "titulo": "Sexta, 01 Janeiro 2027",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41bGwyNTZzaUd2R3E5WlpjYW9tNmN3RlBNVUxYS3R1WmNkVlhMZnc2WTZHRXN5M3pfS0tCYXo4MWk0LUc5QWRHQjhVUTdnRk9TcXdta0MxUVVndkJZMEg5WA?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:24",
+  "fonte": "Busca - pagode",
+  "titulo": "Nattan canta hit de Igor Kannário e agita Festival Virada Salvador com Rafa Kalimann na plateia",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMmtGbjhNbkRIYnVyQ2hfa0dVU1NxRlpnOGw5U0NpeC1wTWd1amFqc1c3MHJPcnB4aEtFM3JEa3BWNTNfSDBjX0Z5ZWE0d1duZlk2RWxRQ0tLcjJQQ1JUamRqZHZwSDhpdVhkYmFycEhQQXJ1cHhTX2sxZmtsakJ6S2RFRDdWQQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 8,
+  "destino": "na fila",
+  "detalhe": "Show de artista negro (Nattan) com hit de Igor Kannário no Festival Virada Salvador, cultura pop negra e pagode/axé; é agenda sem história humana. Nota 8 pela cultura baiana e artista negro em show."
+ },
+ {
+  "hora": "01:24",
+  "fonte": "Busca - MC Lavinne",
+  "titulo": "Arthur Sales, ex-Bahia, morre após choque em treino",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNi0zcnYwLXpKUzZTcExRa1k5eDlQaXdYNS01Z3ZhUFYzWVUybGR3amxGREpYU0RzUGQtcExJRDJ4VzJDcm84SEpqNWdFV2U1VGlkY25Mb1dBc0NPY0E0Q0hOV1JqMkQwRXVlbWQzbDJScVNwaW96SmY4UkdXdlQzc05zWTVNTElmT213LTd0WXhaWGpVLXZfY3ozODJuUQ?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "breaking",
+  "nota": 9,
+  "destino": "na fila",
+  "detalhe": "Morte de atleta negro brasileiro (ex-Bahia) em acidente grave no treino; urgente. Conferir se o texto informa que é pessoa negra antes de publicar."
+ },
+ {
+  "hora": "01:24",
+  "fonte": "Busca - MC Lavinne",
+  "titulo": "Arthur Sales, ex-Bahia, morre após choque em treino",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNi0zcnYwLXpKUzZTcExRa1k5eDlQaXdYNS01Z3ZhUFYzWVUybGR3amxGREpYU0RzUGQtcExJRDJ4VzJDcm84SEpqNWdFV2U1VGlkY25Mb1dBc0NPY0E0Q0hOV1JqMkQwRXVlbWQzbDJScVNwaW96SmY4UkdXdlQzc05zWTVNTElmT213LTd0WXhaWGpVLXZfY3ozODJuUQ?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "breaking",
+  "nota": 9,
+  "destino": "repetida",
+  "detalhe": "mesmo fato já publicado: Morre Arthur Sales, atacante brasileiro do Mamelodi"
  }
 ]
