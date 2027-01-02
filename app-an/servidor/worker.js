@@ -22,7 +22,7 @@ async function ogImagem(link) {
 }
 
 // 31/12/2026 (regra do Washington): o app lê direto as matérias do GitHub (feeds por categoria), não mais o RSS do site.
-const FEEDS_GH = ['policial', 'cotidiano', 'politica', 'regiao', 'esporte', 'cultura'].map((c) => `https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/feeds/${c}.xml`);
+const FEEDS_GH = ['policial', 'cotidiano', 'politica', 'regiao', 'esporte', 'cultura'].map((c) => `https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/feeds-app/${c}.xml`);
 async function noticias() {
   const partes = await Promise.all(FEEDS_GH.map((u) => fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 120 } }).then((r) => (r.ok ? r.text() : '')).catch(() => '')));
   let xml = partes.join('\n');

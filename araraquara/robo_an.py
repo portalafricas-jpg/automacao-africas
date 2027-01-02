@@ -18,6 +18,7 @@ from urllib.parse import urljoin, urlparse
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 import robo  # noqa: E402
+import feed_app  # noqa: E402  feed do app (acumula as últimas matérias)
 import feed_completo
 import frase_quebrada  # noqa: E402  (22/12/2026)
 import mesmo_fato as anti_repeticao  # noqa: E402  protocolo anti-repetição v2 (17/12/2026)
@@ -1270,6 +1271,10 @@ def main():
             pronta = aplicar_video_parceiro(pronta)
             pronta = ajuste_final(pronta)
             open(os.path.join(PASTA_FEEDS, f"{pronta['categoria']}.xml"), "w", encoding="utf-8").write(montar_rss(pronta))
+            try:
+                feed_app.gravar(pronta)  # feed do app acumula as últimas; o feed do site segue com 1 item
+            except Exception as e:
+                log(f"  Feed do app não gravou: {str(e)[:100]}")
             publicadas.append(pronta)
             try:
                 guardar_na_biblioteca(pronta)

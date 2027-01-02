@@ -658,7 +658,7 @@ function Inicio({ ctx }) {
     nAssunto += 1;
     if (nAssunto === 3) pecas.push(<Patrocinio key="patro" ctx={ctx} />);
   });
-  const ultimas = ocultos.includes('ultimas') ? [] : noticias.filter((n) => !ehLuto(n) && !ocultos.includes(n.cat)).slice(0, 15);
+  const ultimas = ocultos.includes('ultimas') ? [] : noticias.filter((n) => !ehLuto(n) && !ocultos.includes(n.cat)).slice(0, 20);
 
   return (
     <View style={{ flex: 1 }}>
