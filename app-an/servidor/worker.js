@@ -407,7 +407,7 @@ export default {
       if (res) return res;
       let extra = {};
       try { extra = await (await env.ASSETS.fetch(new Request(url.origin + '/conteudo.json'))).json(); } catch (e) {}
-      // 01/01/2027 (regra do Washington): vídeo enviado vale só 3 horas; depois volta o vídeo normal
+      // 01/01/2027 (regra do Washington): vídeo enviado vale até 3h da manhã do dia seguinte (Brasília); depois volta o vídeo normal
       if (extra.video && extra.video.ate && Date.now() > Date.parse(extra.video.ate)) extra.video = null;
       // ônibus: tabela oficial da NovoCard (public/onibus.json, montada pelo robô app-an-onibus-ler.yml)
       try { const o = await (await env.ASSETS.fetch(new Request(url.origin + '/onibus.json'))).json(); if (o && o.linhas && o.linhas.length) extra.onibus = { avisos: [...(o.avisos || []), ...((extra.onibus || {}).avisos || []).filter(() => !(extra.onibus || {}).exemplo)], linhas: o.linhas, fonte: o.fonte }; } catch (e) {}

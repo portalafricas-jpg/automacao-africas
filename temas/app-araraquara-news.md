@@ -98,3 +98,4 @@ Antes de montar: corrigir o código, testar a abertura num celular real e confer
 - lojas/RELATORIO-LOJAS-LICOES.md
 - lojas/estado/ultima-montagem.json
 - CONEXOES.md
+- Vídeo pedido para subir no topo (regra do Washington, 01/01/2027): fica somente até 3h da manhã do dia seguinte (Brasília). Depois volta às regras já criadas para vídeos do topo. Campo `ate` em `app-an/public/conteudo.json` (UTC; 3h da manhã de Brasília = 06h UTC); o worker zera o vídeo depois desse horário. Não fixar (sem `fixo`).
