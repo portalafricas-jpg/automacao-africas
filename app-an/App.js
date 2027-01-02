@@ -1027,12 +1027,12 @@ function Linha({ ctx, n }) {
   return (
     <Entrar><Pressable onPress={() => ir({ nome: 'materia', n })} style={{ flexDirection: 'row', gap: 12, marginHorizontal: 12, paddingVertical: 10, borderTopWidth: 1, borderTopColor: t.linha }}>
       {n.foto ? <ImagemNoticia url={n.foto} w={240} h={240} style={{ width: 92, height: 92, borderRadius: 12, backgroundColor: t.linha }} /> : <View style={{ width: 92, height: 92, borderRadius: 12, overflow: 'hidden' }}><CapaSemFoto /></View>}
-{!!idVideo(n) && <BotaoVideo pequeno />}
       <View style={{ flex: 1 }}>
         <Text style={{ color: COR, fontWeight: '700', fontSize: 11, letterSpacing: 0.3, textTransform: 'uppercase' }}>{nomeCat(n.cat)}</Text>
         <Text style={{ color: t.texto, fontWeight: '700', fontSize: 15, lineHeight: 20, marginTop: 2 }} numberOfLines={3}>{n.titulo}</Text>
         <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 4 }}>
           <Text style={{ color: t.fraco, fontSize: 12, flex: 1 }}>{haQuanto(n.data)}</Text>
+          {!!idVideo(n) && <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: '#000', alignItems: 'center', justifyContent: 'center', marginRight: 10 }}><Ico n="play" s={14} c="#fff" /></View>}
           <Salvar ctx={ctx} n={n} s={17} />
         </View>
       </View>
