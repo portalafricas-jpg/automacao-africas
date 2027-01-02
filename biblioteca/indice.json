@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 17:54",
+ "atualizado_em": "01/01/2027 21:40",
  "regras": "Até 20 fotos por pessoa ou lugar. Só usar foto com status 'conferida' (foto x nome). Não repetir a mesma foto em peças seguidas. Sem Wikimedia, Wikipédia ou banco genérico. Expo fora (09/12/2026).",
  "itens": {
   "juninho-bau": {
@@ -5051,6 +5051,16 @@
      "url": "https://i.uai.com.br/Dn37wvhIRsZhgil_5O04zcjLTwo=/1200x680/smart/imgsapp2.uai.com.br/app/noticia_133890394703/2026/12/30/397072/diogenes-vinicius_1_88540.jpg",
      "credito": "Reprodução/Portal Uai Entretenimento",
      "conferida_em": "30/12/2026",
+     "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
+    },
+    {
+     "origem": "Piloto de lancha que matou goleiro vai preso",
+     "titulo_original": "Piloto da lancha envolvida no acidente que causou morte do goleiro Diógenes e mais três pessoas tem prisão preventiva decretada",
+     "link": "https://oglobo.globo.com/rio/noticia/2027/01/01/piloto-da-lancha-envolvida-no-acidente-que-causou-morte-do-goleiro-diogenes-e-mais-tres-pessoas-tem-prisao-preventiva-decretada.ghtml",
+     "status": "a conferir",
+     "url": "https://s2-oglobo.glbimg.com/DK67pp2yugVUJsUpE2mg76kMggE=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/U/E/0BBfPSQ1AYcSyPw2fBow/vitimas-1-.jpg",
+     "credito": "Reprodução",
+     "conferida_em": "01/01/2027",
      "motivo": "o nome não está no título, na legenda nem no arquivo da matéria de origem"
     }
    ]
