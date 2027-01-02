@@ -409,6 +409,8 @@ export default {
       try { extra = await (await env.ASSETS.fetch(new Request(url.origin + '/conteudo.json'))).json(); } catch (e) {}
       // 01/01/2027 (regra do Washington): vídeo enviado vale até 3h da manhã do dia seguinte (Brasília); depois volta o vídeo normal
       if (extra.video && extra.video.ate && Date.now() > Date.parse(extra.video.ate)) extra.video = null;
+      // enquanto o prazo do vídeo enviado não passa, ele fica no topo (vence a estreia da semana)
+      if (extra.video && extra.video.ate) extra.video.fixo = true;
       // ônibus: tabela oficial da NovoCard (public/onibus.json, montada pelo robô app-an-onibus-ler.yml)
       try { const o = await (await env.ASSETS.fetch(new Request(url.origin + '/onibus.json'))).json(); if (o && o.linhas && o.linhas.length) extra.onibus = { avisos: [...(o.avisos || []), ...((extra.onibus || {}).avisos || []).filter(() => !(extra.onibus || {}).exemplo)], linhas: o.linhas, fonte: o.fonte }; } catch (e) {}
       let clima = null; try { clima = await tempo(); } catch (e) {}
@@ -436,6 +438,8 @@ export default {
       try { lista = await arquivo(env, lista); } catch (e) {}
       // Sai do app o que não está mais no site e não veio da semana do robô (o arquivo guarda até 150; antes, a matéria antiga ficava para sempre).
       if (datas.length && !erro) lista = lista.filter((n) => { const t = new Date(n.data).getTime(); return sitio.has(slug(n.titulo)) || extrasDaSemana.has(n.id) || isNaN(t) || t < menorData; });
+      // matérias que a redação mandou tirar do app (conteudo.json > ocultar)
+      if (Array.isArray(extra.ocultar) && extra.ocultar.length) { const ocultas = new Set(extra.ocultar.map((t) => slug(t))); lista = lista.filter((n) => !ocultas.has(slug(n.titulo))); }
       lista = semRepetidas(lista);
       let audios = new Set();
       try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
