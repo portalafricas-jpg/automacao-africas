@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PASTA_APP = os.path.join(AQUI, "feeds-app")
 SITE = "https://www.araraquaranews.com.br"
-LIMITE = 30
+LIMITE = 100
 
 
 def _cdata(s):
