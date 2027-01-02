@@ -5,7 +5,7 @@ Build precisa de: `app-an/App.js`, `app-an/marca.js` ou `app-an/app.json`. Tudo 
 ## Entra no build
 - `7f20ad069` — ao terminar a primeira abertura, o celular pergunta se pode mandar avisos antes de entrar no app.
 - Últimas notícias: passa de 15 para 20 (`App.js`, lista `ultimas`).
-- `89fa1c75c` e `901b0f76a` — teste de vídeo: botão branco com play escuro na capa da Home (quando a matéria tem vídeo do YouTube) e vídeo no topo da matéria, no lugar da capa. Teste feito primeiro na matéria do Rogério Corrêa (Esporte, Ferroviária, 1º/1/2027).
+- `89fa1c75c` e `901b0f76a` — teste de vídeo: botão preto com play branco na capa e na miniatura das matérias com vídeo do YouTube e vídeo no topo da matéria, no lugar da capa. Teste feito primeiro na matéria do Rogério Corrêa (Esporte, Ferroviária, 1º/1/2027).
 - `b8c7d4bb9` — áudios das matérias (só dados; entra junto com a versão).
 
 ## Já no ar (não precisa de build)
