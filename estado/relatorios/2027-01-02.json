@@ -460,5 +460,115 @@
   "nota": 0,
   "destino": "nota baixa",
   "detalhe": "Horóscopo, conteúdo que não é notícia."
+ },
+ {
+  "hora": "01:08",
+  "fonte": "Ministério da Cultura",
+  "titulo": "MinC renova Contrato de Gestão com a Cinemateca Brasileira",
+  "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-renova-contrato-de-gestao-com-a-cinemateca-brasileira",
+  "categoria": "cultura",
+  "prioridade": "media",
+  "nota": 1,
+  "destino": "venceu na fila",
+  "detalhe": "passou de 4 horas sem ser publicada"
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - samba",
+  "titulo": "Grito de Carnaval da Mangueira é hoje (2): Cordão da Bola Preta e Chacal do Sax a partir das 22h; festa é para maiores de 18 anos",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPck84VF9EbEdUcWVGakZTc0dtc0hjMi1CQVlVMmpZNWlUQjBBTEpyRFBGZmRZZEFrT2h3Y1VQRnpMbmFkNzQ2Q2VudDRVSDFWLTZyVHZ6N1cwMU5EMHVFNGhWNThNeXFhWHJtcWs4dHZmaFdyb0E0V3gtVzN3SHNJb3NLb2R0bEpGQ3hhaXFFR09uekFSdHlxQ3MzSHdWbkpyaTV3R2dRVldmeDVIYnpUY2lYSmU?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - samba",
+  "titulo": "Clube do Choro estreia temporada 2027 do Sabadinho Bom em João Pessoa",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEtYMFJFVFk4Z1d6VlNTVlI4eF9hbkxaS0NsYWp4RE9PNU5MZno4QnFhZFVzeTlIMmo0S2picHpaWlo0VWlsQ0N4TTFJSDl0LWwwMHdUNlM0OGRDTGJiV3ZMVVVQaWppUWVzempBR0RzSkw0OTBfRGloczdyQ2hzaGdLek44NThoU0JCc3JVZnNiR2dJaXN3em1KbWphSm91UzAyOEFHNWlMMzBTb0pPMXhFWQ?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "descartada pelo filtro",
+  "detalhe": "filtro: busca ampla sem sinal (artista, escola/bloco ou termo)"
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - Carnaval 2027",
+  "titulo": "União de Maricá reúne comunidade no último ensaio do ano",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3VNMFU5empIUFpiRFJ5ejBYOGRSNXlUNjBKN0drak52dWJiRXhRbGtuZnZzaXN0ckpMSjF5T3R4VWJ1UDY1aVl1ODBsRzB6eW91eHRNWWY5dVQ5SVM0UEtGSzQwemhEUk5NYkNUMm54LUs3NFNVTkVmcmRBbmJNemRyWnI5TG8?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - Paolla Oliveira",
+  "titulo": "Paolla Oliveira terá surpresas no amor em 2027? Previsão de Edu Scarfon choca",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeE9LQVJObVVweDJibV9XbV9hY29YT0twQTFsVWxfWUczbXZwTkszc0d4c2hJeEFGa2ZSb2h5dDVUQ0dhQkRwS05vd1dkS1ZMbzNfV1BETzdmZVYyZTJKSkVvVU1JOHk5Z0pLWDFjOXdqekhhNU44ZktPTlBqX3JJbEpzN0QwQmxVeGxhZW5TSFcyTkJZQmEzWXVSSm5tLVBaTEliZmF5S3V6NjBQY2hmS2lMV2Q?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - Teto",
+  "titulo": "MEI começa 2027 com perdão de dívidas e teto de R$ 110 mil",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEN5R2QzcFdnOE9iTGFoLTdVU2NDdFhSWGFpZkcwUmtYZ1hxSklOemRBTnpQUTNfU0w3dWNBZ09rSTNDa2JrRFRWWFFjeTVJS2dQbzR5QjZsN3hiTUhBYlhvdHFLc1J6RUNUUU82WEYxQmFlTC1jNmw0UE5lX3pnd1ZHUHVDVHUyV1g2Z0M2b1d0WEJrVTlrNtIBoAFBVV95cUxNSmNuN0RJemdkQjJjRHNPUTdrbGNYaTNVTHVuQkdmT0xzU2Q1V3l5eXlKMDhQcmtiQlBVeTlIVkQ0a2UyYXJ6a3d3MGpmdjJVMmNESGdKOEplNWZIWEtZWWUzbXdwOF9YYzNIdGZ3NThlMXJrcnV6dkJoMjNFeFJtUVJfSWIwSmJHR1h2aE5DbjFsSjB0eDJETmJaUHFRMlEw?oc=5",
+  "categoria": "",
+  "prioridade": "",
+  "nota": "",
+  "destino": "repetida",
+  "detalhe": "título quase igual a outra notícia"
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - liberdade religiosa",
+  "titulo": "Papa pede respeito pela vida e pela liberdade religiosa em Moçambique",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnZwcHpaMHpBRTZNZHlPQ3I2WnFFaXFUdGZwUHVUblFNUXh5MDRSU0Rjd2RFZ180WWtYSUd3eVZydGJQcExRdHIwcFVzTEVRXzBpQjBiTFJCb0FfalE4TVBLdVNHUWpqSEI1VUNTUDdrd1k1ak8wbmpGR2ZqVXVzc04xVDJ5MlJoaVFpTWhzeElsUTBMeDJUcTJtOEk5WTdXckx3d3BhTm1YYXp1bHZselhmTWk2dDNM?oc=5",
+  "categoria": "mundo",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Visita papal a Moçambique sem conexão com a temática racial brasileira ou pauta negra; fora do escopo de Notícias da África (assunto religioso protocolar e sem fato relevante para a população negra)."
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - Teto",
+  "titulo": "Semeando sementes de amor sob o teto da Escola de Cultura da Polícia Popular.",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzVsbjNMR1M3OUtxc3VhQUxkMEpDTlN4LVBRNzh1YVdqOWhBczZmQ1RtNTladUIzSzVkdjlmMlFxMThQNHJmRWJ0Qk1iNXN4bHQ4MkpzMXFGTHJLcTZtTmdKZjFQVlBtMVdVMWNmV2xmYjUyY3h0YllkT0VVd1Z1RzZnaG56VVFhaVE?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Texto sem conteúdo informativo claro sobre a temática racial; conteúdo que não é notícia."
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - Nona",
+  "titulo": "Minas Gerais tem índice abaixo da média nacional de jogadores da Seleção",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlRMVU4tMThrb1g4cms5X0lscU84RnEyU2NUcGhvYUxheUYxTzZWRTZrSHdPQk93OU9QMFF5WHZuTGRrb09fMXB2WXc5T25fLWhyejFDUndjYUs3bU1SN2tRVWRTM1h5WC12OGk0ZmV2OVZDZVBJUFBqN0FVMVY4cmd6aFU5TXNpTl9Ic3p0aWMyV2gzMmptSmduTVJzRlk2TEllaTVCTU0yT2xyT1VWeUx6bmQ?oc=5",
+  "categoria": "cultura",
+  "prioridade": "",
+  "nota": 3,
+  "destino": "nota baixa",
+  "detalhe": "Dado esportivo sobre jogadores da Seleção sem ligação clara com a temática racial; sem fato relevante para a população negra."
+ },
+ {
+  "hora": "01:09",
+  "fonte": "Busca - Paolla Oliveira",
+  "titulo": "Paolla Oliveira terá surpresas no amor em 2027? Previsão de Edu Scarfon choca",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlVKZVpNdDA0V1Fya01nX2ZieVhHZlJjdEpNRUNxNVY0YnVHWWRYb3hZSk00djA1eEZ3Q3FmOUVqQkxCZVlKOHZHSmhZTlVGTkpIYzR2TEEyR1Fib1g0TlA3dHJQZUMzTTFrWjNvYmhBXzVTYVpiNk4wcjBFS19SVVhVN1VCaXFYLW9FSEpYWnV3NjI3UjRKbDdSYm1fbGNlYm80UVpGaGV2ZTc5OFJBT19jQ0xXSnJnMkpKMnFTUHk1NEE?oc=5",
+  "categoria": "protagonista",
+  "prioridade": "",
+  "nota": 0,
+  "destino": "nota baixa",
+  "detalhe": "Previsão amorosa de famosa: fofoca e vida privada, conteúdo que não é notícia."
  }
 ]
