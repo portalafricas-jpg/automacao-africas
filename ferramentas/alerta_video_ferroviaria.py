@@ -1,5 +1,7 @@
 # Vigia o canal oficial da Ferroviária no YouTube e registra vídeos novos (só leitura do YouTube).
-import json, os, requests, youtube
+import json, os, sys
+sys.path.insert(0, os.getcwd())
+import requests, youtube
 CANAL = "araraquara/estado/canal-tvferroviaria.json"
 ESTADO = "araraquara/estado/alertas-ferroviaria.json"
 G = "https://www.googleapis.com/youtube/v3/"
