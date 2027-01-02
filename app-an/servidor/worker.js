@@ -21,10 +21,16 @@ async function ogImagem(link) {
   } catch (e) { return ''; }
 }
 
+// 31/12/2026 (regra do Washington): o app lê direto as matérias do GitHub (feeds por categoria), não mais o RSS do site.
+const FEEDS_GH = ['policial', 'cotidiano', 'politica', 'regiao', 'esporte', 'cultura'].map((c) => `https://raw.githubusercontent.com/portalafricas-jpg/automacao-africas/main/araraquara/feeds/${c}.xml`);
 async function noticias() {
-  const r = await fetch(RSS, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 120 } });
-  if (!r.ok) throw new Error('rss ' + r.status);
-  const xml = await r.text();
+  const partes = await Promise.all(FEEDS_GH.map((u) => fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 120 } }).then((r) => (r.ok ? r.text() : '')).catch(() => '')));
+  let xml = partes.join('\n');
+  if (!/<item>/i.test(xml)) {  // reserva: se o GitHub falhar, usa o RSS geral do site
+    const r = await fetch(RSS, { headers: { 'User-Agent': 'Mozilla/5.0 (AppAraraquaraNews)' }, cf: { cacheTtl: 120 } });
+    if (!r.ok) throw new Error('rss ' + r.status);
+    xml = await r.text();
+  }
   const itens = xml.split(/<item>/i).slice(1).map((b) => b.split(/<\/item>/i)[0]);
   const semPYT = (h) => (h || "").replace(/<p[^>]*>\s*(<iframe[^>]*youtu[^>]*><\/iframe>)\s*<\/p>/gi, "<figure>$1</figure>");
   const lista = itens.map((it) => {
