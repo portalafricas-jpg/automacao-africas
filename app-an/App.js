@@ -1032,7 +1032,7 @@ function Linha({ ctx, n }) {
         <Text style={{ color: t.texto, fontWeight: '700', fontSize: 15, lineHeight: 20, marginTop: 2 }} numberOfLines={3}>{n.titulo}</Text>
         <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 4 }}>
           <Text style={{ color: t.fraco, fontSize: 12, flex: 1 }}>{haQuanto(n.data)}</Text>
-          {!!idVideo(n) && <View style={{ width: 50, height: 50, borderRadius: 25, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', marginRight: 8 }}><Ico n="play" s={26} c="#1A1A1A" /></View>}
+          {!!idVideo(n) && <View style={{ width: 64, height: 64, borderRadius: 32, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', marginRight: 8 }}><Ico n="play" s={34} c="#1A1A1A" /></View>}
           <Salvar ctx={ctx} n={n} s={17} />
         </View>
       </View>
