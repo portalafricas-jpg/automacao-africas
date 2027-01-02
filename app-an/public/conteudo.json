@@ -2,6 +2,7 @@
   "_leia": "Arquivo que o robô atualiza: vídeo do dia. Os ônibus vêm de public/onibus.json (tabela oficial da NovoCard).",
   "video": {
     "id": "A2uJDPNRGHw",
-    "titulo": "AO VIVO: objetivos de Trump com novos ataques ao Irã (CNN Brasil)"
+    "titulo": "AO VIVO: objetivos de Trump com novos ataques ao Irã (CNN Brasil)",
+    "fixo": true
   }
 }
