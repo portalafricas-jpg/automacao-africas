@@ -312,7 +312,8 @@ async function enviarAvisos(env) {
   const enviar = [];
   // notícias novas (últimas 3 horas, ainda não avisadas)
   let ns = []; try { ns = await noticias(); } catch (e) {}
-  const novas = ns.filter((n) => !est.ids.includes(n.id) && (Date.now() - new Date(n.data).getTime()) < 3 * 3600000);
+  // matéria sem foto não gera alerta (regra do Washington, 26/12): fica de fora até a foto aparecer
+  const novas = ns.filter((n) => !est.ids.includes(n.id) && n.foto && (Date.now() - new Date(n.data).getTime()) < 3 * 3600000);
   if (!est.comecou) { est.comecou = true; est.ids.push(...ns.map((n) => n.id)); } // primeira rodada: só marca o que já existe
   else {
     const urg = novas.filter((n) => n.urgente);
