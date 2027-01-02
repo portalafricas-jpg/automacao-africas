@@ -427,7 +427,7 @@ export default {
       const menorData = datas.length ? Math.min(...datas) : 0;
       try { lista = await arquivo(env, lista); } catch (e) {}
       // Sai do app o que não está mais no site e não veio da semana do robô (o arquivo guarda até 150; antes, a matéria antiga ficava para sempre).
-      if (datas.length && !erro) lista = lista.filter((n) => sitio.has(slug(n.titulo)) || extrasDaSemana.has(n.id));
+      if (datas.length && !erro) lista = lista.filter((n) => { const t = new Date(n.data).getTime(); return sitio.has(slug(n.titulo)) || extrasDaSemana.has(n.id) || isNaN(t) || t < menorData; });
       lista = semRepetidas(lista);
       let audios = new Set();
       try { if (env.AUDIO) { const l = await env.AUDIO.list({ prefix: 'm/', limit: 1000 }); audios = new Set(l.objects.map((o) => o.key.slice(2, -4))); } } catch (e) {}
